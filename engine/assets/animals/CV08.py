@@ -1,259 +1,234 @@
 # -*- coding: utf-8 -*-
-"""CV08 - Ngựa giáp Minh (engine_type: horse_armored).
+"""CV08 - Ngựa giáp Minh (horse_armored).
 
-Vẽ bằng cairo theo kiểu cắt giấy 2D. Gốc (0, 0) là điểm chạm đất, ngựa quay mặt sang phải.
-100 đơn vị = 1,8 m. Ánh sáng chính từ trên-trái; mặt tối đổ về dưới-phải; bóng đổ dưới chân.
-Giáp và vải phủ dùng bảng màu Minh cố định; viền và tua lấy từ kit["mau_vien"]."""
+Ngựa cắt giấy, đắp giáp sắt (chanfron, giáp cổ vảy, giáp hông, giáp ngực),
+thảm yên chàm viền vàng, tua đỏ. Gốc ở điểm chạm đất, đầu quay sang phải.
+100 đơn vị = 1,8 m. Bảng màu Minh cố định; kit được nhận để đồng bộ giao diện.
+Ánh sáng: nguồn từ trên bên trái (buổi sáng); mặt dưới và bên phải tối hơn.
+"""
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "CV08", "ten": "Ngựa giáp Minh", "height_m": 2.4}
+META = {"id": "CV08", "ten": "Ngựa giáp Minh", "height_m": 2.1}
 
 TAU = math.tau
-COAT = (0.30, 0.20, 0.13)          # lông nâu sẫm
-MANE = (0.12, 0.08, 0.06)
-LEATHER = (0.35, 0.22, 0.12)
-IRON = (0.40, 0.42, 0.46)          # giáp sắt đen xám
-IRON_DK = shade(IRON, 0.6)
-MING_CLOTH = (0.16, 0.27, 0.46)    # vải phủ lam Minh
-HOOF = (0.10, 0.08, 0.06)
-EYE = (0.05, 0.03, 0.02)
-
-KEYS = ("nf", "nh", "ff", "fh")    # gần-trước, gần-sau, xa-trước, xa-sau
-
-# (biên độ góc chân, độ nâng móng, pha lệch theo KEYS)
-GAIT = {
-    "idle":   (2.5, 0.0, (0.0, 0.5, 0.25, 0.75)),
-    "walk":   (20.0, 14.0, (0.0, 0.25, 0.5, 0.75)),
-    "run":    (38.0, 30.0, (0.0, 0.45, 0.03, 0.48)),
-    "attack": (46.0, 36.0, (0.0, 0.45, 0.03, 0.48)),
-}
-# điểm gắn chân (x, y) theo KEYS
-LEG_TOP = {"nf": (46, -74), "nh": (-44, -74), "ff": (38, -72), "fh": (-52, -72)}
-DEAD_LEGS = {"nf": (12, 0), "nh": (-10, 0), "ff": (10, 0), "fh": (-14, 0)}
+COAT = (0.36, 0.25, 0.16)
+COAT_DK = shade(COAT, 0.62)
+IRON = (0.50, 0.52, 0.55)
+IRON_HI = mix(IRON, (1.0, 1.0, 1.0), 0.35)
+IRON_DK = shade(IRON, 0.62)
+LAC = (0.12, 0.17, 0.30)          # thảm yên chàm
+GOLD = (0.88, 0.72, 0.30)
+RED = (0.74, 0.14, 0.10)
+LEATHER = (0.34, 0.20, 0.10)
+HOOF = (0.12, 0.09, 0.07)
 
 
-def _set(ctx, rgb, a=1.0):
+def _c(ctx, rgb, a=1.0):
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
-def _ell_path(ctx, cx, cy, rx, ry):
-    """Thêm đường elip vào path hiện tại (tọa độ đã được biến đổi)."""
+def _ellipse(ctx, cx, cy, rx, ry, rgb, outline=True, lw=2.0):
     ctx.save()
     ctx.translate(cx, cy)
     ctx.scale(rx, ry)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
+    _c(ctx, rgb)
+    if outline:
+        ctx.fill_preserve()
+        ctx.set_line_width(lw)
+        _c(ctx, OUTLINE)
+        ctx.stroke()
+    else:
+        ctx.fill()
 
 
-def _fill_ell(ctx, cx, cy, rx, ry, base):
-    """Khối tròn cắt giấy: nền tối, vùng sáng lệch về trên-trái, viền nâu sẫm."""
-    _ell_path(ctx, cx, cy, rx, ry)
-    _set(ctx, shade(base, 0.6))
-    ctx.fill_preserve()
+def _gait(anim, ph):
+    """Tham số chuyển động cho từng anim. offs = (near_hind, near_front, far_hind, far_front)."""
+    s = math.sin(TAU * ph)
+    g = dict(amp=0.0, bend=0.0, bob=0.0, drop=0.0, tail=0.0, rot=0.0,
+             offs=(0.0, 0.25, 0.5, 0.75))
+    if anim == "idle":
+        g["bob"] = 0.8 * s
+        g["tail"] = 4 * s
+    elif anim == "walk":
+        g.update(amp=20, bend=14, bob=2.2 * abs(s), drop=3 * math.sin(TAU * 2 * ph), tail=6 * s)
+    elif anim == "run":
+        g.update(amp=36, bend=38, bob=6 * abs(s), drop=2 * s, tail=10 * s,
+                 offs=(0.0, 0.12, 0.40, 0.52))
+    elif anim == "attack":            # lao tới, đầu cúi, thân nhô
+        g.update(amp=30, bend=30, bob=5 * abs(s), drop=26 + 3 * s, tail=12 * s,
+                 offs=(0.0, 0.12, 0.40, 0.52))
+    elif anim == "die":
+        t = min(1.0, ph * 1.3)
+        g.update(amp=10 * (1 - t), bend=0, drop=24 * t, rot=88 * t, offs=(0.0, 0.1, 0.2, 0.3))
+    elif anim == "dead":
+        g.update(amp=0, drop=24, rot=88)
+    return g
+
+
+def _leg(ctx, top, off, g, ph, col, greave=False):
+    a = g["amp"] * math.sin(TAU * (ph + off))
+    lift = max(0.0, -math.cos(TAU * (ph + off)))
+    bend = g["bend"] * lift
+    knee = _pt(top, a, 36)
+    hoof = _pt(knee, a - bend, 34)
+    _seg(ctx, top, knee, 10, col)
+    _seg(ctx, knee, hoof, 8, col)
+    if greave:
+        _seg(ctx, mix(knee, hoof, 0.25), hoof, 10, IRON)
+        _seg(ctx, mix(knee, hoof, 0.30), mix(knee, hoof, 0.32), 1.5, IRON_HI, outline=False)
+    _circle(ctx, hoof[0], hoof[1], 4, HOOF, outline=False)
+
+
+def _lamella(ctx, quad, rows, cols):
+    """Vảy sắt xếp hàng trong tứ giác quad = [trái-trên, phải-trên, phải-dưới, trái-dưới]."""
+    def P(u, v):
+        top = mix(quad[0], quad[1], u)
+        bot = mix(quad[3], quad[2], u)
+        return mix(top, bot, v)
+
     ctx.save()
+    ctx.move_to(*quad[0])
+    for p in quad[1:]:
+        ctx.line_to(*p)
+    ctx.close_path()
     ctx.clip()
-    ctx.new_path()
-    _ell_path(ctx, cx - 0.16 * rx, cy - 0.22 * ry, rx * 0.78, ry * 0.7)
-    _set(ctx, mix(base, (1.0, 0.95, 0.85), 0.12))
-    ctx.fill()
+    for i in range(rows):
+        v0, v1 = i / rows, (i + 1) / rows
+        shift = 0.5 if i % 2 else 0.0
+        for j in range(-1, cols + 1):
+            u0 = (j + shift) / cols
+            u1 = u0 + 1.0 / cols
+            vb = v1 - 0.10 / rows
+            pts = [P(u0, v0), P(u1, v0), P(u1, vb), P(u0, vb)]
+            _poly(ctx, pts, IRON, lw=1.0)
+            _seg(ctx, P(u0 + 0.1 / cols, v0 + 0.12 / rows), P(u1 - 0.1 / cols, v0 + 0.12 / rows),
+                 1.2, IRON_HI, outline=False)
     ctx.restore()
-    _ell_path(ctx, cx, cy, rx, ry)
-    ctx.set_line_width(2.2)
-    _set(ctx, OUTLINE)
+
+
+def _ground_shift(rot):
+    """Đẩy hình lên để điểm thấp nhất khi ngã chạm y = 0 (pivot là móng trước)."""
+    if not rot:
+        return 0.0
+    r = math.radians(rot)
+    s, c = math.sin(r), math.cos(r)
+    pts = [(-78, -100), (64, -100), (-50, -62), (40, -62), (-48, 0), (38, 0), (112, -120), (-100, -70)]
+    return max((x - 38) * s + y * c for x, y in pts)
+
+
+def _tail(ctx, g, b):
+    t = g["tail"]
+    ctx.new_path()
+    ctx.move_to(-70, -100 - b)
+    ctx.curve_to(-98, -92, -106, -62 + t, -94, -40 + 2 * t)
+    ctx.set_line_cap(1)
+    ctx.set_line_width(11)
+    _c(ctx, OUTLINE)
+    ctx.stroke_preserve()
+    ctx.set_line_width(7)
+    _c(ctx, COAT_DK)
     ctx.stroke()
 
 
-def _shadow_ell(ctx, cx, rx, ry, alpha):
-    """Bóng đổ mềm một elip trên mặt đất."""
-    ctx.save()
-    ctx.translate(cx, -1)
-    ctx.scale(rx, ry)
-    ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
-    ctx.set_source_rgba(0.0, 0.0, 0.0, alpha)
-    ctx.fill()
+def _head(ctx, oy):
+    """Đầu và chanfron (mặt giáp sắt). oy = độ hạ đầu trừ độ nhún thân."""
+    def Y(pts):
+        return [(x, y + oy) for x, y in pts]
 
-
-def _barding(ctx, cx, cy, rx, ry):
-    """Giáp hông bằng vảy sắt, cắt theo thân ngựa."""
-    ctx.save()
-    _ell_path(ctx, cx, cy, rx, ry)
-    ctx.clip()
-    ctx.new_path()
-    ctx.rectangle(cx - rx, cy - 12, 2 * rx, 46)
-    _set(ctx, IRON)
-    ctx.fill()
-    ctx.rectangle(cx - rx, cy - 12, 2 * rx, 9)
-    _set(ctx, mix(IRON, (1, 1, 1), 0.18))
-    ctx.fill()
-    for i in range(4):
-        y = cy - 6 + i * 10
-        ctx.rectangle(cx - rx, y, 2 * rx, 1.6)
-        _set(ctx, IRON_DK)
-        ctx.fill()
-    ctx.restore()
-
-
-def _leg(ctx, top, a, lift, col):
-    """Chân hai khúc. a: góc đo từ phương thẳng đứng (dương = phía trước); lift: độ nâng móng."""
-    knee = _pt(top, a, 38)
-    foot = _pt(knee, a * 0.5 - lift, 36)
-    _seg(ctx, top, knee, 11, col)
-    _seg(ctx, knee, foot, 9, col)
-    fx, fy = foot
-    _poly(ctx, [(fx - 5, fy - 7), (fx + 6, fy - 7), (fx + 6, fy), (fx - 5, fy)], HOOF, lw=1.2)
-    return foot
-
-
-def _hoof_shadow(ctx, foot, alpha=0.25):
-    """Bóng tiếp xúc nhỏ dưới móng (chỉ khi móng gần đất)."""
-    fy = foot[1]
-    if fy >= -6:
-        _shadow_ell(ctx, foot[0], 9, 2.5, alpha)
-
-
-def _legs(anim, ph):
-    """Trả về dict KEYS -> (góc a, độ nâng lift) cho bốn chân."""
-    amp, lift, offs = GAIT[anim]
-    res = {}
-    for key, off in zip(KEYS, offs):
-        t = TAU * (ph + off)
-        res[key] = (amp * math.sin(t), lift * max(0.0, -math.cos(t)))
-    return res
-
-
-def _pose_legs(anim, ph, dead):
-    if dead:
-        return dict(DEAD_LEGS)
-    if anim == "die":
-        base = _legs("run", ph)
-        return {k: (v[0] * 0.3 + 14, 0.0) for k, v in base.items()}
-    return _legs(anim, ph)
+    # tai, đầu
+    _poly(ctx, Y([(82, -152), (79, -168), (90, -155)]), COAT_DK)
+    _poly(ctx, Y([(78, -150), (92, -148), (106, -132), (114, -124), (108, -114), (92, -110), (80, -118)]), COAT)
+    # chanfron: mặt giáp sắt phủ từ trán tới mũi
+    _poly(ctx, Y([(80, -152), (94, -149), (110, -134), (116, -124), (110, -114), (96, -116), (84, -124)]), IRON)
+    _seg(ctx, (82 + 0, -147 + oy), (112, -127 + oy), 1.3, IRON_HI, outline=False)
+    _seg(ctx, (96, -116 + oy), (84, -124 + oy), 1.2, IRON_DK, outline=False)
+    # đinh tán
+    for (x, y) in ((90, -140), (100, -132), (106, -124)):
+        _circle(ctx, x, y + oy, 1.4, GOLD, outline=False)
+    # mắt và lỗ mũi
+    _circle(ctx, 95, -136 + oy, 2.2, (0.06, 0.04, 0.03), outline=False)
+    _circle(ctx, 95.6, -136.8 + oy, 0.7, (0.95, 0.95, 0.9), outline=False)
+    _circle(ctx, 112, -124 + oy, 1.8, (0.08, 0.05, 0.04), outline=False)
+    # tua đỏ đầu và dây cương
+    _poly(ctx, Y([(84, -151), (86, -163), (93, -158), (90, -150)]), RED, lw=1.2)
+    _seg(ctx, (98, -116 + oy), (102, -102 + oy), 3, RED)
+    _seg(ctx, (86, -116 + oy), (80, -104 + oy), 2.5, LEATHER)
 
 
 def draw(ctx, kit, anim="walk", ph=0.0, rider=None):
-    """Vẽ ngựa giáp Minh quanh điểm chạm đất (0, 0), quay mặt sang phải.
-
-    anim: idle | walk | run | attack | die | dead ; ph: pha 0..1.
-    rider: hàm vẽ người cưỡi hoặc None; được gọi sau khi translate tới chỗ ngồi (-6, -112).
-    """
-    ph = ph % 1.0
-    trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    cloth = MING_CLOTH
-    if anim not in GAIT and anim not in ("die", "dead"):
-        anim = "walk"
-
-    dead = anim == "dead"
-    dying = anim == "die"
-    t_die = min(1.0, ph * 1.25) if dying else (1.0 if dead else 0.0)
-    running = anim in ("run", "attack")
-    if running:
-        bob = 3.0 * abs(math.sin(TAU * ph))
-    elif anim == "walk":
-        bob = math.sin(TAU * ph)
-    else:
-        bob = 0.6 * math.sin(TAU * ph)
-    if dead or dying:
-        bob = 0.0
-
-    legs = _pose_legs(anim, ph, dead)
-    # đầu lao ra trước và cúi khi tấn công / chạy
-    if anim == "attack":
-        nod = 4.0 + 4.0 * math.sin(TAU * min(ph, 0.5) * 2)
-        head_dx, head_dy = 6.0 * (1 - t_die), 5.0
-    elif running:
-        nod = 3.0 * math.sin(TAU * ph)
-        head_dx, head_dy = 0.0, nod
-    else:
-        nod = 0.0
-        head_dx, head_dy = 0.0, 0.0
-
-    # bóng đổ dưới thân (mờ dần khi ngã)
-    _shadow_ell(ctx, 0, 112 - 20 * t_die, 9, 0.28 * (1 - 0.3 * t_die))
+    g = _gait(anim, ph)
+    b = g["bob"]
+    dy = g["drop"]
+    oy = dy - b
+    rot = g["rot"]
 
     ctx.save()
-    if t_die > 0:
-        ctx.translate(0, -30)
-        ctx.rotate(math.radians(90.0 * t_die))
-        ctx.translate(0, 30)
-    ctx.translate(0, -bob)
-
-    far_col = shade(COAT, 0.7)
-
-    # chân xa (sau thân) và bóng móng
-    for key in ("ff", "fh"):
-        a, lf = legs[key]
-        foot = _leg(ctx, LEG_TOP[key], a, lf, far_col)
-        _hoof_shadow(ctx, foot, 0.18)
-
-    # đuôi
-    ctx.move_to(-78, -84)
-    ctx.curve_to(-100, -72, -106, -44, -96, -20)
-    ctx.set_line_width(9)
-    _set(ctx, OUTLINE)
-    ctx.stroke_preserve()
-    ctx.set_line_width(6)
-    _set(ctx, MANE)
-    ctx.stroke()
-
-    # thân ngựa
-    _fill_ell(ctx, 0, -78, 80, 28, COAT)
-
-    # giáp hông, vải phủ Minh
-    _barding(ctx, 0, -78, 80, 28)
-    _poly(ctx, [(-62, -108), (46, -108), (50, -82), (-64, -82)], cloth, lw=2)
-    _seg(ctx, (-63, -82), (49, -82), 3, trim, outline=False)
-    for i in range(6):
-        _circle(ctx, -52 + i * 19, -79, 2.6, trim, lw=1)
-
-    # yên da
-    _poly(ctx, [(-26, -112), (14, -112), (12, -102), (-22, -102)], LEATHER, lw=1.5)
-    _seg(ctx, (-20, -110), (10, -110), 1.5, trim, outline=False)
-
-    # peytral: giáp ngực
-    _poly(ctx, [(48, -122), (72, -112), (84, -94), (80, -64), (60, -52), (46, -70)], IRON, lw=2)
-    for i in range(3):
-        y = -104 + i * 14
-        _seg(ctx, (52, y), (76, y + 4), 1.5, IRON_DK, outline=False)
-    _circle(ctx, 66, -96, 2.2, trim, lw=1)
-
-    # cổ, đầu (nhóm có thể cúi/lao)
+    # bóng đổ dưới chân (không xoay theo ngựa)
     ctx.save()
-    ctx.translate(head_dx, head_dy + nod * 0.5)
-    _poly(ctx, [(34, -94), (56, -152), (84, -146), (62, -84)], COAT, lw=2)
-    _seg(ctx, (62, -150), (42, -96), 7, MANE, outline=False)
-    # mõm và trán
-    _poly(ctx, [(58, -150), (84, -166), (104, -158), (118, -140), (116, -128),
-                (96, -118), (66, -110), (54, -120)], COAT, lw=2)
-    # tai
-    _poly(ctx, [(64, -154), (68, -176), (80, -160)], COAT, lw=1.8)
-    _seg(ctx, (60, -150), (76, -176), 3, MANE, outline=False)
-    # mõm sáng (vùng ánh sáng trên-trái)
-    _poly(ctx, [(90, -148), (112, -140), (110, -130), (92, -132)], mix(COAT, (1, 0.9, 0.8), 0.15), outline=False)
-    # chanfron: mũ đầu sắt ôm đầu
-    _poly(ctx, [(96, -160), (112, -150), (120, -138), (116, -126), (104, -124), (94, -140)], IRON, lw=1.8)
-    _seg(ctx, (100, -152), (112, -138), 1.5, IRON_DK, outline=False)
-    _circle(ctx, 106, -146, 2.2, trim, lw=1)
-    _seg(ctx, (96, -160), (100, -170), 2.5, IRON, outline=False)  # gai trên đầu
-    # mắt (có lông mày), mũi
-    _seg(ctx, (78, -158), (90, -160), 1.6, MANE, outline=False)
-    _circle(ctx, 84, -150, 2.8, EYE, outline=False)
-    _circle(ctx, 83, -151, 0.9, (1, 1, 1), outline=False)
-    _circle(ctx, 116, -134, 1.4, EYE, outline=False)
+    ctx.translate(0, 0)
+    ctx.scale(118, 11)
+    ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
+    ctx.set_source_rgba(0, 0, 0, 0.28)
+    ctx.fill()
 
-    # chân gần (trước người cưỡi)
-    for key in ("nh", "nf"):
-        a, lf = legs[key]
-        foot = _leg(ctx, LEG_TOP[key], a, lf, COAT)
-        _hoof_shadow(ctx, foot, 0.25)
+    shift = _ground_shift(rot)
+    ctx.translate(0, -shift)
+    if rot:
+        ctx.translate(38, 0)
+        ctx.rotate(math.radians(rot))
+        ctx.translate(-38, 0)
 
-    # người cưỡi
-    if rider is not None:
+    hind_off, front_off, far_hind_off, far_front_off = g["offs"]
+    hip_b, sh_f = (-50, -72 - b), (36, -72 - b)
+
+    # chân xa (tối hơn)
+    _leg(ctx, hip_b, far_hind_off, g, ph, shade(COAT, 0.6))
+    _leg(ctx, sh_f, far_front_off, g, ph, shade(COAT, 0.6))
+    # đuôi
+    _tail(ctx, g, b)
+
+    # thân: bóng tối phía dưới, vùng sáng phía trên
+    _ellipse(ctx, -6, -96 - b, 72, 30, COAT_DK)
+    _ellipse(ctx, -10, -102 - b, 56, 17, COAT, outline=False)
+
+    # giáp hông bằng vảy (dưới thảm yên)
+    _lamella(ctx, [(-56, -86 - b), (32, -86 - b), (32, -66 - b), (-50, -64 - b)], 3, 7)
+
+    # thảm yên chàm viền vàng
+    _poly(ctx, [(-44, -124 - b), (34, -124 - b), (42, -88 - b), (36, -64 - b), (-38, -64 - b), (-50, -90 - b)],
+          LAC, lw=2.0)
+    for i in range(3):   # đường khâu thảm
+        yy = -112 - b + i * 12
+        _seg(ctx, (-40, yy), (36, yy + 1), 1, shade(LAC, 1.3), outline=False)
+    _seg(ctx, (-38, -66 - b), (36, -66 - b), 2.5, GOLD, outline=False)
+    for x in (-30, -6, 18):   # tua đỏ
+        _seg(ctx, (x, -65 - b), (x, -54 - b), 3, RED)
+
+    # yên và người cưỡi
+    _poly(ctx, [(-20, -130 - b), (14, -130 - b), (16, -121 - b), (-22, -121 - b)], LEATHER, lw=1.5)
+    if rider:
         ctx.save()
-        ctx.translate(-6, -112)
+        ctx.translate(-4, -128 - b)
         rider(ctx)
         ctx.restore()
+
+    # giáp ngực
+    _lamella(ctx, [(34, -110 - b), (60, -102 - b), (58, -70 - b), (36, -72 - b)], 4, 3)
+
+    # chân gần (có giáp ống chân trước)
+    _leg(ctx, hip_b, hind_off, g, ph, COAT)
+    _leg(ctx, sh_f, front_off, g, ph, COAT, greave=True)
+
+    # cổ, giáp cổ
+    neck = [(22, -122 - b), (82, -150 + oy), (92, -130 + oy), (50, -82 - b)]
+    _poly(ctx, neck, COAT)
+    _lamella(ctx, [(24, -120 - b), (80, -148 + oy), (88, -128 + oy), (48, -86 - b)], 4, 5)
+
+    # đầu
+    _head(ctx, oy)
 
     ctx.restore()

@@ -1,227 +1,227 @@
 # -*- coding: utf-8 -*-
-"""CV07 - Ngựa Mông Cổ (horse_mongol), kiểu cắt giấy 2D bằng cairo.
-
-Gốc tọa độ = điểm chạm đất, ngựa quay mặt sang phải.
-Đơn vị: 100 = 1,8 m. Ngựa thấp, thân chắc, bờm và đuôi rậm.
-Ánh sáng: một nguồn từ phía trên-trái (ánh ban ngày), bóng đổ về phía phải.
-"""
+"""CV07 - Ngựa Mông Cổ (engine_type: horse_mongol), vẽ bằng cairo theo kiểu cắt giấy.
+Thân thấp, chắc; cổ cong nối liền thân; bờm và đuôi thành sợi; nỉ yên chàm ôm lưng.
+Ánh sáng: nguồn trái-trên. Gốc (0,0) = điểm chạm đất, quay mặt sang phải. 100 đơn vị = 1,8 m.
+Không đọc file, không mạng, không random toàn cục."""
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "CV07", "ten": "Ngựa Mông Cổ", "height_m": 1.5}
-
 TAU = math.tau
-COAT = (0.46, 0.30, 0.18)        # lông hồng sẫm (bay)
-MANE = (0.14, 0.10, 0.07)        # bờm, đuôi, chân đen
-LEATHER = (0.30, 0.20, 0.12)     # yên gỗ, da
-SEAT = (-4.0, -60.0)             # chỗ ngồi của người cưỡi (so với gốc, trước khi nhún)
+META = {"id": "CV07", "ten": "Ngựa Mông Cổ", "height_m": 1.35}
+
+COAT = (0.60, 0.46, 0.30)
+MANE = (0.15, 0.10, 0.07)
+FELT = (0.20, 0.25, 0.42)
+LEATHER = (0.34, 0.22, 0.12)
+DARK = (0.05, 0.03, 0.02)
+BODY_CX, BODY_CY, BODY_RX, BODY_RY = -4.0, -52.0, 62.0, 23.0
+LEG_TOP_F, LEG_TOP_H, LEG_TOP_Y = 34.0, -42.0, -36.0
 
 
 def _c(ctx, rgb, a=1.0):
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
-def _ell(ctx, cx, cy, rx, ry, rgb, outline=True, lw=2.0):
-    ctx.save()
-    ctx.translate(cx, cy)
-    ctx.scale(rx, ry)
-    ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
+def _lerp(p, q, t):
+    return (p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t)
+
+
+def _ell_path(ctx, cx, cy, rx, ry):
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
+
+
+def _ell(ctx, cx, cy, rx, ry, rgb, outline=False, lw=2.0):
+    _ell_path(ctx, cx, cy, rx, ry)
     _c(ctx, rgb)
     if outline:
-        ctx.fill_preserve()
-        ctx.set_line_width(lw)
-        _c(ctx, OUTLINE)
-        ctx.stroke()
+        ctx.fill_preserve(); ctx.set_line_width(lw); _c(ctx, OUTLINE); ctx.stroke()
     else:
         ctx.fill()
 
 
-def _leg(ctx, top, ang, lift, col):
-    """Một chân: đùi (24) + cẳng (22). ang > 0 là chân đưa về phía trước. lift > 0 gập cẳng khi nhấc chân."""
-    k = _pt(top, ang, 24)
-    f = _pt(k, ang * 0.5 - lift, 22)
-    _seg(ctx, top, k, 10, col)
-    _seg(ctx, k, f, 7.5, shade(col, 0.88))
-    _poly(ctx, [(f[0] - 4, f[1] - 1), (f[0] + 6, f[1] - 1), (f[0] + 6, f[1] + 5), (f[0] - 4, f[1] + 5)],
-          MANE, lw=1.0)
+def _ease(t):
+    return t * t * (3 - 2 * t)
 
 
-def _mane(ctx, c0, c1, n=8):
-    """Bờm rậm dọc theo sống cổ: các chùm nhọn nhô lên, rủ về phía sau."""
-    pts = []
-    for i in range(n):
-        t = i / (n - 1)
-        bx = c0[0] + (c1[0] - c0[0]) * t + 3
-        by = c0[1] + (c1[1] - c0[1]) * t + 6
-        pts.append((bx, by))
-    poly = [pts[0]]
-    for i, (bx, by) in enumerate(pts):
-        tip_h = 9 + 3 * (i % 2)
-        poly.append((bx - 4 - (i % 3), by - tip_h))
-        poly.append((bx - 1, by - 2))
-    poly.append(pts[-1])
-    _poly(ctx, poly, MANE, lw=1.5)
-
-
-def _tail(ctx, ph_sway, anim):
-    """Đuôi rậm: nét dày có viền, đầu đuôi là chùm lông tối."""
-    x0, y0 = -60, -70
-    ctx.move_to(x0, y0)
-    ctx.curve_to(-86, -72 + ph_sway * 0.3, -96 + ph_sway, -52, -88 + ph_sway, -26)
+def _curve(ctx, p0, c1, c2, p3, w, rgb, outline=True):
     ctx.set_line_cap(1)
-    ctx.set_line_width(17)
-    _c(ctx, OUTLINE)
-    ctx.stroke_preserve()  # giữ đường để tô nét trong
-    ctx.set_line_width(13)
-    _c(ctx, MANE)
-    ctx.stroke()
-    _ell(ctx, -88 + ph_sway, -22, 9, 13, MANE, lw=1.5)
+    if outline:
+        ctx.set_line_width(w + 3); _c(ctx, OUTLINE)
+        ctx.move_to(*p0); ctx.curve_to(*c1, *c2, *p3); ctx.stroke()
+    ctx.set_line_width(w); _c(ctx, rgb)
+    ctx.move_to(*p0); ctx.curve_to(*c1, *c2, *p3); ctx.stroke()
 
 
-def _body(ctx, coat, dark, trim, cloth):
-    # thân (hình elip), nửa dưới tối (ánh sáng từ trên-trái)
-    _ell(ctx, -4, -52, 62, 22, coat)
-    _ell(ctx, -4, -44, 58, 12, shade(coat, 0.72), outline=False)      # bụng tối
-    _ell(ctx, -10, -64, 40, 5, mix(coat, (1, 1, 0.9), 0.28), outline=False)  # vệt sáng lưng
-    # chi tiết lông ở sườn
-    for x in (-30, -12, 8):
-        _seg(ctx, (x, -48), (x + 6, -38), 1.2, dark, outline=False)
+def _leg_pose(anim, ph, off, front, k):
+    """Trả (góc thượng cẳng độ, độ gập khớp độ) cho một chân."""
+    if k > 0:                        # đang đổ: chân duỗi ra hai bên
+        return (46.0 * k if front else -46.0 * k), 0.0
+    th = TAU * (ph + off)
+    if anim == "idle":
+        return 2.0 * math.sin(th), 0.0
+    if anim == "walk":
+        # chân nâng: gập khớp; chân chạm: thẳng
+        lift = max(0.0, math.cos(th))
+        return 14.0 * math.sin(th), 34.0 * lift * lift
+    if anim in ("run", "attack"):
+        lift = max(0.0, math.cos(th))
+        return 34.0 * math.sin(th), 58.0 * lift
+    return 0.0, 0.0
 
 
-def _neck_head(ctx, coat, dark, anim, s, ph, trim):
-    # cổ
-    _poly(ctx, [(12, -58), (22, -74), (56, -100), (66, -88), (50, -56), (24, -44)], coat, lw=2)
-    _mane(ctx, (22, -74), (56, -100), n=8)
-    # đầu hướng xuống-phải
-    _poly(ctx, [(56, -100), (68, -104), (84, -96), (94, -86), (92, -78), (78, -74), (64, -76), (54, -88)],
-          coat, lw=2)
-    _poly(ctx, [(82, -92), (94, -86), (92, -78), (80, -78)], shade(coat, 0.85), outline=False)  # mõm sáng/tối
-    # tai
-    _poly(ctx, [(60, -102), (63, -117), (70, -104)], coat, lw=1.5)
-    _poly(ctx, [(63, -104), (64.5, -112), (68, -105)], shade(coat, 0.6), outline=False)
-    # trán bờm
-    _poly(ctx, [(66, -104), (74, -101), (69, -95)], MANE, lw=1)
-    # mắt, mũi, miệng
-    _circle(ctx, 72, -92, 2.6, (0.05, 0.03, 0.02), outline=False)
-    _circle(ctx, 72.8, -92.9, 0.7, (1, 1, 1), outline=False)
-    _circle(ctx, 92, -84, 1.3, (0.08, 0.05, 0.03), outline=False)
-    _seg(ctx, (80, -79), (90, -80), 1.2, dark, outline=False)
-    # dây cương (viền vàng của kit)
-    _seg(ctx, (58, -95), (88, -88), 1.3, trim, outline=False)
+def _leg(ctx, top, col, a, b, hi):
+    """Chân gồm thượng cẳng, cẳng, móng; hi = mức sáng mặt trước (0..1)."""
+    knee = _pt(top, a, 18)
+    foot = _pt(knee, a - b, 16)
+    _seg(ctx, top, knee, 10, col)
+    _seg(ctx, knee, foot, 7.5, col)
+    # cạnh sáng bên trước (nguồn trái-trên)
+    _seg(ctx, _pt(top, a, 3), _pt(knee, a, -2), 2.0, mix(col, (1, 0.95, 0.85), 0.3 * hi), outline=False)
+    fx, fy = foot
+    _poly(ctx, [(fx - 4.5, fy - 3), (fx + 5.5, fy - 3), (fx + 5, fy + 2), (fx - 4.5, fy + 2)], MANE, lw=1.0)
 
 
-def _saddle(ctx, cloth, trim):
-    # tấm lót màu cờ (kit mau_co)
-    _poly(ctx, [(-26, -76), (18, -78), (24, -62), (-22, -56)], cloth, lw=1.5)
-    _seg(ctx, (-24, -57), (22, -63), 3, trim, outline=False)
-    # yên gỗ
-    _poly(ctx, [(-12, -82), (8, -82), (10, -74), (-12, -74)], LEATHER, lw=1.5)
-    _seg(ctx, (-10, -80), (6, -80), 1.2, shade(LEATHER, 1.4), outline=False)
+def _neck_and_head(ctx, hx, hy, B, anim, trim):
+    attack = anim == "attack"
+    # cổ cong: sống lưng cổ lên, bụng cổ xuống; nối vào vai
+    crest = [(14, -72 + B), (30, -100 + B), (hx - 18, hy - 14)]
+    under = [(hx - 8, hy + 12), (60, -88 + B), (46, -56 + B), (28, -46 + B)]
+    _poly(ctx, [(14, -72 + B), (30, -100 + B), (hx - 18, hy - 14), (hx - 8, hy + 12),
+                (60, -88 + B), (46, -56 + B), (28, -46 + B)], COAT)
+    # bóng cổ: dải tối phía bụng cổ (ánh sáng từ trái-trên)
+    _poly(ctx, [(34, -58 + B), (hx - 10, hy + 4), (hx - 8, hy + 12), (60, -88 + B), (46, -56 + B)],
+          shade(COAT, 0.80), outline=False)
+    # bờm: sợi tóc cong xuôi về sau theo gió
+    p0, p1 = _lerp(crest[0], crest[1], 0.2), _lerp(crest[1], crest[2], 0.9)
+    for i in range(7):
+        t = i / 6.0
+        sx, sy = _lerp(p0, p1, t)
+        drift = (-10 - 2 * i) if not attack else (-6 - i)
+        _curve(ctx, (sx, sy), (sx + drift * 0.4, sy - 4), (sx + drift, sy - 2), (sx + drift * 1.4, sy + 6 + i * 0.6),
+               3.6 - 0.25 * i, MANE, outline=False)
+    # đầu ngựa: dài, mõm thon, hàm dưới
+    head = [(hx - 12, hy - 10), (hx - 2, hy - 12), (hx + 10, hy - 7), (hx + 22, hy - 1),
+            (hx + 27, hy + 4), (hx + 23, hy + 9), (hx + 8, hy + 10), (hx - 4, hy + 13), (hx - 12, hy + 6)]
+    _poly(ctx, head, COAT)
+    _poly(ctx, [(hx + 4, hy + 1), (hx + 24, hy + 1), (hx + 22, hy + 9), (hx + 8, hy + 10)], shade(COAT, 0.85), outline=False)
+    # mũi, mắt, tai
+    _circle(ctx, hx + 25, hy + 4, 1.3, DARK, outline=False)
+    _circle(ctx, hx + 6, hy - 3, 2.0, (0.95, 0.92, 0.85), outline=False)
+    _circle(ctx, hx + 6, hy - 3, 1.2, DARK, outline=False)
+    if attack:
+        _seg(ctx, (hx + 2, hy - 7), (hx + 10, hy - 6), 1.3, DARK, outline=False)
+    tipy = hy - 16 if attack else hy - 24
+    tipx = hx - 14 if attack else hx - 10
+    _poly(ctx, [(hx - 9, hy - 10), (tipx, tipy), (hx - 2, hy - 13)], COAT, lw=1.5)
+    _seg(ctx, (hx - 7, hy - 11), (tipx + 1, tipy + 3), 1.2, MANE, outline=False)
+    # bờm trán
+    _circle(ctx, hx - 5, hy - 13, 4.0, MANE, outline=False)
+    _circle(ctx, hx - 1, hy - 14, 3.0, MANE, outline=False)
+    # dây cương đồng (màu mau_vien)
+    _seg(ctx, (hx - 8, hy - 1), (hx + 14, hy + 5), 1.6, MANE, outline=False)
+    _circle(ctx, hx + 12, hy + 3, 1.8, trim, outline=False)
 
 
-def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
-    """gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
-    anim: idle | walk | run | attack | die | dead ; ph: pha 0..1. rider: hàm vẽ người cưỡi hoặc None
-    (nếu có, gọi rider(ctx) sau khi translate tới chỗ ngồi)."""
-    kit = kit or {}
+def draw(ctx, kit, anim="walk", ph=0.0, rider=None):
+    """Gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
+    anim: idle | walk | run | attack | die | dead ; ph: pha 0..1.
+    rider: hàm vẽ người cưỡi (gọi sau khi dịch tới yên) hoặc None; bỏ qua khi đổ/đã chết."""
     ph = ph % 1.0
     trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    cloth = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    coat = COAT
-    dark = shade(coat, 0.7)
+    run = anim in ("run", "attack")
+    moving = anim in ("walk", "run", "attack")
     s = math.sin(TAU * ph)
 
-    # ---- tham số dáng: biên độ chân, nhún thân, gật đầu, thứ tự pha (hind_near, front_near, hind_far, front_far)
-    rot = 0.0
-    yo = 0.0
-    dy_head = 0.0
-    if anim == "idle":
-        amp, offs = 3.0, (0.0, 0.0, 0.0, 0.0)
-        yo = -0.8 * s
-        dy_head = 1.0 * s
-    elif anim == "walk":
-        amp, offs = 24.0, (0.0, 0.25, 0.5, 0.75)
-        yo = -2.0 * abs(s)
-        dy_head = 2.0 * s
-    elif anim == "run":
-        amp, offs = 36.0, (0.0, 0.06, 0.42, 0.48)
-        yo = -6.0 * abs(s)
-        dy_head = 4.0 * s
-    elif anim == "attack":
-        amp, offs = 38.0, (0.0, 0.06, 0.42, 0.48)
-        yo = -8.0 * abs(s)
-        dy_head = -6.0                       # ngẩng đầu khi phi và bắn
-    elif anim == "die":
-        amp, offs = 0.0, (0.0, 0.0, 0.0, 0.0)
-        rot = -90.0 * min(1.0, ph * 1.3)
-        yo = 0.0
-    else:  # dead
-        amp, offs = 0.0, (0.0, 0.0, 0.0, 0.0)
-        rot = -90.0
+    k = 0.0
+    if anim == "die":
+        k = _ease(min(1.0, ph / 0.85))
+    elif anim == "dead":
+        k = 1.0
 
+    if k > 0:
+        bob = 0.0
+    elif anim == "idle":
+        bob = 0.8 * s
+    elif moving:
+        bob = (4.0 if run else 1.6) * abs(s)
+    else:
+        bob = 0.0
+    B = -bob
+    nod = 2.5 * math.cos(TAU * 2 * ph) if moving else 1.0 * s
+    sway = (7.0 if run else 3.0) * s if anim != "idle" else 1.5 * s
+
+    hx = 80 + (8 if anim == "attack" else 0)
+    hy = -94 + (8 if anim == "attack" else 0) + nod + B
+
+    # bóng đổ: nguồn trái-trên nên bóng lệch về phải, co khi đổ
     ctx.save()
-
-    # ---- bóng đổ dưới chân (vẽ trước, không xoay)
-    if anim != "dead":
-        ctx.save()
-        ctx.translate(6, 0)
-        ctx.scale(84, 6.5)
-        ctx.arc(0, 0, 1, 0, TAU)
-        ctx.restore()
-        ctx.set_source_rgba(0, 0, 0, 0.28)
-        ctx.fill()
-
-    # ---- xoay khi ngã (quanh điểm dưới thân)
-    if rot:
-        ctx.translate(0, -26)
-        ctx.rotate(math.radians(rot))
-        ctx.translate(0, 26)
-
-    ctx.translate(0, yo)
-
-    # ---- chân: dáng và biên độ
-    def angles(i):
-        if anim == "die":
-            return 28 * math.sin(TAU * (ph * 2 + i * 0.25)) * (1 - ph * 0.5), 0.0
-        if anim == "dead":
-            return ((14, -10, 6, -16))[i], 0.0
-        a = amp * math.sin(TAU * (ph + offs[i]))
-        lift = 20.0 * max(0.0, math.cos(TAU * (ph + offs[i]))) if amp > 0 else 0.0
-        return a, lift
-
-    hind_top_n = (-46, -46)
-    front_top_n = (26, -46)
-    hind_top_f = (-38, -46)
-    front_top_f = (34, -46)
-
-    # chân xa (sau thân), tối hơn
-    a, l = angles(2); _leg(ctx, hind_top_f, a, l, dark)
-    a, l = angles(3); _leg(ctx, front_top_f, a, l, dark)
-
-    # ---- đuôi (phía sau thân)
-    sway = 3.5 * math.sin(TAU * ph) if anim in ("walk", "run", "attack") else 0.0
-    _tail(ctx, sway, anim)
-
-    # ---- thân
-    _body(ctx, coat, dark, trim, cloth)
-
-    # ---- cổ, đầu (xoay nhẹ theo nhịp)
-    ctx.save()
-    ctx.translate(0, dy_head)
-    _neck_head(ctx, coat, dark, anim, s, ph, trim)
+    ctx.set_source_rgba(0, 0, 0, 0.28)
+    _ell_path(ctx, 8 + 6 * k, 0, 80 + 14 * k, 7 + 2 * k)
+    ctx.fill()
     ctx.restore()
 
-    # ---- yên và người cưỡi
-    _saddle(ctx, cloth, trim)
-    if rider is not None:
+    ctx.save()
+    if k > 0:
+        ctx.scale(1.0, 1.0 - 0.68 * k)
+
+    far_col = shade(COAT, 0.62)
+    near_col = shade(COAT, 0.98)
+    # nhịp bước: chéo (front-near với hind-far) như ngựa đi thật
+    if run:
+        offs = {"nf": 0.00, "nh": 0.10, "ff": 0.50, "fh": 0.60}
+    else:
+        offs = {"nf": 0.00, "nh": 0.50, "ff": 0.25, "fh": 0.75}
+
+    for key, top, front in (
+        ("ff", (LEG_TOP_F - 5, LEG_TOP_Y + B), True),
+        ("fh", (LEG_TOP_H - 3, LEG_TOP_Y + B), False),
+    ):
+        a, b = _leg_pose(anim, ph, offs[key], front, k)
+        _leg(ctx, top, far_col, a, b, 0.0)
+
+    # đuôi: nhiều sợi bay theo nhịp
+    _curve(ctx, (-58, -66 + B), (-86, -54 + B), (-88 + sway, -36), (-78 + sway, -18), 12, MANE)
+    _curve(ctx, (-60, -62 + B), (-80, -44 + B), (-84 + sway * 1.3, -26), (-70 + sway * 1.3, -8), 5, shade(MANE, 1.4), outline=False)
+
+    _neck_and_head(ctx, hx, hy, B, anim, trim)
+
+    # thân: tô phẳng, sáng trái-trên, bóng bụng tối phía phải-dưới
+    _ell_path(ctx, BODY_CX, BODY_CY + B, BODY_RX, BODY_RY)
+    _c(ctx, COAT); ctx.fill()
+    ctx.save()
+    _ell_path(ctx, BODY_CX, BODY_CY + B, BODY_RX, BODY_RY)
+    ctx.clip()
+    _ell(ctx, BODY_CX + 8, BODY_CY + 14 + B, BODY_RX * 1.05, BODY_RY * 0.75, shade(COAT, 0.62))
+    _ell(ctx, BODY_CX - 16, BODY_CY - 10 + B, BODY_RX * 0.55, BODY_RY * 0.36, mix(COAT, (1.0, 0.95, 0.8), 0.28))
+    _seg(ctx, (BODY_CX - 44, BODY_CY - BODY_RY + 5 + B), (BODY_CX + 34, BODY_CY - BODY_RY + 5 + B),
+         2.5, shade(COAT, 0.72), outline=False)
+    ctx.restore()
+    _ell_path(ctx, BODY_CX, BODY_CY + B, BODY_RX, BODY_RY)
+    ctx.set_line_width(2.0); _c(ctx, OUTLINE); ctx.stroke()
+
+    # nỉ yên chàm ôm lưng: bóng đổ dưới nỉ, mặt trên sáng hơn
+    _ell(ctx, -6, -74 + B, 36, 8, shade(COAT, 0.5))
+    pad = [(-36, -84 + B), (-4, -88 + B), (26, -84 + B), (30, -62 + B), (-38, -60 + B)]
+    _poly(ctx, pad, FELT, lw=1.5)
+    _poly(ctx, [(-34, -83 + B), (-4, -87 + B), (24, -83 + B), (-16, -78 + B)],
+          mix(FELT, (1, 1, 1), 0.18), outline=False)
+    _seg(ctx, (-38, -60 + B), (30, -62 + B), 3.2, trim, outline=False)
+    _poly(ctx, [(-18, -90 + B), (10, -90 + B), (14, -83 + B), (-20, -83 + B)], LEATHER, lw=1.5)
+    _seg(ctx, (-2, -84 + B), (-4, -62 + B), 2, shade(LEATHER, 0.85), outline=False)
+
+    # chân gần (sáng hơn)
+    for key, top, front in (
+        ("nf", (LEG_TOP_F, LEG_TOP_Y + B), True),
+        ("nh", (LEG_TOP_H, LEG_TOP_Y + B), False),
+    ):
+        a, b = _leg_pose(anim, ph, offs[key], front, k)
+        _leg(ctx, top, near_col, a, b, 1.0)
+
+    if rider is not None and k < 0.3:
         ctx.save()
-        ctx.translate(SEAT[0], SEAT[1])
+        ctx.translate(-2, -86 + B)
         rider(ctx)
         ctx.restore()
-
-    # ---- chân gần (trước thân)
-    a, l = angles(0); _leg(ctx, hind_top_n, a, l, coat)
-    a, l = angles(1); _leg(ctx, front_top_n, a, l, coat)
 
     ctx.restore()

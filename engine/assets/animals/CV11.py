@@ -1,240 +1,244 @@
 # -*- coding: utf-8 -*-
-"""CV11 - Cò, vạc (bird_crane). Vẽ bằng cairo theo kiểu cắt giấy 2D.
+"""CV11 - Cò, vạc: con vật bay, kiểu cắt giấy 2D bằng cairo.
 
-Gốc (0, 0) = điểm chạm đất (bóng của con chim). Chim quay mặt sang phải.
-100 đơn vị = 1,8 m. Chim bay ở độ cao 'alt' phía trên gốc.
-Chim không mặc quân phục; kit chỉ dùng màu viền để làm vòng chân.
+Gốc tọa độ = điểm chạm đất, quay mặt sang phải. 100 đơn vị = 1,8 m;
+cò đứng cao khoảng 1 m (≈55 đơn vị).
+anim:
+  idle   : đứng lội nước, cổ đưa nhẹ
+  walk   : bay lượn chậm (vỗ cánh thưa, biên độ nhỏ)
+  run    : bay nhanh (vỗ cánh mạnh)
+  attack : đứng, đâm mỏ về phía trước
+  die    : ngã nghiêng xuống đất
+  dead   : nằm nghiêng, cánh xòe trên đất
+Ánh sáng: nguồn chính phía trên-trái; mặt tối ở phía dưới-phải;
+bóng đổ lệch về phải và nhạt, nhỏ dần theo độ cao.
+Kit không cần thiết cho loài này (màu lông tự nhiên), nhận vào để giữ đồng nhất API.
 """
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "CV11", "ten": "Cò, vạc", "height_m": 1.2}
+META = {"id": "CV11", "ten": "Cò, vạc", "height_m": 1.0}
 
 TAU = math.tau
-WHITE = (0.96, 0.95, 0.92)
-WHITE_SH = (0.78, 0.77, 0.76)
-WING_TIP = (0.16, 0.16, 0.18)
-TAIL = (0.24, 0.24, 0.26)
-BEAK = (0.95, 0.74, 0.22)
-LEG = (0.30, 0.25, 0.20)
-CAP = (0.18, 0.18, 0.20)
-SHADOW_RGB = (0.05, 0.04, 0.03)
-RIM = (1.0, 0.98, 0.92)
+BODY = (0.95, 0.94, 0.90)     # lông trắng xám
+LEG = (0.18, 0.16, 0.15)      # chân đen sẫm
+BEAK = (0.92, 0.72, 0.22)     # mỏ vàng cam
+EYE = (0.96, 0.86, 0.40)      # mắt vàng
+PLUME = (0.30, 0.30, 0.33)    # lông mào đen
+SHADOW = (0.05, 0.04, 0.03)
+SHADE_K = 0.80                # độ tối của mặt khuất sáng
 
 
 def _c(ctx, rgb, a=1.0):
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
-# ---------------------------------------------------------------- tiện ích
-def _ellipse_path(ctx, x, y, rx, ry, rot=0.0):
+def _ellipse(ctx, x, y, rx, ry, rgb, a=1.0, outline=True, lw=1.6, rot=0.0):
     ctx.save()
     ctx.translate(x, y)
-    ctx.rotate(math.radians(rot))
+    ctx.rotate(rot)
     ctx.scale(rx, ry)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-
-
-def _curve(ctx, pts, w, rgb, outline=True):
-    """Nét cong bezier 3 bậc: pts = [p0, c1, c2, p3]. Đầu nét tròn."""
-    def path():
-        ctx.move_to(*pts[0])
-        ctx.curve_to(pts[1][0], pts[1][1], pts[2][0], pts[2][1], pts[3][0], pts[3][1])
-    ctx.set_line_cap(1)
+    _c(ctx, rgb, a)
     if outline:
-        path()
-        ctx.set_line_width(w + 2.5)
+        ctx.fill_preserve()
+        ctx.set_line_width(lw)
         _c(ctx, OUTLINE)
         ctx.stroke()
-    path()
-    ctx.set_line_width(w)
-    _c(ctx, rgb)
-    ctx.stroke()
+    else:
+        ctx.fill()
 
 
-def _shadow(ctx, alt):
-    """Bóng đổ trên đất. Càng cao càng nhạt và nhỏ. Nguồn sáng từ phải nên bóng lệch về trái."""
-    k = max(0.0, 1.0 - alt / 110.0)
-    rx = 6 + 22 * k
-    ry = 2.5 + 4 * k
-    ctx.save()
-    ctx.translate(-alt * 0.12, 0)
-    ctx.scale(rx, ry)
-    ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
-    ctx.set_source_rgba(SHADOW_RGB[0], SHADOW_RGB[1], SHADOW_RGB[2], 0.12 + 0.38 * k)
-    ctx.fill()
+def _shadow(ctx, alt, rx0, ry0):
+    """Bóng đổ: lệch phải theo độ cao (nguồn sáng trên-trái), nhạt và nhỏ khi cao."""
+    k = 1.0 / (1.0 + alt / 110.0)
+    cx = alt * 0.25
+    _ellipse(ctx, cx, 0, rx0 * k * 1.15, ry0 * k * 1.15, SHADOW, a=0.14 * k, outline=False)
+    _ellipse(ctx, cx * 0.5, 0, rx0 * k * 0.8, ry0 * k * 0.8, SHADOW, a=0.30 * k, outline=False)
 
 
-# ---------------------------------------------------------------- cánh
-def _wing_map(root, ang, span, chord):
-    """Ánh xạ (t dọc cánh, off ngang mép) -> toạ độ. ang: 0 dựng, 90 xòe ra sau, 180 cụp xuống."""
+def _body(ctx, cx, cy, rot):
+    """Thân hai lớp: mặt tối lệch xuống-phải, thân sáng lệch lên-trái, điểm sáng trên lưng."""
+    _ellipse(ctx, cx + 1.5, cy + 1.6, 19, 9.2, shade(BODY, SHADE_K), outline=False, rot=rot)
+    _ellipse(ctx, cx, cy, 18.5, 8.6, BODY, rot=rot)
+    _ellipse(ctx, cx - 4, cy - 4, 9, 2.4, mix(BODY, (1, 1, 1), 0.6), outline=False, rot=rot)
+
+
+def _wing(ctx, root, ang, L, w, rgb):
+    """Cánh lông: ang đo từ phương ngang, dương là hướng lên. Mép trước ở phía trên,
+    mép sau có các đầu lông xếp so le."""
     a = math.radians(ang)
-    d = (-math.sin(a), -math.cos(a))
-    p = (-d[1], d[0])
+    d = (math.cos(a), -math.sin(a))
+    n = (d[1], -d[0])                     # n hướng lên (mép trước)
 
-    def at(t, off):
-        return (root[0] + d[0] * span * t + p[0] * chord * off,
-                root[1] + d[1] * span * t + p[1] * chord * off)
-    return at
+    def P(u, v):
+        return (root[0] + d[0] * L * u + n[0] * w * v, root[1] + d[1] * L * u + n[1] * w * v)
 
-
-def _wing_path(ctx, at):
-    """Cánh có mép trước cong, mép sau xẻ lông (feather notches)."""
-    ctx.move_to(*at(0.0, 0.5))
-    c1, c2, e = at(0.4, 0.85), at(0.85, 0.5), at(1.0, 0.1)
-    ctx.curve_to(c1[0], c1[1], c2[0], c2[1], e[0], e[1])
-    for t, o in ((0.86, -0.22), (0.74, -0.06), (0.60, -0.38), (0.44, -0.2),
-                 (0.26, -0.52), (0.0, -0.5)):
-        ctx.line_to(*at(t, o))
-    ctx.close_path()
+    lead = [P(0.0, 0.9), P(0.5, 1.0), P(0.92, 0.5), P(1.0, 0.05)]
+    trail = [P(0.80, -0.30), P(0.86, -0.42), P(0.62, -0.60), P(0.68, -0.74),
+             P(0.32, -0.82), P(0.0, -0.6)]
+    _poly(ctx, lead + trail, rgb, lw=1.5)
+    edge = shade(rgb, 0.80)
+    for u in (0.45, 0.66, 0.84):          # rãnh lông bay
+        _seg(ctx, P(u, -0.5), P(u, 0.35), 1.0, edge, outline=False)
 
 
-def _wing(ctx, root, ang, span, chord, rgb, tip_rgb):
-    at = _wing_map(root, ang, span, chord)
-    # tô màu gốc, rồi tô phần đầu cánh (t > 0.7) trong vùng cắt của cánh
+def _neck(ctx, base, head, bulge):
+    """Cổ là một dải liền mạch (đa giác), tiết diện thu dần về phía đầu."""
+    bx, by = base
+    hx, hy = head
+    mx, my = (bx + hx) / 2, (by + hy) / 2
+    dx, dy = hx - bx, hy - by
+    cx, cy = mx - dy * bulge, my + dx * bulge
+    N = 8
+    pts = []
+    for i in range(N + 1):
+        t = i / N
+        u = 1 - t
+        pts.append((u * u * bx + 2 * u * t * cx + t * t * hx,
+                    u * u * by + 2 * u * t * cy + t * t * hy, t))
+    left, right = [], []
+    for i, (x, y, t) in enumerate(pts):
+        a = pts[max(0, i - 1)]
+        b = pts[min(N, i + 1)]
+        tx, ty = b[0] - a[0], b[1] - a[1]
+        L = math.hypot(tx, ty) or 1.0
+        nx, ny = -ty / L, tx / L
+        w = 3.6 - 1.4 * t
+        left.append((x + nx * w, y + ny * w))
+        right.append((x - nx * w, y - ny * w))
+    _poly(ctx, left + right[::-1], BODY, lw=1.5)
+    _seg(ctx, left[1], left[-2], 0.8, shade(BODY, 0.82), outline=False)
+
+
+def _head(ctx, H, beak_ang):
+    # lông mào bay ra phía sau
+    _seg(ctx, (H[0] - 3, H[1] - 2), (H[0] - 17, H[1] - 5), 2.0, PLUME, outline=False)
+    _circle(ctx, H[0], H[1], 5.5, BODY)
+    # mỏ dài, nhọn
+    a = math.radians(beak_ang)
+    d = (math.cos(a), math.sin(a))
+    n = (-d[1], d[0])
+    b0 = (H[0] + 3, H[1] - 1)
+    tip = (b0[0] + d[0] * 19, b0[1] + d[1] * 19)
+    _poly(ctx, [(b0[0] + n[0] * 2.2, b0[1] + n[1] * 2.2), (b0[0] - n[0] * 1.2, b0[1] - n[1] * 1.2), tip],
+          BEAK, lw=1.2)
+    # mắt: vòng mắt sẫm, lòng vàng, đồng tử và điểm sáng trên-trái
+    ex, ey = H[0] + 1.8, H[1] - 1.5
+    _circle(ctx, ex, ey, 2.2, (0.10, 0.08, 0.06), outline=False)
+    _circle(ctx, ex, ey, 1.6, EYE, outline=False)
+    _circle(ctx, ex + 0.3, ey + 0.2, 0.8, (0.05, 0.03, 0.02), outline=False)
+    _circle(ctx, ex - 0.4, ey - 0.6, 0.3, (1, 1, 0.95), outline=False)
+
+
+def _leg_pair(ctx, hip, knee, foot, col_far, col_near):
+    # chân xa rồi chân gần, có khớp gối
+    _seg(ctx, hip[0], knee[0], 2.6, col_far) if False else None
+    _seg(ctx, (hip[0][0] + 1, hip[0][1]), knee[0], 2.6, col_far)
+    _seg(ctx, knee[0], foot[0], 2.4, col_far)
+    _seg(ctx, hip[1], knee[1], 2.6, col_near)
+    _seg(ctx, knee[1], foot[1], 2.4, col_near)
+
+
+def _draw_flight(ctx, anim, ph, rider):
+    run = anim == "run"
+    f = math.sin(TAU * ph)
+    alt = 92 + 5 * math.sin(TAU * ph * 2)
+    amp = 48 if run else 22
+    ang_n = 10 + amp * f                                   # cánh gần
+    ang_f = 10 + amp * math.sin(TAU * ph - 0.6)            # cánh xa lệch pha
+    head_y = -14 + 1.5 * f
+    _shadow(ctx, alt, 24, 5)
+
     ctx.save()
-    _wing_path(ctx, at)
-    _c(ctx, rgb)
-    ctx.fill_preserve()
-    ctx.clip()
-    _poly(ctx, [at(0.72, 1.2), at(1.4, 1.2), at(1.4, -1.2), at(0.72, -1.2)], tip_rgb, outline=False)
-    ctx.restore()
-    # viền cánh
-    _wing_path(ctx, at)
-    ctx.set_line_width(1.8)
-    _c(ctx, OUTLINE)
-    ctx.stroke()
-    # vân lông cánh
-    for t in (0.35, 0.6):
-        _seg(ctx, at(t, -0.3), at(t + 0.2, -0.22), 1.0, shade(rgb, 0.75), outline=False)
-
-
-# ---------------------------------------------------------------- tư thế
-def _pose(anim, ph):
-    """Trả về các thông số hình học cho một khung hình."""
-    s = math.sin(TAU * ph)
-    if anim == "run":
-        f = math.sin(TAU * 2 * ph)
-        return dict(alt=78 + 3 * s, pitch=-6, wn=78 + 70 * f, wf=78 - 70 * f,
-                    neck=(50, -36), beak=0.5, chord=12, legs=(0.5, 1.4))
-    if anim == "walk":
-        return dict(alt=66 + 2.5 * s, pitch=-3, wn=80 + 60 * s, wf=80 - 60 * s,
-                    neck=(46, -38), beak=0.5, chord=12, legs=(0.0, 1.0))
-    if anim == "idle":
-        return dict(alt=64 + 1.2 * s, pitch=0, wn=72 + 5 * s, wf=72 + 5 * s,
-                    neck=(46, -40 + 1.5 * s), beak=0.0, chord=12, legs=(0.0, 0.8))
-    if anim == "attack":
-        return dict(alt=72 - 30 * ph, pitch=35, wn=118 + 5 * s, wf=116 - 5 * s,
-                    neck=(54, -16), beak=10, chord=9, legs=(0.0, 0.3))
-    if anim == "die":
-        t = ph
-        f = math.sin(TAU * 3 * t) * (1 - 0.5 * t)
-        return dict(alt=9 + 56 * (1 - t) ** 1.5, pitch=150 * t,
-                    wn=60 + 60 * f, wf=60 - 60 * f,
-                    neck=(42, -32 + 20 * t), beak=6, chord=12, legs=(0.7, 0.8))
-    if anim == "dead":
-        return dict(alt=9, pitch=6, wn=98, wf=104, neck=(50, -8), beak=4, chord=12, legs=(0.0, 0.0))
-    return _pose("walk", ph)
-
-
-def _legs_end(anim, ph):
-    """Chân dài của cò/vạc: lúc bay xếp ra sau; lúc lao xuống co lại; lúc chết buông thõng."""
-    s = math.sin(TAU * ph)
-    if anim == "attack":
-        return [(-22, 20), (-20, 24)]
-    if anim == "dead":
-        return [(-46, 10), (-42, 13)]
-    if anim == "die":
-        return [(-36 + 4 * s, 26 + 4 * math.cos(TAU * ph)), (-30 - 3 * s, 30)]
-    wob = 2.5 * s
-    return [(-42 + wob, 20), (-38 - wob, 24)]
-
-
-# ---------------------------------------------------------------- vẽ chính
-def draw(ctx, kit, anim="walk", ph=0.0, rider=None):
-    """gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
-       anim: idle | walk | run | attack | die | dead ; ph: pha 0..1. rider: hàm vẽ người cưỡi hoặc None
-       (nếu có, gọi rider(ctx) sau khi translate tới chỗ ngồi)."""
-    ph = ph % 1.0
-    band = hex2rgb(kit.get("mau_vien", "#FFC107")) if kit else (1.0, 0.76, 0.03)
-    p = _pose(anim, ph)
-    alt = p["alt"]
-    ctx.save()
-    _shadow(ctx, alt)
-
     ctx.translate(0, -alt)
-    if p["pitch"]:
-        ctx.rotate(math.radians(p["pitch"]))
-
-    # chân (trước thân để chân dài nằm sau bụng)
-    ends = _legs_end(anim, ph)
-    hips = [(2, 7), (-3, 7)]
-    for (hx, hy), (ex, ey) in zip(hips, ends):
-        _seg(ctx, (hx, hy), (ex, ey), 2.2, LEG, outline=False)
-        mx, my = hx + (ex - hx) * 0.55, hy + (ey - hy) * 0.55
-        _seg(ctx, (mx - 1.0, my - 1.0), (mx + 1.0, my + 1.0), 2.4, band, outline=False)
-        # ngón chân ở đầu chân
-        _seg(ctx, (ex, ey), (ex - 5, ey + 1.5), 1.6, LEG, outline=False)
-
-    # đuôi
-    _poly(ctx, [(-18, -3), (-34, -8), (-37, 0), (-31, 4), (-16, 4)], TAIL, lw=1.6)
-
-    # cánh xa (tối hơn, vẽ sau thân)
-    root = (-2, -4)
-    _wing(ctx, root, p["wf"], 46, p["chord"], WHITE_SH, shade(WING_TIP, 0.85))
-
-    # thân: tô trắng, bụng tối hơn, viền sáng cạnh trên (nguồn sáng bên phải)
-    _ellipse_path(ctx, 0, 0, 24, 11, 0)
-    ctx.save()
-    ctx.clip()
-    _c(ctx, WHITE)
-    ctx.rectangle(-30, -14, 60, 16)
-    ctx.fill()
-    _c(ctx, WHITE_SH)
-    ctx.rectangle(-30, 3, 60, 16)
-    ctx.fill()
-    ctx.restore()
-    _ellipse_path(ctx, 0, 0, 24, 11, 0)
-    ctx.set_line_width(2)
-    _c(ctx, OUTLINE)
-    ctx.stroke()
-    # viền sáng: cung trên bên phải
-    hl = []
-    for k in range(7):
-        t = math.radians(200 + k * 10)
-        hl.append((21.0 * math.cos(t) + 0.5, 9.2 * math.sin(t)))
-    for i in range(len(hl) - 1):
-        _seg(ctx, hl[i], hl[i + 1], 1.4, RIM, outline=False)
-
-    # người cưỡi (nếu có)
-    if rider is not None:
+    ctx.rotate(math.radians(-2 + 1.5 * f))
+    _wing(ctx, (-3, -3), ang_f, 52, 12, shade(BODY, 0.80))     # cánh xa, tối hơn
+    # chân duỗi ra phía sau, có khớp gối gập nhẹ
+    _seg(ctx, (-12, 3), (-24, 6), 2.4, LEG)
+    _seg(ctx, (-24, 6), (-40, 5), 2.2, LEG)
+    # đuôi xòe
+    _poly(ctx, [(-14, -2), (-32, -6), (-34, 0), (-14, 4)], shade(BODY, 0.9), lw=1.2)
+    _neck(ctx, (13, -2), (34, head_y), -0.12)
+    _body(ctx, -2, 0, math.radians(-6))
+    _wing(ctx, (-3, -3), ang_n, 58, 14, BODY)                  # cánh gần
+    _head(ctx, (34, head_y), -6)
+    if callable(rider):
         ctx.save()
-        ctx.translate(0, -11)
+        ctx.translate(-4, -12)
         rider(ctx)
         ctx.restore()
+    ctx.restore()
 
-    # cánh gần
-    _wing(ctx, root, p["wn"], 46, p["chord"], WHITE, WING_TIP)
 
-    # cổ hình S và đầu
-    ex, ey = p["neck"]
-    c1 = (34, -2)
-    c2 = (ex - 2, ey + 16)
-    _curve(ctx, [(18, -3), c1, c2, (ex, ey)], 6.0, WHITE)
-    _curve(ctx, [(18, -4.5), (34, -4), (ex - 3, ey + 14), (ex - 1, ey)], 1.4, RIM, outline=False)
-    hx, hy = ex + 1, ey
-    _circle(ctx, hx, hy, 4.6, WHITE)
-    _circle(ctx, hx - 1.6, hy - 3.0, 2.6, CAP, outline=False)   # chỏm đen
-    _poly(ctx, [(hx - 1.5, hy - 2.5), (hx - 6, hy - 1), (hx - 2, hy + 1)], CAP, outline=False)
-    # mỏ dài, vàng
-    bdy = p["beak"]
-    tip = (hx + 25, hy + bdy)
-    _poly(ctx, [(hx + 2.5, hy - 2.2), tip, (hx + 2.5, hy + 2.4)], BEAK, lw=1.4)
-    _seg(ctx, (hx + 3, hy + 0.2), (hx + 18, hy + bdy * 0.6 + 0.2), 0.8, shade(BEAK, 0.75), outline=False)
-    # mắt to, có tròng
-    _circle(ctx, hx + 1.6, hy - 1.0, 1.7, (0.05, 0.04, 0.03), outline=False)
-    _circle(ctx, hx + 1.2, hy - 1.4, 0.5, (1, 1, 1), outline=False)
+def _draw_ground(ctx, anim, ph, rider):
+    s = math.sin(TAU * ph)
+    k = 0.0
+    f = 0.0
+    rot = 0.0
+    head = (15, -54 + 1.2 * s)
+    beak = 25.0
+    wing_n, wing_f = 195.0, 191.0          # cánh xếp, chúc về phía sau
+    bulge = -0.18
+    if anim == "attack":
+        k = math.sin(math.pi * min(1.0, ph / 0.6)) if ph < 0.6 else 0.0
+        head = (15 + 26 * k, -54 + 16 * k)
+        beak = 25 + 8 * k
+        wing_n = 195 - 30 * k
+        wing_f = 191 - 26 * k
+        bulge = -0.18 + 0.12 * k
+    elif anim == "die":
+        f = min(1.0, ph * 1.2)
+        rot = 90 * f
+        wing_n = 195 + 20 * f
+        wing_f = 191 + 20 * f
+    elif anim == "dead":
+        f = 1.0
+        rot = 90.0
+        wing_n, wing_f = 160.0, 150.0
+        head = (22, -22)
+        beak = 10.0
+    else:  # idle: đứng, cổ đưa nhẹ
+        head = (15 + 1.0 * s, -54)
+    dy = 22 * f
 
+    _shadow(ctx, 0, 22, 4)
+
+    ctx.save()
+    ctx.translate(0, dy)
+    ctx.translate(-2, -36)
+    ctx.rotate(math.radians(rot))
+    ctx.translate(2, 36)
+
+    _wing(ctx, (-6, -40), wing_f, 34, 10, shade(BODY, 0.80))   # cánh xa
+    # chân xa tối rồi chân gần, có khớp gối
+    _leg_pair(ctx, ((-3, -36), (-1, -36)), ((2, -19), (3, -18)), ((-1, 0), (1, 0)),
+              shade(LEG, 1.3), LEG)
+    _seg(ctx, (-5, 0), (3, 0), 1.6, LEG, outline=False)        # ngón chân
+    # đuôi
+    _poly(ctx, [(-14, -40), (-26, -34), (-24, -30), (-13, -33)], shade(BODY, 0.9), lw=1.2)
+    _neck(ctx, (10, -42), head, bulge)
+    _body(ctx, -2, -36, math.radians(-10))
+    _wing(ctx, (-6, -40), wing_n, 34, 10, BODY)                # cánh gần
+    _head(ctx, head, beak)
+    if callable(rider) and anim not in ("die", "dead"):
+        ctx.save()
+        ctx.translate(-4, -46)
+        rider(ctx)
+        ctx.restore()
+    ctx.restore()
+
+
+def draw(ctx, kit, anim="walk", ph=0.0, rider=None):
+    """gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
+    anim: idle | walk | run | attack | die | dead ; ph: pha 0..1. rider: hàm vẽ người cưỡi hoặc None
+    (nếu có, gọi rider(ctx) sau khi translate tới chỗ ngồi)."""
+    ph = float(ph) % 1.0
+    ctx.save()
+    ctx.set_line_join(1)
+    if anim in ("walk", "run"):
+        _draw_flight(ctx, anim, ph, rider)
+    else:
+        _draw_ground(ctx, anim, ph, rider)
     ctx.restore()

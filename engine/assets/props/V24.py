@@ -1,331 +1,223 @@
 # -*- coding: utf-8 -*-
-"""V24 - Mộc ghép bọc rơm ướt (Tây Sơn, Ngọc Hồi 1789).
-
-Đạo cụ cắt giấy 2D bằng cairo. Gốc tọa độ = điểm chạm đất, hướng sang phải.
-100 đơn vị = 1,8 m. Mộc cao khoảng 84 đơn vị (~1,5 m), rộng 34 đơn vị.
-Ánh sáng: nguồn chính ở trên-trái; mặt phải và đáy tối; bóng đổ dài về phải.
-Rơm ướt: màu sẫm hơn, sheen và giọt nước nhỏ giọt. Không chữ Latin, không máu.
-"""
+"""V24 – Mộc ghép bọc rơm ướt (Ngọc Hồi, 1789, Tây Sơn).
+Đạo cụ phòng thủ: tấm mộc ván ghép, bọc rơm ướt, khiêng theo nhóm bằng tre đòn.
+Gốc (0,0) = điểm chạm đất. Hướng sang phải. 100 đơn vị = 1,8 m.
+Chỉ dùng math, cairo và engine.rig; không đọc file, không ngẫu nhiên toàn cục."""
 import math
 import cairo
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "V24", "ten": "Mộc ghép bọc rơm ướt", "length_m": 1.5, "kind": "prop"}
+META = {"id": "V24", "ten": "Mộc ghép bọc rơm ướt", "length_m": 1.6, "kind": "prop"}
 
-TOP, BOT = -98.0, -14.0
-X0, X1 = -17.0, 17.0
-WOOD = (0.42, 0.28, 0.16)
-WOOD_DK = (0.24, 0.15, 0.08)
-WOOD_LT = (0.60, 0.44, 0.28)
-STRAW = (0.76, 0.66, 0.40)
-STRAW_WET = (0.50, 0.40, 0.20)
-STRAW_DK = (0.36, 0.27, 0.12)
-RATTAN = (0.68, 0.50, 0.26)
-BAMBOO = (0.55, 0.56, 0.28)
-SCORCH = (0.12, 0.08, 0.05)
-WATER = (0.60, 0.78, 0.90)
-RIM = (1.0, 0.97, 0.84)
-SHADOW = (0.04, 0.03, 0.02)
-
-HOLES = ((-7.0, -80.0, 0.3), (8.0, -62.0, 1.7), (-9.0, -44.0, 2.9), (4.0, -28.0, 4.1))
-DRIP_X = (-12.0, -4.5, 3.5, 11.0)
+TAU = math.tau
+W, H = 88.0, 84.0                     # ~1,58 m ngang x 1,5 m cao
+WOOD = (0.50, 0.34, 0.19)
+WOOD_D = shade(WOOD, 0.70)
+STRAW = (0.74, 0.64, 0.36)            # rơm ướt: sẫm hơn rơm khô
+STRAW_D = (0.50, 0.40, 0.19)
+STRAW_L = (0.93, 0.87, 0.62)
+ROPE = (0.38, 0.28, 0.16)
+BAMBOO = (0.68, 0.62, 0.32)
+HOLE = (0.08, 0.06, 0.05)
+CARRIED = {"walk", "run", "advance", "carry", "attack"}
+BULLET_HOLES = [(-22, -62), (10, -44), (-4, -20), (26, -70), (-30, -34)]
 
 
-# ---------------------------------------------------------------- tiện ích nội bộ
-def _rgba(ctx, rgb, a=1.0):
+def _h(i):
+    """Giá trị giả ngẫu nhiên xác định theo i (không dùng random toàn cục)."""
+    return (math.sin(i * 12.9898 + 78.233) * 43758.5453) % 1.0
+
+
+def _dot(ctx, x, y, r, rgb, a=1.0):
+    ctx.arc(x, y, r, 0, TAU)
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
-
-
-def _path(ctx, pts):
-    ctx.new_path()
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
-    ctx.close_path()
-
-
-def _fill(ctx, pts, rgb, a=1.0):
-    _path(ctx, pts)
-    _rgba(ctx, rgb, a)
     ctx.fill()
 
 
-def _grad_fill(ctx, pts, stops, p0, p1):
-    """Tô đa giác bằng gradient tuyến tính; stops = [(t, rgb, alpha)]."""
-    g = cairo.LinearGradient(p0[0], p0[1], p1[0], p1[1])
-    for t, rgb, a in stops:
-        g.add_color_stop_rgba(t, rgb[0], rgb[1], rgb[2], a)
-    _path(ctx, pts)
-    ctx.set_source(g)
-    ctx.fill()
-
-
-def _ell(ctx, cx, cy, rx, ry, rgb, a=1.0):
-    ctx.new_path()
-    ctx.save()
-    ctx.translate(cx, cy)
-    ctx.scale(max(rx, 0.01), max(ry, 0.01))
-    ctx.arc(0, 0, 1, 0, math.tau)
-    ctx.restore()
-    _rgba(ctx, rgb, a)
-    ctx.fill()
-
-
-def _line(ctx, p, q, w, rgb, a=1.0):
+def _ln(ctx, p, q, w, rgb, a=1.0):
     ctx.set_line_cap(1)
     ctx.set_line_width(w)
-    _rgba(ctx, rgb, a)
-    ctx.move_to(*p)
-    ctx.line_to(*q)
+    ctx.move_to(p[0], p[1])
+    ctx.line_to(q[0], q[1])
+    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
     ctx.stroke()
 
 
-def _outline_pts(broken):
-    if broken:  # góc trên phải vỡ, răng cưa
-        return [(X0, TOP), (4, TOP), (2, -88), (6, -84), (X1, -86), (X1, BOT), (X0, BOT)]
-    return [(X0, TOP), (X1, TOP), (X1, BOT), (X0, BOT)]
+def _rect_path(ctx, x0, y0, x1, y1):
+    ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
 
 
-def _tilt(anim, ph):
-    s = math.sin(math.tau * ph)
-    if anim in ("carry", "walk", "run"):
-        return 1.2 * s
-    if anim in ("advance", "attack"):
-        return 2.5 + 1.5 * s
-    return 0.0
-
-
-# ---------------------------------------------------------------- nền: bóng, vũng nước
-def _ground(ctx):
-    # bóng đổ dài về phải (nguồn sáng trên-trái): đậm ở chân, mờ dần ra xa
-    _grad_fill(ctx, [(X0 - 1, 0.2), (X1 - 4, -0.4), (X1 + 58, 3.8), (X0 + 8, 3.4)],
-               [(0.0, SHADOW, 0.55), (0.35, SHADOW, 0.34), (1.0, SHADOW, 0.0)],
-               (X0, 0.0), (X1 + 58, 0.0))
-    # bóng tiếp xúc đậm ngay dưới chân
-    _ell(ctx, 0, 0.6, 24, 3.8, SHADOW, 0.42)
-    _ell(ctx, 1, 0.3, 13, 2.0, SHADOW, 0.45)
-    # vũng nước do rơm ướt rỉ ra, có viền ánh sáng
-    _ell(ctx, 2, 1.6, 33, 4.6, (0.28, 0.36, 0.42), 0.38)
-    _ell(ctx, 2, 1.0, 30, 3.4, WATER, 0.18)
-    _ell(ctx, -7, 0.5, 9, 1.1, RIM, 0.35)
-
-
-def _feet(ctx):
-    # hai chân gỗ chống mộc; mặt phải sẫm, đáy có bóng tiếp xúc
-    for x0, x1 in ((-15.0, -7.0), (7.0, 15.0)):
-        _path(ctx, [(x0, BOT + 2), (x1, BOT + 2), (x1, -1.0), (x0, -1.0)])
-        _rgba(ctx, WOOD_DK)
-        ctx.fill_preserve()
-        ctx.set_line_width(1.6)
-        _rgba(ctx, OUTLINE)
-        ctx.stroke()
-        _fill(ctx, [(x1 - 3.0, BOT + 2), (x1, BOT + 2), (x1, -1.0), (x1 - 3.0, -1.0)], SHADOW, 0.55)
-        _line(ctx, (x0 + 1.0, BOT + 3.5), (x0 + 1.0, -2.0), 0.8, WOOD_LT, 0.5)
-    _path(ctx, [(-17.0, -3.0), (17.0, -3.0), (17.0, 0.0), (-17.0, 0.0)])
-    _rgba(ctx, WOOD_DK)
-    ctx.fill_preserve()
-    ctx.set_line_width(1.2)
-    _rgba(ctx, OUTLINE)
-    ctx.stroke()
-    _line(ctx, (-15.0, -2.2), (15.0, -2.2), 0.8, WOOD_LT, 0.6)
-
-
-# ---------------------------------------------------------------- thanh tre khiêng
-def _poles(ctx):
-    for y in (-74.0, -30.0):
-        # bóng thanh tre đổ xuống mộc (lệch phải-dưới)
-        _line(ctx, (-30.0, y + 2.2), (30.0, y + 2.2), 2.0, SHADOW, 0.25)
-        _seg(ctx, (-31.0, y), (31.0, y), 3.6, BAMBOO)
-        _line(ctx, (-30.0, y - 1.1), (30.0, y - 1.1), 0.9, (0.84, 0.86, 0.60), 0.7)
-        _line(ctx, (-30.0, y + 1.5), (30.0, y + 1.5), 0.9, (0.28, 0.30, 0.13), 0.55)
-        for ex in (-31.0, 31.0):
-            _circle(ctx, ex, y, 2.1, RATTAN, lw=1.2)
-            _circle(ctx, ex - 0.6, y - 0.6, 0.7, RIM, outline=False)
-
-
-# ---------------------------------------------------------------- thân mộc
-def _body(ctx, kit, broken):
-    vien = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    giap = hex2rgb(kit.get("mau_giap", "#5D4037"))
-    pts = _outline_pts(broken)
-
-    # cạnh dày bên phải: mặt tối đổ khối
-    if not broken:
-        _path(ctx, [(X1, TOP), (X1 + 6, TOP + 2.5), (X1 + 6, BOT + 2), (X1, BOT)])
-        _grad_fill(ctx, [(X1, TOP), (X1 + 6, TOP + 2.5), (X1 + 6, BOT + 2), (X1, BOT)],
-                   [(0.0, WOOD_DK, 1.0), (1.0, SHADOW, 1.0)], (X1, 0), (X1 + 6, 0))
-        ctx.set_line_width(1.8)
-        _rgba(ctx, OUTLINE)
-        ctx.stroke()
-        _line(ctx, (X1 + 1.5, TOP + 3), (X1 + 1.5, BOT), 0.8, (0.40, 0.28, 0.16), 0.5)
-
-    # khung gỗ: sáng trên-trái, tối dưới-phải, pha sắc viền kit
-    frame = mix(WOOD, vien, 0.26)
-    _grad_fill(ctx, pts, [(0.0, mix(frame, (1, 1, 0.9), 0.24), 1.0),
-                          (0.6, frame, 1.0), (1.0, shade(frame, 0.62), 1.0)],
-               (X0, TOP), (X1, BOT))
-    # mặt trên vát sáng (ánh sáng từ trên)
-    if not broken:
-        _grad_fill(ctx, [(X0, TOP), (X1, TOP), (X1, TOP + 3.0), (X0, TOP + 3.0)],
-                   [(0.0, RIM, 0.45), (1.0, RIM, 0.0)], (0, TOP), (0, TOP + 3.0))
-    _path(ctx, pts)
-    ctx.set_line_width(2.2)
-    _rgba(ctx, OUTLINE)
-    ctx.stroke()
-    if not broken:
-        _line(ctx, (X0 + 1.0, TOP + 1.2), (X1 - 1.5, TOP + 1.2), 1.1, RIM, 0.65)
-        _line(ctx, (X0 + 1.2, TOP + 1.0), (X0 + 1.2, BOT - 1.0), 1.0, RIM, 0.45)
-
-    # đường ghép ván
-    for k in range(1, 5):
-        x = X0 + k * 6.8
-        if broken and x > 4:
-            continue
-        _line(ctx, (x, TOP + 0.5), (x, TOP + 6.0), 1.0, WOOD_DK, 0.9)
-        _line(ctx, (x, BOT - 6.0), (x, BOT - 0.5), 1.0, WOOD_DK, 0.9)
-
-    # lớp rơm ướt phủ mặt trước, clip theo hình mộc
+def _shadow(ctx, carried, ph):
+    """Bóng đổ trên mặt đất, lệch về phải vì nguồn sáng ở trên-trái."""
     ctx.save()
-    _path(ctx, pts)
+    cx = 30 + 3 * math.sin(TAU * ph) if carried else 26
+    ctx.translate(cx, 1)
+    ctx.scale(1.0, 0.14)
+    ctx.arc(0, 0, 56 if carried else 62, 0, TAU)
+    ctx.restore()
+    ctx.set_source_rgba(0, 0, 0, 0.22 if carried else 0.30)
+    ctx.fill()
+    if not carried:  # bóng tiếp xúc đậm dưới chân
+        ctx.save()
+        ctx.translate(0, 0.5)
+        ctx.scale(1.0, 0.10)
+        ctx.arc(0, 0, W / 2 + 2, 0, TAU)
+        ctx.restore()
+        ctx.set_source_rgba(0, 0, 0, 0.35)
+        ctx.fill()
+
+
+def _poles(ctx):
+    """Hai thanh tre đòn sau mộc, lòi ra hai bên để người khiêng nắm."""
+    for yy in (-H * 0.20, -H * 0.80):
+        _seg(ctx, (-W / 2 - 16, yy), (W / 2 + 16, yy), 4, BAMBOO)
+        for xx in (-W / 2 - 16, W / 2 + 16):
+            _circle(ctx, xx, yy, 2.8, BAMBOO, lw=1.2)
+        # đốt tre
+        _dot(ctx, -W / 2 - 6, yy, 0.9, shade(BAMBOO, 0.7))
+        _dot(ctx, W / 2 + 6, yy, 0.9, shade(BAMBOO, 0.7))
+
+
+def _prop_stake(ctx):
+    """Cây chống nghiêng phía trước khi đặt mộc xuống đất, kèm hòn kê."""
+    _seg(ctx, (34, 0), (8, -H * 0.55), 4, WOOD)
+    _poly(ctx, [(26, 0), (34, -4), (42, 0), (36, 2)], (0.45, 0.43, 0.40), lw=1.2)
+
+
+def _panel(ctx, kit, state, ph, carried):
+    x0, x1 = -W / 2, W / 2
+    y0, y1 = -H, 0.0
+    fx0, fy0, fx1, fy1 = x0 + 3, y0 + 3, x1 - 3, y1 - 3
+
+    # 1. khung ván gỗ ngoài cùng
+    _poly(ctx, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], WOOD_D, outline=False)
+
+    # 2. lớp rơm ướt phủ mặt
+    _poly(ctx, [(fx0, fy0), (fx1, fy0), (fx1, fy1), (fx0, fy1)], STRAW, outline=False)
+
+    ctx.save()
+    _rect_path(ctx, fx0, fy0, fx1, fy1)
     ctx.clip()
-    sx0, sx1, sy0, sy1 = X0 + 3, X1 - 3, TOP + 7, BOT - 6
-    span_x, span_y = sx1 - sx0, sy1 - sy0
-    _grad_fill(ctx, [(sx0, sy0), (sx1, sy0), (sx1, sy1), (sx0, sy1)],
-               [(0.0, mix(STRAW, RIM, 0.25), 1.0), (0.5, STRAW, 1.0),
-                (1.0, STRAW_WET, 1.0)], (sx0, sy0), (sx1, sy1))
-    # mảng tối bên phải (đổ khối)
-    _grad_fill(ctx, [(sx1 - 11, sy0), (sx1, sy0), (sx1, sy1), (sx1 - 11, sy1)],
-               [(0.0, STRAW_WET, 0.0), (1.0, STRAW_DK, 0.6)], (sx1 - 11, 0), (sx1, 0))
-    # dải sáng bên trái (nguồn sáng)
-    _grad_fill(ctx, [(sx0, sy0), (sx0 + 7, sy0), (sx0 + 7, sy1), (sx0, sy1)],
-               [(0.0, RIM, 0.0), (0.5, RIM, 0.22), (1.0, RIM, 0.0)], (sx0, 0), (sx0 + 7, 0))
 
-    # sợi rơm chéo: nửa sáng, nửa tối, tất định
-    for i in range(46):
-        x = sx0 + (i * 7.7) % span_x
-        y = sy0 + (i * 11.3) % span_y
-        if i % 3 == 0:
-            c, a = STRAW_DK, 0.7
-        elif i % 3 == 1:
-            c, a = RIM, 0.55
-        else:
-            c, a = STRAW_WET, 0.75
-        _line(ctx, (x, y), (x + 2.0, y + 5.5), 1.0, c, a)
+    # sợi rơm chéo, hai lớp để dày đặc
+    for k in range(-6, 22):
+        xs = fx0 + k * 5.0
+        a = 0.30 + 0.25 * _h(k)
+        _ln(ctx, (xs, fy1), (xs + 12, fy0), 1.1, STRAW_D, a)
+    for k in range(-6, 22, 2):
+        xs = fx0 + k * 5.0 + 2.5
+        _ln(ctx, (xs, fy1), (xs + 9, fy0), 0.8, STRAW_L, 0.22)
 
-    # sheen ướt: vệt sáng chéo, điểm ánh nước
-    for i in range(9):
-        x = sx0 + 3 + (i * 9.1) % (span_x - 6)
-        y = sy0 + 4 + (i * 17.3) % (span_y - 8)
-        _line(ctx, (x, y), (x + 3.5, y + 4.0), 1.3, RIM, 0.6)
-        _circle(ctx, x + 1.0, y + 1.0, 0.7, RIM, outline=False)
+    # vệt ướt bóng (rơm đẫm nước)
+    for i in range(22):
+        x = fx0 + _h(i) * (fx1 - fx0)
+        y = fy0 + _h(i + 40) * (fy1 - fy0)
+        _ln(ctx, (x, y), (x + 4, y + 6), 1.3, (1.0, 1.0, 0.9), 0.35)
 
-    # dây mây buộc ngang: bóng đổ lên rơm, sợi mây có khối
-    for y in (-84.0, -52.0, -24.0):
-        if broken and y < -80:
-            continue
-        _line(ctx, (X0, y + 2.4), (X1, y + 2.4), 3.0, SHADOW, 0.45)
-        _line(ctx, (X0 - 0.5, y), (X1 + 0.5, y), 3.4, (0.36, 0.24, 0.12), 0.9)
-        _line(ctx, (X0 - 0.5, y - 0.8), (X1 + 0.5, y - 0.8), 2.0, RATTAN, 0.98)
-        _line(ctx, (X0, y - 1.6), (X1, y - 1.6), 0.7, RIM, 0.55)
+    # hõm bóng phải và chân mộc (ánh sáng trên-trái)
+    _rect_path(ctx, fx1 - 10, fy0, fx1, fy1)
+    ctx.set_source_rgba(0, 0, 0, 0.22)
+    ctx.fill()
+    _rect_path(ctx, fx0, fy1 - 8, fx1, fy1)
+    ctx.set_source_rgba(0, 0, 0, 0.18)
+    ctx.fill()
+    # ánh sáng mép trên-trái
+    _rect_path(ctx, fx0, fy0, fx0 + 4, fy1)
+    ctx.set_source_rgba(1, 1, 0.92, 0.12)
+    ctx.fill()
 
-    # đinh tán sắt
-    for x, y in ((-14.5, -95.0), (14.5, -95.0), (-14.5, -17.0), (14.5, -17.0)):
-        if broken and x > 0 and y < -80:
-            continue
-        _circle(ctx, x + 0.5, y + 0.6, 2.0, SHADOW, outline=False)
-        _circle(ctx, x, y, 1.9, giap, lw=1.0)
-        _circle(ctx, x - 0.6, y - 0.6, 0.6, RIM, outline=False)
+    # trạng thái cháy: vết cháy xém dưới đáy, khói đen
+    if state == "burning":
+        grad = cairo.LinearGradient(0, y0, 0, y1)
+        grad.add_color_stop_rgba(0.0, 0.0, 0.0, 0.0, 0.0)
+        grad.add_color_stop_rgba(0.55, 0.10, 0.05, 0.0, 0.10)
+        grad.add_color_stop_rgba(1.0, 0.12, 0.04, 0.0, 0.75)
+        _rect_path(ctx, fx0, fy0, fx1, fy1)
+        ctx.set_source(grad)
+        ctx.fill()
+        for i in range(7):
+            x = -28 + i * 9 + 3 * _h(i + 90)
+            y = -10 - 6 * _h(i + 100)
+            _dot(ctx, x, y, 4 + 3 * _h(i + 110), (0.08, 0.05, 0.03), 0.55)
+        for i in range(6):
+            fl = 0.5 + 0.5 * math.sin(TAU * ph * 2 + i * 1.7)
+            _dot(ctx, -24 + i * 10, -6 - 2 * fl, 1.6 + 0.8 * fl,
+                 (1.0, 0.55 + 0.25 * fl, 0.1), 0.85)
     ctx.restore()
 
-    _path(ctx, pts)
-    ctx.set_line_width(2.2)
-    _rgba(ctx, OUTLINE)
+    # 3. mối ghép ván (đường ghép dọc, mờ)
+    pw = W / 6.0
+    for i in range(1, 6):
+        xa = x0 + i * pw
+        _ln(ctx, (xa, fy0), (xa, fy1), 1.0, WOOD_D, 0.55)
+
+    # 4. dây buộc ngang (bốn đai)
+    for b in range(1, 5):
+        yb = y0 + b * H / 5.0
+        ctx.save()
+        _rect_path(ctx, fx0, fy0, fx1, fy1)
+        ctx.clip()
+        _ln(ctx, (fx0, yb + 0.5), (fx1, yb + 0.5), 3.0, shade(ROPE, 0.6), 0.5)
+        _ln(ctx, (fx0, yb), (fx1, yb), 2.2, ROPE)
+        ctx.restore()
+
+    # 5. lỗ đạn (chỉ khi mộc bị bắn vỡ)
+    if state == "broken":
+        for i, (hx, hy) in enumerate(BULLET_HOLES):
+            _dot(ctx, hx, hy, 4.6, STRAW_D, 0.9)
+            _dot(ctx, hx, hy, 3.2, HOLE, 1.0)
+            for j in range(3):
+                ang = (i * 1.3 + j * 2.1) % TAU
+                _ln(ctx, (hx + 4 * math.cos(ang), hy + 4 * math.sin(ang)),
+                    (hx + 8 * math.cos(ang), hy + 8 * math.sin(ang)), 1.2, STRAW_L, 0.8)
+
+    # 6. dải vải nhận diện buộc góc trên phải, theo màu kit
+    mau_co = hex2rgb(kit.get("mau_co", "#B71C1C"))
+    mau_vien = hex2rgb(kit.get("mau_vien", "#FFC107"))
+    tx, ty = x1 - 9, y0 + 2
+    _dot(ctx, tx, ty, 2.2, ROPE)
+    for k, off in enumerate((-3, 0.0, 3)):
+        sway = 2.5 * math.sin(TAU * ph + k * 0.9)
+        tip = (tx + off + sway, ty + 14 + 2 * k)
+        _seg(ctx, (tx + off * 0.3, ty), tip, 3.2, mau_co)
+    _dot(ctx, tx - 3 + 2.5 * math.sin(TAU * ph), ty + 15, 1.4, mau_vien)
+
+    # 7. viền đen cutout bao toàn bộ mộc
+    ctx.rectangle(x0, y0, W, H)
+    ctx.set_line_width(2.5)
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
     ctx.stroke()
-
-
-# ---------------------------------------------------------------- lỗ đạn
-def _holes(ctx):
-    for x, y, s in HOLES:
-        for k in range(6):
-            a = math.radians(k * 60 + s * 30)
-            p0 = (x + math.cos(a) * 2.6, y + math.sin(a) * 2.6)
-            p1 = (x + math.cos(a + 0.2) * 5.8, y + math.sin(a + 0.2) * 5.8)
-            _line(ctx, p0, p1, 0.9, STRAW, 0.9)
-        # vành lỗ: mép dưới-phải hứng sáng, mép trên-trái tối
-        _circle(ctx, x + 0.5, y + 0.6, 2.6, RIM, outline=False)
-        _circle(ctx, x, y, 2.2, (0.10, 0.07, 0.04), outline=False)
-        _circle(ctx, x - 0.6, y - 0.6, 0.7, (0.30, 0.22, 0.14), outline=False)
-
-
-def _scorch(ctx, ph):
-    # rơm ướt chỉ cháy xém ở mép, lốm đốm
-    for x, y, r in ((-9.0, -86.0, 5.0), (-3.0, -70.0, 4.0), (-12.0, -58.0, 3.5)):
-        _ell(ctx, x, y, r, r * 0.8, SCORCH, 0.5)
-        _ell(ctx, x, y, r * 0.5, r * 0.4, SHADOW, 0.5)
-
-
-def _broken_straw(ctx):
-    # vết nứt ván và rơm rủ từ chỗ vỡ
-    _line(ctx, (-6.0, -62.0), (-2.0, -40.0), 1.4, WOOD_DK, 0.95)
-    for i, (x, y) in enumerate(((2.0, -88.0), (6.0, -84.0), (10.0, -86.0))):
-        L = 10 + 5 * (i % 2)
-        mid = (x + 1.5, y + L * 0.5)
-        end = (x + 3.5 + i, y + L)
-        _line((x, y), mid, 2.8, STRAW_WET)
-        _line(mid, end, 2.3, STRAW_DK)
-        _line((x + 0.6, y), mid, 0.9, RIM, 0.45)
-
-
-# ---------------------------------------------------------------- giọt nước, hơi nước
-def _drips(ctx, ph):
-    for i, x in enumerate(DRIP_X):
-        f = (ph + i * 0.25) % 1.0
-        y = BOT + 1.0 + f * 14.0
-        r = 1.5 + 0.4 * f
-        # giọt nước: thân xanh, viền sẫm, điểm sáng trên-trái
-        _circle(ctx, x, y, r, WATER, lw=0.8)
-        _circle(ctx, x - 0.5, y - 0.6, 0.55, RIM, outline=False)
-        # vòng loang trên vũng nước khi giọt chạm mặt
-        if f > 0.8:
-            k = (f - 0.8) / 0.2
-            _ell(ctx, x, 0.8, 1.5 + 3.5 * k, 0.9 + 0.6 * k, WATER, 0.45 * (1 - k))
 
 
 def _smoke(ctx, ph):
-    for i in range(4):
-        f = (ph + i * 0.25) % 1.0
-        x = -8.0 + i * 5.0 + 6.0 * f * math.sin(math.tau * (f + i * 0.2))
-        y = TOP - 6.0 - f * 46.0
-        r = 3.0 + 8.0 * f
-        _ell(ctx, x, y, r, r * 0.9, (0.82, 0.82, 0.80), 0.55 * (1 - f * 0.6))
+    """Khói xám bốc lên từ mép trên khi mộc cháy âm ỉ."""
+    for i in range(5):
+        life = (ph + i * 0.2) % 1.0
+        x = -20 + 10 * i + 6 * math.sin(TAU * (ph + i * 0.3))
+        y = -H - 4 - life * 55
+        r = 5 + life * 12
+        _dot(ctx, x, y, r, (0.55, 0.55, 0.55), 0.32 * (1 - life))
 
 
-# ---------------------------------------------------------------- hàm vẽ chính
 def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
-    if state not in ("normal", "burning", "broken"):
-        state = "normal"
-    broken = state == "broken"
-    ctx.save()
-    _ground(ctx)
+    """Vẽ mộc. anim: idle/rest = đặt đất; walk/run/advance/carry = khiêng.
+    state: normal | burning | broken. Gốc = điểm chạm đất."""
+    kit = kit or {}
+    carried = anim in CARRIED
+    s = math.sin(TAU * ph)
 
-    # mộc và chân xoay quanh điểm chạm đất để không tách rời
-    ctx.save()
-    ctx.rotate(math.radians(_tilt(anim, ph)))
-    _feet(ctx)
-    _poles(ctx)
-    _body(ctx, kit, broken)
-    ctx.save()
-    _path(ctx, _outline_pts(broken))
-    ctx.clip()
-    _holes(ctx)
-    if state == "burning":
-        _scorch(ctx, ph)
-    ctx.restore()
-    if broken:
-        _broken_straw(ctx)
-    ctx.restore()
+    _shadow(ctx, carried, ph)
 
-    _drips(ctx, ph)
+    ctx.save()
+    by = (-16 - 3 * abs(s)) if carried else 0.0
+    tilt = (4 + 2.5 * s) if carried else 0.0      # nghiêng tới theo nhịp bước
+    ctx.translate(0, by)
+    ctx.rotate(math.radians(tilt))
+    if carried:
+        _poles(ctx)
+    _panel(ctx, kit, state, ph, carried)
+    if not carried:
+        _prop_stake(ctx)
     if state == "burning":
         _smoke(ctx, ph)
     ctx.restore()

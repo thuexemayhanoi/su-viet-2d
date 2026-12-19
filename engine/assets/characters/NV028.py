@@ -1,303 +1,246 @@
 # -*- coding: utf-8 -*-
-"""NV028 - Triệu Túc, Hào trưởng Chu Diên (542–544), phe Vạn Xuân.
-Vẽ cutout bằng cairo. Full: gốc ở điểm chạm đất, 100 đơn vị = 1,8 m, quay mặt sang phải.
-Bust: cận cảnh nửa người, gốc ở giữa ngực, phóng to 2,4 lần."""
+"""NV028 Triệu Túc - hào trưởng Chu Diên, phe Vạn Xuân (năm 542-544).
+Cutout 2D bằng cairo. Gốc tọa độ = điểm chạm đất (view full) hoặc giữa ngực (view bust).
+Nguồn sáng: phía trên bên trái. Mặt tối đổ về phải. Dải đai màu #7B241C là dấu nhận dạng."""
 import math
-from engine.rig import _seg, _poly, _pt, hex2rgb, shade, mix, OUTLINE, pose, _weapon
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, draw_human, _helmet
 
 META = {"id": "NV028", "ten": "Triệu Túc", "height": 1.0}
 
 TAU = math.tau
-CHAR_RGB = hex2rgb("#7B241C")          # màu nhân vật: áo choàng, dải lưng
-HAIR = (0.10, 0.08, 0.07)
-GREY = (0.62, 0.60, 0.58)
-BRONZE = (0.55, 0.42, 0.20)
-BROW = (0.12, 0.09, 0.07)
-LIP = (0.55, 0.22, 0.18)
-TEETH = (0.96, 0.94, 0.88)
-BUST_K = 2.4
-BUST_DY = 72                           # gốc bust = ngực (y = -72 trong hệ toàn thân)
-
-EXPR = {
-    "neutral":    dict(brow=0.0,  eye=0.75, curve=0.0,  open=0.6, shout=0.0),
-    "angry":      dict(brow=1.8,  eye=0.45, curve=-0.7, open=0.5, shout=0.0),
-    "determined": dict(brow=0.9,  eye=0.60, curve=-0.2, open=0.4, shout=0.0),
-    "sad":        dict(brow=-1.5, eye=0.60, curve=-1.0, open=0.5, shout=0.0),
-    "shout":      dict(brow=1.0,  eye=0.90, curve=-0.3, open=1.0, shout=1.0),
-    "smile":      dict(brow=-0.5, eye=0.50, curve=0.9,  open=0.5, shout=0.0),
-    "fear":       dict(brow=-1.8, eye=1.10, curve=-0.4, open=1.0, shout=0.0),
-}
-
-# khẩu hình: (rx, ry) mở; None = khép; F = răng trên chạm môi dưới
-VISEME = {
-    "X": None,
-    "A": (1.5, 1.9),
-    "E": (2.1, 1.0),
-    "I": (2.3, 0.45),
-    "O": (1.1, 1.2),
-    "U": (0.8, 0.7),
-    "F": "F",
-}
+SASH = hex2rgb("#7B241C")
+INK = (0.12, 0.07, 0.05)
+GREY = (0.72, 0.70, 0.67)
+BEARD = mix(INK, GREY, 0.55)
+FACE_DY = 2.0  # hạ nét mặt xuống dưới vành mũ (vành ở y=-3)
 
 
-def _c(ctx, rgb, a=1.0):
-    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
-
-
-def _path(ctx, pts):
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
-    ctx.close_path()
-
-
-def _lit(ctx, pts, rgb, lw=2.0):
-    """Mảng màu phẳng + mặt tối đổ khối bên phải (nguồn sáng từ trên-trái)."""
-    _poly(ctx, pts, rgb, lw=lw)
-    cx = sum(p[0] for p in pts) / len(pts)
-    ctx.save()
-    _path(ctx, pts)
-    ctx.clip()
-    ctx.rectangle(cx + 2, -800, 800, 900)
-    _c(ctx, (0.05, 0.02, 0.0), 0.22)
-    ctx.fill()
-    ctx.restore()
-
-
-def _shadow(ctx, w):
-    """Bóng đổ dưới chân, lệch nhẹ về phía sáng ngược."""
-    ctx.save()
-    ctx.translate(8, 0)
-    ctx.scale(1, 0.16)
-    ctx.arc(0, 0, w, 0, TAU)
-    ctx.restore()
-    _c(ctx, (0, 0, 0), 0.32)
-    ctx.fill()
-
-
-def _ell(ctx, cx, cy, rx, ry, rgb):
+def _shadow(ctx, cx, cy, rx, ry, a=0.28):
     ctx.save()
     ctx.translate(cx, cy)
     ctx.scale(rx, ry)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-    _c(ctx, rgb)
+    ctx.set_source_rgba(0, 0, 0, a)
     ctx.fill()
 
 
-# ---------------------------------------------------------------- mặt (hệ local, bán kính 10)
-def _face(ctx, skin, expr, mouth):
-    E = EXPR.get(expr, EXPR["neutral"])
-    # tóc sau gáy, tai
-    _ell(ctx, -4.5, -3.0, 5.5, 5.5, HAIR)
-    _ell(ctx, 0, 0, 10, 10, skin)
-    ctx.arc(0, 0, 10, 0, TAU)
-    _c(ctx, OUTLINE, 1.0); ctx.set_line_width(0.9); ctx.stroke()
-    _ell(ctx, -1.8, 0.6, 2.0, 2.4, shade(skin, 0.92))
-    # nếp trán (uy nghiêm)
-    _seg(ctx, (2.2, -7.0), (6.8, -6.8), 0.5, shade(skin, 0.7), outline=False)
-    _seg(ctx, (2.6, -5.6), (6.6, -5.4), 0.4, shade(skin, 0.7), outline=False)
-    # lông mày: đầu trong nghiêng theo cảm xúc
-    _seg(ctx, (2.6, -4.6 + E["brow"] * 0.6), (7.0, -5.4), 1.3, BROW, outline=False)
-    # mắt
-    ry = 0.2 + 0.5 * E["eye"]
-    for ex in (3.2, 6.2):
-        _ell(ctx, ex, -2.0, 1.1, ry, (0.06, 0.04, 0.03))
-        if E["brow"] > 1.0:   # mí trên xếch khi giận
-            _seg(ctx, (ex - 1.3, -2.4 + E["brow"] * 0.12), (ex + 1.3, -2.8), 0.7, (0.06, 0.04, 0.03), outline=False)
-    # mũi
-    _seg(ctx, (7.6, -0.8), (8.5, 1.6), 0.9, shade(skin, 0.8), outline=False)
-    # ria mép + râu cằm (có sợi bạc)
-    _poly(ctx, [(5.6, 3.0), (9.0, 2.8), (8.6, 3.9), (5.8, 4.0)], HAIR, outline=False)
-    _poly(ctx, [(4.0, 5.2), (8.2, 5.0), (7.6, 8.8), (6.4, 12.0), (4.6, 9.2)], HAIR, lw=0.8)
-    _seg(ctx, (5.6, 6.6), (5.3, 10.6), 0.5, GREY, outline=False)
-    _seg(ctx, (7.0, 6.4), (6.8, 9.0), 0.5, GREY, outline=False)
-    _mouth(ctx, mouth, E)
-
-
-def _mouth(ctx, mouth, E):
-    mx, my = 6.8, 4.6
-    my2 = my - 0.3 * E["curve"]
-    shape = VISEME.get(mouth, None)
-    if shape is None:   # khép (ngậm): m, b, p
-        c = E["curve"] * 0.5
-        _seg(ctx, (mx - 1.8, my2 - c), (mx + 1.6, my2 - c), 0.75, LIP, outline=False)
-        return
-    if shape == "F":    # ph, v: răng trên chạm môi dưới
-        _poly(ctx, [(mx - 1.4, my2 - 0.6), (mx + 1.4, my2 - 0.6), (mx + 1.4, my2 + 0.1), (mx - 1.4, my2 + 0.1)],
-              TEETH, outline=False)
-        _ell(ctx, mx, my2 + 0.5, 1.4, 0.6, LIP)
-        return
-    rx, ry = shape
-    k = 1.0 + 0.35 * E["shout"]
-    ry = ry * (0.6 + 0.6 * E["open"]) * k
-    rx = rx * k
-    _ell(ctx, mx, my2, rx, ry, (0.22, 0.06, 0.06))
-    if ry > 0.7:        # răng trên
-        _seg(ctx, (mx - rx * 0.7, my2 - ry * 0.45), (mx + rx * 0.7, my2 - ry * 0.45), 0.6, TEETH, outline=False)
-    _ell(ctx, mx + 0.2, my2 + ry * 0.45, rx * 0.5, ry * 0.25, (0.62, 0.25, 0.25))   # lưỡi
-
-
-def _hat(ctx, kit, skin):
-    """Mũ đồng chóp (kit conical_bronze) + dải đỏ."""
-    metal = mix(hex2rgb(kit.get("mau_giap", "#795548")), (0.8, 0.6, 0.2), 0.45)
-    trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
-    cord = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    _seg(ctx, (-7, -6), (-11, 9), 2.2, cord, outline=False)           # dải đỏ buông
-    _poly(ctx, [(-14, -4), (14, -4), (0.5, -27)], metal, lw=1.6)
-    _lit_face(ctx, [(-14, -4), (14, -4), (0.5, -27)])
-    _seg(ctx, (-13, -4), (13, -4), 1.6, trim, outline=False)           # viền đồng
-    _seg(ctx, (-7, -14), (7, -14), 1.0, trim, outline=False)           # đai
-    _seg(ctx, (0.5, -27), (0.5, -30), 1.6, trim, outline=False)        # chóp
-
-
-def _lit_face(ctx, pts):
-    cx = sum(p[0] for p in pts) / len(pts)
-    ctx.save(); _path(ctx, pts); ctx.clip()
-    ctx.rectangle(cx + 1, -60, 60, 90); _c(ctx, (0.05, 0.02, 0.0), 0.2); ctx.fill()
-    ctx.restore()
-
-
-# ---------------------------------------------------------------- thân trên
-def _upper(ctx, kit, P, hip, expr, mouth, ph, weapon=True, cape=True):
-    cloth = hex2rgb(kit.get("mau_ao", "#A1371B"))
-    armor = hex2rgb(kit.get("mau_giap", "#795548"))
-    trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
-    skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
-    lean = P["lean"]
+def _geom(p, seated):
+    lean = p["lean"]
+    hip = (0, -28) if seated else (0, -50 - p["bob"])
     sh = _pt(hip, 180 + lean, 30)
     head = _pt(sh, 180 + lean, 12)
-    n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
-
-    def arm(a, col):
-        e = _pt(sh, a[0], 15)
-        h = _pt(e, a[0] + a[1], 15)
-        _seg(ctx, sh, e, 9, col)                  # tay áo rộng
-        _seg(ctx, e, h, 8, col)
-        _seg(ctx, e, (e[0] + (h[0] - e[0]) * 0.5, e[1] + (h[1] - e[1]) * 0.5), 0.1, col, outline=False)
-        _circle_skin(ctx, h, skin)
-        return h, a[0] + a[1]
-
-    if cape:  # áo choàng đỏ sẫm phía sau
-        _lit(ctx, [(sh[0] - 4, sh[1] - 2), (sh[0] + 3, sh[1] + 1), (hip[0] - 16, hip[1] + 34),
-                   (hip[0] - 36, hip[1] + 26)], shade(CHAR_RGB, 0.95))
-    hB, aB = arm(P["armB"], shade(cloth, 0.8))
-    torso = [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
-             (sh[0] + 10 * n[0], sh[1] + 10 * n[1]), (sh[0] - 10 * n[0], sh[1] - 10 * n[1])]
-    _lit(ctx, torso, cloth)
-    # giáp vảy che ngực
-    vest = [(hip[0] - 9 * n[0] - 3 * n[1], hip[1] - 9 * n[1] + 3 * n[0]),
-            (hip[0] + 9 * n[0] - 3 * n[1], hip[1] + 9 * n[1] + 3 * n[0]),
-            (sh[0] + 9 * n[0], sh[1] + 9 * n[1]), (sh[0] - 9 * n[0], sh[1] - 9 * n[1])]
-    _lit(ctx, vest, armor, lw=1.5)
-    for t in (0.35, 0.7):
-        _seg(ctx, mix(vest[0], vest[3], t), mix(vest[1], vest[2], t), 1.0, shade(armor, 0.6), outline=False)
-    # cổ áo viền vàng
-    _seg(ctx, (sh[0] - 8 * n[0], sh[1] - 8 * n[1]), (sh[0] + 8 * n[0], sh[1] + 8 * n[1]), 2.0, trim, outline=False)
-    # dải lưng màu nhân vật + đuôi
-    _seg(ctx, (hip[0] - 11 * n[0], hip[1] - 1), (hip[0] + 11 * n[0], hip[1] - 1), 4, CHAR_RGB, outline=False)
-    _poly(ctx, [(hip[0] + 6, hip[1] + 1), (hip[0] + 11, hip[1] + 1), (hip[0] + 12, hip[1] + 14), (hip[0] + 7, hip[1] + 12)],
-          CHAR_RGB, lw=1)
-    # đầu
-    ctx.save()
-    ctx.translate(*head)
-    _face(ctx, skin, expr, mouth)
-    _hat(ctx, kit, skin)
-    ctx.restore()
-    # tay gần + vũ khí
-    hF, aF = arm(P["armF"], cloth)
-    if weapon:
-        _weapon(ctx, "spear", hF, aF, kit, 0, ph)
-    return hip, sh
+    return hip, sh, head
 
 
-def _circle_skin(ctx, h, skin):
-    ctx.arc(h[0], h[1], 3.2, 0, TAU)
-    _c(ctx, skin); ctx.fill_preserve()
-    _c(ctx, OUTLINE); ctx.set_line_width(1); ctx.stroke()
+def _sash(ctx, sh, hip, kit):
+    a = (sh[0] - 7, sh[1] - 6)
+    b = (hip[0] + 8, hip[1] + 10)
+    _seg(ctx, a, b, 4.5, SASH)
+    trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
+    _seg(ctx, (a[0] + 1.2, a[1] - 1.0), (b[0] + 1.2, b[1] - 1.0), 0.9, trim, outline=False)
 
 
-# ---------------------------------------------------------------- chân & ngựa
-def _leg(ctx, hip, lg, col):
-    k = _pt(hip, lg[0], 25)
-    f = _pt(k, lg[0] - lg[1], 24)
-    _seg(ctx, hip, k, 9, col)
-    _seg(ctx, k, f, 8, col)
-    _poly(ctx, [(f[0] - 3, f[1] - 3), (f[0] + 9, f[1] - 2), (f[0] + 9, f[1] + 3), (f[0] - 3, f[1] + 3)],
-          (0.12, 0.08, 0.06), lw=1)
-
-
-def _horse(ctx, kit, ph, run):
-    coat = (0.36, 0.25, 0.16)
-    dark = shade(coat, 0.7)
+def _horse(ctx, kit, run, ph):
+    """Ngựa nâu: thân có mặt sáng/tối đổ khối. Trả về bob."""
+    coat = (0.36, 0.25, 0.17)
+    dark = shade(coat, 0.72)
+    lit = mix(coat, (1, 0.9, 0.7), 0.12)
     s = math.sin(TAU * ph)
-    bob = (5 if run else 2) * abs(s)
-    amp = 30 if run else 16
+    bob = (6 if run else 2) * abs(s)
+    amp = 34 if run else 18
 
-    def legs(xs, offs, col):
-        for x, o in zip(xs, offs):
-            a = amp * math.sin(TAU * (ph + o))
-            top = (x, -78 - bob)
-            k = _pt(top, a, 34)
-            f = _pt(k, a * 0.6, 30)
-            _seg(ctx, top, k, 8, col)
+    def legpair(xs, col, offs):
+        for x, off in zip(xs, offs):
+            a = amp * math.sin(TAU * (ph + off))
+            top = (x, -70 - bob)
+            k = _pt(top, a, 36)
+            f = _pt(k, a - (30 if a > 0 else 5), 34)
+            _seg(ctx, top, k, 9, col)
             _seg(ctx, k, f, 6, col)
 
-    legs((-44, 36), (0.5, 0.0), dark)                       # chân xa
-    ctx.move_to(-66, -96 - bob)                             # đuôi
-    ctx.curve_to(-92, -86, -96, -56 + 6 * s, -88, -44)
-    ctx.set_line_width(6); _c(ctx, HAIR); ctx.stroke()
-    ctx.save(); ctx.translate(-4, -88 - bob); ctx.scale(1.0, 0.45); ctx.arc(0, 0, 66, 0, TAU); ctx.restore()
-    _c(ctx, coat); ctx.fill_preserve(); ctx.set_line_width(2); _c(ctx, OUTLINE); ctx.stroke()
-    nod = 4 * s if run else 0
-    _poly(ctx, [(34, -100 - bob), (58, -142 - bob + nod), (76, -136 - bob + nod), (56, -84 - bob)], coat)
-    _poly(ctx, [(56, -146 - bob + nod), (90, -126 - bob + nod), (86, -112 - bob + nod), (60, -124 - bob + nod)], coat)
-    _seg(ctx, (58, -144 - bob + nod), (34, -102 - bob), 5, HAIR, outline=False)   # bờm
-    _ell(ctx, 80, -132 - bob + nod, 1.8, 1.8, (0.02, 0.02, 0.02))
-    legs((-30, 44), (0.0, 0.5), coat)                       # chân gần
-    red = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
-    _poly(ctx, [(-28, -108 - bob), (22, -108 - bob), (18, -94 - bob), (-24, -94 - bob)], red, lw=1.5)
-    _seg(ctx, (-28, -95 - bob), (22, -95 - bob), 3, trim, outline=False)
-
-
-# ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
-    P = pose(anim, ph, "thrust")
+    legpair((-48, 40), dark, (0.5, 0.0))
+    ctx.move_to(-70, -92 - bob)
+    ctx.curve_to(-95, -80, -98, -50 + 6 * s, -92, -40 + 6 * s)
+    ctx.set_line_width(7)
+    ctx.set_source_rgba(0.1, 0.07, 0.05, 1)
+    ctx.stroke()
     ctx.save()
+    ctx.translate(-5, -88 - bob)
+    ctx.scale(1.0, 0.45)
+    ctx.arc(0, 0, 68, 0, TAU)
+    ctx.restore()
+    ctx.set_source_rgba(coat[0], coat[1], coat[2], 1)
+    ctx.fill_preserve()
+    ctx.set_line_width(2)
+    ctx.set_source_rgba(*OUTLINE, 1)
+    ctx.stroke()
+    # ánh sáng trên lưng ngựa
+    _seg(ctx, (-40, -132 - bob), (20, -128 - bob), 7, lit, outline=False)
+    nod = 4 * s if run else 0
+    _poly(ctx, [(40, -100 - bob), (62, -142 - bob + nod), (80, -136 - bob + nod), (62, -86 - bob)], coat)
+    _poly(ctx, [(62, -146 - bob + nod), (96, -126 - bob + nod), (94, -114 - bob + nod), (66, -124 - bob + nod)], coat)
+    _seg(ctx, (60, -144 - bob + nod), (36, -102 - bob), 6, (0.1, 0.07, 0.05), outline=False)
+    _circle(ctx, 74, -136 - bob + nod, 2, (0, 0, 0), outline=False)
+    legpair((-38, 50), coat, (0.0, 0.5))
+    trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
+    cloth = hex2rgb(kit.get("mau_co", "#B71C1C"))
+    _poly(ctx, [(-28, -108 - bob), (22, -108 - bob), (18, -94 - bob), (-24, -94 - bob)], cloth)
+    _seg(ctx, (-28, -95 - bob), (22, -95 - bob), 3, trim, outline=False)
+    return bob
+
+
+def _mouth(ctx, m, expr):
+    """Khẩu hình tiếng Việt: X ngậm, A, E, I, O, U, F. Cỡ lớn hơn để đọc được."""
+    cx, cy = 6.3, 4.6
+    c = {"smile": -0.9, "sad": 1.0, "angry": 0.5, "fear": 0.3}.get(expr, 0.0)
+    sc = 1.3 if expr == "shout" else 1.0
+    lip = (0.55, 0.22, 0.18)
+    dark = (0.22, 0.06, 0.05)
+
+    def ell(dx, dy, rx, ry, col):
+        ctx.save()
+        ctx.translate(cx + dx, cy + dy)
+        ctx.scale(rx, ry)
+        ctx.arc(0, 0, 1, 0, TAU)
+        ctx.restore()
+        ctx.set_source_rgba(col[0], col[1], col[2], 1)
+        ctx.fill()
+
+    if m == "A":
+        ell(0, 0, 2.1, 2.6 * sc, dark)
+        ell(0, 1.1, 1.2, 0.5, lip)
+    elif m == "E":
+        ell(0, 0, 2.7, 1.3 * sc, dark)
+    elif m == "I":
+        ell(0, 0, 2.9, 0.6 * sc, dark)
+    elif m == "O":
+        ell(0, 0, 1.4, 1.8 * sc, dark)
+    elif m == "U":
+        ell(0.6, 0, 1.0, 1.0, dark)
+    elif m == "F":
+        ctx.rectangle(cx - 2.2, cy - 1.0, 4.4, 1.0)
+        ctx.set_source_rgba(0.97, 0.95, 0.90, 1)
+        ctx.fill()
+        _seg(ctx, (cx - 2.0, cy + 0.5), (cx + 2.0, cy + 0.5), 1.4, lip, outline=False)
+    else:  # X: ngậm môi
+        ctx.move_to(cx - 2.5, cy + c)
+        ctx.curve_to(cx - 1.0, cy, cx + 1.0, cy, cx + 2.5, cy + c)
+        ctx.set_line_width(1.1)
+        ctx.set_source_rgba(dark[0], dark[1], dark[2], 1)
+        ctx.stroke()
+
+
+def _face_layer(ctx, expr, mouth, skin, brows):
+    """Nét mặt, gốc (0,0) = tâm đầu, nhìn sang phải. Cả khối được hạ FACE_DY dưới vành mũ."""
+    ctx.save()
+    ctx.translate(0, FACE_DY)
+    ey = -0.6
+    er = 1.8 if expr == "fear" else 1.5
+    wr = shade(skin, 0.6)
+    # hốc mắt đổ bóng nhẹ + mắt
+    _circle(ctx, 4.6, ey, er + 0.4, shade(skin, 0.85), outline=False)
+    _circle(ctx, 4.6, ey, er, (0.96, 0.94, 0.90), outline=False)
+    _circle(ctx, 5.1, ey + 0.2, er * 0.6, INK, outline=False)
+    _circle(ctx, 5.5, ey - 0.3, er * 0.22, (1, 1, 1), outline=False)
+    if expr in ("sad", "angry", "determined"):  # mí mắt sụp
+        d = 0.6 if expr == "sad" else 1.0
+        _seg(ctx, (3.0, ey - 1.0 - d * 0.3), (6.4, ey - 1.0 + d * 0.2), 1.0, wr, outline=False)
+    # lông mày sát dưới vành mũ, đổi độ nghiêng theo cảm xúc
+    bl = {"angry": ((2.0, -2.3), (7.4, -1.2)), "determined": ((2.0, -2.2), (7.4, -1.4)),
+          "sad": ((2.0, -1.3), (7.4, -2.6)), "fear": ((2.0, -2.5), (7.4, -2.5)),
+          "shout": ((2.0, -2.6), (7.4, -2.6)), "smile": ((2.0, -1.9), (7.4, -2.2))}
+    a, b = bl.get(expr, ((2.0, -2.0), (7.4, -2.2)))
+    _seg(ctx, a, b, 1.5 if brows else 1.2, INK, outline=False)
+    # nếp đuôi mắt, nếp cười
+    _seg(ctx, (7.6, 0.2), (9.0, -0.2), 0.6, wr, outline=False)
+    if expr in ("smile", "determined"):
+        _seg(ctx, (6.6, 2.2), (8.4, 3.6), 0.7, wr, outline=False)
+    # bóng má và mũi (nghiêng 3/4 phải)
+    _circle(ctx, 2.6, 2.6, 2.2, shade(skin, 0.92), outline=False)
+    _poly(ctx, [(7.6, -0.6), (9.8, 2.2), (7.8, 2.9)], shade(skin, 0.88), lw=0.7)
+    _seg(ctx, (7.2, 3.1), (8.0, 3.2), 0.6, wr, outline=False)
+    # râu cằm bạc: nền xám và vệt bạc
+    _poly(ctx, [(1.2, 5.2), (5.5, 5.8), (8.2, 5.0), (7.4, 9.8), (5.6, 14.0), (3.2, 12.0), (0.4, 9.0)],
+          BEARD, lw=0.7)
+    _seg(ctx, (4.0, 7.0), (3.4, 11.0), 0.7, GREY, outline=False)
+    _seg(ctx, (6.2, 7.2), (5.6, 10.8), 0.6, (0.86, 0.85, 0.82), outline=False)
+    # ria mép xám
+    _seg(ctx, (4.6, 3.6), (8.2, 3.8), 1.6, (0.38, 0.36, 0.35), outline=False)
+    _mouth(ctx, mouth, expr)
+    ctx.restore()
+
+
+def _overlay(ctx, head, expr, mouth, skin):
+    ctx.save()
+    ctx.translate(head[0], head[1])
+    _face_layer(ctx, expr, mouth, skin, brows=False)
+    ctx.restore()
+
+
+def _bust(ctx, kit, expr, mouth):
+    skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
+    cloth = hex2rgb(kit.get("mau_ao", "#A1371B"))
+    armor = hex2rgb(kit.get("mau_giap", "#795548"))
+    ctx.save()
+    _shadow(ctx, 0, 8, 46, 6, 0.26)
+    # thân: sáng trái, tối phải
+    _poly(ctx, [(-42, 10), (42, 10), (36, -22), (14, -30), (-14, -30), (-36, -22)], cloth, lw=1.6)
+    _poly(ctx, [(-42, 10), (-14, 10), (-12, -28), (-36, -22)], mix(cloth, (1, 1, 1), 0.12), outline=False)
+    _poly(ctx, [(14, 10), (42, 10), (36, -22), (14, -30)], shade(cloth, 0.66), outline=False)
+    _poly(ctx, [(-30, 8), (30, 8), (22, -22), (0, -18), (-22, -22)], armor, lw=1.5)
+    _poly(ctx, [(10, 8), (30, 8), (22, -22), (8, -19)], shade(armor, 0.7), outline=False)
+    _seg(ctx, (-20, -14), (-6, -10), 1.2, mix(armor, (1, 1, 1), 0.3), outline=False)
+    # cổ và bóng cằm
+    _poly(ctx, [(-10, -26), (10, -26), (11, -40), (-11, -40)], shade(skin, 0.9), lw=1.2)
+    _poly(ctx, [(4, -26), (11, -26), (11, -40), (6, -38)], shade(skin, 0.68), outline=False)
+    _sash(ctx, (-14, -24), (14, 8), kit)
+    ctx.translate(0, -64)
+    k = 28 / 9.5
+    ctx.scale(k, k)
+    # đầu: nền tối, vùng sáng trên trái
+    _circle(ctx, 0, 0, 9.5, shade(skin, 0.74), lw=0.7)
+    ctx.save()
+    ctx.arc(-1.4, -1.6, 8.0, 0, TAU)
+    ctx.set_source_rgba(skin[0], skin[1], skin[2], 1)
+    ctx.fill()
+    ctx.restore()
+    _helmet(ctx, kit.get("mu", "conical_bronze"), 0, 0, kit)
+    _face_layer(ctx, expr, mouth, skin, brows=True)
+    ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+    """view=full: toàn thân cưỡi ngựa (100 = 1,8 m). view=bust: cận cảnh nửa người."""
+    kit = kit or {}
     if view == "bust":
-        ctx.scale(BUST_K, BUST_K)
-        ctx.translate(0, BUST_DY)
-        hip = (0, -40 - P["bob"])
-        _upper(ctx, kit, P, hip, expr, mouth, ph, weapon=False, cape=True)
+        _bust(ctx, kit, expr, mouth)
+        return
+    skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
+    ctx.save()
+    if anim in ("die", "dead"):
+        _shadow(ctx, 0, 3, 95, 8, 0.25)
+        draw_human(ctx, kit, "spear", anim, ph, 1.0)
+        p = pose(anim, ph, "thrust")
+        hip, sh, head = _geom(p, False)
+        ctx.save()
+        ctx.translate(-10, 0)
+        ctx.rotate(math.radians(p["rot"]))
+        _sash(ctx, sh, hip, kit)
+        _overlay(ctx, head, expr, mouth, skin)
+        ctx.restore()
         ctx.restore()
         return
-
+    _shadow(ctx, -4, 1, 100, 9, 0.28)
     run = anim in ("run", "attack")
-    cloth = hex2rgb(kit.get("mau_ao", "#A1371B"))
-    skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
-    pants = shade(cloth, 0.55)
-    if P["rot"]:
-        ctx.translate(-10, 0)
-        ctx.rotate(math.radians(P["rot"]))
-    mounted = True                                          # tướng cưỡi ngựa
-    if mounted:
-        _shadow(ctx, 48)
-        _horse(ctx, kit, ph, run)
-        hip = (-2, -104 - P["bob"])
-        # chân người cưỡi (kẹp yên)
-        for col in (shade(pants, 0.85), pants):
-            k = (hip[0] + 20, hip[1] + 6); f = (hip[0] + 24, hip[1] + 30)
-            _seg(ctx, hip, k, 9, col); _seg(ctx, k, f, 8, col)
-            _poly(ctx, [(f[0] - 3, f[1] - 3), (f[0] + 8, f[1] - 2), (f[0] + 8, f[1] + 3), (f[0] - 3, f[1] + 3)],
-                  (0.12, 0.08, 0.06), lw=1)
-        _upper(ctx, kit, P, hip, expr, mouth, ph, weapon=True, cape=True)
-        _lit(ctx, [(hip[0] - 12, hip[1] - 2), (hip[0] + 12, hip[1] - 2), (hip[0] + 16, hip[1] + 18),
-                   (hip[0] - 16, hip[1] + 18)], shade(cloth, 0.9), lw=1.5)
-    else:
-        _shadow(ctx, 22)
-        hip = (0, -50 - P["bob"])
-        _leg(ctx, hip, P["legB"], shade(pants, 0.85))
-        _upper(ctx, kit, P, hip, expr, mouth, ph, weapon=True, cape=True)
-        _leg(ctx, hip, P["legF"], pants)
+    bob = _horse(ctx, kit, run, ph)
+    ratk = "attack" if anim == "attack" else "idle"
+    ctx.save()
+    ctx.translate(-4, -70 - bob)
+    draw_human(ctx, kit, "spear", ratk, ph, 1.0, seated=True)
+    p = pose(ratk, ph, "thrust")
+    hip, sh, head = _geom(p, True)
+    _sash(ctx, sh, hip, kit)
+    _overlay(ctx, head, expr, mouth, skin)
+    ctx.restore()
     ctx.restore()
