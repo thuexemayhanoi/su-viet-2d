@@ -1,68 +1,29 @@
 # -*- coding: utf-8 -*-
-"""V12 - Kiếm thẳng (phương Bắc, mọi thời kỳ). Đạo cụ cận chiến kiểu cắt giấy 2D bằng cairo.
-
-Gốc (0,0) = chỗ cầm tay. Lưỡi hướng sang phải khi góc = 0 (âm = hếch lên).
-Đơn vị: 100 = 1,8 m. Nguồn sáng cố định trong thế giới ở phía trên-bên trái;
-mặt sáng/tối được quyết định theo pháp tuyến thế giới nên kiếm xoay thì vệt sáng
-vẫn ở đúng chỗ. Bóng đổ rơi về dưới-bên phải, vẽ bằng hai lớp (lõi đậm + vùng mờ
-rộng) gộp nhóm để không đậm lên ở chỗ chồng."""
+"""V12 - Kiếm thẳng (sword). Gốc tọa độ = chỗ cầm chuôi; hướng sang phải.
+100 đơn vị = 1,8 m. Nguồn sáng: phía trên bên trái (mặt trên sáng, mặt dưới tối, bóng đổ xuống phải)."""
 import math
-from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _poly, _seg, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "V12", "ten": "Kiếm thẳng", "length_m": 0.95, "kind": "weapon"}
+META = {"id": "V12", "ten": "Kiếm thẳng", "length_m": 0.95, "kind": "weapon", "engine_type": "sword"}
 
 TAU = math.tau
-STEEL = (0.80, 0.82, 0.84)
-STEEL_LIT = (0.93, 0.94, 0.96)
-STEEL_DARK = (0.46, 0.50, 0.56)
-BRONZE = (0.62, 0.48, 0.22)
-BRONZE_LIT = (0.90, 0.78, 0.42)
-CORD = (0.20, 0.12, 0.08)
-TASSEL = (0.55, 0.10, 0.12)
-SHADOW_RGB = (0.06, 0.04, 0.03)
+STEEL = (0.80, 0.82, 0.86)
+STEEL_DK = (0.44, 0.46, 0.52)
+STEEL_HI = (0.97, 0.98, 1.00)
+GRIP = (0.24, 0.16, 0.10)
+WRAP = (0.56, 0.41, 0.23)
+SHADOW_CORE = 0.28
+SHADOW_SOFT = 0.12
 
-# Hướng tới nguồn sáng trong thế giới (trên-trái), đã chuẩn hóa.
-_LX, _LY = -0.55, -0.83
-_LN = math.hypot(_LX, _LY)
-LIGHT_TO = (_LX / _LN, _LY / _LN)
-SHADOW_OFF = (0.55 * 7.0, 0.83 * 7.0)       # lõi bóng: ngược hướng nguồn sáng
-SHADOW_OFF_SOFT = (0.55 * 11.0, 0.83 * 11.0)
+GUARD_X0, GUARD_X1 = 6.0, 9.5      # ngạnh (tsuba)
+BLADE_X0 = 9.5                     # gốc lưỡi
+BLADE_L = 34.0
+TIP_X = BLADE_X0 + BLADE_L         # đầu mũi
+BREAK_X = 29.0                     # vị trí gãy khi state=broken
 
-# Hình học cục bộ. Chuôi -9..2.5, tay bảo vệ 2.5..5, lưỡi 5..44.
-BLADE = [(5, -2.4), (8, -2.7), (20, -2.1), (38, -1.2), (44, 0.0),
-         (38, 1.2), (20, 2.1), (8, 2.7), (5, 2.4)]
-BLADE_TOP = [(5, 0), (5, -2.4), (8, -2.7), (20, -2.1), (38, -1.2), (44, 0.0)]
-BLADE_BOT = [(5, 0), (44, 0.0), (38, 1.2), (20, 2.1), (8, 2.7), (5, 2.4)]
-
-BLADE_BROKEN = [(5, -2.4), (8, -2.7), (20, -2.1), (25, -2.0), (27, -0.9), (24, 0.1),
-                (27.5, 1.0), (25, 2.0), (20, 2.1), (8, 2.7), (5, 2.4)]
-BROKEN_TOP = [(5, 0), (5, -2.4), (8, -2.7), (20, -2.1), (25, -2.0), (27, -0.9), (24, 0.1)]
-BROKEN_BOT = [(5, 0), (24, 0.1), (27.5, 1.0), (25, 2.0), (20, 2.1), (8, 2.7), (5, 2.4)]
-SHARD = [(31, -4.0), (35, -4.6), (37, -3.6), (33, -2.8)]
-
-GUARD = [(2.5, -6.0), (5.0, -6.5), (5.0, 6.5), (2.5, 6.0)]
-GUARD_TOP = [(2.5, 0.0), (2.5, -6.0), (5.0, -6.5), (5.0, 0.0)]
-GUARD_BOT = [(2.5, 0.0), (5.0, 0.0), (5.0, 6.5), (2.5, 6.0)]
-GRIP = [(-7.5, -2.3), (2.5, -2.3), (2.5, 2.3), (-7.5, 2.3)]
-POMMEL = (-9.5, 0.0)
-POMMEL_R = 2.6
-
-
-def _pose(anim, ph):
-    """Trả về (góc lưỡi độ, dịch ngang, biên độ đung tua)."""
-    s = math.sin(TAU * ph)
-    if anim == "walk":
-        return -12 + 4 * s, 0.0, 3.0
-    if anim == "run":
-        return -16 + 7 * s, 0.0, 6.0
-    if anim == "thrust":
-        k = 0.5 - 0.5 * math.cos(TAU * ph)
-        return -3.0, 14.0 * k, 2.0 + 4.0 * k
-    if anim == "slash":
-        t = min(max(ph, 0.0), 1.0)
-        e = t * t * (3 - 2 * t)
-        return -110 + 150 * e, 0.0, 5.0
-    return -8 + 2 * s, 0.0, 1.0
+GRIP_RECT = [(-6, -2.4), (6, -2.4), (6, 2.4), (-6, 2.4)]
+GUARD_RECT = [(GUARD_X0, -6), (GUARD_X1, -6.5), (GUARD_X1, 6.5), (GUARD_X0, 6)]
+POMMEL_CX, POMMEL_CY, POMMEL_R = -11.0, 0.0, 3.4
 
 
 def _path(ctx, pts):
@@ -72,178 +33,208 @@ def _path(ctx, pts):
     ctx.close_path()
 
 
-def _facing(th):
-    """>0 nếu mặt -y cục bộ của kiếm hướng về nguồn sáng (tính trong thế giới)."""
-    nx, ny = math.sin(th), -math.cos(th)
-    return nx * LIGHT_TO[0] + ny * LIGHT_TO[1]
-
-
-def _tassel_geom(pom, ph, amp):
-    """Hình học tua (thế giới). Tua luôn treo theo trọng lực, đung theo chuyển động."""
-    px, py = pom
-    sw = amp * math.sin(TAU * ph + 0.7)
-    cx, cy = px + 0.35 * sw, py + 9.0
-    yb = cy + 8.0 + 0.4 * sw
-    quad = [(cx - 1.4, cy), (cx + 1.4, cy), (cx + 2.8, yb), (cx - 2.8, yb)]
-    return (px, py), (cx, cy), yb, quad
-
-
-def _cast_layer(ctx, sx, th, blade, broken, pom, tassel_quad, off, grow, alpha):
-    """Một lớp bóng đã gộp nhóm: các phần chồng lên không đậm thêm."""
-    dx, dy = off
-    ctx.push_group()
-    ctx.set_source_rgb(*SHADOW_RGB)
-    ctx.save()
-    ctx.translate(sx + dx, dy)
-    ctx.rotate(th)
-    shapes = [blade, GUARD, GRIP]
-    if broken:
-        shapes.append(SHARD)
-    for pts in shapes:
-        _path(ctx, pts)
-        ctx.fill_preserve()
-        if grow > 0:
-            ctx.set_line_width(grow)
-            ctx.set_line_join(1)
-            ctx.stroke()
-        else:
-            ctx.new_path()
-    ctx.arc(POMMEL[0], POMMEL[1], POMMEL_R + grow * 0.5, 0, TAU)
-    ctx.fill()
-    ctx.restore()
-    ctx.save()
-    ctx.translate(dx, dy)
-    _path(ctx, tassel_quad)
-    ctx.fill()
-    ctx.restore()
-    ctx.pop_group_to_source()
-    ctx.paint_with_alpha(alpha)
-
-
-def _soft_shadow(ctx, sx, th, blade, broken, pom, tassel_quad, alpha):
-    # vùng mờ rộng nhạt phía ngoài, lõi đậm sát vật thể
-    _cast_layer(ctx, sx, th, blade, broken, pom, tassel_quad, SHADOW_OFF_SOFT, 2.4, alpha * 0.40)
-    _cast_layer(ctx, sx, th, blade, broken, pom, tassel_quad, SHADOW_OFF, 0.0, alpha)
-
-
-def _tassel(ctx, pom, ph, amp):
-    """Tua chuôi: dây, thân tua hai mặt theo nguồn sáng thế giới, sợi tua đung đưa."""
-    p0, c, yb, quad = _tassel_geom(pom, ph, amp)
-    cx, cy = c
-    _seg(ctx, p0, (cx, cy), 1.2, CORD)
-    _poly(ctx, quad, TASSEL, lw=1.0)
-    # nguồn sáng bên trái-trên: mặt phải tối, vệt sáng bên trái
-    _poly(ctx, [(cx + 0.2, cy), (cx + 1.4, cy), (cx + 2.8, yb), (cx + 0.6, yb)],
-          shade(TASSEL, 0.6), outline=False)
-    _seg(ctx, (cx - 0.9, cy + 1.0), (cx - 1.9, yb - 1.0), 0.6,
-         mix(TASSEL, (1, 0.8, 0.5), 0.45), outline=False)
-    for i in (-1, 0, 1):
-        t0 = (cx + i * 1.6, yb)
-        t1 = (cx + i * 2.0 + 0.3 * amp * math.sin(TAU * ph), yb + 4.0)
-        col = mix(TASSEL, (1, 0.8, 0.4), 0.25) if i <= 0 else shade(TASSEL, 0.65)
-        _seg(ctx, t0, t1, 0.9, col, outline=False)
-
-
-def _blade_outline(ctx, pts):
+def _fill_rgba(ctx, pts, rgba):
     _path(ctx, pts)
-    ctx.set_line_join(1)
-    ctx.set_line_width(1.6)
-    ctx.set_source_rgb(*OUTLINE)
+    ctx.set_source_rgba(*rgba)
+    ctx.fill()
+
+
+def _band(ctx, x0, y0, x1, y1, rgba):
+    ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
+    ctx.set_source_rgba(*rgba)
+    ctx.fill()
+
+
+def _blade_outline(broken):
+    if not broken:
+        return [(BLADE_X0, -2.4), (TIP_X - 9, -1.8), (TIP_X, 0.0), (TIP_X - 9, 1.8), (BLADE_X0, 2.4)]
+    t = BREAK_X
+    # đầu gãy lởm chởm
+    return [(BLADE_X0, -2.4), (t - 7, -1.9), (t - 1.5, -1.2), (t, 0.4),
+            (t - 2.2, 0.7), (t - 1.0, 1.5), (t - 6, 1.9), (BLADE_X0, 2.4)]
+
+
+def _blade(ctx, broken, trim_tint=None):
+    pts = _blade_outline(broken)
+    tip_x = BREAK_X if broken else TIP_X
+    col = STEEL if trim_tint is None else mix(STEEL, trim_tint, 0.35)
+    _poly(ctx, pts, col, lw=1.2)
+    ctx.save()
+    _path(ctx, pts)
+    ctx.clip()
+    _band(ctx, BLADE_X0 - 2, 0.4, BLADE_X0 + 60, 10, (STEEL_DK[0], STEEL_DK[1], STEEL_DK[2], 0.75))   # mặt tối
+    _band(ctx, BLADE_X0 + 1, -2.6, tip_x - 6, -1.75, (STEEL_HI[0], STEEL_HI[1], STEEL_HI[2], 0.9))  # viền sáng cạnh trên
+    _band(ctx, BLADE_X0 + 1, -1.75, tip_x - 6, -0.9, (STEEL_HI[0], STEEL_HI[1], STEEL_HI[2], 0.35))  # vệt sáng mặt
+    _band(ctx, BLADE_X0 + 1, 1.2, tip_x, 3.0, (0.12, 0.13, 0.16, 0.35))                              # viền tối cạnh dưới
+    if broken:  # mép gãy: sáng nhẹ ở đầu gãy
+        _band(ctx, BREAK_X - 3, -1.9, BREAK_X + 1, -0.6, (1.0, 1.0, 1.0, 0.55))
+    ctx.restore()
+    # sống kiếm (fuller)
+    _seg(ctx, (BLADE_X0 + 3, 0.2), (tip_x - 9, 0.2), 0.9, shade(STEEL_DK, 0.9), outline=False)
+
+
+def _pose(anim, ph):
+    """Trả về (góc độ, dịch chuyển dọc lưỡi, (a0, a1) vệt quét hoặc None)."""
+    s = math.sin(TAU * ph)
+    if anim == "slash":
+        if ph < 0.25:
+            return -75.0, 0.0, None
+        if ph < 0.6:
+            t = (ph - 0.25) / 0.35
+            e = t * t * (3 - 2 * t)
+            a = -75 + 120 * e
+            return a, 0.0, (-75.0, a)
+        t = (ph - 0.6) / 0.4
+        return 45 - 50 * t, 0.0, None
+    if anim == "thrust":
+        return -2.0, 14.0 * max(0.0, math.sin(math.pi * ph)), None
+    if anim in ("guard", "raise"):
+        return -22 + 3 * s, 0.0, None
+    if anim in ("walk", "run"):
+        return 8 + 5 * s, 0.0, None
+    return 4 + 2.5 * s, 0.0, None          # idle
+
+
+def _rot(ctx, ang, dx):
+    ctx.rotate(math.radians(ang))
+    ctx.translate(dx, 0)
+
+
+def _shadow_pass(ctx, broken, a):
+    """Một lớp bóng đổ đồng nhất với alpha a (gồm lưỡi, ngạnh, chuôi, pommel, tua)."""
+    rgba = (0.0, 0.0, 0.0, a)
+    _fill_rgba(ctx, _blade_outline(broken), rgba)
+    _fill_rgba(ctx, GUARD_RECT, rgba)
+    _fill_rgba(ctx, GRIP_RECT, rgba)
+    ctx.arc(POMMEL_CX, POMMEL_CY, POMMEL_R, 0, TAU)
+    ctx.set_source_rgba(*rgba)
+    ctx.fill()
+    _fill_rgba(ctx, [(-13.5, 12.5), (-8.5, 12.5), (-8.5, 22), (-11.5, 24), (-14.5, 22)], rgba)
+
+
+def _shadow(ctx, broken):
+    """Bóng đổ hai lớp: lõi rõ ở gần vật, lớp mềm lan rộng hơn xuống phải."""
+    ctx.save()
+    ctx.translate(3.6, 5.4)           # bóng mềm xa hơn
+    _shadow_pass(ctx, broken, SHADOW_SOFT)
+    ctx.restore()
+    ctx.save()
+    ctx.translate(2.2, 3.4)           # bóng lõi gần
+    _shadow_pass(ctx, broken, SHADOW_CORE)
+    ctx.restore()
+
+
+def _glow(ctx, ph, broken):
+    """Ánh lửa khi state=burning: quầng cam phía trên lưỡi và tia lửa bay lên."""
+    end = BREAK_X if broken else TIP_X
+    n = 6
+    for i in range(n):
+        x = BLADE_X0 + 4 + i * (end - BLADE_X0 - 8) / (n - 1)
+        flick = 0.5 + 0.5 * math.sin(TAU * ph * 2 + i * 1.7)
+        ctx.arc(x, 0, 3.8 + 2.0 * flick, 0, TAU)
+        ctx.set_source_rgba(1.0, 0.5 + 0.2 * (i % 2), 0.1, 0.14 + 0.12 * flick)
+        ctx.fill()
+    for i in range(3):
+        k = (ph * 1.7 + i * 0.37) % 1.0
+        x = BLADE_X0 + 8 + i * 10 + 3 * math.sin(TAU * (ph + i * 0.2))
+        y = -3.5 - 10 * k
+        ctx.arc(x, y, 1.1 * (1 - k) + 0.3, 0, TAU)
+        ctx.set_source_rgba(1.0, 0.75, 0.25, 0.8 * (1 - k))
+        ctx.fill()
+
+
+def _trail(ctx, a0, a1):
+    """Vệt quét của lưỡi kiếm khi chém."""
+    for k in range(3):
+        ctx.arc(0, 0, 36 + k * 2.5, math.radians(a0), math.radians(a1))
+        ctx.set_line_width(4 - k)
+        ctx.set_source_rgba(0.92, 0.94, 0.98, 0.32 - 0.09 * k)
+        ctx.stroke()
+
+
+def _metal_ring(ctx, x, y, r, col):
+    ctx.arc(x, y, r, 0, TAU)
+    ctx.set_line_width(2.6)
+    ctx.set_source_rgba(*OUTLINE, 1.0)
+    ctx.stroke_preserve()
+    ctx.set_line_width(1.4)
+    ctx.set_source_rgba(*col, 1.0)
     ctx.stroke()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
-    """Vẽ kiếm thẳng. Gốc = chỗ cầm tay; kiếm phương Bắc giữ màu cố định."""
-    ph = ph % 1.0 if anim != "slash" else ph
-    rot, sx, amp = _pose(anim, ph)
-    th = math.radians(rot)
-    cs, sn = math.cos(th), math.sin(th)
-    pom = (sx + POMMEL[0] * cs, POMMEL[0] * sn)
-    _, _, _, tassel_quad = _tassel_geom(pom, ph, amp)
+def _parts(ctx, kit, ph, broken, burning):
+    trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
+    cord = hex2rgb(kit.get("mau_co", "#B71C1C"))
+    bronze = mix(trim, (0.35, 0.25, 0.10), 0.45)
+    s = math.sin(TAU * ph)
+    sway = 2.2 * s
+    tint = (1.0, 0.5, 0.15) if burning else None
 
-    burning = state == "burning"
-    broken = state == "broken"
-    blade = BLADE_BROKEN if broken else BLADE
-    top_half = BROKEN_TOP if broken else BLADE_TOP
-    bot_half = BROKEN_BOT if broken else BLADE_BOT
+    # tua kết (đuôi chuôi) - đung đưa nhẹ, có mặt tối bên phải
+    _seg(ctx, (-11, 3.4), (-11.5 + sway, 11), 1.0, shade(cord, 0.85))
+    _poly(ctx, [(-13 + sway, 12.5), (-10 + sway, 12.5), (-9.0 + sway, 21), (-11.5 + sway, 23),
+                (-14.0 + sway, 21)], cord, lw=1.0)
+    _poly(ctx, [(-10.4 + sway, 12.8), (-9.4 + sway, 13.2), (-9.4 + sway, 21), (-11.5 + sway, 23),
+                (-11.0 + sway, 20)], shade(cord, 0.55), outline=False)
+    _poly(ctx, [(-12.4 + sway, 12.8), (-11.0 + sway, 12.8), (-11.0 + sway, 17), (-12.4 + sway, 17)],
+          trim, lw=0.8)
 
-    # mặt nào của kiếm đón sáng (trong thế giới)
-    lit_is_top = _facing(th) > 0
-    sgn = -1.0 if lit_is_top else 1.0           # vị trí y của mặt sáng cục bộ
-
-    # 1) bóng đổ hai lớp
-    _soft_shadow(ctx, sx, th, blade, broken, pom, tassel_quad, 0.24)
-
-    # 2) kiếm (local)
+    # chuôi quấn dây: thân trụ với dải sáng trên, dải tối dưới
+    grip = mix(GRIP, tint, 0.25) if burning else GRIP
+    _poly(ctx, GRIP_RECT, grip, lw=1.2)
     ctx.save()
-    ctx.translate(sx, 0)
-    ctx.rotate(th)
-
-    lit, dark = STEEL_LIT, STEEL_DARK
-    if burning:
-        flick = 0.75 + 0.25 * math.sin(TAU * ph * 3.0)
-        ctx.set_line_cap(1)
-        ctx.set_source_rgba(1.0, 0.45, 0.10, 0.28 * flick)
-        ctx.set_line_width(12)
-        ctx.move_to(6, 0); ctx.line_to(42, 0); ctx.stroke()
-        ctx.set_source_rgba(1.0, 0.70, 0.25, 0.45 * flick)
-        ctx.set_line_width(6)
-        ctx.move_to(6, 0); ctx.line_to(42, 0); ctx.stroke()
-        lit = mix(STEEL_LIT, (1.0, 0.80, 0.50), 0.45)
-        dark = mix(STEEL_DARK, (0.95, 0.35, 0.12), 0.55)
-        for i in range(4):
-            ex = 12 + i * 8.5
-            ey = 1.5 * math.sin(i * 2.3 + ph * TAU * 2)
-            _circle(ctx, ex, ey - 1.0, 1.1 + 0.5 * ((i + int(ph * 4)) % 2),
-                    (1.0, 0.85, 0.35), outline=False)
-
-    # lưỡi: nền tối, rồi tô nửa đón sáng; KHÔNG tô đen lên sau đó
-    _poly(ctx, blade, dark, outline=False)
-    lit_half = top_half if lit_is_top else bot_half
-    _poly(ctx, lit_half, lit, outline=False)
-    # chỗ sống lưỡi (fuller) và đường sáng/tối dọc cạnh
-    end = 36 if not broken else 24
-    _seg(ctx, (9, 0.0), (end, 0.0), 0.6, mix(dark, (0.3, 0.32, 0.36), 0.5), outline=False)
-    edge = 1.45 * sgn
-    _seg(ctx, (8, edge), (end - 2, edge * 0.5), 0.8, (0.99, 0.99, 1.0), outline=False)
-    _seg(ctx, (9, edge * 1.3), (end - 3, edge * 0.7), 0.5, (1.0, 1.0, 1.0), outline=False)
-    _seg(ctx, (8, -edge * 1.2), (end - 2, -edge * 0.6), 0.5, shade(STEEL, 0.35), outline=False)
-    if broken:
-        _seg(ctx, (24, -2.0), (27.5, 1.0), 0.9, shade(STEEL, 0.5), outline=False)
-        _seg(ctx, (25.5, -1.9), (27.0, -0.9), 0.5, (0.98, 0.98, 1.0), outline=False)
-        _poly(ctx, SHARD, mix(STEEL, STEEL_DARK, 0.4), lw=1.0)
-        _seg(ctx, (31.5, -4.0), (35, -4.4), 0.5, (0.98, 0.98, 1.0), outline=False)
-    _blade_outline(ctx, blade)
-
-    # tay bảo vệ đồng: mặt sáng theo nguồn sáng
-    g_lit_half = GUARD_TOP if lit_is_top else GUARD_BOT
-    g_dark_half = GUARD_BOT if lit_is_top else GUARD_TOP
-    g_lit = mix(BRONZE, BRONZE_LIT, 0.65)
-    g_dark = shade(BRONZE, 0.62)
-    _poly(ctx, GUARD, g_dark, outline=False)
-    _poly(ctx, g_lit_half, g_lit, outline=False)
-    _seg(ctx, (3.0, -5.6 * sgn), (4.6, -6.0 * sgn), 0.7, mix(BRONZE, (1, 0.95, 0.7), 0.5), outline=False)
-    _path(ctx, GUARD)
-    ctx.set_line_width(1.5); ctx.set_source_rgb(*OUTLINE); ctx.stroke()
-    _circle(ctx, 3.7, -6.6, 1.2, BRONZE, lw=0.8)
-    _circle(ctx, 3.7, 6.6, 1.2, BRONZE, lw=0.8)
-
-    # chuôi bọc dây: sọc chéo, mặt sáng/tối theo nguồn sáng
-    _poly(ctx, GRIP, CORD, lw=1.2)
-    _seg(ctx, (-7.2, -1.6 * sgn), (2.2, -1.6 * sgn), 0.6, mix(CORD, (0.7, 0.55, 0.40), 0.35), outline=False)
-    _seg(ctx, (-7.2, 1.7 * sgn), (2.2, 1.7 * sgn), 0.5, shade(CORD, 0.5), outline=False)
-    for i in range(6):
-        x = -6.8 + i * 1.7
-        col = mix(CORD, (0.5, 0.40, 0.30), 0.40) if i % 2 == 0 else shade(CORD, 0.6)
-        _seg(ctx, (x, -2.3), (x + 1.2, 2.3), 0.7, col, outline=False)
-    _seg(ctx, (-7.8, -2.5), (-7.8, 2.5), 0.9, shade(BRONZE, 0.85), outline=False)
+    ctx.rectangle(-6, -2.4, 12, 4.8)
+    ctx.clip()
+    x = -6.0
+    while x < 6:
+        _seg(ctx, (x, -2.8), (x + 1.8, 2.8), 0.9, WRAP, outline=False)
+        x += 2.2
+    _band(ctx, -6, -2.4, 6, -1.1, (1.0, 0.9, 0.7, 0.20))   # sáng phía trên
+    _band(ctx, -6, 0.9, 6, 2.4, (0.0, 0.0, 0.0, 0.42))     # tối phía dưới
     ctx.restore()
 
-    # 3) đầu chuôi tròn đồng: vẽ theo thế giới để ánh sáng không đổi khi xoay
-    _circle(ctx, pom[0], pom[1], POMMEL_R, shade(BRONZE, 0.55), lw=1.4)
-    _circle(ctx, pom[0] - 0.3, pom[1] - 0.3, POMMEL_R * 0.78, BRONZE, outline=False)
-    _circle(ctx, pom[0] - 0.9, pom[1] - 1.0, POMMEL_R * 0.32, BRONZE_LIT, outline=False)
-    _circle(ctx, pom[0] - 1.2, pom[1] - 1.3, 0.6, (1.0, 0.97, 0.80), outline=False)
+    # cuống và vòng đầu chuôi (pommel) có vệt sáng/tối đổ khối
+    _poly(ctx, [(-7.6, -1.3), (-5.8, -1.3), (-5.8, 1.3), (-7.6, 1.3)], bronze, lw=1.0)
+    _metal_ring(ctx, POMMEL_CX, POMMEL_CY, POMMEL_R, bronze)
+    ctx.arc(POMMEL_CX, POMMEL_CY, POMMEL_R - 0.6, math.pi * 1.05, math.pi * 1.55)
+    ctx.set_line_width(0.9)
+    ctx.set_source_rgba(1.0, 1.0, 0.85, 0.75)
+    ctx.stroke()
+    ctx.arc(POMMEL_CX, POMMEL_CY, POMMEL_R - 0.6, math.pi * 0.1, math.pi * 0.6)
+    ctx.set_line_width(0.9)
+    ctx.set_source_rgba(0.0, 0.0, 0.0, 0.35)
+    ctx.stroke()
 
-    # 4) tua chuôi (theo thế giới, luôn treo xuống)
-    _tassel(ctx, pom, ph, amp)
+    # ngạnh đồng: mặt vát sáng phía trên, tối phía dưới
+    _poly(ctx, GUARD_RECT, bronze, lw=1.4)
+    ctx.save()
+    _path(ctx, GUARD_RECT)
+    ctx.clip()
+    _band(ctx, GUARD_X0 - 1, -7, GUARD_X1 + 1, -3.6, (1.0, 0.95, 0.75, 0.35))
+    _band(ctx, GUARD_X0 - 1, 2.8, GUARD_X1 + 1, 7, (0.0, 0.0, 0.0, 0.32))
+    ctx.restore()
+    _seg(ctx, (GUARD_X0 + 0.8, -4.5), (GUARD_X0 + 0.8, 4.5), 0.8, mix(bronze, (1, 1, 1), 0.4), outline=False)
+
+    # lưỡi kiếm
+    _blade(ctx, broken, tint)
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
+    ang, dx, trail = _pose(anim, ph)
+    broken = state == "broken"
+    burning = state == "burning"
+    ctx.save()
+    if trail:
+        _trail(ctx, *trail)
+
+    # bóng đổ (lệch xuống phải theo nguồn sáng phía trên trái)
+    ctx.save()
+    _rot(ctx, ang, dx)
+    _shadow(ctx, broken)
+    ctx.restore()
+
+    _rot(ctx, ang, dx)
+    if burning:
+        _glow(ctx, ph, broken)
+    _parts(ctx, kit, ph, broken, burning)
+    ctx.restore()

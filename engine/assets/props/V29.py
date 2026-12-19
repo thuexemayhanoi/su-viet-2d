@@ -1,375 +1,343 @@
 # -*- coding: utf-8 -*-
-"""V29 – Máy bắn đá (catapult), đạo cụ công thành kiểu tời kéo, vẽ bằng cairo.
+"""V29 - Máy bắn đá (catapult), đạo cụ công thành kiểu cắt giấy 2D bằng cairo.
 
-Gốc tọa độ = điểm chạm đất giữa hai bánh xe, máy hướng sang phải.
-100 đơn vị = 1,8 m. Ánh sáng: một nguồn chính ở trên-trái (buổi chiều),
-nên mặt tối quay xuống-phải, bóng đổ hướng sang phải và nằm trên mặt đất.
-Không đọc file, không mạng, không random toàn cục."""
+Gốc tọa độ = điểm chạm đất giữa khung gỗ; máy quay mặt sang phải.
+100 đơn vị = 1,8 m. anim: idle | wind | throw. state: normal | burning | broken.
+Chỉ dùng math, cairo và các tiện ích của engine.rig.
+"""
 import math
-import random
+import cairo
+from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE
 
-from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, draw_human
-
-META = {"id": "V29", "ten": "Máy bắn đá", "length_m": 4.5, "kind": "vehicle"}
+META = {"id": "V29", "ten": "Máy bắn đá", "length_m": 4.2, "kind": "vehicle"}
 
 TAU = math.tau
-WOOD = (0.44, 0.30, 0.17)
-WOOD_DK = (0.27, 0.18, 0.10)
-ROPE = (0.80, 0.72, 0.52)
-STONE = (0.46, 0.45, 0.43)
-SACK = (0.72, 0.62, 0.42)
-SHADOW = (0.05, 0.03, 0.02)
-OUTLINE_C = (0.10, 0.07, 0.05)
-IRON_HI = (0.92, 0.92, 0.90)
-LIGHT_DIR = (-0.45, -0.89)          # hướng ánh sáng (từ vật tới nguồn): trên-trái
-
-PIVOT = (-25.0, -200.0)             # trục ném trên giá chữ A
-LT, LS = 190.0, 60.0                # chiều dài đầu ném / đầu đối trọng
-WINCH = (-70.0, -112.0)             # tang tời
-WHEEL_R = 42.0
+WOOD = (0.50, 0.34, 0.19)
+WOOD_DARK = (0.34, 0.22, 0.12)
+ROPE = (0.85, 0.76, 0.55)
+STONE = (0.55, 0.53, 0.50)
+LIGHT = (-0.6, -0.8)          # hướng tới nguồn sáng (trên-trái)
+GROUND_Y = -2.0
+SUN_K = 0.45                  # độ dài bóng theo chiều cao (nguồn sáng trên-trái -> bóng về phải)
+P = (-10.0, -178.0)           # trục quay của tay ném
+L_ARM = 150.0
+REST, COCK = 62.0, -32.0
+RELEASE = 0.15
+FLIGHT_T = 1.68
 
 
-def _rgba(ctx, rgb, a=1.0):
+def _c(ctx, rgb, a=1.0):
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
-def _dir(d):
-    """hướng từ trục: 0° = thẳng lên, dương = về phía trước (phải)."""
-    a = math.radians(d)
-    return (math.sin(a), -math.cos(a))
+def _lerp(a, b, t):
+    return a + (b - a) * t
 
 
 def _ease(t):
     t = max(0.0, min(1.0, t))
-    return t * t * (3.0 - 2.0 * t)
+    return t * t * (3 - 2 * t)
 
 
-def _angle(anim, ph, broken):
-    if broken:
-        return -168.0
-    if anim == "wind":
-        return -145.0 + 60.0 * _ease(ph / 0.9)
-    if anim in ("fire", "attack"):
-        if ph < 0.55:
-            return -145.0 + 60.0 * _ease(ph / 0.55)
-        if ph < 0.68:
-            t = (ph - 0.55) / 0.13
-            return -85.0 + 130.0 * t * t
-        if ph < 0.9:
-            return 45.0
-        return 45.0 - 190.0 * _ease((ph - 0.9) / 0.1)
-    return -145.0  # idle / load: tay ném kéo xuống sau, đá nằm trong túi
+def _dirv(th):
+    a = math.radians(th)
+    return (math.cos(a), -math.sin(a))
 
 
-# ---------------------------------------------------------------- bóng đổ
-def _ground_shadow(ctx, p, q, w, a=0.3):
-    """bóng đoạn p-q chiếu xuống mặt đất theo hướng sáng (lệch sang phải)."""
-    k = 0.45
-    g1 = (p[0] + k * max(0.0, -p[1]), 0.0)
-    g2 = (q[0] + k * max(0.0, -q[1]), 0.0)
+def _beam(ctx, p, q, w, rgb, lit=True):
+    """Thanh gỗ hai mặt: mặt sáng (hướng nguồn) và mặt tối, đường phân cách rõ."""
+    _seg(ctx, p, q, w, shade(rgb, 0.62))
+    if not lit:
+        return
+    dx, dy = q[0] - p[0], q[1] - p[1]
+    ln = math.hypot(dx, dy) or 1.0
+    nx, ny = -dy / ln, dx / ln
+    if nx * LIGHT[0] + ny * LIGHT[1] < 0:
+        nx, ny = -nx, -ny
+    o = w * 0.22
+    lit_c = mix(rgb, (1.0, 0.97, 0.85), 0.35)
+    _seg(ctx, (p[0] + nx * o, p[1] + ny * o), (q[0] + nx * o, q[1] + ny * o),
+         w * 0.42, lit_c, outline=False)
+    _seg(ctx, (p[0] + nx * o * 1.3, p[1] + ny * o * 1.3), (q[0] + nx * o * 1.3, q[1] + ny * o * 1.3),
+         max(1.0, w * 0.12), mix(lit_c, (1, 1, 1), 0.3), outline=False)
+    # bóng AO nhẹ dọc mép tối
+    _seg(ctx, (p[0] - nx * w * 0.42, p[1] - ny * w * 0.42), (q[0] - nx * w * 0.42, q[1] - ny * w * 0.42),
+         max(1.0, w * 0.18), shade(rgb, 0.4), outline=False)
+
+
+def _cast(ctx, segs, a=0.34):
+    """Bóng đổ phẳng trên đất: mỗi điểm chiếu xuống mặt đất theo hướng nguồn sáng.
+    Điểm cao h được đẩy sang phải một đoạn h*SUN_K; độ dày nét giữ nguyên trong không gian thật."""
+    ctx.save()
     ctx.set_line_cap(1)
-    ctx.set_line_width(w)
-    _rgba(ctx, SHADOW, a)
-    ctx.move_to(*g1)
-    ctx.line_to(*g2)
-    ctx.stroke()
-
-
-def _contact_shadow(ctx, x, y, rx, ry, a=0.38):
-    """bóng tiếp xúc mềm dưới vật, lệch sang phải."""
-    ctx.save()
-    _rgba(ctx, SHADOW, a)
-    ctx.translate(x + 0.35 * rx, y)
-    ctx.scale(1.0, ry / max(rx, 1e-6))
-    ctx.arc(0, 0, rx, 0, TAU)
+    _c(ctx, (0.06, 0.04, 0.02), a)
+    for p, q, w in segs:
+        sp = (p[0] + max(0.0, -p[1]) * SUN_K, GROUND_Y)
+        sq = (q[0] + max(0.0, -q[1]) * SUN_K, GROUND_Y)
+        ctx.set_line_width(max(2.0, w * 0.7))
+        ctx.move_to(*sp)
+        ctx.line_to(*sq)
+        ctx.stroke()
     ctx.restore()
-    ctx.fill()
 
 
-def _ao(ctx, x, y, r, a=0.30):
-    """tối tiếp giáp (ambient occlusion) tại chỗ gỗ gặp gỗ/bánh xe."""
-    ctx.save()
-    _rgba(ctx, SHADOW, a)
-    ctx.translate(x, y)
-    ctx.scale(1.0, 0.7)
-    ctx.arc(0, 0, r, 0, TAU)
-    ctx.restore()
-    ctx.fill()
-
-
-# ---------------------------------------------------------------- vật liệu có khối
-def _lit(ctx, p, q, w, col, outline=True):
-    """thanh gỗ: mặt tối bên dưới-phải, dải sáng lệch về phía nguồn sáng."""
-    _seg(ctx, p, q, w, shade(col, 0.56), outline=outline)
-    mid = mix(col, (1.0, 0.92, 0.78), 0.26)
-    ox, oy = LIGHT_DIR[0] * w * 0.22, LIGHT_DIR[1] * w * 0.22
-    _seg(ctx, (p[0] + ox, p[1] + oy), (q[0] + ox, q[1] + oy), max(1.0, w * 0.5), mid, outline=False)
-    hl = mix(col, (1.0, 0.97, 0.9), 0.55)
-    _seg(ctx, (p[0] + ox * 1.6, p[1] + oy * 1.6), (q[0] + ox * 1.6, q[1] + oy * 1.6),
-         max(0.8, w * 0.14), hl, outline=False)
-
-
-def _bolt(ctx, x, y, r=2.4):
-    """đinh sắt/bu-lông: đĩa kim loại có điểm sáng trên-trái."""
-    _circle(ctx, x, y, r, (0.30, 0.28, 0.26), lw=1.0)
-    _circle(ctx, x + LIGHT_DIR[0] * r * 0.35, y + LIGHT_DIR[1] * r * 0.35, r * 0.45, IRON_HI, outline=False)
-
-
-def _shaded_disc(ctx, x, y, r, col, lw=2.0):
-    """đĩa tròn: nửa tối dưới-phải, nửa sáng trên-trái (clip theo đường tròn)."""
-    _circle(ctx, x, y, r, shade(col, 0.58), lw=lw)
-    ctx.save()
-    ctx.arc(x, y, r, 0, TAU)
-    ctx.clip()
-    ctx.arc(x + LIGHT_DIR[0] * r * 0.25, y + LIGHT_DIR[1] * r * 0.25, r * 0.84, 0, TAU)
-    _rgba(ctx, mix(col, (1.0, 0.95, 0.85), 0.24))
-    ctx.fill()
-    ctx.restore()
-    ctx.arc(x, y, r, 0, TAU)
-    ctx.set_line_width(lw)
-    _rgba(ctx, OUTLINE_C)
+def _wheel(ctx, cx, cy, r, ang, iron):
+    _circle(ctx, cx, cy, r, WOOD, lw=2.5)
+    ctx.arc(cx, cy, r - 2, math.pi * 0.1, math.pi * 0.9)
+    ctx.set_line_width(4)
+    _c(ctx, shade(WOOD, 0.6))
     ctx.stroke()
-
-
-def _wheel(ctx, c, rot, band, broken=False):
-    x, y = c
-    R = WHEEL_R
-    # bóng tiếp xúc nằm trên MẶT ĐẤT (y = 0), dưới tâm bánh
-    _contact_shadow(ctx, x, 0.0, R * 1.05, 6.0, 0.45)
-    _shaded_disc(ctx, x, y, R, WOOD, lw=2.5)
-    # mép sắt: cung sáng trên-trái rõ, cung tối dưới-phải
-    ctx.arc(x, y, R - 3, math.pi * 1.05, math.pi * 1.95)
-    ctx.set_line_width(3.2)
-    _rgba(ctx, shade(band, 0.72))
-    ctx.stroke()
-    ctx.arc(x, y, R - 3, math.pi * 1.1, math.pi * 1.5)
+    ctx.arc(cx, cy, r - 2, math.pi * 1.05, math.pi * 1.5)
     ctx.set_line_width(2.2)
-    _rgba(ctx, mix(band, (1, 1, 1), 0.45))
+    _c(ctx, mix(WOOD, (1, 1, 0.9), 0.4))
     ctx.stroke()
-    _circle(ctx, x, y, R - 7, shade(WOOD, 0.9), outline=False)
-    spokes = 4 if broken else 6
-    for i in range(spokes):
-        a = rot + TAU * i / spokes
-        p = (x + (R - 7) * math.cos(a), y + (R - 7) * math.sin(a))
-        _seg(ctx, c, p, 4, WOOD_DK, outline=False)
-        q = (x + (R - 7) * math.cos(a + 0.5) * 0.98, y + (R - 7) * math.sin(a + 0.5) * 0.98)
-        _seg(ctx, c, q, 1.0, mix(WOOD, (1, 0.9, 0.7), 0.35), outline=False)
-    _shaded_disc(ctx, x, y, 5, mix(WOOD, (0.7, 0.6, 0.4), 0.3), lw=1.5)
+    ctx.arc(cx, cy, r - 4, 0, TAU)
+    ctx.set_line_width(1.2)
+    _c(ctx, WOOD_DARK)
+    ctx.stroke()
+    for i in range(6):
+        a = ang + i * math.pi / 3
+        p = (cx + math.cos(a) * (r - 4), cy + math.sin(a) * (r - 4))
+        _seg(ctx, (cx, cy), p, 2.8, WOOD_DARK, outline=False)
+    _circle(ctx, cx, cy, 4.5, iron, lw=1.2)
+    _circle(ctx, cx - 1, cy - 1, 1.5, mix(iron, (1, 1, 1), 0.5), outline=False)
 
 
-def _rock(ctx, x, y, r=8.0):
-    _circle(ctx, x, y, r, shade(STONE, 0.6), lw=1.5)
-    ctx.save()
+def _stone(ctx, x, y, r=7.0):
+    _circle(ctx, x, y, r, STONE, lw=1.5)
+    ctx.arc(x, y, r - 1.2, math.pi * 0.05, math.pi * 0.85)
+    ctx.set_line_width(2.2)
+    _c(ctx, shade(STONE, 0.6))
+    ctx.stroke()
+    _circle(ctx, x - r * 0.3, y - r * 0.35, r * 0.32, mix(STONE, (1, 1, 1), 0.5), outline=False)
+
+
+def _flame(ctx, x, y, s, ph, k):
+    fl = 0.8 + 0.2 * math.sin(TAU * ph * 3 + k)
+    for col, sc in (((1.0, 0.45, 0.10), 1.0), ((1.0, 0.80, 0.25), 0.6), ((1.0, 0.97, 0.70), 0.3)):
+        h = 26 * s * sc * fl
+        _poly(ctx, [(x - 7 * s * sc, y), (x + 7 * s * sc, y), (x + 2 * math.sin(k) * s, y - h)],
+              col, outline=False)
+
+
+def _smoke(ctx, x, y, r, a):
     ctx.arc(x, y, r, 0, TAU)
-    ctx.clip()
-    ctx.arc(x - 0.25 * r, y - 0.25 * r, r * 0.84, 0, TAU)
-    _rgba(ctx, mix(STONE, (1, 1, 1), 0.08))
+    ctx.set_source_rgba(0.30, 0.29, 0.28, a)
     ctx.fill()
-    ctx.restore()
-    _circle(ctx, x - 0.38 * r, y - 0.38 * r, r * 0.28, mix(STONE, (1, 1, 1), 0.5), outline=False)
 
 
-def _stone_pile(ctx):
-    """kho đá: bao vải có khối sáng-tối, dây buộc miệng và đá lăn ra ngoài."""
-    _contact_shadow(ctx, 150, 0, 46, 6, 0.36)
-    # bao vải: thân sáng bên trái, mảng tối bên phải (nguồn trên-trái)
-    _poly(ctx, [(122, -26), (176, -26), (172, -4), (126, -4)], SACK, lw=1.6)
+def _contact(ctx, x, y, rx, ry, a):
     ctx.save()
-    ctx.move_to(150, -26); ctx.line_to(176, -26); ctx.line_to(172, -4); ctx.line_to(150, -4); ctx.close_path()
-    ctx.clip()
-    _poly(ctx, [(150, -26), (176, -26), (172, -4), (150, -4)], shade(SACK, 0.62), outline=False)
+    ctx.translate(x, y)
+    ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-    _seg(ctx, (124, -20), (174, -20), 1.2, shade(SACK, 0.7), outline=False)
-    # dây buộc miệng bao
-    _seg(ctx, (122, -27), (176, -27), 2.2, ROPE, outline=False)
-    _seg(ctx, (148, -29), (150, -22), 1.6, shade(ROPE, 0.6), outline=False)
-    # đá lăn (sắp theo tầng, đổ bóng)
-    for (x, y, r) in ((132, -34, 9), (150, -40, 10), (168, -32, 8), (142, -46, 7), (160, -52, 6)):
-        _contact_shadow(ctx, x, y + r, r * 1.05, 2.2, 0.30)
-        _rock(ctx, x, y, r)
+    ctx.set_source_rgba(0.04, 0.02, 0.01, a)
+    ctx.fill()
 
 
-def _sling(ctx, tip):
-    """túi đá: hai dây treo từ đầu ném, túi da lớn chứa đá phía dưới."""
-    _seg(ctx, (tip[0] - 2, tip[1] - 2), (tip[0] - 12, tip[1] + 9), 1.8, ROPE, outline=False)
-    _seg(ctx, (tip[0] + 2, tip[1] - 2), (tip[0] + 12, tip[1] + 9), 1.8, ROPE, outline=False)
-    _circle(ctx, tip[0], tip[1] + 11, 14, shade(ROPE, 0.82), lw=1.6)
-    # mảng tối bên phải túi da
-    _circle(ctx, tip[0] + 4, tip[1] + 13, 9, shade(ROPE, 0.6), outline=False)
-    _rock(ctx, tip[0] - 1, tip[1] + 8, 10)
-    _seg(ctx, (tip[0] - 8, tip[1] + 17), (tip[0] + 8, tip[1] + 17), 1.4, shade(ROPE, 0.5), outline=False)
+def _ground(ctx, cast_segs, stones_rest):
+    # bóng mềm nền
+    _contact(ctx, 20, GROUND_Y, 150, 9, 0.18)
+    # bóng chiếu của khung, tay ném và đá
+    _cast(ctx, cast_segs, 0.30)
+    # bóng tiếp xúc đậm dưới bánh và đống đá
+    for wx in (-72, 56):
+        _contact(ctx, wx, GROUND_Y, 30, 5, 0.50)
+    for sx, sy in stones_rest:
+        _contact(ctx, sx, GROUND_Y, 9, 2.5, 0.45)
 
 
-def _crank(ctx, wx, wy):
-    """tay quay tời: trục thẳng đứng nhô ra bên trái và tay cầm có nắm tròn."""
-    _seg(ctx, (wx - 14, wy - 2), (wx - 34, wy - 16), 3.2, WOOD_DK)
-    _seg(ctx, (wx - 34, wy - 16), (wx - 34, wy - 34), 3.2, WOOD_DK)
-    _circle(ctx, wx - 34, wy - 37, 4.2, shade(WOOD, 0.85), lw=1.2)
-    _circle(ctx, wx - 35.5, wy - 38.5, 1.4, mix(WOOD, (1, 1, 1), 0.5), outline=False)
-
-
-def _flames(ctx, ph):
-    """lửa cố định vị trí (seed), chỉ nhấp nháy theo ph."""
-    rng = random.Random(29)
-    for i in range(12):
-        x = rng.uniform(-150, 110)
-        y = rng.uniform(-120, -70)
-        h = rng.uniform(22, 40) * (0.85 + 0.15 * math.sin(TAU * ph * 2 + i * 1.7))
-        col = mix((1.0, 0.85, 0.30), (0.90, 0.25, 0.05), rng.random())
-        _poly(ctx, [(x - 9, y), (x + 9, y), (x + 1, y - h)], col, outline=False)
-        _poly(ctx, [(x - 4, y), (x + 4, y), (x, y - h * 0.5)], (1.0, 0.95, 0.6), outline=False)
-
-
-def _smoke(ctx, ph):
-    for j in range(9):
-        t = (ph + j / 9.0) % 1.0
-        x = -60 + 40 * t + 12 * math.sin(TAU * (t * 2 + j))
-        y = -150 - 220 * t
-        r = 14 + 26 * t
-        _rgba(ctx, (0.30, 0.30, 0.30), 0.45 * (1.0 - t))
-        ctx.arc(x, y, r, 0, TAU)
-        ctx.fill()
-
-
-# ---------------------------------------------------------------- hàm chính
 def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
-    kit = kit or {}
+    ph = ph % 1.0
+    iron = mix(hex2rgb(kit.get("mau_giap", "#5D4037")), (0.55, 0.55, 0.55), 0.45)
     trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    band = mix(hex2rgb(kit.get("mau_giap", "#5D4037")), (0.45, 0.45, 0.47), 0.5)
-    red = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    burning = state == "burning"
+    flag_c = hex2rgb(kit.get("mau_co", "#B71C1C"))
+    text = kit.get("chu_tren_co") or ""
     broken = state == "broken"
-    P = PIVOT
-    d = _angle(anim, ph, broken)
-    tip_dir = _dir(d)
-    tip = (P[0] + LT * tip_dir[0], P[1] + LT * tip_dir[1])
-    butt = (P[0] - LS * tip_dir[0], P[1] - LS * tip_dir[1])
+    burning = state == "burning"
 
-    ctx.save()
+    theta, drum, stone_loaded, stone_fly, L = REST, 0.0, not broken, None, L_ARM
+    if broken:
+        theta, L = -55.0, 100.0
+    elif anim == "wind":
+        theta = _lerp(REST, COCK, _ease(ph / 0.9))
+        drum = ph * 6.0
+    elif anim == "throw":
+        if ph < RELEASE:
+            theta = _lerp(COCK, REST + 12, _ease(ph / RELEASE))
+            drum = 6.0
+        else:
+            stone_loaded = False
+            u = (ph - RELEASE) / (1.0 - RELEASE)
+            theta = REST + 12 * max(0.0, 1.0 - u / 0.25)
+            stone_fly = u * FLIGHT_T
 
-    # 1) bóng đất tổng thể (mềm, rộng, lệch phải theo ánh sáng)
-    ctx.save()
-    _rgba(ctx, SHADOW, 0.26)
-    ctx.translate(-4, 0)
-    ctx.scale(1.0, 0.07)
-    ctx.arc(0, 0, 195, 0, TAU)
-    ctx.restore()
-    ctx.fill()
+    u_arm = _dirv(theta)
+    tip = (P[0] + u_arm[0] * L, P[1] + u_arm[1] * L)
+    rear = (P[0] - u_arm[0] * 42, P[1] - u_arm[1] * 42)
+    Q = (P[0] + u_arm[0] * 70, P[1] + u_arm[1] * 70)
 
-    # 2) bóng đổ của khung, tay ném và đối trọng lên mặt đất
-    _ground_shadow(ctx, (-150, -92), (120, -92), 14, 0.30)
-    _ground_shadow(ctx, (-40, -92), (-40, -210), 12, 0.24)
-    _ground_shadow(ctx, (-10, -92), (-10, -200), 12, 0.24)
+    frame_segs = [((-62, -54), P, 8), ((40, -54), P, 8), ((-108, -42), (-108, -110), 6),
+                  ((-88, -42), (-88, -110), 6), ((-120, -40), (100, -40), 12),
+                  ((-66, -54), (-66, -210), 3)]
+    arm_segs = [(rear, tip, 9)]
+    stones_rest = ((118, -7), (134, -7), (126, -19), (142, -18))
+    _ground(ctx, frame_segs + arm_segs, stones_rest)
+
+    # khung sàn và cột tời
+    _beam(ctx, (-120, -40), (100, -40), 12, WOOD)
+    _seg(ctx, (-120, -34), (100, -34), 2, WOOD_DARK, outline=False)
+    _beam(ctx, (-72, -22), (56, -22), 6, WOOD_DARK)
+    _beam(ctx, (-108, -42), (-108, -110), 6, WOOD)
+    _beam(ctx, (-88, -42), (-88, -110), 6, WOOD)
+    _beam(ctx, (-108, -110), (-88, -110), 5, WOOD_DARK)
+    for jx, jy in ((-108, -40), (-88, -40), (-72, -22), (56, -22)):
+        _circle(ctx, jx, jy, 3.5, shade(WOOD_DARK, 0.5), outline=False)
+
+    # bánh xe
+    wang = drum * 1.2 if anim in ("wind", "throw") and not broken else 0.0
+    _wheel(ctx, -72, -22, 22, wang, iron)
     if not broken:
-        _ground_shadow(ctx, butt, tip, 12, 0.30)
-        # bóng mềm riêng của đối trọng trên đất
-        _contact_shadow(ctx, butt[0] + 10, 0, 22, 3.5, 0.18)
+        _wheel(ctx, 56, -22, 22, wang, iron)
+
+    # đống đá dự trữ
+    for sx, sy in stones_rest:
+        _stone(ctx, sx, sy, 7.5)
+
+    # cột chữ A phía sau
+    _beam(ctx, (-62, -54), P, 8, WOOD_DARK)
+    _beam(ctx, (40, -54), P, 8, WOOD_DARK)
+
+    # tời: trống quấn dây, cóc hãm và tay quay
+    _poly(ctx, [(-106, -96), (-90, -96), (-90, -76), (-106, -76)], WOOD, lw=1.8)
+    _seg(ctx, (-106, -96), (-106, -76), 2, mix(WOOD, (1, 1, 0.9), 0.35), outline=False)
+    for i in range(4):
+        yy = -94 + ((i * 5 + drum * 4.0) % 18)
+        _seg(ctx, (-105, yy), (-91, yy), 1.4, WOOD_DARK, outline=False)
+    # bánh răng cóc hãm
+    _circle(ctx, -100, -66, 5, iron, lw=1.2)
+    _seg(ctx, (-100, -66), (-96, -60), 2, iron, outline=False)
+    _beam(ctx, (-88, -86), (-76, -98), 3, WOOD)
+    _circle(ctx, -75, -99, 3.5, iron, lw=1.2)
+
+    # dây kéo
+    D = (-98, -106)
+    mid = ((D[0] + Q[0]) / 2, (D[1] + Q[1]) / 2 + 10)
+    for a_, b_ in ((D, mid), (mid, Q)):
+        _seg(ctx, a_, b_, 4.0, OUTLINE, outline=False)
+        _seg(ctx, a_, b_, 2.6, shade(ROPE, 0.7), outline=False)
+        _seg(ctx, a_, b_, 1.4, ROPE, outline=False)
+
+    # tay ném
+    if broken:
+        mid_arm = (P[0] + u_arm[0] * 60, P[1] + u_arm[1] * 60)
+        _beam(ctx, P, mid_arm, 9, WOOD)
+        _beam(ctx, mid_arm, tip, 8, WOOD)
+        cx_, cy_ = mid_arm
+        _seg(ctx, (cx_ - 5, cy_ - 4), (cx_ + 5, cy_ + 4), 1.8, (0.1, 0.07, 0.05), outline=False)
     else:
-        _ground_shadow(ctx, PIVOT, (PIVOT[0] - 40, PIVOT[1] + 30), 12, 0.30)
+        _beam(ctx, rear, tip, 9, WOOD)
+        bx, by = rear[0] - 6, rear[1] + 2
+        _poly(ctx, [(bx - 9, by - 8), (bx + 9, by - 8), (bx + 9, by + 8), (bx - 9, by + 8)], iron, lw=1.5)
+        _seg(ctx, (bx - 9, by), (bx + 9, by), 1.2, (0.2, 0.2, 0.2), outline=False)
 
-    # 3) người vận hành tời (có bóng dưới chân)
+    # cột chữ A phía trước và trục
+    _beam(ctx, (-62, -54), P, 8, WOOD)
+    _beam(ctx, (40, -54), P, 8, WOOD)
+    _beam(ctx, (-62, -54), (40, -54), 5, WOOD_DARK, lit=False)
+    _circle(ctx, P[0], P[1], 6, iron, lw=1.5)
+    _circle(ctx, P[0] - 1.5, P[1] - 1.5, 2, mix(iron, (1, 1, 1), 0.5), outline=False)
     if not broken:
-        crew_anim = "carry" if anim in ("wind", "fire", "attack") else "idle"
-        _contact_shadow(ctx, -205, 0, 22, 4.5, 0.38)
+        _beam(ctx, rear, tip, 3, WOOD, lit=False)
+
+    # cốc da và đá nạp
+    if not broken:
+        n = (-u_arm[1], u_arm[0])
+        cup = [(tip[0] + n[0] * 9, tip[1] + n[1] * 9),
+               (tip[0] - n[0] * 9, tip[1] - n[1] * 9),
+               (tip[0] - n[0] * 6 - u_arm[0] * 12, tip[1] - n[1] * 6 - u_arm[1] * 12),
+               (tip[0] + n[0] * 6 - u_arm[0] * 12, tip[1] + n[1] * 6 - u_arm[1] * 12)]
+        if stone_loaded:
+            sx, sy = tip[0] + u_arm[0] * 4, tip[1] + u_arm[1] * 4
+            _stone(ctx, sx, sy, 7.5)
+            if burning:
+                _flame(ctx, sx, sy - 6, 0.9, ph, 0.0)
+                _flame(ctx, sx + 3, sy - 6, 0.7, ph, 1.7)
+        _poly(ctx, cup, (0.42, 0.28, 0.15), lw=1.5)
+        _seg(ctx, cup[0], cup[1], 1.2, mix((0.42, 0.28, 0.15), (1, 1, 0.9), 0.4), outline=False)
+        # bóng đá trong cốc
+        _seg(ctx, (cup[2][0] + 2, cup[2][1]), (cup[3][0] - 2, cup[3][1]), 2, shade((0.42, 0.28, 0.15), 0.45), outline=False)
+        if burning:
+            _flame(ctx, tip[0], tip[1] - 2, 0.6, ph, 2.4)
+
+    # viên đá đang bay
+    if stone_fly is not None:
+        R0 = (P[0] + _dirv(REST + 12)[0] * L_ARM, P[1] + _dirv(REST + 12)[1] * L_ARM)
+
+        def pos(t):
+            return (R0[0] + 170 * t, R0[1] - 160 * t + 210 * t * t)
+
+        for k in range(1, 9):
+            tk = stone_fly * k / 9.0
+            x, y = pos(tk)
+            if y < 0 and tk < stone_fly:
+                ctx.arc(x, y, 1.6, 0, TAU)
+                ctx.set_source_rgba(0.95, 0.95, 0.9, 0.35)
+                ctx.fill()
+        sx, sy = pos(min(stone_fly, FLIGHT_T))
+        if sy > 0:
+            sy = 0.0
+        if stone_fly >= FLIGHT_T:
+            _circle(ctx, sx, 0, 7.5, STONE, outline=False)
+            _contact(ctx, sx, GROUND_Y, 22, 4, 0.35)
+        else:
+            # bóng chiếu của viên đá đang bay
+            _cast(ctx, [((sx, sy), (sx, sy), 7.5)], 0.25)
+            _stone(ctx, sx, sy, 7.5)
+            if burning:
+                _flame(ctx, sx, sy - 6, 0.9, ph, 0.5)
+                _smoke(ctx, sx - 8, sy - 20, 6, 0.25)
+
+    # vết gãy và bánh rời
+    if broken:
+        _seg(ctx, (P[0] + 14, P[1] + 8), (P[0] + 20, P[1] + 14), 2, (0.95, 0.85, 0.6), outline=False)
         ctx.save()
-        ctx.translate(-205, 0)
-        draw_human(ctx, kit, "civilian", crew_anim, ph if crew_anim != "idle" else 0.0, 0.85)
+        ctx.translate(92, -14)
+        ctx.rotate(0.5)
+        _wheel(ctx, 0, 0, 22, 0.3, iron)
         ctx.restore()
+        _contact(ctx, 92, GROUND_Y, 26, 5, 0.40)
 
-    # 4) kho đá và bao đựng đá (đạo cụ)
-    _stone_pile(ctx)
-
-    # 5) bánh xe, kèm tối tiếp giáp tại trục
-    if broken:
-        _wheel(ctx, (-95, -42), 0.0, band)
-        _wheel(ctx, (50, -34), 0.5, band, broken=True)
-    else:
-        _wheel(ctx, (-95, -42), 0.0, band)
-        _wheel(ctx, (45, -42), 0.35, band)
-    _ao(ctx, -95, -90, 16, 0.22)
-    _ao(ctx, 45, -90, 16, 0.22)
-
-    # 6) khung gỗ, dầm đáy, nêm chắn
-    if broken:
-        _lit(ctx, (-150, -92), (-20, -92), 14, WOOD)
-        _lit(ctx, (-20, -92), (120, -86), 14, WOOD)
-        _seg(ctx, (-8, -98), (-4, -86), 1.4, WOOD_DK, outline=False)  # vết nứt
-    else:
-        _lit(ctx, (-150, -92), (120, -92), 14, WOOD)
-    _poly(ctx, [(-22, -106), (6, -106), (2, -92), (-26, -92)], shade(WOOD, 0.8))
-    _bolt(ctx, -18, -100)
-    _bolt(ctx, 2, -100)
-
-    # 7) giá chữ A hai cột và dầm đỉnh
-    if broken:
-        _lit(ctx, (-40, -92), (-66, -198), 12, WOOD)
-    else:
-        _lit(ctx, (-40, -92), (-40, -210), 12, WOOD)
-    _lit(ctx, (-10, -92), (-10, -210), 12, WOOD)
-    _lit(ctx, (-10, -150), (-72, -92), 7, WOOD_DK)          # thanh chéo
-    _lit(ctx, (-52, -204), (4, -204), 10, WOOD)              # dầm đỉnh
-    _ao(ctx, -25, -94, 14, 0.28)                             # tiếp giáp chân A với khung
-    _ao(ctx, -10, -204, 8, 0.22)
-    _bolt(ctx, -40, -150)
-    _bolt(ctx, -10, -150)
-    _bolt(ctx, -52, -204)
-    _bolt(ctx, 4, -204)
-
-    # 8) cờ đỏ (màu kit) trên đỉnh
-    flag_top = (P[0], P[1] - 62)
-    _lit(ctx, P, flag_top, 3, WOOD)
-    w = math.sin(TAU * ph) * 5 if not broken else 0.0
-    _poly(ctx, [flag_top, (flag_top[0] - 40, flag_top[1] + 6 + w),
-                (flag_top[0] - 44, flag_top[1] + 26), (flag_top[0], flag_top[1] + 22)], red)
-    _poly(ctx, [(flag_top[0] - 2, flag_top[1] + 16), (flag_top[0] - 40, flag_top[1] + 19 + w),
-                (flag_top[0] - 40, flag_top[1] + 26), (flag_top[0] - 2, flag_top[1] + 24)],
-          shade(red, 0.62), outline=False)
-    _seg(ctx, (flag_top[0] - 1, flag_top[1] + 8), (flag_top[0] - 40, flag_top[1] + 10 + w), 2, trim, outline=False)
-
-    # 9) tời: tang, tay quay, dây
-    if not broken:
-        _seg(ctx, (WINCH[0] - 14, WINCH[1] - 2), (WINCH[0] + 14, WINCH[1] - 2), 4, WOOD_DK)
-        _shaded_disc(ctx, WINCH[0], WINCH[1], 13, WOOD, lw=2)
-        _shaded_disc(ctx, WINCH[0], WINCH[1], 3, band, lw=1)
-        _crank(ctx, WINCH[0], WINCH[1])
-        _seg(ctx, WINCH, butt, 2.2, ROPE, outline=False)
-
-    # 10) tay ném (cánh tay dài) và đầu đối trọng
-    if broken:
-        _lit(ctx, PIVOT, (PIVOT[0] - 60, PIVOT[1] - 6), 11, WOOD)
-        _lit(ctx, (PIVOT[0] - 60, PIVOT[1] - 6), (PIVOT[0] - 80, PIVOT[1] + 40), 6, WOOD_DK)
-    else:
-        _lit(ctx, butt, tip, 12, WOOD)
-        _ao(ctx, PIVOT[0] + 4, PIVOT[1] + 6, 10, 0.20)
-        _seg(ctx, (butt[0] - 6, butt[1] - 6), (butt[0] + 6, butt[1] + 6), 8, band, outline=False)
-        _shaded_disc(ctx, butt[0], butt[1], 4.5, band, lw=1.2)
-
-    # 11) trục và chốt sắt
-    _shaded_disc(ctx, P[0], P[1], 8, band, lw=2)
-    _bolt(ctx, P[0], P[1], 2.2)
-
-    # 12) đá trong túi (lúc chờ hoặc trước khi bắn)
-    in_sling = (not broken) and (
-        anim in ("idle", "load", "wind") or (anim in ("fire", "attack") and ph < 0.68))
-    if in_sling:
-        _sling(ctx, tip)
-
-    # 13) đá đang bay (sau khi thả) kèm bóng trên đất
-    if anim in ("fire", "attack") and 0.68 <= ph < 0.95 and not broken:
-        t = (ph - 0.68) / 0.27
-        x0, y0 = P[0] + LT * _dir(45.0)[0], P[1] + LT * _dir(45.0)[1]
-        rx = x0 + 320 * t
-        ry = y0 - 220 * t + 260 * t * t
-        _contact_shadow(ctx, rx + 12, 0, 8, 2, 0.12 + 0.12 * (1 - t))
-        _rock(ctx, rx, ry, 8)
-        if ph < 0.72:  # bụi lúc thả
-            _rgba(ctx, (0.85, 0.80, 0.70), 0.5)
-            ctx.arc(x0 + 6, y0 + 4, 9, 0, TAU)
-            ctx.fill()
-
-    # 14) trạng thái cháy
+    # lửa và khói ở khung
     if burning:
-        _flames(ctx, ph)
-        _smoke(ctx, ph)
+        for i in range(3):
+            yy = (ph * 2 + i / 3.0) % 1.0
+            _smoke(ctx, -20 + i * 12, -200 - yy * 70, 8 + 6 * yy, 0.30 * (1 - yy))
+        _flame(ctx, -40, -58, 0.6, ph, 3.1)
 
-    ctx.restore()
+    # cờ
+    if not broken:
+        top = (-66, -210)
+        _beam(ctx, (-66, -54), top, 3, WOOD_DARK, lit=False)
+        w = math.sin(TAU * ph) * 4.0
+        ctx.move_to(top[0], top[1])
+        ctx.curve_to(top[0] - 14, top[1] + w, top[0] - 28, top[1] - w, top[0] - 40, top[1] + w)
+        ctx.line_to(top[0] - 40, top[1] + 26 + w)
+        ctx.curve_to(top[0] - 28, top[1] + 26 - w, top[0] - 14, top[1] + 26 + w, top[0], top[1] + 26)
+        ctx.close_path()
+        _c(ctx, flag_c)
+        ctx.fill_preserve()
+        ctx.set_line_width(1.5)
+        _c(ctx, OUTLINE)
+        ctx.stroke()
+        # nếp gấp tối và dải sáng phía trên lá cờ
+        _seg(ctx, (top[0] - 40, top[1] + 26 + w), (top[0], top[1] + 26), 3, shade(flag_c, 0.6), outline=False)
+        _seg(ctx, (top[0] - 4, top[1] + 3), (top[0] - 36, top[1] + 3 + w), 2, mix(flag_c, (1, 0.9, 0.7), 0.3), outline=False)
+        if text:
+            ctx.select_font_face("serif", 0, 1)
+            ctx.set_font_size(12)
+            ext = ctx.text_extents(text)
+            ctx.move_to(top[0] - 20 - ext.width / 2, top[1] + 17 + w * 0.5)
+            _c(ctx, trim)
+            ctx.show_text(text)

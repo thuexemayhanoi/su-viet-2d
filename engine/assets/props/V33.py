@@ -1,264 +1,278 @@
 # -*- coding: utf-8 -*-
-"""V33 - Súng hỏa mai (musket), đạo cụ hỏa khí thế kỷ 18.
-Gốc tọa độ = chỗ tay cầm (gần cổ súng), súng hướng sang phải.
-100 đơn vị = 1,8 m; súng dài khoảng 1,45 m ≈ 80 đơn vị.
-Nguồn sáng: mặt trời cao phía trên-trái, bóng đổ hắt xuống phải-dưới."""
+"""V33 - Súng hỏa mai (engine_type: musket), vẽ bằng cairo theo phong cách cắt giấy Sử Việt 2D.
+
+Gốc tọa độ = chỗ tay cầm (báng/thân súng gần cò). Hướng nòng sang phải.
+100 đơn vị = 1,8 m. Nguồn sáng chính từ phía trên-trái: mép trên sáng, mặt dưới tối,
+bóng đổ lệch xuống-phải nhiều lớp, cộng bóng tiếp xúc dưới đất. Không chữ, không máu.
+Chỉ dùng math, cairo và engine.rig."""
 import math
 import cairo
-from engine.rig import _poly, _circle, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "V33", "ten": "Súng hỏa mai", "length_m": 1.45, "kind": "weapon"}
+META = {"id": "V33", "ten": "Súng hỏa mai", "length_m": 1.44, "kind": "weapon"}
 
-WOOD = (0.52, 0.33, 0.17)
-STEEL = (0.36, 0.37, 0.40)
-STEEL_HI = (0.72, 0.74, 0.78)
-SMOKE = (0.78, 0.78, 0.76)
-FIRE_Y = (1.0, 0.92, 0.45)
-FIRE_O = (1.0, 0.45, 0.10)
-LIGHT = (1.0, 0.95, 0.82)      # màu ánh sáng mặt trời ấm
-SHADOW_RGB = (0.08, 0.05, 0.03)
-TAU = math.tau
+WOOD = (0.50, 0.33, 0.17)
+WOOD_DARK = shade(WOOD, 0.62)
+WOOD_LIGHT = mix(WOOD, (1.0, 0.90, 0.70), 0.45)
+WOOD_RIM = mix(WOOD, (1.0, 0.95, 0.80), 0.70)
+WOOD_UNDER = shade(WOOD, 0.45)
+IRON = (0.24, 0.23, 0.22)
+IRON_HI = (0.62, 0.62, 0.60)
+IRON_DARK = (0.09, 0.09, 0.09)
+LOCK = (0.36, 0.35, 0.33)
+EMBER = (0.95, 0.30, 0.08)
+SHADOW = (0.05, 0.04, 0.03)
 
-
-def _build(kit, anim, ph, state):
-    """Trả về (polys, circs). poly = (pts, màu, có_viền); circ = (x, y, r, màu, có_viền)."""
-    brass = mix(hex2rgb(kit.get("mau_vien", "#FFC107")), (0.25, 0.15, 0.05), 0.35)
-    tassel = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    burnt = state == "burning"
-    wood = mix(WOOD, (0.08, 0.05, 0.03), 0.6) if burnt else WOOD
-    wood_d = shade(wood, 0.7)
-    wood_dd = shade(wood, 0.5)
-    ring = shade(wood, 0.8)
-    bend = 6.0 if state == "broken" else 0.0
-    hammer_dy = 5.0 if (anim == "fire" and ph > 0.55) else 0.0
-    rod_dx = 0.0
-    if anim == "reload":
-        t = min(1.0, max(0.0, (ph - 0.15) / 0.6))
-        rod_dx = 30.0 * math.sin(math.pi * t)
-
-    P = []
-    C = []
-
-    # thanh thông nòng: đi theo độ võng của nòng khi broken
-    rb = bend * 0.5
-    rod = [(18 + rod_dx, 2.4 + rb), (54 + rod_dx, 2.4 + rb), (57 + rod_dx, 3.6 + rb),
-           (54 + rod_dx, 4.8 + rb), (18 + rod_dx, 4.8 + rb)]
-    P.append((rod, shade(wood, 1.05), True))
-    P.append(([(57 + rod_dx, 2.0 + rb), (60 + rod_dx, 3.6 + rb), (57 + rod_dx, 5.2 + rb)], ring, True))
-    # đầu thông nòng bằng đồng (núm)
-    P.append(([(58 + rod_dx, 2.2 + rb), (61 + rod_dx, 2.6 + rb), (61 + rod_dx, 4.4 + rb), (58 + rod_dx, 4.8 + rb)],
-              brass, True))
-    for px in (22, 40):
-        P.append(([(px + rod_dx, 0.2 + rb), (px + 4 + rod_dx, 0.2 + rb), (px + 4 + rod_dx, 5.6 + rb),
-                   (px + rod_dx, 5.6 + rb)], STEEL, True))
-
-    # báng súng: mặt sáng (trên), mặt tối (dưới) và chuyển tông
-    P.append(([(-26, -9), (-4, -9), (8, -6), (12, -1), (10, 3), (2, 5), (-14, 6), (-26, 5)], wood, True))
-    P.append(([(-26, -1.5), (10, -0.5), (2, 5), (-14, 6), (-26, 5)], wood_d, False))
-    P.append(([(-26, 4.2), (-14, 6), (2, 5), (10, 3), (6, 4.4), (-10, 4.6), (-26, 3.4)], wood_dd, False))
-    # bản kê má
-    P.append(([(-4, -9), (6, -6.2), (6.5, -4.6), (-3, -7.2)], mix(wood, (1, 1, 1), 0.12), False))
-    # ốp báng đồng và đinh đồng ở đuôi báng
-    P.append(([(-27, -10), (-23, -10), (-23, 6.5), (-27, 6.5)], brass, True))
-    P.append(([(-27, -10), (-23, -10), (-23, -8.8), (-27, -8.8)], mix(brass, (1, 1, 1), 0.3), False))
-    C.append((-17.0, -6.5, 0.9, brass, True))
-    C.append((-17.0, 2.5, 0.9, brass, True))
-
-    # vòng cò và cò
-    P.append(([(5, -3), (6.6, -3), (7.6, 4), (11, 6), (14.5, 4), (14.5, -3), (16, -3), (16, 5), (11, 8), (6, 6)],
-              STEEL, True))
-    P.append(([(9.2, -2), (10.4, -2), (10.4, 3), (9.2, 3)], shade(STEEL, 0.8), False))
-
-    # hộp khóa, chảo mồi và búa
-    P.append(([(-2, -12), (16, -12), (16, -4), (-2, -4)], mix(STEEL, (0.15, 0.15, 0.18), 0.35), True))
-    P.append(([(-2, -4), (16, -4), (16, -3), (-2, -3)], shade(STEEL, 0.5), False))
-    P.append(([(16, -12), (24, -12), (24, -9), (16, -9)], STEEL_HI, False))
-    # chảo mồi: lộ ra phía trước khóa, nắp chảo bật mở
-    P.append(([(-4, -6), (1, -6), (1, -2.5), (-4, -2.5)], shade(STEEL, 0.75), True))
-    P.append(([(-5, -7.4), (1.5, -7.4), (1.5, -6), (-5, -6)], STEEL_HI, False))
-    C.append((4.5, -8.0, 0.9, shade(STEEL, 0.55), False))      # đinh tán khóa
-    C.append((12.5, -8.0, 0.9, shade(STEEL, 0.55), False))
-    hy = hammer_dy
-    P.append(([(1, -12 + hy), (7, -12 + hy), (7, -17 + hy), (4, -22 + hy), (1, -20 + hy), (3, -17 + hy), (1, -16 + hy)],
-              STEEL, True))
-    P.append(([(1, -12 + hy), (2.5, -12 + hy), (2.5, -16 + hy), (1, -16 + hy)], shade(STEEL, 0.6), False))
-
-    # nòng súng
-    barrel = [(14, -8.6), (50, -7.6 + bend * 0.5), (60, -7.0 + bend), (60, -1.0 + bend),
-              (50, 0.0 + bend * 0.5), (14, 0.6)]
-    P.append((barrel, STEEL, True))
-    P.append(([(14, -8.6), (50, -7.6 + bend * 0.5), (50, -6.6 + bend * 0.5), (14, -7.6)], STEEL_HI, False))
-    P.append(([(14, -1.4), (50, -0.4 + bend * 0.5), (60, -1.0 + bend), (14, 0.6)], shade(STEEL, 0.55), False))
-    # đai nòng bằng đồng
-    for bx in (29, 43):
-        P.append(([(bx, -10 + bend * 0.3), (bx + 4, -9.6 + bend * 0.3), (bx + 4, 1.2 + bend * 0.3),
-                   (bx, 1.0 + bend * 0.3)], brass, True))
-    # miệng loe nòng
-    P.append(([(57.5, -8.8 + bend), (63.5, -9.8 + bend), (63.5, 0.6 + bend), (57.5, -0.9 + bend)], STEEL, True))
-    P.append(([(57.5, -8.8 + bend), (63.5, -9.8 + bend), (63.5, -8.6 + bend), (57.5, -7.8 + bend)], STEEL_HI, False))
-    # ngắm trước và sau
-    P.append(([(55.5, -8.4 + bend), (57, -8.4 + bend), (56.2, -11 + bend)], STEEL_HI, True))
-    P.append(([(17.5, -9.4), (19.5, -9.4), (19.5, -11.8), (17.5, -11.8)], STEEL, True))
-    C.append((63.0, -4.3 + bend, 1.9, (0.05, 0.05, 0.05), False))
-
-    # dây đỏ và tua (màu cờ của kit)
-    P.append(([(12.4, 7.5), (13.6, 7.5), (14.2, 17), (11.8, 17)], shade(tassel, 0.8), False))
-    C.append((13.0, 18.0, 2.8, tassel, True))
-    P.append(([(11.2, 19.5), (14.8, 19.5), (15.6, 25), (10.4, 25)], tassel, True))
-
-    if state == "broken":
-        P.append(([(-7, -9), (-5, -9), (0, 3), (-2, 3)], (0.10, 0.06, 0.03), False))
-    return P, C
+# Báng: má tựa ở trên, gót báng sau, mũi báng dưới
+STOCK = [(-33, -19), (-28, -23), (-18, -20), (-8, -16), (8, -10.5), (11, -4), (3, -1), (-12, 1.5),
+         (-27, 2.5), (-33, 0)]
+BARREL_Y = -6.0
+BORE_X = 50.0
 
 
-def _ground_shadow(ctx, state):
-    """Bóng tiếp xúc (ambient occlusion) bằng gradient radial mềm, không có mép cứng."""
-    a = 0.16 if state == "burning" else 0.30
-    for cx, cy, rx, ry, k in ((-8.0, 8.0, 24.0, 3.2, 1.0), (48.0, 9.0, 18.0, 2.4, 0.7)):
-        ctx.save()
-        ctx.translate(cx, cy)
-        ctx.scale(rx, ry)
-        g = cairo.RadialGradient(0, 0, 0.0, 0, 0, 1.0)
-        g.add_color_stop_rgba(0.0, SHADOW_RGB[0], SHADOW_RGB[1], SHADOW_RGB[2], a * k)
-        g.add_color_stop_rgba(0.6, SHADOW_RGB[0], SHADOW_RGB[1], SHADOW_RGB[2], a * k * 0.6)
-        g.add_color_stop_rgba(1.0, SHADOW_RGB[0], SHADOW_RGB[1], SHADOW_RGB[2], 0.0)
-        ctx.set_source(g)
-        ctx.arc(0, 0, 1.0, 0, TAU)
-        ctx.fill()
-        ctx.restore()
+def _rgba(ctx, rgb, a=1.0):
+    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
-def _shadow(ctx, polys, circs):
-    """Bóng đổ hắt xuống phải-dưới, gộp một nhóm duy nhất nên vùng chồng không đậm.
-    Hai lớp: lớp đậm sát vật thể (offset nhỏ), lớp nhạt xa hơn (offset lớn) để tạo
-    độ mờ dần thay vì các bản sao rời rạc."""
-    for dx, dy, a in ((3.0, 4.0, 0.20), (6.0, 8.0, 0.12)):
-        ctx.push_group()
-        ctx.set_source_rgba(SHADOW_RGB[0], SHADOW_RGB[1], SHADOW_RGB[2], 1.0)
-        for pts, _col, _ol in polys:
-            ctx.move_to(pts[0][0] + dx, pts[0][1] + dy)
-            for x, y in pts[1:]:
-                ctx.line_to(x + dx, y + dy)
-            ctx.close_path()
-            ctx.fill()
-        for x, y, rad, _col, _ol in circs:
-            ctx.arc(x + dx, y + dy, rad, 0, TAU)
-            ctx.fill()
-        ctx.pop_group_to_source()
-        ctx.paint_with_alpha(a)
+def _grad_poly(ctx, pts, stops, lw=1.4):
+    """Đa giác tô gradient dọc (ánh sáng từ trên xuống), có viền nâu sẫm."""
+    ys = [p[1] for p in pts]
+    pat = cairo.LinearGradient(0, min(ys), 0, max(ys))
+    for off, rgb in stops:
+        pat.add_color_stop_rgb(off, rgb[0], rgb[1], rgb[2])
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.close_path()
+    ctx.set_source(pat)
+    ctx.fill_preserve()
+    ctx.set_line_width(lw)
+    _rgba(ctx, OUTLINE)
+    ctx.stroke()
 
 
-def _highlights(ctx, state):
-    """Ánh sáng trên-trái: dải sáng ấm ở mép trên, bóng nhẹ ở mép dưới."""
-    k = 0.45 if state != "burning" else 0.2
+def _tube(ctx, x0, x1, w, y=BARREL_Y):
+    """Nòng hình trụ: viền, gradient dọc, dải sáng trên mặt trụ và bóng dưới."""
     ctx.set_line_cap(1)
-    ctx.set_line_width(1.1)
-    ctx.set_source_rgba(LIGHT[0], LIGHT[1], LIGHT[2], k)
-    ctx.move_to(-22, -7.8); ctx.line_to(-6, -7.8); ctx.stroke()
-    ctx.move_to(-2, -11.2); ctx.line_to(14, -11.2); ctx.stroke()
-    ctx.move_to(16, -11.2); ctx.line_to(23, -11.2); ctx.stroke()
-    ctx.move_to(16, -7.2); ctx.line_to(40, -6.2); ctx.stroke()
-    ctx.set_source_rgba(0.05, 0.03, 0.02, 0.35)
-    ctx.set_line_width(1.0)
-    ctx.move_to(-22, 4.6); ctx.line_to(0, 4.4); ctx.stroke()
+    ctx.set_line_width(w + 2.2)
+    _rgba(ctx, OUTLINE)
+    ctx.move_to(x0, y); ctx.line_to(x1, y); ctx.stroke()
+    pat = cairo.LinearGradient(0, y - w / 2, 0, y + w / 2)
+    pat.add_color_stop_rgb(0.0, *IRON_HI)
+    pat.add_color_stop_rgb(0.35, *IRON)
+    pat.add_color_stop_rgb(1.0, *IRON_DARK)
+    ctx.set_line_width(w)
+    ctx.set_source(pat)
+    ctx.move_to(x0, y); ctx.line_to(x1, y); ctx.stroke()
+    # dải phản quang trên đỉnh trụ (nguồn sáng trên-trái)
+    _seg(ctx, (x0 + 1, y - w * 0.28), (x1 - 1, y - w * 0.28), 0.9, mix(IRON_HI, (1, 1, 1), 0.4), outline=False)
 
 
-def _grain(ctx, kit, state):
-    """Vân gỗ bám theo hình báng: đường cong mảnh, mờ dần về phía đuôi và mép dưới."""
-    base = 0.22 if state != "burning" else 0.10
-    for i, (y, x0) in enumerate(((-6.5, -24), (-4.0, -22), (-1.5, -19), (1.0, -16))):
-        a = base * (1.0 - 0.15 * i)
-        ctx.set_line_width(0.7)
-        ctx.set_source_rgba(0.22, 0.12, 0.05, a)
-        ctx.move_to(x0, y)
-        ctx.curve_to(x0 + 7, y + 0.8, x0 + 13, y - 0.7, x0 + 20, y + 0.2)
+def _puff(ctx, x, y, r, a):
+    _rgba(ctx, (0.82, 0.82, 0.80), a)
+    ctx.arc(x, y, r, 0, math.tau)
+    ctx.fill()
+
+
+def _cast_shadow(ctx):
+    """Bóng đổ 3 lớp lệch xuống-phải, cộng bóng tiếp xúc mềm dưới báng và nòng."""
+    # bóng tiếp xúc: ellipse dẹt dưới gót và đáy báng
+    for k, (rx, ry, a) in enumerate(((36, 5.5, 0.10), (30, 3.6, 0.14), (22, 2.2, 0.20))):
+        ctx.save()
+        ctx.translate(-8 + 2 * k, 5.0)
+        ctx.scale(rx, ry)
+        ctx.arc(0, 0, 1.0, 0, math.tau)
+        ctx.restore()
+        _rgba(ctx, SHADOW, a)
+        ctx.fill()
+    for k, (dx, dy, a) in enumerate(((7.0, 9.0, 0.08), (5.0, 7.0, 0.11), (3.0, 5.0, 0.15))):
+        pts = [(x + dx, y + dy) for x, y in STOCK]
+        _rgba(ctx, SHADOW, a)
+        ctx.move_to(*pts[0])
+        for p in pts[1:]:
+            ctx.line_to(*p)
+        ctx.close_path()
+        ctx.fill()
+        ctx.set_line_cap(1)
+        ctx.set_line_width(7.0 - k)
+        _rgba(ctx, SHADOW, a)
+        ctx.move_to(-4 + dx, BARREL_Y + dy)
+        ctx.line_to(BORE_X + dx, BARREL_Y + dy)
         ctx.stroke()
 
 
-def _dot(ctx, x, y, rad, rgb, a):
-    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
-    ctx.arc(x, y, rad, 0, TAU)
-    ctx.fill()
+def _stock(ctx, brass):
+    # gradient ba đoạn: sáng trên, gỗ giữa, tối dưới (mặt khuất)
+    _grad_poly(ctx, STOCK, [(0.0, WOOD_LIGHT), (0.40, WOOD), (0.80, WOOD_DARK), (1.0, WOOD_UNDER)])
+    # má tựa sẫm, tách khỏi thân báng
+    _poly(ctx, [(-19, -21), (-8, -17.5), (-8, -15), (-20, -18)], WOOD_DARK, lw=1.0)
+    # mép trên rim sáng
+    _seg(ctx, (-27, -22.5), (-18, -20.0), 1.5, WOOD_RIM, outline=False)
+    _seg(ctx, (-18, -20.0), (-8, -16.5), 1.5, WOOD_RIM, outline=False)
+    _seg(ctx, (-8, -16.5), (8, -11.2), 1.2, WOOD_RIM, outline=False)
+    # vân gỗ
+    for a, b in (((-24, -13), (-12, -10)), ((-22, -7), (0, -4)), ((-14, -15), (-2, -12))):
+        _seg(ctx, a, b, 0.7, WOOD_DARK, outline=False)
+    # bịt đồng gót báng với dải sáng
+    _poly(ctx, [(-34, -20), (-28, -20), (-28, 1), (-34, 1)], brass, lw=1.5)
+    _seg(ctx, (-31.5, -18), (-31.5, -3), 1.0, mix(brass, (1, 1, 1), 0.45), outline=False)
+    # vòng treo dây đeo
+    _circle(ctx, -30, -10, 1.8, brass, lw=1.0)
+    # đinh tán đồng
+    for x, y in ((-22, -16), (-14, -12)):
+        _circle(ctx, x, y, 1.0, brass, lw=0.6)
 
 
-def _glow(ctx, x, y, r, rgb, a):
-    """Quầng sáng mềm bằng radial gradient."""
-    ctx.save()
-    ctx.translate(x, y)
-    ctx.scale(r, r)
-    g = cairo.RadialGradient(0, 0, 0.0, 0, 0, 1.0)
-    g.add_color_stop_rgba(0.0, rgb[0], rgb[1], rgb[2], a)
-    g.add_color_stop_rgba(0.5, rgb[0], rgb[1], rgb[2], a * 0.45)
-    g.add_color_stop_rgba(1.0, rgb[0], rgb[1], rgb[2], 0.0)
-    ctx.set_source(g)
-    ctx.arc(0, 0, 1.0, 0, TAU)
-    ctx.fill()
-    ctx.restore()
+def _trigger_guard(ctx, brass):
+    """Cò kéo (vòng cò) bằng đồng: cung dày, có viền, đọc được ở cỡ nhỏ."""
+    ctx.set_line_cap(1)
+    ctx.set_line_width(4.6); _rgba(ctx, OUTLINE)
+    ctx.move_to(3.5, -4.0); ctx.curve_to(3.5, 3.0, 13.5, 3.0, 13.5, -4.0); ctx.stroke()
+    ctx.set_line_width(2.6); _rgba(ctx, brass)
+    ctx.move_to(3.5, -4.0); ctx.curve_to(3.5, 3.0, 13.5, 3.0, 13.5, -4.0); ctx.stroke()
+    _seg(ctx, (9.0, -3.8), (10.2, 0.4), 1.8, IRON, outline=False)
 
 
-def _flash(ctx, ph):
-    """Ánh chớp đầu nòng: lõi trắng, vầng vàng, tia lửa ngắn và khói bay ra."""
-    mx, my = 64.0, -4.5
-    if 0.55 < ph < 0.7:
-        k = 1.0 - abs(ph - 0.62) / 0.08
-        _glow(ctx, mx + 4, my, 14 + 10 * k, FIRE_Y, 0.85 * k)
-        for i in range(6):
-            ang = -0.8 + i * 0.32
-            L = (9 + 7 * k) * (0.6 + 0.4 * ((i * 7) % 3) / 2)
-            x1, y1 = mx + 2 + L * 0.5 * math.cos(ang), my + L * 0.5 * math.sin(ang)
-            x2, y2 = mx + 2 + L * math.cos(ang), my + L * math.sin(ang)
-            ctx.set_line_width(2.6 - 1.2 * (i % 2))
-            ctx.set_line_cap(1)
-            ctx.set_source_rgba(FIRE_O[0], FIRE_O[1], FIRE_O[2], 0.8)
-            ctx.move_to(mx, my)
-            ctx.line_to(x2, y2)
-            ctx.stroke()
-            ctx.set_source_rgba(FIRE_Y[0], FIRE_Y[1], FIRE_Y[2], 0.95)
-            ctx.set_line_width(1.2)
-            ctx.move_to(mx, my)
-            ctx.line_to(x1, y1)
-            ctx.stroke()
-        _dot(ctx, mx + 2, my, 5 * k + 2, FIRE_Y, 0.95)
-        _dot(ctx, mx + 3, my, 2.5 * k + 1, (1, 1, 1), 0.95)
-    if ph > 0.6 or ph < 0.1:
-        t = (ph - 0.6) % 1.0 if ph > 0.6 else ph + 0.4
-        for j in range(3):
-            u = min(1.0, t + j * 0.08)
-            _dot(ctx, mx + 6 + 36 * u, my - 14 * u - j * 2, 4 + 14 * u, SMOKE, 0.5 * (1 - u))
+def _lock(ctx, brass, fired, ember, ph):
+    # thân khóa
+    _grad_poly(ctx, [(-2, -12.5), (10, -12.5), (10, -3.5), (-2, -3.5)],
+               [(0.0, IRON_HI), (0.5, LOCK), (1.0, IRON)], lw=1.2)
+    # bản thép (frizzen) hình L với điểm sáng
+    _poly(ctx, [(6.5, -12.5), (11.5, -12.5), (11.5, -16.5), (9.0, -16.5), (8.6, -14.6), (6.5, -14.6)], IRON_HI, lw=1.0)
+    _seg(ctx, (7.6, -15.8), (10.6, -15.8), 0.9, (0.9, 0.9, 0.88), outline=False)
+    # chảo mồi và thuốc súng
+    _poly(ctx, [(-1.0, -12.5), (4.5, -12.5), (4.5, -15.2), (-1.0, -15.2)], IRON_HI, lw=1.0)
+    _poly(ctx, [(-0.2, -14.2), (3.8, -14.2), (3.8, -15.2), (-0.2, -15.2)], (0.12, 0.10, 0.09), outline=False)
+    # cò: thân dày hình cổ ngỗng, ngàm đầu cò rõ
+    piv = (2.0, -12.5)
+    tip = (6.2, -9.5) if fired else (0.6, -22.0)
+    mid = ((piv[0] + tip[0]) / 2 - 1.5, (piv[1] + tip[1]) / 2)
+    ctx.set_line_cap(1)
+    ctx.set_line_width(4.4); _rgba(ctx, OUTLINE)
+    ctx.move_to(*piv); ctx.line_to(*mid); ctx.line_to(*tip); ctx.stroke()
+    ctx.set_line_width(2.8); _rgba(ctx, IRON)
+    ctx.move_to(*piv); ctx.line_to(*mid); ctx.line_to(*tip); ctx.stroke()
+    jx, jy = tip
+    _poly(ctx, [(jx - 3.2, jy - 0.6), (jx + 3.2, jy - 0.6), (jx + 1.4, jy + 4.2), (jx - 1.4, jy + 4.2)], IRON_HI, lw=1.0)
+    _circle(ctx, piv[0], piv[1], 1.4, brass, lw=0.8)
+    # vòng cò
+    _trigger_guard(ctx, brass)
+    # ngòi cháy và lửa đỏ ở đầu cò
+    if ember:
+        fl = 0.8 * math.sin(ph * math.tau * 5.0)
+        _circle(ctx, jx, jy + 1.0, 2.6 + fl * 0.4, EMBER, outline=False)
+        _circle(ctx, jx, jy + 1.0, 1.3, (1.0, 0.85, 0.35), outline=False)
 
 
-def _fire(ctx, ph):
-    """Lửa và khói khi súng cháy; quầng lửa lan mềm quanh báng."""
-    flick = 0.85 + 0.15 * math.sin(TAU * ph * 3)
-    _glow(ctx, -12, -6, 34, (1.0, 0.5, 0.15), 0.22 * flick)
-    _glow(ctx, -12, -6, 18, (1.0, 0.65, 0.25), 0.18 * flick)
+def _barrel(ctx, x0, x1, brass):
+    _tube(ctx, x0, x1, 5.2)
+    # đai đồng quanh nòng gần khóa, có dải sáng
+    if x0 <= 12 <= x1:
+        _poly(ctx, [(10.5, -10.6), (13.8, -10.6), (13.8, -1.4), (10.5, -1.4)], brass, lw=1.0)
+        _seg(ctx, (11.3, -9.8), (11.3, -2.4), 0.8, mix(brass, (1, 1, 1), 0.45), outline=False)
+
+
+def _front(ctx, brass):
+    """Nòng phía trước: đai, ngàm lưỡi lê, loe miệng, bậc ngắm, lỗ nòng."""
+    _poly(ctx, [(28.5, -10.8), (32, -10.8), (32, -1.2), (28.5, -1.2)], brass, lw=1.0)
+    # ngàm lưỡi lê dưới nòng (nhô rõ)
+    _poly(ctx, [(23, -4.2), (30, -4.2), (30, -1.0), (23, -1.0)], IRON, lw=1.0)
+    _seg(ctx, (24, -3.4), (29, -3.4), 0.7, IRON_HI, outline=False)
+    # loe miệng nòng
+    _poly(ctx, [(46, -8.8), (53, -10.8), (53, -1.6), (46, -3.6)], IRON, lw=1.2)
+    _seg(ctx, (47, -9.8), (52, -10.6), 0.9, IRON_HI, outline=False)
+    _circle(ctx, BORE_X + 2.0, BARREL_Y, 1.8, (0.03, 0.03, 0.03), outline=False)
+    # bậc ngắm đầu nòng
+    _poly(ctx, [(47.5, -8.8), (49.8, -8.8), (48.6, -12.2)], IRON, lw=1.0)
+
+
+def _ramrod(ctx, brass, anim, ph):
+    """Que thông nòng nằm trong rãnh dưới nòng với các vòng ferrule đồng."""
+    if anim in ("load", "reload"):
+        k = 0.5 - 0.5 * math.cos(math.tau * ph)
+        d = 26.0 * k
+        lift = 4.0 * k
+        _seg(ctx, (16 + d, -2 - lift), (44 + d, -2 - lift), 1.8, WOOD_LIGHT)
+        if k > 0.6:
+            _circle(ctx, 44 + d, -2 - lift, 1.1, brass, lw=0.6)
+    else:
+        _seg(ctx, (16, -2.2), (40, -2.2), 1.8, WOOD_LIGHT, outline=False)
+        _seg(ctx, (16, -2.2), (40, -2.2), 0.6, mix(WOOD_LIGHT, (1, 1, 1), 0.4), outline=False)
+    _circle(ctx, 18, -2.2, 1.5, brass, lw=0.6)
+    _circle(ctx, 32, -2.2, 1.5, brass, lw=0.6)
+
+
+def _muzzle_flash(ctx, ph):
+    k = 1.0 + 0.2 * math.sin(ph * math.tau * 12)
+    _circle(ctx, BORE_X + 6, BARREL_Y, 7.5 * k, (1.0, 0.82, 0.30), outline=False)
+    _circle(ctx, BORE_X + 9, BARREL_Y - 1, 4.4 * k, (1.0, 0.96, 0.72), outline=False)
+    _poly(ctx, [(BORE_X + 2, BARREL_Y - 4), (BORE_X + 17, BARREL_Y - 10), (BORE_X + 13, BARREL_Y - 2)],
+          (1.0, 0.70, 0.20), outline=False)
+
+
+def _smoke_muzzle(ctx, ph):
+    t = (ph - 0.55) % 1.0
     for i in range(4):
-        fl = math.sin(TAU * ph * 2 + i * 1.7)
-        x = -22 + i * 7 + fl * 1.5
-        y = -11 - (2 + 2 * abs(fl)) * (1 + i % 2)
-        _glow(ctx, x, y, 6 + abs(fl), FIRE_O, 0.5)
-        _dot(ctx, x, y, 3.5 + 1.5 * abs(fl), FIRE_O, 0.9)
-        _dot(ctx, x, y + 1, 1.8 + abs(fl), FIRE_Y, 0.95)
-    for j in range(3):
-        t = (ph + j / 3.0) % 1.0
-        _dot(ctx, -14 + 6 * math.sin(TAU * t), -14 - 40 * t, 3 + 8 * t, SMOKE, 0.35 * (1 - t))
+        u = (t + i * 0.25) % 1.0
+        _puff(ctx, BORE_X + 4 + 30 * u, BARREL_Y - 3 - 22 * u, 3.5 + 11 * u, 0.55 * (1.0 - u))
+
+
+def _burning(ctx, ph):
+    """Trạng thái cháy: lưỡi lửa ở báng, khói bốc lên, tia lửa bay ra."""
+    for i in range(4):
+        bx = -8 + i * 5.0
+        h = 11 + 4 * math.sin(math.tau * ph * 3 + i)
+        _poly(ctx, [(bx, -14), (bx + 5, -14), (bx + 2.5, -14 - h)], (0.95, 0.42, 0.10), outline=False)
+        _poly(ctx, [(bx + 1.2, -14), (bx + 3.8, -14), (bx + 2.5, -14 - h * 0.55)], (1.0, 0.85, 0.30), outline=False)
+    for i in range(3):
+        u = (ph + i / 3.0) % 1.0
+        _puff(ctx, -6 + 10 * u, -22 - 26 * u, 3 + 7 * u, 0.45 * (1.0 - u))
+    for i in range(3):
+        u = (ph * 2 + i / 3.0) % 1.0
+        _circle(ctx, 8 + 14 * u, -16 - 18 * u, 1.2, (1.0, 0.75, 0.25), outline=False)
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
-    """Vẽ súng hỏa mai. Gốc = chỗ tay cầm. state: normal | burning | broken."""
-    ph = ph % 1.0
-    polys, circs = _build(kit, anim, ph, state)
+    """gốc tọa độ ở chỗ cầm tay; hướng sang phải; 100 đơn vị = 1,8 m.
+    anim: idle | aim | fire | load | reload. state: normal | burning | broken."""
+    brass = mix(hex2rgb(kit.get("mau_vien", "#C9A227")), (0.55, 0.40, 0.15), 0.45)
+    fire_on = anim in ("aim", "fire") and 0.55 <= ph < 0.70
+    ember = anim in ("aim", "fire") or state == "burning"
+
     ctx.save()
-    _ground_shadow(ctx, state)
-    _shadow(ctx, polys, circs)
+    _cast_shadow(ctx)
+
+    if state == "broken":
+        ctx.save()
+        ctx.translate(-2, 3)
+        ctx.rotate(0.07)
+        _stock(ctx, brass)
+        _lock(ctx, brass, False, False, ph)
+        _barrel(ctx, -6, 22, brass)
+        ctx.restore()
+        ctx.save()
+        ctx.translate(3, -7)
+        ctx.translate(22, BARREL_Y)
+        ctx.rotate(-0.22)
+        ctx.translate(-22, -BARREL_Y)
+        _barrel(ctx, 22, BORE_X, brass)
+        _front(ctx, brass)
+        ctx.restore()
+        _poly(ctx, [(18, 4), (22, 2), (24, 5)], WOOD, lw=1.0)
+        _poly(ctx, [(27, 7), (31, 5), (33, 8)], WOOD_DARK, lw=1.0)
+        _seg(ctx, (14, 6), (17, 7), 1.0, WOOD_DARK, outline=False)
+    else:
+        _stock(ctx, brass)
+        _lock(ctx, brass, fire_on, ember, ph)
+        _barrel(ctx, -6, BORE_X, brass)
+        _front(ctx, brass)
+        _ramrod(ctx, brass, anim, ph)
+
+    if fire_on:
+        _muzzle_flash(ctx, ph)
+    if fire_on or (anim == "aim" and ph >= 0.70):
+        _smoke_muzzle(ctx, ph)
     if state == "burning":
-        _fire(ctx, ph)
-    for pts, col, ol in polys:
-        _poly(ctx, pts, col, outline=ol, lw=1.4)
-    for x, y, rad, col, ol in circs:
-        _circle(ctx, x, y, rad, col, outline=ol, lw=1.4)
-    _grain(ctx, kit, state)
-    _highlights(ctx, state)
-    if anim == "fire":
-        _flash(ctx, ph)
+        _burning(ctx, ph)
+
     ctx.restore()
