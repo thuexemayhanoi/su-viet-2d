@@ -43,6 +43,18 @@ class BudgetExceeded(Exception):
     pass
 
 
+def add_spend(c):
+    """Cộng c USD vào sổ chi phí dưới khóa file, để nhiều tiến trình chạy song song không ghi đè nhau."""
+    import fcntl
+    with open(SPEND + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        cur = json.load(open(SPEND))["usd"] if os.path.exists(SPEND) else 0.0
+        cur += c
+        with open(SPEND, "w", encoding="utf-8") as f:
+            json.dump({"usd": round(cur, 4)}, f)
+    return cur
+
+
 def cost_of(model, use):
     pin, pout, pcw, pcr = PRICES.get(model, PRICES["claude-opus-5-5"])
     cw = getattr(use, "cache_creation_input_tokens", 0) or 0
@@ -205,6 +217,8 @@ def ask(cl, model, system, content, effort="medium", max_tokens=64000):
     import anthropic
     for attempt in range(5):
         with LOCK:
+            if os.path.exists(SPEND):
+                SPENT[0] = json.load(open(SPEND))["usd"]
             if SPENT[0] >= BUDGET[0]:
                 raise BudgetExceeded(f"đã tiêu {SPENT[0]:.2f} USD, chạm ngân sách {BUDGET[0]:.2f}")
         try:
@@ -216,9 +230,7 @@ def ask(cl, model, system, content, effort="medium", max_tokens=64000):
                 msg = st.get_final_message()
             c = cost_of(model, msg.usage)
             with LOCK:
-                SPENT[0] += c
-                with open(SPEND, "w", encoding="utf-8") as f:
-                    json.dump({"usd": round(SPENT[0], 4)}, f)
+                SPENT[0] = add_spend(c)
             text = "".join(b.text for b in msg.content if b.type == "text")
             os.makedirs(os.path.join(ROOT, "out", "logs"), exist_ok=True)
             with open(os.path.join(ROOT, "out", "logs", f"{int(time.time()*1000)}_{model}.txt"), "w", encoding="utf-8") as f:
@@ -274,11 +286,14 @@ def passed(kind, scores):
 
 
 def save_progress(iid, rec):
-    with LOCK:
+    import fcntl
+    with LOCK, open(PROGRESS + ".lock", "w") as lk:     # khóa cả giữa các tiến trình chạy song song
+        fcntl.flock(lk, fcntl.LOCK_EX)
         prog = json.load(open(PROGRESS, encoding="utf-8")) if os.path.exists(PROGRESS) else {}
         prog[iid] = rec
-        with open(PROGRESS, "w", encoding="utf-8") as f:
+        with open(PROGRESS + ".tmp", "w", encoding="utf-8") as f:
             json.dump(prog, f, ensure_ascii=False, indent=1)
+        os.replace(PROGRESS + ".tmp", PROGRESS)
 
 
 def run_item(cl, system, kind, iid, row, kit, args):
@@ -297,8 +312,20 @@ def run_item(cl, system, kind, iid, row, kit, args):
         tokens[0] += use.input_tokens; tokens[1] += use.output_tokens; cost[0] += c
         return text
 
+    improving = getattr(args, "improve", False) and os.path.exists(path)
+    best = [None, -1]                     # (code, tổng điểm) của bản chạy được có điểm cao nhất
+
+    def note(c, sc):
+        tot = sum(v for v in sc.get("scores", {}).values() if isinstance(v, (int, float)))
+        if sc.get("scores") and tot > best[1]:
+            best[0], best[1] = c, tot
+            scores.clear(); scores.update(sc)
+
     try:
-        code = extract_code(call(build_prompt(kind, iid, row, kit)))
+        if improving:
+            code = open(path, encoding="utf-8").read()
+        else:
+            code = extract_code(call(build_prompt(kind, iid, row, kit)))
         for rnd in range(args.rounds + 1):
             if not code:
                 break
@@ -311,6 +338,14 @@ def run_item(cl, system, kind, iid, row, kit, args):
             except Exception:
                 err = traceback.format_exc()
             if rnd == args.rounds and not err:
+                if improving:             # chấm bản cuối để so với các bản trước, không viết code mới
+                    sc = parse_scores(call([
+                        {"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                                     "data": base64.b64encode(open(png, "rb").read()).decode()}},
+                        {"type": "text", "text": review_prompt(kind, code, None, ms).replace(
+                            "Nếu có hạng mục dưới mục tiêu hoặc có lỗi, hãy viết lại TOÀN BỘ module đã sửa trong một khối ```python```. ",
+                            "Lần này CHỈ chấm điểm, KHÔNG viết code. ")}]))
+                    note(code, sc)
                 break
             content = [{"type": "text", "text": review_prompt(kind, code, err, ms)}]
             if not err:
@@ -318,8 +353,11 @@ def run_item(cl, system, kind, iid, row, kit, args):
                                                                 "data": base64.b64encode(open(png, "rb").read()).decode()}})
             text = call(content)
             if not err:
-                scores = parse_scores(text)
-                if passed(kind, scores):
+                sc = parse_scores(text)
+                note(code, sc)
+                if not improving:
+                    scores.clear(); scores.update(sc)
+                if passed(kind, sc):
                     ok = True
                     break
             new = extract_code(text)
@@ -328,6 +366,8 @@ def run_item(cl, system, kind, iid, row, kit, args):
             code = new
     except BudgetExceeded as e:
         issues.append(f"dừng giữa chừng: {e}")
+    if improving and best[0]:
+        good = best[0]                    # giữ bản có tổng điểm cao nhất, không nhất thiết bản cuối
     # chỉ giữ code chạy được: bản lỗi không được để lại trong engine/assets
     if good:
         with open(path, "w", encoding="utf-8") as f:
@@ -365,6 +405,7 @@ def main():
     ap.add_argument("--budget", type=float, default=48.0, help="trần chi phí USD cộng dồn mọi lần chạy")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--redo", action="store_true", help="làm lại cả món đã đạt")
+    ap.add_argument("--improve", action="store_true", help="sửa tiếp từ file tài sản đang có thay vì viết lại từ đầu; giữ bản điểm cao nhất")
     ap.add_argument("--skip-tried", action="store_true", help="bỏ qua món đã thử (đạt hoặc chưa)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
