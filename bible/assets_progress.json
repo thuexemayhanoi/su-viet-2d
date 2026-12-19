@@ -6801,5 +6801,65 @@
   ],
   "cost_usd": 0.0341,
   "file": "engine/assets/characters/NV172.py"
+ },
+ "NV171": {
+  "kind": "characters",
+  "ten": "Phan Văn Lân",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Đầu ngựa rời khỏi cổ: đầu vẽ bằng polygon thô, không nối liền với cổ, nhìn như thanh gỗ gắn vào thân.",
+   "Chân ngựa quá ngắn và gập cứng, thân ngựa bầu dục đơn điệu, thiếu khối và thiếu tư thế phi.",
+   "Đao không nối vào tay người cưỡi ở đúng vị trí; trong khung chém, cánh tay và lưỡi đao rời nhau.",
+   "Cờ bị cắt ở mép trên khung hình khi nhìn toàn cảnh; cột cờ không gắn vào yên.",
+   "Khẩu hình 'O' và 'U' hiện thành khối đen đặc, quá lớn so với khuôn mặt cỡ nhỏ; râu chòm đè lên vùng môi.",
+   "Ngựa ngã (die/dead): người cưỡi xoay cùng ngựa nhưng chân không theo, trông như bay lơ lửng.",
+   "Ánh sáng: nguồn sáng trên-trái chưa nhất quán; bóng đổ dưới chân ngựa và người không khớp hướng.",
+   "Mũi và ria chồng nhau ở cỡ nhỏ, làm mặt bị bẩn; mắt 'wide' và 'fear' trông giống nhau."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33755,
+   61331
+  ],
+  "cost_usd": 0.0347,
+  "file": "engine/assets/characters/NV171.py"
+ },
+ "NV175": {
+  "kind": "characters",
+  "ten": "Đô đốc Lộc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mắt nhỏ, lòng trắng và tròng gần giống nhau ở các nhân vật nên khó phân biệt từ xa; sống mũi chỉ là một vạch rời, thiếu cánh mũi và bóng mũi.",
+   "Đầu ngựa nhỏ, cổ mảnh và chân dài làm ngựa mất cân đối; người cưỡi như lơ lửng trên yên vì thân không tựa vào lưng ngựa.",
+   "Thân áo gần như không có vùng tối rõ: mảng 'over' quá nhạt (alpha 0.2–0.25) nên khối không đổ bóng đủ mạnh; chưa có bóng đổ của người lên ngựa.",
+   "Bóng đổ dưới chân ngựa và người tách nhau, chưa khớp với hướng nguồn sáng từ trên-trái.",
+   "Biểu cảm 'angry' và 'shout' đọc được, nhưng mắt 'fear' và 'sad' gần giống nhau ở cỡ nhỏ.",
+   "Khẩu hình A, O, E, I đọc được; U và F còn nhỏ, ở cỡ nhỏ gần như không phân biệt."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   38376,
+   69606
+  ],
+  "cost_usd": 0.0393,
+  "file": "engine/assets/characters/NV175.py"
  }
 }
