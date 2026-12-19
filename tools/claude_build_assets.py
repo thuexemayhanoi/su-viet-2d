@@ -316,6 +316,7 @@ def run_item(cl, system, kind, iid, row, kit, args):
         return text
 
     improving = getattr(args, "improve", False) and os.path.exists(path)
+    old_code = open(path, encoding="utf-8").read() if os.path.exists(path) else None   # bản cũ, để trả lại nếu dựng mới hỏng
     best = [None, -1]                     # (code, tổng điểm) của bản chạy được có điểm cao nhất
 
     def note(c, sc):
@@ -377,6 +378,19 @@ def run_item(cl, system, kind, iid, row, kit, args):
             preview(kind, path, kit, png)
         except Exception:
             good = None
+    old_rec = json.load(open(PROGRESS, encoding="utf-8")).get(iid, {}) if os.path.exists(PROGRESS) else {}
+    old_tot = sum(v for v in old_rec.get("scores", {}).values() if isinstance(v, (int, float)))
+    if old_code is not None and good and not improving and old_tot > best[1] >= 0 and old_rec.get("file"):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(old_code)                 # bản mới điểm thấp hơn bản cũ: giữ bản cũ
+        print(f"[giữ bản cũ] {iid}: bản mới {best[1]} điểm < bản cũ {old_tot}", flush=True)
+        return old_rec
+    if not good and old_code is not None:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(old_code)                 # dựng lại không ra bản chạy được: giữ nguyên bản cũ
+        old = json.load(open(PROGRESS, encoding="utf-8")).get(iid, {}) if os.path.exists(PROGRESS) else {}
+        print(f"[giữ bản cũ] {iid}: dựng lại không ra bản chạy được", flush=True)
+        return old
     if not good:
         ok = False
         if os.path.exists(path):
