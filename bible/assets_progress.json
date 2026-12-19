@@ -5510,5 +5510,154 @@
   ],
   "cost_usd": 0.0331,
   "file": "engine/assets/characters/NV110.py"
+ },
+ "NV117": {
+  "kind": "characters",
+  "ten": "Phàn Tiếp",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Mặt thiếu sống mũi rõ ràng: chỉ có một nét mờ, khán giả khó đọc hình dáng mũi ở cỡ nhỏ.",
+   "Chữ 元 trên cờ phụ thuộc font hệ thống; render hiện ra ký tự giống chữ Latin 'NGUYÊN', vi phạm tinh thần 'không chữ Latin' và không đọc được ở cỡ nhỏ. Cần vẽ chữ bằng nét.",
+   "Khẩu hình chỉ là vài vệt tối, các âm A/E/I/O/U khó phân biệt ở khung bust nhỏ; môi chưa có độ dày và khóe môi rõ.",
+   "Biểu cảm angry/determined/sad gần giống nhau: lông mày và khóe miệng chênh quá nhỏ để đọc ở cỡ nhỏ.",
+   "Ánh sáng chưa đủ khắt khe: mặt tối thân áo và cổ chưa tạo dải đổ khối mạnh, bóng hắt phải thiếu rõ.",
+   "Tư thế đi bộ còn cứng: tay cầm giáo/kiếm và thân nghiêng chưa có nhịp đổi trọng lượng; cảnh chết ngã chân lệch cơ học."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   30664,
+   54052
+  ],
+  "cost_usd": 0.0307,
+  "file": "engine/assets/characters/NV117.py"
+ },
+ "NV115": {
+  "kind": "characters",
+  "ten": "Lý Hằng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Bóng đổ dưới thân ở cảnh cận cảnh là một dải đen đặc, cạnh cứng, không có độ mờ. Nhìn như lỗi render, không giống bóng đổ theo nguồn sáng trái-trên.",
+   "Khuôn mặt kỵ sĩ ở cảnh toàn thân (scale 1.55) quá nhỏ: mắt, lông mày và miệng gần như không đọc được ở khung hình thực tế.",
+   "Khẩu hình tiếng Việt ở cảnh cận cảnh chỉ là vài nét tối nhỏ; các nguyên âm A, O, I, U khác nhau không rõ. Cần phóng to miệng và tăng biên độ mở.",
+   "Bóng đổ của ngựa và người dùng hai ellipse đặc không chuyển sắc, thiếu độ mềm của ánh sáng khuếch tán.",
+   "Đầu kỵ sĩ được vẽ hai lần (đầu của rig và khuôn mặt chồng lên), tạo viền và đường chồng nhỏ quanh mũ; cần che phần đầu gốc.",
+   "Tư thế chết (die/dead) đưa cẳng chân và đầu lệch vào vùng yên ngựa; cần thêm điều chỉnh vị trí khuôn mặt theo góc xoay."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26372,
+   51970
+  ],
+  "cost_usd": 0.0292,
+  "file": "engine/assets/characters/NV115.py"
+ },
+ "NV118": {
+  "kind": "characters",
+  "ten": "Tích Lệ Cơ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Ở cỡ nhỏ (hàng dưới), mắt chỉ còn chấm đen, mày gần như biến mất nên khó đọc nét mặt.",
+   "Mày 'angry' và 'sad' có hướng nâng ngược: mày giận phải hạ đầu trong xuống, mày buồn phải nâng đầu trong lên.",
+   "Khẩu hình tiếng Việt (O, U, I, F) quá nhỏ ở cỡ bust và cỡ nhỏ, miệng X ở 'neutral' đọc như đường cong mơ hồ.",
+   "Biểu cảm 'smile' và 'neutral' chênh nhau ít, khán giả khó phân biệt khi thu nhỏ.",
+   "Khối tối bên phải của áo và mặt còn nhạt, chưa tạo đủ đổ khối so với nguồn sáng trên-trái (mục tiêu 9).",
+   "Tư thế 'attack' và 'die' ở khung cuối có lưng/chân lệch khớp, đùi trước và thân không liền mạch khi xoay.",
+   "Thân trên trong bust là một khối gần như hình hộp, vai và cổ áo chưa đủ phân khối."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31779,
+   57705
+  ],
+  "cost_usd": 0.0327,
+  "file": "engine/assets/characters/NV118.py"
+ },
+ "NV119": {
+  "kind": "characters",
+  "ten": "Trương Văn Hổ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình ở chế độ full quá nhỏ (u = 0.095*r ≈ 1 px), không đọc được X/A/E/I/O/U/F ở cỡ nhỏ.",
+   "Ria mép vẽ như một khối đen cứng, không tách thành nét mảnh có độ cong theo khóe miệng.",
+   "Râu cằm là tam giác rời, dễ bị đọc thành vật lơ lửng thay vì mọc từ cằm.",
+   "Bust: khối thân ellipse quá lớn và đè lên cổ, vai và bụng không liền mạch.",
+   "Chế độ full: cánh tay sau khi vung kiếm cắt ngang thân, thiếu thứ tự lớp (depth) rõ ràng.",
+   "Động tác attack thiếu nhịp dứt khoát ở pha chạm (impact), thân chuyển động chưa đủ lực.",
+   "Chuôi kiếm chỉ là một vạch, thiếu cầm tay và đốc kiếm đọc được ở cỡ nhỏ.",
+   "Thân chết (die/dead): chân và thân không liên kết tự nhiên khi xoay."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33567,
+   61881
+  ],
+  "cost_usd": 0.0349,
+  "file": "engine/assets/characters/NV119.py"
+ },
+ "NV116": {
+  "kind": "characters",
+  "ten": "Lý Quán",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Cờ có chữ Latin 'NO GUNPH' và số '1', '2' trên trang phục/cờ, vi phạm quy tắc không chữ Latin; module hiện tại đã lọc chữ nhưng ảnh render không khớp code này, cần kiểm tra nguồn render.",
+   "Mặt cận cảnh và mặt nhỏ: lông mày quá mảnh, mắt chưa đủ tương phản, khó đọc biểu cảm ở cỡ nhỏ (đặc biệt 'angry' và 'sad' gần giống nhau).",
+   "Khẩu hình quá nhỏ và lệch so với râu; ở cỡ nhỏ các nguyên âm A/O/U gần như cùng một hình.",
+   "Ngựa: đầu và cổ hơi giống khối hộp, không rõ mõm và tai; chân ngựa kéo dài, thiếu đổ bóng khối trên bụng.",
+   "Người cưỡi: tư thế ngồi chưa có cảm giác trọng lượng (mông và đùi không ép xuống yên), cánh tay cầm cung hơi cứng, chuyển động 'attack' thiếu nhịp kéo-thả rõ.",
+   "Bóng đổ: bóng dưới chân ngựa chưa thống nhất hướng với nguồn sáng trên-trái; mảng tối mặt phải của đầu chưa đủ khác biệt.",
+   "Thời gian vẽ 22 ms đạt giới hạn, không vấn đề về hiệu năng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   35315,
+   69029
+  ],
+  "cost_usd": 0.0387,
+  "file": "engine/assets/characters/NV116.py"
  }
 }
