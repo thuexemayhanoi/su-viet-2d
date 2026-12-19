@@ -3151,5 +3151,139 @@
   ],
   "cost_usd": 0.0339,
   "file": "engine/assets/props/CV20.py"
+ },
+ "NV002": {
+  "kind": "characters",
+  "ten": "Cao Lỗ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Râu che mất vùng miệng trong cận cảnh: khẩu hình tối trên nền râu tối nên khó đọc ở cỡ nhỏ.",
+   "Mũi quá mờ ở cận cảnh, gần như không đọc được, làm khuôn mặt thiếu điểm nhận dạng.",
+   "Lông chim trên đầu là các nét trắng thẳng như que, không khớp với phong cách cắt giấy.",
+   "Toàn thân: dáng ngồi/ngả khi bắn nỏ còn cứng, cánh tay trước và nỏ chưa tạo cảm giác lực tác động.",
+   "Bóng dưới chân và bóng cận cảnh chưa có bóng đổ lên ngực rõ ràng, ánh sáng chưa đạt mức 9.",
+   "Mảng tối đổ khối trên mặt chưa tách rõ vùng tai và má, cảm giác khối đầu còn phẳng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33141,
+   53053
+  ],
+  "cost_usd": 0.0305,
+  "file": "engine/assets/characters/NV002.py"
+ },
+ "NV006": {
+  "kind": "characters",
+  "ten": "Rùa vàng Kim Quy",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình (A, O, E, I) bị vẽ thành khối tối lớn treo dưới mõm, nhìn như túi hoặc cục bẩn, không đọc được là miệng.",
+   "Chữ X (m, b, p) là vạch đen dày nằm ngang dưới mõm, giống ria mép hay điếu xì gà, không thể hiện được ngậm môi.",
+   "Khẩu hình U và F không nhận ra được ở cỡ nhỏ; vị trí miệng chưa bám vào mép mõm.",
+   "Biểu cảm sad, angry và determined gần giống nhau ở cỡ nhỏ; đôi mắt quá tròn và giống nhau giữa các cảm xúc.",
+   "Cảnh walk: thân và đầu gần như đứng yên, cổ không đong đưa, chân cứng; trông như trượt chứ không bước.",
+   "Cảnh dead: đầu bị bẻ cứng ra sau, không có động tác rũ đầu tự nhiên.",
+   "Thời gian vẽ 89 ms vượt giới hạn 50 ms do vẽ từng ô lục giác kèm stroke riêng lẻ (~63 ô x 2 lệnh vẽ mỗi khung).",
+   "Mai rùa ở chế độ bust tách khỏi cổ; đường nối cổ-đầu chưa liền mạch với thân."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28371,
+   50772
+  ],
+  "cost_usd": 0.0288,
+  "file": "engine/assets/characters/NV006.py"
+ },
+ "NV004": {
+  "kind": "characters",
+  "ten": "Trọng Thủy",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Miệng mở (angry, shout, fear) được tô đỏ sẫm đặc, nhìn như vết máu, vi phạm yêu cầu không máu me.",
+   "Ống tay áo trong bản cận cảnh tách khỏi vai, trông như đôi cánh rủ, không liền với thân áo; hình thể áo Hán thiếu độ rủ tự nhiên.",
+   "Ở cảnh toàn thân, mắt, mày và khẩu hình chỉ rộng vài pixel nên khó đọc biểu cảm và viseme ở cỡ nhỏ.",
+   "Ánh sáng từ trên trái chưa thể hiện rõ: không có vệt sáng trên trán và má trái, bóng dưới cằm/cổ chưa có, nên khối đầu còn phẳng.",
+   "Biểu cảm 'shout' và 'fear' cho miệng là một khối đỏ không có răng hay lưỡi, đọc kém; 'F' có răng nhưng quá nhỏ.",
+   "Bóng đổ của bản cận cảnh chỉ là gradient ngang, thiếu bóng cắt từ đầu xuống cổ và ngực."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23524,
+   50689
+  ],
+  "cost_usd": 0.0283,
+  "file": "engine/assets/characters/NV004.py"
+ },
+ "NV003": {
+  "kind": "characters",
+  "ten": "Mỵ Châu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Walk và run gần như giống hệt nhau: chân bị váy che hoàn toàn nên không đọc được bước đi.",
+   "Tóc mái phủ chéo cả nửa mặt, che mắt và má phải, làm khuôn mặt kém rõ.",
+   "Khẩu hình nhỏ (đặc biệt A, O, U, I) ở cỡ thu nhỏ khó phân biệt nhau.",
+   "Cánh tay như khối trắng phồng, thiếu khớp và cửa tay nhỏ khó đọc.",
+   "Cổ là một khối chữ nhật cứng, thiếu đường nối tự nhiên với vai.",
+   "Bóng đổ ánh sáng trái chưa rõ: mảng tối trên váy và đầu chưa tách khỏi nền.",
+   "Ở các khung die/dead, tay và đầu không có cảm giác đổ người nặng nề."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28156,
+   50907
+  ],
+  "cost_usd": 0.0289,
+  "file": "engine/assets/characters/NV003.py"
+ },
+ "NV007": {
+  "kind": "characters",
+  "ten": "Lạc tướng Cổ Loa",
+  "ok": false,
+  "scores": {},
+  "issues": [],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32730,
+   58042
+  ],
+  "cost_usd": 0.0329,
+  "file": "engine/assets/characters/NV007.py"
  }
 }
