@@ -1,0 +1,85 @@
+name: Dựng tài sản bằng Claude
+
+on:
+  workflow_dispatch:
+    inputs:
+      type:
+        description: "Loại món"
+        type: choice
+        options: [characters, props, animals, settings, all]
+        default: characters
+      rank:
+        description: "Hạng nhân vật (A, B, C hoặc A,B). Để trống = tất cả"
+        required: false
+        default: "A"
+      ids:
+        description: "Chỉ làm các ID này (vd NV093,NV149). Để trống = theo loại"
+        required: false
+        default: ""
+      limit:
+        description: "Số món tối đa lần này (0 = không giới hạn)"
+        required: false
+        default: "3"
+      rounds:
+        description: "Số vòng chấm và sửa mỗi món"
+        required: false
+        default: "2"
+      workers:
+        description: "Số món làm song song"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-assets
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cài thư viện
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcairo2-dev pkg-config ffmpeg fonts-dejavu fonts-noto-cjk
+          pip install -q -r requirements.txt anthropic
+      - name: Dựng bằng Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          ARGS="--type ${{ inputs.type }} --rounds ${{ inputs.rounds }} --workers ${{ inputs.workers }} --limit ${{ inputs.limit }}"
+          if [ -n "${{ inputs.rank }}" ] && [ "${{ inputs.type }}" = "characters" ]; then ARGS="$ARGS --rank ${{ inputs.rank }}"; fi
+          if [ -n "${{ inputs.ids }}" ]; then ARGS="$ARGS --ids ${{ inputs.ids }}"; fi
+          python tools/claude_build_assets.py $ARGS | tee build.log
+      - name: Ảnh xem trước gọn để xem trên điện thoại
+        if: always()
+        run: |
+          mkdir -p previews
+          for f in out/previews/*.png; do [ -e "$f" ] || continue; ffmpeg -loglevel error -y -i "$f" -vf scale=900:-1 -q:v 5 "previews/$(basename "$f" .png).jpg"; done
+          python - <<'PY'
+          import json, os
+          p = "bible/assets_progress.json"
+          prog = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+          lines = ["# Tiến độ dựng tài sản", "", f"Đạt: {sum(1 for v in prog.values() if v.get('ok'))}/{len(prog)}", "",
+                   "| ID | Tên | Đạt | Điểm | Ảnh |", "|---|---|---|---|---|"]
+          for k, v in sorted(prog.items()):
+              sc = ", ".join(f"{a} {b}" for a, b in v.get("scores", {}).items())
+              lines.append(f"| {k} | {v.get('ten','')} | {'✅' if v.get('ok') else '❌'} | {sc} | [xem]({k}.jpg) |")
+          open("previews/README.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          PY
+      - name: Đẩy kết quả lên repo
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add engine/assets bible/assets_progress.json previews || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Tài sản dựng bằng Claude (${{ inputs.type }})"
+          git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
