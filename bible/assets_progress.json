@@ -1960,5 +1960,129 @@
   ],
   "cost_usd": 0.0304,
   "file": "engine/assets/props/V04.py"
+ },
+ "V10": {
+  "kind": "props",
+  "ten": "Hỏa tiễn",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Viền sáng mép trên (rim) quá mờ, gần như không đọc được ở cỡ nhỏ",
+   "Ống hỏa dược giấy dó phẳng, thiếu dải sáng/tối theo thân trụ nên không có cảm giác khối",
+   "Lông đuôi thiếu cấu trúc: cần tách hai lá lông và vạch nan lông rõ hơn",
+   "Mắt tre và điểm nhấn thân tre quá nhạt để đọc ở cỡ nhỏ",
+   "Bóng đất là ellipse nhạt, thiếu bóng tiếp xúc đậm dưới trọng tâm để neo vật xuống đất",
+   "Mũi sắt thiếu sống mũi nổi, nên mặt phẳng hai tông chưa đủ khối"
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24656,
+   42845
+  ],
+  "cost_usd": 0.0245,
+  "file": "engine/assets/props/V10.py"
+ },
+ "V09": {
+  "kind": "props",
+  "ten": "Tên độc",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Docstring hứa 'lớp viền mờ' cho bóng đổ nhưng code chỉ có một lớp bóng cứng, mép răng cưa; đây là lời hứa chưa được thực hiện.",
+   "Bóng đổ có alpha cố định (0.26) cho cả lượt thường lẫn lượt cháy; khi đang cháy, ánh lửa đáng lẽ làm bóng nhạt và mềm hơn.",
+   "META length_m = 0.8 m không khớp hình học: trục từ đuôi (-14) đến mũi (44) dài 58 đơn vị, tức khoảng 1,04 m theo thang 100 = 1,8 m.",
+   "Lông đuôi chỉ là hai cánh nhỏ 14 đơn vị, đọc như hai mảnh hồng ở cỡ nhỏ; không có trục lông, không có nòng (nock), không đọc được là lông vũ.",
+   "Cánh lông trên và dưới cùng một màu sáng; đèn trên-trái nên cánh dưới phải tối hơn, thiếu khối.",
+   "Mục tiêu nội thất/đạo cụ yêu cầu chi tiết đọc được: bình độc và dải quấn đủ, nhưng phần gãy (state broken) chồng khớp thủ công, khó kiểm chứng và dễ hở khe.",
+   "Bóng đổ chỉ lệch cố định (4, 6.5) không đổi theo tư thế bay, nên tên đang bay và tên đang ngắm có cùng độ lệch bóng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22336,
+   42405
+  ],
+  "cost_usd": 0.0241,
+  "file": "engine/assets/props/V09.py"
+ },
+ "V08": {
+  "kind": "props",
+  "ten": "Cung phức hợp Mông Cổ",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bóng của thân mũi tên (shaft) không hiện: _line() trả về ngay khi col=None nên chỉ còn bóng đầu lông và mũi, bóng đổ không liền mạch.",
+   "Bóng tiếp xúc dưới tay cầm là một đĩa ellipse đều, nhìn như vật lơ lửng, chưa khớp với mặt đất và chưa thể hiện độ tối gần tay cầm.",
+   "Dải sáng và dải tối trên nhánh cung quá mờ ở cỡ hiển thị, nên khối gỗ và sừng gần như phẳng; thiếu đường phân sáng/tối (terminator) rõ.",
+   "Tay cầm gân chỉ có vạch quấn đều nhau, thiếu bóng đổ từ nguồn sáng trên-trái lên bề mặt bọc.",
+   "Khung hình bottom-left và bottom-right bị cắt ở mép dưới canvas (900 px), đầu nhánh dưới bị mất; cần kiểm tra lại vị trí gốc khi render sheet.",
+   "Đầu sừng và nắp vàng có độ tương phản thấp với nền be, đọc chưa rõ ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22042,
+   44838
+  ],
+  "cost_usd": 0.0252,
+  "file": "engine/assets/props/V08.py"
+ },
+ "V07": {
+  "kind": "props",
+  "ten": "Cung tre",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Bóng của tay cầm được vẽ với alpha 1.0 (đen đặc) trong khi bóng của thân cung, dây và mũi tên dùng SHADOW_A = 0.32. Kết quả là một khối đen lệch hẳn bên phải tay cầm, phá vỡ quy ước ánh sáng nhất quán.",
+   "Tay cầm chỉ là một khối đệm và tua đỏ mảnh; thiếu chi tiết đặc trưng của cung tre (vạch quấn dây chéo quá nhỏ ở cỡ nhỏ, không có gờ đặt mũi tên).",
+   "Không có gờ đặt tên (arrow rest) nên mũi tên dường như treo lơ lửng khi giương, làm giảm độ tin cậy của đạo cụ.",
+   "Lông mũi tên quá nhỏ, khó đọc ở cỡ render thử; đầu sắt chưa có viền tách khỏi thân gỗ đủ rõ.",
+   "Thời gian vẽ 11 ms đạt giới hạn, không phải vấn đề."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25650,
+   48335
+  ],
+  "cost_usd": 0.0274,
+  "file": "engine/assets/props/V07.py"
+ },
+ "V06": {
+  "kind": "props",
+  "ten": "Nỏ thần tý",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thiếu bộ phận đặc trưng của nỏ thần tý: hộp tên xếp nhiều mũi (magazine). Hiện chỉ có một mũi tên nằm trên thân, nên đạo cụ đọc như nỏ thường.",
+   "Cung một lớp, chưa thấy cấu trúc đa cung của nỏ thần tý; chấp nhận được ở mức đạo cụ cầm tay nhưng làm giảm độ đúng lịch sử.",
+   "Dây nỏ khi kéo căng tạo góc nhọn ở nòng, nhưng điểm nối dây với mũi tên chưa khớp với vị trí cò và ngàm, nên đọc chưa rõ cơ chế bắn.",
+   "Bóng đổ của thân gỗ và cung khá phẳng: thiếu chuyển tối ở mép dưới-phải thân nỏ để tạo khối; ánh sáng trên-trái mới chỉ là một dải mảnh.",
+   "Trạng thái burning có vầng sáng và ngọn lửa, nhưng vầng sáng chưa ảnh hưởng đến mảng tối của thân nỏ, nên ánh sáng lửa đứng riêng so với nguồn sáng chính."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25405,
+   51331
+  ],
+  "cost_usd": 0.0288,
+  "file": "engine/assets/props/V06.py"
  }
 }
