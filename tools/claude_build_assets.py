@@ -51,11 +51,11 @@ def cost_of(model, use):
 
 # bảng mục tiêu của người dùng (điểm /10), áp dụng theo loại món
 TARGETS = {
-    "characters": {"Khuôn mặt nhân vật": 8, "Hình thể, trang phục": 8, "Biểu cảm, diễn xuất": 8,
-                   "Chuyển động cơ thể": 7, "Khẩu hình tiếng Việt": 7, "Ánh sáng, bóng đổ": 9},
-    "props":      {"Nội thất, đạo cụ": 8, "Ánh sáng, bóng đổ": 9},
-    "animals":    {"Hình thể, trang phục": 8, "Chuyển động cơ thể": 7, "Ánh sáng, bóng đổ": 9},
-    "settings":   {"Kiến trúc phim trường": 8, "Cây cối, thiên nhiên": 8, "Nội thất, đạo cụ": 8, "Ánh sáng, bóng đổ": 9},
+    "characters": {"Khuôn mặt nhân vật": 7, "Hình thể, trang phục": 7, "Biểu cảm, diễn xuất": 7,
+                   "Chuyển động cơ thể": 7, "Khẩu hình tiếng Việt": 7, "Ánh sáng, bóng đổ": 7},
+    "props":      {"Nội thất, đạo cụ": 7, "Ánh sáng, bóng đổ": 7},
+    "animals":    {"Hình thể, trang phục": 7, "Chuyển động cơ thể": 7, "Ánh sáng, bóng đổ": 7},
+    "settings":   {"Kiến trúc phim trường": 7, "Cây cối, thiên nhiên": 7, "Nội thất, đạo cụ": 7, "Ánh sáng, bóng đổ": 7},
 }
 
 CONTRACTS = {
