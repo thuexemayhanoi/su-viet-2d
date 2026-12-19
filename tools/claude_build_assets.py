@@ -280,9 +280,12 @@ def parse_scores(text):
         return {}
 
 
-def passed(kind, scores):
+LOW_MIN = 6   # món khó: chấm hết các vòng vẫn dưới mục tiêu thì nhận nếu mọi tiêu chí >= 6 (người dùng đồng ý)
+
+
+def passed(kind, scores, low=False):
     sc = scores.get("scores", {})
-    return bool(sc) and all(float(sc.get(k, 0)) >= v for k, v in TARGETS[kind].items())
+    return bool(sc) and all(float(sc.get(k, 0)) >= (LOW_MIN if low else v) for k, v in TARGETS[kind].items())
 
 
 def save_progress(iid, rec):
@@ -355,8 +358,6 @@ def run_item(cl, system, kind, iid, row, kit, args):
             if not err:
                 sc = parse_scores(text)
                 note(code, sc)
-                if not improving:
-                    scores.clear(); scores.update(sc)
                 if passed(kind, sc):
                     ok = True
                     break
@@ -366,8 +367,8 @@ def run_item(cl, system, kind, iid, row, kit, args):
             code = new
     except BudgetExceeded as e:
         issues.append(f"dừng giữa chừng: {e}")
-    if improving and best[0]:
-        good = best[0]                    # giữ bản có tổng điểm cao nhất, không nhất thiết bản cuối
+    if best[0]:
+        good = best[0]                    # giữ bản đã chấm có tổng điểm cao nhất (điểm ghi vào tiến độ khớp với file)
     # chỉ giữ code chạy được: bản lỗi không được để lại trong engine/assets
     if good:
         with open(path, "w", encoding="utf-8") as f:
@@ -381,7 +382,10 @@ def run_item(cl, system, kind, iid, row, kit, args):
         if os.path.exists(path):
             os.remove(path)
         issues.append("không có bản code chạy được")
-    rec = {"kind": kind, "ten": row.get("ten"), "ok": ok, "scores": scores.get("scores", {}),
+    low = False
+    if good and not ok and passed(kind, scores, low=True):
+        ok = low = True                   # đạt theo ngưỡng hạ cho món khó
+    rec = {"kind": kind, "ten": row.get("ten"), "ok": ok, "nguong": (LOW_MIN if low else 7) if ok else None, "scores": scores.get("scores", {}),
            "issues": scores.get("issues", []) + issues, "model": model, "effort": effort, "tokens": tokens,
            "cost_usd": round(cost[0], 4), "file": os.path.relpath(path, ROOT) if good else None}
     save_progress(iid, rec)
