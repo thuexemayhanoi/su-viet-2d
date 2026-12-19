@@ -4760,5 +4760,149 @@
   ],
   "cost_usd": 0.0322,
   "file": "engine/assets/characters/NV076.py"
+ },
+ "NV078": {
+  "kind": "characters",
+  "ten": "Thân Cảnh Phúc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Dải vàng viền thắt lưng, cổ áo, họa tiết và khăn dùng GOLD cố định #FFD600, không lấy từ kit['mau_vien'] như quy ước màu kit.",
+   "Biểu cảm chưa đủ tách biệt ở cỡ nhỏ: khóe miệng không bẻ theo cảm xúc (vui, buồn, giận, quát), nên smile, sad, angry và neutral trông gần nhau.",
+   "Khẩu hình chỉ có hình dạng môi cơ bản; các âm cần khác biệt (a, e, i, o, u, ph) còn thiếu hàm và góc miệng, nên đọc khó ở cỡ nhỏ.",
+   "Thân bust bị dẹt, vai và tay áo tạo thành khối đen dày, hình thể thiếu rõ vai và cổ.",
+   "Dải sáng trên thân bust mờ, nguồn sáng chưa đủ rõ trên khối áo lớn.",
+   "Chân và tay toàn thân còn mảnh so với thân, cần thêm độ dày ở cẳng và bàn tay."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   21150,
+   32575
+  ],
+  "cost_usd": 0.0189,
+  "file": "engine/assets/characters/NV078.py"
+ },
+ "NV077": {
+  "kind": "characters",
+  "ten": "Hoàng tử Chiêu Văn",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 3
+  },
+  "issues": [
+   "Bóng đổ của cận cảnh là đĩa tròn đen đặc bán kính 84, không trong suốt, nuốt cả nền và trang phục; trái với yêu cầu bóng đổ mềm lệch về phải-dưới.",
+   "Mặt cận cảnh và mặt người cưỡi còn nhỏ, lông mày và mắt dễ bị lẫn; cần rõ hơn để đọc ở cỡ nhỏ.",
+   "Khẩu hình 'smile' và 'shout' dùng cùng hốc miệng đen, khó phân biệt; viseme 'O' và 'A' gần giống nhau khi thu nhỏ.",
+   "Mặt bên phải có lệnh fill rỗng (_fill với alpha 0) trên cung tròn, không cần thiết và dễ gây lỗi đường vẽ; cần gỡ bỏ.",
+   "Người ngã ngựa và xác (die/dead) thiếu bóng đổ rõ theo hướng nguồn sáng; bóng dưới chân quá nhạt ở một số khung."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26825,
+   55394
+  ],
+  "cost_usd": 0.031,
+  "file": "engine/assets/characters/NV077.py"
+ },
+ "NV081": {
+  "kind": "characters",
+  "ten": "Trương Thủ Tiết",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Ở cảnh ngã ngựa/chết, đầu phụ (overlay) lệch khỏi thân, nhìn như đầu rời; cần đặt đầu theo đúng vị trí cổ của draw_human và che đầu gốc.",
+   "Mắt quá nhỏ ở cỡ toàn thân và cỡ bust, khó đọc biểu cảm; cần mắt to hơn, có lòng trắng rõ và mí trên.",
+   "Râu xám phẳng như mặt nạ, thiếu tách lớp và đường bóng; ria và râu cằm cần đường viền sáng/tối rõ hơn.",
+   "Khẩu hình chữ A, E, I, O, U khá nhỏ ở cỡ thu nhỏ; chữ F và X chưa đủ khác nhau khi nhìn từ xa.",
+   "Chuyển động: đầu người cưỡi ngựa không tách khỏi thân khi ngựa chạy (chỉ dịch theo bob), thiếu độ lắc đầu theo nhịp.",
+   "Ánh sáng đã có mặt tối phải và bóng dẹt, nhưng chưa có điểm sáng (rim/specular) trên mũ và vai giáp để khối tách khỏi nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26474,
+   55704
+  ],
+  "cost_usd": 0.0311,
+  "file": "engine/assets/characters/NV081.py"
+ },
+ "NV079": {
+  "kind": "characters",
+  "ten": "Lưu Kỷ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Râu quai nón che vùng miệng nên khẩu hình tối, môi (LIP) gần màu râu nên khó đọc ở cỡ nhỏ.",
+   "Mắt và lông mày quá nhỏ so với đầu ở cận cảnh; biểu cảm giận, buồn, sợ gần như giống nhau trên hàng bust.",
+   "Bóng đổ dưới chân nằm giữa, không lệch về phía phải theo nguồn sáng trên-trái.",
+   "Tay chân toàn thân mảnh, thiếu khối; tư thế đi và chạy cứng, thiếu nhún vai và xoay hông.",
+   "Mặt bust nhỏ (scale 28), chi tiết mũi và miệng gần như mất.",
+   "Giáo ở tư thế đứng chỉ là một đường thẳng, thiếu bóng đổ tách lớp với thân."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28817,
+   59503
+  ],
+  "cost_usd": 0.0333,
+  "file": "engine/assets/characters/NV079.py"
+ },
+ "NV080": {
+  "kind": "characters",
+  "ten": "Tô Giám",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ánh sáng: phần tối chia bằng đường thẳng đứng, không theo hướng nguồn sáng trên-trái nên khối không đổ bóng tự nhiên; tham số rim là mã chết.",
+   "Mắt quá nhỏ và đen đặc, thiếu mí và lòng trắng rõ ở cỡ nhỏ, khuôn mặt khó nhận ra.",
+   "Nếp mũi và rãnh mũi là các nét đơn, thiếu khối mặt; mặt gần như giống nhau giữa các nhân vật.",
+   "Khẩu hình E và I gần giống nhau; O và U khó phân biệt ở cỡ bust nhỏ; E cần khóe miệng rộng hơn.",
+   "Chuyển động tấn công: pha bổ xuống quá đột ngột, thân chưa có độ đà; khung chết xoay quanh gốc nên đầu lệch khỏi thân.",
+   "Thân người và áo choàng còn đơn giản: thiếu nếp gấp và phân tầng màu, bóng đổ dưới chân chưa khớp với tư thế."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   36365,
+   62026
+  ],
+  "cost_usd": 0.0353,
+  "file": "engine/assets/characters/NV080.py"
  }
 }
