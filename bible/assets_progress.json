@@ -1491,5 +1491,136 @@
   ],
   "cost_usd": 0.9364,
   "file": "engine/assets/characters/NV155.py"
+ },
+ "CV05": {
+  "kind": "animals",
+  "ten": "Ngựa Việt",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 5,
+   "Chuyển động cơ thể": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thân ngựa chỉ là một ellipse phẳng, thiếu ngực, vai và mông nên không đọc được là ngựa; cổ và đầu như hai khối dán rời.",
+   "Đầu ngựa thô: thiếu tai rõ, thiếu gò má, lỗ mũi và mắt chưa có lông mày, nhìn như hình tam giác ghép.",
+   "Người cưỡi là khối chữ nhật đỏ, không có chân đúng tư thế, mặt chỉ là một chấm; không có lông mày, miệng, mũ đọc được ở cỡ nhỏ, nên không đạt chuẩn nhân vật của series.",
+   "Chân ngựa khi nhấc bị gập ngược: cẳng chân chĩa thẳng ra sau thành đường ngang, trông như gãy khớp.",
+   "Chân ngựa mảnh và khớp rời: đùi và cẳng nối nhau bằng hình tròn lộ viền, thiếu khối cơ đùi.",
+   "Bóng đổ dưới chân đặt tâm ở x≈4, không lệch về phía đối diện nguồn sáng trên-trái nên ánh sáng chưa nhất quán.",
+   "Chuyển động walk và run chỉ là dao động góc đều; không có nhịp nhún và dồn trọng lượng rõ ràng khi chân trước nhấc.",
+   "Đuôi là một cung đen dày, thiếu chuyển động tự nhiên và không đổ bóng lên thân.",
+   "Vùng tối của thân và bụng khá tốt, có highlight trên lưng; đây là điểm mạnh cần giữ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23567,
+   45504
+  ],
+  "cost_usd": 0.0287,
+  "file": "engine/assets/animals/CV05.py"
+ },
+ "CV01": {
+  "kind": "animals",
+  "ten": "Voi chiến bọc giáp",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 7,
+   "Chuyển động cơ thể": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Chuyển động: chân được tính như con lắc có độ dài cố định, nên bàn chân nhấc khỏi mặt đất ở mọi khung hình trừ lúc góc bằng 0. Voi trông như lơ lửng, trượt chân thay vì bước.",
+   "Chuyển động: chân không có khớp gối, cả cột chân xoay như một thanh cứng, làm dáng đi cứng và thiếu trọng lượng.",
+   "Hình thể: người cưỡi trên lưng và quản tượng quá nhỏ, khuôn mặt và mũ gần như không đọc được ở cỡ khung hình.",
+   "Hình thể: bàn chân là ellipse tối đơn giản, thiếu móng và đệm chân rõ ràng nên khối chân chưa thuyết phục.",
+   "Chuyển động: đầu, tai và vòi lặp lại gần như giống nhau giữa các khung walk; thân gần như đứng yên ngoài nhịp bob nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27593,
+   51665
+  ],
+  "cost_usd": 0.0322,
+  "file": "engine/assets/animals/CV01.py"
+ },
+ "CV02": {
+  "kind": "animals",
+  "ten": "Voi tướng (có lọng)",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 7,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Người cưỡi quá nhỏ so với voi (khoảng 40 px so với thân khoảng 180 px), nên không đọc được biểu cảm hay trang phục.",
+   "Ánh sáng không nhất quán: lọng sáng bên trái nhưng thân voi chỉ có vài dải tối, không có gradient một nguồn sáng rõ.",
+   "Bóng đổ dưới đất nằm đúng tâm, không lệch theo hướng nguồn sáng nên thiếu chiều sâu khối.",
+   "Chuyển động đi bộ yếu: chân biên độ nhỏ, thân gần như cứng, bành và người cưỡi không nhún theo nhịp bước.",
+   "Khung tấn công: vòi chỉ nhấc nhẹ, không đọc được động tác rống, đầu ngẩng chưa rõ.",
+   "Ngà và vòi có đường nét tốt nhưng đuôi đung đưa quá nhỏ, chưa tạo cảm giác trọng lượng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27207,
+   52108
+  ],
+  "cost_usd": 0.0323,
+  "file": "engine/assets/animals/CV02.py"
+ },
+ "CV03": {
+  "kind": "animals",
+  "ten": "Voi trắng Bà Triệu",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 6,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Người cưỡi (mahout) gần như không hiện: đầu và thân nằm dưới tán mái nên bị che, nhân vật trên voi không đọc được.",
+   "Tán mái che quá sát đầu người cưỡi, bành và tán chưa có cột đỡ, nhìn như hai khối dán chồng lên nhau.",
+   "Chuyển động tấn công chủ yếu là nghiêng đầu; thân và người cưỡi không phản ứng theo nhịp chạy, dáng hơi cứng.",
+   "Khối vòi và ngà đổ bóng tốt nhưng vùng tai và đầu còn phẳng, thiếu vệt sáng để đọc khối ở cỡ nhỏ.",
+   "Chưa có nhân vật Bà Triệu rõ ràng (kiểu tóc, mũ, kiếm); người cưỡi mặc định là lính chung chung."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27308,
+   53106
+  ],
+  "cost_usd": 0.0329,
+  "file": "engine/assets/animals/CV03.py"
+ },
+ "CV04": {
+  "kind": "animals",
+  "ten": "Voi thồ",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 7,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mặc định không có nài voi (rider=None) nên thiếu người cưỡi và phần trang phục của nài, trong khi mô tả yêu cầu có nài ngồi cổ.",
+   "Chân voi: khớp gối hiện thành các vòng tròn nổi và bàn chân dạng ellipse rời, đọc như ống ghép chứ không như chân voi có khối.",
+   "Ánh sáng: vùng sáng trên thân quá nhạt, không có viền sáng (rim light) và bóng hàng hóa không đổ xuống lưng voi, nên khối chưa đủ 'đổ bóng rõ'.",
+   "Bó giáo/súng trên đỉnh hòm lơ lửng, không có dây buộc nối vào hòm, mất tính vật lý.",
+   "Chuyển động: thân không có nhịp nhún/nghiêng theo bước, đầu không gật theo chân, tai không đập theo nhịp đi, nên walk và run trông cứng.",
+   "Trạng thái die/dead: chân và hàng hóa chưa có phản ứng rõ, bóng đất chưa co lại theo độ đổ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24573,
+   53328
+  ],
+  "cost_usd": 0.0327,
+  "file": "engine/assets/animals/CV04.py"
  }
 }
