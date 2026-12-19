@@ -4904,5 +4904,155 @@
   ],
   "cost_usd": 0.0353,
   "file": "engine/assets/characters/NV080.py"
+ },
+ "NV094": {
+  "kind": "characters",
+  "ten": "Trần Nhật Duật",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Ở cỡ toàn thân, mắt, lông mày và miệng quá nhỏ nên khuôn mặt gần như thành một khối tối, không nhận ra được nhân vật.",
+   "Râu và ria mép đè lên vùng miệng, khẩu hình thành một vệt đen khó đọc, không phân biệt được các viseme.",
+   "Trang phục gần như giống hệt lính thường: dải đai cùng tông đỏ với áo nên không nổi, nhân vật thiếu dấu hiệu riêng (mũ, tua, điểm nhấn).",
+   "Tay áo ở cận cảnh giống ống vải, không có bàn tay, cắt mất phần khuỷu tay tự nhiên.",
+   "Ánh sáng từ trên trái chưa thể hiện được: thân áo chỉ có mảng tối bên phải, thiếu mảng sáng để khối tròn hơn.",
+   "Tư thế tấn công: cánh tay gần và kiếm nối chưa liền mạch ở khuỷu, nhìn như tay rời khỏi thân.",
+   "Mắt phượng ở cỡ đầu nhỏ có lòng trắng quá mờ, biểu cảm giận và sợ chỉ đọc được ở cận cảnh."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26366,
+   42014
+  ],
+  "cost_usd": 0.0243,
+  "file": "engine/assets/characters/NV094.py"
+ },
+ "NV084": {
+  "kind": "characters",
+  "ten": "Dương Tùng Tiên",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Vành mũ che mất lông mày và mí trên của mắt, nên biểu cảm giận/sợ/buồn gần như không đọc được ở cỡ nhỏ.",
+   "Cận cảnh (bust) có cánh tay quá dày, chỉ toàn ống tròn màu giáp; vai và tay rộng khiến các nhân vật chồng lên nhau.",
+   "Tai, mũi và râu quá nhỏ so với đầu nên khuôn mặt khó nhận ra ở cỡ nhỏ.",
+   "Tay áo dùng màu giáp làm hình thể nặng nề, thiếu phân biệt áo và giáp ở khuỷu tay.",
+   "Khẩu hình ở cỡ nhỏ được nhìn thấy nhưng viền môi và răng chưa đủ tương phản để đọc rõ viseme."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29428,
+   53804
+  ],
+  "cost_usd": 0.0305,
+  "file": "engine/assets/characters/NV084.py"
+ },
+ "NV085": {
+  "kind": "characters",
+  "ten": "Vương An Thạch",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt ở cỡ toàn thân quá nhỏ: mắt, lông mày, miệng gần như biến mất, không đạt mục tiêu 8.",
+   "Lông mày quá mảnh, không đọc được giận/sợ/cười ở cỡ nhỏ.",
+   "Mũ cánh chuồn bị đọc thành thanh gậy: cánh quá hẹp, thiếu độ rộng và đường cong đặc trưng.",
+   "Tư thế attack (frame 4) có dải nâu sẫm có viền vàng kéo dài ra ngoài thân: hình học tay/vạt áo bị tràn, cần kẹp góc và độ dài.",
+   "Khẩu hình tiếng Việt (A, E, I, O, U, F, X) quá nhỏ ở cận cảnh, không tách được các viseme.",
+   "Thân áo cận cảnh (bust) hình hộp, vai thẳng, thiếu khối tay áo thụng: hình thể chưa thuyết phục.",
+   "Hiệu ứng ánh sáng đã có nguồn từ trên-trái và bóng tiếp xúc, nhưng bóng đầu lên áo còn nhạt và cần thêm mặt tối rõ hơn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28943,
+   55056
+  ],
+  "cost_usd": 0.031,
+  "file": "engine/assets/characters/NV085.py"
+ },
+ "NV089": {
+  "kind": "characters",
+  "ten": "Lê Phụ Trần",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ngựa: cổ và đầu tách rời, đầu như miếng ghép; tai và mõm không nối với hộp sọ; thân ngựa quá mảnh so với người cưỡi.",
+   "Người cưỡi ngựa: chân không đọc được trên lưng ngựa, đùi và cẳng chân bị che hoặc lệch khỏi yên.",
+   "Tướng ngã (die/dead): khiên và cánh tay trôi rời khỏi thân, không có điểm khớp rõ ràng.",
+   "Khuôn mặt: các khuôn mặt gần như giống nhau (cùng mắt, cùng râu nhỏ); Lê Phụ Trần thiếu đặc trưng nhận diện như râu quai nón rõ, lông mày đậm.",
+   "Râu hầu như biến mất ở cỡ toàn thân; chỉ là một mảng tối nhỏ dưới cằm.",
+   "Khẩu hình: ở cỡ toàn thân, chữ A/O/U gần như chỉ còn chấm đen, không đọc được; môi U và F bị lệch khỏi miệng.",
+   "Biểu cảm ở hàng dưới (cỡ nhỏ) chưa đọc được: mắt quá nhỏ và lông mày trùng với viền mũ.",
+   "Bóng đổ dưới chân đúng hướng nhưng ngựa và người không có bóng phụ trên nền, thiếu chiều sâu khi ngựa chạy.",
+   "Trang phục: mũ đồng hình nón nhọn trông như nón lá, chưa đủ khác biệt với lính khác; vạt áo đỏ quá phẳng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   38415,
+   57553
+  ],
+  "cost_usd": 0.0332,
+  "file": "engine/assets/characters/NV089.py"
+ },
+ "NV086": {
+  "kind": "characters",
+  "ten": "Tống Thần Tông",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 4,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tay áo ở tư thế hô lệnh vẽ thành một nêm vàng lớn, không đọc được cánh tay và bàn tay; cửa tay loe bị chồng lên ống tay.",
+   "Thân người toàn thân giống hình nón, vai hẹp, không có tỉ lệ vai-hông rõ ràng; trang phục thiếu nếp gấp nên khối bị phẳng.",
+   "Mũ cánh chuồn có hai cánh như que gỗ, mảnh và thiếu độ dày, nhìn không ra cánh chuồn.",
+   "Biểu cảm 'fear' dùng mắt tròn trắng trông như ngôi sao, không đọc là sợ; 'smile' chỉ là một nét cong, thiếu má và đuôi mắt.",
+   "Khẩu hình I và E gần như giống nhau ở cỡ nhỏ; X, I bị đọc thành gạch đen; cần tăng độ mở tối thiểu.",
+   "Code có biểu thức chết (`if False else`) trong vòng lặp chân, dễ gây lỗi bảo trì; tư thế 'attack' không đọc được động tác chỉ tay.",
+   "Bóng đổ và nguồn sáng trên-trái đã nhất quán, nhưng mặt tối của vạt áo chưa tách khỏi nền vàng ở mép bust."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29267,
+   58791
+  ],
+  "cost_usd": 0.0329,
+  "file": "engine/assets/characters/NV086.py"
  }
 }
