@@ -4153,5 +4153,154 @@
   ],
   "cost_usd": 0.0351,
   "file": "engine/assets/characters/NV045.py"
+ },
+ "NV055": {
+  "kind": "characters",
+  "ten": "Dương hậu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tóc mái (fringe) đè lên vùng mắt, làm mắt bị che một phần, mất khả năng đọc biểu cảm ở cỡ nhỏ.",
+   "Mắt, lông mày và khóe miệng quá nhỏ so với đầu; ba biểu cảm shout/fear/angry gần giống nhau ở cỡ bust và cỡ nhỏ.",
+   "Tay áo ở tư thế attack hình loa/phễu: ống tay loe quá nhanh từ vai ra cổ tay, cuff quá rộng, trông như vật thể khác chứ không phải cánh tay.",
+   "Bàn tay chỉ là chấm tròn, không đọc được hành động cầm/vươn.",
+   "Cận cảnh: tay khoanh trước ngực là khối xanh đặc, thiếu nếp gấp và tách lớp, khối lượng yếu.",
+   "Bóng đổ phải trên thân mới chỉ là dải tối đơn điệu; chưa có bóng hắt lên cổ và đường viền sáng cạnh trái (rim light) đủ rõ.",
+   "Khẩu hình 'smile' và 'sad' chênh lệch nhỏ; khẩu hình 'shout' thành khối đỏ đặc không đọc được là đang hô."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29416,
+   51193
+  ],
+  "cost_usd": 0.0292,
+  "file": "engine/assets/characters/NV055.py"
+ },
+ "NV057": {
+  "kind": "characters",
+  "ten": "Lão ngư Bạch Đằng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mắt chỉ là chấm đen nhỏ, không có lòng trắng, mí và đồng tử nên khó đọc ở cỡ nhỏ.",
+   "Biểu cảm giận, buồn, sợ gần như giống nhau ở cỡ nhỏ vì lông mày và mắt thay đổi quá ít.",
+   "Búi tóc bạc tách rời như một quả cầu dính ngoài đầu, không nối với tóc dưới nón.",
+   "Thiếu cổ và vai rõ, thân áo là hình thang cứng, tay áo không có khối.",
+   "Chân là hai que mảnh, không đủ khối và chưa có dép.",
+   "Ánh sáng chỉ là lớp tối lệch một chút, chưa có mảng tối đổ khối trên thân áo và chưa có bóng nón đổ lên mặt rõ ràng.",
+   "Khẩu hình ở cỡ nhỏ thành một chấm tối, chữ O, U, A không tách biệt.",
+   "Tư thế tấn công: sào tre đi qua vùng đầu ở một vài khung, và khung 'die' làm nhân vật trông như bị gãy khớp."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29341,
+   51701
+  ],
+  "cost_usd": 0.0294,
+  "file": "engine/assets/characters/NV057.py"
+ },
+ "NV051": {
+  "kind": "characters",
+  "ten": "Lý Tiến",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cánh chuồn mỏng, đọc như hai cái sừng hơn là cánh mũ quan văn; cần bản rộng, phẳng, có viền vàng ở mép.",
+   "Khẩu hình ở cỡ nhỏ (hàng dưới) thành các vệt nâu lẫn vào da; cần kích thước tối thiểu và viền rõ hơn.",
+   "Tay áo chỉ là thanh thẳng cùng màu thân, không có ống tay rộng và cổ tay viền vàng; hình thể thiếu nét quan văn.",
+   "Mặt tối trên thân áo và váy còn yếu, nguồn sáng trên-trái chưa đủ tương phản so với viền nâu.",
+   "Bộ động tác toàn thân còn cứng: chân và tay không có chuyển động nhịp nhàng, tư thế chết chưa đổ người tự nhiên.",
+   "Biểu cảm 'sad' và 'angry' còn gần nhau ở cỡ nhỏ; lông mày và mí mắt chưa đủ khác biệt."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31037,
+   53905
+  ],
+  "cost_usd": 0.0307,
+  "file": "engine/assets/characters/NV051.py"
+ },
+ "NV050": {
+  "kind": "characters",
+  "ten": "Đinh Công Trứ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Nón đồng che gần hết trán và lông mày, nên nhận diện khuôn mặt kém; nón cũng quá to so với đầu ở cỡ bust.",
+   "Mắt chỉ là chấm nhỏ kèm nét đen hai bên, đọc ra như hình '5' hoặc 'ɔ'; thiếu lòng trắng nên biểu cảm khó đọc ở cỡ nhỏ.",
+   "Chưa có râu hay đặc điểm riêng để nhận ra Đinh Công Trứ, mặt gần giống các nhân vật khác.",
+   "Khẩu hình mở (A, O, U) hiện thành khối đen đặc, chưa đọc được hình dạng môi và chưa có răng ở chế độ nhỏ.",
+   "Chân người ngồi trên ngựa vẽ như hai thanh thẳng nhô về phía trước, thiếu cảm giác ôm yên.",
+   "Bóng đổ dưới bust còn mờ, chưa có ánh sáng rim phía đối diện nguồn sáng để tách khối lam giáp."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   35208,
+   60109
+  ],
+  "cost_usd": 0.0342,
+  "file": "engine/assets/characters/NV050.py"
+ },
+ "NV052": {
+  "kind": "characters",
+  "ten": "Trình Bảo",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Râu vẽ chồng lên vùng miệng (tọa độ x 1.4–4.2, y 6–12 sát mép miệng ở mx=6), nên ở cỡ nhỏ khẩu hình bị lẫn với một vệt đen.",
+   "Các biểu cảm 'fear' và 'shout' chênh lệch yếu so với 'neutral'; lông mày và mí mắt chưa đủ đọc ở cỡ nhỏ.",
+   "Ngựa: chân mảnh, khớp và móng chưa rõ, thân hơi phẳng, đầu ngựa nhỏ nên khối ngựa thiếu trọng lượng.",
+   "Người cưỡi: chân trên yên gần như ẩn, nhìn như lơ lửng trên ngựa; chưa có cảm giác kẹp yên.",
+   "Động tác chém (attack) có tay vung nhưng thân và đầu gần như cứng, thiếu chuyển động xoay hông/vai theo nhịp.",
+   "Ánh sáng: có mảng sáng trên-trái và bóng đáy nhưng chưa có đường bóng đổ từ mũ và vai lên mặt; mặt tối đổ khối còn yếu.",
+   "Tóc búi sau mũ hiện thành một chấm đen tách rời, chưa liền với đầu."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   35444,
+   60942
+  ],
+  "cost_usd": 0.0346,
+  "file": "engine/assets/characters/NV052.py"
  }
 }
