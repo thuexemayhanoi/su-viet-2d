@@ -469,5 +469,150 @@
   ],
   "cost_usd": 0.8622,
   "file": "engine/assets/characters/NV037.py"
+ },
+ "NV071": {
+  "kind": "characters",
+  "ten": "Lý Thường Kiệt",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 8,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 8,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Vượt ngân sách thời gian: 80 ms/lần vẽ (giới hạn 50 ms). Nguyên nhân là giáp vảy cá vẽ từng vảy bằng arc kèm clip, ở mọi mảng giáp, mọi khung hình.",
+   "Mặt tối trên giáp đang là một dải chữ nhật cứng (cạnh trái 30%), không chuyển sắc theo khối. Ánh sáng vì vậy chưa đạt mức 9.",
+   "Ở cỡ toàn thân, vảy giáp dày đặc thành nhiễu, làm mất đọc khối thân.",
+   "Khung chết (die): kiếm và áo choàng chồng lên thân, hình bóng hơi rối."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26121,
+   35800
+  ],
+  "cost_usd": 0.8298,
+  "file": "engine/assets/characters/NV071.py"
+ },
+ "NV056": {
+  "kind": "characters",
+  "ten": "Lưu Hoằng Tháo",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "neutral, angry và determined gần như giống nhau ở cỡ nhỏ. Lông mày chỉ lệch rất ít, miệng đều là một nét gạch.",
+   "Biểu cảm sad đọc thành cười nhếch. Miệng cong sai chiều và bị nét ria chồng lên.",
+   "Biểu cảm fear thiếu miệng hé. Mắt trợn chưa đủ, đọc giống ngạc nhiên nhẹ.",
+   "Các khẩu hình A/E/I quá giống nhau. Khẩu hình U nhỏ, không chu môi ra trước. Khẩu hình F đọc thành nhếch mép vì răng trên không cắn môi dưới.",
+   "Khẩu hình O và U chỉ là chấm đen, không có viền môi rõ ở cỡ nhỏ.",
+   "Ánh sáng: mặt chưa có mảng tối rõ phía sau gò má, chưa có bóng mũ đổ đậm lên tai. Toàn thân thiếu viền sáng phía nguồn sáng trên-trái.",
+   "Tư thế chết: bóng đổ dưới thân lệch khỏi thân. Idle quá tĩnh, chưa có nhịp thở ở vai."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26215,
+   37298
+  ],
+  "cost_usd": 0.8601,
+  "file": "engine/assets/characters/NV056.py"
+ },
+ "NV059": {
+  "kind": "characters",
+  "ten": "Lê Hoàn (Lê Đại Hành)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ở khung cận cảnh, đầu quá nhỏ so với khối vai giáp, mặt bị mũ trụ lấn át. Các biểu cảm neutral/determined/angry gần như giống hệt nhau.",
+   "Lông mày và độ mở mắt thay đổi quá ít. Biểu cảm buồn và sợ không đọc được ở cỡ nhỏ.",
+   "Khẩu hình quá nhỏ, môi không tách màu khỏi da. Ở hàng nhỏ, các hình A/E/I/O/U trông như nhau.",
+   "Mũ trụ không đổ bóng lên trán. Mặt và cổ chưa có bóng dưới cằm. Rim light quá mờ so với mục tiêu ánh sáng 9.",
+   "Toàn thân: đầu nhỏ, khó nhận ra mặt. Đòn chém thiếu đà vì thân không xoay và tay trước không phối hợp. Khi chạy, áo choàng chỉ là một mảnh cứng.",
+   "Bóng dưới chân không thu nhỏ khi nhân vật nhún (bob)."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26772,
+   38160
+  ],
+  "cost_usd": 0.8796,
+  "file": "engine/assets/characters/NV059.py"
+ },
+ "NV066": {
+  "kind": "characters",
+  "ten": "Hầu Nhân Bảo",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: ria mép và râu che gần hết miệng, nên các khẩu hình A/E/O/U khó phân biệt ở cỡ nhỏ; miệng quá hẹp.",
+   "Vành mũ không đổ bóng lên trán, mặt và thân thiếu viền sáng và bóng đổ nhất quán theo nguồn sáng trên-phải.",
+   "Tư thế dead nằm chéo, chân chổng lên trời, không áp sát mặt đất; die xoay quanh điểm sai nên trông lơ lửng.",
+   "Mặt nghiêng toàn thân quá nhỏ: mắt và lông mày khó đọc, biểu cảm gần như mất.",
+   "Đòn chém thiếu lấy đà và dư âm; idle cứng; đầu không nảy theo bước.",
+   "Vai giáp cận cảnh phẳng, cổ dài; thân áo thiếu bóng dưới cằm và dưới vai."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   28565,
+   39528
+  ],
+  "cost_usd": 0.9141,
+  "file": "engine/assets/characters/NV066.py"
+ },
+ "NV060": {
+  "kind": "characters",
+  "ten": "Thái hậu Dương Vân Nga",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bust: tay chỉ bị xoắn thành vòng lặp vì đa giác ống tay có hai đỉnh bị lệch (+2, +6) làm các cạnh cắt nhau. Cổ tay áo đọc như sợi dây thừng.",
+   "Bust: cổ là một hình chữ nhật lộ ra sau tóc. Mảng bóng cằm là một khối phẳng cứng, không ôm theo cằm.",
+   "Lông mày giận/quyết đoán uốn thành dấu '~', trông như nhíu mày bối rối chứ không ra vẻ nghiêm nghị.",
+   "Khẩu hình quá nhỏ ở dòng bust nhỏ: A, E, O, U gần như không phân biệt được. Âm U và O chưa đủ chu tròn.",
+   "Đi bộ: chân gần như không bước, gấu áo không đung đưa, tay vung rất ít, nên đọc như đứng trượt.",
+   "Ngã: thân xoay quanh bàn chân nên nửa áo chìm xuống đất, đầu lật ngửa không tự nhiên.",
+   "Ánh sáng mặt: mảng tối bên trái là một elip mềm, thiếu đường terminator rõ và thiếu bóng mũi đổ. Bóng dưới chân quá nhạt, không có lõi đậm."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27037,
+   40379
+  ],
+  "cost_usd": 0.925,
+  "file": "engine/assets/characters/NV060.py"
  }
 }
