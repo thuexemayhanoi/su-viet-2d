@@ -6,7 +6,17 @@ Script `tools/claude_build_assets.py` gọi Claude để viết code vẽ từng
 Mỗi món đi qua vòng: **viết code → render ảnh xem trước → Claude xem ảnh và chấm theo bảng mục tiêu → sửa** (tối đa `--rounds` vòng).
 Tiến độ lưu ở `bible/assets_progress.json` (điểm từng hạng mục, lỗi còn lại, số token). Chạy lại lệnh thì món đã đạt được bỏ qua.
 
-## Cài và chạy
+## Chạy từ điện thoại (GitHub Actions, không cần máy tính)
+
+1. Lấy khóa API ở console.anthropic.com → API Keys → Create Key (nạp tiền ở mục Billing).
+2. Mở github.com/thuexemayhanoi/su-viet-2d bằng trình duyệt điện thoại → Settings → Secrets and variables → Actions
+   → New repository secret: tên `ANTHROPIC_API_KEY`, giá trị là khóa vừa tạo.
+3. Tab Actions → "Dựng tài sản bằng Claude" → Run workflow → chọn loại, hạng, số món → Run.
+4. Chạy xong, code tự vào `engine/assets/`, ảnh xem trước và bảng điểm ở thư mục `previews/` (mở `previews/README.md`).
+
+Lần đầu để mặc định (3 vai chính) để xem chất lượng và chi phí, rồi mới tăng `limit` hoặc chọn `all`.
+
+## Cài và chạy trên máy tính
 
 ```bash
 git clone https://github.com/thuexemayhanoi/su-viet-2d && cd su-viet-2d
