@@ -5810,5 +5810,156 @@
   ],
   "cost_usd": 0.0347,
   "file": "engine/assets/characters/NV124.py"
+ },
+ "NV131": {
+  "kind": "characters",
+  "ten": "Nguyễn Cảnh Chân",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Mũ hình nón che gần hết trán: vành mũ đè lên lông mày nên ở cỡ nhỏ khó đọc biểu cảm.",
+   "Râu phủ quá rộng từ má xuống cằm làm mờ khẩu hình; ở cỡ nhỏ miệng chỉ còn là một vệt đen.",
+   "Mắt quá nhỏ so với đầu, không đọc được ánh nhìn ở cỡ nhỏ (bust nhìn như mắt lim dim).",
+   "Viseme A, O, U quá nhỏ, không phân biệt được khi hiển thị ở cỡ nhỏ; khẩu hình tiếng Việt chưa đủ rõ.",
+   "Các mặt gần như giống nhau về cấu trúc, nét riêng của NV131 (râu hàm, ria) chưa đủ khác biệt để khán giả nhận ra.",
+   "Hình người cưỡi ngựa và người ngã ở tư thế die bị chồng lên chân ngựa ở hàng trên; thứ tự vẽ lớp chưa đúng, cần đưa xác/người ngã xuống dưới ngựa.",
+   "Thân bust bên trái bị cắt sát mép khung, bố cục chưa chừa khoảng thở.",
+   "Chân ngựa mảnh, như que, chưa đạt độ khối của kiểu cắt giấy; phần này nằm ở rig nhưng ảnh hưởng cảm giác chất lượng chung."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24824,
+   49437
+  ],
+  "cost_usd": 0.0278,
+  "file": "engine/assets/characters/NV131.py"
+ },
+ "NV134": {
+  "kind": "characters",
+  "ten": "Nguyễn Cảnh Dị",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Râu đen tam giác dưới cằm đè lên thân giáp, trông như vết bẩn và không bám hàm.",
+   "Khẩu hình 'shout' là một khối chữ nhật cứng, đọc như hộp đen trên mặt; thiếu hình miệng mở tròn tự nhiên.",
+   "Khẩu hình 'X' (m/b/p) bị đặc quá, nhìn như đốm đen; môi chưa tách khỏi da.",
+   "Mắt có lòng trắng hình hộp, nhìn cứng; mí và mắt chưa có nhịp chớp nên khuôn mặt tĩnh.",
+   "Ánh sáng chưa nhất quán: thiếu highlight trên vai/giáp phía nguồn sáng trên-trái và thiếu bóng cổ dưới cằm, nên đầu như dán lên thân.",
+   "Chuyển động cơ thể chỉ có nhịp lên xuống; đầu không nghiêng hay lệch theo nhịp thở, bust đứng cứng.",
+   "Mũ đồng và đầu chưa có bóng đổ lên trán/mặt, đường cắt giấy giữa các mảng chưa đủ rõ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28267,
+   50398
+  ],
+  "cost_usd": 0.0286,
+  "file": "engine/assets/characters/NV134.py"
+ },
+ "NV139": {
+  "kind": "characters",
+  "ten": "Nguyễn Chích",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Râu dê đè lên vùng miệng và thành một khối đen, khó đọc khi mở miệng.",
+   "Khẩu hình quá nhỏ so với đầu ở cỡ hiển thị, các viseme A/O/U gần như chỉ là chấm tối nên không đọc được.",
+   "Cánh tay cận cảnh là ống trụ đồng nhất, không có vai, khuỷu và bàn tay, nắm đấm trông như ống nước.",
+   "Bóng ánh sáng trên mặt yếu: vùng sáng trán mờ, không có khối đổ rõ dưới cằm và má bên phải theo nguồn trên-trái.",
+   "Chân người cưỡi lơ lửng, không có bàn chân trên bàn đạp, người như không tiếp xúc với yên.",
+   "Chân ngựa chỉ là que mảnh, thiếu móng, tỷ lệ thân-chân chưa đọc được chuyển động chạy.",
+   "Biểu cảm 'smile' chỉ có má hồng và mắt cong, lông mày và nếp mũi chưa đủ để đọc cười ở cỡ nhỏ.",
+   "Bóng đổ dưới chân ngựa quá nhạt, không tách khỏi nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   30920,
+   54916
+  ],
+  "cost_usd": 0.0312,
+  "file": "engine/assets/characters/NV139.py"
+ },
+ "NV140": {
+  "kind": "characters",
+  "ten": "Lê Sát",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Thời gian vẽ 60 ms vượt giới hạn 50 ms: _grad() tạo LinearGradient mới mỗi lần gọi, và vòng lặp vảy giáp dùng save/restore cho từng vảy.",
+   "Ở cảnh toàn thân, đầu tướng chỉ scale 1.0 nên lông mày, mắt, miệng quá nhỏ, khó đọc biểu cảm ở cỡ nhỏ.",
+   "Chuyển động cơ thể: tướng cưỡi ngựa gần như đứng yên (chân và tay chỉ đổi góc nhỏ); khi walk/run không có nhịp chân cưỡi.",
+   "Khẩu hình: thiếu nhóm D/N/L/K (phụ âm đầu lưỡi và gốc lưỡi tiếng Việt), 'S' và 'F' chưa phân biệt rõ.",
+   "Trang phục: vảy giáp đều nhau và lặp đơn điệu, chưa có mép giáp đổ khối rõ ở vai.",
+   "Ngựa: chân ngựa là thanh thẳng, chưa có khớp gối, nhìn cứng khi chạy."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32495,
+   56794
+  ],
+  "cost_usd": 0.0323,
+  "file": "engine/assets/characters/NV140.py"
+ },
+ "NV135": {
+  "kind": "characters",
+  "ten": "Nguyễn Biểu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Toàn thân: áo the che kín chân, chỉ thấy hình thang trơn, không có chân và giày nên dáng đi không đọc được.",
+   "Chuyển động: tay và chân gần như đứng yên, chu kỳ đi bộ không nhìn ra được, chỉ thấy tay đung đưa cứng.",
+   "Tay áo cùng màu thân áo, cổ tay không có viền, cử chỉ bàn tay bị lẫn vào thân áo.",
+   "Râu xám đậm có viền tối tạo thành hình tam giác, đọc như cà vạt hoặc cổ áo, không đúng với râu của Nguyễn Biểu.",
+   "Mắt và miệng quá nhỏ ở cỡ nhỏ, khẩu hình tiếng Việt gần như không đọc được khi vẽ toàn thân.",
+   "Ánh sáng: có gradient trái sáng phải tối nhưng thiếu viền sáng cạnh để tách khối áo khỏi nền.",
+   "Đầu tóc: búi và tóc đen đặc tạo vệt tai to, cần thêm vệt sáng để đọc được hình khối tóc."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27824,
+   53841
+  ],
+  "cost_usd": 0.0303,
+  "file": "engine/assets/characters/NV135.py"
  }
 }
