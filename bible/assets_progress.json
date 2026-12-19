@@ -5961,5 +5961,157 @@
   ],
   "cost_usd": 0.0303,
   "file": "engine/assets/characters/NV135.py"
+ },
+ "NV142": {
+  "kind": "characters",
+  "ten": "Trần Nguyên Hãn",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Chi tiết mặt (mắt, lông mày, miệng) quá nhỏ ở view full và bust nhỏ, không đọc được ở cỡ nhỏ.",
+   "Tóc đen gần như bị mũ che, không có búi/tóc mai nhận diện được.",
+   "Râu chỉ là vệt nhỏ, không đủ để nhận ra nhân vật.",
+   "Biểu cảm angry/sad/fear khác nhau kém ở cỡ nhỏ: lông mày và mí chưa đủ nghiêng.",
+   "Khẩu hình: miệng mở quá nhỏ, răng F/A/E không hiện rõ; viseme phân biệt kém.",
+   "Trang phục thiếu chi tiết đặc trưng (cổ áo, đai áo) nên hình thể chung chung.",
+   "Ánh sáng đạt tốt nhưng mảng tối dưới cằm và sau tai chưa tách khối rõ trong view bust."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   30325,
+   51581
+  ],
+  "cost_usd": 0.0294,
+  "file": "engine/assets/characters/NV142.py"
+ },
+ "NV145": {
+  "kind": "characters",
+  "ten": "Lê Văn An",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 4,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Toàn thân (view=\"full\"): đầu chỉ cao khoảng 14 px trong ảnh render, mắt và lông mày gần như thành chấm, không nhận ra nhân vật.",
+   "Toàn thân: khẩu hình (MOUTH_SCALE 1.3 x hệ số đầu 1.08) quá nhỏ, gần như không đọc được viseme.",
+   "Biểu cảm (angry, sad, fear, shout) không đọc được ở cỡ toàn thân vì các đặc điểm khuôn mặt quá nhỏ.",
+   "Hình thể và trang phục: thân người được vẽ bởi rig.draw_human chung, chưa có dáng riêng của Lê Văn An (giáp ngực, nếp áo, dải lụa) ở view toàn thân; nhân vật trông như lính thường.",
+   "Chuyển động: cưỡi ngựa dùng pose chung của rig; chưa có động tác riêng cho tướng (vung giáo, nghiêng người theo nhịp ngựa) mà đầu vẫn khớp đúng với thân.",
+   "Ánh sáng: nguồn sáng từ trên-trái và bóng đổ dưới chân nhất quán trong module; mặt khuất đổ khối tốt. Điểm trừ nhỏ: bóng đổ của ngựa và người lấy từ rig nên không đồng bộ tham số SHADOW_K.",
+   "Khuôn mặt ở view toàn thân dùng profile chỉ có một mắt, khiến khuôn mặt kém nhận diện hơn bản cận cảnh.",
+   "Thời gian vẽ 25 ms nằm trong giới hạn 50 ms."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28897,
+   53113
+  ],
+  "cost_usd": 0.0301,
+  "file": "engine/assets/characters/NV145.py"
+ },
+ "NV141": {
+  "kind": "characters",
+  "ten": "Lê Ngân",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Lông mày nằm đè lên mí mắt, hai hàng nét đen tạo cảm giác 'X' hoặc mắt bị che, làm mất biểu cảm ở cỡ nhỏ.",
+   "Đầu quá to so với thân trong cận cảnh, thân áo bị cắt thành khối vuông nặng; vai và cổ không liền mạch.",
+   "Cánh tay giơ nắm đấm ở cận cảnh bị rời khỏi vai, khuỷu quá xa, trông như đồ vật gắn lên, không đọc được chuyển động.",
+   "Khẩu hình quá nhỏ trên đầu R=27, các dạng A/O/U/E gần như không phân biệt được ở khung cận cảnh.",
+   "Mắt có lòng trắng lớn, đồng tử lệch, điểm sáng không nhất quán với nguồn sáng trên-trái ở một số biểu cảm.",
+   "Dáng toàn thân (full) vẫn dùng tay dài giống rig mặc định, chưa có vai giáp và khuỷu rõ ràng; bóng dưới chân ổn.",
+   "Ánh sáng và đổ bóng khá nhất quán (mặt tối bên phải, bóng dưới chân lệch phải), nhưng cần thêm bóng đổ của đầu lên thân."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31177,
+   57515
+  ],
+  "cost_usd": 0.0325,
+  "file": "engine/assets/characters/NV141.py"
+ },
+ "NV143": {
+  "kind": "characters",
+  "ten": "Nguyễn Xí",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình quá nhỏ ở cận cảnh (khoảng 3 px), chữ X và A/E khó đọc; cần tăng cỡ tối thiểu.",
+   "Lông mày mảnh, gần như biến mất ở cỡ nhỏ, nên biểu cảm giận/sợ/cười đọc kém.",
+   "Tóc chỉ lộ một mảng đen dưới nón, không nhận ra kiểu tóc của nhân vật trẻ.",
+   "Thân cận cảnh quá rộng so với đầu (vai ~120 đơn vị, đầu ~56), tỷ lệ như một khối vuông.",
+   "Ngựa cứng: chân không có móng rõ, không có độ gập gối theo nhịp chạy, bóng đổ bị lệch về phải làm nguồn sáng không nhất quán.",
+   "Người cưỡi ngồi cứng, cánh tay và thân không có độ nghiêng khi tấn công.",
+   "Mắt có viền mí đậm dạng cung làm mắt nhìn như ống đen, thiếu lòng trắng và mí dưới."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31376,
+   59368
+  ],
+  "cost_usd": 0.0334,
+  "file": "engine/assets/characters/NV143.py"
+ },
+ "NV144": {
+  "kind": "characters",
+  "ten": "Đinh Lễ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mọi binh lính có cùng một khuôn mặt, chỉ khác khẩu hình. Nhân vật chính Đinh Lễ chưa nhận ra được: thiếu râu, thiếu nét riêng.",
+   "Mắt nhỏ, lòng đen lệch về một phía, ở cỡ phim ngắn khó đọc biểu cảm giận, sợ hay buồn.",
+   "Lông mày mảnh, mí và góc mắt chưa có đường viền, nên biểu cảm đọc được kém ở cỡ nhỏ.",
+   "Khẩu hình X, A, O, U, I gần như cùng kích thước và màu tối, không đọc được ở cỡ nhỏ; chữ 'ph' (F) chỉ là một mảng răng.",
+   "Hình thể ổn, nhưng cổ, vai và tay còn thô; bóng đổ dưới chân chưa tách lớp giữa thân và ngựa.",
+   "Ngựa có chân mảnh và không có khối rõ, nên ánh sáng trên thân ngựa còn phẳng.",
+   "Mũ đồng chưa có dây quai cằm nên mũ 'nổi' trên đầu, thiếu khối.",
+   "Chuyển động tấn công chỉ mô tả bằng một cánh tay và vệt sáng, thân mình thiếu xoay theo đà bổ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   36718,
+   65650
+  ],
+  "cost_usd": 0.0371,
+  "file": "engine/assets/characters/NV144.py"
  }
 }
