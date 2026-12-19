@@ -2084,5 +2084,130 @@
   ],
   "cost_usd": 0.0288,
   "file": "engine/assets/props/V06.py"
+ },
+ "V15": {
+  "kind": "props",
+  "ten": "Kích",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Lưỡi thép phẳng, chỉ có vài nét highlight mảnh, chưa đổ khối rõ dưới một nguồn sáng trên-trái.",
+   "Thân gỗ quá mảnh ở cỡ hiển thị, dải sáng/tối gần như biến mất, không đọc được hình trụ.",
+   "Bóng đổ quá mờ và mỏng như một vệt, thiếu phần penumbra mềm và thiếu độ đậm ở vùng gần đầu kích.",
+   "Mặt tối của lưỡi và cổ đồng chưa khác biệt đủ để tạo khối cho đạo cụ.",
+   "Ngạnh dưới và mũi thép gần như cùng tông với nền, cần tách bằng bóng tối rõ hơn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   18664,
+   38019
+  ],
+  "cost_usd": 0.0215,
+  "file": "engine/assets/props/V15.py"
+ },
+ "V11": {
+  "kind": "props",
+  "ten": "Kiếm đồng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Chuôi và đốc quá đơn giản, chưa đủ chi tiết đồng Âu Lạc: thiếu gân giữa lưỡi, vai lưỡi và các vòng đồng trên chuôi.",
+   "Gỉ xanh (patina) quá nhỏ và mờ nên gần như không đọc được ở cỡ hiển thị.",
+   "Bóng đổ quá nhạt (alpha penumbra 0,06), gần như không thấy trên nền beige; thiếu lõi bóng đủ đậm để tách vật khỏi mặt đất.",
+   "Chuôi chưa có dây đồng quấn, nhìn như khối nâu phẳng.",
+   "Ricasso (phần lưỡi sát chắn) chưa có điểm chuyển tiếp rõ, lưỡi thiếu cảm giác kim loại dày ở gốc."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23012,
+   44781
+  ],
+  "cost_usd": 0.0253,
+  "file": "engine/assets/props/V11.py"
+ },
+ "V12": {
+  "kind": "props",
+  "ten": "Kiếm thẳng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Lưỡi bị tô đen toàn bộ do có lệnh _poly(ctx, blade, (0,0,0)) sau khi đã tô hai mặt sáng/tối, nên mất hết khối steel hai tông và chỉ còn một vệt trắng.",
+   "Mặt sáng và mặt tối của lưỡi, tay bảo vệ và chuôi chỉ đúng hướng về lý thuyết nhưng gần như không đọc được ở cỡ nhỏ.",
+   "Viền lưỡi được stroke sau khi đã bị tô đen nên đường nét không phân biệt được cạnh trên và cạnh dưới.",
+   "Bóng đổ là một khối phẳng ở phía dưới bên phải, chưa có độ mờ tăng dần theo khoảng cách tới vật, nên chưa đạt cảm giác bóng đổ trên mặt đất.",
+   "Tua chuôi chỉ có hai tông đơn giản, thiếu sáng viền và chưa tách rõ khỏi chuôi.",
+   "Mã còn hàm dư (_c_unused, tham số sgn_light không dùng), và biến _c_outline lộn xộn; cần dọn để module sạch hơn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23140,
+   44203
+  ],
+  "cost_usd": 0.025,
+  "file": "engine/assets/props/V12.py"
+ },
+ "V14": {
+  "kind": "props",
+  "ten": "Đại đao (yển nguyệt đao)",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Lưỡi chưa đổ bóng theo hướng sáng: dải sáng IRON_HI và mặt khuất cố định, không đọc được vector light, nên đổi ánh sáng là hình sai.",
+   "Cán gỗ phẳng: vân gỗ quá nhạt, không có dải sáng/tối tách khối rõ ở cỡ nhỏ.",
+   "Vệt quét bán kính 112 nằm trong mũi lưỡi (mũi cách tâm khoảng 143), trái với chú thích 'khớp mũi lưỡi'.",
+   "Trạng thái 'broken' không đọc được ở cỡ nhỏ: răng cưa quá nông và mảnh vỡ tách rời không thấy trên khung.",
+   "Bóng đổ chỉ là nét và polygon phẳng, không có lớp bóng tiếp xúc, và không có hiệu ứng nhấn tia sáng trên cổ đồng.",
+   "Cổ đồng và tua đỏ không nhận ánh sáng: thiếu mặt sáng/tối nên chi tiết kim loại thiếu khối."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23664,
+   44599
+  ],
+  "cost_usd": 0.0253,
+  "file": "engine/assets/props/V14.py"
+ },
+ "V13": {
+  "kind": "props",
+  "ten": "Đao",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Lưỡi đao chưa đạt: lưỡi mảnh và ngắn so với cán, thân đao thiếu độ dày nên đọc như dây kim loại ở khung hình nhỏ.",
+   "Tương phản sáng/tối trên lưỡi quá yếu. Nửa lưỡi đối diện nguồn sáng gần như cùng màu nửa kia, nên không thấy rõ nguồn sáng trên một hướng cố định.",
+   "Vệt sáng dọc cạnh (rộng 0,7) và sống tối (0,5) gần như biến mất ở cỡ nhỏ; cần vệt sáng dày hơn và một vệt đốm sáng rõ.",
+   "Mã cán có hai nhánh giống hệt nhau về hình học, hai biến hi_y/lo_y không dùng đến. Đây là mã thừa và dễ gây lỗi khi chỉnh sửa.",
+   "Bóng đổ lõi quá nhạt (alpha 0,22) và lớp loang gần như không thấy. Bóng thiếu độ đậm để tách đao khỏi nền be.",
+   "Đốc, chắn tay và cán dùng cùng tông đồng; ranh giới giữa chắn và cán chưa đủ tách bạch khi thu nhỏ.",
+   "Mảnh mũi gãy (state broken) có vẻ lơ lửng do lệch 1,5/3,0 không có bóng tiếp xúc, làm mất cảm giác vật lý.",
+   "Vệt quét khi chém (quạt) có viền mỏng 1,0 và độ đục thấp, chưa đủ cắt giấy rõ nét."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22155,
+   45173
+  ],
+  "cost_usd": 0.0254,
+  "file": "engine/assets/props/V13.py"
  }
 }
