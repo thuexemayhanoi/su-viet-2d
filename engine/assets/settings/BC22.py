@@ -18,27 +18,24 @@ CO_TRAN = (0.72, 0.11, 0.11)
 GOLD = (1.0, 0.76, 0.18)
 HZ = 0.44
 
-# ---------------------------------------------------------------- dữ liệu cố định
 _rng = random.Random(2213)
 PEAKS = [(i * 1600 / 9 + _rng.uniform(-60, 60), _rng.uniform(170, 330),
           _rng.uniform(220, 400), _rng.random()) for i in range(9)]
-CLUMPS = [(i * 1000 / 14 + _rng.uniform(-30, 30), _rng.uniform(0.8, 1.3),
-           _rng.uniform(40, 70), _rng.random()) for i in range(14)]
-STAKE_ROWS = [(0.66, 0.55), (0.73, 0.85), (0.80, 1.10)]
-STAKES = [(i * 700 / 9 + _rng.uniform(-25, 25), _rng.uniform(-0.12, 0.12),
-           _rng.random() < 0.25) for i in range(9)]
-REEDS = [(_rng.uniform(0, 900), _rng.uniform(0.7, 1.3)) for _ in range(16)]
+CLUMPS = [(i * 1000 / 12 + _rng.uniform(-30, 30), _rng.uniform(0.8, 1.3),
+           _rng.uniform(40, 70), _rng.random()) for i in range(12)]
+STAKE_ROWS = [(0.68, 0.7), (0.78, 1.1)]
+STAKES = [(i * 980 / 7 + _rng.uniform(-45, 45), _rng.uniform(-0.12, 0.12),
+           _rng.random() < 0.22, _rng.uniform(0.75, 1.25)) for i in range(7)]
+REEDS = [(_rng.uniform(0, 900), _rng.uniform(0.7, 1.3)) for _ in range(14)]
 NEAR_STAKES = [(i * 900 / 5 + _rng.uniform(-80, 80), _rng.uniform(0.9, 1.3),
                 _rng.uniform(-0.08, 0.08)) for i in range(5)]
 CLOUDS = [(_rng.uniform(0, 2400), _rng.uniform(0.08, 0.30), _rng.uniform(0.7, 1.4))
           for _ in range(6)]
 STARS = [(_rng.random(), _rng.uniform(0.02, 0.42), _rng.uniform(0.8, 1.9), _rng.random())
-         for _ in range(70)]
-# chòi canh sàn cao: (x trong chu kỳ 1400, cỡ)
+         for _ in range(60)]
 HUTS = [(260, 1.0), (980, 0.8)]
 HUT_PER = 1400.0
 
-# ---------------------------------------------------------------- bảng ánh sáng
 PAL = {
     "dawn": dict(top=(0.33, 0.40, 0.56), bot=(0.96, 0.66, 0.48), sun=(1.0, 0.72, 0.42),
                  sun_x=0.10, sun_y=0.36, glow=0.45, amb=0.78, tint=(0.45, 0.42, 0.60),
@@ -73,15 +70,17 @@ PAL = {
 }
 
 
-# ---------------------------------------------------------------- tiện ích
 def _mix(a, b, f):
     return tuple(a[i] + (b[i] - a[i]) * f for i in range(3))
 
 
 def _lit(c, pal):
-    """Pha màu với ánh sáng môi trường (đêm thì xanh và tối hơn)."""
     a, t = pal["amb"], pal["tint"]
     return tuple(c[i] * a + t[i] * (1 - a) for i in range(3))
+
+
+def shade_c(c, f, pal):
+    return _lit(tuple(v * f for v in c), pal)
 
 
 def _src(ctx, col, a=1.0):
@@ -128,7 +127,6 @@ def _line(ctx, p, q, w, col, a=1.0):
 
 
 def _tiles(feats, P, ox, s, W, margin):
-    """Lặp các đặc điểm theo chu kỳ P (đã nhân s) để cuộn vô hạn; yield (sx, item)."""
     base = -(ox % P)
     n = int((W + 2 * margin) // P) + 2
     for k in range(-2, n):
@@ -139,38 +137,25 @@ def _tiles(feats, P, ox, s, W, margin):
 
 
 def _shadow(ctx, x, y, h, sdx, k, pal, w=4.0):
-    """Bóng đổ phẳng trên mặt đất/nước; độ đậm theo pal['shadow'] và độ dài theo nắng."""
+    """Bóng đổ phẳng, dài theo hướng nắng, kèm vệt tối tiếp đất."""
     if pal["shadow"] <= 0:
         return
-    ex = x + sdx * h * k
-    ey = y + h * 0.04
-    _poly(ctx, [(x - w / 2, y), (x + w / 2, y), (ex + w / 2, ey), (ex - w / 2, ey)],
+    ex = x + sdx * h * k * 0.9
+    ey = y + h * 0.05
+    _poly(ctx, [(x - w * 0.6, y), (x + w * 0.6, y), (ex + w * 0.3, ey), (ex - w * 0.3, ey)],
           (0.05, 0.04, 0.03), a=pal["shadow"])
-    # vệt tối tiếp xúc ngay dưới chân vật (bóng tiếp đất)
-    _poly(ctx, [(x - w * 0.9, y), (x + w * 0.9, y), (x + w * 0.9, y + 3), (x - w * 0.9, y + 3)],
-          (0.03, 0.02, 0.02), a=min(0.6, pal["shadow"] + 0.25))
 
 
 def _stake(ctx, x, y, h, w, lean, col, pal, sdx, flag=False):
-    """Cọc có mặt sáng và mặt tối theo hướng nắng để đổ khối."""
+    """Cọc nhọn có mặt sáng/tối theo hướng nắng."""
     top = (x + lean * h, y - h)
-    pts = [(x - w / 2, y), (x - w / 2, y - h * 0.85), top, (x + w / 2, y - h * 0.85), (x + w / 2, y)]
-    _poly(ctx, pts, _lit(col, pal), lw=1.2)
-    # mặt tối: nửa phía xa nắng
-    if sdx > 0:
-        dark = [(x + w / 2, y), (x + w / 2, y - h * 0.85), top, (x + w * 0.1 + lean * h * 0.5, y - h * 0.5)]
-    else:
-        dark = [(x - w / 2, y), (x - w / 2, y - h * 0.85), top, (x - w * 0.1 + lean * h * 0.5, y - h * 0.5)]
-    _poly(ctx, dark, shade_c(col, 0.62, pal), a=0.85)
+    _poly(ctx, [(x - w / 2, y), (x - w / 2, y - h * 0.85), top, (x + w / 2, y - h * 0.85), (x + w / 2, y)],
+          _lit(col, pal), lw=1.2)
+    xs = x + sdx * w / 2
+    _poly(ctx, [(xs, y), (xs, y - h * 0.85), top, (x, y - h * 0.5)], shade_c(col, 0.6, pal), a=0.8)
     if flag:
         tx, ty = top
-        fl = [(tx, ty + 2), (tx + h * 0.32, ty + h * 0.10), (tx, ty + h * 0.20)]
-        _poly(ctx, fl, _lit(CO_TRAN, pal), lw=1.0)
-        _line(ctx, (tx, ty + 2), (tx + h * 0.10, ty + h * 0.10), 1.2, _lit(GOLD, pal))
-
-
-def shade_c(c, f, pal):
-    return _lit(tuple(v * f for v in c), pal)
+        _poly(ctx, [(tx, ty + 2), (tx + h * 0.34, ty + h * 0.10), (tx, ty + h * 0.20)], _lit(CO_TRAN, pal), lw=1.0)
 
 
 def _cloud(ctx, x, y, sc, col, a):
@@ -179,25 +164,27 @@ def _cloud(ctx, x, y, sc, col, a):
 
 
 def _hut(ctx, x, y, sc, pal, sdx):
-    """Chòi canh sàn cao: 4 cột, sàn, mái cong lợp lá, bóng đổ bên dưới."""
-    h = 150 * sc
+    """Chòi canh sàn cao: cột chéo giằng, sàn, vách, mái lá, thang."""
+    h = 190 * sc
     wood = _lit((0.36, 0.25, 0.16), pal)
     dark = shade_c((0.36, 0.25, 0.16), 0.6, pal)
-    _shadow(ctx, x, y, h, sdx, pal["sdk"], pal, w=10 * sc)
-    for dx in (-22, 22):
-        _line(ctx, (x + dx * sc, y), (x + dx * sc, y - h), 4 * sc, dark if sdx < 0 else wood)
-    _line(ctx, (x - 40 * sc, y - h), (x + 40 * sc, y - h), 5 * sc, wood)
-    _poly(ctx, [(x - 36 * sc, y - h), (x + 36 * sc, y - h), (x + 30 * sc, y - h - 40 * sc), (x - 30 * sc, y - h - 40 * sc)],
+    _shadow(ctx, x, y, h, sdx, pal["sdk"], pal, w=16 * sc)
+    for dx in (-26, 26):
+        _line(ctx, (x + dx * sc, y), (x + dx * sc * 0.9, y - h), 5 * sc, dark if dx * sdx > 0 else wood)
+    _line(ctx, (x - 26 * sc, y - 5 * sc), (x + 24 * sc, y - h * 0.55), 2.5 * sc, dark)
+    _line(ctx, (x + 26 * sc, y - 5 * sc), (x - 24 * sc, y - h * 0.55), 2.5 * sc, dark)
+    _poly(ctx, [(x - 46 * sc, y - h), (x + 46 * sc, y - h), (x + 46 * sc, y - h - 7 * sc), (x - 46 * sc, y - h - 7 * sc)],
           wood, lw=1.5)
-    _poly(ctx, [(x - 44 * sc, y - h - 40 * sc), (x + 44 * sc, y - h - 40 * sc), (x, y - h - 70 * sc)],
-          _lit((0.42, 0.50, 0.24), pal), lw=1.5)
-    _poly(ctx, [(x - 14 * sc, y - h + 2 * sc), (x + 14 * sc, y - h + 2 * sc), (x + 14 * sc, y - h - 30 * sc),
-                (x - 14 * sc, y - h - 30 * sc)], (0.08, 0.06, 0.05), a=0.85)
+    _poly(ctx, [(x - 38 * sc, y - h - 7 * sc), (x + 38 * sc, y - h - 7 * sc), (x + 32 * sc, y - h - 50 * sc),
+                (x - 32 * sc, y - h - 50 * sc)], wood, lw=1.5)
+    _poly(ctx, [(x - 14 * sc, y - h - 10 * sc), (x + 14 * sc, y - h - 10 * sc), (x + 14 * sc, y - h - 38 * sc),
+                (x - 14 * sc, y - h - 38 * sc)], (0.08, 0.06, 0.05), a=0.85)
+    _poly(ctx, [(x - 56 * sc, y - h - 48 * sc), (x + 56 * sc, y - h - 48 * sc), (x + 6 * sc, y - h - 90 * sc),
+                (x - 6 * sc, y - h - 90 * sc)], _lit((0.42, 0.50, 0.24), pal), lw=1.5)
     if pal["night"]:
-        _circ(ctx, x, y - h - 14 * sc, 4 * sc, (1.0, 0.7, 0.3), a=0.9)
+        _circ(ctx, x, y - h - 24 * sc, 6 * sc, (1.0, 0.7, 0.3), a=0.9)
 
 
-# ---------------------------------------------------------------- các lớp
 def _sky(ctx, W, H, t, ox, s, pal, tod):
     g = cairo.LinearGradient(0, 0, 0, H * HZ + 10)
     g.add_color_stop_rgb(0, *pal["top"])
@@ -210,45 +197,47 @@ def _sky(ctx, W, H, t, ox, s, pal, tod):
             a = 0.45 + 0.45 * math.sin(TAU * (t / 3.0 + ph))
             _circ(ctx, fx * W, fy * H, r * s, (0.95, 0.95, 1.0), a=max(0.1, a))
     sx, sy = pal["sun_x"] * W, pal["sun_y"] * H
-    rad = H * 0.38
-    rg = cairo.RadialGradient(sx, sy, 0, sx, sy, rad)
     c = pal["sun"]
+    rg = cairo.RadialGradient(sx, sy, 0, sx, sy, H * 0.38)
     rg.add_color_stop_rgba(0, c[0], c[1], c[2], pal["glow"])
     rg.add_color_stop_rgba(1, c[0], c[1], c[2], 0.0)
     ctx.rectangle(0, 0, W, H * HZ)
     ctx.set_source(rg)
     ctx.fill()
     _circ(ctx, sx, sy, 34 * s, c, a=0.95)
-    if pal["night"]:
-        _circ(ctx, sx - 9 * s, sy - 6 * s, 6 * s, pal["bot"], a=0.25)
     base = -((ox - t * 8 * s) % (PER["sky"] * s))
-    cc = _mix(pal["bot"], (1, 1, 1), 0.7 if not pal["night"] else 0.12)
+    cc = _lit(_mix(pal["bot"], (1, 1, 1), 0.7 if not pal["night"] else 0.12), pal)
     for k in range(-1, 3):
         for wx, wy, sc in CLOUDS:
             x = base + k * PER["sky"] * s + wx * s
             if -200 <= x <= W + 200:
-                _cloud(ctx, x, wy * H, sc * s, _lit(cc, pal), 0.85)
+                _cloud(ctx, x, wy * H, sc * s, cc, 0.85)
 
 
 def _far(ctx, W, H, t, ox, s, pal, tod):
     hz = HZ * H
-    haze = cairo.LinearGradient(0, hz - H * 0.08, 0, hz)
-    haze.add_color_stop_rgba(0, *pal["bot"], 0.0)
-    haze.add_color_stop_rgba(1, *pal["bot"], 0.55)
-    ctx.rectangle(0, hz - H * 0.08, W, H * 0.08)
-    ctx.set_source(haze)
-    ctx.fill()
+    # dải núi xa mờ phía sau
+    back = _mix(pal["rock_dark"], pal["bot"], 0.6)
+    pts = [(0, hz)]
+    for i in range(0, int(W) + 120, 120):
+        pts.append((i, hz - (70 + 40 * math.sin((i + ox * 0.5) / 210.0)) * s))
+    pts.append((W + 120, hz))
+    _poly(ctx, pts, _lit(back, pal), a=0.7)
     lit_left = pal["sun_x"] < 0.5
     for sx, (_, h, w, k) in _tiles(PEAKS, PER["far"] * s, ox, s, W, 400 * s):
-        ww = w * s
-        hh = h * s
+        ww, hh = w * s, h * s
         apex = (sx + (k - 0.5) * ww * 0.25, hz - hh)
         left, right, mid = (sx - ww / 2, hz), (sx + ww / 2, hz), (sx, hz)
         _poly(ctx, [left, apex, right], _lit(pal["rock_dark"], pal), lw=1.4)
-        lit = [left, apex, mid] if lit_left else [mid, apex, right]
-        _poly(ctx, lit, _lit(pal["rock_lit"], pal), lw=0.0)
+        _poly(ctx, [left, apex, mid] if lit_left else [mid, apex, right], _lit(pal["rock_lit"], pal))
         _line(ctx, (apex[0] + ww * 0.05, apex[1] + hh * 0.35), (apex[0] - ww * 0.04, apex[1] + hh * 0.6),
               1.0, _lit(pal["rock_dark"], pal), a=0.8)
+    haze = cairo.LinearGradient(0, hz - H * 0.10, 0, hz)
+    haze.add_color_stop_rgba(0, *pal["bot"], 0.0)
+    haze.add_color_stop_rgba(1, *pal["bot"], 0.6)
+    ctx.rectangle(0, hz - H * 0.10, W, H * 0.10)
+    ctx.set_source(haze)
+    ctx.fill()
 
 
 def _mid(ctx, W, H, t, ox, s, pal, tod):
@@ -256,9 +245,7 @@ def _mid(ctx, W, H, t, ox, s, pal, tod):
     sh_y = hz + 0.05 * H
     tide = 0.5 + 0.5 * math.sin(TAU * t / 48.0)
     y_edge = H * (0.60 - 0.05 * tide)
-    lit_left = pal["sun_x"] < 0.5
-    sdx = 1 if lit_left else -1
-    # rừng đước xa, có mặt sáng phía nắng
+    sdx = 1 if pal["sun_x"] < 0.5 else -1
     for sx, (_, hh, sc, k) in _tiles(CLUMPS, PER["mid"] * s, ox, s, W, 120 * s):
         r = sc * s * hh
         cy = sh_y - 0.02 * H
@@ -267,50 +254,77 @@ def _mid(ctx, W, H, t, ox, s, pal, tod):
             _circ(ctx, sx + dx * r * 1.4, cy + dy * r, r * rr, _lit(base_c, pal), lw=1.2)
             _circ(ctx, sx + dx * r * 1.4 + sdx * r * rr * 0.3, cy + dy * r - r * rr * 0.3, r * rr * 0.45,
                   _lit(_mix(base_c, (1, 1, 0.8), 0.25), pal), a=0.8)
-        for rx in (-0.4, 0.4):
-            _line(ctx, (sx + rx * r, cy + r * 0.8), (sx + rx * r * 1.7, cy + r * 1.8), 2.0, _lit(pal["forest_d"], pal))
-    # chòi canh sàn cao trên bãi
     for sx, (_, sc) in _tiles(HUTS, HUT_PER * s, ox, s, W, 200 * s):
         _hut(ctx, sx, sh_y + 0.02 * H, sc * s, pal, sdx)
-    # bãi bùn
-    _poly(ctx, [(0, sh_y), (W, sh_y), (W, y_edge + 6), (0, y_edge + 6)], _lit(pal["mud"], pal), lw=0.0)
+    # bãi bùn có bờ nước tối và vệt sáng
+    mud = _lit(pal["mud"], pal)
+    mg = cairo.LinearGradient(0, sh_y, 0, y_edge + 6)
+    mg.add_color_stop_rgb(0, *_lit(_mix(pal["mud"], pal["forest_d"], 0.35), pal))
+    mg.add_color_stop_rgb(1, *mud)
+    ctx.rectangle(0, sh_y, W, y_edge + 6 - sh_y)
+    ctx.set_source(mg)
+    ctx.fill()
+    ctx.new_path()
+    for i in range(0, int(W) + 90, 90):
+        yy = sh_y + (y_edge - sh_y) * (0.3 + 0.5 * ((i // 90 * 37) % 10) / 10)
+        ctx.move_to(i, yy)
+        ctx.line_to(i + 34 * s, yy + 2)
+    ctx.set_line_width(2 * s)
+    _src(ctx, shade_c(pal["mud"], 0.7, pal), 0.6)
+    ctx.stroke()
+    _line(ctx, (0, y_edge + 5), (W, y_edge + 5), 3, shade_c(pal["mud"], 0.45, pal), a=0.8)
     # mặt sông
-    g = cairo.LinearGradient(0, y_edge, 0, H * 0.92)
+    y_bot = H * 0.92
+    g = cairo.LinearGradient(0, y_edge, 0, y_bot)
     g.add_color_stop_rgb(0, *_lit(pal["wa"], pal))
     g.add_color_stop_rgb(1, *_lit(pal["wb"], pal))
-    ctx.rectangle(0, y_edge, W, H * 0.92 - y_edge)
+    ctx.rectangle(0, y_edge, W, y_bot - y_edge)
     ctx.set_source(g)
     ctx.fill()
-    # sóng vỗ
-    rows = 12
+    # vệt phản chiếu mặt trời / trăng
+    sx0 = pal["sun_x"] * W
+    c = pal["sun"]
+    for i in range(7):
+        yy = y_edge + (y_bot - y_edge) * (i / 7.0) ** 1.2
+        ww = (30 + i * 16) * s * (1 + 0.2 * math.sin(t * 2 + i))
+        _poly(ctx, [(sx0 - ww, yy), (sx0 + ww, yy), (sx0 + ww * 0.8, yy + 4 * s), (sx0 - ww * 0.8, yy + 4 * s)],
+              c, a=0.18 * (1 if pal["glow"] > 0.2 else 0.5))
+    # sóng: mỗi hàng một đường gộp
+    rows = 8
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
     for r in range(rows):
         f = (r / rows) ** 1.3
-        y = y_edge + (H * 0.92 - y_edge) * f
-        sp = 60 * s * (1 + r * 0.3)
-        off = (t * 30 * s * (1 + r * 0.08)) % sp
-        x = -sp + off
+        y = y_edge + (y_bot - y_edge) * f + 8
+        sp = 80 * s * (1 + r * 0.3)
+        x = -sp + (t * 30 * s * (1 + r * 0.08)) % sp
+        ctx.new_path()
         while x < W + sp:
-            _line(ctx, (x, y), (x + sp * 0.4, y), 1.2 + f * 2, _lit((0.9, 0.95, 1.0), pal), a=0.25 + 0.2 * (1 - f))
+            ctx.move_to(x, y)
+            ctx.line_to(x + sp * 0.4, y)
             x += sp
-    # hàng cọc Bạch Đằng
+        ctx.set_line_width(1.2 + f * 2.5)
+        _src(ctx, _lit((0.9, 0.95, 1.0), pal), 0.25 + 0.2 * (1 - f))
+        ctx.stroke()
+    # hàng cọc Bạch Đằng, theo phối cảnh
     for yf, sz in STAKE_ROWS:
         y = yf * H
-        if y < y_edge:
-            continue
-        for sx, (_, lean, flag) in _tiles(STAKES, PER["mid"] * s * 0.7, ox, s, W, 60 * s):
-            h = 70 * s * sz
-            _shadow(ctx, sx, y, h, sdx, pal["sdk"], pal, w=4 * s * sz)
-            _stake(ctx, sx, y, h, 9 * s * sz, lean, (0.32, 0.22, 0.13), pal, sdx, flag=flag)
+        for sx, (_, lean, flag, v) in _tiles(STAKES, PER["mid"] * s * 0.98, ox + yf * 140 * s, s, W, 60 * s):
+            h = 80 * s * sz * v
+            _shadow(ctx, sx, y, h, sdx, pal["sdk"], pal, w=8 * s * sz)
+            _stake(ctx, sx, y, h, 11 * s * sz, lean, (0.32, 0.22, 0.13), pal, sdx, flag=flag)
+    # sương nhẹ trên mặt nước xa
+    mist = cairo.LinearGradient(0, y_edge, 0, y_edge + H * 0.07)
+    mist.add_color_stop_rgba(0, *pal["bot"], 0.35)
+    mist.add_color_stop_rgba(1, *pal["bot"], 0.0)
+    ctx.rectangle(0, y_edge, W, H * 0.07)
+    ctx.set_source(mist)
+    ctx.fill()
 
 
 def _near(ctx, W, H, t, ox, s, pal, tod):
-    """Bờ bùn tiền cảnh + cỏ lau + cây bên mép. Vùng giữa 40–90% bỏ trống."""
     sdx = 1 if pal["sun_x"] < 0.5 else -1
     wave = [(x, H * 0.92 + 6 * math.sin(x / 90.0 * 1.3)) for x in range(0, int(W) + 81, 80)]
-    pts = wave + [(W, H), (0, H)]
-    _poly(ctx, pts, _lit(_mix(pal["mud"], (0, 0, 0), 0.2), pal), lw=2.0)
-    for ex in (0.05 * W, 0.95 * W):
-        _line(ctx, (ex, H * 0.93), (ex, H), 2, _lit(pal["mud"], pal), a=0.4)
+    _poly(ctx, wave + [(W, H), (0, H)], _lit(_mix(pal["mud"], (0, 0, 0), 0.2), pal), lw=2.0)
     for sx, (_, sc) in _tiles(REEDS, PER["near"] * s, ox, s, W, 40 * s):
         if 0.18 * W < sx < 0.82 * W:
             continue
@@ -324,27 +338,26 @@ def _near(ctx, W, H, t, ox, s, pal, tod):
             continue
         h = 320 * s * sc
         base_y = H * 0.97
-        _shadow(ctx, sx, base_y, h, sdx, pal["sdk"], pal, w=18 * s)
+        _shadow(ctx, sx, base_y, h, sdx, pal["sdk"], pal, w=30 * s)
         _stake(ctx, sx, base_y, h, 26 * s, lean, (0.28, 0.19, 0.11), pal, sdx, flag=(sx < 0.16 * W))
-    # tán đước hai mép, có mặt sáng phía nắng
+    # tán đước rủ từ hai mép trên, kèm cành
     for side in (-1, 1):
         x0 = 0 if side < 0 else W
-        for i in range(4):
-            cx = x0 + side * (40 + i * 52) * s
-            cy = (30 + i * 18) * s
-            _circ(ctx, cx, cy, (70 - i * 8) * s, _lit(pal["forest_d"], pal), lw=2.0)
-            _circ(ctx, cx + side * 12 * s, cy + 14 * s, (46 - i * 6) * s, _lit(pal["forest"], pal), lw=1.5)
-            _circ(ctx, cx + sdx * 16 * s, cy - 14 * s, (22 - i * 2) * s,
+        _line(ctx, (x0 + side * 10 * s, 0), (x0 - side * 150 * s, 120 * s), 10 * s, _lit((0.25, 0.17, 0.10), pal))
+        for i in range(3):
+            cx = x0 - side * (10 + i * 55) * s
+            cy = (20 + i * 22) * s
+            _circ(ctx, cx, cy, (62 - i * 8) * s, _lit(pal["forest_d"], pal), lw=2.0)
+            _circ(ctx, cx - side * 10 * s, cy + 12 * s, (38 - i * 5) * s, _lit(pal["forest"], pal), lw=1.5)
+            _circ(ctx, cx + sdx * 14 * s, cy - 12 * s, (18 - i * 2) * s,
                   _lit(_mix(pal["forest"], (1, 1, 0.8), 0.3), pal), a=0.7)
-        _line(ctx, (x0 + side * 10 * s, 0), (x0 + side * 140 * s, 130 * s), 9 * s, _lit((0.25, 0.17, 0.10), pal))
 
 
 FN = {"sky": _sky, "far": _far, "mid": _mid, "near": _near}
 
 
-# ---------------------------------------------------------------- điểm vào
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
-    """Vẽ bối cảnh BC22. cam_x (m) -> lệch px theo tỉ lệ từng lớp (sky 1%, far 5%, mid 25%, near 100%)."""
+    """Vẽ bối cảnh BC22. cam_x (m) -> lệch px theo tỉ lệ từng lớp."""
     pal = PAL.get(tod, PAL["morning"])
     s = H / 1080.0
     names = ["sky", "far", "mid", "near"] if layer == "all" else [layer]

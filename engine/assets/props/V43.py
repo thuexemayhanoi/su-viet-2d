@@ -2,17 +2,18 @@
 """V43 - Loa truyền (đạo cụ chỉ huy Tây Sơn, 1789, Hà Hồi).
 Kiểu cắt giấy 2D bằng cairo. Gốc = điểm chạm đất của bệ gỗ, hướng loa sang phải.
 100 đơn vị = 1,8 m. state: normal | burning | broken.
-Nguồn sáng: trên-trái. Bóng chiếu đổ về phải-dưới, bám hình dáng thật của đạo cụ."""
+Nguồn sáng: trên-trái. Bóng chiếu đổ về phải-sau, vẽ một lần trong group rồi paint alpha."""
 import math
+import cairo
 from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix
 
 META = {"id": "V43", "ten": "Loa truyền", "length_m": 0.6, "kind": "prop"}
 
 TAU = math.tau
 BRASS = (0.78, 0.60, 0.26)
-WOOD = (0.46, 0.30, 0.16)
 INK = (0.10, 0.07, 0.05)
 HILITE = (1.0, 0.97, 0.88)
+SHADOW = (0.16, 0.10, 0.07)
 
 
 def _rgba(ctx, rgb, a=1.0):
@@ -24,48 +25,57 @@ def _hl(rgb, k=0.3):
 
 
 def _cast(p):
-    """Chiếu một điểm (x, y) của đạo cụ xuống mặt đất theo nguồn sáng trên-trái."""
-    return (p[0] - p[1] * 0.42, -1.0 + p[1] * 0.02)
+    """Chiếu điểm lên mặt đất: nguồn sáng trên-trái -> bóng đổ sang phải và hơi lùi ra sau."""
+    return (p[0] - p[1] * 0.55, -1.0 + p[1] * 0.10)
 
 
-def _cast_blob(ctx, p, r, a):
-    q = _cast(p)
-    _rgba(ctx, (0.05, 0.03, 0.02), a)
-    ctx.arc(q[0], q[1], r, 0, TAU)
-    ctx.fill()
+def _shadow(ctx, segs, polys, a):
+    ctx.push_group()
+    _rgba(ctx, SHADOW, 1.0)
+    ctx.set_line_cap(1)
+    ctx.set_line_join(1)
+    for p, q, w in segs:
+        P, Q = _cast(p), _cast(q)
+        ctx.set_line_width(w)
+        ctx.move_to(*P)
+        ctx.line_to(*Q)
+        ctx.stroke()
+    for pts in polys:
+        c = [_cast(p) for p in pts]
+        ctx.move_to(*c[0])
+        for x in c[1:]:
+            ctx.line_to(*x)
+        ctx.close_path()
+        ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
 
 
-def _cast_seg(ctx, p, q, r, a, steps=8):
-    for i in range(steps + 1):
-        t = i / steps
-        _cast_blob(ctx, (p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t), r, a)
-
-
-def _ground_contact(ctx, cx, cy, rx, ry, a):
+def _ellipse(ctx, cx, cy, rx, ry, a):
     ctx.save()
     ctx.translate(cx, cy)
     ctx.scale(rx, ry)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-    _rgba(ctx, (0.05, 0.03, 0.02), a)
+    _rgba(ctx, SHADOW, a)
     ctx.fill()
 
 
-def _cylinder(ctx, p, q, w, base, light_from_left=True):
-    """Ống gỗ/đồng có mặt sáng bên trái, mặt tối bên phải."""
+def _cylinder(ctx, p, q, w, base):
+    """Ống gỗ: mặt sáng bên trái, mặt tối bên phải, vệt sáng gắt."""
     _seg(ctx, p, q, w, base)
     dx, dy = q[0] - p[0], q[1] - p[1]
     L = math.hypot(dx, dy) or 1.0
-    nx, ny = -dy / L, dx / L  # pháp tuyến trái (hướng sáng)
+    nx, ny = -dy / L, dx / L
     off = w * 0.28
     ctx.set_line_cap(1)
     ctx.set_line_width(w * 0.30)
-    _rgba(ctx, _hl(base, 0.35))
+    _rgba(ctx, _hl(base, 0.4))
     ctx.move_to(p[0] + nx * off, p[1] + ny * off)
     ctx.line_to(q[0] + nx * off, q[1] + ny * off)
     ctx.stroke()
-    ctx.set_line_width(w * 0.34)
-    _rgba(ctx, shade(base, 0.62), 0.9)
+    ctx.set_line_width(w * 0.36)
+    _rgba(ctx, shade(base, 0.55), 0.92)
     ctx.move_to(p[0] - nx * off * 1.1, p[1] - ny * off * 1.1)
     ctx.line_to(q[0] - nx * off * 1.1, q[1] - ny * off * 1.1)
     ctx.stroke()
@@ -87,123 +97,148 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
 
     ctx.save()
 
-    # ---- hình hình học cơ sở (dùng chung cho bóng và thân)
-    a = math.radians(28 if broke else -18)
-    u = (math.cos(a), math.sin(a))          # trục loa, từ miệng ra chuông
-    n = (-u[1], u[0])                        # pháp tuyến; n hướng xuống = phía tối
-    M = (-10.0, -82.0 + bob)                 # miệng loa
-    L = 34.0
+    a = math.radians(30 if broke else -20)
+    u = (math.cos(a), math.sin(a))
+    n = (-u[1], u[0])                        # n hướng xuống = phía tối
+    M = (-12.0, -84.0 + bob)                 # miệng thổi
+    L = 44.0
     B = (M[0] + u[0] * L, M[1] + u[1] * L)   # chuông loa
-    r0, r1 = 2.6, 8.5
-    sway = (3 * math.sin(TAU * ph) if call else 0.0) + (6 if broke else 0.0)
-    fl = 9 if broke else 14
+    r0, r1 = 3.0, 11.5
+    sway = (2.5 * math.sin(TAU * ph) if call else 0.0) + (5 if broke else 0.0)
+    fl = 17 if not broke else 11
 
-    # ---- bóng đổ: tiếp xúc (đậm) + bóng chiếu theo hình dáng (nhạt)
-    _ground_contact(ctx, 0, -1.2, 24, 3.2, 0.42)
-    _ground_contact(ctx, 14, -1.0, 30, 4.0, 0.10)
-    _cast_seg(ctx, (0, -7), (0, -68), 2.6, 0.16)          # cột
-    _cast_seg(ctx, (-13, -72), (-13, -58), 2.0, 0.14)     # xà + vải
-    _cast_seg(ctx, M, B, 3.2, 0.18, steps=10)             # thân loa
-    _cast_seg(ctx, (-13, -66), (-13, -66 + fl), 2.5, 0.12)  # vải đỏ
-    for t in (0.0, 1.0):                                   # khối bệ
-        _cast_blob(ctx, (-20 + 40 * t, -4), 3.0, 0.10)
-
-    # ---- bệ gỗ: mặt trên sáng, mặt trước tối, vân gỗ, đai sắt
-    top_c = _hl(wood, 0.25)
-    _poly(ctx, [(-20, -7), (20, -7), (23, -4), (-23, -4)], top_c, lw=1.5)
-    _poly(ctx, [(-23, -4), (23, -4), (23, 0), (-23, 0)], shade(wood, 0.82), lw=1.5)
-    _seg(ctx, (-19, -6), (19, -6), 0.9, shade(wood, 0.6), outline=False)
-    _seg(ctx, (-14, -1.8), (14, -1.8), 0.9, shade(wood, 0.6), outline=False)
-    _seg(ctx, (-21, -4), (21, -4), 1.3, (0.28, 0.28, 0.27), outline=False)  # đai sắt mép bệ
-
-    # ---- chân chống chéo (chân trái sáng, chân phải tối - nằm trong bóng)
-    _seg(ctx, (0, -30), (13, -7), 3.5, shade(wood, 0.72))
-    _seg(ctx, (0, -30), (-13, -7), 3.5, wood)
-    _seg(ctx, (-14, -8), (-12, -7.5), 1.4, shade(wood, 0.5), outline=False)
-
-    # ---- cột đứng (khối trụ có sáng/tối)
-    _cylinder(ctx, (0, -7), (0, -68), 5, wood)
-    # đai dây buộc da quanh cột (đọc được ở cỡ nhỏ)
-    _seg(ctx, (-3.5, -40), (3.5, -40), 3.2, (0.30, 0.20, 0.10), outline=False)
-    _seg(ctx, (-3.5, -40), (3.5, -40), 0.9, trim, outline=False)
-
-    # ---- xà ngang gác loa
-    _poly(ctx, [(-13, -73), (13, -73), (11, -66), (-11, -66)], shade(wood, 1.05), lw=1.5)
-    _seg(ctx, (-11, -72), (11, -72), 1.0, _hl(wood, 0.4), outline=False)
-    _seg(ctx, (-12, -70), (-11, -80 + bob), 3.2, wood)
-    _seg(ctx, (-4, -70), (-7, -79 + bob), 3.2, shade(wood, 0.72))
-
-    # ---- dải vải đỏ treo bên trái xà: có nếp gấp và mặt tối
-    v_top = (-13, -72)
-    _poly(ctx, [v_top, (-27, -70 + sway), (-28, -70 + fl + sway), (-13, -64 + fl * 0.5)], cloth, lw=1.5)
-    _poly(ctx, [(-18, -70), (-22, -70 + sway * 0.5), (-22, -62 + fl * 0.6 + sway * 0.5),
-                (-18, -64 + fl * 0.5)], shade(cloth, 0.72), outline=False)           # nếp gấp tối
-    _seg(ctx, (-15, -68), (-25, -63 + sway), 1.2, _hl(cloth, 0.35), outline=False)  # nếp sáng
-    _seg(ctx, (-13, -64 + fl * 0.5), (-14, -58 + fl * 0.5), 1.5, trim)               # tua vàng
-
-    # ---- loa: nón dẹt nghiêng lên phải (hỏng: rũ xuống)
-    body = [(M[0] + n[0] * r0, M[1] + n[1] * r0), (B[0] + n[0] * r1, B[1] + n[1] * r1),
-            (B[0] - n[0] * r1, B[1] - n[1] * r1), (M[0] - n[0] * r0, M[1] - n[1] * r0)]
-    _poly(ctx, body, brass, lw=2)
-    # mặt trên (phía nguồn sáng) sáng
-    _poly(ctx, [(M[0] - n[0] * r0 * 0.4, M[1] - n[1] * r0 * 0.4),
-                (B[0] - n[0] * r1 * 0.55, B[1] - n[1] * r1 * 0.55),
-                (B[0] - n[0] * r1 * 0.85, B[1] - n[1] * r1 * 0.85),
-                (M[0] - n[0] * r0 * 0.7, M[1] - n[1] * r0 * 0.7)], _hl(brass, 0.45), outline=False)
-    # vệt sáng gắt dọc thân
-    _seg(ctx, (M[0] - n[0] * r0 * 0.75 + u[0] * 2, M[1] - n[1] * r0 * 0.75 + u[1] * 2),
-         (B[0] - n[0] * r1 * 0.75 - u[0] * 2, B[1] - n[1] * r1 * 0.75 - u[1] * 2),
-         0.9, HILITE, outline=False)
-    # mặt dưới (khuất sáng) tối
-    _poly(ctx, [(M[0] + n[0] * r0 * 0.4, M[1] + n[1] * r0 * 0.4),
-                (B[0] + n[0] * r1 * 0.5, B[1] + n[1] * r1 * 0.5),
-                (B[0] + n[0] * r1, B[1] + n[1] * r1),
-                (M[0] + n[0] * r0, M[1] + n[1] * r0)], shade(brass, 0.62), outline=False)
-    # vành đồng trang trí
-    for t in (0.36, 0.72):
-        p = (M[0] + u[0] * L * t, M[1] + u[1] * L * t)
+    def cp(t, k=1.0):
+        """điểm trên thân loa tại t, lệch k*bán kính theo n (k=1: mặt dưới)."""
         rr = r0 + (r1 - r0) * t
-        _seg(ctx, (p[0] + n[0] * rr, p[1] + n[1] * rr), (p[0] - n[0] * rr, p[1] - n[1] * rr),
-             2.2, trim, outline=False)
-        _seg(ctx, (p[0] + n[0] * rr, p[1] + n[1] * rr + 0.8), (p[0] - n[0] * rr, p[1] - n[1] * rr + 0.8),
-             0.8, shade(brass, 0.55), outline=False)
+        return (M[0] + u[0] * L * t + n[0] * rr * k, M[1] + u[1] * L * t + n[1] * rr * k)
 
-    # lòng chuông (mặt phẳng vuông góc trục) và vành miệng
+    # ---- bóng: tiếp xúc đậm + bóng chiếu bám hình
+    _ellipse(ctx, 0, -1.0, 27, 3.6, 0.40)
+    cone_poly = [cp(0, 1), cp(1, 1), cp(1, -1), cp(0, -1)]
+    cloth_poly = [(-14, -71), (-31, -71 + sway * 0.3), (-31, -71 + fl + sway), (-14, -71 + fl)]
+    _shadow(ctx, [
+        ((-23, -2), (23, -2), 3.0),
+        ((0, -7), (0, -68), 5.0),
+        ((0, -30), (13, -7), 3.4), ((0, -30), (-13, -7), 3.4), ((0, -30), (3, -9), 3.0),
+        ((-14, -70), (14, -70), 5.0),
+        (cp(0.3), (0, -68), 2.5), (cp(0.7), (0, -68), 2.5),
+    ], [cone_poly, cloth_poly], 0.30)
+
+    # ---- bệ gỗ
+    _poly(ctx, [(-20, -8), (20, -8), (24, -4), (-24, -4)], _hl(wood, 0.28), lw=1.5)
+    _poly(ctx, [(-24, -4), (24, -4), (24, 0), (-24, 0)], shade(wood, 0.70), lw=1.5)
+    _seg(ctx, (-18, -6.5), (18, -6.5), 0.9, shade(wood, 0.6), outline=False)
+    _seg(ctx, (-14, -1.8), (14, -1.8), 0.9, shade(wood, 0.5), outline=False)
+    _seg(ctx, (-22, -4), (22, -4), 1.3, (0.28, 0.28, 0.27), outline=False)
+    _seg(ctx, (-23, -3.2), (-19, -3.2), 0.8, _hl(wood, 0.6), outline=False)
+    for sx in (-20, 20):
+        _circle(ctx, sx, -2.0, 0.9, (0.3, 0.3, 0.3), outline=False)
+
+    # ---- chân chống: ba chân (một chân sau mờ)
+    _seg(ctx, (0, -32), (4, -9), 3.2, shade(wood, 0.5))
+    _seg(ctx, (0, -32), (14, -8), 3.8, shade(wood, 0.62))
+    _seg(ctx, (0, -32), (-14, -8), 3.8, wood)
+    _seg(ctx, (-1.5, -30), (-12.5, -10), 0.9, _hl(wood, 0.45), outline=False)
+    _seg(ctx, (-9, -17), (9, -17), 1.6, shade(wood, 0.8))   # thanh giằng
+    _seg(ctx, (-9, -17.6), (-2, -17.6), 0.6, _hl(wood, 0.4), outline=False)
+
+    # ---- cột
+    _cylinder(ctx, (0, -7), (0, -69), 6.0, wood)
+    _seg(ctx, (-4.2, -40), (4.2, -40), 3.6, (0.30, 0.20, 0.10), outline=False)
+    _seg(ctx, (-4.2, -40.6), (4.2, -40.6), 1.0, trim, outline=False)
+    _seg(ctx, (-4.2, -39.2), (4.2, -39.2), 0.7, shade(brass, 0.5), outline=False)
+
+    # ---- xà ngang
+    _seg(ctx, (-4, -66), (4, -66), 3.0, (0.08, 0.05, 0.04), outline=False)  # bóng dưới xà
+    _poly(ctx, [(-15, -74), (15, -74), (13, -67), (-13, -67)], shade(wood, 1.05), lw=1.5)
+    _seg(ctx, (-13, -73), (13, -73), 1.0, _hl(wood, 0.5), outline=False)
+    _seg(ctx, (-13, -68), (13, -68), 1.0, shade(wood, 0.6), outline=False)
+
+    # ---- ngàm chữ Y đỡ thân loa
+    _seg(ctx, (0, -72), cp(0.30, 1.0), 3.4, shade(wood, 0.7))
+    _seg(ctx, (0, -72), cp(0.66, 1.0), 3.4, wood)
+    _seg(ctx, (-1, -72), cp(0.30, 1.15), 0.8, _hl(wood, 0.4), outline=False)
+    for t in (0.30, 0.66):
+        c = cp(t, 1.0)
+        _circle(ctx, c[0], c[1], 1.5, trim, lw=1.0)
+
+    # ---- dải vải đỏ treo trên thanh nhỏ ở đầu xà
+    _seg(ctx, (-14, -72), (-31, -72 + sway * 0.3), 1.8, shade(wood, 0.8))
+    _circle(ctx, -31, -72 + sway * 0.3, 1.8, trim, lw=1.0)
+    ban = [(-16, -71), (-30, -71 + sway * 0.3), (-30 + sway * 0.2, -53 + sway),
+           (-23, -58 + sway * 0.7), (-16, -53)]
+    _poly(ctx, ban, cloth, lw=1.5)
+    _poly(ctx, [(-23, -71), (-16, -71), (-16, -53), (-23, -58 + sway * 0.7)], shade(cloth, 0.62), outline=False)
+    _seg(ctx, (-17, -69.5), (-29, -69.5 + sway * 0.3), 1.2, trim, outline=False)
+    _seg(ctx, (-18, -65), (-28, -63 + sway * 0.4), 1.0, _hl(cloth, 0.45), outline=False)
+    _seg(ctx, (-27, -60), (-21, -61 + sway * 0.3), 0.8, _hl(cloth, 0.35), outline=False)
+    for fx in (-27, -22, -17):
+        _circle(ctx, fx, -54.5 + sway * 0.4, 1.0, trim, outline=False)
+
+    # ---- loa nón, tô gradient ngang thân
+    mid = cp(0.5, 0)
+    nn = r0 + (r1 - r0) * 0.5
+    g = cairo.LinearGradient(mid[0] - n[0] * nn, mid[1] - n[1] * nn, mid[0] + n[0] * nn, mid[1] + n[1] * nn)
+    g.add_color_stop_rgb(0.0, *_hl(brass, 0.6))
+    g.add_color_stop_rgb(0.22, *_hl(brass, 0.25))
+    g.add_color_stop_rgb(0.58, *brass)
+    g.add_color_stop_rgb(0.62, *shade(brass, 0.62))
+    g.add_color_stop_rgb(1.0, *shade(brass, 0.45))
+    body = [cp(0, -1), cp(1, -1), cp(1, 1), cp(0, 1)]
+    ctx.move_to(*body[0])
+    for p in body[1:]:
+        ctx.line_to(*p)
+    ctx.close_path()
+    ctx.set_source(g)
+    ctx.fill_preserve()
+    ctx.set_line_width(2.2)
+    ctx.set_line_join(1)
+    _rgba(ctx, INK)
+    ctx.stroke()
+    # vệt sáng gắt trên mặt sáng
+    _seg(ctx, (cp(0.1, -0.62)[0], cp(0.1, -0.62)[1]), (cp(0.9, -0.62)[0], cp(0.9, -0.62)[1]),
+         1.0, HILITE, outline=False)
+    # đai vàng
+    for t in (0.34, 0.68):
+        p, q = cp(t, -1.0), cp(t, 1.0)
+        _seg(ctx, p, q, 2.6, trim, outline=False)
+        _seg(ctx, (p[0] + u[0] * 1.5, p[1] + u[1] * 1.5), (q[0] + u[0] * 1.5, q[1] + u[1] * 1.5),
+             0.8, shade(brass, 0.5), outline=False)
+
+    # miệng loa
+    Bc = B
     ctx.save()
-    ctx.translate(B[0], B[1])
+    ctx.translate(Bc[0], Bc[1])
     ctx.rotate(a)
     ctx.scale(0.35, 1.0)
-    ctx.arc(0, 0, r1 - 1.2, 0, TAU)
+    ctx.arc(0, 0, r1 - 1.3, 0, TAU)
     ctx.restore()
     _rgba(ctx, (0.12, 0.08, 0.05))
     ctx.fill()
-    _seg(ctx, (B[0] + n[0] * r1, B[1] + n[1] * r1), (B[0] - n[0] * r1, B[1] - n[1] * r1),
-         2.6, _hl(brass, 0.2))
+    _seg(ctx, cp(1, 1.0), cp(1, -1.0), 2.8, _hl(brass, 0.25))
+    _seg(ctx, (Bc[0] - n[0] * r1 * 0.8, Bc[1] - n[1] * r1 * 0.8),
+         (Bc[0] - n[0] * r1 * 0.2, Bc[1] - n[1] * r1 * 0.2), 0.9, HILITE, outline=False)
 
-    # đầu ngậm (miệng thổi) có dây đồng nối
-    _seg(ctx, (M[0] - u[0] * 3, M[1] - u[1] * 3), (M[0] - u[0] * 6 + n[0] * 3, M[1] - u[1] * 6 + n[1] * 3),
-         1.4, shade(brass, 0.7), outline=False)
-    _circle(ctx, M[0] - u[0] * 1.5, M[1] - u[1] * 1.5, 3.2, shade(brass, 0.8), lw=1.5)
-    _circle(ctx, M[0] - u[0] * 2.2, M[1] - u[1] * 2.2 - 0.8, 1.0, HILITE, outline=False)
+    # đầu ngậm
+    _circle(ctx, M[0] - u[0] * 1.5, M[1] - u[1] * 1.5, 3.4, shade(brass, 0.8), lw=1.5)
+    _circle(ctx, M[0] - u[0] * 2.2, M[1] - u[1] * 2.2 - 0.9, 1.0, HILITE, outline=False)
 
-    # ---- hiệu ứng theo trạng thái
+    # ---- trạng thái
     if call:
         for i in range(3):
             k = (ph * 2 + i / 3.0) % 1.0
             ctx.save()
             ctx.translate(B[0], B[1])
             ctx.rotate(a)
-            ctx.arc(0, 0, 10 + 26 * k, -0.7, 0.7)
+            ctx.arc(0, 0, 12 + 26 * k, -0.7, 0.7)
             ctx.restore()
             _rgba(ctx, (1.0, 0.92, 0.6), 0.7 * (1 - k))
             ctx.set_line_width(2.0)
             ctx.stroke()
 
     if broke:
-        C = (B[0] + n[0] * r1 * 0.5 - u[0] * 5, B[1] + n[1] * r1 * 0.5 - u[1] * 5)
-        _seg(ctx, C, (C[0] - u[0] * 6 + n[0] * 2, C[1] - u[1] * 6 + n[1] * 2), 1.2, INK, outline=False)
-        _seg(ctx, (C[0] - u[0] * 3, C[1] - u[1] * 3),
-             (C[0] - u[0] * 3 + n[0] * 3, C[1] - u[1] * 3 + n[1] * 3), 1.0, INK, outline=False)
+        C = cp(0.95, 0.5)
+        _seg(ctx, C, (C[0] - u[0] * 7 + n[0] * 2, C[1] - u[1] * 7 + n[1] * 2), 1.2, INK, outline=False)
         _poly(ctx, [(30, -4), (38, -6), (34, -1)], shade(brass, 0.85), lw=1.2)
 
     if burn:
