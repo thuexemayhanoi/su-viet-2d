@@ -321,5 +321,153 @@
   ],
   "cost_usd": 0.9292,
   "file": "engine/assets/characters/NV023.py"
+ },
+ "NV044": {
+  "kind": "characters",
+  "ten": "Khúc Thừa Dụ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Nếp gấp khăn xếp vẽ bằng ba nét gấp khúc, nhìn thành chữ 'A' Latin trên khăn. Vi phạm quy tắc không có chữ Latin trên trang phục.",
+   "Tư thế idle: tay gần (armF=(22,75)) chìa thẳng ra trước như đang chỉ trỏ, không ra dáng hào trưởng điềm đạm.",
+   "Kiếm trong bao cắt chéo qua bụng như một cây gậy, đọc nhầm thành giáo hoặc gậy. Kiếm phải đeo bên hông, chĩa xuống phía sau.",
+   "Khi đi và chạy, vạt áo bào thành hình tam giác nhọn tách theo đầu gối. Áo không còn dáng bào dài, chân lộ quá nhiều.",
+   "Cận cảnh: cổ là một hình chữ nhật tối, không có bóng hàm đổ tự nhiên. Khăn thiếu bóng đổ xuống trán. Mặt thiếu vùng tối phía sau theo nguồn sáng.",
+   "Biểu cảm khác nhau quá ít ở cỡ nhỏ: lông mày dịch chuyển yếu, miệng nhỏ. Các bust nhỏ gần như giống hệt nhau.",
+   "Khẩu hình quá nhỏ ở cận cảnh. A/O/U/E khó phân biệt; O và U cần tròn và chu rõ hơn."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   22854,
+   35566
+  ],
+  "cost_usd": 0.8121,
+  "file": "engine/assets/characters/NV044.py"
+ },
+ "NV054": {
+  "kind": "characters",
+  "ten": "Ngô Quyền",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Cận cảnh: thân giáp là một khối chữ nhật cứng, vai phẳng như tấm bìa, đáy cắt ngang. Áo choàng đỏ hai bên trông như khung tranh.",
+   "Đầu và mũ không đổ bóng xuống cổ, cổ áo và ngực. Phần thân dưới có cùng độ sáng nên không có chiều sâu, ánh sáng thiếu nhất quán.",
+   "Khẩu hình quá nhỏ: ở cỡ thu nhỏ hầu như không phân biệt được A, E, O, U. Môi thiếu khối.",
+   "Lông mày quá mảnh, góc nghiêng yếu. 'sad' và 'fear' gần như giống nhau, đầu không cúi hay ngả theo cảm xúc.",
+   "Râu cằm chỉ là một nhọn mảnh, thiếu nét nhận dạng của một vị vua và tướng. Chòm râu nên dày, rộng hơn.",
+   "Vệt chém (slash arc) đặt quanh vai nên lệch khỏi quỹ đạo lưỡi đao.",
+   "Khi ngã, cung trên lưng chồng lên chân, khó đọc hình."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26148,
+   38763
+  ],
+  "cost_usd": 0.8892,
+  "file": "engine/assets/characters/NV054.py"
+ },
+ "NV053": {
+  "kind": "characters",
+  "ten": "Lưu Cung (Lưu Nghiễm)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tai đặt quá gần mắt (x=-2.6), ở cỡ nhỏ đọc thành hốc mắt thứ ba. Mặt trông như có hai mắt lệch.",
+   "Cổ áo cận cảnh là một dải trắng và một dải vàng chéo nhau thành chữ X, không ra cổ giao lĩnh. Cổ là hình chữ nhật cứng, lệch tâm.",
+   "Tư thế chết: thân nằm nghiêng khoảng 20°, chân vẫn co và vạt áo hếch lên khỏi đất, nên trông như đang trôi chứ không nằm.",
+   "Đi bộ: đầu và vạt áo không nhún, tay áo vung ít. Đứng yên hoàn toàn bất động, không thở, không gật đầu.",
+   "Khẩu hình quá nhỏ so với đầu. A/E/O/U khó phân biệt ở cỡ toàn thân, chưa có môi mím cho M/B/P (X).",
+   "Ánh sáng: mặt và tay áo không có viền sáng phía nguồn sáng. Bóng vành mũ là một mảng đục đè lên (kèm lệnh paint_with_alpha thừa), thiếu bóng tay áo đổ lên thân."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25468,
+   37174
+  ],
+  "cost_usd": 0.8547,
+  "file": "engine/assets/characters/NV053.py"
+ },
+ "NV048": {
+  "kind": "characters",
+  "ten": "Dương Đình Nghệ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Miệng quá nhỏ so với khối râu. Ở hàng cỡ nhỏ, các khẩu hình A/O/U/E gần như không phân biệt được. Môi dưới bị râu nuốt mất.",
+   "Lông mày biên độ thấp: angry/determined/neutral trông gần giống nhau. Fear và sad chưa đủ khác.",
+   "Đi/đứng: đao luôn chĩa ngang như đang đâm, tay cứng. Khi đi, tay cầm đao phải buông thấp và đung đưa.",
+   "Đòn chém thiếu chuẩn bị (anticipation) rõ rệt và thiếu dư âm (follow-through). Thân và hông không xoay theo nhát chém.",
+   "Bust: vai là hai khối hộp phẳng, cổ ngắn khiến đầu như dán lên thân. Áo choàng chỉ là một dải mỏng.",
+   "Ánh sáng: mặt thiếu mảng tối lõi (core shadow) phía gáy, mũ thiếu viền sáng (rim light). Bóng đổ dưới chân chưa ngả hẳn theo hướng nguồn sáng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25704,
+   38232
+  ],
+  "cost_usd": 0.8768,
+  "file": "engine/assets/characters/NV048.py"
+ },
+ "NV037": {
+  "kind": "characters",
+  "ten": "Phùng Hưng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mép dưới khăn đen trùm xuống ngang lông mày, nên ở cận cảnh mắt chỉ còn một khe mảnh. Lông mày dính vào mép khăn, biểu cảm angry/sad/fear gần như giống nhau.",
+   "Mắt quá nhỏ, không có tròng rõ. Ở cỡ nhỏ (hàng 3) không đọc được hướng nhìn.",
+   "Miệng nhỏ, chìm trong râu quai nón. Khẩu hình O và U gần trùng nhau, E và I khó phân biệt, khẩu hình F không thấy răng chạm môi dưới.",
+   "Thân cận cảnh là khối chữ nhật cứng: vai không có độ dốc, tay là tấm phẳng, không có cơ ngực/bụng. Gậy sắt phía sau trông như ống nước có núm tròn cắt ngang mép dưới.",
+   "Ánh sáng ở cận cảnh yếu: thân thiếu mặt tối phía phải, cổ thiếu bóng cằm đổ xuống, đầu không có viền sáng phía nguồn sáng.",
+   "Tư thế đứng yên thiếu nhịp thở. Khung ngã: gậy rơi trước khi thân chạm đất, chân hất lên trông như búp bê.",
+   "Đầu không gật khi hét hay tấn công, nên diễn xuất đứng im."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24762,
+   37690
+  ],
+  "cost_usd": 0.8622,
+  "file": "engine/assets/characters/NV037.py"
  }
 }
