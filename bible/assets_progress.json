@@ -3434,5 +3434,140 @@
   ],
   "cost_usd": 0.0305,
   "file": "engine/assets/characters/NV011.py"
+ },
+ "NV020": {
+  "kind": "characters",
+  "ten": "Đô Dương",
+  "ok": false,
+  "scores": {},
+  "issues": [],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31470,
+   51845
+  ],
+  "cost_usd": 0.0297,
+  "file": "engine/assets/characters/NV020.py"
+ },
+ "NV016": {
+  "kind": "characters",
+  "ten": "Lê Chân",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mắt ở cận cảnh chỉ là chấm nhỏ, thiếu mi trên và mí dưới nên khuôn mặt thiếu cá tính và khó nhận ra.",
+   "Biểu cảm angry/sad/fear gần như giống nhau ở cỡ nhỏ vì lông mày và mắt thay đổi quá ít.",
+   "Khẩu hình A, O, E mở rất nhỏ, cạnh miệng không có viền nên đọc không rõ ở cỡ thu nhỏ.",
+   "Tóc phủ trán là một khối đen phẳng, không có mép lượn hay sợi tóc, làm mặt bị nặng.",
+   "Ở toàn thân, đầu chỉ cao khoảng 20 px nên biểu cảm không đọc được; mũi và má hồng gần như biến mất.",
+   "Bóng đổ và ánh sáng từ trên-trái đã đúng, nhưng viền tối của ngực và váy chưa tách đủ khỏi nền áo xanh.",
+   "Chuyển động đao chém chưa có vệt quét và thân người chưa nghiêng theo lực, nên cú chém thiếu lực."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32563,
+   55871
+  ],
+  "cost_usd": 0.0318,
+  "file": "engine/assets/characters/NV016.py"
+ },
+ "NV018": {
+  "kind": "characters",
+  "ten": "Bát Nàn",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Tóc búi nằm rời như khối đen dán sau đầu, chưa liền với đường đầu nên mất nhận dạng ở cỡ nhỏ.",
+   "Khuôn mặt thiếu khối gò má và cằm, mắt và mày quá nhỏ, nét mặt khó đọc khi cưỡi ngựa.",
+   "Các viseme F và M gần như không khác nhau ở cỡ nhỏ, môi dưới chưa đổ bóng.",
+   "Dáng chạy của ngựa cứng: chân trước và sau chuyển động cùng pha, thiếu cảm giác trọng lượng và khớp gối.",
+   "Đùi người cưỡi và yên ngựa chưa ăn khớp, đầu gối nằm lơ lửng trên bụng ngựa.",
+   "Đầu người cưỡi tỉ lệ nhỏ so với thân khi nhìn toàn thân, làm giảm độ đọc biểu cảm.",
+   "Trang phục thiếu chi tiết phân biệt (vạt áo, dây buộc) nên khối áo còn phẳng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33932,
+   55362
+  ],
+  "cost_usd": 0.0317,
+  "file": "engine/assets/characters/NV018.py"
+ },
+ "NV017": {
+  "kind": "characters",
+  "ten": "Thánh Thiên",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mũi, tai và đường hàm chưa đủ để nhận diện khuôn mặt; thiếu tai nên đầu cận cảnh trông trống.",
+   "Tóc sau gáy đổ thành khối đen như áo choàng, không đọc được là tóc dài nữ.",
+   "Thân áo là khối tím đều, thiếu eo và vai nên hình thể nữ không rõ.",
+   "Giáo kéo dài theo độ nghiêng thân (ext = 14*lean), vượt qua khung hình và cắt ngang các nhân vật bên cạnh.",
+   "Khẩu hình O thành khối đỏ sẫm không có viền môi; A, E, I gần giống nhau ở cỡ nhỏ.",
+   "Biểu cảm sad và fear gần nhau, angry chưa đủ mạnh; lông mày và mí mắt chưa tách rõ ở cỡ nhỏ.",
+   "Bóng đổ của cận cảnh bị thiếu và cần bóng mũ cùng hướng với nguồn sáng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33332,
+   56242
+  ],
+  "cost_usd": 0.0321,
+  "file": "engine/assets/characters/NV017.py"
+ },
+ "NV019": {
+  "kind": "characters",
+  "ten": "Thiều Hoa",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Ánh sáng: mặt tối gần như không đọc được, phần đổ khối quá nhạt và đều; thiếu hướng sáng rõ từ trên-trái.",
+   "Ngựa: đầu và cổ bị méo, bờm vẽ như một nét móc đen, cổ tách khỏi thân.",
+   "Người cưỡi ngựa quá nhỏ so với ngựa, khuôn mặt ở cỡ toàn thân khó đọc biểu cảm.",
+   "Mày ở các biểu cảm giận và sợ bị dày thành khối đen, mất nét mày.",
+   "Bust: vai và thân là hình thang cứng, thiếu độ cong vai; cổ quá ngắn.",
+   "Chuyển động: chân ngựa rời rạc, thân ngựa không nhấp nhô đồng bộ với chân.",
+   "Dây ống tên và dây cương chồng lên nhau, đường nét không rõ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   36039,
+   58741
+  ],
+  "cost_usd": 0.0336,
+  "file": "engine/assets/characters/NV019.py"
  }
 }
