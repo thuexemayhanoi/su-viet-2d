@@ -894,19 +894,20 @@
    "Ánh sáng, bóng đổ": 8
   },
   "issues": [
-   "Vượt ngân sách thời gian: 139 ms so với giới hạn 50 ms. Vảy giáp vẽ bằng hàng trăm cung tròn riêng lẻ, mỗi cung kèm một lần tô highlight, và còn phủ gradient bằng paint.",
-   "Miệng quá nhỏ và chìm trong khối râu xám. Ở cỡ nhỏ gần như không đọc được khẩu hình A/O/U.",
-   "Lông mày mảnh, biên độ nhỏ, nên giận, buồn và quyết tâm nhìn khá giống nhau ở khung bust nhỏ.",
-   "Râu che gần hết nửa dưới mặt, không có vùng da quanh môi. Mắt nhỏ so với mặt.",
-   "Ánh sáng: thiếu rim light ở mép phải mũ và vai, nên mặt sáng/tối chưa tách rõ. Bóng dưới chân hơi nhạt."
+   "Vượt ngân sách thời gian: 73 ms so với giới hạn 50 ms. Nguyên nhân chính là pattern vảy dùng FILTER_GOOD, nhiều gradient lồng nhau và quá nhiều sợi râu vẽ riêng.",
+   "Miệng nằm sát râu, viền môi quá mảnh. Ở bản bust nhỏ khó phân biệt các khẩu hình O, U, E, I.",
+   "Lông mày quá đậm và dính vào vành mũ. Khi giận và khi quyết tâm trông gần giống nhau.",
+   "Mắt xa bị vành mũ cắt, ánh nhìn yếu.",
+   "Khi ngã, xác đè lên chỗ đứng. Bóng đổ chỉ là một vệt tròn đều, chưa ngả trái theo nguồn sáng.",
+   "Áo choàng khi đi gần như không bay; bàn tay không cầm kiếm đứng yên."
   ],
   "model": "claude-opus-5-5",
   "effort": "high",
   "tokens": [
-   29287,
-   42525
+   41304,
+   28614
   ],
-  "cost_usd": 0.977,
+  "cost_usd": 0.868,
   "file": "engine/assets/characters/NV092.py"
  },
  "NV122": {
@@ -1257,29 +1258,23 @@
  "NV136": {
   "kind": "characters",
   "ten": "Lê Lợi",
-  "ok": false,
+  "ok": true,
   "scores": {
-   "Khuôn mặt nhân vật": 7,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 7,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Khuôn mặt nhân vật": 8,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 8,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 9
   },
-  "issues": [
-   "Khẩu hình quá nhỏ và bị râu mép che. Ở cỡ nhỏ, các khẩu hình A/E/I/O/U khó phân biệt. Hàm dưới hạ quá ít.",
-   "Lông mày mảnh, độ nghiêng nhỏ, nên các biểu cảm angry/determined/smile gần giống nhau ở hàng nhỏ.",
-   "Ở tư thế idle và walk, kiếm chĩa ngang về trước một cách cứng nhắc. Tư thế đứng yên đúng ra phải cầm kiếm hạ xuống.",
-   "Chuyển động walk/run chưa có độ nảy của đầu, vạt áo hầu như không đung đưa. Tay trước gần như đứng yên.",
-   "Ánh sáng chỉ dựa vào gradient: áo thiếu viền sáng phía nắng, gấu áo thiếu dải tối, bóng tay đổ lên thân chưa có. Bản bust chưa có bóng đầu đổ xuống vai rõ ràng."
-  ],
+  "issues": [],
   "model": "claude-opus-5-5",
   "effort": "high",
   "tokens": [
-   25153,
-   37965
+   27426,
+   15265
   ],
-  "cost_usd": 0.8692,
+  "cost_usd": 0.4212,
   "file": "engine/assets/characters/NV136.py"
  },
  "NV154": {
