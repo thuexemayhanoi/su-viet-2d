@@ -6566,5 +6566,152 @@
   ],
   "cost_usd": 0.0335,
   "file": "engine/assets/characters/NV158.py"
+ },
+ "NV169": {
+  "kind": "characters",
+  "ten": "Võ Văn Dũng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình ở cỡ bust quá nhỏ, các viseme (A, E, I, O, U, F) gần như không đọc được; chỉ còn các vệt tối.",
+   "Lông mày ở trạng thái neutral vẫn xéo xuống trong, làm mặt trông giận dữ ngay cả khi bình thường.",
+   "Khuôn mặt bust còn nhỏ so với đầu (mắt, mũi, miệng nằm sát nhau), biểu cảm khó đọc ở khung hình nhỏ.",
+   "Cánh tay bust là hai ống dày đồng nhất, không có khuỷu và cổ tay rõ, trông như ống vải.",
+   "Chuyển động bust chỉ có nhịp thở và nghiêng đầu rất nhẹ; không có chuyển động vai hoặc tay cầm giáo.",
+   "Mắt khi shout/angry bị lid che gần hết, đọc thành mắt híp; cần giữ tròng trắng rõ hơn.",
+   "Phần cổ áo chẽn và tóc/khăn đầu vẫn đúng, ánh sáng từ trên-trái nhất quán.",
+   "Ngoài ra, mũi và râu của bust khớp tốt; cần giữ nguyên ở lần sửa."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29932,
+   51979
+  ],
+  "cost_usd": 0.0296,
+  "file": "engine/assets/characters/NV169.py"
+ },
+ "NV167": {
+  "kind": "characters",
+  "ten": "Trần Quang Diệu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Bust: khối đen dưới đầu bên phải cổ là lỗi code (tô đen đặc, alpha 0 vô hiệu), làm mất đọc khối và lệch nguồn sáng.",
+   "Mắt quá nhỏ ở cảnh toàn thân và cỡ nhỏ, lòng trắng gần như không đọc được, biểu cảm mất sức.",
+   "Khẩu hình các nguyên âm mở nhỏ (E, I, U, F) gần giống nhau, không đọc được ở cỡ nhỏ; F thiếu răng nên không phân biệt được với X.",
+   "Toàn thân: đầu nhỏ so với thân vạm vỡ, khuôn mặt chỉ là chấm nhỏ; cần làm đặc trưng rõ hơn.",
+   "Chuyển động: cảnh chém đứng yên, tay gần không cầm vũ khí nên thiếu lực; bóng đầu chưa đổ đúng lên cổ.",
+   "Ánh sáng: bóng đổ dưới cằm và lên ngực chưa nhất quán với nguồn trên-trái; thiếu viền sáng cạnh vai."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27255,
+   52451
+  ],
+  "cost_usd": 0.0296,
+  "file": "engine/assets/characters/NV167.py"
+ },
+ "NV170": {
+  "kind": "characters",
+  "ten": "Ngô Văn Sở",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 4,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Kỵ sĩ lơ lửng cách lưng ngựa khoảng 75 đơn vị: hông đặt ở y=-116 cộng với translate -70 nên người không ngồi trên yên. Chuyển động và độ tin cậy của cảnh cưỡi ngựa đều hỏng.",
+   "Râu che khẩu hình: dải râu ở P(-8..8, 9..11.5) nằm ngay trên khoang miệng (y 9–19), nên mọi viseme bị che một phần, đặc biệt A, O, F. Vi phạm yêu cầu khẩu hình tiếng Việt đọc được.",
+   "Có một nét thừa trong _rider: _seg(ctx, hF, (84,-58), ...) vẽ một đường từ tay trước tới điểm cố định, không liên quan đến người.",
+   "Ngựa gần như phẳng: thân chỉ có một vệt sáng và lớp tối mờ, chưa có khối sáng-tối rõ theo nguồn sáng trên trái. Chân ngựa không có bóng dưới chân riêng.",
+   "Mặt khuất sáng của kỵ sĩ và thân chưa đủ tương phản so với nền; khuôn mặt cỡ nhỏ thiếu chi tiết tai và cằm để đọc nhân vật."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33446,
+   58460
+  ],
+  "cost_usd": 0.0332,
+  "file": "engine/assets/characters/NV170.py"
+ },
+ "NV165": {
+  "kind": "characters",
+  "ten": "Nguyễn Lữ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Toàn thân: đầu quá nhỏ (r=10) nên mắt, lông mày và khẩu hình gần như không đọc được ở cỡ nhỏ.",
+   "Khẩu hình ở hàng dưới: viseme O và U thành khối đen, răng không đọc được; mức mở chưa khác nhau rõ.",
+   "Ánh sáng: vệt sáng trái là dải hình chữ nhật cứng, bóng đổ phải là khối vuông; chưa có khối đầu tròn đồng nhất với nguồn sáng trên-trái.",
+   "Chuyển động tấn công: cánh tay và ngọn giáo giật cục giữa các khung, cổ tay lệch khỏi thân khi đâm.",
+   "Khuôn mặt Nguyễn Lữ chưa có đặc trưng riêng (khăn đỏ đè hết trán, không có râu hay nét đặc trưng), khán giả khó nhận ra nhân vật.",
+   "Hình thể: thân và yếm giáp còn rời rạc, chưa đổ khối rõ theo hình trụ thân."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   37299,
+   60860
+  ],
+  "cost_usd": 0.0348,
+  "file": "engine/assets/characters/NV165.py"
+ },
+ "NV168": {
+  "kind": "characters",
+  "ten": "Bùi Thị Xuân",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Viền vàng chữ V và đường chia giữa ngực khiến chẽn đỏ giống áo siêu anh hùng, trái với yêu cầu trang phục Tây Sơn.",
+   "Cận cảnh: cổ là khối hình thang cụt, vai không có đường cong, thân trông như khối phẳng thiếu hình thể.",
+   "Toàn thân: đầu quá nhỏ (R=9.5) nên mắt, lông mày, khẩu hình gần như không đọc được ở cỡ khung hình thật.",
+   "Tay và chân là nét thẳng đồng nhất, bàn tay chỉ là chấm tròn, thiếu cảm giác khối và sức nặng.",
+   "Kiếm mảnh (rộng 2.4) gần như biến mất trên nền, không đủ đọc là vũ khí.",
+   "Ánh sáng: chỉ có một dải sáng mờ ở mép, thiếu chuyển tông từ mặt sáng sang mặt tối trên thân và váy; bóng dưới chân chưa đổ về đúng hướng ánh sáng.",
+   "Miệng khi mở (A, O) hiện thành khối đen viền đỏ với răng trắng quá lớn, không rõ khẩu hình tiếng Việt ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   41727,
+   66779
+  ],
+  "cost_usd": 0.0383,
+  "file": "engine/assets/characters/NV168.py"
  }
 }
