@@ -5206,5 +5206,154 @@
   ],
   "cost_usd": 0.034,
   "file": "engine/assets/characters/NV097.py"
+ },
+ "NV103": {
+  "kind": "characters",
+  "ten": "Trần Quốc Tảng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tóc sau gáy vẽ thành một khối đen tròn, không đọc được là tóc hay búi tóc; nhân vật thiếu nét nhận diện.",
+   "Mũ đồng hình tam giác quá to so với đầu (cao ~22 đơn vị với bán kính đầu 10), che gần hết trán, nhìn như nón chóp.",
+   "Mắt, lông mày và miệng quá nhỏ ở cỡ khung cảnh; khẩu hình I, E gần như thành vạch, không đọc được.",
+   "Mũi chỉ là một vạch mờ, khuôn mặt thiếu điểm nhấn.",
+   "Bust: tay áo hai bên giống cánh dơi, không có bàn tay nên khối vai thiếu tự nhiên.",
+   "Bust không có bóng đổ và vệt sáng trên đầu, ánh sáng một nguồn chưa rõ.",
+   "Toàn thân: vũ khí kiếm cầm ở hông, tư thế tấn công trông cứng, chưa có động tác khớp rõ ràng; hình thể trông như nhân vật tĩnh.",
+   "Hạng mục biểu cảm: mày giận và buồn chưa đủ mạnh ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24647,
+   47912
+  ],
+  "cost_usd": 0.027,
+  "file": "engine/assets/characters/NV103.py"
+ },
+ "NV102": {
+  "kind": "characters",
+  "ten": "Đỗ Hành",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Ánh sáng: nguồn sáng quá yếu, mặt tối chỉ hơi khác mặt sáng nên khối không đổ rõ; bóng dưới chân nhạt và thiếu bóng đổ về phải-dưới trên giáp và váy.",
+   "Khuôn mặt: ở cỡ toàn thân, đầu quá nhỏ, mắt và lông mày gần như biến mất; râu chỉ là một mảng tối không đọc được hình dáng.",
+   "Biểu cảm: ở cỡ nhỏ, 'shout' và 'fear' trông giống nhau; 'angry' và 'determined' khó phân biệt; miệng không đọc được ở toàn thân.",
+   "Khẩu hình tiếng Việt: MOUTH_K quá nhỏ so với đầu ở view full, các hình O, A, U gần như là chấm tối; không có chỗ cho khẩu hình đọc được.",
+   "Chữ '殺韃' trên băng tay không hiện trong render (quá nhỏ, font và độ tương phản kém); băng tay thiếu nổi bật như dấu hiệu nhận diện.",
+   "Mặt dưới bóng đổ của tay và giáo còn phẳng; viền tối của khối chưa tách khỏi nền ở các mảng áo đỏ đậm."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31490,
+   52377
+  ],
+  "cost_usd": 0.03,
+  "file": "engine/assets/characters/NV102.py"
+ },
+ "NV100": {
+  "kind": "characters",
+  "ten": "Dã Tượng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mũ đồng che lông mày và trán, mắt bị nén; vành mũ phải nằm trên lông mày.",
+   "Lông mày quá dày và đậm, mắt hình chữ C gây cảm giác méo, không đọc được biểu cảm ở cỡ nhỏ.",
+   "Râu quai nón bị vẽ thành khối đen như ria mép, che vùng miệng; cần tách hẳn khỏi miệng và mỏng hơn.",
+   "Câu liêm vẽ đè lên mặt ở view full và bust, làm mất đọc mặt; phải vẽ sau thân và hướng ra phía trước.",
+   "Chữ Hán trên tay áo hiển thị lỗi (glyph vỡ, giống chữ Latin giả) do font CJK không đảm bảo; bỏ text và dùng dải thêu trang trí.",
+   "Chuyển động: tay cầm câu liêm và dáng đi cứng; ở tư thế tấn công không có đà nghiêng người rõ.",
+   "Hình thể: thân và chân quá khối hộp, thiếu đường vai và eo, trang phục thiếu lớp chiết sáng rõ ở mặt tối bên phải.",
+   "Ánh sáng: bóng đổ dưới chân ổn, nhưng mảng sáng trên đầu và thân chưa nhất quán với nguồn sáng trên-trái."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28925,
+   52431
+  ],
+  "cost_usd": 0.0297,
+  "file": "engine/assets/characters/NV100.py"
+ },
+ "NV104": {
+  "kind": "characters",
+  "ten": "Trần Ích Tắc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình tiếng Việt quá nhỏ và chồng lên râu dê: ở cỡ bust nhỏ, miệng A/O/E gần như thành một chấm nâu dưới mũi, không đọc được hình dạng môi.",
+   "Mắt ở cỡ nhỏ chỉ là chấm; thiếu viền mí nên không đọc được trạng thái mở/nhắm.",
+   "Biểu cảm giận, quyết, buồn khác nhau chưa đủ rõ: thiếu nếp nhăn trán và nếp mũi-mép để tăng tín hiệu ở cỡ nhỏ.",
+   "Chân người cưỡi ngựa đứng yên hoàn toàn trong khi ngựa chạy, mất nhịp chuyển động.",
+   "Chân ngựa mảnh như que, khớp gối thiếu độ cong; cảm giác cứng hơn mục tiêu hoạt hình cắt giấy.",
+   "Ánh sáng và bóng đổ đạt tốt: nguồn sáng trên trái, bóng má phải và bóng đổ dưới chân rõ ràng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29428,
+   54555
+  ],
+  "cost_usd": 0.0308,
+  "file": "engine/assets/characters/NV104.py"
+ },
+ "NV101": {
+  "kind": "characters",
+  "ten": "Nguyễn Khoái",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt ở cỡ nhỏ gần như giống nhau: thiếu sống mũi có viền, thiếu tai, mắt chưa có mí trên nên khó nhận ra từng nhân vật.",
+   "Lông mày và khóe miệng quá mảnh, biểu cảm angry/sad chưa đọc được khi thu nhỏ.",
+   "Khẩu hình chỉ phân biệt nguyên âm mở; phụ âm X/F còn sơ sài, chưa có môi trên/dưới rõ.",
+   "Ngựa cứng: chân mảnh, cổ và đầu rời nhau, bờm trống; nhịp thân chưa phối hợp với người cưỡi khi chạy.",
+   "Ánh sáng chưa nhất quán: thiếu viền sáng (rim light) trên đầu và lưng ngựa, bóng đổ dưới chân ngựa còn nhạt.",
+   "Vũ khí cố định 'glaive' cho mọi trạng thái, không đổi theo động tác chém; cánh tay chưa có khuỷu gập tự nhiên khi chạy."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31111,
+   59105
+  ],
+  "cost_usd": 0.0333,
+  "file": "engine/assets/characters/NV101.py"
  }
 }
