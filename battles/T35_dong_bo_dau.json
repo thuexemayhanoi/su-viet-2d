@@ -1,0 +1,226 @@
+{
+ "id": "T35",
+ "film": "P22",
+ "title": "Đông Bộ Đầu",
+ "setting": "BC36",
+ "preset": "city",
+ "time_of_day": "morning",
+ "duration": 120,
+ "seed": 3395,
+ "width": 420,
+ "camera": [
+  [
+   0,
+   [
+    100,
+    25,
+    0.6
+   ]
+  ],
+  [
+   8,
+   [
+    120,
+    25,
+    0.6
+   ]
+  ],
+  [
+   44.4,
+   [
+    190,
+    20,
+    0.8
+   ]
+  ],
+  [
+   80.8,
+   [
+    205,
+    14,
+    1.5
+   ]
+  ],
+  [
+   120,
+   [
+    210,
+    26,
+    0.5
+   ]
+  ]
+ ],
+ "fade": [
+  [
+   0,
+   1
+  ],
+  [
+   0.8,
+   0
+  ],
+  [
+   118.6,
+   0
+  ],
+  [
+   120,
+   1
+  ]
+ ],
+ "groups": [
+  {
+   "id": "dich_thuyen",
+   "team": "B",
+   "kit": "K16",
+   "unit": "boat_tower",
+   "count": 8,
+   "rows": 3,
+   "area": [
+    40,
+    140,
+    14,
+    34
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "dich_nhe",
+   "team": "B",
+   "kit": "K16",
+   "unit": "boat_light",
+   "count": 6,
+   "rows": 3,
+   "area": [
+    20,
+    150,
+    10,
+    36
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "viet_thuyen",
+   "team": "A",
+   "kit": "K15",
+   "unit": "boat_light",
+   "count": 10,
+   "rows": 3,
+   "area": [
+    300,
+    380,
+    12,
+    34
+   ],
+   "facing": -1,
+   "jitter": 2
+  },
+  {
+   "id": "viet_bo",
+   "team": "A",
+   "kit": "K15",
+   "unit": "archer",
+   "count": 200,
+   "rows": 3,
+   "area": [
+    140,
+    270,
+    41.5,
+    45
+   ],
+   "facing": -1
+  }
+ ],
+ "events": [
+  {
+   "t": 8,
+   "type": "order",
+   "group": [
+    "dich_thuyen",
+    "dich_nhe"
+   ],
+   "to": [
+    200,
+    23
+   ],
+   "run": true,
+   "speed": 1.6
+  },
+  {
+   "t": 44.4,
+   "type": "order",
+   "group": "viet_thuyen",
+   "to": [
+    270,
+    23
+   ],
+   "run": true,
+   "speed": 1.5
+  },
+  {
+   "t": 45.4,
+   "type": "volley",
+   "group": "viet_bo",
+   "target": "dich_thuyen",
+   "n": 80,
+   "fire": true
+  },
+  {
+   "t": 80.8,
+   "type": "ignite",
+   "group": "dich_thuyen",
+   "p": 0.5
+  },
+  {
+   "t": 84.8,
+   "type": "kill",
+   "group": "dich_thuyen",
+   "frac": 0.5
+  }
+ ],
+ "captions": [
+  {
+   "t": 1,
+   "dur": 5,
+   "text": "Kinh thành Thăng Long thời Trần – năm 1258"
+  }
+ ],
+ "subs": [
+  {
+   "t": 1.5,
+   "dur": 6,
+   "text": "Đêm ngược sông đánh úp"
+  },
+  {
+   "t": 8.5,
+   "dur": 5.5,
+   "text": "Thuyền Trần lặng lẽ ngược sông"
+  },
+  {
+   "t": 44.9,
+   "dur": 5.5,
+   "text": "Đánh vào trại Mông Cổ"
+  },
+  {
+   "t": 81.3,
+   "dur": 5.5,
+   "text": "Quân Mông Cổ rút về"
+  },
+  {
+   "t": 87.8,
+   "dur": 5,
+   "text": "Đại Việt thắng"
+  }
+ ],
+ "titles": [
+  {
+   "t": 113,
+   "dur": 6.5,
+   "text": "ĐÔNG BỘ ĐẦU",
+   "sub": "Phim 22 – Nguyên Mông lần 1 – Đông Bộ Đầu"
+  }
+ ],
+ "cam_h": 25
+}

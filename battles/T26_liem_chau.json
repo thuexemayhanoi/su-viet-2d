@@ -1,0 +1,226 @@
+{
+ "id": "T26",
+ "film": "P16",
+ "title": "Liêm Châu",
+ "setting": "BC28",
+ "preset": "fortress",
+ "time_of_day": "night",
+ "duration": 96,
+ "seed": 2522,
+ "width": 420,
+ "camera": [
+  [
+   0,
+   [
+    100,
+    25,
+    0.6
+   ]
+  ],
+  [
+   8,
+   [
+    120,
+    25,
+    0.6
+   ]
+  ],
+  [
+   36.0,
+   [
+    190,
+    20,
+    0.8
+   ]
+  ],
+  [
+   64.0,
+   [
+    205,
+    14,
+    1.5
+   ]
+  ],
+  [
+   96,
+   [
+    210,
+    26,
+    0.5
+   ]
+  ]
+ ],
+ "fade": [
+  [
+   0,
+   1
+  ],
+  [
+   0.8,
+   0
+  ],
+  [
+   94.6,
+   0
+  ],
+  [
+   96,
+   1
+  ]
+ ],
+ "groups": [
+  {
+   "id": "dich_thuyen",
+   "team": "B",
+   "kit": "K13",
+   "unit": "boat_tower",
+   "count": 3,
+   "rows": 3,
+   "area": [
+    40,
+    140,
+    14,
+    34
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "dich_nhe",
+   "team": "B",
+   "kit": "K13",
+   "unit": "boat_light",
+   "count": 2,
+   "rows": 3,
+   "area": [
+    20,
+    150,
+    10,
+    36
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "viet_thuyen",
+   "team": "A",
+   "kit": "K14",
+   "unit": "boat_light",
+   "count": 8,
+   "rows": 3,
+   "area": [
+    300,
+    380,
+    12,
+    34
+   ],
+   "facing": -1,
+   "jitter": 2
+  },
+  {
+   "id": "viet_bo",
+   "team": "A",
+   "kit": "K14",
+   "unit": "archer",
+   "count": 166,
+   "rows": 3,
+   "area": [
+    140,
+    270,
+    41.5,
+    45
+   ],
+   "facing": -1
+  }
+ ],
+ "events": [
+  {
+   "t": 8,
+   "type": "order",
+   "group": [
+    "dich_thuyen",
+    "dich_nhe"
+   ],
+   "to": [
+    200,
+    23
+   ],
+   "run": true,
+   "speed": 1.6
+  },
+  {
+   "t": 36.0,
+   "type": "order",
+   "group": "viet_thuyen",
+   "to": [
+    270,
+    23
+   ],
+   "run": true,
+   "speed": 1.5
+  },
+  {
+   "t": 37.0,
+   "type": "volley",
+   "group": "viet_bo",
+   "target": "dich_thuyen",
+   "n": 80,
+   "fire": true
+  },
+  {
+   "t": 64.0,
+   "type": "ignite",
+   "group": "dich_thuyen",
+   "p": 0.5
+  },
+  {
+   "t": 68.0,
+   "type": "kill",
+   "group": "dich_thuyen",
+   "frac": 0.5
+  }
+ ],
+ "captions": [
+  {
+   "t": 1,
+   "dur": 5,
+   "text": "Thành Liêm Châu – năm 1075"
+  }
+ ],
+ "subs": [
+  {
+   "t": 1.5,
+   "dur": 6,
+   "text": "Phá kho lương"
+  },
+  {
+   "t": 8.5,
+   "dur": 5.5,
+   "text": "Áp sát thành"
+  },
+  {
+   "t": 36.5,
+   "dur": 5.5,
+   "text": "Phá thành, đốt kho"
+  },
+  {
+   "t": 64.5,
+   "dur": 5.5,
+   "text": "Chiếm Liêm Châu"
+  },
+  {
+   "t": 71.0,
+   "dur": 5,
+   "text": "Đại Việt thắng"
+  }
+ ],
+ "titles": [
+  {
+   "t": 89,
+   "dur": 6.5,
+   "text": "LIÊM CHÂU",
+   "sub": "Phim 16 – Lý Thường Kiệt I – Tiên phát chế nhân"
+  }
+ ],
+ "cam_h": 25
+}

@@ -1,0 +1,256 @@
+{
+ "id": "T50",
+ "film": "P32",
+ "title": "Bạch Đằng 1288",
+ "setting": "BC22",
+ "preset": "river_estuary",
+ "time_of_day": "morning",
+ "duration": 120,
+ "seed": 4850,
+ "width": 420,
+ "camera": [
+  [
+   0,
+   [
+    100,
+    25,
+    0.6
+   ]
+  ],
+  [
+   8,
+   [
+    120,
+    25,
+    0.6
+   ]
+  ],
+  [
+   44.4,
+   [
+    190,
+    20,
+    0.8
+   ]
+  ],
+  [
+   80.8,
+   [
+    205,
+    14,
+    1.5
+   ]
+  ],
+  [
+   120,
+   [
+    210,
+    26,
+    0.5
+   ]
+  ]
+ ],
+ "fade": [
+  [
+   0,
+   1
+  ],
+  [
+   0.8,
+   0
+  ],
+  [
+   118.6,
+   0
+  ],
+  [
+   120,
+   1
+  ]
+ ],
+ "groups": [
+  {
+   "id": "dich_thuyen",
+   "team": "B",
+   "kit": "K16",
+   "unit": "boat_tower",
+   "count": 13,
+   "rows": 3,
+   "area": [
+    40,
+    140,
+    14,
+    34
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "dich_nhe",
+   "team": "B",
+   "kit": "K16",
+   "unit": "boat_light",
+   "count": 10,
+   "rows": 3,
+   "area": [
+    20,
+    150,
+    10,
+    36
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "viet_thuyen",
+   "team": "A",
+   "kit": "K15",
+   "unit": "boat_light",
+   "count": 16,
+   "rows": 3,
+   "area": [
+    300,
+    380,
+    12,
+    34
+   ],
+   "facing": -1,
+   "jitter": 2
+  },
+  {
+   "id": "viet_bo",
+   "team": "A",
+   "kit": "K15",
+   "unit": "archer",
+   "count": 200,
+   "rows": 3,
+   "area": [
+    140,
+    270,
+    41.5,
+    45
+   ],
+   "facing": -1
+  }
+ ],
+ "events": [
+  {
+   "t": 8,
+   "type": "order",
+   "group": [
+    "dich_thuyen",
+    "dich_nhe"
+   ],
+   "to": [
+    200,
+    23
+   ],
+   "run": true,
+   "speed": 1.6
+  },
+  {
+   "t": 44.4,
+   "type": "order",
+   "group": "viet_thuyen",
+   "to": [
+    270,
+    23
+   ],
+   "run": true,
+   "speed": 1.5
+  },
+  {
+   "t": 45.4,
+   "type": "volley",
+   "group": "viet_bo",
+   "target": "dich_thuyen",
+   "n": 80,
+   "fire": true
+  },
+  {
+   "t": 80.8,
+   "type": "ignite",
+   "group": "dich_thuyen",
+   "p": 0.5
+  },
+  {
+   "t": 84.8,
+   "type": "kill",
+   "group": "dich_thuyen",
+   "frac": 0.5
+  }
+ ],
+ "captions": [
+  {
+   "t": 1,
+   "dur": 5,
+   "text": "Cửa sông Bạch Đằng – thủy chiến – năm 1288"
+  }
+ ],
+ "subs": [
+  {
+   "t": 1.5,
+   "dur": 6,
+   "text": "Bãi cọc, con nước, hỏa công hai bờ"
+  },
+  {
+   "t": 8.5,
+   "dur": 5.5,
+   "text": "Triều lên, nhử vào"
+  },
+  {
+   "t": 44.9,
+   "dur": 5.5,
+   "text": "Triều rút, thuyền mắc cọc, hỏa thuyền"
+  },
+  {
+   "t": 81.3,
+   "dur": 5.5,
+   "text": "Ô Mã Nhi bị bắt"
+  },
+  {
+   "t": 87.8,
+   "dur": 5,
+   "text": "Đại Việt đại thắng"
+  }
+ ],
+ "titles": [
+  {
+   "t": 113,
+   "dur": 6.5,
+   "text": "BẠCH ĐẰNG 1288",
+   "sub": "Phim 32 – Nguyên Mông lần 3 – Bạch Đằng 1288"
+  }
+ ],
+ "cam_h": 25,
+ "water": [
+  6,
+  40
+ ],
+ "stakes": {
+  "x": [
+   150,
+   255
+  ],
+  "z": [
+   10,
+   36
+  ],
+  "count": 140,
+  "top": -0.35
+ },
+ "tide": [
+  [
+   0,
+   1.0
+  ],
+  [
+   42.4,
+   1.0
+  ],
+  [
+   50.4,
+   0.12
+  ]
+ ]
+}

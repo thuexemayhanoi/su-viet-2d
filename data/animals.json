@@ -1,0 +1,222 @@
+{
+ "CV01": {
+  "id": "CV01",
+  "ten": "Voi chiến bọc giáp",
+  "loai": "Con vật",
+  "engine_type": "elephant_war",
+  "phe": "Việt, nhà Hồ, Tây Sơn",
+  "phim": "P04, P15, P21, P33, P49",
+  "chuyen_dong": "đi, chạy, húc, rống, quỳ",
+  "ghi_chu": "Bành có 2–3 lính"
+ },
+ "CV02": {
+  "id": "CV02",
+  "ten": "Voi tướng (có lọng)",
+  "loai": "Con vật",
+  "engine_type": "elephant_general",
+  "phe": "Việt",
+  "phim": "P02, P14, P36, P49",
+  "chuyen_dong": "đi, rống",
+  "ghi_chu": "Cho chủ tướng"
+ },
+ "CV03": {
+  "id": "CV03",
+  "ten": "Voi trắng Bà Triệu",
+  "loai": "Con vật",
+  "engine_type": "elephant_white",
+  "phe": "Việt",
+  "phim": "P05",
+  "chuyen_dong": "đi, húc, rống",
+  "ghi_chu": "Truyền tụng"
+ },
+ "CV04": {
+  "id": "CV04",
+  "ten": "Voi thồ",
+  "loai": "Con vật",
+  "engine_type": "elephant_cargo",
+  "phe": "Việt",
+  "phim": "Nhiều phim",
+  "chuyen_dong": "đi",
+  "ghi_chu": "Chở lương, súng"
+ },
+ "CV05": {
+  "id": "CV05",
+  "ten": "Ngựa Việt",
+  "loai": "Con vật",
+  "engine_type": "horse_small",
+  "phe": "Việt",
+  "phim": "Mọi phim",
+  "chuyen_dong": "đi, phi, lồng",
+  "ghi_chu": "Nhỏ con"
+ },
+ "CV06": {
+  "id": "CV06",
+  "ten": "Ngựa chiến phương Bắc",
+  "loai": "Con vật",
+  "engine_type": "horse_war",
+  "phe": "Hán, Tống, Minh, Thanh",
+  "phim": "Nhiều phim",
+  "chuyen_dong": "đi, phi, lồng, ngã",
+  "ghi_chu": null
+ },
+ "CV07": {
+  "id": "CV07",
+  "ten": "Ngựa Mông Cổ",
+  "loai": "Con vật",
+  "engine_type": "horse_mongol",
+  "phe": "Nguyên Mông",
+  "phim": "P21–P32",
+  "chuyen_dong": "phi, bắn trên lưng",
+  "ghi_chu": "Thấp, bờm rậm"
+ },
+ "CV08": {
+  "id": "CV08",
+  "ten": "Ngựa giáp Minh",
+  "loai": "Con vật",
+  "engine_type": "horse_armored",
+  "phe": "Minh",
+  "phim": "P33–P45",
+  "chuyen_dong": "đi, phi",
+  "ghi_chu": null
+ },
+ "CV09": {
+  "id": "CV09",
+  "ten": "Trâu",
+  "loai": "Con vật",
+  "engine_type": "buffalo",
+  "phe": "Dân",
+  "phim": "Nhiều phim",
+  "chuyen_dong": "đi, cày",
+  "ghi_chu": "Cảnh làng"
+ },
+ "CV10": {
+  "id": "CV10",
+  "ten": "Cá sấu đầm lầy",
+  "loai": "Con vật",
+  "engine_type": "crocodile",
+  "phe": "-",
+  "phim": "P07",
+  "chuyen_dong": "bơi",
+  "ghi_chu": "Không khí đầm Dạ Trạch"
+ },
+ "CV11": {
+  "id": "CV11",
+  "ten": "Cò, vạc",
+  "loai": "Con vật",
+  "engine_type": "bird_crane",
+  "phe": "-",
+  "phim": "P07, P13",
+  "chuyen_dong": "bay",
+  "ghi_chu": null
+ },
+ "CV12": {
+  "id": "CV12",
+  "ten": "Quạ chiến trường",
+  "loai": "Con vật",
+  "engine_type": "bird_crow",
+  "phe": "-",
+  "phim": "Nhiều phim",
+  "chuyen_dong": "bay, đậu",
+  "ghi_chu": null
+ },
+ "CV13": {
+  "id": "CV13",
+  "ten": "Ngỗng",
+  "loai": "Con vật",
+  "engine_type": "goose",
+  "phe": "-",
+  "phim": "P01",
+  "chuyen_dong": "đi, bay",
+  "ghi_chu": "Lông ngỗng Mỵ Châu"
+ },
+ "CV14": {
+  "id": "CV14",
+  "ten": "Rùa vàng",
+  "loai": "Linh vật",
+  "engine_type": "turtle_gold",
+  "phe": "-",
+  "phim": "P01, P45",
+  "chuyen_dong": "bơi, hiện lên",
+  "ghi_chu": "Truyền thuyết"
+ },
+ "CV15": {
+  "id": "CV15",
+  "ten": "Thuyền nhẹ Việt",
+  "loai": "Phương tiện",
+  "engine_type": "boat_light",
+  "phe": "Việt",
+  "phim": "Thủy chiến",
+  "chuyen_dong": "chèo, quay đầu",
+  "ghi_chu": "10–20 người"
+ },
+ "CV16": {
+  "id": "CV16",
+  "ten": "Thuyền độc mộc",
+  "loai": "Phương tiện",
+  "engine_type": "boat_dugout",
+  "phe": "Việt",
+  "phim": "P07",
+  "chuyen_dong": "chèo",
+  "ghi_chu": "2–4 người"
+ },
+ "CV17": {
+  "id": "CV17",
+  "ten": "Lâu thuyền phương Bắc",
+  "loai": "Phương tiện",
+  "engine_type": "boat_tower",
+  "phe": "Hán, Nam Hán, Tống, Nguyên",
+  "phim": "Thủy chiến",
+  "chuyen_dong": "trôi, mắc cọc, nghiêng, chìm",
+  "ghi_chu": "Thuyền lầu nhiều tầng"
+ },
+ "CV18": {
+  "id": "CV18",
+  "ten": "Thuyền lương",
+  "loai": "Phương tiện",
+  "engine_type": "boat_cargo",
+  "phe": "Nguyên",
+  "phim": "P29",
+  "chuyen_dong": "trôi, chìm",
+  "ghi_chu": null
+ },
+ "CV19": {
+  "id": "CV19",
+  "ten": "Thuyền chiến Tây Sơn",
+  "loai": "Phương tiện",
+  "engine_type": "boat_cannon",
+  "phe": "Tây Sơn",
+  "phim": "P47",
+  "chuyen_dong": "chèo, bắn đại bác",
+  "ghi_chu": null
+ },
+ "CV20": {
+  "id": "CV20",
+  "ten": "Thuyền chiến Xiêm",
+  "loai": "Phương tiện",
+  "engine_type": "boat_thai",
+  "phe": "Xiêm",
+  "phim": "P47",
+  "chuyen_dong": "chèo, chìm",
+  "ghi_chu": null
+ },
+ "CV21": {
+  "id": "CV21",
+  "ten": "Kiệu",
+  "loai": "Phương tiện",
+  "engine_type": "palanquin",
+  "phe": "Mọi phe",
+  "phim": "Nhiều phim",
+  "chuyen_dong": "khiêng",
+  "ghi_chu": null
+ },
+ "CV22": {
+  "id": "CV22",
+  "ten": "Xe chở súng",
+  "loai": "Phương tiện",
+  "engine_type": "gun_cart",
+  "phe": "Tây Sơn, Thanh",
+  "phim": "P48–P50",
+  "chuyen_dong": "kéo",
+  "ghi_chu": null
+ }
+}

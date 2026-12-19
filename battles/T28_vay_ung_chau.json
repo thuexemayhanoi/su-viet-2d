@@ -1,0 +1,280 @@
+{
+ "id": "T28",
+ "film": "P17",
+ "title": "Vây Ung Châu",
+ "setting": "BC30",
+ "preset": "fortress",
+ "time_of_day": "morning",
+ "duration": 120,
+ "seed": 2716,
+ "width": 420,
+ "camera": [
+  [
+   0,
+   [
+    170,
+    22,
+    0.75
+   ]
+  ],
+  [
+   8,
+   [
+    180,
+    22,
+    0.75
+   ]
+  ],
+  [
+   44.4,
+   [
+    215,
+    14,
+    1.5
+   ]
+  ],
+  [
+   80.8,
+   [
+    235,
+    16,
+    1.2
+   ]
+  ],
+  [
+   120,
+   [
+    240,
+    22,
+    0.7
+   ]
+  ]
+ ],
+ "fade": [
+  [
+   0,
+   1
+  ],
+  [
+   0.8,
+   0
+  ],
+  [
+   118.6,
+   0
+  ],
+  [
+   120,
+   1
+  ]
+ ],
+ "groups": [
+  {
+   "id": "dich_chinh",
+   "team": "B",
+   "kit": "K13",
+   "unit": "halberd",
+   "count": 270,
+   "rows": 4,
+   "area": [
+    230,
+    262,
+    3,
+    45
+   ],
+   "facing": -1
+  },
+  {
+   "id": "dich_giao",
+   "team": "B",
+   "kit": "K13",
+   "unit": "spear",
+   "count": 300,
+   "rows": 5,
+   "area": [
+    266,
+    300,
+    3,
+    45
+   ],
+   "facing": -1
+  },
+  {
+   "id": "dich_tuong",
+   "team": "B",
+   "kit": "K13",
+   "unit": "general",
+   "count": 1,
+   "area": [
+    305,
+    305,
+    24,
+    24
+   ],
+   "facing": -1
+  },
+  {
+   "id": "viet_xung",
+   "team": "A",
+   "kit": "K14",
+   "unit": "sword_shield",
+   "count": 750,
+   "rows": 5,
+   "area": [
+    120,
+    160,
+    3,
+    45
+   ],
+   "facing": 1
+  },
+  {
+   "id": "viet_giao",
+   "team": "A",
+   "kit": "K14",
+   "unit": "spear",
+   "count": 450,
+   "rows": 4,
+   "area": [
+    90,
+    118,
+    3,
+    45
+   ],
+   "facing": 1
+  },
+  {
+   "id": "viet_cung",
+   "team": "A",
+   "kit": "K14",
+   "unit": "crossbow",
+   "count": 225,
+   "rows": 2,
+   "area": [
+    70,
+    85,
+    6,
+    40
+   ],
+   "facing": 1
+  },
+  {
+   "id": "viet_tuong",
+   "team": "A",
+   "kit": "K14",
+   "unit": "general_horse",
+   "count": 1,
+   "area": [
+    60,
+    60,
+    3,
+    3
+   ],
+   "facing": 1
+  }
+ ],
+ "events": [
+  {
+   "t": 8,
+   "type": "order",
+   "group": [
+    "viet_xung",
+    "viet_giao"
+   ],
+   "to": [
+    190,
+    24
+   ],
+   "run": true
+  },
+  {
+   "t": 8,
+   "type": "order",
+   "group": "viet_cung",
+   "order": "advance",
+   "to": [
+    165,
+    24
+   ]
+  },
+  {
+   "t": 44.4,
+   "type": "order",
+   "group": [
+    "viet_xung",
+    "viet_giao"
+   ],
+   "order": "charge",
+   "seek": 60
+  },
+  {
+   "t": 44.4,
+   "type": "order",
+   "group": [
+    "dich_chinh",
+    "dich_giao"
+   ],
+   "order": "fight",
+   "seek": 15
+  },
+  {
+   "t": 84.8,
+   "type": "order",
+   "group": [
+    "dich_chinh",
+    "dich_giao"
+   ],
+   "order": "flee",
+   "dir": 1
+  },
+  {
+   "t": 85.8,
+   "type": "kill",
+   "group": "dich_tuong",
+   "frac": 1.0
+  }
+ ],
+ "captions": [
+  {
+   "t": 1,
+   "dur": 5,
+   "text": "Thành Ung Châu – năm 1076"
+  }
+ ],
+ "subs": [
+  {
+   "t": 1.5,
+   "dur": 6,
+   "text": "Vây 42 ngày, thang mây, đắp đất"
+  },
+  {
+   "t": 8.5,
+   "dur": 5.5,
+   "text": "Vây chặt thành"
+  },
+  {
+   "t": 44.9,
+   "dur": 5.5,
+   "text": "Đắp ụ đất leo tường"
+  },
+  {
+   "t": 81.3,
+   "dur": 5.5,
+   "text": "Thành vỡ, Tô Giám tự thiêu"
+  },
+  {
+   "t": 87.8,
+   "dur": 5,
+   "text": "Đại Việt thắng"
+  }
+ ],
+ "titles": [
+  {
+   "t": 113,
+   "dur": 6.5,
+   "text": "VÂY UNG CHÂU",
+   "sub": "Phim 17 – Lý Thường Kiệt II – Vây Ung Châu 42 ngày"
+  }
+ ],
+ "cam_h": 16
+}

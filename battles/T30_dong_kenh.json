@@ -1,0 +1,226 @@
+{
+ "id": "T30",
+ "film": "P18",
+ "title": "Đông Kênh",
+ "setting": "BC27",
+ "preset": "sea",
+ "time_of_day": "morning",
+ "duration": 96,
+ "seed": 2910,
+ "width": 420,
+ "camera": [
+  [
+   0,
+   [
+    100,
+    25,
+    0.6
+   ]
+  ],
+  [
+   8,
+   [
+    120,
+    25,
+    0.6
+   ]
+  ],
+  [
+   36.0,
+   [
+    190,
+    20,
+    0.8
+   ]
+  ],
+  [
+   64.0,
+   [
+    205,
+    14,
+    1.5
+   ]
+  ],
+  [
+   96,
+   [
+    210,
+    26,
+    0.5
+   ]
+  ]
+ ],
+ "fade": [
+  [
+   0,
+   1
+  ],
+  [
+   0.8,
+   0
+  ],
+  [
+   94.6,
+   0
+  ],
+  [
+   96,
+   1
+  ]
+ ],
+ "groups": [
+  {
+   "id": "dich_thuyen",
+   "team": "B",
+   "kit": "K13",
+   "unit": "boat_tower",
+   "count": 4,
+   "rows": 3,
+   "area": [
+    40,
+    140,
+    14,
+    34
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "dich_nhe",
+   "team": "B",
+   "kit": "K13",
+   "unit": "boat_light",
+   "count": 3,
+   "rows": 3,
+   "area": [
+    20,
+    150,
+    10,
+    36
+   ],
+   "facing": 1,
+   "jitter": 3
+  },
+  {
+   "id": "viet_thuyen",
+   "team": "A",
+   "kit": "K14",
+   "unit": "boat_light",
+   "count": 5,
+   "rows": 3,
+   "area": [
+    300,
+    380,
+    12,
+    34
+   ],
+   "facing": -1,
+   "jitter": 2
+  },
+  {
+   "id": "viet_bo",
+   "team": "A",
+   "kit": "K14",
+   "unit": "archer",
+   "count": 116,
+   "rows": 3,
+   "area": [
+    140,
+    270,
+    41.5,
+    45
+   ],
+   "facing": -1
+  }
+ ],
+ "events": [
+  {
+   "t": 8,
+   "type": "order",
+   "group": [
+    "dich_thuyen",
+    "dich_nhe"
+   ],
+   "to": [
+    200,
+    23
+   ],
+   "run": true,
+   "speed": 1.6
+  },
+  {
+   "t": 36.0,
+   "type": "order",
+   "group": "viet_thuyen",
+   "to": [
+    270,
+    23
+   ],
+   "run": true,
+   "speed": 1.5
+  },
+  {
+   "t": 37.0,
+   "type": "volley",
+   "group": "viet_bo",
+   "target": "dich_thuyen",
+   "n": 80,
+   "fire": true
+  },
+  {
+   "t": 64.0,
+   "type": "ignite",
+   "group": "dich_thuyen",
+   "p": 0.5
+  },
+  {
+   "t": 68.0,
+   "type": "kill",
+   "group": "dich_thuyen",
+   "frac": 0.5
+  }
+ ],
+ "captions": [
+  {
+   "t": 1,
+   "dur": 5,
+   "text": "Khâm Châu – bến biển – năm 1077"
+  }
+ ],
+ "subs": [
+  {
+   "t": 1.5,
+   "dur": 6,
+   "text": "Chặn thủy quân ngoài biển"
+  },
+  {
+   "t": 8.5,
+   "dur": 5.5,
+   "text": "Thuyền Tống tới"
+  },
+  {
+   "t": 36.5,
+   "dur": 5.5,
+   "text": "Thuyền Lý chặn đánh"
+  },
+  {
+   "t": 64.5,
+   "dur": 5.5,
+   "text": "Thủy quân Tống không vào được"
+  },
+  {
+   "t": 71.0,
+   "dur": 5,
+   "text": "Đại Việt thắng"
+  }
+ ],
+ "titles": [
+  {
+   "t": 89,
+   "dur": 6.5,
+   "text": "ĐÔNG KÊNH",
+   "sub": "Phim 18 – Như Nguyệt I – Phòng tuyến sông Cầu"
+  }
+ ],
+ "cam_h": 25
+}

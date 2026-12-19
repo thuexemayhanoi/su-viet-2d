@@ -1,0 +1,762 @@
+{
+ "BC01": {
+  "id": "BC01",
+  "ten": "Thành Cổ Loa (vòng xoắn)",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P01",
+  "gio_thoi_tiet": "Sáng, nắng",
+  "parallax": "trời, núi xa, tường thành ba vòng, hào",
+  "ghi_chu": "Thành đất ba vòng"
+ },
+ "BC02": {
+  "id": "BC02",
+  "ten": "Cung điện Cổ Loa",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P01",
+  "gio_thoi_tiet": "Chiều",
+  "parallax": "cột gỗ, mái cong, trống đồng",
+  "ghi_chu": null
+ },
+ "BC03": {
+  "id": "BC03",
+  "ten": "Bờ biển Mộ Dạ",
+  "loai": "Biển",
+  "preset": "sea",
+  "phim": "P01",
+  "gio_thoi_tiet": "Hoàng hôn",
+  "parallax": "biển, sóng, ghềnh đá",
+  "ghi_chu": "Rùa vàng hiện lên"
+ },
+ "BC04": {
+  "id": "BC04",
+  "ten": "Làng Mê Linh",
+  "loai": "Làng",
+  "preset": "village",
+  "phim": "P02",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "đồi, ruộng, nhà sàn",
+  "ghi_chu": null
+ },
+ "BC05": {
+  "id": "BC05",
+  "ten": "Cửa sông Hát",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P02, P04",
+  "gio_thoi_tiet": "Bình minh",
+  "parallax": "sông, bến, đền",
+  "ghi_chu": "Lễ tế cờ"
+ },
+ "BC06": {
+  "id": "BC06",
+  "ten": "Thành Luy Lâu",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P02, P03",
+  "gio_thoi_tiet": "Trưa",
+  "parallax": "tường thành, cổng, chợ",
+  "ghi_chu": null
+ },
+ "BC07": {
+  "id": "BC07",
+  "ten": "Cung điện Lạc Dương",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P03",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "điện Hán, cột đỏ",
+  "ghi_chu": "Triều Hán"
+ },
+ "BC08": {
+  "id": "BC08",
+  "ten": "Đường núi biên giới",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P03, P04",
+  "gio_thoi_tiet": "Mưa rừng",
+  "parallax": "núi đá, rừng, sương",
+  "ghi_chu": null
+ },
+ "BC09": {
+  "id": "BC09",
+  "ten": "Đồng Lãng Bạc",
+  "loai": "Đồng",
+  "preset": "plain",
+  "phim": "P04",
+  "gio_thoi_tiet": "Âm u",
+  "parallax": "hồ, đồi thấp, cỏ",
+  "ghi_chu": "Bãi chiến trường voi"
+ },
+ "BC10": {
+  "id": "BC10",
+  "ten": "Rừng núi Cấm Khê",
+  "loai": "Rừng",
+  "preset": "forest",
+  "phim": "P04",
+  "gio_thoi_tiet": "Mưa",
+  "parallax": "rừng rậm, suối",
+  "ghi_chu": null
+ },
+ "BC11": {
+  "id": "BC11",
+  "ten": "Núi Nưa",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P05",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "núi, rừng, trại",
+  "ghi_chu": null
+ },
+ "BC12": {
+  "id": "BC12",
+  "ten": "Núi Tùng – đồng Cửu Chân",
+  "loai": "Đồng",
+  "preset": "plain",
+  "phim": "P05",
+  "gio_thoi_tiet": "Chiều",
+  "parallax": "đồng, núi đá",
+  "ghi_chu": null
+ },
+ "BC13": {
+  "id": "BC13",
+  "ten": "Thành Long Biên",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P06, P07",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "tường thành, sông",
+  "ghi_chu": null
+ },
+ "BC14": {
+  "id": "BC14",
+  "ten": "Cửa sông Tô Lịch – hồ Điển Triệt",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P06, P07",
+  "gio_thoi_tiet": "Đêm, nước lên",
+  "parallax": "hồ, lau, thuyền",
+  "ghi_chu": null
+ },
+ "BC15": {
+  "id": "BC15",
+  "ten": "Đầm Dạ Trạch",
+  "loai": "Đầm lầy",
+  "preset": "swamp",
+  "phim": "P07",
+  "gio_thoi_tiet": "Đêm trăng, sương",
+  "parallax": "lau sậy, nước, gò",
+  "ghi_chu": "Thuyền độc mộc"
+ },
+ "BC16": {
+  "id": "BC16",
+  "ten": "Động Khuất Lão",
+  "loai": "Rừng",
+  "preset": "forest",
+  "phim": "P07",
+  "gio_thoi_tiet": "Mưa",
+  "parallax": "rừng núi",
+  "ghi_chu": null
+ },
+ "BC17": {
+  "id": "BC17",
+  "ten": "Thành Vạn An",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P08",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "thành đất, núi Đụn",
+  "ghi_chu": null
+ },
+ "BC18": {
+  "id": "BC18",
+  "ten": "Thành Tống Bình – Đại La",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P08, P09, P10",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "thành, sông Tô Lịch",
+  "ghi_chu": null
+ },
+ "BC19": {
+  "id": "BC19",
+  "ten": "Ái Châu – trại luyện quân",
+  "loai": "Trại",
+  "preset": "camp",
+  "phim": "P09, P10",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "trại, bãi tập",
+  "ghi_chu": "3000 giả tử"
+ },
+ "BC20": {
+  "id": "BC20",
+  "ten": "Phủ Đại La",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P10, P11",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "phủ, đuốc",
+  "ghi_chu": null
+ },
+ "BC21": {
+  "id": "BC21",
+  "ten": "Bờ sông Bạch Đằng, bãi cọc",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P12",
+  "gio_thoi_tiet": "Triều xuống",
+  "parallax": "rừng ngập mặn, bãi bùn, cọc",
+  "ghi_chu": null
+ },
+ "BC22": {
+  "id": "BC22",
+  "ten": "Cửa sông Bạch Đằng – thủy chiến",
+  "loai": "Sông",
+  "preset": "river_estuary",
+  "phim": "P13, P15, P31, P32",
+  "gio_thoi_tiet": "Triều lên rồi rút",
+  "parallax": "núi đá vôi xa, rừng đước, mặt sông rộng",
+  "ghi_chu": "Chiến trường thủy quan trọng nhất"
+ },
+ "BC23": {
+  "id": "BC23",
+  "ten": "Cổ Loa thời Ngô",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P13",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "thành cũ, cờ mới",
+  "ghi_chu": "Ngô Quyền xưng vương"
+ },
+ "BC24": {
+  "id": "BC24",
+  "ten": "Kinh đô Hoa Lư",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P14",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "núi đá vôi bao quanh, sông Hoàng Long",
+  "ghi_chu": null
+ },
+ "BC25": {
+  "id": "BC25",
+  "ten": "Cung điện Hoa Lư",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P14",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "điện gỗ, đuốc",
+  "ghi_chu": "Trao áo long cổn"
+ },
+ "BC26": {
+  "id": "BC26",
+  "ten": "Ải Chi Lăng (thung lũng hẹp)",
+  "loai": "Ải",
+  "preset": "mountain_pass",
+  "phim": "P15",
+  "gio_thoi_tiet": "Sương sớm",
+  "parallax": "vách núi hai bên, đường hẹp",
+  "ghi_chu": null
+ },
+ "BC27": {
+  "id": "BC27",
+  "ten": "Khâm Châu – bến biển",
+  "loai": "Biển",
+  "preset": "sea",
+  "phim": "P16, P18",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "biển, bến, thành",
+  "ghi_chu": null
+ },
+ "BC28": {
+  "id": "BC28",
+  "ten": "Thành Liêm Châu",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P16",
+  "gio_thoi_tiet": "Đêm, cháy",
+  "parallax": "thành, kho lương",
+  "ghi_chu": null
+ },
+ "BC29": {
+  "id": "BC29",
+  "ten": "Ải Côn Lôn",
+  "loai": "Ải",
+  "preset": "mountain_pass",
+  "phim": "P17",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "đèo, núi",
+  "ghi_chu": null
+ },
+ "BC30": {
+  "id": "BC30",
+  "ten": "Thành Ung Châu",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P17",
+  "gio_thoi_tiet": "Ngày, khói",
+  "parallax": "thành cao, sông Ung",
+  "ghi_chu": null
+ },
+ "BC31": {
+  "id": "BC31",
+  "ten": "Phòng tuyến sông Như Nguyệt",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P18, P19, P20",
+  "gio_thoi_tiet": "Nhiều thời điểm",
+  "parallax": "lũy đất, chông, sông",
+  "ghi_chu": null
+ },
+ "BC32": {
+  "id": "BC32",
+  "ten": "Trại Tống bờ bắc",
+  "loai": "Trại",
+  "preset": "camp",
+  "phim": "P18, P20",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "lều, cờ Tống, máy bắn đá",
+  "ghi_chu": null
+ },
+ "BC33": {
+  "id": "BC33",
+  "ten": "Đền Trương Hống – Trương Hát (đêm)",
+  "loai": "Nội cảnh",
+  "preset": "temple",
+  "phim": "P19",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "đền, khói hương",
+  "ghi_chu": null
+ },
+ "BC34": {
+  "id": "BC34",
+  "ten": "Bình Lệ Nguyên",
+  "loai": "Đồng",
+  "preset": "plain",
+  "phim": "P21",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "đồng, đồi",
+  "ghi_chu": "Voi đối kỵ binh"
+ },
+ "BC35": {
+  "id": "BC35",
+  "ten": "Thảo nguyên Mông Cổ",
+  "loai": "Thảo nguyên",
+  "preset": "steppe",
+  "phim": "P21",
+  "gio_thoi_tiet": "Ngày gió",
+  "parallax": "lều, cờ đuôi ngựa",
+  "ghi_chu": null
+ },
+ "BC36": {
+  "id": "BC36",
+  "ten": "Kinh thành Thăng Long thời Trần",
+  "loai": "Thành",
+  "preset": "city",
+  "phim": "P22, P23, P25, P27, P30",
+  "gio_thoi_tiet": "Nhiều thời điểm",
+  "parallax": "hoàng thành, phố, sông Hồng",
+  "ghi_chu": null
+ },
+ "BC37": {
+  "id": "BC37",
+  "ten": "Bến Thiên Mạc",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P22, P25",
+  "gio_thoi_tiet": "Chiều",
+  "parallax": "bến sông, bãi",
+  "ghi_chu": null
+ },
+ "BC38": {
+  "id": "BC38",
+  "ten": "Bến Bình Than",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P23",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "thuyền rồng, bến",
+  "ghi_chu": null
+ },
+ "BC39": {
+  "id": "BC39",
+  "ten": "Điện Diên Hồng",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P23",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "điện, các bô lão",
+  "ghi_chu": null
+ },
+ "BC40": {
+  "id": "BC40",
+  "ten": "Ải Nội Bàng – Lạng Sơn",
+  "loai": "Ải",
+  "preset": "mountain_pass",
+  "phim": "P24, P29, P32",
+  "gio_thoi_tiet": "Mưa",
+  "parallax": "núi, ải, rừng",
+  "ghi_chu": null
+ },
+ "BC41": {
+  "id": "BC41",
+  "ten": "Vạn Kiếp – sông Lục Đầu",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P24, P28, P29",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "ngã sáu sông, núi",
+  "ghi_chu": null
+ },
+ "BC42": {
+  "id": "BC42",
+  "ten": "Bến Hàm Tử",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P26, P33",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "sông Hồng rộng",
+  "ghi_chu": null
+ },
+ "BC43": {
+  "id": "BC43",
+  "ten": "Bến Chương Dương",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P27",
+  "gio_thoi_tiet": "Đêm, lửa",
+  "parallax": "thủy trại",
+  "ghi_chu": null
+ },
+ "BC44": {
+  "id": "BC44",
+  "ten": "Tây Kết",
+  "loai": "Đồng",
+  "preset": "plain",
+  "phim": "P28",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "đồng, sông",
+  "ghi_chu": null
+ },
+ "BC45": {
+  "id": "BC45",
+  "ten": "Vân Đồn (vịnh đảo đá)",
+  "loai": "Biển",
+  "preset": "sea_islands",
+  "phim": "P29",
+  "gio_thoi_tiet": "Sương",
+  "parallax": "đảo đá vôi, vịnh",
+  "ghi_chu": null
+ },
+ "BC46": {
+  "id": "BC46",
+  "ten": "Chiêu Lăng",
+  "loai": "Lăng",
+  "preset": "tomb",
+  "phim": "P30",
+  "gio_thoi_tiet": "Âm u",
+  "parallax": "lăng mộ",
+  "ghi_chu": null
+ },
+ "BC47": {
+  "id": "BC47",
+  "ten": "Sông Hóa Giang",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P31",
+  "gio_thoi_tiet": "Bình minh",
+  "parallax": "bến, sông",
+  "ghi_chu": "Lời thề"
+ },
+ "BC48": {
+  "id": "BC48",
+  "ten": "Thành Đa Bang",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P33",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "thành dọc sông, voi",
+  "ghi_chu": null
+ },
+ "BC49": {
+  "id": "BC49",
+  "ten": "Thành Tây Đô",
+  "loai": "Thành",
+  "preset": "fortress_stone",
+  "phim": "P33, P40",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "thành đá lớn",
+  "ghi_chu": null
+ },
+ "BC50": {
+  "id": "BC50",
+  "ten": "Bô Cô (Nam Định)",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P34",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "sông, đồng",
+  "ghi_chu": null
+ },
+ "BC51": {
+  "id": "BC51",
+  "ten": "Nghệ An – Hóa Châu",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P35",
+  "gio_thoi_tiet": "Mưa",
+  "parallax": "núi, biển",
+  "ghi_chu": null
+ },
+ "BC52": {
+  "id": "BC52",
+  "ten": "Doanh trại Trương Phụ (đêm)",
+  "loai": "Trại",
+  "preset": "camp",
+  "phim": "P35",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "trại, đuốc, sông",
+  "ghi_chu": null
+ },
+ "BC53": {
+  "id": "BC53",
+  "ten": "Lũng Nhai",
+  "loai": "Rừng",
+  "preset": "forest",
+  "phim": "P36",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "rừng, đuốc, bàn thề",
+  "ghi_chu": null
+ },
+ "BC54": {
+  "id": "BC54",
+  "ten": "Rừng Lam Sơn",
+  "loai": "Rừng",
+  "preset": "forest",
+  "phim": "P36, P38",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "rừng, suối",
+  "ghi_chu": null
+ },
+ "BC55": {
+  "id": "BC55",
+  "ten": "Núi Chí Linh",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P37, P38",
+  "gio_thoi_tiet": "Sương",
+  "parallax": "núi rừng hiểm",
+  "ghi_chu": null
+ },
+ "BC56": {
+  "id": "BC56",
+  "ten": "Đa Căng – Trà Lân",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P39",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "thành nhỏ, sông Lam",
+  "ghi_chu": null
+ },
+ "BC57": {
+  "id": "BC57",
+  "ten": "Khả Lưu – Bồ Ải",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P39",
+  "gio_thoi_tiet": "Đêm, lửa trại giả",
+  "parallax": "sông Lam, núi",
+  "ghi_chu": null
+ },
+ "BC58": {
+  "id": "BC58",
+  "ten": "Tân Bình – Thuận Hóa",
+  "loai": "Sông",
+  "preset": "river_estuary",
+  "phim": "P40",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "cửa sông, biển",
+  "ghi_chu": null
+ },
+ "BC59": {
+  "id": "BC59",
+  "ten": "Ninh Kiều",
+  "loai": "Đồng",
+  "preset": "plain",
+  "phim": "P41",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "đồng, làng",
+  "ghi_chu": null
+ },
+ "BC60": {
+  "id": "BC60",
+  "ten": "Đồng lầy Tốt Động – Chúc Động",
+  "loai": "Đồng lầy",
+  "preset": "marsh_field",
+  "phim": "P42",
+  "gio_thoi_tiet": "Mưa",
+  "parallax": "ruộng lầy, bờ đê, làng",
+  "ghi_chu": null
+ },
+ "BC61": {
+  "id": "BC61",
+  "ten": "Thành Đông Quan – Bồ Đề",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P43, P45",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "thành, sông Hồng",
+  "ghi_chu": null
+ },
+ "BC62": {
+  "id": "BC62",
+  "ten": "Thành Xương Giang",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P43",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "thành",
+  "ghi_chu": null
+ },
+ "BC63": {
+  "id": "BC63",
+  "ten": "Ải Chi Lăng – núi Mã Yên",
+  "loai": "Ải",
+  "preset": "mountain_pass",
+  "phim": "P44",
+  "gio_thoi_tiet": "Sương",
+  "parallax": "vách núi, lầy",
+  "ghi_chu": null
+ },
+ "BC64": {
+  "id": "BC64",
+  "ten": "Lê Hoa (biên giới Vân Nam)",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P44",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "núi cao",
+  "ghi_chu": null
+ },
+ "BC65": {
+  "id": "BC65",
+  "ten": "Cánh đồng Xương Giang",
+  "loai": "Đồng",
+  "preset": "plain",
+  "phim": "P45",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "đồng rộng, trại",
+  "ghi_chu": null
+ },
+ "BC66": {
+  "id": "BC66",
+  "ten": "Ấp Tây Sơn – thành Quy Nhơn",
+  "loai": "Thành",
+  "preset": "fortress",
+  "phim": "P46",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "núi, thành",
+  "ghi_chu": null
+ },
+ "BC67": {
+  "id": "BC67",
+  "ten": "Sông Mỹ Tho – Rạch Gầm, Xoài Mút",
+  "loai": "Sông",
+  "preset": "river",
+  "phim": "P47",
+  "gio_thoi_tiet": "Sáng sớm",
+  "parallax": "sông rộng, cù lao, dừa nước",
+  "ghi_chu": null
+ },
+ "BC68": {
+  "id": "BC68",
+  "ten": "Núi Bân (Phú Xuân)",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P48",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "đàn tế, quân dàn",
+  "ghi_chu": "Lễ lên ngôi"
+ },
+ "BC69": {
+  "id": "BC69",
+  "ten": "Đèo Tam Điệp – sông Gián Khẩu",
+  "loai": "Núi",
+  "preset": "mountain_pass",
+  "phim": "P48, P49",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "đèo, sông",
+  "ghi_chu": null
+ },
+ "BC70": {
+  "id": "BC70",
+  "ten": "Đồn Hà Hồi",
+  "loai": "Đồn",
+  "preset": "fort_small",
+  "phim": "P49",
+  "gio_thoi_tiet": "Đêm",
+  "parallax": "đồn, ruộng",
+  "ghi_chu": null
+ },
+ "BC71": {
+  "id": "BC71",
+  "ten": "Đồn Ngọc Hồi",
+  "loai": "Đồn",
+  "preset": "fort_small",
+  "phim": "P49",
+  "gio_thoi_tiet": "Sáng sớm, khói súng",
+  "parallax": "đồn lũy, đồng",
+  "ghi_chu": null
+ },
+ "BC72": {
+  "id": "BC72",
+  "ten": "Đồn Khương Thượng – gò Đống Đa",
+  "loai": "Đồn",
+  "preset": "fort_small",
+  "phim": "P50",
+  "gio_thoi_tiet": "Sáng",
+  "parallax": "đồn, gò",
+  "ghi_chu": null
+ },
+ "BC73": {
+  "id": "BC73",
+  "ten": "Cầu phao sông Hồng",
+  "loai": "Sông",
+  "preset": "river_bridge",
+  "phim": "P50",
+  "gio_thoi_tiet": "Trưa",
+  "parallax": "sông, cầu phao",
+  "ghi_chu": null
+ },
+ "BC74": {
+  "id": "BC74",
+  "ten": "Đại Đô (triều Nguyên)",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P23, P29",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "điện lớn, thảm lông",
+  "ghi_chu": null
+ },
+ "BC75": {
+  "id": "BC75",
+  "ten": "Kinh đô nhà Minh",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P33, P44",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "điện đỏ",
+  "ghi_chu": null
+ },
+ "BC76": {
+  "id": "BC76",
+  "ten": "Tử Cấm Thành (triều Thanh)",
+  "loai": "Nội cảnh",
+  "preset": "palace",
+  "phim": "P48",
+  "gio_thoi_tiet": "Ngày",
+  "parallax": "điện vàng",
+  "ghi_chu": null
+ }
+}
