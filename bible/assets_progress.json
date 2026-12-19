@@ -614,5 +614,151 @@
   ],
   "cost_usd": 0.925,
   "file": "engine/assets/characters/NV060.py"
+ },
+ "NV083": {
+  "kind": "characters",
+  "ten": "Triệu Tiết",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 8,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 8,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Vượt ngân sách thời gian: 90 ms so với giới hạn 50 ms. Nguyên nhân chính: khoảng 88 cung vảy giáp được stroke bằng gradient, gradient trên mọi mảnh nhỏ (vạt che gáy, đầu kích, cán kích), bóng dưới chân dùng RadialGradient, và mỗi đoạn tay chân vẽ 3 nét.",
+   "Ánh sáng chưa nhất quán: miếng vai xa và gần dùng cùng một hướng gradient nên mặt tối không đọc rõ; bóng chân hơi nhòe, không có lõi đậm.",
+   "Khi chết, thân xoay quanh điểm lệch nên hông nhấc khỏi mặt đất, trông như lơ lửng trên bóng.",
+   "Ở bản bust, gốc cán kích che lên vạt áo choàng mà không có bóng tiếp xúc."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25558,
+   36580
+  ],
+  "cost_usd": 0.8432,
+  "file": "engine/assets/characters/NV083.py"
+ },
+ "NV082": {
+  "kind": "characters",
+  "ten": "Quách Quỳ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 81 ms, vượt giới hạn 50 ms. Nguyên nhân: nhiều gradient, 56 vảy giáp ở cận cảnh và các lớp vẽ chồng nhau.",
+   "Chùm lông ở cận cảnh quá to, lấn sang khung bên cạnh và át mất mặt.",
+   "Ria che một phần miệng nên khẩu hình O/U/A khó phân biệt. Hàm dưới gần như không mở, chữ A chưa đủ rõ.",
+   "Khi chết (die), thanh kiếm dựng đứng xuyên qua thân. Lẽ ra kiếm phải rơi xuống đất.",
+   "Gối đỏ tròn trông như vết máu. Cần đổi thành tấm bảo hộ gối hình chữ nhật.",
+   "Đổ bóng chưa đúng kiểu cắt giấy. Gradient trông mờ, thiếu mảng tối phẳng ở phía khuất sáng, và bóng đầu chưa đổ lên ngực ở bản toàn thân.",
+   "Tư thế chém thiếu đà: thân và đầu không theo nhịp, áo choàng không phản ứng khi vung kiếm."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27257,
+   37814
+  ],
+  "cost_usd": 0.8746,
+  "file": "engine/assets/characters/NV082.py"
+ },
+ "NV087": {
+  "kind": "characters",
+  "ten": "Trần Thái Tông",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Hoa văn vàng trên ngực áo đọc thành chữ Latin 'CC', vi phạm quy tắc không có chữ Latin trên trang phục.",
+   "Mặt ở khung bust: mắt quá nhỏ, mũi có hình chữ 'B', tai to và lệch ra giữa má, ngũ quan dồn sát mép phải; ở cỡ nhỏ khó nhận ra nhân vật.",
+   "Khẩu hình: O và U chỉ khác A ở độ rộng, không có môi tròn chu ra; E và I gần như giống nhau; ở hàng nhỏ không phân biệt được các âm.",
+   "Biểu cảm: lông mày mảnh, mi trên không hạ theo cảm xúc; giận và quyết tâm trông như nhau; sợ hãi chưa có đồng tử co và miệng méo.",
+   "Khung bust như một hộp đứng thẳng: không có cánh tay, vai không dốc; ngực, vai, đầu không có chuyển động phụ (thở, nghiêng đầu).",
+   "Ánh sáng: không có viền sáng bên phía nguồn sáng, cằm không đổ bóng xuống cổ, khung bust không có mặt tối rõ.",
+   "Thời gian vẽ 48 ms, sát giới hạn 50 ms: cần giảm số gradient và số arc vẽ vảy giáp."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27306,
+   39091
+  ],
+  "cost_usd": 0.9004,
+  "file": "engine/assets/characters/NV087.py"
+ },
+ "NV090": {
+  "kind": "characters",
+  "ten": "Trần Thánh Tông",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mắt quá nhỏ, mí trên kéo cong xuyên qua tròng nên mắt 'neutral' nhìn như đang nhắm; ở cận cảnh gần như mọi biểu cảm đều trông buồn ngủ",
+   "Miệng mở màu đỏ đậm nằm sát chòm râu đen trông như vệt máu, trái quy định không máu me; răng và lưỡi quá nhỏ nên khẩu hình A/E/O/U khó phân biệt",
+   "Chòm râu đè lên miệng khi mở, cằm không hạ đủ để phân biệt nguyên âm",
+   "Toàn thân: tay trước chĩa thẳng ra như ống, không đọc được tư thế chắp tay; tay sau đứng im khi đi",
+   "Vạt áo bào không đung đưa theo bước chân, chân bị che gần hết nên dáng đi yếu",
+   "Áo bào thiếu viền sáng phía nguồn sáng và nếp gấp đổ khối; ở cận cảnh mặt khuất sáng chưa đủ rõ",
+   "Cánh mũ ô sa tách rời khỏi thân mũ, không có chân nối"
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27679,
+   39427
+  ],
+  "cost_usd": 0.9086,
+  "file": "engine/assets/characters/NV090.py"
+ },
+ "NV088": {
+  "kind": "characters",
+  "ten": "Trần Thủ Độ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 8,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khi ngã, phần lưng áo và chân xuyên xuống dưới mặt đất. Lệnh tịnh tiến sau rotate chỉ đẩy người theo trục ngang nên không nâng thân lên được.",
+   "Ở toàn thân, đầu quá nhỏ (k=1.0) nên biểu cảm giận, quyết tâm và trung tính gần như giống nhau.",
+   "Mảng tóc mai bạc vuông vức trông như miếng dán, thiếu nét tóc.",
+   "Chân bị vạt áo che gần hết khi đi, bước chân thiếu nhấc gót.",
+   "Mặt tối thân áo chưa đủ đậm. Thiếu bóng đầu đổ lên vai ở toàn thân.",
+   "Miệng ở toàn thân bị râu mép che một phần."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   29700,
+   42052
+  ],
+  "cost_usd": 0.9692,
+  "file": "engine/assets/characters/NV088.py"
  }
 }
