@@ -1,0 +1,78 @@
+# -*- coding: utf-8 -*-
+"""Bọc Background cũ: nếu có engine/assets/settings/<BC>.py thì dùng nó vẽ sky/far/mid (trên chân trời) và near."""
+import time
+import cairo
+from . import assets
+
+_WARNED = set()
+
+
+def _warn(msg):
+    if msg not in _WARNED:
+        _WARNED.add(msg)
+        print("CẢNH BÁO:", msg, flush=True)
+
+
+class SettingBackground:
+    def __init__(self, base, setting_id, tod):
+        self._base, self.sid, self.tod_name = base, setting_id, tod
+        self.mod = None
+        try:
+            self.mod = assets.load("settings", setting_id) if setting_id else None
+        except Exception as e:
+            _warn(f"bối cảnh {setting_id} lỗi khi nạp ({e}); dùng nền cũ")
+        layers = getattr(self.mod, "META", {}).get("layers", ["sky", "far", "mid", "near"]) if self.mod else []
+        self.layers = set(layers)
+        self.cache, self.slow = {}, set()
+
+    def __getattr__(self, k):
+        return getattr(self._base, k)
+
+    def _layer(self, layer, W, H, t, cam_x):
+        if layer == "sky":
+            key = ("sky", W, H, self.tod_name)
+        elif layer in self.slow:
+            key = (layer, W, H, self.tod_name, round(cam_x * 2) / 2)
+        else:
+            key = None
+        if key is not None and key in self.cache:
+            return self.cache[key]
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        c = cairo.Context(surf)
+        t0 = time.time()
+        self.mod.draw(c, W, H, 0.0 if layer == "sky" else t, cam_x, layer, self.tod_name)
+        if layer != "sky" and time.time() - t0 > 0.012 and layer not in self.slow:
+            self.slow.add(layer)
+            key = (layer, W, H, self.tod_name, round(cam_x * 2) / 2)
+        if key is not None:
+            if len(self.cache) > 64:
+                self.cache.clear()
+            self.cache[key] = surf
+        return surf
+
+    def draw_sky(self, ctx, cam, t, smoke=0.0):
+        if self.mod is not None:
+            try:
+                W, H = cam.W, cam.H
+                surfs = [self._layer(l, W, H, t, cam.x) for l in ("sky", "far", "mid") if l in self.layers]
+                ctx.save()
+                ctx.rectangle(0, 0, W, max(0, cam.horizon) + 2); ctx.clip()
+                for s in surfs:
+                    ctx.set_source_surface(s, 0, 0); ctx.paint()
+                if smoke > 0:
+                    ctx.set_source_rgba(0.35, 0.34, 0.33, 0.35 * smoke); ctx.paint()
+                ctx.restore()
+                return
+            except Exception as e:
+                _warn(f"bối cảnh {self.sid} lỗi khi vẽ ({e}); dùng nền cũ")
+                self.mod = None
+        self._base.draw_sky(ctx, cam, t, smoke)
+
+    def draw_near(self, ctx, cam, t):
+        if self.mod is None or "near" not in self.layers:
+            return
+        try:
+            ctx.set_source_surface(self._layer("near", cam.W, cam.H, t, cam.x), 0, 0); ctx.paint()
+        except Exception as e:
+            _warn(f"lớp near của {self.sid} lỗi ({e}); bỏ qua")
+            self.layers.discard("near")

@@ -186,6 +186,51 @@
     38
    ],
    "facing": 1
+  },
+  {
+   "id": "tuong_A_NV059",
+   "team": "A",
+   "kit": "K12",
+   "unit": "NV059",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    115,
+    117,
+    23.0,
+    25.0
+   ],
+   "facing": 1
+  },
+  {
+   "id": "tuong_B_NV063",
+   "team": "B",
+   "kit": "K13",
+   "unit": "NV063",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    265,
+    267,
+    21.0,
+    23.0
+   ],
+   "facing": -1
+  },
+  {
+   "id": "tuong_B_NV064",
+   "team": "B",
+   "kit": "K13",
+   "unit": "NV064",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    267,
+    269,
+    25.0,
+    27.0
+   ],
+   "facing": -1
   }
  ],
  "events": [
@@ -205,7 +250,8 @@
    "type": "order",
    "group": [
     "viet_xung",
-    "viet_giao"
+    "viet_giao",
+    "tuong_A_NV059"
    ],
    "to": [
     190,
@@ -228,7 +274,8 @@
    "type": "order",
    "group": [
     "viet_xung",
-    "viet_giao"
+    "viet_giao",
+    "tuong_A_NV059"
    ],
    "order": "charge",
    "seek": 60
@@ -238,7 +285,9 @@
    "type": "order",
    "group": [
     "dich_chinh",
-    "dich_giao"
+    "dich_giao",
+    "tuong_B_NV063",
+    "tuong_B_NV064"
    ],
    "order": "fight",
    "seek": 15
@@ -248,7 +297,9 @@
    "type": "order",
    "group": [
     "dich_chinh",
-    "dich_giao"
+    "dich_giao",
+    "tuong_B_NV063",
+    "tuong_B_NV064"
    ],
    "order": "flee",
    "dir": 1

@@ -131,6 +131,36 @@
     45
    ],
    "facing": -1
+  },
+  {
+   "id": "tuong_A_NV142",
+   "team": "A",
+   "kit": "K22",
+   "unit": "NV142",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    273,
+    275,
+    41.5,
+    42.5
+   ],
+   "facing": -1
+  },
+  {
+   "id": "tuong_A_NV141",
+   "team": "A",
+   "kit": "K22",
+   "unit": "NV141",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    275,
+    277,
+    44,
+    45
+   ],
+   "facing": -1
   }
  ],
  "events": [
@@ -162,7 +192,11 @@
   {
    "t": 45.4,
    "type": "volley",
-   "group": "viet_bo",
+   "group": [
+    "viet_bo",
+    "tuong_A_NV142",
+    "tuong_A_NV141"
+   ],
    "target": "dich_thuyen",
    "n": 80,
    "fire": true

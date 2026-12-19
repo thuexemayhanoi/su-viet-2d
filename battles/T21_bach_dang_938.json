@@ -333,6 +333,21 @@
    ],
    "facing": 1,
    "appear": 22
+  },
+  {
+   "id": "tuong_A_NV054",
+   "team": "A",
+   "kit": "K10",
+   "unit": "NV054",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    273,
+    275,
+    42.25,
+    44.25
+   ],
+   "facing": -1
   }
  ],
  "props": [],
@@ -391,7 +406,10 @@
   {
    "t": 22,
    "type": "order",
-   "group": "viet_cung",
+   "group": [
+    "viet_cung",
+    "tuong_A_NV054"
+   ],
    "order": "hold",
    "shoot": false,
    "keep": false
@@ -410,7 +428,10 @@
   {
    "t": 25,
    "type": "volley",
-   "group": "viet_cung",
+   "group": [
+    "viet_cung",
+    "tuong_A_NV054"
+   ],
    "target": "nh_tower",
    "n": 90,
    "fire": true,
@@ -430,7 +451,10 @@
   {
    "t": 27.5,
    "type": "volley",
-   "group": "viet_cung",
+   "group": [
+    "viet_cung",
+    "tuong_A_NV054"
+   ],
    "target": "nh_light",
    "n": 90,
    "fire": true
@@ -458,7 +482,10 @@
   {
    "t": 32,
    "type": "volley",
-   "group": "viet_cung",
+   "group": [
+    "viet_cung",
+    "tuong_A_NV054"
+   ],
    "target": "nh_chu",
    "n": 80,
    "fire": true
