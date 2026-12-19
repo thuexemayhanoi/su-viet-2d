@@ -1054,5 +1054,151 @@
   ],
   "cost_usd": 0.9129,
   "file": "engine/assets/characters/NV112.py"
+ },
+ "NV125": {
+  "kind": "characters",
+  "ten": "Trương Phụ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 54 ms, vượt giới hạn 50 ms. Lớp sáng phụ của tay chân, số vảy giáp và số nét tua mũ đang dư.",
+   "Tai là một vòng tròn có viền nằm ngay cạnh mắt, nhìn giống mắt thứ ba hoặc kính một mắt. Mặt bị đọc sai.",
+   "Vệt đỏ chéo trên má trông như vết chém rớm máu, trái quy định không máu me.",
+   "Miệng mở màu đen sẫm, dính liền với chòm râu đen ngay bên dưới, ria lại vắt ngang miệng. Các khẩu hình A, O, E, U khó phân biệt ở cỡ nhỏ.",
+   "Không có viền môi hay mảng da cằm ngăn giữa miệng và râu, nên miệng 'O' chỉ còn là một lỗ đen.",
+   "Cận cảnh: thân là khối chữ nhật, vai và eo rộng như nhau. Giáp vai là tấm phẳng, không có lớp lá giáp.",
+   "Ánh sáng: bust không có bóng đầu đổ xuống cổ và ngực, không có bóng tối dưới giáp vai. Đổ khối chỉ có gradient ngang nên thiếu cảm giác nguồn sáng từ trên."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25315,
+   36531
+  ],
+  "cost_usd": 0.8412,
+  "file": "engine/assets/characters/NV125.py"
+ },
+ "NV130": {
+  "kind": "characters",
+  "ten": "Đặng Tất",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 50 ms, chạm đúng giới hạn: vảy giáp ở bản bust stroke theo từng hàng, nhiều gradient dư thừa.",
+   "Các khẩu hình A/E/I/O/U trông gần như giống nhau. Miệng quá nhỏ và bị ria che, nên ở dòng bust nhỏ gần như không đọc được.",
+   "Lông mày mảnh, độ lệch nhỏ: các biểu cảm angry, determined, sad, fear khó phân biệt. Mắt nhỏ, lòng trắng không đọc được ở cỡ nhỏ.",
+   "Môi chu (O/U) không có viền môi, nên không phân biệt được với miệng há.",
+   "Đi và chạy cứng: thân không xoay, đầu gối ít gập, tay trước gần như đứng yên, áo choàng bay yếu.",
+   "Ánh sáng: mặt và mũ thiếu viền sáng phía nguồn sáng, thiếu bóng đổ dưới cằm xuống cổ. Hai giáp vai phẳng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25894,
+   36978
+  ],
+  "cost_usd": 0.8525,
+  "file": "engine/assets/characters/NV130.py"
+ },
+ "NV132": {
+  "kind": "characters",
+  "ten": "Trùng Quang Đế (Trần Quý Khoáng)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cánh mũ xung thiên dựng thẳng, dài và nhọn nên trông như tai thỏ. Cần ngắn hơn, bản dẹt, ngả ra sau gáy.",
+   "Cổ áo cận cảnh là hai dải xanh bắt chéo hình chữ X. Trông như dây đeo, không phải cổ giao lĩnh (vạt trái đè vạt phải thành chữ V).",
+   "Thân cận cảnh là khối chữ nhật cứng: vai không xuôi, giáp lá vuông vức. Cổ là một mảng tối phẳng, không khối.",
+   "Khẩu hình O/U là một nút tròn đỏ nằm trên cằm, đọc giống vết thương. Chưa phân biệt rõ O (tròn mở) với U (chu nhỏ).",
+   "Biểu cảm angry và determined gần giống nhau, miệng khép không có răng nghiến. Mồ hôi sợ hãi nằm đè lên mũ.",
+   "Mặt tối trên thân toàn thân chỉ là một mảng phẳng. Bóng đổ của cằm xuống cổ và của mũ xuống trán còn yếu, ánh sáng chưa nhất quán.",
+   "Thời gian vẽ 47 ms sát giới hạn 50 ms. Vảy giáp lá cận cảnh vẽ quá nhiều đường; code còn dòng thừa `if False else None`."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26589,
+   40001
+  ],
+  "cost_usd": 0.9157,
+  "file": "engine/assets/characters/NV132.py"
+ },
+ "NV126": {
+  "kind": "characters",
+  "ten": "Mộc Thạnh",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 8,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 8,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thân giáp toàn thân chỉ có gradient. Thiếu ánh viền ở mép hướng nguồn sáng và thiếu mảng tối đổ khối ở mép sau, nên thân trông phẳng so với tay chân.",
+   "Hộ uyển màu thép lạnh (0.55, 0.55, 0.58) lệch hẳn tông với giáp đỏ. Ở cỡ nhỏ nó đọc thành một khối xám xanh lạ.",
+   "Bóng dưới chân là một elip đặc đều. Thiếu vùng tối đậm ngay chỗ bàn chân chạm đất (contact shadow).",
+   "Ở nửa người, giáp ngực không có ánh viền bên sáng. Phần dưới vai giáp cũng không đổ bóng xuống ngực, nên vai giáp như dán phẳng lên.",
+   "Mũ sắt thiếu một điểm bóng sáng (specular) rõ, chưa đọc ra là kim loại dưới nguồn sáng chính."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26815,
+   40900
+  ],
+  "cost_usd": 0.9346,
+  "file": "engine/assets/characters/NV126.py"
+ },
+ "NV129": {
+  "kind": "characters",
+  "ten": "Giản Định Đế (Trần Ngỗi)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình O và U gần như giống nhau; E/I không thấy răng dưới; miệng quá nhỏ so với đầu ở cỡ toàn thân",
+   "Mắt nhỏ, con ngươi không đổi hướng theo biểu cảm; 'fear' và 'neutral' khó phân biệt ở cỡ nhỏ",
+   "Đi/chạy cứng: vạt áo không đung đưa, không có chuyển động phụ; tay trái giơ thẳng cùng kiếm như tượng",
+   "Die: thân ngã xoay cứng như tấm ván, đầu không gục theo, gối không khuỵu",
+   "Toàn thân thiếu bóng đầu đổ xuống vai, thiếu viền sáng (rim) bên phía nguồn sáng ở đầu; bóng dưới chân không co khi nhảy",
+   "Chuôi kiếm ở bust nằm chéo, ít đọc được"
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   39182,
+   51615
+  ],
+  "cost_usd": 1.2015,
+  "file": "engine/assets/characters/NV129.py"
  }
 }
