@@ -6113,5 +6113,155 @@
   ],
   "cost_usd": 0.0371,
   "file": "engine/assets/characters/NV144.py"
+ },
+ "NV150": {
+  "kind": "characters",
+  "ten": "Trần Lựu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Đầu tướng trong cận cảnh bust quá nhỏ (bán kính khoảng 14 px khi render), mắt, lông mày và miệng gần như không đọc được ở cỡ nhỏ; khuôn mặt chưa đạt mục tiêu nhận diện.",
+   "Vành mũ đồng chạm sát lông mày nên lông mày bị che một phần, làm giảm khả năng đọc biểu cảm giận và sợ.",
+   "Khẩu hình tiếng Việt (A, E, I, O, U, môi khép) quá nhỏ trong cảnh toàn thân và bust, nên không đọc được khẩu hình khi nói.",
+   "Cảnh toàn thân: mặt tướng cưỡi ngựa chỉ phóng 1.25 nên chi tiết khuôn mặt chìm trong mũ và thân; cần phóng to hơn để đọc được ở khung hình nhỏ.",
+   "Cảnh cưỡi ngựa: chuyển động chủ yếu là nhịp chân ngựa; người cưỡi gần như đứng yên, thiếu lực quán tính khi phi nước đại.",
+   "Ánh sáng: bóng đổ và mặt tối bên phải đã có, nhưng vùng sáng chính trên đầu và vai chưa đủ rõ để tạo khối mạnh theo một nguồn sáng thống nhất.",
+   "Cảnh ngã ngựa (die/dead) dùng draw_human chung nên tướng ngã trông như lính thường, thiếu dấu hiệu nhân vật chính."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24861,
+   48937
+  ],
+  "cost_usd": 0.0276,
+  "file": "engine/assets/characters/NV150.py"
+ },
+ "NV149": {
+  "kind": "characters",
+  "ten": "Lưu Nhân Chú",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 4,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ở toàn thân, mũ đồng che gần hết lông mày và mắt. Mắt và mày gần như không đọc được, nên không nhận ra được nhân vật.",
+   "Mặt bị vẽ trước mũ, nên mũ đè lên mặt. Thứ tự vẽ và vị trí mũ cần sửa.",
+   "Biểu cảm chỉ đọc được khi nhìn cận cảnh. Ở cỡ toàn thân, miệng và lông mày quá nhỏ so với đầu.",
+   "Khẩu hình (viseme) gần như không thấy ở cỡ toàn thân vì miệng nằm dưới vành mũ và quá nhỏ.",
+   "Ngựa là khối nâu phẳng. Khớp gối chân ngựa chưa rõ, mảng sáng thân ngựa chưa theo nguồn sáng, bóng đổ dưới chân ngựa còn đơn điệu.",
+   "Bóng đổ dưới chân người cưỡi và chân gần bị trùng nét với nền, khó tách khối.",
+   "Mặt đồ họa thiếu bóng đổ của mũ lên trán, nên không tạo cảm giác đổ khối.",
+   "Ảnh render còn có nhiều nhân vật không thuộc module NV149 (tường lính xanh, mặt sau). Đây không phải lỗi của module, nhưng cần tách riêng khi đánh giá."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32448,
+   53052
+  ],
+  "cost_usd": 0.0304,
+  "file": "engine/assets/characters/NV149.py"
+ },
+ "NV147": {
+  "kind": "characters",
+  "ten": "Lý Triện",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ở cỡ toàn thân, mắt, lông mày và miệng của tướng và lính gần như không đọc được; chi tiết khuôn mặt quá nhỏ so với mũ.",
+   "Người cưỡi ngựa nhỏ và lệch so với lưng ngựa: thân ngồi ngả, chân buông không khớp yên, nhìn như đang rơi.",
+   "Ngựa mảnh, cổ và chân quá mỏng, thiếu khối nên không đủ sức nặng của cutout.",
+   "Khẩu hình tiếng Việt: miệng ở cỡ nhỏ chỉ là một vệt đen, không phân biệt được các nguyên âm A/O/E/I/U.",
+   "Mũ chóp vàng che phần trán, làm khuôn mặt bị lấn át; cần thu gọn mũ.",
+   "Cận cảnh (bust): cổ và vai chưa tách khối rõ, nguồn sáng trên-trái chưa đồng nhất giữa các mảng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32212,
+   54626
+  ],
+  "cost_usd": 0.0312,
+  "file": "engine/assets/characters/NV147.py"
+ },
+ "NV146": {
+  "kind": "characters",
+  "ten": "Lê Thạch",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: thân áo là khối hộp phẳng, chỉ có một cánh tay, thiếu hình thể vai/ngực nên 'Hình thể' còn thô.",
+   "Mắt quá nhỏ (bán kính ~1.15) và không có điểm sáng mắt, ở cỡ nhỏ mặt gần như chỉ còn lông mày và miệng.",
+   "Khẩu hình: miệng 'A/O/U' chỉ là hình khép kín nhỏ, không đọc được ở cỡ nhỏ; 'X' gần như là một vạch.",
+   "Cận cảnh đứng im hoàn toàn (không có hô hấp/nhịp), chuyển động cơ thể yếu.",
+   "Toàn thân: draw_horse luôn vẽ kèm một người cưỡi 'civilian' bên dưới, chồng lên người cưỡi chính, làm rối hình (lỗi phối hợp với rig).",
+   "Ánh sáng: thân áo và giáp chưa có dải sáng theo nguồn trên-trái ở mép trái; đầu có khối sáng nhưng viền tối thiếu bóng đổ dưới cằm.",
+   "Thiếu bóng đổ dưới giáo và dưới khăn; bóng đổ bust lệch phải nhưng bị che bởi thân."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29492,
+   55223
+  ],
+  "cost_usd": 0.0312,
+  "file": "engine/assets/characters/NV146.py"
+ },
+ "NV148": {
+  "kind": "characters",
+  "ten": "Phạm Văn Xảo",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt ở cỡ bust quá nhỏ (đầu R=20 không phóng), mắt chỉ là chấm nên nhân vật gần như không phân biệt được.",
+   "Khẩu hình viseme quá nhỏ ở cỡ bust: A/E/O/U thành chấm đen, X chỉ là vạch, không đọc được môi.",
+   "Biểu cảm lông mày và mắt chưa đủ mạnh; cỡ nhỏ (hàng dưới) buồn/giận/cười gần như giống nhau.",
+   "Bust nhìn như thùng (barrel): thân là hình thang đơn khối, không có cổ áo, tay áo, nếp vải, nên hình thể và trang phục nghèo.",
+   "Ngựa: chân cứng và thẳng, không có móng/khớp; đầu ngựa là khối hộp, thiếu tai và mắt có khối.",
+   "Chuyển động: đi bộ/chạy chỉ có tay quơ nhẹ, thân không xoay theo nhịp; cưỡi ngựa không có nhấp nhô theo bước.",
+   "Code: dùng __import__('cairo') trong hàm thay vì import thường; nhiều hằng số mắt/mũi không tách thành tham số biểu cảm."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31913,
+   63478
+  ],
+  "cost_usd": 0.0356,
+  "file": "engine/assets/characters/NV148.py"
  }
 }
