@@ -3569,5 +3569,155 @@
   ],
   "cost_usd": 0.0336,
   "file": "engine/assets/characters/NV019.py"
+ },
+ "NV024": {
+  "kind": "characters",
+  "ten": "Nghĩa binh núi Nưa",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: cánh tay trái và phải như ống rời nối vào thân, không có vai và khớp rõ ràng, nhìn như tay gắn dán.",
+   "Cận cảnh: khẩu hình (A, E, O, U, F, X) quá nhỏ so với đầu, ở khung hình thu nhỏ gần như không đọc được.",
+   "Khuôn mặt: mũi chỉ là một nét, thiếu khối; mắt và lông mày mảnh, khuôn mặt các nhân vật gần giống nhau ở khoảng cách xa.",
+   "Hình thể: thân áo hình hộp cứng, vai không có khối, cổ quá ngắn so với đầu.",
+   "Chuyển động toàn thân: tư thế tấn công thrust lệch, cánh tay trước và giáo không khớp, thân nghiêng ít.",
+   "Ánh sáng: mảng tối và sáng của đầu và thân chưa đủ tương phản theo một nguồn sáng thống nhất; bóng dưới chân chưa mềm.",
+   "Biểu cảm: mức giận và hô đã đọc được, nhưng lông mày và khóe miệng chưa đủ mạnh để đọc ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29787,
+   49933
+  ],
+  "cost_usd": 0.0286,
+  "file": "engine/assets/characters/NV024.py"
+ },
+ "NV028": {
+  "kind": "characters",
+  "ten": "Triệu Túc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình U/O vẽ thành khối đỏ có viền môi hồng, ở cỡ nhỏ đọc như một cục thịt chứ không phải miệng; cần miệng nhỏ, viền tối rõ.",
+   "Biểu cảm 'shout' và 'fear' chỉ đổi kích thước mắt và miệng, lông mày chưa đủ tách cảm xúc; ở bust nhỏ khó đọc sự khác biệt giữa sợ và giận.",
+   "Dáng đi toàn thân cứng: cánh tay gần và xa đung đưa cùng biên độ, cẳng chân rời khỏi hông ở khung walk, nhân vật trông như trượt chân.",
+   "Vai và cánh tay bust quá mảnh so với thân áo, khuỷu tay gập lệch; bàn tay nắm đai chưa có ngón nên đọc như cục tròn.",
+   "Râu và ria chồng lên khoé miệng khi mở lớn, làm mất khẩu hình ở biểu cảm 'shout' và 'O'.",
+   "Giáo ở bust cắm sau vai đi thẳng lên khỏi khung hình, thiếu điểm neo tay nên không đọc được là vật đang cầm."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27758,
+   49790
+  ],
+  "cost_usd": 0.0283,
+  "file": "engine/assets/characters/NV028.py"
+ },
+ "NV027": {
+  "kind": "characters",
+  "ten": "Phạm Tu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Râu bạc và tóc bạc cùng tông sáng nên hòa vào nhau ở cỡ nhỏ; đường bao của râu gần như biến mất, mặt mất điểm nhấn cằm.",
+   "Mắt quá nhỏ ở cỡ bust, không có mí dưới/mí trên đủ dày nên mắt không đọc được cảm xúc.",
+   "Lông mày gần như cùng một góc cho mọi biểu cảm; giận và sợ khó phân biệt khi thu nhỏ.",
+   "Biểu cảm chưa đủ mạnh: 'angry', 'fear', 'shout' gần giống nhau ở cỡ nhỏ; thiếu nếp nhăn trán và má để diễn xuất.",
+   "Khẩu hình chữ cái quá nhỏ (w2 và h nhân k ~3.2) nên mở miệng 'A', 'O', 'U' khó đọc trên màn hình; 'X' là một vạch đen nhỏ, không đủ tín hiệu.",
+   "Chuyển động bust chỉ là nhấp nhô 1,2 px, thiếu nhịp thở/nghiêng đầu nên bust như tượng tĩnh.",
+   "Bóng cổ và vai chưa tách khỏi thân áo; đường viền vai bị lẫn màu với áo, ở cỡ nhỏ thân và vai thành một khối đỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28901,
+   55256
+  ],
+  "cost_usd": 0.0311,
+  "file": "engine/assets/characters/NV027.py"
+ },
+ "NV026": {
+  "kind": "characters",
+  "ten": "Tinh Thiều",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình X (ngậm môi) gần như biến mất ở cỡ nhỏ vì chỉ là một khối tối có độ cao 0; cần vạch môi rõ.",
+   "Mắt quá nhỏ và ít tương phản so với da, khó đọc ở cỡ nhỏ; lông mày chưa đủ khác biệt giữa giận, buồn, sợ.",
+   "Biểu cảm 'sad' có giọt lệ quá nhỏ, gần như không thấy; 'fear' và 'shout' khó phân biệt.",
+   "Ở khung hình tấn công kiếm (khung thứ 4), có một khối nâu nghiêng lạ phía dưới (vạt áo bị kéo dài khi chân/áo lệch), phá bố cục và trông như nhân vật thứ hai.",
+   "Vạt áo đung đưa theo chân không được giới hạn nên hình dáng thay đổi quá mạnh giữa các khung.",
+   "Ánh sáng: bóng đổ dưới chân đúng hướng (sáng từ trái), nhưng phần tối của áo và mặt chưa phân tầng rõ, thiếu viền sáng cạnh trái.",
+   "Cánh tay cầm bút ở bust nhô quá xa thân, bút chĩa ra ngoài khung, mất cân đối.",
+   "Cổ và đầu nối với thân còn gượng, đầu quá to so với bust, thiếu sự chuyển tiếp hình thể.",
+   "Chuyển động attack chỉ có cánh tay quay, thân và chân gần như đứng yên; thiếu trọng tâm và nhịp."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29432,
+   56799
+  ],
+  "cost_usd": 0.032,
+  "file": "engine/assets/characters/NV026.py"
+ },
+ "NV022": {
+  "kind": "characters",
+  "ten": "Triệu Quốc Đạt",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Râu là một khối đen đặc che cằm và cạnh khóe miệng, làm khẩu hình X/A/E khó đọc ở cỡ nhỏ.",
+   "Mắt quá nhỏ so với đầu ở cỡ bust/toàn thân nên biểu cảm chưa đọc được từ xa.",
+   "Chân ngựa cứng, khớp gối không rõ, hình không có cảm giác phi nước đại.",
+   "Bóng đổ dưới ngựa và người còn phẳng, chưa tách lớp khối rõ giữa mặt tối và mặt sáng.",
+   "Người cưỡi khá nhỏ so với ngựa và hơi lệch khỏi lưng ngựa, đầu chạm cổ ngựa.",
+   "Vệt sáng trên-trái trên thân áo và đầu yếu, nguồn sáng chưa thống nhất giữa các chi tiết."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   37206,
+   65711
+  ],
+  "cost_usd": 0.0372,
+  "file": "engine/assets/characters/NV022.py"
  }
 }
