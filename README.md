@@ -79,6 +79,10 @@ python -m engine.audio mix   battles/T21_bach_dang_938.json   # trộn tiếng -
 
 Loại `unit`: `spear`, `sword_shield`, `halberd`, `archer`, `crossbow`, `musket`, `firelance`, `straw_shield`, `flag`, `general`, `cav_spear`, `cav_archer`, `cav_saber`, `general_horse`, `elephant`, `elephant_white`, `boat_light`, `boat_tower`, `boat_cargo`, `boat_fire`, `boat_cannon`, `boat_thai`, `boat_dugout`.
 
+## Dựng 330 nhân vật, đạo cụ, bối cảnh bằng Claude API
+
+Xem `docs/CLAUDE_API.md`: một lệnh chạy hàng loạt, có vòng chấm–sửa theo bảng mục tiêu chất lượng và lưu tiến độ.
+
 ## Độ chính xác lịch sử
 
 - Cột **Nguồn** (Chính sử / Truyền thuyết / Thần tích / Hư cấu) và **Cần kiểm chứng** trong Excel cho biết chỗ nào cần đối chiếu Đại Việt sử ký toàn thư, Việt sử lược, Lam Sơn thực lục, Hoàng Lê nhất thống chí trước khi viết thoại.

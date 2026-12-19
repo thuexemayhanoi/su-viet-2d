@@ -4,6 +4,7 @@ Nhờ vậy một khung hình nghìn lính chỉ tốn nghìn lần dán ảnh, 
 import math
 import cairo
 from .rig import draw_human, draw_elephant, draw_horse, draw_boat
+from . import assets
 
 FRAMES = {"idle": 4, "walk": 8, "run": 8, "attack": 8, "die": 8, "dead": 1, "row": 8, "carry": 8}
 
@@ -64,7 +65,10 @@ class SpriteCache:
         ctx.scale(k, k)
         kit = self.kits[kit_id]
         phq = (fi + 0.5) / nf
-        if body == "human":
+        char = assets.load("characters", unit) if unit.startswith("NV") else None
+        if char is not None:            # nhân vật có tên đã dựng riêng (vd unit "NV093" = Trần Hưng Đạo)
+            char.draw(ctx, kit, anim, phq, view="full")
+        elif body == "human":
             general = unit == "general"
             draw_human(ctx, kit, unit, anim, phq, 1.15 if general else 1.0, cape=general, beard=general)
         elif body == "elephant":

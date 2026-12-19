@@ -1,0 +1,319 @@
+# -*- coding: utf-8 -*-
+"""Dựng hàng loạt nhân vật, đạo cụ, con vật, phương tiện và bối cảnh bằng Claude API.
+
+Với mỗi món trong series bible:
+  1. Claude viết một module Python vẽ món đó bằng cairo (theo đúng quy ước của engine/rig.py).
+  2. Script chạy thử module, render ảnh xem trước (nhiều tư thế, biểu cảm, khẩu hình).
+  3. Claude xem ảnh và chấm theo bảng mục tiêu chất lượng; hạng mục nào dưới mục tiêu thì tự sửa code, render lại.
+  4. Đạt mục tiêu (hoặc hết số vòng) thì lưu engine/assets/<loại>/<ID>.py + out/previews/<ID>.png.
+
+Tiến độ ghi ở bible/assets_progress.json: chạy lại lệnh sẽ bỏ qua món đã đạt, nên dừng giữa chừng không mất gì.
+
+Cài:   pip install anthropic pycairo
+Khóa:  export ANTHROPIC_API_KEY=sk-ant-...
+
+Ví dụ:
+  python tools/claude_build_assets.py --type characters --rank A --limit 3          # thử 3 vai chính trước
+  python tools/claude_build_assets.py --type characters --ids NV093,NV149           # Trần Hưng Đạo, Quang Trung
+  python tools/claude_build_assets.py --type all --workers 4                         # chạy hết 254 món + 76 bối cảnh
+  python tools/claude_build_assets.py --type settings --rounds 3 --model claude-opus-5-5
+  python tools/claude_build_assets.py --dry-run --type all                           # chỉ đếm việc, không gọi API
+"""
+import argparse, base64, concurrent.futures as cf, importlib.util, json, os, re, sys, threading, time, traceback
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+sys.path.insert(0, ROOT)
+ASSETS = os.path.join(ROOT, "engine", "assets")
+PREV = os.path.join(ROOT, "out", "previews")
+PROGRESS = os.path.join(ROOT, "bible", "assets_progress.json")
+LOCK = threading.Lock()
+
+# bảng mục tiêu của người dùng (điểm /10), áp dụng theo loại món
+TARGETS = {
+    "characters": {"Khuôn mặt nhân vật": 8, "Hình thể, trang phục": 8, "Biểu cảm, diễn xuất": 8,
+                   "Chuyển động cơ thể": 7, "Khẩu hình tiếng Việt": 7, "Ánh sáng, bóng đổ": 9},
+    "props":      {"Nội thất, đạo cụ": 8, "Ánh sáng, bóng đổ": 9},
+    "animals":    {"Hình thể, trang phục": 8, "Chuyển động cơ thể": 7, "Ánh sáng, bóng đổ": 9},
+    "settings":   {"Kiến trúc phim trường": 8, "Cây cối, thiên nhiên": 8, "Nội thất, đạo cụ": 8, "Ánh sáng, bóng đổ": 9},
+}
+
+CONTRACTS = {
+    "characters": '''Module phải có:
+META = {"id": ..., "ten": ..., "height": 1.0}          # height: tỉ lệ chiều cao so với người thường
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+    """view="full": toàn thân, gốc tọa độ ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
+       anim: idle | walk | run | attack | die | dead ; ph: pha 0..1 của chu kỳ động tác.
+       view="bust": cận cảnh nửa người cho cảnh thoại, gốc ở giữa ngực, đầu cao khoảng 60 đơn vị,
+       expr: neutral | angry | determined | sad | shout | smile | fear
+       mouth (khẩu hình tiếng Việt): X (ngậm: m, b, p) | A (a, ă, â) | E (e, ê) | I (i, y) | O (o, ô, ơ) | U (u, ư) | F (ph, v)."""''',
+    "props": '''Module phải có:
+META = {"id": ..., "ten": ..., "length_m": ..., "kind": "weapon" | "vehicle" | "prop"}
+def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
+    """gốc tọa độ ở chỗ cầm tay (vũ khí) hoặc điểm chạm đất/mặt nước (phương tiện, đạo cụ), hướng sang phải,
+       100 đơn vị = 1,8 m. state: normal | burning | broken (nếu hợp lý)."""''',
+    "animals": '''Module phải có:
+META = {"id": ..., "ten": ..., "height_m": ...}
+def draw(ctx, kit, anim="walk", ph=0.0, rider=None):
+    """gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
+       anim: idle | walk | run | attack | die | dead ; ph: pha 0..1. rider: hàm vẽ người cưỡi hoặc None
+       (nếu có, gọi rider(ctx) sau khi translate tới chỗ ngồi)."""''',
+    "settings": '''Module phải có:
+META = {"id": ..., "ten": ..., "layers": ["sky", "far", "mid", "near"]}
+def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
+    """vẽ bối cảnh 2D phong cách cắt giấy có chiều sâu, khung W x H pixel.
+       layer: sky | far | mid | near | all ; cam_x: độ lệch máy quay (m) để làm thị sai: far dịch 5%, mid 25%, near 100%.
+       tod: dawn | morning | noon | dusk | night (đổi màu trời, hướng nắng, độ dài bóng).
+       Lớp near để trống khoảng giữa dưới (40–90% chiều cao) cho nhân vật đứng."""''',
+}
+
+STYLE = """Phong cách series "Sử Việt 2D": hoạt hình 2D kiểu cắt giấy (cutout) vẽ hoàn toàn bằng code cairo,
+nét viền nâu sẫm, mảng màu phẳng có bóng đổ và ánh sáng rõ ràng (một nguồn sáng chính theo giờ trong ngày,
+mặt tối đổ khối, bóng dưới chân), chi tiết lịch sử Việt Nam đúng thời kỳ, không máu me, không chữ Latin trên trang phục.
+Nhân vật Việt và phương Bắc khác nhau rõ ở trang phục, mũ, màu cờ (lấy màu từ kit). Khuôn mặt có mắt, lông mày,
+mũi, miệng, râu tóc riêng để khán giả nhận ra từng nhân vật; biểu cảm đọc được ở cỡ nhỏ.
+Chỉ dùng thư viện chuẩn Python, math và cairo (pycairo). Không đọc file, không mạng, không random toàn cục
+(nếu cần ngẫu nhiên, dùng random.Random(seed) cố định). Hàm phải chạy dưới 50 ms mỗi lần vẽ."""
+
+
+def load_json(name):
+    with open(os.path.join(ROOT, "data", name + ".json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def items_for(kind, args):
+    chars, weapons, animals, settings, kits = (load_json(n) for n in ("characters", "weapons", "animals", "settings", "kits"))
+    out = []
+    if kind in ("characters", "all"):
+        for k, v in chars.items():
+            if args.rank and v.get("hang") not in args.rank.split(","):
+                continue
+            out.append(("characters", k, v))
+    if kind in ("props", "all"):
+        for k, v in weapons.items():
+            out.append(("props", k, v))
+        for k, v in animals.items():
+            if v.get("loai") == "Phương tiện":
+                out.append(("props", k, v))
+    if kind in ("animals", "all"):
+        for k, v in animals.items():
+            if v.get("loai") != "Phương tiện":
+                out.append(("animals", k, v))
+    if kind in ("settings", "all"):
+        for k, v in settings.items():
+            out.append(("settings", k, v))
+    if args.ids:
+        want = set(args.ids.split(","))
+        out = [x for x in out if x[1] in want]
+    return out, kits
+
+
+def kit_for(kind, row, kits):
+    kid = (row.get("kit") or "").strip()
+    if kid in kits:
+        return kits[kid]
+    return kits.get("K15")
+
+
+# ------------------------------------------------------------------ render xem trước
+def import_module(path):
+    spec = importlib.util.spec_from_file_location("asset_" + os.path.basename(path)[:-3], path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def preview(kind, path, kit, png):
+    import cairo
+    mod = import_module(path)
+    W, H = 1600, 900
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
+    ctx = cairo.Context(surf)
+    ctx.set_source_rgb(0.86, 0.82, 0.72); ctx.paint()
+    t0 = time.time()
+    if kind == "characters":
+        for i, (anim, ph) in enumerate((("idle", 0.2), ("walk", 0.25), ("run", 0.6), ("attack", 0.45), ("die", 0.6))):
+            ctx.save(); ctx.translate(110 + i * 150, 330); ctx.scale(1.4, 1.4)
+            mod.draw(ctx, kit, anim, ph, view="full"); ctx.restore()
+        for i, ex in enumerate(("neutral", "angry", "determined", "sad", "shout", "smile", "fear")):
+            ctx.save(); ctx.translate(110 + i * 215, 560); ctx.scale(1.6, 1.6)
+            mod.draw(ctx, kit, "idle", 0.0, view="bust", expr=ex, mouth="A" if ex == "shout" else "X"); ctx.restore()
+        for i, m in enumerate(("X", "A", "E", "I", "O", "U", "F")):
+            ctx.save(); ctx.translate(110 + i * 215, 800); ctx.scale(1.1, 1.1)
+            mod.draw(ctx, kit, "idle", 0.0, view="bust", expr="neutral", mouth=m); ctx.restore()
+    elif kind in ("props", "animals"):
+        for i, (anim, ph) in enumerate((("idle", 0.0), ("walk", 0.25), ("run", 0.5), ("attack", 0.5))):
+            ctx.save(); ctx.translate(200 + (i % 2) * 700, 380 + (i // 2) * 420)
+            meta = getattr(mod, "META", {})
+            L = float(meta.get("length_m") or meta.get("height_m") or 2.0)
+            s = min(2.5, 3.0 / max(0.3, L))
+            ctx.scale(s, s)
+            mod.draw(ctx, kit, anim, ph); ctx.restore()
+    else:
+        for i, tod in enumerate(("morning", "dusk")):
+            sub = cairo.ImageSurface(cairo.FORMAT_RGB24, 1280, 720)
+            c2 = cairo.Context(sub)
+            mod.draw(c2, 1280, 720, 2.0, 0.0, "all", tod)
+            ctx.save(); ctx.translate(20 + i * 790, 220); ctx.scale(0.6, 0.6)
+            ctx.set_source_surface(sub, 0, 0); ctx.paint(); ctx.restore()
+    ms = (time.time() - t0) * 1000
+    surf.write_to_png(png)
+    return ms
+
+
+# ------------------------------------------------------------------ Claude
+def client():
+    import anthropic
+    return anthropic.Anthropic()
+
+
+def system_blocks():
+    rig = open(os.path.join(ROOT, "engine", "rig.py"), encoding="utf-8").read()
+    text = (STYLE + "\n\nĐây là engine/rig.py hiện tại để bạn theo đúng quy ước tọa độ, màu kit và hàm tiện ích "
+            "(bạn có thể import: from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE):\n\n"
+            "```python\n" + rig + "\n```")
+    return [{"type": "text", "text": text, "cache_control": {"type": "ephemeral", "ttl": "1h"}}]
+
+
+def ask(cl, model, system, content, max_tokens=16000):
+    for attempt in range(5):
+        try:
+            with cl.messages.stream(model=model, max_tokens=max_tokens, system=system,
+                                    messages=[{"role": "user", "content": content}]) as st:
+                msg = st.get_final_message()
+            return "".join(b.text for b in msg.content if b.type == "text"), msg.usage
+        except Exception as e:      # quá tải / giới hạn tốc độ: chờ rồi thử lại
+            wait = 10 * (attempt + 1)
+            print(f"   API lỗi ({type(e).__name__}), thử lại sau {wait}s", flush=True)
+            time.sleep(wait)
+    raise RuntimeError("API lỗi 5 lần liên tiếp")
+
+
+def extract_code(text):
+    m = re.findall(r"```python\n(.*?)```", text, re.S)
+    return max(m, key=len) if m else None
+
+
+def build_prompt(kind, iid, row, kit):
+    return (f"Hãy viết module Python vẽ món sau cho series.\nLoại: {kind}\nID: {iid}\n"
+            f"Dữ liệu trong series bible:\n{json.dumps(row, ensure_ascii=False, indent=1)}\n"
+            f"Quân phục (kit) dùng khi vẽ thử:\n{json.dumps(kit, ensure_ascii=False)}\n\n{CONTRACTS[kind]}\n\n"
+            f"Mục tiêu chất lượng (điểm /10, chấm trên ảnh render): {json.dumps(TARGETS[kind], ensure_ascii=False)}\n"
+            "Trả về đúng một khối ```python``` chứa toàn bộ module, không giải thích dài.")
+
+
+def review_prompt(kind, code, err, ms):
+    head = ("Ảnh đính kèm là bản render thử module của bạn. " if not err else
+            f"Module lỗi khi chạy:\n```\n{err[-3000:]}\n```\n")
+    return (head + f"Thời gian vẽ: {ms:.0f} ms (giới hạn 50 ms mỗi lần vẽ).\n"
+            f"Chấm từng hạng mục theo thang 10 so với mục tiêu {json.dumps(TARGETS[kind], ensure_ascii=False)}, "
+            "thật khắt khe như một đạo diễn phim hoạt hình. Trả lời theo đúng mẫu:\n"
+            '```json\n{"scores": {"<hạng mục>": <điểm>, ...}, "issues": ["..."]}\n```\n'
+            "Nếu có hạng mục dưới mục tiêu hoặc có lỗi, hãy viết lại TOÀN BỘ module đã sửa trong một khối ```python```. "
+            "Nếu tất cả đã đạt, không cần khối python.\n\nCode hiện tại:\n```python\n" + code + "\n```")
+
+
+def parse_scores(text):
+    m = re.search(r"```json\n(.*?)```", text, re.S)
+    try:
+        return json.loads(m.group(1)) if m else {}
+    except Exception:
+        return {}
+
+
+def passed(kind, scores):
+    sc = scores.get("scores", {})
+    return bool(sc) and all(float(sc.get(k, 0)) >= v for k, v in TARGETS[kind].items())
+
+
+def save_progress(iid, rec):
+    with LOCK:
+        prog = json.load(open(PROGRESS, encoding="utf-8")) if os.path.exists(PROGRESS) else {}
+        prog[iid] = rec
+        with open(PROGRESS, "w", encoding="utf-8") as f:
+            json.dump(prog, f, ensure_ascii=False, indent=1)
+
+
+def run_item(cl, system, kind, iid, row, kit, args):
+    model = args.hero_model if (kind == "characters" and row.get("hang") == "A") else args.model
+    os.makedirs(os.path.join(ASSETS, kind), exist_ok=True)
+    os.makedirs(PREV, exist_ok=True)
+    path = os.path.join(ASSETS, kind, f"{iid}.py")
+    png = os.path.join(PREV, f"{iid}.png")
+    text, use = ask(cl, model, system, build_prompt(kind, iid, row, kit))
+    code = extract_code(text)
+    tokens = [use.input_tokens, use.output_tokens]
+    scores, ok = {}, False
+    for rnd in range(args.rounds + 1):
+        if not code:
+            break
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(code)
+        err, ms = None, 0.0
+        try:
+            ms = preview(kind, path, kit, png)
+        except Exception:
+            err = traceback.format_exc()
+        if rnd == args.rounds and not err:
+            break
+        content = [{"type": "text", "text": review_prompt(kind, code, err, ms)}]
+        if not err:
+            content.insert(0, {"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                                            "data": base64.b64encode(open(png, "rb").read()).decode()}})
+        text, use = ask(cl, model, system, content)
+        tokens[0] += use.input_tokens; tokens[1] += use.output_tokens
+        scores = parse_scores(text)
+        if not err and passed(kind, scores):
+            ok = True
+            break
+        new = extract_code(text)
+        if not new:
+            break
+        code = new
+    rec = {"kind": kind, "ten": row.get("ten"), "ok": ok, "scores": scores.get("scores", {}),
+           "issues": scores.get("issues", []), "model": model, "tokens": tokens, "file": os.path.relpath(path, ROOT)}
+    save_progress(iid, rec)
+    flag = "ĐẠT" if ok else "chưa đạt"
+    print(f"[{flag}] {iid} {row.get('ten')}  điểm={rec['scores']}  token vào/ra={tokens}", flush=True)
+    return rec
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--type", default="characters", choices=["characters", "props", "animals", "settings", "all"])
+    ap.add_argument("--ids", help="danh sách ID, ngăn bằng dấu phẩy")
+    ap.add_argument("--rank", help="chỉ nhân vật hạng A, B, C (vd A hoặc A,B)")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--rounds", type=int, default=2, help="số vòng chấm–sửa tối đa mỗi món")
+    ap.add_argument("--model", default="claude-sonnet-5-5")
+    ap.add_argument("--hero-model", default="claude-opus-5-5", help="model cho vai chính hạng A")
+    ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--redo", action="store_true", help="làm lại cả món đã đạt")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    items, kits = items_for(a.type, a)
+    prog = json.load(open(PROGRESS, encoding="utf-8")) if os.path.exists(PROGRESS) else {}
+    todo = [x for x in items if a.redo or not prog.get(x[1], {}).get("ok")]
+    if a.limit:
+        todo = todo[: a.limit]
+    print(f"{len(items)} món thuộc loại '{a.type}', cần làm {len(todo)} món "
+          f"(đã đạt {sum(1 for x in items if prog.get(x[1], {}).get('ok'))}).")
+    if a.dry_run or not todo:
+        return
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        sys.exit("Thiếu ANTHROPIC_API_KEY")
+    cl, system = client(), system_blocks()
+    with cf.ThreadPoolExecutor(a.workers) as ex:
+        futs = [ex.submit(run_item, cl, system, k, i, r, kit_for(k, r, kits), a) for k, i, r in todo]
+        for f in cf.as_completed(futs):
+            try:
+                f.result()
+            except Exception as e:
+                print("lỗi:", e, flush=True)
+    prog = json.load(open(PROGRESS, encoding="utf-8"))
+    ok = sum(1 for v in prog.values() if v.get("ok"))
+    tin = sum(v["tokens"][0] for v in prog.values()); tout = sum(v["tokens"][1] for v in prog.values())
+    print(f"Tổng: {ok}/{len(prog)} món đạt mục tiêu. Token đã dùng: vào {tin:,}, ra {tout:,}. Ảnh xem trước: out/previews/")
+
+
+if __name__ == "__main__":
+    main()

@@ -8,3 +8,4 @@
 - Chỉ dùng công cụ miễn phí, chạy trên CPU. Ngoại lệ duy nhất: được gọi Claude API (Anthropic, khóa trong `CLAUDE_API_KEY`). Không gọi API trả phí nào khác.
 - Giọng dẫn chuyện của series là VieNeu-TTS giọng nữ "Ngọc Linh"; giữ nguyên cho mọi phim trừ khi người dùng đổi. Khi chỉ đổi giọng: chạy lại `engine.audio voice` rồi `mix`, không cần render lại hình nếu phụ đề không đổi thời điểm.
 - Âm thanh giao phải đạt −14 LUFS, đỉnh ≤ −1,5 dBTP đo trên file cuối (lệnh `mix` tự kiểm).
+- Tài sản (nhân vật, đạo cụ, con vật, bối cảnh) nằm ở engine/assets/<loại>/<ID>.py; kiểm tra bằng tools/asset_check.py, lệnh làm hàng loạt ở docs/PROMPT_DUNG_TAI_SAN.md.
