@@ -2334,5 +2334,132 @@
   ],
   "cost_usd": 0.0248,
   "file": "engine/assets/props/V17.py"
+ },
+ "V23": {
+  "kind": "props",
+  "ten": "Khiên da tròn",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 8,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Viền sáng (rim light) ở mép đón nguồn sáng quá mờ ở cỡ hiển thị, gần như không đọc được nguồn sáng trên khiên.",
+   "Bóng đổ là đĩa phẳng bán trong suốt, thiếu lớp bóng tiếp xúc (contact shadow) sát mép, nên khiên như lơ lửng.",
+   "Vùng tối phía xa nguồn sáng chưa đủ tương phản so với vùng sáng, khối chưa nổi rõ.",
+   "Rim light bị bỏ hẳn ở trạng thái broken, làm mất ánh sáng nhất quán giữa các trạng thái."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22996,
+   43986
+  ],
+  "cost_usd": 0.0249,
+  "file": "engine/assets/props/V23.py"
+ },
+ "V21": {
+  "kind": "props",
+  "ten": "Khiên mây tròn",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khiên và cọc tách rời khi khiên đỡ đòn: khiên dịch chuyển dx nhưng cọc đứng yên, nhìn như khiên lơ lửng.",
+   "Cuộn mây đọc như những khối vàng tròn: thiếu bóng đổ lên thân khiên nên không tách khỏi nền sơn đỏ.",
+   "Ánh sáng chưa nhất quán ở mép: thiếu ánh phản xạ (bounce light) ở mép khuất, khối khiên phẳng.",
+   "Bóng đổ dưới đất là ellipse chung chung, không có penumbra hai lớp nên thiếu chiều sâu.",
+   "Thân khiên thiếu chi tiết đan theo nan xiên và vân sáng, chưa đủ 'đạo cụ' ở cỡ nhỏ.",
+   "Vết nứt của trạng thái broken và lớp cháy chưa có cảm giác vật liệu (mép gỗ sáng tối, xơ)."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26812,
+   46199
+  ],
+  "cost_usd": 0.0264,
+  "file": "engine/assets/props/V21.py"
+ },
+ "V22": {
+  "kind": "props",
+  "ten": "Khiên gỗ chữ nhật",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Lớp dải đinh/đai sắt dưới được vẽ đè lên giá cầm nắm, làm mất thứ tự lớp: cầm nắm phải nằm trên đai sắt.",
+   "Trạng thái cháy dùng các elip tối để làm 'cháy', nên bóng đổ bị lẫn với hiệu ứng ánh sáng. Lửa phải hắt ánh sáng ấm lên ván, không làm tối.",
+   "Trạng thái gãy: mảnh vỡ vẽ không có viền và không có bóng, nên trông phẳng so với phần còn lại của cutout.",
+   "Đai sắt dưới (y=27) chồng lên khe cầm nắm (gy=25), tạo chỗ va chạm đường nét ở mép dưới.",
+   "Khi cầm trên tay (idle/block) không có bóng tiếp xúc, nên prop trông lơ lửng; chỉ kiểu 'wall' có bóng đất.",
+   "Ánh sáng trên-trái đã nhất quán với bóng đổ phải-dưới và bevel của ô sơn, nhưng dải sáng rìa lộ cứng ở cạnh trái."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22543,
+   45911
+  ],
+  "cost_usd": 0.0258,
+  "file": "engine/assets/props/V22.py"
+ },
+ "V24": {
+  "kind": "props",
+  "ten": "Mộc ghép bọc rơm ướt",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mặt mộc đọc như tủ ngăn kéo: ba khe ngang đều, núm tròn có tâm tối và đầu ván có vạch chia. Mộc chiến phải là các thanh tre/gỗ ghép đứng, có nút tre và dây quấn chéo.",
+   "Các vết lõm vẽ thành núm tròn (vòng tối + vòng sáng + chấm đen) nên nhìn như đinh vít hoặc núm kéo. Cần là vết rách rơm có mép xơ, không có tâm tròn.",
+   "Rơm chưa đọc là rơm ướt: nét cong ngẫu nhiên rải đều, thiếu bó sợi cùng hướng, thiếu bóng nước (dải sáng ướt) và vùng sẫm ẩm dưới đáy.",
+   "Dây buộc là các thanh ngang cứng, không quấn quanh mộc, nên không đúng vật liệu mây/dây rơm.",
+   "Người khiêng chỉ là hai chân đỏ có bàn chân đen, không có thân, tay và đầu. Chân đỏ như chân robot, không thể hiện người lính Tây Sơn.",
+   "Chân khiêng dùng màu áo đỏ gốc nên tối và đỏ quá mức, không tách lớp xa/gần rõ ràng.",
+   "Bóng hắt sang phải và bóng tiếp xúc đã có nhưng còn nhạt; thiếu bóng của mộc lên người khiêng nên cảm giác 'nổi' chưa đủ.",
+   "Mặt hông và mặt trước đều có gradient đều, thiếu mép sáng rõ ở cạnh trên-trái và cạnh tre khiến khối mộc mềm, không cắt giấy."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25024,
+   45492
+  ],
+  "cost_usd": 0.0259,
+  "file": "engine/assets/props/V24.py"
+ },
+ "V25": {
+  "kind": "props",
+  "ten": "Cọc gỗ bịt sắt",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Bóng đổ quá nhạt và gần như chỉ là vệt tối tròn dưới chân; không đọc được hướng mặt trời từ trên-trái, bóng không hình thang dài sang phải-dưới.",
+   "Mặt nước là khối phẳng có mép ngang cứng ở phía sau (dải haze bị cắt thẳng), thiếu chuyển sắc tạo độ sâu.",
+   "Vệt nắng trên mặt nước quá mờ, không kết nối với nguồn sáng; phản chiếu dưới cọc hầu như không thấy.",
+   "Các vòng gợn sóng là ellipse trắng đều, trông như vòng UI, không giống gợn nước thật.",
+   "Dây mây quấn quá nhỏ, chỉ là vài vạch ở cỡ thu nhỏ; thanh ngang mỏng, không đọc được là dây buộc.",
+   "Các cọc gần như đồng dạng về màu và đường bao, thiếu biến thể vân gỗ và mũi nhọn, làm cụm cọc đơn điệu.",
+   "Đai sắt và mũi sắt chỉ là khối nhỏ, khó đọc ở cỡ nhỏ.",
+   "Bốn khung gần như giống hệt nhau; chuyển động chỉ thể hiện qua gợn nhỏ, chưa có nhịp sống cho nước."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25718,
+   52660
+  ],
+  "cost_usd": 0.0295,
+  "file": "engine/assets/props/V25.py"
  }
 }
