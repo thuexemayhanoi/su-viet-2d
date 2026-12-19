@@ -2709,5 +2709,129 @@
   ],
   "cost_usd": 0.03,
   "file": "engine/assets/props/V34.py"
+ },
+ "V36": {
+  "kind": "props",
+  "ten": "Dùi đục thuyền",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Lưỡi đục là một thanh hình chữ nhật gần như đều, không vát thành đầu đục; đọc ra như thanh sắt phẳng, không phải dụng cụ đục.",
+   "Cán gỗ chỉ có gradient hai điểm nên khối tròn yếu, thiếu dải sáng gắt và bóng lõm.",
+   "Cổ đồng không hắt bóng lên cán gỗ, nên vòng đồng như dán lên chứ không nằm trong cùng không gian ánh sáng.",
+   "Bóng đổ quá nhạt và đều; ba lớp alpha 0.08–0.10 gần như không tách vật khỏi nền kem.",
+   "Vải quấn cán và đuôi vải chưa có vệt sáng/tối theo nếp gấp rõ, nên mảng màu hơi phẳng so với phong cách cắt giấy.",
+   "Mũi lưỡi chưa có bề mặt vát rõ: thiếu cạnh sáng trên mép cắt và bóng phản quang dọc thân lưỡi, khiến vật liệu trông như kim loại mờ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   18966,
+   39405
+  ],
+  "cost_usd": 0.0222,
+  "file": "engine/assets/props/V36.py"
+ },
+ "V37": {
+  "kind": "props",
+  "ten": "Lao, phóng lao",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 8,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mặt sáng và mặt tối của cán quá gần nhau, nhìn ở cỡ nhỏ gần như phẳng; khối trụ chưa đọc được rõ.",
+   "Mũi sắt chỉ tách sáng/tối nhẹ, thiếu tương phản để thấy nguồn sáng phía trên-trái.",
+   "Bóng đổ đúng hướng nhưng nhạt và mờ, chưa có bóng tiếp xúc đủ đậm ở chỗ chạm đất.",
+   "Đốt quấn dây và cổ đồng chưa có bóng đổ lên cán đủ rõ để khớp với nguồn sáng.",
+   "Vì cán nằm ngang gần như song song với nguồn sáng ở vài góc, mặt sáng có thể đổi bên đột ngột; cần làm mượt khi góc đi qua vùng đó."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   21874,
+   40954
+  ],
+  "cost_usd": 0.0233,
+  "file": "engine/assets/props/V37.py"
+ },
+ "V39": {
+  "kind": "props",
+  "ten": "Trống trận",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cánh tay người đánh treo lơ lửng, không có vai hay thân nối vào, nên nhân vật trông như bị cắt rời.",
+   "Nắm tay bị dùi che khuất vì dùi được vẽ sau tay, nên không thấy người đang cầm dùi.",
+   "Cánh tay là một ống thẳng, không có khuỷu tay nên thiếu tự nhiên về mặt cơ thể.",
+   "Tay áo và cánh tay không có bóng đổ và không có khối sáng, nên không khớp với nguồn sáng phía trên-trái.",
+   "Thứ tự vẽ chưa hợp lý: dùi phải nằm trên tay, còn nắm tay phải vẽ sau cùng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23485,
+   42421
+  ],
+  "cost_usd": 0.0242,
+  "file": "engine/assets/props/V39.py"
+ },
+ "V38": {
+  "kind": "props",
+  "ten": "Cờ lệnh",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Ánh sáng không cố định: độ sáng của từng nếp cờ được tính từ cos(TAU*(ph-0.3*tm)), nên dải sáng trôi theo pha sóng như thể nguồn sáng di chuyển. Cần một nguồn sáng cố định phía trên-trái; chỉ độ nghiêng thực của nếp mới được đổi độ sáng.",
+   "Độ sáng của nếp gấp dựa trên phase thay vì độ dốc bề mặt, nên lá cờ đứng yên ở pha nào cũng trông như đang bị đổi sáng. Cần lấy độ dốc dy/dx của đường mép cờ để quyết định nếp đón sáng hay khuất.",
+   "Bóng đổ của lá cờ: lớp 'core' dùng công thức lệch (x + 0.5*(px-x), py+0.4) không có cơ sở vật lý, làm mép bóng méo và không khớp hình chiếu thật.",
+   "Bóng đế và bóng cột dùng hệ số riêng nhưng không tính từ cùng một mô hình chiếu; đế có bóng tiếp xúc hơi rời khỏi chân cột.",
+   "Ấn triện chỉ là một dấu thập nhỏ với các vạch, đọc không ra; đạo cụ thiếu chi tiết như vân gỗ cột, nếp gấp mép dưới và dây buộc, nên chưa đủ độ chi tiết của đạo cụ cao cấp.",
+   "Mũi giáo đầu cột còn nhỏ và thiếu khối sáng; tên hằng RECede không theo quy ước đặt tên và tham số Hf của _ground_shadow không dùng.",
+   "Hiệu ứng burning và broken chưa phản ánh nguồn sáng cố định (khói và lửa không có ánh sáng hắt lên cờ)."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22181,
+   43041
+  ],
+  "cost_usd": 0.0244,
+  "file": "engine/assets/props/V38.py"
+ },
+ "V40": {
+  "kind": "props",
+  "ten": "Tù và, chiêng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khối tù và đọc như dải vàng phẳng: gradient tiết diện yếu, thiếu dải phản xạ rõ trên thân loa nên không có cảm giác kim loại cong.",
+   "Bóng đổ lệch (offset cứng) hiện như bản sao mờ tách khỏi vật thể, không phải bóng đổ có khối; cần bóng mỏng, sát, và bóng tiếp xúc ở cổ nối.",
+   "Các dải viền kit (vàng) phẳng, không có mặt tối bên phải nên không đổ khối; cần shading riêng cho từng dải.",
+   "Vành chuông và lòng chuông thiếu chiều sâu: miệng loe chưa có phản xạ ánh sáng và bóng trong lòng chuông.",
+   "Tua đỏ và khoen treo chỉ là hình phẳng, thiếu bóng và độ sáng; đạo cụ nhỏ nhưng khán giả cần đọc được chất liệu vải.",
+   "Tia sáng khi thổi và hiệu ứng chiêng chưa được kiểm chứng với state 'broken'/'burning' trong bản render; cần tách rõ chất liệu trạng thái xỉn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26063,
+   50156
+  ],
+  "cost_usd": 0.0283,
+  "file": "engine/assets/props/V40.py"
  }
 }
