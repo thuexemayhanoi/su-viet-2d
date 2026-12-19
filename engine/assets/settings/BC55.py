@@ -15,15 +15,15 @@ META = {"id": "BC55", "ten": "Núi Chí Linh", "layers": ["sky", "far", "mid", "
 
 TAU = math.tau
 SEED = 55
-PER = 2400.0            # chu kỳ lặp ngang của thị sai (px)
-PX_PER_M = 40.0         # 1 m camera = 40 px ở lớp near (100%)
+PER = 2400.0
+PX_PER_M = 40.0
 PARA = {"far": 0.05, "mid": 0.25, "near": 1.0}
 
 TOD = {
     "dawn":    dict(top=(0.30, 0.36, 0.52), bot=(0.98, 0.72, 0.52), sun=(1.0, 0.72, 0.45),
                     sx=0.12, sy=0.44, sh=1.8, tint=(1.0, 0.6, 0.4), ta=0.22, fog=0.55, moon=False),
     "morning": dict(top=(0.52, 0.70, 0.88), bot=(0.88, 0.92, 0.92), sun=(1.0, 0.96, 0.82),
-                    sx=0.28, sy=0.16, sh=1.0, tint=(1.0, 0.9, 0.7), ta=0.08, fog=0.50, moon=False),
+                    sx=0.22, sy=0.16, sh=1.0, tint=(1.0, 0.9, 0.7), ta=0.08, fog=0.50, moon=False),
     "noon":    dict(top=(0.42, 0.66, 0.90), bot=(0.82, 0.90, 0.96), sun=(1.0, 1.0, 0.92),
                     sx=0.50, sy=0.05, sh=0.35, tint=(1.0, 1.0, 1.0), ta=0.0, fog=0.35, moon=False),
     "dusk":    dict(top=(0.28, 0.22, 0.42), bot=(0.96, 0.52, 0.34), sun=(1.0, 0.55, 0.25),
@@ -42,15 +42,14 @@ EARTH_DK = (0.40, 0.31, 0.22)
 
 
 def _gen():
-    """Dữ liệu hình học cố định, sinh một lần từ Random(SEED)."""
     rng = random.Random(SEED)
-    far = [(rng.uniform(0, PER), rng.uniform(0.26, 0.42), rng.uniform(170, 300)) for _ in range(16)]
-    mid = [(rng.uniform(0, PER), rng.uniform(0.42, 0.56), rng.uniform(220, 380)) for _ in range(14)]
-    trees = [(rng.uniform(0, PER), rng.uniform(0.80, 0.84), rng.uniform(0.05, 0.10),
-              rng.uniform(0.85, 1.05)) for _ in range(110)]
-    stars = [(rng.random(), rng.uniform(0.0, 0.45), rng.uniform(0.6, 1.6), rng.random()) for _ in range(60)]
+    far = [(rng.uniform(0, PER), rng.uniform(0.26, 0.42), rng.uniform(170, 300)) for _ in range(12)]
+    mid = [(rng.uniform(0, PER), rng.uniform(0.42, 0.56), rng.uniform(220, 380)) for _ in range(10)]
+    trees = [(rng.uniform(0, PER), rng.uniform(0.80, 0.86), rng.uniform(0.05, 0.09),
+              rng.uniform(0.85, 1.05)) for _ in range(56)]
+    stars = [(rng.random(), rng.uniform(0.0, 0.45), rng.uniform(0.6, 1.6), rng.random()) for _ in range(40)]
     rocks = [(rng.uniform(0, PER), rng.uniform(0.92, 0.985), rng.uniform(0.012, 0.03),
-              [rng.uniform(0.75, 1.1) for _ in range(6)]) for _ in range(30)]
+              [rng.uniform(0.75, 1.1) for _ in range(5)]) for _ in range(14)]
     return dict(far=far, mid=mid, trees=trees, stars=stars, rocks=rocks)
 
 
@@ -58,7 +57,6 @@ _ST = _gen()
 
 
 def _wrap(x, off, m, W):
-    """Trả về các vị trí màn hình của phần tử tuần hoàn x (đã trừ offset), chỉ giữ cái thấy được."""
     xs = (x - off) % PER
     out = []
     for k in (-1, 0, 1):
@@ -70,7 +68,7 @@ def _wrap(x, off, m, W):
 
 def _env(tod):
     T = TOD.get(tod, TOD["morning"])
-    side = -1 if T["sx"] < 0.5 else 1          # nguồn sáng bên trái (-1) hay phải (+1)
+    side = -1 if T["sx"] < 0.5 else 1          # nguồn sáng trái (-1) hay phải (+1)
     aer_c = mix(T["top"], T["bot"], 0.5)
 
     def col(c, aer=0.0):
@@ -94,28 +92,23 @@ def _pfill(ctx, pts, rgb, a=1.0):
     ctx.fill()
 
 
-def _blob(ctx, x, y, rx, ry, rgb, a):
-    ctx.save()
-    ctx.translate(x, y)
-    ctx.scale(1.0, ry / rx)
-    g = cairo.RadialGradient(0, 0, 0, 0, 0, rx)
-    g.add_color_stop_rgba(0, rgb[0], rgb[1], rgb[2], a)
-    g.add_color_stop_rgba(1, rgb[0], rgb[1], rgb[2], 0.0)
-    ctx.set_source(g)
-    ctx.arc(0, 0, rx, 0, TAU)
+def _rect(ctx, x0, y0, x1, y1, rgb, a=1.0):
+    _rgba(ctx, rgb, a)
+    ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
     ctx.fill()
-    ctx.restore()
 
 
 def _mist(ctx, W, H, y, amt, rgb, off, phase):
-    """Sương: các đám mờ trôi ngang; amt là độ đậm (0..1)."""
+    """Sương: dải mờ bằng polygon phẳng (không gradient), trôi ngang."""
     if amt <= 0.01:
         return
-    for i in range(7):
-        base = (i * 0.17 * W + phase * 0.6 * W) % (1.4 * W) - 0.2 * W
-        x = base - off * 0.5
-        yy = y + H * 0.03 * math.sin(i * 1.7 + phase * TAU)
-        _blob(ctx, x, yy, 0.30 * W, 0.06 * H, rgb, amt * (0.55 + 0.45 * ((i % 3) / 2)))
+    for i in range(4):
+        x = (i * 0.27 * W + phase * 0.5 * W - off * 0.5) % (1.3 * W) - 0.15 * W
+        yy = y + H * 0.02 * math.sin(i * 1.7 + phase * TAU)
+        hw, hh = 0.28 * W, 0.05 * H
+        a = amt * (0.45 + 0.3 * (i % 2))
+        _pfill(ctx, [(x - hw, yy), (x - hw * 0.4, yy - hh), (x + hw * 0.4, yy - hh),
+                     (x + hw, yy), (x + hw * 0.4, yy + hh), (x - hw * 0.4, yy + hh)], rgb, a)
 
 
 def _sky(ctx, W, H, T, t, tod):
@@ -127,9 +120,8 @@ def _sky(ctx, W, H, T, t, tod):
     ctx.rectangle(0, 0, W, H)
     ctx.fill()
     sx, sy = T["sx"] * W, T["sy"] * H
-    # quầng sáng mặt trời/trăng
-    glow = cairo.RadialGradient(sx, sy, 0, sx, sy, 0.30 * W)
-    glow.add_color_stop_rgba(0, T["sun"][0], T["sun"][1], T["sun"][2], 0.55 if tod != "night" else 0.25)
+    glow = cairo.RadialGradient(sx, sy, 0, sx, sy, 0.38 * W)
+    glow.add_color_stop_rgba(0, T["sun"][0], T["sun"][1], T["sun"][2], 0.7 if not T.get("moon") else 0.3)
     glow.add_color_stop_rgba(1, T["sun"][0], T["sun"][1], T["sun"][2], 0.0)
     ctx.set_source(glow)
     ctx.rectangle(0, 0, W, H)
@@ -146,18 +138,16 @@ def _sky(ctx, W, H, T, t, tod):
 
 
 def _mtn(ctx, x, base, py, hw, lit, dk, side):
-    """Một khối núi cắt giấy: đỉnh, hai vai, mặt sáng và mặt tối theo hướng nắng."""
     apex = (x, py)
     L = (x - hw, base)
     R = (x + hw, base)
     shl = (x - hw * 0.45, py + 0.38 * (base - py))
     shr = (x + hw * 0.50, py + 0.30 * (base - py))
     _pfill(ctx, [L, shl, apex, shr, R], lit)
-    if side < 0:        # nắng từ trái: nửa phải tối
+    if side < 0:
         _pfill(ctx, [apex, shr, R, (x + hw * 0.05, base)], dk)
     else:
         _pfill(ctx, [apex, shl, L, (x - hw * 0.05, base)], dk)
-    # đường sống sáng mờ
     ctx.set_line_width(1.2)
     _rgba(ctx, mix(lit, (1, 1, 1), 0.25), 0.7)
     ctx.move_to(*apex)
@@ -171,14 +161,12 @@ def _pine(ctx, x, y, s, lit, dk, side):
         yt = y - s * (0.28 + 0.27 * k)
         ht = s * 0.52
         half = s * 0.24 * (1.0 + 0.35 * (2 - k))
-        pts = [(x, yt - ht), (x - half, yt), (x + half, yt)]
-        _pfill(ctx, pts, lit)
+        _pfill(ctx, [(x, yt - ht), (x - half, yt), (x + half, yt)], lit)
         if side < 0:
             _pfill(ctx, [(x, yt - ht), (x + half, yt), (x, yt)], dk)
         else:
             _pfill(ctx, [(x, yt - ht), (x - half, yt), (x, yt)], dk)
-    _pfill(ctx, [(x - s * 0.03, y), (x + s * 0.03, y), (x + s * 0.03, y - s * 0.12), (x - s * 0.03, y - s * 0.12)],
-           dk, 0.9)
+    _rect(ctx, x - s * 0.03, y - s * 0.12, x + s * 0.03, y, dk, 0.9)
 
 
 def _far(ctx, W, H, off, T, side, col, t):
@@ -188,15 +176,16 @@ def _far(ctx, W, H, off, T, side, col, t):
     for x, pf, hw in _ST["far"]:
         for xx in _wrap(x, off * PARA["far"], hw * 1.3, W):
             _mtn(ctx, xx, base, pf * H, hw, lit, dk, side)
-    # sương dày ở chân núi xa
-    _mist(ctx, W, H, 0.60 * H, T["fog"] * 0.8, col((0.85, 0.88, 0.90), 0.0),
+    _mist(ctx, W, H, 0.60 * H, T["fog"] * 0.8, col((0.85, 0.88, 0.90)),
           off * PARA["far"], (t * 0.02) % 1.0)
 
 
 def _mid(ctx, W, H, off, T, side, col, t):
-    base = 0.82 * H
+    base = 0.84 * H
     lit = col(MID_ROCK, 0.18)
     dk = shade(lit, 0.70)
+    # nền rừng liền mạch từ chân núi giữa tới mặt lối đi: không còn khe hở
+    _rect(ctx, 0, 0.70 * H, W, 0.93 * H, shade(col(PINE, 0.1), 0.85))
     for x, pf, hw in _ST["mid"]:
         for xx in _wrap(x, off * PARA["mid"], hw * 1.3, W):
             _mtn(ctx, xx, base, pf * H, hw, lit, dk, side)
@@ -204,61 +193,73 @@ def _mid(ctx, W, H, off, T, side, col, t):
     td = shade(tl, 0.65)
     for x, yf, sf, tone in sorted(_ST["trees"], key=lambda r: r[1]):
         for xx in _wrap(x, off * PARA["mid"], 60, W):
-            s = sf * H * tone
-            _pine(ctx, xx, yf * H, s, tl, td, side)
+            _pine(ctx, xx, yf * H, sf * H * tone, tl, td, side)
     _mist(ctx, W, H, 0.74 * H, T["fog"], col((0.88, 0.90, 0.90)), off * PARA["mid"], (t * 0.035 + 0.5) % 1.0)
 
 
 def _cliff(ctx, W, H, pts, lit, dk, inner_lit):
-    """Vách đá khung: thân tối, mặt trong (hướng về lối đi) sáng hoặc tối theo nắng."""
+    """Vách đá khung: thân tối, mặt đón nắng sáng; có gờ sáng và khe nứt."""
     P = [(x * W, y * H) for x, y in pts]
     _pfill(ctx, P, dk)
-    strip = [(x * W, y * H) for x, y in pts[:len(pts) // 2 + 1]]
-    _pfill(ctx, strip, lit if inner_lit else dk)
-    # khe nứt
+    inner = [(x * W, y * H) for x, y in pts[:len(pts) // 2 + 1]]
+    _pfill(ctx, inner, lit if inner_lit else shade(dk, 0.85))
+    # gờ sáng dọc mép trong (cạnh đón nắng)
+    edge = [(x * W, y * H) for x, y in pts[1:len(pts) // 2 + 1]]
+    ctx.set_line_width(2.5)
+    _rgba(ctx, mix(lit, (1, 1, 1), 0.3), 0.8 if inner_lit else 0.2)
+    ctx.move_to(*edge[0])
+    for p in edge[1:]:
+        ctx.line_to(*p)
+    ctx.stroke()
     ctx.set_line_width(2)
     _rgba(ctx, NEAR_DK, 0.9)
-    for (x0, y0), (x1, y1) in (((0.06, 0.18), (0.13, 0.30)), ((0.05, 0.52), (0.11, 0.60)), ((0.04, 0.76), (0.10, 0.80))):
+    for (x0, y0), (x1, y1) in (((0.06, 0.18), (0.13, 0.30)), ((0.05, 0.52), (0.11, 0.60)),
+                               ((0.04, 0.76), (0.10, 0.80))):
         ctx.move_to(x0 * W, y0 * H)
         ctx.line_to(x1 * W, y1 * H)
         ctx.stroke()
 
 
+def _rock(ctx, cx, cy, r, jit, base, side):
+    """Tảng đá có khối: mặt sáng theo nắng, mặt tối, bóng dưới."""
+    _rect(ctx, cx - r * 1.1, cy + r * 0.2, cx + r * 1.2, cy + r * 0.45, NEAR_DK, 0.35)
+    pts = []
+    for i in range(5):
+        a = math.pi + math.pi * i / 4.0
+        pts.append((cx + 1.6 * r * jit[i] * math.cos(a), cy + r * jit[i] * math.sin(a)))
+    _pfill(ctx, pts, shade(base, 0.7))
+    lit_pts = [(cx - 1.2 * r, cy), (cx - 0.1 * r, cy - 1.0 * r), (cx + 0.6 * r, cy - 0.2 * r)]
+    if side < 0:
+        lit_pts = [(cx + 1.2 * r, cy), (cx + 0.1 * r, cy - 1.0 * r), (cx - 0.6 * r, cy - 0.2 * r)]
+    _pfill(ctx, lit_pts, mix(base, (1, 1, 1), 0.18), 0.9)
+
+
 def _near(ctx, W, H, off, T, side, col, t):
     lit = col(NEAR_ROCK)
     dk = shade(lit, 0.62)
-    # mặt đất lối đi: khoảng giữa 40-90% để trống, chỉ có nền ở đáy
-    _pfill(ctx, [(0, 0.90 * H), (W, 0.90 * H), (W, H), (0, H)], shade(col(EARTH), 0.85))
+    # mặt lối đi
+    _rect(ctx, 0, 0.90 * H, W, H, shade(col(EARTH), 0.85))
     _pfill(ctx, [(0.22 * W, 0.90 * H), (0.78 * W, 0.90 * H), (W, H), (0, H)], col(EARTH))
-    _pfill(ctx, [(0, 0.90 * H), (W, 0.90 * H), (W, 0.915 * H), (0, 0.915 * H)], col(EARTH_DK), 0.9)
-    # bóng vách đá đổ xuống lối đi
+    _rect(ctx, 0, 0.90 * H, W, 0.915 * H, col(EARTH_DK), 0.9)
+    # đường mòn đất sẫm dẫn xuống
+    _pfill(ctx, [(0.45 * W, 0.92 * H), (0.55 * W, 0.92 * H), (0.62 * W, H), (0.38 * W, H)], EARTH_DK, 0.5)
+    # bóng vách đá đổ xuống lối đi (tắt khi đêm)
     dx = -side * T["sh"] * 0.10 * W
-    shadow_a = 0.0 if T.get("moon") else 0.28
-    if shadow_a:
-        _pfill(ctx, [(0, 0.90 * H), (0.20 * W, 0.90 * H), (0.20 * W + dx, H), (dx, H)], NEAR_DK, shadow_a)
-        _pfill(ctx, [(W, 0.90 * H), (0.80 * W, 0.90 * H), (0.80 * W + dx, H), (W + dx, H)], NEAR_DK, shadow_a)
-    # đá ven lối đi cuộn theo cam 100%
+    if not T.get("moon"):
+        _pfill(ctx, [(0, 0.90 * H), (0.20 * W, 0.90 * H), (0.20 * W + dx, H), (dx, H)], NEAR_DK, 0.35)
+        _pfill(ctx, [(W, 0.90 * H), (0.80 * W, 0.90 * H), (0.80 * W + dx, H), (W + dx, H)], NEAR_DK, 0.35)
     tr = col(NEAR_ROCK, 0.0)
     for x, yf, rf, jit in _ST["rocks"]:
         for xx in _wrap(x, off * PARA["near"], 0.05 * W, W):
-            cx, cy = xx, yf * H
-            r = rf * H
-            pts = []
-            for i in range(6):
-                a = math.pi + math.pi * i / 5.0
-                pts.append((cx + 2.2 * r * jit[i] * math.cos(a), cy + r * jit[i] * math.sin(a)))
-            _pfill(ctx, pts, shade(tr, 0.75 if side > 0 else 1.0))
-            _pfill(ctx, [(cx, cy), (cx + 2.2 * r * 0.5, cy), (cx + 1.1 * r, cy - r * 0.6)],
-                   mix(tr, (1, 1, 1), 0.15), 0.8)
-    # vách đá khung hai bên (đèo hiểm), cố định trên màn hình
+            _rock(ctx, xx, yf * H, rf * H, jit, tr, side)
     cl = [(0, 0), (0.17, 0), (0.23, 0.22), (0.26, 0.50), (0.21, 0.70), (0.25, 0.90), (0, 0.90)]
-    cr = [(1 - x, y) for x, y in cl]
-    cr = [(x, y) for x, y in cr]
     _cliff(ctx, W, H, cl, lit, dk, side > 0)
     _cliff(ctx, W, H, [(1 - x, y) for x, y in cl], lit, dk, side < 0)
-    # thông khô trên vách
-    _pine(ctx, 0.12 * W, 0.20 * H, 0.22 * H, shade(col(PINE), 1.1), shade(col(PINE), 0.6), side)
-    _pine(ctx, 0.90 * W, 0.12 * H, 0.18 * H, shade(col(PINE), 1.1), shade(col(PINE), 0.6), side)
+    # thông trên vách: đặt thấp đủ để ngọn không bị cắt
+    lit_p = shade(col(PINE), 1.1)
+    dk_p = shade(col(PINE), 0.6)
+    _pine(ctx, 0.12 * W, 0.34 * H, 0.18 * H, lit_p, dk_p, side)
+    _pine(ctx, 0.90 * W, 0.30 * H, 0.16 * H, lit_p, dk_p, side)
 
 
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):

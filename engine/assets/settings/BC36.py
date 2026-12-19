@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """BC36 - Kinh thành Thăng Long thời Trần (bối cảnh cắt giấy 2D, cairo).
-Lớp: sky (trời), far (núi xa, thị sai 5%), mid (sông Hồng, cung điện, thành đất, nhà, cây; 25%),
+Lớp: sky (trời), far (núi xa, thị sai 5%), mid (sông Hồng, cung điện, thành đất, nhà, cây, đạo cụ; 25%),
 near (tre và lá mép trên, nền đất đáy; 100%). Khoảng 40–90% chiều cao giữa để trống cho nhân vật."""
 import math
 import cairo
@@ -22,7 +22,7 @@ GOLD = _hex("#FFC107")
 ROOF = (0.30, 0.27, 0.25)
 WALL = (0.86, 0.80, 0.66)
 STONE = (0.66, 0.63, 0.58)
-BRICK = (0.62, 0.44, 0.30)
+STONE_D = (0.46, 0.44, 0.41)
 EARTH = (0.56, 0.44, 0.28)
 WOOD = (0.40, 0.26, 0.15)
 LEAF_D = (0.20, 0.34, 0.18)
@@ -30,7 +30,6 @@ LEAF_L = (0.36, 0.52, 0.26)
 BAMBOO = (0.42, 0.56, 0.26)
 WATER = (0.40, 0.55, 0.60)
 
-# Ánh sáng theo giờ: sun_x là vị trí nắng (0 trái, 1 phải), shadow là độ dài bóng tương đối
 TOD = {
     "dawn": dict(top=(0.36, 0.42, 0.62), bot=(0.98, 0.66, 0.45), sun=(1.0, 0.72, 0.40), sun_x=0.08,
                  sun_y=0.52, shadow=2.4, amb=0.80, tint=(1.0, 0.82, 0.66), stars=0.25, moon=False,
@@ -112,10 +111,18 @@ def _sg(E):
     return (0.5 - E["sun_x"]) * 2.0
 
 
-def _ground_shadow(ctx, x, base, w, h, E, a=0.30):
-    dx = _sg(E) * E["shadow"] * h
-    _poly(ctx, [(x - w / 2, base), (x + w / 2, base), (x + w / 2 + dx, base + 5),
-                (x - w / 2 + dx, base + 5)], (0.08, 0.06, 0.04), outline=False, a=a)
+def _ground_shadow(ctx, x, base, w, h, E, a=0.42):
+    """Bóng đổ hình thang theo hướng nắng và bóng tiếp xúc đậm dưới chân."""
+    dx = _sg(E) * E["shadow"] * h * 0.5
+    _poly(ctx, [(x - w / 2, base - 2), (x + w / 2, base - 2), (x + w / 2 + dx, base + 6),
+                (x - w / 2 + dx, base + 6)], (0.08, 0.06, 0.04), outline=False, a=a * 0.8)
+    ctx.save()
+    ctx.translate(x, base + 2)
+    ctx.scale(w * 0.6, 4)
+    ctx.arc(0, 0, 1, 0, math.tau)
+    ctx.restore()
+    _c(ctx, (0.05, 0.04, 0.03), a)
+    ctx.fill()
 
 
 def _hills(ctx, W, H, u0, base_y, amp, f, color):
@@ -149,19 +156,29 @@ def _roof(ctx, cx, y, w, rise, col, lw=1.8):
     _c(ctx, _shade(col, 0.6), 0.55)
     ctx.stroke()
     _rect(ctx, cx - w * 0.05, y - rise - rise * 0.04, w * 0.10, rise * 0.08, GOLD, lw=1.0)
-    for sx in (-1, 1):   # đầu đao
-        _circle(ctx, cx + sx * w * 0.46, y - rise * 0.02, rise * 0.09, GOLD)
+    for sx in (-1, 1):   # đầu đao cong lên
+        ex, ey = cx + sx * w * 0.46, y - rise * 0.02
+        _seg(ctx, (ex, ey), (ex + sx * w * 0.06, ey - rise * 0.16), 3, _shade(col, 0.8))
+        _circle(ctx, ex + sx * w * 0.06, ey - rise * 0.16, rise * 0.06, GOLD)
 
 
 def _palace(ctx, cx, base, sc, E):
     w, hb = 300 * sc, 90 * sc
     top = base - 14 * sc - hb
-    _rect(ctx, cx - w / 2 - 10 * sc, base - 14 * sc, w + 20 * sc, 14 * sc, _lit(STONE, E))
+    # bệ đá ba bậc
+    for k in range(3):
+        _rect(ctx, cx - w / 2 - (10 - 4 * k) * sc, base - (14 - 4 * k) * sc, w + (20 - 8 * k) * sc,
+              (14 - 4 * k) * sc, _lit(STONE, E) if k == 0 else _shade(_lit(STONE, E), 1 - 0.08 * k), lw=1.2)
     _rect(ctx, cx - w / 2, top, w, hb, _lit(WALL, E))
     for j in range(5):
         x = cx - w / 2 + 20 * sc + j * (w - 40 * sc) / 4
         _rect(ctx, x - 4 * sc, top, 8 * sc, hb, _lit(RED, E), lw=1.0)
     _rect(ctx, cx - 26 * sc, base - 14 * sc - 60 * sc, 52 * sc, 60 * sc, (0.12, 0.08, 0.06), outline=False)
+    # bậc thềm và đèn đá hai bên
+    _rect(ctx, cx - 30 * sc, base - 14 * sc, 60 * sc, 4 * sc, _shade(_lit(STONE, E), 1.1), lw=0.8)
+    for sx in (-1, 1):
+        _rect(ctx, cx + sx * (w / 2 + 40 * sc) - 6 * sc, base - 40 * sc, 12 * sc, 40 * sc, _lit(STONE_D, E), lw=1.0)
+        _circle(ctx, cx + sx * (w / 2 + 40 * sc), base - 44 * sc, 6 * sc, (1.0, 0.75, 0.3), a=0.4)
     _roof(ctx, cx, top, w * 1.25, 46 * sc, _lit(ROOF, E))
     y2 = top - 46 * sc * 0.6
     _rect(ctx, cx - w * 0.36, y2 - 28 * sc, w * 0.72, 28 * sc, _lit(WALL, E), lw=1.2)
@@ -189,14 +206,21 @@ def _flag(ctx, x, y, h, t, E):
 def _banyan(ctx, x, base, sc, E):
     trunk = _lit(WOOD, E)
     _ground_shadow(ctx, x, base, 150 * sc, 170 * sc, E)
-    for dx in (-60, -20, 20, 55):   # rễ phụ
-        _seg(ctx, (x + dx * sc, base - 120 * sc), (x + dx * sc * 1.05, base - 10 * sc), 3 * sc, trunk)
-    _seg(ctx, (x, base), (x - 4 * sc, base - 130 * sc), 22 * sc, trunk)
-    blobs = [(-40, -150, 40), (0, -180, 52), (42, -148, 42), (-72, -110, 34), (72, -108, 34), (0, -126, 46)]
+    # thân chia hai, rễ khí rủ xuống đất
+    _seg(ctx, (x - 6 * sc, base), (x - 10 * sc, base - 90 * sc), 26 * sc, trunk)
+    _seg(ctx, (x - 10 * sc, base - 90 * sc), (x - 40 * sc, base - 150 * sc), 14 * sc, trunk)
+    _seg(ctx, (x - 10 * sc, base - 90 * sc), (x + 20 * sc, base - 140 * sc), 12 * sc, trunk)
+    for i in range(7):   # rễ khí
+        rx = x - 80 * sc + i * 26 * sc + (_h(i * 3 + 2) - 0.5) * 10 * sc
+        _seg(ctx, (rx, base - 150 * sc + _h(i) * 30 * sc), (rx + 2 * sc, base - 2 * sc), 2.5 * sc, trunk, 0.9)
+    blobs = [(-48, -160, 44), (-6, -190, 54), (40, -165, 46), (-86, -120, 36), (84, -118, 36),
+             (-30, -118, 40), (30, -124, 42), (0, -145, 38)]
+    for dx, dy, r in blobs:   # tán lá gồm nhiều lớp đổ khối
+        _circle(ctx, x + dx * sc, base + dy * sc, r * sc, _shade(_lit(LEAF_D, E), 0.8))
     for dx, dy, r in blobs:
-        _circle(ctx, x + dx * sc, base + dy * sc, r * sc, _lit(LEAF_D, E))
-    for dx, dy, r in blobs[:4]:
-        _circle(ctx, x + (dx - 8) * sc, base + (dy - 10) * sc, r * sc * 0.55, _lit(LEAF_L, E))
+        _circle(ctx, x + (dx - 6) * sc, base + (dy - 8) * sc, r * sc * 0.72, _lit(LEAF_D, E))
+    for dx, dy, r in blobs[:5]:
+        _circle(ctx, x + (dx - 10) * sc, base + (dy - 14) * sc, r * sc * 0.38, _lit(LEAF_L, E), 0.9)
 
 
 def _bamboo(ctx, x, base, height, sc, E):
@@ -204,13 +228,9 @@ def _bamboo(ctx, x, base, height, sc, E):
     for j in range(3):
         bx = x + j * 14 * sc
         _seg(ctx, (bx, base), (bx + 3 * sc, base - height * (1 - 0.1 * j)), 6 * sc, col)
-        for k in range(1, 7):   # đốt tre
+        for k in range(1, 7):
             yy = base - height * (1 - 0.1 * j) * k / 7
             _seg(ctx, (bx - 2 * sc, yy), (bx + 5 * sc, yy), 1.2 * sc, _shade(col, 0.6), 0.7)
-        for side, ang in ((1, 0.6), (-1, 2.4)):
-            ly = base - height * 0.7
-            tip = (bx + side * 50 * sc, ly - 20 * sc)
-            _poly(ctx, [(bx, ly), (tip[0], tip[1]), (bx + side * 6 * sc, ly + 10 * sc)], _lit(LEAF_L, E), lw=1)
 
 
 def _house(ctx, x, base, w, h, E, thatch, lantern):
@@ -233,7 +253,31 @@ def _house(ctx, x, base, w, h, E, thatch, lantern):
     if lantern:
         lx, ly = x + sg * w * 0.30, base - h + 14
         _circle(ctx, lx, ly, 22, (1.0, 0.75, 0.3), a=0.22)
-        _rect(ctx, lx - 6, ly - 8, 12, 16, _lit(RED, (1, 1, 1)) if False else RED, lw=1.0)
+        _rect(ctx, lx - 6, ly - 8, 12, 16, RED, lw=1.0)
+
+
+def _props(ctx, x, base, s, E):
+    """Đạo cụ cổng thành: bia đá, trống trận, giá binh khí, cờ lệnh."""
+    _ground_shadow(ctx, x, base, 50 * s, 40 * s, E, a=0.35)
+    # bia đá (rùa đội bia)
+    _rect(ctx, x - 26 * s, base - 14 * s, 52 * s, 14 * s, _lit(STONE_D, E), lw=1.0)
+    _rect(ctx, x - 12 * s, base - 46 * s, 24 * s, 34 * s, _lit(STONE, E), lw=1.2)
+    _seg(ctx, (x - 6 * s, base - 40 * s), (x + 6 * s, base - 40 * s), 1.2 * s, _shade(STONE, 0.6), 0.8)
+    # trống trận
+    tx = x + 70 * s
+    _rect(ctx, tx - 12 * s, base - 30 * s, 24 * s, 16 * s, _lit(WOOD, E), lw=1.0)
+    _rect(ctx, tx - 16 * s, base - 46 * s, 32 * s, 16 * s, _lit(RED, E), lw=1.2)
+    _seg(ctx, (tx - 14 * s, base - 38 * s), (tx + 14 * s, base - 38 * s), 1, GOLD, 0.8)
+    # giá binh khí
+    gx = x + 130 * s
+    _seg(ctx, (gx - 16 * s, base), (gx - 16 * s, base - 52 * s), 3 * s, WOOD)
+    _seg(ctx, (gx + 16 * s, base), (gx + 16 * s, base - 52 * s), 3 * s, WOOD)
+    _seg(ctx, (gx - 18 * s, base - 40 * s), (gx + 18 * s, base - 40 * s), 2.5 * s, WOOD)
+    for k in range(3):
+        sx = gx - 10 * s + k * 10 * s
+        _seg(ctx, (sx, base - 40 * s), (sx + 2 * s, base - 84 * s), 2 * s, _lit((0.75, 0.75, 0.78), E))
+    # cờ lệnh nhỏ
+    _flag(ctx, x - 60 * s, base - 20 * s, 60 * s, 0.0, E)
 
 
 # ---------------------------------------------------------------- các lớp
@@ -245,7 +289,7 @@ def _sky(ctx, W, H, t, E):
     ctx.rectangle(0, 0, W, H)
     ctx.fill()
     if E["stars"] > 0:
-        for i in range(90):
+        for i in range(60):
             x, y = _h(i * 3 + 11) * W, _h(i * 5 + 7) * H * 0.55
             r = 0.6 + _h(i * 11 + 3) * 1.4
             a = E["stars"] * (0.5 + 0.5 * math.sin(t * 2.0 + i))
@@ -280,40 +324,42 @@ def _far(ctx, W, H, off, s, t, E):
         x = i * P - (off % P)
         k = i % 3
         base = H * 0.66
-        if k == 0:   # cung điện xa
+        if k == 0:
             _rect(ctx, x + P * 0.3, base - 30 * s, 110 * s, 30 * s, _lit((0.62, 0.62, 0.64), E), outline=False)
             _roof(ctx, x + P * 0.3 + 55 * s, base - 30 * s, 150 * s, 28 * s, _lit((0.42, 0.40, 0.42), E), lw=0)
-        elif k == 1:  # tháp chùa xa
+        elif k == 1:
             for j in range(4):
                 tw = (50 - 10 * j) * s
                 ty = base - 20 * s - j * 26 * s
                 _rect(ctx, x + P * 0.6 - tw / 2, ty - 18 * s, tw, 18 * s, _lit((0.66, 0.66, 0.66), E), outline=False)
                 _roof(ctx, x + P * 0.6, ty, tw * 1.5, 8 * s, _lit((0.42, 0.40, 0.42), E), lw=0)
-        else:         # cụm cây xa
+        else:
             for j in range(5):
                 _circle(ctx, x + P * 0.1 + j * 18 * s, base - 8 * s, 16 * s, _lit((0.36, 0.46, 0.40), E), 0.9)
 
 
 def _mid(ctx, W, H, off, s, t, E):
     yb = H * 0.78
-    # sông Hồng
+    # sông Hồng: bờ đá, mặt nước và vệt phản chiếu
     pts = []
     for sx in range(-20, int(W) + 21, 14):
         u = sx + off
         pts.append((sx, H * 0.66 + 6 * s * math.sin(u * 0.01)))
     pts += [(W + 20, H * 0.73), (-20, H * 0.73)]
     _poly(ctx, pts, _lit(WATER, E), outline=False)
+    _poly(ctx, [(-20, H * 0.66), (W + 20, H * 0.66), (W + 20, H * 0.67), (-20, H * 0.67)],
+          _shade(_lit(STONE, E), 0.9), outline=False)
     for i in range(14):
         rx = (_h(i * 7 + 3) * W - t * 20) % W
-        _seg(ctx, (rx, H * 0.69 + i % 3 * 4 * s), (rx + 26 * s, H * 0.69 + i % 3 * 4 * s), 1.2, (1, 1, 1), 0.3)
+        ry = H * 0.69 + (i % 3) * 4 * s
+        _seg(ctx, (rx, ry), (rx + 26 * s, ry), 1.2, (1, 1, 1), 0.3)
+        _seg(ctx, (rx + 4 * s, ry + 6 * s), (rx + 22 * s, ry + 6 * s), 1.0, _shade(_lit(WATER, E), 1.3), 0.35)
     P = 300 * s
     wall_h = 0.13 * H
-    # cung điện phía sau
     PP = 1100 * s
     for i in range(-1, int(W / PP) + 2):
         if i % 2 == 0:
             _palace(ctx, i * PP - (off % PP) + PP * 0.5, yb - wall_h, 1.0 * s, E)
-    # thành đất có châu mai và cổng
     for i in range(-1, int(W / P) + 2):
         x = i * P - (off % P)
         _rect(ctx, x, yb - wall_h, P + 1, wall_h, _lit(EARTH, E), lw=1.2)
@@ -323,9 +369,9 @@ def _mid(ctx, W, H, off, s, t, E):
             _rect(ctx, cx - P * 0.18, yb - wall_h * 0.6, P * 0.36, wall_h * 0.6, (0.12, 0.08, 0.06), outline=False)
             _roof(ctx, cx, yb - wall_h - 2 * s, P * 1.1, 26 * s, _lit(ROOF, E))
             _flag(ctx, cx + P * 0.42, yb - wall_h - 26 * s, 70 * s, t, E)
+            _props(ctx, cx - P * 0.3, yb - 2 * s, s, E)
         for m in range(6):
             _rect(ctx, x + m * P / 6 + 2, yb - wall_h - 10 * s, P / 6 - 6, 10 * s, _lit(EARTH, E), lw=1.0)
-    # nhà phố và cây đa
     H_P = 320 * s
     for i in range(-1, int(W / H_P) + 2):
         x = i * H_P - (off % H_P)
@@ -338,7 +384,6 @@ def _mid(ctx, W, H, off, s, t, E):
 
 
 def _near(ctx, W, H, off, s, t, E):
-    # lá tre và tán lá mép trên (0–35% chiều cao)
     P = 700 * s
     for i in range(-1, int(W / P) + 2):
         x = i * P - (off % P)
@@ -350,7 +395,6 @@ def _near(ctx, W, H, off, s, t, E):
                 tipx = bx + side * 55 * s + sway
                 tipy = H * 0.26 - j * 14 * s
                 _poly(ctx, [(bx, H * 0.10), (tipx, tipy), (bx + side * 4 * s, H * 0.14)], _lit(LEAF_D, E), lw=1)
-    # nền đất đáy (>90%)
     g = cairo.LinearGradient(0, H * 0.90, 0, H)
     gc = _lit(EARTH, E)
     g.add_color_stop_rgb(0, *_shade(gc, 1.1))
@@ -363,10 +407,10 @@ def _near(ctx, W, H, off, s, t, E):
         x = i * PS - (off % PS) + _h(i) * 30 * s
         y = H * (0.94 + 0.02 * _h(i * 3 + 1))
         _rect(ctx, x, y, 60 * s, 10 * s, _lit(STONE, E), lw=1.0)
-        for k in range(3):   # cỏ
+        for k in range(3):
             gx = x + 70 * s + k * 9 * s
             _seg(ctx, (gx, H), (gx + 4 * s, H - 18 * s), 2.2 * s, _lit(LEAF_L, E), 0.9)
-    for i in range(6):   # lá rụng
+    for i in range(6):
         lx = (_h(i * 13 + 5) * W + off * 0.2) % W
         _circle(ctx, lx, H * (0.92 + 0.07 * _h(i)), 3 * s, _lit((0.7, 0.45, 0.2), E), 0.8)
 
@@ -388,5 +432,5 @@ def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
         if name == "sky":
             fn(ctx, W, H, t, E)
         else:
-            fn(ctx, W, H, off, s, t, E) if name != "far" else fn(ctx, W, H, off, s, t, E)
+            fn(ctx, W, H, off, s, t, E)
         ctx.restore()

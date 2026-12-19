@@ -4536,28 +4536,27 @@
   "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 5,
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 5,
    "Biểu cảm, diễn xuất": 5,
    "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Người cưỡi ngựa: khuôn mặt chỉ vẽ nét (không có đĩa da) nên lơ lửng trên đầu rig, mắt-râu lệch và không khớp đầu thật; cỡ nhỏ không đọc được ai là ai.",
-   "Râu bạc quá lớn, kéo xuống thành cái yếm trắng che cả vùng miệng, làm khẩu hình khó đọc.",
-   "Tóc bạc sau gáy gần như bị mũ che, mất đặc trưng 'già' ở đỉnh đầu và thái dương.",
-   "Hai miếng vai tròn quá to, trông như bóng bi dán lên giáp, không đúng chất cắt giấy.",
-   "Biểu cảm 'smile' và 'determined' khác nhau rất ít ở cỡ nhỏ; mí mắt và lông mày chưa đủ tương phản.",
-   "Người ngã (fallen): mặt vẽ không có đĩa da và không viền, nhìn như đốm nâu lạ.",
-   "Bóng đổ dưới chân quá nhạt và rộng so với ngựa ở một số khung; cần bóng khối gọn hơn theo nguồn sáng trên-trái."
+   "Cưỡi ngựa: rig vẽ sẵn người cưỡi có mũ nón đồng, mũ này vẫn lộ thành tam giác nhọn phía trên khuôn mặt vì overlay chỉ phủ phần đầu tròn.",
+   "Cưỡi ngựa và ngã ngựa: mặt tướng đọc được ở cỡ lớn nhưng ở cỡ nhỏ lông mày và mắt gần như hòa vào nền da, biểu cảm khó đọc.",
+   "Khẩu hình: chữ X (ngậm môi) chỉ là một vạch tối, các khẩu hình A/E/O quá nhỏ so với đầu khi thu nhỏ, mất khả năng đọc miệng.",
+   "Cận cảnh: râu bạc và ria che một phần vùng miệng; cổ và vai thiếu khối tối rõ, nguồn sáng chưa thể hiện qua bóng đổ dưới cằm.",
+   "Ngã ngựa: đầu bị lệch so với thân khi xoay, vẫn còn cảm giác đầu nổi tách khỏi cơ thể.",
+   "Biểu cảm 'angry' và 'shout': lông mày và mí mắt chưa đủ dứt khoát, thiếu nếp nhăn mũi và má để tăng cường cảm xúc."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   16485,
-   45031
+   24742,
+   23101
   ],
-  "cost_usd": 0.0246,
+  "cost_usd": 0.0145,
   "file": "engine/assets/characters/NV064.py"
  },
  "NV062": {
@@ -4597,28 +4596,29 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
+   "Khuôn mặt nhân vật": 5,
    "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 5,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Khẩu hình chỉ có 7 dạng (X, A, E, I, O, U, F). Thiếu dạng răng cắn/rít (s, x, ch, tr) và dạng lưỡi chạm răng (t, đ, n, l), nên lời thoại tiếng Việt chưa khớp hẳn.",
-   "Mặt ở cỡ nhỏ (hàng dưới) gần như chỉ còn chấm mắt và nét môi; mắt chưa đủ nét để đọc giận hay buồn ở khoảng cách xa.",
-   "Râu hàm là một khối đen dưới cằm, chưa tạo được đường nét riêng cho Đinh Tiên Hoàng.",
-   "Chuyển động toàn thân còn cứng: dáng đứng gần như tĩnh, tay gần thiếu vung theo nhịp bước, và không có độ nghiêng đầu theo biểu cảm.",
-   "Ánh sáng khá đều: chưa có viền sáng (rim light) ở cạnh khuất, nên khối giáp đỏ hơi phẳng.",
-   "Hàm _mouth chưa xử lý nhánh 'S' và 'T'; mặc định mọi ký tự lạ đều rơi về 'X', dễ gây lệch khẩu hình khi đồng bộ lời."
+   "Khuôn mặt ở cỡ toàn thân (s=0.82) và cỡ hàng dưới quá nhỏ: mắt, lông mày, khẩu hình gần như không đọc được.",
+   "Không có tóc trước trán hay mái tóc dưới mũ, nên khuôn mặt thiếu đặc trưng nhận diện; râu hàm nhìn như mảng tối phẳng.",
+   "Biểu cảm lông mày và mí mắt chồng lên viền mũ ở cỡ nhỏ, 'shout' và 'fear' bị mất nét.",
+   "Khẩu hình (A, E, I, O, U, F) quá nhỏ so với đầu, mép môi mảnh; ở cỡ nhỏ chỉ còn chấm đỏ.",
+   "Tay và chân vẽ bằng nét đơn, không có khối sáng tối nên trông như dây thừng; cổ tay và bàn tay quá nhỏ.",
+   "Bóng sáng chỉ phủ thân và đầu, chân và tay không nhận nguồn sáng trên-trái; bóng đổ dưới chân chưa đủ đậm ở cảnh xác chết.",
+   "Bust đầu gắn lên ngực bằng một khối cổ dài, thiếu bóng đổ của đầu lên cổ và vai."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   22015,
-   46584
+   32053,
+   24339
   ],
-  "cost_usd": 0.026,
+  "cost_usd": 0.0158,
   "file": "engine/assets/characters/NV061.py"
  },
  "NV058": {
@@ -4657,29 +4657,28 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 5
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Bóng đổ dưới chân nhân vật chết bị xoay theo thân (ellipse vẽ sau translate/rotate), nên thành vệt xám dọc thay vì bóng nằm trên mặt đất.",
-   "Cánh tay cận cảnh vẽ bằng một đoạn thẳng dày màu cam nâu, trông như gậy gỗ; nắm đấm chỉ là một hình tròn, thiếu tay áo và ngón tay.",
-   "Râu cằm trong cận cảnh chạm vào vùng miệng khi miệng mở (O, A), làm khẩu hình khó đọc.",
-   "Khẩu hình quá nhỏ ở toàn thân (R=11): các viseme I, E, F gần như chỉ là vạch, không đọc được ở cỡ nhỏ.",
-   "Biểu cảm ở toàn thân chỉ dựa vào mày và mắt rất nhỏ; khó phân biệt giận, quyết tâm và sợ ở cỡ khung hình nhỏ.",
-   "Mũi và mắt cận cảnh đều có khối bóng nhưng không có nguồn sáng rõ: vùng tối bên phải đầu chưa khớp với ánh sáng trái trên trên thân giáp.",
-   "Động tác chém chỉ có một vệt sáng mờ, chưa có quỹ đạo lưỡi kiếm rõ; cánh tay trước không cầm vật gì nên tư thế đối đầu thiếu sức nặng."
+   "Khẩu hình (A/E/O/I/F) gần như không đọc được ở cỡ bust nhỏ: độ mở miệng quá nhỏ do open*R, nhất là hàng dưới; cần độ mở tối thiểu và viền môi rõ hơn.",
+   "Mặt chưa đủ nhận dạng: vùng râu cằm thành một khối tối che miệng và làm mặt bẩn; mắt và mày còn nhỏ ở cỡ 1/3 chiều cao.",
+   "Nón đồng nhìn như nón nâu, thiếu ánh kim loại; tông bronze bị mix với màu giáp quá nhiều.",
+   "Biểu cảm (sad, fear, smile) khác nhau yếu khi thu nhỏ; cần tăng biên độ mày và khóe miệng.",
+   "Chuyển động toàn thân còn cứng: cánh tay chém chưa có vệt đà rõ, thân ít nghiêng khi tấn công.",
+   "Bóng đổ dưới chân mờ và hơi đều; ánh sáng trái trên đã có nhưng phần khối giáp ngực thiếu viền sáng cạnh."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21992,
-   44158
+   32650,
+   23933
   ],
-  "cost_usd": 0.0247,
+  "cost_usd": 0.0157,
   "file": "engine/assets/characters/NV063.py"
  },
  "NV065": {
@@ -4689,28 +4688,27 @@
   "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 5,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 5
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Mũ nón đồng vẽ bằng _helmet của rig nên đỉnh nhọn mỏng, vành mũ như miếng dán rời trên đầu, không ôm đầu.",
-   "Râu quá đặc, phủ gần hết cằm thành một khối đen, làm mất đường miệng và hàm.",
-   "Khẩu hình: đường môi 'X' (m/b/p) gần như biến mất ở cỡ nhỏ; các viseme mở miệng không đọc được ở bust.",
-   "Thân bust quá rộng và khối như hộp; vai giáp tròn to nhô ra như hai cái thùng, thiếu đường vai tự nhiên.",
-   "Bóng đổ: không có bóng tiếp xúc dưới bust, nền thiếu neo; mũ không đổ bóng xuống trán nên khối đầu phẳng.",
-   "Ánh sáng trái-trên chưa nhất quán: vùng sáng trên giáp và viền sáng má chưa rõ, mặt phải tối không đủ tương phản.",
-   "Toàn thân: bóng dưới chân bị lệch và mờ, tay cầm giáo không có điểm nắm rõ ràng."
+   "Cảnh chết (die/dead): cây giáo vẫn xuyên qua thân đang ngã, sai vật lý và sai tư thế cầm vũ khí.",
+   "Khẩu hình tiếng Việt quá nhỏ và yếu ở cỡ nhỏ: các viseme A/E/O/U gần như chỉ là một chấm đen, khó đọc khi hiển thị ở cỡ 1 người trên khung hình toàn thân.",
+   "Biểu cảm ở cỡ nhỏ chưa đủ rõ: lông mày và nếp mũi-mép mảnh, các trạng thái angry/determined/shout khó phân biệt.",
+   "Mũ đồng trong cận cảnh hơi lơ lửng trên đầu (khoảng hở ở đường chân mũ), chưa ôm khối đầu.",
+   "Dòng _seg với điểm đầu trùng điểm cuối (đốm sáng trên giáp) vô nghĩa, cần bỏ.",
+   "Chuyển động: pose 'thrust' cho đi bộ/chạy chưa có lệch vai ngược chiều hông, nên thân cứng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21107,
-   49310
+   31659,
+   23626
   ],
-  "cost_usd": 0.0272,
+  "cost_usd": 0.0154,
   "file": "engine/assets/characters/NV065.py"
  },
  "NV068": {
@@ -4719,28 +4717,30 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 5,
+   "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 5,
-   "Chuyển động cơ thể": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Mắt và lông mày quá nhỏ so với khung hình (mắt rx 1.15, lông mày 1.0), nên ở cỡ nhỏ khuôn mặt gần như chỉ là chấm đen; không đọc được biểu cảm.",
-   "Vai cận cảnh ghép từ các hình tròn r=8 nhô ra ngoài thân nên trông như cục bóng rời, không phải giáp vai cắt giấy liền mạch.",
-   "Cận cảnh gần như tĩnh: chỉ có hơi thở, không có chớp mắt hay chuyển động đầu để diễn xuất.",
-   "Toàn thân: đầu chỉ cao khoảng 19 đơn vị nên các chi tiết mặt không đọc được; không có chi tiết riêng khi ở chế độ full.",
-   "Hình miệng U và O khá giống nhau ở cỡ nhỏ, làm yếu khẩu hình tiếng Việt.",
-   "Thân cận cảnh có khối đen chồng lên mép vai và dải lưng, tạo cảm giác vật thể bị cắt cụt thay vì nửa người tự nhiên."
+   "Đầu cận cảnh là hình tròn trơn, thiếu quai hàm và cằm nên mặt trông như quả bóng; các khuôn mặt gần giống nhau.",
+   "Búi tóc sau gáy vẽ sau khi đầu đã phủ lên, nhìn như một quả cầu đen lơ lửng ló ra ngoài đầu.",
+   "Thân cận cảnh là hình hộp với vai là hai hình tròn chồng lên nhau, không có đường vai tự nhiên.",
+   "Ánh sáng chỉ là lớp phủ tối phẳng theo đường biên đa giác, không có vùng sáng trên-trái nên không thấy nguồn sáng chính.",
+   "Biểu cảm shout và fear gần giống nhau ở cỡ nhỏ; lông mày sad và determined khó đọc.",
+   "Khẩu hình U chỉ là một chấm đỏ, khác biệt kém với O; F và X khó phân biệt ở cỡ bust.",
+   "Ở chế độ toàn thân, khiên bị tách khỏi cánh tay khi nằm chết và thiếu bóng đổ theo hướng nguồn sáng.",
+   "Mũi và cằm quá nhỏ, khuôn mặt thiếu nét đặc trưng của một tướng thủy quân."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   18688,
-   40677
+   29641,
+   24343
   ],
-  "cost_usd": 0.0227,
+  "cost_usd": 0.0156,
   "file": "engine/assets/characters/NV068.py"
  },
  "NV070": {
@@ -4749,29 +4749,29 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 5,
-   "Hình thể, trang phục": 5,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 4,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 6
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Cánh chuồn vẽ thành thanh đen ngang quá dày và dài, trông như tấm ván, không giống cánh chuồn Tống.",
-   "Tay áo là khối vuông cứng, không thuôn, cổ tay không có bàn tay đọc được; ở cận cảnh hai tay chắp chỉ là chấm tròn.",
-   "Râu mép là khối đen đặc và râu dê là hình chữ nhật, làm mặt kém tinh tế, khó phân biệt với nhân vật khác.",
-   "Tư thế attack 'wave' tạo tay áo xòe thành mảng vàng-đen nằm ngang trên nền, là artifact hình học, không đọc được động tác.",
-   "Khẩu hình tiếng Việt chỉ có 7 viseme, thiếu phụ âm đầu lưỡi (t, đ, n, l) và phụ âm xát (s, x), nên lời thoại sẽ bị đơ.",
-   "Vẽ hai lần cùng một đường elip mặt, và có hàm _palette_ok không dùng đến, mã thừa.",
-   "Tỉ lệ đầu/thân ở toàn thân hơi nhỏ so với long bào, đường gấu áo phẳng cứng."
+   "Viền vàng vạt áo là hình chữ nhật rời, khi nhân vật ngã (die/dead) nó trôi khỏi thân áo, lỗi rõ nhất trong render.",
+   "Bóng đổ dưới chân (_ground) cố định, không đổi theo tư thế nằm hay nghiêng; thiếu bóng đế giày.",
+   "Ánh sáng chỉ là một vách dọc tại tâm; không có nguồn sáng trên-trái thống nhất giữa áo, tay, mặt và mũ, nên khối không đổ bóng nhất quán.",
+   "Cánh chuồn mảnh và đen trên nền đen của mũ, khó đọc ở cỡ nhỏ.",
+   "Mặt thiếu sống mũi rõ và vành tai, nên khuôn mặt kém nhận diện; má hồng chỉ hiện khi cười.",
+   "Khẩu hình A/O/U quá nhỏ ở cự ly toàn thân; môi F chưa tách khỏi môi X.",
+   "Hai tay ở cận cảnh là hai khối tròn, chưa thấy khớp tay áo rõ ràng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   20352,
-   48833
+   29760,
+   23798
   ],
-  "cost_usd": 0.0269,
+  "cost_usd": 0.0153,
   "file": "engine/assets/characters/NV070.py"
  },
  "NV069": {
@@ -4784,25 +4784,25 @@
    "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 6,
    "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Râu cằm và râu mép phủ gần hết vùng miệng, màu xanh đen #2C3E50 sát màu DARK của khoang miệng nên các khẩu hình A/O/E/U khó đọc ở cỡ nhỏ.",
-   "Lệnh vẽ râu mép và râu cằm chồng lên vùng môi nên các viseme F, X, I thiếu tương phản; cần chừa khoảng da quanh miệng.",
-   "Khuôn mặt cận cảnh có mắt và mày đúng nhưng ở cỡ toàn thân (K_FULL 0.46) mắt và mày chỉ còn vài pixel, biểu cảm angry/determined khó phân biệt.",
-   "Trong _head có một lệnh _soft với alpha 0.0 và một bóng vành mũ đặt ngoài vùng hiển thị (mã thừa), gây rối khi bảo trì.",
-   "Thân bust là khối hình thang cứng, vai pauldron như bong bóng tròn tách rời, chưa có cảm giác giáp sắt gắn trên thân người; nếp gấp và khối vai còn đơn điệu.",
-   "Tư thế cưỡi ngựa dựa trên pose 'attack' nhưng đầu ở vị trí cố định theo lean, khi ngã ngựa đầu tách khỏi cổ một chút trong khung hình die.",
-   "Trang phục Tống (cờ đỏ, áo đen) đúng yêu cầu, nhưng vạt cổ áo và viền trim chỉ là đoạn thẳng, thiếu chi tiết cắt giấy."
+   "Râu cằm (HAIR, #2C3E50) phủ từ y=15 đến y=35, che gần hết vùng miệng (y≈19); miệng vẽ sau nên nằm trên nền xanh đen, các viseme A/E/O/U/I gần như thành một vệt tối, không đọc được khẩu hình.",
+   "Môi (LIP) gần như không nhìn thấy trên khuôn mặt cận cảnh; viseme X và F khó phân biệt ở cỡ nhỏ.",
+   "Viseme A/O mở quá rộng so với khoảng trống giữa râu mép và râu cằm, dễ chồng lên râu.",
+   "Vùng cằm thiếu bóng đổ lên da: râu che hết nên khối cằm không đọc được, ánh sáng trên mặt thiếu logic (bóng cằm chưa đổ rõ).",
+   "Trong _head có một lệnh _soft(..., alpha=0.0) không tác dụng, là mã thừa.",
+   "Biểu cảm 'smile' ở cỡ nhỏ chỉ là hai vòng cung đen, chưa đủ má hồng/nếp cười để đọc là vui; 'sad' và 'angry' chỉ khác nhau ở độ nghiêng mày, cần rõ hơn ở cỡ 26 px.",
+   "Thân người cưỡi ngựa (draw_human) còn hình khối thô, vai và tay chưa tách khỏi thân; giáp vảy chỉ có vài đường kẻ."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   17897,
-   47766
+   27417,
+   22323
   ],
-  "cost_usd": 0.0261,
+  "cost_usd": 0.0144,
   "file": "engine/assets/characters/NV069.py"
  },
  "NV067": {
@@ -4814,28 +4814,29 @@
    "Khuôn mặt nhân vật": 5,
    "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 5,
-   "Chuyển động cơ thể": 5,
-   "Khẩu hình tiếng Việt": 5,
+   "Chuyển động cơ thể": 4,
+   "Khẩu hình tiếng Việt": 4,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Đường viền bị phóng theo ctx.scale(2.74) ở cận cảnh: mũ, mặt và miệng có nét đen dày bất thường, mất độ tinh tế của phong cách cắt giấy.",
-   "Mắt quá nhỏ và dẹt so với đầu, không đọc được cảm xúc ở cỡ nhỏ; con ngươi lệch về phía trước khiến nhìn như liếc.",
-   "Râu quai nón che gần hết vùng hàm và nhô lên má, làm khuôn mặt nặng và tối; ria mép đè lên khoé miệng.",
-   "Khẩu hình quá nhỏ (miệng chỉ vài đơn vị) nên các viseme A, O, E gần như giống nhau; cần khuếch đại biên độ mở miệng.",
-   "Mũ có chóp đỏ dài như ăng-ten, đọc thành 'que' hơn là mũ tướng nhà Tống.",
-   "Cánh tay cầm bản đồ là hai khối tròn-xéo, khớp khuỷu và cổ tay không có hình thể; bàn tay là vòng tròn phẳng.",
-   "Cổ là hình chữ nhật cứng nối thẳng vào giáp; thiếu chuyển tiếp bóng dưới cằm đủ mạnh.",
-   "Bản đồ cuộn bên trái đẩy khung hình về phía mép trái, cận cảnh bị cắt khi đặt sát cạnh canvas.",
-   "Bóng đổ phải và ánh sáng trên-trái đã nhất quán nhưng bóng trên áo giáp chỉ là một dải alpha, chưa tạo khối đổ mạnh ở dưới cằm và dưới vành mũ."
+   "Ở cỡ bust, khuôn mặt quá nhỏ so với mũ: mũ có núm cao chiếm gần nửa chiều cao đầu, còn mắt, mũi, miệng co lại thành các chấm. Khán giả khó nhận ra đây là cùng một nhân vật qua các khung.",
+   "Râu quai nón che gần hết hàm và má dưới, làm khuôn mặt nặng và khó đọc. Ria mép và râu không tách bạch với khẩu hình, nên miệng mất đường nét.",
+   "Biểu cảm 'fear' và 'sad' gần như không khác 'neutral' ở cỡ nhỏ. Lông mày và mí mắt chưa đủ chênh lệch để đọc cảm xúc từ xa.",
+   "Khẩu hình tiếng Việt chưa đọc được: các viseme A, O, U, I trông như cùng một vệt tối nhỏ. Miệng 'X' (m, b, p) giống miệng mở hẹp, không có vạch ngậm môi rõ ràng.",
+   "Hàng trên, nhân vật đi và chém có tư thế cứng, chân thẳng như cọc và thân nghiêng đều. Khớp gối và hông thiếu chuyển động tự nhiên, không có cảm giác trọng lượng.",
+   "Cảnh ngã: thân nhân vật bị xoay rời khỏi chân và tay. Cánh tay và chân trôi như ghép thêm, không có điểm tựa, gây đứt mạch hình thể.",
+   "Hàng trên không có khuôn mặt đọc được. Các nhân vật chỉ là đầu nhỏ có mũ, nên không thể nhận ra Tôn Toàn Hưng. Thiếu dấu hiệu nhận dạng như râu hay lông mày riêng.",
+   "Trang phục: giáp vai và áo choàng xanh navy tối, gần như hòa vào nền. Tấm bản đồ trong tay quá to so với cánh tay, làm mất cân đối tỉ lệ.",
+   "Ánh sáng từ trên-trái được thể hiện bằng một dải tối bên phải thân. Bóng đổ dưới chân ở cảnh full chưa đủ đậm để neo nhân vật xuống nền, và mặt sáng của mũ chưa có điểm nhấn highlight rõ.",
+   "Mũ giáp có núm đỏ rất cao và mảnh, trông như cần ăng-ten hơn là mũ quan. Chi tiết này làm nhân vật nhìn như robot, lệch với phong cách lịch sử Tống - Việt."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   18300,
-   46591
+   28326,
+   23172
   ],
-  "cost_usd": 0.0256,
+  "cost_usd": 0.0149,
   "file": "engine/assets/characters/NV067.py"
  },
  "NV075": {
@@ -4876,29 +4877,31 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 6,
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 4,
    "Chuyển động cơ thể": 5,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 6
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 4
   },
   "issues": [
-   "Tư thế quỳ (die/dead) bị méo: thân thành tam giác, không đọc được đầu gối và chân, trông như ngã hơn là quỳ cúi đầu.",
-   "Khẩu hình ở cỡ nhỏ (bust nhỏ, full-body) quá bé, các miệng A/O/U/F gần như cùng một đốm đỏ, không đọc được âm.",
-   "Tay áo là hình chữ nhật phẳng, bàn tay là chấm tròn, thiếu khớp và độ rủ của lụa the.",
-   "Thân áo và váy không có nếp gấp, mảng màu quá phẳng, khối không đủ thể tích.",
-   "Trâm vàng và búi tóc gần như mất trong bust; khuôn mặt các khuôn quá giống nhau, thiếu nét nhận diện riêng (ví dụ nếp nhăn khóe mắt, nốt ruồi hay độ dày môi).",
-   "Bóng đổ dưới chân chỉ là ellipse mờ, chưa bám theo tư thế (quỳ thì bóng phải dẹt và lệch hơn).",
-   "Chuyển động attack chỉ là một cánh tay giơ lên, thiếu trọng tâm và nhịp hô lệnh."
+   "Ở cỡ nhỏ (dải toàn thân), mắt và miệng gần như thành chấm, không đọc được biểu cảm; cần phóng đại chi tiết khuôn mặt khi R nhỏ.",
+   "Khẩu hình 'shout' (O/A cao) bị vẽ thành khối đỏ nhọn như lưỡi dao, nhìn như chảy máu; cần miệng tròn tối, không nhọn, không đỏ tươi.",
+   "Bản bust: đai lưng vàng kéo dài toàn chiều ngang như thanh ray, gây cảm giác đứng trên bàn; cần đai ngắn bám theo eo.",
+   "Bàn tay là hình tam giác phẳng, không có ngón; hai tay chắp trước bụng trông như miếng bìa, thiếu khối.",
+   "Ánh sáng: bóng sáng/tối là các hình chữ nhật phủ đè, không theo đường khối của áo; thiếu bóng đổ dưới chân ở bản bust.",
+   "Dáng toàn thân: thân áo là hình thang mỏng, không có vai và thân trên rõ, tỉ lệ đầu/thân thiếu uy nghi của Thái hậu.",
+   "Tóc búi và trâm vàng: búi là khối đen tròn, không đọc được là búi tóc phía sau; dải lụa gần như ẩn.",
+   "Mắt và mày có cùng độ dày ở mọi biểu cảm; mí và lông mày chưa tách được giận/sợ/buồn ở cỡ nhỏ.",
+   "Động tác 'attack' (giơ tay ra lệnh) và 'run': cánh tay chỉ là một đoạn thẳng, khuỷu tay không gập tự nhiên."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21769,
-   48354
+   34126,
+   25949
   ],
-  "cost_usd": 0.0268,
+  "cost_usd": 0.0169,
   "file": "engine/assets/characters/NV074.py"
  },
  "NV073": {
@@ -4911,24 +4914,25 @@
    "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 6,
    "Chuyển động cơ thể": 5,
-   "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 5
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Tư thế tấn công ở hình toàn thân thứ tư: tay xa vẽ trước thân nên bị thân che, tay áo đen như một khối tách rời khỏi vai.",
-   "Họa tiết rồng trên long bào quá mờ và mảnh, ở cỡ nhỏ gần như không đọc được; thiếu viền tương phản.",
-   "Bàn tay chỉ là chấm tròn, không đọc được cử chỉ.",
-   "Ánh sáng chưa nhất quán: không có bóng cằm đổ xuống cổ/áo, nên khuôn mặt và thân nổi kém khối.",
-   "Khẩu hình nhỏ (A, I, U) ở cỡ bust quá mảnh, thiếu độ rộng tối thiểu nên khó đọc.",
-   "Mặt bust có tai và tóc hơi to so với đầu, làm nét mặt trẻ em bị lệch tỉ lệ."
+   "Họa tiết rồng trên long bào chỉ là các nét gạch rời, không đọc được là rồng; cần thân, đầu, đuôi rõ ràng.",
+   "Khẩu hình quá nhỏ ở cỡ bust và cỡ toàn thân: các nguyên âm A/O/U gần như thành chấm đen, khó đọc miệng nói gì.",
+   "Tư thế đi và tấn công cứng, tay áo chỉ là hình thang cố định, thiếu cảm giác vung tay và cổ tay.",
+   "Cảnh ngã (die) làm thân xoay nhưng bóng đổ không co lại theo, thiếu độ rơi và chưa có hành vi đổ nặng.",
+   "Ánh sáng: mảng tối bên phải của long bào và tay áo quá nhạt, không đủ để đổ khối; mép sáng trên-trái chưa rõ.",
+   "Khuôn mặt trẻ em: cằm và má còn phẳng, mũi chỉ là một nét, tóc mái và mũ chưa tách khỏi trán rõ ràng.",
+   "Cổ áo và dải đai không có cổ tròn nên thân và đầu nối nhau thô."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   20894,
-   47266
+   31677,
+   24289
   ],
-  "cost_usd": 0.0262,
+  "cost_usd": 0.0158,
   "file": "engine/assets/characters/NV073.py"
  },
  "NV072": {
@@ -4938,28 +4942,29 @@
   "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 5,
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 5,
    "Biểu cảm, diễn xuất": 5,
-   "Chuyển động cơ thể": 5,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 5
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Mắt ở biểu cảm 'shout' và 'fear' vẽ lòng trắng tròn lớn nên nhìn như kính đeo mắt, đọc sai cảm xúc ở cỡ nhỏ.",
-   "Khuôn mặt thiếu nét: mũi và râu mép/cằm là mảng đen khối, miệng tiếng Việt quá nhỏ (cỡ 3 đơn vị) nên khi thu nhỏ các viseme X, F, U gần như không đọc được.",
-   "Áo choàng màu đỏ sẫm gần giống áo và ranh giới không rõ; khó tách lớp trang phục ở cỡ nhỏ.",
-   "Ngựa chân cứng, chân xa và chân gần gần như trùng nhau, móng không bám đất đều, nên chuyển động phi và đi bộ thiếu trọng lượng.",
-   "Người cưỡi ngồi lơ lửng trên lưng ngựa, hông không khớp với yên, thiếu cảm giác ghì yên.",
-   "Bóng đổ dưới ngựa chỉ là một ellipse phẳng; ánh sáng trên-trái chưa thể hiện rõ trên mặt tối đổ khối của thân ngựa và người.",
-   "Đao khi tấn công thiếu quỹ đạo rõ ràng ở khung giữa; cánh tay gần thiếu khớp cổ tay nên trông như que."
+   "Mắt ở biểu cảm shout/fear có vòng trắng khiến khuôn mặt giống kính, đọc sai cảm xúc.",
+   "Râu cằm là khối đen nhọn treo lủng lẳng, nặng và không liền với hàm, làm mặt bẩn.",
+   "Cận cảnh (bust) thiếu tay: chỉ có một đoạn cẳng tay ở đáy, thân giống hộp chữ nhật, không đọc được hình thể vai và tư thế cầm đao.",
+   "Cổ và cổ áo trong bust còn thô, đường vai chưa tự nhiên.",
+   "Ngựa chưa có khối đổ: bụng và phần dưới thân không tối, nên thân ngựa phẳng, thiếu đổ khối theo nguồn sáng trên-trái.",
+   "Mắt ở trạng thái neutral chỉ là chấm đen, thiếu mí/lông mi để tạo ánh nhìn và tính cách.",
+   "Chân ngựa và bóng nền chưa tách lớp rõ; bóng ngựa không đi theo vị trí chân.",
+   "Khẩu hình O/U/X khá nhỏ ở cỡ đầu cận cảnh; cần tăng kích thước miệng để đọc được ở khung nhỏ."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23928,
-   39492
+   37568,
+   27356
   ],
-  "cost_usd": 0.0226,
+  "cost_usd": 0.0179,
   "file": "engine/assets/characters/NV072.py"
  },
  "NV076": {
@@ -4968,29 +4973,30 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 4,
+   "Khuôn mặt nhân vật": 5,
    "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 5,
+   "Biểu cảm, diễn xuất": 4,
    "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
+   "Khẩu hình tiếng Việt": 4,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Mũ conical_bronze của rig đặt đáy mũ ở y=-3 đơn vị, khi scale k≈3.16 đáy mũ rơi vào khoảng -9.5 px, che hoàn toàn lông mày và trán, nên biểu cảm (giận, buồn, sợ) bị mất ở cận cảnh.",
-   "Mắt và lông mày bị mũ che, khuôn mặt nhìn như 'mũ úp mặt'; nhân vật không còn nhận ra được nét riêng.",
-   "Khẩu hình (A/E/I/O/U/F) quá nhỏ so với đầu ở cỡ hiển thị, khó đọc từ xa; chưa có tỷ lệ tăng theo k.",
-   "Nét viền (outline) của chi tiết mặt được tính theo đơn vị HR nên ở cận cảnh bị quá dày hoặc quá mảnh không đều; lineweight không cố định theo pixel.",
-   "Cảnh cận cảnh (bust) thiếu bóng đổ dưới nhân vật, mất cảm giác đặt trên nền; bóng đổ toàn thân thì quá đều, không lệch theo nguồn sáng.",
-   "Mặt chưa có chi tiết nhận dạng như râu, lông mày dày, nếp mũi; mũi quá đơn giản, mặt gần như cùng một khuôn cho mọi khung.",
-   "Chuyển động tay cầm kiếm ở tư thế 'slash' đúng nhịp nhưng thân người và chân gần như cứng ở khung cận cảnh do không có chuyển động thân trên trong bust."
+   "Mắt vẽ như vòng tròn rỗng do có điểm sáng trắng và lòng đen quá to, nhìn giống chữ O, mất cá tính và không đọc được hướng nhìn.",
+   "Lông mày quá mảnh và quá gần mắt, nên biểu cảm giận, buồn, sợ gần như giống nhau ở cỡ nhỏ.",
+   "Miệng nằm sát cằm, nhỏ và lệch; các khẩu hình A/E/I/O/U gần như không đọc được ở cỡ bust và full, nên lip-sync không thuyết phục.",
+   "Ở cảnh toàn thân, đầu chỉ bán kính khoảng 9,5 px nên mặt gần như trống; biểu cảm và khẩu hình không đọc được ở cỡ nhỏ theo yêu cầu.",
+   "Mũ conical trong bust bị phóng to quá mức so với đầu, nhìn như cái nón lá to; cần cân lại tỷ lệ.",
+   "Thiếu chi tiết nhận dạng khuôn mặt: không có mũi chỉ là vạch, không có gò má, râu hay tóc mai, nên các nhân vật dễ lẫn nhau.",
+   "Bóng đổ dưới chân quá phẳng và thiếu bóng giáp/áo trên thân khi có nguồn sáng chính từ trên trái.",
+   "Mặt dùng một cụm ellipse chồng lên nhau, không có đường viền nâu sẫm nhất quán như phong cách cutout."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   18626,
-   45942
+   27261,
+   22971
   ],
-  "cost_usd": 0.0253,
+  "cost_usd": 0.0147,
   "file": "engine/assets/characters/NV076.py"
  },
  "NV078": {
@@ -5029,29 +5035,29 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 5,
-   "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 5,
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
    "Chuyển động cơ thể": 5,
-   "Khẩu hình tiếng Việt": 5,
+   "Khẩu hình tiếng Việt": 6,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Mũ đồng quá cao và che gần hết trán; lông mày gần như bị vành mũ che, nên khuôn mặt mất điểm nhận dạng.",
-   "Tua đỏ trên đỉnh mũ chìa ra như một cái sừng cứng, không giống tua vải, và không tạo được đường cong bay tự nhiên.",
-   "Mắt và miệng quá nhỏ ở cỡ bust nên biểu cảm không đọc được; mày ngang chưa đủ dứt khoát để phân biệt giận, sợ, buồn.",
-   "Khẩu hình chữ X (m, b, p) chỉ là một nét cong mảnh, khó đọc; các khẩu hình nguyên âm chưa đủ lớn để phân biệt A, E, O khi nhìn ở cỡ nhỏ.",
-   "Ánh sáng từ trên trái chưa rõ: thân giáp không có dải sáng ở mép trái, mép cổ và cằm không có bóng đổ nên khối đầu bị phẳng.",
-   "Ở toàn thân, đầu quá nhỏ so với thân nên biểu cảm gần như không đọc được; động tác chém còn cứng, thân không nghiêng đủ theo đà.",
-   "Vai giáp tròn và ô giáp đều tăm tắp, thiếu chi tiết chuyển sắc, nhìn như tấm bìa phẳng."
+   "Cận cảnh nửa người (bust) không có tay: thân giáp lơ lửng như mannequin, thiếu vai và cánh tay.",
+   "Tóc sau đầu thành khối đen tròn tách khỏi gáy, không đọc được là tóc; thiếu chân tóc trước trán dưới mũ.",
+   "Bust thiếu bóng đổ: mũ và đầu không đổ bóng lên ngực, cổ không có mảng tối dưới cằm, nên khối không nổi.",
+   "Khẩu hình nguyên âm còn nhỏ, A/E/O khó phân biệt ở cỡ nhỏ; miệng 'X' và 'I' gần giống nhau.",
+   "Biểu cảm giận/sợ/hét đọc được còn yếu ở cỡ nhỏ: lông mày và mắt thay đổi quá nhẹ.",
+   "Tư thế tấn công toàn thân: chân trước và thân ngả quá, kiếm ở khung chém trông như bị rời tay; vệt chém không gắn với đường quét.",
+   "Ánh sáng trái trên đúng hướng nhưng mảng sáng giáp và mảng tối phải chưa đủ tương phản trong bust."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   20237,
-   46244
+   29965,
+   33526
   ],
-  "cost_usd": 0.0256,
+  "cost_usd": 0.0202,
   "file": "engine/assets/characters/NV077.py"
  },
  "NV081": {
@@ -5090,30 +5096,33 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 5,
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
    "Chuyển động cơ thể": 5,
    "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 5
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Khẩu hình X (m, b, p) chỉ là một vạch đen, môi trên và môi dưới không tách, đọc kém ở cỡ nhỏ.",
-   "Ở các khung hình nhỏ (hàng dưới), miệng O, U và F gần như chỉ còn một chấm, không đọc được.",
-   "Biểu cảm smile và determined quá gần neutral; smile chưa có nếp cười rõ và má nâng lên.",
-   "Biểu cảm fear và shout chưa khác nhau về độ mở mắt và cằm; mắt fear nhìn như mắt shout.",
-   "Ánh sáng: mặt tối bên phải quá phẳng, thiếu bóng đổ của đầu lên cổ và của râu lên ngực, nên khối không nổi.",
-   "Toàn thân: cánh tay mảnh như que, bàn tay không nắm giáo rõ ràng, giáo như lơ lửng.",
-   "Toàn thân: thân người chưa có sự chuyển động theo nhịp tấn công (vai và đầu không nghiêng đủ), cảm giác đứng tĩnh.",
-   "Hình thể: khăn nâu chưa có nếp gấp và bề mặt vải, trông như dải phẳng; viền vàng và lông chim hơi dày so với đầu."
+   "Toàn thân: áo đỏ của kit Đại Việt phủ gần như toàn bộ, nên Lưu Kỷ (phe Quảng Nguyên) không khác biệt với lính Lý về màu trang phục; sash nâu và khăn nâu bị lẫn vào nền đỏ.",
+   "Toàn thân: râu quai nón gần như không đọc được ở cỡ nhỏ, khuôn mặt chỉ là một khối nâu; thiếu lông mày và mắt rõ ở khung hình toàn thân.",
+   "Toàn thân: vẽ lại râu và khăn chồng lên hình của rig nên đường viền không khớp với đầu khi lean/bob thay đổi; có chỗ râu lệch khỏi cằm.",
+   "Toàn thân: không có khối sáng-tối trên thân và tay do rig không đổ bóng; nguồn sáng trên-trái chưa được áp dụng cho áo, giáp và tay (chỉ có bóng dưới chân).",
+   "Cận cảnh: lông mày 'angry' và 'shout' dày như thanh đen đè lên mí mắt, làm mặt có vẻ bị bịt mắt, thiếu sắc thái giận dữ tinh tế.",
+   "Cận cảnh: mắt chỉ có một chấm đen và mí, thiếu đường mí dưới và lòng trắng bên, nên khuôn mặt còn thô, đôi mắt hơi giống nút đen.",
+   "Khẩu hình: 'X' (m, b, p) chỉ là hai nét môi, không phân biệt được với miệng khép bình thường; 'U' và 'O' quá giống nhau ở cỡ nhỏ.",
+   "Khẩu hình: vùng da quanh miệng tô phẳng khiến miệng nổi lên như sticker, thiếu liên kết với cằm và râu.",
+   "Biểu cảm: 'fear' và 'shout' chỉ khác nhau ở kích thước mắt và miệng; 'sad' thiếu nếp mí và má hạ xuống.",
+   "Chuyển động: tư thế cầm giáo của toàn thân bị gập khuỷu cứng, tay trước không nối với thân; đầu xoay không theo lean khi chạy.",
+   "Thời gian vẽ 23 ms đạt giới hạn, nhưng bố cục chưa tách lớp rõ để dễ tối ưu thêm."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   18859,
-   43546
+   28652,
+   23236
   ],
-  "cost_usd": 0.0241,
+  "cost_usd": 0.0149,
   "file": "engine/assets/characters/NV079.py"
  },
  "NV080": {
@@ -5150,32 +5159,32 @@
   "kind": "characters",
   "ten": "Trần Nhật Duật",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
+   "Khuôn mặt nhân vật": 5,
    "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 6,
    "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 8
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Ở cỡ toàn thân, mắt, lông mày và miệng quá nhỏ nên khuôn mặt gần như thành một khối tối, không nhận ra được nhân vật.",
-   "Râu và ria mép đè lên vùng miệng, khẩu hình thành một vệt đen khó đọc, không phân biệt được các viseme.",
-   "Trang phục gần như giống hệt lính thường: dải đai cùng tông đỏ với áo nên không nổi, nhân vật thiếu dấu hiệu riêng (mũ, tua, điểm nhấn).",
-   "Tay áo ở cận cảnh giống ống vải, không có bàn tay, cắt mất phần khuỷu tay tự nhiên.",
-   "Ánh sáng từ trên trái chưa thể hiện được: thân áo chỉ có mảng tối bên phải, thiếu mảng sáng để khối tròn hơn.",
-   "Tư thế tấn công: cánh tay gần và kiếm nối chưa liền mạch ở khuỷu, nhìn như tay rời khỏi thân.",
-   "Mắt phượng ở cỡ đầu nhỏ có lòng trắng quá mờ, biểu cảm giận và sợ chỉ đọc được ở cận cảnh."
+   "Râu vẽ thành một mũi nhọn đen treo dưới cằm, trông như cà vạt hoặc dao găm chứ không phải râu.",
+   "Khẩu hình nằm chồng lên râu ở cỡ nhỏ, môi gần như không đọc được.",
+   "Dải đai màu CHAR_COLOR (#A93226) gần như cùng sắc với áo (#B71C1C), nên không tách khỏi thân áo.",
+   "Mảng tối phải quá nhạt, áo thiếu khối và thiếu vùng sáng; nguồn sáng trên trái không rõ.",
+   "Mũ đồng hình nón không hợp với một vương tôn Trần triều; mũ che gần hết tóc nên khó nhận diện.",
+   "Tóc búi sau đầu là một đốm đen không có hình dạng, đọc như vết bẩn.",
+   "Tỉ lệ tay áo bust còn thô, hai khối áo hai bên không nối với thân bằng bóng đổ."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   26366,
-   42014
+   29192,
+   23365
   ],
-  "cost_usd": 0.0243,
-  "file": "engine/assets/characters/NV094.py",
-  "nguong": null
+  "cost_usd": 0.0151,
+  "file": "engine/assets/characters/NV094.py"
  },
  "NV084": {
   "kind": "characters",
@@ -5210,221 +5219,222 @@
   "kind": "characters",
   "ten": "Vương An Thạch",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 5,
+   "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 5,
+   "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Khuôn mặt ở cỡ toàn thân quá nhỏ: mắt, lông mày, miệng gần như biến mất, không đạt mục tiêu 8.",
-   "Lông mày quá mảnh, không đọc được giận/sợ/cười ở cỡ nhỏ.",
-   "Mũ cánh chuồn bị đọc thành thanh gậy: cánh quá hẹp, thiếu độ rộng và đường cong đặc trưng.",
-   "Tư thế attack (frame 4) có dải nâu sẫm có viền vàng kéo dài ra ngoài thân: hình học tay/vạt áo bị tràn, cần kẹp góc và độ dài.",
-   "Khẩu hình tiếng Việt (A, E, I, O, U, F, X) quá nhỏ ở cận cảnh, không tách được các viseme.",
-   "Thân áo cận cảnh (bust) hình hộp, vai thẳng, thiếu khối tay áo thụng: hình thể chưa thuyết phục.",
-   "Hiệu ứng ánh sáng đã có nguồn từ trên-trái và bóng tiếp xúc, nhưng bóng đầu lên áo còn nhạt và cần thêm mặt tối rõ hơn."
+   "Khẩu hình quá nhỏ ở cận cảnh (hệ số scale 1,35 trên đầu 10 đơn vị), các vị trí X/E/I gần như không đọc được ở bản render bust.",
+   "Cánh chuồn vẽ bằng đoạn thẳng mảnh 0,7, nhìn như sợi chỉ; thiếu khối và viền nên mũ không đủ 'cắt giấy'.",
+   "Mí mắt và lông mày mỏng, biểu cảm sad/angry/fear chỉ khác nhau về độ cao mắt, thiếu mí sụp và má để đọc từ xa.",
+   "Mảng sáng/tối thân áo chưa có bóng đổ dưới cằm và dưới tay áo, khối áo dẹt.",
+   "Tư thế đi/chạy giống nhau về nhịp, chưa có lệch vai ngược chiều chân rõ rệt.",
+   "Râu dê là khối xám phẳng, thiếu viền sáng/tối nên lẫn với nền."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   28943,
-   55056
+   32036,
+   25128
   ],
-  "cost_usd": 0.031,
-  "file": "engine/assets/characters/NV085.py",
-  "nguong": null
+  "cost_usd": 0.0162,
+  "file": "engine/assets/characters/NV085.py"
  },
  "NV089": {
   "kind": "characters",
   "ten": "Lê Phụ Trần",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
+   "Khuôn mặt nhân vật": 5,
    "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 5,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 4,
    "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Ngựa: cổ và đầu tách rời, đầu như miếng ghép; tai và mõm không nối với hộp sọ; thân ngựa quá mảnh so với người cưỡi.",
-   "Người cưỡi ngựa: chân không đọc được trên lưng ngựa, đùi và cẳng chân bị che hoặc lệch khỏi yên.",
-   "Tướng ngã (die/dead): khiên và cánh tay trôi rời khỏi thân, không có điểm khớp rõ ràng.",
-   "Khuôn mặt: các khuôn mặt gần như giống nhau (cùng mắt, cùng râu nhỏ); Lê Phụ Trần thiếu đặc trưng nhận diện như râu quai nón rõ, lông mày đậm.",
-   "Râu hầu như biến mất ở cỡ toàn thân; chỉ là một mảng tối nhỏ dưới cằm.",
-   "Khẩu hình: ở cỡ toàn thân, chữ A/O/U gần như chỉ còn chấm đen, không đọc được; môi U và F bị lệch khỏi miệng.",
-   "Biểu cảm ở hàng dưới (cỡ nhỏ) chưa đọc được: mắt quá nhỏ và lông mày trùng với viền mũ.",
-   "Bóng đổ dưới chân đúng hướng nhưng ngựa và người không có bóng phụ trên nền, thiếu chiều sâu khi ngựa chạy.",
-   "Trang phục: mũ đồng hình nón nhọn trông như nón lá, chưa đủ khác biệt với lính khác; vạt áo đỏ quá phẳng."
+   "Chân người không có hoạt ảnh bước: _pose không trả legF/legB nên walk/run trông như đứng yên, thân trượt trên ngựa.",
+   "Đầu ngựa chỉ là khối hộp, không có mõm, mắt, tai rõ; ngựa nhìn như bóng nâu, không đọc được là ngựa.",
+   "Khuôn mặt: mắt nhỏ so với đầu, lông mày chồng lên vành mũ, mũi và miệng quá nhỏ ở cỡ khán giả, biểu cảm chỉ đọc được ở cận cảnh.",
+   "Khẩu hình: các viseme A/O/U nằm lệch xuống cằm, hình dạng thiếu rõ, dễ nhầm với vết máu hoặc râu.",
+   "Mũ hình nón cao che gần hết trán, thiếu cảm giác mũ đồng; viền vàng mỏng.",
+   "Bóng đổ dưới chân ngựa và người không khớp với vị trí chân; người ngã không có bóng đổ theo tư thế.",
+   "Râu quai nón che một phần miệng khi nói, làm khẩu hình khó đọc."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   38415,
-   57553
+   37668,
+   26386
   ],
-  "cost_usd": 0.0332,
-  "file": "engine/assets/characters/NV089.py",
-  "nguong": null
+  "cost_usd": 0.0174,
+  "file": "engine/assets/characters/NV089.py"
  },
  "NV086": {
   "kind": "characters",
   "ten": "Tống Thần Tông",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 5,
-   "Biểu cảm, diễn xuất": 6,
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
    "Chuyển động cơ thể": 4,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Tay áo ở tư thế hô lệnh vẽ thành một nêm vàng lớn, không đọc được cánh tay và bàn tay; cửa tay loe bị chồng lên ống tay.",
-   "Thân người toàn thân giống hình nón, vai hẹp, không có tỉ lệ vai-hông rõ ràng; trang phục thiếu nếp gấp nên khối bị phẳng.",
-   "Mũ cánh chuồn có hai cánh như que gỗ, mảnh và thiếu độ dày, nhìn không ra cánh chuồn.",
-   "Biểu cảm 'fear' dùng mắt tròn trắng trông như ngôi sao, không đọc là sợ; 'smile' chỉ là một nét cong, thiếu má và đuôi mắt.",
-   "Khẩu hình I và E gần như giống nhau ở cỡ nhỏ; X, I bị đọc thành gạch đen; cần tăng độ mở tối thiểu.",
-   "Code có biểu thức chết (`if False else`) trong vòng lặp chân, dễ gây lỗi bảo trì; tư thế 'attack' không đọc được động tác chỉ tay.",
-   "Bóng đổ và nguồn sáng trên-trái đã nhất quán, nhưng mặt tối của vạt áo chưa tách khỏi nền vàng ở mép bust."
+   "Khuôn mặt quá đơn giản và nhỏ ở cỡ hàng dưới: mắt, mũi, tai gần như chỉ là vài mảng màu, thiếu đặc điểm để nhận ra từng nhân vật.",
+   "Miệng ở các khuôn mặt cận cảnh bị đặt sát mép má, có chỗ gần như tràn ra ngoài đường viền mặt, làm mặt bị méo.",
+   "Biểu cảm đọc được phần nào nhờ lông mày (giận, buồn), nhưng 'sad', 'fear' và 'neutral' gần giống nhau ở cỡ nhỏ; nếp nhăn và má hầu như không đọc được.",
+   "Khẩu hình các nguyên âm (A, E, I, U, F) quá nhỏ so với đầu, khó phân biệt ở cỡ thu nhỏ; có khung miệng đỏ/đen lệch khiến ký hiệu bị nhiễu.",
+   "Hiệu ứng 'shout' và 'fear' có vết đỏ ở cạnh mặt, trông giống vết máu hoặc tóc rối, dễ gây hiểu nhầm; cần đưa ra khỏi vùng mặt hoặc đổi màu.",
+   "Áo long bào và mũ cánh chuồn là điểm mạnh, nhận diện được vai trò; tuy nhiên tất cả nhân vật cận cảnh dùng cùng một bố cục áo, thiếu biến thể trang phục.",
+   "Thân hình cận cảnh quá rộng và phẳng; vai và tay áo tạo khối thô, thiếu thể tích tự nhiên.",
+   "Tư thế toàn thân cứng: tay là hai đoạn thẳng, thân gần như không xoay, không có trọng tâm thay đổi khi đi hoặc tấn công.",
+   "Động tác chết (die) bị gãy hình: vạt áo xoay thành hình nêm và chân lơ lửng, không thấy được trọng lượng rơi xuống đất.",
+   "Chân gần như bị váy che hết, chỉ thấy mũi giày nhỏ đen; dáng chân không đọc được khi đi bộ.",
+   "Ánh sáng nhất quán từ trên-trái, có viền sáng và mảng tối bên phải, đạt yêu cầu; nhưng bóng trên mặt còn yếu, và bóng dưới chân quá mờ để tạo cảm giác đứng vững.",
+   "Thời gian vẽ 19 ms nằm trong giới hạn 50 ms, không có vấn đề về hiệu năng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   29267,
-   58791
+   31597,
+   24347
   ],
-  "cost_usd": 0.0329,
-  "file": "engine/assets/characters/NV086.py",
-  "nguong": null
+  "cost_usd": 0.0158,
+  "file": "engine/assets/characters/NV086.py"
  },
  "NV096": {
   "kind": "characters",
   "ten": "Trần Bình Trọng",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 3,
-   "Ánh sáng, bóng đổ": 7
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Khẩu hình gần như không đọc được: râu hàm vẽ sau nhưng phủ lên vùng miệng, nên ký hiệu mouth bằng mực đen nằm trên nền râu đen, gần như biến mất.",
-   "Mắt quá nhỏ ở cỡ đầu bust và cỡ toàn thân, làm biểu cảm (giận, sợ, cười) khó đọc khi thu nhỏ.",
-   "Ở toàn thân, rider là 'general' nhưng gọi draw_horse với general=False nên không có áo choàng đỏ và râu; nhìn chỉ như lính thường, không nhận ra tướng chặn hậu.",
-   "Ở cảnh ngã ngựa, đầu xoay nhưng không có bóng/khối sáng đổ theo hướng nguồn sáng, bóng đổ thiếu chiều sâu.",
-   "Chữ 殺韃 trên dải vải quá nhỏ (cỡ 12) nên hầu như không đọc được ở khung bust.",
-   "Chỏm mũ đồng ở toàn thân quá nhỏ (r=9.5) và bị lẫn với mũ quân Nguyên trong render; cần làm đường viền rõ hơn."
+   "Cảnh toàn thân: đầu tướng chỉ r=11 nên mắt, lông mày và miệng gần như biến mất ở cỡ nhỏ; biểu cảm và khẩu hình không đọc được.",
+   "Cảnh toàn thân: tướng cưỡi ngựa không có áo choàng hay điểm nhận diện riêng (general=False), nên khó phân biệt với lính thường trên lưng ngựa.",
+   "Chuyển động: đầu tướng cưỡi ngựa dùng tư thế 'idle/attack' và không khớp với walk/run, nên đầu lắc lệch so với thân ngựa.",
+   "Biểu cảm: lông mày và mí mắt thay đổi quá nhẹ, giận, buồn và sợ gần giống nhau ở cỡ bust.",
+   "Khẩu hình: môi chưa có viền tối rõ, miệng lệch sát mép đầu nên dễ bị râu che, đặc biệt với các âm A, O, U.",
+   "Ánh sáng: bóng đổ mặt và giáp chưa có sự chuyển tiếp mềm; vùng tối bên phải của đầu là một hình tròn phẳng.",
+   "Cảnh bust: chữ Hán trên dải vải quá nhỏ, không đọc được ở khung hình thường."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   16530,
-   35184
+   25971,
+   23089
   ],
-  "cost_usd": 0.0197,
-  "file": "engine/assets/characters/NV096.py",
-  "nguong": null
+  "cost_usd": 0.0146,
+  "file": "engine/assets/characters/NV096.py"
  },
  "NV099": {
   "kind": "characters",
   "ten": "Yết Kiêu",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 5,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Mắt và lông mày quá nhỏ ở cỡ full-body, biểu cảm không đọc được ở cỡ nhỏ.",
-   "Biểu cảm 'smile' chỉ là vòng cung mắt, không có miệng cười rõ; 'shout' và 'fear' miệng gần giống nhau.",
-   "Khẩu hình O/U/A/E ở bust bị dẹt, khó phân biệt; miệng trong full-body không đọc được.",
-   "Thân bust màu nâu đậm như áo choàng, không đọc là da trần rám nắng; thiếu cơ ngực, bụng rõ.",
-   "Động tác đục thuyền chỉ là tư thế tấn công chung (thrust), thiếu nhịp đập dùi đặc trưng.",
-   "Ánh sáng khá ổn nhưng bóng đổ dưới cằm và cổ chưa tách khối rõ."
+   "Cận cảnh: đầu quá to so với thân, cổ mảnh nên nhìn như đầu đất (bobble-head), thiếu tỉ lệ vai.",
+   "Thân trên hẹp, vai thiếu rộng và thiếu khối; áo cởi trần nhưng thân nhìn như tấm bìa phẳng.",
+   "Tóc đen phủ kín sau đầu như mũ, không đọc được búi tóc đặc trưng của Yết Kiêu.",
+   "Toàn thân: tay cầm dùi đi xuyên qua thân ở một số khung, khớp vai chưa có điểm nối.",
+   "Toàn thân: đầu và mặt quá nhỏ ở cỡ 100 đơn vị nên biểu cảm khó đọc; chân ngắn, dáng đứng cứng.",
+   "Mắt và lông mày đọc được, nhưng mí và lòng trắng còn đơn điệu; cần thêm mí dưới để tăng diễn xuất.",
+   "Khẩu hình X/A/E/I/O/U/F đọc được ở cỡ bust nhưng miệng 'O' và 'U' hơi giống nhau khi thu nhỏ.",
+   "Ánh sáng trên-trái có mặt, nhưng bóng đổ dưới thân chỉ là ellipse đen đều, thiếu bóng hắt của đầu lên vai."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   29583,
-   56847
+   21763,
+   13439
   ],
-  "cost_usd": 0.032,
-  "file": "engine/assets/characters/NV099.py",
-  "nguong": null
+  "cost_usd": 0.0092,
+  "file": "engine/assets/characters/NV099.py"
  },
  "NV098": {
   "kind": "characters",
   "ten": "Phạm Ngũ Lão",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 5,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 5,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 4,
-   "Ánh sáng, bóng đổ": 8
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Ở cỡ nhỏ (hàng người phía dưới), mắt, lông mày và miệng quá nhỏ, nên không phân biệt được khuôn mặt từng nhân vật.",
-   "Miệng được đặt quá sát mép má phải và có lúc nhô ra ngoài đường viền đầu, vì MR = max(R, 12) lớn hơn R nhưng tâm miệng vẫn tính theo R. Khẩu hình vì vậy bị lệch và đọc không rõ.",
-   "Các khẩu hình A/E/I/O/U khác nhau kém ở cỡ nhỏ; chữ 'X' (m, b, p) gần như chỉ là một vạch.",
-   "Biểu cảm chưa đủ mạnh: angry, shout và fear chỉ khác nhau ở lông mày; ở cận cảnh mắt và miệng không đủ tương phản để nhận ra cảm xúc.",
-   "Tóc mai là một vệt mỏng, nên đầu nhân vật trông như hình tròn có mũ; không có tóc nào đọc được để phân biệt nhân vật.",
-   "Mũ hình nón che gần hết trán, đẩy mắt xuống sát mũi trong cận cảnh, làm khuôn mặt bị nén.",
-   "Cận cảnh: cổ quá ngắn và thân áo là khối hộp cắt ngang, thiếu vai và độ cong ngực nên hình thể thô.",
-   "Chuyển động toàn thân còn cứng: idle chỉ là nhấp lên xuống, không có nhịp thở hay chuyển trọng tâm; cánh tay không bám đúng trục vũ khí.",
-   "Bóng đổ và nguồn sáng trên-trái được thực hiện tốt, nhất quán giữa mặt, áo và bóng dưới chân.",
-   "Thời gian vẽ 25 ms đạt giới hạn 50 ms."
+   "Nón/mũ được vẽ sau mặt nên che trán, lông mày và mắt ở cỡ nhỏ, khuôn mặt khó đọc.",
+   "Da mặt gần như một mảng nâu đồng đều, thiếu chuyển tông ở má và cằm nên khuôn mặt phẳng.",
+   "Thân người là khối hình chữ nhật cứng, vai và áo giáp không bo tròn, giống hộp hơn là người nông dân.",
+   "Cánh tay và chân trong tư thế idle gần như thẳng đứng, thiếu nhịp chuyển động rõ ở cỡ nhỏ.",
+   "Bóng đổ và mặt tối của áo giáp chưa theo nguồn sáng trên-trái một cách nhất quán (vùng tối thiếu dải phản quang trên mũ và vai).",
+   "Cận cảnh: cổ và vai chưa nối mềm, tóc che mất vùng thái dương làm mặt bị lệch."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   29627,
-   57688
+   31329,
+   24686
   ],
-  "cost_usd": 0.0324,
-  "file": "engine/assets/characters/NV098.py",
-  "nguong": null
+  "cost_usd": 0.0159,
+  "file": "engine/assets/characters/NV098.py"
  },
  "NV095": {
   "kind": "characters",
   "ten": "Trần Quốc Toản",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 6,
+   "Khuôn mặt nhân vật": 5,
    "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 7,
+   "Biểu cảm, diễn xuất": 5,
    "Chuyển động cơ thể": 5,
-   "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 7
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Cận cảnh (bust): mũ hình nón lơ lửng phía trên đầu, có khe hở giữa mũ và đầu, không ôm lấy đỉnh đầu nên đọc như cái nón rời.",
-   "Khuôn mặt: tóc chỉ là một khối đen phẳng che trán, các khuôn mặt nhìn gần giống nhau; thiếu chi tiết riêng cho Hoài Văn hầu (chân mày, tóc mai, tóc búi phía sau) để khán giả nhận ra nhân vật.",
-   "Mắt và lông mày ở cỡ nhỏ còn hơi thô; khi ở cỡ nhỏ (full) khuôn mặt gần như không đọc được biểu cảm.",
-   "Chuyển động toàn thân: ngựa và người gần như cứng, tay cầm giáo không khớp với thân; cú đâm (attack) chưa có nhịp lấy đà rõ ràng.",
-   "Khẩu hình: các viseme đã phân biệt được nhưng quá nhỏ; chữ 'X' (ngậm môi) trông giống miệng bị gạch, chưa đủ khác 'U' ở cỡ nhỏ.",
-   "Ánh sáng: nguồn trên-trái nhất quán, nhưng mũ và tóc chưa có bóng đổ lên trán và má; cờ không có bóng đổ lên thân ngựa.",
-   "Cờ đỏ: chữ Hán quá nhỏ, không đọc được ở khung hình toàn cảnh."
+   "Mảng tóc đỉnh đầu là một khối đen đặc che gần hết trán, mất đường chân tóc tự nhiên và làm lông mày lẫn vào tóc.",
+   "Mắt kiểu 'dot' quá nhỏ, khó đọc ở cỡ toàn cảnh; mắt 'narrow' và 'sad' gần như giống nhau.",
+   "Ánh sáng trên mặt chỉ là một nét viền mỏng ở cạnh phải, không tạo khối; bóng mặt không đồng nhất với nguồn trên-trái.",
+   "Miệng ngậm (X) chỉ là một đường cong, không phân biệt được vui, buồn, giận; khóe miệng không thay đổi theo cảm xúc.",
+   "Mũ bust lơ lửng hơi cao so với đỉnh đầu; mũ toàn thân không có bóng đổ lên trán.",
+   "Ngựa và người cưỡi toàn thân còn thô: chân ngựa tách rời thân, không có khối sáng-tối rõ, cờ chữ Hán quá nhỏ để đọc ở cảnh toàn.",
+   "Chuyển động cơ thể: người cưỡi gần như đứng yên trong các trạng thái, tay cầm giáo không có độ nghiêng theo nhịp chạy."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   33272,
-   59160
+   33916,
+   25282
   ],
-  "cost_usd": 0.0335,
-  "file": "engine/assets/characters/NV095.py",
-  "nguong": null
+  "cost_usd": 0.0165,
+  "file": "engine/assets/characters/NV095.py"
  },
  "NV097": {
   "kind": "characters",
@@ -5494,31 +5504,33 @@
   "kind": "characters",
   "ten": "Đỗ Hành",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
+   "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 7,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 6
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Ánh sáng: nguồn sáng quá yếu, mặt tối chỉ hơi khác mặt sáng nên khối không đổ rõ; bóng dưới chân nhạt và thiếu bóng đổ về phải-dưới trên giáp và váy.",
-   "Khuôn mặt: ở cỡ toàn thân, đầu quá nhỏ, mắt và lông mày gần như biến mất; râu chỉ là một mảng tối không đọc được hình dáng.",
-   "Biểu cảm: ở cỡ nhỏ, 'shout' và 'fear' trông giống nhau; 'angry' và 'determined' khó phân biệt; miệng không đọc được ở toàn thân.",
-   "Khẩu hình tiếng Việt: MOUTH_K quá nhỏ so với đầu ở view full, các hình O, A, U gần như là chấm tối; không có chỗ cho khẩu hình đọc được.",
-   "Chữ '殺韃' trên băng tay không hiện trong render (quá nhỏ, font và độ tương phản kém); băng tay thiếu nổi bật như dấu hiệu nhận diện.",
-   "Mặt dưới bóng đổ của tay và giáo còn phẳng; viền tối của khối chưa tách khỏi nền ở các mảng áo đỏ đậm."
+   "Mũ được vẽ ở tỉ lệ tuyệt đối trong khi đầu được phóng 1.35 (view full), nên mũ lệch tỉ lệ với đầu.",
+   "Mắt và lông mày quá nhỏ ở view full, biểu cảm (giận, sợ, buồn) khó đọc ở cỡ nhỏ.",
+   "Ánh sáng chỉ là một mép sáng mỏng; thiếu mảng tối đổ khối trên thân và tay, thiếu bóng đổ rõ dưới chân.",
+   "Chân vẽ như que, bàn chân chỉ là một khối chữ nhật; thiếu cảm giác trọng lượng.",
+   "Tư thế đâm (thrust) có tay sau kéo quá dài, giáo nối vào tay không khớp; thân nghiêng thiếu đàn hồi.",
+   "Khẩu hình 'A' và 'E' ở view full quá nhỏ, môi dưới và răng khó đọc; 'U' gần như không khác 'O'.",
+   "Râu vẽ như một khối tối dính cằm, thiếu cấu trúc ria và chòm râu.",
+   "Dải đai CHAR_RGB và băng tay chỉ là dải phẳng, thiếu nếp gấp và bóng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   31490,
-   52377
+   31274,
+   23409
   ],
-  "cost_usd": 0.03,
-  "file": "engine/assets/characters/NV102.py",
-  "nguong": null
+  "cost_usd": 0.0153,
+  "file": "engine/assets/characters/NV102.py"
  },
  "NV100": {
   "kind": "characters",
@@ -5527,59 +5539,61 @@
   "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Râu quai nón phủ quá rộng, mặt trông như mặt nạ; vùng miệng tối màu trên nền râu nên khẩu hình khó đọc.",
-   "Khẩu hình ở cỡ nhỏ (hàng dưới) gần như biến mất: miệng quá nhỏ, không có nền tương phản.",
-   "Nón quá to so với đầu, chiếm gần nửa khung bust, làm nhân vật lệch tỉ lệ.",
-   "Cẳng tay cận cảnh là ống trụ đồng nhất, thiếu khớp và cổ tay, đọc như cánh tay gỗ.",
-   "Thân toàn thân gầy, chân thẳng đơ; tư thế đi chưa có trọng tâm.",
-   "Dải vải có chữ Hán không đọc được ở kích thước phim và dễ bị coi là chi tiết trang trí vô nghĩa; nên bỏ.",
-   "Ánh sáng chỉ có một mặt tối nhỏ; thiếu vùng sáng trên vai và viền sáng cạnh tay để khối đổ rõ hơn."
+   "Khẩu hình quá nhỏ, ở cỡ bust nhỏ gần như không đọc được A/O/U; miệng lơ lửng, tách khỏi râu.",
+   "Nụ cười (smile) vẽ như nhăn mặt vì khóe miệng chỉ dịch chuyển rất ít; thiếu đường cong khóe miệng.",
+   "Câu liêm xuyên qua thân ở khung attack/die và không được che khi nhân vật ngã.",
+   "Thân người mảnh, sào câu liêm quá cao, nhìn như que tre; tỉ lệ vai-hông thiếu khối.",
+   "Bóng đổ dưới chân nhạt và không đủ lệch; mặt tối đầu chưa đủ đổ khối theo nguồn sáng trên-trái.",
+   "Chân khi đi bẻ gập sai hướng ở một số khung, bàn chân rời khỏi bóng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21135,
-   45160
+   30342,
+   24631
   ],
-  "cost_usd": 0.0252,
+  "cost_usd": 0.0158,
   "file": "engine/assets/characters/NV100.py"
  },
  "NV104": {
   "kind": "characters",
   "ten": "Trần Ích Tắc",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 7,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 8
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Khẩu hình tiếng Việt quá nhỏ và chồng lên râu dê: ở cỡ bust nhỏ, miệng A/O/E gần như thành một chấm nâu dưới mũi, không đọc được hình dạng môi.",
-   "Mắt ở cỡ nhỏ chỉ là chấm; thiếu viền mí nên không đọc được trạng thái mở/nhắm.",
-   "Biểu cảm giận, quyết, buồn khác nhau chưa đủ rõ: thiếu nếp nhăn trán và nếp mũi-mép để tăng tín hiệu ở cỡ nhỏ.",
-   "Chân người cưỡi ngựa đứng yên hoàn toàn trong khi ngựa chạy, mất nhịp chuyển động.",
-   "Chân ngựa mảnh như que, khớp gối thiếu độ cong; cảm giác cứng hơn mục tiêu hoạt hình cắt giấy.",
-   "Ánh sáng và bóng đổ đạt tốt: nguồn sáng trên trái, bóng má phải và bóng đổ dưới chân rõ ràng."
+   "Râu dê vẽ thành một chấm đen lệch trên má/cằm, đọc như vết bẩn chứ không phải râu.",
+   "Khẩu hình tiếng Việt quá nhỏ và tương phản thấp ở cỡ bust; A/O/U gần như chỉ là chấm đen, không đọc được là đang nói gì.",
+   "Mắt và lông mày quá nhỏ so với đầu: ở cỡ nhỏ biểu cảm (giận, sợ, buồn) gần như không đọc được.",
+   "Tóc là một mảng đen lớn phủ sau gáy, búi tóc và trâm vàng bị lẫn; khuôn mặt thiếu đường nét tóc mai.",
+   "Ánh sáng: bóng đổ trên má chỉ là một vệt mờ, thân áo không có khối sáng ở phía nguồn sáng, nên nhân vật phẳng.",
+   "Ngựa còn thô: chân như que, thân là hình elip, thiếu bờm và khối sáng, không có cảm giác nặng của thân ngựa.",
+   "Người cưỡi: tay cầm cương như hai que thẳng, thân không đổ khối đủ để tách khỏi yên; chân người gần như không thấy.",
+   "Cảnh chết: đầu bị tách khỏi thân khi xoay, thân thành một khối tím hình chữ nhật, không đọc được là người ngã.",
+   "Viền và nét ở cỡ nhỏ không đều: nhiều chi tiết dùng outline=False nên lẫn vào mảng màu."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   29428,
-   54555
+   30922,
+   25243
   ],
-  "cost_usd": 0.0308,
-  "file": "engine/assets/characters/NV104.py",
-  "nguong": null
+  "cost_usd": 0.0162,
+  "file": "engine/assets/characters/NV104.py"
  },
  "NV101": {
   "kind": "characters",
@@ -5615,95 +5629,94 @@
   "kind": "characters",
   "ten": "A Truật",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 5,
    "Biểu cảm, diễn xuất": 6,
    "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 4,
-   "Ánh sáng, bóng đổ": 7
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "_lit_fn có một ctx.restore() thừa khi rim != None (save/restore lệch), làm hỏng trạng thái cairo ở các lần vẽ sau.",
-   "Khẩu hình (A, E, I, O, U, F) quá nhỏ và X/F gần giống nhau ở cỡ nhỏ, nên không đọc được viseme.",
-   "Mắt nhỏ, thiếu mí và lòng đen lớn, nên biểu cảm chỉ đọc được ở cỡ lớn.",
-   "Mũ lông nhìn giống mũ sắt/nón dome, thiếu chi tiết lông để nhận ra là mũ Mông Cổ.",
-   "Tư thế bắn cung: cánh tay sau và dây cung chưa khớp, mũi tên không rõ; cảnh ngã còn cứng.",
-   "Bóng đổ: bản bust chưa có bóng sàn/bóng vai dưới cổ đủ mạnh để tách đầu khỏi nền."
+   "Cận cảnh: thân áo quá rộng và hình khối như cái khối hộp, vai kéo ngang gây mất cân đối với đầu.",
+   "Cận cảnh: bóng đổ dưới cằm và bóng nền đen đặc quá nặng, không khớp với nguồn sáng trên-trái.",
+   "Biểu cảm 'angry' và 'determined' gần giống nhau ở cỡ nhỏ; lông mày chưa đủ góc để đọc được giận dữ.",
+   "Khẩu hình 'X' (môi khép) và 'A/O' khó đọc ở cỡ nhỏ vì miệng quá mỏng hoặc quá nhỏ.",
+   "Bím tóc cận cảnh gần như biến mất trên áo tối; cần sáng hơn để khán giả nhận ra tóc bím Mông Cổ.",
+   "Toàn thân: cung tên lúc kéo dây nhìn chưa tự nhiên; cần chỉnh cánh tay để dây cung nối đúng hai đầu."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   31151,
-   53458
+   33395,
+   24702
   ],
-  "cost_usd": 0.0305,
-  "file": "engine/assets/characters/NV109.py",
-  "nguong": null
+  "cost_usd": 0.0162,
+  "file": "engine/assets/characters/NV109.py"
  },
  "NV107": {
   "kind": "characters",
   "ten": "Bô lão Diên Hồng",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Khuôn mặt nhân vật": 7,
-   "Hình thể, trang phục": 6,
-   "Biểu cảm, diễn xuất": 7,
-   "Chuyển động cơ thể": 5,
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Tóc bạc vẽ như một vòng tròn trắng bao quanh đầu nên đọc như mũ bảo hiểm hoặc hào quang, không giống tóc thật",
-   "Búi tóc trên đỉnh là một quả cầu trắng tách rời, thiếu chất tóc và bóng đổ",
-   "Thân bust là một khối hình hộp, vai không có độ dốc, không có tay áo và khuỷu tay; hai bàn tay khoanh tay chỉ là hai chấm tròn ở hai bên",
-   "Dây lưng đỏ nằm lơ lửng, thiếu nút thắt và không ôm theo khối thân",
-   "Gậy ở dáng đứng cắm lệch và đâm lên từ bàn tay, không chạm đất đúng chỗ; dáng ngã có gậy nằm xiên khó hiểu",
-   "Dáng toàn thân khô cứng: chân gần như thẳng, thân không nghiêng theo bước đi, cánh tay không có khuỷu rõ",
-   "Khẩu hình quá nhỏ ở cỡ khung bust, các viseme F và X gần giống nhau, không đọc được khẩu hình tiếng Việt",
-   "Ánh sáng chỉ tô một phía đơn giản; không có bóng đổ của áo lên thân, không có rim light, bóng đất lệch sai hướng nguồn sáng",
-   "Tai, mũi và nếp nhăn còn sơ sài, mũi chỉ là một vệt đậm"
+   "Tóc bạc vẽ thành vòm kín như mũ bảo hiểm, không đọc được là tóc; đỉnh đầu cần hói có chủ đích.",
+   "Búi tóc và trâm gỗ nhìn như một que nâu dính trên đầu, thiếu khối.",
+   "Bán thân: cánh tay là các khối chữ nhật phẳng, không thấy bàn tay khoanh trong tay áo.",
+   "Dải thắt lưng cùng màu với áo, gần như biến mất; thiếu tương phản.",
+   "Khẩu hình ở cỡ nhỏ (A, O, F) còn nhỏ, môi dưới/răng khó đọc khi thu nhỏ.",
+   "Bóng đổ và khối sáng trên thân áo đã có nhưng viền vai và mép tay áo thiếu ánh sáng rim, khối còn phẳng.",
+   "Đầu bán thân và đầu toàn thân trông hơi lệch tỉ lệ: đầu quá to so với thân, cổ ngắn."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   27806,
-   55290
+   31841,
+   25065
   ],
-  "cost_usd": 0.031,
-  "file": "engine/assets/characters/NV107.py",
-  "nguong": null
+  "cost_usd": 0.0162,
+  "file": "engine/assets/characters/NV107.py"
  },
  "NV106": {
   "kind": "characters",
   "ten": "Triệu Trung",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 5,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 4,
-   "Ánh sáng, bóng đổ": 5
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Khẩu hình: các viseme A, O, U và X gần như giống hệt nhau ở cỡ nhỏ, U chỉ là một chấm tối tròn; khán giả không phân biệt được.",
-   "Khẩu hình: miệng mở tô màu đỏ sẫm (0.18,0.04,0.03) chồng lên râu, trông như vết máu, vi phạm 'không máu me'.",
-   "Ánh sáng: _solid tô bóng tối lệch quá nhỏ (dịch 6,4 px), mảng sáng và tối gần như đồng màu nên hình trông phẳng; thiếu khối cho thân, tay, chân.",
-   "Biểu cảm: lông mày và mí sụp quá nhỏ so với đầu, giận/quyết tâm/buồn khó đọc ở cỡ nhỏ; mắt 'fear' và 'shout' gần giống nhau.",
-   "Khuôn mặt: râu dê phủ lên vùng miệng nên miệng bị che; mũi chỉ là một tam giác nhỏ, khuôn mặt thiếu đường nét đặc trưng.",
-   "Chuyển động: người cưỡi ngựa cứng, cánh tay và thân không thay đổi theo nhịp phi; các khung cưỡi gần như lặp lại.",
-   "Ngựa: đầu và cổ còn thô, chân ngựa mảnh so với thân, thiếu cảm giác trọng lượng."
+   "Râu dê đè lên khoang miệng ở cận cảnh: viseme O/U/A bị che và đọc thành một khối nâu, khẩu hình mất rõ.",
+   "Mũi là một tam giác nhọn đâm ra ngoài đường viền mặt, trông như gai, không giống mũi người.",
+   "Đầu ngựa là khối tam giác cứng, không có hàm và mõm, nên không đọc được đây là ngựa khi nhìn cỡ nhỏ.",
+   "Chân người cưỡi ngựa rủ thẳng và đầu gối nằm lệch với yên, người cưỡi như lơ lửng trên lưng ngựa, thiếu cảm giác ngồi lên yên.",
+   "Mũ Hán vẽ như một khối hộp phẳng, không có chóp và vành rõ, mất nét nhận diện trang phục nhà Tống.",
+   "Bóng đổ của ngựa và người chỉ có một lớp elip, chưa có bóng đổ riêng dưới bụng ngựa; vệt sáng trên lưng ngựa còn bị lệch.",
+   "Động tác chém (slash) chỉ đổi góc tay, thiếu chuyển trọng tâm thân và lực theo kiếm, chuyển động cứng.",
+   "Dải tay chữ Hán không hiện trong khung toàn thân khi chưa có ghi chú kit, nên khán giả không thấy đặc điểm phân biệt."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   34473,
-   59381
+   34453,
+   25644
   ],
-  "cost_usd": 0.0338,
-  "file": "engine/assets/characters/NV106.py",
-  "nguong": null
+  "cost_usd": 0.0167,
+  "file": "engine/assets/characters/NV106.py"
  },
  "NV105": {
   "kind": "characters",
@@ -5712,28 +5725,28 @@
   "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 4,
-   "Ánh sáng, bóng đổ": 7
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Chòm râu cằm che đúng vùng miệng nên khẩu hình A/E/O/U khó đọc; cần tách râu cằm sang một bên.",
-   "Miệng quá nhỏ so với đầu ở cỡ nhỏ, các viseme gần như chỉ là chấm đen.",
-   "Mắt và lông mày nhỏ, biểu cảm (giận, sợ, buồn) không đọc được khi thu nhỏ.",
-   "Người cưỡi ngựa gần như đứng yên trên yên: thân không nhún theo nhịp ngựa phi, thiếu quán tính.",
-   "Chân ngựa cứng, bước phi chưa có độ gập khớp rõ, dáng ngựa đứng khựng.",
-   "Tư thế ngã (die) xoay quanh điểm không khớp hông, cánh tay và chân rời rạc khi nằm.",
-   "Khăn đóng có dải vàng quá mảnh nên mất nét nhận diện ở cỡ nhỏ."
+   "Cánh tay bị tính sai: khuỷu tay dùng góc tuyệt đối cho cẳng tay thay vì góc tương đối, nên tay gập cứng, gần như ngang và trông như hai que gỗ.",
+   "Tư thế cưỡi chưa thuyết phục: chân gập ngang nhìn như đang đứng trên không, thân người lơ lửng trên yên.",
+   "Khẩu hình quá nhỏ so với đầu ở cỡ bust/cỡ nhỏ (chỉ vài pixel), các viseme A/E/I/O/U/F khó đọc, nhất là I và F.",
+   "Biểu cảm chưa đủ: lông mày, mắt và miệng ở cỡ nhỏ gần như giống nhau giữa các trạng thái; mí mắt và má chưa đủ tương phản.",
+   "Râu mép và râu cằm quá nhỏ và rời rạc, khi thu nhỏ thì không nhận ra là râu của Trần Kiện.",
+   "Ngựa: đầu và cổ còn thô, chân gập theo một kiểu, chưa có cảm giác nhịp chạy rõ.",
+   "Tư thế ra lệnh (attack): tay chỉ về phía trước nhưng góc không đạt, nên không đọc được hành động chỉ huy."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   20532,
-   45377
+   31521,
+   25103
   ],
-  "cost_usd": 0.0252,
+  "cost_usd": 0.0162,
   "file": "engine/assets/characters/NV105.py"
  },
  "NV110": {
@@ -8378,25 +8391,25 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 4
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Lỗi bố cục: dải nước dừng ở 0.80H, còn dải 0.80–0.92H để trống nên trời hiện ra thành băng trắng/cam ở đáy khung.",
-   "Thời gian vẽ 70 ms, vượt giới hạn 50 ms: nhiều vòng lặp lẻ cho lũy, chông, lá tre và từng ô răng lũy.",
-   "Ánh sáng: bóng đổ của tre và nhà canh gần như không thấy, không có mặt sáng/mặt tối rõ trên đồi và lũy, ánh sáng không đọc được hướng mặt trời.",
-   "Kiến trúc: lũy đất là một dải nâu phẳng, nhà canh quá đơn giản, không có chi tiết cửa/sàn đọc được ở cỡ khung.",
-   "Đạo cụ: lính trên thuyền chỉ là chấm nhỏ, không đọc được mũ/áo; thuyền là hình hộp, thiếu mũi cong và mạn sáng.",
-   "Thực vật: chông tre trông như cỏ, lá tre rời rạc, thiếu cụm lá rậm ở tiền cảnh và gốc tre không có bóng đổ."
+   "Thời gian vẽ 83 ms vượt giới hạn 50 ms: lớp near vẽ quá nhiều tre, lá và chông; lớp far lặp răng lũy và chông mỗi 30-40 đơn vị.",
+   "Lũy đất ở lớp far chỉ là dải nâu phẳng, thiếu cọc gỗ, cổng và tháp canh có khối, nên kiến trúc phim trường đọc không rõ.",
+   "Thuyền quá nhỏ, người lính chỉ là chấm; thiếu mác, giáo, mái che để nhận ra đạo cụ.",
+   "Lá tre vẽ như gai nhọn hình tam giác, cụm tre ở rìa bị cắt thô, thiếu chiều sâu.",
+   "Ánh sáng: bóng đổ dưới thuyền và cụm tre còn nhạt; núi thiếu cạnh sáng từ phía mặt trời nên không đổ khối.",
+   "Bãi sông và bờ đất gần thiếu chi tiết (đá, bao cát, thùng) nên mặt tiền trống."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23068,
-   50855
+   35850,
+   27571
   ],
-  "cost_usd": 0.0282,
+  "cost_usd": 0.0178,
   "file": "engine/assets/settings/BC31.py"
  },
  "BC30": {
@@ -8436,25 +8449,26 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 6,
-   "Ánh sáng, bóng đổ": 5
+   "Cây cối, thiên nhiên": 4,
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 51 ms vượt giới hạn 50 ms: ridge xa dùng bước 16 px, font được chọn lại trong mỗi lần vẽ cờ, sao và cỏ tua quá nhiều.",
-   "Cây cối gần như chỉ có vài chấm tròn ở đường chân trời; lớp giữa không có cây nào, nên bối cảnh trống và thiếu chiều sâu.",
-   "Bóng đổ lều và trebuchet gần như vô hình (alpha thấp, không có bóng tiếp xúc dưới hàng rào, thùng, lửa), nên thiếu cảm giác nguồn sáng chính.",
-   "Hàm _lit cộng ambient và lit rồi nhân 1.1, làm màu bị bạc và phẳng; buổi hoàng hôn trông nâu bẩn, không có tương phản mặt sáng/mặt tối rõ.",
-   "Kiến trúc chỉ có lều, hàng rào và trebuchet; thiếu lầu canh hoặc cổng trại để đọc được đây là doanh trại có tổ chức.",
-   "Mặt đất lớp near là một mảng phẳng, cỏ tua ít, thiếu vệt đất và chi tiết cận cảnh."
+   "Thời gian vẽ 54 ms vượt giới hạn 50 ms: ridge lấy mẫu 16 px, nhiều vòng lặp cây/tia nước và tuft cỏ đều quá dày.",
+   "Cây cối gần như vắng mặt: chỉ có vài cụm tròn mờ ở xa, không có tán cây nào ở lớp giữa để tạo chiều sâu.",
+   "Đạo cụ bị nhỏ và khó đọc: thùng gỗ và lửa trại chỉ là vài nét nhỏ, không có giá vũ khí, cọc ngựa hay kệ hàng.",
+   "Lều chưa có chi tiết: thiếu dây neo nổi bật, cửa lều và đỉnh cột; bóng lều chỉ là một dải mờ.",
+   "Ánh sáng chưa nhất quán: bóng đổ không theo vị trí mặt trời, thiếu viền sáng phía mặt trời và quầng sáng quanh lửa.",
+   "Lớp tiền cảnh trống, mặt đất nâu phẳng; cỏ tiền cảnh quá nhỏ để đọc ở cỡ khung hình.",
+   "Dải trời có băng màu rõ, chấp nhận được cho cắt giấy, nhưng cần đều hơn giữa các mốc thời gian."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23548,
-   48241
+   35425,
+   26407
   ],
-  "cost_usd": 0.0269,
+  "cost_usd": 0.0172,
   "file": "engine/assets/settings/BC32.py"
  },
  "BC33": {
@@ -8464,25 +8478,27 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 4,
-   "Nội thất, đạo cụ": 3,
-   "Ánh sáng, bóng đổ": 5
+   "Cây cối, thiên nhiên": 5,
+   "Nội thất, đạo cụ": 4,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Mái là hình tam giác phẳng, thiếu đầu đao cong và ngói, không đọc được là mái đền Việt.",
-   "Thân đền là khối hộp trơn, không có cửa chấn song, lan can hay gờ mái.",
-   "Cây thông nhỏ, lệch và bị cắt, thân không thuôn, không có bóng trên đất.",
-   "Nội thất gần như không có: không thấy bàn thờ, lư hương, chuông, trống; cửa chỉ là hộp đen.",
-   "Bóng đổ của đền gần như không thấy, nền không có hướng sáng; đêm và hoàng hôn thiếu ánh hắt từ đèn xuống sân.",
-   "Thời gian vẽ 52 ms vượt giới hạn 50 ms do quá nhiều RadialGradient và vòng lặp mây lặp ba lần."
+   "Mái đền là khối phẳng, không có độ cong đầu đao và không có ngói, nên không đọc được là kiến trúc đình đền Việt.",
+   "Hàm _interior có dòng code chết (if False else None) và biểu thức ty rối, dễ lỗi khi chỉnh sửa; nội thất chỉ còn hộp đen và một cây nến.",
+   "Nội thất thiếu đạo cụ đặc trưng: bàn thờ, bài vị, hoành phi, câu đối, tượng thần chưa đọc được ở cỡ nhỏ.",
+   "Khói hương vẽ bằng các chấm tròn đặc, trông như bong bóng cứng, không phải khói mềm.",
+   "Cây thông chỉ là ba tầng tam giác phẳng, không có độ sáng/tối theo nguồn sáng và bị che lẫn vào cột đỏ.",
+   "Cảnh 'đêm' bên phải còn ánh tím hồng của hoàng hôn, không có sao và nền trời tối như mục tiêu night; tod=\"night\" cần được kiểm tra lại.",
+   "Thời gian vẽ 60 ms vượt giới hạn 50 ms: quá nhiều RadialGradient (sân, cửa, đèn, cột, khói) mỗi khung.",
+   "Đèn lồng trên cột và đèn giữa cửa chồng lên nhau, ánh sáng bị loang thành mảng vàng khó đọc hình."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   19137,
-   44601
+   33827,
+   26667
   ],
-  "cost_usd": 0.0247,
+  "cost_usd": 0.0172,
   "file": "engine/assets/settings/BC33.py"
  },
  "BC34": {
@@ -8491,28 +8507,26 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 4,
-   "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 5
+   "Kiến trúc phim trường": 6,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Cây đa ở lớp gần bị mờ bằng alpha từng nét nên chồng lấp tạo hình ma xám, trông như bóng trong suốt, không phải cây thật.",
-   "Thời gian vẽ 53 ms vượt giới hạn 50 ms: quá nhiều lệnh tô nhỏ ở tuft cỏ, mấy tầng đồi và cây xa.",
-   "Cây đa thiếu khối: tán là các ellipse phẳng, không có mặt khuất rõ và không có bóng đổ giữa tán theo hướng nắng.",
-   "Tre gần chỉ là vài que thẳng với lá ellipse đều, thiếu mặt sáng/khuất nên không đọc được khối.",
-   "Nhà rơm quá nhỏ và tối ở giữa, cửa là hình vuông đen, thiếu chi tiết sân, hàng rào và mái phân lớp.",
-   "Đạo cụ quá ít và lặp lại (đống rơm, trâu, hàng rào): thiếu cối giã gạo, gánh, cày, bờ tre hay bát nước để tạo cảnh làng đồng.",
-   "Ánh sáng chưa đủ tương phản: mặt khuất của cây và nhà chỉ tối đều, không có cạnh sáng viền (rim) ở buổi chiều tối; bóng đổ dưới cây quá mờ.",
-   "Lớp đồng nước chưa có phản chiếu bầu trời rõ, mặt nước và bờ đê cùng sắc độ nên cảnh phẳng."
+   "Thời gian vẽ 60 ms vượt giới hạn 50 ms: mỗi vạch lúa, mỗi cọng cỏ và mỗi nét tre đều gọi stroke riêng nên tốn chi phí gọi cairo.",
+   "Nhà làng là các khối hộp giống hệt nhau, thiếu chi tiết kiến trúc (hiên, mái chồng, cổng, sân) nên không đạt mức phim trường.",
+   "Các cây banyan là những khối ellipse xếp chồng, nhìn như bong bóng; thân cây mảnh và hình dạng lặp lại gần như nguyên vẹn.",
+   "Đạo cụ quá ít: chỉ có đống rơm, trâu và hàng rào; thiếu thúng, đồ dùng đồng ruộng để tạo cảm giác có người sinh sống.",
+   "Bóng đổ dưới cây và nhà còn nhạt, chưa tạo được khối mạnh ở chế độ ánh sáng buổi trưa.",
+   "Lớp gần thiếu chi tiết đất và cỏ ở mép khung, chỉ là các cụm nét rời rạc."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   22982,
-   51447
+   38429,
+   29411
   ],
-  "cost_usd": 0.0285,
+  "cost_usd": 0.019,
   "file": "engine/assets/settings/BC34.py"
  },
  "BC35": {
@@ -8522,25 +8536,25 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 3,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 4,
    "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Mặt trời bị lớp đồi xa che khuất ở hoàng hôn và bình minh, nên khán giả không thấy nguồn sáng chính. Vị trí sun được tính sai, vẽ trước địa hình.",
-   "Lều nỉ quá nhỏ và thiếu chi tiết: không có khung cửa, bánh xe, lỗ khói có khói, nên chưa đọc được là kiến trúc Mông Cổ.",
-   "Không có đạo cụ nào ngoài cờ: thiếu ovoo, xe bò, hàng rào gỗ, bếp lửa. Cờ đuôi ngựa vẽ thành hình rẻ quạt gai nên khó nhận ra.",
-   "Cỏ xa và cụm cỏ giữa quá mảnh, gần như biến mất ở cỡ màn hình. Không có cây sa-xaul hay bụi cây để tạo chiều sâu.",
-   "Mây có thanh sáng hình chữ nhật dán lên, trông giả, không giống mây cắt giấy có khối.",
-   "Bóng đổ của lều chỉ là dải mờ dẹt, không có hướng ánh sáng rõ và không có bóng dưới chân cờ, ovoo."
+   "Lều nỉ quá nhỏ, lặp lại gần như y hệt; thiếu khung lưới (lattice), nan mái và chi tiết cửa nên không đọc được là kiến trúc du mục.",
+   "Bóng đổ của lều gần như không thấy; không có bóng tiếp xúc (contact shadow) dưới chân lều và cờ, đất phẳng như không có mặt trời.",
+   "Cờ đuôi ngựa (sulde) quá mảnh, bờm lông ngựa thưa, nhìn như que tre; thiếu đạo cụ đi kèm như xe gỗ hay cọc buộc ngựa.",
+   "Mặt trời ở buổi sáng gần như biến mất (lõi sáng bị che bởi lớp mờ), ánh sáng không có hướng rõ ràng; mặt đồi không có mặt tối/mặt sáng.",
+   "Thiếu cây cối: thảo nguyên chỉ có cỏ, thiếu bụi saxaul thưa để tạo chiều sâu lớp giữa.",
+   "Số lượng cỏ và cụm cỏ khô còn nhiều; cần cân lại để giữ dưới 50 ms khi thêm chi tiết."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21490,
-   49004
+   33588,
+   27778
   ],
-  "cost_usd": 0.0271,
+  "cost_usd": 0.0177,
   "file": "engine/assets/settings/BC35.py"
  },
  "BC36": {
@@ -8550,25 +8564,26 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 4,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Đạo cụ gần như không có: sân đất trống, thiếu xe bò, chum vại, giếng, trống, đèn treo cạnh nhà.",
-   "Cây đa là một thân gậy mảnh với tán như những quả bóng xếp chồng; rễ phụ quá mảnh, thiếu chiều sâu và đổ bóng tán lên mặt đất.",
-   "Ánh sáng chưa nhất quán: thiếu viền sáng phía nắng trên mái và tường, bóng đổ của nhà và tháp còn nhạt, mặt tối chưa đổ khối rõ.",
-   "Mã có code chết: `_lit(RED, (1,1,1)) if False else RED` và nhánh `fn(...) if name != \"far\" else fn(...)` giống hệt nhau.",
-   "Lá tre ở mép trên hình tam giác khô, thiếu cảm giác cành lá cắt giấy.",
-   "Mặt sông phẳng, không có phản chiếu của cung điện hay đường sóng cắt giấy."
+   "Thời gian vẽ 59 ms vượt giới hạn 50 ms: quá nhiều vòng lặp tile, nhiều circle cho tán cây và sao, và lớp near vẽ thừa.",
+   "Đạo cụ cổng thành quá nhỏ, thưa và không đọc được ở khung toàn cảnh; thiếu chi tiết nội thất hoặc điểm nhấn gần người xem.",
+   "Tán cây banyan gồm các hình tròn phẳng, thiếu khối sáng-tối nên trông như sticker.",
+   "Bóng đổ mặt đất còn mỏng, thiếu bóng tiếp xúc đậm dưới đáy tường thành và nhà.",
+   "Mặt tối của tường cung điện và mái chưa có chuyển khối rõ theo hướng nắng; ánh sáng chưa đổ lên tường thành.",
+   "Lớp xa (núi và tháp chuông) lặp theo chu kỳ, dễ thấy lặp lại khi cam_x thay đổi.",
+   "Lá tre mép trên lặp đều và cùng một hình, thiếu biến thể."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25870,
-   53144
+   35727,
+   37682
   ],
-  "cost_usd": 0.0296,
+  "cost_usd": 0.0229,
   "file": "engine/assets/settings/BC36.py"
  },
  "BC37": {
@@ -8606,28 +8621,26 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 5,
+   "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 5,
-   "Ánh sáng, bóng đổ": 4
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 64 ms, vượt giới hạn 50 ms: đường núi lấy mẫu mỗi 14 px, nhiều vòng lặp tile và đốm nước.",
-   "Bóng đổ gần như vô hình: alpha 0.28 quá nhạt, không có bóng ở chân cây đình và tre, và bóng cây không khớp hướng nắng.",
-   "Cây thiếu khối tối phía khuất sáng: tán chỉ có 3 tầng màu phẳng, không tạo cảm giác đổ khối.",
-   "Đình chỉ là khối 2D phẳng: không có mặt bên tối, mái cong đầu đao chỉ là đa giác thẳng, thiếu lan can và đèn.",
-   "Thuyền thiếu khiên trên mạn, hàng chèo chưa rõ người, thân thuyền đơn điệu.",
-   "Bến thiếu thùng hàng đồng bộ với đạo cụ và không có bóng trên mặt nước.",
-   "Không có phản chiếu của cây, đình và thuyền trên sông, nên mặt nước thiếu chiều sâu.",
-   "Đèn cảnh buổi sáng chưa thống nhất: mặt trời bên trái nhưng bóng đổ phần lớn bị bỏ qua."
+   "Thời gian vẽ 67 ms vượt giới hạn 50 ms: lớp far và near lấy mẫu đường viền quá dày, _cast vẽ đa giác hai lần, và nhiều vòng lặp vẽ nước/cỏ không cần thiết.",
+   "Đình còn đơn giản: thiếu lan can, bậc thềm, đèn lồng treo có dây, đầu mái trang trí; khối tường và mái chưa đủ chi tiết để đọc là đình làng Bắc Bộ.",
+   "Đạo cụ thưa: thuyền rồng không có khiên và mái chèo rõ ràng, người chèo quá nhỏ; bến thiếu nón lá, rổ, lưới, cọc neo.",
+   "Ánh sáng chưa thống nhất: cây chưa có viền sáng phía nắng, không có wash ánh nắng lên lớp giữa, bóng đổ dưới cây và thuyền còn yếu.",
+   "Cây đa lặp lại cùng một bố cục, tán thiếu lớp sáng/tối đa tầng nên thiếu chiều sâu.",
+   "Hàm _cast có dòng set_source_rgba thừa (alpha 0) gây nhầm lẫn trạng thái vẽ."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   33797,
-   58664
+   37102,
+   27200
   ],
-  "cost_usd": 0.0333,
+  "cost_usd": 0.0178,
   "file": "engine/assets/settings/BC38.py"
  },
  "BC39": {
@@ -8636,27 +8649,27 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 5,
+   "Kiến trúc phim trường": 5,
+   "Cây cối, thiên nhiên": 4,
    "Nội thất, đạo cụ": 6,
    "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Thời gian vẽ 82 ms vượt giới hạn 50 ms: quá nhiều LinearGradient/RadialGradient, clip cho từng cột, và nhiều vòng lặp arc (mây, sao, cây, đồi).",
-   "Chùm tia sáng ban ngày phủ thành dải trắng chéo lớn qua mái và trời, trông như lỗi render hơn là ánh sáng qua cửa điện.",
-   "Đèn lồng buổi tối là các quầng cam lơ lửng giữa trời ở y=0.30H, không gắn vào đèn lồng trên cột, nên mất logic nguồn sáng.",
-   "Cây đa hai bên chỉ là thân que mảnh và các cụm tròn rời, thiếu khối tán và bóng, không đạt chất lượng cắt giấy.",
-   "Cột gỗ và bệ đá chưa có bóng đổ xuống sân; bóng đổ của cây và chậu quá nhạt.",
-   "Đồi và thành xa quá phẳng, thiếu lớp màu đổ khối, kém chiều sâu thị sai.",
-   "Ngai vàng và thảm đỏ chiếm khối nhỏ, thiếu chi tiết đạo cụ (lư hương, bình, cờ) để đọc được là điện Diên Hồng."
+   "Mái điện chỉ là một khối cong đơn, thiếu mái hai tầng rõ ràng, đầu đao cong và đường viền mái; khung cảnh trông phẳng.",
+   "Cây đa tỉa thành cụm tròn đều, không có rễ phụ và tán đa cổ; cây bị cắt ở mép khung và chồng lên cột, kém đọc được.",
+   "Mây ở góc trái đè lên tán cây, tạo cụm màu lẫn lộn.",
+   "Không có bóng đổ rõ dưới cột và dưới điện; các bóng chỉ là dải mờ nên khối chưa đứng trên nền.",
+   "Tia sáng hoàng hôn và đèn lồng bên phải chỉ là đốm mờ, chưa tạo cảm giác nguồn sáng một chiều.",
+   "Ngai, lư hương, đèn lồng và thảm đỏ đọc được, nhưng ngai còn là khối vàng đơn giản, thiếu chi tiết lưng ghế và màn trướng.",
+   "Thời gian vẽ 46 ms sát giới hạn 50 ms, cần giảm số lớp chi tiết trước khi thêm chi tiết mới."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   26608,
-   48827
+   26681,
+   15317
   ],
-  "cost_usd": 0.0275,
+  "cost_usd": 0.0106,
   "file": "engine/assets/settings/BC39.py"
  },
  "BC40": {
@@ -8666,28 +8679,25 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 3,
-   "Ánh sáng, bóng đổ": 5
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 88 ms vượt giới hạn 50 ms; cần cắt bớt số phần tử vẽ và cull sớm hơn.",
-   "Cổng ải nhỏ, dẹt, mái ngói không có độ cong và thiếu chiều sâu so với tường thành; cổng đứng như hộp.",
-   "Đạo cụ gần như không có: thiếu bia đá, đèn lồng, cọc cờ, bậc đá; cờ chỉ là hai miếng vải nhỏ.",
-   "Tre vẽ như que thẳng, thiếu lá, thiếu đốt, đọc không ra là tre.",
-   "Đường đất ở đáy là hình thang phẳng, không có độ cong phối cảnh, nhìn như lỗi.",
-   "Đá nền là tam giác đơn điệu, không có mảng sáng/tối theo nguồn sáng.",
-   "Bóng đổ của cổng và cây lên mid/near rời rạc; thiếu bóng dưới chân cổng.",
-   "Mây là các cụm tròn xám đồng nhất, không có viền nâu và mảng sáng; mưa gần như không đọc được.",
-   "Khối núi mid phẳng một màu, chưa có mặt tối đổ khối theo hướng sáng."
+   "Thời gian vẽ 87 ms vượt giới hạn 50 ms. Nguyên nhân chính: vẽ hàng trăm nét tre riêng lẻ và nhiều lớp fill toàn màn hình.",
+   "Mái cổng là hình thang phẳng, thiếu đường cong mái và góc đao cong đặc trưng, nên không đọc được là kiến trúc Việt.",
+   "Cổng ải thiếu chi tiết đạo cụ: không có đèn lồng, không có bậc đá, không có bóng đổ rõ dưới chân tường thành.",
+   "Viền nâu đậm (kiểu cắt giấy) chỉ có ở một số mảng; nhiều cây thông và tre thiếu viền, lệch phong cách.",
+   "Bóng đổ của cây và cổng còn yếu, chưa có khối tối rõ theo nguồn sáng ở các mặt đối diện.",
+   "Mái cổng và cờ đỏ viền vàng đúng kit K15 nhưng cờ quá nhỏ, khó đọc ở khoảng cách xa."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25854,
-   50164
+   37430,
+   28399
   ],
-  "cost_usd": 0.0281,
+  "cost_usd": 0.0184,
   "file": "engine/assets/settings/BC40.py"
  },
  "BC41": {
@@ -8696,26 +8706,28 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 4,
-   "Cây cối, thiên nhiên": 6,
+   "Kiến trúc phim trường": 5,
+   "Cây cối, thiên nhiên": 5,
    "Nội thất, đạo cụ": 4,
    "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Thời gian vẽ 77 ms vượt giới hạn 50 ms; số lượng gợn nước, bụi cây, lau sậy và cọc quá nhiều.",
-   "Ngã sáu sông không đọc được: mảng 'mid' thành quạt phối cảnh phẳng, các nhánh nước là dải thẳng giống ruộng hơn sông, thiếu bờ lở và dòng cong.",
-   "Nhà tranh quá nhỏ và ít, không có sân, bến, hay cây xung quanh; cảnh thiếu đạo cụ đời sống (bến đò, cọc chài, lưới, thuyền đậu).",
-   "Bóng đổ không nhất quán: nhà tranh, cây đa, tre chỉ có vệt mờ rất nhỏ, không đổ khối theo nguồn sáng; bóng cọc và đá không đi theo hướng mặt trời.",
-   "Mặt trời ở TOD 'dusk' bị mây che, nguồn sáng không đọc được ở cỡ khung.",
-   "Cụm tre đứng sát mép phải và chồng lên nhau, các thân tre trông như que rời, thiếu độ dày và bóng."
+   "Thời gian vẽ 57 ms vượt giới hạn 50 ms; cần giảm số phần tử vẽ mỗi khung.",
+   "Cây đa bị cắt ở mép trên khung hình, tán không lọt khung; thân đa thẳng đứng như cột gỗ.",
+   "Cảnh hoàng hôn: mặt trời nằm sau cụm tre nên không đọc được nguồn sáng, bóng đổ yếu.",
+   "Bóng đổ dưới chân nhà, cây và cọc quá mờ; ánh sáng không đủ khối cho các mảng cát và đất.",
+   "Mảng cát phẳng, thiếu chi tiết; hệ thống sáu nhánh sông đồng quy tại một điểm trông như cái cào, không giống ngã sáu sông.",
+   "Nội thất đạo cụ nghèo: chỉ có một thuyền nhỏ, giàn lưới và vài cọc; thiếu chi tiết bến đò và đồ dùng sinh hoạt.",
+   "Cụm tre có lá hình răng cưa, đọc chưa rõ là tre.",
+   "Cảnh đêm (night) ít chi tiết, bầu trời và mặt trăng chưa tạo được không khí."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23271,
-   51721
+   36936,
+   27627
   ],
-  "cost_usd": 0.0287,
+  "cost_usd": 0.018,
   "file": "engine/assets/settings/BC41.py"
  },
  "BC42": {
@@ -8727,24 +8739,24 @@
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 5,
-   "Ánh sáng, bóng đổ": 5
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Có một dải trống lộ màu nền trời ở khoảng 0.80H–0.86H giữa bờ sông và mặt đất gần, nhìn như lỗi ghép lớp (ở dusk thành dải cam chói).",
-   "Bóng đổ của cây đa trên bãi cát quá đậm và dẹt, trông như vết tối lơ lửng trên mặt nước; tán cây đa thiếu bóng đổ lên mặt đất đúng hướng nắng.",
-   "Bờ đất hai bên là mảng phẳng một màu, không có mặt tối đổ khối hay vành bờ, nên thiếu chiều sâu kiểu cắt giấy.",
-   "Đạo cụ quá thưa: chỉ có vài chum và sọt; thiếu bến đò, cọc, bao gạo, sào, lưới để bối cảnh sống động.",
-   "Mặt trời ở dusk/morning bị mây che, không có điểm nhấn ánh sáng rõ; phản chiếu nắng trên sông chưa khớp với vị trí mặt trời.",
-   "Mây có đáy hình chữ nhật cứng, lặp lại đều, không giống mây cắt giấy đã tỉa.",
-   "Thời gian vẽ 49 ms sát giới hạn 50 ms; cần giảm số phần tử xa để có dư địa khi thêm đạo cụ."
+   "Thời gian vẽ 53 ms vượt giới hạn 50 ms: quá nhiều ripple và vòng lặp cây xa mỗi khung.",
+   "Có một dải trời trắng-xanh lộ giữa mép nước (0.80H-0.86H) và cỏ bìa: mặt sông dừng ở by nên gradient trời bị lộ ra, phá bố cục.",
+   "Mã chết: dòng `_banyan(...) if False else None` làm rối code.",
+   "Nội thất/đạo cụ nghèo: bến chỉ có bậc đá, trụ gỗ, sọt và ghế; thiếu thuyền cập bến và vật dụng để kể chuyện.",
+   "Kiến trúc: nhà và đình ở xa quá nhỏ, không đọc được chi tiết mái; bến đá thiếu đoạn bậc xuống nước.",
+   "Cây đa bên phải: rễ phụ đứng lơ lửng trên cát, thiếu bóng tiếp xúc và tán bị cắt phẳng ở mép khung.",
+   "Bóng đổ trên nền gần còn thiếu cho đạo cụ (sọt, ghế, thuyền), làm các vật nổi khỏi mặt đất."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25917,
-   49346
+   36493,
+   26937
   ],
-  "cost_usd": 0.0277,
+  "cost_usd": 0.0176,
   "file": "engine/assets/settings/BC42.py"
  },
  "BC43": {
@@ -8754,27 +8766,27 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
+   "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 4
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Nhà sàn chỉ có một mảng sáng, không có mặt tối đổ khối nên không đọc được nguồn sáng chính.",
-   "Bóng đổ dưới chân nhà, thuyền và cây gần như không nhìn thấy; thiếu bóng nền rõ ràng.",
-   "Phản chiếu đèn trên mặt nước là các dải hình chữ nhật có mép cứng, trông như lỗi render, không phải ánh phản xạ.",
-   "Tháp canh bị cây tre che phủ một phần (chồng lấn vị trí 0.92W và 0.93W), phá vỡ bố cục bến.",
-   "Thuyền trống, không có người chèo hay hàng hóa; đạo cụ bến thiếu chi tiết (không có thùng, cọc neo, lưới).",
-   "Hàng rào cọc vẽ toàn bộ từ -W đến 2W nên tốn thời gian: 63 ms vượt giới hạn 50 ms.",
-   "Cây cối là các hình tròn chồng lên nhau, đường nét đơn điệu, thiếu lớp tán sáng/tối để tạo khối.",
-   "Bầu trời hoàng hôn và đêm có mây tròn màu hồng/trắng quá đều, giống bong bóng hơn mây."
+   "Nhà sàn chỉ là sàn gỗ treo lơ lửng: cọc quá ngắn, không có thang, lan can, cửa hay mái hiên đủ rõ để đọc là thủy trại Trần.",
+   "Nhà, thuyền và cột đèn không đổ bóng xuống mặt nước hay mặt đất; hàm _ground_shadow chỉ được gọi cho cây và tre, nên khối vật thể thiếu neo xuống nền.",
+   "Tháp canh bị cây tre che gần hết, cờ đỏ chồng lên tre làm cảnh bị rối và mất điểm nhấn.",
+   "Thuyền là hình thang phẳng không có mũi, sườn hay người chèo; đạo cụ thiếu đọc được trên cỡ nhỏ.",
+   "Chưa có đèn lồng, thùng, lưới, mái chèo hay cọc neo nào mang chất sinh hoạt bến sông; bờ đất trơn, không có bậc hay lối đi.",
+   "Bóng ban đêm và chiều tối yếu: ánh đèn không hắt lên mái và sàn nhà, bề mặt nước không có phản chiếu đèn rõ, và góc nắng không khớp hướng đổ bóng.",
+   "Tre quá bão hòa, lá tre giống chong chóng; cây bên trái có tán lá tròn đều, thiếu chiều sâu.",
+   "Hàm vẽ đang vượt 50 ms (53 ms): quá nhiều radial gradient mỗi khung và vòng lặp đá, cỏ, cọc dày đặc."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   26182,
-   50627
+   39757,
+   29692
   ],
-  "cost_usd": 0.0284,
+  "cost_usd": 0.0193,
   "file": "engine/assets/settings/BC43.py"
  },
  "BC44": {
@@ -8784,26 +8796,30 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 3,
+   "Cây cối, thiên nhiên": 4,
+   "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Nhà tranh là hộp chữ nhật và tam giác, thiếu hiên, cột, vách đất và mặt sáng/tối nên không đọc được kiến trúc Tây Kết",
-   "Thiếu đình làng hoặc công trình có mái nhiều tầng làm điểm nhấn",
-   "Cây cối là các cụm tròn ghép, thiếu cây đa với rễ phụ và thân có khối",
-   "Không có đạo cụ: thúng, cối, sào phơi, đống rơm, thuyền trên sông",
-   "Bóng đổ quá nhạt (alpha thấp, bóng thân cây bị tắt), không đọc được hướng nắng",
-   "Thiếu mặt sáng/mặt tối trên khối và viền nâu sẫm cho các hình cắt giấy",
-   "Thời gian vẽ 48 ms sát giới hạn 50 ms, cần giảm số phần tử và cache màu"
+   "Tán cây lớp near ở mép trên bị cắt khỏi khung và không có thân nối xuống: chúng nằm lơ lửng như những khối xanh phẳng. Sai vị trí (fy 0.02–0.18 quá cao) và bán kính 70–100·S quá lớn so với nhà.",
+   "Tán cây lớp near đè lên mặt trời ở cảnh sáng, làm mất điểm nhấn thị giác chính của khung hình.",
+   "Cây giữa nền (lớp mid) chỉ là một khối tròn đơn giản, không có tán nhiều lớp hay cành; cây trong lớp near hầu như bị che mất, nên thiếu chiều sâu cây cối.",
+   "Bóng mây là các hình chữ nhật xám dưới đám mây, nhìn như tấm ván dán; không đúng kiểu đổ khối cắt giấy.",
+   "Nền đất dưới đường là các dải ngang phẳng (road + band), thiếu chi tiết mặt đất, vết bánh xe, bụi cỏ; phần đáy khung trống gần một phần ba chiều cao.",
+   "Cỏ lớp near thưa và nhỏ, không tạo được tiền cảnh; không có vật tiền cảnh (bụi tre, gốc cây, đá) để dẫn mắt.",
+   "Nhà sàn quá nhỏ và đơn giản: mái thiếu độ dày, không có lan can, thang, hay bóng hắt rõ dưới sàn; nhìn gần giống nhau giữa các nhà.",
+   "Đạo cụ (đống rơm, chum, lưới, thuyền) quá nhỏ và rời rạc, không có tương tác với nhà hay bờ sông (ví dụ thuyền không chạm mép nước đúng cách).",
+   "Cảnh hoàng hôn: cửa sổ và mái nhà không có ánh đèn/ánh nắng ấm đổ lên mặt đối diện, nên khối vật thể không khớp với nguồn sáng mặt trời ở bên phải.",
+   "Bóng đổ phẳng dài theo sh_x nhưng không khớp độ cao vật thể ở mọi chỗ (cây lớn gần như không có bóng), làm mất tính thống nhất của nguồn sáng.",
+   "Thời gian vẽ 48 ms sát giới hạn 50 ms; mọi lớp đều vẽ lại toàn bộ mỗi khung, chưa có cache hình nền cho sky/far."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21887,
-   44496
+   21844,
+   15560
   ],
-  "cost_usd": 0.0249,
+  "cost_usd": 0.0103,
   "file": "engine/assets/settings/BC44.py"
  },
  "BC45": {
@@ -8812,28 +8828,26 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 5,
+   "Kiến trúc phim trường": 5,
+   "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 74 ms vượt giới hạn 50 ms: nhiều RadialGradient và vòng lặp haze/sóng được tạo lại mỗi khung, cộng thêm phản chiếu đảo được vẽ hai lần.",
-   "Đá karst đổ bóng bằng một hình chữ nhật cắt thẳng đứng, không theo khối đá, nên trông phẳng và thiếu chiều sâu; mặt tối không chuyển sắc theo hướng nắng.",
-   "Đoạn phản chiếu của đảo có mã chết (`fill_preserve() if False else None`) và tô hai lần, làm code khó đọc và tốn thời gian.",
-   "Cây thông vẽ bằng tam giác đơn giản, cùng một kiểu cho mọi đảo; ở cảnh hoàng hôn cây tối gần như hòa vào nền, không đọc được hình dáng.",
-   "Thuyền buồm quá nhỏ và có mặt hàng ngang lạc vị trí so với mặt nước; không có người chèo, cọc, lưới hay đạo cụ nào để tạo cảm giác có người sống trên vịnh.",
-   "Đám mây là các thanh phẳng bo tròn lặp lại giống nhau, thiếu biến thể; hoàng hôn thiếu ánh sáng ấm lan xuống mặt nước.",
-   "Mặt nước hoàng hôn quá tối và đục như bùn, vệt phản chiếu mặt trời yếu, không đúng 'giờ vàng'.",
-   "Chưa có điểm nhấn kiến trúc Vân Đồn (ví dụ bến cảng, cọc gỗ, nhà sàn) nên bối cảnh thiên về cảnh thiên nhiên thuần túy."
+   "Thời gian vẽ 73 ms vượt giới hạn 50 ms: _haze dùng 4 gradient mỗi lớp, phần phản chiếu vẽ path hai lần kèm lệnh chết (fill_preserve if False), nhiều stroke không cần thiết.",
+   "Thiếu kiến trúc Vân Đồn: chỉ có đá vôi và một thuyền nhỏ, không có bến, nhà sàn hay cụm dân cư ven đảo, nên không đọc được đây là vịnh cảng thời Trần.",
+   "Đạo cụ quá ít và quá nhỏ: thuyền buồm gần như không đọc được ở khung hình, không có thuyền thứ hai, cọc đăng hay lưới đánh cá.",
+   "Dusk: mặt trời đặt ở y=0.42 bị dãy núi xa che hoàn toàn, nên nguồn sáng chính không đọc được.",
+   "Cây trên cụm đá tiền cảnh bị cắt mép và quá nhỏ, tán cây là các tam giác xếp chồng đơn điệu, thiếu biến thiên kích thước.",
+   "Bóng đổ dưới chân đảo ở lớp giữa vẫn là ellipse đều, chưa theo hướng nguồn sáng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   24805,
-   48098
+   37468,
+   26775
   ],
-  "cost_usd": 0.027,
+  "cost_usd": 0.0176,
   "file": "engine/assets/settings/BC45.py"
  },
  "BC46": {
@@ -8842,28 +8856,27 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 5,
+   "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 4,
+   "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 4
   },
   "issues": [
-   "Thời gian vẽ 92 ms vượt giới hạn 50 ms: quá nhiều nét lặp (mây, cỏ, bách, tượng, sao) vẽ không cần thiết.",
-   "Bóng đổ của tượng và cổng gần như biến mất trên nền, nên các vật không được neo xuống đất và ánh sáng một nguồn không đọc được.",
-   "Tượng voi và ngựa đá chỉ là khối tròn, thiếu chi tiết đọc được (đầu, chân, bành), không đạt chuẩn đạo cụ phim.",
-   "Tượng quan văn/võ và bia rùa chưa có khuôn mặt rõ, đạo cụ (hốt, giáo, bia) thiếu chi tiết nhận dạng.",
-   "Cây viền nhìn như các cụm tròn chồng nhau, thân cắt đứt ở đáy khung; cây bách giữa khung là các tam giác phẳng.",
-   "Nền cỏ phẳng một màu, thiếu chiều sâu tiền-trung-hậu cảnh; lối đi xám có vẻ dán vào khung.",
-   "Chế độ dusk và dawn chưa tạo được màu ấm trên mặt đá: mặt sáng và mặt tối của tượng gần như không khác nhau.",
-   "Chưa có cảm giác khí quyển theo khoảng cách (núi xa quá mờ, không rõ lớp)."
+   "Thời gian vẽ 75 ms vượt giới hạn 50 ms: quá nhiều nét lặp (sao, mây, tuft cỏ, cây viền, vòng bậc đất) và bản sao wrap.",
+   "Ánh sáng không nhất quán: _solid luôn sáng bên trái, nên ở 'dusk' (mặt trời bên phải) các khối vẫn sáng bên trái, mâu thuẫn với bóng đổ.",
+   "Bóng đổ quá ngắn và nhạt ở noon/morning; bóng tiếp xúc chưa đủ để các tượng đọc được trên nền.",
+   "Cây viền ghép từ các vòng tròn đồng màu, không có cụm lá cắt giấy; thiếu chi tiết lá và nhịp sáng-tối trên tán.",
+   "Đạo cụ quá nhỏ hoặc không đọc được: lư hương thành cục xám, bia rùa khó nhận ra, tượng voi thiếu vòi rõ ràng.",
+   "Tượng quan văn/võ còn đơn giản (thân hình que, mặt không có chi tiết), khó đọc ở khung toàn cảnh.",
+   "Núi xa quá mờ, đường chân trời phẳng, thiếu chiều sâu thị sai."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25180,
-   58627
+   40310,
+   29091
   ],
-  "cost_usd": 0.0323,
+  "cost_usd": 0.019,
   "file": "engine/assets/settings/BC46.py"
  },
  "BC47": {
@@ -8873,25 +8886,26 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 6,
+   "Cây cối, thiên nhiên": 5,
    "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 53 ms vượt giới hạn 50 ms: karst, mây, cây và phản chiếu đang vẽ quá nhiều đường cong và bản sao lặp.",
-   "Nhà sàn còn phẳng: mặt tối chưa đổ khối rõ, thiếu bóng hắt dưới sàn lên cọc.",
-   "Đạo cụ bến (giỏ, cuộn dây, mái chèo) quá nhỏ, khó đọc ở khung hình toàn cảnh; bến thiếu thêm vật dụng để kể chuyện.",
-   "Cây và tán lá đều kích cỡ, bóng đổ cây chưa kéo theo hướng nguồn sáng ở các giờ khác nhau.",
-   "Mây dạng ellipse đơn giản, không có mép sáng theo nguồn sáng; mặt nước phản chiếu mặt trời còn yếu.",
-   "Bờ bùn và bãi gần còn trơn, chưa có vệt sáng/tối chuyển tiếp để tạo chiều sâu tiền cảnh."
+   "Thời gian vẽ 54 ms vượt giới hạn 50 ms; cụm tre gần vẽ nhiều bóng đổ và nét lặp lại, gây chậm.",
+   "Cụm tre bên phải cao gần chạm mép trên khung, chiếm vùng giữa và phá vùng trống 40-90% chiều cao dành cho nhân vật.",
+   "Mây là các khối tròn chồng nhau, nhìn như kẹo mút, thiếu cảm giác cắt giấy.",
+   "Cây tán tròn lặp khuôn, thiếu đa dạng hình dáng và tán lá cắt giấy.",
+   "Nhà sàn quá nhỏ và tối, cửa sổ và mái khó đọc; thiếu chi tiết đạo cụ (đèn lồng, sào, thùng, lưới) để kể chuyện.",
+   "Bóng đổ của cây và tre chưa đồng nhất độ đậm theo ánh sáng, mặt tối nhà sàn chưa đổ khối rõ.",
+   "Số lượng vật thể gần (tre, lau, sỏi) và glint nước nhiều, làm rối khung hình."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23652,
-   48180
+   35111,
+   24532
   ],
-  "cost_usd": 0.0269,
+  "cost_usd": 0.0162,
   "file": "engine/assets/settings/BC47.py"
  },
  "BC48": {
@@ -8902,24 +8916,25 @@
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 5,
+   "Nội thất, đạo cụ": 4,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 56 ms vượt giới hạn 50 ms: _xs() và các vòng lặp cây đa, mây, sóng nước được gọi lặp nhiều lần mỗi khung.",
-   "Voi vẽ bằng khối ellipse thô, không đọc được là voi; cần dùng hình voi có vòi, tai và ngà từ engine.rig.",
-   "Cây đa: thân bị tán che gần hết, rễ khí quá thưa, tán là các cụm đốm xanh không nhận ra là cây đa; cần thân rõ và rễ treo dài hơn.",
-   "Đạo cụ bãi tập: giá giáo và cọc gỗ lơ lửng, không có khối đế; trống/đèn đỏ vàng trông như viên thuốc, thiếu nội thất đúng thời kỳ.",
-   "Ánh sáng: bóng đổ dưới chân yếu, không thống nhất với góc mặt trời; thiếu viền sáng (rim light) ở phía nguồn sáng trên tường thành và cây.",
-   "Kiến trúc: tháp và tường thành là khối hộp phẳng, mái ngói chưa có độ cong và chi tiết cổng thành."
+   "Thời gian vẽ 73 ms vượt giới hạn 50 ms. Nguyên nhân chính: _banyan tạo random.Random mới và vẽ hàng chục ellipse cho mỗi cây; _sky vẽ nhiều cụm mây ellipse; _far vẽ lặp các cụm tre ở mọi khung. Cần cache hình học theo seed, giảm số ellipse và gom đường vẽ.",
+   "Cây đa không đọc được là cây đa: tán là các cụm ellipse tròn trông như bụi, thân và rễ khí gần như bị che hoặc không nhận ra. Cần thân xoắn tỏa nhiều trụ rõ ràng, rễ khí buông dài có viền và tán có nhiều khối sáng-tối theo nguồn sáng.",
+   "Nội thất và đạo cụ quá thưa: chỉ có một giá giáo, một trống đỏ vàng, một cụm khẩu pháo ở xa. Thiếu cờ hiệu theo hàng, cọc gỗ, thang, thùng nước, bia đá, chậu lửa và đống vũ khí ở chân thành để tạo chiều sâu kịch bản.",
+   "Bóng đổ là các hình chữ nhật phẳng lệch về một phía, không bám theo khối; bóng voi lơ lửng dưới chân và không khớp với chân voi. Cần bóng hình thang nối từ chân đối tượng theo hướng sdir, có độ mờ dần.",
+   "Voi vẽ bằng khối ellipse thô, vòi và ngà ngắn, không đọc được là voi chiến; tấm phủ đỏ chỉ là hình chữ nhật. Cần tỷ lệ và đường bao rõ hơn.",
+   "Kiến trúc thành khá ổn về mái, cổng và đèn lồng, nhưng tường là một khối đá phẳng với các vạch ngang đều đặn, thiếu mảng sáng-tối theo mặt và thiếu chi tiết ô cửa.",
+   "Ánh sáng theo giờ đạt yêu cầu: gradient bầu trời, đèn cổng và phản chiếu sông hợp lý ở buổi tối. Tuy nhiên ánh sáng chưa đồng nhất giữa các lớp, nhất là mặt tối của thân cây và tường chưa đổ theo hướng mặt trời."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   26742,
-   50727
+   12771,
+   2520
   ],
-  "cost_usd": 0.0285,
+  "cost_usd": 0.0027,
   "file": "engine/assets/settings/BC48.py"
  },
  "BC49": {
@@ -8930,26 +8945,25 @@
   "scores": {
    "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 6
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Mái cổng tháp đọc như hai cánh sừng phẳng, không có mái ngói nhiều lớp và không có hàng ngói; đầu đao chưa vươn đủ.",
-   "Cờ đỏ hai bên cổng bị đứng yên vì t_phase() luôn trả về 0; t không được truyền vào _gate.",
-   "Bia đá và rùa đội bia không hiện trong khung hình vì bộ lọc vị trí loại bỏ chúng; đạo cụ gần thiếu hẳn.",
-   "Cây đa chỉ là các cụm tròn nhỏ, thiếu thân và rễ; cây không đổ bóng xuống mặt đất.",
-   "Bóng đổ của cổng, tường và cây gần như không nhìn thấy; sh=0.45 buổi sáng quá yếu so với mục tiêu ánh sáng một nguồn rõ.",
-   "Tre gần trái chỉ là các que mảnh, lá nhỏ, không đủ khối cắt giấy.",
-   "Thời gian vẽ 56 ms vượt giới hạn 50 ms: mỗi gạch tường tính shade hai lần, nhiều vòng lặp mây và cỏ không cần thiết.",
-   "Mây và cỏ ở tầng sky/near dùng vòng lặp không giới hạn theo cam_x nên tốn thêm thời gian khi cuộn."
+   "Thời gian vẽ 61 ms vượt giới hạn 50 ms: mỗi viên gạch tường là một polygon riêng và cỏ/tre được vẽ quá dày.",
+   "Mái cổng bị dẹt và bè ra như cánh chim, không nối liền thân tháp gỗ; thiếu độ cong mái đao và tầng mái thu nhỏ dần.",
+   "Thân cổng đá là khối hộp phẳng, thiếu gờ mái tường và thiếu chi tiết lỗ châu mai ở trên, nên đọc như phông vẽ hơn là kiến trúc thành đá thế kỷ XIV.",
+   "Cây đa là các cụm tròn đồng dạng, thiếu rễ phủ và dáng cành; không đúng hình ảnh cây đa Việt.",
+   "Mặt trời ở chế độ hoàng hôn nằm dưới đường chân trời nên không thấy nguồn sáng; bóng đổ của cây và tường không rõ, nguồn sáng thiếu sức nặng.",
+   "Bia đá đặt ở tiền cảnh nhưng hình khối đơn giản, bóng đổ mỏng; tre thiếu độ dày ở gốc.",
+   "Tường đá dựng bằng hàng nghìn polygon, vừa tốn thời gian vừa tạo mạch vữa lộn xộn; nên gộp thành một lần tô và vẽ mạch bằng path."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21967,
-   45184
+   34021,
+   27693
   ],
-  "cost_usd": 0.0253,
+  "cost_usd": 0.0177,
   "file": "engine/assets/settings/BC49.py"
  },
  "BC50": {
@@ -8960,27 +8974,25 @@
   "scores": {
    "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 6,
-   "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 5
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 53 ms vượt giới hạn 50 ms: _lit() gọi mix/shade lặp lại cho cùng một màu trên mọi primitive, và gradient được tạo lại không cần thiết.",
-   "Tháp gạch xa (fx=0.62) biến mất hoàn toàn: vị trí 952 px nằm ngoài khung hiển thị W+margin, nên bối cảnh thiếu một điểm nhấn kiến trúc thời Trần.",
-   "Nhà tranh ở làng chỉ là hộp và mái tam giác, không có mái cong, sân, hàng rào hay cây cau; chưa đủ đọc là làng Bắc Bộ.",
-   "Ruộng lúa hiện thành các thanh xanh lơ lửng, không có gốc lúa, bờ thửa hay phản chiếu, nên không đọc được là ruộng.",
-   "Mép bờ và đồng cỏ phía dưới là một mảng phẳng gần như không có chi tiết; thiếu cỏ, sỏi, vệt đất hay bóng cỏ để tạo chiều sâu.",
-   "Đạo cụ gần như không có: chỉ có thuyền buồm một cột và vài cọc gỗ; thiếu lưới, chài, ghe nhỏ, gánh hay bậc bến để tăng câu chuyện.",
-   "Thuyền buồm không có bóng trên mặt nước, nên không neo được vào mặt sông; bóng đổ của nhà và cọc gần như vô hình.",
-   "Ánh sáng không có hướng rõ: mặt sông, bờ và nhà đều bị phủ màu ambient đồng đều, nên mặt tối đổ khối gần như không hiện ra; ở chế độ dusk, cả đồng chỉ còn một màu nâu cam phẳng.",
-   "Ngọn đèn/nắng dưới chân cọc và mặt sông chỉ là các vệt ngang đều, chưa phản chiếu theo vị trí mặt trời."
+   "Thời gian vẽ 61 ms vượt giới hạn 50 ms: vòng lặp gợn sóng sông, số ô ruộng và số lần lặp _vis đều quá nhiều.",
+   "Các ô ruộng (_plot) hiện như thanh xanh lơ lửng giữa không trung, không có nền đất liên kết với đê và sông.",
+   "Nhà cửa quá đơn giản: mái là tam giác phẳng, thiếu đường nóc và mái phụ, thân nhà không có chi tiết cửa/vách, nhìn như hình hộp.",
+   "Đạo cụ ở lớp near (thúng, bó rơm, cọc bến) quá nhỏ và thưa, gần như không đọc được, không tạo cảm giác bến sông có người sinh hoạt.",
+   "Bóng đổ dưới chân nhà, cây, thúng gần như vô hình ở các giờ trừ dusk; bóng nên đậm hơn và dài theo góc nắng.",
+   "Mặt tối của nhà và tháp chỉ là dải hẹp, chưa đổ khối rõ; lớp far và mid có độ tương phản sáng-tối yếu.",
+   "Gợn phản chiếu và vệt nắng trên sông có vẻ rời rạc, vệt nắng không khớp vị trí mặt trời ở giờ dusk/dawn."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21136,
-   41776
+   32919,
+   27438
   ],
-  "cost_usd": 0.0235,
+  "cost_usd": 0.0175,
   "file": "engine/assets/settings/BC50.py"
  },
  "BC51": {
@@ -8990,26 +9002,25 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 6,
+   "Cây cối, thiên nhiên": 5,
    "Nội thất, đạo cụ": 4,
    "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Thời gian vẽ 84 ms vượt giới hạn 50 ms: ridge lấy mẫu quá dày (step 8), quá nhiều lớp fill có viền, và lớp mid vẽ nhiều cây lặp lại.",
-   "Trạm dịch (nhà sàn, mái ngói) gần như bị che khuất, không đọc được hình khối kiến trúc; thiếu điểm nhấn.",
-   "Bia đá, xe bò và biển chỉ đường quá nhỏ và nhạt, gần như biến mất trên nền đồi xanh; đạo cụ không đọc được ở khung hình toàn cảnh.",
-   "Mưa làm mờ và xám toàn bộ cảnh (RAIN_GREY, RAIN_DARK quá mạnh), mặt trời hầu như không còn là nguồn sáng đọc được.",
-   "Bóng đổ quá nhạt và không thống nhất hướng với mặt trời; mặt tối của thân cây và đá chưa tạo khối rõ.",
-   "Tán tre vẽ thành các mũi tên tam giác phẳng, không giống lá tre cắt giấy; tán thông đơn điệu.",
-   "Lớp far và mid dùng cùng bảng màu xanh, thiếu phân tầng không khí (aerial perspective) để tạo chiều sâu."
+   "Thời gian vẽ 99 ms vượt giới hạn 50 ms: quá nhiều lớp fill, 90 hạt mưa, 6 đám mây, ridge bước 8 px, nhiều cọc tre và thông trong lớp mid.",
+   "Tre ở tiền cảnh bị vẽ thành các mảnh tam giác xanh chồng nhau, không đọc được là thân tre có đốt và lá.",
+   "Trạm dịch, bia đá, xe bò và biển báo quá nhỏ và bị che khuất, nên không đọc được là đạo cụ lịch sử.",
+   "Bóng đổ rất nhạt và không theo hướng ánh sáng; các mặt của thông, nhà và đá không có mặt sáng/mặt tối rõ.",
+   "Dãy núi xa là một khối phẳng, không có sườn sáng tối nên thiếu chiều sâu.",
+   "Mưa mảnh và thưa, chưa tạo được cảm giác mưa đèo; cây thông còn đơn điệu."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25107,
-   44405
+   38464,
+   29135
   ],
-  "cost_usd": 0.0252,
+  "cost_usd": 0.0189,
   "file": "engine/assets/settings/BC51.py"
  },
  "BC52": {
@@ -9018,28 +9029,28 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 6,
+   "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 6,
+   "Nội thất, đạo cụ": 4,
    "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Thời gian vẽ 53 ms vượt giới hạn 50 ms: palisade vẽ hàng chục polygon riêng lẻ, và nhiều RadialGradient được tạo lặp lại trong mỗi khung.",
-   "Mặt trăng khuyết bị lộ một đĩa tròn lệch màu vì lớp 'cắt' dùng màu mix thô, không khớp gradient nền tại vị trí đó.",
-   "Bóng đổ quá nhạt và không đồng nhất, không theo hướng nguồn sáng; lều, cọc, cờ và giá vũ khí gần như không có bóng tiếp xúc đất rõ ràng.",
-   "Ánh lửa và đuốc chỉ tạo quầng phẳng trên đất; vật xung quanh (lều, cọc, cây) không ngả màu ấm theo nguồn sáng.",
-   "Cây tán tròn đồng màu, thiếu mặt tối/sáng nên không đọc được khối; thân cây quá mảnh so với tán.",
-   "Lều chỉ là hai tam giác phẳng, thiếu cột, cửa, nếp vải và dây neo có bóng.",
-   "Mặt đất trơn, không có cỏ, đá hay vết bánh xe để tạo chiều sâu tiền cảnh.",
-   "Ảnh render dùng nền trời sáng xanh kiểu buổi trưa trong khi tod mặc định là 'night', cần kiểm tra lại bảng TOD và tham số truyền vào."
+   "Lều, hàng rào, giá phơi, trống và đuốc đều là hình dạng đơn giản, lặp lại theo một khuôn; thiếu chi tiết cắt giấy như dây buộc, vải rách, khung gỗ nhiều lớp để đạt phong cách phim hoạt hình.",
+   "Hàng rào cọc đều tăm tắp, nhịp lặp lộ rõ; thiếu biến thiên chiều cao, cọc nghiêng hoặc gãy để tạo cảm giác doanh trại đã dựng lâu.",
+   "Cây tròn lặp cùng một hình tán, chỉ đổi kích thước; thông và bụi rậm gần như không đọc được ở khoảng cách xa. Dãy núi nền là đường cong trơn, thiếu lớp chi tiết và bóng đổ theo địa hình.",
+   "Bóng đổ gần như không nhìn thấy ở bản morning và dusk: vật thể không có vệt bóng đậm rõ dưới chân, không đủ để đọc được nguồn sáng chính.",
+   "Bản dusk có nón sáng từ đuốc và lửa khá đẹp, nhưng ánh sáng ấm lan đều lên nền đất và hàng rào làm mất độ tương phản mảng màu phẳng; mặt tối đổ khối trên lều chưa đủ rõ.",
+   "Đạo cụ nhỏ và rải rác (nồi, bao tải, giá, trống) bị lạc giữa nền đất trống; mặt đất gần như trơn, chưa có vết chân, vệt xe, thùng gỗ hay dụng cụ để kể chuyện.",
+   "Chế độ mặc định là night nhưng ảnh thử không có bản đêm, nên không kiểm chứng được phong cách đêm chính của bối cảnh; cần render thêm night để chấm trọn vẹn.",
+   "Thời gian vẽ 64 ms vượt giới hạn 50 ms; cần giảm số lớp glow gradient, số lần copies và các lần vẽ lặp lại trên mỗi khung."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23086,
-   46431
+   35665,
+   27588
   ],
-  "cost_usd": 0.026,
+  "cost_usd": 0.0178,
   "file": "engine/assets/settings/BC52.py"
  },
  "BC53": {
@@ -9049,25 +9060,26 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
+   "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Kiến trúc: không có công trình nào; bàn thề đứng trơ trọi giữa rừng, thiếu nhà thề/mái che để đọc được là phim trường Lũng Nhai.",
-   "Cây: các tán lá gần là những ellipse đen rời rạc bay lơ lửng, không phải tán cây; thân cây gần (stubs) lửng lơ từ mép trên xuống 40% và không chạm đất, nhìn như cột treo.",
-   "Cây: tán giữa là ba cụm tròn đều nhau, lặp lại, thiếu cành và thiếu phân lớp sáng tối trên tán.",
-   "Đạo cụ: bàn thề, chén, hương quá nhỏ và không có vật phẩm nào đọc được ở cỡ khung hình; đuốc đứng tách rời, không có giá đỡ.",
-   "Ánh sáng: bóng đổ là ellipse dẹt dưới gốc, không đổ theo hướng sáng; tán và thân không có mặt tối đổ khối rõ.",
-   "Hiệu năng: 84 ms vượt giới hạn 50 ms; nhiều ellipse có viền và gradient vẽ lại mỗi khung hình."
+   "Thời gian vẽ 82 ms vượt giới hạn 50 ms: nhiều gradient và viền nét được tạo lặp lại trong mỗi khung hình.",
+   "Bàn thề quá nhỏ và trơ trọi; thiếu kết cấu bàn thờ/đình thề để đọc được là một địa điểm nghi lễ.",
+   "Đạo cụ nghi lễ nghèo: chỉ có khăn đỏ và ba nén hương, thiếu chén rượu, trống, cờ hiệu, ngọn đèn đồng.",
+   "Cây rừng lặp lại một hình dạng tán gần như y hệt, thân cây không thuôn, thiếu đa dạng về tầng tán.",
+   "Bóng đổ của cây và bàn gần như không đọc được; hướng bóng không tương ứng rõ với mặt trời ở từng giờ.",
+   "Lá lớp gần là những hình bầu dục đen rời rạc, trông như vật thể nổi hơn là tán lá rủ.",
+   "Mặt đất và lối mòn thiếu chiều sâu chuyển sáng, phần đất gần gần như một mảng tối phẳng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   22693,
-   45794
+   33627,
+   25354
   ],
-  "cost_usd": 0.0256,
+  "cost_usd": 0.0165,
   "file": "engine/assets/settings/BC53.py"
  },
  "BC54": {
@@ -9076,27 +9088,26 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 4,
+   "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 6,
-   "Nội thất, đạo cụ": 3,
-   "Ánh sáng, bóng đổ": 6
+   "Nội thất, đạo cụ": 4,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Thời gian vẽ 78 ms vượt giới hạn 50 ms: mỗi object gọi lại _lit() và tạo màu mới, nhiều ellipse có viền, gradient tạo lại mỗi khung.",
-   "Không có kiến trúc nào: rừng thuần thiên nhiên, thiếu cầu gỗ, lán, hàng rào để đọc được bối cảnh Lam Sơn.",
-   "Đạo cụ gần như không có: chỉ có sỏi và cụm cỏ, thiếu gốc cây đổ, bụi tre rào, đá lớn.",
-   "Cây dạng sprite lặp đều, tán lá nhấp nhô giống nhau; bóng đổ phẳng, không có viền sáng phía nguồn sáng.",
-   "Tia sáng xuyên rừng quá mờ (alpha 0.06) nên ánh sáng mặt trời chưa đủ điện ảnh; thiếu vùng sáng dưới đất quanh mặt trời.",
-   "Code có đoạn chết (`and False`) và biểu thức thừa trong _far/_near, làm khó bảo trì.",
-   "Lớp near còn nhiều thân cây lớn sát mép trái/phải, che khuất đường vào trung tâm; khoảng CLEAR cần rõ hơn."
+   "Thời gian vẽ 73 ms vượt giới hạn 50 ms: quá nhiều ellipse, bụi cỏ, gợn nước và bóng đổ lặp lại ở lớp near và mid.",
+   "Đạo cụ quá thưa và nhỏ: cọc gỗ gần như vô hình, khúc gỗ chỉ là thanh nâu, không có cầu hay lối đi nên bối cảnh thiếu chỗ để đặt hành động.",
+   "Hoàng hôn: đĩa mặt trời gần như chìm trong nền cam, chỉ còn quầng sáng mờ; không có điểm nhấn sáng rõ ở nguồn sáng.",
+   "Buổi sáng: bóng đổ của cây quá nhạt (shd 0.5), nguồn sáng phía trên trái không được thể hiện rõ trên mặt đất.",
+   "Cây lớp near: cụm bambo nhìn như gai nhọn xanh, lá cây tròn thiếu lớp tán sáng/tối rõ ràng.",
+   "Núi xa và gờ đỉnh dùng abs(sin) nên đường gờ lặp đều, thiếu chi tiết kiến trúc núi rừng như hốc đá hay dải sương."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23866,
-   55124
+   35779,
+   27551
   ],
-  "cost_usd": 0.0304,
+  "cost_usd": 0.0178,
   "file": "engine/assets/settings/BC54.py"
  },
  "BC55": {
@@ -9105,28 +9116,27 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 5,
+   "Kiến trúc phim trường": 4,
+   "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 5
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 90 ms, vượt giới hạn 50 ms: sương tạo quá nhiều gradient, 110 cây x 3 tầng bị lọc lại mỗi lần vẽ, và glow mặt trời phủ cả khung.",
-   "Hai vách đá khung là khối phẳng, thiếu lớp mặt đá, gờ và bậc đá, nên không đạt chuẩn phim hoạt hình về kiến trúc đèo hiểm.",
-   "Các cây thông trên vách bị cắt ở mép trên khung, nhìn như lỗi cắt xén chứ không phải cảnh quay có chủ đích.",
-   "Cây rừng ở lớp mid quá nhỏ, dựng thành các tam giác đơn điệu, thiếu chi tiết tán và chỗ đổ bóng để đọc được là rừng thông.",
-   "Thiếu đạo cụ và chi tiết tiền cảnh (đá lăn, rễ, cọc, dấu lối mòn) nên lối đi trống, khó đọc là đường đèo có người qua.",
-   "Bóng vách đá đổ xuống mặt đất dùng cùng một độ lệch dx cho cả hai phía, không khớp với hướng nắng trong các giờ khác nhau.",
-   "Mảng sương ở chân núi xa có cạnh ngang rõ, tạo dải mờ cứng ở phía đông.",
-   "Biến cws không dùng (cr) và tham số off của _mist bị trộn sai, dễ gây lệch thị sai khi cam_x thay đổi."
+   "Render 72 ms vượt giới hạn 50 ms: sương vẽ 8 đa giác trong suốt mỗi lớp, 56 cây nhân bản theo wrap, glow radial phủ toàn khung.",
+   "Sương dạng đa giác phẳng cạnh cứng tạo các dải trắng nằm ngang như lỗi render, không giống sương núi.",
+   "Không có kiến trúc hay dấu tích lịch sử Chí Linh (bia đá, cổng ải, đường đá). Bối cảnh chỉ có núi và vách.",
+   "Vách đá khung là hai khối phẳng gần như đồng màu, thiếu địa tầng và chi tiết đá.",
+   "Đạo cụ gần như không có: các cụm đá tròn và mái lều nhỏ ở đáy không đọc được là vật thể.",
+   "Bóng đổ của vách lên lối đi quá nhạt, khối cây và đá thiếu bóng dưới chân, ánh sáng không nhất quán với nguồn sáng.",
+   "Cây thông trên vách treo lơ lửng, không có thân nối với mặt đá."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   19507,
-   42457
+   27864,
+   23266
   ],
-  "cost_usd": 0.0236,
+  "cost_usd": 0.0149,
   "file": "engine/assets/settings/BC55.py"
  },
  "BC56": {
@@ -9138,22 +9148,23 @@
    "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 5,
    "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Tháp thành và nhà sàn quá nhỏ, gần như mất trong lớp mid; tường thành chỉ là dải phẳng, lỗ châu mai không đọc được.",
-   "Cây đa nhìn như cụm bụi tròn; rễ phụ quá ngắn và bị tán che, thân cây gần như không thấy.",
-   "Thúng lúa và hàng chông nhỏ, thiếu chi tiết; đạo cụ chưa tạo được điểm nhấn cho cảnh.",
-   "Bóng đổ trên đất quá nhạt, không khớp với góc nắng của từng tod; mặt đất gần phẳng, thiếu lớp bóng dưới chân.",
-   "Cột đá ở mép bị cắt một nửa, không có điểm nhìn rõ ràng."
+   "Tháp thành và nhà sàn quá nhỏ, lẫn vào dải tường; thiếu mái cong kiểu thành Việt, cổng thành không nổi bật.",
+   "Cây đa chỉ hiện ở mép khung và trông như các khối xanh phẳng, thiếu độ sâu, thiếu rễ chạm đất.",
+   "Đạo cụ thưa và đơn điệu (chông, thúng); thiếu lớp đạo cụ đặc trưng như đèn lồng, giá phơi, cọc cờ.",
+   "Ánh sáng chỉ đổi màu nền; bóng đổ trên đất gần như vô hình, không có bóng tường hay bóng cây rõ theo nguồn sáng.",
+   "Chế độ dusk và night chưa có nguồn sáng nhân tạo (đèn lồng) nên thiếu điểm nhấn ánh sáng ấm trong cảnh tối.",
+   "Trời có mây phẳng và sông chỉ là dải màu đều, thiếu phản chiếu nắng theo thời điểm."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21845,
-   44424
+   38209,
+   27049
   ],
-  "cost_usd": 0.0249,
+  "cost_usd": 0.0178,
   "file": "engine/assets/settings/BC56.py"
  },
  "BC57": {
@@ -9164,24 +9175,24 @@
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
-   "Nội thất, đạo cụ": 4,
+   "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 55 ms vượt giới hạn 50 ms: cỏ, tre, gradient phát sáng và số bản sao lặp quá nhiều.",
-   "Nội thất, đạo cụ thiếu: nhà sàn trơ trọi, không có lan can, thang, cối giã gạo, giỏ, đạo cụ bến sông.",
-   "Nhà sàn Tày còn đơn giản: mái và vách chưa có khối sáng/tối rõ, cột sàn mảnh, không có chi tiết nhận diện kiến trúc.",
-   "Cây cối là các cụm tròn phẳng, thiếu lớp tán và thân cành, thiếu độ đa dạng.",
-   "Ánh sáng chưa đủ dứt khoát: vách nhà và tán cây chưa đổ bóng theo hướng nguồn sáng; bóng dưới chân chỉ là ellipse mờ.",
-   "Cây tre mép phải/trái che nhiều khung hình, làm rối bố cục chính."
+   "Thời gian vẽ 61 ms vượt giới hạn 50 ms: ridge được tính lại mỗi khung, sao và tuft cỏ đều dựng random mới mỗi lần gọi.",
+   "Nhà sàn đơn điệu: vách gỗ không có chi tiết ván, cầu thang và lan can quá mảnh, nhìn như hộp có mái.",
+   "Nội thất và đạo cụ còn sơ: rổ, sào phơi và đống củi là khối phẳng, thiếu chi tiết đọc được ở khung xa.",
+   "Mặt đất phẳng, gradient đơn, thiếu đường đất và lớp cỏ tiền cảnh nên thiếu chiều sâu.",
+   "Đèn trong nhà sàn và đèn thuyền quá nhỏ, quầng sáng yếu; ở chế độ tối chưa đủ 'bóng đổ' nổi bật.",
+   "Code có chỗ viết khó hiểu: `rng.Random(i) if False else ...` trong danh sách cây."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25086,
-   55295
+   39900,
+   28862
   ],
-  "cost_usd": 0.0306,
+  "cost_usd": 0.0189,
   "file": "engine/assets/settings/BC57.py"
  },
  "BC58": {
@@ -9191,26 +9202,26 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 4,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 64 ms vượt giới hạn 50 ms: quá nhiều lệnh outline lồng nhau, cây được vẽ bằng 4 quả cầu có viền, mây và sao không giới hạn số lượng.",
-   "Nhà tranh chỉ là hộp và mái tam giác, thiếu cửa, thiếu chi tiết vách đan, không có khác biệt giữa các ngôi nhà; bố cục làng bị lặp mẫu.",
-   "Cây bàng là các quả cầu xanh giống nhau, thiếu tán lá có khối sáng/tối rõ; không có cây dừa/cau đặc trưng của cửa biển Thuận Hóa.",
-   "Thiếu đạo cụ đặc trưng: không có lưới phơi, thúng, chum vại, mái chèo, cọc neo; bãi trước chỉ có một hòn đá.",
-   "Bóng đổ quá nhạt (alpha 0.26) và gần như không đổi hướng theo mặt trời ở buổi trưa/hoàng hôn; mặt tối các khối cây chưa đủ đổ khối.",
-   "Mặt nước là dải phẳng với đường chân trời thẳng, thiếu phản chiếu và dải sáng mặt trời; cát bị chia thành các dải ngang đều đặn.",
-   "Khoảng 40–90% chiều cao ở lớp near trống trải, thiếu chi tiết tiền cảnh để dẫn mắt."
+   "Lỗi hình học: khối biển ở lớp mid bắt đầu từ 0.50H nên tạo một hình chữ nhật xanh cứng đè lên dãy núi xa, nhìn như tấm bảng dán.",
+   "Hiệu năng: vẽ mất 63 ms, vượt giới hạn 50 ms. Nguyên nhân chính là 110 ngôi sao, 28 cây lặp, ridge bước nhỏ và số lượng quả cầu cây.",
+   "Bóng đổ quá yếu ở buổi sáng và trưa: nhà, thuyền và cây gần như không có bóng rõ, khối không đổ được về phía nguồn sáng.",
+   "Nhà tranh chỉ là hộp và mái phẳng, thiếu cửa, sân, hàng rào, nên kiến trúc làng thiếu chi tiết lịch sử.",
+   "Đạo cụ còn sơ sài: thuyền chỉ có một cột buồm, thiếu mái chèo, lưới, nhân vật hoặc đồ vật trên bãi cát, nên mảng giữa trống.",
+   "Lớp near có dải cát và cỏ phẳng, cỏ lau và đá rời rạc; cần thêm lớp cỏ và chi tiết tiền cảnh để tạo chiều sâu.",
+   "Dải nước sông bên trái và biển bên phải chưa tách bạch bằng sóng và bờ, tầng nước gần như một màu."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   35856,
-   58578
+   11410,
+   2202
   ],
-  "cost_usd": 0.0335,
+  "cost_usd": 0.0024,
   "file": "engine/assets/settings/BC58.py"
  },
  "BC59": {
@@ -9220,25 +9231,25 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 6,
+   "Cây cối, thiên nhiên": 5,
    "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Nhà tranh chỉ là khối hộp với mái tam giác; thiếu hiên, lối vào và chi tiết mái tranh nên thiếu sức sống của nhà vườn Nam Bộ.",
-   "Bóng đổ dưới nhà quá nhạt và không nối với nền, nên nhà như lơ lửng.",
-   "Cọ và cau có ít lá, lá thưa, dáng lặp lại giống nhau; thiếu chùm dừa và độ rủ tự nhiên.",
-   "Đạo cụ (rơm, thuyền, hàng rào) quá nhỏ và rải rác, không tạo điểm nhấn tiền cảnh.",
-   "Mặt đường/bờ đất phẳng, thiếu vết bánh xe và sỏi nên tiền cảnh trống.",
-   "Cây tròn và cụm chuối cùng một tông màu, thiếu tách lớp sáng tối giữa các mảng lá."
+   "Thời gian vẽ 55 ms vượt giới hạn 50 ms: quá nhiều vòng lặp disc, lá cọ và sợi cỏ ở mọi lớp.",
+   "Mây, cây tròn và cụm lá xa không có nét viền nâu sẫm, nên lệch phong cách cắt giấy so với nhà và đường đất.",
+   "Cây cối thưa và lặp lại, nhiều cụm tròn giống nhau; thiếu lớp cây cận cảnh để tạo chiều sâu.",
+   "Đạo cụ quá ít (chỉ hàng rào, rơm, thuyền), chưa có cảm giác làng quê có người sinh sống.",
+   "Bóng đổ chỉ là hình thang mờ; mảng sáng/tối của mái và tường chưa thể hiện rõ một nguồn sáng ở cảnh hoàng hôn.",
+   "Nhà có tường và mái nhưng thiếu chi tiết hiên và phên tre; kiến trúc còn đơn điệu."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   26088,
-   51266
+   12748,
+   2235
   ],
-  "cost_usd": 0.0287,
+  "cost_usd": 0.0025,
   "file": "engine/assets/settings/BC59.py"
  },
  "BC60": {
@@ -9247,27 +9258,28 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 6,
-   "Nội thất, đạo cụ": 5,
-   "Ánh sáng, bóng đổ": 5
+   "Kiến trúc phim trường": 5,
+   "Cây cối, thiên nhiên": 5,
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 53 ms vượt giới hạn 50 ms: mỗi ô ruộng và mỗi cây đều vẽ viền, và lớp mid vẽ cả các tile ngoài khung.",
-   "Nhà xa chỉ là hộp và tam giác phẳng, thiếu mái ngói, mái hiên cong, cửa và cửa sổ nên không đọc được kiến trúc làng quê Bắc Bộ.",
-   "Cây banyan và tre chưa đủ khác biệt; cụm lá tròn lặp lại, tre trông như bụi cỏ.",
-   "Bóng đổ gần như không nhìn thấy: nhà, cây và cọc không có bóng nền nên các vật như lơ lửng trên ruộng.",
-   "Đạo cụ gần như chỉ có cột cờ và cây chết; thiếu hàng rào tre, đống rơm, đó đánh cá nên bối cảnh trống.",
-   "Ánh sáng chưa có cạnh sáng (rim light) phía nguồn sáng, nên khối cây và nhà phẳng; lớp key light chỉ là dải gradient.",
-   "Trong _near có dòng tính vị trí cọc viết thừa (nhân với 0.0), dễ gây nhầm lẫn khi bảo trì."
+   "Render 52 ms vượt giới hạn 50 ms: 160 hạt mưa vẽ riêng lẻ, nhiều gradient và nhiều polygon tạo viền.",
+   "Ruộng lúa đọc như gạch lát tường: các ô vuông xếp lưới, không có bờ ruộng, không có phối cảnh, không có phản chiếu nước.",
+   "Nhà xa lơ lửng trên đồi, không có nền, không có mái ngói, không có bóng đổ, quá nhỏ để làm bối cảnh làng.",
+   "Cây banyan là các chấm tròn xếp chồng, không có rễ, không có vùng sáng–tối theo nguồn sáng; tre chỉ là các vạch dọc.",
+   "Bóng đổ gần như không thấy ở nhà, cây, cột cờ; nguồn sáng không tạo mặt sáng/mặt tối trên vật thể.",
+   "Vũng nước và lau sậy gần như biến mất trên nền bùn phẳng, nền near thiếu chi tiết và chiều sâu.",
+   "Cờ và cột cờ còn đơn giản, không có chân cọc, không bóng đổ xuống mặt đất.",
+   "Gradient ánh sáng chính gần như vô hình ở các thời điểm; hoàng hôn thiếu viền sáng cạnh vật thể."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21324,
-   46243
+   35110,
+   29737
   ],
-  "cost_usd": 0.0257,
+  "cost_usd": 0.0188,
   "file": "engine/assets/settings/BC60.py"
  },
  "BC61": {
@@ -9276,27 +9288,25 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
+   "Kiến trúc phim trường": 6,
+   "Cây cối, thiên nhiên": 6,
    "Nội thất, đạo cụ": 5,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thời gian vẽ 52 ms vượt giới hạn 50 ms: _rep vẽ cả tile nằm ngoài khung hình và nhiều lớp lặp lại không cần thiết.",
-   "Cổng Đông Quan chưa đúng kiến trúc Minh: mái gác là hình thang phẳng, thiếu mái cong đầu đao và tầng bệ đá.",
-   "Tường thành là khối phẳng với vài vạch ngang, thiếu bóng chân tường và khối chân thành nổi.",
-   "Bóng đổ quá ngắn và yếu nên khó đọc hướng mặt trời; bóng dưới chân tre và liễu gần như không thấy.",
-   "Cây tre mảnh như que, lá chưa có mác rõ; liễu thành cụm tròn đồng nhất, thiếu tán rủ rõ ràng.",
-   "Đạo cụ bến sông còn thưa: chỉ có hai thuyền nhỏ, thiếu cọc bến, lưới, bè hoặc gánh hàng để kể chuyện.",
-   "Mây che mặt trời ở giờ dusk và cụm mây lặp mẫu; cần đặt mặt trời và mây tách bạch hơn."
+   "Tường thành: dải mặt tối của khối tường chiếm 22% bề rộng cả đoạn, tạo thành một vệt tối lớn bên phải ở cảnh sáng, đọc như lỗi render thay vì bóng đổ khối.",
+   "Cây liễu: thân dựng đứng như cột gỗ, thiếu nhánh và độ thon, tán dẹt nên không đọc được là cây liễu rủ.",
+   "Đạo cụ gần như thiếu: thuyền sampan quá nhỏ, bến không có hàng hóa, không có đèn lồng hay chi tiết đời sống trên cổng, nên cảnh trống.",
+   "Ánh sáng: thiếu viền sáng (rim light) phía đón nắng trên tre và lá, nên vật thể phẳng hơn mục tiêu.",
+   "Chân cổng và cọc bến chưa có bóng đổ đúng hướng nắng ở hoàng hôn; mặt đất gần như không có lớp bóng mềm."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   21670,
-   46168
+   35239,
+   26722
   ],
-  "cost_usd": 0.0257,
+  "cost_usd": 0.0174,
   "file": "engine/assets/settings/BC61.py"
  },
  "BC62": {
@@ -9305,27 +9315,27 @@
   "ok": false,
   "nguong": null,
   "scores": {
-   "Kiến trúc phim trường": 6,
+   "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 5,
-   "Nội thất, đạo cụ": 5,
-   "Ánh sáng, bóng đổ": 6
+   "Nội thất, đạo cụ": 4,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Thời gian vẽ 56 ms vượt giới hạn 50 ms: quá nhiều lần lặp tán cây, cỏ (3 nét mỗi ngọn), cọc chông và sao.",
-   "Cây lặp lại gần như giống hệt nhau, tán chỉ là các cụm tròn; thiếu đa dạng hình dáng và độ sâu giữa các lớp.",
-   "Cổng thành chỉ là một hố đen, thiếu cánh cổng gỗ, đinh tán và khung, nên mất điểm kiến trúc.",
-   "Mặt đất tiền cảnh và ruộng phẳng một màu, không có gradient theo khoảng cách nên thiếu chiều sâu và ánh sáng giảm dần.",
-   "Bóng đổ của tường và tháp yếu, không có vùng sáng/tối rõ trên mặt tường theo hướng nắng.",
-   "Nội thất/đạo cụ gần như không có: chỉ có cọc chông và tre đơn điệu, chưa có vật dụng tiền cảnh có ý nghĩa lịch sử.",
-   "Hoàng hôn: màu đất olive quá bão hòa, chưa đổi tông theo ánh nắng cam."
+   "Tường thành là một khối chữ nhật phẳng, thiếu ô cửa, mái lỗ châu mai và mảng tối/sáng theo nắng nên thiếu khối.",
+   "Cổng vòm và tháp canh còn đơn giản; mái cong thiếu lớp ngói và đường mép uốn, nhìn như hình đa giác.",
+   "Cây là các chùm tròn xếp chồng, bóng tán chưa đổ rõ lên mặt đất; thân cây quá mảnh so với tán.",
+   "Đạo cụ (trống, rặng giáo, đại bác) quá nhỏ, đọc không ra hình dạng ở khung hình rộng; đại bác trông như xe đẩy.",
+   "Mặt trời ở bản sáng bị mây che, không có điểm nắng rõ; hướng bóng đổ của tường, cây và đạo cụ chưa nhất quán với một nguồn sáng.",
+   "Thời gian vẽ 53 ms vượt giới hạn 50 ms do lặp nhiều vòng tròn lá, gạch tường và cỏ mỗi khung.",
+   "Sông Thương gần như biến mất; các đồi xa không đọc được, nền xa thiếu chiều sâu khí quyển."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   24247,
-   53791
+   38847,
+   28782
   ],
-  "cost_usd": 0.0298,
+  "cost_usd": 0.0187,
   "file": "engine/assets/settings/BC62.py"
  },
  "BC63": {
@@ -9422,26 +9432,29 @@
   "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
-   "Cây cối, thiên nhiên": 5,
+   "Cây cối, thiên nhiên": 4,
    "Nội thất, đạo cụ": 4,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Mặt trăng ở chế độ đêm không hiện rõ (vòng tròn mờ thứ hai vô nghĩa, glow yếu), nên khung đêm thiếu điểm nhấn.",
-   "Tháp và cổng là khối hộp phẳng, mái cổng đơn giản, không có mặt cạnh được chiếu sáng nên thiếu khối và chiều sâu.",
-   "Không có mặt sáng/mặt tối theo nguồn sáng chính; bóng đổ dưới cây và nhà quá nhạt, không đổ theo hướng ánh sáng.",
-   "Cây banyan chỉ là các hình tròn chồng nhau, thiếu cụm lá tách lớp và thân rễ; cỏ và bụi rậm gần như không có.",
-   "Đạo cụ thiếu: không có hàng rào tre, thùng gạo, giếng, bậc thềm hay đường đất để tạo cảm giác ấp Tây Sơn.",
-   "Số lượng đuốc và glow radial lớn khiến chi phí vẽ sát ngưỡng 50 ms (49 ms đo được), cần giảm số lần vẽ gradient.",
-   "Mặt đất phẳng, chỉ một dải màu; thiếu lớp đất gần chân để tạo tầng chiều sâu."
+   "Hiệu năng: thời gian vẽ 56 ms vượt giới hạn 50 ms. Nguyên nhân chính: RadialGradient bán kính lớn (sao, mặt trời, đèn lồng, đuốc, lò lửa nhà tranh) vẽ lặp lại, nhiều vòng lặp sao, và đa giác núi tính lại từng pixel-step.",
+   "Lỗi bố cục: giữa chân tường (WALL_BOT = 0.76H) và mép đất (GROUND_Y = 0.86H) lộ ra dải trời xanh nhạt như mặt nước, nhìn giống sông hào. Cần vẽ nền/đất hoặc bậc chân thành để lấp khoảng này.",
+   "Kiến trúc: tường và tháp không có bóng đổ từ nguồn sáng chính. Mặt tối chỉ là một màu phẳng và không có bóng đổ xuống đất. Mái cổng và tháp còn đơn giản, thiếu bậc thềm, thiếu gạch đá ốp chân tường.",
+   "Kiến trúc: đầu tường trái và phải cắt ngang khung không khớp chu kỳ lặp, và cổng vòm thiếu khung gỗ/viền đá để tạo chiều sâu.",
+   "Cây cối: cây bàng (banyan) là các khối tròn xếp chồng, không có chi tiết tán lá, rễ, hay bóng đổ lên tán. Cây cọ (palm) lá mảnh, cứng, thiếu hình khối.",
+   "Cây cối: nhà tranh (hut) bị cắt ở mép phải khung và mái không có rơm/tre. Cỏ chỉ là các tam giác nhỏ thưa thớt, không có lớp cỏ tiền cảnh để tạo chiều sâu.",
+   "Nội thất/đạo cụ: đuốc và đèn lồng quá nhỏ, khó đọc ở khung 1600 px. Cờ gió (banner) không có chữ/họa tiết. Không có đạo cụ tiền cảnh nào (cọc gỗ, chum nước, giỏ, hàng rào tre) để tăng chiều sâu và câu chuyện.",
+   "Ánh sáng: ở chế độ night/dusk, mặt trăng hoặc mặt trời bị vẽ đè xuống dưới mép tường, tạo đốm cam lạ ở góc phải. Vị trí nguồn sáng cần nằm trên bầu trời để bóng đổ hợp lý.",
+   "Ánh sáng: bóng dưới chân cây và nhà gần như không nhìn thấy ở chế độ sáng (alpha 0.22–0.38 trên nền xanh). Hướng bóng cũng chưa khớp với vị trí mặt trời tại cảnh morning/dusk.",
+   "Ánh sáng: lớp tint toàn khung làm mất độ tương phản giữa các lớp xa và gần, nên núi và thành gần như hòa vào nhau ở chế độ đêm."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   27141,
-   39803
+   12407,
+   2744
   ],
-  "cost_usd": 0.0231,
+  "cost_usd": 0.0028,
   "file": "engine/assets/settings/BC66.py"
  },
  "BC67": {

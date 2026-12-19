@@ -24,7 +24,7 @@ KIT_RED = _hex("#B71C1C")     # mau_ao / mau_co
 KIT_GOLD = _hex("#FFC107")    # mau_vien
 KIT_BROWN = _hex("#5D4037")   # mau_giap
 KIT_SKIN = _hex("#C68E5A")    # mau_da
-KIT_NAVY = _hex("#37474F")
+KIT_NAVY = _hex("#37474F")    # áo quân dự phòng
 EARTH = (0.56, 0.42, 0.27)
 WOOD = (0.42, 0.28, 0.16)
 BAMBOO = (0.52, 0.62, 0.28)
@@ -32,7 +32,6 @@ LEAF = (0.24, 0.45, 0.20)
 ROOF = (0.30, 0.18, 0.14)
 HILL = (0.42, 0.52, 0.46)
 HILL_NEAR = (0.30, 0.40, 0.36)
-STONE = (0.55, 0.53, 0.50)
 WHITE = (1.0, 1.0, 1.0)
 
 TOD = {
@@ -56,17 +55,16 @@ TOD = {
 _RNG = random.Random(SEED)
 _CLOUDS = [(_RNG.random(), 0.10 + 0.20 * _RNG.random(), 0.7 + 0.6 * _RNG.random()) for _ in range(6)]
 _STARS = [(_RNG.random(), 0.02 + 0.5 * _RNG.random(), 0.8 + 1.2 * _RNG.random(), 0.3 + 0.7 * _RNG.random())
-          for _ in range(60)]
-_RIP = [(_RNG.uniform(0, 2400), 0.64 + 0.15 * _RNG.random(), 14 + 30 * _RNG.random()) for _ in range(14)]
-_RSTAKE = sorted(_RNG.uniform(0, 2400) for _ in range(6))
-_GRASS = [i * 100 + _RNG.uniform(-10, 10) for i in range(18)]
-_CHONG = [(i * 130 + _RNG.uniform(-4, 4), 1 if i % 2 else -1) for i in range(14)]
-_CRATE = [(_RNG.uniform(0, 1800), _RNG.uniform(0.9, 1.2)) for _ in range(5)]
+          for _ in range(70)]
+_RIP = [(_RNG.uniform(0, 2400), 0.64 + 0.15 * _RNG.random(), 14 + 30 * _RNG.random()) for _ in range(40)]
+_RSTAKE = sorted(_RNG.uniform(0, 2400) for _ in range(9))
+_GRASS = [i * 45 + _RNG.uniform(-8, 8) for i in range(40)]
+_CHONG = [(i * 60 + _RNG.uniform(-4, 4), 1 if i % 2 else -1) for i in range(30)]
+# đường núi lấy mẫu một lần (bước 100 đơn vị)
 _RIDGE = [(x, 0.40 + 0.030 * math.sin(2 * TAU * x / 2000) + 0.018 * math.sin(5 * TAU * x / 2000 + 1.3)
-           + 0.010 * math.sin(9 * TAU * x / 2000)) for x in range(0, 2001, 200)]
+           + 0.010 * math.sin(9 * TAU * x / 2000)) for x in range(0, 2001, 100)]
 _NEAR_HILL = [(x, 0.47 + 0.02 * math.sin(3 * TAU * x / 2000 + 0.5) + 0.012 * math.sin(7 * TAU * x / 2000))
-              for x in range(0, 2001, 200)]
-H_REF = 1080.0
+              for x in range(0, 2001, 100)]
 
 
 def _mix(a, b, t):
@@ -129,30 +127,13 @@ def _xs(wx, off, P, W, pad):
         x += P
 
 
-def _sundir(T):
-    """Hướng bóng hắt theo nguồn sáng: -1 (sang trái) .. +1 (sang phải)."""
-    return -(T["sun_x"] - 0.5) * 2.0
-
-
 def _shadow(ctx, x, y, w, h, T, sc, alpha_k=1.0):
     """Bóng đổ trên đất: dài theo hướng ngược mặt trời, ngắn khi nắng cao."""
     L = 0.3 + 1.6 * (1.0 - T["elev"])
-    dx = _sundir(T) * L * h * 0.6
-    a = (0.45 if T["night"] else 0.55) * alpha_k
-    _fill(ctx, [(x - w, y), (x + w, y), (x + w + dx, y + 0.03 * h), (x - w + dx, y + 0.03 * h)],
-          (0.06, 0.04, 0.02), outline=False, alpha=a)
-
-
-def _rim(ctx, pts, T, sc):
-    """Cạnh sáng dọc đỉnh đồi phía mặt trời: tạo khối cho núi."""
-    lit = _lit(WHITE, T)
-    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-    ctx.set_line_width(2.0 * sc)
-    ctx.set_source_rgba(lit[0], lit[1], lit[2], 0.28 if T["elev"] > 0.1 else 0.08)
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
-    ctx.stroke()
+    dx = -2.0 * (T["sun_x"] - 0.5) * L * h * 0.6
+    a = (0.30 if T["night"] else 0.42) * alpha_k
+    _fill(ctx, [(x - w, y), (x + w, y), (x + w + dx, y + 0.02 * h), (x - w + dx, y + 0.02 * h)],
+          (0.08, 0.05, 0.03), outline=False, alpha=a)
 
 
 def _flag(ctx, px, py, sc, t, ph, T):
@@ -196,40 +177,6 @@ def _sky(ctx, W, H, T, t, sc):
         _ell(ctx, cx - rx * 0.35, cy - 12 * sc * k, rx * 0.45, 20 * sc * k, cl, 0.95)
 
 
-def _palisade(ctx, bx, ytop, H, T, sc):
-    """Lũy gỗ: cọc nhọn có mặt sáng/tối, cổng đá có mái, tháp canh gỗ."""
-    lit_face = _lit(_sh(WOOD, 1.25), T)
-    dark_face = _lit(_sh(WOOD, 0.75), T)
-    sd = _sundir(T)
-    for x in range(0, 2001, 80):
-        xx = bx + x * sc
-        _fill(ctx, [(xx - 4 * sc, ytop + 2 * sc), (xx + 4 * sc, ytop + 2 * sc), (xx, ytop - 22 * sc)],
-              lit_face if sd > 0 else dark_face, 0.9, sc)
-        _fill(ctx, [(xx, ytop + 2 * sc), (xx + 4 * sc, ytop + 2 * sc), (xx, ytop - 22 * sc)],
-              dark_face if sd > 0 else lit_face, 0.5, sc, outline=False)
-    # bóng hắt của lũy xuống mặt đất
-    _fill(ctx, [(bx, ytop + 2 * sc), (bx + 2000 * sc, ytop + 2 * sc),
-                (bx + 2000 * sc + sd * 40 * sc, ytop + 14 * sc), (bx + sd * 40 * sc, ytop + 14 * sc)],
-          (0.06, 0.04, 0.02), outline=False, alpha=0.35 if not T["night"] else 0.2)
-    tx = bx + 900 * sc
-    _fill(ctx, [(tx - 48 * sc, ytop), (tx + 48 * sc, ytop), (tx + 44 * sc, ytop - 60 * sc),
-                (tx - 44 * sc, ytop - 60 * sc)], _lit(STONE, T), 1.5, sc)
-    _fill(ctx, [(tx - 16 * sc, ytop), (tx + 16 * sc, ytop), (tx + 16 * sc, ytop - 26 * sc),
-                (tx - 16 * sc, ytop - 26 * sc)], _sh(STONE, 0.45), 1.0, sc)
-    _fill(ctx, [(tx - 58 * sc, ytop - 60 * sc), (tx + 58 * sc, ytop - 60 * sc),
-                (tx + 50 * sc, ytop - 72 * sc), (tx - 50 * sc, ytop - 72 * sc)], _lit(ROOF, T), 1.5, sc)
-    _fill(ctx, [(tx - 60 * sc, ytop - 72 * sc), (tx + 60 * sc, ytop - 72 * sc), (tx, ytop - 100 * sc)],
-          _lit(ROOF, T), 1.5, sc)
-    _line(ctx, (tx, ytop - 100 * sc), (tx, ytop - 112 * sc), 2 * sc, _lit(KIT_GOLD, T))
-    tx2 = bx + 1500 * sc
-    for dx in (-22, 22):
-        _line(ctx, (tx2 + dx * sc, ytop), (tx2 + dx * sc, ytop - 52 * sc), 4 * sc, _sh(WOOD, 0.8))
-    _fill(ctx, [(tx2 - 36 * sc, ytop - 52 * sc), (tx2 + 36 * sc, ytop - 52 * sc),
-                (tx2 + 30 * sc, ytop - 58 * sc), (tx2 - 30 * sc, ytop - 58 * sc)], _sh(EARTH, 1.05), 1.2, sc)
-    _fill(ctx, [(tx2 - 46 * sc, ytop - 58 * sc), (tx2 + 46 * sc, ytop - 58 * sc), (tx2, ytop - 92 * sc)],
-          _lit(ROOF, T), 1.5, sc)
-
-
 def _far(ctx, W, H, T, off, t, sc):
     P = PER["far"] * sc
     base_hill = _lit(_mix(HILL, T["bot"], 0.35), T)
@@ -239,35 +186,53 @@ def _far(ctx, W, H, T, off, t, sc):
     for bx in _xs(0.0, off, P, W, P):
         pts = [(bx + x * sc, H * y) for x, y in _RIDGE]
         _fill(ctx, pts + [(bx + 2000 * sc, H * 0.62), (bx, H * 0.62)], base_hill, 1.5, sc)
-        _rim(ctx, pts, T, sc)
         pts2 = [(bx + x * sc, H * y) for x, y in _NEAR_HILL]
         _fill(ctx, pts2 + [(bx + 2000 * sc, H * 0.62), (bx, H * 0.62)], near_hill, 1.5, sc)
+        # lũy đất: thân, mặt sáng và mặt tối đổ khối
         _fill(ctx, [(bx, ytop), (bx + 2000 * sc, ytop), (bx + 2000 * sc, H * 0.62), (bx, H * 0.62)],
               _sh(wall, 0.72), 1.5, sc)
-        _fill(ctx, [(bx, ytop), (bx + 2000 * sc, ytop), (bx + 2000 * sc, ytop + 4 * sc), (bx, ytop + 4 * sc)],
-              _sh(wall, 1.15), 1.0, sc, outline=False)
-        _palisade(ctx, bx, ytop, H, T, sc)
+        _fill(ctx, [(bx, ytop - 4 * sc), (bx + 2000 * sc, ytop - 4 * sc), (bx + 2000 * sc, ytop + 4 * sc),
+                    (bx, ytop + 4 * sc)], wall, 1.0, sc, outline=False)
+        # răng lũy và chông vót trên đỉnh
+        for x in range(0, 2001, 40):
+            xx = bx + x * sc
+            _fill(ctx, [(xx, ytop - 2 * sc), (xx + 14 * sc, ytop - 2 * sc),
+                        (xx + 14 * sc, ytop - 10 * sc), (xx, ytop - 10 * sc)], _sh(wall, 1.1), 1.0, sc)
+        for x in range(0, 2001, 30):
+            xx = bx + x * sc
+            _fill(ctx, [(xx, ytop), (xx + 5 * sc, ytop - 18 * sc), (xx + 10 * sc, ytop)], BAMBOO, 0.8, sc)
+        # nhà canh: cột, sàn, mái hai tầng
+        tx = bx + 900 * sc
+        for dx in (-26, 26):
+            _line(ctx, (tx + dx * sc, ytop), (tx + dx * sc, ytop - 40 * sc), 4 * sc, _sh(WOOD, 0.8))
+        _fill(ctx, [(tx - 34 * sc, ytop - 40 * sc), (tx + 34 * sc, ytop - 40 * sc),
+                    (tx + 30 * sc, ytop - 46 * sc), (tx - 30 * sc, ytop - 46 * sc)], _sh(EARTH, 1.05), 1.2, sc)
+        _fill(ctx, [(tx - 46 * sc, ytop - 46 * sc), (tx + 46 * sc, ytop - 46 * sc), (tx, ytop - 80 * sc)],
+              _lit(ROOF, T), 1.5, sc)
+        _line(ctx, (tx, ytop - 80 * sc), (tx, ytop - 90 * sc), 2 * sc, _lit(KIT_GOLD, T))
         for wx in (300, 1500):
-            _flag(ctx, bx + wx * sc, ytop - 110 * sc, sc, t, wx * 0.01, T)
-        for wx, hh in ((120, 80), (760, 95)):
+            yy = H * 0.545
+            _flag(ctx, bx + wx * sc, yy - 110 * sc, sc, t, wx * 0.01, T)
+        # cụm tre xa, lá dày hơn
+        for wx, hh in ((120, 80), (760, 95), (1500, 70)):
             sx0 = bx + wx * sc
-            for k, dx in enumerate((-10, -2, 7)):
+            for k, dx in enumerate((-12, -4, 5, 13)):
                 h = (hh + 8 * (k % 2)) * sc
                 _line(ctx, (sx0 + dx * sc, H * 0.62), (sx0 + (dx + 3) * sc, H * 0.62 - h), 4 * sc, _sh(LEAF, 0.9))
-                yl = H * 0.62 - h * 0.6
-                _fill(ctx, [(sx0 + (dx + 3) * sc, yl), (sx0 + (dx + 16) * sc, yl + 6 * sc),
-                            (sx0 + (dx + 3) * sc, yl + 12 * sc)], LEAF, 0.8, sc)
+                for ly in (0.35, 0.6, 0.85):
+                    yl = H * 0.62 - h * ly
+                    _fill(ctx, [(sx0 + (dx + 3) * sc, yl), (sx0 + (dx + 20) * sc, yl + 8 * sc),
+                                (sx0 + (dx + 3) * sc, yl + 16 * sc)], LEAF, 0.8, sc)
 
 
 def _soldier(ctx, x, y, sc, T, k):
-    """Lính xa: thân áo, đầu, mũ vàng viền, giáo ngắn."""
+    """Người lính xa trên thuyền: thân, đầu, mũ."""
     cloth = _lit(KIT_RED if k % 2 else KIT_NAVY, T)
     _fill(ctx, [(x - 4 * sc, y - 18 * sc), (x + 4 * sc, y - 18 * sc), (x + 5 * sc, y), (x - 5 * sc, y)],
           cloth, 1.0, sc)
     _disc(ctx, x, y - 22 * sc, 4.5 * sc, _lit(KIT_SKIN, T))
     _fill(ctx, [(x - 5 * sc, y - 24 * sc), (x + 5 * sc, y - 24 * sc), (x + 3 * sc, y - 30 * sc),
                 (x - 3 * sc, y - 30 * sc)], _lit(KIT_GOLD, T), 0.8, sc)
-    _line(ctx, (x + 6 * sc, y), (x + 6 * sc, y - 56 * sc), 1.6 * sc, WOOD)
 
 
 def _mid(ctx, W, H, T, off, t, sc):
@@ -288,43 +253,29 @@ def _mid(ctx, W, H, T, off, t, sc):
             _line(ctx, (bx, yy), (bx + L * sc, yy), 2 * sc, light, 0.30)
     if not T["night"]:
         sx = T["sun_x"] * W
-        for k in range(3):
-            w = (60 - 14 * k) * sc
-            _line(ctx, (sx - w, 0.64 * H + k * 0.03 * H), (sx + w, 0.64 * H + k * 0.03 * H), 2 * sc,
-                  T["sun"], 0.40)
+        for k in range(6):
+            w = (60 - 8 * k) * sc
+            _line(ctx, (sx - w, 0.64 * H + k * 0.02 * H), (sx + w, 0.64 * H + k * 0.02 * H), 2 * sc,
+                  T["sun"], 0.35)
     for wx in _RSTAKE:
         for bx in _xs(wx * sc, off, P, W, 30 * sc):
             by = H * 0.725
             _ell(ctx, bx, by, 12 * sc, 3 * sc, light, 0.30)
             _line(ctx, (bx, by), (bx, by - 0.035 * H), 5 * sc, _sh(WOOD, 0.8))
+    # thuyền chiến: thân, mũi, người lính, cờ, bóng trên mặt nước
     for wx in (520, 1700):
         for bx in _xs(wx * sc, off, P, W, 160 * sc):
             yb = H * 0.71 + 2 * sc * math.sin(t * 1.3 + wx)
             L = 240 * sc
-            _ell(ctx, bx + 10 * sc, yb + 6 * sc, L * 0.55, 7 * sc, OUTLINE, 0.50)
+            _ell(ctx, bx + 10 * sc, yb + 6 * sc, L * 0.5, 6 * sc, OUTLINE, 0.40)
             hull = _lit(WOOD, T)
             _fill(ctx, [(bx - L / 2, yb - 40 * sc), (bx + L / 2, yb - 46 * sc),
                         (bx + L * 0.38, yb), (bx - L * 0.36, yb)], hull, 2.0, sc)
-            # mép sáng phía mặt trời trên mạn thuyền
             _line(ctx, (bx - L / 2 + 4 * sc, yb - 40 * sc), (bx + L / 2 - 4 * sc, yb - 46 * sc),
                   5 * sc, _lit(KIT_GOLD, T))
-            _fill(ctx, [(bx - 60 * sc, yb - 84 * sc), (bx + 40 * sc, yb - 90 * sc),
-                        (bx + 40 * sc, yb - 70 * sc), (bx - 60 * sc, yb - 64 * sc)], _lit(KIT_RED, T), 1.2, sc)
-            for i in range(3):
-                _soldier(ctx, bx - L * 0.3 + i * L * 0.2, yb - 42 * sc, sc, T, i + int(wx))
+            for i in range(4):
+                _soldier(ctx, bx - L * 0.3 + i * L * 0.16, yb - 42 * sc, sc, T, i + int(wx))
             _flag(ctx, bx - L * 0.2, yb - 46 * sc - 60 * sc, sc, t, wx, T)
-
-
-def _crate(ctx, x, y, s, T, sc):
-    """Thùng gỗ: mặt sáng phía mặt trời, mặt tối phía đối diện, bóng hắt."""
-    c = _lit(_sh(WOOD, 1.1), T)
-    w = 16 * s * sc
-    _shadow(ctx, x, y, w + 2 * sc, 0.2 * H_REF, T, sc, 0.8)
-    _fill(ctx, [(x - w, y), (x + w, y), (x + w, y - 24 * s * sc), (x - w, y - 24 * s * sc)], c, 1.5, sc)
-    side = _sh(c, 0.7) if _sundir(T) > 0 else _sh(c, 1.25)
-    _fill(ctx, [(x + w - 6 * sc, y), (x + w, y), (x + w, y - 24 * s * sc), (x + w - 6 * sc, y - 24 * s * sc)],
-          side, 0.8, sc, outline=False)
-    _line(ctx, (x - w, y - 12 * s * sc), (x + w, y - 12 * s * sc), 2 * sc, _sh(c, 0.6))
 
 
 def _near(ctx, W, H, T, off, t, sc):
@@ -337,43 +288,34 @@ def _near(ctx, W, H, T, off, t, sc):
     ctx.fill()
     for gx in _GRASS:
         for bx in _xs(gx * sc, off, P, W, 20 * sc):
-            _fill(ctx, [(bx - 7 * sc, H * 0.93), (bx - 1 * sc, H * 0.90), (bx + 2 * sc, H * 0.93)],
-                  LEAF, 0.8, sc)
-            _fill(ctx, [(bx + 1 * sc, H * 0.93), (bx + 4 * sc, H * 0.895), (bx + 8 * sc, H * 0.93)],
-                  _sh(LEAF, 1.2), 0.6, sc)
+            _fill(ctx, [(bx - 6 * sc, H * 0.925), (bx, H * 0.905), (bx + 6 * sc, H * 0.925)], LEAF, 0.8, sc)
     for cx, d in _CHONG:
         for bx in _xs(cx * sc, off, P, W, 30 * sc):
             tipx = bx + d * 14 * sc
-            _fill(ctx, [(bx - 6 * sc, H * 0.99), (bx + 6 * sc, H * 0.99), (tipx, H * 0.912)],
-                  _lit(BAMBOO, T), 1.5, sc)
-    for cx, s in _CRATE:
-        for bx in _xs(cx * sc, off, P, W, 40 * sc):
-            if 0.05 * W < bx < 0.95 * W:
-                _crate(ctx, bx, H * 0.975, s, T, sc)
-    # bụi tre rìa: thân tròn có dải sáng/tối, đốt, lá hai tông
-    sd = _sundir(T)
+            base = H * 0.99
+            _fill(ctx, [(bx - 6 * sc, base), (bx + 6 * sc, base), (tipx, H * 0.912)], _lit(BAMBOO, T), 1.5, sc)
+            _line(ctx, (bx, base - 2 * sc), (tipx, H * 0.915), 1.5 * sc, _sh(BAMBOO, 0.6), 0.6)
+    # bụi tre rìa màn hình: thân đốt, lá tỏa chùm
     for cx in (150, 1050):
         for bx in _xs(cx * sc, off, P, W, 80 * sc):
             if not (bx < 0.2 * W or bx > 0.8 * W):
                 continue
-            _ell(ctx, bx + sd * 60 * sc, H * 0.99, 80 * sc, 9 * sc, (0.06, 0.04, 0.02), 0.35)
-            for k, dx in enumerate((-40, -10, 22)):
+            _shadow(ctx, bx, H * 0.99, 70 * sc, 0.9 * H, T, sc)
+            for k, dx in enumerate((-44, -16, 14, 42)):
                 sx0 = bx + dx * sc
                 lean = (dx * 0.3 + math.sin(t * 0.8 + k) * 3) * sc
                 top = (sx0 + lean, -0.05 * H)
-                base = _lit(BAMBOO, T)
-                _line(ctx, (sx0, H * 0.93), top, 16 * sc, _sh(base, 0.7))
-                _line(ctx, (sx0 - 3 * sc, H * 0.93), (top[0] - 3 * sc, top[1]), 6 * sc, _sh(base, 1.2))
-                for n in range(1, 7):
-                    yy = H * 0.93 - n * H * 0.15
-                    _line(ctx, (sx0 - 8 * sc, yy), (sx0 + 8 * sc, yy), 2.5 * sc, _sh(BAMBOO, 0.5), 0.9)
-                for j in range(3):
-                    ly = H * (0.05 + 0.13 * j)
+                _line(ctx, (sx0, H * 0.93), top, 14 * sc, _lit(BAMBOO, T))
+                for n in range(1, 9):
+                    yy = H * 0.93 - n * H * 0.12
+                    _line(ctx, (sx0 - 7 * sc, yy), (sx0 + 7 * sc, yy), 2.5 * sc, _sh(BAMBOO, 0.6), 0.8)
+                for j in range(4):
+                    ly = H * (0.04 + 0.10 * j)
                     lx = sx0 + lean * (1 - 0.1 * j)
-                    _fill(ctx, [(lx, ly), (lx + 60 * sc, ly + 14 * sc), (lx + 4 * sc, ly + 34 * sc)],
+                    _fill(ctx, [(lx, ly), (lx + 70 * sc, ly + 22 * sc), (lx + 6 * sc, ly + 34 * sc)],
                           _lit(LEAF, T), 1.2, sc)
-                    _fill(ctx, [(lx, ly), (lx + 30 * sc, ly + 8 * sc), (lx + 4 * sc, ly + 18 * sc)],
-                          _sh(_lit(LEAF, T), 1.3), 0.6, sc, outline=False)
+                    _fill(ctx, [(lx, ly), (lx - 50 * sc, ly + 18 * sc), (lx + 4 * sc, ly + 28 * sc)],
+                          _sh(_lit(LEAF, T), 0.8), 1.0, sc)
 
 
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):

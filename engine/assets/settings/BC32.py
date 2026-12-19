@@ -2,21 +2,22 @@
 """BC32 - Trại Tống bờ bắc (preset camp). Bối cảnh cắt giấy 2D, thị sai 3 lớp.
 
 Quy ước:
-- Chỉ dùng math, random.Random(seed) cố định, và ctx pycairo do bên gọi truyền vào.
-- Mốc chiều cao: u = H/720.
-- Thị sai: far 5%, mid 25%, near 100% của cam_x * PPM.
-- Cờ Tống: nền xanh chàm, chữ 宋 ngà.
+- Chỉ dùng math, random.Random(seed) (dữ liệu ngẫu nhiên được tạo một lần khi nạp module),
+  và ctx của pycairo do bên gọi truyền vào. Không đọc file, không mạng.
+- Mốc chiều cao: u = H/720 (đơn vị hình học nhỏ, co theo khung).
+- Thị sai: far 5%, mid 25%, near 100% của cam_x * PPM (px/m).
+- Cờ Tống: nền xanh chàm đậm, chữ 宋 trắng ngà (khác đỏ của cờ Trần).
+- Lớp near chỉ vẽ ở mép trái/phải và dải đất dưới 0.9H, giữa để trống cho nhân vật.
 """
 import math
 import random
 
 META = {"id": "BC32", "ten": "Trại Tống bờ bắc", "layers": ["sky", "far", "mid", "near"]}
 
-PPM = 6.0
+PPM = 6.0  # px trên mỗi mét cam_x
 PARALLAX = {"far": 0.05, "mid": 0.25, "near": 1.0}
 OUTLINE = (0.10, 0.07, 0.05)
 WHITE = (1.0, 1.0, 1.0)
-ROPE_C = (0.31, 0.23, 0.16)
 
 
 def _hex(h):
@@ -25,6 +26,7 @@ def _hex(h):
 
 
 CANVAS = _hex("#D7C9A5")
+CANVAS_DK = _hex("#8D7B5E")
 WOOD = _hex("#6D4C2F")
 WOOD_DK = _hex("#4A3220")
 BANNER = _hex("#1F3A5F")
@@ -33,8 +35,8 @@ GRASS = _hex("#6F8F4A")
 GRASS_DK = _hex("#4D6B34")
 EARTH = _hex("#9C7A4E")
 HILL_FAR = _hex("#7C8C86")
+HILL_MID = _hex("#5E7468")
 TREE_FAR = _hex("#3F5A45")
-TREE_MID = _hex("#2F4A38")
 RIVER = _hex("#5E8FA0")
 IRON = _hex("#8A8F94")
 
@@ -56,14 +58,14 @@ TOD = {
               "ratio": 0.5, "sdir": -1, "sun_on": False, "star": 1.0, "sun_r": 0.035},
 }
 
+# dữ liệu ngẫu nhiên cố định (tạo một lần)
 _R = random.Random(32)
-STARS = [(_R.random(), _R.random() * 0.45, 0.6 + _R.random() * 1.2, _R.random() * 6.28) for _ in range(40)]
+STARS = [(_R.random(), _R.random() * 0.45, 0.6 + _R.random() * 1.2, _R.random() * 6.28) for _ in range(60)]
 CLOUDS = [(_R.random(), 0.10 + _R.random() * 0.22, 0.8 + _R.random() * 0.6, 0.5 + _R.random() * 1.0)
           for _ in range(6)]
-TREES_FAR = [(_R.random(), 0.8 + _R.random() * 1.2) for _ in range(18)]
-TREES_MID = [(_R.random(), 0.9 + _R.random() * 0.5, _R.random()) for _ in range(12)]
-RIVER_SPARK = [(_R.random(), _R.random()) for _ in range(14)]
-TUFTS = [(_R.random(), 0.6 + _R.random() * 0.8, 0.8 + _R.random() * 0.4) for _ in range(30)]
+TREES_FAR = [(_R.random(), 0.8 + _R.random() * 1.2) for _ in range(40)]
+RIVER_SPARK = [(_R.random(), _R.random()) for _ in range(30)]
+TUFTS = [(_R.random(), 0.6 + _R.random() * 0.8, 0.8 + _R.random() * 0.4) for _ in range(34)]
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -81,15 +83,12 @@ def _lit(c, L):
 
 
 def _air(c, L, k):
+    """phối cảnh không khí: xa càng nhạt về màu trời chân trời."""
     return _mix(c, L["bot"], k)
 
 
-def _shade(c, L):
-    return _mul(_lit(c, L), (0.62, 0.60, 0.72))
-
-
-def _rim(c, L):
-    return _mix(_lit(c, L), L["sun_col"], 0.35)
+def _shadow_col(c, L):
+    return _mul(_lit(c, L), (0.70, 0.68, 0.76))
 
 
 def _poly(ctx, pts, rgb, ol=True, lw=1.6):
@@ -121,7 +120,7 @@ def _circ(ctx, x, y, r, rgb, ol=True, a=1.0):
 
 
 def _seg(ctx, p, q, w, rgb, ol=True):
-    ctx.set_line_cap(1)
+    ctx.set_line_cap(1)  # ROUND
     if ol:
         ctx.set_line_width(w + 2.5)
         ctx.set_source_rgb(*OUTLINE)
@@ -136,31 +135,20 @@ def _seg(ctx, p, q, w, rgb, ol=True):
 
 
 def _xs(f, off, W):
+    """các bản sao của một vị trí thế giới (tỉ lệ f trong chu kỳ 2W) nằm gần khung hình."""
     P = 2.0 * W
     b = (f * P + off) % P
     return [x for x in (b - P, b, b + P) if -0.3 * W < x < 1.3 * W]
 
 
 def _shadow(ctx, x, by, w, h, L, u):
-    """bóng đổ dài theo hướng mặt trời: đậm hơn khi có nắng, nhạt khi trăng."""
     d = L["sdir"] * h * L["ratio"]
-    ctx.set_source_rgba(0.05, 0.03, 0.02, 0.42 if L["sun_on"] else 0.22)
+    ctx.set_source_rgba(0.05, 0.03, 0.02, 0.30 if L["sun_on"] else 0.16)
     ctx.move_to(x - w / 2, by)
     ctx.line_to(x + w / 2, by)
-    ctx.line_to(x + w / 2 + d, by + 2.5 * u)
-    ctx.line_to(x - w / 2 + d, by + 2.5 * u)
+    ctx.line_to(x + w / 2 + d, by + 3 * u)
+    ctx.line_to(x - w / 2 + d, by + 3 * u)
     ctx.close_path()
-    ctx.fill()
-
-
-def _contact(ctx, x, by, w, u, L):
-    """bóng tiếp xúc tối dưới chân vật thể."""
-    ctx.set_source_rgba(0.04, 0.02, 0.02, 0.50 if L["sun_on"] else 0.28)
-    ctx.save()
-    ctx.translate(x, by)
-    ctx.scale(w, 5 * u)
-    ctx.arc(0, 0, 1, 0, math.tau)
-    ctx.restore()
     ctx.fill()
 
 
@@ -180,8 +168,7 @@ def _sky(ctx, W, H, t, L):
     sx, sy = L["sun"][0] * W, L["sun"][1] * H
     rr = L["sun_r"] * H
     if L["sun_on"]:
-        _circ(ctx, sx, sy, rr * 3.4, L["sun_col"], ol=False, a=0.10)
-        _circ(ctx, sx, sy, rr * 2.2, L["sun_col"], ol=False, a=0.20)
+        _circ(ctx, sx, sy, rr * 1.9, L["sun_col"], ol=False, a=0.22)
         _circ(ctx, sx, sy, rr, L["sun_col"], ol=False)
     else:
         _circ(ctx, sx, sy, rr, (0.90, 0.92, 0.85), ol=False)
@@ -206,7 +193,7 @@ def _ridge(ctx, W, H, base, amp, off, ph, col):
         y = base - amp * (0.5 + 0.3 * math.sin(2 * math.pi * xx / (W * 0.9) + ph)
                           + 0.2 * math.sin(2 * math.pi * xx / (W * 0.37) + ph * 1.7))
         pts.append((x, y))
-        x += 24
+        x += 16
     pts.append((W + 20.0, H))
     _poly(ctx, pts, col, ol=False)
     ctx.set_line_width(1.2)
@@ -219,11 +206,13 @@ def _ridge(ctx, W, H, base, amp, off, ph, col):
 
 def _far(ctx, W, H, t, L, off, u):
     base = 0.56 * H
-    _ridge(ctx, W, H, base - 0.10 * H, 0.10 * H, off, 0.4, _air(_lit(HILL_FAR, L), L, 0.55))
-    _ridge(ctx, W, H, base, 0.07 * H, off, 2.1, _air(_lit(HILL_FAR, L), L, 0.35))
+    _ridge(ctx, W, H, base - 0.10 * H, 0.10 * H, off * 1.0, 0.4, _air(_lit(HILL_FAR, L), L, 0.55))
+    _ridge(ctx, W, H, base, 0.07 * H, off * 1.0, 2.1, _air(_lit(HILL_FAR, L), L, 0.35))
+    # cây xa
     for fx, r in TREES_FAR:
         for x in _xs(fx, off, W):
             _circ(ctx, x, 0.60 * H - 6 * u, r * 12 * u, _air(_lit(TREE_FAR, L), L, 0.45), ol=False)
+    # sông Cầu: dải nước phẳng, có vệt sáng
     ry0, ry1 = 0.60 * H, 0.655 * H
     wave = 3 * u * math.sin(off * 0.01)
     rv = _air(_lit(RIVER, L), L, 0.35)
@@ -239,147 +228,93 @@ def _far(ctx, W, H, t, L, off, u):
 
 
 # ---------------------------------------------------------------- vật thể giữa (mid)
-def _pine(ctx, x, by, h, L, u):
-    """thông bốn tầng, tán tối ở mặt khuất, mặt sáng phía mặt trời."""
-    _shadow(ctx, x, by, h * 0.35, h * 0.3, L, u)
-    _contact(ctx, x, by, h * 0.18, u, L)
-    _seg(ctx, (x, by), (x, by - h * 0.22), 4.5 * u, _shade(WOOD, L))
-    dark = _shade(TREE_MID, L)
-    lit = _rim(TREE_MID, L)
-    for k in range(4):
-        yb = by - h * (0.18 + k * 0.19)
-        w = h * (0.30 - k * 0.055)
-        top = yb - h * 0.30
-        _poly(ctx, [(x - w, yb), (x, top), (x + w, yb)], dark, lw=1.3)
-        s = 1.0 if L["sdir"] > 0 else -1.0
-        _poly(ctx, [(x, top), (x + s * w, yb), (x, yb)], lit, ol=False)
-
-
 def _tent(ctx, x, by, u, L):
-    hw, ht = 80 * u, 120 * u
+    hw, ht = 75 * u, 110 * u
     ap = (x, by - ht)
     _shadow(ctx, x, by, 2 * hw, ht, L, u)
     lit = _lit(CANVAS, L)
-    sh = _shade(CANVAS, L)
+    sh = _shadow_col(CANVAS, L)
+    _poly(ctx, [(x - hw, by), ap, (x + hw, by)], lit, ol=False)
     if L["sdir"] > 0:
-        _poly(ctx, [(x - hw, by), ap, (x + hw, by)], lit, ol=False)
         _poly(ctx, [ap, (x + hw, by), (x, by)], sh, ol=False)
     else:
-        _poly(ctx, [(x - hw, by), ap, (x + hw, by)], sh, ol=False)
-        _poly(ctx, [ap, (x - hw, by), (x, by)], lit, ol=False)
-    _seg(ctx, (x - hw * 0.6, by - 55 * u), (x - hw * 1.15, by), 1.8 * u, ROPE_C)
-    _seg(ctx, (x + hw * 0.6, by - 55 * u), (x + hw * 1.15, by), 1.8 * u, ROPE_C)
-    # cửa lều có khung gỗ và tấm che
-    _poly(ctx, [(x - 20 * u, by), (x, by - 62 * u), (x + 20 * u, by)], (0.20, 0.14, 0.10), lw=1.2)
-    _seg(ctx, (x - 24 * u, by - 62 * u), (x + 24 * u, by - 62 * u), 2 * u, WOOD)
-    _circ(ctx, ap[0], ap[1] - 3 * u, 2.8 * u, _lit(IRON, L), ol=False)
+        _poly(ctx, [ap, (x - hw, by), (x, by)], sh, ol=False)
+    _seg(ctx, (x - hw * 0.6, by - 50 * u), (x - hw * 1.15, by), 1.6 * u, ROPE_C)
+    _seg(ctx, (x + hw * 0.6, by - 50 * u), (x + hw * 1.15, by), 1.6 * u, ROPE_C)
+    _poly(ctx, [(x - 18 * u, by), (x, by - 56 * u), (x + 18 * u, by)], (0.20, 0.14, 0.10), lw=1.2)
     ctx.set_line_width(2.0)
     ctx.set_source_rgb(*OUTLINE)
     ctx.move_to(x - hw, by); ctx.line_to(*ap); ctx.line_to(x + hw, by); ctx.stroke()
 
 
+ROPE_C = (0.31, 0.23, 0.16)
+
+
 def _banner(ctx, x, by, u, t, L):
-    top = by - 210 * u
-    _contact(ctx, x, by, 14 * u, u, L)
-    _seg(ctx, (x, by), (x, top), 4.5 * u, WOOD)
-    w = math.sin(t * 2.6 + x * 0.02) * 6 * u
+    top = by - 190 * u
+    _seg(ctx, (x, by), (x, top), 4 * u, WOOD)
+    w = math.sin(t * 2.6 + x * 0.02) * 5 * u
     col = _lit(BANNER, L)
-    _poly(ctx, [(x + 2, top), (x + 84 * u + w, top + 5 * u), (x + 80 * u, top + 68 * u + w * 0.5),
-                (x + 2, top + 74 * u)], col)
-    # đường viền ngà quanh cờ để đọc được từ xa
-    ctx.set_line_width(2.2 * u)
-    ctx.set_source_rgb(*_lit(BANNER_TXT, L))
-    ctx.rectangle(x + 8 * u, top + 6 * u, 68 * u, 62 * u)
-    ctx.stroke()
+    _poly(ctx, [(x + 2, top), (x + 70 * u + w, top + 4 * u), (x + 68 * u, top + 52 * u + w * 0.5),
+                (x + 2, top + 60 * u)], col)
     ctx.select_font_face("Noto Serif CJK SC", 0, 1)
-    ctx.set_font_size(40 * u)
+    ctx.set_font_size(26 * u)
     ext = ctx.text_extents("宋")
-    ctx.move_to(x + 42 * u - ext.width / 2, top + 48 * u)
+    ctx.move_to(x + 35 * u - ext.width / 2, top + 38 * u)
     ctx.set_source_rgb(*_lit(BANNER_TXT, L))
     ctx.show_text("宋")
 
 
 def _trebuchet(ctx, x, by, u, L):
-    _shadow(ctx, x, by, 130 * u, 190 * u, L, u)
-    _contact(ctx, x, by, 90 * u, u, L)
+    _shadow(ctx, x, by, 120 * u, 180 * u, L, u)
     wood = _lit(WOOD, L)
-    _poly(ctx, [(x - 75 * u, by - 10 * u), (x + 75 * u, by - 10 * u), (x + 75 * u, by), (x - 75 * u, by)], wood)
-    _seg(ctx, (x - 45 * u, by), (x - 5 * u, by - 150 * u), 11 * u, wood)
-    _seg(ctx, (x + 45 * u, by), (x + 5 * u, by - 150 * u), 11 * u, wood)
-    pv = (x, by - 150 * u)
+    _poly(ctx, [(x - 75 * u, by - 8 * u), (x + 75 * u, by - 8 * u), (x + 75 * u, by), (x - 75 * u, by)], wood)
+    _seg(ctx, (x - 45 * u, by), (x - 5 * u, by - 140 * u), 10 * u, wood)
+    _seg(ctx, (x + 45 * u, by), (x + 5 * u, by - 140 * u), 10 * u, wood)
+    pv = (x, by - 140 * u)
     ang = math.radians(-38)
     ux, uy = math.cos(ang), math.sin(ang)
-    end = (pv[0] + ux * 150 * u, pv[1] + uy * 150 * u)
-    back = (pv[0] - ux * 70 * u, pv[1] - uy * 70 * u)
-    _seg(ctx, back, end, 10 * u, wood)
-    _poly(ctx, [(back[0] - 18 * u, back[1] - 16 * u), (back[0] + 18 * u, back[1] - 16 * u),
-                (back[0] + 18 * u, back[1] + 4 * u), (back[0] - 18 * u, back[1] + 4 * u)], _lit(IRON, L))
-    _seg(ctx, end, (end[0] - 24 * u, end[1] + 46 * u), 1.8 * u, ROPE_C)
-    _circ(ctx, pv[0], pv[1], 7 * u, _lit(IRON, L))
+    end = (pv[0] + ux * 170 * u, pv[1] + uy * 170 * u)
+    back = (pv[0] - ux * 68 * u, pv[1] - uy * 68 * u)
+    _seg(ctx, back, end, 9 * u, wood)
+    _poly(ctx, [(back[0] - 16 * u, back[1] - 14 * u), (back[0] + 16 * u, back[1] - 14 * u),
+                (back[0] + 16 * u, back[1] + 4 * u), (back[0] - 16 * u, back[1] + 4 * u)], _lit(IRON, L))
+    _seg(ctx, end, (end[0] - 22 * u, end[1] + 40 * u), 1.6 * u, ROPE_C)
+    _circ(ctx, pv[0], pv[1], 6 * u, _lit(IRON, L))
 
 
 def _fire(ctx, x, by, u, t, L):
-    """đống lửa: quầng nhẹ, ngọn lửa nhiều lớp, khói bay lên."""
-    glow = _mix(L["sun_col"], (1.0, 0.5, 0.1), 0.5)
-    _circ(ctx, x, by - 18 * u, 55 * u, glow, ol=False, a=0.08 if L["sun_on"] else 0.20)
-    _seg(ctx, (x - 16 * u, by - 2 * u), (x + 16 * u, by + 3 * u), 5 * u, WOOD, ol=False)
-    _seg(ctx, (x - 14 * u, by + 2 * u), (x + 12 * u, by - 4 * u), 5 * u, WOOD, ol=False)
-    flick = math.sin(t * 9) * 3 * u
-    layers = (((1.0, 0.35, 0.08), 12, 46), ((1.0, 0.65, 0.15), 8, 34), ((1.0, 0.92, 0.40), 4, 20))
-    for col, half, hgt in layers:
-        _poly(ctx, [(x - half * u, by - 2 * u), (x + half * u, by - 2 * u),
-                    (x + flick * 0.5, by - hgt * u)], col, ol=False)
-    for i in range(3):
-        ph = (t * 0.25 + i / 3.0) % 1.0
-        sx = x + math.sin(ph * 6 + i) * 10 * u
-        sy = by - 50 * u - ph * 150 * u
-        _circ(ctx, sx, sy, (5 + ph * 16) * u, (0.6, 0.6, 0.62), ol=False, a=0.40 * (1 - ph))
+    _seg(ctx, (x - 14 * u, by - 3 * u), (x + 14 * u, by + 2 * u), 5 * u, WOOD, ol=False)
+    fl = math.sin(t * 9) * 2.5 * u
+    _poly(ctx, [(x - 9 * u, by - 2 * u), (x + 9 * u, by - 2 * u), (x + fl, by - 30 * u)],
+          _lit((1.0, 0.55, 0.15), L), lw=1.0)
+    for i in range(4):
+        ph = (t * 0.25 + i / 4.0) % 1.0
+        sx = x + math.sin(ph * 6 + i) * 12 * u
+        sy = by - 40 * u - ph * 160 * u
+        _circ(ctx, sx, sy, (6 + ph * 18) * u, (0.6, 0.6, 0.62), ol=False, a=0.45 * (1 - ph))
 
 
 def _barrels(ctx, x, by, u, L):
-    _shadow(ctx, x, by, 52 * u, 26 * u, L, u)
-    _contact(ctx, x + 13 * u, by, 40 * u, u, L)
     for i in range(2):
-        bx = x + i * 28 * u
-        _poly(ctx, [(bx - 11 * u, by), (bx + 11 * u, by), (bx + 11 * u, by - 28 * u), (bx - 11 * u, by - 28 * u)],
+        bx = x + i * 26 * u
+        _poly(ctx, [(bx - 10 * u, by), (bx + 10 * u, by), (bx + 10 * u, by - 26 * u), (bx - 10 * u, by - 26 * u)],
               _lit(WOOD, L), lw=1.4)
-        for yy in (-22, -6):
-            _seg(ctx, (bx - 11 * u, by + yy * u), (bx + 11 * u, by + yy * u), 2 * u, _lit(IRON, L), ol=False)
-
-
-def _spear_rack(ctx, x, by, u, L):
-    """giá cắm giáo: hai cột gỗ, thanh ngang và năm cán giáo song song có mũi sắt."""
-    _shadow(ctx, x, by, 50 * u, 60 * u, L, u)
-    _seg(ctx, (x - 22 * u, by), (x - 22 * u, by - 70 * u), 6 * u, WOOD)
-    _seg(ctx, (x + 22 * u, by), (x + 22 * u, by - 70 * u), 6 * u, WOOD)
-    _seg(ctx, (x - 26 * u, by - 44 * u), (x + 26 * u, by - 44 * u), 4.5 * u, WOOD)
-    for i in range(5):
-        sx = x - 16 * u + i * 8 * u
-        _seg(ctx, (sx, by - 44 * u), (sx, by - 128 * u), 2.4 * u, WOOD)
-        _poly(ctx, [(sx - 3 * u, by - 128 * u), (sx, by - 140 * u), (sx + 3 * u, by - 128 * u)],
-              _lit(IRON, L), lw=1.0)
-
-
-def _fence(ctx, W, gy, off, u, L):
-    """hàng rào cọc gỗ nhọn, đầu cọc có khía sáng."""
-    step = 18 * u
-    n = int(W / step) + 4
-    for i in range(n):
-        sx = (i * step + off) % (W + step) - step / 2
-        _poly(ctx, [(sx - 7 * u, gy), (sx + 7 * u, gy), (sx + 7 * u, gy - 56 * u), (sx, gy - 64 * u),
-                    (sx - 7 * u, gy - 56 * u)], _lit(WOOD, L), lw=1.2)
-        _seg(ctx, (sx + 2 * u, gy - 52 * u), (sx + 2 * u, gy - 4 * u), 1.4 * u, _rim(WOOD, L), ol=False)
+        _seg(ctx, (bx - 10 * u, by - 18 * u), (bx + 10 * u, by - 18 * u), 1.6 * u, _lit(IRON, L), ol=False)
 
 
 def _mid(ctx, W, H, t, L, off, u):
     gy = 0.66 * H
     _poly(ctx, [(0, gy), (W, gy), (W, H), (0, H)], _lit(GRASS, L), ol=False)
     _poly(ctx, [(0, gy + 6 * u), (W, gy + 6 * u), (W, gy + 12 * u), (0, gy + 12 * u)], _lit(GRASS_DK, L), ol=False)
-    by_tree = 0.64 * H
-    for fx, h, ph in TREES_MID:
-        for x in _xs(fx, off, W):
-            _pine(ctx, x, by_tree, h * 150 * u, L, u)
-    _fence(ctx, W, 0.70 * H, off, u, L)
+    # hàng rào nhọn (hàng cọc gỗ)
+    fy = 0.70 * H
+    step = 24 * u
+    n = int(W / step) + 3
+    for i in range(n):
+        sx = (i * step + off) % (W + step) - step / 2
+        _poly(ctx, [(sx - 8 * u, fy), (sx + 8 * u, fy), (sx + 8 * u, fy - 52 * u), (sx, fy - 60 * u),
+                    (sx - 8 * u, fy - 52 * u)], _lit(WOOD, L), lw=1.2)
     by = 0.74 * H
     for f in (0.10, 0.36, 0.62, 0.88):
         for x in _xs(f, off, W):
@@ -401,27 +336,22 @@ def _near(ctx, W, H, t, L, off, u):
     _poly(ctx, [(0, gy), (W, gy), (W, H), (0, H)], _lit(EARTH, L), ol=False)
     for fx, hh, sw in TUFTS:
         x = fx * W + math.sin(t * 1.6 + fx * 10) * 2 * u + off * 0.02
-        h = hh * 46 * u
+        h = hh * 38 * u
         col = _lit(GRASS_DK, L)
-        for lean in (-0.35, 0.0, 0.35):
+        for k, lean in enumerate((-0.35, 0.0, 0.35)):
             tip = (x + lean * h * sw, gy + 4 * u - h)
-            _poly(ctx, [(x - 5 * u, gy + 6 * u), (x + 5 * u, gy + 6 * u), tip], col, lw=1.2)
-    for ex, top_y in ((0.035 * W, 0.42 * H), (0.965 * W, 0.50 * H)):
+            _poly(ctx, [(x - 4 * u, gy + 6 * u), (x + 4 * u, gy + 6 * u), tip], col, lw=1.1)
+    # cột tre / cọc gỗ ở mép trái và phải (không vào vùng nhân vật giữa)
+    edge = [(0.035 * W, 0.42 * H), (0.965 * W, 0.50 * H)]
+    for ex, top_y in edge:
         ex = ex + off * 0.02
-        _seg(ctx, (ex, H), (ex, top_y), 11 * u, WOOD_DK)
-        _seg(ctx, (ex, top_y + 30 * u), (ex - 26 * u, top_y + 6 * u), 2.5 * u, WOOD_DK)
-    cx = 0.12 * W + off * 0.02
-    for dx, dy in ((0, 0), (36, 0), (18, -30)):
-        _shadow(ctx, cx + (dx + 17) * u, gy + 30 * u + dy * u, 34 * u, 28 * u, L, u)
-        _poly(ctx, [(cx + dx * u, gy + 30 * u + dy * u), (cx + (dx + 34) * u, gy + 30 * u + dy * u),
-                    (cx + (dx + 34) * u, gy + 2 * u + dy * u), (cx + dx * u, gy + 2 * u + dy * u)],
-              _lit(WOOD, L), lw=1.6)
-    _spear_rack(ctx, 0.86 * W + off * 0.02, gy + 40 * u, u, L)
+        _seg(ctx, (ex, H), (ex, top_y), 10 * u, WOOD_DK)
+        _seg(ctx, (ex, top_y + 30 * u), (ex - 26 * u, top_y + 6 * u), 2 * u, WOOD_DK)
 
 
 # ---------------------------------------------------------------- API
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
-    """vẽ bối cảnh trại Tống; khung W x H px."""
+    """vẽ bối cảnh trại Tống; khung W x H px. Xem mô tả module để biết tham số."""
     L = TOD.get(tod, TOD["morning"])
     u = H / 720.0
     names = ["sky", "far", "mid", "near"] if layer == "all" else [layer]
