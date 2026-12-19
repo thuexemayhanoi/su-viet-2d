@@ -6861,5 +6861,39 @@
   ],
   "cost_usd": 0.0393,
   "file": "engine/assets/characters/NV175.py"
+ },
+ "NV181": {
+  "kind": "characters",
+  "ten": "Trương Triều Long",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 4,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 3,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Râu (beard) là một khối tam giác HAIR lớn từ cy+0.12r đến cy+1.42r và được vẽ trước miệng, nên khẩu hình nằm trên nền đen và gần như không đọc được. Phải thu nhỏ râu (chỉ cằm), vẽ râu trước rồi vẽ miệng, hoặc đổi màu môi/miệng tương phản với nền.",
+   "Khẩu hình tiếng Việt (X, A, E, I, O, U, F) không đọc được ở cỡ nhỏ: miệng chỉ rộng khoảng 0,2r, quá nhỏ so với đầu khoảng 10 đơn vị. Cần phóng to miệng khoảng 1,5 đến 2 lần và tách hẳn khỏi vùng râu.",
+   "Biểu cảm chưa đọc được ở cỡ nhỏ: lông mày và mí mắt là các nét mảnh (1,3 đến 1,6 px) trên mắt rất nhỏ. Các trạng thái angry, sad, fear, smile gần như giống nhau. Cần tăng độ đậm nét mày, thêm nếp nhăn trán hoặc mí cong rõ hơn.",
+   "Mắt quá nhỏ và nằm sát nhau. Ở cỡ đầu 10,5 đơn vị, lòng trắng mắt chỉ cao khoảng 2 đơn vị, không đủ để nhận ra từng nhân vật.",
+   "Tóc đuôi sam (_seg HAIR) đè lên đầu và tạo thành một đường đen dày, làm mặt trông như đeo mặt nạ đen ở phía sau.",
+   "Ngựa xám được vẽ bằng một ellipse thân nằm phẳng, cổ và đầu rất nhỏ, không có khối đổ bóng rõ. Tỷ lệ ngựa chưa đạt, trông giống bàn ghế hơn là ngựa chiến.",
+   "Người cưỡi ngồi cao và gần như lơ lửng trên yên: hip cách yên khoảng 124 đơn vị, chân trên ngựa chỉ là một đoạn thẳng ngắn, không ôm lấy thân ngựa.",
+   "Giáp lam (armor) trộn với mũ và thân nên thân trên khó tách khỏi áo; viền trắng của áo chưa xuất hiện rõ ở thân (chỉ có trên mũ và yên).",
+   "Ánh sáng: nguồn sáng phía trên-trái được khai báo nhưng chỉ thể hiện ở vài _limb. Thân, mũ và ngựa gần như không có mảng sáng và tối tương phản, nên khối chưa rõ.",
+   "Chuyển động cơ thể: ở tư thế idle đầu ngựa và người không có chuyển động đồng bộ khi ngựa bob, và chân ngựa cứng, ít nhịp điệu. Động tác chém (slash) cần thêm lean và xoay vai rõ hơn.",
+   "Phần lớn chi tiết đều dưới 1 đơn vị và hay bị che nên kém đọc ở cảnh toàn cảnh; cần giảm số chi tiết và tăng độ dày nét cho các hạng mục quan trọng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   13473,
+   25643
+  ],
+  "cost_usd": 0.0145,
+  "file": "engine/assets/characters/NV181.py"
  }
 }
