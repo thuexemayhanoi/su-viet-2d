@@ -1622,5 +1622,124 @@
   ],
   "cost_usd": 0.0327,
   "file": "engine/assets/animals/CV04.py"
+ },
+ "CV06": {
+  "kind": "animals",
+  "ten": "Ngựa chiến phương Bắc",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 6,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Chân quá mảnh, giống que; thiếu cơ bắp và khớp hock ở chân sau, móng là hình chữ nhật cứng.",
+   "Cổ là khối đa giác phẳng, đầu thô, thiếu hàm, mũi và đường mắt; tai là tam giác rời khỏi đầu.",
+   "Bờm chỉ là vài nét đen rời rạc, không nối liền theo đường sống cổ.",
+   "Đuôi bị cắt ở mép trái khung hình; neo đuôi chưa đúng vị trí mông.",
+   "Chân sau xoạc quá xa khi phi, đầu-cổ không gật theo sải nên dáng phi thiếu lực.",
+   "Thân gần như một ellipse đồng màu; bóng đổ của bụng và lưng chưa đủ mềm, thiếu rim light.",
+   "Chưa có người cưỡi trong bản thử nên khó đánh giá tỷ lệ yên và trang phục."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24668,
+   46568
+  ],
+  "cost_usd": 0.0264,
+  "file": "engine/assets/animals/CV06.py"
+ },
+ "CV07": {
+  "kind": "animals",
+  "ten": "Ngựa Mông Cổ",
+  "ok": false,
+  "scores": {},
+  "issues": [],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25269,
+   48180
+  ],
+  "cost_usd": 0.0272,
+  "file": "engine/assets/animals/CV07.py"
+ },
+ "CV08": {
+  "kind": "animals",
+  "ten": "Ngựa giáp Minh",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 6,
+   "Chuyển động cơ thể": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Ngựa rỗng yên, không có người cưỡi và không có bàn đạp/dây cương, nên trang phục Minh thiếu chi tiết.",
+   "Chân trông như ống thẳng: đùi và cẳng cùng bề rộng, thiếu khối cơ đùi và khớp hock sau, nên dáng ngựa cứng.",
+   "Khi đi bộ, một số khung hình chân gập lệch, khớp gối tách khỏi đường chân; hai chân trước gần như không nhấc khỏi mặt đất.",
+   "Nguồn sáng trên-trái chưa rõ: khối sáng phẳng, thiếu dải chuyển sáng và viền sáng cạnh lưng.",
+   "Bóng đổ nằm giữa thân, không lệch sang phải theo nguồn sáng; bóng tiếp xúc quá nhạt, mất cảm giác đặt xuống đất.",
+   "Đầu ngựa thiếu tai rõ ràng và đường hàm; tư thế cổ đứng im, chưa có nhịp thở/gật đầu theo bước."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26723,
+   51153
+  ],
+  "cost_usd": 0.0289,
+  "file": "engine/assets/animals/CV08.py"
+ },
+ "CV10": {
+  "kind": "animals",
+  "ten": "Cá sấu đầm lầy",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 6,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bọt nước vẽ sau thân nhưng lại chồng lên thân, tạo các chấm trắng lơ lửng giữa lưng cá sấu.",
+   "Chân là hai thanh que dày đều, bàn chân dẹt và không có khớp gối, hình thể kém thuyết phục ở cỡ nhỏ.",
+   "Chuyển động đi/chạy thiếu nhịp nhún thân; sóng thân và chân không lệch pha rõ, nhìn như trượt.",
+   "Thân thiếu dải tối ở bụng nên khối chưa tròn; bóng đổ chỉ là ellipse phẳng.",
+   "Thiếu hẳn chi tiết trang phục/hình thể đặc trưng ở cổ và sống lưng để đọc đúng 'cá sấu đầm lầy'."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26613,
+   52801
+  ],
+  "cost_usd": 0.0297,
+  "file": "engine/assets/animals/CV10.py"
+ },
+ "CV09": {
+  "kind": "animals",
+  "ten": "Trâu",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 6,
+   "Chuyển động cơ thể": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Thân và cổ là hai mảng ghép: đường nối thẳng đứng ở vai lộ rõ như khối hộp dán vào, thiếu liền mạch.",
+   "Thân thiếu bướu vai và chiều cao vai, nhìn như hộp chữ nhật; đầu nhỏ so với thân.",
+   "Chân đi theo quỹ đạo sin đơn giản, không có pha đứng/đưa chân, nên chân bước giống dao động hơn là bước đi thật; các cặp chân gối không đồng bộ với thân.",
+   "Thân không nhún đúng nhịp với bước chân; đầu gật không phối hợp với nhịp bước.",
+   "Bóng đổ và khe bụng ổn nhưng vùng dưới thân còn phẳng, thiếu bóng tiếp xúc (contact shadow) dưới bụng.",
+   "Chân gần và chân xa không tách biệt rõ về độ sáng ở khớp gối."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27227,
+   53938
+  ],
+  "cost_usd": 0.0303,
+  "file": "engine/assets/animals/CV09.py"
  }
 }
