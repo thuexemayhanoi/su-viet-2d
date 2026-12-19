@@ -1340,28 +1340,27 @@
   "ten": "Nguyễn Huệ (Quang Trung)",
   "ok": false,
   "scores": {
-   "Khuôn mặt nhân vật": 7,
+   "Khuôn mặt nhân vật": 8,
    "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 7,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 6,
+   "Biểu cảm, diễn xuất": 8,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
    "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Tai vẽ ở x=-5 có viền dày nên trông như một con mắt thứ ba hoặc gọng kính. Mắt xa quá nhỏ (0.7), làm mặt lệch.",
-   "Khẩu hình quá nhỏ ở cỡ cận cảnh nhỏ, ria mép đè lên môi trên. A/E/I/O khó phân biệt, môi không có màu môi.",
-   "Sợ hãi đọc thành ngạc nhiên, mắt chưa mở to, miệng ngậm. Buồn yếu, khóe miệng chưa trễ, đầu chưa cúi đủ.",
-   "Ngã/chết: thân xoay quanh gót nên lún xuống dưới mặt đất. Chân gập chĩa lên trời, gươm vẫn dựng đứng trong tay, xác đè sang ô bên cạnh.",
-   "Gấu áo không có quán tính khi đi/chạy. Khăn chỉ lắc nhẹ, chưa có chuyển động thứ cấp theo tốc độ.",
-   "Ánh sáng: áo choàng và quần không có gradient chuyển sáng-tối theo nguồn sáng trên-phải. Bóng chân mỏng, thiếu bóng tiếp xúc đậm ngay dưới bàn chân. Cận cảnh thiếu bóng đầu đổ lên vai và viền sáng vai phải."
+   "Ánh sáng: khăn đỏ không đổ bóng lên trán và mũi không có bóng đổ, nên mặt bị phẳng. Đầu không có viền sáng ven (rim) phía nguồn sáng. Tay áo và chân không có mặt tối hoặc mặt sáng.",
+   "Cận cảnh: cổ quá rộng và quá dài, đầu trông như đặt trên một khối hộp. Cổ áo giao lĩnh bị cổ da che lấp.",
+   "Hình thể: cổ tay áo màu vàng dài tới 40% cẳng tay nên tay đọc thành ống vàng. Ở tư thế idle, tay trước gập ngược (−60°) rất gượng.",
+   "Khẩu hình: ở toàn thân miệng quá nhỏ, khó phân biệt A/E/I/O. Môi dưới không có viền sáng nên các khẩu hình lẫn vào râu.",
+   "Chuyển động: khi đi/chạy thân không xoay và vai không nhún. Đầu giữ cứng, không trễ nhịp theo bob."
   ],
   "model": "claude-opus-5-5",
   "effort": "high",
   "tokens": [
-   24501,
-   34338
+   37336,
+   26755
   ],
-  "cost_usd": 0.7941,
+  "cost_usd": 0.6938,
   "file": "engine/assets/characters/NV164.py"
  },
  "NV163": {
@@ -7180,5 +7179,35 @@
   ],
   "cost_usd": 0.0311,
   "file": "engine/assets/characters/NV187.py"
+ },
+ "BC02": {
+  "kind": "settings",
+  "ten": "Cung điện Cổ Loa",
+  "ok": false,
+  "scores": {
+   "Kiến trúc phim trường": 6,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 58 ms vượt giới hạn 50 ms. Nguyên nhân: _hall và _banyan được vẽ tới 4 bản sao theo _tiles dù nhiều bản nằm ngoài khung; _bamboo tạo random.Random mới cho mỗi bản sao; _band dùng n=40 cho mỗi dải đồi; _sky vẽ 28 đám mây bằng nhiều vòng tròn lặp lại mỗi khung hình.",
+   "Thanh ngang tối phía trên điện (top - 0.26H) lơ lửng, không nối với mái nào; đọc như lỗi dựng hình chứ không phải xà nóc.",
+   "Mái vẽ như các tấm phẳng tối, đường cong đao mái chưa đủ mềm và các hàng ngói gần như không thấy; hai tầng mái cùng màu nên khó tách khối.",
+   "Cây đa chỉ là các khối tròn xếp chồng, rễ phụ thưa và không rõ hình dáng cây đa; tán đậm màu, khó đọc ở khung tổng thể.",
+   "Tre ở mép trái bị cắt, lá thưa và mảnh, chưa tạo cảm giác rừng tre bao quanh cung điện.",
+   "Bàn thờ nhỏ, bị nền tối của điện nuốt; đồ thờ (đĩa lễ, nến, đỉnh hương) và chiếu cói quá nhỏ để đọc ở khung 1600 px.",
+   "Bóng đổ của điện và cột gần hầu như không thấy ở chế độ dusk; hướng sáng từ phải không đồng nhất giữa cột gần (mặt tối bên trái) và mái điện.",
+   "Lớp sương xa (far) gần như một màu, thiếu chiều sâu khí quyển; ở buổi dusk nền xa và tiền cảnh hòa vào nhau.",
+   "Sàn gỗ gần chỉ có vài vạch song song, thiếu chi tiết vật liệu và bóng đổ của cột để neo chân khung hình."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27390,
+   44764
+  ],
+  "cost_usd": 0.0256,
+  "file": "engine/assets/settings/BC02.py"
  }
 }

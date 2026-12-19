@@ -1,19 +1,21 @@
 # -*- coding: utf-8 -*-
 """BC03 - Bờ biển Mộ Dạ (preset sea), hoàng hôn, phim P01.
 Bối cảnh cắt giấy 2D bằng pycairo. Chỉ dùng math, random.Random(seed) cố định và cairo.
-Không đọc file, không mạng, không random toàn cục. Lớp near để trống vùng giữa (x 20%-80%)
-cho nhân vật đứng. Rùa vàng (mau_vien của K15 = #FFC107) hiện lên từ mặt biển ở lớp mid."""
+Lớp near để trống vùng giữa (x 20%-80%) cho nhân vật đứng. Rùa vàng (#FFC107) trồi lên ở lớp mid."""
 import math
 import random
 import cairo
 
 META = {"id": "BC03", "ten": "Bờ biển Mộ Dạ", "layers": ["sky", "far", "mid", "near"]}
 
-PX_M = 24.0                                   # 1 m cảnh thực = 24 px (dùng cho cam_x)
+PX_M = 24.0
 PARALLAX = {"far": 0.05, "mid": 0.25, "near": 1.0}
-TILE = 900                                    # chu kỳ lặp của ghềnh đá và đá tiền cảnh
+TILE = 900
 OUTLINE = (0.10, 0.07, 0.05)
-GOLD = (1.0, 0.757, 0.027)                    # #FFC107
+GOLD = (1.0, 0.757, 0.027)
+WOOD = (0.48, 0.33, 0.20)
+THATCH = (0.74, 0.62, 0.32)
+LEAF = (0.20, 0.42, 0.22)
 
 
 def _hex(h):
@@ -57,7 +59,35 @@ def _poly(ctx, pts, c, outline=True, lw=1.4):
         ctx.fill()
 
 
-# Cấu hình ánh sáng theo giờ: một nguồn mặt trời (hoặc trăng) chính
+def _line(ctx, p, q, w, c, outline=True):
+    ctx.set_line_cap(1)
+    if outline:
+        ctx.move_to(*p); ctx.line_to(*q)
+        _set(ctx, OUTLINE); ctx.set_line_width(w + 2.5); ctx.stroke()
+    ctx.move_to(*p); ctx.line_to(*q)
+    _set(ctx, c); ctx.set_line_width(w); ctx.stroke()
+
+
+def _circle_fill(ctx, x, y, r, col):
+    ctx.arc(x, y, r, 0, math.tau)
+    _set(ctx, col)
+    ctx.fill_preserve()
+    _set(ctx, OUTLINE)
+    ctx.set_line_width(1.4)
+    ctx.stroke()
+
+
+def _shadow_ellipse(ctx, x, y, rx, ry, a=0.35):
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1, 0, math.tau)
+    ctx.restore()
+    _set(ctx, (0.05, 0.03, 0.03), a)
+    ctx.fill()
+
+
+# Cấu hình ánh sáng theo giờ: một nguồn sáng chính
 TOD = {
     "dawn": dict(top=_hex("#4A5A86"), bot=_hex("#F6B98A"), hz=_hex("#F8C9A0"),
                  sea_a=_hex("#3E5C7A"), sea_b=_hex("#1F3550"), sun=_hex("#FFD59A"),
@@ -89,7 +119,6 @@ def _hz(H):
 
 
 def _lx(c):
-    """hướng nguồn sáng theo trục x: >0 nắng từ phải, bóng đổ sang trái."""
     return (c["sun_x"] - 0.5) * 2.0
 
 
@@ -110,13 +139,11 @@ def _ridge(wx, H, amp, ph):
 
 
 def _rock(ctx, cx, by, w, h, col, lx, rng, sh=1.0, outline=True):
-    """Đá dạng vòm cắt giấy: mặt sáng + mặt tối đối diện nguồn sáng + bóng đổ trên mặt đất."""
+    """Đá vòm cắt giấy: mặt tối theo hướng ngược nguồn sáng và bóng đổ trên mặt đất."""
     n = 8
     if abs(lx) > 0.05:
         dx = -lx * h * 0.9 * sh
-        ground = [(cx - w / 2, by), (cx + w / 2, by), (cx + w / 2 + dx, by + 0.10 * h),
-                  (cx - w / 2 + dx * 0.8, by + 0.10 * h)]
-        _poly(ctx, ground, (0.12, 0.08, 0.05), outline=False)
+        _shadow_ellipse(ctx, cx + dx * 0.4, by + 0.02 * h, w * 0.62, 0.08 * h, 0.45)
     pts = []
     for k in range(n + 1):
         a = math.pi * k / n
@@ -130,6 +157,40 @@ def _rock(ctx, cx, by, w, h, col, lx, rng, sh=1.0, outline=True):
         _poly(ctx, half, _shade(col, 0.62), outline=False)
 
 
+def _palm(ctx, x, by, h, lean, c):
+    """Cây dừa cắt giấy: thân cong, tán lá tỏa; tán nghiêng theo lean (px)."""
+    top = (x + lean, by - h)
+    ctx.move_to(x, by)
+    ctx.curve_to(x + lean * 0.2, by - h * 0.4, x + lean * 0.8, by - h * 0.7, *top)
+    _set(ctx, OUTLINE); ctx.set_line_width(9); ctx.stroke_preserve()
+    _set(ctx, _shade(WOOD, c["light"] * 0.9 + 0.1)); ctx.set_line_width(6); ctx.stroke()
+    col = _shade(LEAF, 0.45 + 0.6 * c["light"])
+    for ang, ln in ((-160, 0.55), (-120, 0.6), (-70, 0.55), (-20, 0.6), (-100, 0.45), (-40, 0.45)):
+        a = math.radians(ang)
+        tip = (top[0] + math.cos(a) * h * ln, top[1] + math.sin(a) * h * ln * 0.6 + h * 0.12)
+        mid = (top[0] + math.cos(a) * h * ln * 0.5, top[1] + math.sin(a) * h * ln * 0.5 - h * 0.05)
+        nx, ny = -math.sin(a) * 9, math.cos(a) * 9
+        _poly(ctx, [top, (mid[0] + nx, mid[1] + ny), tip, (mid[0] - nx, mid[1] - ny)], col, lw=1.2)
+    _circle_fill(ctx, top[0] - 3, top[1] + 5, 4, _shade(WOOD, 0.8))
+
+
+def _hut(ctx, x, by, w, c):
+    """Nhà sàn lợp tranh trên cọc ngoài biển: một nguồn sáng, bóng đổ xuống nước."""
+    h = w * 0.55
+    _shadow_ellipse(ctx, x + 10, by + 4, w * 0.6, 8, 0.35)
+    for dx in (-w * 0.38, -w * 0.12, w * 0.14, w * 0.40):
+        _line(ctx, (x + dx, by), (x + dx, by - h * 0.5), 5, _shade(WOOD, 0.7))
+    _poly(ctx, [(x - w / 2, by - h * 0.5), (x + w / 2, by - h * 0.5),
+                (x + w / 2, by - h * 0.5 - h * 0.55), (x - w / 2, by - h * 0.5 - h * 0.55)],
+          _shade(WOOD, 0.9 * c["light"] + 0.2))
+    roof_y = by - h * 0.5 - h * 0.55
+    _poly(ctx, [(x - w * 0.62, roof_y + 4), (x + w * 0.62, roof_y + 4), (x, roof_y - h * 0.55)],
+          _shade(THATCH, 0.5 + 0.5 * c["light"]))
+    _poly(ctx, [(x - w * 0.12, by - h * 0.5), (x + w * 0.12, by - h * 0.5),
+                (x + w * 0.12, by - h * 0.5 - h * 0.35), (x - w * 0.12, by - h * 0.5 - h * 0.35)],
+          _shade(WOOD, 0.45), lw=1.0)
+
+
 def _draw_sky(ctx, W, H, c, t):
     hz = _hz(H)
     g = cairo.LinearGradient(0, 0, 0, hz)
@@ -140,25 +201,21 @@ def _draw_sky(ctx, W, H, c, t):
     ctx.fill()
     if c["stars"] > 0:
         rng = random.Random(77)
-        for _ in range(70):
+        for _ in range(50):
             x = rng.random() * W
             y = rng.random() * hz * 0.85
             tw = 0.6 + 0.4 * math.sin(t * 2 + x)
             _set(ctx, (1, 1, 0.95), c["stars"] * tw * rng.uniform(0.4, 1.0))
             ctx.arc(x, y, 1.2 + rng.random() * 0.8, 0, math.tau)
             ctx.fill()
-    # mây trôi chậm
     cloud_c = _mix((1, 1, 1), c["hz"], 0.35)
     for fx, fy, s in CLOUDS:
         x = ((fx * W + t * 14 * s) % (W * 1.4)) - W * 0.2
         y = fy * H
-        ctx.new_sub_path()
         for dx, dy, r in ((0, 0, 26), (28, -10, 32), (60, 0, 24), (-26, 4, 18)):
-            ctx.new_sub_path()
             ctx.arc(x + dx * s, y + dy * s, r * s, 0, math.tau)
         _set(ctx, cloud_c, 0.75 if c["stars"] < 0.5 else 0.25)
         ctx.fill()
-    # mặt trời / mặt trăng: nguồn sáng chính
     sx = c["sun_x"] * W
     sy = hz - c["sun_h"] * H * 0.42
     if c["sun_on"]:
@@ -190,7 +247,6 @@ def _draw_far(ctx, W, H, c, ox):
     ctx.rectangle(0, hz, W, H - hz + 2)
     ctx.set_source(g)
     ctx.fill()
-    # hai dãy núi ven biển (xa hơn thì nhạt và mờ hơn)
     for amp, ph, k in ((0.10, 0.4, 0.55), (0.075, 2.1, 1.0)):
         col = _mix(c["far"], c["hz"], 0.25 if k < 1 else 0.05)
         col = _shade(col, 0.9 if k < 1 else 1.0)
@@ -198,17 +254,24 @@ def _draw_far(ctx, W, H, c, ox):
         x = -40.0
         while x <= W + 40:
             pts.append((x, hz - _ridge(x + ox * k, H, amp, ph)))
-            x += 14
+            x += 24
         pts.append((W + 40, hz + 2))
         _poly(ctx, pts, col, lw=1.2)
+        if k >= 1:  # bụi cây mọc trên sườn núi gần (nhịp cố định theo ox)
+            for i in range(math.floor(ox / 180) - 1, math.floor((ox + W) / 180) + 2):
+                r = random.Random(5000 + i)
+                bx = i * 180 + r.uniform(0, 180) - ox
+                if -40 < bx < W + 40:
+                    by = hz - _ridge(bx + ox, H, amp, ph) + 4
+                    for dx, rr in ((-8, 9), (2, 12), (12, 8)):
+                        _circle_fill(ctx, bx + dx, by - rr * 0.5, rr, _shade(LEAF, 0.6 + 0.3 * c["light"]))
 
 
 def _draw_mid(ctx, W, H, c, t, ox):
     hz = _hz(H)
     bot = H * 0.80
     lx = _lx(c)
-    # sóng: các dải từ xa đến gần, dải dưới che dải trên
-    N = 7
+    N = 6
     for i in range(N):
         f = i / (N - 1)
         y0 = hz + H * 0.02 + (bot - hz - H * 0.02) * f ** 1.35
@@ -222,7 +285,7 @@ def _draw_mid(ctx, W, H, c, t, ox):
             wx = x + ox
             y = y0 + amp * math.sin(k * wx + ph) + 0.35 * amp * math.sin(k * 2.7 * wx - ph * 1.3)
             top.append((x, y))
-            x += 12
+            x += 22
         _poly(ctx, top + [(W + 20, H + 10), (-20, H + 10)], col, outline=False)
         ctx.move_to(*top[0])
         for p in top[1:]:
@@ -230,11 +293,10 @@ def _draw_mid(ctx, W, H, c, t, ox):
         _set(ctx, _mix(col, c["hz"], 0.5), 0.55)
         ctx.set_line_width(1.4 + f)
         ctx.stroke()
-    # vệt phản chiếu mặt trời trên mặt nước
     if c["sun_on"]:
         rng = random.Random(11)
         sx = c["sun_x"] * W
-        for _ in range(45):
+        for _ in range(30):
             fr = rng.random() ** 1.5
             y = hz + (bot - hz) * fr
             w = (6 + 30 * fr) * rng.uniform(0.5, 1.0)
@@ -246,7 +308,8 @@ def _draw_mid(ctx, W, H, c, t, ox):
             ctx.restore()
             _set(ctx, c["sun"], 0.55 * c["glow"] * (1 - fr * 0.6))
             ctx.fill()
-    # ghềnh đá xa (lặp theo chu kỳ TILE, nhân thị sai 25%)
+    # nhà sàn ngoài khơi, một căn cố định trên vùng nước giữa
+    _hut(ctx, 0.36 * W - ox * 0.0, hz + H * 0.09, 150, c)
     for i in range(math.floor(ox / TILE) - 1, math.floor((ox + W) / TILE) + 2):
         r = random.Random(900 + i)
         for _ in range(2):
@@ -259,7 +322,6 @@ def _draw_mid(ctx, W, H, c, t, ox):
 
 
 def _draw_turtle(ctx, W, H, c, t, ox):
-    """Rùa vàng trồi lên mặt biển theo nhịp chậm; ẩn hoàn toàn khi e thấp."""
     e = 0.5 + 0.5 * math.sin(t * 0.5)
     if e < 0.04:
         return
@@ -270,14 +332,14 @@ def _draw_turtle(ctx, W, H, c, t, ox):
     alpha = _sm((e - 0.04) * 4)
     ctx.save()
     ctx.push_group()
-    # hào quang vàng
     gl = cairo.RadialGradient(sx, cy - 20, 5, sx, cy - 20, 110)
     gl.add_color_stop_rgba(0, *GOLD, 0.45)
     gl.add_color_stop_rgba(1, *GOLD, 0.0)
     ctx.arc(sx, cy - 20, 110, 0, math.tau)
     ctx.set_source(gl)
     ctx.fill()
-    # vòng sóng dưới chân
+    # bóng rùa đổ trên mặt nước, lệch theo hướng nguồn sáng
+    _shadow_ellipse(ctx, sx - _lx(c) * 18, base + 3, 58, 9, 0.35)
     ctx.save()
     ctx.translate(sx, base + 2)
     ctx.scale(1, 0.25)
@@ -286,12 +348,8 @@ def _draw_turtle(ctx, W, H, c, t, ox):
     _set(ctx, (1, 1, 0.95), 0.5)
     ctx.set_line_width(2)
     ctx.stroke()
-    # chân chèo
-    _poly(ctx, [(sx - 20, cy - 2), (sx - 44, cy + 10), (sx - 32, cy + 15), (sx - 8, cy + 4)],
-          _shade(GOLD, 0.85))
-    _poly(ctx, [(sx + 20, cy - 2), (sx + 40, cy + 10), (sx + 30, cy + 14), (sx + 8, cy + 4)],
-          _shade(GOLD, 0.85))
-    # mai rùa (nửa elip) + họa tiết lục giác
+    _poly(ctx, [(sx - 20, cy - 2), (sx - 44, cy + 10), (sx - 32, cy + 15), (sx - 8, cy + 4)], _shade(GOLD, 0.85))
+    _poly(ctx, [(sx + 20, cy - 2), (sx + 40, cy + 10), (sx + 30, cy + 14), (sx + 8, cy + 4)], _shade(GOLD, 0.85))
     ctx.save()
     ctx.translate(sx, cy)
     ctx.scale(1, 0.6)
@@ -307,7 +365,6 @@ def _draw_turtle(ctx, W, H, c, t, ox):
         hexp = [(hx + 9 * math.cos(math.radians(a)), hy + 9 * math.sin(math.radians(a)) * 0.6)
                 for a in range(0, 360, 60)]
         _poly(ctx, hexp, _shade(GOLD, 0.78), lw=1.0)
-    # đầu
     _circle_fill(ctx, sx + 42, cy - 4, 9, _shade(GOLD, 0.92))
     _circle_fill(ctx, sx + 45, cy - 6, 1.6, OUTLINE)
     ctx.pop_group_to_source()
@@ -315,34 +372,37 @@ def _draw_turtle(ctx, W, H, c, t, ox):
     ctx.restore()
 
 
-def _circle_fill(ctx, x, y, r, col):
-    ctx.arc(x, y, r, 0, math.tau)
-    _set(ctx, col)
-    ctx.fill_preserve()
-    _set(ctx, OUTLINE)
-    ctx.set_line_width(1.4)
-    ctx.stroke()
-
-
 def _draw_near(ctx, W, H, c, t, ox):
     lx = _lx(c)
     sand_y = H * 0.90
     sand = _sand(c)
-    # bãi cát phía dưới
     pts = []
     x = -20.0
     while x <= W + 20:
         pts.append((x, sand_y + 5 * math.sin(x * 0.011 + 0.5)))
         x += 40
     _poly(ctx, pts + [(W + 20, H + 10), (-20, H + 10)], sand)
-    # bọt sóng liếm mép cát
     ctx.move_to(-20, sand_y - 6)
     for xx in range(-20, int(W) + 40, 40):
         ctx.line_to(xx, sand_y - 6 + 2 * math.sin(t * 1.5 + xx * 0.02))
     _set(ctx, (1, 1, 0.97), 0.6)
     ctx.set_line_width(3)
     ctx.stroke()
-    # đá tiền cảnh: chỉ ở hai mép (x < 20% và x > 80%), giữa trống cho nhân vật
+    # đạo cụ trên cát: khúc gỗ trôi và giỏ đan (chỉ ở hai mép)
+    for sx, sy, kind in ((0.07 * W, sand_y + 40, "log"), (0.93 * W, sand_y + 30, "basket")):
+        if kind == "log":
+            _shadow_ellipse(ctx, sx - lx * 12, sy + 12, 70, 8, 0.4)
+            _poly(ctx, [(sx - 60, sy - 4), (sx + 60, sy - 6), (sx + 62, sy + 14), (sx - 58, sy + 16)],
+                  _shade(WOOD, 0.75 + 0.25 * c["light"]), lw=1.5)
+            _circle_fill(ctx, sx + 60, sy + 5, 10, _shade(WOOD, 0.5 + 0.5 * c["light"]))
+        else:
+            _shadow_ellipse(ctx, sx - lx * 10, sy + 6, 36, 6, 0.4)
+            _poly(ctx, [(sx - 30, sy - 26), (sx + 30, sy - 26), (sx + 22, sy + 4), (sx - 22, sy + 4)],
+                  _shade(THATCH, 0.5 + 0.5 * c["light"]))
+            for yy in (-16, -6):
+                _line(ctx, (sx - 27 + (yy + 26) * 0.1, sy + yy), (sx + 27 - (yy + 26) * 0.1, sy + yy),
+                      1.2, _shade(WOOD, 0.6), outline=False)
+    # cây dừa và đá tiền cảnh ở hai mép, giữa trống cho nhân vật
     rocks = []
     for i in range(math.floor(ox / TILE) - 1, math.floor((ox + W) / TILE) + 2):
         r = random.Random(4000 + i)
@@ -353,10 +413,11 @@ def _draw_near(ctx, W, H, c, t, ox):
             by = H * (1.0 + 0.02 * r.random())
             if sx + w / 2 <= 0.20 * W or sx - w / 2 >= 0.80 * W:
                 rocks.append((sx, by, w, h, r))
-    for sx, by, w, h, _r in rocks:
-        _rock(ctx, sx, by, w, h, _stone(c, 1.0), lx, random.Random(int(sx) & 0xFFFF), 1.0, False)
     for sx, by, w, h, r in rocks:
         _rock(ctx, sx, by, w, h, _stone(c, 1.0), lx, r, 1.0)
+    for i, (px, ph_) in enumerate(((0.10 * W, 0.62 * H), (0.90 * W, 0.56 * H))):
+        _shadow_ellipse(ctx, px - lx * 30, H * 0.93, 30, 7, 0.4)
+        _palm(ctx, px, H * 0.90, ph_, -22 if i == 0 else 22, c)
 
 
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
