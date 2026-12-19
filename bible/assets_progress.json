@@ -5054,5 +5054,157 @@
   ],
   "cost_usd": 0.0329,
   "file": "engine/assets/characters/NV086.py"
+ },
+ "NV096": {
+  "kind": "characters",
+  "ten": "Trần Bình Trọng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 3,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình gần như không đọc được: râu hàm vẽ sau nhưng phủ lên vùng miệng, nên ký hiệu mouth bằng mực đen nằm trên nền râu đen, gần như biến mất.",
+   "Mắt quá nhỏ ở cỡ đầu bust và cỡ toàn thân, làm biểu cảm (giận, sợ, cười) khó đọc khi thu nhỏ.",
+   "Ở toàn thân, rider là 'general' nhưng gọi draw_horse với general=False nên không có áo choàng đỏ và râu; nhìn chỉ như lính thường, không nhận ra tướng chặn hậu.",
+   "Ở cảnh ngã ngựa, đầu xoay nhưng không có bóng/khối sáng đổ theo hướng nguồn sáng, bóng đổ thiếu chiều sâu.",
+   "Chữ 殺韃 trên dải vải quá nhỏ (cỡ 12) nên hầu như không đọc được ở khung bust.",
+   "Chỏm mũ đồng ở toàn thân quá nhỏ (r=9.5) và bị lẫn với mũ quân Nguyên trong render; cần làm đường viền rõ hơn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   16530,
+   35184
+  ],
+  "cost_usd": 0.0197,
+  "file": "engine/assets/characters/NV096.py"
+ },
+ "NV099": {
+  "kind": "characters",
+  "ten": "Yết Kiêu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mắt và lông mày quá nhỏ ở cỡ full-body, biểu cảm không đọc được ở cỡ nhỏ.",
+   "Biểu cảm 'smile' chỉ là vòng cung mắt, không có miệng cười rõ; 'shout' và 'fear' miệng gần giống nhau.",
+   "Khẩu hình O/U/A/E ở bust bị dẹt, khó phân biệt; miệng trong full-body không đọc được.",
+   "Thân bust màu nâu đậm như áo choàng, không đọc là da trần rám nắng; thiếu cơ ngực, bụng rõ.",
+   "Động tác đục thuyền chỉ là tư thế tấn công chung (thrust), thiếu nhịp đập dùi đặc trưng.",
+   "Ánh sáng khá ổn nhưng bóng đổ dưới cằm và cổ chưa tách khối rõ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29583,
+   56847
+  ],
+  "cost_usd": 0.032,
+  "file": "engine/assets/characters/NV099.py"
+ },
+ "NV098": {
+  "kind": "characters",
+  "ten": "Phạm Ngũ Lão",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Ở cỡ nhỏ (hàng người phía dưới), mắt, lông mày và miệng quá nhỏ, nên không phân biệt được khuôn mặt từng nhân vật.",
+   "Miệng được đặt quá sát mép má phải và có lúc nhô ra ngoài đường viền đầu, vì MR = max(R, 12) lớn hơn R nhưng tâm miệng vẫn tính theo R. Khẩu hình vì vậy bị lệch và đọc không rõ.",
+   "Các khẩu hình A/E/I/O/U khác nhau kém ở cỡ nhỏ; chữ 'X' (m, b, p) gần như chỉ là một vạch.",
+   "Biểu cảm chưa đủ mạnh: angry, shout và fear chỉ khác nhau ở lông mày; ở cận cảnh mắt và miệng không đủ tương phản để nhận ra cảm xúc.",
+   "Tóc mai là một vệt mỏng, nên đầu nhân vật trông như hình tròn có mũ; không có tóc nào đọc được để phân biệt nhân vật.",
+   "Mũ hình nón che gần hết trán, đẩy mắt xuống sát mũi trong cận cảnh, làm khuôn mặt bị nén.",
+   "Cận cảnh: cổ quá ngắn và thân áo là khối hộp cắt ngang, thiếu vai và độ cong ngực nên hình thể thô.",
+   "Chuyển động toàn thân còn cứng: idle chỉ là nhấp lên xuống, không có nhịp thở hay chuyển trọng tâm; cánh tay không bám đúng trục vũ khí.",
+   "Bóng đổ và nguồn sáng trên-trái được thực hiện tốt, nhất quán giữa mặt, áo và bóng dưới chân.",
+   "Thời gian vẽ 25 ms đạt giới hạn 50 ms."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29627,
+   57688
+  ],
+  "cost_usd": 0.0324,
+  "file": "engine/assets/characters/NV098.py"
+ },
+ "NV095": {
+  "kind": "characters",
+  "ten": "Trần Quốc Toản",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh (bust): mũ hình nón lơ lửng phía trên đầu, có khe hở giữa mũ và đầu, không ôm lấy đỉnh đầu nên đọc như cái nón rời.",
+   "Khuôn mặt: tóc chỉ là một khối đen phẳng che trán, các khuôn mặt nhìn gần giống nhau; thiếu chi tiết riêng cho Hoài Văn hầu (chân mày, tóc mai, tóc búi phía sau) để khán giả nhận ra nhân vật.",
+   "Mắt và lông mày ở cỡ nhỏ còn hơi thô; khi ở cỡ nhỏ (full) khuôn mặt gần như không đọc được biểu cảm.",
+   "Chuyển động toàn thân: ngựa và người gần như cứng, tay cầm giáo không khớp với thân; cú đâm (attack) chưa có nhịp lấy đà rõ ràng.",
+   "Khẩu hình: các viseme đã phân biệt được nhưng quá nhỏ; chữ 'X' (ngậm môi) trông giống miệng bị gạch, chưa đủ khác 'U' ở cỡ nhỏ.",
+   "Ánh sáng: nguồn trên-trái nhất quán, nhưng mũ và tóc chưa có bóng đổ lên trán và má; cờ không có bóng đổ lên thân ngựa.",
+   "Cờ đỏ: chữ Hán quá nhỏ, không đọc được ở khung hình toàn cảnh."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33272,
+   59160
+  ],
+  "cost_usd": 0.0335,
+  "file": "engine/assets/characters/NV095.py"
+ },
+ "NV097": {
+  "kind": "characters",
+  "ten": "Trần Khánh Dư",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt: mắt quá nhỏ, mũi chỉ là một vạch, không có tóc mai hay tóc sau đầu rõ; búi tóc đen tròn ở cận cảnh trông như miếng dán.",
+   "Khuôn mặt: ở cỡ nhỏ (toàn thân) đầu quá bé, không đọc được mắt và lông mày.",
+   "Hình thể: thân cận cảnh là khối hình thang cứng, vai không có độ dốc; nón che quá nhiều trán.",
+   "Biểu cảm: 'shout' và 'fear' ở cỡ nhỏ không khác nhau rõ; lông mày giận chưa đủ cộc.",
+   "Chuyển động: tư thế tấn công 'slash' cứng, cánh tay và thân không liên kết; dáng đi thiếu nhịp nảy.",
+   "Khẩu hình: miệng 'A', 'O', 'U' nhỏ, khó đọc ở toàn thân; hình 'F' bị lẫn với miệng ngậm.",
+   "Ánh sáng: nguồn sáng trên-trái nhưng bóng đổ dưới chân lại căn giữa, không lệch theo nguồn sáng; khối tối chưa đủ mạnh trên áo.",
+   "Hiệu năng ổn (36 ms) nhưng cần giữ dưới 50 ms sau khi thêm chi tiết."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33129,
+   60172
+  ],
+  "cost_usd": 0.034,
+  "file": "engine/assets/characters/NV097.py"
  }
 }
