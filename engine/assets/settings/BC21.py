@@ -1,0 +1,396 @@
+# -*- coding: utf-8 -*-
+"""BC21 — Bờ sông Bạch Đằng, bãi cọc (preset river, phim P12, triều xuống).
+
+Cắt giấy 2D bằng pycairo. Thị sai: far 5%, mid 25%, near 100% theo cam_x (m).
+Một nguồn sáng theo tod; bóng đổ ngắn, chỉ trên bãi bùn; cọc gỗ đầu sắt trên bãi.
+Hệ tọa độ thiết kế: cao 1080 đơn vị, sc = H/1080 áp dụng bằng ctx.scale.
+"""
+import math
+import random
+import cairo
+
+META = {"id": "BC21", "ten": "Bờ sông Bạch Đằng, bãi cọc", "layers": ["sky", "far", "mid", "near"]}
+
+OUTLINE = (0.10, 0.07, 0.05)
+PARALLAX = {"sky": 0.0, "far": 0.05, "mid": 0.25, "near": 1.0}
+PX_PER_M = 8.0
+HD = 1080.0
+P = 1400.0
+HORIZON = 432.0
+WATER_LINE = 540.0
+IRON = (0.22, 0.22, 0.24)
+WOOD = (0.44, 0.30, 0.17)
+SHADOW = (0.05, 0.04, 0.03)
+MUD_Y0 = 600.0          # bóng chỉ vẽ trên bãi bùn phía dưới mức này
+
+# k = độ dài bóng trên mỗi đơn vị chiều cao; âm = bóng sang trái (nắng từ trái)
+TOD = {
+    "dawn": dict(top="#3F4E74", bot="#F0A875", sun="#FFD9A0", sxy=(0.14, 0.30), sr=34, moon=False,
+                 k=-0.35, light="#FFD0A0", amb=0.72, far="#8C8AA6", river="#7A8CA0", mud="#7A6650",
+                 leaf="#3F6B4A", leafl="#6A9A5E", stars=0.0),
+    "morning": dict(top="#5FA8DC", bot="#CBE8F4", sun="#FFF1C2", sxy=(0.26, 0.22), sr=30, moon=False,
+                    k=-0.22, light="#FFF0C8", amb=0.90, far="#9AB2C2", river="#6E9AB0", mud="#8A7356",
+                    leaf="#2F6240", leafl="#5E9A58", stars=0.0),
+    "noon": dict(top="#3A8FD0", bot="#BFE3F5", sun="#FFFCEB", sxy=(0.50, 0.10), sr=28, moon=False,
+                 k=0.05, light="#FFFFF0", amb=1.00, far="#A6C0C8", river="#5E93AA", mud="#9A8462",
+                 leaf="#2A5C3A", leafl="#6AA563", stars=0.0),
+    "dusk": dict(top="#2E3562", bot="#E8703F", sun="#FF9A4D", sxy=(0.86, 0.33), sr=38, moon=False,
+                 k=0.30, light="#FFA25E", amb=0.62, far="#7A6A8A", river="#6A6E8E", mud="#6E5A4A",
+                 leaf="#2D4A3A", leafl="#7A8A5A", stars=0.35),
+    "night": dict(top="#070F26", bot="#1E2D55", sun="#E6ECF8", sxy=(0.80, 0.18), sr=22, moon=True,
+                  k=0.20, light="#A9BEE6", amb=0.36, far="#2A3350", river="#253252", mud="#3A3A46",
+                  leaf="#1E3A33", leafl="#3E6A60", stars=1.0),
+}
+
+
+def _rgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4))
+
+
+def _mix(a, b, t):
+    return tuple(a[i] + (b[i] - a[i]) * t for i in range(3))
+
+
+def _sh(c, f):
+    return tuple(min(1.0, max(0.0, v * f)) for v in c)
+
+
+def _set(ctx, c, a=1.0):
+    ctx.set_source_rgba(c[0], c[1], c[2], a)
+
+
+def _poly(ctx, pts, c, outline=True, lw=1.4, a=1.0):
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.close_path()
+    _set(ctx, c, a)
+    if outline:
+        ctx.fill_preserve()
+        _set(ctx, OUTLINE)
+        ctx.set_line_width(lw)
+        ctx.stroke()
+    else:
+        ctx.fill()
+
+
+def _circ(ctx, x, y, r, c, outline=True, lw=1.2, a=1.0):
+    ctx.arc(x, y, r, 0, math.tau)
+    _set(ctx, c, a)
+    if outline:
+        ctx.fill_preserve()
+        _set(ctx, OUTLINE)
+        ctx.set_line_width(lw)
+        ctx.stroke()
+    else:
+        ctx.fill()
+
+
+def _seg(ctx, p, q, w, c, a=1.0):
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.set_line_width(w)
+    _set(ctx, c, a)
+    ctx.move_to(*p)
+    ctx.line_to(*q)
+    ctx.stroke()
+
+
+def _pal(tod):
+    d = TOD.get(tod, TOD["morning"])
+    return {k: (_rgb(v) if isinstance(v, str) and v.startswith("#") else v) for k, v in d.items()}
+
+
+def _tiles(off, width, period=P):
+    return range(int(math.floor(off / period)) - 1, int(math.floor((off + width) / period)) + 2)
+
+
+_R = random.Random(1288)
+
+
+def _gen_stakes():
+    out = []
+    for row in range(3):
+        n = 11 - row * 2
+        for i in range(n):
+            bx = ((i + 0.5) * P / n + _R.uniform(-14, 14) + row * 19) % P
+            fall = _R.random() < 0.08
+            lean = (0.5 if _R.random() < 0.5 else -0.5) if fall else _R.uniform(-0.06, 0.06)
+            out.append(dict(x=bx, yb=628 + row * 36 + _R.uniform(-5, 5),
+                            h=(150 - row * 30 + _R.uniform(-12, 12)) * (0.45 if fall else 1.0),
+                            lean=lean, w=7.5 - row * 1.3, cap=_R.random() < 0.8, row=row))
+    out.sort(key=lambda s: s["yb"])          # sắp sẵn, không sort mỗi khung
+    return out
+
+
+def _gen_trees():
+    out = []
+    for i in range(9):
+        bx = (i + _R.uniform(0.15, 0.85)) * P / 9
+        crown = [(_R.uniform(-42, 42), _R.uniform(-26, 26), _R.uniform(34, 52)) for _ in range(6)]
+        out.append(dict(x=bx, yb=598 + _R.uniform(0, 44), h=_R.uniform(220, 290),
+                        w=_R.uniform(8, 11), roots=_R.randint(3, 5), crown=crown,
+                        ph=_R.uniform(0, math.tau)))
+    return out
+
+
+def _gen_pools():
+    return [(_R.uniform(0, P), _R.uniform(600, 690), _R.uniform(40, 90), _R.uniform(6, 11)) for _ in range(7)]
+
+
+def _gen_reeds():
+    out = []
+    for _ in range(14):
+        bx = _R.uniform(0, P)
+        blades = [(_R.uniform(-14, 14), _R.uniform(120, 230), _R.uniform(-0.25, 0.25)) for _ in range(6)]
+        out.append(dict(x=bx, blades=blades))
+    return out
+
+
+def _gen_clouds():
+    out = []
+    for _ in range(6):
+        out.append(dict(fx=_R.uniform(0, 1.0), y=_R.uniform(60, 220), s=_R.uniform(0.8, 1.5),
+                        parts=[(_R.uniform(-60, 60), _R.uniform(-10, 10), _R.uniform(26, 44)) for _ in range(4)]))
+    return out
+
+
+def _gen_stars():
+    return [(_R.random(), _R.uniform(20, 380), _R.uniform(0.8, 2.0), _R.random()) for _ in range(50)]
+
+
+STAKES = _gen_stakes()
+TREES = _gen_trees()
+POOLS = _gen_pools()
+REEDS = _gen_reeds()
+CLOUDS = _gen_clouds()
+STARS = _gen_stars()
+
+
+def _ridge_y(xw):
+    a = math.tau * (xw % P) / P
+    v = 0.55 * math.sin(a) + 0.28 * math.sin(3 * a + 1.3) + 0.17 * math.sin(7 * a + 0.4)
+    karst = max(0.0, math.sin(4 * a + 0.8)) ** 3
+    return HORIZON - (30 + 80 * (0.5 + 0.5 * v) ** 1.6) - 26 * karst
+
+
+def _draw_sky(ctx, Wd, t, pal):
+    g = cairo.LinearGradient(0, 0, 0, HORIZON + 30)
+    g.add_color_stop_rgb(0.0, *pal["top"])
+    g.add_color_stop_rgb(1.0, *pal["bot"])
+    ctx.rectangle(0, 0, Wd, HORIZON + 30)
+    ctx.set_source(g)
+    ctx.fill()
+    if pal["stars"] > 0:
+        for fx, y, r, ph in STARS:
+            tw = 0.6 + 0.4 * math.sin(t * 2.0 + ph * math.tau)
+            _circ(ctx, fx * Wd, y, r, (1, 1, 0.95), outline=False, a=pal["stars"] * tw * 0.9)
+    sx, sy = pal["sxy"][0] * Wd, pal["sxy"][1] * HD
+    rr = pal["sr"]
+    glow = cairo.RadialGradient(sx, sy, 0, sx, sy, rr * 6)
+    gc = pal["sun"]
+    glow.add_color_stop_rgba(0, gc[0], gc[1], gc[2], 0.55 if not pal["moon"] else 0.25)
+    glow.add_color_stop_rgba(1, gc[0], gc[1], gc[2], 0.0)
+    ctx.set_source(glow)
+    ctx.arc(sx, sy, rr * 6, 0, math.tau)
+    ctx.fill()
+    _circ(ctx, sx, sy, rr, pal["sun"], outline=True, lw=1.6)
+    if pal["moon"]:
+        _circ(ctx, sx + rr * 0.35, sy - rr * 0.15, rr * 0.85, _sh(pal["top"], 1.6), outline=False, a=0.6)
+    for c in CLOUDS:
+        cx = ((c["fx"] * Wd + t * 6.0 * c["s"]) % (Wd + 300)) - 150
+        for dx, dy, r in c["parts"]:
+            _circ(ctx, cx + dx * c["s"], c["y"] + dy * c["s"], r * c["s"],
+                  _mix(pal["bot"], (1, 1, 1), 0.45), outline=False, a=0.75)
+
+
+def _draw_far(ctx, Wd, off, t, pal):
+    x0, x1 = -10.0, Wd + 10.0
+    pts = []
+    x = x0
+    while x <= x1 + 8:
+        pts.append((x, _ridge_y(x + off)))
+        x += 8
+    pts += [(x1, HORIZON + 4), (x0, HORIZON + 4)]
+    _poly(ctx, pts, pal["far"], lw=1.6)
+    g = cairo.LinearGradient(0, HORIZON, 0, WATER_LINE)
+    g.add_color_stop_rgb(0, *_mix(pal["river"], pal["top"], 0.35))
+    g.add_color_stop_rgb(1, *pal["river"])
+    ctx.rectangle(0, HORIZON, Wd, WATER_LINE - HORIZON)
+    ctx.set_source(g)
+    ctx.fill()
+    for i in range(26):
+        y = HORIZON + 10 + (i * 37 % 95)
+        x = ((i * 131 + t * 14) % (Wd + 80)) - 40
+        _seg(ctx, (x, y), (x + 26, y), 1.4, _mix(pal["river"], (1, 1, 1), 0.35), a=0.7)
+    mist = cairo.LinearGradient(0, HORIZON - 20, 0, HORIZON + 30)
+    b = pal["bot"]
+    mist.add_color_stop_rgba(0, b[0], b[1], b[2], 0.0)
+    mist.add_color_stop_rgba(0.5, b[0], b[1], b[2], 0.45)
+    mist.add_color_stop_rgba(1, b[0], b[1], b[2], 0.0)
+    ctx.rectangle(0, HORIZON - 20, Wd, 50)
+    ctx.set_source(mist)
+    ctx.fill()
+
+
+def _stake(ctx, s, mx, lit_left, pal):
+    x, yb, h, lean, w = s["x"] + mx, s["yb"], s["h"], s["lean"], s["w"]
+    tx, ty = x + lean * h, yb - h
+    amb = pal["amb"]
+    ctx.save()
+    ctx.translate(x, yb)
+    ctx.scale(1.0, 0.28)
+    ctx.arc(0, 0, w * 3.0, 0, math.tau)
+    ctx.restore()
+    _set(ctx, _sh(pal["mud"], 0.7))
+    ctx.fill()
+    main = _sh(WOOD, 0.55 + 0.5 * amb)
+    dark = _sh(WOOD, 0.30 + 0.35 * amb)
+    _poly(ctx, [(x - w, yb), (x + w, yb), (tx + 0.4 * w, ty), (tx - 0.4 * w, ty)], dark)
+    if lit_left:
+        _poly(ctx, [(x - w, yb), (x, yb), (tx, ty), (tx - 0.4 * w, ty)], main, outline=False)
+    else:
+        _poly(ctx, [(x, yb), (x + w, yb), (tx + 0.4 * w, ty), (tx, ty)], main, outline=False)
+    if s["cap"]:
+        ir = _sh(IRON, 0.8 + 0.6 * amb)
+        _poly(ctx, [(tx - 0.7 * w - 1.5, ty + 5), (tx + 0.7 * w + 1.5, ty + 5),
+                    (tx + 0.5 * w, ty + 16), (tx - 0.5 * w, ty + 16)], ir, lw=1.6)
+        _seg(ctx, (tx - 0.3 * w, ty + 7), (tx + 0.3 * w, ty + 7), 1.2, (0.85, 0.85, 0.88), a=0.8)
+
+
+def _shadow(ctx, bx, yb, h, w, lean, k, alpha):
+    # bóng ngắn, chỉ vẽ phía dưới MUD_Y0 để không tràn lên nước/cây xa
+    if yb < MUD_Y0:
+        return
+    dx = k * h
+    tx, ty = bx + lean * h, yb - h
+    _poly(ctx, [(bx - w, yb), (bx + w, yb), (tx + dx + 0.4 * w, ty + h * 0.08),
+                (tx + dx - 0.4 * w, ty + h * 0.08)], SHADOW, outline=False, a=alpha)
+
+
+def _tree(ctx, tr, mx, t, lit_left, pal):
+    x, yb, h, w = tr["x"] + mx, tr["yb"], tr["h"], tr["w"]
+    sway = 2.5 * math.sin(t * 1.2 + tr["ph"])
+    trunk = _sh(WOOD, 0.45 + 0.5 * pal["amb"])
+    _poly(ctx, [(x - w, yb), (x + w, yb), (x + w * 0.5 + sway * 0.4, yb - h), (x - w * 0.5 + sway * 0.4, yb - h)],
+          trunk)
+    n = tr["roots"]
+    for j in range(n):
+        off = (j - (n - 1) / 2.0)
+        _seg(ctx, (x + off * w * 0.5, yb - 36), (x + off * w * 2.3, yb + 2), 3.6,
+             _sh(WOOD, 0.5 + 0.4 * pal["amb"]))
+    top_x, top_y = x + sway * 0.4, yb - h
+    for cx, cy, r in tr["crown"]:
+        lit = (cx < 0) == lit_left
+        col = _sh(pal["leafl"] if lit else pal["leaf"], 0.6 + 0.4 * pal["amb"])
+        _circ(ctx, top_x + cx + sway, top_y + cy, r, col)
+
+
+def _draw_mid(ctx, Wd, off, t, pal):
+    lit_left = pal["k"] <= 0
+    k = pal["k"]
+    g = cairo.LinearGradient(0, WATER_LINE, 0, HD)
+    g.add_color_stop_rgb(0, *_mix(pal["mud"], pal["bot"], 0.25))
+    g.add_color_stop_rgb(1, *_sh(pal["mud"], 0.8))
+    ctx.rectangle(0, WATER_LINE - 2, Wd, HD - WATER_LINE + 2)
+    ctx.set_source(g)
+    ctx.fill()
+    for i in range(7):
+        y = WATER_LINE + 18 + i * 12
+        _seg(ctx, (i * 170 % Wd, y), (i * 170 % Wd + 60, y - 2), 2, _mix(pal["river"], (1, 1, 1), 0.2), a=0.5)
+    for px, py, rx, ry in POOLS:
+        for kk in _tiles(off, Wd):
+            sx = px + kk * P - off
+            if -rx < sx < Wd + rx:
+                ctx.save(); ctx.translate(sx, py); ctx.scale(1.0, ry / rx)
+                ctx.arc(0, 0, rx, 0, math.tau); ctx.restore()
+                _set(ctx, _mix(pal["river"], pal["top"], 0.3), 0.85)
+                ctx.fill()
+                _seg(ctx, (sx - rx * 0.4, py - ry * 0.3), (sx + rx * 0.2, py - ry * 0.35), 1.5, (1, 1, 1), a=0.35)
+    # bóng đổ ngắn trên bãi bùn (một lượt, chỉ cọc và cây gần)
+    alpha = 0.16 if pal["moon"] else 0.2
+    tiles = list(_tiles(off, Wd))
+    for kk in tiles:
+        for s in STAKES:
+            sx = s["x"] + kk * P - off
+            if -60 < sx < Wd + 60:
+                _shadow(ctx, sx, s["yb"], s["h"], s["w"], s["lean"], k, alpha)
+        for tr in TREES:
+            sx = tr["x"] + kk * P - off
+            if -80 < sx < Wd + 80:
+                _shadow(ctx, sx, tr["yb"], tr["h"] * 0.6, tr["w"] * 1.6, 0.0, k, alpha * 0.8)
+    for kk in tiles:
+        for tr in TREES:
+            mx = kk * P - off
+            if -120 < tr["x"] + mx < Wd + 120:
+                _tree(ctx, tr, mx, t, lit_left, pal)
+    for kk in tiles:
+        mx = kk * P - off
+        for s in STAKES:
+            if -40 < s["x"] + mx < Wd + 40:
+                _stake(ctx, s, mx, lit_left, pal)
+    lw = cairo.LinearGradient(0, 0, Wd, 0) if lit_left else cairo.LinearGradient(Wd, 0, 0, 0)
+    lw.add_color_stop_rgba(0.0, *pal["light"], 0.20)
+    lw.add_color_stop_rgba(0.6, *pal["light"], 0.0)
+    ctx.rectangle(0, WATER_LINE, Wd, HD - WATER_LINE)
+    ctx.set_source(lw)
+    ctx.fill()
+    if pal["amb"] < 1.0:
+        ctx.rectangle(0, WATER_LINE, Wd, HD - WATER_LINE)
+        _set(ctx, (0.05, 0.07, 0.16), (1.0 - pal["amb"]) * 0.45)
+        ctx.fill()
+
+
+def _draw_near(ctx, Wd, off, t, pal):
+    lit_left = pal["k"] <= 0
+    mx = -off
+    edge = 0.14 * Wd
+    rim = [(0, HD)]
+    x = 0.0
+    while x <= Wd + 16:
+        rim.append((x, 930 + 10 * math.sin(x * 0.012 + 0.6) + 5 * math.sin(x * 0.031)))
+        x += 16
+    rim.append((Wd, HD))
+    _poly(ctx, rim, _sh(pal["mud"], 0.7 + 0.2 * pal["amb"]))
+    for i in range(10):
+        bx = (i * 173 + 40) % Wd
+        _seg(ctx, (bx, 1000 + i % 3 * 18), (bx + 30, 1004 + i % 3 * 18), 2, _sh(pal["mud"], 0.45), a=0.7)
+    for kk in _tiles(off, Wd):
+        for r in REEDS:
+            base_x = r["x"] + kk * P + mx
+            if not (base_x < edge or base_x > Wd - edge):
+                continue
+            for bxo, h, lean in r["blades"]:
+                bx = base_x + bxo
+                sway = 6 * math.sin(t * 1.6 + bx * 0.02)
+                tip = (bx + lean * h + sway, HD - h - 20)
+                col = _sh(pal["leafl"] if (bx < Wd / 2) == lit_left else pal["leaf"], 0.55 + 0.45 * pal["amb"])
+                ctx.move_to(bx - 4, HD - 30)
+                ctx.curve_to(bx, HD - h * 0.5, tip[0], tip[1] + h * 0.3, tip[0], tip[1])
+                ctx.curve_to(tip[0], tip[1] + h * 0.3, bx + 4, HD - h * 0.5, bx + 4, HD - 30)
+                ctx.close_path()
+                _set(ctx, col)
+                ctx.fill_preserve()
+                _set(ctx, OUTLINE)
+                ctx.set_line_width(1.2)
+                ctx.stroke()
+
+
+def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
+    """Vẽ bối cảnh BC21. layer: sky|far|mid|near|all. cam_x tính bằng m."""
+    pal = _pal(tod)
+    sc = H / HD
+    Wd = W / sc
+    ctx.save()
+    ctx.scale(sc, sc)
+    layers = META["layers"] if layer == "all" else [layer]
+    for name in layers:
+        if name == "sky":
+            _draw_sky(ctx, Wd, t, pal)
+        elif name == "far":
+            _draw_far(ctx, Wd, cam_x * PX_PER_M * PARALLAX["far"], t, pal)
+        elif name == "mid":
+            _draw_mid(ctx, Wd, cam_x * PX_PER_M * PARALLAX["mid"], t, pal)
+        elif name == "near":
+            _draw_near(ctx, Wd, cam_x * PX_PER_M * PARALLAX["near"], t, pal)
+    ctx.restore()

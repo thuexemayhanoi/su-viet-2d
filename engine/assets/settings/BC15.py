@@ -9,14 +9,15 @@ import cairo
 META = {"id": "BC15", "ten": "Đầm Dạ Trạch", "layers": ["sky", "far", "mid", "near"]}
 
 TAU = math.tau
-PX_PER_M = 36.0
+PX_PER_M = 36.0                                   # quy đổi cam_x (m) -> pixel
 PARALLAX = {"sky": 0.0, "far": 0.05, "mid": 0.25, "near": 1.0}
 OUTLINE = (0.10, 0.07, 0.05)
-HORIZON = 0.50
-WATER_Y = 0.66
-GROUND_Y = 0.90                                   # mép dưới mặt nước = mép trên bờ bùn (không còn khe)
-BOAT_WX = 1100.0
+HORIZON = 0.50                                    # tỉ lệ đường chân trời
+WATER_Y = 0.66                                    # mép trên mặt nước
+GROUND_Y = 0.84                                   # chỗ nhân vật đứng (ranh bờ)
+BOAT_WX = 1100.0                                  # vị trí thuyền độc mộc (world)
 
+# Ánh sáng theo giờ: màu nguồn sáng, vị trí (tỉ lệ màn hình), độ dài bóng, ánh sáng môi trường
 TOD = {
     "dawn":    dict(top=(0.30, 0.32, 0.50), bot=(0.95, 0.60, 0.46), lc=(1.0, 0.72, 0.50),
                     lx=0.10, ly=0.42, kind="sun", sk=1.5, amb=0.50, stars=0.0, fog=0.22),
@@ -30,6 +31,7 @@ TOD = {
                     lx=0.24, ly=0.17, kind="moon", sk=1.1, amb=0.24, stars=1.0, fog=0.32),
 }
 
+# Bảng màu gốc (trước khi nhuộm ánh sáng)
 PAL = {
     "far":   (0.26, 0.32, 0.36),
     "tree":  (0.10, 0.13, 0.12),
@@ -41,20 +43,17 @@ PAL = {
     "wood":  (0.34, 0.22, 0.13),
 }
 
-# Dữ liệu cố định (seed 15). Số lượng đã giảm để đạt < 50 ms.
+# Dữ liệu cố định (sinh một lần, seed 15)
 _R = random.Random(15)
-STARS = [(_R.random(), _R.random() * 0.55, 0.6 + _R.random() * 1.2, _R.random() * TAU) for _ in range(60)]
+STARS = [(_R.random(), _R.random() * 0.55, 0.6 + _R.random() * 1.2, _R.random() * TAU) for _ in range(90)]
 CLOUDS = [(_R.random(), 0.10 + 0.05 * i, 130 + _R.random() * 90, 7 + _R.random() * 5) for i in range(6)]
 FAR_TREES = [(_R.uniform(-400, 2600), _R.uniform(0.12, 0.20), _R.uniform(0.8, 1.2)) for _ in range(16)]
 MOUNDS = [(_R.uniform(-600, 2800), _R.uniform(80, 170), _R.uniform(28, 58)) for _ in range(12)]
-MID_REEDS = sorted(
-    [(_R.uniform(-600, 2800), _R.random(), _R.uniform(0.12, 0.26),
-      _R.uniform(-8, 8), _R.uniform(2.0, 3.4)) for _ in range(170)],
-    key=lambda r: r[1])                            # sắp xếp một lần: xa vẽ trước, gần vẽ sau
+MID_REEDS = [(_R.uniform(-600, 2800), _R.random(), _R.uniform(0.12, 0.26),
+              _R.uniform(-8, 8), _R.uniform(2.0, 3.4)) for _ in range(260)]
 NEAR_REEDS = [(_R.uniform(0, 2000), _R.uniform(0.45, 0.80), _R.uniform(-10, 10),
-               _R.uniform(3.5, 6.0)) for _ in range(30)]
-FIREFLIES = [(_R.random(), _R.uniform(0.45, 0.80), _R.uniform(0, TAU), _R.uniform(-1, 1)) for _ in range(14)]
-TREE_CROWN = [(-0.45, 0.75, 0.20, 0.12), (0.40, 0.80, 0.22, 0.13), (0.0, 0.92, 0.18, 0.14), (-0.15, 0.62, 0.16, 0.10)]
+               _R.uniform(3.5, 6.0)) for _ in range(34)]
+FIREFLIES = [(_R.random(), _R.uniform(0.45, 0.80), _R.uniform(0, TAU), _R.uniform(-1, 1)) for _ in range(28)]
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -65,7 +64,7 @@ def _clamp(v, lo=0.0, hi=1.0):
 def _env(tod):
     E = dict(TOD.get(tod, TOD["morning"]))
     E["tod"] = tod
-    E["sdir"] = (0.5 - E["lx"]) * 2.0
+    E["sdir"] = (0.5 - E["lx"]) * 2.0             # >0: bóng đổ về phải
     return E
 
 
@@ -108,7 +107,7 @@ def _dome(ctx, cx, yb, rx, ry, n=18):
 def _ellipse(ctx, x, y, rx, ry, c, a=1.0):
     ctx.save()
     ctx.translate(x, y)
-    ctx.scale(max(rx, 0.01), max(ry, 0.01))
+    ctx.scale(rx, ry)
     ctx.arc(0, 0, 1.0, 0, TAU)
     ctx.restore()
     _rgb(ctx, c, a)
@@ -154,15 +153,6 @@ def _halo(ctx, x, y, r, c, a):
     ctx.fill()
 
 
-def _tree(ctx, x, yb, h, col, sh_dir, E):
-    """Cây bóng: bóng đổ dưới chân, thân thon, tán cụm nhiều ellipse chồng nhau."""
-    _ellipse(ctx, x + sh_dir * h * 0.25, yb + 1, h * 0.28, h * 0.035, (0, 0, 0), 0.25 * E["amb"] + 0.05)
-    _poly(ctx, [(x - h * 0.03, yb), (x + h * 0.03, yb), (x + h * 0.012, yb - h * 0.7),
-                (x - h * 0.012, yb - h * 0.7)], col, outline=False)
-    for dx, dy, rx, ry in TREE_CROWN:
-        _ellipse(ctx, x + dx * h * 0.6, yb - h * dy, rx * h, ry * h, col, 0.95)
-
-
 # ---------------------------------------------------------------- lớp
 def _sky(ctx, W, H, t, E):
     g = cairo.LinearGradient(0, 0, 0, (HORIZON + 0.15) * H)
@@ -172,6 +162,7 @@ def _sky(ctx, W, H, t, E):
     ctx.set_source(g)
     ctx.fill()
 
+    # sao
     if E["stars"] > 0:
         for fx, fy, s, ph in STARS:
             tw = 0.55 + 0.45 * math.sin(t * 2.0 + ph)
@@ -190,6 +181,7 @@ def _sky(ctx, W, H, t, E):
         _halo(ctx, lx, ly, r, E["lc"], 0.45)
         _ellipse(ctx, lx, ly, r, r, E["lc"])
 
+    # mây dải mỏng trôi chậm
     for fx, fy, w, h in CLOUDS:
         x = (fx * (W + 400) + t * 6.0) % (W + 400) - 200
         _ellipse(ctx, x, fy * H, w, h, _lit((0.85, 0.87, 0.90), E), 0.16 + 0.10 * E["fog"])
@@ -210,6 +202,7 @@ def _far(ctx, W, H, t, cam, E):
     pts.append((W + 20, WATER_Y * H))
     _poly(ctx, pts, _lit(PAL["far"], E), outline=False)
 
+    # cây bóng xa
     tc = _lit(PAL["tree"], E)
     for wx, hf, sc in FAR_TREES:
         x = wx - off
@@ -217,32 +210,19 @@ def _far(ctx, W, H, t, cam, E):
             continue
         h = hf * H * sc
         yb = base - amp * ridge(wx) * 0.5 + 0.02 * H
-        _tree(ctx, x, yb, h, tc, E["sdir"], E)
+        ctx.move_to(x, yb); ctx.line_to(x + 1, yb - h * 0.6)
+        ctx.set_line_width(3); _rgb(ctx, tc); ctx.stroke()
+        _ellipse(ctx, x, yb - h * 0.75, h * 0.28, h * 0.18, tc, 0.9)
+        _ellipse(ctx, x + h * 0.12, yb - h * 0.9, h * 0.18, h * 0.12, tc, 0.9)
 
     _fog(ctx, 0, HORIZON * H, W, 0.22 * H, E, E["fog"])
-
-
-def _boat(ctx, bx, by, E):
-    """Thuyền độc mộc lớn hơn: thân có mũi cong, sào, mái chèo, bóng nước, giỏ đan."""
-    hull = _lit(PAL["wood"], E)
-    _ellipse(ctx, bx + E["sdir"] * 14, by + 6, 170, 9, (0, 0, 0), 0.30 * E["amb"] + 0.05)
-    _poly(ctx, [(bx - 190, by - 16), (bx + 190, by - 26), (bx + 150, by + 4),
-                (bx - 150, by + 8), (bx - 200, by - 6)], hull, lw=1.8)
-    _poly(ctx, [(bx - 170, by - 15), (bx + 170, by - 24), (bx + 140, by - 12), (bx - 150, by - 6)],
-          _shade(hull, 0.55), outline=False)
-    _poly(ctx, [(bx - 40, by - 18), (bx + 60, by - 20), (bx + 58, by - 32), (bx - 40, by - 30)],
-          _lit((0.45, 0.42, 0.30), E), lw=1.0)      # giỏ đan trên khoang
-    ctx.set_line_width(4.0); _rgb(ctx, _shade(hull, 0.85))
-    ctx.move_to(bx + 60, by - 14); ctx.line_to(bx + 170, by - 120); ctx.stroke()   # sào
-    ctx.set_line_width(5.0); _rgb(ctx, _shade(hull, 1.1))
-    ctx.move_to(bx - 30, by - 8); ctx.line_to(bx - 110, by + 56); ctx.stroke()    # mái chèo
-    _poly(ctx, [(bx - 110, by + 56), (bx - 124, by + 64), (bx - 100, by + 66)], _shade(hull, 1.1), lw=1.0)
 
 
 def _mid(ctx, W, H, t, cam, E):
     off = cam * PX_PER_M * PARALLAX["mid"]
     wy0, wy1 = WATER_Y * H, GROUND_Y * H
 
+    # mặt nước (nhạt dần về phía người xem)
     g = cairo.LinearGradient(0, wy0, 0, wy1)
     w0, w1 = _lit(PAL["water"], E), _shade(_lit(PAL["water"], E), 0.7)
     g.add_color_stop_rgb(0.0, *w0)
@@ -251,6 +231,7 @@ def _mid(ctx, W, H, t, cam, E):
     ctx.set_source(g)
     ctx.fill()
 
+    # gợn sóng
     for k in range(10):
         y = wy0 + 6 + k * (wy1 - wy0) / 10.0 + 2 * math.sin(t * 1.5 + k)
         x = ((k * 173.0 + t * 14.0 * (1 + k % 3)) % (W + 160)) - 80
@@ -259,6 +240,7 @@ def _mid(ctx, W, H, t, cam, E):
         ctx.move_to(x, y); ctx.line_to(x + 60 + 12 * (k % 4), y)
         ctx.stroke()
 
+    # phản chiếu trăng/mặt trời trên nước
     rx = E["lx"] * W
     for k in range(14):
         y = wy0 + 6 + k * (wy1 - wy0) / 15.0
@@ -268,15 +250,18 @@ def _mid(ctx, W, H, t, cam, E):
         ctx.rectangle(x - wdt / 2, y, wdt, 2.2)
         ctx.fill()
 
+    # gò đất (mép bờ phía sau)
     lx_dir = E["sdir"]
     for wx, rx_, h in MOUNDS:
         cx = wx - off
         if cx < -rx_ - 20 or cx > W + rx_ + 20:
             continue
         yb = wy0 + 0.02 * H
+        # bóng trên nước
         _ellipse(ctx, cx + lx_dir * h * E["sk"] * 0.5, yb + 2, rx_ * 1.05, 6, (0, 0, 0), 0.22 * E["amb"] + 0.05)
         lit = _lit(PAL["mound"], E)
         ctx.save(); _dome(ctx, cx, yb, rx_, h); _rgb(ctx, lit); ctx.fill(); ctx.restore()
+        # nửa tối (phía xa nguồn sáng)
         ctx.save()
         ctx.rectangle(cx if lx_dir < 0 else cx - rx_ - 2, yb - h - 2, rx_ + 2, h + 4)
         ctx.clip()
@@ -287,12 +272,21 @@ def _mid(ctx, W, H, t, cam, E):
         _dome(ctx, cx, yb, rx_, h)
         ctx.set_line_width(1.5); _rgb(ctx, OUTLINE, 0.8); ctx.stroke()
 
-    by = wy0 + 0.10 * H + 2 * math.sin(t * 1.2)
+    # thuyền độc mộc (ghi chú bible)
+    by = wy0 + 0.06 * H + 2 * math.sin(t * 1.2)
     bx = BOAT_WX - off
-    if -260 < bx < W + 260:
-        _boat(ctx, bx, by, E)
+    if -200 < bx < W + 200:
+        hull = _lit(PAL["wood"], E)
+        _poly(ctx, [(bx - 150, by - 10), (bx + 150, by - 16), (bx + 128, by + 6), (bx - 128, by + 8)], hull, lw=1.6)
+        _poly(ctx, [(bx - 136, by - 9), (bx + 136, by - 14), (bx + 120, by - 4), (bx - 120, by - 2)],
+              _shade(hull, 0.55), outline=False)
+        ctx.set_line_width(3); _rgb(ctx, _shade(hull, 0.8))
+        ctx.move_to(bx + 40, by - 6); ctx.line_to(bx + 118, by - 70); ctx.stroke()
+        _ellipse(ctx, bx + 122, by - 76, 8, 4, _shade(hull, 1.2))
 
-    for wx, dep, hf, lean, w in MID_REEDS:
+    # lau sậy lớp giữa (vẽ xa trước, gần sau)
+    lst = sorted(MID_REEDS, key=lambda r: r[1])
+    for wx, dep, hf, lean, w in lst:
         x = wx - off
         if x < -30 or x > W + 30:
             continue
@@ -302,6 +296,7 @@ def _mid(ctx, W, H, t, cam, E):
         col = _shade(_lit(PAL["reed"], E), 0.75 + 0.35 * dep)
         _reed(ctx, x, yb, h, sway, w, col)
 
+    # đom đóm (đêm/hoàng hôn)
     if E["stars"] > 0:
         for fx, fy, ph, sp in FIREFLIES:
             x = (fx * W + sp * t * 22.0) % W
@@ -316,37 +311,25 @@ def _mid(ctx, W, H, t, cam, E):
 
 def _near(ctx, W, H, t, cam, E):
     off = cam * PX_PER_M * PARALLAX["near"]
-    top = GROUND_Y * H
 
-    # bờ bùn có gradient ánh sáng (sáng phía nguồn sáng, tối về người xem)
-    mc = _lit(PAL["mud"], E)
-    g = cairo.LinearGradient(0, top, 0, H)
-    g.add_color_stop_rgb(0.0, *_shade(mc, 1.15))
-    g.add_color_stop_rgb(1.0, *_shade(mc, 0.7))
+    # bờ bùn phía trước (từ 90% chiều cao trở xuống)
+    top = 0.90 * H
     pts = [(-10, H + 10)]
     for sx in range(-10, W + 11, 40):
         pts.append((sx, top + 4 * math.sin(sx * 0.02)))
-    pts.append((W + 10, top + 4 * math.sin((W + 10) * 0.02)))   # đỉnh cuối: không còn tam giác trắng
     pts.append((W + 10, H + 10))
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
-    ctx.close_path()
-    ctx.set_source(g)
-    ctx.fill_preserve()
-    ctx.set_line_width(2.0); _rgb(ctx, OUTLINE, 0.8); ctx.stroke()
+    _poly(ctx, pts, _lit(PAL["mud"], E), lw=2.0)
     _rgb(ctx, _lit((0.42, 0.36, 0.26), E), 0.55)
     ctx.set_line_width(2)
     ctx.move_to(0, top + 2); ctx.line_to(W, top + 2 + 3 * math.sin(t)); ctx.stroke()
 
+    # lau sậy lớp gần: đẩy ra hai mép để giữ khoảng trống giữa
     band_l, band_r = 0.28 * W, 0.72 * W
     for wx, hf, lean, w in NEAR_REEDS:
         sx = (wx - off) % W
         if band_l < sx < band_r:
             sx = sx % band_l
         h = hf * H
-        # bóng sậy đổ xuống bùn theo hướng ánh sáng
-        _ellipse(ctx, sx + E["sdir"] * 10, top + 10, 12, 3, (0, 0, 0), 0.25 * E["amb"] + 0.05)
         sway = lean + 3 * math.sin(t * 1.6 + wx * 0.03)
         col = _shade(_lit(PAL["reed"], E), 0.55)
         _reed(ctx, sx, H * 1.02, h, sway, w, col)
