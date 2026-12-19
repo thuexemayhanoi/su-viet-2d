@@ -15,19 +15,19 @@ TAU = math.tau
 
 TOD = {
     "dawn": dict(top=(0.30, 0.36, 0.55), bot=(0.98, 0.66, 0.45), sun=(0.12, 0.62),
-                 light=(1.0, 0.72, 0.45), amb=0.80, tint=0.30, shl=2.2, sha=0.30,
+                 light=(1.0, 0.72, 0.45), amb=0.80, tint=0.30, shl=2.2, sha=0.42,
                  sun_on=True, moon=False),
     "morning": dict(top=(0.42, 0.67, 0.90), bot=(0.86, 0.94, 1.00), sun=(0.22, 0.18),
-                    light=(1.0, 0.97, 0.88), amb=0.95, tint=0.22, shl=1.4, sha=0.26,
+                    light=(1.0, 0.97, 0.88), amb=0.95, tint=0.22, shl=1.4, sha=0.40,
                     sun_on=True, moon=False),
     "noon": dict(top=(0.30, 0.58, 0.88), bot=(0.72, 0.88, 0.98), sun=(0.50, 0.06),
-                 light=(1.0, 1.0, 0.95), amb=1.0, tint=0.12, shl=0.5, sha=0.20,
+                 light=(1.0, 1.0, 0.95), amb=1.0, tint=0.12, shl=0.5, sha=0.34,
                  sun_on=True, moon=False),
     "dusk": dict(top=(0.22, 0.18, 0.38), bot=(0.96, 0.50, 0.30), sun=(0.90, 0.56),
-                 light=(1.0, 0.55, 0.30), amb=0.72, tint=0.35, shl=2.4, sha=0.34,
+                 light=(1.0, 0.55, 0.30), amb=0.72, tint=0.35, shl=2.4, sha=0.46,
                  sun_on=True, moon=False),
     "night": dict(top=(0.03, 0.04, 0.10), bot=(0.10, 0.12, 0.22), sun=(0.78, 0.14),
-                  light=(0.55, 0.62, 0.85), amb=0.40, tint=0.25, shl=1.0, sha=0.22,
+                  light=(0.55, 0.62, 0.85), amb=0.40, tint=0.25, shl=1.0, sha=0.30,
                   sun_on=False, moon=True),
 }
 
@@ -51,6 +51,7 @@ STRAW = (0.78, 0.66, 0.36)
 FLAG = (0.84, 0.64, 0.22)
 IRON = (0.45, 0.46, 0.48)
 SHADOW = (0.10, 0.08, 0.14)
+BRONZE = (0.36, 0.42, 0.34)
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -91,15 +92,14 @@ def _block(ctx, x0, y0, x1, y1, c, P, lw=1.8):
     wd = x1 - x0
     if P["sdir"] > 0:
         strip = [(x1 - 0.28 * wd, y0), (x1, y0), (x1, y1), (x1 - 0.28 * wd, y1)]
-        lx = x0 + 0.5 * wd
-        _seg(ctx, (x0 + 2, y0 + 2), (lx, y0 + 2), 1.6, _mul(_lit(c, P), 1.25), outline=False)
+        _seg(ctx, (x0 + 2, y0 + 2), (x0 + 0.5 * wd, y0 + 2), 1.6, _mul(_lit(c, P), 1.25), outline=False)
     else:
         strip = [(x0, y0), (x0 + 0.28 * wd, y0), (x0 + 0.28 * wd, y1), (x0, y1)]
         _seg(ctx, (x1 - 2, y0 + 2), (x0 + 0.5 * wd, y0 + 2), 1.6, _mul(_lit(c, P), 1.25), outline=False)
     _poly(ctx, strip, _mul(_lit(c, P), 0.68), outline=False)
 
 
-def _shadow(ctx, x, gy, h, w, P):
+def _shadow(ctx, x, gy, h, w, P, k=1.0):
     """Bóng đổ phẳng trên mặt đất, hướng ra xa mặt trời, gốc khớp chân vật."""
     dx = P["sdir"] * P["shl"] * h * 0.35
     ctx.move_to(x - w / 2, gy)
@@ -107,18 +107,18 @@ def _shadow(ctx, x, gy, h, w, P):
     ctx.line_to(x + w / 2 + dx, gy + 0.04 * h)
     ctx.line_to(x - w / 2 + dx, gy + 0.04 * h)
     ctx.close_path()
-    ctx.set_source_rgba(SHADOW[0], SHADOW[1], SHADOW[2], P["sha"])
+    ctx.set_source_rgba(SHADOW[0], SHADOW[1], SHADOW[2], min(0.6, P["sha"] * k))
     ctx.fill()
 
 
 def _contact(ctx, x, gy, w, P):
-    """Bóng tiếp xúc mỏng ngay dưới chân."""
+    """Bóng tiếp xúc mỏng ngay dưới chân (w là bề rộng đáy vật)."""
     ctx.save()
     ctx.translate(x, gy)
-    ctx.scale(w / 2, 0.035 * w)
+    ctx.scale(w / 2, 0.05 * w)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-    ctx.set_source_rgba(SHADOW[0], SHADOW[1], SHADOW[2], P["sha"] * 1.4)
+    ctx.set_source_rgba(SHADOW[0], SHADOW[1], SHADOW[2], min(0.7, P["sha"] * 1.6))
     ctx.fill()
 
 
@@ -216,32 +216,34 @@ def _far(ctx, W, H, off, P):
 
 # ---------------------------------------------------------------- giữa
 def _cay_da(ctx, W, H, P):
-    """Cây đa: thân xòe gốc, tán nhiều cụm, rễ phụ rủ xuống."""
+    """Cây đa: gốc loe, thân chính chia cành, tán nhiều cụm, rễ phụ dày rủ xuống."""
     bx, by = 0.20 * W, _hump_y(0.20 * W, W, H) + 0.02 * H
-    cy = by - 0.22 * H
-    _contact(ctx, bx, by, 0.30 * W, P)
-    _shadow(ctx, bx, by + 0.01 * H, 0.14 * H, 0.22 * W, P)
-    # rễ rủ (vẽ trước, nằm sau tán)
-    for j in range(7):
-        x = bx + (-0.10 + 0.033 * j) * W
-        _stem(ctx, (x, cy + 0.03 * H), (x + 0.002 * W, by - 0.02 * H), 1.8, TRUNK, P)
-    # thân chính và gốc loe
-    _poly(ctx, [(bx - 0.018 * W, by), (bx + 0.018 * W, by), (bx + 0.010 * W, by - 0.12 * H),
-                (bx - 0.010 * W, by - 0.12 * H)], _lit(TRUNK, P), lw=2.0)
-    _poly(ctx, [(bx - 0.03 * W, by), (bx + 0.03 * W, by), (bx + 0.018 * W, by - 0.03 * H),
-                (bx - 0.018 * W, by - 0.03 * H)], _lit(TRUNK, P), lw=2.0)
-    _stem(ctx, (bx - 0.004 * W, by - 0.10 * H), (bx - 0.07 * W, by - 0.20 * H), 0.012 * W, TRUNK, P, outline=True)
-    _stem(ctx, (bx + 0.006 * W, by - 0.10 * H), (bx + 0.06 * W, by - 0.18 * H), 0.010 * W, TRUNK, P, outline=True)
-    # tán: lớp tối viền ngoài
+    cy = by - 0.24 * H
+    _contact(ctx, bx, by, 0.16 * W, P)
+    _shadow(ctx, bx, by + 0.01 * H, 0.14 * H, 0.16 * W, P, 0.9)
+    # rễ phụ rủ (vẽ trước, nằm sau tán); mỗi rễ dày hơn và có đầu chạm đất
+    for j in range(9):
+        x = bx + (-0.11 + 0.028 * j) * W
+        top = (x, cy + 0.02 * H + 0.02 * H * _h(j))
+        _stem(ctx, top, (x + 0.003 * W, by - 0.01 * H), 2.6 + _h(j + 9), TRUNK, P, outline=True)
+    # thân chính: gốc loe (ba cấp), không chỉ một cột mảnh
+    _fill(ctx, [(bx - 0.055 * W, by), (bx + 0.055 * W, by), (bx + 0.030 * W, by - 0.05 * H),
+                (bx - 0.030 * W, by - 0.05 * H)], TRUNK, P, lw=2.2)
+    _fill(ctx, [(bx - 0.032 * W, by - 0.04 * H), (bx + 0.032 * W, by - 0.04 * H),
+                (bx + 0.020 * W, by - 0.13 * H), (bx - 0.020 * W, by - 0.13 * H)], TRUNK, P, lw=2.2)
+    _stem(ctx, (bx - 0.012 * W, by - 0.12 * H), (bx - 0.08 * W, by - 0.22 * H), 0.016 * W, TRUNK, P, outline=True)
+    _stem(ctx, (bx + 0.010 * W, by - 0.12 * H), (bx + 0.07 * W, by - 0.21 * H), 0.014 * W, TRUNK, P, outline=True)
+    _stem(ctx, (bx, by - 0.13 * H), (bx + 0.01 * W, by - 0.26 * H), 0.012 * W, TRUNK, P, outline=True)
+    # tán: lớp tối viền ngoài, cụm rộng hơn và phủ kín
     blobs = []
-    for i in range(14):
-        dx = (_h(i) - 0.5) * 0.24 * W
-        dy = -0.05 * H * _h(i + 3) + (0.02 * H if abs(dx) > 0.08 * W else 0)
-        r = (0.035 + 0.02 * _h(i + 5)) * W
+    for i in range(18):
+        dx = (_h(i) - 0.5) * 0.30 * W
+        dy = -0.06 * H * _h(i + 3) + (0.025 * H if abs(dx) > 0.10 * W else 0)
+        r = (0.040 + 0.020 * _h(i + 5)) * W
         blobs.append((bx + dx, cy + dy, r))
     for x, y, r in blobs:
         _ball(ctx, x, y, r, TREE_DK, P, outline=True)
-    sun = -P["sdir"]  # tia nắng lệch về phía mặt trời
+    sun = -P["sdir"]
     for x, y, r in blobs:
         _ball(ctx, x + sun * 0.008 * W, y - 0.008 * H, r * 0.78, TREE, P)
         _ball(ctx, x + sun * 0.014 * W, y - 0.014 * H, r * 0.40, TREE_LT, P)
@@ -249,11 +251,9 @@ def _cay_da(ctx, W, H, P):
 
 def _fort(ctx, W, H, t, P):
     rx0, rx1 = 0.31 * W, 0.69 * W
-    # gò đất đắp (mặt cắt hình thang)
     _fill(ctx, [(rx0, 0.47 * H), (rx1, 0.47 * H), (rx1 - 0.02 * W, 0.40 * H),
                 (rx0 + 0.02 * W, 0.40 * H)], EARTH, P, lw=1.8)
-    _shadow(ctx, 0.5 * W, 0.47 * H, 0.08 * H, 0.38 * W, P)
-    # rào chông tre, đầu nhọn xen kẽ cao thấp
+    _shadow(ctx, 0.5 * W, 0.47 * H, 0.08 * H, 0.38 * W, P, 1.2)
     n = 34
     for j in range(n):
         x = rx0 + (j + 0.5) * (rx1 - rx0) / n
@@ -261,27 +261,29 @@ def _fort(ctx, W, H, t, P):
         _fill(ctx, [(x - 0.007 * W, 0.40 * H), (x + 0.007 * W, 0.40 * H), (x, 0.40 * H - hh)],
               BAMBOO, P, lw=1.3)
     _stem(ctx, (rx0, 0.40 * H), (rx1, 0.40 * H), 3, BAMBOO, P, outline=True)
-    # cổng gỗ, hai trụ và mái ngói đầu đao
+    # cổng gỗ: mái cong với đầu đao vểnh hai bên
     gx0, gx1 = 0.455 * W, 0.545 * W
     _block(ctx, gx0, 0.36 * H, gx0 + 0.012 * W, 0.46 * H, WOOD, P)
     _block(ctx, gx1 - 0.012 * W, 0.36 * H, gx1, 0.46 * H, WOOD, P)
     _block(ctx, gx0 + 0.012 * W, 0.38 * H, gx1 - 0.012 * W, 0.46 * H, DARKWOOD, P, lw=1.2)
     _fill(ctx, [(gx0 - 0.02 * W, 0.37 * H), (gx1 + 0.02 * W, 0.37 * H),
-                (gx1 + 0.03 * W, 0.335 * H), (gx1 - 0.005 * W, 0.345 * H),
-                (gx0 + 0.005 * W, 0.345 * H), (gx0 - 0.03 * W, 0.335 * H)], TILE, P)
+                (gx1 + 0.035 * W, 0.330 * H), (gx1 + 0.012 * W, 0.338 * H), (gx1 - 0.005 * W, 0.345 * H),
+                (gx0 + 0.005 * W, 0.345 * H), (gx0 - 0.012 * W, 0.338 * H), (gx0 - 0.035 * W, 0.330 * H)], TILE, P)
     _seg(ctx, (gx0 - 0.02 * W, 0.37 * H + 2), (gx1 + 0.02 * W, 0.37 * H + 2), 2, TILE_HI, outline=False)
-    # tháp canh bên phải, có thang và cờ vàng không chữ
+    _seg(ctx, (gx0 - 0.01 * W, 0.343 * H), (gx1 + 0.01 * W, 0.343 * H), 1.4, TILE_HI, outline=False)
+    # tháp canh bên phải: sàn, lan can và thang
     tx = 0.765 * W
     _block(ctx, tx - 0.02 * W, 0.22 * H, tx - 0.01 * W, 0.46 * H, WOOD, P)
     _block(ctx, tx + 0.01 * W, 0.22 * H, tx + 0.02 * W, 0.46 * H, WOOD, P)
     _block(ctx, tx - 0.03 * W, 0.22 * H, tx + 0.03 * W, 0.245 * H, DARKWOOD, P)
+    _block(ctx, tx - 0.028 * W, 0.215 * H, tx + 0.028 * W, 0.225 * H, WOOD, P, lw=1.2)
     _seg(ctx, (tx - 0.015 * W, 0.26 * H), (tx + 0.015 * W, 0.40 * H), 1.6, WOOD, outline=False)
     _fill(ctx, [(tx - 0.035 * W, 0.22 * H), (tx + 0.035 * W, 0.22 * H), (tx, 0.165 * H)], TILE, P)
     _stem(ctx, (tx, 0.165 * H), (tx, 0.085 * H), 2.2, DARKWOOD, P)
     wave = 0.010 * H * math.sin(TAU * t * 0.7)
     _fill(ctx, [(tx, 0.087 * H), (tx + 0.05 * W, 0.097 * H + wave),
                 (tx + 0.05 * W, 0.135 * H + wave), (tx, 0.14 * H)], FLAG, P, lw=1.2)
-    _shadow(ctx, tx, 0.47 * H, 0.25 * H, 0.05 * W, P)
+    _shadow(ctx, tx, 0.47 * H, 0.25 * H, 0.05 * W, P, 1.3)
 
 
 def _mid(ctx, W, H, off, t, P):
@@ -295,39 +297,59 @@ def _mid(ctx, W, H, off, t, P):
     xs = [0.14 * W + k * (0.72 * W) / 30 for k in range(31)]
     hump = [(x, _hump_y(x, W, H)) for x in xs]
     _fill(ctx, hump + [(0.86 * W, 0.70 * H), (0.14 * W, 0.70 * H)], GRASS_HI, P, lw=2.2)
-    if P["sdir"] > 0:
-        half = [(x, y) for x, y in hump if x >= cx] + [(0.86 * W, 0.70 * H), (cx, 0.70 * H)]
-    else:
-        half = [(x, y) for x, y in hump if x <= cx] + [(cx, 0.70 * H), (0.14 * W, 0.70 * H)]
-    _fill(ctx, half, GRASS_SH, P, outline=False)
+    # ranh giới sáng–tối là đường cong theo sườn đồi (terminator), không cắt thẳng
+    sd = 1 if P["sdir"] > 0 else -1
+    top, base = 0.42 * H, 0.70 * H
+
+    def xt(y):
+        return cx + sd * (0.06 * W + 0.12 * W * (y - top) / (base - top))
+
+    shade_pts = [(x, y) for x, y in hump if sd * (x - xt(y)) >= 0]
+    if shade_pts:
+        far_edge = 0.86 * W if sd > 0 else 0.14 * W
+        _fill(ctx, [(xt(y), y) for y in (top, base)] and
+              [(x, y) for x, y in shade_pts] + [(far_edge, 0.70 * H), (xt(0.70 * H), 0.70 * H)],
+              GRASS_SH, P, outline=False)
     _fort(ctx, W, H, t, P)
     _cay_da(ctx, W, H, P)
     ctx.restore()
 
 
 # ---------------------------------------------------------------- gần
+def _drum(ctx, x, y, P):
+    """Trống đồng: mặt trống tròn phía trên, thân hình trụ có đai đồng."""
+    w, h = 0.040 * W_CUR[0], 0.028 * W_CUR[1]
+    _fill(ctx, [(x - w, y - h * 0.6), (x + w, y - h * 0.6), (x + w * 0.85, y), (x - w * 0.85, y)], BRONZE, P, lw=1.5)
+    _fill(ctx, [(x - w * 0.85, y - h * 0.9), (x + w * 0.85, y - h * 0.9), (x + w * 0.85, y - h * 0.8),
+                (x - w * 0.85, y - h * 0.8)], TILE_HI, P, outline=False)
+    ctx.save(); ctx.translate(x, y - h * 0.6); ctx.scale(w, w * 0.35); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
+    _fill_rgb = _lit(BRONZE, P)
+    ctx.set_source_rgb(*_mul(_fill_rgb, 1.25)); ctx.fill_preserve()
+    ctx.set_source_rgb(*_mul(_fill_rgb, 0.6)); ctx.set_line_width(1.4); ctx.stroke()
+    _seg(ctx, (x - w * 0.9, y - h * 0.3), (x + w * 0.9, y - h * 0.3), 1.2, _mul(BRONZE, 0.5), outline=False)
+
+
+W_CUR = [0, 0]
+
+
 def _near_content(ctx, W, H, t, P):
+    W_CUR[0], W_CUR[1] = W, H
     _fill(ctx, [(-40, 0.88 * H), (W + 40, 0.88 * H), (W + 40, H + 10), (-40, H + 10)],
           GROUND, P, outline=False)
-    # cột cổng khung tiền cảnh: gọn, không che quá nhiều
     _block(ctx, 0.02 * W, 0.10 * H, 0.045 * W, 0.95 * H, DARKWOOD, P)
     _block(ctx, 0.02 * W, 0.10 * H, 0.17 * W, 0.14 * H, WOOD, P)
-    _shadow(ctx, 0.035 * W, 0.95 * H, 0.85 * H, 0.03 * W, P)
-    # đạo cụ: giáo cắm nghiêng bên cột
+    _shadow(ctx, 0.035 * W, 0.95 * H, 0.85 * H, 0.03 * W, P, 1.4)
     for k in range(4):
         x = 0.07 * W + k * 0.006 * W
         _stem(ctx, (x, 0.95 * H), (x + 0.02 * W, 0.62 * H - 4 * k), 2.4, WOOD, P, outline=True)
         _fill(ctx, [(x + 0.02 * W - 3, 0.62 * H - 4 * k), (x + 0.02 * W + 3, 0.62 * H - 4 * k),
                     (x + 0.02 * W, 0.58 * H - 4 * k)], IRON, P, lw=1.0)
-    # đống rơm và trống đồng bên lề
     _contact(ctx, 0.27 * W, 0.94 * H, 0.10 * W, P)
     for j in range(7):
         _stem(ctx, (0.24 * W + j * 0.008 * W, 0.94 * H), (0.23 * W + j * 0.009 * W, 0.86 * H),
               2.0, STRAW, P)
-    _fill(ctx, [(0.46 * W, 0.94 * H), (0.46 * W, 0.90 * H), (0.50 * W, 0.885 * H),
-                (0.54 * W, 0.90 * H), (0.54 * W, 0.94 * H)], DARKWOOD, P, lw=1.6)
     _contact(ctx, 0.50 * W, 0.94 * H, 0.08 * W, P)
-    # chông tre rải dưới mép, nhọn chúc xuống
+    _drum(ctx, 0.50 * W, 0.94 * H, P)
     n = 28
     for j in range(n):
         x = j * W / n

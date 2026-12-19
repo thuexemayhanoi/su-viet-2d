@@ -16,13 +16,14 @@ LIP = (0.45, 0.20, 0.15)
 WHITE = (0.96, 0.94, 0.90)
 TEETH = (0.97, 0.95, 0.90)
 BEARD = (0.28, 0.20, 0.13)
-# khẩu hình: (bán kính x, bán kính y, tâm x, tâm y) theo đơn vị bán kính đầu, đã phóng to
+MOUTH_GAIN = 1.35   # khẩu hình phóng to để đọc được ở cỡ nhỏ
+# khẩu hình: (bán kính x, bán kính y, tâm x, tâm y) theo đơn vị bán kính đầu
 VIS = {
-    "A": (0.20, 0.27, 0.62, 0.52),
-    "E": (0.21, 0.13, 0.62, 0.52),
-    "I": (0.24, 0.05, 0.62, 0.52),
-    "O": (0.13, 0.15, 0.62, 0.52),
-    "U": (0.08, 0.09, 0.64, 0.52),
+    "A": (0.20, 0.27, 0.60, 0.52),
+    "E": (0.21, 0.13, 0.60, 0.52),
+    "I": (0.24, 0.05, 0.60, 0.52),
+    "O": (0.13, 0.15, 0.60, 0.52),
+    "U": (0.08, 0.09, 0.62, 0.52),
 }
 # lông mày: (dy ngoài, dy trong) so với hàng mắt, âm = cao hơn
 BROW = {
@@ -63,26 +64,28 @@ def _shadow_patch(ctx, poly, alpha):
 def _mouth(ctx, cx, cy, r, m, expr):
     """Khẩu hình tiếng Việt. Đầu bán kính 1 tại (cx, cy); miệng ở vùng má-cằm phải."""
     P = lambda u, v: (cx + u * r, cy + v * r)
-    W = max(1.4, 0.06 * r)
+    W = max(1.6, 0.08 * r)
     if expr in ("shout", "fear") and m == "X":
         m = "O" if expr == "fear" else "A"
     if m == "X":                      # ngậm: m, b, p
         c = {"smile": -0.05, "sad": 0.06, "angry": 0.05, "determined": 0.02}.get(expr, 0.0)
         _c(ctx, DARK)
-        ctx.set_line_width(W * 1.2)
-        ctx.move_to(*P(0.46, 0.50 + c))
-        ctx.curve_to(*P(0.56, 0.49), *P(0.68, 0.49), *P(0.80, 0.50 + c))
+        ctx.set_line_width(W * 1.3)
+        ctx.move_to(*P(0.44, 0.50 + c))
+        ctx.curve_to(*P(0.54, 0.48), *P(0.68, 0.48), *P(0.82, 0.50 + c))
         ctx.stroke()
         if expr == "smile":
-            _seg(ctx, P(0.46, 0.50), P(0.41, 0.42), W, DARK, outline=False)
-            _seg(ctx, P(0.80, 0.50), P(0.85, 0.42), W, DARK, outline=False)
+            _seg(ctx, P(0.44, 0.50), P(0.38, 0.40), W, DARK, outline=False)
+            _seg(ctx, P(0.82, 0.50), P(0.88, 0.40), W, DARK, outline=False)
         return
     if m == "F":                      # ph, v: răng trên chạm môi dưới
-        _poly(ctx, [P(0.46, 0.40), P(0.68, 0.40), P(0.68, 0.48), P(0.46, 0.48)],
-              TEETH, lw=max(1.0, 0.04 * r))
-        _poly(ctx, [P(0.42, 0.48), P(0.72, 0.48), P(0.68, 0.58), P(0.46, 0.58)], LIP, lw=max(1.0, 0.04 * r))
+        _poly(ctx, [P(0.44, 0.38), P(0.70, 0.38), P(0.70, 0.48), P(0.44, 0.48)],
+              TEETH, lw=max(1.2, 0.05 * r))
+        _poly(ctx, [P(0.40, 0.48), P(0.74, 0.48), P(0.70, 0.60), P(0.44, 0.60)], LIP, lw=max(1.2, 0.05 * r))
         return
     rx, ry, mx, my = VIS.get(m, VIS["E"])
+    rx *= MOUTH_GAIN
+    ry *= MOUTH_GAIN
     if expr == "shout":
         ry *= 1.4
     elif expr == "fear":
@@ -106,7 +109,7 @@ def _mouth(ctx, cx, cy, r, m, expr):
                     P(mx + rx * 0.7, top + ry * 0.35), P(mx - rx * 0.7, top + ry * 0.35)],
               TEETH, outline=False)
     if m in ("A", "O") and ry * r > 3.0:
-        _circle(ctx, *P(mx + 0.02, my + ry * 0.45), max(1.2, ry * r * 0.38),
+        _circle(ctx, *P(mx + 0.02, my + ry * 0.45), max(1.4, ry * r * 0.38),
                 (0.78, 0.38, 0.32), outline=False)
 
 
@@ -119,8 +122,8 @@ def _face(ctx, cx, cy, r, kit, expr, mouth):
     _circle(ctx, cx, cy, r, shade(skin, 0.74), lw=lw)
     # mảng sáng trên-trái (khối đầu)
     _circle(ctx, cx - 0.18 * r, cy - 0.16 * r, 0.80 * r, skin, outline=False)
-    # bóng cạnh phải mặt
-    _shadow_patch(ctx, [P(0.55, -0.80), P(0.98, -0.20), P(0.92, 0.55), P(0.40, 0.90), P(0.70, 0.10)], 0.10)
+    # bóng cạnh phải mặt (đậm hơn để tách khối)
+    _shadow_patch(ctx, [P(0.55, -0.80), P(0.98, -0.20), P(0.92, 0.55), P(0.40, 0.90), P(0.70, 0.10)], 0.14)
     # bóng vành mũ lên trán
     _shadow_patch(ctx, [P(-0.90, -0.62), P(0.80, -0.62), P(0.70, -0.44), P(-0.80, -0.44)], 0.22)
     # má hồng và nếp mũi-miệng
@@ -129,8 +132,8 @@ def _face(ctx, cx, cy, r, kit, expr, mouth):
     # mắt: hạnh nhân to, mống và điểm sáng
     for ex in EYE_XS:
         if expr == "smile":
-            _seg(ctx, P(ex - 0.14, EYE_Y + 0.02), P(ex, EYE_Y - 0.12), L(0.08), DARK, outline=False)
-            _seg(ctx, P(ex, EYE_Y - 0.12), P(ex + 0.14, EYE_Y + 0.02), L(0.08), DARK, outline=False)
+            _seg(ctx, P(ex - 0.14, EYE_Y + 0.02), P(ex, EYE_Y - 0.12), L(0.09), DARK, outline=False)
+            _seg(ctx, P(ex, EYE_Y - 0.12), P(ex + 0.14, EYE_Y + 0.02), L(0.09), DARK, outline=False)
         else:
             h = EYE_H.get(expr, 0.16)
             _poly(ctx, [P(ex - 0.17, EYE_Y), P(ex, EYE_Y - h), P(ex + 0.17, EYE_Y), P(ex, EYE_Y + 0.7 * h)],
@@ -147,9 +150,9 @@ def _face(ctx, cx, cy, r, kit, expr, mouth):
     _poly(ctx, [P(0.66, -0.10), P(0.98, 0.18), P(0.66, 0.22)], shade(skin, 0.82), lw=max(1.0, 0.05 * r))
     # ria
     _seg(ctx, P(0.72, 0.30), P(0.94, 0.27), L(0.07), (0.12, 0.09, 0.07), outline=False)
-    # râu dê tướng: sẫm nhạt hơn bóng cổ, có viền để tách khỏi nền
-    _poly(ctx, [P(0.44, 0.62), P(0.84, 0.62), P(0.70, 1.08), P(0.60, 1.10)], BEARD, lw=max(1.0, 0.04 * r))
-    _seg(ctx, P(0.58, 0.70), P(0.62, 0.98), L(0.03), mix(BEARD, (1, 1, 1), 0.25), outline=False)
+    # râu dê tướng: hạ thấp và lùi về cằm để không đè khẩu hình
+    _poly(ctx, [P(0.46, 0.70), P(0.86, 0.70), P(0.72, 1.12), P(0.62, 1.14)], BEARD, lw=max(1.0, 0.04 * r))
+    _seg(ctx, P(0.62, 0.78), P(0.66, 1.04), L(0.03), mix(BEARD, (1, 1, 1), 0.25), outline=False)
     _mouth(ctx, cx, cy, r, mouth, expr)
 
 
@@ -234,7 +237,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     h = META["height"]
     k2 = dict(kit)
     k2["mu"] = "none"
-    _shadow(ctx, 0.30)
+    _shadow(ctx, 0.34)
     ctx.save()
     ctx.scale(h, h)
     draw_human(ctx, k2, "archer", anim, ph, 1.0, cape=True, beard=False)

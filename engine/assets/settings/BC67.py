@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """BC67 - Sông Mỹ Tho – Rạch Gầm, Xoài Mút (P47, sáng sớm).
-Bối cảnh sông cắt giấy có chiều sâu: trời, xa (cù lao mờ), giữa (sông, cù lao, nhà sàn, đăng, xuồng, dừa nước), gần (bờ bùn, dừa nước hai mép).
-Chỉ dùng math, random.Random(seed) cố định và cairo. Không đọc file, không mạng, không chữ trên cảnh."""
+Bối cảnh sông cắt giấy có chiều sâu: trời, xa, giữa, gần. Chỉ dùng math, random.Random(seed) và cairo."""
 import math
 import random
 
@@ -18,16 +17,16 @@ PARALLAX = {"far": 0.05, "mid": 0.25, "near": 1.0}
 PERIOD_U = 3.0
 
 TOD = {
-    "dawn":    dict(top=(0.30, 0.36, 0.58), bot=(0.98, 0.70, 0.50), sun=(0.10, 0.52), scol=(1.0, 0.62, 0.35),
-                    light=(1.0, 0.72, 0.55), amb=0.50, slen=1.6, moon=False, sh=0.30),
+    "dawn":    dict(top=(0.30, 0.36, 0.58), bot=(0.98, 0.70, 0.50), sun=(0.14, 0.36), scol=(1.0, 0.62, 0.35),
+                    light=(1.0, 0.72, 0.55), amb=0.50, slen=1.6, moon=False, sh=0.36),
     "morning": dict(top=(0.42, 0.64, 0.86), bot=(0.93, 0.92, 0.80), sun=(0.18, 0.30), scol=(1.0, 0.93, 0.72),
-                    light=(1.0, 0.92, 0.78), amb=0.62, slen=0.9, moon=False, sh=0.32),
-    "noon":    dict(top=(0.36, 0.62, 0.90), bot=(0.86, 0.94, 0.96), sun=(0.50, 0.06), scol=(1.0, 0.98, 0.90),
-                    light=(1.0, 1.0, 0.96), amb=0.70, slen=0.35, moon=False, sh=0.25),
-    "dusk":    dict(top=(0.26, 0.22, 0.42), bot=(0.95, 0.48, 0.30), sun=(0.82, 0.36), scol=(1.0, 0.55, 0.25),
-                    light=(1.0, 0.60, 0.35), amb=0.45, slen=1.5, moon=False, sh=0.30),
+                    light=(1.0, 0.92, 0.78), amb=0.62, slen=0.9, moon=False, sh=0.38),
+    "noon":    dict(top=(0.36, 0.62, 0.90), bot=(0.86, 0.94, 0.96), sun=(0.50, 0.12), scol=(1.0, 0.98, 0.90),
+                    light=(1.0, 1.0, 0.96), amb=0.70, slen=0.35, moon=False, sh=0.30),
+    "dusk":    dict(top=(0.26, 0.22, 0.42), bot=(0.95, 0.48, 0.30), sun=(0.82, 0.38), scol=(1.0, 0.55, 0.25),
+                    light=(1.0, 0.60, 0.35), amb=0.45, slen=1.5, moon=False, sh=0.34),
     "night":   dict(top=(0.04, 0.06, 0.16), bot=(0.14, 0.18, 0.30), sun=(0.78, 0.20), scol=(0.85, 0.90, 1.0),
-                    light=(0.50, 0.58, 0.80), amb=0.30, slen=0.6, moon=True, sh=0.12),
+                    light=(0.50, 0.58, 0.80), amb=0.30, slen=0.6, moon=True, sh=0.15),
 }
 
 _cache = {}
@@ -106,14 +105,16 @@ def _edge_alpha(x, W):
     return _clamp((0.26 * W - d) / (0.08 * W))
 
 
-def _shadow(ctx, x, y, h, env):
+def _shadow(ctx, x, y, h, env, wid=None):
+    """Bóng đổ dẹt trên mặt nước, lệch theo hướng nắng."""
     a = env["tp"]["sh"]
     if a <= 0:
         return
-    dxs = env["sdir"] * env["slen"] * h * 0.5
+    dxs = env["sdir"] * env["slen"] * h * 0.35
+    w = wid if wid is not None else max(8.0, h * 0.35)
     ctx.save()
     ctx.translate(x + dxs, y)
-    ctx.scale(max(1.0, h * 0.35), max(1.0, h * 0.05))
+    ctx.scale(w, max(2.0, h * 0.05))
     ctx.new_path()
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
@@ -122,14 +123,11 @@ def _shadow(ctx, x, y, h, env):
 
 
 def _canopy(ctx, x, y, r, base, env):
-    _circ(ctx, x, y, r, _lit(base, env))
-    dark = _lit(_shade(base, 0.68), env)
-    ctx.save()
-    ctx.new_path()
-    ctx.arc(x, y, r - 1, 0, TAU)
-    ctx.clip()
-    _circ(ctx, x + env["sdir"] * r * 0.4, y + r * 0.25, r * 0.9, dark, outline=False)
-    ctx.restore()
+    """Tán cắt giấy: khối sáng, vành tối phía đối diện nắng (không dùng clip)."""
+    _circ(ctx, x, y, r, _lit(_shade(base, 0.68), env))
+    _circ(ctx, x - env["sdir"] * r * 0.22, y - r * 0.12, r * 0.86, _lit(base, env), outline=False)
+    _circ(ctx, x - env["sdir"] * r * 0.5, y - r * 0.45, r * 0.30, _lit(_shade(base, 1.3), env), outline=False, alpha=0.55)
+    _circ(ctx, x, y, r, OUTLINE, outline=False, alpha=0.0)
 
 
 def _frond(ctx, top, a, L, rgb, env):
@@ -154,7 +152,7 @@ def _palm(ctx, x, y, h, lean, env, var=0):
     _shadow(ctx, x, y, h, env)
     top = (x + lean * h * 0.25, y - h)
     trunk = _lit((0.45, 0.31, 0.18), env)
-    w = max(2.0, h * 0.045)
+    w = max(2.0, h * 0.05)
     ctx.set_line_cap(1)
     ctx.new_path()
     ctx.move_to(x, y)
@@ -166,13 +164,12 @@ def _palm(ctx, x, y, h, lean, env, var=0):
     ctx.set_source_rgb(*trunk)
     ctx.stroke()
     leaf = (0.22, 0.42, 0.22) if var % 2 == 0 else (0.28, 0.46, 0.20)
-    for k, deg in enumerate((-170, -130, -95, -55, -15, 25)):
+    for k, deg in enumerate((-170, -120, -70, -15, 35)):
         _frond(ctx, top, math.radians(deg + lean * 10), h * (0.42 + 0.06 * ((k + var) % 2)), leaf, env)
 
 
 def _nipa(ctx, x, y, h, n, seed_k, env):
     base = (0.26, 0.44, 0.24)
-    _shadow(ctx, x, y, h * 0.6, env)
     for i in range(n):
         a = math.radians(-80 + 160 * (i + 0.5) / n + 10 * math.sin(seed_k + i))
         L = h * (0.7 + 0.3 * abs(math.sin(i * 2.3 + seed_k)))
@@ -187,48 +184,67 @@ def _nipa(ctx, x, y, h, n, seed_k, env):
               _lit(_shade(base, shade_k), env), lw=1.0)
 
 
+def _person(ctx, x, y, s, env, rgb):
+    """Người nhỏ ngồi/chèo: thân, đầu và nón lá."""
+    _poly(ctx, [(x - 6 * s, y - 14 * s), (x + 6 * s, y - 14 * s), (x + 5 * s, y - 2 * s), (x - 5 * s, y - 2 * s)],
+          _lit(rgb, env), lw=0.9)
+    _circ(ctx, x, y - 19 * s, 4.5 * s, _lit((0.78, 0.55, 0.36), env), lw=0.9)
+    _poly(ctx, [(x - 9 * s, y - 22 * s), (x + 9 * s, y - 22 * s), (x, y - 28 * s)], _lit((0.85, 0.70, 0.40), env), lw=0.9)
+
+
 def _sampan(ctx, x, y, s, env):
-    """Xuồng ba lá đậu trên sông: thân gỗ, mui che và mái chèo."""
+    """Xuồng ba lá: thân gỗ, mui lá, người chèo, hàng hóa và mái chèo dài."""
     wood = _lit((0.42, 0.28, 0.16), env)
-    _shadow(ctx, x, y + 4 * s, 60 * s, env)
+    _shadow(ctx, x, y + 4 * s, 60 * s, env, wid=70 * s)
     _poly(ctx, [(x - 60 * s, y - 14 * s), (x + 60 * s, y - 14 * s), (x + 46 * s, y + 4 * s), (x - 46 * s, y + 4 * s)], wood)
-    _poly(ctx, [(x - 26 * s, y - 14 * s), (x + 26 * s, y - 14 * s), (x + 16 * s, y - 28 * s), (x - 16 * s, y - 28 * s)],
-          _lit((0.80, 0.72, 0.45), env), lw=1.0)
-    ctx.set_line_width(max(1.5, 2.5 * s))
+    _poly(ctx, [(x - 30 * s, y - 14 * s), (x + 30 * s, y - 14 * s), (x + 22 * s, y - 20 * s), (x - 22 * s, y - 20 * s)],
+          _lit((0.90, 0.80, 0.50), env), lw=1.0)
+    for k in range(3):
+        _poly(ctx, [(x + (20 + k * 9) * s, y - 14 * s), (x + (26 + k * 9) * s, y - 14 * s),
+                    (x + (26 + k * 9) * s, y - 24 * s), (x + (20 + k * 9) * s, y - 24 * s)],
+              _lit((0.62, 0.45, 0.22), env), lw=0.8)
+    _person(ctx, x - 36 * s, y - 14 * s, s, env, (0.25, 0.42, 0.55))
+    ctx.set_line_width(max(2.0, 3.0 * s))
     ctx.set_source_rgb(*_lit((0.55, 0.38, 0.20), env))
-    ctx.move_to(x + 52 * s, y - 14 * s)
-    ctx.line_to(x + 80 * s, y + 18 * s)
+    ctx.move_to(x - 40 * s, y - 14 * s)
+    ctx.line_to(x - 96 * s, y + 26 * s)
     ctx.stroke()
 
 
 def _hut(ctx, x, y, s, env):
-    """Nhà sàn lợp lá cạnh bờ: cột sàn, vách ván, mái lá nhọn."""
+    """Nhà sàn lợp lá: cột sàn chạm nước, bóng đổ, vách ván và mái lá có mảng sáng."""
     stilt = _lit((0.36, 0.24, 0.14), env)
+    _shadow(ctx, x, y + 6 * s, 90 * s, env, wid=60 * s)
     for dx in (-30, -10, 14, 32):
         ctx.set_line_width(max(1.5, 3 * s)); ctx.set_source_rgb(*stilt)
-        ctx.move_to(x + dx * s, y); ctx.line_to(x + dx * s, y - 26 * s); ctx.stroke()
-    _poly(ctx, [(x - 40 * s, y - 26 * s), (x + 40 * s, y - 26 * s), (x + 40 * s, y - 52 * s), (x - 40 * s, y - 52 * s)],
+        ctx.move_to(x + dx * s, y + 10 * s); ctx.line_to(x + dx * s, y - 26 * s); ctx.stroke()
+    _poly(ctx, [(x - 44 * s, y - 26 * s), (x + 44 * s, y - 26 * s), (x + 44 * s, y - 2 * s), (x - 44 * s, y - 2 * s)],
+          _lit((0.45, 0.32, 0.20), env), lw=1.2)
+    _poly(ctx, [(x - 40 * s, y - 26 * s), (x + 40 * s, y - 26 * s), (x + 40 * s, y - 56 * s), (x - 40 * s, y - 56 * s)],
           _lit((0.55, 0.40, 0.24), env), lw=1.2)
-    _poly(ctx, [(x - 50 * s, y - 50 * s), (x + 50 * s, y - 50 * s), (x, y - 84 * s)], _lit((0.62, 0.50, 0.26), env), lw=1.4)
+    _poly(ctx, [(x - 52 * s, y - 54 * s), (x + 52 * s, y - 54 * s), (x, y - 92 * s)], _lit((0.66, 0.54, 0.28), env), lw=1.4)
+    _poly(ctx, [(x, y - 90 * s), (x + 52 * s, y - 54 * s), (x + 2 * s, y - 54 * s)], _lit((0.80, 0.68, 0.36), env), outline=False)
     _poly(ctx, [(x - 9 * s, y - 26 * s), (x + 9 * s, y - 26 * s), (x + 9 * s, y - 40 * s), (x - 9 * s, y - 40 * s)],
           _lit((0.20, 0.13, 0.08), env), lw=1.0)
 
 
 def _dang(ctx, x, y, s, env):
-    """Đăng (cọc tre đăng đáy): hàng cọc cắm nghiêng và lưới mắc giữa."""
-    stake = _lit((0.50, 0.40, 0.22), env)
-    net = _lit((0.80, 0.80, 0.72), env)
+    """Đăng: hàng cọc tre cắm nghiêng, phao tre và lưới mắc giữa."""
+    stake = _lit((0.55, 0.42, 0.22), env)
+    net = _lit((0.86, 0.84, 0.74), env)
     tops = []
     for i in range(7):
         xx = x + i * 14 * s
-        yt = y - (46 - 4 * abs(i - 3)) * s
-        ctx.set_line_width(max(1.2, 2 * s)); ctx.set_source_rgb(*stake)
+        yt = y - (50 - 4 * abs(i - 3)) * s
+        ctx.set_line_width(max(1.6, 2.5 * s)); ctx.set_source_rgb(*stake)
         ctx.move_to(xx, y + 4 * s); ctx.line_to(xx, yt); ctx.stroke()
         tops.append((xx, yt))
-    ctx.set_line_width(max(0.8, 1.0 * s)); ctx.set_source_rgba(net[0], net[1], net[2], 0.75)
+    ctx.set_line_width(max(1.0, 1.4 * s)); ctx.set_source_rgba(net[0], net[1], net[2], 0.9)
     for k in range(3):
-        ctx.move_to(tops[0][0], tops[0][1] + k * 9 * s); ctx.line_to(tops[6][0], tops[6][1] + k * 9 * s)
+        ctx.move_to(tops[0][0], tops[0][1] + k * 10 * s); ctx.line_to(tops[6][0], tops[6][1] + k * 10 * s)
         ctx.stroke()
+    for i in range(0, 7, 3):
+        _circ(ctx, tops[i][0], y + 2 * s, 3.2 * s, _lit((0.92, 0.86, 0.45), env), lw=0.8)
 
 
 def _layout():
@@ -236,23 +252,22 @@ def _layout():
         return _cache["L"]
     r = random.Random(67)
     L = {
-        "far_trees": [(r.uniform(0, PERIOD_U), r.uniform(0.02, 0.045)) for _ in range(28)],
+        "far_trees": [(r.uniform(0, PERIOD_U), r.uniform(0.025, 0.045)) for _ in range(14)],
         "far_isl": [(r.uniform(0, PERIOD_U), r.uniform(0.25, 0.40), r.uniform(0.04, 0.07)) for _ in range(4)],
         "isl": [(0.20, 0.95, 0.22), (1.30, 0.60, 0.14), (2.20, 1.10, 0.26)],
         "palms": [],
-        "ripples": [(r.uniform(0, PERIOD_U), r.uniform(0.05, 0.95), r.uniform(0.02, 0.07)) for _ in range(44)],
-        "glitter": [(r.uniform(-0.06, 0.06), r.uniform(0.0, 1.0), r.uniform(0.01, 0.03)) for _ in range(14)],
-        "mid_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.10, 0.16), r.randint(4, 7)) for _ in range(14)],
-        "near_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.28, 0.42), r.randint(5, 8)) for _ in range(8)],
-        "near_palm": [(r.uniform(0, PERIOD_U), r.uniform(0.40, 0.55), r.uniform(-0.3, 0.3)) for _ in range(4)],
-        "clouds": [(r.uniform(0, PERIOD_U), r.uniform(0.08, 0.26), r.uniform(0.05, 0.09)) for _ in range(7)],
-        "stars": [(r.uniform(0, PERIOD_U), r.uniform(0.02, 0.40), r.uniform(0.6, 1.6)) for _ in range(90)],
-        # đạo cụ: (u, loại, v, cỡ)
-        "props": [(0.62, "sampan", 0.76, 1.0), (2.05, "dang", 0.70, 1.0), (1.55, "sampan", 0.84, 0.8),
-                  (2.70, "dang", 0.82, 0.9)],
+        "ripples": [(r.uniform(0, PERIOD_U), r.uniform(0.05, 0.95), r.uniform(0.02, 0.07)) for _ in range(14)],
+        "glitter": [(r.uniform(-0.06, 0.06), r.uniform(0.0, 1.0), r.uniform(0.01, 0.03)) for _ in range(8)],
+        "mid_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.10, 0.16), r.randint(4, 6)) for _ in range(6)],
+        "near_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.28, 0.42), r.randint(5, 7)) for _ in range(4)],
+        "near_palm": [(r.uniform(0, PERIOD_U), r.uniform(0.40, 0.55), r.uniform(-0.3, 0.3)) for _ in range(3)],
+        "clouds": [(r.uniform(0, PERIOD_U), r.uniform(0.08, 0.26), r.uniform(0.05, 0.09)) for _ in range(6)],
+        "stars": [(r.uniform(0, PERIOD_U), r.uniform(0.02, 0.40), r.uniform(0.6, 1.6)) for _ in range(24)],
+        "props": [(0.62, "sampan", 0.70, 1.3), (2.05, "dang", 0.78, 1.4), (1.55, "sampan", 0.86, 1.1),
+                  (2.70, "dang", 0.88, 1.2)],
     }
     for k in range(len(L["isl"])):
-        for _ in range(4):
+        for _ in range(3):
             L["palms"].append((k, r.uniform(-0.35, 0.35), r.uniform(0.14, 0.22), r.uniform(-0.4, 0.4)))
     _cache["L"] = L
     return L
@@ -275,8 +290,8 @@ def _sky(ctx, W, H, env, t, L):
         _circ(ctx, sx, sy, 0.035 * H, (0.95, 0.96, 0.98), outline=False)
     else:
         for k in range(5, 0, -1):
-            _circ(ctx, sx, sy, 0.04 * H * k * 1.4, tp["scol"], outline=False, alpha=0.06)
-        _circ(ctx, sx, sy, 0.045 * H, tp["scol"], outline=False)
+            _circ(ctx, sx, sy, 0.04 * H * k * 1.5, tp["scol"], outline=False, alpha=0.08)
+        _circ(ctx, sx, sy, 0.05 * H, tp["scol"], outline=False)
     cl = _lit((1.0, 0.99, 0.97), env)
     for u, v, s in L["clouds"]:
         for xx in _spots(u * H + t * 10.0, PERIOD_U * H):
@@ -328,7 +343,7 @@ def _mid(ctx, W, H, env, off, L):
         sxp = tp["sun"][0] * W
         for dx, v, ln in L["glitter"]:
             y = yw0 + v * (yw1 - yw0) * 0.5 + 0.03 * H
-            ctx.set_source_rgba(*_lit(tp["scol"], env), 0.7)
+            ctx.set_source_rgba(*_lit(tp["scol"], env), 0.8)
             ctx.set_line_width(max(1.0, 0.006 * H))
             ctx.move_to(sxp + dx * W, y)
             ctx.line_to(sxp + dx * W + ln * H, y)
@@ -349,7 +364,7 @@ def _mid(ctx, W, H, env, off, L):
             wp, hp = w * H, h * H
             if xx + wp / 2 < -0.05 * W or xx - wp / 2 > 1.05 * W:
                 continue
-            pts = [(xx - wp / 2 + i * wp / 16, _island_top(xx, ys, wp, hp, -wp / 2 + i * wp / 16)) for i in range(17)]
+            pts = [(xx - wp / 2 + i * wp / 12, _island_top(xx, ys, wp, hp, -wp / 2 + i * wp / 12)) for i in range(13)]
             pts += [(xx + wp / 2, ys + 0.015 * H), (xx - wp / 2, ys + 0.015 * H)]
             _poly(ctx, pts, _lit((0.30, 0.46, 0.25), env), lw=1.6)
             for dx_c, cr in ((-0.25, 0.10), (0.0, 0.12), (0.28, 0.09)):
@@ -363,7 +378,7 @@ def _mid(ctx, W, H, env, off, L):
                 _palm(ctx, bx, _island_top(xx, ys, wp, hp, dfrac * wp) + 0.01 * H, ph * H, lean, env, var=j)
             if k == 0:
                 hx = xx - 0.12 * wp
-                _hut(ctx, hx, _island_top(xx, ys, wp, hp, -0.12 * wp) + 0.02 * H, 0.9 * H / 300.0 * 1.6, env)
+                _hut(ctx, hx, _island_top(xx, ys, wp, hp, -0.12 * wp) + 0.06 * H, 1.3, env)
     for u, h, n in L["mid_nipa"]:
         for xx in _spots(u * H - off, P):
             if -0.2 * W < xx < 1.2 * W:
@@ -373,15 +388,15 @@ def _mid(ctx, W, H, env, off, L):
         for xx in _spots(u * H - off, P):
             if -0.2 * W < xx < 1.2 * W:
                 if kind == "sampan":
-                    _sampan(ctx, xx, y, s * 1.2, env)
+                    _sampan(ctx, xx, y, s, env)
                 else:
-                    _dang(ctx, xx, y, s * 1.2, env)
+                    _dang(ctx, xx, y, s, env)
 
 
 def _near(ctx, W, H, env, off, L):
     P = PERIOD_U * H
     top = []
-    step = max(4, W // 80)
+    step = max(8, W // 50)
     for i in range(0, W + 1, step):
         y = 0.90 * H + 0.012 * H * math.sin(TAU * (i + off) / (0.9 * H)) \
             + 0.008 * H * math.sin(TAU * (i + off) / (0.37 * H))

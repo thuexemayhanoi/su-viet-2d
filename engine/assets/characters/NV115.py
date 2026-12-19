@@ -70,31 +70,6 @@ def _cast_shadow(ctx, cx, rx, ry):
     _soft_ellipse(ctx, cx, 0, rx * 0.5, ry * 0.5, 0.22, layers=3)
 
 
-def _light_rim(ctx, pts, rgb_dark, a=0.35):
-    """Phủ bóng tối nhẹ ở nửa phải-dưới của một đa giác, giữ cạnh sáng trái-trên.
-    Dùng để áp ánh sáng cùng hướng với nguồn sáng lên thân ngựa và người cưỡi."""
-    ctx.save()
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
-    ctx.close_path()
-    ctx.clip()
-    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
-    cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
-    r = max(max(xs) - min(xs), max(ys) - min(ys))
-    # bóng đậm dần về hướng ngược nguồn sáng (phải-dưới)
-    ox = cx - LIGHT_DIR[0] * r * 0.5
-    oy = cy - LIGHT_DIR[1] * r * 0.5
-    grad = __import__("cairo").RadialGradient(cx + LIGHT_DIR[0] * r * 0.25, cy + LIGHT_DIR[1] * r * 0.25, r * 0.05,
-                                              ox, oy, r * 0.9)
-    grad.add_color_stop_rgba(0.0, 0, 0, 0, 0.0)
-    grad.add_color_stop_rgba(0.6, rgb_dark[0], rgb_dark[1], rgb_dark[2], a * 0.4)
-    grad.add_color_stop_rgba(1.0, rgb_dark[0], rgb_dark[1], rgb_dark[2], a)
-    ctx.set_source(grad)
-    ctx.paint()
-    ctx.restore()
-
-
 def _shaded_disc(ctx, x, y, r, rgb, lw=1.5):
     """Đĩa tròn đổ khối: phần tối bên phải-dưới, viền sáng nhỏ ở góc trái-trên."""
     _circle(ctx, x, y, r, rgb, lw=lw)
@@ -116,17 +91,12 @@ def _mouth(ctx, cx, cy, vis, ex, zoom=1.0):
     """Khẩu hình trong hệ tọa độ đơn vị đầu (bán kính đầu = 9.5)."""
     sm = ex["smile"]
     ey = cy - sm * 0.7
-    if vis == "X":                          # môi khép: môi trên, môi dưới, khóe miệng
+    if vis == "X":                          # môi khép: hai môi và khóe miệng
         ctx.move_to(cx - 2.4, ey)
         ctx.curve_to(cx - 0.8, cy + sm * 1.5, cx + 0.8, cy + sm * 1.5, cx + 2.4, ey)
         ctx.set_line_cap(1)
-        ctx.set_line_width(1.3 * zoom)
+        ctx.set_line_width(1.1 * zoom)
         _c(ctx, MOUTH_DARK)
-        ctx.stroke()
-        ctx.move_to(cx - 1.2, cy + sm * 1.1 + 1.1)
-        ctx.line_to(cx + 1.2, cy + sm * 1.1 + 1.1)
-        ctx.set_line_width(0.5 * zoom)
-        _c(ctx, shade(MOUTH_DARK, 1.4))
         ctx.stroke()
         return
     if vis == "F":                          # răng trên chạm môi dưới
@@ -175,19 +145,17 @@ def _face(ctx, expr, vis, front, skin, beard=False, zoom=1.0):
         eyes = [(3.9, -2.0)]
         brows = [((1.2, by + t), (7.5, by - t * 0.5))]
         mx, my = 6.4, 4.2
-        # mũi nghiêng: khối sáng ở cạnh trái, cạnh tối ở đáy
-        _poly(ctx, [(8.6, -1.2), (10.6, 2.4), (8.4, 2.8)], skin, lw=0.6)
-        _seg(ctx, (8.6, 2.6), (10.6, 2.4), 0.8, skin_d, outline=False)
+        _poly(ctx, [(8.6, -1.2), (10.4, 2.4), (8.4, 2.8)], skin_d, lw=0.6)
         _circle(ctx, -1.2, 0.4, 2.2, skin_d, lw=0.6)
 
     for a, b in brows:
-        _seg(ctx, a, b, 1.3 * bw, HAIR, outline=False)
+        _seg(ctx, a, b, 1.2 * bw, HAIR, outline=False)
 
     for x, y in eyes:
         _circle(ctx, x, y, er + 0.5, (0.95, 0.93, 0.88), outline=False)
         _circle(ctx, x + 0.3, y, er * 0.75, HAIR, outline=False)
         _circle(ctx, x + 0.9, y - 0.6, 0.45 * zoom, (1, 1, 1), outline=False)
-        ctx.set_line_width(0.8 * zoom)
+        ctx.set_line_width(0.7 * zoom)
         ctx.arc(x, y, er + 0.5, math.pi * 1.05, math.pi * 1.95)
         _c(ctx, OUTLINE)
         ctx.stroke()
@@ -199,12 +167,9 @@ def _face(ctx, expr, vis, front, skin, beard=False, zoom=1.0):
 
     _mouth(ctx, mx, my, vis, ex, zoom)
 
-    if beard:
-        if front:
-            _seg(ctx, (-2.4, my - 1.4), (2.4, my - 1.4), 0.9, HAIR, outline=False)
-            _poly(ctx, [(-2.2, my + 2.4), (2.2, my + 2.4), (0.0, my + 5.6)], HAIR, outline=False)
-        else:                               # râu cằm khi nhìn nghiêng
-            _poly(ctx, [(my - 0.5 + 1.0, 2.6), (mx + 3.0, my - 0.2), (mx + 0.6, my + 5.4)], HAIR, outline=False)
+    if front and beard:
+        _seg(ctx, (-2.4, my - 1.4), (2.4, my - 1.4), 0.9, HAIR, outline=False)
+        _poly(ctx, [(-2.2, my + 2.4), (2.2, my + 2.4), (0.0, my + 5.6)], HAIR, outline=False)
 
 
 def _full(ctx, k, anim, ph, expr, vis):
@@ -220,8 +185,8 @@ def _full(ctx, k, anim, ph, expr, vis):
         ctx.rotate(math.radians(p["rot"]))
         hx, hy = _head(p, False)
         ctx.translate(hx, hy)
-        ctx.scale(2.5, 2.5)
-        _face(ctx, expr, vis, False, skin, beard=True, zoom=1.7)
+        ctx.scale(2.1, 2.1)
+        _face(ctx, expr, vis, False, skin, zoom=1.3)
         ctx.restore()
         return
 
@@ -229,16 +194,14 @@ def _full(ctx, k, anim, ph, expr, vis):
     ranim = "attack" if hanim == "attack" else "idle"
     _cast_shadow(ctx, 14, 125, 12)
     draw_horse(ctx, k2, hanim, ph, rider_unit="sword_shield", general=True)
-    # ánh sáng trái-trên áp lên ngựa trắng: phần thân phải-dưới tối hơn
-    _light_rim(ctx, [(-150, -190), (150, -190), (150, 0), (-150, 0)], (0.45, 0.42, 0.40), a=0.18)
     bob = (6 if hanim in ("run", "attack") else 2) * abs(math.sin(TAU * ph))
     rp = pose(ranim, ph, "slash")
     hx, hy = _head(rp, True)
     ctx.save()
     ctx.translate(-4, -70 - bob)
     ctx.translate(hx, hy - 1)
-    ctx.scale(2.5, 2.5)
-    _face(ctx, expr, vis, False, skin, beard=True, zoom=1.7)
+    ctx.scale(2.1, 2.1)
+    _face(ctx, expr, vis, False, skin, zoom=1.35)
     ctx.restore()
 
 
