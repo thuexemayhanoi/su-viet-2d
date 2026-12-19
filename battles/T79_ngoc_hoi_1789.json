@@ -308,6 +308,36 @@
     2
    ],
    "facing": 1
+  },
+  {
+   "id": "tuong_A_NV164",
+   "team": "A",
+   "kit": "K23",
+   "unit": "NV164",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    145,
+    147,
+    23.0,
+    25.0
+   ],
+   "facing": 1
+  },
+  {
+   "id": "tuong_B_NV180",
+   "team": "B",
+   "kit": "K25",
+   "unit": "NV180",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    243,
+    245,
+    23.0,
+    25.0
+   ],
+   "facing": -1
   }
  ],
  "props": [
@@ -376,7 +406,10 @@
   {
    "t": 8,
    "type": "order",
-   "group": "ts_khien",
+   "group": [
+    "ts_khien",
+    "tuong_A_NV164"
+   ],
    "to": [
     218,
     24
@@ -416,7 +449,10 @@
   {
    "t": 8,
    "type": "order",
-   "group": "th_sung",
+   "group": [
+    "th_sung",
+    "tuong_B_NV180"
+   ],
    "order": "hold",
    "accuracy": 0.05,
    "keep": false
@@ -462,7 +498,8 @@
    "group": [
     "ts_khien",
     "ts_dao",
-    "ts_hoaho"
+    "ts_hoaho",
+    "tuong_A_NV164"
    ],
    "order": "charge",
    "seek": 60,
@@ -480,7 +517,8 @@
    "type": "order",
    "group": [
     "th_giao",
-    "th_sung"
+    "th_sung",
+    "tuong_B_NV180"
    ],
    "order": "fight",
    "seek": 14,
@@ -513,7 +551,8 @@
    "group": [
     "th_giao",
     "th_sung",
-    "th_kyba"
+    "th_kyba",
+    "tuong_B_NV180"
    ],
    "order": "flee",
    "dir": 1
@@ -530,7 +569,8 @@
    "group": [
     "ts_dao",
     "ts_khien",
-    "ts_voi"
+    "ts_voi",
+    "tuong_A_NV164"
    ],
    "order": "charge",
    "seek": 80,

@@ -131,6 +131,21 @@
     45
    ],
    "facing": -1
+  },
+  {
+   "id": "tuong_A_NV071",
+   "team": "A",
+   "kit": "K14",
+   "unit": "NV071",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    273,
+    275,
+    42.25,
+    44.25
+   ],
+   "facing": -1
   }
  ],
  "events": [
@@ -162,7 +177,10 @@
   {
    "t": 37.0,
    "type": "volley",
-   "group": "viet_bo",
+   "group": [
+    "viet_bo",
+    "tuong_A_NV071"
+   ],
    "target": "dich_thuyen",
    "n": 80,
    "fire": true

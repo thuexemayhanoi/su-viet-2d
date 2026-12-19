@@ -171,6 +171,21 @@
     3
    ],
    "facing": 1
+  },
+  {
+   "id": "tuong_B_NV013",
+   "team": "B",
+   "kit": "K04",
+   "unit": "NV013",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    265,
+    267,
+    23.0,
+    25.0
+   ],
+   "facing": -1
   }
  ],
  "events": [
@@ -212,7 +227,8 @@
    "type": "order",
    "group": [
     "dich_chinh",
-    "dich_giao"
+    "dich_giao",
+    "tuong_B_NV013"
    ],
    "order": "fight",
    "seek": 15
@@ -222,7 +238,8 @@
    "type": "order",
    "group": [
     "dich_chinh",
-    "dich_giao"
+    "dich_giao",
+    "tuong_B_NV013"
    ],
    "order": "flee",
    "dir": 1

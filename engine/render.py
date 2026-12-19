@@ -10,6 +10,7 @@ import argparse, json, math, os, subprocess, sys, time
 import cairo
 from .core import Camera, keyframes, clamp, smooth, hex2rgb
 from .background import Background
+from .setting_bg import SettingBackground
 from .world import World
 from .sprites import SpriteCache
 from . import hud
@@ -32,6 +33,8 @@ class Director:
         preset = script.get("preset") or bc.get("preset") or "plain"
         self.bg = Background(preset, script.get("time_of_day", "morning"), script.get("width", 400), script.get("seed", 1),
                              water=script.get("water"))
+        # có engine/assets/settings/<BC>.py thì vẽ trời, núi xa, cảnh giữa và tiền cảnh bằng tài sản; không có thì như cũ
+        self.bg = SettingBackground(self.bg, script.get("setting", ""), script.get("time_of_day", "morning"))
         self.world = World(script, self.bg, script.get("seed", 1))
         self.cam = Camera(W, H, script.get("cam_h", 12.0))
         self.sprites = SpriteCache(self.kits)
@@ -125,6 +128,7 @@ class Director:
         self.bg.draw_ground(ctx, self.cam, t, tide)
         self.bg.draw_decor(ctx, self.cam, t, -100, 1000)
         self._draw_world(ctx, t)
+        self.bg.draw_near(ctx, self.cam, t)
         # bản đồ, chữ
         for m in s.get("maps", []):
             a = hud._alpha(t, m["t0"], m["t1"] - m["t0"], 0.6)

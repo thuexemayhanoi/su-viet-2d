@@ -186,6 +186,21 @@
     38
    ],
    "facing": 1
+  },
+  {
+   "id": "tuong_A_NV164",
+   "team": "A",
+   "kit": "K23",
+   "unit": "NV164",
+   "count": 1,
+   "rows": 1,
+   "area": [
+    115,
+    117,
+    23.0,
+    25.0
+   ],
+   "facing": 1
   }
  ],
  "events": [
@@ -205,7 +220,8 @@
    "type": "order",
    "group": [
     "viet_xung",
-    "viet_giao"
+    "viet_giao",
+    "tuong_A_NV164"
    ],
    "to": [
     190,
@@ -228,7 +244,8 @@
    "type": "order",
    "group": [
     "viet_xung",
-    "viet_giao"
+    "viet_giao",
+    "tuong_A_NV164"
    ],
    "order": "charge",
    "seek": 60
