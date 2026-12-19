@@ -3077,5 +3077,79 @@
   ],
   "cost_usd": 0.0365,
   "file": "engine/assets/props/CV17.py"
+ },
+ "CV21": {
+  "kind": "props",
+  "ten": "Kiệu",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Người ngồi trong khoang quá nhỏ (scale 0.46), khuôn mặt và biểu cảm gần như không đọc được ở cỡ nhìn thường.",
+   "Vách trong khoang quá tối, gối đệm, bàn nhỏ và đèn dầu gần như chìm vào nền, mất điểm nhấn nội thất.",
+   "Đèn dầu chỉ là một chấm cam; thiếu ánh sáng hắt (light spill) lên gối và người ngồi, nên nguồn sáng trong khoang không thuyết phục.",
+   "Mái kiệu có gradient nhưng thiếu highlight trên sống mái và mép trên thân kiệu, khối đổ bóng bị phẳng.",
+   "Bóng đổ dưới đất đúng hướng (trên-trái nguồn, hắt phải) nhưng vùng tiếp xúc dưới gầm còn mờ, chưa tạo cảm giác nặng và tiếp đất.",
+   "Sàn gỗ và rèm trước chưa có vệt sáng nhẹ, khoang thiếu chiều sâu."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22169,
+   45799
+  ],
+  "cost_usd": 0.0257,
+  "file": "engine/assets/props/CV21.py"
+ },
+ "CV22": {
+  "kind": "props",
+  "ten": "Xe chở súng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Chồng đạn đá quá nhỏ (r≈4,6) và thiếu tương phản, ở cỡ hiển thị gần như chỉ còn các chấm đen.",
+   "Cuộn dây dự phòng bị nòng súng che gần hết, không đọc được hình dạng cuộn dây.",
+   "Thùng gỗ phía sau chỉ là hòm phẳng, không có nắp mở hay lòng thùng tối, nên thiếu chiều sâu nội thất.",
+   "Bánh xe: vành và nan có sáng-tối nhưng mặt khuất (dưới-phải) chưa đổ bóng rõ, nguồn sáng trên-trái chưa thuyết phục.",
+   "Cột cờ không có bóng đổ xuống mặt đất, làm lệch khối với nền bóng chung.",
+   "Dây buộc cột cờ quá mờ (alpha thấp, không viền) nên không đọc được ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23106,
+   49000
+  ],
+  "cost_usd": 0.0274,
+  "file": "engine/assets/props/CV22.py"
+ },
+ "CV20": {
+  "kind": "props",
+  "ten": "Thuyền chiến Xiêm",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khoang thuyền quá tối: gradient gỗ sẫm và bóng AO che gần hết người chèo, nên ở cỡ hiển thị nhỏ hàng chèo chỉ còn là các đốm xanh.",
+   "Người chèo quá nhỏ (scale 0.78, 12 người trên 760 đơn vị), khuôn mặt và trang phục không đọc được.",
+   "Đạo cụ trên sàn (thùng, chum, cuộn dây, trống, giáo cắm dọc mạn) gần như biến mất vì tương phản thấp với nền tối.",
+   "Trống đồng và đèn lồng có màu gần nền nên không tách khỏi nội thất.",
+   "Ánh sáng và bóng đổ đạt yêu cầu: nguồn trên-trái, bóng đổ của mái và bóng tiếp xúc dưới chân rõ ràng. Cần giữ nguyên hướng sáng này."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33458,
+   59921
+  ],
+  "cost_usd": 0.0339,
+  "file": "engine/assets/props/CV20.py"
  }
 }
