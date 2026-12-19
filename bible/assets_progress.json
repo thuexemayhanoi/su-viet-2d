@@ -7209,5 +7209,116 @@
   ],
   "cost_usd": 0.0256,
   "file": "engine/assets/settings/BC02.py"
+ },
+ "BC01": {
+  "kind": "settings",
+  "ten": "Thành Cổ Loa (vòng xoắn)",
+  "ok": false,
+  "scores": {
+   "Kiến trúc phim trường": 6,
+   "Cây cối, thiên nhiên": 5,
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 64 ms vượt giới hạn 50 ms: quá nhiều vòng lặp circle có viền, nhiều lớp cây và đường cong xa.",
+   "Cây cối còn thô: thân như cây gậy, tán là các cụm tròn rời, rễ phụ là các vạch treo lơ lửng trông như dây, không có cảm giác cây cổ thụ.",
+   "Trống đồng đặt trên giá gỗ dẹt, hình khối không rõ là trống Đông Sơn (thiếu thân trống thon, mặt trống nổi, tang trống).",
+   "Khối đá xám phẳng ở tiền cảnh không rõ là đường hay bệ, làm rối bố cục đất.",
+   "Tháp cổng nhỏ và mảnh so với tường thành, thiếu chi tiết vòm cửa đá và nền chân tường, kiến trúc chưa đạt chuẩn phim trường.",
+   "Thảm cỏ phẳng, thiếu chi tiết nền đất và cỏ lớp gần, thiếu chiều sâu.",
+   "Ánh sáng nhất quán về hướng nắng nhưng bóng đổ của tường và đạo cụ còn nhẹ; ở chế độ dusk, vệt nước hào nổi lên như dải cam không tự nhiên."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33877,
+   53559
+  ],
+  "cost_usd": 0.0308,
+  "file": "engine/assets/settings/BC01.py"
+ },
+ "BC05": {
+  "kind": "settings",
+  "ten": "Cửa sông Hát",
+  "ok": false,
+  "scores": {
+   "Kiến trúc phim trường": 6,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 62 ms vượt giới hạn 50 ms: quá nhiều đường viền (outline) và vòng lặp _wrap_xs cho cây, sậy, mây, thuyền ở mọi lớp.",
+   "Đình (temple) ở lớp far bị cây lớp mid che gần hết, nên kiến trúc gần như không đọc được trên khung hình.",
+   "Bàn thờ và cờ hiệu ở lớp near quá nhỏ và giống nhau, thiếu chi tiết đạo cụ (mâm lễ, hương, đèn lồng, rèm).",
+   "Tán cây là các cụm tròn đồng nhất, thiếu phân lớp sáng tối theo nguồn sáng và chưa có chi tiết lá phân cành.",
+   "Sậy quá dày và đều, tạo nhiễu thị giác và tốn chi phí vẽ; bóng dưới chân của thuyền chưa có.",
+   "Mây ở dusk và night còn phẳng, thiếu mặt tối đổ khối rõ ràng.",
+   "Đèn lồng trên đình chưa có ánh sáng tỏa khi tối (dusk/night)."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   39621,
+   62579
+  ],
+  "cost_usd": 0.0359,
+  "file": "engine/assets/settings/BC05.py"
+ },
+ "BC03": {
+  "kind": "settings",
+  "ten": "Bờ biển Mộ Dạ",
+  "ok": false,
+  "scores": {
+   "Kiến trúc phim trường": 6,
+   "Cây cối, thiên nhiên": 7,
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tổng thời gian vẽ 62 ms vượt giới hạn 50 ms: sóng biển dùng bước 34 px trên 6 dải, lấp lánh mặt trời vẽ 22 ellipse riêng lẻ, và có đoạn code chết (append_path ... if False).",
+   "Nhà sàn quá đơn giản: không có nóc hồi, đèn lồng, bậc thang và cọc có bóng riêng; khó đọc là kiến trúc Việt ở cỡ nhỏ.",
+   "Đá vòm nhìn như khối phẳng, mặt tối chỉ là nửa polygon, không có đường gờ sáng ở mép nguồn sáng.",
+   "Cây dừa lặp lại đều, tán lá đều kích thước, thiếu biến thiên; bụi cây là các cụm tròn giống nhau.",
+   "Đạo cụ trên cát thưa: chỉ có khúc gỗ, mái chèo, giỏ cá nhỏ; thiếu lưới, phao, cá rải trên cát.",
+   "Ánh sáng: không có đường phản chiếu mặt trời rõ ở hoàng hôn; bóng dưới nhà và rùa tách rời khỏi nền nước; dải sóng phản chiếu quá mờ.",
+   "Thiếu viền sáng (rim light) phía nguồn sáng trên dừa và đá, nên khối chưa đổ bóng rõ theo một nguồn sáng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   36367,
+   63936
+  ],
+  "cost_usd": 0.0362,
+  "file": "engine/assets/settings/BC03.py"
+ },
+ "BC04": {
+  "kind": "settings",
+  "ten": "Làng Mê Linh",
+  "ok": false,
+  "scores": {
+   "Kiến trúc phim trường": 7,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 111 ms vượt giới hạn 50 ms: mỗi lần vẽ có quá nhiều lớp oval viền, bóng đổ và phần tử ngoài khung vẫn được vẽ.",
+   "Cây đa quá gầy: thân hẹp, không có bạnh gốc, rễ phụ mỏng và ít, nên không đọc được là cây đa Bắc Bộ.",
+   "Đạo cụ gần (giỏ, cối, ghế, giàn phơi, nón, chum) gần như không hiện trong khung hình; chỉ còn bụi cỏ và bụi cây. Cảnh thiếu nội thất và chi tiết sinh hoạt.",
+   "Nhà sàn có mái tranh hơi phẳng, cửa sổ và cửa đều giống nhau, thiếu chi tiết đặc trưng như hiên và lan can.",
+   "Bóng đổ của bụi cây và tre gần ở mép khung chưa khớp hướng nguồn sáng; cây tre mép trái bị cắt ngang nhà sàn một cách rối.",
+   "Mép dưới khung có cụm bụi cây và đá chồng nhau thiếu chiều sâu."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   38715,
+   65926
+  ],
+  "cost_usd": 0.0375,
+  "file": "engine/assets/settings/BC04.py"
  }
 }

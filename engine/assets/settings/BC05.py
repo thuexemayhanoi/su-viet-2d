@@ -15,6 +15,7 @@ OUTLINE = (0.12, 0.08, 0.05)
 FLAG = (0.72, 0.10, 0.09)
 GOLD = (1.0, 0.76, 0.12)
 WOOD = (0.45, 0.30, 0.17)
+TEMPLE_X = 780.0          # đình bờ xa đặt ở khoảng trống, không bị cây che
 PARA = {"sky": 0.02, "far": 0.05, "mid": 0.25, "near": 1.0}
 LIGHT = {"dawn": 0.86, "morning": 1.0, "noon": 1.06, "dusk": 0.78, "night": 0.36}
 TOD = {
@@ -31,14 +32,14 @@ TOD = {
 }
 
 _rng = random.Random(20250205)
-CLOUDS = [(_rng.uniform(0, 1800), _rng.uniform(60, 240), _rng.uniform(0.8, 1.3)) for _ in range(6)]
+CLOUDS = [(_rng.uniform(0, 1800), _rng.uniform(60, 240), _rng.uniform(0.8, 1.3)) for _ in range(4)]
 STARS = [(_rng.uniform(0, 1600), _rng.uniform(20, 300), _rng.uniform(0.8, 2.0), _rng.uniform(0, TAU))
-         for _ in range(36)]
+         for _ in range(28)]
 TREES = [(_rng.uniform(0, PER), _rng.choice(["da", "da", "bamboo", "tree", "bamboo"]),
-          _rng.uniform(0.8, 1.25)) for _ in range(10)]
-BOATS = [(_rng.uniform(0, PER), _rng.uniform(0.9, 1.25), _rng.uniform(0, TAU)) for _ in range(3)]
-REEDS = [(_rng.uniform(0, PER), _rng.uniform(40, 90), _rng.uniform(-0.3, 0.3)) for _ in range(30)]
-NEAR_REEDS = [(_rng.uniform(0, PER), _rng.uniform(50, 110), _rng.uniform(-0.25, 0.25)) for _ in range(18)]
+          _rng.uniform(0.8, 1.25)) for _ in range(8)]
+BOATS = [(_rng.uniform(0, PER), _rng.uniform(0.9, 1.25), _rng.uniform(0, TAU)) for _ in range(2)]
+REEDS = [(_rng.uniform(0, PER), _rng.uniform(40, 90), _rng.uniform(-0.3, 0.3)) for _ in range(16)]
+NEAR_REEDS = [(_rng.uniform(0, PER), _rng.uniform(50, 110), _rng.uniform(-0.25, 0.25)) for _ in range(10)]
 
 _LIT_CACHE = {}
 
@@ -132,15 +133,14 @@ def _wrap_xs(wx, off, per, lo, hi):
 
 
 def _shadow(ctx, x, y, h, w, tod, k=1.0):
-    """Bóng đổ theo hướng mặt trời (thân khối + bóng tiếp xúc mềm dưới chân)."""
+    """Bóng đổ theo hướng mặt trời (bóng tiếp xúc mềm + bóng thân khối)."""
     T = TOD[tod]
     _ell(ctx, x, y + 1, w * 0.7, 4, (0.02, 0.02, 0.04), a=0.38 * k if tod != "night" else 0.18)
     if tod == "night" or T["ldir"] == 0:
         return
     L = -(T["sx"] - 0.5) * 2.0 * h * 0.42
-    a = 0.30 * k
     _poly(ctx, [(x - w * 0.5, y), (x + w * 0.5, y), (x + w * 0.5 + L, y - h * 0.04),
-                (x - w * 0.5 + L, y - h * 0.04)], (0.02, 0.02, 0.04), a=a, ol=False)
+                (x - w * 0.5 + L, y - h * 0.04)], (0.02, 0.02, 0.04), a=0.30 * k, ol=False)
 
 
 def _sky(ctx, W, H, t, off, tod):
@@ -171,9 +171,10 @@ def _sky(ctx, W, H, t, off, tod):
         _circ(ctx, sx, sy, 30, T["sun"], a=1.0)
         _circ(ctx, sx, sy, 38, T["sun"], a=0.25)
     cloud_col = _lit((0.98, 0.97, 0.96), tod)
-    shade_col = _lit((0.80, 0.82, 0.88), tod)
+    shade_col = _lit((0.74, 0.74, 0.82), tod)
     for wx, cy, sz in CLOUDS:
         cx = (wx + t * 10 + off * 0.5) % 1800 - 100
+        # đáy khối tối, đỉnh sáng: đổ khối theo nguồn sáng
         _poly(ctx, [(cx - 90 * sz, cy), (cx + 90 * sz, cy), (cx + 70 * sz, cy + 14 * sz),
                     (cx - 70 * sz, cy + 14 * sz)], shade_col, ol=False)
         for dx, r in ((-40, 30), (-5, 42), (35, 34), (68, 22)):
@@ -202,12 +203,15 @@ def _roof(ctx, x, base, rw, rise, s, col, tod):
     ctx.set_line_width(1.4)
     _c(ctx, OUTLINE)
     ctx.stroke()
+    # gờ ngói sáng và tối (một nguồn sáng: mặt trên sáng hơn)
     _seg(ctx, (x - rw * 0.3, base - rise * s * 0.35), (x + rw * 0.3, base - rise * s * 0.35), 1.8,
          _lit((0.62, 0.55, 0.45), tod))
+    _seg(ctx, (x - rw * 0.25, base - rise * s * 0.1), (x + rw * 0.25, base - rise * s * 0.1), 1.2,
+         _lit((0.18, 0.14, 0.12), tod), a=0.6)
 
 
-def _temple(ctx, x, yb, s, tod):
-    """Đình hai tầng: bệ đá, cột son, tường vàng, cửa lá sách, mái ngói, đèn lồng."""
+def _temple(ctx, x, yb, s, tod, t):
+    """Đình hai tầng: bệ đá, cột son, tường vàng, cửa tối, mái ngói, đèn lồng sáng khi tối."""
     w, h = 150 * s, 86 * s
     wall = _lit((0.90, 0.76, 0.52), tod)
     shade_w = _lit((0.72, 0.58, 0.38), tod)
@@ -233,8 +237,12 @@ def _temple(ctx, x, yb, s, tod):
     _roof(ctx, x, yb - h - 24 * s, w * 1.15, 24, s, tile, tod)
     _seg(ctx, (x, yb - h - 44 * s), (x, yb - h - 58 * s), 2 * s, GOLD, ol=True)
     _circ(ctx, x, yb - h - 60 * s, 4 * s, GOLD, ol=True)
+    glow_on = tod in ("dusk", "night")
     for lx in (-0.6, 0.6):
         _seg(ctx, (x + lx * w, yb - h + 22 * s), (x + lx * w, yb - h + 34 * s), 1.4, OUTLINE)
+        if glow_on:
+            pulse = 0.85 + 0.15 * math.sin(t * 2.2 + lx)
+            _circ(ctx, x + lx * w, yb - h + 42 * s, 22 * s, (1.0, 0.7, 0.3), a=0.22 * pulse)
         _ell(ctx, x + lx * w, yb - h + 42 * s, 6 * s, 9 * s, _lit((0.85, 0.22, 0.12), tod), ol=True)
 
 
@@ -244,8 +252,8 @@ def _far(ctx, W, H, t, off, tod):
     haze = _lit((0.72, 0.76, 0.82), tod)
     if tod in ("dawn", "dusk"):
         haze = _mix(haze, _lit(TOD[tod]["bot"], tod), 0.35)
-    for amp, base, col, step in ((70, 430, _mix(haze, (0.5, 0.55, 0.6), 0.4), 60),
-                                 (40, 452, _mix(haze, (0.35, 0.42, 0.40), 0.5), 48)):
+    for amp, base, col, step in ((70, 430, _mix(haze, (0.5, 0.55, 0.6), 0.4), 80),
+                                 (40, 452, _mix(haze, (0.35, 0.42, 0.40), 0.5), 60)):
         pts = [(-20, 900)]
         for x in range(-20, 1621, step):
             pts.append((x, base - 40 - abs(_ridge_y(x + off, amp))))
@@ -253,10 +261,9 @@ def _far(ctx, W, H, t, off, tod):
         _poly(ctx, pts, _lit(col, tod), ol=False)
     _poly(ctx, [(-20, 470), (1620, 470), (1620, 490), (-20, 490)],
           _lit((0.30, 0.42, 0.26), tod), ol=False)
-    for x in _wrap_xs(600, off, PER, -20, 1620):
-        _temple(ctx, x, 472, 1.0, tod)
-    for x in _wrap_xs(1900, off, PER, -20, 1620):
-        _temple(ctx, x, 472, 0.7, tod)
+    # đình chính đặt ở khoảng trống giữa khung, cố định theo cảnh (không bị cây che)
+    tx = (TEMPLE_X - off * 0.0)
+    _temple(ctx, tx, 472, 1.05, tod, t)
     ctx.restore()
 
 
@@ -289,15 +296,18 @@ def _tree(ctx, x, yb, kind, s, tod, lit_side):
                     (0, -130, 60), (-45, -120, 40), (50, -118, 42))
     for dx, dy, r in clusters:
         _circ(ctx, x + dx * s, yb + dy * s, r * s, dark, ol=True)
+    # lớp sáng đặt về phía nguồn sáng, lớp giữa để tạo khối
     for dx, dy, r in clusters:
         ox = 0.35 * r if sun_right else -0.35 * r
         _circ(ctx, x + (dx + ox * 0.5) * s, yb + (dy - 0.3 * r) * s, r * s * 0.55,
               light if sun_right else mid, a=0.9)
+        _circ(ctx, x + (dx + ox * 0.9) * s, yb + (dy - 0.5 * r) * s, r * s * 0.22, light, a=0.6)
 
 
 def _boat(ctx, x, y, s, tod, t, ph):
     bob = math.sin(t * 1.4 + ph) * 3
     hull = _lit(WOOD, tod)
+    _ell(ctx, x, y + 16 * s, 54 * s, 4, (0.02, 0.02, 0.04), a=0.28)
     _poly(ctx, [(x - 60 * s, y + bob), (x + 60 * s, y + bob), (x + 46 * s, y + 14 * s + bob),
                 (x - 46 * s, y + 14 * s + bob)], hull)
     _seg(ctx, (x + 20 * s, y - 2 * s + bob), (x + 20 * s, y - 64 * s + bob), 2.5, WOOD, ol=True)
@@ -320,12 +330,14 @@ def _mid(ctx, W, H, t, off, tod, lit_side):
     if tod != "night":
         _poly(ctx, [(sxr - 26, 480), (sxr + 26, 480), (sxr + 14, 700), (sxr - 14, 700)],
               _lit(T["sun"], tod), a=0.18, ol=False)
-    for i in range(20):
-        y = 480 + i * 11
+    for i in range(14):
+        y = 480 + i * 14
         x = (i * 263.0 - off + t * (30 + 6 * (i % 4))) % 1600
         _seg(ctx, (x, y), (x + 30 + 20 * (i % 3), y), 1.6, _lit((0.85, 0.92, 0.95), tod), a=0.30)
     for wx, kind, s in TREES:
         for x in _wrap_xs(wx, off, PER, -20, 1620):
+            if abs(x - TEMPLE_X) < 130:      # giữ tầm nhìn tới đình
+                continue
             _shadow(ctx, x, 478, 120 * s, 60 * s, tod, 0.8)
             _tree(ctx, x, 478, kind, s, tod, lit_side)
     for wx, h, lean in REEDS:
@@ -367,23 +379,30 @@ def _flag(ctx, x, y, h, t, ph, tod):
 
 
 def _altar(ctx, x, yd, t, tod):
-    """Bàn thờ: bệ gỗ, khăn đỏ, mâm lễ, đĩa quả, nén hương khói."""
+    """Bàn thờ: bệ gỗ, khăn đỏ rủ, mâm đồng, quả, hai nén hương khói."""
     wood = _lit((0.52, 0.34, 0.20), tod)
-    _poly(ctx, [(x - 46, yd - 30), (x + 46, yd - 30), (x + 50, yd - 16), (x - 50, yd - 16)], wood)
-    _poly(ctx, [(x - 40, yd - 16), (x + 40, yd - 16), (x + 36, yd), (x - 36, yd)], _lit((0.36, 0.22, 0.14), tod))
-    _poly(ctx, [(x - 48, yd - 30), (x + 48, yd - 30), (x + 46, yd - 36), (x - 46, yd - 36)], _lit(FLAG, tod))
-    _poly(ctx, [(x - 22, yd - 36), (x + 22, yd - 36), (x + 18, yd - 42), (x - 18, yd - 42)],
+    _poly(ctx, [(x - 56, yd - 34), (x + 56, yd - 34), (x + 60, yd - 16), (x - 60, yd - 16)], wood)
+    _poly(ctx, [(x - 48, yd - 16), (x + 48, yd - 16), (x + 44, yd), (x - 44, yd)], _lit((0.36, 0.22, 0.14), tod))
+    # khăn đỏ rủ hai bên với viền vàng
+    _poly(ctx, [(x - 58, yd - 34), (x + 58, yd - 34), (x + 56, yd - 44), (x - 56, yd - 44)], _lit(FLAG, tod))
+    _poly(ctx, [(x - 56, yd - 34), (x - 50, yd - 34), (x - 52, yd - 16), (x - 60, yd - 18)], _lit(FLAG, tod), lw=1.2)
+    _poly(ctx, [(x + 50, yd - 34), (x + 56, yd - 34), (x + 60, yd - 18), (x + 52, yd - 16)], _lit(FLAG, tod), lw=1.2)
+    _seg(ctx, (x - 56, yd - 35), (x + 56, yd - 35), 1.4, _lit(GOLD, tod), ol=False)
+    # mâm đồng và quả
+    _poly(ctx, [(x - 26, yd - 44), (x + 26, yd - 44), (x + 22, yd - 50), (x - 22, yd - 50)],
           _lit((0.72, 0.56, 0.26), tod))
-    _ell(ctx, x - 10, yd - 44, 6, 3, _lit((0.9, 0.35, 0.2), tod), ol=True)
-    _ell(ctx, x + 8, yd - 44, 5, 3, _lit((0.95, 0.80, 0.30), tod), ol=True)
-    _seg(ctx, (x + 28, yd - 30), (x + 28, yd - 50), 2, _lit((0.9, 0.85, 0.7), tod))
-    _circ(ctx, x + 28, yd - 53, 2.5, _lit((1.0, 0.6, 0.2), tod))
-    for i in range(3):
-        ph = t * 0.9 + i * 1.7
-        px, py = x + 28 + i * 2, yd - 56
-        pts = [(px + math.sin(ph + k * 0.6) * 5 * (k / 6), py - k * 8) for k in range(1, 7)]
-        for a, b in zip(pts, pts[1:]):
-            _seg(ctx, a, b, 2.4, _lit((0.75, 0.75, 0.75), tod), a=0.35)
+    _ell(ctx, x - 10, yd - 54, 6, 3.5, _lit((0.9, 0.35, 0.2), tod), ol=True)
+    _ell(ctx, x + 8, yd - 54, 5, 3.5, _lit((0.95, 0.80, 0.30), tod), ol=True)
+    # hai nén hương và khói
+    for hx in (x + 30, x + 38):
+        _seg(ctx, (hx, yd - 44), (hx, yd - 62), 2, _lit((0.9, 0.85, 0.7), tod))
+        _circ(ctx, hx, yd - 64, 2.2, _lit((1.0, 0.6, 0.2), tod))
+        for i in range(3):
+            ph = t * 0.9 + i * 1.7 + hx * 0.1
+            px, py = hx, yd - 68
+            pts = [(px + math.sin(ph + k * 0.6) * 5 * (k / 6), py - k * 8) for k in range(1, 6)]
+            for a, b in zip(pts, pts[1:]):
+                _seg(ctx, a, b, 2.2, _lit((0.75, 0.75, 0.75), tod), a=0.35)
 
 
 def _near(ctx, W, H, t, off, tod):

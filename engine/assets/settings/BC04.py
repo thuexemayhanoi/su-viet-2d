@@ -2,9 +2,10 @@
 """BC04 · Làng Mê Linh (preset village · P02 · buổi sáng).
 Bối cảnh cắt giấy 2D vẽ bằng cairo: trời, đồi-ruộng (far), nhà sàn-cây đa-tre (mid),
 đạo cụ và cây viền mép (near). Thị sai: far 5%, mid 25%, near 100% theo cam_x (m).
-Chỉ dùng math, random.Random(seed) cố định và cairo."""
+Chỉ dùng math, functools, random.Random(seed) cố định và cairo."""
 import math
 import random
+from functools import lru_cache
 import cairo
 
 META = {"id": "BC04", "ten": "Làng Mê Linh", "layers": ["sky", "far", "mid", "near"]}
@@ -28,12 +29,13 @@ _rng = random.Random(_SEED)
 CLOUDS = [(_rng.random(), 0.10 + 0.25 * _rng.random(), 0.7 + 0.6 * _rng.random()) for _ in range(6)]
 CLOUD_PARTS = [(-50, 4, 30, 16), (-10, -6, 38, 22), (30, 2, 34, 18), (64, 8, 24, 12)]
 
-# Tán đa phân lớp: (dx, dy, bán kính, sắc độ 0 tối – 1 sáng)
+# tán cây đa: (dx, dy, bán kính, tông sáng 0..1)
 BANYAN_CANOPY = [(-98, -150, 40, 0.0), (100, -150, 42, 0.0), (-30, -160, 50, 0.3),
                  (40, -160, 52, 0.3), (-70, -200, 60, 0.6), (70, -196, 60, 0.6), (0, -234, 78, 1.0)]
 
 
 # ---------------------------------------------------------------- tiện ích
+@lru_cache(maxsize=64)
 def _hx(h):
     h = h.lstrip("#")
     return tuple(int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4))
@@ -104,15 +106,15 @@ def _oval(ctx, x, y, rx, ry, c, lw=1.6, outline=True, a=1.0):
 
 
 def _shadow(ctx, e, x, gy, w, h, a=0.28):
-    """Bóng đổ trên đất: đổ ra phía ngược nguồn sáng, dài theo chiều cao vật."""
-    sdx = -e["lx"] * h * e["T"]["shadow"]
+    """Bóng đổ trên đất: đổ ngược nguồn sáng, kèm bóng tiếp xúc (rẻ, không viền)."""
     alpha = a * (0.5 if e["night"] else 1.0)
-    pts = [(x - w / 2, gy), (x + w / 2, gy), (x + w / 2 + sdx, gy + 4), (x - w / 2 + sdx, gy + 4)]
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
-    ctx.close_path()
+    sdx = -e["lx"] * h * e["T"]["shadow"]
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], alpha * 0.55)
+    ctx.move_to(x - w / 2, gy); ctx.line_to(x + w / 2, gy)
+    ctx.line_to(x + w / 2 + sdx, gy + 3); ctx.line_to(x - w / 2 + sdx, gy + 3)
+    ctx.close_path(); ctx.fill()
     ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], alpha)
+    ctx.save(); ctx.translate(x, gy); ctx.scale(w * 0.55, 0.06 * w + 2); ctx.arc(0, 0, 1, 0, math.tau); ctx.restore()
     ctx.fill()
 
 
@@ -159,7 +161,7 @@ def _far(ctx, e, t, cam_x):
     W, H, S, T = e["W"], e["H"], e["S"], e["T"]
     ox = _ox(e, cam_x, "far")
     sky_b = _hx(T["bot"])
-    xs = range(-40, int(W) + 41, 36)
+    xs = range(-40, int(W) + 41, 48)
 
     def band(base, amp, col):
         pts = [(sx, _ridge(sx - ox, base * H, amp * H)) for sx in xs]
@@ -168,8 +170,8 @@ def _far(ctx, e, t, cam_x):
     band(0.54, 0.06, _L(e, _mix(_hx("#7C9A86"), sky_b, T["haze"])))
     band(0.62, 0.05, _L(e, _hx("#4F7A4A")))
 
-    for i in range(-1, int(W / 110) + 2):
-        sx = i * 110 + (ox % 110)
+    for i in range(-1, int(W / 130) + 2):
+        sx = i * 130 + (ox % 130)
         y = _ridge(sx - ox, 0.62 * H, 0.05 * H)
         _oval(ctx, sx, y - 8 * S, (12 + 3 * abs(math.sin(i * 2.3))) * S, 11 * S,
               _L(e, (0.25, 0.42, 0.28)), lw=1.2)
@@ -196,20 +198,29 @@ MID_ITEMS = [("banyan", 470, 1.0), ("house", 150, 1.0), ("house", 700, 0.8),
 
 def _banyan(ctx, e, x, gy, t):
     S = e["S"]
-    _shadow(ctx, e, x, gy, 170 * S, 230 * S, a=0.30)
+    _shadow(ctx, e, x, gy, 150 * S, 230 * S, a=0.32)
     sway = math.sin(t * 1.3 + x * 0.01) * 3 * S
     trunk = _L(e, (0.42, 0.28, 0.16))
-    _poly(ctx, [(x - 16 * S, gy), (x + 16 * S, gy), (x + 9 * S, gy - 120 * S), (x - 9 * S, gy - 120 * S)], trunk)
-    for dx in (-44, -20, 14, 36):   # rễ phụ rủ từ cành xuống đất
-        _line(ctx, (x + dx * S * 0.6, gy - 150 * S), (x + dx * S, gy - 4 * S), 3 * S, trunk, outline=True)
+    trunk_d = _sh(trunk, 0.7)
+    # thân to, phình gốc, bạnh vỏ hai bên
+    _poly(ctx, [(x - 44 * S, gy), (x - 34 * S, gy - 26 * S), (x - 20 * S, gy - 60 * S),
+                (x - 15 * S, gy - 130 * S), (x + 15 * S, gy - 130 * S), (x + 20 * S, gy - 60 * S),
+                (x + 34 * S, gy - 26 * S), (x + 44 * S, gy)], trunk, lw=2.0)
+    for dx in (-14, 0, 14):
+        _line(ctx, (x + dx * S * 0.5, gy - 110 * S), (x + dx * S * 0.8, gy - 24 * S), 1.3 * S, trunk_d)
+    # rễ phụ rủ từ cành, có bóng
+    for dx in (-44, -8, 30):
+        top = (x + dx * S * 0.7, gy - 150 * S)
+        _line(ctx, top, (x + dx * S + sway * 0.5, gy - 56 * S), 3.4 * S, trunk, outline=True)
+        _line(ctx, (x + dx * S + sway * 0.5, gy - 56 * S), (x + dx * S + 4 * S, gy - 2 * S), 2.6 * S, trunk_d, outline=True)
     lx = e["lx"]
     for dx, dy, r, tone in BANYAN_CANOPY:
         cx, cy = x + dx * S + sway, gy + dy * S
-        c = _L(e, _mix((0.18, 0.34, 0.18), (0.42, 0.66, 0.32), tone))
-        _oval(ctx, cx, cy, r * S, r * S * 0.82, c, lw=2.0)
+        base = _mix((0.16, 0.30, 0.16), (0.42, 0.66, 0.32), tone)
+        _oval(ctx, cx, cy, r * S, r * S * 0.78, _L(e, base), lw=2.0)
         if tone > 0.2:
-            _oval(ctx, cx - lx * 10 * S, cy - 8 * S, r * S * 0.55, r * S * 0.4,
-                  _L(e, (0.50, 0.74, 0.38)), lw=0, outline=False, a=0.8)
+            _oval(ctx, cx - lx * 12 * S, cy - 10 * S, r * S * 0.5, r * S * 0.36,
+                  _L(e, (0.55, 0.78, 0.40)), lw=0, outline=False, a=0.75)
 
 
 def _bamboo(ctx, e, x, gy, t, sc=1.0, stems=5):
@@ -250,9 +261,18 @@ def _house(ctx, e, x, gy, sc, t):
     _poly(ctx, [(x - w / 2, fl), (x + w / 2, fl), (x + w / 2, top), (x - w / 2, top)], wall)
     _poly(ctx, [(x + s * w / 2, top), (x + s * (w / 2 + d), top - 0.35 * d),
                 (x + s * (w / 2 + d), fl - 0.35 * d), (x + s * w / 2, fl)], _sh(wall, 0.62), lw=1.4)
+    _poly(ctx, [(x - w / 2, top + 2 * S), (x + w / 2, top + 2 * S), (x + w / 2, top + 14 * S), (x - w / 2, top + 14 * S)],
+          _sh(wall, 0.72), lw=0, outline=False)
     for k in range(1, 6):
         xx = x - w / 2 + k * w / 6
-        _line(ctx, (xx, top + 6 * S), (xx, fl - 2 * S), 1.2 * S, _sh(wall, 0.8))
+        _line(ctx, (xx, top + 16 * S), (xx, fl - 2 * S), 1.2 * S, _sh(wall, 0.8))
+
+    # hiên trước và lan can tre
+    _poly(ctx, [(x - w / 2, fl - 4 * S), (x + w / 2, fl - 4 * S), (x + w / 2, fl - 10 * S), (x - w / 2, fl - 10 * S)],
+          _sh(wall, 0.85), lw=1.0)
+    for k in range(7):
+        xx = x - w / 2 + 8 * S + k * (w - 16 * S) / 6
+        _line(ctx, (xx, fl - 10 * S), (xx, fl - 26 * S), 2.2 * S, _L(e, (0.45, 0.58, 0.28)))
 
     door = _L(e, (0.20, 0.13, 0.08))
     _poly(ctx, [(x - 18 * S, fl), (x + 18 * S, fl), (x + 18 * S, top + 30 * S), (x - 18 * S, top + 30 * S)], door, lw=1.2)
@@ -266,9 +286,11 @@ def _house(ctx, e, x, gy, sc, t):
     eave_y = top + 6 * S
     _poly(ctx, [(x - w / 2 - 18 * S, eave_y), (x, top - ridge), (x, eave_y)], left_c)
     _poly(ctx, [(x, top - ridge), (x + w / 2 + 18 * S, eave_y), (x, eave_y)], right_c)
-    for k in range(1, 4):
-        yy = top - ridge + k * ridge / 4
-        _line(ctx, (x - w * 0.2, yy + 4 * S), (x + w * 0.2, yy + 4 * S), 1.2 * S, _sh(thatch, 0.7))
+    for k in range(1, 6):
+        yy = top - ridge + k * ridge / 6
+        half = w * 0.5 * (k / 6) * 0.9 + 18 * S * (k / 6)
+        _line(ctx, (x - half, yy + 4 * S), (x + half, yy + 4 * S), 1.2 * S, _sh(thatch, 0.7))
+    _line(ctx, (x - w / 2 - 18 * S, eave_y), (x + w / 2 + 18 * S, eave_y), 2.5 * S, _sh(thatch, 0.55), outline=True)
 
     _line(ctx, (x + w / 2 - 30 * S, fl + 4 * S), (x + w / 2 - 6 * S, gy), 5 * S, post, outline=True)
     _oval(ctx, x - w / 2 - 36 * S, gy - 12 * S, 14 * S, 12 * S, _L(e, (0.45, 0.32, 0.22)), lw=1.4)
@@ -291,7 +313,7 @@ def _mid(ctx, e, t, cam_x):
                 if name != kind:
                     continue
                 x = base + off
-                if x < -400 or x > W + 400:
+                if x < -250 or x > W + 250:
                     continue
                 if kind == "banyan":
                     _banyan(ctx, e, x, gy + 4 * S, t)
@@ -311,61 +333,63 @@ _EDGE = 0.14
 def _near(ctx, e, t, cam_x):
     W, H, S = e["W"], e["H"], e["S"]
     ox = _ox(e, cam_x, "near")
-    k0 = int(math.floor((-ox - 300) / P_NEAR))
-    k1 = int(math.ceil((W - ox + 300) / P_NEAR))
+    k0 = int(math.floor((-ox - 200) / P_NEAR))
+    k1 = int(math.ceil((W - ox + 200) / P_NEAR))
     for k in range(k0, k1 + 1):
         base = k * P_NEAR + ox
         for kind, off in NEAR_ITEMS:
             x = base + off
-            if x < -300 or x > W + 300:
-                continue
-            tall = kind in ("bamboo_edge", "bush")
-            if tall and _EDGE * W < x < (1 - _EDGE) * W:
+            if x < -150 or x > W + 150:
                 continue
             if kind == "bamboo_edge":
-                _bamboo(ctx, e, x, H + 12 * S, t, 1.4, stems=3)
+                if not (x < _EDGE * W or x > (1 - _EDGE) * W):
+                    continue
+                _bamboo(ctx, e, x, H + 12 * S, t, 1.2, stems=2)
             elif kind == "bush":
+                if _EDGE * W < x < (1 - _EDGE) * W:
+                    continue
                 _shadow(ctx, e, x, H, 120 * S, 60 * S, a=0.22)
                 for dx, r in ((-40, 34), (0, 44), (40, 36)):
                     _oval(ctx, x + dx * S, H - 22 * S, r * S, r * 0.8 * S, _L(e, (0.26, 0.46, 0.22)), lw=2.0)
             elif kind == "basket":
                 gy = 0.93 * H
-                _shadow(ctx, e, x, gy, 70 * S, 20 * S, a=0.25)
-                _oval(ctx, x, gy - 6 * S, 40 * S, 14 * S, _L(e, (0.70, 0.48, 0.25)), lw=1.8)
-                _oval(ctx, x, gy - 10 * S, 30 * S, 8 * S, _L(e, (0.95, 0.85, 0.45)), lw=1.2)
+                _shadow(ctx, e, x, gy, 80 * S, 24 * S, a=0.25)
+                _poly(ctx, [(x - 34 * S, gy - 26 * S), (x + 34 * S, gy - 26 * S), (x + 26 * S, gy), (x - 26 * S, gy)],
+                      _L(e, (0.70, 0.48, 0.25)), lw=1.8)
+                _oval(ctx, x, gy - 26 * S, 34 * S, 9 * S, _L(e, (0.95, 0.85, 0.45)), lw=1.2)
             elif kind == "mortar":
                 gy = 0.94 * H
-                _shadow(ctx, e, x, gy, 50 * S, 30 * S, a=0.25)
-                _poly(ctx, [(x - 14 * S, gy - 30 * S), (x + 14 * S, gy - 30 * S),
-                            (x + 18 * S, gy), (x - 18 * S, gy)], _L(e, (0.45, 0.30, 0.18)), lw=1.8)
-                _oval(ctx, x, gy - 30 * S, 16 * S, 5 * S, _L(e, (0.30, 0.20, 0.12)), lw=1.2)
+                _shadow(ctx, e, x, gy, 60 * S, 34 * S, a=0.25)
+                _poly(ctx, [(x - 20 * S, gy - 44 * S), (x + 20 * S, gy - 44 * S),
+                            (x + 24 * S, gy), (x - 24 * S, gy)], _L(e, (0.45, 0.30, 0.18)), lw=1.8)
+                _oval(ctx, x, gy - 44 * S, 20 * S, 6 * S, _L(e, (0.30, 0.20, 0.12)), lw=1.2)
+                _line(ctx, (x + 14 * S, gy - 46 * S), (x + 44 * S, gy - 60 * S), 4 * S, _L(e, (0.36, 0.24, 0.14)), outline=True)
             elif kind == "jar":
                 gy = 0.92 * H
-                _shadow(ctx, e, x, gy, 60 * S, 40 * S, a=0.25)
-                _oval(ctx, x, gy - 22 * S, 22 * S, 24 * S, _L(e, (0.55, 0.36, 0.22)), lw=1.8)
-                _oval(ctx, x, gy - 44 * S, 12 * S, 4 * S, _L(e, (0.30, 0.20, 0.12)), lw=1.2)
+                _shadow(ctx, e, x, gy, 70 * S, 44 * S, a=0.25)
+                _oval(ctx, x, gy - 26 * S, 26 * S, 28 * S, _L(e, (0.55, 0.36, 0.22)), lw=1.8)
+                _oval(ctx, x, gy - 52 * S, 13 * S, 5 * S, _L(e, (0.30, 0.20, 0.12)), lw=1.2)
             elif kind == "bench":
                 gy = 0.90 * H
-                _shadow(ctx, e, x, gy, 110 * S, 16 * S, a=0.22)
-                _poly(ctx, [(x - 50 * S, gy - 18 * S), (x + 50 * S, gy - 18 * S),
-                            (x + 50 * S, gy - 13 * S), (x - 50 * S, gy - 13 * S)], _L(e, (0.60, 0.42, 0.25)), lw=1.4)
-                for lx_ in (-42, 40):
-                    _line(ctx, (x + lx_ * S, gy - 13 * S), (x + lx_ * S, gy), 4 * S, _L(e, (0.35, 0.24, 0.14)))
+                _shadow(ctx, e, x, gy, 120 * S, 16 * S, a=0.22)
+                _poly(ctx, [(x - 56 * S, gy - 22 * S), (x + 56 * S, gy - 22 * S),
+                            (x + 56 * S, gy - 15 * S), (x - 56 * S, gy - 15 * S)], _L(e, (0.60, 0.42, 0.25)), lw=1.4)
+                for lx_ in (-48, 46):
+                    _line(ctx, (x + lx_ * S, gy - 15 * S), (x + lx_ * S, gy), 5 * S, _L(e, (0.35, 0.24, 0.14)))
             elif kind == "rack":
                 gy = 0.88 * H
-                _shadow(ctx, e, x, gy, 120 * S, 60 * S, a=0.22)
-                for px in (-50, 50):
-                    _line(ctx, (x + px * S, gy), (x + px * S, gy - 70 * S), 5 * S, _L(e, (0.35, 0.24, 0.14)))
-                _line(ctx, (x - 56 * S, gy - 70 * S), (x + 56 * S, gy - 70 * S), 4 * S, _L(e, (0.45, 0.31, 0.18)), outline=True)
+                _shadow(ctx, e, x, gy, 130 * S, 70 * S, a=0.22)
+                for px in (-56, 56):
+                    _line(ctx, (x + px * S, gy), (x + px * S, gy - 84 * S), 6 * S, _L(e, (0.35, 0.24, 0.14)), outline=True)
+                _line(ctx, (x - 64 * S, gy - 84 * S), (x + 64 * S, gy - 84 * S), 5 * S, _L(e, (0.45, 0.31, 0.18)), outline=True)
                 sway = math.sin(t * 2.0 + x) * 3 * S
-                _poly(ctx, [(x - 30 * S, gy - 68 * S), (x + 10 * S + sway, gy - 68 * S),
-                            (x + 10 * S + sway, gy - 36 * S), (x - 30 * S, gy - 36 * S)], _L(e, (0.75, 0.25, 0.20)), lw=1.2)
+                _poly(ctx, [(x - 36 * S, gy - 80 * S), (x + 14 * S + sway, gy - 80 * S),
+                            (x + 14 * S + sway, gy - 40 * S), (x - 36 * S, gy - 40 * S)], _L(e, (0.75, 0.25, 0.20)), lw=1.4)
             elif kind == "hat":
                 gy = 0.91 * H
-                _line(ctx, (x, gy), (x, gy - 60 * S), 4 * S, _L(e, (0.40, 0.28, 0.16)), outline=True)
-                _poly(ctx, [(x - 34 * S, gy - 54 * S), (x + 34 * S, gy - 54 * S), (x, gy - 74 * S)],
-                      _L(e, (0.86, 0.72, 0.42)), lw=1.6)
-                _line(ctx, (x - 30 * S, gy - 54 * S), (x + 30 * S, gy - 54 * S), 1.2 * S, _sh(_L(e, (0.86, 0.72, 0.42)), 0.7))
+                _line(ctx, (x, gy), (x, gy - 70 * S), 5 * S, _L(e, (0.40, 0.28, 0.16)), outline=True)
+                _poly(ctx, [(x - 44 * S, gy - 62 * S), (x + 44 * S, gy - 62 * S), (x, gy - 88 * S)],
+                      _L(e, (0.86, 0.72, 0.42)), lw=1.8)
             elif kind == "fence":
                 gy = 0.97 * H
                 for px in range(0, 6):
@@ -378,9 +402,8 @@ def _near(ctx, e, t, cam_x):
                 glow = (1.0, 0.80, 0.42) if e["night"] else _L(e, (0.96, 0.58, 0.30))
                 _oval(ctx, x, gy - 100 * S, 14 * S, 18 * S, glow, lw=1.4)
             elif kind == "tuft":
-                gy = H
                 for j, dx in enumerate((-10, -3, 4, 11)):
-                    _line(ctx, (x + dx * S, gy), (x + dx * S + math.sin(t * 2 + j) * 4 * S, gy - (22 - 3 * abs(j - 1.5)) * S),
+                    _line(ctx, (x + dx * S, H), (x + dx * S + math.sin(t * 2 + j) * 4 * S, H - (22 - 3 * abs(j - 1.5)) * S),
                           2.2 * S, _L(e, (0.30, 0.50, 0.22)), outline=True)
             elif kind == "stone":
                 _oval(ctx, x, 0.955 * H, 26 * S, 7 * S, _L(e, (0.55, 0.55, 0.52)), lw=1.4)
