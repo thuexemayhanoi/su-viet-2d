@@ -2461,5 +2461,131 @@
   ],
   "cost_usd": 0.0295,
   "file": "engine/assets/props/V25.py"
+ },
+ "V27": {
+  "kind": "props",
+  "ten": "Lũy đất",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Cọc tre quá mảnh (nửa rộng ~3 đơn vị), ở cỡ nhỏ gần như thành hàng vạch, thiếu khối và khó đọc là hàng rào tre vót nhọn.",
+   "Chông tre phía phải quá nhỏ và tối, gần như mất khỏi khung hình; không đọc được là vật cắm nhọn chĩa về quân địch.",
+   "Sọt đất và cuốc quá nhỏ, cuốc chỉ là một vệt xám, không nhận ra là đạo cụ thi công.",
+   "Bóng đổ dưới chân lũy nhạt (alpha 0.30), thiếu khối tối đổ về phải như nguồn sáng trái-trên yêu cầu.",
+   "Mép sáng trên đỉnh lũy là một nét đơn, chưa có vùng sáng rim trên mặt dốc bên trái để tách khối.",
+   "Chữ trên cờ quá nhỏ, không đọc được ở cỡ nhỏ.",
+   "Thiếu occlusion đậm ở chân cọc và chân lũy, khiến vật thể 'nổi' trên nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26498,
+   44579
+  ],
+  "cost_usd": 0.0256,
+  "file": "engine/assets/props/V27.py"
+ },
+ "V28": {
+  "kind": "props",
+  "ten": "Thang mây",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Chữ trên cờ là chữ Latin \"Trần\", sai thời kỳ: nhà Trần viết bằng chữ Hán (陳). Chữ quá nhỏ, khó đọc ở cỡ nhỏ.",
+   "Tường thành phẳng, thiếu khối: không có mặt đỉnh sáng rõ và không có mép trái được chiếu sáng, nên không đọc được hướng ánh sáng từ trên-trái trên thân tường.",
+   "Bóng tường trên đất dùng gradient đặt inline bằng __import__('cairo') giữa hàm vẽ, không sạch và khó bảo trì.",
+   "Thân thang hơi mảnh so với tỉ lệ đạo cụ, mối buộc dây và móc sắt nhỏ, móc đầu thang khó đọc ở cỡ nhỏ.",
+   "Thiếu bóng tiếp xúc (contact shadow) dưới chân tường, nền quanh chân tường trông lơ lửng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24055,
+   46437
+  ],
+  "cost_usd": 0.0262,
+  "file": "engine/assets/props/V28.py"
+ },
+ "V30": {
+  "kind": "props",
+  "ten": "Xe phá cổng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khoang bên trong gần như không đọc được: rèm và dải lan can che gần hết cửa sổ, chỉ còn một dải tối nhỏ.",
+   "Thanh húc treo trong khoang quá nhỏ và mờ, không nhận ra là thanh gỗ bọc sắt; đầu húc và dây treo khó thấy.",
+   "Người trong khoang quá nhỏ (scale 0.5) và tối, khuôn mặt và trang phục không đọc được ở cỡ hiển thị.",
+   "Giá giáo, khiên treo và giỏ rơm bị chồng lên nhau, thiếu độ tách lớp, nên khoang trông lộn xộn.",
+   "Chùm sáng qua khe mái gần như vô hình, không tạo được cảm giác một nguồn sáng trên-trái rõ ràng.",
+   "Bóng đổ dưới đất là một dải đều, không cho thấy hướng ánh sáng; bóng tiếp xúc dưới bánh quá yếu.",
+   "Vách sáng bên trái và bóng thanh húc lên vách gần như không nhìn thấy, mất mặt tối đổ khối trong khoang.",
+   "Sàn khoang thiếu ánh sáng hắt từ khe mái, nên khoang phẳng và thiếu chiều sâu."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26673,
+   47931
+  ],
+  "cost_usd": 0.0273,
+  "file": "engine/assets/props/V30.py"
+ },
+ "V26": {
+  "kind": "props",
+  "ten": "Chông tre",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Cờ đỏ buộc trên cọc giữa bị đặt sai vị trí và sai hình khối: nó dính vào mép cọc, rủ xuống giữa các cọc khác và đọc như một mũi tên hay viên pha lê đỏ, không đọc được là lá cờ đang phấp phới.",
+   "Cờ thiếu chân cờ riêng và cột cờ đứng trên mặt đất nên không tạo được đạo cụ rõ ràng trong cảnh.",
+   "Mặt tối và mặt sáng của cọc còn nhạt, độ tương phản chưa đủ để đọc khối tròn dưới nguồn sáng trái-trên.",
+   "Gò đất chưa có gradient ánh sáng theo hướng nguồn sáng; bóng đổ phải của thanh ngang và cờ chưa được nối với nhau thành một hệ thống bóng nhất quán.",
+   "Cọc chưa có chi tiết đặc trưng (vết vót, mấu tre rõ hơn, vài cọc có dây buộc phụ), nên cảnh nhìn như chồng gậy hơn là bãi chông tre được chăm chút.",
+   "Hàng cọc sau bị mờ đúng hướng nhưng không có đường viền khí quyển, khoảng cách chiều sâu chưa đọc tốt ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25111,
+   50807
+  ],
+  "cost_usd": 0.0285,
+  "file": "engine/assets/props/V26.py"
+ },
+ "V29": {
+  "kind": "props",
+  "ten": "Máy bắn đá",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Bóng tiếp xúc của bánh xe được vẽ tại tâm bánh (y = tâm) thay vì mặt đất, nên bánh như lơ lửng; bóng đất đúng phải nằm ở y = 0.",
+   "Bao đá trông phẳng: thiếu mảng tối bên phải theo nguồn sáng trên-trái và thiếu dây buộc miệng bao.",
+   "Túi đá trong dây treo quá nhỏ, khó đọc ở cỡ khung hình; đá trong túi thiếu khối sáng-tối rõ.",
+   "Người vận hành tời được vẽ bằng draw_human không nhận hướng sáng của cảnh nên mặt tối không khớp với các vật khác.",
+   "Bóng đổ của tay ném và đối trọng chỉ là nét đơn, chưa thể hiện độ mờ dần theo khoảng cách từ mặt đất."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27885,
+   52618
+  ],
+  "cost_usd": 0.0297,
+  "file": "engine/assets/props/V29.py"
  }
 }
