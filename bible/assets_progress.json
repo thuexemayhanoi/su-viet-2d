@@ -176,5 +176,150 @@
   ],
   "cost_usd": 0.9544,
   "file": "engine/assets/characters/NV009.py"
+ },
+ "NV029": {
+  "kind": "characters",
+  "ten": "Triệu Quang Phục",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tai là một vòng tròn rỗng to ngay giữa má, ở cỡ nhỏ nhìn như con mắt thứ hai hoặc kính một mắt, làm hỏng khả năng nhận diện khuôn mặt.",
+   "Bóng nửa mặt là một khối chữ nhật cắt thẳng đứng, trông như hai mảnh giấy ghép lại chứ không phải đổ khối tròn theo nguồn sáng.",
+   "Bản cận cảnh: thân là một hộp chữ nhật vuông vức, không có vai, không có tay, cổ ngắn. Đầu cùng mũ quá to so với thân.",
+   "Cung sau lưng quá lớn ở cả hai góc nhìn: thò ra ngoài khung và đè lên nhân vật bên cạnh. Ống tên và dây đeo rối mắt.",
+   "Vệt chém hình quạt quá đặc và quá to, che mất tay. Chỉ có một tư thế chém, thân không xoay theo đòn.",
+   "Ánh sáng viền (rim light) yếu. Bóng dưới chân không co giãn theo độ nhún khi chạy.",
+   "Thời gian vẽ 45 ms, quá sát giới hạn 50 ms: quá nhiều gradient và path vảy lá."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25440,
+   35434
+  ],
+  "cost_usd": 0.8198,
+  "file": "engine/assets/characters/NV029.py"
+ },
+ "NV036": {
+  "kind": "characters",
+  "ten": "Mai Thúc Loan (Mai Hắc Đế)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mép trước của khăn quấn và vạch viền cam đè lên lông mày. Ở mọi biểu cảm, lông mày gần như biến mất, nên giận, buồn, quyết tâm khó phân biệt (cận cảnh 1–4 trông giống nhau).",
+   "Ở cận cảnh 'shout', cánh tay mọc từ mép dưới khung ngực, không nối với vai. Cẳng tay dài như cây gậy, nắm đấm lơ lửng.",
+   "Khi nằm chết, đao vẫn dựng đứng trong tay, trông như vẫn đang chiến đấu. Đao nên rơi nằm trên đất.",
+   "Miệng nhỏ và nằm sát dưới mũi. Ở cỡ nhỏ (hàng 3), các khẩu hình E/I/A khó phân biệt. Hàm há (A/shout) chưa đủ rõ, vòng môi O/U quá nhỏ.",
+   "Bóng đổ dưới chân quá nhạt và đối xứng, chưa kéo dài về phía sau theo nguồn sáng trước-phải. Cổ khi nhìn toàn thân thiếu bóng cằm.",
+   "Biểu cảm buồn và sợ chưa đủ khác so với trung tính: thiếu mí mắt sụp và đầu cúi rõ."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24400,
+   34941
+  ],
+  "cost_usd": 0.8057,
+  "file": "engine/assets/characters/NV036.py"
+ },
+ "NV033": {
+  "kind": "characters",
+  "ten": "Trần Bá Tiên",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Vành mũ và bóng vành đè lên vùng mắt nên mắt quá nhỏ, trông như nheo ở mọi biểu cảm. Lông mày dính vào vành mũ nên mất tác dụng diễn xuất.",
+   "Bảy biểu cảm ở cận cảnh gần như giống nhau. Chỉ shout có khác biệt; sad, fear, smile không đọc được ở cỡ nhỏ.",
+   "Khẩu hình A/E/I/O/U quá nhỏ so với mặt, A và E khó phân biệt. Môi trên và ria che mất miệng.",
+   "Bóng vành mũ đậm, phủ cả trán. Thiếu ánh sáng viền trên mũ và vai phía nguồn sáng; bóng đổ chân chưa co giãn theo bước.",
+   "Chuyển động: đầu không nhún theo bước, áo choàng gần như đứng yên. Khi chém, thân chưa xoay theo lực."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26276,
+   38003
+  ],
+  "cost_usd": 0.8745,
+  "file": "engine/assets/characters/NV033.py"
+ },
+ "NV025": {
+  "kind": "characters",
+  "ten": "Lý Nam Đế (Lý Bí)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: đầu đặt quá thấp. Chòm râu cằm đè lên cổ áo giao lĩnh và vai gần, cổ gần như biến mất nên đầu trông như dán lên ngực.",
+   "Khẩu hình quá nhỏ ở hàng thu nhỏ: A, E, I, O khó phân biệt. Thiếu lưỡi hoặc khoảng tối rõ cho O/U, răng của E/I mảnh.",
+   "Biểu cảm 'sad' và 'neutral' gần giống nhau. Mí trên không sụp nên mắt buồn vẫn mở tròn. 'angry' thiếu mí nặng.",
+   "Tóc mai là một khối đen vuông cạnh tai, đọc thành vết bẩn. Tai lọt vào vùng vè gáy.",
+   "Động tác ngã: chân đá ngược lên trời, thân không nằm sát đất. Idle thiếu nhịp thở ở thân.",
+   "Ánh sáng: thân áo thiếu viền sáng (rim) phía nguồn sáng trên-phải. Bóng tiếp đất dưới chân còn nhạt nên nhân vật hơi lơ lửng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24243,
+   37478
+  ],
+  "cost_usd": 0.8559,
+  "file": "engine/assets/characters/NV025.py"
+ },
+ "NV023": {
+  "kind": "characters",
+  "ten": "Lục Dận",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bust: đầu quá nhỏ so với thân. Thân là một khối chữ nhật vuông cạnh, vai ngang cứng, cổ dài và mảnh, trông như cái hộp đội đầu.",
+   "Bust: thiếu bóng đầu đổ xuống cổ và ngực. Vành mũ không đổ bóng lên trán. Mặt chưa có viền sáng phía trước, nên nguồn sáng không đọc được.",
+   "Khẩu hình nhỏ ở cỡ bust: A, O, U khó phân biệt. Môi không có độ dày. U chưa chúm đủ, E/I chưa bè rõ.",
+   "Toàn thân: idle đứng như tượng, chỉ có tay nhúc nhích, không có nhịp thở. Đòn chém không có lấy đà (anticipation). Áo choàng đung đưa yếu khi đi.",
+   "Biểu cảm: smile và neutral gần giống nhau ở cỡ nhỏ. Ánh nhìn mưu mô (mắt nheo một bên) chưa có. Khi sợ, đầu và vai chưa đủ co rút.",
+   "Gradient thân áo và giáp chưa thống nhất với nguồn sáng trên-phải. Cánh tay xa chưa tối đủ để tách lớp."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25979,
+   40796
+  ],
+  "cost_usd": 0.9292,
+  "file": "engine/assets/characters/NV023.py"
  }
 }
