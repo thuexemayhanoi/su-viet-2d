@@ -1,0 +1,180 @@
+{
+ "NV001": {
+  "kind": "characters",
+  "ten": "An Dương Vương (Thục Phán)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bust: râu xám quá dài, che hết cằm và cổ; ngực không có bóng đổ của đầu và râu nên đầu như dán lên áo.",
+   "Bust: các biểu cảm sad, smile, neutral khác nhau quá ít ở mắt; má hồng của smile quá mờ.",
+   "Toàn thân: mũ lông vũ quá to so với đầu, đầu và mặt quá nhỏ nên biểu cảm không đọc được.",
+   "Toàn thân: khẩu hình quá nhỏ (scale 0.42), gần như không thấy miệng mở.",
+   "Walk/run: thân cứng, không có lắc vai, không có chuyển động thứ cấp ở râu và áo choàng.",
+   "Die/dead: không có biến thiên bóng; bóng chân là một ellipse cố định, không co theo độ nảy (bob).",
+   "Ánh sáng: thiếu viền sáng phía nguồn sáng và thiếu bóng đổ trên mặt tối của thân và áo choàng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27832,
+   40344
+  ],
+  "cost_usd": 0.9275,
+  "file": "engine/assets/characters/NV001.py"
+ },
+ "NV005": {
+  "kind": "characters",
+  "ten": "Triệu Đà",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mắt: lòng trắng quá to, sát lông mày bạc nên ở cỡ nhỏ thành một vệt trắng, ánh nhìn không đọc được.",
+   "Khẩu hình: miệng nhỏ, bị ria và râu che. Ở bust các âm A/O/E/U gần như giống nhau.",
+   "Toàn thân: vạt áo cứng như tấm bìa, gấu áo không đung đưa theo bước chân. Bàn chân lẫn vào gấu áo nên dáng đi khó đọc.",
+   "Đầu ở khung toàn thân hơi nhỏ, biểu cảm mất đi khi thu nhỏ.",
+   "Bust: tay gần như đứng yên khi nói, thiếu động tác tay đi kèm lời thoại.",
+   "Ánh sáng: thiếu viền sáng phía nguồn sáng trên vai, mũ và tay. Cánh tay không đổ bóng lên thân. Mũ thiếu mặt tối.",
+   "Còn một dòng code chết (_poly ... if False else None)."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26815,
+   37980
+  ],
+  "cost_usd": 0.8762,
+  "file": "engine/assets/characters/NV005.py"
+ },
+ "NV013": {
+  "kind": "characters",
+  "ten": "Mã Viện",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình gần như không đọc được. Ria mép rủ che kín miệng, mép trên của râu lại sát môi dưới, nên các khẩu hình A/O/U/E nhìn giống nhau ở cả cận cảnh lẫn cỡ nhỏ.",
+   "Cằm và râu không hạ đủ theo độ mở miệng: hệ số 0.35 quá nhỏ, nên tiếng hét không có lực.",
+   "Mắt nhỏ so với đầu ở cận cảnh, các biểu cảm sợ, buồn, giận khác nhau quá ít.",
+   "Tư thế chết: thân xoay quanh hông nên lún xuống dưới mặt đất khoảng 15 đơn vị (dưới bóng đổ).",
+   "Khi ngã, cây kích vẫn chĩa ngang như đang đâm, mất logic diễn xuất. Kích phải rơi xuống đất.",
+   "Bóng đổ khi nằm lệch so với thân.",
+   "Mặt tối trên mặt ổn, nhưng thiếu viền sáng ở mép râu phía nguồn sáng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25040,
+   39217
+  ],
+  "cost_usd": 0.8938,
+  "file": "engine/assets/characters/NV013.py"
+ },
+ "NV008": {
+  "kind": "characters",
+  "ten": "Trưng Trắc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Thời gian vẽ 63 ms, vượt giới hạn 50 ms. Lưới vảy giáp vẽ lại từng cung mỗi khung hình, gradient tô cả lên hình rất nhỏ. Sửa: cache path vảy, chỉ đổ gradient cho mảng lớn.",
+   "Bản bust không có cánh tay. Kiếm dựng đứng mọc ra từ mép bụng, trông như bị dán vào.",
+   "Khẩu hình ở cỡ nhỏ khó đọc: miệng hẹp, viền môi mảnh. Các âm O, U, I khó phân biệt.",
+   "Mặt tối trên mặt và thân còn nhạt. Thiếu bóng cánh tay đổ lên thân và viền sáng cạnh lưng, nên chưa rõ nguồn sáng trên-trái.",
+   "Đi và chạy: thân không xoay, áo choàng lắc đều. Tay cầm kiếm gần như đứng im khi chạy.",
+   "Mắt người lớn nhưng tròng nhỏ, phần lông mi dưới gần như mất ở cỡ nhỏ."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   28005,
+   40755
+  ],
+  "cost_usd": 0.9364,
+  "file": "engine/assets/characters/NV008.py"
+ },
+ "NV021": {
+  "kind": "characters",
+  "ten": "Bà Triệu (Triệu Thị Trinh)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: thân giáp là một khối chữ nhật vuông như cái hộp. Không có vai thon, không có cánh tay, cổ quá mảnh. Hình thể nữ tướng không đọc được.",
+   "Cận cảnh: tóc sau phủ đen gần nửa mặt trái, làm mất khối đầu. Tóc cần lùi ra sau gáy.",
+   "Chuôi song kiếm sau lưng trông như hai que gỗ, không đọc ra là kiếm.",
+   "Toàn thân: thiếu mảng tối đổ khối trên thân và váy giáp (chỉ có gradient nhẹ). Bóng dưới chân không co giãn theo bước đi.",
+   "Đi/chạy: thân cứng, không lắc hông, đầu không nảy ngược nhịp. Tà áo choàng chưa trễ nhịp theo bước.",
+   "Khẩu hình ở cỡ nhỏ: miệng mở 'A', 'E' quá nhỏ, khó đọc. Cần nới rộng khẩu hình.",
+   "Lúc chết mắt nhắm nhưng lông mày vẫn giữ nét buồn căng, chưa thả lỏng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27851,
+   41038
+  ],
+  "cost_usd": 0.9415,
+  "file": "engine/assets/characters/NV021.py"
+ },
+ "NV009": {
+  "kind": "characters",
+  "ten": "Trưng Nhị",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: đuôi tóc được vẽ sau thân nên đè lên vai giáp phía trước, sai lớp và đọc như một mảng đen chắn ngực.",
+   "Cận cảnh: chuôi song kiếm sau lưng trông như hai cây que thò ra giữa cổ và vai, gây rối hình.",
+   "Cận cảnh: thân và vai giáp là các hộp vuông cứng, không có bờ vai tròn; cổ dài, mảnh, đầu như đặt nổi trên thân.",
+   "Miệng quá nhỏ: khẩu hình A/E/O/U khó phân biệt ở cỡ nhỏ (hàng dưới).",
+   "Ánh sáng ở cận cảnh phẳng: vai không có khối tròn, không có bóng của đầu đổ xuống cổ và ngực.",
+   "Toàn thân: đuôi tóc vẽ cùng lớp với đầu, nên khi tay sau vung lên thì tóc bị lẫn lớp với tay."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27059,
+   41840
+  ],
+  "cost_usd": 0.9544,
+  "file": "engine/assets/characters/NV009.py"
+ }
+}
