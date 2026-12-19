@@ -6418,5 +6418,153 @@
   ],
   "cost_usd": 0.035,
   "file": "engine/assets/characters/NV151.py"
+ },
+ "NV161": {
+  "kind": "characters",
+  "ten": "Sơn Thọ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tay người cưỡi vẽ như hai ống đỏ cứng, cùng màu áo nên không tách được tay áo, cổ tay và bàn tay; tư thế cầm cương không đọc được.",
+   "Hạng mục chuyển động: tay chạy/đánh và thân nghiêng chưa đủ lực; người cưỡi gần như đứng bất động trên lưng ngựa, không có dây cương nối tay với đầu ngựa.",
+   "Ánh sáng: mảng tối đổ khối trên áo và mặt quá nhạt, gần như không thấy phân biệt sáng/tối ở cỡ nhỏ; bóng hắt chưa rõ.",
+   "Hình thể: chân ngựa mảnh, đầu ngựa nhỏ so với thân; chân người cưỡi gần như bị che nên tỷ lệ người-ngựa lệch.",
+   "Khuôn mặt cỡ nhỏ: thiếu viền sáng/tối rõ ở mặt nghiêng, tai và đường hàm không nổi; mắt cỡ nhỏ còn lẫn với lông mày.",
+   "Khẩu hình: các dạng miệng O/U/A ở cỡ nhỏ chưa đủ khác nhau; nên tăng độ tương phản môi và vùng mở.",
+   "Chi tiết lịch sử: cờ, binh khí và ngựa không có dấu hiệu quân Minh (vai trò hoạn quan không cầm binh khí, đúng yêu cầu) nhưng yên ngựa và trang phục cần thêm viền vàng nổi để tách khỏi nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22532,
+   32779
+  ],
+  "cost_usd": 0.0191,
+  "file": "engine/assets/characters/NV161.py"
+ },
+ "NV159": {
+  "kind": "characters",
+  "ten": "Phương Chính",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Mắt có viền đen dày bao quanh lòng trắng, đọc như kính gọng; cần mắt có mí trên rõ, lòng đen và điểm sáng.",
+   "Miệng đặt sát mép hàm phải (hx+5.6, hy+5.4), gần như nằm ngoài mặt; khẩu hình chỉ là khối đỏ, không đọc được chữ X/A/E/O/U/F/T/S/K ở cỡ nhỏ.",
+   "Mũi và nếp mũi-miệng quá nhỏ, mặt phẳng; thiếu cằm và đường hàm để nhận diện khuôn mặt.",
+   "Biểu cảm chủ yếu dựa vào lông mày; khóe miệng và mí mắt chưa đủ tương phản để đọc giận/buồn/sợ ở cỡ nhỏ.",
+   "Ở chế độ full, mặt được vẽ đè lên đầu của rig nên mũ không còn hiện đúng; cần vẽ lại mũ sau mặt cho đồng nhất với bust.",
+   "Râu của chế độ die/dead vẽ thừa ngoài đường hàm, lệch so với cằm."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26945,
+   51889
+  ],
+  "cost_usd": 0.0293,
+  "file": "engine/assets/characters/NV159.py"
+ },
+ "NV162": {
+  "kind": "characters",
+  "ten": "Trần Trí",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Toàn thân trên lưng ngựa: khuôn mặt tướng bị vẽ chồng lên đầu người cưỡi do draw_horse đã vẽ sẵn một đầu mũ sắt; kết quả là hai đầu chồng nhau, đầu gốc lộ ở viền và mặt tướng quá nhỏ (R=10.5) nên không đọc được mắt, lông mày, miệng.",
+   "Vùng clip hình chữ nhật cắt mất cằm và viền mũ, làm khuôn mặt trông như bị cắt góc.",
+   "Cỡ mặt quá nhỏ ở toàn thân: mắt, mũi và miệng gần như chỉ còn là vệt, không đạt yêu cầu biểu cảm đọc được ở cỡ nhỏ.",
+   "Khẩu hình: các viseme mở nhỏ (U, F, O) gần như cùng một hình ở cỡ toàn thân; miệng thiếu độ tương phản và chưa đủ dấu hiệu môi.",
+   "Biểu cảm 'smile' và 'sad' chỉ thay đổi rất ít ở cỡ nhỏ; lông mày 'fear' và 'determined' gần giống nhau.",
+   "Bóng đổ dưới chân ngựa và người vẫn còn ổn, nhưng bóng của mũ lên mặt ở toàn thân chưa đủ mạnh so với nguồn sáng trên trái.",
+   "Râu cằm vẽ thành khối đen tách rời, chưa nối với hàm; khuôn mặt bust có cổ hơi lệch."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29072,
+   52460
+  ],
+  "cost_usd": 0.0298,
+  "file": "engine/assets/characters/NV162.py"
+ },
+ "NV160": {
+  "kind": "characters",
+  "ten": "Mã Kỳ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Thời gian vẽ 299 ms, vượt giới hạn 50 ms: mỗi nhân vật dùng ATOP trên toàn bộ canvas qua push_group, nên chi phí tô gradient rất lớn.",
+   "Khuôn mặt quá nhỏ và chung chung ở cỡ đám đông: mắt và lông mày mảnh, không đọc được là hoạn quan Mã Kỳ (thiếu đường nét đặc trưng như gò má phẳng, cằm nhỏ).",
+   "Lông mày và nét mắt quá mỏng (bw 1.1–1.3) nên biểu cảm không đọc được ở cỡ nhỏ; mặt giận và mặt sợ gần giống nhau.",
+   "Miệng mặc định 'X' là đường cong khép mảnh, gần như không thấy; khẩu hình tiếng Việt chỉ đọc được khi phóng to.",
+   "Viền đỏ nhận diện MAU chỉ đi qua trang trí, nên bộ giáp và áo choàng đỏ hòa với nền cờ và đám đông, khó phân biệt nhân vật.",
+   "Bóng dưới chân dùng rx*0.22 lệch phải đúng hướng nguồn sáng, nhưng bóng không khớp với đế ngựa trong khung hình đông người.",
+   "Nhánh _shield nhận 'none' và vẫn gọi hàm, tuy không gây lỗi nhưng làm code rối và dễ sai khi thay kit."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23318,
+   53251
+  ],
+  "cost_usd": 0.0296,
+  "file": "engine/assets/characters/NV160.py"
+ },
+ "NV158": {
+  "kind": "characters",
+  "ten": "Thôi Tụ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Khẩu hình (viseme) quá nhỏ so với đầu (miệng rộng ~4 đơn vị, mở ~1.8): ở cỡ nhỏ gần như chỉ còn một vệt đen, không đọc được A/O/E/I/U/F.",
+   "Biểu cảm 'fear', 'shout', 'sad' khác 'neutral' rất ít: mí mắt và lông mày thay đổi nhưng không có mí trên căng, nên không đọc được ở cỡ nhỏ.",
+   "Chuyển động bust chỉ là nghiêng đầu và thở; thiếu nhịp chém/hô (vai, đầu bật ra sau khi shout/attack), không có chớp mắt theo ph.",
+   "Ánh sáng chưa rõ nguồn: không có bóng đổ của thân lên nền, rim sáng bên trái đầu chưa có, cạnh phải mặt chưa tối đủ; vai giáp chưa đổ bóng về phải.",
+   "Mũ sắt che gần hết trán và đường viền dưới mũ quá phẳng; chưa có bóng đổ của vành mũ lên mắt phải.",
+   "Cảnh cưỡi ngựa: người cưỡi ở toàn thân nằm quá thấp trên lưng ngựa, bóng đổ dưới ngựa chồng lên chân ngựa, không tách khối."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32653,
+   59275
+  ],
+  "cost_usd": 0.0335,
+  "file": "engine/assets/characters/NV158.py"
  }
 }
