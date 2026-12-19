@@ -28,6 +28,26 @@ PREV = os.path.join(ROOT, "out", "previews")
 PROGRESS = os.path.join(ROOT, "bible", "assets_progress.json")
 LOCK = threading.Lock()
 
+# giá USD / 1 triệu token: (vào, ra, ghi cache 1 giờ, đọc cache)
+PRICES = {
+    "claude-opus-5-5": (4.00, 20.00, 8.00, 0.20),
+    "claude-sonnet-5-5": (2.00, 10.00, 4.00, 0.10),
+    "claude-haiku-5-5": (0.10, 0.50, 0.20, 0.01),
+}
+SPENT = [0.0]          # tổng USD đã tiêu (kể cả các lần chạy trước, đọc từ tiến độ)
+BUDGET = [float("inf")]
+
+
+class BudgetExceeded(Exception):
+    pass
+
+
+def cost_of(model, use):
+    pin, pout, pcw, pcr = PRICES.get(model, PRICES["claude-opus-5-5"])
+    cw = getattr(use, "cache_creation_input_tokens", 0) or 0
+    cr = getattr(use, "cache_read_input_tokens", 0) or 0
+    return (use.input_tokens * pin + use.output_tokens * pout + cw * pcw + cr * pcr) / 1e6
+
 # bảng mục tiêu của người dùng (điểm /10), áp dụng theo loại món
 TARGETS = {
     "characters": {"Khuôn mặt nhân vật": 8, "Hình thể, trang phục": 8, "Biểu cảm, diễn xuất": 8,
@@ -163,7 +183,8 @@ def preview(kind, path, kit, png):
 # ------------------------------------------------------------------ Claude
 def client():
     import anthropic
-    return anthropic.Anthropic()
+    key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("CLAUDE_API_KEY")
+    return anthropic.Anthropic(api_key=key, base_url="https://api.anthropic.com", max_retries=4)
 
 
 def system_blocks():
@@ -174,13 +195,25 @@ def system_blocks():
     return [{"type": "text", "text": text, "cache_control": {"type": "ephemeral", "ttl": "1h"}}]
 
 
-def ask(cl, model, system, content, max_tokens=16000):
+def ask(cl, model, system, content, effort="medium", max_tokens=48000):
+    import anthropic
     for attempt in range(5):
+        with LOCK:
+            if SPENT[0] >= BUDGET[0]:
+                raise BudgetExceeded(f"đã tiêu {SPENT[0]:.2f} USD, chạm ngân sách {BUDGET[0]:.2f}")
         try:
             with cl.messages.stream(model=model, max_tokens=max_tokens, system=system,
+                                    output_config={"effort": effort},
                                     messages=[{"role": "user", "content": content}]) as st:
                 msg = st.get_final_message()
-            return "".join(b.text for b in msg.content if b.type == "text"), msg.usage
+            c = cost_of(model, msg.usage)
+            with LOCK:
+                SPENT[0] += c
+            if msg.stop_reason == "refusal":
+                print(f"   {model} từ chối yêu cầu", flush=True)
+            return "".join(b.text for b in msg.content if b.type == "text"), msg.usage, c
+        except (anthropic.BadRequestError, anthropic.AuthenticationError, anthropic.PermissionDeniedError):
+            raise
         except Exception as e:      # quá tải / giới hạn tốc độ: chờ rồi thử lại
             wait = 10 * (attempt + 1)
             print(f"   API lỗi ({type(e).__name__}), thử lại sau {wait}s", flush=True)
@@ -189,7 +222,7 @@ def ask(cl, model, system, content, max_tokens=16000):
 
 
 def extract_code(text):
-    m = re.findall(r"```python\n(.*?)```", text, re.S)
+    m = re.findall(r"```(?:python|py)\n(.*?)```", text, re.S)
     return max(m, key=len) if m else None
 
 
@@ -234,46 +267,72 @@ def save_progress(iid, rec):
 
 
 def run_item(cl, system, kind, iid, row, kit, args):
-    model = args.hero_model if (kind == "characters" and row.get("hang") == "A") else args.model
+    hero = kind == "characters" and row.get("hang") == "A"
+    model = args.hero_model if hero else args.model
+    effort = args.hero_effort if hero else args.effort
     os.makedirs(os.path.join(ASSETS, kind), exist_ok=True)
     os.makedirs(PREV, exist_ok=True)
     path = os.path.join(ASSETS, kind, f"{iid}.py")
     png = os.path.join(PREV, f"{iid}.png")
-    text, use = ask(cl, model, system, build_prompt(kind, iid, row, kit))
-    code = extract_code(text)
-    tokens = [use.input_tokens, use.output_tokens]
-    scores, ok = {}, False
-    for rnd in range(args.rounds + 1):
-        if not code:
-            break
+    tokens, cost = [0, 0], [0.0]
+    scores, ok, good, issues = {}, False, None, []
+
+    def call(content):
+        text, use, c = ask(cl, model, system, content, effort)
+        tokens[0] += use.input_tokens; tokens[1] += use.output_tokens; cost[0] += c
+        return text
+
+    try:
+        code = extract_code(call(build_prompt(kind, iid, row, kit)))
+        for rnd in range(args.rounds + 1):
+            if not code:
+                break
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(code)
+            err, ms = None, 0.0
+            try:
+                ms = preview(kind, path, kit, png)
+                good = code
+            except Exception:
+                err = traceback.format_exc()
+            if rnd == args.rounds and not err:
+                break
+            content = [{"type": "text", "text": review_prompt(kind, code, err, ms)}]
+            if not err:
+                content.insert(0, {"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                                                "data": base64.b64encode(open(png, "rb").read()).decode()}})
+            text = call(content)
+            if not err:
+                scores = parse_scores(text)
+                if passed(kind, scores):
+                    ok = True
+                    break
+            new = extract_code(text)
+            if not new:
+                break
+            code = new
+    except BudgetExceeded as e:
+        issues.append(f"dừng giữa chừng: {e}")
+    # chỉ giữ code chạy được: bản lỗi không được để lại trong engine/assets
+    if good:
         with open(path, "w", encoding="utf-8") as f:
-            f.write(code)
-        err, ms = None, 0.0
+            f.write(good)
         try:
-            ms = preview(kind, path, kit, png)
+            preview(kind, path, kit, png)
         except Exception:
-            err = traceback.format_exc()
-        if rnd == args.rounds and not err:
-            break
-        content = [{"type": "text", "text": review_prompt(kind, code, err, ms)}]
-        if not err:
-            content.insert(0, {"type": "image", "source": {"type": "base64", "media_type": "image/png",
-                                                            "data": base64.b64encode(open(png, "rb").read()).decode()}})
-        text, use = ask(cl, model, system, content)
-        tokens[0] += use.input_tokens; tokens[1] += use.output_tokens
-        scores = parse_scores(text)
-        if not err and passed(kind, scores):
-            ok = True
-            break
-        new = extract_code(text)
-        if not new:
-            break
-        code = new
+            good = None
+    if not good:
+        ok = False
+        if os.path.exists(path):
+            os.remove(path)
+        issues.append("không có bản code chạy được")
     rec = {"kind": kind, "ten": row.get("ten"), "ok": ok, "scores": scores.get("scores", {}),
-           "issues": scores.get("issues", []), "model": model, "tokens": tokens, "file": os.path.relpath(path, ROOT)}
+           "issues": scores.get("issues", []) + issues, "model": model, "effort": effort, "tokens": tokens,
+           "cost_usd": round(cost[0], 4), "file": os.path.relpath(path, ROOT) if good else None}
     save_progress(iid, rec)
     flag = "ĐẠT" if ok else "chưa đạt"
-    print(f"[{flag}] {iid} {row.get('ten')}  điểm={rec['scores']}  token vào/ra={tokens}", flush=True)
+    print(f"[{flag}] {iid} {row.get('ten')}  điểm={rec['scores']}  {cost[0]:.3f} USD  "
+          f"(tổng {SPENT[0]:.2f}/{BUDGET[0]:.0f})", flush=True)
     return rec
 
 
@@ -284,23 +343,33 @@ def main():
     ap.add_argument("--rank", help="chỉ nhân vật hạng A, B, C (vd A hoặc A,B)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--rounds", type=int, default=2, help="số vòng chấm–sửa tối đa mỗi món")
-    ap.add_argument("--model", default="claude-sonnet-5-5")
+    ap.add_argument("--model", default="claude-haiku-5-5", help="model cho món thường")
+    ap.add_argument("--effort", default="high", help="effort cho món thường")
     ap.add_argument("--hero-model", default="claude-opus-5-5", help="model cho vai chính hạng A")
+    ap.add_argument("--hero-effort", default="high", help="effort cho vai chính hạng A")
+    ap.add_argument("--budget", type=float, default=48.0, help="trần chi phí USD cộng dồn mọi lần chạy")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--redo", action="store_true", help="làm lại cả món đã đạt")
+    ap.add_argument("--skip-tried", action="store_true", help="bỏ qua món đã thử (đạt hoặc chưa)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     items, kits = items_for(a.type, a)
     prog = json.load(open(PROGRESS, encoding="utf-8")) if os.path.exists(PROGRESS) else {}
     todo = [x for x in items if a.redo or not prog.get(x[1], {}).get("ok")]
+    if a.skip_tried and not a.redo:
+        todo = [x for x in todo if x[1] not in prog]
     if a.limit:
         todo = todo[: a.limit]
     print(f"{len(items)} món thuộc loại '{a.type}', cần làm {len(todo)} món "
           f"(đã đạt {sum(1 for x in items if prog.get(x[1], {}).get('ok'))}).")
     if a.dry_run or not todo:
         return
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        sys.exit("Thiếu ANTHROPIC_API_KEY")
+    if not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("CLAUDE_API_KEY")):
+        sys.exit("Thiếu ANTHROPIC_API_KEY hoặc CLAUDE_API_KEY")
+    SPENT[0] = sum(v.get("cost_usd", 0) for v in prog.values())
+    BUDGET[0] = a.budget
+    if SPENT[0] >= a.budget:
+        sys.exit(f"Đã tiêu {SPENT[0]:.2f} USD, chạm ngân sách {a.budget:.2f} USD")
     cl, system = client(), system_blocks()
     with cf.ThreadPoolExecutor(a.workers) as ex:
         futs = [ex.submit(run_item, cl, system, k, i, r, kit_for(k, r, kits), a) for k, i, r in todo]
@@ -312,7 +381,8 @@ def main():
     prog = json.load(open(PROGRESS, encoding="utf-8"))
     ok = sum(1 for v in prog.values() if v.get("ok"))
     tin = sum(v["tokens"][0] for v in prog.values()); tout = sum(v["tokens"][1] for v in prog.values())
-    print(f"Tổng: {ok}/{len(prog)} món đạt mục tiêu. Token đã dùng: vào {tin:,}, ra {tout:,}. Ảnh xem trước: out/previews/")
+    print(f"Tổng: {ok}/{len(prog)} món đạt mục tiêu. Token đã dùng: vào {tin:,}, ra {tout:,}. "
+          f"Chi phí cộng dồn {SPENT[0]:.2f} USD. Ảnh xem trước: out/previews/")
 
 
 if __name__ == "__main__":
