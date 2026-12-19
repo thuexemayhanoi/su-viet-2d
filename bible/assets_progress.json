@@ -1937,15 +1937,27 @@
   "kind": "props",
   "ten": "Nỏ Việt",
   "ok": false,
-  "scores": {},
-  "issues": [],
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Hai nhánh cung vẽ bằng nét đều bề dày nên trông như ống kim loại uốn cong, thiếu cảm giác cung gỗ/composite thuôn về hai đầu.",
+   "Dây cung mảnh, gần như trắng đứt quãng, không đổ bóng lên nhánh cung và không đủ độ tương phản ở cỡ nhỏ.",
+   "Thân nỏ là một khối phẳng, thiếu vân gỗ, cạnh sáng trên mặt và đường tối đổ khối rõ; ruồi ngắm và chốt đồng quá nhỏ để đọc.",
+   "Bóng đổ là bản sao lệch cứng với độ trong suốt đều, không mềm và không tách lớp theo khoảng cách, nên không đạt mức bóng đổ điện ảnh.",
+   "Ánh sáng trên-trái chưa nhất quán: dải sáng trên cung quá mảnh, mặt tối của bàn đạp và cò gần như phẳng.",
+   "_glow gọi ctx.arc khi chưa new_path, có thể nối thêm đường rác vào đường vẽ trước đó.",
+   "Bàn đạp là ống sắt xám đều, không có mặt sáng/tối nên không đổ khối.",
+   "Mũi tên ở chế độ chờ quá nhỏ so với thân nỏ, khó nhận ra là đạn nỏ khi nhìn cỡ nhỏ."
+  ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25475,
-   54548
+   15087,
+   38168
   ],
-  "cost_usd": 0.0304,
+  "cost_usd": 0.0211,
   "file": "engine/assets/props/V04.py"
  },
  "V10": {
@@ -2029,23 +2041,25 @@
   "ten": "Cung tre",
   "ok": false,
   "scores": {
-   "Nội thất, đạo cụ": 7,
+   "Nội thất, đạo cụ": 6,
    "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Bóng của tay cầm được vẽ với alpha 1.0 (đen đặc) trong khi bóng của thân cung, dây và mũi tên dùng SHADOW_A = 0.32. Kết quả là một khối đen lệch hẳn bên phải tay cầm, phá vỡ quy ước ánh sáng nhất quán.",
-   "Tay cầm chỉ là một khối đệm và tua đỏ mảnh; thiếu chi tiết đặc trưng của cung tre (vạch quấn dây chéo quá nhỏ ở cỡ nhỏ, không có gờ đặt mũi tên).",
-   "Không có gờ đặt tên (arrow rest) nên mũi tên dường như treo lơ lửng khi giương, làm giảm độ tin cậy của đạo cụ.",
-   "Lông mũi tên quá nhỏ, khó đọc ở cỡ render thử; đầu sắt chưa có viền tách khỏi thân gỗ đủ rõ.",
-   "Thời gian vẽ 11 ms đạt giới hạn, không phải vấn đề."
+   "Mã vẽ đốt (node) có các đoạn _seg suy biến (độ dài gần 0, biểu thức *0), khó đọc và dễ sai khi sửa.",
+   "Thân cung không có đường phân sáng-tối rõ (terminator): mặt lõm đón sáng trên-trái chưa khác mặt bụng, nên khối cung phẳng hơn mục tiêu.",
+   "Cán bọc mây chỉ có một dải tối một phía, không có mặt sáng đối diện với nguồn sáng, khối cán còn dẹt.",
+   "Lông tên và mũi tên có độ tương phản thấp với nền be, phần lông gần như biến mất ở cỡ nhỏ.",
+   "Chi tiết nhỏ (nốt tre) gần như không đọc được ở cỡ hiển thị thực, cần tăng độ rõ hoặc bỏ bớt.",
+   "Bóng đổ của tên bay dùng cùng alpha với cung, không tách được lớp bóng của tên khỏi bóng cung.",
+   "Trong bản render thử, cung và cán nằm sát mép dưới khung nên bị cắt; đây là lỗi bố cục khi xuất sheet, không phải lỗi module."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25650,
-   48335
+   14091,
+   42401
   ],
-  "cost_usd": 0.0274,
+  "cost_usd": 0.0231,
   "file": "engine/assets/props/V07.py"
  },
  "V06": {
@@ -2054,22 +2068,24 @@
   "ok": false,
   "scores": {
    "Nội thất, đạo cụ": 6,
-   "Ánh sáng, bóng đổ": 7
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thiếu bộ phận đặc trưng của nỏ thần tý: hộp tên xếp nhiều mũi (magazine). Hiện chỉ có một mũi tên nằm trên thân, nên đạo cụ đọc như nỏ thường.",
-   "Cung một lớp, chưa thấy cấu trúc đa cung của nỏ thần tý; chấp nhận được ở mức đạo cụ cầm tay nhưng làm giảm độ đúng lịch sử.",
-   "Dây nỏ khi kéo căng tạo góc nhọn ở nòng, nhưng điểm nối dây với mũi tên chưa khớp với vị trí cò và ngàm, nên đọc chưa rõ cơ chế bắn.",
-   "Bóng đổ của thân gỗ và cung khá phẳng: thiếu chuyển tối ở mép dưới-phải thân nỏ để tạo khối; ánh sáng trên-trái mới chỉ là một dải mảnh.",
-   "Trạng thái burning có vầng sáng và ngọn lửa, nhưng vầng sáng chưa ảnh hưởng đến mảng tối của thân nỏ, nên ánh sáng lửa đứng riêng so với nguồn sáng chính."
+   "Bốn khung hình gần như giống hệt nhau, chưa thấy sự khác biệt rõ giữa trạng thái idle, reload, fire và burning, nên khán giả khó đọc được hành động.",
+   "Nỏ lơ lửng: bóng đổ chỉ là hai bản sao lệch nhau, không có bóng tiếp xúc dưới đất (ellipse tối dưới chân báng và vòng đạp), nên đạo cụ thiếu trọng lượng.",
+   "Dây cung mảnh và sáng gần bằng nền, gần như biến mất ở cỡ nhỏ; cần dây dày hơn có bóng và vệt sáng.",
+   "Mũi tên đang bay quá nhỏ và không có vệt chuyển động, nên thời điểm nhả dây không đọc được.",
+   "Mặt gỗ phẳng: thiếu vân gỗ rõ, thiếu vệt sáng cạnh trên của báng và cung, khối chưa đủ nổi.",
+   "Điểm nối cung với bệ thiếu bóng tối khớp (ambient occlusion), khiến cung như dán lên báng.",
+   "Bóng đổ cần đổ đúng hướng nguồn sáng trên-trái và nhạt dần theo khoảng cách từ đạo cụ."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25405,
-   51331
+   14976,
+   35535
   ],
-  "cost_usd": 0.0288,
+  "cost_usd": 0.0197,
   "file": "engine/assets/props/V06.py"
  },
  "V15": {
