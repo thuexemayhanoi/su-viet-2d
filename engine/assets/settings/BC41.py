@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """BC41 - Vạn Kiếp, sông Lục Đầu (ngã sáu sông). Preset: river. Bối cảnh cắt giấy 2D vẽ bằng cairo.
 
-Lớp: sky · far (núi xa, sương) · mid (sáu nhánh sông, cù lao, nhà tranh, thuyền) · near (bờ, cây đa, tre, cọc, lau sậy).
-Thị sai: far 5%, mid 25%, near 100% theo cam_x (m). Vật thể tuần hoàn được vẽ ở ba bản sao để luôn có mặt trong khung.
+Lớp: sky · far · mid (sáu nhánh sông uốn, cù lao, bến, nhà tranh) · near (bờ, đa, tre, cọc, lau sậy).
+Thị sai: far 5%, mid 25%, near 100%. Vật tuần hoàn vẽ ở các bản sao để luôn có mặt trong khung.
 Chỉ dùng math, random (Random có seed cố định), cairo và hàm tiện ích của engine.rig.
 """
 import math
@@ -47,17 +47,18 @@ WALL = (0.74, 0.60, 0.42)
 WOOD = (0.44, 0.30, 0.18)
 RIDGE_A = (0.56, 0.63, 0.72)
 RIDGE_B = (0.42, 0.50, 0.60)
+NET = (0.55, 0.50, 0.40)
 
 RIDGE_SPEC_A = ((1, 0.22, 0.3), (2, 0.12, 1.3), (3, 0.07, 0.2), (5, 0.03, 2.1), (9, 0.01, 0.7))
 RIDGE_SPEC_B = ((1, 0.16, 2.2), (2, 0.10, 0.4), (4, 0.05, 1.7), (7, 0.02, 0.9))
-CLOUDS = ((0.12, 0.16, 1.0, 9.0), (0.52, 0.09, 1.3, 6.0), (0.82, 0.24, 0.8, 11.0))
+CLOUDS = ((0.12, 0.16, 1.0), (0.52, 0.09, 1.3), (0.82, 0.24, 0.8))
 
 _RNG = random.Random(41)
 _SCRUB = [(_RNG.random(), _RNG.randrange(5), 0.7 + 0.6 * _RNG.random()) for _ in range(8)]
-_RIPPLE = [(_RNG.random(), _RNG.random(), _RNG.random()) for _ in range(14)]
-_REEDS = [(_RNG.random(), 0.8 + 0.7 * _RNG.random(), _RNG.random()) for _ in range(30)]
-_BAMBOO = [(_RNG.random(), 0.7 + 0.5 * _RNG.random(), 0.3 * _RNG.random() - 0.15) for _ in range(4)]
+_RIPPLE = [(_RNG.random(), _RNG.random(), _RNG.random()) for _ in range(12)]
+_REEDS = [(_RNG.random(), 0.8 + 0.7 * _RNG.random(), _RNG.random()) for _ in range(18)]
 _STAKES = [(0.04 + 0.92 * k / 13.0, 0.8 + 0.4 * _RNG.random()) for k in range(14)]
+_BRANCH_PH = [_RNG.random() * TAU for _ in range(6)]
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -80,12 +81,11 @@ def _lerp(a, b, u):
 
 
 def _shadow_dx(P, W):
-    """Bóng đổ hướng ra xa mặt trời; dài theo độ cao mặt trời."""
+    """Bóng đổ hướng ra xa mặt trời (mặt trời bên trái -> bóng sang phải)."""
     return -(P["sunx"] - 0.5) * 2.0 * P["shadow"] * 0.12 * W
 
 
 def _cast(ctx, pts, P, a=0.30):
-    """Bóng đổ phẳng: chiếu đáy vật thể theo hướng nguồn sáng."""
     _rgba(ctx, (0.05, 0.05, 0.08), a)
     ctx.move_to(*pts[0])
     for p in pts[1:]:
@@ -95,24 +95,21 @@ def _cast(ctx, pts, P, a=0.30):
 
 
 def _copies(xw, off, Pw, W, lo, hi):
-    """Các vị trí màn hình của vật tuần hoàn (ba bản sao), chỉ giữ những vị trí trong [lo, hi] theo W."""
+    """Vị trí màn hình của vật tuần hoàn, giữ những vị trí trong [lo, hi] theo W."""
     out = []
-    for k in (-1, 0, 1):
-        sx = xw - off + k * Pw
-        sx = ((sx + 0.5 * W) % Pw) - 0.5 * W
-        for cand in (sx, sx - Pw, sx + Pw):
-            if lo * W <= cand <= hi * W:
-                out.append(cand)
+    sx = ((xw - off + 0.5 * W) % Pw) - 0.5 * W
+    for cand in (sx - Pw, sx, sx + Pw):
+        if lo * W <= cand <= hi * W:
+            out.append(cand)
     return out
 
 
-def _wave(ctx, W, H, off, Pw, yfun, bottom, col, outline=False):
+def _wave(ctx, W, off, Pw, yfun, bottom, col, outline=False):
     pts = []
     x = -0.1 * W
-    step = W / 60.0
+    step = W / 40.0
     while x <= 1.1 * W:
-        xn = ((x + off) / Pw) % 1.0
-        pts.append((x, yfun(xn)))
+        pts.append((x, yfun(((x + off) / Pw) % 1.0)))
         x += step
     pts.append((1.1 * W, bottom))
     pts.append((-0.1 * W, bottom))
@@ -131,17 +128,17 @@ def _sky(ctx, W, H, P, t):
     ctx.rectangle(0, 0, W, H)
     ctx.set_source(g)
     ctx.fill()
-    ctx.rectangle(0, H * 0.6, W, H * 0.4)
-    ctx.set_source_rgb(*P["hor"])
-    ctx.fill()
 
     sx, sy = P["sunx"] * W, P["suny"] * H
     r = min(W, H) * 0.05
     if P["sun_on"]:
-        for i, a in enumerate((0.06, 0.10, 0.16, 0.24)):
-            _rgba(ctx, P["sun"], a)
-            ctx.arc(sx, sy, r * (3.4 - 0.6 * i), 0, TAU)
-            ctx.fill()
+        # quầng sáng mềm bằng gradient tỏa, một lần vẽ thay vì nhiều vòng
+        halo = cairo.RadialGradient(sx, sy, r * 0.8, sx, sy, r * 4.5)
+        halo.add_color_stop_rgba(0, *P["sun"], 0.55)
+        halo.add_color_stop_rgba(1, *P["sun"], 0.0)
+        ctx.set_source(halo)
+        ctx.arc(sx, sy, r * 4.5, 0, TAU)
+        ctx.fill()
         ctx.set_source_rgb(*P["sun"])
         ctx.arc(sx, sy, r, 0, TAU)
         ctx.fill()
@@ -156,26 +153,30 @@ def _sky(ctx, W, H, P, t):
         ctx.arc(sx + r * 0.38, sy - r * 0.12, r * 0.9, 0, TAU)
         ctx.fill()
 
-    cloud_lit = _lt((0.98, 0.98, 0.96), P)
-    cloud_sh = shade(cloud_lit, 0.80)
-    for xn, yn, s, sp in CLOUDS:
-        x = ((xn * 2 * W + t * sp * W * 0.02) % (2 * W)) - 0.4 * W
+    lit = _lt((0.98, 0.98, 0.96), P)
+    sh = shade(lit, 0.80)
+    for xn, yn, s in CLOUDS:
+        x = ((xn * 2 * W + t * 0.6 * W) % (2 * W)) - 0.4 * W
         y = yn * H
         for dx, dy, rr in ((0, 6, 22), (24, 2, 28), (50, 6, 20), (-22, 10, 16)):
             ctx.arc(x + dx * s, y + dy * s + 5 * s, rr * s, 0, TAU)
-        ctx.set_source_rgb(*cloud_sh)
+        ctx.set_source_rgb(*sh)
         ctx.fill()
         for dx, dy, rr in ((0, 0, 22), (24, -8, 28), (50, 0, 20), (-22, 4, 16)):
             ctx.arc(x + dx * s, y + dy * s, rr * s, 0, TAU)
-        ctx.set_source_rgb(*cloud_lit)
+        ctx.set_source_rgb(*lit)
         ctx.fill()
 
 
 # ---------------------------------------------------------------- núi xa
 def _far(ctx, W, H, P, off, Pw):
-    _wave(ctx, W, H, off, Pw, lambda xn: H * (0.46 - 0.25 * (0.6 + _ridge(xn, RIDGE_SPEC_A))),
+    rim = _lt((1.0, 0.95, 0.80), P)
+    _wave(ctx, W, off, Pw, lambda xn: H * (0.46 - 0.25 * (0.6 + _ridge(xn, RIDGE_SPEC_A))),
           H * 0.6, _lt(RIDGE_A, P), outline=True)
-    _wave(ctx, W, H, off, Pw, lambda xn: H * (0.50 - 0.22 * (0.6 + _ridge(xn, RIDGE_SPEC_B))),
+    # viền sáng cạnh mặt trời trên đỉnh núi xa (rim light)
+    _wave(ctx, W, off, Pw, lambda xn: H * (0.46 - 0.25 * (0.6 + _ridge(xn, RIDGE_SPEC_A)) - 0.012),
+          H * 0.6, _rgba_mix(rim, 0.25), outline=False)
+    _wave(ctx, W, off, Pw, lambda xn: H * (0.50 - 0.22 * (0.6 + _ridge(xn, RIDGE_SPEC_B))),
           H * 0.6, _lt(RIDGE_B, P), outline=True)
     g = cairo.LinearGradient(0, H * 0.40, 0, H * 0.54)
     g.add_color_stop_rgba(0, 1, 1, 1, 0.0)
@@ -186,31 +187,53 @@ def _far(ctx, W, H, P, off, Pw):
     ctx.fill()
 
 
+def _rgba_mix(c, a):
+    return (c[0], c[1], c[2])
+
+
 # ---------------------------------------------------------------- nhà tranh
-def _hut(ctx, W, H, P, sx, yb, sc):
+def _hut(ctx, W, H, P, sx, yb, sc, night=False):
     dx = _shadow_dx(P, W) * 0.6
-    _cast(ctx, [(sx - 34 * sc, yb), (sx + 34 * sc, yb), (sx + 34 * sc + dx, yb + 6 * sc), (sx - 34 * sc + dx, yb + 6 * sc)], P, 0.28)
-    wl, wd = _lt(WALL, P), shade(_lt(WALL, P), 0.74)
-    th, thd = _lt(THATCH, P), shade(_lt(THATCH, P), 0.70)
+    _cast(ctx, [(sx - 34 * sc, yb), (sx + 34 * sc, yb), (sx + 34 * sc + dx, yb + 6 * sc),
+                (sx - 34 * sc + dx, yb + 6 * sc)], P, 0.28)
+    wl = _lt(WALL, P)
+    wd = shade(wl, 0.74)
+    th = _lt(THATCH, P)
+    thd = shade(th, 0.70)
     _poly(ctx, [(sx - 28 * sc, yb), (sx + 28 * sc, yb), (sx + 28 * sc, yb - 26 * sc), (sx - 28 * sc, yb - 26 * sc)], wl, lw=1.5)
     _poly(ctx, [(sx + 4 * sc, yb), (sx + 28 * sc, yb), (sx + 28 * sc, yb - 26 * sc), (sx + 4 * sc, yb - 26 * sc)], wd, outline=False)
     _poly(ctx, [(sx - 38 * sc, yb - 24 * sc), (sx + 38 * sc, yb - 24 * sc), (sx, yb - 56 * sc)], th, lw=1.8)
     _poly(ctx, [(sx, yb - 56 * sc), (sx + 38 * sc, yb - 24 * sc), (sx, yb - 24 * sc)], thd, outline=False)
     _poly(ctx, [(sx - 7 * sc, yb), (sx + 6 * sc, yb), (sx + 6 * sc, yb - 14 * sc), (sx - 7 * sc, yb - 14 * sc)],
           (0.16, 0.10, 0.07), lw=1.0)
+    if night:  # ánh đèn dầu trong nhà
+        _circle(ctx, sx + 14 * sc, yb - 13 * sc, 4 * sc, (1.0, 0.8, 0.4), outline=False)
 
 
-# ---------------------------------------------------------------- giữa: ngã sáu sông
+# ---------------------------------------------------------------- sông: nhánh uốn
+def _branch_poly(C, B, phase, wmax, t, amp):
+    """Nhánh sông từ điểm hợp lưu C tới mép dưới B: uốn nhẹ, rộng dần về phía người xem."""
+    L, R = [], []
+    n = 14
+    dx, dy = B[0] - C[0], B[1] - C[1]
+    ln = math.hypot(dx, dy) or 1.0
+    nx, ny = -dy / ln, dx / ln
+    for i in range(n + 1):
+        u = i / n
+        cx, cy = C[0] + dx * u, C[1] + dy * u
+        m = amp * u * math.sin(TAU * 1.5 * u + phase + 0.6 * t)
+        w = wmax * (0.08 + 0.92 * u ** 1.25)
+        L.append((cx + nx * (m + w), cy + ny * (m + w)))
+        R.append((cx + nx * (m - w), cy + ny * (m - w)))
+    return L + R[::-1], (cx + nx * m, cy + ny * m)
+
+
 def _mid(ctx, W, H, P, t, off):
-    C = (0.5 * W - off, 0.50 * H)
+    C = (0.5 * W - off * 0.2, 0.47 * H)
     by = 0.95 * H
-    bx = [W * (0.04 + 0.18 * k) - off for k in range(6)]
-    wb = 0.028 * W
     sand, sand_d = _lt(SAND, P), _lt(SAND_D, P)
     water = mix(_lt(WATER, P), P["hor"], 0.18)
-
     _poly(ctx, [(-0.2 * W, H * 0.5), (1.2 * W, H * 0.5), (1.2 * W, by), (-0.2 * W, by)], sand, outline=False)
-    # sương chân trời trên bãi cát: đưa cảnh xa vào
     g = cairo.LinearGradient(0, H * 0.5, 0, H * 0.66)
     g.add_color_stop_rgba(0, *P["hor"], 0.45)
     g.add_color_stop_rgba(1, *P["hor"], 0.0)
@@ -218,67 +241,68 @@ def _mid(ctx, W, H, P, t, off):
     ctx.set_source(g)
     ctx.fill()
 
-    # nhà tranh trên bãi cát (vị trí theo thị sai mid)
     for hx in _copies(0.30 * W, off, 2.0 * W, W, -0.2, 1.2):
-        _hut(ctx, W, H, P, hx, H * 0.60, 0.9)
+        _hut(ctx, W, H, P, hx, H * 0.60, 0.9, night=P is TOD["night"])
 
-    for k in range(5):
-        _poly(ctx, [C, (bx[k] + wb * 1.6, by), (bx[k + 1] - wb * 1.6, by)], sand_d, outline=False)
-        _seg(ctx, _lerp(C, (bx[k], by), 0.6), _lerp(C, (bx[k + 1], by), 0.55), 1.5, sand, outline=False)
-
-    bush_l, bush_d = _lt(BUSH, P), shade(_lt(BUSH, P), 0.7)
-    for xn, k, sz in _SCRUB:
-        k = min(k, 4)
-        mxb = (bx[k] + bx[k + 1]) * 0.5
-        p = _lerp(C, (mxb, by), 0.30 + 0.45 * xn)
-        r = 7 * sz
-        _rgba(ctx, (0.05, 0.05, 0.08), 0.25)
-        ctx.save(); ctx.translate(p[0] + r * 0.5, p[1] + r * 0.9); ctx.scale(1.6, 0.4)
-        ctx.arc(0, 0, r, 0, TAU); ctx.restore(); ctx.fill()
-        for dx, dy, rr in ((-1.0, 0.0, 0.9), (0.0, -0.6, 1.0), (1.0, 0.1, 0.8)):
-            _circle(ctx, p[0] + dx * r, p[1] + dy * r, rr * r, bush_d)
-        _circle(ctx, p[0] - 0.3 * r, p[1] - 0.8 * r, 0.7 * r, bush_l)
-
+    # sáu nhánh sông đồng quy tại C, đầu mỗi nhánh trải ra mép dưới
+    bx = [W * (0.02 + 0.22 * k) - off * 0.3 for k in range(6)]
     for k in range(6):
-        _poly(ctx, [(C[0] - 1.5, C[1]), (C[0] + 1.5, C[1]), (bx[k] + wb, by), (bx[k] - wb, by)],
-              water, outline=True, lw=1.5)
-    # dải phản chiếu mặt trời lên mặt nước, theo tâm ngã sáu
+        B = (bx[k], by)
+        poly, _ = _branch_poly(C, B, _BRANCH_PH[k], 0.012 * W, t, 0.03 * W)
+        _poly(ctx, poly, water, outline=True, lw=1.5)
+        # mép cát ven nhánh
+        _seg(ctx, C, B, 1.5, sand_d, outline=False)
+
+    # hai cù lao có cây bên giữa các nhánh
+    for isl_u, isl_x in ((0.55, 0.36), (0.45, 0.72)):
+        p = _lerp(C, (W * isl_x - off * 0.3, by), isl_u)
+        r = 12 + 14 * isl_u
+        _poly(ctx, [(p[0] - r, p[1]), (p[0] + r, p[1]), (p[0] + r * 0.6, p[1] + r * 0.4), (p[0] - r * 0.6, p[1] + r * 0.4)],
+              _lt(GRASS, P), lw=1.5)
+        _circle(ctx, p[0] - r * 0.3, p[1] - r * 0.7, r * 0.8, _lt(BANYAN, P))
+        _circle(ctx, p[0] + r * 0.4, p[1] - r * 0.5, r * 0.6, _lt(BANYAN_L, P))
+
     sun_c = mix(water, P["sun"], 0.55)
-    for k in range(6):
-        p0 = _lerp(C, (bx[k], by), 0.55)
-        _seg(ctx, (p0[0] - 4, p0[1]), (p0[0] + 4, p0[1]), 2.0, sun_c, outline=False)
-
     light = mix(water, (1, 1, 1), 0.45)
     for i, (a, b, c) in enumerate(_RIPPLE):
         k = i % 6
         u = 0.25 + 0.70 * ((a + t * 0.08 * (0.5 + b)) % 1.0)
         p = _lerp(C, (bx[k], by), u)
-        p = (p[0] + (c - 0.5) * wb * u, p[1])
+        p = (p[0] + (c - 0.5) * 0.028 * W * u, p[1])
         _seg(ctx, (p[0] - 4 * u, p[1]), (p[0] + 6 * u, p[1]), 1.0 + 1.5 * u, light, outline=False)
+        _seg(ctx, (p[0], p[1] + 2), (p[0] + 4, p[1] + 2), 1.0, sun_c, outline=False)
 
-    # thuyền nhỏ trên nhánh sông thứ ba (trôi chậm)
-    u = 0.62 + 0.05 * math.sin(TAU * t * 0.05)
-    bp = _lerp(C, (bx[2], by), u)
-    s = 0.5 + 0.9 * u
-    _cast(ctx, [(bp[0] - 26 * s, bp[1] + 4 * s), (bp[0] + 26 * s, bp[1] + 4 * s), (bp[0] + 20 * s, bp[1] + 9 * s),
-                (bp[0] - 20 * s, bp[1] + 9 * s)], P, 0.22)
-    hull = [(bp[0] - 26 * s, bp[1]), (bp[0] + 26 * s, bp[1]), (bp[0] + 18 * s, bp[1] + 8 * s), (bp[0] - 18 * s, bp[1] + 8 * s)]
+    # bến đò: cọc gỗ và thuyền neo ở nhánh thứ tư
+    bp = _lerp(C, (bx[3], by), 0.70)
+    s = 0.5 + 0.9 * 0.70
+    _cast(ctx, [(bp[0] - 26 * s, bp[1] + 4 * s), (bp[0] + 26 * s, bp[1] + 4 * s),
+                (bp[0] + 20 * s, bp[1] + 9 * s), (bp[0] - 20 * s, bp[1] + 9 * s)], P, 0.22)
+    hull = [(bp[0] - 26 * s, bp[1]), (bp[0] + 26 * s, bp[1]), (bp[0] + 18 * s, bp[1] + 8 * s),
+            (bp[0] - 18 * s, bp[1] + 8 * s)]
     _poly(ctx, hull, _lt(WOOD, P), lw=1.5)
     _seg(ctx, (bp[0] - 14 * s, bp[1] - 14 * s), (bp[0] - 14 * s, bp[1]), 2.5 * s, _lt(WOOD, P))
     _poly(ctx, [(bp[0] - 14 * s, bp[1] - 14 * s), (bp[0] + 4 * s, bp[1] - 10 * s), (bp[0] - 14 * s, bp[1] - 6 * s)],
           _lt((0.78, 0.22, 0.16), P), lw=1.0)
+    # lưới phơi trên sào
+    for j in range(3):
+        px = bp[0] + 30 * s + j * 10 * s
+        _seg(ctx, (px, bp[1] - 2), (px, bp[1] - 30 * s), 2 * s, _lt(WOOD, P))
+    _poly(ctx, [(bp[0] + 30 * s, bp[1] - 28 * s), (bp[0] + 58 * s, bp[1] - 28 * s),
+                (bp[0] + 58 * s, bp[1] - 14 * s), (bp[0] + 30 * s, bp[1] - 14 * s)], _lt(NET, P), lw=1.0)
 
 
-# ---------------------------------------------------------------- gần: bờ, cây đa, tre, cọc, lau sậy
+# ---------------------------------------------------------------- gần: bờ, đa, tre, cọc, lau
 def _banyan(ctx, W, H, P, sx):
     by = 0.95 * H
     dx = _shadow_dx(P, W)
     _cast(ctx, [(sx - 30, by), (sx + 30, by), (sx + 30 + dx, by + 12), (sx - 30 + dx, by + 12)], P, 0.28)
-    trunk_l, trunk_d = _lt(TRUNK, P), shade(_lt(TRUNK, P), 0.72)
+    trunk_l = _lt(TRUNK, P)
+    trunk_d = shade(trunk_l, 0.72)
     _poly(ctx, [(sx - 16, by), (sx + 16, by), (sx + 9, H * 0.28), (sx - 9, H * 0.28)], trunk_l)
     _poly(ctx, [(sx + 4, by - 2), (sx + 16, by - 2), (sx + 9, H * 0.28), (sx + 3, H * 0.28)], trunk_d, outline=False)
-    for i, ox in enumerate((-0.11, 0.09, 0.15)):
-        _seg(ctx, (sx + ox * W * 0.5, H * 0.22), (sx + ox * W * 0.5 - 4, H * (0.30 + 0.05 * i)), 4, trunk_l)
+    # rễ phụ buông xuống từ tán
+    for ox in (-0.11, 0.09, 0.15):
+        _seg(ctx, (sx + ox * W * 0.5, H * 0.22), (sx + ox * W * 0.5 - 4, H * 0.40), 4, trunk_l)
     r = 0.075 * W
     cx, cy = sx, H * 0.17
     base = _lt(BANYAN, P)
@@ -288,6 +312,7 @@ def _banyan(ctx, W, H, P, sx):
             (-0.2, 0.5, 0.9), (0.8, 0.55, 0.8), (-1.3, 0.55, 0.7))
     for ox, oy, k in offs:
         _circle(ctx, cx + ox * r, cy + oy * r, r * k, dark)
+    # ánh mặt trời rọi từ phía sunx: đốm sáng đặt lệch về phía nguồn sáng
     hl = (P["sunx"] - 0.5) * 0.8 * r
     for ox, oy, k in offs:
         _circle(ctx, cx + ox * r + hl, cy + oy * r - 0.22 * r, r * k * 0.62, lit)
@@ -314,31 +339,32 @@ def _bamboo(ctx, W, H, P, sx, lean, seed_off):
 
 def _near(ctx, W, H, P, off, Pw):
     by = 0.95 * H
-    _wave(ctx, W, H, off, Pw, lambda xn: H * (0.915 + 0.006 * math.sin(TAU * 3 * xn)),
-          H, _lt(GRASS, P), outline=False)
+    _wave(ctx, W, off, Pw, lambda xn: H * (0.915 + 0.006 * math.sin(TAU * 3 * xn)), H, _lt(GRASS, P))
     _poly(ctx, [(-0.1 * W, 0.935 * H), (1.1 * W, 0.935 * H), (1.1 * W, H), (-0.1 * W, H)],
           _lt(EARTH, P), outline=True, lw=2.0)
 
-    # cọc tre (hàng cọc đánh dấu bờ) và đá mốc
+    # cọc tre đánh dấu bờ: thân dày hơn, có đầu vát và bóng
     for xw, h in _STAKES:
         for sx in _copies(xw * 2.0 * W, off, 2.0 * W, W, -0.1, 1.1):
             hh = 46 * h
-            _cast(ctx, [(sx - 4, by + 2), (sx + 4, by + 2), (sx + 14 * P["shadow"] * 0.2 + 6, by + 6)], P, 0.25)
-            _seg(ctx, (sx, by), (sx, by - hh), 4, _lt(WOOD, P))
+            _cast(ctx, [(sx - 4, by + 2), (sx + 4, by + 2), (sx + 12 * P["shadow"] * 0.2 + 6, by + 6)], P, 0.25)
+            _poly(ctx, [(sx - 3, by), (sx + 3, by), (sx + 2, by - hh), (sx - 2, by - hh - 3)], _lt(WOOD, P), lw=1.2)
+    # đá mốc
     for xw in (0.36, 0.62):
-        for sx in _copies(xw * W * 2.0 / 2.0 * 2.0, off, 2.0 * W, W, -0.1, 1.1):
+        for sx in _copies(xw * W, off, 2.0 * W, W, -0.1, 1.1):
             _cast(ctx, [(sx - 14, by + 4), (sx + 14, by + 4), (sx + 10, by + 10), (sx - 10, by + 10)], P, 0.25)
-            _poly(ctx, [(sx - 13, by), (sx - 6, by - 12), (sx + 8, by - 10), (sx + 13, by)], _lt((0.52, 0.50, 0.46), P), lw=1.5)
+            _poly(ctx, [(sx - 13, by), (sx - 6, by - 12), (sx + 8, by - 10), (sx + 13, by)],
+                  _lt((0.52, 0.50, 0.46), P), lw=1.5)
 
-    for xn, ww, _ in _REEDS[:10]:
+    for xn, ww, _ in _REEDS[:8]:
         for sx in _copies(xn * 2.0 * W, off, 2.0 * W, W, -0.3, 1.3):
             _circle(ctx, sx, H * 0.97, 5 + 6 * ww, _lt(GRASS_D, P), outline=False)
 
     for sx in _copies(0.10 * W, off, 2.0 * W, W, -0.25, 1.25):
         _banyan(ctx, W, H, P, sx)
-    for xn, lean, so in _BAMBOO:
-        for sx in _copies(0.90 * W + xn * 0.06 * W, off, 2.0 * W, W, -0.1, 1.1):
-            _bamboo(ctx, W, H, P, sx, lean, so)
+    for xn in (0.0, 0.5):
+        for sx in _copies(0.93 * W + xn * 0.02 * W, off, 2.0 * W, W, -0.1, 1.1):
+            _bamboo(ctx, W, H, P, sx, 0.3 * (xn - 0.25), xn)
 
     for xn, h, ph in _REEDS:
         for sx in _copies(xn * 2.0 * W, off, 2.0 * W, W, -0.3, 1.3):

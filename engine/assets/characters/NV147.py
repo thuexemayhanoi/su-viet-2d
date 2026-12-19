@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """NV147 - Lý Triện, Tướng Lam Sơn (năm 1426).
-Cutout cairo: viền nâu sẫm, mảng màu phẳng, nguồn sáng từ trên-trái, bóng đổ dưới chân.
+Cutout cairo: viền nâu sẫm, mảng màu phẳng, nguồn sáng từ trên-trái, bóng đổ lệch về phải dưới chân.
 full = toàn thân quay mặt sang phải, gốc = điểm chạm đất (100 đơn vị = 1,8 m).
 bust = cận cảnh nửa người, gốc giữa ngực, đầu cao khoảng 60 đơn vị."""
 import math
@@ -20,6 +20,7 @@ HIGHLIGHT = (1.0, 0.97, 0.85)
 HORSE_C = (0.40, 0.25, 0.14)
 BLUE_TEAR = (0.55, 0.75, 0.92)
 LIP = (0.38, 0.12, 0.10)
+LIGHT_DIR = (-0.7, -0.7)        # nguồn sáng từ trên-trái; bóng đổ lệch về phải-dưới
 _HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 
 EYE_OPEN = {"neutral": 1.0, "angry": 0.6, "determined": 0.7, "sad": 0.8,
@@ -29,8 +30,8 @@ BROW = {"neutral": (-0.5, -0.5), "angry": (-1.2, 2.0), "determined": (0.8, 0.8),
 BEND = {"neutral": 0.0, "angry": 1.0, "determined": 0.4, "sad": 1.5,
         "shout": 0.0, "smile": -1.2, "fear": 0.0}
 # (rộng, mở) theo nhóm khẩu hình: X nghỉ, A/E/I/O/U/F phụ âm, m/b/p khép môi
-VIS = {"X": (3.2, 0.0), "A": (4.0, 5.0), "E": (4.8, 2.6), "I": (5.6, 1.0),
-       "O": (2.8, 4.0), "U": (2.2, 2.2), "F": (4.2, 1.0)}
+VIS = {"X": (3.2, 0.0), "A": (4.6, 5.6), "E": (5.2, 3.0), "I": (6.0, 1.2),
+       "O": (3.0, 4.6), "U": (2.4, 2.6), "F": (4.6, 1.2)}
 
 
 def _kit(kit):
@@ -52,9 +53,10 @@ def _ln(ctx, pts, w, col):
     ctx.stroke()
 
 
-def _ground(ctx, x, w, a=0.28):
+def _ground(ctx, x, w, a=0.30):
+    """Bóng đổ: lệch về phía ngược nguồn sáng (phải-dưới), mờ dần."""
     ctx.save()
-    ctx.translate(x, 0)
+    ctx.translate(x + 0.18 * w, 0)
     ctx.scale(w, 6)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
@@ -73,15 +75,15 @@ def _mouth(ctx, vis, expr):
     w, oh = VIS.get(vis, VIS["X"])
     bend = BEND.get(expr, 0.0)
     if expr == "shout":
-        oh, w = max(oh, 4.6), max(w, 4.0)
+        oh, w = max(oh, 4.8), max(w, 4.4)
     elif expr == "fear":
-        oh = max(oh, 2.8)
+        oh = max(oh, 3.0)
     cx, cy = 6.6 + (0.6 if vis == "U" else 0.0), 5.0
     L, R = (cx - w / 2, cy + bend), (cx + w / 2, cy + bend)
     top = [_bez(L, (cx, cy - oh / 2 + bend * 0.5), R, i / 8) for i in range(9)]
     bot = [_bez(R, (cx, cy + oh / 2 + bend * 0.5), L, i / 8) for i in range(9)]
     if oh < 0.5:  # môi khép cho m, b, p
-        _ln(ctx, top, 1.4, DARK)
+        _ln(ctx, top, 1.5, DARK)
         return
     ctx.move_to(*top[0])
     for p in top[1:] + bot[1:]:
@@ -109,7 +111,7 @@ def _mouth(ctx, vis, expr):
         ctx.set_source_rgb(*WHITE)
         ctx.fill()
         ctx.restore()
-    _ln(ctx, top, 0.6, DARK)
+    _ln(ctx, top, 0.7, DARK)
 
 
 def _eye(ctx, x, y, o, expr, k=1.0):
@@ -144,7 +146,7 @@ def _face(ctx, skin, expr, vis, beard):
     _eye(ctx, 0.6, -1.6, o, expr, 0.8)
     _eye(ctx, 4.2, -1.5, o, expr, k)
     bo, bi = BROW.get(expr, BROW["neutral"])
-    _ln(ctx, [(-0.6, -4.2 + bo), (2.2, -4.4 + (bo + bi) / 2), (6.0, -4.0 + bi)], 1.6, DARK)
+    _ln(ctx, [(-0.6, -4.2 + bo), (2.2, -4.4 + (bo + bi) / 2), (6.0, -4.0 + bi)], 1.7, DARK)
     if expr == "angry":
         _ln(ctx, [(0.8, -6.6), (2.4, -6.1)], 0.5, OUTLINE)
     if expr == "sad":
@@ -158,7 +160,7 @@ def _head(ctx, cx, cy, r, kit, expr, vis, beard=True, hat=True):
     ctx.translate(cx, cy)
     ctx.scale(s, s)
     lw = 2.2 / s
-    _circle(ctx, -7.8, -6.8, 3.2, DARK, outline=False)
+    _circle(ctx, -7.8, -6.8, 3.2, DARK, outline=False)   # bóng cạnh tối (ánh sáng trái-trên)
     _circle(ctx, 0, 0, 10, kit["mau_da"], lw=lw)
     _circle(ctx, -3.8, -4.6, 2.4, mix(kit["mau_da"], HIGHLIGHT, 0.45), outline=False)
     _face(ctx, kit["mau_da"], expr, vis, beard)
@@ -252,24 +254,29 @@ def _figure(ctx, kit, anim, ph, expr, vis, seated=False):
 
 
 def _horse(ctx, kit, anim, ph):
+    """Ngựa đổ khối: sáng ở lưng (phía trên-trái), tối ở bụng; chân thon, có vó."""
     run = anim in ("run", "attack")
     s = math.sin(TAU * ph)
     bob = (6 if run else 2) * abs(s)
     amp = 34 if run else 18
-    dark = shade(HORSE_C, 0.72)
+    dark = shade(HORSE_C, 0.66)
+    light = mix(HORSE_C, HIGHLIGHT, 0.22)
 
-    def legpair(xs, col, offs):
+    def legpair(xs, col, offs, hoof=True):
         for x, off in zip(xs, offs):
             a = amp * math.sin(TAU * (ph + off))
             top = (x, -70 - bob)
             k = _pt(top, a, 36)
             f = _pt(k, a - (30 if a > 0 else 5), 34)
             _seg(ctx, top, k, 12, col)
-            _seg(ctx, k, f, 9, col)
+            _seg(ctx, k, f, 8, col)
+            if hoof:
+                _seg(ctx, (f[0] - 2, f[1]), (f[0] + 7, f[1] + 1), 5, DARK, outline=False)
+
     legpair((-48, 40), dark, (0.5, 0.0))
     ctx.move_to(-70, -92 - bob)
-    ctx.curve_to(-95, -80, -98, -50 + 6 * s, -92, -40 + 6 * s)
-    ctx.set_line_width(8)
+    ctx.curve_to(-98, -84, -104, -48 + 6 * s, -90, -34 + 8 * s)     # đuôi xõa
+    ctx.set_line_width(9)
     ctx.set_source_rgb(0.12, 0.08, 0.05)
     ctx.stroke()
     ctx.save()
@@ -282,13 +289,21 @@ def _horse(ctx, kit, anim, ph):
     ctx.set_line_width(2)
     ctx.set_source_rgb(*OUTLINE)
     ctx.stroke()
-    _seg(ctx, (-50, -128 - bob), (30, -126 - bob), 4, mix(HORSE_C, HIGHLIGHT, 0.25), outline=False)
+    # đổ khối: dải sáng lưng và bụng tối
+    _seg(ctx, (-50, -122 - bob), (28, -120 - bob), 9, light, outline=False)
+    _seg(ctx, (-46, -80 - bob), (30, -78 - bob), 8, dark, outline=False)
+    _seg(ctx, (-56, -104 - bob), (-40, -104 - bob), 5, light, outline=False)
     nod = 4 * s if run else 0
+    # bờm
+    _seg(ctx, (42, -128 - bob + nod), (60, -146 - bob + nod), 5, DARK, outline=False)
     _poly(ctx, [(38, -100 - bob), (62, -144 - bob + nod), (82, -138 - bob + nod), (64, -84 - bob)], HORSE_C, lw=2)
+    _seg(ctx, (50, -120 - bob), (68, -134 - bob + nod), 3, light, outline=False)
     _poly(ctx, [(62, -148 - bob + nod), (100, -128 - bob + nod), (97, -113 - bob + nod), (66, -126 - bob + nod)],
           HORSE_C, lw=2)
+    _poly(ctx, [(68, -150 - bob + nod), (74, -158 - bob + nod), (76, -146 - bob + nod)], dark, lw=1.2)  # tai
     _seg(ctx, (60, -146 - bob + nod), (36, -102 - bob), 7, DARK, outline=False)
-    _circle(ctx, 77, -137 - bob + nod, 2.2, DARK, outline=False)
+    _circle(ctx, 80, -137 - bob + nod, 2.4, DARK, outline=False)
+    _circle(ctx, 79.4, -138 - bob + nod, 0.7, WHITE, outline=False)
     legpair((-38, 50), HORSE_C, (0.0, 0.5))
     _poly(ctx, [(-30, -110 - bob), (24, -110 - bob), (19, -93 - bob), (-25, -93 - bob)], kit["mau_co"], lw=1.5)
     _seg(ctx, (-30, -96 - bob), (24, -96 - bob), 3.5, kit["mau_vien"], outline=False)
@@ -324,11 +339,11 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         else:
             mounted = anim in ("idle", "walk", "run", "attack")
             if mounted:
-                _ground(ctx, 0, 150)
+                _ground(ctx, 0, 160)
                 _horse(ctx, k, anim, ph)
                 ctx.save()
                 ctx.translate(-4, -70 - (6 if anim in ("run", "attack") else 2) * abs(math.sin(TAU * ph)))
-                ctx.scale(1.12, 1.12)  # người cưỡi lớn hơn để mặt đọc được
+                ctx.scale(1.25, 1.25)  # người cưỡi lớn hơn để mặt và khẩu hình đọc được
                 _figure(ctx, k, anim, ph, expr, vis, seated=True)
                 ctx.restore()
             else:

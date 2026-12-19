@@ -15,20 +15,20 @@ PX_PER_M = 55.0
 PARALLAX = {"far": 0.05, "mid": 0.25, "near": 1.0}
 _RNG = random.Random(39)
 CLOUDS = [(_RNG.random(), 0.06 + 0.22 * _RNG.random(), 0.035 + 0.02 * _RNG.random(), 0.6 + 0.8 * _RNG.random())
-          for _ in range(7)]
-STARS = [(_RNG.random(), 0.02 + 0.45 * _RNG.random(), _RNG.random()) for _ in range(90)]
+          for _ in range(5)]
+STARS = [(_RNG.random(), 0.02 + 0.45 * _RNG.random(), _RNG.random()) for _ in range(60)]
 
 TOD = {
     "dawn": dict(top=(0.93, 0.62, 0.52), bot=(0.99, 0.80, 0.55), sun=(0.12, 0.52), sun_c=(1.0, 0.60, 0.35),
-                 sun_on=True, amb=0.80, side=-1, shadow=2.2, sh_a=0.28, tint=(1.0, 0.82, 0.65)),
+                 sun_on=True, amb=0.80, side=-1, shadow=2.2, sh_a=0.28, tint=(1.0, 0.82, 0.65), ray=0.10),
     "morning": dict(top=(0.45, 0.70, 0.90), bot=(0.85, 0.93, 0.98), sun=(0.24, 0.20), sun_c=(1.0, 0.95, 0.80),
-                    sun_on=True, amb=1.0, side=-1, shadow=1.1, sh_a=0.30, tint=(1, 1, 1)),
+                    sun_on=True, amb=1.0, side=-1, shadow=1.1, sh_a=0.30, tint=(1, 1, 1), ray=0.06),
     "noon": dict(top=(0.36, 0.62, 0.92), bot=(0.78, 0.90, 0.98), sun=(0.50, 0.06), sun_c=(1, 1, 0.92),
-                 sun_on=True, amb=1.0, side=0, shadow=0.25, sh_a=0.18, tint=(1, 1, 1)),
+                 sun_on=True, amb=1.0, side=0, shadow=0.25, sh_a=0.18, tint=(1, 1, 1), ray=0.0),
     "dusk": dict(top=(0.28, 0.20, 0.38), bot=(0.96, 0.52, 0.30), sun=(0.86, 0.50), sun_c=(1.0, 0.50, 0.25),
-                 sun_on=True, amb=0.72, side=1, shadow=2.4, sh_a=0.36, tint=(1.0, 0.78, 0.62)),
+                 sun_on=True, amb=0.80, side=1, shadow=2.4, sh_a=0.36, tint=(1.0, 0.78, 0.62), ray=0.08),
     "night": dict(top=(0.03, 0.04, 0.10), bot=(0.12, 0.14, 0.26), sun=(0.80, 0.18), sun_c=(0.85, 0.90, 1.0),
-                  sun_on=False, amb=0.42, side=0, shadow=0.0, sh_a=0.08, tint=(0.6, 0.7, 1.0)),
+                  sun_on=False, amb=0.42, side=0, shadow=0.0, sh_a=0.08, tint=(0.6, 0.7, 1.0), ray=0.0),
 }
 
 
@@ -84,9 +84,8 @@ def _lit(c, S):
 
 
 def _face(ctx, pts, S, k=1.0):
-    """Mặt khuất đổ bóng: gradient tối về phía xa nguồn sáng."""
-    cf = S["cfg"]
-    s = cf["side"]
+    """Mặt khuất đổ bóng: dải tối rõ ở cạnh xa nguồn sáng."""
+    s = S["cfg"]["side"]
     if s == 0:
         return
     xs = [p[0] for p in pts]
@@ -98,11 +97,11 @@ def _face(ctx, pts, S, k=1.0):
     _path(ctx, pts)
     ctx.clip()
     if s < 0:
-        g = cairo.LinearGradient(x0 + 0.45 * (x1 - x0), 0, x1, 0)
+        g = cairo.LinearGradient(x0 + 0.5 * (x1 - x0), 0, x1, 0)
     else:
-        g = cairo.LinearGradient(x1 - 0.45 * (x1 - x0), 0, x0, 0)
+        g = cairo.LinearGradient(x1 - 0.5 * (x1 - x0), 0, x0, 0)
     g.add_color_stop_rgba(0, 0.12, 0.07, 0.10, 0.0)
-    g.add_color_stop_rgba(1, 0.12, 0.07, 0.10, cf["sh_a"] * k)
+    g.add_color_stop_rgba(1, 0.12, 0.07, 0.10, S["cfg"]["sh_a"] * 1.6 * k)
     ctx.set_source(g)
     ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
     ctx.fill()
@@ -110,15 +109,15 @@ def _face(ctx, pts, S, k=1.0):
 
 
 def _cast(ctx, x0, x1, yb, S, L=160.0):
-    """Bóng đổ mềm trên đất, màu nâu ấm, hướng ngược nguồn sáng."""
+    """Bóng đổ dải sắc trên đất, hướng ngược nguồn sáng, có mép tối rõ."""
     cf = S["cfg"]
     if cf["shadow"] <= 0:
         return
     dx = -cf["side"] * cf["shadow"] * L * 0.5
-    dy = 8 + 0.08 * abs(dx)
+    dy = 10 + 0.06 * abs(dx)
     ctx.save()
     _path(ctx, [(x0, yb), (x1, yb), (x1 + dx, yb + dy), (x0 + dx, yb + dy)])
-    ctx.set_source_rgba(0.22, 0.13, 0.07, cf["sh_a"])
+    ctx.set_source_rgba(0.18, 0.10, 0.05, cf["sh_a"] * 1.8)
     ctx.fill()
     ctx.restore()
 
@@ -141,11 +140,11 @@ def _sky(ctx, S):
     sx, sy = cf["sun"][0] * W, cf["sun"][1] * H
     m = min(W, H)
     if cf["sun_on"]:
-        r = m * 0.24
+        r = m * 0.22
         rg = cairo.RadialGradient(sx, sy, 0, sx, sy, r)
         sc = cf["sun_c"]
         rg.add_color_stop_rgba(0, sc[0], sc[1], sc[2], 0.9)
-        rg.add_color_stop_rgba(0.25, sc[0], sc[1], sc[2], 0.35)
+        rg.add_color_stop_rgba(0.3, sc[0], sc[1], sc[2], 0.3)
         rg.add_color_stop_rgba(1, sc[0], sc[1], sc[2], 0.0)
         ctx.arc(sx, sy, r, 0, TAU)
         ctx.set_source(rg)
@@ -181,23 +180,21 @@ def _far(ctx, S):
     haze = _mix(cf["bot"], (0.25, 0.22, 0.30), 0.45)
     hills = _mix(_lit((0.38, 0.40, 0.52), S), haze, 0.45)
     pts = []
-    for i in range(-10, 111, 4):
+    for i in range(-10, 111, 5):
         x = i / 100.0 * W
         y = 0.40 * H + 0.05 * H * math.sin(i * 0.23) + 0.03 * H * math.sin(i * 0.61 + 1.3)
         pts.append((x, y))
     pts += [(1.2 * W, 0.58 * H), (-0.2 * W, 0.58 * H)]
     _poly(ctx, pts, hills, outline=False)
     wall = _mix(_lit((0.62, 0.55, 0.44), S), haze, 0.35)
-    # thành Thăng Long: tường đất, châu mai, tháp cổng (lộ ra hai bên điện)
     _rect(ctx, -0.05 * W, 0.44 * H, 0.42 * W, 0.12 * H, wall, lw=1.0)
-    for i in range(14):
+    for i in range(0, 14, 2):
         _rect(ctx, -0.05 * W + i * 0.03 * W, 0.42 * H, 0.012 * W, 0.02 * H, wall, lw=0.8)
     _rect(ctx, 0.36 * W, 0.34 * H, 0.10 * W, 0.22 * H, _sh(wall, 0.9), lw=1.2)
     _poly(ctx, [(0.35 * W, 0.34 * H), (0.47 * W, 0.34 * H), (0.41 * W, 0.28 * H)],
           _lit((0.30, 0.22, 0.18), S), lw=1.2)
-    _face(ctx, [(-0.05 * W, 0.44 * H), (0.37 * W, 0.44 * H), (0.37 * W, 0.56 * H), (-0.05 * W, 0.56 * H)], S, 0.6)
     leaf = _mix(_lit((0.22, 0.34, 0.20), S), haze, 0.4)
-    for i in range(-2, 22):
+    for i in range(-2, 22, 2):
         x = i * 0.05 * W + 0.02 * W * math.sin(i * 1.7)
         r = (0.025 + 0.012 * abs(math.sin(i * 2.3))) * H
         ctx.arc(x, 0.52 * H - r * 0.4, r, 0, TAU)
@@ -207,43 +204,39 @@ def _far(ctx, S):
 
 # ---------------------------------------------------------------- giữa
 def _rays(ctx, S):
-    """Chùm sáng mờ đi từ nguồn sáng, chế độ SCREEN, chỉ phủ phần trời và mái."""
+    """Dải sáng mờ từ nguồn sáng đi xuống, alpha thấp, chỉ một lượt fill."""
     W, H, cf = S["W"], S["H"], S["cfg"]
     sx, sy = cf["sun"][0] * W, cf["sun"][1] * H
-    ctx.save()
-    ctx.set_operator(cairo.OPERATOR_SCREEN)
-    for k in range(3):
-        ang = 0.55 + 0.12 * (k - 1)
-        dx, dy = math.cos(ang), math.sin(ang)
-        far_pt = (sx + dx * 1.6 * H, sy + dy * 1.6 * H)
-        g = cairo.LinearGradient(sx, sy, far_pt[0], far_pt[1])
-        g.add_color_stop_rgba(0, *cf["sun_c"], 0.22)
-        g.add_color_stop_rgba(1, *cf["sun_c"], 0.0)
-        nx, ny = -dy, dx
-        w = 0.05 * W
-        _path(ctx, [(sx + nx * w, sy + ny * w), (sx - nx * w, sy - ny * w),
-                    (far_pt[0] - nx * 0.4 * W, far_pt[1] - ny * 0.4 * W),
-                    (far_pt[0] + nx * 0.4 * W, far_pt[1] + ny * 0.4 * W)])
-        ctx.set_source(g)
-        ctx.fill()
-    ctx.restore()
+    tx, ty = 0.5 * W, 0.56 * H
+    a = cf["ray"]
+    nx, ny = -(ty - sy), (tx - sx)
+    n = math.hypot(nx, ny) or 1.0
+    nx, ny = nx / n, ny / n
+    w = 0.10 * W
+    g = cairo.LinearGradient(sx, sy, tx, ty)
+    g.add_color_stop_rgba(0, *cf["sun_c"], a)
+    g.add_color_stop_rgba(1, *cf["sun_c"], 0.0)
+    _path(ctx, [(sx + nx * 0.02 * W, sy + ny * 0.02 * W), (sx - nx * 0.02 * W, sy - ny * 0.02 * W),
+                (tx - nx * w, ty - ny * w), (tx + nx * w, ty + ny * w)])
+    ctx.set_source(g)
+    ctx.fill()
 
 
 def _mid(ctx, S):
     W, H, cf = S["W"], S["H"], S["cfg"]
     ctx.translate(-_ox(S, "mid"), 0)
-    vx, vy = 0.5 * W, 0.56 * H
+    vy = 0.56 * H
     yard = _lit((0.74, 0.66, 0.52), S)
     _poly(ctx, [(0.0, 0.56 * H), (W, 0.56 * H), (1.1 * W, 0.94 * H), (-0.1 * W, 0.94 * H)], yard, outline=False)
     brick = _sh(yard, 0.82)
-    for i in range(1, 7):
-        y = vy + (H * 0.38) * (1 - 0.7 ** i) / 0.3 * 0.3
+    for i in range(1, 4):
+        y = vy + (H * 0.38) * (1 - 0.7 ** (i * 2)) / 0.3 * 0.3
         _seg(ctx, (0, y), (W, y), 1.0, brick, 0.6)
-    for k in range(-4, 6):
-        _seg(ctx, (vx, vy), (vx + (k * 0.14) * W * 1.6, 0.94 * H), 1.0, brick, 0.45)
+    for k in (-2, 0, 2):
+        _seg(ctx, (0.5 * W, vy), (0.5 * W + k * 0.25 * W, 0.94 * H), 1.0, brick, 0.45)
     _trees(ctx, S)
     _hall(ctx, S)
-    if cf["sun_on"] and cf["side"] != 0:
+    if cf["sun_on"] and cf["side"] != 0 and cf["ray"] > 0:
         _rays(ctx, S)
     if not cf["sun_on"] or cf["side"] == 1:
         for fx in (0.27, 0.73):
@@ -256,27 +249,28 @@ def _mid(ctx, S):
 
 
 def _trees(ctx, S):
-    """Đa cổ: thân rễ xoắn, tán nhiều cụm lá chồng nhau."""
+    """Đa cổ: thân rễ nhiều nhánh xoắn, tán lá nhiều cụm chồng lớp, bóng tán dưới."""
     W, H = S["W"], S["H"]
     trunk = _lit((0.30, 0.22, 0.14), S)
+    trunk_hi = _sh(trunk, 1.4)
     leaf_d = _lit((0.16, 0.30, 0.16), S)
     leaf_l = _lit((0.30, 0.46, 0.22), S)
     for cx, sgn in ((0.06, 1), (0.94, -1)):
         bx = cx * W
-        for j in range(4):
-            _seg(ctx, (bx + sgn * j * 10, 0.66 * H), (bx + sgn * (j * 14 - 18), 0.30 * H), 6, trunk)
-            _seg(ctx, (bx + sgn * (j * 14 - 18), 0.30 * H), (bx + sgn * (j * 14 - 40), 0.20 * H), 3, trunk)
-        for (ox, oy, r) in ((0, 0.20, 0.09), (-0.06, 0.25, 0.08), (0.06, 0.26, 0.08), (0.0, 0.30, 0.10)):
+        for j in range(3):
+            x1 = bx + sgn * (j * 14 - 18)
+            _seg(ctx, (bx + sgn * j * 10, 0.66 * H), (x1, 0.30 * H), 9, OUT, 0.9)
+            _seg(ctx, (bx + sgn * j * 10, 0.66 * H), (x1, 0.30 * H), 6, trunk)
+            _seg(ctx, (x1, 0.30 * H), (bx + sgn * (j * 14 - 40), 0.20 * H), 3, trunk_hi)
+        for (ox, oy, r, c) in ((0, 0.20, 0.09, leaf_d), (-0.06, 0.25, 0.08, leaf_d),
+                               (0.06, 0.26, 0.08, leaf_d), (0.0, 0.30, 0.10, leaf_d),
+                               (-0.03, 0.17, 0.045, leaf_l), (0.04, 0.21, 0.04, leaf_l)):
             ctx.arc(bx + ox * W, oy * H, r * H, 0, TAU)
-            _c(ctx, leaf_d)
+            _c(ctx, c)
             ctx.fill_preserve()
             _c(ctx, OUT)
             ctx.set_line_width(1.2)
             ctx.stroke()
-        for (ox, oy, r) in ((-0.03, 0.17, 0.045), (0.04, 0.21, 0.04), (-0.08, 0.27, 0.03)):
-            ctx.arc(bx + ox * W, oy * H, r * H, 0, TAU)
-            _c(ctx, leaf_l)
-            ctx.fill()
 
 
 def _hall(ctx, S):
@@ -286,11 +280,15 @@ def _hall(ctx, S):
     wood_d = _sh(wood, 0.45)
     gold = _lit((0.88, 0.68, 0.22), S)
     red = _lit((0.72, 0.12, 0.10), S)
-    # bệ đá và bậc
+    # bệ đá và bậc thềm
     _rect(ctx, 0.10 * W, 0.50 * H, 0.80 * W, 0.09 * H, stone)
     _face(ctx, [(0.10 * W, 0.50 * H), (0.90 * W, 0.50 * H), (0.90 * W, 0.59 * H), (0.10 * W, 0.59 * H)], S, 0.7)
     _rect(ctx, 0.40 * W, 0.585 * H, 0.20 * W, 0.02 * H, _sh(stone, 1.05))
     _rect(ctx, 0.37 * W, 0.605 * H, 0.26 * W, 0.02 * H, _sh(stone, 0.95))
+    # lan can đá hai bên bậc
+    for sx in (-1, 1):
+        x = 0.5 * W + sx * 0.14 * W
+        _seg(ctx, (x, 0.47 * H), (x, 0.60 * H), 3, _sh(stone, 0.9))
     # tường lùi, nội thất tối dần về phía trong
     _rect(ctx, 0.20 * W, 0.30 * H, 0.60 * W, 0.20 * H, wood_d, lw=1.2)
     rg = cairo.LinearGradient(0.40 * W, 0, 0.60 * W, 0)
@@ -303,6 +301,9 @@ def _hall(ctx, S):
     ctx.set_line_width(1.0)
     _c(ctx, OUT)
     ctx.stroke()
+    # bình phong bên trong và hoa đăng
+    _rect(ctx, 0.42 * W, 0.36 * H, 0.16 * W, 0.12 * H, _sh(wood, 0.7), lw=1.0)
+    _rect(ctx, 0.44 * W, 0.38 * H, 0.12 * W, 0.08 * H, _sh(gold, 0.55), lw=0.8)
     # thảm đỏ từ cửa tới ngai
     _poly(ctx, [(0.47 * W, 0.50 * H), (0.53 * W, 0.50 * H), (0.55 * W, 0.59 * H), (0.45 * W, 0.59 * H)],
           red, lw=1.0)
@@ -310,11 +311,12 @@ def _hall(ctx, S):
     _rect(ctx, 0.465 * W, 0.40 * H, 0.07 * W, 0.10 * H, gold, lw=1.0)
     _rect(ctx, 0.46 * W, 0.37 * H, 0.08 * W, 0.04 * H, _sh(gold, 0.8), lw=1.0)
     _rect(ctx, 0.475 * W, 0.33 * H, 0.05 * W, 0.04 * H, _sh(gold, 0.7), lw=1.0)
-    # lư hương hai bên và đèn lồng treo
+    # lư hương hai bên
     for fx in (0.44, 0.56):
         _poly(ctx, [(fx * W - 0.008 * W, 0.47 * H), (fx * W + 0.008 * W, 0.47 * H),
                     (fx * W + 0.012 * W, 0.50 * H), (fx * W - 0.012 * W, 0.50 * H)], _sh(gold, 0.6), lw=1.0)
         _seg(ctx, (fx * W, 0.47 * H), (fx * W, 0.45 * H), 1.5, OUT)
+    # đèn lồng treo
     for fx in (0.36, 0.64):
         _seg(ctx, (fx * W, 0.30 * H), (fx * W, 0.36 * H), 1.2, OUT)
         _poly(ctx, [(fx * W - 0.012 * W, 0.36 * H), (fx * W + 0.012 * W, 0.36 * H),
@@ -326,8 +328,8 @@ def _hall(ctx, S):
         _rect(ctx, x, 0.30 * H, 0.022 * W, 0.22 * H, wood, lw=1.4)
         _face(ctx, [(x, 0.30 * H), (x + 0.022 * W, 0.30 * H), (x + 0.022 * W, 0.52 * H), (x, 0.52 * H)], S, 1.0)
         _rect(ctx, x - 0.004 * W, 0.50 * H, 0.03 * W, 0.015 * H, stone, lw=1.0)
-    # mái hai tầng với đao cong hai đầu
-    roof = _lit((0.30, 0.27, 0.26), S)
+    # mái hai tầng, đao cong hai đầu
+    roof = _lit((0.42, 0.34, 0.30), S)
     roof_hi = _sh(roof, 1.25)
     for (lift, span) in ((0.0, 1.0), (0.05, 0.84)):
         x0, x1 = 0.5 - 0.48 * span, 0.5 + 0.48 * span
@@ -343,9 +345,9 @@ def _hall(ctx, S):
         ctx.set_line_width(1.8)
         _c(ctx, OUT)
         ctx.stroke()
-        for i in range(1, 5):
-            y = (0.12 - lift) * H + i * 0.035 * H
-            _seg(ctx, (x0 * W + 0.06 * W, y + 0.06 * H), (x1 * W - 0.06 * W, y + 0.06 * H), 1.0, _sh(roof, 0.6), 0.7)
+        for i in range(1, 4):
+            y = (0.12 - lift) * H + i * 0.04 * H
+            _seg(ctx, (x0 * W + 0.06 * W, y + 0.06 * H), (x1 * W - 0.06 * W, y + 0.06 * H), 1.2, _sh(roof, 0.7), 0.8)
     _seg(ctx, (0.40 * W, 0.11 * H), (0.60 * W, 0.11 * H), 2.5, roof_hi, 0.8)
     for sx in (-1, 1):
         cx = 0.5 * W + sx * 0.035 * W
@@ -367,15 +369,15 @@ def _near(ctx, S):
     base_y = 0.95 * H
     tile = _lit((0.80, 0.72, 0.58), S)
     _rect(ctx, -0.1 * W, 0.90 * H, 1.2 * W, 0.12 * H, tile, outline=False)
-    for i in range(7):
-        y = 0.90 * H + (i + 1) * 0.12 * H / 8.0
+    for i in range(4):
+        y = 0.90 * H + (i + 1) * 0.12 * H / 5.0
         _seg(ctx, (-0.1 * W, y), (1.1 * W, y), 1.2, _sh(tile, 0.75), 0.7)
-    for k in range(-5, 6):
-        _seg(ctx, (0.5 * W, 0.90 * H), (0.5 * W + k * 0.22 * W, H), 1.2, _sh(tile, 0.75), 0.6)
+    for k in (-2, 0, 2):
+        _seg(ctx, (0.5 * W, 0.90 * H), (0.5 * W + k * 0.3 * W, H), 1.2, _sh(tile, 0.75), 0.6)
     wood = _lit((0.40, 0.22, 0.13), S)
     for x0 in (0.0, 0.93):
         x = x0 * W
-        _cast(ctx, x + 0.012 * W, x + 0.06 * W, base_y, S, 180)
+        _cast(ctx, x + 0.012 * W, x + 0.07 * W, base_y, S, 180)
         _rect(ctx, x, 0.0, 0.07 * W, base_y, wood, lw=1.8)
         _face(ctx, [(x, 0), (x + 0.07 * W, 0), (x + 0.07 * W, base_y), (x, base_y)], S, 1.1)
         _rect(ctx, x - 0.006 * W, base_y - 0.03 * H, 0.082 * W, 0.03 * H, _lit((0.66, 0.63, 0.58), S))

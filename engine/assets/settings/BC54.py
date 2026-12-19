@@ -103,22 +103,23 @@ def _world(W):
     w["stones"] = [dict(x=rng.uniform(0, P), bank=rng.random() < 0.5, r=rng.uniform(0.012, 0.022),
                         v=rng.uniform(-1, 1)) for _ in range(int(P / 90))]
     w["ripples"] = [dict(x=rng.uniform(0, P), yo=rng.random(), ln=rng.uniform(10, 30))
-                    for _ in range(int(P / 45))]
+                    for _ in range(int(P / 70))]
     w["trunks"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.85, 1.25), bam=rng.random() < 0.35)
                    for _ in range(int(P / 170))]
     w["bushes"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.7, 1.3)) for _ in range(int(P / 120))]
-    w["tufts"] = [dict(x=rng.uniform(0, P), h=rng.uniform(0.02, 0.045)) for _ in range(int(P / 35))]
+    w["tufts"] = [dict(x=rng.uniform(0, P), h=rng.uniform(0.02, 0.045)) for _ in range(int(P / 50))]
+    # đạo cụ: khúc gỗ đổ, cọc gỗ đánh dấu đường, đá bước qua suối
+    w["logs"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.8, 1.2), flip=rng.random() < 0.5)
+                 for _ in range(int(P / 400))]
+    w["posts"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.9, 1.1)) for _ in range(int(P / 520))]
+    w["steps"] = [dict(x=rng.uniform(0, P), r=rng.uniform(0.018, 0.026), v=rng.uniform(-0.4, 0.4))
+                  for _ in range(int(P / 600))]
     w["clouds"] = [dict(x=rng.uniform(0, W), y=rng.uniform(0.08, 0.30), r=rng.uniform(0.6, 1.2))
                    for _ in range(6)]
     w["stars"] = [dict(x=rng.uniform(0, W), y=rng.uniform(0, 0.4), r=rng.uniform(0.8, 1.6),
-                       p=rng.uniform(0, TAU)) for _ in range(45)]
+                       p=rng.uniform(0, TAU)) for _ in range(30)]
     _CACHE[W] = w
     return w
-
-
-def _shift0(off, P):
-    """Lệch màn hình cho đa giác tuần hoàn: vẽ tại s0 và s0+P."""
-    return -(off % P)
 
 
 def _objs(x, off, P, W, pad=80):
@@ -145,8 +146,7 @@ def _stream_bot(x, P, ph, H):
 
 
 def _steps(P, step):
-    n = int(P / step)
-    return [i * step for i in range(n + 1)]
+    return [i * step for i in range(int(P / step) + 1)]
 
 
 # ---------------------------------------------------------------- lớp sky
@@ -172,13 +172,15 @@ def _sky(ctx, W, H, t, tp, w):
     ctx.set_source(glow)
     ctx.arc(cx, cy, 0.25 * H, 0, TAU)
     ctx.fill()
-    # tia sáng xuyên tán rừng (chỉ khi mặt trời thấp hoặc vừa mọc)
-    if tp["shl"] > 0.3 and tp["night"] < 0.5:
+    # tia sáng xuyên tán rừng: góc nghiêng theo độ cao mặt trời
+    if tp["shl"] > 0.3:
         tx = W * 0.5 + (W * 0.5 - cx) * 0.4
         for k in range(-2, 3):
             bx = tx + k * 0.11 * W
             _poly(ctx, [(cx, cy), (bx - 0.04 * W, H), (bx + 0.04 * W, H)], tp["scol"], a=0.06, ol=False)
+    # đĩa mặt trời có viền sáng để đọc được vị trí nguồn sáng
     _ell(ctx, cx, cy, 0.035 * H, 0.035 * H, tp["scol"], ol=False)
+    _ell(ctx, cx, cy, 0.022 * H, 0.022 * H, _mix(tp["scol"], (1, 1, 1), 0.5), ol=False)
     cl = _lit((0.98, 0.97, 0.94), tp, haze=0.1)
     for c in w["clouds"]:
         for cxx in _objs((c["x"] + t * 8) % W, 0, W, W, pad=0):
@@ -191,35 +193,28 @@ def _sky(ctx, W, H, t, tp, w):
 # ---------------------------------------------------------------- lớp far (núi Lam Sơn)
 def _far(ctx, W, H, tp, w, off):
     P, ph = w["P"], w["ph"]
-    s0 = _shift0(off * PARALLAX["far"] / PARALLAX["far"] * 1.0, P)
+    s0 = -(off % P)
     xs = _steps(P, 24)
     for base, amp, col, hz in ((HZ * H + 0.02 * H, 0.14 * H, (0.55, 0.66, 0.66), 0.45),
                                (GY * H - 0.03 * H, 0.09 * H, (0.32, 0.46, 0.40), 0.20)):
         rgb = _lit(col, tp, haze=hz)
+        hi = _mul(rgb, 1.12)
         for k in (0, 1):
             sh = s0 + k * P
-            pts = [(x + sh, _ridge(x, P, ph[:3], base, amp)) for x in xs]
-            pts += [(xs[-1] + sh, GY * H), (xs[0] + sh, GY * H)]
-            _poly(ctx, pts, rgb, lw=1.2)
-            # mặt sáng: đường nhạt dọc đỉnh
-            top = [(x + sh, _ridge(x, P, ph[:3], base, amp) + 2) for x in xs[::2]]
-            _poly(ctx, top[:1] + top[1:] + [(x, y + 6) for x, y in top[::-1]], _mul(rgb, 1.12), a=0.35, ol=False)
+            ridge = [(x + sh, _ridge(x, P, ph[:3], base, amp)) for x in xs]
+            _poly(ctx, ridge + [(xs[-1] + sh, GY * H), (xs[0] + sh, GY * H)], rgb, lw=1.2)
+            # mặt sáng: dải nhạt bám đỉnh núi
+            band = [(x, y + 6) for x, y in ridge[::2]]
+            _poly(ctx, ridge[::2] + band[::-1], hi, a=0.35, ol=False)
 
 
-# ---------------------------------------------------------------- lớp mid (rừng, đất, suối)
-def _tree(ctx, x, yb, s, conifer, H, tp, sdx):
-    lsx = tp["sun"][0]
-    ox = -math.copysign(1.0, lsx - 0.5)           # hướng bóng (mặt tối)
-    th = 0.16 * H * s
+# ---------------------------------------------------------------- lớp mid
+def _tree(ctx, x, yb, s, conifer, H, tp, cols, sdx, ox):
+    th = 0.16 * H * s * (0.8 if conifer else 1.0)
     R = 0.07 * H * s
-    if conifer:
-        th *= 0.8
-    shade_c = _lit((0.06, 0.08, 0.05), tp)
+    leaf, dark, light, shade_c, bark = cols
     _ell(ctx, x + sdx * (th + R), yb + 3, R * 1.1, R * 0.22, shade_c, a=0.35 * tp["shd"], ol=False)
-    _poly(ctx, [(x - 4 * s, yb), (x + 4 * s, yb), (x + 3 * s, yb - th), (x - 3 * s, yb - th)],
-          _lit((0.36, 0.25, 0.16), tp), lw=1.2)
-    leaf = _lit((0.18, 0.40, 0.22) if not conifer else (0.10, 0.28, 0.18), tp)
-    dark = _mul(leaf, 0.7)
+    _poly(ctx, [(x - 4 * s, yb), (x + 4 * s, yb), (x + 3 * s, yb - th), (x - 3 * s, yb - th)], bark, lw=1.2)
     if conifer:
         for i in range(3):
             y = yb - th - i * R * 0.9
@@ -229,8 +224,8 @@ def _tree(ctx, x, yb, s, conifer, H, tp, sdx):
     else:
         cy = yb - th - R * 0.6
         _ell(ctx, x, cy, R, R * 0.85, leaf)
-        _ell(ctx, x + ox * R * -0.3 + R * 0.25, cy + R * 0.25, R * 0.7, R * 0.6, dark, ol=False)
-        _ell(ctx, x - ox * R * 0.25 - R * 0.1, cy - R * 0.3, R * 0.45, R * 0.3, _mix(leaf, (1, 1, 0.8), 0.25), ol=False)
+        _ell(ctx, x - ox * R * 0.3 + R * 0.25, cy + R * 0.25, R * 0.7, R * 0.6, dark, ol=False)
+        _ell(ctx, x - ox * R * 0.25 - R * 0.1, cy - R * 0.3, R * 0.45, R * 0.3, light, ol=False)
 
 
 def _mid(ctx, W, H, t, tp, w, off):
@@ -243,44 +238,69 @@ def _mid(ctx, W, H, t, tp, w, off):
     ctx.rectangle(0, GY * H, W, H - GY * H)
     ctx.fill()
     sdx = (0.5 - tp["sun"][0]) * 2 * tp["shl"]
-    p_mid = PARALLAX["mid"]
-    o = off * p_mid / PARALLAX["mid"] * PARALLAX["mid"]
+    ox = -math.copysign(1.0, tp["sun"][0] - 0.5)
+    leaf_c = _lit((0.18, 0.40, 0.22), tp)
+    con_c = _lit((0.10, 0.28, 0.18), tp)
+    bark = _lit((0.36, 0.25, 0.16), tp)
+    shade_c = _lit((0.06, 0.08, 0.05), tp)
+    light = _mix(leaf_c, (1, 1, 0.8), 0.25)
+    cols_leaf = (leaf_c, _mul(leaf_c, 0.7), light, shade_c, bark)
+    cols_con = (con_c, _mul(con_c, 0.7), light, shade_c, bark)
     for tr in w["trees"]:
-        for c in _objs(tr["x"], o, P, W, pad=H * 0.3):
-            _tree(ctx, c, tr["d"] * H, tr["s"], tr["k"], H, tp, sdx)
-    # suối: hai bản sao tuần hoàn
-    s0 = _shift0(o, P)
+        cols = cols_con if tr["k"] else cols_leaf
+        for c in _objs(tr["x"], off, P, W, pad=H * 0.3):
+            _tree(ctx, c, tr["d"] * H, tr["s"], tr["k"], H, tp, cols, sdx, ox)
+    # suối: bờ đất sẫm ở mép rồi nước
+    s0 = -(off % P)
     xs = _steps(P, 16)
     water = _lit((0.34, 0.56, 0.62), tp, haze=0.1)
-    refl = _lit(tp["bot"], tp, haze=0.0)
+    refl = _lit(tp["bot"], tp)
+    bank = _lit((0.42, 0.34, 0.22), tp)
     for k in (0, 1):
         sh = s0 + k * P
         top = [(x + sh, _stream_top(x, P, ph, H)) for x in xs]
         bot = [(x + sh, _stream_bot(x, P, ph, H)) for x in xs]
+        _poly(ctx, [(x, y - 0.006 * H) for x, y in top] + [(x, y + 0.01 * H) for x, y in bot[::-1]], bank, lw=1.4)
         _poly(ctx, top + bot[::-1], water, lw=1.8)
         band = [(x, y + 0.008 * H) for x, y in top]
         _poly(ctx, top + band[::-1], refl, a=0.35, ol=False)
-    # gợn nước chảy theo thời gian
     for r in w["ripples"]:
-        for c in _objs(r["x"] - t * 35, o, P, W, pad=40):
+        for c in _objs(r["x"] - t * 35, off, P, W, pad=40):
             y = _stream_top(r["x"], P, ph, H) + (0.01 + 0.035 * r["yo"]) * H
             _seg(ctx, (c, y), (c + r["ln"], y), 2, (0.92, 0.97, 0.98), a=0.6, ol=False)
-    # sỏi hai bờ
+    stone_c = _lit((0.50, 0.46, 0.40), tp)
     for st in w["stones"]:
-        for c in _objs(st["x"], o, P, W, pad=40):
+        for c in _objs(st["x"], off, P, W, pad=40):
             yb = STREAM_Y * H + (-0.01 * H if st["bank"] else 0.07 * H) + st["v"] * 0.006 * H
-            _ell(ctx, c, yb, st["r"] * H * 1.3, st["r"] * H * 0.8, _lit((0.50, 0.46, 0.40), tp))
+            _ell(ctx, c, yb, st["r"] * H * 1.3, st["r"] * H * 0.8, stone_c)
+    # đá bước qua suối (đạo cụ)
+    for st in w["steps"]:
+        for c in _objs(st["x"], off, P, W, pad=40):
+            yy = _stream_top(st["x"], P, ph, H) + 0.02 * H
+            _ell(ctx, c, yy, st["r"] * H * 1.6, st["r"] * H * 0.9, _mix(stone_c, (0.7, 0.7, 0.66), 0.3))
+    # khúc gỗ đổ và cọc gỗ đánh dấu lối đi
+    wood = _lit((0.45, 0.30, 0.18), tp)
+    for lg in w["logs"]:
+        for c in _objs(lg["x"], off, P, W, pad=120):
+            y = 0.76 * H
+            L = 0.16 * H * lg["s"]
+            _seg(ctx, (c - L / 2, y), (c + L / 2, y), 0.05 * H * lg["s"], wood)
+            _ell(ctx, c + (L / 2 if lg["flip"] else -L / 2), y, 0.025 * H, 0.025 * H, _mix(wood, (0.9, 0.8, 0.6), 0.4), ol=True, lw=1.2)
+    for ps in w["posts"]:
+        for c in _objs(ps["x"], off, P, W, pad=60):
+            y = 0.74 * H
+            h = 0.10 * H * ps["s"]
+            _poly(ctx, [(c - 3, y), (c + 3, y), (c + 3, y - h), (c - 3, y - h)], wood, lw=1.2)
+            _poly(ctx, [(c - 8, y - h + 4), (c + 8, y - h + 4), (c + 8, y - h + 9), (c - 8, y - h + 9)], wood, lw=1.2)
 
 
-# ---------------------------------------------------------------- lớp near (thân cây, tre, bụi)
-def _near_trunk(ctx, c, H, tp, s, sdx):
+# ---------------------------------------------------------------- lớp near
+def _near_trunk(ctx, c, H, tp, s, sdx, ox):
     base = H * 1.02
     top = H * 0.12
     wb, wt = 0.055 * H * s, 0.035 * H * s
     bark = _lit((0.36, 0.24, 0.15), tp)
     shade = _mul(bark, 0.62)
-    lsx = tp["sun"][0]
-    ox = -math.copysign(1.0, lsx - 0.5)
     h = base - top
     _ell(ctx, c + sdx * h * 0.5, H * 0.985, wb * 4, H * 0.012, _lit((0.05, 0.08, 0.04), tp),
          a=0.4 * tp["shd"], ol=False)
@@ -321,31 +341,28 @@ def _near_bush(ctx, c, H, tp, s):
     _ell(ctx, c, H * 0.97, R * 1.3, R * 0.6, g)
     _ell(ctx, c + R * 0.35, H * 0.99, R * 0.8, R * 0.35, _mul(g, 0.65), ol=False)
     _ell(ctx, c - R * 0.3, H * 0.94, R * 0.5, R * 0.25, _mix(g, (1, 1, 0.8), 0.2), ol=False)
+    _ell(ctx, c - R * 0.5, H * 0.92, R * 0.25, R * 0.15, _mix(g, (1, 1, 0.8), 0.45), ol=False)
 
 
 def _near(ctx, W, H, tp, w, off):
     P = w["P"]
     sdx = (0.5 - tp["sun"][0]) * 2 * tp["shl"]
+    ox = -math.copysign(1.0, tp["sun"][0] - 0.5)
     lo, hi = CLEAR[0] * W, CLEAR[1] * W
-    o = off * PARALLAX["near"]
     for tr in w["trunks"]:
-        for c in _objs(tr["x"], o, P, W, pad=120):
+        for c in _objs(tr["x"], off, P, W, pad=120):
             if lo < c < hi:
                 continue             # để trống giữa cho nhân vật
             if tr["bam"]:
                 _near_bamboo(ctx, c, H, tp, tr["s"])
             else:
-                _near_trunk(ctx, c, H, tp, tr["s"], sdx)
+                _near_trunk(ctx, c, H, tp, tr["s"], sdx, ox)
     for b in w["bushes"]:
-        for c in _objs(b["x"], o, P, W, pad=120):
-            if lo < c < hi and False:
-                continue
+        for c in _objs(b["x"], off, P, W, pad=120):
             _near_bush(ctx, c, H, tp, b["s"])
     gcol = _lit((0.30, 0.46, 0.22), tp)
     for g in w["tufts"]:
-        for c in _objs(g["x"], o, P, W, pad=20):
-            if lo < c < hi and False:
-                continue
+        for c in _objs(g["x"], off, P, W, pad=20):
             hh = g["h"] * H
             _poly(ctx, [(c - 6, H), (c, H - hh), (c + 6, H)], gcol, lw=1.2)
             _poly(ctx, [(c + 2, H), (c + 6, H - hh * 0.7), (c + 9, H)], _mul(gcol, 1.15), ol=False)

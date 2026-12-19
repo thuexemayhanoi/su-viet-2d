@@ -37,6 +37,7 @@ ROPE = (0.62, 0.52, 0.34)
 IRON = (0.30, 0.30, 0.32)
 BRONZE = (0.62, 0.45, 0.20)
 INK = (0.12, 0.10, 0.09)
+DECK_HI = (0.70, 0.52, 0.32)
 
 CREW_UNITS = ["spear", "crossbow", "halberd", "spear", "crossbow", "sword_shield"]
 CREW_X = [-410, 250, 318, 388, 452, -330]
@@ -44,6 +45,8 @@ TIERS = [(560, 95), (380, 80), (230, 62)]
 MAST_STERN = -470
 MAST_BOW = 510
 LIGHT = (-0.7, -0.7)  # hướng nguồn sáng (từ trái-trên)
+SHADOW_DX = 0.7 * 40  # bóng hắt sang phải, theo LIGHT
+SHADOW_DY = 0.3 * 40
 
 
 def _fill(ctx, pts, rgb, a=1.0):
@@ -131,17 +134,14 @@ def _hull(ctx, state):
     ctx.close_path()
     ctx.set_source(g)
     ctx.fill()
-    # mặt dưới khuất sáng (phía phải-dưới)
     _fill(ctx, [(-LEN / 2 + 4, -H * 0.42), (LEN / 2 + 46, -H - 20), (LEN / 2 - 20, 10), (-LEN / 2 + 40, 14)],
           WOOD_SH, 0.55)
     for i in range(10):
         x = -LEN / 2 + 70 + i * (LEN - 120) / 9
         _seg(ctx, (x, -H + 14), (x - 40, 24), 2.5, PLANK, outline=False)
     _outline(ctx, pts, 2.5)
-    # mép sáng phía nguồn sáng
     _seg(ctx, (-LEN / 2 + 2, -H + 3), (LEN / 2 + 52, -H - 26), 2, WOOD_HI, outline=False)
     _seg(ctx, (-LEN / 2, -H), (LEN / 2 + 60, -H - 30), 6, GOLD)
-    # bánh lái đuôi
     _seg(ctx, (-LEN / 2 - 10, -H + 14), (-LEN / 2 - 10, 46), 8, PLANK)
     _poly(ctx, [(-LEN / 2 - 26, 26), (-LEN / 2 + 6, 22), (-LEN / 2 + 6, 46), (-LEN / 2 - 26, 50)], WOOD_SH, lw=1.5)
     if state == "broken":
@@ -150,34 +150,32 @@ def _hull(ctx, state):
 
 
 def _deck_props(ctx, ph):
-    """Thùng nước, giá giáo, trống, cuộn dây, đại bác trên boong."""
-    # thùng gỗ
+    """Thùng nước, giá giáo, trống, cuộn dây, đại bác trên boong (có viền sáng)."""
     for x in (-380, -350):
         y = _deck_y(x)
         _poly(ctx, [(x - 12, y), (x + 12, y), (x + 13, y - 26), (x - 13, y - 26)], PLANK, lw=1.5)
         _seg(ctx, (x - 13, y - 20), (x + 13, y - 20), 2, IRON, outline=False)
-    # giá giáo dựng đứng
+        _seg(ctx, (x - 9, y - 25), (x - 9, y - 2), 2, LACQ_HI, outline=False)
     x = 300
     y = _deck_y(x)
     for k in range(4):
         _seg(ctx, (x + k * 5, y), (x + k * 5 - 3, y - 70), 2.2, WOOD_SH)
         _poly(ctx, [(x + k * 5 - 5, y - 70), (x + k * 5 - 1, y - 70), (x + k * 5 - 3, y - 82)], IRON, lw=1)
-    # trống lớn
     x = -200
     y = _deck_y(x)
     _ellipse(ctx, x, y - 22, 18, 22, (0.55, 0.12, 0.08))
+    _ellipse(ctx, x - 4, y - 26, 6, 12, (0.80, 0.30, 0.20), 0.6)
     _ellipse(ctx, x, y - 42, 17, 5, (0.92, 0.82, 0.55))
     _seg(ctx, (x - 16, y - 16), (x + 16, y - 16), 1.5, GOLD, outline=False)
-    # cuộn dây thừng
     x = 120
     y = _deck_y(x)
     for r in (10, 6):
         _ellipse(ctx, x, y - 6, r, r * 0.4, ROPE)
-    # đại bác đồng (nòng hướng mũi)
     x = 430
     y = _deck_y(x)
     _poly(ctx, [(x - 14, y - 8), (x + 16, y - 8), (x + 14, y - 16), (x - 12, y - 16)], WOOD_SH, lw=1.5)
     _seg(ctx, (x - 6, y - 18), (x + 40, y - 24), 9, BRONZE)
+    _seg(ctx, (x - 4, y - 22), (x + 36, y - 27), 2.5, (0.85, 0.70, 0.40), outline=False)
     _circle(ctx, x - 6, y - 18, 6, BRONZE, outline=True, lw=1.5)
 
 
@@ -187,12 +185,21 @@ def _deck(ctx, ph):
     pts = [(x0, d0), (x1, d1), (x1, d1 - 10), (x0, d0 - 10)]
     _fill(ctx, pts, WOOD_HI)
     _fill(ctx, [(x0, d0 - 10), (x1, d1 - 10), (x1, d1 - 6), (x0, d0 - 6)], PLANK, 0.5)
+    _seg(ctx, (x0, d0 - 10), (x1, d1 - 10), 1.5, DECK_HI, outline=False)
     _outline(ctx, pts, 2.0)
     _deck_props(ctx, ph)
     xs = [x0 + 25 + k * 44 for k in range(int((x1 - x0 - 30) // 44))]
     for x in xs:
         _seg(ctx, (x, _deck_y(x)), (x, _deck_y(x) - 34), 3, LACQ)
     _seg(ctx, (x0 + 25, _deck_y(x0 + 25) - 34), (x1 - 10, _deck_y(x1 - 10) - 34), 4, LACQ)
+
+
+def _cast(ctx, cx, base, w, hh):
+    """Bóng hắt của tầng lầu xuống boong, lệch theo LIGHT (sang phải-xuống)."""
+    x0, x1 = cx - w / 2, cx + w / 2
+    yb = _deck_y(cx) - 10
+    _fill(ctx, [(x0 + 6, yb), (x1 + 6, yb), (x1 + SHADOW_DX + 10, yb + SHADOW_DY), (x0 + SHADOW_DX, yb + SHADOW_DY)],
+          (0.05, 0.03, 0.02), 0.32)
 
 
 def _mast(ctx, x, top):
@@ -220,33 +227,29 @@ def _lantern(ctx, x, y, sway, lit):
     if lit:
         _glow(ctx, cx, cy, 34, (1.0, 0.7, 0.3), 0.45)
     _ellipse(ctx, cx, cy, 7, 8.75, LANTERN)
-    ctx.set_line_width(1.5)
-    _ellipse(ctx, cx, cy, 7, 8.75, LANTERN, 0.0)
+    _ellipse(ctx, cx - 2.5, cy - 3, 2.5, 3.5, (1.0, 0.5, 0.4), 0.55)
     _seg(ctx, (cx, cy + 9), (cx, cy + 15), 2, GOLD, outline=False)
 
 
 def _interior(ctx, x0, y0, x1, y1, ph):
-    """Nội thất nhìn qua cửa: nền tối, cột son, bàn thờ, cuộn thư, đèn dầu."""
-    _fill(ctx, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], INNER)
+    """Nội thất nhìn qua cửa: nền son sẫm, cột son, bàn thờ, cuộn thư, đèn dầu."""
+    _fill(ctx, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], (0.36, 0.18, 0.11))
     g = cairo.LinearGradient(x0, y0, x1, y0)
-    g.add_color_stop_rgba(0, 1, 0.8, 0.5, 0.22)
+    g.add_color_stop_rgba(0, 1, 0.8, 0.5, 0.30)
     g.add_color_stop_rgba(1, 0, 0, 0, 0.0)
     ctx.set_source(g)
     ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
     ctx.fill()
-    # cột son hai bên
-    for cx in (x0 + 3, x1 - 3):
+    for cx in (x0 + 2, x1 - 2):
         _seg(ctx, (cx, y0), (cx, y1), 2.5, LACQ_HI, outline=False)
-    # bàn thờ đáy
     bx = (x0 + x1) / 2
     _fill(ctx, [(bx - 10, y1 - 14), (bx + 10, y1 - 14), (bx + 12, y1), (bx - 12, y1)], (0.25, 0.10, 0.06))
-    _seg(ctx, (bx - 8, y1 - 14), (bx + 8, y1 - 14), 1.5, GOLD, outline=False)
-    # cuộn thư treo
-    _fill(ctx, [(bx - 3, y0 + 5), (bx + 3, y0 + 5), (bx + 3, y0 + 22), (bx - 3, y0 + 22)], PAPER)
-    # đèn dầu đung đưa
+    _seg(ctx, (bx - 8, y1 - 14), (bx + 8, y1 - 14), 2, GOLD, outline=False)
+    _fill(ctx, [(bx - 4, y0 + 5), (bx + 4, y0 + 5), (bx + 4, y0 + 24), (bx - 4, y0 + 24)], PAPER)
+    _seg(ctx, (bx - 2, y0 + 9), (bx + 2, y0 + 9), 1, INK, outline=False)
     flick = 1.5 * math.sin(TAU * ph * 2)
-    _glow(ctx, bx + flick, y0 + 30, 24, (1.0, 0.75, 0.35), 0.8)
-    _ellipse(ctx, bx + flick, y0 + 30, 3, 4, FLAME_HI)
+    _glow(ctx, bx + flick, y0 + 30, 26, (1.0, 0.75, 0.35), 0.9)
+    _ellipse(ctx, bx + flick, y0 + 30, 3.5, 4.5, FLAME_HI)
 
 
 def _tier(ctx, cx, base, w, hh, ph, idx, burning):
@@ -272,17 +275,17 @@ def _tier(ctx, cx, base, w, hh, ph, idx, burning):
             _fill(ctx, [(wx + 3, wy0 + 3), (wx + ww - 3, wy0 + 3), (wx + ww - 3, wy1 - 3), (wx + 3, wy1 - 3)],
                   PAPER_SH, 0.5)
         _seg(ctx, (wx + ww / 2, wy0 + 3), (wx + ww / 2, wy1 - 3), 1.2, WIN_DARK, outline=False)
-    # bóng mái trên đổ xuống tường (nguồn sáng trên)
     _fill(ctx, [(x0, yt), (x1, yt), (x1, yt + 9), (x0, yt + 9)], (0.08, 0.02, 0.02), 0.45)
     _seg(ctx, (x0, base - 6), (x1, base - 6), 4, GOLD, outline=False)
-    _seg(ctx, (x0 + 2, yt + 1), (x1 - 2, yt + 1), 2, LACQ_HI, outline=False)  # mép sáng
+    _seg(ctx, (x0 + 2, yt + 1), (x1 - 2, yt + 1), 2, LACQ_HI, outline=False)
     _outline(ctx, wall, 2.0)
     ov = 34
     roof = [(x0 - ov, yt + 4), (x1 + ov, yt + 4), (x1 - 12, yt - 24), (x0 + 12, yt - 24)]
     _fill(ctx, roof, TILE)
     _fill(ctx, [(x0 + 12, yt - 24), (x1 - 12, yt - 24), (x1 - 12, yt - 18), (x0 + 12, yt - 18)], TILE_HI)
-    _fill(ctx, [(x0 - ov, yt + 4), (x0 + 12, yt - 24), (x0 + 12, yt - 20), (x0 - ov + 4, yt + 4)], TILE_HI, 0.8)
-    _fill(ctx, [(x1 + ov, yt + 4), (x1 - 12, yt - 24), (x1 - 12, yt - 20), (x1 + ov - 4, yt + 4)], TILE_SH, 0.7)
+    _fill(ctx, [(x0 - ov, yt + 4), (x0 + 12, yt - 24), (x0 + 12, yt - 20), (x0 - ov + 4, yt + 4)], TILE_HI, 0.9)
+    _fill(ctx, [(x1 + ov, yt + 4), (x1 - 12, yt - 24), (x1 - 12, yt - 20), (x1 + ov - 4, yt + 4)], TILE_SH, 0.8)
+    _seg(ctx, (x0 - ov + 2, yt + 3), (x0 + 12, yt - 22), 1.5, (0.55, 0.55, 0.62), outline=False)
     for k in (1, 2, 3):
         f = k / 4.0
         _seg(ctx, mix(roof[0], roof[3], f), mix(roof[1], roof[2], f), 1.2, TILE_HI, outline=False)
@@ -293,6 +296,8 @@ def _tier(ctx, cx, base, w, hh, ph, idx, burning):
         _outline(ctx, tip, 1.5)
         sway = 4 * math.sin(TAU * ph + idx + (0.0 if sgn < 0 else 1.3))
         _lantern(ctx, ex + sgn * 6, yt + 6, sway, True)
+        _fill(ctx, [(ex + sway * 0.5, yt + 6), (ex + sway * 0.5 + 6, yt + 6), (ex + 8, yt + 14), (ex - 2, yt + 14)],
+              (0.0, 0.0, 0.0), 0.0)
     return yt - 24
 
 
@@ -321,8 +326,10 @@ def _smoke(ctx, ph):
 def _crew(ctx, kit, ph, count):
     for i in range(min(count, len(CREW_X))):
         x = CREW_X[i]
+        y = _deck_y(x)
+        _ellipse(ctx, x + 6, y + 1, 14, 3.5, (0.05, 0.03, 0.02), 0.45)
         ctx.save()
-        ctx.translate(x, _deck_y(x))
+        ctx.translate(x, y)
         draw_human(ctx, kit, CREW_UNITS[i % len(CREW_UNITS)], "idle", (ph + i * 0.17) % 1.0, 0.75)
         ctx.restore()
 
@@ -355,11 +362,11 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
     ctx.rotate(math.radians(roll))
     _hull(ctx, state)
     _deck(ctx, ph)
-    _mast(ctx, MAST_STERN, -HULL_H - 270)
-    _mast(ctx, MAST_BOW, -HULL_H - 310)
-
     tiers = TIERS[:2] if broken else TIERS
     base = _deck_y(-60)
+    _cast(ctx, -60, base, tiers[0][0], tiers[0][1])
+    _mast(ctx, MAST_STERN, -HULL_H - 270)
+    _mast(ctx, MAST_BOW, -HULL_H - 310)
     for idx, (w, hh) in enumerate(tiers):
         base = _tier(ctx, -60, base, w, hh, ph, idx, burning)
 
@@ -373,7 +380,6 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
         _moor(ctx, ph)
     ctx.restore()
 
-    # mặt nước cố định
     ctx.save()
     ctx.set_source_rgba(WATER[0], WATER[1], WATER[2], 0.38)
     ctx.rectangle(-LEN / 2 - 260, 0, LEN + 620, 60)

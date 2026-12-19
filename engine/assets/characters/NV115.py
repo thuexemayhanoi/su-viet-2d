@@ -16,6 +16,7 @@ MOUTH_DARK = (0.28, 0.08, 0.06)
 TEETH = (0.96, 0.94, 0.86)
 LIGHT_DIR = (-0.6, -0.8)               # hướng tới nguồn sáng (trái, trên)
 SHADOW_OFF = 0.35                      # bóng lệch về phải theo nguồn sáng trái-trên
+HILITE = (1.0, 0.97, 0.88)
 
 EXPR = {
     "neutral":    dict(brow=-9.0,  tilt=0.0,  lid=0.0,  smile=0.0,  open=1.0, eye_r=1.6, bw=1.0),
@@ -56,7 +57,7 @@ def _soft_ellipse(ctx, cx, cy, rx, ry, alpha, layers=4):
         k = 1.0 - i / layers
         ctx.save()
         ctx.translate(cx, cy)
-        ctx.scale(rx * k, ry * k)
+        ctx.scale(max(0.01, rx * k), max(0.01, ry * k))
         ctx.arc(0, 0, 1, 0, TAU)
         ctx.restore()
         ctx.set_source_rgba(0.0, 0.0, 0.0, alpha / layers)
@@ -64,19 +65,21 @@ def _soft_ellipse(ctx, cx, cy, rx, ry, alpha, layers=4):
 
 
 def _cast_shadow(ctx, cx, rx, ry):
-    """Bóng đổ dưới chân: lệch phải-dưới theo nguồn sáng, mờ dần ra mép."""
+    """Bóng đổ dưới chân: lệch phải theo nguồn sáng, mờ dần ra mép."""
     _soft_ellipse(ctx, cx + SHADOW_OFF * rx, 0, rx, ry, 0.30, layers=5)
     _soft_ellipse(ctx, cx, 0, rx * 0.5, ry * 0.5, 0.22, layers=3)
 
 
 def _shaded_disc(ctx, x, y, r, rgb, lw=1.5):
-    """Đĩa tròn đổ khối: phần tối bên phải-dưới theo LIGHT_DIR."""
+    """Đĩa tròn đổ khối: phần tối bên phải-dưới, viền sáng nhỏ ở góc trái-trên."""
     _circle(ctx, x, y, r, rgb, lw=lw)
     ctx.save()
     ctx.arc(x, y, r, 0, TAU)
     ctx.clip()
     _circle(ctx, x - LIGHT_DIR[0] * r * 0.45, y - LIGHT_DIR[1] * r * 0.45, r * 1.05,
             shade(rgb, 0.78), outline=False)
+    _circle(ctx, x + LIGHT_DIR[0] * r * 0.7, y + LIGHT_DIR[1] * r * 0.7, r * 0.55,
+            mix(rgb, HILITE, 0.35), outline=False)
     ctx.restore()
     ctx.arc(x, y, r, 0, TAU)
     ctx.set_line_width(lw)
@@ -84,7 +87,7 @@ def _shaded_disc(ctx, x, y, r, rgb, lw=1.5):
     ctx.stroke()
 
 
-def _mouth(ctx, cx, cy, vis, ex):
+def _mouth(ctx, cx, cy, vis, ex, zoom=1.0):
     """Khẩu hình trong hệ tọa độ đơn vị đầu (bán kính đầu = 9.5)."""
     sm = ex["smile"]
     ey = cy - sm * 0.7
@@ -92,13 +95,8 @@ def _mouth(ctx, cx, cy, vis, ex):
         ctx.move_to(cx - 2.4, ey)
         ctx.curve_to(cx - 0.8, cy + sm * 1.5, cx + 0.8, cy + sm * 1.5, cx + 2.4, ey)
         ctx.set_line_cap(1)
-        ctx.set_line_width(1.1)
+        ctx.set_line_width(1.1 * zoom)
         _c(ctx, MOUTH_DARK)
-        ctx.stroke()
-        ctx.move_to(cx - 1.6, cy + sm * 0.4 + 0.9)
-        ctx.line_to(cx + 1.6, cy + sm * 0.4 + 0.9)
-        ctx.set_line_width(0.4)
-        _c(ctx, OUTLINE)
         ctx.stroke()
         return
     if vis == "F":                          # răng trên chạm môi dưới
@@ -107,7 +105,8 @@ def _mouth(ctx, cx, cy, vis, ex):
         _seg(ctx, (cx - 2.5, cy + 1.4), (cx + 2.5, cy + 1.4), 0.9, MOUTH_DARK, outline=False)
         return
     rx, ry = MOUTH_SHAPE[vis]
-    ry = max(0.45, ry * ex["open"])
+    rx = rx * zoom
+    ry = max(0.45, ry * ex["open"]) * zoom
     ctx.save()
     ctx.translate(cx, cy - sm * 0.3)
     ctx.scale(rx, ry)
@@ -118,7 +117,7 @@ def _mouth(ctx, cx, cy, vis, ex):
     ctx.set_line_width(0.6)
     _c(ctx, OUTLINE)
     ctx.stroke()
-    if ry > 0.8:                            # hàm trên có răng trắng
+    if ry > 0.8 * zoom:                     # hàm trên có răng trắng
         ctx.save()
         ctx.translate(cx, cy - sm * 0.3 - ry * 0.45)
         ctx.scale(rx * 0.8, ry * 0.35)
@@ -128,12 +127,14 @@ def _mouth(ctx, cx, cy, vis, ex):
         ctx.fill()
 
 
-def _face(ctx, expr, vis, front, skin, beard=False):
-    """Khuôn mặt trong hệ tọa độ đầu: gốc tâm đầu, đầu bán kính 9.5."""
+def _face(ctx, expr, vis, front, skin, beard=False, zoom=1.0):
+    """Khuôn mặt trong hệ tọa độ đầu: gốc tâm đầu, đầu bán kính 9.5.
+    zoom > 1 phóng đặc điểm (mắt, lông mày, miệng) để đọc được ở cỡ nhỏ."""
     ex = EXPR[expr]
     by, t = ex["brow"], ex["tilt"]
     skin_d = shade(skin, 0.82)
-    bw = ex["bw"]
+    bw = ex["bw"] * zoom
+    er = ex["eye_r"] * zoom
     if front:
         eyes = [(-3.7, -2.0), (3.7, -2.0)]
         brows = [((-8.0, by - t * 0.5), (-2.3, by + t)), ((8.0, by - t * 0.5), (2.3, by + t))]
@@ -151,11 +152,11 @@ def _face(ctx, expr, vis, front, skin, beard=False):
         _seg(ctx, a, b, 1.2 * bw, HAIR, outline=False)
 
     for x, y in eyes:
-        _circle(ctx, x, y, ex["eye_r"] + 0.5, (0.95, 0.93, 0.88), outline=False)
-        _circle(ctx, x + 0.3, y, ex["eye_r"] * 0.75, HAIR, outline=False)
-        _circle(ctx, x + 0.9, y - 0.6, 0.45, (1, 1, 1), outline=False)
-        ctx.set_line_width(0.7)
-        ctx.arc(x, y, ex["eye_r"] + 0.5, math.pi * 1.05, math.pi * 1.95)
+        _circle(ctx, x, y, er + 0.5, (0.95, 0.93, 0.88), outline=False)
+        _circle(ctx, x + 0.3, y, er * 0.75, HAIR, outline=False)
+        _circle(ctx, x + 0.9, y - 0.6, 0.45 * zoom, (1, 1, 1), outline=False)
+        ctx.set_line_width(0.7 * zoom)
+        ctx.arc(x, y, er + 0.5, math.pi * 1.05, math.pi * 1.95)
         _c(ctx, OUTLINE)
         ctx.stroke()
         if ex["lid"] > 0:
@@ -164,7 +165,7 @@ def _face(ctx, expr, vis, front, skin, beard=False):
                   skin, outline=False)
             _seg(ctx, (x - 2.7, y - 2.6 + d), (x + 2.7, y - 2.6 + d), 0.6, HAIR, outline=False)
 
-    _mouth(ctx, mx, my, vis, ex)
+    _mouth(ctx, mx, my, vis, ex, zoom)
 
     if front and beard:
         _seg(ctx, (-2.4, my - 1.4), (2.4, my - 1.4), 0.9, HAIR, outline=False)
@@ -184,8 +185,8 @@ def _full(ctx, k, anim, ph, expr, vis):
         ctx.rotate(math.radians(p["rot"]))
         hx, hy = _head(p, False)
         ctx.translate(hx, hy)
-        ctx.scale(2.1, 2.1)                    # phóng lớn để đọc được ở cỡ nhỏ
-        _face(ctx, expr, vis, False, skin)
+        ctx.scale(2.1, 2.1)
+        _face(ctx, expr, vis, False, skin, zoom=1.3)
         ctx.restore()
         return
 
@@ -200,7 +201,7 @@ def _full(ctx, k, anim, ph, expr, vis):
     ctx.translate(-4, -70 - bob)
     ctx.translate(hx, hy - 1)
     ctx.scale(2.1, 2.1)
-    _face(ctx, expr, vis, False, skin)
+    _face(ctx, expr, vis, False, skin, zoom=1.35)
     ctx.restore()
 
 
@@ -226,7 +227,10 @@ def _bust(ctx, k, ph, expr, vis, beard):
     for y in range(10, 95, 14):
         _seg(ctx, (-42, y), (42, y + 2), 1.5, shade(armor, 0.7), outline=False)
     _poly(ctx, [(-16, -12), (0, 8), (16, -12)], cloth, lw=1.2)
+    # cổ: nửa sáng bên trái, nửa tối bên phải, bóng hắt từ đầu xuống
     _poly(ctx, [(-9, -30), (9, -30), (10, -8), (-10, -8)], skin_d, lw=1.5)
+    _poly(ctx, [(-9, -30), (0, -30), (0, -8), (-10, -8)], skin, outline=False)
+    _poly(ctx, [(-10, -8), (10, -8), (6, -2), (-8, -2)], shade(skin, 0.6), outline=False)
     _seg(ctx, (-50, 36), (50, 38), 9, CHAR_RGB)
     _seg(ctx, (-50, 32), (50, 34), 1.5, shade(CHAR_RGB, 1.3), outline=False)
     _circle(ctx, -50, -10, 14, armor_l, lw=1.8)
@@ -240,7 +244,7 @@ def _bust(ctx, k, ph, expr, vis, beard):
     ctx.scale(2.5, 2.5)
     _shaded_disc(ctx, 0, 0, 9.5, skin, lw=0.8)
     _helmet(ctx, k.get("mu", "pointed_iron"), 0, 0, k)
-    _face(ctx, expr, vis, True, skin, beard=beard)
+    _face(ctx, expr, vis, True, skin, beard=beard, zoom=1.15)
     ctx.restore()
 
 

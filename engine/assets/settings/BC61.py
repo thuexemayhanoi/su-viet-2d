@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
-"""BC61 – Thành Đông Quan – Bồ Đề (preset: fortress, P43/P45, ban ngày).
+"""BC61 – Thành Đông Quan – Bồ Đề (preset: fortress, ban ngày/hoàng hôn/đêm).
 Bối cảnh cắt giấy: tường thành Đông Quan (kiến trúc Minh, không chữ trên cờ),
-gác cổng hai tầng, sông Hồng, thuyền và lau sậy bến Bồ Đề.
+gác cổng hai tầng, sông Hồng, thuyền, cọc bến và lau sậy Bồ Đề.
 Chỉ dùng math, cairo và engine.rig. Không đọc file, không mạng, không random toàn cục."""
 import math
 import random
+import cairo
 from engine.rig import _poly, _circle, _seg, shade, mix, OUTLINE
 
 META = {"id": "BC61", "ten": "Thành Đông Quan – Bồ Đề", "layers": ["sky", "far", "mid", "near"]}
@@ -35,6 +36,7 @@ GRASS = (0.36, 0.52, 0.25)
 LEAF = (0.22, 0.42, 0.20)
 TRUNK = (0.30, 0.22, 0.15)
 GROUND = (0.40, 0.30, 0.20)
+WOOD = (0.42, 0.28, 0.16)
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -58,54 +60,61 @@ def _away(P, W, x):
 
 
 def _cast(ctx, x, yb, h, w, P, W, H, ground=GROUND):
-    """Bóng đổ trên mặt đất: hình bình hành dẹt kéo theo hướng ngược nguồn sáng."""
+    """Bóng đổ dẹt trên đất, kéo theo hướng ngược nguồn sáng; đậm ở chân, nhạt dần ra xa."""
     d = _away(P, W, x)
     L = min(h * P["shadow"] * 0.35, 0.35 * W)
-    col = shade(_lit(ground, P), 0.45)
+    base = shade(_lit(ground, P), 0.45)
     y1 = yb + 0.022 * H
     _poly(ctx, [(x - w / 2, yb), (x + w / 2, yb), (x + w / 2 + d * L, y1), (x - w / 2 + d * L, y1)],
-          col, outline=False)
+          base, outline=False)
+    _poly(ctx, [(x - w / 2, yb), (x + w / 2, yb), (x + w / 2 + d * L * 0.5, yb + 0.008 * H),
+                (x - w / 2 + d * L * 0.5, yb + 0.008 * H)], shade(base, 0.7), outline=False)
 
 
 def _block(ctx, x0, x1, y0, y1, col, P, W, H, outline=True):
-    """Khối đứng: mặt sáng + dải mặt tối quay khỏi nguồn sáng."""
+    """Khối đứng: mặt sáng + dải mặt tối quay khỏi nguồn sáng + viền ánh sáng ở mép đón nắng."""
     c = _lit(col, P)
     _poly(ctx, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], c, outline=outline, lw=2.2)
     fw = (x1 - x0) * 0.22
     if _away(P, W, (x0 + x1) / 2) == 1:
         sx0, sx1 = x1 - fw, x1
+        ex = x0 + 1.5
     else:
         sx0, sx1 = x0, x0 + fw
+        ex = x1 - 1.5
     _poly(ctx, [(sx0, y0), (sx1, y0), (sx1, y1), (sx0, y1)], shade(c, 0.7), outline=False)
+    _seg(ctx, (ex, y0 + 2), (ex, y1 - 2), 1.2, mix(c, (1, 1, 0.9), 0.35), outline=False)
 
 
 def _roof(ctx, cx, top_y, w, h, P):
-    """Mái ngói kiểu Minh: đầu mái vểnh lên."""
+    """Mái ngói kiểu Minh: đầu mái vểnh lên, có diềm sáng."""
     c = _lit(ROOF, P)
     pts = [(cx - w / 2 - w * 0.12, top_y - h * 0.05), (cx - w * 0.32, top_y - h * 0.75),
            (cx - w * 0.18, top_y - h), (cx + w * 0.18, top_y - h), (cx + w * 0.32, top_y - h * 0.75),
            (cx + w / 2 + w * 0.12, top_y - h * 0.05), (cx + w / 2, top_y), (cx - w / 2, top_y)]
     _poly(ctx, pts, c, lw=2.2)
-    _seg(ctx, (cx - w * 0.18, top_y - h + 1), (cx + w * 0.18, top_y - h + 1), 4, mix(c, (1, 1, 1), 0.25),
-         outline=False)
+    _seg(ctx, (cx - w * 0.30, top_y - h * 0.22), (cx + w * 0.30, top_y - h * 0.22), 2.5,
+         mix(c, (1, 1, 1), 0.25), outline=False)
 
 
 def _rep(ctx, W, ox, fn):
-    """Lặp nội dung theo chu kỳ W để thị sai không bị hở mép."""
+    """Lặp nội dung theo chu kỳ W; chỉ vẽ tile giao với khung hình (cắt bớt chi phí)."""
     base = (-ox) % W - W
     for k in range(3):
-        fn(base + k * W)
+        x0 = base + k * W
+        if x0 + W > 0 and x0 < W:
+            fn(x0)
 
 
 # ---------------------------------------------------------------- trời
 def _sky(ctx, W, H, P, t):
     top, bot = P["top"], P["bot"]
-    n = 18
-    for i in range(n):
-        c = mix(top, bot, (i / (n - 1)) ** 1.3)
-        _c_rgb(ctx, c)
-        ctx.rectangle(0, H * 0.62 * i / n, W, H * 0.62 / n + 1)
-        ctx.fill()
+    g = cairo.LinearGradient(0, 0, 0, H * 0.62)
+    g.add_color_stop_rgb(0.0, *top)
+    g.add_color_stop_rgb(1.0, *bot)
+    ctx.set_source(g)
+    ctx.rectangle(0, 0, W, H * 0.62 + 1)
+    ctx.fill()
     sx, sy = P["sx"] * W, P["sy"] * H
     col = P["sun"]
     for r, a in ((0.09, 0.07), (0.06, 0.12), (0.038, 0.22)):
@@ -115,19 +124,21 @@ def _sky(ctx, W, H, P, t):
     _circle(ctx, sx, sy, 0.024 * W, col, outline=False)
     rng = random.Random(SEED)
     if P["night"]:
-        for _ in range(40):
+        for _ in range(30):
             _circle(ctx, rng.random() * W, rng.random() * H * 0.45, 1.3, (0.9, 0.9, 1.0), outline=False)
         return
     cloud = _lit(mix(bot, (1, 1, 1), 0.75), P)
-    shadow_c = shade(cloud, 0.88)
-    for i in range(7):
+    under = shade(cloud, 0.86)
+    for i in range(5):
         u, v = rng.random(), 0.08 + 0.25 * rng.random()
         s = (0.03 + 0.03 * rng.random()) * W
         x = (u * W + t * 6 * (1 + i * 0.1)) % W
         y = v * H
-        _circle(ctx, x, y + s * 0.25, s * 0.95, shadow_c, outline=False)
+        # đáy mây phẳng, không lệch thành khuôn mặt
+        _poly(ctx, [(x - s * 1.1, y + s * 0.35), (x + s * 1.2, y + s * 0.35),
+                    (x + s * 0.8, y + s * 0.85), (x - s * 0.9, y + s * 0.85)], under, outline=False)
         for dx, dy, r in ((0, 0, s), (s * 0.9, s * 0.2, s * 0.7), (-s * 0.8, s * 0.3, s * 0.6)):
-            _circle(ctx, x + dx, y + dy, r, cloud, outline=False)
+            _circle(ctx, x + dx, y + dy, r, cloud, lw=1.5)
 
 
 # ---------------------------------------------------------------- xa (far)
@@ -142,7 +153,7 @@ def _far_tile(ctx, x0, W, H, P):
     pts += [(x0 + W, H * 0.66), (x0, H * 0.66)]
     _poly(ctx, pts, _lit(hill, P), outline=False)
     rng = random.Random(SEED + 1)
-    for _ in range(60):
+    for _ in range(24):
         u = rng.random()
         y = _hill_y(u, H) + H * (0.01 + 0.02 * rng.random())
         r = W * (0.006 + 0.01 * rng.random())
@@ -156,13 +167,20 @@ def _far(ctx, W, H, P, ox):
 # ---------------------------------------------------------------- giữa (mid)
 def _rampart(ctx, x0, W, H, P):
     top, base = 0.46 * H, 0.66 * H
-    _block(ctx, x0, x0 + W, top, base, BRICK, P, W, H)
-    for i in range(int(W / (0.035 * W)) + 1):
-        cx = x0 + i * 0.035 * W
-        _block(ctx, cx, cx + 0.018 * W, top - 0.035 * H, top, BRICK, P, W, H)
-    # vân gạch đều theo hàng ngang
-    for row in range(3):
-        yy = top + (base - top) * (row + 1) / 4
+    # bóng chân tường và thân tường
+    _poly(ctx, [(x0, base - 0.01 * H), (x0 + W, base - 0.01 * H), (x0 + W, base + 0.01 * H),
+                (x0, base + 0.01 * H)], shade(_lit(BRICK, P), 0.5), outline=False)
+    _block(ctx, x0, x0 + W, top + 0.035 * H, base, BRICK, P, W, H)
+    # răng lỗ châu mai: mỗi nhịp có trụ và lỗ tối
+    step = 0.035 * W
+    for i in range(int(W / step) + 1):
+        cx = x0 + i * step
+        _block(ctx, cx, cx + 0.018 * W, top, top + 0.035 * H, BRICK, P, W, H)
+        _poly(ctx, [(cx + 0.006 * W, top + 0.012 * H), (cx + 0.012 * W, top + 0.012 * H),
+                    (cx + 0.012 * W, top + 0.026 * H), (cx + 0.006 * W, top + 0.026 * H)],
+              shade(_lit(BRICK, P), 0.45), outline=False)
+    for row in range(1, 4):
+        yy = top + 0.035 * H + (base - top - 0.035 * H) * row / 4
         _seg(ctx, (x0, yy), (x0 + W, yy), 1, shade(_lit(BRICK, P), 0.7), outline=False)
 
 
@@ -207,7 +225,7 @@ def _gate(ctx, cx, W, H, P, t, night):
 
 
 def _sampan(ctx, x, y, s, P, W, H, col):
-    """Thuyền sampan: thân có đường nước, mui, mái che và bóng phản chiếu."""
+    """Thuyền sampan: thân, đường nước, mui che và sào."""
     _cast(ctx, x, y + 4 * s, 20 * s, 60 * s, P, W, H, ground=(0.30, 0.24, 0.20))
     hull = [(x - 40 * s, y - 6 * s), (x + 40 * s, y - 6 * s), (x + 30 * s, y + 6 * s), (x - 30 * s, y + 6 * s)]
     _poly(ctx, hull, _lit(col, P), lw=1.8)
@@ -216,32 +234,39 @@ def _sampan(ctx, x, y, s, P, W, H, col):
     _seg(ctx, (x + 40 * s, y - 6 * s), (x + 58 * s, y - 24 * s), 2, _lit((0.35, 0.24, 0.14), P))
 
 
+def _pier(ctx, x, yb, P, W, H):
+    """Cọc bến và sàn gỗ: cọc tròn thẳng đứng, phản chiếu ánh nước ở chân."""
+    for dx in (-18, 0, 18):
+        _seg(ctx, (x + dx, yb - 0.05 * H), (x + dx, yb + 0.03 * H), 5, shade(_lit(WOOD, P), 0.9))
+    _poly(ctx, [(x - 30, yb - 0.045 * H), (x + 30, yb - 0.045 * H), (x + 30, yb - 0.035 * H),
+                (x - 30, yb - 0.035 * H)], _lit(WOOD, P), lw=1.2)
+
+
 def _mid_tile(ctx, x0, W, H, P, t):
     # sông Hồng: nước đỏ phù sa, vệt nắng và gợn sóng trôi theo t
     yt, yb = 0.66 * H, 0.82 * H
     _poly(ctx, [(x0, yt), (x0 + W, yt), (x0 + W, yb), (x0, yb)], _lit(MUD, P), outline=False)
     glint = _lit((1.0, 0.95, 0.80), P)
-    for i in range(9):
-        yy = yt + (yb - yt) * (i + 0.5) / 9
+    for i in range(8):
+        yy = yt + (yb - yt) * (i + 0.5) / 8
         xs = x0 + ((i * 0.37 * W + t * 14 * (1 + i * 0.05)) % W)
         _seg(ctx, (xs, yy), (xs + (0.03 + 0.01 * (i % 3)) * W, yy), 2,
              mix(_lit(MUD, P), glint, 0.35 if i % 2 else 0.2), outline=False)
     _rampart(ctx, x0, W, H, P)
     _gate(ctx, x0 + 0.30 * W, W, H, P, t, P["night"])
-    # vách bờ phù sa: mép tối phía dưới mặt nước
+    _pier(ctx, x0 + 0.70 * W, yb - 0.01 * H, P, W, H)
     _seg(ctx, (x0, yb), (x0 + W, yb), 3, shade(_lit(MUD, P), 0.6), outline=False)
-    # lau sậy bến Bồ Đề: bóng và cụm lá mảnh
+    # lau sậy bến Bồ Đề
     rng = random.Random(SEED + 2)
-    for _ in range(14):
-        u = rng.random() * 0.5
-        bx = x0 + u * W
+    for _ in range(10):
+        bx = x0 + rng.random() * 0.5 * W
         for k in range(3):
             hh = 0.05 * H * (0.7 + 0.6 * rng.random())
             _seg(ctx, (bx + k * 4, 0.74 * H), (bx + k * 4 + math.sin(t + k) * 3, 0.74 * H - hh), 2,
                  _lit(LEAF, P), outline=False)
     for i, (u, spd, s) in enumerate(((0.62, 1.2, 0.9), (0.80, 0.8, 0.7))):
         bx = (u * W + t * spd * 10) % W
-        _sampan(ctx, x0 + bx, 0.76 * H + i * 0.02 * H, s, P, W, H, (0.42, 0.28, 0.16))
+        _sampan(ctx, x0 + bx, 0.76 * H + i * 0.02 * H, s, P, W, H, WOOD)
 
 
 def _mid(ctx, W, H, P, ox, t):
@@ -250,19 +275,18 @@ def _mid(ctx, W, H, P, ox, t):
 
 # ---------------------------------------------------------------- gần (near)
 def _bamboo(ctx, W, H, P, x0):
-    """Tre: thân có đốt, mặt tối phía khuất sáng, lá mác hai bên."""
+    """Tre: thân có đốt, mặt tối khuất sáng, lá mác hai bên; bóng đổ theo hướng nắng."""
     rng = random.Random(SEED + 3)
     base_y = 0.90 * H
     d = _away(P, W, x0 + 0.1 * W)
     for k in range(4):
         bx = x0 + (0.02 + 0.03 * k) * W
         top = (0.22 + 0.10 * rng.random()) * H
-        lean = (rng.random() - 0.5) * 0.015 * W
+        lean = (rng.random() - 0.5) * 0.012 * W
         w = 0.011 * W
         _cast(ctx, bx, base_y, base_y - top, w * 3, P, W, H, ground=(0.30, 0.24, 0.18))
         green = _lit((0.40, 0.55, 0.28), P)
         _seg(ctx, (bx, base_y), (bx + lean, top), w, green)
-        # mặt tối đối diện nguồn sáng
         _seg(ctx, (bx - d * w * 0.3, base_y), (bx + lean - d * w * 0.3, top), w * 0.35,
              shade(green, 0.7), outline=False)
         for n in range(1, 8):
@@ -271,43 +295,48 @@ def _bamboo(ctx, W, H, P, x0):
             xx = bx + lean * f
             _seg(ctx, (xx - w * 0.7, yy), (xx + w * 0.7, yy), 2.5, shade(green, 0.6), outline=False)
             if n % 2 == 0:
-                s_ = 1 if n % 4 == 0 else -1
-                tip = (xx + s_ * 0.045 * W, yy - 0.03 * H)
-                _poly(ctx, [(xx, yy), tip, (xx + s_ * 0.01 * W, yy + 0.01 * H)], _lit(LEAF, P), lw=1.0)
+                s_ = 1 if (n + k) % 4 == 0 else -1
+                tip = (xx + s_ * (0.04 + 0.01 * rng.random()) * W, yy - (0.025 + 0.01 * rng.random()) * H)
+                _poly(ctx, [(xx, yy), tip, (xx + s_ * 0.008 * W, yy + 0.01 * H)], _lit(LEAF, P), lw=1.0)
 
 
 def _willow(ctx, W, H, P, x0, t):
-    """Liễu rủ: thân nghiêng, tán nhiều cụm hai tông sáng/tối và sợi rủ chạm đất."""
+    """Liễu rủ: thân nghiêng thon, tán mềm hai tông, sợi rủ cong từ vòm tán chạm đất."""
     cx = x0 + 0.92 * W
     base_y = 0.90 * H
     _cast(ctx, cx, base_y, 0.5 * H, 0.08 * W, P, W, H)
-    _block(ctx, cx - 0.018 * W, cx + 0.018 * W, 0.42 * H, base_y, TRUNK, P, W, H)
-    for sgn, ty in ((-1, 0.55), (1, 0.50)):
-        _seg(ctx, (cx, ty * H), (cx + sgn * 0.05 * W, (ty - 0.08) * H), 6, _lit(TRUNK, P))
+    _poly(ctx, [(cx - 0.012 * W, base_y), (cx - 0.02 * W, 0.42 * H), (cx + 0.02 * W, 0.42 * H),
+                (cx + 0.012 * W, base_y)], _lit(TRUNK, P), lw=2)
+    _seg(ctx, (cx, 0.55 * H), (cx - 0.05 * W, 0.47 * H), 6, _lit(TRUNK, P))
     rng = random.Random(SEED + 4)
-    d = _away(P, W, cx)
     light, dark = _lit(LEAF, P), shade(_lit(LEAF, P), 0.62)
-    clumps = []
-    for i in range(10):
-        r = 0.04 * W * (0.8 + 0.4 * rng.random())
-        clumps.append((cx + (rng.random() - 0.5) * 0.12 * W, 0.22 * H + rng.random() * 0.08 * H, r))
-    for x, y, r in clumps:
-        _circle(ctx, x, y, r, dark, lw=1.8)
-        _circle(ctx, x + d * r * 0.25, y - r * 0.2, r * 0.7, light, outline=False)
-    for i in range(16):
-        sx = cx + (rng.random() - 0.5) * 0.13 * W
-        ln = (0.18 + 0.14 * rng.random()) * H
+    d = _away(P, W, cx)
+    # vòm tán: cụm dẹt chồng lên nhau, đỉnh sáng đón nắng
+    for i in range(7):
+        ex = cx + (i - 3) * 0.022 * W
+        ey = 0.27 * H + 0.03 * H * math.cos(i * 0.9)
+        r = 0.035 * W * (0.9 + 0.3 * rng.random())
+        _circle(ctx, ex, ey, r, dark, lw=1.6)
+        _circle(ctx, ex + d * r * 0.2, ey - r * 0.25, r * 0.65, light, outline=False)
+    # sợi liễu cong rủ xuống từ mép tán
+    for i in range(14):
+        sx = cx + (rng.random() - 0.5) * 0.14 * W
+        ln = (0.16 + 0.12 * rng.random()) * H
         sway = 0.012 * W * math.sin(t * 1.3 + i * 0.7)
-        _seg(ctx, (sx, 0.30 * H), (sx + sway, 0.30 * H + ln), 1.8, shade(light, 0.85), outline=False)
+        ctx.move_to(sx, 0.31 * H)
+        ctx.curve_to(sx + sway * 0.3, 0.31 * H + ln * 0.5, sx + sway, 0.31 * H + ln * 0.8, sx + sway * 1.4,
+                     0.31 * H + ln)
+        ctx.set_line_width(1.6)
+        _c_rgb(ctx, shade(light, 0.85))
+        ctx.stroke()
 
 
 def _near_tile(ctx, x0, W, H, P, t):
-    # nền liên tục: cỏ bờ rồi đất, không để hở đáy khung
     _poly(ctx, [(x0, 0.84 * H), (x0 + W, 0.84 * H), (x0 + W, H), (x0, H)], _lit(EARTH, P), outline=False)
-    _poly(ctx, [(x0, 0.835 * H), (x0 + W, 0.835 * H), (x0 + W, 0.855 * H), (x0, 0.855 * H)], _lit(GRASS, P),
-          outline=False)
+    _poly(ctx, [(x0, 0.835 * H), (x0 + W, 0.835 * H), (x0 + W, 0.855 * H), (x0, 0.855 * H)],
+          _lit(GRASS, P), outline=False)
     rng = random.Random(SEED + 5)
-    for _ in range(30):
+    for _ in range(20):
         px = x0 + rng.random() * W
         py = (0.92 + 0.07 * rng.random()) * H
         _circle(ctx, px, py, 0.006 * W * (0.5 + rng.random()), _lit((0.48, 0.42, 0.36), P), outline=False)

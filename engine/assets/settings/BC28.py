@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""BC28 - Thành Liêm Châu (bản sửa). Bối cảnh cắt giấy 2D, vẽ bằng cairo.
+"""BC28 - Thành Liêm Châu (bản sửa 2). Bối cảnh cắt giấy 2D, vẽ bằng cairo.
 
 Bố cục: trời -> núi xa (thị sai 5%) -> thành đất, tháp, kho, cổng, đạo cụ (thị sai 25%)
 -> cây viền, cỏ và tàn lửa (thị sai 100%). Mọi khối có viền nâu, mặt tối đổ khối.
@@ -19,9 +19,10 @@ RIDGE = 0.56
 PERIOD = 1.6
 
 _RNG = random.Random(2801)
-STARS = [(_RNG.random(), _RNG.random() * 0.5, 0.6 + _RNG.random() * 1.4, _RNG.random() * 6.28) for _ in range(60)]
-EMBERS = [(_RNG.random(), _RNG.random(), 0.4 + _RNG.random() * 0.8) for _ in range(20)]
-GRASS = [(_RNG.random(), 0.8 + _RNG.random() * 0.4) for _ in range(90)]
+STARS = [(_RNG.random(), _RNG.random() * 0.5, 0.6 + _RNG.random() * 1.4, _RNG.random() * 6.28) for _ in range(40)]
+EMBERS = [(_RNG.random(), _RNG.random(), 0.4 + _RNG.random() * 0.8) for _ in range(14)]
+GRASS = [(_RNG.random(), 0.8 + _RNG.random() * 0.4) for _ in range(50)]
+TUFTS = [(_RNG.random(), _RNG.random()) for _ in range(30)]
 
 TOD = {
     "dawn":    dict(top=(0.20, 0.22, 0.38), bot=(0.92, 0.55, 0.38), amb=0.70, tint=(0.95, 0.70, 0.60),
@@ -54,25 +55,40 @@ def _fill(ctx, pts, rgb, a=1.0):
     ctx.fill()
 
 
-def _box(ctx, x0, x1, yb, yt, rgb, L, dark_side=True):
-    """Khối hộp cắt giấy: mặt chính sáng, mặt bên (phía xa mặt trời) tối, có viền nâu."""
-    side = 0.7 if L["sun"][0] < 0.5 else 0.85
-    if dark_side:
-        sx = x1 + 10 if L["sun"][0] < 0.5 else x0 - 10
-        _poly(ctx, [(x1, yb), (x1, yt), (sx, yt + 4), (sx, yb - 3)] if L["sun"][0] < 0.5
-              else [(x0, yb), (x0, yt), (sx, yt + 4), (sx, yb - 3)], shade(rgb, side), lw=2)
+def _rim(ctx, pts, L, rgb_lit):
+    """Viền sáng mỏng ở cạnh đón mặt trời (cạnh trên-trái khi mặt trời ở trái)."""
+    a = 0.55 * (1.0 - abs(L["sun"][0] - 0.5)) * L["amb"]
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.set_source_rgba(rgb_lit[0], rgb_lit[1], rgb_lit[2], a)
+    ctx.set_line_width(1.2)
+    ctx.stroke()
+
+
+def _box(ctx, x0, x1, yb, yt, rgb, L):
+    """Khối hộp: mặt chính sáng, mặt bên phía xa mặt trời tối, có viền nâu và rim light."""
+    side = 0.68 if L["sun"][0] < 0.5 else 0.82
+    lit_side = L["sun"][0] < 0.5
+    sx = x1 + 11 if lit_side else x0 - 11
+    edge_x = x1 if lit_side else x0
+    _poly(ctx, [(edge_x, yb), (edge_x, yt), (sx, yt + 5), (sx, yb - 3)], shade(rgb, side), lw=2)
     _poly(ctx, [(x0, yb), (x1, yb), (x1, yt), (x0, yt)], rgb, lw=2.2)
+    _seg(ctx, (x0 + 2, yt + 2), (x1 - 2, yt + 2), 1.2, mix(rgb, (1, 1, 0.9), 0.35), outline=False)
 
 
 def _cast(ctx, x, yb, w, h, L):
+    """Bóng đổ dài theo hướng mặt trời, cộng bóng tiếp xúc đậm dưới chân."""
     sdx = -(L["sun"][0] - 0.5) * 2.0 * L["shadow"] * h
-    _fill(ctx, [(x - w / 2, yb), (x + w / 2, yb), (x + w / 2 + sdx, yb + 8), (x - w / 2 + sdx, yb + 8)],
-          (0.04, 0.03, 0.02), 0.38)
+    _fill(ctx, [(x - w / 2, yb), (x + w / 2, yb), (x + w / 2 + sdx, yb + 9), (x - w / 2 + sdx, yb + 9)],
+          (0.04, 0.03, 0.02), 0.36)
     _fill(ctx, [(x - w * 0.6, yb - 2), (x + w * 0.6, yb - 2), (x + w * 0.6, yb + 5), (x - w * 0.6, yb + 5)],
           (0.04, 0.03, 0.02), 0.5)
 
 
 def _glow(ctx, x, y, r, rgb, a):
+    if a <= 0.01:
+        return
     g = cairo.RadialGradient(x, y, 0, x, y, r)
     g.add_color_stop_rgba(0, rgb[0], rgb[1], rgb[2], a)
     g.add_color_stop_rgba(1, rgb[0], rgb[1], rgb[2], 0.0)
@@ -83,9 +99,9 @@ def _glow(ctx, x, y, r, rgb, a):
 
 def _flame(ctx, x, yb, t, s, seed):
     for i in range(3):
-        hgt = (30 + 12 * math.sin(t * 9 + i * 1.7 + seed)) * s
-        dx = (i - 1) * 11 * s
-        _poly(ctx, [(x + dx - 9 * s, yb), (x + dx + 9 * s, yb), (x + dx + 2 * math.sin(t * 7 + i), yb - hgt)],
+        hgt = (30 + 10 * math.sin(t * 9 + i * 1.7 + seed)) * s
+        dx = (i - 1) * 10 * s
+        _poly(ctx, [(x + dx - 8 * s, yb), (x + dx + 8 * s, yb), (x + dx + 2 * math.sin(t * 7 + i), yb - hgt)],
               (1.0, 0.45 + 0.1 * i, 0.08), outline=False)
         _poly(ctx, [(x + dx - 4 * s, yb), (x + dx + 4 * s, yb), (x + dx, yb - hgt * 0.6)],
               (1.0, 0.9, 0.35), outline=False)
@@ -93,10 +109,10 @@ def _flame(ctx, x, yb, t, s, seed):
 
 def _smoke(ctx, x, y, t, s, L):
     col = _lit((0.30, 0.30, 0.33), L, 0.3)
-    for i in range(3):
-        k = (t * 0.15 + i * 0.33) % 1.0
-        _circle(ctx, x + math.sin(t * 0.7 + i) * 10 + k * 20, y - k * 150 * s,
-                (10 + i * 5) * s * (0.6 + k), col, outline=False)
+    for i in range(2):
+        k = (t * 0.15 + i * 0.5) % 1.0
+        _circle(ctx, x + math.sin(t * 0.7 + i) * 10 + k * 20, y - k * 140 * s,
+                (10 + i * 6) * s * (0.6 + k), col, outline=False)
 
 
 # ---------------------------------------------------------------- trời
@@ -119,8 +135,6 @@ def draw_sky(ctx, W, H, L, t):
     else:
         _glow(ctx, sx, sy, 110, L["sunc"], 0.45)
         _circle(ctx, sx, sy, 22, L["sunc"], outline=False)
-    if L["fire"] > 0.4:
-        _glow(ctx, 0.70 * W, 0.56 * H, 0.40 * W, (1.0, 0.45, 0.12), 0.28 * L["fire"])
 
 
 # ---------------------------------------------------------------- núi xa
@@ -132,10 +146,10 @@ def _ridge_h(u):
 def draw_far(ctx, W, H, L, dx, t):
     P = W * PERIOD
     base = 0.60 * H
-    pts = [(-40, H)] + [(x, base - _ridge_h(math.tau * (x - dx) / P)) for x in range(-40, W + 41, 24)] + [(W + 40, H)]
+    pts = [(-40, H)] + [(x, base - _ridge_h(math.tau * (x - dx) / P)) for x in range(-40, W + 41, 32)] + [(W + 40, H)]
     _fill(ctx, pts, _lit((0.22, 0.26, 0.34), L))
     pts = [(-40, H)] + [(x, base + 30 - 0.5 * _ridge_h(math.tau * (x - dx * 0.6) / P + 1.3))
-                        for x in range(-40, W + 41, 24)] + [(W + 40, H)]
+                        for x in range(-40, W + 41, 32)] + [(W + 40, H)]
     _fill(ctx, pts, _lit((0.30, 0.32, 0.40), L, 0.1), 0.9)
 
 
@@ -158,70 +172,62 @@ def _tower(ctx, x, yb, L, t, fk):
     w, h = 70, 200
     _cast(ctx, x, yb, w, h, L)
     _box(ctx, x - w / 2, x + w / 2, yb, yb - h, stone, L)
-    for r in range(1, 6):   # mạch đá
+    for r in range(1, 6):
         yy = yb - r * 34
         _seg(ctx, (x - w / 2 + 3, yy), (x + w / 2 - 3, yy), 1.5, shade(stone, 0.72), outline=False)
-    for j in range(3):      # lỗ châu mai
+    for j in range(3):
         yy = yb - 40 - j * 48
         _poly(ctx, [(x - 12, yy), (x + 12, yy), (x + 12, yy + 20), (x - 12, yy + 20)], (0.12, 0.09, 0.07), lw=1.2)
     top = yb - h
     _poly(ctx, [(x - w / 2 - 12, top), (x + w / 2 + 12, top), (x + w / 2 + 12, top + 14), (x - w / 2 - 12, top + 14)],
           wood, lw=2)
-    _poly(ctx, [(x - w / 2 - 16, top), (x + w / 2 + 16, top), (x, top - 40)], roof, lw=2.2)
-    fx, fy = x + 6, top - 40
+    # mái hai tầng với đầu đao cong ở hai góc
+    _poly(ctx, [(x - w / 2 - 22, top + 2), (x + w / 2 + 22, top + 2), (x + w / 2 + 10, top - 14),
+                (x + 10, top - 36), (x - 10, top - 36), (x - w / 2 - 10, top - 14)], roof, lw=2.2)
+    fx, fy = x + 6, top - 36
     _seg(ctx, (fx, fy), (fx, fy - 70), 3, wood)
     wv = math.sin(t * 3.0) * 5
     _poly(ctx, [(fx, fy - 70), (fx + 48, fy - 64 + wv), (fx + 44, fy - 44 - wv), (fx, fy - 42)],
           _lit(KIT["mau_co"], L, fk), lw=1.5)
     _circle(ctx, fx + 22, fy - 56, 4.5, _lit(KIT["mau_vien"], L, fk), outline=False)
-    _flame(ctx, x - w / 2 - 6, top + 2, t, 0.5, x * 0.01)
 
 
 def _granary(ctx, x, yb, L, t, fk):
     wall = _lit((0.52, 0.36, 0.20), L, fk)
     tile = _lit((0.22, 0.22, 0.25), L, fk)
-    sack = _lit((0.80, 0.72, 0.50), L, fk)
     _cast(ctx, x, yb, 170, 90, L)
     _box(ctx, x - 75, x + 75, yb, yb - 80, wall, L)
     for i in range(1, 4):
         _seg(ctx, (x - 75 + i * 37.5, yb - 78), (x - 75 + i * 37.5, yb - 2), 1.5, shade(wall, 0.75), outline=False)
     _poly(ctx, [(x - 22, yb), (x + 22, yb), (x + 22, yb - 50), (x - 22, yb - 50)], (0.14, 0.09, 0.06), lw=1.5)
-    for k in (-1, 1):       # ván cửa và đinh
-        _circle(ctx, x + k * 12, yb - 25, 1.8, (0.7, 0.6, 0.3), outline=False)
-    # mái ngói cong hai tầng
     _poly(ctx, [(x - 118, yb - 80), (x + 118, yb - 80), (x + 136, yb - 96), (x + 70, yb - 132),
                 (x - 70, yb - 132), (x - 136, yb - 96)], tile, lw=2.2)
     _seg(ctx, (x - 70, yb - 132), (x + 70, yb - 132), 3, _lit((0.36, 0.34, 0.32), L, fk), outline=False)
-    for i in range(7):
-        _seg(ctx, (x - 110 + i * 18, yb - 88), (x - 110 + i * 18, yb - 80), 1.2, shade(tile, 0.7), outline=False)
-    for i in range(4):
-        _flame(ctx, x - 90 + i * 60, yb - 100 - (i % 2) * 14, t, 0.9, i * 1.3)
-    _glow(ctx, x, yb - 90, 90, (1.0, 0.5, 0.15), 0.25 * L["fire"])
     _smoke(ctx, x - 40, yb - 140, t, 1.0, L)
 
 
 def _props(ctx, x, yb, L, fk):
-    """Đạo cụ bên cổng: xe đẩy, thùng gỗ, bao lúa chồng, giá giáo."""
+    """Đạo cụ phía trước kho và cổng: xe đẩy, thùng gỗ, bao lúa, giá giáo. Kích thước đọc được."""
     wood = _lit((0.42, 0.28, 0.16), L, fk)
     iron = _lit((0.62, 0.62, 0.66), L, fk)
-    # xe đẩy
-    _poly(ctx, [(x + 90, yb - 22), (x + 150, yb - 22), (x + 146, yb - 12), (x + 94, yb - 12)], wood, lw=2)
-    _seg(ctx, (x + 150, yb - 18), (x + 176, yb - 10), 3, wood)
-    _circle(ctx, x + 104, yb - 8, 9, (0.30, 0.20, 0.10), lw=2)
-    _circle(ctx, x + 104, yb - 8, 2.5, wood, outline=False)
-    # thùng gỗ
-    for bx in (-120, -98):
-        _poly(ctx, [(x + bx, yb - 26), (x + bx + 18, yb - 26), (x + bx + 19, yb), (x + bx - 1, yb)], wood, lw=1.8)
-        _seg(ctx, (x + bx, yb - 18), (x + bx + 18, yb - 18), 1.5, (0.2, 0.14, 0.08), outline=False)
-    # bao lúa chồng (tháp 3-2-1)
     sack = _lit((0.80, 0.72, 0.50), L, fk)
-    for bx, by in ((-68, 0), (-54, 0), (-61, -12), (-42, -2)):
-        _circle(ctx, x + bx, yb + by - 8, 9.5, sack, lw=1.8)
-    # giá giáo
+    # xe đẩy hai bánh
+    _poly(ctx, [(x + 60, yb - 36), (x + 130, yb - 36), (x + 126, yb - 22), (x + 64, yb - 22)], wood, lw=2)
+    _seg(ctx, (x + 130, yb - 28), (x + 170, yb - 16), 4, wood)
+    _circle(ctx, x + 76, yb - 12, 12, (0.30, 0.20, 0.10), lw=2)
+    _circle(ctx, x + 76, yb - 12, 3.5, wood, outline=False)
+    # thùng gỗ đôi
+    for bx in (-112, -88):
+        _poly(ctx, [(x + bx, yb - 40), (x + bx + 22, yb - 40), (x + bx + 23, yb), (x + bx - 1, yb)], wood, lw=2)
+        _seg(ctx, (x + bx, yb - 28), (x + bx + 22, yb - 28), 1.6, (0.2, 0.14, 0.08), outline=False)
+    # bao lúa chồng hình tháp
+    for bx, by in ((-150, 0), (-132, 0), (-141, -16), (-124, -4)):
+        _circle(ctx, x + bx, yb + by - 9, 11, sack, lw=1.8)
+    # giá giáo dựng nghiêng
     for i in range(3):
-        gx = x + 130 + i * 8
-        _seg(ctx, (gx, yb - 6), (gx - 4, yb - 60 - i * 3), 2.5, wood)
-        _poly(ctx, [(gx - 4, yb - 60 - i * 3), (gx - 7, yb - 74 - i * 3), (gx - 1, yb - 66 - i * 3)], iron, lw=1)
+        gx = x + 170 + i * 9
+        _seg(ctx, (gx, yb - 4), (gx - 6, yb - 92 - i * 4), 3, wood)
+        _poly(ctx, [(gx - 6, yb - 92 - i * 4), (gx - 10, yb - 110 - i * 4), (gx - 2, yb - 100 - i * 4)], iron, lw=1.2)
 
 
 def _gate(ctx, x, yb, L, fk):
@@ -231,17 +237,20 @@ def _gate(ctx, x, yb, L, fk):
     _box(ctx, x - 60, x + 60, yb, yb - 150, stone, L)
     for r in range(1, 5):
         _seg(ctx, (x - 56, yb - r * 30), (x + 56, yb - r * 30), 1.2, shade(stone, 0.72), outline=False)
-    # cổng vòm mở, cánh cửa gỗ và đinh
     _poly(ctx, [(x - 36, yb), (x - 36, yb - 100), (x + 36, yb - 100), (x + 36, yb)], (0.10, 0.07, 0.05), lw=2)
     _circle(ctx, x, yb - 100, 36, (0.10, 0.07, 0.05), outline=False)
     _poly(ctx, [(x - 30, yb), (x - 30, yb - 96), (x - 4, yb - 96), (x - 4, yb)], wood, lw=1.2)
     _poly(ctx, [(x + 4, yb), (x + 4, yb - 96), (x + 30, yb - 96), (x + 30, yb)], wood, lw=1.2)
     for dx in (-22, 22):
         _circle(ctx, x + dx, yb - 60, 2, _lit((0.6, 0.6, 0.6), L, fk), outline=False)
-    for dx in (-30, 30):   # dải cờ treo hai bên
+    for dx in (-30, 30):
         _poly(ctx, [(x + dx - 10, yb - 150), (x + dx + 10, yb - 150), (x + dx + 9, yb - 60), (x + dx, yb - 52),
                     (x + dx - 9, yb - 60)], _lit(KIT["mau_co"], L, fk), lw=1.5)
         _seg(ctx, (x + dx - 9, yb - 146), (x + dx + 9, yb - 146), 2, _lit(KIT["mau_vien"], L, fk), outline=False)
+    # hai đuốc cắm hai bên cổng, lửa đặt đúng vị trí đuốc
+    for dx in (-52, 52):
+        _seg(ctx, (x + dx, yb - 4), (x + dx, yb - 40), 3, wood)
+        _flame(ctx, x + dx, yb - 40, 0.0, 0.5, dx)
 
 
 def draw_mid(ctx, W, H, L, dx, t):
@@ -254,17 +263,12 @@ def draw_mid(ctx, W, H, L, dx, t):
     for j in range(4):
         yy = yr + 24 + j * 22
         _seg(ctx, (-40, yy), (W + 40, yy + 2), 2, shade(rampart, 0.78), outline=False)
-    off = dx % 40
-    for row in range(4):
-        yy0 = yr + 24 + row * 22
-        for i in range(-1, int(W / 40) + 2):
-            x = i * 40 + off + (row % 2) * 20
-            _seg(ctx, (x, yy0), (x, yy0 + 22), 1.2, shade(rampart, 0.72), outline=False)
     _stake_row(ctx, W, H, L, dx)
-    for k in (-1, 0, 1):
-        for fx, kind in ((0.18, "tower"), (0.32, "granary"), (0.50, "gate"), (0.66, "granary"), (0.84, "tower")):
+    # chỉ vẽ các bản sao nằm trong khung hình (cull trước khi vẽ)
+    for fx, kind in ((0.18, "tower"), (0.32, "granary"), (0.50, "gate"), (0.66, "granary"), (0.84, "tower")):
+        for k in (-1, 0, 1):
             x = fx * P + dx + k * P
-            if x < -260 or x > W + 260:
+            if x < -300 or x > W + 300:
                 continue
             if kind == "tower":
                 _tower(ctx, x, yg + 8, L, t, 0.6)
@@ -279,12 +283,15 @@ def draw_mid(ctx, W, H, L, dx, t):
 def _tree(ctx, x, yb, s, L):
     trunk = _lit((0.25, 0.17, 0.10), L)
     leaf = _lit((0.16, 0.26, 0.14), L)
-    hi = _lit((0.26, 0.40, 0.22), L)
+    hi = _lit((0.28, 0.42, 0.24), L)
     _cast(ctx, x, yb, 26 * s, 60 * s, L)
     _seg(ctx, (x, yb), (x + 4 * s, yb - 70 * s), 9 * s, trunk)
-    for dx, dy, r in ((0, -100, 42), (-30, -78, 30), (32, -82, 32), (6, -135, 30)):
+    # tán nhiều lớp: lớp sau tối, lớp trước sáng ở phía đón nắng
+    for dx, dy, r in ((-30, -88, 30), (32, -92, 32), (0, -118, 36)):
+        _circle(ctx, x + dx * s, yb + dy * s, r * s, shade(leaf, 0.8), lw=2)
+    for dx, dy, r in ((0, -100, 40), (-6, -128, 28)):
         _circle(ctx, x + dx * s, yb + dy * s, r * s, leaf, lw=2)
-        _circle(ctx, x + (dx - 8) * s, yb + (dy - 8) * s, r * s * 0.45, hi, outline=False)
+        _circle(ctx, x + (dx - 10) * s, yb + (dy - 10) * s, r * s * 0.42, hi, outline=False)
 
 
 def _bush(ctx, x, yb, s, L):
@@ -294,6 +301,11 @@ def _bush(ctx, x, yb, s, L):
 
 
 def draw_near(ctx, W, H, L, dx, t):
+    # đường đất và điểm nhấn mặt đất ở tiền cảnh
+    for fx, fy in TUFTS:
+        y = H * (0.74 + fy * 0.25)
+        x = (fx * W + dx * 0.9) % W
+        _seg(ctx, (x, y), (x + 14, y), 1.6, shade((0.30, 0.24, 0.17), 0.8), outline=False)
     for x0, s, kind in ((0.02, 1.25, "tree"), (0.08, 0.8, "bush"), (0.95, 1.2, "tree"), (0.90, 0.75, "bush")):
         lo, hi = (-0.10 * W, 0.14 * W) if x0 < 0.5 else (0.86 * W, 1.10 * W)
         x = lo + ((x0 * W + dx - lo) % (hi - lo))
