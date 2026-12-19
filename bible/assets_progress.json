@@ -5355,5 +5355,160 @@
   ],
   "cost_usd": 0.0333,
   "file": "engine/assets/characters/NV101.py"
+ },
+ "NV109": {
+  "kind": "characters",
+  "ten": "A Truật",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "_lit_fn có một ctx.restore() thừa khi rim != None (save/restore lệch), làm hỏng trạng thái cairo ở các lần vẽ sau.",
+   "Khẩu hình (A, E, I, O, U, F) quá nhỏ và X/F gần giống nhau ở cỡ nhỏ, nên không đọc được viseme.",
+   "Mắt nhỏ, thiếu mí và lòng đen lớn, nên biểu cảm chỉ đọc được ở cỡ lớn.",
+   "Mũ lông nhìn giống mũ sắt/nón dome, thiếu chi tiết lông để nhận ra là mũ Mông Cổ.",
+   "Tư thế bắn cung: cánh tay sau và dây cung chưa khớp, mũi tên không rõ; cảnh ngã còn cứng.",
+   "Bóng đổ: bản bust chưa có bóng sàn/bóng vai dưới cổ đủ mạnh để tách đầu khỏi nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31151,
+   53458
+  ],
+  "cost_usd": 0.0305,
+  "file": "engine/assets/characters/NV109.py"
+ },
+ "NV107": {
+  "kind": "characters",
+  "ten": "Bô lão Diên Hồng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Tóc bạc vẽ như một vòng tròn trắng bao quanh đầu nên đọc như mũ bảo hiểm hoặc hào quang, không giống tóc thật",
+   "Búi tóc trên đỉnh là một quả cầu trắng tách rời, thiếu chất tóc và bóng đổ",
+   "Thân bust là một khối hình hộp, vai không có độ dốc, không có tay áo và khuỷu tay; hai bàn tay khoanh tay chỉ là hai chấm tròn ở hai bên",
+   "Dây lưng đỏ nằm lơ lửng, thiếu nút thắt và không ôm theo khối thân",
+   "Gậy ở dáng đứng cắm lệch và đâm lên từ bàn tay, không chạm đất đúng chỗ; dáng ngã có gậy nằm xiên khó hiểu",
+   "Dáng toàn thân khô cứng: chân gần như thẳng, thân không nghiêng theo bước đi, cánh tay không có khuỷu rõ",
+   "Khẩu hình quá nhỏ ở cỡ khung bust, các viseme F và X gần giống nhau, không đọc được khẩu hình tiếng Việt",
+   "Ánh sáng chỉ tô một phía đơn giản; không có bóng đổ của áo lên thân, không có rim light, bóng đất lệch sai hướng nguồn sáng",
+   "Tai, mũi và nếp nhăn còn sơ sài, mũi chỉ là một vệt đậm"
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27806,
+   55290
+  ],
+  "cost_usd": 0.031,
+  "file": "engine/assets/characters/NV107.py"
+ },
+ "NV106": {
+  "kind": "characters",
+  "ten": "Triệu Trung",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Khẩu hình: các viseme A, O, U và X gần như giống hệt nhau ở cỡ nhỏ, U chỉ là một chấm tối tròn; khán giả không phân biệt được.",
+   "Khẩu hình: miệng mở tô màu đỏ sẫm (0.18,0.04,0.03) chồng lên râu, trông như vết máu, vi phạm 'không máu me'.",
+   "Ánh sáng: _solid tô bóng tối lệch quá nhỏ (dịch 6,4 px), mảng sáng và tối gần như đồng màu nên hình trông phẳng; thiếu khối cho thân, tay, chân.",
+   "Biểu cảm: lông mày và mí sụp quá nhỏ so với đầu, giận/quyết tâm/buồn khó đọc ở cỡ nhỏ; mắt 'fear' và 'shout' gần giống nhau.",
+   "Khuôn mặt: râu dê phủ lên vùng miệng nên miệng bị che; mũi chỉ là một tam giác nhỏ, khuôn mặt thiếu đường nét đặc trưng.",
+   "Chuyển động: người cưỡi ngựa cứng, cánh tay và thân không thay đổi theo nhịp phi; các khung cưỡi gần như lặp lại.",
+   "Ngựa: đầu và cổ còn thô, chân ngựa mảnh so với thân, thiếu cảm giác trọng lượng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   34473,
+   59381
+  ],
+  "cost_usd": 0.0338,
+  "file": "engine/assets/characters/NV106.py"
+ },
+ "NV105": {
+  "kind": "characters",
+  "ten": "Trần Kiện",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Khối áo (_lit) tạo vệt sáng là một đa giác thu nhỏ theo tâm, nhìn như mảng hình chữ nhật lệch, không còn cảm giác cắt giấy có mép sáng-tối rõ.",
+   "Cánh tay ở cận cảnh bị gấp khúc thành dải phẳng, khuỷu và cổ tay không đọc được; tay trái buông gần như là một tấm ván.",
+   "Thân áo cận cảnh quá khối vuông, vai không có độ dốc; cổ áo và vạt áo chưa tách lớp rõ.",
+   "Khẩu hình quá nhỏ ở cỡ khung bust (miệng chỉ vài pixel), khó đọc viseme A/O/U/F khi xem ở cỡ nhỏ.",
+   "Tóc là một bát đen phủ đầu, thiếu đường chải và búi; các nhân vật gần như giống nhau.",
+   "Ngựa và người cưỡi: tư thế cưỡi chưa có độ nghiêng tự nhiên theo nhịp ngựa; người ngồi hơi trôi trên yên.",
+   "Bóng dưới chân ngựa và người bị cắt bởi khung; bóng bust nằm ngoài vùng hợp lý, không đổ xuống nền.",
+   "Chưa có ngón tay và chi tiết bàn tay, tay chỉ là chấm tròn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31728,
+   58262
+  ],
+  "cost_usd": 0.0329,
+  "file": "engine/assets/characters/NV105.py"
+ },
+ "NV110": {
+  "kind": "characters",
+  "ten": "Sứ giả Mông Cổ",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt thiếu mũi: chỉ có một vệt bóng, nên đầu nhìn như mặt trơn, khó nhận diện từng nhân vật.",
+   "Mắt vẽ dạng hình thoi trắng có viền đen dày, ở cỡ nhỏ dễ bị đọc thành kính hoặc mắt ốc; thiếu mí trên rõ để thể hiện cảm xúc.",
+   "Lông mày quá mảnh (0.11R), biến mất khi thu nhỏ; các biểu cảm angry/sad/neutral khó phân biệt ở khung hình nhỏ.",
+   "Đầu không có gradient hay ánh sáng từ trên trái; chỉ có mảng tối bên phải, nên khối đầu phẳng so với áo.",
+   "Râu dê là khối tam giác đen đặt quá thấp và lệch phải, dễ bị đọc thành cằm bẩn; ria mép đứng tách rời.",
+   "Cụm lông viền cổ và gấu có quá nhiều vòng tròn rời, đường viền bị rối trong cận cảnh.",
+   "Tóc gần như không có: chỉ một vệt đen sau gáy, thiếu đường tóc dưới mũ lông.",
+   "Hiệu năng: khung hình vẽ 60 ms, vượt giới hạn 50 ms; gradient, clip và nhiều vòng lông được tạo lại mỗi lần vẽ.",
+   "Khẩu hình: 'U' quá nhỏ (0.09R) và 'F' chỉ là hình chữ nhật răng, khó đọc; 'E' và 'A' có cùng cỡ mở nên ít khác biệt.",
+   "Dáng toàn thân khi 'attack' chỉ là khoa tay, thiếu nhịp thân; tay trói dây chỉ là một đoạn thẳng, không thể hiện lực kéo."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   30851,
+   58702
+  ],
+  "cost_usd": 0.0331,
+  "file": "engine/assets/characters/NV110.py"
  }
 }
