@@ -16,6 +16,7 @@ BROW = (0.66, 0.64, 0.62)
 SHADE_RGBA = (0.16, 0.08, 0.04)
 INNER_ROBE = "#5D6D7E"
 SKIN = "#C68E5A"
+TROUSER = "#3E2F28"
 
 EXPR = {
     "neutral":    dict(brow=0.0,  lid=0.0,  eye=1.0, mc=0.0),
@@ -27,16 +28,17 @@ EXPR = {
     "fear":       dict(brow=-1.0, lid=0.0,  eye=1.4, mc=-0.3, big=True),
 }
 
-# khẩu hình: (rx, ry, kiểu) – kích thước theo đơn vị đầu (R = 10)
+# khẩu hình: (rx, ry, kiểu) – đơn vị đầu (R = 10); tâm miệng nằm dưới bộ ria
 VISEME = {
     "X": None,
-    "A": (2.6, 2.9, "open"),
-    "E": (2.8, 1.5, "open"),
-    "I": (3.4, 0.9, "wide"),
-    "O": (1.6, 2.1, "round"),
-    "U": (1.2, 1.3, "pout"),
-    "F": (1.8, 0.9, "teeth"),
+    "A": (2.4, 2.0, "open"),
+    "E": (2.6, 1.3, "open"),
+    "I": (3.2, 0.8, "wide"),
+    "O": (1.5, 1.8, "round"),
+    "U": (1.1, 1.2, "pout"),
+    "F": (1.7, 0.9, "teeth"),
 }
+MOUTH_CX, MOUTH_CY = 6.0, 4.5
 
 
 def _rgba(rgb, a=1.0):
@@ -76,12 +78,12 @@ def _poly(ctx, pts, rgb, lw=0.7):
 
 
 def _lit(ctx, pts, base, lw=0.7):
-    """Mảng màu có gradient ánh sáng từ trái (sáng) sang phải (tối): nguồn sáng trên-trái."""
+    """Mảng màu gradient: nguồn sáng trên-trái, sáng bên trái, tối bên phải."""
     xs = [p[0] for p in pts]
     g = cairo.LinearGradient(min(xs), 0, max(xs), 0)
     g.add_color_stop_rgba(0.0, *_rgba(shade(base, 1.08)))
     g.add_color_stop_rgba(0.55, *_rgba(base))
-    g.add_color_stop_rgba(1.0, *_rgba(shade(base, 0.72)))
+    g.add_color_stop_rgba(1.0, *_rgba(shade(base, 0.70)))
     ctx.move_to(*pts[0])
     for p in pts[1:]:
         ctx.line_to(*p)
@@ -126,17 +128,17 @@ def _arc_pts(cx, cy, r, a0, a1, n=14):
              cy + r * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
 
 
-def _mouth(ctx, ex, vis, cx=6.0, cy=4.3):
+def _mouth(ctx, ex, vis, cx=MOUTH_CX, cy=MOUTH_CY):
     spec = VISEME.get(vis)
     if spec is None:  # ngậm: đường môi theo cảm xúc
         mc = ex["mc"]
-        ctx.move_to(cx - 2.4, cy - 0.7 * mc)
-        ctx.curve_to(cx - 0.8, cy + 0.9 * mc, cx + 0.8, cy + 0.9 * mc, cx + 2.4, cy - 0.7 * mc)
+        ctx.move_to(cx - 2.2, cy - 0.6 * mc)
+        ctx.curve_to(cx - 0.8, cy + 0.9 * mc, cx + 0.8, cy + 0.9 * mc, cx + 2.2, cy - 0.6 * mc)
         ctx.set_line_width(0.7)
         ctx.set_source_rgba(*_rgba(INK))
         ctx.stroke()
         if ex.get("big"):
-            _ell(ctx, cx, cy + 0.6, 1.6, 1.4, (0.25, 0.08, 0.06), lw=0.4)
+            _ell(ctx, cx, cy + 0.8, 1.3, 1.2, (0.25, 0.08, 0.06), lw=0.4)
         return
     rx, ry, kind = spec
     if kind == "open":
@@ -150,9 +152,9 @@ def _mouth(ctx, ex, vis, cx=6.0, cy=4.3):
     elif kind == "pout":
         _ell(ctx, cx + 0.6, cy, rx, ry, (0.22, 0.07, 0.05), lw=0.7)
     elif kind == "teeth":
-        _poly(ctx, [(cx - 1.8, cy - 0.7), (cx + 1.8, cy - 0.7), (cx + 1.8, cy + 0.2), (cx - 1.8, cy + 0.2)],
+        _poly(ctx, [(cx - 1.7, cy - 0.7), (cx + 1.7, cy - 0.7), (cx + 1.7, cy + 0.2), (cx - 1.7, cy + 0.2)],
               (0.97, 0.96, 0.92), lw=0.4)
-        _poly(ctx, [(cx - 1.5, cy + 0.2), (cx + 1.5, cy + 0.2), (cx + 1.5, cy + 1.3), (cx - 1.5, cy + 1.3)],
+        _poly(ctx, [(cx - 1.4, cy + 0.2), (cx + 1.4, cy + 0.2), (cx + 1.4, cy + 1.3), (cx - 1.4, cy + 1.3)],
               (0.80, 0.45, 0.40), lw=0.4)
 
 
@@ -171,6 +173,9 @@ def _head(ctx, expr, vis, blink):
     _circ(ctx, 0, 0, R, skin, lw=0.7)
     _path_fill(ctx, _arc_pts(0, 0, R - 0.3, -80, 80, 10) + _arc_pts(-3.5, 0, R - 0.3, 80, -80, 10),
                SHADE_RGBA, 0.22)
+    # bóng dưới cằm (nguồn sáng trên-trái)
+    _path_fill(ctx, _arc_pts(0, 0, R - 0.5, 30, 130, 10) + _arc_pts(0, 0, R - 2.6, 130, 30, 10),
+               SHADE_RGBA, 0.14)
     # tóc bạc đỉnh và gáy
     _path_fill(ctx, _arc_pts(0, 0, R + 0.2, 150, 335, 16) + _arc_pts(-1.5, -1.0, 7.5, 335, 150, 16),
                HAIR, lw=0.6)
@@ -196,12 +201,13 @@ def _head(ctx, expr, vis, blink):
     # sống mũi, cánh mũi
     _sg(ctx, (5.2, -1.8), (8.8, 0.5), 0.7, shade(skin, 0.80))
     _path_fill(ctx, [(7.6, 1.0), (9.2, 1.5), (8.0, 2.8)], shade(skin, 0.86), lw=0)
-    _sg(ctx, (7.0, 0.8), (8.0, 3.6), 0.5, shade(skin, 0.76))
-    # râu mép + râu dài, bạc mềm, mở rộng ra cằm
-    _path_fill(ctx, [(3.8, 2.9), (8.9, 2.6), (8.6, 4.2), (4.0, 4.4)], BEARD, lw=0.5)
-    _path_fill(ctx, [(2.6, 5.6), (5.6, 5.9), (8.8, 5.2), (8.2, 8.8), (7.0, 13.4),
-                     (5.0, 17.0), (3.2, 12.6), (1.4, 8.0)], BEARD, lw=0.6)
-    _sg(ctx, (4.6, 8.0), (5.4, 13.2), 0.4, shade(BEARD, 0.78))
+    _sg(ctx, (7.0, 0.8), (8.0, 3.4), 0.5, shade(skin, 0.76))
+    # ria mép (ngắn, phía trên môi)
+    _path_fill(ctx, [(3.8, 2.6), (8.9, 2.4), (8.6, 3.6), (4.0, 3.8)], BEARD, lw=0.5)
+    # râu dài: bắt đầu dưới môi, tách hẳn khỏi vùng miệng
+    _path_fill(ctx, [(3.0, 6.4), (8.2, 6.4), (8.8, 8.0), (7.0, 13.6),
+                     (5.0, 17.2), (3.2, 12.8), (2.0, 8.6)], BEARD, lw=0.6)
+    _sg(ctx, (4.8, 8.6), (5.4, 13.2), 0.4, shade(BEARD, 0.78))
     _mouth(ctx, ex, vis)
 
 
@@ -211,17 +217,26 @@ def _robe_arm(ctx, sh, el, hd, cloth, skin_rgb):
     _circ(ctx, hd[0], hd[1], 3.2, skin_rgb, lw=0.6)
 
 
-def _robe_body(ctx, hip, sh, kit, arms, feet):
+def _legs(ctx, hip, fB, fF, dead):
+    """Quần ống rộng ló dưới gấu áo, vẽ trước áo để bước đi đọc được."""
+    if dead:
+        return
+    tr = hex2rgb(TROUSER)
+    top = (hip[0], hip[1] + 30)
+    for f in (fB, fF):
+        _oseg(ctx, top, f, 11, shade(tr, 0.85))
+        _poly(ctx, [(f[0] - 5, f[1] - 2), (f[0] + 8, f[1] - 2), (f[0] + 9, f[1] + 1.5), (f[0] - 5, f[1] + 1.5)],
+              (0.14, 0.10, 0.08), lw=0.6)
+
+
+def _robe_body(ctx, hip, sh, kit, arms):
     cloth = hex2rgb(kit.get("mau_ao", "#795548"))
     trim = hex2rgb(kit.get("mau_vien", "#FFE082"))
     inner = hex2rgb(INNER_ROBE)
     skin = hex2rgb(SKIN)
     _ell(ctx, 0, 0, 30, 5, (0, 0, 0), lw=0, a=0.25)
-    for (hd, el) in arms[:1]:
-        _robe_arm(ctx, sh, el, hd, shade(cloth, 0.78), shade(skin, 0.9))
-    for f in feet:
-        _poly(ctx, [(f[0] - 4, f[1] - 2.5), (f[0] + 6, f[1] - 2.5), (f[0] + 7, f[1] + 1.5), (f[0] - 4, f[1] + 1.5)],
-              (0.16, 0.12, 0.09), lw=0.6)
+    if arms:
+        _robe_arm(ctx, sh, arms[0][1], arms[0][0], shade(cloth, 0.78), shade(skin, 0.9))
     # thân áo the: vai rộng, gấu loe
     robe = [(sh[0] - 11, sh[1] + 1), (sh[0] + 11, sh[1] + 1), (hip[0] + 16, hip[1] + 42), (hip[0] - 16, hip[1] + 42)]
     _lit(ctx, robe, cloth)
@@ -229,15 +244,20 @@ def _robe_body(ctx, hip, sh, kit, arms, feet):
     _lit(ctx, [(sh[0] - 4, sh[1] + 1), (sh[0] + 9, sh[1] + 1), (hip[0] + 4, hip[1] + 22), (hip[0] - 1, hip[1] + 10)],
          inner, lw=0.6)
     _sg(ctx, (sh[0] + 9, sh[1] + 1), (hip[0] + 4, hip[1] + 22), 0.9, trim)
-    # thắt lưng (dải ngắn ôm thân, không tràn)
+    # thắt lưng
     _sg(ctx, (hip[0] - 14, hip[1] + 8), (hip[0] + 14, hip[1] + 8), 2.6, trim)
     _sg(ctx, (hip[0] - 14, hip[1] + 10), (hip[0] + 14, hip[1] + 10), 0.8, shade(trim, 0.7))
-    for (hd, el) in arms[1:]:
-        _robe_arm(ctx, sh, el, hd, cloth, skin)
-    if arms:
-        h = arms[-1][0]
+    if len(arms) > 1:
+        _robe_arm(ctx, sh, arms[1][1], arms[1][0], cloth, skin)
+        h = arms[1][0]
         _poly(ctx, [(h[0] - 1, h[1] - 6), (h[0] + 6, h[1] - 7), (h[0] + 6, h[1] - 1), (h[0] - 1, h[1] - 0.5)],
               (0.94, 0.90, 0.80), lw=0.6)
+
+
+def _feet(ctx, feet):
+    for f in feet:
+        _poly(ctx, [(f[0] - 4, f[1] - 2.5), (f[0] + 6, f[1] - 2.5), (f[0] + 7, f[1] + 1.5), (f[0] - 4, f[1] + 1.5)],
+              (0.16, 0.12, 0.09), lw=0.6)
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
@@ -251,8 +271,10 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     if view == "bust":
         _draw_bust(ctx, kit, ph, expr, mouth, blink)
         return
-    atk = "wave" if anim == "attack" else "idle"
+    # tấn công thật: dùng động tác 'slash' của engine; đứng yên dùng 'idle'
+    atk = "slash" if anim == "attack" else "idle"
     p = pose(anim if anim in ("idle", "walk", "run", "attack", "die", "dead") else "idle", ph, atk)
+    dead = anim in ("die", "dead")
     ctx.save()
     if p["rot"]:
         ctx.translate(-10, 0)
@@ -261,15 +283,20 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     lean = p["lean"]
     sh = _pt(hip, 180 + lean, 30)
     head = _pt(sh, 180 + lean, 12)
-    fB = _pt(hip, p["legB"][0], 44)
-    fF = _pt(hip, p["legF"][0], 44)
+    # chân: từ hông xuống đất (dài ~50 đơn vị)
+    lh = (hip[0], hip[1] + 30)
+    fB = _pt(lh, p["legB"][0], 50 - (hip[1] + 30) * 0 - 0)
+    fF = _pt(lh, p["legF"][0], 50)
+    fB = (fB[0], min(fB[1], -1.5)); fF = (fF[0], min(fF[1], -1.5))
     # tay: khuỷu từ vai, bàn tay từ khuỷu (góc tích lũy)
     eB = _pt(sh, p["armB"][0], 14)
     hB = _pt(eB, p["armB"][0] + p["armB"][1], 14)
     eF = _pt(sh, p["armF"][0], 14)
     hF = _pt(eF, p["armF"][0] + p["armF"][1], 14)
-    feet = [] if anim in ("die", "dead") else [fB, fF]
-    _robe_body(ctx, hip, sh, kit, [(hB, eB), (hF, eF)], feet)
+    _legs(ctx, hip, fB, fF, dead)
+    if not dead:
+        _feet(ctx, [fB, fF])
+    _robe_body(ctx, hip, sh, kit, [(hB, eB), (hF, eF)])
     ctx.save()
     ctx.translate(head[0], head[1])
     _head(ctx, expr, mouth, blink)
@@ -290,17 +317,18 @@ def _draw_bust(ctx, kit, ph, expr, mouth, blink):
     # cổ áo V lót xanh xám + viền vàng
     _lit(ctx, [(-14, -25 + bob), (16, -25 + bob), (2, 4 + bob)], inner, lw=1.0)
     _sg(ctx, (16, -25 + bob), (2, 4 + bob), 1.3, trim)
-    # dải thắt lưng, ngắn, theo thân
     _sg(ctx, (-44, 30 + bob), (46, 30 + bob), 3.0, trim)
-    # cổ
+    # cổ + bóng dưới cằm
     _path_fill(ctx, [(-9, -40 + bob), (9, -40 + bob), (10, -20 + bob), (-10, -20 + bob)], skin, lw=1.0)
-    # tay cử chỉ phía người xem: vai -> khuỷu -> bàn tay
+    _path_fill(ctx, [(-9, -40 + bob), (9, -40 + bob), (9, -34 + bob), (-9, -34 + bob)], SHADE_RGBA, 0.25)
+    # tay cử chỉ: vai -> khuỷu -> bàn tay, có khuỷu rõ
     g = math.sin(TAU * ph) * 4
     shoulder = (36, -14 + bob)
-    elbow = (44, 14 + g)
-    hand = (32, 26 + g)
+    elbow = (46, 12 + g)
+    hand = (34, 28 + g)
     _oseg(ctx, shoulder, elbow, 17, cloth, lw=1.0)
     _oseg(ctx, elbow, hand, 15, cloth, lw=1.0)
+    _circ(ctx, elbow[0], elbow[1], 4.0, shade(cloth, 0.8), lw=0.8)
     _circ(ctx, hand[0], hand[1] + 1, 6.0, skin, lw=1.0)
     # đầu ~60 đơn vị
     ctx.save()
