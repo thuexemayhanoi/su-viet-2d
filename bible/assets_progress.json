@@ -1200,5 +1200,151 @@
   ],
   "cost_usd": 1.2015,
   "file": "engine/assets/characters/NV129.py"
+ },
+ "NV133": {
+  "kind": "characters",
+  "ten": "Đặng Dung",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Thời gian vẽ 51 ms, vượt giới hạn 50 ms. Nguyên nhân: tô gradient dày, nhiều cung vảy giáp, tolerance mặc định.",
+   "Râu cằm là một que đen dài và hẹp, thòng xuống cổ áo. Ở cỡ nhỏ trông như con dao găm cắm vào cằm, làm hỏng nhận diện Đặng Dung (râu dài điểm bạc).",
+   "Ở khung 'die' gươm vẫn dựng đứng trong khi thân đã ngã, chuyển động mất logic. Người chết không buông gươm.",
+   "Khẩu hình ở cỡ nhỏ khó đọc. A/O/U chưa tách bạch, miệng nhỏ so với mặt. Khi nói không có cằm hạ.",
+   "Biểu cảm 'sad' và 'neutral' gần giống nhau. Đầu bust chỉ nghiêng, không có chuyển động hạ/ngẩng.",
+   "Bóng đổ dưới chân ổn, nhưng thiếu rim light phía nguồn sáng trên mũ và vai gần. Hai lớp bóng ellipse thừa, tốn thời gian."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26187,
+   36070
+  ],
+  "cost_usd": 0.8355,
+  "file": "engine/assets/characters/NV133.py"
+ },
+ "NV138": {
+  "kind": "characters",
+  "ten": "Lê Lai",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình A/E/I gần giống nhau ở cỡ bust nhỏ. Hàm dưới hầu như không hạ nên miệng đọc không ra âm.",
+   "U và O chỉ khác nhau chút ít về kích thước. U chưa chu môi ra trước, F chưa thấy răng trên chạm môi dưới.",
+   "Đuôi khăn đứng im khi chạy và chém, thiếu chuyển động thứ cấp. Đầu không nảy trễ so với thân, nhìn cứng.",
+   "Khi đi, thân không lắc vai và tay trước vung yếu.",
+   "Bust: vai vuông như tấm bìa, cổ dài. Hai tay áo trông như áo choàng.",
+   "Bust: thiếu bóng đầu đổ lên ngực và bóng nách. Viền sáng chỉ có một vệt mảnh.",
+   "Gò má phía sáng không có điểm nhấn sáng, nên mặt hơi phẳng.",
+   "Lông mày mỏng ở cỡ toàn thân, biểu cảm khó đọc."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24501,
+   36777
+  ],
+  "cost_usd": 0.8429,
+  "file": "engine/assets/characters/NV138.py"
+ },
+ "NV136": {
+  "kind": "characters",
+  "ten": "Lê Lợi",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình quá nhỏ và bị râu mép che. Ở cỡ nhỏ, các khẩu hình A/E/I/O/U khó phân biệt. Hàm dưới hạ quá ít.",
+   "Lông mày mảnh, độ nghiêng nhỏ, nên các biểu cảm angry/determined/smile gần giống nhau ở hàng nhỏ.",
+   "Ở tư thế idle và walk, kiếm chĩa ngang về trước một cách cứng nhắc. Tư thế đứng yên đúng ra phải cầm kiếm hạ xuống.",
+   "Chuyển động walk/run chưa có độ nảy của đầu, vạt áo hầu như không đung đưa. Tay trước gần như đứng yên.",
+   "Ánh sáng chỉ dựa vào gradient: áo thiếu viền sáng phía nắng, gấu áo thiếu dải tối, bóng tay đổ lên thân chưa có. Bản bust chưa có bóng đầu đổ xuống vai rõ ràng."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25153,
+   37965
+  ],
+  "cost_usd": 0.8692,
+  "file": "engine/assets/characters/NV136.py"
+ },
+ "NV154": {
+  "kind": "characters",
+  "ten": "Vương Thông",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Vượt ngân sách thời gian: 65 ms, giới hạn là 50 ms. Nguyên nhân: tạo quá nhiều gradient mỗi khung, clip trên mặt và vảy giáp quá dày ở bust.",
+   "Tư thế chết: kiếm vẫn dính vào tay và chĩa lên trời khi thân nằm, nhìn như lỗi rig. Mắt vẫn mở và miệng không đổi.",
+   "Bust angry/determined: cẳng tay chéo cứng qua ngực như một cây gậy, nắm tay đè lên huy hiệu. Cử chỉ đọc không ra.",
+   "Khẩu hình: các viseme O/U khó phân biệt với A ở cỡ nhỏ. Không có lưỡi hoặc khoảng tối sâu; vòng môi tròn mảnh nên gần như không thấy.",
+   "Ánh sáng: thiếu viền sáng (rim) phía nguồn sáng và bóng đầu đổ xuống vai ở bản toàn thân. Mặt tối của thân chưa đủ tương phản.",
+   "Toàn thân: đầu hơi nhỏ so với vai giáp. Áo choàng chỉ đung đưa rất ít khi chạy."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26093,
+   39684
+  ],
+  "cost_usd": 0.9074,
+  "file": "engine/assets/characters/NV154.py"
+ },
+ "NV137": {
+  "kind": "characters",
+  "ten": "Nguyễn Trãi",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình quá nhỏ: ở hàng viseme cỡ nhỏ, A/E/O/U chỉ còn chấm đỏ. Râu mép che miệng, A và O gần như không phân biệt.",
+   "Tay áo ở cận cảnh là đa giác răng cưa nên tạo nếp gãy hình chữ Z vô lý. Bàn tay cầm quạt trông như dán đè lên ngực, không nối liền ống tay.",
+   "Toàn thân: tay áo gần có tam giác 'cánh dơi' nhìn thành vòng tròn rỗng. Cổ tay áo không đọc ra là ống tay rộng của áo giao lĩnh.",
+   "Biểu cảm 'angry' và 'determined' gần giống 'neutral'. Lông mày nghiêng chưa đủ, đầu và vai không diễn theo cảm xúc.",
+   "Đi bộ cứng: vạt áo không đung đưa, tay sau gần như đứng yên. 'die' xoay tuyến tính, thiếu gia tốc khi ngã.",
+   "Ánh sáng: thiếu viền sáng (rim) phía nguồn sáng trên mặt và áo. Đầu không đổ bóng xuống cổ và ngực ở toàn thân, khối thân dẹt."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26806,
+   39433
+  ],
+  "cost_usd": 0.9052,
+  "file": "engine/assets/characters/NV137.py"
  }
 }
