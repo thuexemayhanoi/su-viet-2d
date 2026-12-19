@@ -2,7 +2,7 @@
 """BC29 - Ải Côn Lôn (đèo núi). Bối cảnh cắt giấy 2D bằng cairo.
 
 Thị sai: far 5%, mid 25%, near 100% của cam_x (m). Thế giới lặp theo chu kỳ 2W nên cuộn không đứt.
-Lớp near chừa vùng giữa để nhân vật đứng. Không chữ, không random toàn cục."""
+Các phần ngoài khung hình bị cắt sớm để giữ thời gian vẽ dưới 50 ms. Không chữ, không random toàn cục."""
 import math
 import cairo
 
@@ -36,6 +36,7 @@ NEAR_OBJ = [(0.02, "pine", 0.62), (0.09, "rock", 0.10), (0.15, "bamboo", 0.34),
             (0.30, "pine", 0.40), (0.86, "sign", 0.30), (1.02, "pine", 0.58), (1.10, "bamboo", 0.36),
             (1.16, "rock", 0.12), (1.20, "stele", 0.26), (1.28, "pine", 0.45), (1.42, "bamboo", 0.30),
             (1.52, "rock", 0.09), (1.70, "pine", 0.52), (1.86, "bamboo", 0.34), (1.94, "rock", 0.11)]
+SHADOW_A = 0.42                # độ đậm bóng đổ trên đất
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -112,10 +113,10 @@ def _ks(W, off):
 
 
 def _shadow(ctx, x, yb, w, length, sdir, tp):
-    """Bóng đổ trên đất: dài theo giờ, đổ ra xa hướng nắng."""
+    """Bóng đổ trên đất: đậm hơn, dài theo giờ, đổ ra xa hướng nắng."""
     L = length * tp["shadow"]
-    _poly(ctx, [(x - w * 0.5, yb), (x + w * 0.5, yb), (x + sdir * L + w * 0.3, yb + 5),
-                (x + sdir * L - w * 0.3, yb + 5)], OUTLINE, outline=False, a=0.30)
+    _poly(ctx, [(x - w * 0.5, yb), (x + w * 0.5, yb), (x + sdir * L + w * 0.3, yb + 6),
+                (x + sdir * L - w * 0.3, yb + 6)], OUTLINE, outline=False, a=SHADOW_A)
 
 
 def _circle_fill(ctx, x, y, r, c):
@@ -168,7 +169,8 @@ def _far(ctx, W, H, off, tp):
     base = 0.62 * H
     sun_px = tp["sx"] * W
     col = _shade(_mix(_rgb("#5E7F86"), tp["haze"], 0.45), tp["light"])
-    dark = _shade(col, 0.76)
+    dark = _shade(col, 0.70)
+    lit = _shade(col, 1.12)
     for k in _ks(W, off):
         for u, hw, top in FAR_PEAKS:
             x = u * W + k * P - off
@@ -177,7 +179,9 @@ def _far(ctx, W, H, off, tp):
                 continue
             side = 1 if sun_px < x else -1
             _poly(ctx, [(x - hwp, base), (x, ty), (x + hwp, base)], col)
+            # mặt tối đổ khối và đường sườn sáng
             _poly(ctx, [(x, ty), (x + side * hwp, base), (x + side * 0.25 * hwp, base)], dark, outline=False)
+            _seg(ctx, (x, ty), (x - side * 0.12 * hwp, base), 1.5, lit)
     g = cairo.LinearGradient(0, 0.42 * H, 0, base)
     g.add_color_stop_rgba(0, *tp["haze"], 0.0)
     g.add_color_stop_rgba(1, *tp["haze"], 0.6)
@@ -193,22 +197,27 @@ def _ridge_y(H, wx, P):
                            + 0.015 * math.sin(5 * ph))
 
 
-def _wall(ctx, x1, x2, W, H, stone, sun_px):
+def _wall(ctx, x1, x2, W, H, stone):
+    """Tường đá; chỉ vẽ phần giao với khung hình để tiết kiệm thời gian."""
     top, bot = 0.66 * H, 0.72 * H
-    _poly(ctx, [(x1, top), (x2, top), (x2, bot), (x1, bot)], stone)
-    # mảng tối phía dưới và đường nắng trên đỉnh
-    _poly(ctx, [(x1, bot - 0.014 * H), (x2, bot - 0.014 * H), (x2, bot), (x1, bot)], _shade(stone, 0.68), outline=False)
-    _seg(ctx, (x1, top + 0.004 * H), (x2, top + 0.004 * H), 2.0, _shade(stone, 1.15))
+    a, b = max(x1, -4), min(x2, W + 4)
+    if b <= a:
+        return
+    _poly(ctx, [(a, top), (b, top), (b, bot), (a, bot)], stone)
+    _poly(ctx, [(a, bot - 0.014 * H), (b, bot - 0.014 * H), (b, bot), (a, bot)], _shade(stone, 0.62), outline=False)
+    _seg(ctx, (a, top + 0.004 * H), (b, top + 0.004 * H), 2.0, _shade(stone, 1.18))
     step = 0.035 * W
-    n = int((x2 - x1) / step)
-    for i in range(n):
+    i0 = int((a - x1) / step)
+    i1 = int((b - x1) / step) + 1
+    for i in range(max(0, i0), i1):
         mx = x1 + i * step + step * 0.2
-        lit = _shade(stone, 1.08)
         _poly(ctx, [(mx, top - 0.035 * H), (mx + step * 0.5, top - 0.035 * H),
-                    (mx + step * 0.5, top + 0.002 * H), (mx, top + 0.002 * H)], lit, lw=1.2)
+                    (mx + step * 0.5, top + 0.002 * H), (mx, top + 0.002 * H)], _shade(stone, 1.08), lw=1.0)
         _poly(ctx, [(mx + step * 0.25, top - 0.035 * H), (mx + step * 0.5, top - 0.035 * H),
                     (mx + step * 0.5, top + 0.002 * H), (mx + step * 0.25, top + 0.002 * H)],
-              _shade(stone, 0.7), outline=False)
+              _shade(stone, 0.66), outline=False)
+    # mảng ngói đen trên mặt tường để phân biệt với đất
+    _seg(ctx, (a, top - 0.012 * H), (b, top - 0.012 * H), 3.0, _shade(stone, 0.5), outline=False)
 
 
 def _flag(ctx, px, py, W, H, t, ph):
@@ -230,26 +239,24 @@ def _flag(ctx, px, py, W, H, t, ph):
 
 def _gate_shadow(ctx, gx, W, H, sdir, tp):
     gw = 0.16 * W
-    L = 0.16 * W * tp["shadow"]
+    L = 0.20 * W * tp["shadow"]
     yb = 0.72 * H
-    _poly(ctx, [(gx - gw * 0.5, yb), (gx + gw * 0.5, yb), (gx + gw * 0.5 + sdir * L, yb + 0.03 * H),
-                (gx - gw * 0.5 + sdir * L, yb + 0.03 * H)], OUTLINE, outline=False, a=0.28)
+    _poly(ctx, [(gx - gw * 0.5, yb), (gx + gw * 0.5, yb), (gx + gw * 0.5 + sdir * L, yb + 0.035 * H),
+                (gx - gw * 0.5 + sdir * L, yb + 0.035 * H)], OUTLINE, outline=False, a=SHADOW_A)
 
 
-def _gate(ctx, gx, W, H, t, stone, sun_px):
+def _gate(ctx, gx, W, H, t, stone, sun_px, tp):
     gw = 0.16 * W
     base, top = 0.72 * H, 0.46 * H
     sdir = 1 if sun_px < gx else -1          # sdir=1: nắng từ trái, mặt phải khuất
-    _gate_shadow(ctx, gx, W, H, sdir, TOD_CUR[0])
-    # bệ đá và thân cổng
+    _gate_shadow(ctx, gx, W, H, sdir, tp)
     _poly(ctx, [(gx - gw * 0.6, base), (gx + gw * 0.6, base), (gx + gw * 0.6, base - 0.03 * H),
                 (gx - gw * 0.6, base - 0.03 * H)], _shade(stone, 0.85))
     _poly(ctx, [(gx - gw * 0.5, base - 0.03 * H), (gx + gw * 0.5, base - 0.03 * H),
                 (gx + gw * 0.5, top), (gx - gw * 0.5, top)], stone)
     shx0, shx1 = (gx + gw * 0.2, gx + gw * 0.5) if sdir > 0 else (gx - gw * 0.5, gx - gw * 0.2)
     _poly(ctx, [(shx0, base - 0.03 * H), (shx1, base - 0.03 * H), (shx1, top), (shx0, top)],
-          _shade(stone, 0.7), outline=False)
-    # vòm cửa và cánh cửa gỗ
+          _shade(stone, 0.62), outline=False)
     aw = 0.045 * W
     _poly(ctx, [(gx - aw, base), (gx - aw, base - 0.09 * H), (gx, base - 0.12 * H),
                 (gx + aw, base - 0.09 * H), (gx + aw, base)], (0.16, 0.11, 0.08))
@@ -257,7 +264,6 @@ def _gate(ctx, gx, W, H, t, stone, sun_px):
                 (gx - 2, base)], WOOD, lw=1.0)
     _poly(ctx, [(gx + 2, base), (gx + 2, base - 0.08 * H), (gx + aw * 0.8, base - 0.08 * H),
                 (gx + aw * 0.8, base)], _shade(WOOD, 0.85), lw=1.0)
-    # bậc đá trước cửa
     _poly(ctx, [(gx - aw * 1.3, base), (gx + aw * 1.3, base), (gx + aw * 1.6, base + 0.012 * H),
                 (gx - aw * 1.6, base + 0.012 * H)], _shade(stone, 0.9), lw=1.0)
     # mái tầng dưới: đầu đao vểnh
@@ -266,7 +272,6 @@ def _gate(ctx, gx, W, H, t, stone, sun_px):
                 (gx + gw * 0.95, ey - 0.03 * H), (gx + gw * 0.8, ey + 0.005 * H), (gx - gw * 0.8, ey + 0.005 * H)],
           WOOD_DARK)
     _seg(ctx, (gx - gw * 0.9, ey - 0.02 * H), (gx + gw * 0.9, ey - 0.02 * H), 2.5, GOLD)
-    # tầng trên
     ty = ey - 0.06 * H
     _poly(ctx, [(gx - gw * 0.4, ey - 0.012 * H), (gx + gw * 0.4, ey - 0.012 * H),
                 (gx + gw * 0.36, ty), (gx - gw * 0.36, ty)], _shade(stone, 0.95))
@@ -275,22 +280,19 @@ def _gate(ctx, gx, W, H, t, stone, sun_px):
           WOOD_DARK)
     _poly(ctx, [(gx - gw * 0.3, ty - 0.02 * H), (gx + gw * 0.3, ty - 0.02 * H), (gx, ty - 0.045 * H)], WOOD_DARK)
     _seg(ctx, (gx - gw * 0.5, ty + 0.005 * H), (gx + gw * 0.5, ty + 0.005 * H), 2.0, GOLD)
-    # cờ đỏ viền vàng hai bên cổng
     for j, dx in enumerate((-0.5, 0.5)):
         px = gx + dx * gw
         _seg(ctx, (px, top), (px, top - 0.26 * H), 2.5, WOOD_DARK)
         _flag(ctx, px, top - 0.26 * H, W, H, t, j * 1.7)
 
 
-TOD_CUR = [TOD["morning"]]   # tp hiện tại (gán trong draw)
-
-
 def _mid(ctx, W, H, off, tp, t):
     P = 2.0 * W
     sun_px = tp["sx"] * W
     hill = _shade(_mix(_rgb("#5B6B4A"), tp["haze"], 0.25), tp["light"])
+    hill_lit = _shade(hill, 1.18)
     stone = _shade(_mix(_rgb("#9A8A74"), tp["haze"], 0.15), tp["light"])
-    n = 40
+    n = 36
     for k in _ks(W, off):
         x0 = k * P - off
         if x0 > 1.3 * W or x0 + P < -0.3 * W:
@@ -298,27 +300,34 @@ def _mid(ctx, W, H, off, tp, t):
         pts = [(x0 + P * i / n, _ridge_y(H, P * i / n, P)) for i in range(n + 1)]
         pts += [(x0 + P, H), (x0, H)]
         _poly(ctx, pts, hill, lw=1.5)
+        # sườn đồi hướng nắng sáng hơn
+        _poly(ctx, pts[:n // 3 + 1] + [(x0 + P / 3, H), (x0, H)], hill_lit, outline=False, a=0.35)
         gx = 0.5 * W + k * P - off
         if gx + 0.9 * W < -0.2 * W or gx - 0.9 * W > 1.2 * W:
             continue
-        _wall(ctx, gx - 0.9 * W, gx + 0.9 * W, W, H, stone, sun_px)
-        _gate(ctx, gx, W, H, t, stone, sun_px)
+        _wall(ctx, gx - 0.9 * W, gx + 0.9 * W, W, H, stone)
+        _gate(ctx, gx, W, H, t, stone, sun_px, tp)
 
 
 # ---------------------------------------------------------------- lớp gần
-def _pine(ctx, x, yb, h, sdir, col, tp):
+def _pine(ctx, x, yb, h, sdir, col, tp, var):
+    """Thông có biến thể (số tầng, lệch đỉnh) theo seed để không lặp khuôn."""
     _shadow(ctx, x, yb, h * 0.35, h * 0.5, sdir, tp)
     tw = h * 0.035
     _poly(ctx, [(x - tw, yb), (x + tw, yb), (x + tw * 0.6, yb - h * 0.42), (x - tw * 0.6, yb - h * 0.42)],
           (0.36, 0.24, 0.15), lw=1.2)
-    for i in range(5):
-        ty = yb - h * (0.28 + i * 0.16)
-        r = h * (0.25 - i * 0.04)
-        apex = (x, ty - h * 0.20)
-        _poly(ctx, [apex, (x + r, ty), (x, ty + h * 0.03), (x - r, ty)], col)
-        _poly(ctx, [apex, (x + sdir * r, ty), (x + sdir * r * 0.3, ty + h * 0.02)], _shade(col, 1.25), outline=False)
-        _poly(ctx, [(x - sdir * r * 0.2, ty + h * 0.01), (x - sdir * r, ty), (x - sdir * r * 0.5, ty + h * 0.02)],
-              _shade(col, 0.6), outline=False)
+    tiers = 4 + int(var * 2)
+    lean = (var - 0.5) * 0.12 * h
+    for i in range(tiers):
+        f = i / max(1, tiers - 1)
+        ty = yb - h * (0.28 + f * 0.6 / 1.0 * 0.8)
+        r = h * (0.27 - f * 0.17)
+        cx = x + lean * f
+        apex = (cx, ty - h * 0.20)
+        _poly(ctx, [apex, (cx + r, ty), (cx, ty + h * 0.03), (cx - r, ty)], col)
+        _poly(ctx, [apex, (cx + sdir * r, ty), (cx + sdir * r * 0.3, ty + h * 0.02)], _shade(col, 1.3), outline=False)
+        _poly(ctx, [(cx - sdir * r * 0.2, ty + h * 0.01), (cx - sdir * r, ty), (cx - sdir * r * 0.5, ty + h * 0.02)],
+              _shade(col, 0.55), outline=False)
 
 
 def _bamboo(ctx, x, yb, h, sdir, col, tp):
@@ -347,11 +356,11 @@ def _rock(ctx, x, yb, r, sdir, tp):
         f = 1 + 0.1 * math.sin(3 * a + x * 0.01)
         pts.append((x - r * math.cos(a) * f, yb - 0.7 * r * math.sin(a) * f))
     _poly(ctx, pts, col)
-    _poly(ctx, [(x, yb - 0.9 * r), (x + sdir * r, yb), (x + sdir * 0.3 * r, yb)], _shade(col, 0.7), outline=False)
+    _poly(ctx, [(x, yb - 0.9 * r), (x + sdir * r, yb), (x + sdir * 0.3 * r, yb)], _shade(col, 0.6), outline=False)
 
 
 def _stele(ctx, x, yb, h, sdir, tp):
-    """Bia đá không chữ, bệ đá và đỉnh bo tròn."""
+    """Bia đá không chữ, bệ đá, đỉnh bo tròn và cạnh tối."""
     _shadow(ctx, x, yb, h * 0.4, h * 0.3, sdir, tp)
     st = _shade(_mix(_rgb("#A89A84"), tp["haze"], 0.1), tp["light"])
     w = h * 0.2
@@ -359,21 +368,22 @@ def _stele(ctx, x, yb, h, sdir, tp):
           _shade(st, 0.85))
     _poly(ctx, [(x - w, yb - h * 0.08), (x + w, yb - h * 0.08), (x + w, yb - h * 0.85), (x - w, yb - h * 0.85)], st)
     _poly(ctx, [(x + w * 0.3, yb - h * 0.08), (x + w, yb - h * 0.08), (x + w, yb - h * 0.85), (x + w * 0.3, yb - h * 0.85)],
-          _shade(st, 0.7), outline=False)
+          _shade(st, 0.66), outline=False)
     ctx.arc(x, yb - h * 0.85, w, math.pi, 0)
     _set(ctx, st); ctx.fill_preserve(); _set(ctx, OUTLINE); ctx.set_line_width(1.5); ctx.stroke()
 
 
 def _sign(ctx, x, yb, h, sdir, tp):
-    """Biển gỗ dựng cạnh đường, có dải cờ đỏ nhỏ và không có chữ."""
+    """Biển gỗ dựng cạnh đường, có đinh, mép tối và dải cờ đỏ nhỏ, không có chữ."""
     _shadow(ctx, x, yb, h * 0.3, h * 0.4, sdir, tp)
     wood = _shade(WOOD, tp["light"])
     _seg(ctx, (x - h * 0.18, yb), (x - h * 0.18, yb - h), 3.0, WOOD_DARK, outline=True)
     _seg(ctx, (x + h * 0.18, yb), (x + h * 0.18, yb - h), 3.0, WOOD_DARK, outline=True)
     _poly(ctx, [(x - h * 0.4, yb - h * 0.8), (x + h * 0.4, yb - h * 0.8), (x + h * 0.4, yb - h * 0.6),
                 (x - h * 0.4, yb - h * 0.6)], wood, lw=1.5)
-    _poly(ctx, [(x - h * 0.4, yb - h * 0.6), (x + h * 0.4, yb - h * 0.6), (x + h * 0.4, yb - h * 0.6 + 4),
-                (x - h * 0.4, yb - h * 0.6 + 4)], _shade(wood, 0.7), outline=False)
+    _seg(ctx, (x - h * 0.34, yb - h * 0.74), (x + h * 0.34, yb - h * 0.74), 1.2, _shade(wood, 0.6), outline=False)
+    _circle_fill(ctx, x - h * 0.3, yb - h * 0.7, 1.6, GOLD)
+    _circle_fill(ctx, x + h * 0.3, yb - h * 0.7, 1.6, GOLD)
     _poly(ctx, [(x + h * 0.2, yb - h * 0.95), (x + h * 0.36, yb - h * 0.95), (x + h * 0.36, yb - h * 1.05),
                 (x + h * 0.2, yb - h * 1.05)], RED, lw=1.0)
 
@@ -384,14 +394,14 @@ def _near(ctx, W, H, off, tp):
     pine_c = _shade(_mix(_rgb("#2F5D3A"), tp["haze"], 0.1), tp["light"])
     bam_c = _shade(_rgb("#6E8F4E"), tp["light"])
     for k in _ks(W, off):
-        for u, kind, size in NEAR_OBJ:
+        for idx, (u, kind, size) in enumerate(NEAR_OBJ):
             sx = u * W + k * P - off
             if sx < -0.3 * W or sx > 1.3 * W or 0.18 * W < sx < 0.82 * W:
                 continue
             sdir = 1 if sun_px < sx else -1
             yb = 0.97 * H
             if kind == "pine":
-                _pine(ctx, sx, yb, size * H, sdir, pine_c, tp)
+                _pine(ctx, sx, yb, size * H, sdir, pine_c, tp, _hash(idx * 31 + k))
             elif kind == "bamboo":
                 _bamboo(ctx, sx, yb, size * H, sdir, bam_c, tp)
             elif kind == "stele":
@@ -400,25 +410,39 @@ def _near(ctx, W, H, off, tp):
                 _sign(ctx, sx, yb, size * H, sdir, tp)
             else:
                 _rock(ctx, sx, yb, size * H * 0.35, sdir, tp)
-    grass = _shade(_mix(_rgb("#4F6B3A"), tp["haze"], 0.08), tp["light"])
+    # nền cỏ: gradient từ xa xuống gần để có chiều sâu
+    g = cairo.LinearGradient(0, 0.935 * H, 0, H)
+    gc = _shade(_mix(_rgb("#4F6B3A"), tp["haze"], 0.08), tp["light"])
+    g.add_color_stop_rgb(0.0, *_shade(gc, 1.08))
+    g.add_color_stop_rgb(1.0, *_shade(gc, 0.7))
     pts = [(0, H)]
     for i in range(0, int(W) + 1, 24):
         pts.append((i, 0.935 * H + 0.012 * H * math.sin(0.02 * (i + off))))
     pts.append((W, H))
-    _poly(ctx, pts, grass, lw=2)
-    # bụi cỏ nhỏ trên bãi
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.close_path()
+    ctx.set_source(g)
+    ctx.fill_preserve()
+    _set(ctx, OUTLINE)
+    ctx.set_line_width(2)
+    ctx.stroke()
     for i in range(0, int(W), 48):
-        gx = i + 24 * _hash(i + int(off)) 
+        gx = i + 24 * _hash(i + int(off))
         gy = 0.955 * H + 0.01 * H * _hash(i + 3)
-        _poly(ctx, [(gx - 5, gy), (gx, gy - 9), (gx + 5, gy)], _shade(grass, 1.2), lw=1.0)
+        _poly(ctx, [(gx - 5, gy), (gx, gy - 9), (gx + 5, gy)], _shade(gc, 1.2), lw=1.0)
+    # đường đất: hai tông, mép sáng ở phía nắng
     path = _shade(_mix(_rgb("#C9B48A"), tp["haze"], 0.1), tp["light"])
     _poly(ctx, [(0.30 * W, H), (0.70 * W, H), (0.60 * W, 0.955 * H), (0.40 * W, 0.955 * H)], path, lw=1.5)
+    _poly(ctx, [(0.30 * W, H), (0.36 * W, H), (0.45 * W, 0.955 * H), (0.40 * W, 0.955 * H)],
+          _shade(path, 0.78), outline=False, a=0.7)
+    _seg(ctx, (0.40 * W, 0.955 * H), (0.60 * W, 0.955 * H), 2.0, _shade(path, 1.12), outline=False)
 
 
 # ---------------------------------------------------------------- API
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
     tp = _tp(tod)
-    TOD_CUR[0] = tp
     layers = META["layers"] if layer == "all" else [layer]
     for L in layers:
         ctx.save()

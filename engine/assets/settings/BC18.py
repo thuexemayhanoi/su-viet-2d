@@ -81,7 +81,7 @@ _rng = random.Random(18)
 CLOUDS = [(_rng.uniform(0, 1280), _rng.uniform(40, 190), _rng.uniform(0.7, 1.4), _rng.uniform(4, 9))
           for _ in range(7)]
 STARS = [(_rng.uniform(0, 1280), _rng.uniform(10, 300), _rng.uniform(0, math.tau)) for _ in range(60)]
-TREES = [(_rng.uniform(40, PERIOD - 40), _rng.uniform(0.8, 1.25), _rng.randint(0, 2)) for _ in range(6)]
+TREES = [(_rng.uniform(40, PERIOD - 40), _rng.uniform(0.8, 1.25), _rng.randint(0, 2)) for _ in range(12)]
 BLADES = [(x, _rng.uniform(6, 16), _rng.uniform(-0.35, 0.35), _rng.uniform(0.85, 1.1))
           for x in range(0, int(PERIOD), 9)]
 RIPPLES = [(_rng.uniform(0, PERIOD), _rng.uniform(0, math.tau)) for _ in range(18)]
@@ -124,7 +124,7 @@ def _shadow(ctx, st, base_pts, h, extra=1.0):
     if st["night"]:
         return
     dx = _dx(st, h)
-    a = min(0.5, (0.42 if st["p"]["alt"] > 0.3 else 0.32) * extra)
+    a = min(0.6, (0.46 if st["p"]["alt"] > 0.3 else 0.36) * extra)
     pts = base_pts + [(x + dx, y) for (x, y) in reversed(base_pts)]
     _poly(ctx, pts, (0.10, 0.07, 0.05), a)
 
@@ -181,14 +181,15 @@ def _far(ctx, Wr, Hr, st):
 
 
 # ---------------------------------------------------------------- cây
-def _tree(ctx, x, s, kind, col):
+def _tree(ctx, x, s, kind, col, st):
     trunk = _sh(_hex("#5A4030"), 0.9)
+    _shadow(ctx, st, [(x - 20 * s, 300), (x + 20 * s, 300)], 60 * s, 0.5)
     _rect(ctx, x - 4 * s, 262, 8 * s, 38 * s, trunk)
     if kind == 0:   # cây tán tròn xếp lớp
         for dx, dy, r in ((0, 0, 40), (-28, 10, 28), (30, 8, 30), (4, -22, 28)):
             _circ(ctx, x + dx * s, 258 + dy * s, r * s, col)
-        _circ(ctx, x + 10 * s, 232 * s + 20, 14 * s, _sh(col, 1.12), 0.5)
-    elif kind == 1:  # cây thông/cây đa rủ: tán hình tam giác phân tầng
+        _circ(ctx, x + 10 * s, 252 * s + 20, 14 * s, _sh(col, 1.12), 0.5)
+    elif kind == 1:  # cây thông/tam giác phân tầng
         for i in range(3):
             y = 290 - i * 30
             w = (54 - i * 12) * s
@@ -205,7 +206,7 @@ def _mid(ctx, st):
     dark_wall = _sh(_hex("#6E4B33"), p["light"] * 0.7 if not st["night"] else 0.6)
     tree_base = _sh(_hex("#3E6B3A"), p["light"] * (0.6 if st["night"] else 1.0))
     for x, s, kind in TREES:
-        _tree(ctx, x, s, kind, tree_base)
+        _tree(ctx, x, s, kind, tree_base, st)
     g = cairo.LinearGradient(0, 0, PERIOD, 0)
     mid_c = _mix(lit_wall, dark_wall, 0.4)
     if st["dirn"] >= 0:
@@ -225,18 +226,20 @@ def _mid(ctx, st):
     _rect(ctx, 0, WALL_BASE - 22, PERIOD, 22, _sh(_hex("#8A8580"), p["light"] * (0.55 if st["night"] else 1)))
     for x in range(0, int(PERIOD), 56):
         _line(ctx, (x, WALL_BASE - 22), (x, WALL_BASE), 1.0, OUTLINE, 0.5)
-    # mép tường và lỗ châu mai
+    # mép tường và lỗ châu mai (có khối bóng bên dưới)
     _rect(ctx, 0, WALL_TOP - 14, PERIOD, 14, _sh(lit_wall, 1.05))
     for x in range(0, int(PERIOD), 30):
         _rect(ctx, x + 4, WALL_TOP - 24, 14, 10, _sh(lit_wall, 1.02), outline=True, lw=1.2)
-    # dải tối đổ khối dưới mép tường
-    _rect(ctx, 0, WALL_TOP, PERIOD, 8, (0.1, 0.07, 0.05), 0.18 if not st["night"] else 0.0)
-    _shadow(ctx, st, [(0, WALL_BASE), (PERIOD, WALL_BASE)], 140, 0.35)
+        _rect(ctx, x + 4, WALL_TOP - 14, 14, 3, (0.1, 0.07, 0.05), 0.35 if not st["night"] else 0.0)
+    _rect(ctx, 0, WALL_TOP, PERIOD, 8, (0.1, 0.07, 0.05), 0.22 if not st["night"] else 0.0)
+    _shadow(ctx, st, [(0, WALL_BASE), (PERIOD, WALL_BASE)], 140, 0.45)
 
-    # cổng Đại La (x = 700): mái cong hai tầng
+    # cổng Đại La (x = 700): mái cong hai tầng, bậc đá và trụ cổng
     gx = 700
-    _shadow(ctx, st, [(gx - 60, WALL_BASE), (gx + 60, WALL_BASE)], 170, 0.7)
-    _rect(ctx, gx - 66, 352, 132, 12, _sh(_hex("#7F7A72"), p["light"]))     # bệ đá
+    _shadow(ctx, st, [(gx - 70, WALL_BASE), (gx + 70, WALL_BASE)], 190, 0.9)
+    _rect(ctx, gx - 72, 352, 144, 12, _sh(_hex("#7F7A72"), p["light"]), outline=True, lw=1.2)
+    for i in range(3):
+        _rect(ctx, gx - 66 + i * 3, 364 + i * 12, 132 - i * 6, 12, _sh(_hex("#8A8580"), p["light"] * (0.9 + 0.05 * i)), outline=True, lw=1.0)
     ctx.move_to(gx - 60, WALL_BASE); ctx.line_to(gx - 60, 380)
     ctx.arc(gx, 380, 60, math.pi, 2 * math.pi); ctx.line_to(gx + 60, WALL_BASE); ctx.close_path()
     _set(ctx, (0.12, 0.09, 0.07)); ctx.fill()
@@ -249,8 +252,8 @@ def _mid(ctx, st):
     _rect(ctx, gx - 72, 250, 144, 52, wood, outline=True)
     for x in (gx - 40, gx - 4, gx + 32):
         _rect(ctx, x, 262, 8, 14, (0.10, 0.08, 0.06), 0.9)
-    # mái cong: viền cong lên ở hai đầu (quadratic)
-    for (y0, half, top_y) in ((238, 102, 262), (212, 58, 238)):
+    # mái cong hai tầng
+    for (y0, half) in ((238, 102), (212, 58)):
         ctx.move_to(gx - half, y0 + 24)
         ctx.curve_to(gx - half * 0.5, y0 + 12, gx - half * 0.2, y0 + 4, gx, y0 + 2)
         ctx.curve_to(gx + half * 0.2, y0 + 4, gx + half * 0.5, y0 + 12, gx + half, y0 + 24)
@@ -262,6 +265,11 @@ def _mid(ctx, st):
     if st["night"]:
         for x in (gx - 40, gx + 32):
             _circ(ctx, x + 4, 270, 16, (1.0, 0.8, 0.4), 0.22)
+    # đèn lồng đỏ treo hai bên cổng
+    for lx in (gx - 84, gx + 84):
+        _line(ctx, (lx, 262), (lx, 276), 1.2, OUTLINE, 0.8)
+        _circ(ctx, lx, 284, 7, TRAN_RED, 1.0)
+        _circ(ctx, lx, 284, 11, (1.0, 0.8, 0.4), 0.18 if not st["night"] else 0.55)
     # cờ Trần viền vàng
     for px in (gx - 96, gx + 96):
         _line(ctx, (px, 262), (px, 150), 3, _sh(_hex("#5D4037"), 1.0))
@@ -274,13 +282,17 @@ def _mid(ctx, st):
         _rect(ctx, wx - 14, 200, 28, 100, wood, outline=True)
         _poly(ctx, [(wx - 28, 204), (wx + 28, 204), (wx + 20, 192), (wx - 20, 192)], roof, outline=True, lw=1.2)
         _poly(ctx, [(wx - 22, 192), (wx + 22, 192), (wx, 172)], roof, outline=True, lw=1.2)
-        _shadow(ctx, st, [(wx - 14, WALL_BASE), (wx + 14, WALL_BASE)], 110, 0.6)
-    # giá binh khí (đạo cụ) cạnh cổng
+        _shadow(ctx, st, [(wx - 14, WALL_BASE), (wx + 14, WALL_BASE)], 110, 0.7)
+    # giá binh khí, trống và thần công (đạo cụ)
     rx = 800
     _line(ctx, (rx, 400), (rx, 448), 3, _sh(_hex("#5D4037"), 1.0))
     _line(ctx, (rx + 14, 400), (rx + 14, 448), 3, _sh(_hex("#5D4037"), 1.0))
     for i in range(3):
         _line(ctx, (rx - 4 + i * 8, 404), (rx - 4 + i * 8, 352), 1.6, (0.75, 0.75, 0.78))
+    _poly(ctx, [(rx + 30, 452), (rx + 58, 452), (rx + 62, 430), (rx + 34, 430)], _sh(_hex("#5D4037"), 1.0), outline=True, lw=1.2)
+    _rect(ctx, rx + 30, 425, 32, 6, TRAN_RED, 0.95, outline=True, lw=1.0)
+    _rect(ctx, 960, 436, 40, 14, _sh(_hex("#3A3530"), p["light"]), outline=True, lw=1.2)
+    _circ(ctx, 1000, 443, 5, _sh(_hex("#3A3530"), p["light"] * 1.2))
     # sông Tô Lịch
     _rect(ctx, 0, RIVER_Y0, PERIOD, RIVER_Y1 - RIVER_Y0, _sh(_hex("#4F7C8A"), p["light"]))
     if not st["night"]:
@@ -288,12 +300,12 @@ def _mid(ctx, st):
         for x, ph in RIPPLES:
             a = 0.25 + 0.2 * math.sin(t * 2 + ph)
             _line(ctx, (x, 452 + (ph % 1) * 8), (x + 26, 452 + (ph % 1) * 8), 1.2, glit, a * 0.6)
-    # bờ đất
-    _rect(ctx, 0, RIVER_Y1, PERIOD, GROUND_Y - RIVER_Y1 + 20, _sh(_hex("#A88B5E"), p["light"]))
+    # bờ đất: phủ kín đến đáy khung (sửa dải đen hở)
+    _rect(ctx, 0, RIVER_Y1, PERIOD, 720 - RIVER_Y1, _sh(_hex("#A88B5E"), p["light"]))
     _rect(ctx, 0, 500, PERIOD, 22, _sh(_hex("#8E7048"), p["light"]), 0.8)
     # bia đá trên bệ rùa
     sx = 520
-    _shadow(ctx, st, [(sx - 14, 472), (sx + 20, 472)], 60, 0.6)
+    _shadow(ctx, st, [(sx - 14, 472), (sx + 20, 472)], 60, 0.7)
     _poly(ctx, [(sx - 22, 480), (sx + 22, 480), (sx + 16, 468), (sx - 16, 468)], _sh(_hex("#7F7A72"), p["light"]), outline=True)
     _circ(ctx, sx - 16, 476, 5, _sh(_hex("#7F7A72"), p["light"]))
     _poly(ctx, [(sx - 12, 468), (sx + 12, 468), (sx + 12, 418), (sx, 404), (sx - 12, 418)],
@@ -308,7 +320,7 @@ def _near(ctx, st):
     p, t = st["p"], st["t"]
     gcol = _sh(_hex("#5E8A3A"), p["light"] * (0.45 if st["night"] else 1.0))
     dcol = _sh(_hex("#3D5E28"), p["light"] * (0.45 if st["night"] else 1.0))
-    _rect(ctx, 0, 648, PERIOD, 72, dcol)
+    _rect(ctx, 0, 620, PERIOD, 100, dcol)
     for x, h, lean, k in BLADES:
         base = 652 + (x % 7)
         _line(ctx, (x, base), (x + lean * h * 2, base - h * 1.2 * k), 1.6, gcol, 0.95)

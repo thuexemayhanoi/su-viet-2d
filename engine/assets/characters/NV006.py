@@ -19,9 +19,14 @@ SNOUT = mix(GOLD, (1.0, 0.97, 0.80), 0.35)
 CREAM = (1.0, 0.97, 0.80)
 DARK = (0.12, 0.08, 0.05)
 FLESH = (0.75, 0.35, 0.32)
+CHEEK = (0.95, 0.42, 0.30)
 
 _rng = random.Random(6)  # hạt cố định, không dùng random toàn cục
 _SPARK = [(_rng.uniform(0, TAU), _rng.uniform(0.85, 1.2), _rng.random()) for _ in range(9)]
+
+# Lưới lục giác tính sẵn một lần: (tâm x, tâm y) đã lọc theo hình elip chuẩn hóa
+_HEX_C = [(i * 20 + (j % 2) * 10, j * 17) for j in range(-4, 5) for i in range(-5, 6)]
+_HEX_V = [(9 * math.cos(math.pi / 3 * k), 9 * math.sin(math.pi / 3 * k)) for k in range(6)]
 
 # Biểu cảm: độ mí trên (trái, phải), độ chân mày (trái, phải)
 LID = {"neutral": (-0.9, -0.9), "angry": (-0.9, -0.1), "determined": (-0.55, -0.55),
@@ -60,12 +65,12 @@ def _ell(ctx, cx, cy, rx, ry, rgb, outline=True, lw=2.0, a=1.0):
 
 
 def _glow(ctx, cx, cy, r, k):
-    """Vầng sáng vàng phát ra từ mai. k: cường độ 0..1+."""
+    """Vầng sáng vàng phát ra từ mai. k: cường độ 0..1+ (mờ dần, không lan quá rộng)."""
     if k <= 0.02:
         return
-    g = cairo.RadialGradient(cx, cy, r * 0.15, cx, cy, r)
-    g.add_color_stop_rgba(0.0, 1.0, 0.95, 0.5, min(0.7, 0.6 * k))
-    g.add_color_stop_rgba(0.45, 1.0, 0.85, 0.3, min(0.35, 0.3 * k))
+    g = cairo.RadialGradient(cx, cy, r * 0.25, cx, cy, r)
+    g.add_color_stop_rgba(0.0, 1.0, 0.95, 0.5, min(0.5, 0.45 * k))
+    g.add_color_stop_rgba(0.5, 1.0, 0.85, 0.3, min(0.25, 0.2 * k))
     g.add_color_stop_rgba(1.0, 1.0, 0.8, 0.2, 0.0)
     ctx.new_path()
     ctx.set_source(g)
@@ -74,7 +79,7 @@ def _glow(ctx, cx, cy, r, k):
 
 
 def _shell(ctx, cx, cy, rx, ry):
-    """Mai rùa: ánh sáng từ trên trái, hoa văn lục giác gom một path, bóng đổ phải-dưới."""
+    """Mai rùa: ánh sáng từ trên trái, lục giác gom một path, bóng đổ phải-dưới."""
     g = cairo.RadialGradient(cx - rx * 0.4, cy - ry * 0.5, ry * 0.1, cx, cy, rx * 1.15)
     g.add_color_stop_rgb(0.0, *GOLD_L)
     g.add_color_stop_rgb(0.5, *GOLD)
@@ -84,22 +89,17 @@ def _shell(ctx, cx, cy, rx, ry):
     ctx.fill_preserve()
     ctx.save()
     ctx.clip()
-    # lưới lục giác: một path duy nhất, chỉ các ô nằm trong mai
     ctx.new_path()
-    for j in range(-4, 5):
-        for i in range(-5, 6):
-            hx = cx + i * 20 + (j % 2) * 10
-            hy = cy + j * 17
-            if ((hx - cx) / rx) ** 2 + ((hy - cy) / ry) ** 2 > 1.3:
-                continue
-            for k in range(6):
-                a = math.pi / 3 * k
-                x, y = hx + 9 * math.cos(a), hy + 9 * math.sin(a)
-                if k == 0:
-                    ctx.move_to(x, y)
-                else:
-                    ctx.line_to(x, y)
-            ctx.close_path()
+    for hx0, hy0 in _HEX_C:
+        hx, hy = cx + hx0, cy + hy0
+        if ((hx - cx) / rx) ** 2 + ((hy - cy) / ry) ** 2 > 1.3:
+            continue
+        for k, (vx, vy) in enumerate(_HEX_V):
+            if k == 0:
+                ctx.move_to(hx + vx, hy + vy)
+            else:
+                ctx.line_to(hx + vx, hy + vy)
+        ctx.close_path()
     ctx.set_line_width(1.4)
     _col(ctx, GOLD_D, 0.9)
     ctx.stroke()
@@ -110,8 +110,8 @@ def _shell(ctx, cx, cy, rx, ry):
     sh.add_color_stop_rgba(1.0, 0.25, 0.12, 0.0, 0.45)
     ctx.set_source(sh)
     ctx.paint()
-    # đốm sáng chính
-    _ell(ctx, cx - rx * 0.35, cy - ry * 0.45, rx * 0.22, ry * 0.12, CREAM, outline=False, a=0.45)
+    # đốm sáng chính (phản chiếu nguồn trên trái)
+    _ell(ctx, cx - rx * 0.35, cy - ry * 0.45, rx * 0.22, ry * 0.12, CREAM, outline=False, a=0.5)
     ctx.restore()
     _ellpath(ctx, cx, cy, rx, ry)
     ctx.set_line_width(2.5)
@@ -123,7 +123,7 @@ def _eye(ctx, ex, ey, rx, ry, expr):
     if expr == "smile":  # mắt híp cười
         ctx.new_path()
         ctx.arc(ex, ey + 3, rx, math.pi * 1.15, math.pi * 1.85)
-        ctx.set_line_width(2.6)
+        ctx.set_line_width(2.8)
         _col(ctx, DARK)
         ctx.set_line_cap(1)
         ctx.stroke()
@@ -132,15 +132,15 @@ def _eye(ctx, ex, ey, rx, ry, expr):
         ry *= 1.25
     elif expr in ("determined", "angry"):
         ry *= 0.75
-    _ell(ctx, ex, ey, rx, ry, CREAM, lw=1.5)
-    _ell(ctx, ex + 1.2, ey + 0.5, rx * 0.55, ry * 0.72, DARK, outline=False)  # đồng tử
-    _circle(ctx, ex + 2.2, ey - 1.5, 1.2, (1, 1, 1), outline=False)           # phản quang
+    _ell(ctx, ex, ey, rx, ry, CREAM, lw=1.6)
+    _ell(ctx, ex + 1.2, ey + 0.5, rx * 0.58, ry * 0.74, DARK, outline=False)  # đồng tử
+    _circle(ctx, ex + 2.4, ey - 1.8, 1.5, (1, 1, 1), outline=False)           # phản quang
     L, R = LID.get(expr, LID["neutral"])
     _seg(ctx, (ex - rx * 1.05, ey + ry * L), (ex + rx * 1.05, ey + ry * R), 2.8, DARK, outline=False)
 
 
 def _mouth(ctx, m, expr):
-    mx, my = 22.0, 15.0
+    mx, my = 24.0, 17.0
     if expr == "shout" and m == "X":
         m = "A"
     if m == "X":  # môi khép (m, b, p)
@@ -169,38 +169,43 @@ def _mouth(ctx, m, expr):
 
 def _head(ctx, expr, mouth):
     """Đầu rùa quanh tâm (0,0), cao ~60. Ánh sáng trên trái, bóng dưới phải."""
-    # khối đầu: nền tối rồi lớp sáng lệch trên trái tạo mảng tối phải-dưới
     _ell(ctx, 0, 0, 34, 28, GOLD_D)
     _ell(ctx, -3, -4, 31, 25, GOLD)
     _ell(ctx, -12, -14, 10, 6, GOLD_L, outline=False, a=0.75)   # đốm sáng
-    # mõm rùa: ngắn, tròn, sáng hơn
-    _ell(ctx, 22, 6, 15, 11, SNOUT)
-    _seg(ctx, (10, 14), (33, 13), 2.2, GOLD_D, outline=False)    # khe hàm
-    _circle(ctx, 31, 0, 1.9, DARK, outline=False)                # mũi
-    _circle(ctx, 36, 2, 1.9, DARK, outline=False)
     # nếp da má và cổ
     ctx.set_line_width(1.4); _col(ctx, GOLD_D)
-    ctx.new_path(); ctx.arc(-10, 12, 9, math.pi * 0.2, math.pi * 0.7); ctx.stroke()
-    ctx.new_path(); ctx.arc(4, 14, 6, math.pi * 0.15, math.pi * 0.6); ctx.stroke()
+    ctx.new_path(); ctx.arc(-12, 12, 9, math.pi * 0.2, math.pi * 0.7); ctx.stroke()
+    # mõm rùa: tròn, hàm trên cong xuống, hàm dưới ôm sát (không nhô như mỏ)
+    _ell(ctx, 22, 5, 16, 12, SNOUT)
+    ctx.new_path()
+    ctx.move_to(8, 12); ctx.curve_to(18, 18, 30, 17, 38, 10)
+    ctx.set_line_width(2.2); _col(ctx, GOLD_D); ctx.stroke()
+    _circle(ctx, 33, -1, 1.9, DARK, outline=False)              # lỗ mũi
+    _circle(ctx, 38, 1.5, 1.9, DARK, outline=False)
+    if expr in ("angry", "shout", "determined"):                # hai má đỏ khi nóng giận
+        _ell(ctx, 10, 8, 4, 2.6, CHEEK, outline=False, a=0.55)
+    if expr in ("smile", "fear", "sad"):
+        _ell(ctx, 8, 4, 3.5, 2.4, CHEEK, outline=False, a=0.45)
     b1, b2 = BROW.get(expr, BROW["neutral"])
-    _eye(ctx, 13, -9, 6.0, 5.6, expr)                           # mắt xa, vẽ trước
-    _seg(ctx, (13 - 7, -9 + b1 * 0.8), (13 + 7, -9 + b2 * 0.8), 2.8, DARK, outline=False)
-    _eye(ctx, -4, -6, 7.5, 6.8, expr)                           # mắt gần
-    _seg(ctx, (-4 - 8, -6 + b1), (-4 + 8, -6 + b2), 3.6, DARK, outline=False)
+    _eye(ctx, 13, -10, 6.8, 6.4, expr)                          # mắt xa
+    _seg(ctx, (13 - 7, -10 + b1 * 0.8), (13 + 7, -10 + b2 * 0.8), 3.0, DARK, outline=False)
+    _eye(ctx, -3, -7, 8.4, 7.8, expr)                           # mắt gần to hơn
+    _seg(ctx, (-3 - 9, -7 + b1), (-3 + 9, -7 + b2), 3.8, DARK, outline=False)
     _mouth(ctx, mouth, expr)
 
 
 def _pose(anim, ph):
     s = math.sin(TAU * ph)
     p = dict(bob=0.0, amp=0.0, lift=0.0, head_dx=0.0, head_dy=1.5 * s,
-             glow=0.75 + 0.25 * s, flash=0.0, rot=0.0)
+             glow=0.75 + 0.25 * s, flash=0.0, rot=0.0, lean=0.0)
     if anim == "walk":
-        p.update(bob=2.0 * abs(s), amp=9.0, lift=5.0)
+        p.update(bob=2.0 * abs(s), amp=9.0, lift=5.0, lean=1.5 * s)
     elif anim == "run":
-        p.update(bob=4.0 * abs(s), amp=16.0, lift=9.0, head_dy=2.5 * s)
+        p.update(bob=4.0 * abs(s), amp=16.0, lift=9.0, head_dy=2.5 * s, lean=3.0 * s)
     elif anim == "attack":
         lunge = math.sin(math.pi * min(1.0, ph / 0.6)) if ph < 0.6 else 0.0
-        p.update(head_dx=18.0 * lunge, glow=0.8 + 0.2 * s + 0.6 * lunge, flash=1.0 if lunge > 0.6 else 0.0)
+        p.update(head_dx=18.0 * lunge, glow=0.8 + 0.2 * s + 0.6 * lunge,
+                 flash=1.0 if lunge > 0.6 else 0.0, lean=-4.0 * lunge)
     elif anim == "die":
         r = min(1.0, ph * 1.3)
         p.update(rot=180.0 * r, glow=0.75 * (1 - r), head_dy=8.0 * r)
@@ -212,6 +217,9 @@ def _pose(anim, ph):
 def _leg(ctx, top, foot, col):
     _seg(ctx, top, foot, 14, col)
     _ell(ctx, foot[0] + 4, foot[1], 9, 5, col)
+    # móng vuốt: ba vạch tối ở đầu bàn chân
+    for dy in (-2.5, 0.0, 2.5):
+        _seg(ctx, (foot[0] + 9, foot[1] + dy), (foot[0] + 12, foot[1] + dy * 1.2), 1.4, DARK, outline=False)
 
 
 def _sparkles(ctx, ph, k):
@@ -235,7 +243,7 @@ def _full(ctx, anim, ph, expr, mouth):
     ctx.translate(cx, cy)
     ctx.rotate(math.radians(p["rot"]))
     ctx.translate(-cx, -cy)
-    _glow(ctx, cx, cy, 165, p["glow"] + 0.6 * p["flash"])
+    _glow(ctx, cx, cy, 150, p["glow"] + 0.6 * p["flash"])
 
     def foot(base, off):
         a = TAU * (ph + off)
@@ -248,18 +256,18 @@ def _full(ctx, anim, ph, expr, mouth):
     _leg(ctx, (-34, -34), foot(-44, 0.0), GOLD)
     _shell(ctx, cx, cy, 62, 44)
     _leg(ctx, (34, -34), foot(46, 0.0), GOLD)
-    # cổ và đầu
+    # cổ và đầu (nghiêng theo nhịp thân)
     hx = 92 + p["head_dx"]
-    hy = -84 + p["head_dy"]
+    hy = -84 + p["head_dy"] + p["lean"]
     _seg(ctx, (46, -70), (hx - 4, hy + 2), 22, GOLD)
     _seg(ctx, (46, -62), (hx - 6, hy + 10), 6, GOLD_D, outline=False)  # bóng dưới cổ
     ctx.save()
     ctx.translate(hx, hy)
-    ctx.scale(0.62, 0.62)
+    ctx.scale(0.78, 0.78)
     _head(ctx, expr, mouth)
     ctx.restore()
     if p["flash"] > 0:  # tia sáng khi tấn công
-        mxp, myp = hx + 24, hy + 4
+        mxp, myp = hx + 30, hy + 4
         g = cairo.LinearGradient(mxp, myp, mxp + 120, myp)
         g.add_color_stop_rgba(0, 1, 0.97, 0.6, 0.8)
         g.add_color_stop_rgba(1, 1, 0.85, 0.3, 0.0)
@@ -277,7 +285,8 @@ def _full(ctx, anim, ph, expr, mouth):
 
 def _bust(ctx, expr, mouth, ph):
     s = math.sin(TAU * ph)
-    _glow(ctx, 10, -48, 120, 0.75 + 0.25 * s)
+    _ell(ctx, -10, 62, 92, 8, (0.05, 0.03, 0.02), outline=False, a=0.32)  # bóng đổ dưới
+    _glow(ctx, 10, -48, 110, 0.7 + 0.25 * s)
     _shell(ctx, -20, 14, 80, 44)                      # mai phía sau vai
     _seg(ctx, (0, -14), (8, -36), 26, GOLD)           # cổ
     _seg(ctx, (4, -16), (10, -34), 6, GOLD_D, outline=False)

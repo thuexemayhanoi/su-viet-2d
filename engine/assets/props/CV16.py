@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """CV16 – Thuyền độc mộc (phương tiện, nhà Trần, P07).
 Gốc (0,0) = điểm chạm mặt nước ở giữa thân; mũi hướng sang phải; 100 đơn vị = 1,8 m.
+Nguồn sáng cố định: phía trên bên trái -> bóng đổ lệch về phải và xuống dưới.
 Chỉ dùng math + cairo + engine.rig (không đọc file, không mạng, không random toàn cục)."""
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, draw_human
@@ -8,28 +9,40 @@ from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, 
 META = {"id": "CV16", "ten": "Thuyền độc mộc", "length_m": 4.7, "kind": "vehicle"}
 
 TAU = math.tau
-L = 260.0            # dài thân ≈ 4,7 m (2–4 người chèo)
+L = 260.0
 HL = L / 2
 WOOD = (0.46, 0.31, 0.18)
 WOOD_IN = (0.27, 0.17, 0.09)
 PLANK = (0.60, 0.42, 0.24)
 ROPE = (0.80, 0.70, 0.45)
 WATER = (0.20, 0.42, 0.52)
-CREW_X = (-0.55, 0.0, 0.55)   # vị trí ghế (theo t = x / HL)
-ROWER_Y = 10.0                # gốc người chèo nằm trong lòng thuyền
+LIGHT = (1.0, 0.93, 0.78)          # màu ánh nắng chính
+CREW_X = (-0.55, 0.0, 0.55)        # vị trí ghế (theo t = x / HL)
+ROWER_Y = 10.0
 ROWER_SCALE = 0.85
+FLOOR_Y = -20.0                    # mặt sàn lòng thuyền (trung bình)
 
 
 def _c(ctx, rgb, a=1.0):
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
+def _ell(ctx, x, y, rx, ry, rgb, a):
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1.0, 0, TAU)
+    ctx.restore()
+    _c(ctx, rgb, a)
+    ctx.fill()
+
+
 # ---------------------------------------------------------------- hình học thân
-def _yc(t):   # đường tâm: đuôi và mũi vểnh lên
+def _yc(t):
     return -15 - 14 * t ** 4
 
 
-def _th(t):   # nửa bề dày: dày ở giữa, thon ở hai đầu
+def _th(t):
     return 16 * math.sqrt(max(0.0, 1 - t * t)) + 1
 
 
@@ -65,14 +78,10 @@ def _interior_pts(n=20):
 
 # ---------------------------------------------------------------- bóng đổ & mặt nước
 def _shadow(ctx):
-    """Bóng đổ trên mặt nước: ánh sáng chính từ phía trên bên trái nên bóng lệch về bên phải."""
-    ctx.save()
-    ctx.translate(16, 3)
-    ctx.scale(1.0, 0.09)
-    ctx.arc(0, 0, HL + 24, 0, TAU)
-    ctx.restore()
-    ctx.set_source_rgba(0, 0, 0, 0.28)
-    ctx.fill()
+    """Bóng mềm lệch phải (ánh sáng từ trên trái), bóng tiếp xúc đậm sát đáy."""
+    _ell(ctx, 22, 4, HL + 30, 13, (0, 0, 0), 0.16)
+    _ell(ctx, 16, 3, HL + 16, 8, (0, 0, 0), 0.22)
+    _ell(ctx, 0, 1, HL - 6, 4.5, (0.02, 0.03, 0.04), 0.55)
 
 
 def _ripples(ctx, ph):
@@ -97,43 +106,91 @@ def _waterline(ctx, ph):
     ctx.stroke()
 
 
-# ---------------------------------------------------------------- nội thất
+# ---------------------------------------------------------------- thân + ánh sáng
+def _hull(ctx, wood):
+    _poly(ctx, _hull_pts(), wood, lw=2.5)
+    ctx.save()
+    _hull_path(ctx)
+    ctx.clip()
+    # mặt sáng: dải trên mép, nghiêng về phía nguồn sáng (trái)
+    _c(ctx, LIGHT, 0.38)
+    ctx.move_to(-HL - 5, -44)
+    ctx.line_to(HL + 5, -44)
+    ctx.line_to(HL + 5, -36)
+    ctx.curve_to(0, -40, -HL, -38, -HL - 5, -34)
+    ctx.close_path()
+    ctx.fill()
+    # mặt tối đổ khối: nửa phải và đáy (đối diện nguồn sáng)
+    _c(ctx, (0.10, 0.05, 0.02), 0.42)
+    ctx.move_to(HL * 0.35, -70)
+    ctx.line_to(HL + 5, -70)
+    ctx.line_to(HL + 5, 20)
+    ctx.line_to(HL * 0.35, 20)
+    ctx.curve_to(HL * 0.1, 0, HL * 0.2, -40, HL * 0.35, -70)
+    ctx.close_path()
+    ctx.fill()
+    _c(ctx, (0.08, 0.04, 0.02), 0.35)
+    ctx.rectangle(-HL - 5, -2, L + 10, 14)
+    ctx.fill()
+    ctx.restore()
+
+
 def _interior(ctx):
     _poly(ctx, _interior_pts(), WOOD_IN, lw=1.5)
-    # ghế ngang (thwart) đỡ người chèo
+    ctx.save()
+    ctx.rectangle(-HL, -60, L, 60)
+    ctx.clip()
+    # vách lòng thuyền phía xa nằm trong bóng (ánh sáng không chiếu vào)
+    _c(ctx, (0.12, 0.07, 0.03), 0.6)
+    ctx.rectangle(-HL, _top(0) + 2.5, L, 8)
+    ctx.fill()
+    ctx.restore()
+    # sàn lòng thuyền được chiếu sáng nhẹ bên trái
+    _seg(ctx, (-HL + 14, FLOOR_Y - 2), (HL - 22, FLOOR_Y - 2), 1.2, mix(WOOD_IN, LIGHT, 0.22), outline=False)
+    # bóng thwart và người chèo đổ xuống sàn (hướng sáng cố định)
+    for t in CREW_X:
+        x = t * HL
+        _ell(ctx, x + 10, FLOOR_Y + 3, 16, 3.2, (0.05, 0.03, 0.02), 0.45)
+    # ghế ngang (thwart): thanh gỗ có vân, bóng đổ ở dưới
     for t in CREW_X:
         x = t * HL
         y0 = _top(t) + 2.5
         y1 = y0 + _th(t) * 0.85
-        _poly(ctx, [(x - 3, y0), (x + 3, y0), (x + 3, y1), (x - 3, y1)], PLANK, lw=1.2)
-        _seg(ctx, (x - 1, y0 + 2), (x - 1, y1 - 2), 0.8, shade(PLANK, 0.7), outline=False)
+        _poly(ctx, [(x - 4, y0), (x + 4, y0), (x + 4, y1), (x - 4, y1)], PLANK, lw=1.3)
+        _seg(ctx, (x - 2, y0 + 1.5), (x - 2, y1 - 1.5), 1.0, mix(PLANK, LIGHT, 0.35), outline=False)
+        _seg(ctx, (x + 2.5, y0 + 1.5), (x + 2.5, y1 - 1.5), 0.9, shade(PLANK, 0.6), outline=False)
 
 
 def _cargo(ctx):
-    # sào tre gác ngang lòng thuyền phía lái
-    _seg(ctx, (-112, -30), (-78, -20), 3.2, (0.55, 0.52, 0.25))
-    _seg(ctx, (-110, -29), (-106, -29), 4, (0.35, 0.45, 0.2), outline=False)
-    # giỏ đan tre
-    basket = [(-104, -31), (-88, -31), (-85, -18), (-107, -18)]
-    _poly(ctx, basket, (0.66, 0.52, 0.30), lw=1.6)
+    """Đạo cụ lòng thuyền: mái chèo nghỉ, gáo múc nước, giỏ tre, cuộn dây, sào tre."""
+    # sào tre gác ngang phía lái
+    _seg(ctx, (-118, -30), (-70, -18), 3.6, (0.55, 0.52, 0.25))
+    # giỏ tre lớn hơn, đựng cá
+    basket = [(-106, -34), (-84, -34), (-80, -16), (-110, -16)]
+    _poly(ctx, basket, (0.66, 0.52, 0.30), lw=1.8)
     for k in range(1, 4):
-        y = -31 + k * 3.2
-        _seg(ctx, (-105.5, y), (-86.5, y), 0.9, (0.42, 0.30, 0.15), outline=False)
-    # lưới cuộn gọn
-    _circle(ctx, -70, -20, 7, (0.55, 0.55, 0.52), lw=1.5)
-    for r in (3.5,):
-        ctx.arc(-70, -20, r, 0, TAU)
-        ctx.set_line_width(0.8)
-        _c(ctx, (0.30, 0.30, 0.28))
-        ctx.stroke()
-    # dây thừng cuộn ở mũi
-    ctx.arc(HL - 16, -26, 5, 0.3, TAU - 0.3)
-    ctx.set_line_width(2.2)
+        y = -34 + k * 4.5
+        _seg(ctx, (-108, y), (-82, y), 1.0, (0.42, 0.30, 0.15), outline=False)
+    _circle(ctx, -95, -36, 4, (0.45, 0.62, 0.70), lw=1.2)     # cá/bát nước trong giỏ
+    # gáo múc nước (bầu bằng nửa quả bầu khô)
+    _circle(ctx, -64, -24, 6, (0.78, 0.62, 0.34), lw=1.6)
+    _seg(ctx, (-64, -28), (-58, -36), 1.8, (0.40, 0.27, 0.14))
+    # cuộn dây thừng ở mũi
+    ctx.arc(HL - 16, -26, 6, 0.3, TAU - 0.3)
+    ctx.set_line_width(2.6)
     _c(ctx, OUTLINE)
     ctx.stroke_preserve()
-    ctx.set_line_width(1.1)
+    ctx.set_line_width(1.4)
     _c(ctx, ROPE)
     ctx.stroke()
+    _circle(ctx, HL - 16, -26, 2, ROPE, outline=False)
+
+
+def _rest_oar(ctx):
+    """Mái chèo nằm dọc lòng thuyền khi không chèo (đạo cụ đọc được ở cỡ nhỏ)."""
+    _seg(ctx, (-HL + 42, -18), (HL - 48, -12), 2.4, (0.50, 0.35, 0.20))
+    _poly(ctx, [(-HL + 36, -20), (-HL + 46, -21), (-HL + 46, -15), (-HL + 36, -14)],
+          (0.58, 0.42, 0.24), lw=1.1)
 
 
 # ---------------------------------------------------------------- cờ lái
@@ -153,6 +210,14 @@ def _flag(ctx, kit, ph):
     ctx.set_line_width(1.5)
     _c(ctx, OUTLINE)
     ctx.stroke()
+    # mặt sáng nhẹ trên lá cờ (cùng hướng nguồn sáng)
+    _c(ctx, LIGHT, 0.18)
+    ctx.move_to(top[0] - 2, top[1] + 2)
+    ctx.line_to(top[0] - 50, top[1] + 2 + w)
+    ctx.line_to(top[0] - 50, top[1] + 12 + w)
+    ctx.line_to(top[0] - 2, top[1] + 12)
+    ctx.close_path()
+    ctx.fill()
     txt = kit.get("chu_tren_co") or ""
     if txt:
         ctx.select_font_face("Noto Serif CJK SC", 0, 1)
@@ -165,7 +230,6 @@ def _flag(ctx, kit, ph):
 
 # ---------------------------------------------------------------- người chèo & mái chèo
 def _hand_local(ph):
-    """Vị trí tay (tọa độ cục bộ người chèo) — khớp với pose('row') trong engine.rig."""
     s = math.sin(TAU * ph)
     lean = 10 * s
     a, b = 60 + 35 * s, 20
@@ -203,21 +267,8 @@ def _oars(ctx, ph):
                     (end[0] - n[0] * 4, end[1] - n[1] * 4)], (0.58, 0.42, 0.24), lw=1.3)
 
 
-# ---------------------------------------------------------------- thân + ánh sáng
-def _hull(ctx, wood):
-    _poly(ctx, _hull_pts(), wood, lw=2.5)
-    # ánh sáng từ trên trái: mép trên được sáng nhẹ
-    ctx.save()
-    _hull_path(ctx)
-    ctx.clip()
-    ctx.set_source_rgba(1, 0.92, 0.75, 0.12)
-    ctx.rectangle(-HL - 5, -42, L + 10, 16)
-    ctx.fill()
-    ctx.restore()
-
-
 def _front_wall(ctx, wood):
-    """Mặt trước che phần chân người chèo, tạo cảm giác đang ngồi trong lòng thuyền."""
+    """Mép thân phía trước che chân người chèo; viền sáng trên mép trái."""
     ctx.save()
     _hull_path(ctx)
     ctx.clip()
@@ -229,13 +280,11 @@ def _front_wall(ctx, wood):
     ctx.set_line_width(2.5)
     _c(ctx, OUTLINE)
     ctx.stroke()
-    # mép thuyền (gunwale) sáng hơn
     _seg(ctx, (-HL + 8, _top(-0.95) + 1), (HL - 8, _top(0.95) + 1), 2.6,
-         mix(WOOD, (1, 1, 1), 0.25), outline=False)
+         mix(WOOD, LIGHT, 0.35), outline=False)
 
 
 def _submerge(ctx):
-    """Phần đáy ngập nước: lớp nước xanh mờ phủ trong phạm vi thân."""
     ctx.save()
     _hull_path(ctx)
     ctx.clip()
@@ -295,6 +344,8 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
     _hull(ctx, wood)
     _interior(ctx)
     _cargo(ctx)
+    if anim != "row":
+        _rest_oar(ctx)
     _rowers(ctx, kit, anim, ph)
     _front_wall(ctx, wood)
     _submerge(ctx)
