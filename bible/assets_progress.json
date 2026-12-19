@@ -1847,5 +1847,118 @@
   ],
   "cost_usd": 0.0308,
   "file": "engine/assets/animals/CV14.py"
+ },
+ "V01": {
+  "kind": "props",
+  "ten": "Giáo đồng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Đầu mũi lá đồng quá nhỏ ở cỡ hiển thị: đường sống sáng và viền sáng gần như biến mất, lưỡi thiếu độ nổi khối.",
+   "Đai đồng dưới đầu tra và rãnh tối hầu như không đọc được; mặt sáng của đai chưa tách khỏi thân đồng.",
+   "Cán gỗ thiếu cạnh sáng rõ trên mép nguồn sáng (trên-trái); hai bên cán gần như cùng độ sáng.",
+   "Bóng đổ là vệt xám đục, hơi lơ lửng và lệch quá xa khỏi điểm tiếp xúc, nên giáo trông như bay trên mặt đất.",
+   "Bóng tiếp xúc (AO) dưới điểm cầm quá nhạt, không neo được tay cầm xuống nền.",
+   "Tua đỏ có mặt sáng/tối ổn nhưng bóng của tua chưa đổ theo nguồn sáng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22569,
+   40435
+  ],
+  "cost_usd": 0.0231,
+  "file": "engine/assets/props/V01.py"
+ },
+ "V02": {
+  "kind": "props",
+  "ten": "Giáo sắt",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bóng đổ bị gắn vào hệ tọa độ đã xoay của cây giáo: hướng bóng (SHADOW_DX, SHADOW_DY) quay theo góc nghiêng tilt, nên khi giáo chúc hoặc gạt thì bóng trượt khỏi hướng nguồn sáng cố định phía trên-trái. Cần đặt offset bóng trong hệ thế giới.",
+   "Mảnh cán gãy và đầu rời bị xoay thêm 0.55 rad, nên bóng của chúng đổ theo hướng khác với bóng của thân chính, vi phạm nguồn sáng thống nhất.",
+   "Bóng đầu rời được vẽ sau thân cán, nên đè lên cán thay vì nằm dưới toàn bộ vật thể. Mọi bóng cần vẽ trước các hình vật thể.",
+   "Tua đỏ có hình giọt nước khá phẳng, chưa có độ sáng-tối đổ khối rõ ở một bên; cũng không đung đưa theo chuyển động đâm/gạt.",
+   "Lưỡi giáo nhỏ so với cán (lưỡi khoảng 22 đơn vị, cán gần 110), đọc được ở cỡ nhỏ nhưng hơi yếu về trọng lượng thị giác."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22052,
+   42384
+  ],
+  "cost_usd": 0.024,
+  "file": "engine/assets/props/V02.py"
+ },
+ "V05": {
+  "kind": "props",
+  "ten": "Nỏ Hán",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Cung nỏ quá mảnh so với báng, đọc kém ở cỡ nhỏ; cần cung dày hơn để nhận ra là vũ khí cung nỏ Hán.",
+   "Lông đuôi tên quá nhỏ, gần như mất khi thu nhỏ; mũi tên đọc chưa rõ.",
+   "Thiếu bóng đổ mềm xuống nền dưới toàn bộ đạo cụ, nên nỏ trông lơ lửng.",
+   "Mũi tên nhô ra trước báng quá ngắn, làm đầu nỏ thiếu điểm nhấn.",
+   "Vân gỗ và dải đồng ở báng còn đều và phẳng, chưa có chi tiết chế tác."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23542,
+   44936
+  ],
+  "cost_usd": 0.0254,
+  "file": "engine/assets/props/V05.py"
+ },
+ "V03": {
+  "kind": "props",
+  "ten": "Nỏ liên châu",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bóng đổ chỉ là hai ellipse dưới đất; không có bóng hắt (cast shadow) của thân và cánh nỏ theo hướng ánh sáng trên-trái, nên khối bị lơ lửng.",
+   "Thân nỏ, hộp tên và cánh nỏ thiếu mảng tối chân (ambient occlusion) nơi các bộ phận gặp nhau, nên khối kém nổi.",
+   "Đinh tán và chi tiết kim loại trên hộp tên còn sơ, chưa đủ để đọc là đạo cụ thủ công thời Âu Lạc.",
+   "Phần đuôi lông mũi tên trong hộp quá đơn giản, chưa thể hiện được lông chim thật.",
+   "Điểm sáng (specular) trên gỗ và đồng chưa đủ để tạo cảm giác chất liệu; độ tương phản giữa mặt sáng và mặt tối của thân nỏ còn yếu.",
+   "Hộp tên chưa có bóng đổ riêng lên thân nỏ bên dưới."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25037,
+   47845
+  ],
+  "cost_usd": 0.027,
+  "file": "engine/assets/props/V03.py"
+ },
+ "V04": {
+  "kind": "props",
+  "ten": "Nỏ Việt",
+  "ok": false,
+  "scores": {},
+  "issues": [],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25475,
+   54548
+  ],
+  "cost_usd": 0.0304,
+  "file": "engine/assets/props/V04.py"
  }
 }
