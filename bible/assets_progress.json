@@ -1346,5 +1346,150 @@
   ],
   "cost_usd": 0.9052,
   "file": "engine/assets/characters/NV137.py"
+ },
+ "NV164": {
+  "kind": "characters",
+  "ten": "Nguyễn Huệ (Quang Trung)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Tai vẽ ở x=-5 có viền dày nên trông như một con mắt thứ ba hoặc gọng kính. Mắt xa quá nhỏ (0.7), làm mặt lệch.",
+   "Khẩu hình quá nhỏ ở cỡ cận cảnh nhỏ, ria mép đè lên môi trên. A/E/I/O khó phân biệt, môi không có màu môi.",
+   "Sợ hãi đọc thành ngạc nhiên, mắt chưa mở to, miệng ngậm. Buồn yếu, khóe miệng chưa trễ, đầu chưa cúi đủ.",
+   "Ngã/chết: thân xoay quanh gót nên lún xuống dưới mặt đất. Chân gập chĩa lên trời, gươm vẫn dựng đứng trong tay, xác đè sang ô bên cạnh.",
+   "Gấu áo không có quán tính khi đi/chạy. Khăn chỉ lắc nhẹ, chưa có chuyển động thứ cấp theo tốc độ.",
+   "Ánh sáng: áo choàng và quần không có gradient chuyển sáng-tối theo nguồn sáng trên-phải. Bóng chân mỏng, thiếu bóng tiếp xúc đậm ngay dưới bàn chân. Cận cảnh thiếu bóng đầu đổ lên vai và viền sáng vai phải."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24501,
+   34338
+  ],
+  "cost_usd": 0.7941,
+  "file": "engine/assets/characters/NV164.py"
+ },
+ "NV163": {
+  "kind": "characters",
+  "ten": "Nguyễn Nhạc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Biểu cảm 'shout': lưỡi vẽ tràn ra ngoài miệng, cộng với chòm râu cằm bị kéo dài thành một vệt đỏ-đen dọc, trông như vết thương. Cần clip lưỡi trong khoang miệng và giới hạn độ dịch của râu cằm.",
+   "Khẩu hình A/E/I/O/U ở hàng cỡ nhỏ gần như giống nhau: miệng quá nhỏ và bị ria che. Cần miệng to hơn, ria đặt cao hơn, môi dưới có màu, răng/lưỡi phân biệt rõ.",
+   "Thời gian vẽ 47 ms, sát giới hạn 50 ms. Cần bỏ bớt lớp vẽ thừa (rim light dạng arc riêng, nếp áo lặp lại).",
+   "Cận cảnh: thân áo là một khối liền, không thấy tay. Cần thêm khối bắp tay và mặt tối để đọc ra vai béo.",
+   "Mặt tối dưới cằm và bóng khăn đổ xuống chưa đủ đậm để thấy rõ hướng nguồn sáng ở cỡ nhỏ.",
+   "Lông mày 'sad' và 'fear' khác nhau quá ít. Mắt 'smile' khép quá mức, khó nhận ra nhân vật."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   25448,
+   36052
+  ],
+  "cost_usd": 0.8322,
+  "file": "engine/assets/characters/NV163.py"
+ },
+ "NV166": {
+  "kind": "characters",
+  "ten": "Ngô Thì Nhậm",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mũi tam giác nhô quá viền mặt, trông như mỏ; mắt nhỏ nên biểu cảm khó đọc ở cỡ nhỏ",
+   "Lông mày quá mảnh: giận, quyết tâm và sợ gần giống nhau ở hàng nhỏ",
+   "Khẩu hình A/E/O/U ở cận cảnh quá nhỏ; hàm chỉ đẩy chòm râu, cằm không hạ",
+   "Thân cận cảnh là khối hộp có đáy phẳng; tay cầm bút nằm trong ống tay hình hộp, trông như cầm tờ giấy",
+   "Áo toàn thân loe hình chuông quá rộng, thiếu ống tay rộng của áo giao lĩnh",
+   "Khi đi, tay sau gần như không đánh; khi chết, thân xoay quanh gót nên chân hổng khỏi đất",
+   "Cận cảnh thiếu viền sáng ở mép mặt phía nắng và thiếu bóng tay đổ lên áo; bóng dưới cằm còn yếu"
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24650,
+   36910
+  ],
+  "cost_usd": 0.8461,
+  "file": "engine/assets/characters/NV166.py"
+ },
+ "NV178": {
+  "kind": "characters",
+  "ten": "Tôn Sĩ Nghị",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Vượt ngân sách thời gian: 53 ms > 50 ms. RadialGradient phóng to ở khung bust, vòng clip và nhiều ellipse phụ làm chậm.",
+   "Mặt ghép từ hai ellipse bằng fill_preserve + stroke nên viền của ellipse má xị cắt ngang mặt thành một vệt đen như quai mũ, nhìn rất rõ ở khung bust.",
+   "Đuôi sam vẽ cùng lúc với mặt nên nằm đè lên phía trước áo bào, trong khi phải buông sau lưng.",
+   "Khẩu hình ở khung toàn thân quá nhỏ, khó phân biệt A/E/O/U khi xem cỡ nhỏ.",
+   "Lớp ám xanh khi sợ (fear) làm da xám bệch, bẩn màu. Ánh sáng mặt không đồng bộ với hướng sáng trên-phải của áo."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26936,
+   38179
+  ],
+  "cost_usd": 0.8806,
+  "file": "engine/assets/characters/NV178.py"
+ },
+ "NV155": {
+  "kind": "characters",
+  "ten": "Liễu Thăng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mỗi lần vẽ mất 83 ms, vượt giới hạn 50 ms. Nguyên nhân chính: bust vẽ khoảng 200 vảy giáp bằng arc riêng lẻ, chùm lông đỏ stroke 7 lần riêng.",
+   "Vành mũ đè xuống mắt, mắt chỉ còn khe hở nên biểu cảm không đọc được ở cỡ nhỏ. Mắt quá dẹt, lông mày dính vào vành mũ.",
+   "Biểu cảm chủ yếu dựa vào miệng. Mắt và lông mày giữa angry, determined và neutral gần như giống nhau.",
+   "Khẩu hình nhỏ so với cận cảnh: E/I khó phân biệt, U và O gần giống nhau, F không thấy răng trên chạm môi dưới.",
+   "Khi ngã (die), kiếm rơi xuống đất xuất hiện đột ngột ở xa thân. Áo choàng xoay cùng thân tạo mảng đỏ lạ.",
+   "Bust thiếu bóng đầu đổ xuống vai và cổ. Ánh sáng viền bên phải mảnh, không đồng nhất với nguồn sáng của toàn thân."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   27926,
+   40770
+  ],
+  "cost_usd": 0.9364,
+  "file": "engine/assets/characters/NV155.py"
  }
 }
