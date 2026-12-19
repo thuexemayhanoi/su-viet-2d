@@ -3869,5 +3869,139 @@
   ],
   "cost_usd": 0.0287,
   "file": "engine/assets/characters/NV034.py"
+ },
+ "NV041": {
+  "kind": "characters",
+  "ten": "Dương Tư Húc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Toàn thân: mặt quá nhỏ (FULL_FACE_SCALE 1.35), mắt, lông mày và miệng gần như không đọc được ở cỡ khung hình thật.",
+   "Toàn thân: mắt phượng quá mảnh và lông mày mờ, nhân vật trông gần như giống nhau giữa các khung.",
+   "Cận cảnh: lông mày giận/sầu có góc gãy không tự nhiên; mép lông mày nằm quá gần sống mũi.",
+   "Cận cảnh: khẩu hình các nguyên âm (A, E, I, O, U) chưa tách rõ, miệng nằm sát má phải và bị cắt bởi đường viền mặt.",
+   "Tư thế die/attack: thân xoay làm đầu và vai lệch khỏi trục, mặt lơ lửng so với cổ.",
+   "Ánh sáng: nguồn sáng phía trên-trái nhưng vệt sáng trên mũ và bóng má chưa đồng bộ; bóng đổ dưới chân lệch phải nhưng chưa có bóng hắt lên áo choàng.",
+   "Trang phục: giáp và áo bust còn khối hộp đơn giản, thiếu chi tiết đường may/viền để tăng độ đọc thân hình."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25484,
+   49908
+  ],
+  "cost_usd": 0.0281,
+  "file": "engine/assets/characters/NV041.py"
+ },
+ "NV038": {
+  "kind": "characters",
+  "ten": "Phùng Hải",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ở toàn thân, mắt, mày và miệng thu nhỏ còn vài chấm, nên khuôn mặt khó nhận ra từng nhân vật.",
+   "Biểu cảm chưa tách bạch: neutral, angry và determined gần như giống nhau ở cỡ nhỏ; mày giận không đủ dốc.",
+   "Khóe miệng cười và buồn gần như thẳng, chỉ lệch vài pixel nên không đọc được cảm xúc.",
+   "Khẩu hình X (ngậm môi) và E/I quá nhỏ ở toàn thân, không phân biệt được khi nhìn xa.",
+   "Thân bust quá vuông, vai và cổ chưa tạo khối; vùng cổ bị lộ hình chữ nhật.",
+   "Toàn thân dùng nguyên tư thế và trang phục chung của draw_human, chưa có dáng riêng cho nhân vật trẻ, vạm vỡ.",
+   "Bóng đổ trên mặt chỉ là lớp mờ phía sau, chưa có mảng tối rõ ở hốc mắt và dưới cằm để đổ khối."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26613,
+   50867
+  ],
+  "cost_usd": 0.0287,
+  "file": "engine/assets/characters/NV038.py"
+ },
+ "NV039": {
+  "kind": "characters",
+  "ten": "Phùng An",
+  "ok": false,
+  "scores": {},
+  "issues": [],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22912,
+   52541
+  ],
+  "cost_usd": 0.0292,
+  "file": "engine/assets/characters/NV039.py"
+ },
+ "NV042": {
+  "kind": "characters",
+  "ten": "Cao Chính Bình",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình tiếng Việt quá nhỏ ở cận cảnh (cỡ ~3 px): A, E, O, U, F gần như không đọc được; miệng X chỉ là một vạch mờ.",
+   "Cận cảnh bị cắt bằng khung chữ nhật cứng ở đáy, thấy rõ mép ngang và thân áo bị chặt đột ngột, thiếu chuyển tiếp điện ảnh.",
+   "Biểu cảm chưa đủ đọc ở cỡ nhỏ: lông mày và mắt ở chế độ fear/shout chưa tương phản, nét mí và bọng mắt quá mảnh.",
+   "Bộ râu cằm nhô ra khỏi cằm như miếng ghép rời, chưa liền với khuôn mặt; mũi gần như không có khối.",
+   "Tư thế die/dead: đầu và mũ tách khỏi thân khi xoay, thiếu liên kết cổ rõ ràng.",
+   "Bóng đổ khối và nguồn sáng trên-trái nhất quán, bóng chân ổn; giữ nguyên.",
+   "Thời gian vẽ 26 ms đạt giới hạn, thêm mask gradient vẫn trong ngưỡng 50 ms."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   27366,
+   58025
+  ],
+  "cost_usd": 0.0324,
+  "file": "engine/assets/characters/NV042.py"
+ },
+ "NV040": {
+  "kind": "characters",
+  "ten": "Đỗ Anh Hàn",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Râu dê nằm ngay dưới miệng, nhìn như cái cà vạt xám; cần đặt lên cằm và có chiều sâu.",
+   "Khẩu hình mở (A, E, O) không có răng hay vùng miệng sáng nên ở cỡ nhỏ chỉ thành chấm đen, khó đọc.",
+   "Thân bust là hình chữ nhật với vai góc cạnh, thiếu độ cong vai nên trông cứng như khối hộp.",
+   "Ánh sáng trên-trái chưa rõ: khuôn mặt và thân áo gần như cùng một mức sáng, thiếu bóng đổ dưới cằm và dưới lông mày.",
+   "Ở toàn thân, nón lá và đầu thiếu bóng đổ lên cổ; tay cầm cuộn giấy tính là vật thể dính vào bàn tay, chuyển động đi bộ còn cứng.",
+   "Biểu cảm cười (smile) chỉ dùng cung mắt nên khó phân biệt với mắt nhắm; cần thêm nếp mắt và má."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   30089,
+   60571
+  ],
+  "cost_usd": 0.0339,
+  "file": "engine/assets/characters/NV040.py"
  }
 }
