@@ -2209,5 +2209,130 @@
   ],
   "cost_usd": 0.0254,
   "file": "engine/assets/props/V13.py"
+ },
+ "V18": {
+  "kind": "props",
+  "ten": "Dao găm",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Chuôi quấn dây đỏ trông như lò xo cơ học: vòng quấn quá đều, không có chéo tự nhiên và không có khe tối giữa các vòng, nên thiếu chất liệu dây vải/da.",
+   "Chuôi chỉ có gradient phẳng ba dải, chưa đổ khối hình trụ; mép trên-trái không có điểm sáng rõ.",
+   "Lưỡi chia nửa sáng/nửa tối bằng đường cắt cứng ở y=0.2, không có chuyển sắc, nên lưỡi trông như hai mảnh ghép.",
+   "Đốc và cổ tay đồng chưa có điểm sáng viền (rim light) và bóng riêng trên thân; đốc quá nhỏ để đọc được ở cỡ nhỏ.",
+   "Bóng đổ quá nhạt và mỏng ở đầu đốc, không có lớp bóng tiếp xúc đậm gần vật thể để tạo cảm giác nặng.",
+   "Trạng thái normal/burning/broken trong bản render gần như giống hệt nhau; vết gãy và lửa không đọc rõ ở cỡ hiện tại.",
+   "Thiếu rim light trên cạnh sáng của lưỡi và tsuba, làm khối kim loại phẳng hơn mục tiêu phim hoạt hình."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   20539,
+   37840
+  ],
+  "cost_usd": 0.0216,
+  "file": "engine/assets/props/V18.py"
+ },
+ "V20": {
+  "kind": "props",
+  "ten": "Câu liêm",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Lưỡi liềm quá nhỏ và mảnh so với cán, nên đầu câu liêm đọc kém ở cỡ nhỏ và không nhận ra ngay là lưỡi hái.",
+   "Thân cán gần như phẳng: dải sáng và dải tối chưa đủ rõ để tạo khối hình trụ dưới nguồn sáng phía trên-trái.",
+   "Bóng đổ trên đất có mép cứng, kéo dài tới tận đầu bóng lưỡi; bóng tiếp xúc chưa đủ dẹt và đậm dưới chân cán.",
+   "Vòng buộc và bịt sắt có độ tương phản thấp với cán gỗ, nên chi tiết kim loại bị lẫn.",
+   "Dải vải đỏ quá nhỏ, thiếu mặt sáng và mặt tối nên không đọc được nếp gấp.",
+   "Đốt sắt nối lưỡi bị che khuất, không rõ chỗ lưỡi gắn vào cán."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23990,
+   42583
+  ],
+  "cost_usd": 0.0243,
+  "file": "engine/assets/props/V20.py"
+ },
+ "V19": {
+  "kind": "props",
+  "ten": "Gậy sắt",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Đầu gậy đọc ra gần như đen tuyền, không nhận ra là kim loại. Gradient xuyên tâm bị viền đen dày 2.4 lấn át, thiếu vùng sáng phản chiếu.",
+   "Thân sắt và đai sắt quá phẳng: dải phản quang mờ, không có vùng tối rõ ở phía khuất, nên khối trụ không đổ bóng đủ để đọc ở cỡ nhỏ.",
+   "Bóng đổ quá nhạt và thiếu bóng tiếp xúc gần chỗ cầm; chưa thể hiện một nguồn sáng chính rõ ràng trên toàn đạo cụ.",
+   "Đai sắt và nắp đuôi gần như hòa vào đầu gậy, khó nhận ra ở khung hình nhỏ.",
+   "Tua đỏ ở đuôi cán ổn nhưng màu chưa tách rõ khỏi cán bọc vải khi đổ bóng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24843,
+   43289
+  ],
+  "cost_usd": 0.0248,
+  "file": "engine/assets/props/V19.py"
+ },
+ "V16": {
+  "kind": "props",
+  "ten": "Kiếm cong Mông Cổ",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Bóng tiếp xúc (CONTACT) không bao giờ được vẽ: đoạn `_render(...) if False else None` là mã chết, nên hạng mục bóng tiếp xúc sát chuôi bị mất.",
+   "Các lớp bóng đổ được vẽ trực tiếp, nên các mảnh bóng chồng lên nhau cộng dồn alpha và tạo viền đậm, không đồng đều.",
+   "Dòng `_facet(ctx, cen + ed[::-1][::-1][:0], ...)` là lệnh không làm gì, gây nhiễu khi đọc mã.",
+   "Chắn tay vẽ như một elip đầy đủ nên trông như đĩa tròn, chưa giống chắn tay cong kiểu kiếm Mông Cổ.",
+   "Tua và nút quá nhỏ so với chuôi, khó đọc ở cỡ hiển thị nhỏ; viền nét mảnh (1.1–1.4) làm đạo cụ kém rõ ở cỡ nhỏ.",
+   "Mặt sáng và tối của lưỡi chưa thể hiện rõ hướng ánh sáng trên-trái ở đoạn gần chuôi."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23457,
+   43830
+  ],
+  "cost_usd": 0.0249,
+  "file": "engine/assets/props/V16.py"
+ },
+ "V17": {
+  "kind": "props",
+  "ten": "Rìu đồng",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Bóng đổ bị sai tỷ lệ: hình bóng của lưỡi và cán được vẽ ở hệ tọa độ chưa nhân K (0,45) trong khi vật thể đã nhân K, nên bóng to gấp khoảng 2,2 lần rìu và tách khỏi vật thể.",
+   "Bóng đổ vẽ bằng hai lớp chồng lệch nhau, tạo viền bóng ma (ghosting) hai nét ở mép bóng thay vì một bóng mềm liền khối.",
+   "Mỗi hình bóng được xoay và đặt theo một hệ tọa độ khác với hình vật thể (cán dùng gốc không nhân K, lưỡi dùng origin đã nhân K), dẫn tới bóng bị lệch và không khớp.",
+   "Ánh sáng yếu: mảng sáng trên lưỡi gần như không đọc được, chỉ có một dải tối bên phải; thiếu lớp giữa sáng để tạo khối rõ theo nguồn sáng trên trái.",
+   "Hình dáng rìu chưa đậm chất Đông Sơn: lưỡi nhỏ, ống tra mảnh, quai treo gần như không thấy, nhìn giống chiếc lá hoặc cái xẻng hơn là rìu đồng.",
+   "Trạng thái cháy và gãy chưa được kiểm chứng: đầu rìu gãy dùng cùng hệ biến đổi lệch với lưỡi bình thường."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   21154,
+   44139
+  ],
+  "cost_usd": 0.0248,
+  "file": "engine/assets/props/V17.py"
  }
 }
