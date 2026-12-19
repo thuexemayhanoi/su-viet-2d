@@ -5,6 +5,6 @@
 - Trước khi render cả trận, xuất vài khung bằng `--stills` và xem ảnh; render cả trận chỉ khi khung hình đã ổn.
 - Không đưa máu me vào phim. Chi tiết truyền thuyết phải giữ nhãn "truyền thuyết" trong lời dẫn.
 - Không commit video hay thư mục `out/` (đã có trong .gitignore).
-- Chỉ dùng công cụ miễn phí, chạy trên CPU; không gọi API trả phí.
+- Chỉ dùng công cụ miễn phí, chạy trên CPU. Ngoại lệ duy nhất: được gọi Claude API (Anthropic, khóa trong `CLAUDE_API_KEY`). Không gọi API trả phí nào khác.
 - Giọng dẫn chuyện của series là VieNeu-TTS giọng nữ "Ngọc Linh"; giữ nguyên cho mọi phim trừ khi người dùng đổi. Khi chỉ đổi giọng: chạy lại `engine.audio voice` rồi `mix`, không cần render lại hình nếu phụ đề không đổi thời điểm.
 - Âm thanh giao phải đạt −14 LUFS, đỉnh ≤ −1,5 dBTP đo trên file cuối (lệnh `mix` tự kiểm).
