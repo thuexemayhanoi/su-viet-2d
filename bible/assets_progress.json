@@ -4302,5 +4302,154 @@
   ],
   "cost_usd": 0.0346,
   "file": "engine/assets/characters/NV052.py"
+ },
+ "NV064": {
+  "kind": "characters",
+  "ten": "Nguyễn Bặc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình nằm lệch sang mép và đè lên viền râu (mx=6.6, my=6.0), đọc như một đốm đen trôi nổi ở má; ở cỡ nhỏ không phân biệt được A/O/U.",
+   "Mắt là chấm nhỏ, lòng trắng quá nhỏ nên biểu cảm giận/sợ chỉ đọc được nhờ lông mày; cần lòng trắng lớn hơn và mí rõ hơn.",
+   "Bust: thân áo là khối cam phẳng, vai không có đường cong nên hình thể cứng như thùng; cổ áo không có độ dày.",
+   "Mũ đồng là tam giác phẳng đặt chồng lên đầu, thiếu chân mũ ôm đầu nên nhìn như mũ phù thủy.",
+   "Chế độ mounted: draw_horse đã vẽ một người cưỡi civilian rồi mới vẽ Nguyễn Bặc đè lên; hai người chồng lên nhau, lộ viền thừa ở vai và đầu gối.",
+   "Bóng đổ dưới chân chỉ là một ellipse đen đều, không có bóng lệch theo nguồn sáng trên-trái."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   21845,
+   33447
+  ],
+  "cost_usd": 0.0194,
+  "file": "engine/assets/characters/NV064.py"
+ },
+ "NV062": {
+  "kind": "characters",
+  "ten": "Đinh Toàn",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Ánh sáng: lớp tối phủ kín toàn bộ đầu (paint) làm khuôn mặt phẳng, không có ranh giới sáng-tối rõ theo nguồn sáng trái-trên.",
+   "Ánh sáng: thân áo chỉ có một dải sáng mỏng, khối tối bên phải yếu, khó đọc khối long bào.",
+   "Khuôn mặt: mũi chỉ là một nét, gần như biến mất ở cỡ nhỏ; cần đọc được hình khối mũi và má.",
+   "Khẩu hình: các viseme ở cỡ nhỏ (A, O, U) quá nhỏ, khó phân biệt khi xem ở tỷ lệ toàn thân.",
+   "Chuyển động: tay áo khi tấn công chỉ là ống thẳng, thiếu gập khuỷu và nếp áo, cử động cứng.",
+   "Chuyển động: dáng đi và chạy chưa có thay đổi trọng tâm (lean/bob) đủ để tạo cảm giác có trọng lượng.",
+   "Trang phục: long bào dùng màu mặc định nâu, thiếu cảm giác vương giả; viền cổ và tay áo chưa tạo nếp gấp."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32165,
+   52825
+  ],
+  "cost_usd": 0.0303,
+  "file": "engine/assets/characters/NV062.py"
+ },
+ "NV061": {
+  "kind": "characters",
+  "ten": "Đinh Tiên Hoàng (Đinh Bộ Lĩnh)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt thiếu tai nên đầu trông như quả cầu, khó nhận diện ở cỡ nhỏ.",
+   "Tóc là một khối đen phồng ở gáy, không tạo được dáng tóc búi hay chân tóc rõ ràng.",
+   "Ở cảnh toàn thân, đầu nổi lơ lửng trên thân: không có cổ nối đầu với thân.",
+   "Lá cờ lau bị cắt ở mép trái khung hình, bố cục toàn thân không chừa chỗ.",
+   "Khẩu hình (A, E, I, O, U, F) ở cỡ nhỏ gần như không đọc được vì miệng quá nhỏ so với đầu; hàng dưới trong sheet chỉ là một chấm đen.",
+   "Chuyển động toàn thân: ngựa và người cưỡi cứng, thân người không nghiêng theo ngựa, cánh tay cầm kiếm gần như đứng yên trong animation attack.",
+   "Mũ đồng chưa có sống mũ và bóng sáng tách khối rõ, dải vàng trên mũ bị lẫn với viền giáp.",
+   "Bóng đổ dưới chân ngựa và người hơi mờ, thiếu bóng đổ chính xác theo hướng nguồn sáng trên-trái."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   30430,
+   55033
+  ],
+  "cost_usd": 0.0312,
+  "file": "engine/assets/characters/NV061.py"
+ },
+ "NV058": {
+  "kind": "characters",
+  "ten": "Trinh sát Bạch Đằng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Khẩu hình nằm lệch sang mép phải má (mx = hx + 0.38R), nhìn như vết trên má chứ không phải miệng; các viseme chỉ là khối đỏ nhỏ, khó đọc ở cỡ nhỏ.",
+   "Mắt quá nhỏ so với đầu và không có viền mí dưới, nên các biểu cảm sad/angry/fear gần như giống nhau ở cỡ thu nhỏ.",
+   "Hàm _lit_poly dịch vùng sáng theo -LIGHT, tức đẩy xuống-phải, ngược với nguồn sáng ở trên-trái; khối không đọc được hướng sáng.",
+   "Tóc mới chỉ là búi sau gáy, thiếu tóc mái/tóc mai nên các nhân vật trông giống nhau; khuôn mặt thiếu sống mũi và má nên đầu phẳng.",
+   "Dải thắt lưng và khối áo quá to, mảng giáp nâu chiếm gần hết thân nên trang phục đơn điệu.",
+   "Dáng đứng toàn thân cứng: tay kiếm không có độ cong khi chém, thân không nghiêng theo bước chạy.",
+   "Mũi và cằm không có chi tiết; nếp áo chỉ là vạch đơn lẻ không đổ bóng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31347,
+   57436
+  ],
+  "cost_usd": 0.0325,
+  "file": "engine/assets/characters/NV058.py"
+ },
+ "NV063": {
+  "kind": "characters",
+  "ten": "Đinh Điền",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Lông mày và mí mắt chồng lên nhau tạo hình chữ X trên trán (đặc biệt ở biểu cảm angry), mặt đọc như bị thương.",
+   "Mắt quá nhỏ và mí dày, ở cỡ nhỏ không đọc được biểu cảm sợ/vui.",
+   "Khẩu hình các nhóm A, O, U, E gần giống nhau ở cỡ nhỏ; U và O chưa đủ tách biệt; A quá nhỏ so với khuôn mặt.",
+   "Ria và râu tạo thành hai mảng đen rời rạc, không liền với cằm.",
+   "Dáng đứng toàn thân cứng, ít tạo nhịp lực; lưỡi kiếm mảnh, mất khối khi vung.",
+   "Bóng đổ của thân và chân chưa có bóng tiếp xúc rõ dưới bàn chân khi đứng/đi."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33000,
+   57884
+  ],
+  "cost_usd": 0.0329,
+  "file": "engine/assets/characters/NV063.py"
  }
 }
