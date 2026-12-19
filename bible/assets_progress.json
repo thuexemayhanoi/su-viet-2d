@@ -1534,57 +1534,58 @@
   "kind": "animals",
   "ten": "Ngựa Việt",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Hình thể, trang phục": 5,
+   "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Thân ngựa chỉ là một ellipse phẳng, thiếu ngực, vai và mông nên không đọc được là ngựa; cổ và đầu như hai khối dán rời.",
-   "Đầu ngựa thô: thiếu tai rõ, thiếu gò má, lỗ mũi và mắt chưa có lông mày, nhìn như hình tam giác ghép.",
-   "Người cưỡi là khối chữ nhật đỏ, không có chân đúng tư thế, mặt chỉ là một chấm; không có lông mày, miệng, mũ đọc được ở cỡ nhỏ, nên không đạt chuẩn nhân vật của series.",
-   "Chân ngựa khi nhấc bị gập ngược: cẳng chân chĩa thẳng ra sau thành đường ngang, trông như gãy khớp.",
-   "Chân ngựa mảnh và khớp rời: đùi và cẳng nối nhau bằng hình tròn lộ viền, thiếu khối cơ đùi.",
-   "Bóng đổ dưới chân đặt tâm ở x≈4, không lệch về phía đối diện nguồn sáng trên-trái nên ánh sáng chưa nhất quán.",
-   "Chuyển động walk và run chỉ là dao động góc đều; không có nhịp nhún và dồn trọng lượng rõ ràng khi chân trước nhấc.",
-   "Đuôi là một cung đen dày, thiếu chuyển động tự nhiên và không đổ bóng lên thân.",
-   "Vùng tối của thân và bụng khá tốt, có highlight trên lưng; đây là điểm mạnh cần giữ."
+   "Bờm là các vạch rời nằm lơ lửng trên cổ, không gắn vào đường viền cổ nên trông như vết xước.",
+   "Cổ là một khối đa giác tách khỏi thân, còn nhìn thấy đường nối; thân ellipse dẹt giống cái bàn, thiếu dáng ngực và lưng ngựa.",
+   "Đuôi là một vòng cung đen cứng, gập như cái móc, không có cảm giác bay theo chuyển động.",
+   "Khớp gập chân bị đặt sai pha: chân gập khi cos > 0 nên cẳng chân gập ngược lúc đưa chân, bàn chân lộn hướng trông như móc câu.",
+   "Đoạn đầu chân lộ ra dưới bụng thành các que tách rời; chân xa và gần không có thứ tự chồng lớp rõ ràng ở khớp hông.",
+   "Bóng đổ là hai ellipse đồng tâm, không có bóng tiếp xúc đậm ngay dưới bụng và không lệch theo hướng nguồn sáng trên-trái.",
+   "Mặt tối thân chỉ là ellipse phía sau, không có đổ bóng rõ ở bụng và dưới cổ; ánh sáng trên lưng yếu, không thống nhất với nguồn sáng.",
+   "Ngựa chưa có người cưỡi trong bản render, nên trang phục/yên chưa được đọc như một cảnh hoàn chỉnh."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   23567,
-   45504
+   14130,
+   41007
   ],
-  "cost_usd": 0.0287,
-  "file": "engine/assets/animals/CV05.py",
-  "nguong": null
+  "cost_usd": 0.0224,
+  "file": "engine/assets/animals/CV05.py"
  },
  "CV01": {
   "kind": "animals",
   "ten": "Voi chiến bọc giáp",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Hình thể, trang phục": 7,
+   "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 5,
-   "Ánh sáng, bóng đổ": 8
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Chuyển động: chân được tính như con lắc có độ dài cố định, nên bàn chân nhấc khỏi mặt đất ở mọi khung hình trừ lúc góc bằng 0. Voi trông như lơ lửng, trượt chân thay vì bước.",
-   "Chuyển động: chân không có khớp gối, cả cột chân xoay như một thanh cứng, làm dáng đi cứng và thiếu trọng lượng.",
-   "Hình thể: người cưỡi trên lưng và quản tượng quá nhỏ, khuôn mặt và mũ gần như không đọc được ở cỡ khung hình.",
-   "Hình thể: bàn chân là ellipse tối đơn giản, thiếu móng và đệm chân rõ ràng nên khối chân chưa thuyết phục.",
-   "Chuyển động: đầu, tai và vòi lặp lại gần như giống nhau giữa các khung walk; thân gần như đứng yên ngoài nhịp bob nhỏ."
+   "Người cưỡi bị đặt sai tọa độ: hàm _default_crew dịch thêm -252 trong khi khung đã ở điểm bành, nên đoàn quân trôi lên khỏi khung hình hoặc rơi xuống dưới voi, không ngồi trên bành.",
+   "Chân voi như hai cột đá thẳng đứng, không đọc được hông và đầu gối; bàn chân không nối liền với khối chân.",
+   "Vòi buông thẳng xuống như ống cao su ở pha đi và pha húc, thiếu độ cong và không đọc được hành động rống hay húc.",
+   "Ngà mảnh và tách khỏi đầu, thiếu thể tích và thiếu chỗ bám vào hàm.",
+   "Ánh sáng trên-trái quá yếu: dải sáng alpha 0.28 gần như không thấy, mảng tối bên phải không đủ tương phản để đổ khối.",
+   "Pha tấn công thiếu nhịp nén-bật: thân không nghiêng về trước và chân trước không dồn lực, chuyển động còn cứng.",
+   "Tấm phủ đỏ và giáp đầu đúng màu kit nhưng chi tiết viền vàng còn đơn giản, chưa đủ để đọc là voi chiến bọc giáp ở cỡ nhỏ."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   27593,
-   51665
+   19651,
+   44025
   ],
-  "cost_usd": 0.0322,
-  "file": "engine/assets/animals/CV01.py",
-  "nguong": null
+  "cost_usd": 0.0244,
+  "file": "engine/assets/animals/CV01.py"
  },
  "CV02": {
   "kind": "animals",
@@ -1698,44 +1699,59 @@
   "kind": "animals",
   "ten": "Ngựa Mông Cổ",
   "ok": false,
-  "scores": {},
-  "issues": [],
+  "nguong": null,
+  "scores": {
+   "Hình thể, trang phục": 5,
+   "Chuyển động cơ thể": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Chân như que mảnh, khớp gối và cổ chân gập không tự nhiên; móng là hộp vuông, nhìn như bàn chân gỗ, không đọc được là ngựa.",
+   "Chân không đủ dày ở đùi nên thiếu khối cơ; chân trước và chân sau gần như cùng một kiểu, đứng thiếu trọng lượng.",
+   "Bờm là các gai nhọn kiểu răng cưa dựng đứng, không giống bờm lông rậm rủ theo cổ.",
+   "Đuôi mỏng, cong như cái móc, đầu gốc tách khỏi mông; không có sợi lông bay.",
+   "Thân là ellipse phẳng, chỉ có một vệt sáng và một dải tối; không có bóng đổ theo khối nên thiếu chiều sâu kiểu cắt giấy.",
+   "Cổ và đầu ghép bằng các polygon chồng lên nhau, nối cổ-thân có khe hở; đầu nhỏ, mắt quá nhỏ, không có tai rõ ràng.",
+   "Bóng đổ dưới chân gần như đối xứng và không lệch theo hướng ánh sáng từ trên-trái; mặt tối của thân không khớp với nguồn sáng.",
+   "Chuyển động: biên độ chân chạy và đi gần giống nhau, thiếu nhịp nhún khi phi và thiếu độ gập khớp rõ ràng giữa các frame.",
+   "Dây cương và yên đơn điệu; tấm lót màu cờ chưa có viền gấp nên trông như tấm phẳng dán lên lưng."
+  ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   25269,
-   48180
+   15479,
+   41233
   ],
-  "cost_usd": 0.0272,
-  "file": "engine/assets/animals/CV07.py",
-  "nguong": null
+  "cost_usd": 0.0226,
+  "file": "engine/assets/animals/CV07.py"
  },
  "CV08": {
   "kind": "animals",
   "ten": "Ngựa giáp Minh",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 4,
    "Chuyển động cơ thể": 5,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 4
   },
   "issues": [
-   "Ngựa rỗng yên, không có người cưỡi và không có bàn đạp/dây cương, nên trang phục Minh thiếu chi tiết.",
-   "Chân trông như ống thẳng: đùi và cẳng cùng bề rộng, thiếu khối cơ đùi và khớp hock sau, nên dáng ngựa cứng.",
-   "Khi đi bộ, một số khung hình chân gập lệch, khớp gối tách khỏi đường chân; hai chân trước gần như không nhấc khỏi mặt đất.",
-   "Nguồn sáng trên-trái chưa rõ: khối sáng phẳng, thiếu dải chuyển sáng và viền sáng cạnh lưng.",
-   "Bóng đổ nằm giữa thân, không lệch sang phải theo nguồn sáng; bóng tiếp xúc quá nhạt, mất cảm giác đặt xuống đất.",
-   "Đầu ngựa thiếu tai rõ ràng và đường hàm; tư thế cổ đứng im, chưa có nhịp thở/gật đầu theo bước."
+   "Đầu ngựa đọc như chó hoặc mèo: sọ, mõm, hàm và cổ tách rời, chanfron nổi lơ lửng trên đầu, không có khối đầu thật.",
+   "Tấm phủ Minh là một hình hộp xanh đặt chồng lên đỉnh thân, không ôm theo lưng và không có mép rủ xuống, nên trông như một khối gắn thêm.",
+   "Giáp hông chỉ là vài vạch ngang, không có vảy rõ và không đổi sáng theo thân, nên không đọc được là giáp sắt Minh.",
+   "Ánh sáng gần như phẳng: thân chỉ có một vệt sáng elip mờ, không có mặt tối đổ khối ở phía dưới-phải, bóng đổ dưới chân chỉ là một elip cố định.",
+   "Chân ngựa là hai thanh thẳng không có khối khuỷu/cổ chân và không có mặt sáng/tối, nên khi chạy trông như que tre; tư thế nâng chân chưa gập khuỷu tự nhiên.",
+   "Mắt, lông mày và mũi quá nhỏ, biểu cảm không đọc được ở cỡ nhỏ.",
+   "Thân và chân xa cùng màu hầu như không tách lớp, khó nhận ra độ sâu của ngựa."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   26723,
-   51153
+   13190,
+   36040
   ],
-  "cost_usd": 0.0289,
-  "file": "engine/assets/animals/CV08.py",
-  "nguong": null
+  "cost_usd": 0.0198,
+  "file": "engine/assets/animals/CV08.py"
  },
  "CV10": {
   "kind": "animals",
@@ -1767,28 +1783,29 @@
   "kind": "animals",
   "ten": "Trâu",
   "ok": false,
+  "nguong": null,
   "scores": {
-   "Hình thể, trang phục": 6,
-   "Chuyển động cơ thể": 5,
-   "Ánh sáng, bóng đổ": 8
+   "Hình thể, trang phục": 5,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Thân và cổ là hai mảng ghép: đường nối thẳng đứng ở vai lộ rõ như khối hộp dán vào, thiếu liền mạch.",
-   "Thân thiếu bướu vai và chiều cao vai, nhìn như hộp chữ nhật; đầu nhỏ so với thân.",
-   "Chân đi theo quỹ đạo sin đơn giản, không có pha đứng/đưa chân, nên chân bước giống dao động hơn là bước đi thật; các cặp chân gối không đồng bộ với thân.",
-   "Thân không nhún đúng nhịp với bước chân; đầu gật không phối hợp với nhịp bước.",
-   "Bóng đổ và khe bụng ổn nhưng vùng dưới thân còn phẳng, thiếu bóng tiếp xúc (contact shadow) dưới bụng.",
-   "Chân gần và chân xa không tách biệt rõ về độ sáng ở khớp gối."
+   "Sừng ngà là một lưỡi liềm trắng mỏng nằm lơ lửng phía trên lưng, không gắn vào hộp sọ nên đọc như vật thể khác, không phải sừng trâu.",
+   "Đầu quá nhỏ và nhô ra như quả nang gắn vào cổ; trâu cần đầu to, thấp, trán rộng để nhận ra ngay.",
+   "Dải vàng trên lưng chỉ là một miếng dán chữ nhật, không đọc được là yên hay dây ách kéo cày; trang phục thiếu chi tiết của con vật làm việc.",
+   "Móng chân là khối đen vuông như đôi giày, chân là ống tròn không có khớp gối nên trông cứng, thiếu cảm giác bước.",
+   "Chuyển động còn đơn điệu: thân gần như không nghiêng khi chạy, đầu chỉ lắc nhẹ, nhịp bốn chân thiếu tính nặng nhọc của con trâu.",
+   "Ánh sáng ổn: bướu vai và thân có vùng sáng phía trên-trái, mảng tối phía dưới-phải và bóng đổ lệch phải nhất quán, nhưng bóng đất hơi đậm và đều.",
+   "Thang đo 50 ms: module đạt khoảng 9 ms nên hiệu năng không phải vấn đề."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   27227,
-   53938
+   14805,
+   40687
   ],
-  "cost_usd": 0.0303,
-  "file": "engine/assets/animals/CV09.py",
-  "nguong": null
+  "cost_usd": 0.0223,
+  "file": "engine/assets/animals/CV09.py"
  },
  "CV13": {
   "kind": "animals",
@@ -1850,29 +1867,29 @@
   "kind": "animals",
   "ten": "Cò, vạc",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Hình thể, trang phục": 5,
-   "Chuyển động cơ thể": 4,
-   "Ánh sáng, bóng đổ": 6
+   "Chuyển động cơ thể": 5,
+   "Ánh sáng, bóng đổ": 5
   },
   "issues": [
-   "Chân quá ngắn và có dạng gai nhọn ở bàn chân, không giống chân cò; ngón chân bị vẽ như đinh nhọn, và cẳng chân không có khớp gối ngược đặc trưng của loài cò.",
-   "Cánh khi nghỉ dựng thẳng đứng như mái chèo, không gập sát thân; lông bay sơ cấp quá nhọn và đè lên chân, làm hình thể rối.",
-   "Cổ mảnh và thẳng, thiếu đường cong S; đầu nhỏ, thiếu mào lông và mỏ dài tỉ lệ đúng, nên chưa đạt nét 'cò' nhận diện ngay.",
-   "Thân là một elip phẳng, thiếu khối lưng sáng – bụng tối một cách rời rạc; không có bóng cánh đổ lên thân nên khối chưa đọc được.",
-   "Chuyển động đi bộ: cánh chao lên xuống theo góc lớn làm thân lắc; chân vung không có pha nhấc gót rõ, bước đi thiếu nhịp.",
-   "Trạng thái bay vỗ cánh (run) và lao xuống (attack): cánh gập lộn xộn giữa hai trạng thái, bàn chân dài như que, không đọc được nhịp vỗ.",
-   "Thời gian vẽ 11 ms đạt giới hạn, nhưng mẫu cắt giấy thiếu viền sáng/tối đồng nhất giữa các mảng."
+   "Cánh vẽ như tấm ván phẳng, mép hình chữ nhật, không có gốc vai và không có độ thon về đầu cánh, nên không đọc được là cánh chim.",
+   "Lông đầu cánh chưa tách thành các chùm lông rõ ràng; mép sau chỉ có vài khía nông.",
+   "Đầu chim quá nhỏ, chỏm đen như một vết mực, mắt gần như không thấy ở cỡ nhỏ, biểu cảm không đọc được.",
+   "Bóng sáng/tối trên thân chỉ là một đường ngang cứng ở bụng, không theo nguồn sáng phía trên bên phải, không tạo khối.",
+   "Tư thế lao xuống (attack) gần như không nghiêng: đầu và mỏ vẫn nằm ngang, mất cảm giác lao.",
+   "Vỗ cánh chưa đủ biên độ và cánh chưa gắn vào vai, chuyển động của cánh thiếu tự nhiên.",
+   "Chân dài buông ra sau trông như cành cây mảnh, thiếu khớp gối và ngón chân rõ ràng."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   22733,
-   50969
+   14916,
+   36057
   ],
-  "cost_usd": 0.0284,
-  "file": "engine/assets/animals/CV11.py",
-  "nguong": null
+  "cost_usd": 0.02,
+  "file": "engine/assets/animals/CV11.py"
  },
  "CV14": {
   "kind": "animals",
