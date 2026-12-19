@@ -2338,7 +2338,7 @@
  "V23": {
   "kind": "props",
   "ten": "Khiên da tròn",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 8,
    "Ánh sáng, bóng đổ": 8
