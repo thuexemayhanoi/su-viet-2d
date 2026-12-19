@@ -6713,5 +6713,93 @@
   ],
   "cost_usd": 0.0383,
   "file": "engine/assets/characters/NV168.py"
+ },
+ "NV173": {
+  "kind": "characters",
+  "ten": "Đô đốc Bảo",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Râu và ria mép nhô ra ngoài đường viền đầu, đọc thành một khối đen lạc chỗ thay vì râu cằm gọn.",
+   "Vệt sáng trên-trái vẽ bằng nét stroke xám mảnh nên bị nhìn như dải băng tóc, không phải ánh sáng khối.",
+   "Lông mày và mí mắt mảnh ở cỡ nhỏ; giận, buồn, sợ khó đọc ngay.",
+   "Khẩu hình chữ O, U, A ở cỡ nhỏ thành chấm đen, không phân biệt được; F chưa có môi dưới rõ.",
+   "Cận cảnh nửa người: thân áo là một hình thang phẳng, vai không tròn, không có cánh tay, trông như bìa cứng.",
+   "Mắt không hướng về phía biểu cảm nên nhân vật nhìn thẳng vô hồn; nếp cười và nếp nhăn trán chưa có.",
+   "Bóng khối bên phải và điểm sáng trên-trái chưa đồng nhất với nguồn sáng trên-trái đã nêu trong mô tả."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26053,
+   51171
+  ],
+  "cost_usd": 0.0288,
+  "file": "engine/assets/characters/NV173.py"
+ },
+ "NV174": {
+  "kind": "characters",
+  "ten": "Đô đốc Tuyết",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khuôn mặt: đầu là hình tròn nâu gần như trơn, thiếu tóc/tai rõ nên ở cỡ nhỏ khó phân biệt với nhân vật khác; khăn đỏ che quá nhiều trán.",
+   "Hình thể, trang phục: vai bust là hai vòng tròn phẳng dán vào thân, trông như đồ chơi; giáp đỏ là một mảng phẳng, thiếu lớp vảy/đường viền cấu trúc.",
+   "Biểu cảm: lông mày và miệng đổi được nhưng mắt quá nhỏ và giống nhau, cơn giận/quyết tâm/sợ chưa đủ khác biệt ở cỡ nhỏ.",
+   "Chuyển động: toàn thân dùng pose chung, tay cầm kích và chân thiếu trọng tâm; động tác chém thiếu đà.",
+   "Khẩu hình: các viseme A/O/U trên đầu nhỏ quá đen, răng và môi chưa tách lớp; F và X gần như giống nhau ở cỡ nhỏ.",
+   "Ánh sáng: có vệt sáng trán và nửa tối phải nhưng giáp bust vẫn dùng màu phẳng, không có gradient theo nguồn sáng trên-trái; thiếu bóng đổ của bust lên nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28182,
+   54549
+  ],
+  "cost_usd": 0.0307,
+  "file": "engine/assets/characters/NV174.py"
+ },
+ "NV172": {
+  "kind": "characters",
+  "ten": "Đô đốc Long",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ánh sáng: mặt tối quá nhẹ (shade 0.62) nên khối trụ và thân áo gần như phẳng; cần tăng độ đổ bóng và thêm dải sáng cạnh.",
+   "Khuôn mặt: má và cằm còn lẫn vào nhau; mũi chỉ là hai nét, chưa có sống mũi; mắt lớn quá so với mặt ở biểu cảm 'shout' và 'fear'.",
+   "Biểu cảm: lông mày 'sad' và 'determined' gần giống nhau ở cỡ nhỏ; nhấn mạnh thêm độ nghiêng và miệng để đọc được ở cỡ 50 px.",
+   "Chuyển động: tư thế 'attack' có lỗi quay tay quá đột ngột ở pha 0.35-0.6; chân trước chưa nhún theo lực chém.",
+   "Khẩu hình: 'I' và 'F' chưa tách rõ; 'U' thiếu môi chu; khẩu hình ở cỡ nhỏ bị nhòe do viền môi dày.",
+   "Hình thể: vai giáp đặt lệch sau khi đổi góc nghiêng (mã có biểu thức thừa 'sx * 2 * n[1] * 0'); thân áo và váy chưa nối liền khối."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   37678,
+   59412
+  ],
+  "cost_usd": 0.0341,
+  "file": "engine/assets/characters/NV172.py"
  }
 }
