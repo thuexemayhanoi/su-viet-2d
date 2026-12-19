@@ -2954,5 +2954,128 @@
   ],
   "cost_usd": 0.0304,
   "file": "engine/assets/props/V42.py"
+ },
+ "CV18": {
+  "kind": "props",
+  "ten": "Thuyền lương",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Các bao hàng chỉ có gradient chung, chưa có mặt tối đổ về phía phải dưới nên khối bao phẳng và khó đọc ở cỡ nhỏ.",
+   "Bóng đổ của buồm và cột buồm lên boong không nhất quán với hướng nguồn sáng từ trên trái.",
+   "Thùng gỗ và cuộn dây thừng quá nhỏ, thiếu chi tiết nẹp đai để đọc được là đạo cụ.",
+   "Thân thuyền thiếu dải tối ở mạn dưới và viền sáng ở mép boong, nên khối thuyền thiếu chiều sâu.",
+   "Phản chiếu dưới nước chưa có, nên thuyền không nổi rõ trên mặt nước và ánh sáng không liên tục từ thân xuống nước.",
+   "Hàng bao xếp thành các chấm nhỏ đều nhau, thiếu nhịp và độ lệch để tạo cảm giác chất hàng thật."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29392,
+   51092
+  ],
+  "cost_usd": 0.0291,
+  "file": "engine/assets/props/CV18.py"
+ },
+ "CV15": {
+  "kind": "props",
+  "ten": "Thuyền nhẹ Việt",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "_reflection gọi _hull_path nhiều lần mà không new_path nên các đường bao tích lũy, lúc fill có thể tô sai hình phản chiếu; cần dọn các khối save/restore rỗng.",
+   "Lòng thuyền thiếu chiều sâu: mạn trong chưa có bóng tối rõ phía đáy, nên khoang nhìn phẳng.",
+   "Người chèo quá nhỏ và đứng sát nhau ở cỡ hiển thị, đầu và vai khó đọc; bóng người chưa đổ đúng hướng ánh sáng trên thân.",
+   "Cột buồm có lệnh đặt alpha 0 vô nghĩa, và cờ dùng font CJK có thể không có sẵn; cần dùng fallback vẽ được bằng ký tự đơn giản.",
+   "Đạo cụ (bầu nước, bao gạo, cuộn dây) quá nhỏ và thiếu rim light từ nắng trên-trái."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28443,
+   49337
+  ],
+  "cost_usd": 0.0281,
+  "file": "engine/assets/props/CV15.py"
+ },
+ "CV19": {
+  "kind": "props",
+  "ten": "Thuyền chiến Tây Sơn",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Đạo cụ nội thất quá thưa và nhỏ so với thân thuyền 11 m: thiếu thùng, kiện hàng và giá giáo, nên boong trống.",
+   "Cabin chỉ là khối gỗ phẳng với một ô cửa, thiếu chi tiết đọc được ở cỡ nhỏ.",
+   "Bóng đổ của cabin và cột buồm là hình bình hành phẳng, chưa có mép mờ hay độ đậm theo khoảng cách.",
+   "Ánh sáng khi cháy chưa hắt lên boong và mạn thuyền; khối lửa chỉ phủ lên nền.",
+   "Đèn lồng treo nằm tách rời khỏi cabin, không có dây treo rõ ràng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31375,
+   56150
+  ],
+  "cost_usd": 0.0318,
+  "file": "engine/assets/props/CV19.py"
+ },
+ "CV16": {
+  "kind": "props",
+  "ten": "Thuyền độc mộc",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Đạo cụ ở lái và mũi (bầu nước, cuộn dây, gậy bơi, bó lưới) quá nhỏ, không có viền rõ, gần như không đọc được ở khung hình thực.",
+   "Lòng thuyền gần như một mảng nâu tối đồng nhất: thiếu sàn ván, thiếu vách trong có khối sáng, ván ngang và người chèo tách nhau kém.",
+   "Ván ngang (thwart) không có viền và bóng đổ rõ, nên các hàng ghế không nổi lên khỏi lòng thuyền.",
+   "Ánh sáng trái-trên chưa đủ mạnh: mạn sáng và mạn tối gần như cùng độ tương phản, mạn phải chưa đổ khối rõ.",
+   "Bóng đổ của người chèo và cột cờ lên sàn thuyền chưa có, nên người và đồ vật trông như dán lên thân.",
+   "Mái chèo chưa có điểm tựa rõ ở tay chèo (chưa có cán nắm), nên không đọc được chuyển động chèo.",
+   "Cờ hiệu có chữ \"Trần\" bằng chữ Quốc ngữ (Latin). Quy ước chỉ cấm chữ Latin trên trang phục, nhưng nên dùng chữ Hán cho cờ thời Trần để đúng bối cảnh."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24580,
+   53059
+  ],
+  "cost_usd": 0.0296,
+  "file": "engine/assets/props/CV16.py"
+ },
+ "CV17": {
+  "kind": "props",
+  "ten": "Lâu thuyền phương Bắc",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Nội thất khoang bị che hoàn toàn: khung cửa sổ được tô đặc sau khi vẽ _cabin_interior, nên bàn, bình trà và ánh đèn bên trong không hiện ra.",
+   "Đèn lồng treo lơ lửng giữa không trung (y=-228 đến -322), không có cột hay dây treo gắn vào boong hoặc khung thuyền.",
+   "Thân thuyền phẳng, không có gradient ánh sáng từ trên-trái nên khối thân chưa đổ bóng rõ theo nguồn sáng.",
+   "Bóng cột buồm trên boong quá mờ (alpha 0.28) và chỉ là dải ngang, không thể hiện bóng buồm đổ xuống boong theo hướng sáng.",
+   "Thân thuyền ở mức khung hình thu nhỏ quá nhỏ, các đạo cụ (thùng, rương, giá giáo) gần như không đọc được; cần đậm nét và tách mảng màu rõ hơn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33035,
+   65055
+  ],
+  "cost_usd": 0.0365,
+  "file": "engine/assets/props/CV17.py"
  }
 }
