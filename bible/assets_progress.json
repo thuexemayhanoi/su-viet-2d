@@ -829,28 +829,28 @@
   "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 7,
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 8,
    "Biểu cảm, diễn xuất": 7,
-   "Chuyển động cơ thể": 5,
+   "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Toàn thân: hai cánh tay quá to, vòng tay áo vàng như ống pháo, tay trước chĩa thẳng ra như khúc gỗ",
-   "Tư thế idle dùng IK đặt tay lên chuôi kiếm nhưng thực tế cánh tay chìa ngang, nhìn cứng",
-   "Vỏ kiếm chĩa chéo ra sau như cây gậy, không bám theo hông",
-   "Vệt chém (swoosh) lơ lửng tách khỏi đường vung tay",
-   "Khẩu hình ở cỡ nhỏ khó đọc; thiếu dạng môi tròn chu, môi răng rõ; không có dạng đóng môi M/B/P",
-   "Bóng dưới chân nằm đúng giữa trong khi nguồn sáng ở phải trên; cận cảnh không có bóng đầu đổ lên cổ áo; chân và tay áo thiếu viền sáng",
-   "Tư thế chết: tóc mai, tay áo và vạt áo chồng lên nhau, chân vẫn đá sang hai bên"
+   "Vượt giới hạn thời gian: 61 ms > 50 ms. Huy hiệu rồng và mặt vẽ quá nhiều lệnh fill/stroke riêng lẻ.",
+   "Ở cỡ toàn thân (r=10), các chi tiết nhỏ như highlight mũ, nếp nhăn, đốm mắt chỉ tốn thời gian mà không đọc được.",
+   "Khẩu hình O/U/A ở cận cảnh nhỏ khó phân biệt: miệng quá nhỏ và môi không có viền.",
+   "Khi đi, tay trước hầu như không vung, cơ thể cứng. Vạt áo không lay theo bước chân.",
+   "Tư thế chết: chân vẫn giữ góc bước, đầu không ngả.",
+   "Mặt tối thân áo chưa nhất quán với nguồn sáng phải-trên. Thiếu bóng tay và bóng cằm trên cổ ở cận cảnh.",
+   "Biểu cảm 'determined' và 'neutral' gần như giống hệt nhau. 'sad' chưa đủ rõ (mi mắt chưa sụp)."
   ],
   "model": "claude-opus-5-5",
   "effort": "high",
   "tokens": [
-   26389,
-   36484
+   39143,
+   26053
   ],
-  "cost_usd": 0.8446,
+  "cost_usd": 0.8081,
   "file": "engine/assets/characters/NV091.py"
  },
  "NV108": {
@@ -1029,30 +1029,23 @@
  "NV112": {
   "kind": "characters",
   "ten": "Thoát Hoan",
-  "ok": false,
+  "ok": true,
   "scores": {
-   "Khuôn mặt nhân vật": 7,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 7,
-   "Chuyển động cơ thể": 6,
-   "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 8
+   "Khuôn mặt nhân vật": 8,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 8,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 9
   },
-  "issues": [
-   "Miệng quá nhỏ so với mặt: ở cỡ bust nhỏ, các khẩu hình A/E/I/O/U gần như giống nhau, không đọc được.",
-   "Lông mày quá mảnh. Neutral, sad và determined gần như trùng nhau. Sad thiếu mí trĩu và khóe miệng cụp rõ.",
-   "Chết: thân xoay quanh điểm (-10,0) nên đầu cắm xuống dưới mặt đất và chồng lên dáng đứng. Bóng không theo thân nằm.",
-   "Idle: tay kiếm chĩa ngang cứng đờ. Walk/run: tay sau gần như không vung, áo choàng không đung đưa theo bước.",
-   "Ánh sáng: đầu thiếu viền sáng (rim) phía nguồn sáng, mũ không có điểm bóng. Bóng đổ dưới chân không lệch theo hướng nắng.",
-   "Thân hơi ngắn so với vạt áo. Ủng thiếu mặt tối khi chân sau ở trước."
-  ],
+  "issues": [],
   "model": "claude-opus-5-5",
   "effort": "high",
   "tokens": [
-   26745,
-   39830
+   26869,
+   14417
   ],
-  "cost_usd": 0.9129,
+  "cost_usd": 0.5232,
   "file": "engine/assets/characters/NV112.py"
  },
  "NV125": {
@@ -7162,5 +7155,35 @@
   ],
   "cost_usd": 0.0343,
   "file": "engine/assets/characters/NV182.py"
+ },
+ "NV187": {
+  "kind": "characters",
+  "ten": "Nguyễn Ánh",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình vượt ra ngoài đường viền khuôn mặt ở cận cảnh (các mép miệng rộng như I, O kéo sang tới x≈11,8 trong khi đầu chỉ bán kính 10), làm mặt méo.",
+   "Mắt đặt quá gần sống mũi, mũi quá nhỏ và yếu, nên khuôn mặt thiếu điểm nhận dạng.",
+   "Lông mày mỏng, gần như hòa vào mí, khó đọc biểu cảm ở cỡ nhỏ.",
+   "Búi tóc sau đầu là một khối tròn rời, trông như quả bóng gắn vào, không phải tóc.",
+   "Thân cận cảnh có vai vuông góc, thiếu độ cong vai và bóng đổ theo khối, nên hình thể cứng.",
+   "Khẩu hình O/U đen đặc không có chiều sâu, khi ở cỡ nhỏ chỉ là một đốm đỏ sẫm.",
+   "Chuyển động tấn công và đi bộ chưa có độ nhấn; tay cầm kiếm cứng và thân ít nghiêng theo đà."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31084,
+   54653
+  ],
+  "cost_usd": 0.0311,
+  "file": "engine/assets/characters/NV187.py"
  }
 }
