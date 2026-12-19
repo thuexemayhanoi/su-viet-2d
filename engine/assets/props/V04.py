@@ -1,335 +1,207 @@
 # -*- coding: utf-8 -*-
-"""V04 - Nỏ Việt (đạo cụ tầm xa, kiểu cắt giấy 2D bằng cairo).
-
-Gốc tọa độ = chỗ tay cầm. Hướng bắn sang phải. 100 đơn vị = 1,8 m.
-Ánh sáng: nguồn chính phía trên-trái. Bóng đổ là một silhouette gom nhóm, lệch xuống phải,
-kèm bóng tiếp đất dẹt dưới chân nỏ. Tông bóng ấm.
-Hoạt ảnh: idle / aim (nỏ đã lên dây), reload (lên dây và nạp tên), fire (buông dây, tên bay).
-Trạng thái: normal | burning (gỗ cháy đen, có lửa) | broken (cánh nỏ gãy, dây chùng)."""
+"""Nỏ Việt (V04) - đạo cụ vũ khí tầm xa, vẽ kiểu cắt giấy bằng cairo.
+Gốc (0,0) = chỗ cầm tay; hướng sang phải; 100 đơn vị = 1,8 m.
+Chỉ dùng math và engine.rig (pycairo do ctx truyền vào)."""
 import math
-import cairo
-from engine.rig import hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "V04", "ten": "Nỏ Việt", "length_m": 0.8, "kind": "prop"}
+META = {"id": "V04", "ten": "Nỏ Việt", "length_m": 1.0, "kind": "weapon"}
 
-SHADOW_TINT = (0.12, 0.07, 0.04)
-# (dịch chuyển, alpha) áp lên cùng một silhouette: bóng cận và bóng xa
-SHADOW_LAYERS = (((4.0, 6.0), 0.18), ((8.0, 11.0), 0.20), ((12.0, 16.0), 0.10))
-GROUND_Y = 44.0          # mặt đất dưới tay cầm
-GROUND_ALPHA = 0.34
-WOOD = (0.56, 0.38, 0.22)
-WOOD_LIGHT = (0.78, 0.62, 0.42)
-WOOD_GRAIN = (0.40, 0.25, 0.13)
-IRON = (0.46, 0.46, 0.49)
-IRON_HI = (0.88, 0.88, 0.92)
-STRING = (0.92, 0.90, 0.85)
-FEATHER = (0.90, 0.86, 0.76)
-GLINT = (1.0, 0.97, 0.88)
-RIM = (0.95, 0.80, 0.58)      # phản quang ấm ở cạnh dưới đối diện nguồn sáng
-
-TIP_X = 26.0
-TIP_Y = 22.0
-NOCK_COCK = -2.0
-NOCK_REST = TIP_X
+TAU = math.tau
+WOOD = (0.45, 0.30, 0.15)
+IRON = (0.55, 0.55, 0.58)
+HEMP = (0.90, 0.87, 0.78)
+BLACK = (0.0, 0.0, 0.0)
 
 
-def _clamp(x, lo=0.0, hi=1.0):
-    return max(lo, min(hi, x))
+def _setc(ctx, rgb, a=1.0):
+    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
 
 
-def _ease(t):
-    t = _clamp(t)
-    return 1.0 - (1.0 - t) ** 2
+def _ease(x):
+    x = max(0.0, min(1.0, x))
+    return 0.5 - 0.5 * math.cos(math.pi * x)
 
 
-def _grad(y0, y1, stops):
-    """Gradient dọc: ánh sáng từ trên (y0) xuống (y1)."""
-    g = cairo.LinearGradient(0, y0, 0, y1)
-    for off, col in stops:
-        g.add_color_stop_rgb(off, col[0], col[1], col[2])
-    return g
-
-
-class _Paint:
-    """sh=True: chỉ tô bóng (màu tint theo alpha). Ngược lại: vẽ có viền nâu sẫm."""
-
-    def __init__(self, ctx, sh=False, alpha=1.0):
-        self.c = ctx
-        self.sh = sh
-        self.a = alpha
-
-    def _set(self, rgb, a=1.0, grad=None):
-        c = self.c
-        if self.sh:
-            c.set_source_rgba(SHADOW_TINT[0], SHADOW_TINT[1], SHADOW_TINT[2], self.a * a)
-        elif grad is not None:
-            c.set_source(grad)
-        else:
-            c.set_source_rgba(rgb[0], rgb[1], rgb[2], self.a * a)
-
-    def _ink(self):
-        self.c.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], self.a)
-
-    def poly(self, pts, rgb, lw=1.6, outline=True, a=1.0, grad=None):
-        c = self.c
-        c.new_path()
-        c.move_to(*pts[0])
-        for p in pts[1:]:
-            c.line_to(*p)
-        c.close_path()
-        self._set(rgb, a, grad)
-        if self.sh or not outline:
-            c.fill()
-            return
-        c.fill_preserve()
-        self._ink()
-        c.set_line_width(lw)
-        c.stroke()
-
-    def seg(self, p, q, w, rgb, outline=True, a=1.0, grad=None):
-        c = self.c
-        c.set_line_cap(1)
-        if self.sh:
-            c.new_path(); c.move_to(*p); c.line_to(*q)
-            self._set(rgb, a); c.set_line_width(w); c.stroke()
-            return
-        if outline:
-            c.new_path(); c.move_to(*p); c.line_to(*q)
-            self._ink(); c.set_line_width(w + 2.5); c.stroke()
-        c.new_path(); c.move_to(*p); c.line_to(*q)
-        self._set(rgb, a, grad); c.set_line_width(w); c.stroke()
-
-    def curve(self, pts, w, rgb, outline=True, a=1.0, grad=None):
-        """pts = [p0, c1, c2, p3] (cubic bezier)."""
-        c = self.c
-        c.set_line_cap(1)
-
-        def path():
-            c.new_path()
-            c.move_to(*pts[0])
-            c.curve_to(pts[1][0], pts[1][1], pts[2][0], pts[2][1], pts[3][0], pts[3][1])
-
-        if self.sh:
-            path(); self._set(rgb, a); c.set_line_width(w); c.stroke()
-            return
-        if outline:
-            path(); self._ink(); c.set_line_width(w + 2.5); c.stroke()
-        path(); self._set(rgb, a, grad); c.set_line_width(w); c.stroke()
-
-    def circle(self, x, y, r, rgb, outline=True, a=1.0):
-        c = self.c
-        c.new_path()
-        c.arc(x, y, r, 0, math.tau)
-        self._set(rgb, a)
-        if self.sh or not outline:
-            c.fill()
-            return
-        c.fill_preserve()
-        self._ink()
-        c.set_line_width(1.5)
-        c.stroke()
-
-
-def _palette(kit, burning):
-    red = hex2rgb(kit.get("mau_ao", "#B71C1C"))
-    gold = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    metal = hex2rgb(kit.get("mau_giap", "#5D4037"))
-    cord = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    if burning:
-        wood = (0.20, 0.14, 0.10)
-        wood_l = (0.36, 0.26, 0.18)
-        limb = (0.28, 0.20, 0.14)
-        grain = (0.12, 0.08, 0.05)
+def _cycle(ph):
+    """Chu kỳ bắn: kéo dây (0-0.5), giữ (0.5-0.55), buông (0.55-0.6), tên bay (0.56-0.72),
+    nạp tên lại (sau 0.85). Trả về (độ căng d, có tên trên rãnh, tiến độ bay hoặc -1)."""
+    t = ph % 1.0
+    if t < 0.5:
+        d = _ease(t / 0.5)
+    elif t < 0.55:
+        d = 1.0
+    elif t < 0.6:
+        d = 1.0 - (t - 0.55) / 0.05
     else:
-        wood = WOOD
-        wood_l = WOOD_LIGHT
-        limb = mix(WOOD, (0.92, 0.84, 0.66), 0.25)
-        grain = WOOD_GRAIN
-    return {
-        "wood": wood, "wood_d": shade(wood, 0.55), "wood_l": wood_l, "limb": limb, "grain": grain,
-        "red": red, "gold": gold, "metal": metal, "cord": cord,
-    }
+        d = 0.0
+    bolt_on = t < 0.56 or t >= 0.85
+    fly = (t - 0.56) / 0.16 if 0.56 <= t < 0.72 else -1.0
+    return d, bolt_on, fly
 
 
-def _bolt(P, tail, alpha, K):
-    """Mũi tên: thân gỗ, hai cánh lông ở đuôi có sọc, đầu sắt tam giác phía trước."""
-    if alpha <= 0.0:
-        return
-    y = -8.5
-    P.a = alpha
-    P.poly([(tail, y), (tail + 8, y - 4.8), (tail + 11, y - 0.5), (tail + 8, y)], FEATHER, lw=1.0)
-    P.poly([(tail, y), (tail + 8, y + 4.8), (tail + 11, y + 0.5), (tail + 8, y)], shade(FEATHER, 0.78), lw=1.0)
-    if not P.sh:
-        P.seg((tail + 2, y - 2.2), (tail + 7, y - 2.2), 0.8, K["red"], outline=False)
-        P.seg((tail + 2, y + 2.2), (tail + 7, y + 2.2), 0.8, K["red"], outline=False)
-    P.seg((tail + 6, y), (tail + 36, y), 2.6, K["wood_l"])
-    P.poly([(tail + 34, y - 3.6), (tail + 47, y), (tail + 34, y + 3.6)], IRON_HI, lw=1.2)
-    if not P.sh:
-        P.seg((tail + 38, y - 1.2), (tail + 44, y - 0.4), 0.9, GLINT, outline=False)
-    P.a = 1.0
+def _tips(d, broken):
+    """Hai đầu cung (trên, dưới) theo độ căng d; cung gãy thì đầu trên rủ thấp."""
+    tipx = 22 - 8 * d
+    up = (28.0, -17.0) if broken else (tipx, -28.0)
+    dn = (tipx, 28.0)
+    return up, dn
 
 
-def _body(P, K, nx, bolt, broken, ph):
-    W, WD, WL = K["wood"], K["wood_d"], K["wood_l"]
-    M, R, G, CORD = K["metal"], K["red"], K["gold"], K["cord"]
-    sway = 1.6 * math.sin(math.tau * ph)
-    top = (TIP_X, -TIP_Y)
-    bot = (TIP_X, TIP_Y)
-    g_stock = _grad(-8, 6, [(0, WL), (0.45, W), (1, WD)])
-    g_limb = _grad(-TIP_Y, TIP_Y, [(0, mix(K["limb"], (1, 1, 1), 0.40)), (0.5, K["limb"]), (1, shade(K["limb"], 0.55))])
-    g_metal = _grad(-10, 10, [(0, mix(M, (1, 1, 1), 0.55)), (0.45, M), (1, shade(M, 0.5))])
+def _limb_path(ctx, sgn, d, broken):
+    """Dựng đường cong một nhánh cung (sgn=-1 trên, +1 dưới). Trả về đầu cung."""
+    ex, ey = _tips(d, broken)[0] if sgn < 0 else _tips(d, broken)[1]
+    ctx.new_path()
+    ctx.move_to(30, sgn * 3)
+    ctx.curve_to(34, sgn * 12, ex + 6, ey - sgn * 6, ex, ey)
+    return ex, ey
 
-    # tua rua đuôi báng
-    P.seg((-19, -4), (-24 + sway * 0.3, 7), 1.8, G)
-    P.poly([(-27 + sway * 0.4, 10), (-21 + sway * 0.4, 10), (-20 + sway, 19), (-28 + sway, 19)], CORD, lw=1.2)
-    P.circle(-24 + sway * 0.3, 9, 3.0, G)
 
-    # thân báng gỗ, gradient khối, thớ gỗ
-    stock = [(-20, -8), (24, -8), (30, -6), (34, -3), (34, 2), (26, 5), (-10, 6), (-20, 2)]
-    P.poly(stock, W, grad=g_stock)
-    if not P.sh:
-        P.seg((-16, -5.5), (22, -5.5), 0.9, mix(WL, (1, 1, 1), 0.5), outline=False, a=0.85)  # vệt sáng cạnh trên
-        P.seg((-10, 3.8), (26, 3.8), 0.9, WD, outline=False, a=0.75)                         # vết tối cạnh dưới
-        P.seg((-8, 5.4), (24, 5.4), 0.8, RIM, outline=False, a=0.45)                         # phản quang đáy
-        for yy, x0, x1 in ((-2.5, -14, 6), (0.5, 4, 20), (2.5, -4, 12)):                     # thớ gỗ
-            P.seg((x0, yy), (x1, yy + 0.4), 0.6, K["grain"], outline=False, a=0.45)
-    # ruột cò và cần cò kim loại
-    P.seg((2, -7.5), (2, 5), 0.9, WD, outline=False, a=0.9)
-    P.poly([(4, -3.5), (9, -3.5), (10, 1.5), (5, 1.5)], M, lw=1.0, grad=g_metal)
-    if not P.sh:
-        P.seg((5, -2.5), (8.5, -2.5), 0.6, GLINT, outline=False, a=0.7)
-    # đầu ngắm trên báng
-    P.poly([(27, -8), (30, -11), (33, -8)], W, lw=1.0)
+def _stroke_limb(ctx, sgn, d, broken, rgb):
+    ctx.set_line_cap(1)
+    _limb_path(ctx, sgn, d, broken)
+    ctx.set_line_width(8.5); _setc(ctx, OUTLINE); ctx.stroke()
+    _limb_path(ctx, sgn, d, broken)
+    ctx.set_line_width(6); _setc(ctx, rgb); ctx.stroke()
+    # ánh sáng từ trên trái: viền sáng lệch về phía nguồn sáng
+    ctx.save()
+    ctx.translate(-1.0, -1.0)
+    _limb_path(ctx, sgn, d, broken)
+    ctx.set_line_width(1.6); _setc(ctx, mix(rgb, (1, 1, 1), 0.35)); ctx.stroke()
+    ctx.restore()
 
-    # ốp đồng báng (có điểm sáng)
-    P.poly([(-22, -10), (-15, -10), (-14, 8), (-22, 7)], M, grad=g_metal)
-    P.seg((-21, -2), (-15, -2), 1.2, G, outline=False)
-    if not P.sh:
-        P.seg((-20, -8), (-20, 4), 0.9, GLINT, outline=False, a=0.8)
 
-    # đai kim loại gắn cánh nỏ
-    P.poly([(22, -10), (31, -10), (31, 6), (22, 6)], M, grad=g_metal)
-    if not P.sh:
-        P.seg((25, -9), (25, 4), 1.0, GLINT, outline=False, a=0.7)
+def _shadow(ctx, d, broken):
+    """Bóng đổ mềm lệch xuống phải (nguồn sáng trên trái)."""
+    ctx.save()
+    ctx.translate(3.0, 5.0)
+    ctx.set_line_cap(1)
+    _setc(ctx, BLACK, 0.18)
+    ctx.move_to(-18, -6); ctx.line_to(34, -4); ctx.line_to(37, 0)
+    ctx.line_to(34, 4); ctx.line_to(-10, 6); ctx.line_to(-18, 2); ctx.close_path()
+    ctx.fill()
+    for sgn in (-1, 1):
+        _limb_path(ctx, sgn, d, broken)
+        ctx.set_line_width(6); ctx.stroke()
+    ctx.restore()
 
-    # cánh nỏ: gradient dọc, cạnh sáng, quấn dây ở giữa
+
+def _bolt(ctx, nock_x, xoff, trim, burning):
+    back = nock_x - 8 + xoff
+    front = 46 + xoff
+    wood = (0.62, 0.46, 0.26) if not burning else (0.25, 0.16, 0.08)
+    _seg(ctx, (back, -6), (front, -6), 2.2, wood)
+    _poly(ctx, [(front, -6), (front - 7, -9.5), (front - 7, -2.5)], IRON, lw=1.0)
+    _poly(ctx, [(back, -6), (back + 6, -10.5), (back + 8, -6)], trim, lw=1.0)
+    _poly(ctx, [(back, -6), (back + 6, -1.5), (back + 8, -6)], trim, lw=1.0)
+
+
+def _stock(ctx, base, trim, bronze, leather, broken):
+    pts = [(-18, -6), (34, -4), (37, 0), (34, 4), (-10, 6), (-18, 2)]
+    _poly(ctx, pts, base, lw=2.0)
+    # nửa dưới tối (đổ khối)
+    _poly(ctx, [(-18, 0), (34, 0), (37, 0), (34, 4), (-10, 6), (-18, 2)], shade(base, 0.68), outline=False)
+    # dải sáng trên mặt
+    _seg(ctx, (-16, -4.6), (32, -3.0), 1.2, mix(base, (1, 1, 1), 0.3), outline=False)
+    # rãnh đặt tên
+    _seg(ctx, (-2, -4), (34, -3.5), 1.0, shade(base, 0.55), outline=False)
+    # chốt đồng đầu đuôi và ngàm cung
+    _poly(ctx, [(-19, -7), (-15, -7), (-15, 3), (-19, 2)], bronze, lw=1.2)
+    _poly(ctx, [(27, -6), (33, -6), (33, 6), (27, 6)], bronze, lw=1.2)
+    # ruồi ngắm
+    _poly(ctx, [(18, -4), (21, -4), (19.5, -9)], IRON, lw=1.0)
     if broken:
-        P.curve([bot, (40, 14), (40, -2), (34, -4)], 5.0, K["limb"], grad=g_limb)
-        P.curve([(TIP_X - 1, TIP_Y - 1), (38, 12), (38, -4), (32, -5)], 1.2, WL, outline=False)
-        P.curve([top, (34, -24), (40, -22), (44, -27)], 4.0, K["limb"], grad=g_limb)
-        P.circle(44, -27, 1.6, IRON_HI)
-    else:
-        P.curve([top, (40, -14), (40, 14), bot], 5.5, K["limb"], grad=g_limb)
-        if not P.sh:
-            P.curve([(TIP_X - 1, -TIP_Y + 1), (39, -14), (39, 14), (TIP_X - 1, TIP_Y - 1)], 1.2, GLINT, outline=False, a=0.5)
-            P.curve([(TIP_X + 3, TIP_Y - 2), (42, 16), (44, 10), (TIP_X + 4, TIP_Y - 5)], 1.0, RIM, outline=False, a=0.5)
-            P.seg((35.5, -4.5), (37.5, -4.5), 0.8, GLINT, outline=False, a=0.6)
-        # quấn dây gân ở giữa cung
-        P.seg((35, -4.5), (36.5, 4.5), 3.0, CORD)
-        P.circle(top[0], top[1], 2.4, G)
-        P.circle(bot[0], bot[1], 2.4, G)
-        if not P.sh:
-            P.circle(top[0] - 0.8, top[1] - 0.8, 0.9, GLINT, outline=False)
+        _seg(ctx, (6, -4), (10, 4), 1.2, shade(base, 0.4), outline=False)
 
-    # dây: chữ V khi lên dây, thẳng khi buông, chùng khi gãy
-    if broken:
-        P.seg(bot, (14, -6), 1.3, STRING, outline=False)
-        P.seg((14, -6), (30, -12), 1.1, STRING, outline=False, a=0.7)
-    else:
-        P.seg(top, (nx, -8), 1.3, STRING, outline=False)
-        P.seg((nx, -8), bot, 1.3, STRING, outline=False)
 
-    if not broken and bolt is not None:
-        _bolt(P, bolt[0], bolt[1], K)
+def _grip(ctx, leather, bronze):
+    _poly(ctx, [(-8, 5), (4, 5), (3, 17), (-7, 17)], leather, lw=1.5)
+    for y in (8, 11.5, 15):
+        _seg(ctx, (-8, y), (3, y + 0.5), 1.0, shade(leather, 0.65), outline=False)
+    # cò và cò bảo vệ bằng đồng
+    _seg(ctx, (3, 5), (9, 12), 2.0, bronze)
+    _seg(ctx, (9, 12), (14, 6), 2.0, bronze)
+    _poly(ctx, [(5, 6), (9, 6), (8, 11), (5, 10)], bronze, lw=1.0)
 
-    # bao tay cầm (vải đỏ, viền vàng, nếp gấp)
-    P.poly([(-6, -4), (6, -4), (7, 14), (-5, 14)], R, lw=1.4)
-    P.seg((-6, 0), (6, 0), 1.6, G, outline=False)
-    P.seg((-6, 9), (6, 9), 1.6, G, outline=False)
-    if not P.sh:
-        P.seg((-3, -2), (-3, 12), 0.7, shade(R, 0.65), outline=False, a=0.6)
 
-    # mã đạp: quai U kim loại gắn ruột cò
-    P.seg((12, 2), (12, 9), 2.2, M)
-    P.seg((22, 2), (22, 9), 2.2, M)
-    P.curve([(12, 9), (12, 18), (22, 18), (22, 9)], 2.2, M, grad=g_metal)
+def _stirrup(ctx):
+    """Bàn đạp sắt phía trước để đạp khi lên dây."""
+    _seg(ctx, (14, 5), (14, 14), 2.0, IRON)
+    _seg(ctx, (14, 14), (24, 14), 2.5, IRON)
+    _seg(ctx, (24, 14), (24, 5), 2.0, IRON)
 
 
 def _flames(ctx, ph):
-    """Lửa bập bùng trên thân nỏ khi bị cháy (không đổ bóng)."""
-    P = _Paint(ctx)
-    for i, (x, y) in enumerate(((-6, -12), (6, -14), (17, -15), (-14, -10))):
-        f = 0.5 + 0.5 * math.sin(math.tau * ph * 2.0 + i * 1.7)
-        h = 9.0 + 9.0 * f
-        P.poly([(x - 6, y + 2), (x + 0.5 * f, y - h), (x + 6, y + 2)],
-               (1.0, 0.50 + 0.25 * f, 0.10), outline=False, a=0.92)
-        P.poly([(x - 3, y + 2), (x, y - h * 0.5), (x + 3, y + 2)], (1.0, 0.92, 0.45), outline=False)
+    for i in range(6):
+        x = -16 + i * 9 + 2 * math.sin(TAU * (ph + i * 0.17))
+        rise = ((ph * 2.0 + i * 0.19) % 1.0)
+        y = -8 - 10 * rise
+        r = (4.0 + 2.5 * (1 - rise)) * (0.8 + 0.2 * math.sin(TAU * (ph * 3 + i)))
+        _circle(ctx, x, y + 4, r + 2, (1.0, 0.45, 0.08), outline=False)
+        _circle(ctx, x, y, r, (1.0, 0.78 - 0.2 * rise, 0.2), outline=False)
 
 
-def _ground_shadow(ctx, pat):
-    """Bóng tiếp đất: silhouette ép dẹt xuống mặt đất, đậm ở gốc (chỗ cầm)."""
-    ctx.save()
-    ctx.translate(8.0, GROUND_Y)
-    ctx.scale(1.0, 0.16)
-    ctx.set_source(pat)
-    ctx.paint_with_alpha(GROUND_ALPHA)
-    ctx.restore()
+def _splinter(ctx, limb):
+    """Mảnh cung gãy rơi lơ lửng bên cạnh."""
+    _seg(ctx, (18, -22), (14, -31), 3.2, limb)
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
-    """Vẽ Nỏ Việt. Gốc = chỗ cầm; hướng bắn sang phải; 100 đơn vị = 1,8 m.
-    anim: idle | aim | reload | fire.  state: normal | burning | broken."""
-    ph = float(ph) % 1.0
+    trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
+    leather = hex2rgb(kit.get("mau_giap", "#5D4037"))
+    bronze = shade(trim, 0.72)
     burning = state == "burning"
     broken = state == "broken"
-    if broken:
-        anim = "idle"
-    K = _palette(kit, burning)
-
-    nx = NOCK_COCK
-    bolt = (NOCK_COCK, 1.0)
-    rec = 0.0
-    if anim == "reload":
-        if ph < 0.6:
-            nx = NOCK_REST + (NOCK_COCK - NOCK_REST) * _ease(ph / 0.6)
-            bolt = None
-        else:
-            bolt = (-14.0 + 12.0 * _clamp((ph - 0.6) / 0.25), 1.0)
-    elif anim == "fire":
-        rec = -3.0 * math.sin(math.pi * _clamp(ph / 0.2)) if ph < 0.2 else 0.0
-        if ph < 0.1:
-            nx = NOCK_COCK
-            bolt = (NOCK_COCK, 1.0)
-        elif ph < 0.22:
-            nx = NOCK_COCK + (NOCK_REST - NOCK_COCK) * _ease((ph - 0.1) / 0.12)
-            bolt = (nx, 1.0)
-        else:
-            nx = NOCK_REST
-            bolt = (NOCK_REST + 260.0 * (ph - 0.22), 1.0 - _clamp((ph - 0.55) / 0.2))
-
-    # 1) bóng: silhouette ghi vào group một lần rồi dán nhiều lần với alpha
-    ctx.save()
-    ctx.push_group()
-    _body(_Paint(ctx, sh=True, alpha=1.0), K, nx, bolt, broken, ph)
-    pat = ctx.pop_group()
-    ctx.restore()
-    for (dx, dy), alpha in SHADOW_LAYERS:
-        ctx.save()
-        ctx.translate(dx + rec, dy)
-        ctx.set_source(pat)
-        ctx.paint_with_alpha(alpha)
-        ctx.restore()
-    _ground_shadow(ctx, pat)
-
-    # 2) thân nỏ chính
-    ctx.save()
-    ctx.translate(rec, 0)
-    _body(_Paint(ctx), K, nx, bolt, broken, ph)
-    ctx.restore()
-
-    # 3) lửa (khi cháy)
+    base = (0.18, 0.11, 0.06) if burning else WOOD
+    limb = mix(leather, (0.80, 0.62, 0.38), 0.35)
     if burning:
-        ctx.save()
-        ctx.translate(rec, 0)
+        limb = mix(limb, (0.15, 0.08, 0.04), 0.5)
+
+    aiming = anim in ("aim", "attack", "shoot")
+    if aiming:
+        d, bolt_on, fly = _cycle(ph)
+    else:
+        d, bolt_on, fly = 0.0, True, -1.0
+
+    ctx.save()
+    if not aiming:
+        # rung nhẹ khi cầm chờ, quay quanh chỗ cầm
+        ctx.rotate(math.radians(2.0 * math.sin(TAU * ph)))
+
+    _shadow(ctx, d, broken)
+
+    # nhánh cung dưới (phía sau thân)
+    _stroke_limb(ctx, 1, d, broken, limb)
+
+    # thân nỏ
+    _stock(ctx, base, trim, bronze, leather, broken)
+
+    # tên trên rãnh
+    nock_x = 22 - 20 * d
+    if bolt_on:
+        _bolt(ctx, nock_x, 0.0, trim, burning)
+    if fly >= 0:
+        xoff = fly * 220.0
+        if fly < 0.5:
+            # vệt chuyển động phía sau mũi tên
+            _seg(ctx, (14 + xoff - 40, -6), (14 + xoff, -6), 1.0, (0.9, 0.9, 0.85), outline=False)
+        _bolt(ctx, 22, xoff, trim, burning)
+
+    # nhánh cung trên
+    _stroke_limb(ctx, -1, d, broken, limb)
+    if broken:
+        _splinter(ctx, limb)
+
+    # dây cung nối hai đầu cung qua điểm nạp tên
+    up, dn = _tips(d, broken)
+    sag = 1.5 if broken else 0.0
+    _seg(ctx, up, (nock_x, -5.0 + sag), 1.6, HEMP, outline=False)
+    _seg(ctx, (nock_x, -5.0 + sag), dn, 1.6, HEMP, outline=False)
+
+    _grip(ctx, leather, bronze)
+    _stirrup(ctx)
+
+    if burning:
         _flames(ctx, ph)
-        ctx.restore()
+
+    ctx.restore()
