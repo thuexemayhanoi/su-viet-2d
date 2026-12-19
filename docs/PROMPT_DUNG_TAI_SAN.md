@@ -4,7 +4,7 @@ Mở Claude Code (web hoặc app điện thoại) với repo `thuexemayhanoi/su-
 Hết phiên thì mở phiên mới và dán lại đúng khối này: tiến độ nằm trong `bible/assets_progress.json` nên Claude làm tiếp từ chỗ dừng.
 
 ```
-Bạn đang ở repo su-viet-2d (phim hoạt hình 2D lịch sử Việt Nam). Đọc README.md, CLAUDE.md, docs/CLAUDE_API.md và engine/rig.py.
+Bạn đang ở repo su-viet-2d (phim hoạt hình 2D lịch sử Việt Nam). Cài: pip install -r requirements.txt (thiếu cairo thì apt-get install libcairo2-dev pkg-config trước). Đọc README.md, CLAUDE.md, docs/CLAUDE_API.md và engine/rig.py.
 
 NHIỆM VỤ: tự viết code vẽ cho toàn bộ 330 món trong series bible (187 nhân vật, 53 vũ khí/phương tiện, 14 con vật,
 76 bối cảnh), mỗi món một file engine/assets/<loại>/<ID>.py, đúng hợp đồng hàm và phong cách mà
