@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """V12 - Kiếm thẳng (sword). Gốc tọa độ = chỗ cầm chuôi; hướng sang phải.
-100 đơn vị = 1,8 m. Nguồn sáng: phía trên bên trái (mặt trên lưỡi sáng, mặt dưới tối, bóng đổ xuống phải)."""
+100 đơn vị = 1,8 m. Nguồn sáng: phía trên bên trái (mặt trên sáng, mặt dưới tối, bóng đổ xuống phải)."""
 import math
 from engine.rig import _poly, _seg, hex2rgb, shade, mix, OUTLINE
 
@@ -12,13 +12,18 @@ STEEL_DK = (0.44, 0.46, 0.52)
 STEEL_HI = (0.97, 0.98, 1.00)
 GRIP = (0.24, 0.16, 0.10)
 WRAP = (0.56, 0.41, 0.23)
-SHADOW_RGBA = (0.0, 0.0, 0.0, 0.28)
+SHADOW_CORE = 0.28
+SHADOW_SOFT = 0.12
 
 GUARD_X0, GUARD_X1 = 6.0, 9.5      # ngạnh (tsuba)
 BLADE_X0 = 9.5                     # gốc lưỡi
 BLADE_L = 34.0
 TIP_X = BLADE_X0 + BLADE_L         # đầu mũi
 BREAK_X = 29.0                     # vị trí gãy khi state=broken
+
+GRIP_RECT = [(-6, -2.4), (6, -2.4), (6, 2.4), (-6, 2.4)]
+GUARD_RECT = [(GUARD_X0, -6), (GUARD_X1, -6.5), (GUARD_X1, 6.5), (GUARD_X0, 6)]
+POMMEL_CX, POMMEL_CY, POMMEL_R = -11.0, 0.0, 3.4
 
 
 def _path(ctx, pts):
@@ -30,6 +35,12 @@ def _path(ctx, pts):
 
 def _fill_rgba(ctx, pts, rgba):
     _path(ctx, pts)
+    ctx.set_source_rgba(*rgba)
+    ctx.fill()
+
+
+def _band(ctx, x0, y0, x1, y1, rgba):
+    ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
     ctx.set_source_rgba(*rgba)
     ctx.fill()
 
@@ -51,12 +62,12 @@ def _blade(ctx, broken, trim_tint=None):
     ctx.save()
     _path(ctx, pts)
     ctx.clip()
-    ctx.set_source_rgba(*STEEL_DK, 0.75)          # mặt dưới (không được chiếu sáng)
-    ctx.rectangle(BLADE_X0 - 2, 0.4, 60, 10)
-    ctx.fill()
-    ctx.set_source_rgba(*STEEL_HI, 0.9)           # vệt sáng mặt trên
-    ctx.rectangle(BLADE_X0 + 1, -1.75, tip_x - BLADE_X0 - 6, 0.8)
-    ctx.fill()
+    _band(ctx, BLADE_X0 - 2, 0.4, BLADE_X0 + 60, 10, (STEEL_DK[0], STEEL_DK[1], STEEL_DK[2], 0.75))   # mặt tối
+    _band(ctx, BLADE_X0 + 1, -2.6, tip_x - 6, -1.75, (STEEL_HI[0], STEEL_HI[1], STEEL_HI[2], 0.9))  # viền sáng cạnh trên
+    _band(ctx, BLADE_X0 + 1, -1.75, tip_x - 6, -0.9, (STEEL_HI[0], STEEL_HI[1], STEEL_HI[2], 0.35))  # vệt sáng mặt
+    _band(ctx, BLADE_X0 + 1, 1.2, tip_x, 3.0, (0.12, 0.13, 0.16, 0.35))                              # viền tối cạnh dưới
+    if broken:  # mép gãy: sáng nhẹ ở đầu gãy
+        _band(ctx, BREAK_X - 3, -1.9, BREAK_X + 1, -0.6, (1.0, 1.0, 1.0, 0.55))
     ctx.restore()
     # sống kiếm (fuller)
     _seg(ctx, (BLADE_X0 + 3, 0.2), (tip_x - 9, 0.2), 0.9, shade(STEEL_DK, 0.9), outline=False)
@@ -89,11 +100,28 @@ def _rot(ctx, ang, dx):
     ctx.translate(dx, 0)
 
 
+def _shadow_pass(ctx, broken, a):
+    """Một lớp bóng đổ đồng nhất với alpha a (gồm lưỡi, ngạnh, chuôi, pommel, tua)."""
+    rgba = (0.0, 0.0, 0.0, a)
+    _fill_rgba(ctx, _blade_outline(broken), rgba)
+    _fill_rgba(ctx, GUARD_RECT, rgba)
+    _fill_rgba(ctx, GRIP_RECT, rgba)
+    ctx.arc(POMMEL_CX, POMMEL_CY, POMMEL_R, 0, TAU)
+    ctx.set_source_rgba(*rgba)
+    ctx.fill()
+    _fill_rgba(ctx, [(-13.5, 12.5), (-8.5, 12.5), (-8.5, 22), (-11.5, 24), (-14.5, 22)], rgba)
+
+
 def _shadow(ctx, broken):
-    """Bóng đổ: lớp đen mờ, các bộ phận chính."""
-    _fill_rgba(ctx, _blade_outline(broken), SHADOW_RGBA)
-    _fill_rgba(ctx, [(GUARD_X0, -6), (GUARD_X1, -6), (GUARD_X1, 6), (GUARD_X0, 6)], SHADOW_RGBA)
-    _fill_rgba(ctx, [(-6, -2.4), (6, -2.4), (6, 2.4), (-6, 2.4)], SHADOW_RGBA)
+    """Bóng đổ hai lớp: lõi rõ ở gần vật, lớp mềm lan rộng hơn xuống phải."""
+    ctx.save()
+    ctx.translate(3.6, 5.4)           # bóng mềm xa hơn
+    _shadow_pass(ctx, broken, SHADOW_SOFT)
+    ctx.restore()
+    ctx.save()
+    ctx.translate(2.2, 3.4)           # bóng lõi gần
+    _shadow_pass(ctx, broken, SHADOW_CORE)
+    ctx.restore()
 
 
 def _glow(ctx, ph, broken):
@@ -140,16 +168,20 @@ def _parts(ctx, kit, ph, broken, burning):
     bronze = mix(trim, (0.35, 0.25, 0.10), 0.45)
     s = math.sin(TAU * ph)
     sway = 2.2 * s
+    tint = (1.0, 0.5, 0.15) if burning else None
 
-    # tua kết (đuôi chuôi) - đung đưa nhẹ
+    # tua kết (đuôi chuôi) - đung đưa nhẹ, có mặt tối bên phải
     _seg(ctx, (-11, 3.4), (-11.5 + sway, 11), 1.0, shade(cord, 0.85))
     _poly(ctx, [(-13 + sway, 12.5), (-10 + sway, 12.5), (-9.0 + sway, 21), (-11.5 + sway, 23),
                 (-14.0 + sway, 21)], cord, lw=1.0)
+    _poly(ctx, [(-10.4 + sway, 12.8), (-9.4 + sway, 13.2), (-9.4 + sway, 21), (-11.5 + sway, 23),
+                (-11.0 + sway, 20)], shade(cord, 0.55), outline=False)
     _poly(ctx, [(-12.4 + sway, 12.8), (-11.0 + sway, 12.8), (-11.0 + sway, 17), (-12.4 + sway, 17)],
           trim, lw=0.8)
 
-    # chuôi quấn dây
-    _poly(ctx, [(-6, -2.4), (6, -2.4), (6, 2.4), (-6, 2.4)], GRIP, lw=1.2)
+    # chuôi quấn dây: thân trụ với dải sáng trên, dải tối dưới
+    grip = mix(GRIP, tint, 0.25) if burning else GRIP
+    _poly(ctx, GRIP_RECT, grip, lw=1.2)
     ctx.save()
     ctx.rectangle(-6, -2.4, 12, 4.8)
     ctx.clip()
@@ -157,18 +189,33 @@ def _parts(ctx, kit, ph, broken, burning):
     while x < 6:
         _seg(ctx, (x, -2.8), (x + 1.8, 2.8), 0.9, WRAP, outline=False)
         x += 2.2
+    _band(ctx, -6, -2.4, 6, -1.1, (1.0, 0.9, 0.7, 0.20))   # sáng phía trên
+    _band(ctx, -6, 0.9, 6, 2.4, (0.0, 0.0, 0.0, 0.42))     # tối phía dưới
     ctx.restore()
 
-    # cuống và vòng đầu chuôi (pommel)
+    # cuống và vòng đầu chuôi (pommel) có vệt sáng/tối đổ khối
     _poly(ctx, [(-7.6, -1.3), (-5.8, -1.3), (-5.8, 1.3), (-7.6, 1.3)], bronze, lw=1.0)
-    _metal_ring(ctx, -11, 0, 3.4, bronze)
+    _metal_ring(ctx, POMMEL_CX, POMMEL_CY, POMMEL_R, bronze)
+    ctx.arc(POMMEL_CX, POMMEL_CY, POMMEL_R - 0.6, math.pi * 1.05, math.pi * 1.55)
+    ctx.set_line_width(0.9)
+    ctx.set_source_rgba(1.0, 1.0, 0.85, 0.75)
+    ctx.stroke()
+    ctx.arc(POMMEL_CX, POMMEL_CY, POMMEL_R - 0.6, math.pi * 0.1, math.pi * 0.6)
+    ctx.set_line_width(0.9)
+    ctx.set_source_rgba(0.0, 0.0, 0.0, 0.35)
+    ctx.stroke()
 
-    # ngạnh đồng
-    _poly(ctx, [(GUARD_X0, -6), (GUARD_X1, -6.5), (GUARD_X1, 6.5), (GUARD_X0, 6)], bronze, lw=1.4)
+    # ngạnh đồng: mặt vát sáng phía trên, tối phía dưới
+    _poly(ctx, GUARD_RECT, bronze, lw=1.4)
+    ctx.save()
+    _path(ctx, GUARD_RECT)
+    ctx.clip()
+    _band(ctx, GUARD_X0 - 1, -7, GUARD_X1 + 1, -3.6, (1.0, 0.95, 0.75, 0.35))
+    _band(ctx, GUARD_X0 - 1, 2.8, GUARD_X1 + 1, 7, (0.0, 0.0, 0.0, 0.32))
+    ctx.restore()
     _seg(ctx, (GUARD_X0 + 0.8, -4.5), (GUARD_X0 + 0.8, 4.5), 0.8, mix(bronze, (1, 1, 1), 0.4), outline=False)
 
     # lưỡi kiếm
-    tint = (1.0, 0.5, 0.15) if burning else None
     _blade(ctx, broken, tint)
 
 
@@ -182,7 +229,6 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
 
     # bóng đổ (lệch xuống phải theo nguồn sáng phía trên trái)
     ctx.save()
-    ctx.translate(2.5, 4.0)
     _rot(ctx, ang, dx)
     _shadow(ctx, broken)
     ctx.restore()

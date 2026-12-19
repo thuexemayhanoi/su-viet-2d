@@ -3,7 +3,8 @@
 
 Gốc tọa độ = chỗ cầm tay. Lưỡi hướng sang phải (góc 0°), góc dương = chúc xuống.
 100 đơn vị = 1,8 m; đao dài ~0,95 m ≈ 53 đơn vị: lưỡi 44, chuôi 12.
-Ánh sáng: nguồn sáng phía trên-trái, bóng đổ lệch xuống-phải.
+Ánh sáng: nguồn sáng cố định phía trên-trái (hệ thế giới). Mặt lưỡi hướng
+về nguồn sáng được tô sáng; bóng đổ lệch xuống-phải, hai lớp (mềm + đậm).
 Chỉ dùng math, cairo và các hàm tiện ích của engine.rig. Không random toàn cục."""
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
@@ -13,12 +14,15 @@ META = {"id": "V13", "ten": "Đao", "length_m": 0.95, "kind": "weapon", "engine_
 TAU = math.tau
 BLADE_L = 44.0
 STEEL = (0.70, 0.72, 0.75)
-STEEL_LIT = (0.90, 0.92, 0.94)
-STEEL_DARK = (0.42, 0.44, 0.48)
+STEEL_LIT = (0.93, 0.94, 0.96)
+STEEL_DARK = (0.40, 0.42, 0.46)
 WOOD = (0.36, 0.22, 0.12)
+WOOD_LIT = (0.52, 0.34, 0.20)
 CORD = (0.80, 0.64, 0.36)
 SHADE_RGB = (0.08, 0.05, 0.03)
-SHADOW_A = 0.22
+LIGHT = (-0.6, -0.8)          # hướng TỪ vật TỚI nguồn sáng (thế giới)
+SHADOW_CORE = 0.22
+SHADOW_SOFT = 0.10
 
 
 def _rad(a):
@@ -71,6 +75,15 @@ def _angle(anim, ph):
     return 25.0
 
 
+def _light_side(ang):
+    """Mặt lưỡi hướng về nguồn sáng: trả về (dấu, cường độ).
+    dấu = +1 nếu mặt cục bộ 'trên' (y âm) được chiếu sáng, -1 nếu mặt 'dưới'.
+    Pháp tuyến mép trên (0,-1) xoay theo góc lưỡi -> (sin a, -cos a)."""
+    a = _rad(ang)
+    d = math.sin(a) * LIGHT[0] - math.cos(a) * LIGHT[1]
+    return (1 if d >= 0 else -1), min(1.0, abs(d))
+
+
 def _blade(L, broken=False, w0=4.4, bend=2.2, n=10):
     """Trả về ba dãy điểm: mép trên (sống), đường giữa, mép dưới (lưỡi)."""
     top, mid, bot = [], [], []
@@ -97,54 +110,82 @@ def _shard(ctx, L, shadow, kit):
     ctx.rotate(_rad(18))
     pts = [(0, -1.6), (9, -0.5), (2, 1.8)]
     if shadow:
-        _fill(ctx, pts, SHADOW_A)
+        _fill(ctx, pts, shadow)
     else:
         _poly(ctx, pts, STEEL_LIT, lw=1.4)
     ctx.restore()
 
 
-def _draw_geom(ctx, L, broken, kit, shadow):
+def _draw_shadow(ctx, L, broken, alpha):
+    """Bóng phẳng một lớp: chỉ silhouette, không chi tiết."""
+    top, mid, bot = _blade(L, broken)
+    full = top + bot[::-1]
+    guard = [(0.4, -7.5), (3.6, -7.5), (3.6, 7.5), (0.4, 7.5)]
+    handle = [(-12.5, -2.4), (0.6, -2.4), (0.6, 2.4), (-12.5, 2.4)]
+    _fill(ctx, full, alpha)
+    _fill(ctx, guard, alpha)
+    _fill(ctx, handle, alpha)
+    ctx.arc(-13.6, 0.0, 3.0, 0, TAU)
+    ctx.set_source_rgba(SHADE_RGB[0], SHADE_RGB[1], SHADE_RGB[2], alpha)
+    ctx.fill()
+    if broken:
+        _shard(ctx, L, alpha, None)
+
+
+def _draw_geom(ctx, L, broken, kit, sign, k):
+    """Vẽ đao có khối sáng tối theo nguồn sáng thế giới (sign, k)."""
     trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
     bronze = mix(trim, (0.35, 0.25, 0.10), 0.35)
+    bronze_lit = mix(bronze, (1, 0.95, 0.7), 0.35)
+    bronze_dark = shade(bronze, 0.6)
     top, mid, bot = _blade(L, broken)
     full = top + bot[::-1]
     guard = [(0.4, -7.5), (3.6, -7.5), (3.6, 7.5), (0.4, 7.5)]
     handle = [(-12.5, -2.4), (0.6, -2.4), (0.6, 2.4), (-12.5, 2.4)]
     pomm = (-13.6, 0.0)
 
-    if shadow:
-        _fill(ctx, full, SHADOW_A)
-        _fill(ctx, guard, SHADOW_A)
-        _fill(ctx, handle, SHADOW_A)
-        ctx.arc(pomm[0], pomm[1], 3.0, 0, TAU)
-        ctx.set_source_rgba(SHADE_RGB[0], SHADE_RGB[1], SHADE_RGB[2], SHADOW_A)
-        ctx.fill()
-        if broken:
-            _shard(ctx, L, True, kit)
-        return
-
-    # lưỡi: nền thép, nửa trên (sáng) do nguồn sáng phía trên-trái
+    # ---- lưỡi: nền, rồi nửa sáng (mặt hướng nguồn sáng) và nửa tối
     _poly(ctx, full, STEEL, lw=1.6)
-    _poly(ctx, top + mid[::-1], STEEL_LIT, outline=False)
-    _pl(ctx, [(p[0], p[1] + 0.9) for p in top[1:-1]], (1, 1, 1), 0.9, 0.85)   # ánh sống
-    _pl(ctx, bot[1:], STEEL_DARK, 1.1)                                          # cạnh tối
-    _pl(ctx, [(p[0], p[1]) for p in mid[2:-3]], (0.52, 0.54, 0.58), 0.8, 0.8)  # rãnh giữa
+    lit_col = mix(STEEL, STEEL_LIT, 0.35 + 0.65 * k)
+    dark_col = mix(STEEL, STEEL_DARK, 0.3 + 0.5 * (1 - k))
+    if sign > 0:
+        lit_pts, dark_pts = top + mid[::-1], mid + bot[::-1]
+        lit_edge, dark_edge, off = top, bot, 0.9
+    else:
+        lit_pts, dark_pts = mid + bot[::-1], top + mid[::-1]
+        lit_edge, dark_edge, off = bot, top, -0.9
+    _poly(ctx, lit_pts, lit_col, outline=False)
+    _poly(ctx, dark_pts, dark_col, outline=False)
+    _pl(ctx, [(p[0], p[1] + off) for p in lit_edge[1:-1]], (1, 1, 1), 0.9, 0.55 + 0.35 * k)
+    _pl(ctx, dark_edge[1:], STEEL_DARK, 1.1)
+    _pl(ctx, [(p[0], p[1]) for p in mid[2:-3]], (0.52, 0.54, 0.58), 0.8, 0.7)
     if broken:
-        _shard(ctx, L, False, kit)
+        _shard(ctx, L, None, kit)
 
-    # tsuba (gù chắn tay) bằng đồng mạ vàng
+    # ---- tsuba (gù chắn tay): hai mặt sáng tối
     _poly(ctx, guard, bronze, lw=1.6)
+    half = [(0.4, -7.5), (3.6, -7.5), (3.6, 0.0), (0.4, 0.0)]
+    if sign > 0:
+        _poly(ctx, half, bronze_lit, outline=False)
+    else:
+        _poly(ctx, [(0.4, 0.0), (3.6, 0.0), (3.6, 7.5), (0.4, 7.5)], bronze_lit, outline=False)
+    _pl(ctx, [(3.2, -6.0), (3.2, 6.0)], bronze_dark, 0.9, 0.8)
     _pl(ctx, [(0.9, -6.0), (0.9, 6.0)], (0.95, 0.85, 0.55), 0.9, 0.7)
 
-    # chuôi gỗ bọc dây
+    # ---- chuôi gỗ bọc dây: nửa sáng theo nguồn sáng
     _poly(ctx, handle, WOOD, lw=1.4)
-    for k in range(6):
-        x = -11.2 + k * 2.0
+    if sign > 0:
+        _poly(ctx, [(-12.5, -2.4), (0.6, -2.4), (0.6, 0.0), (-12.5, 0.0)], WOOD_LIT, outline=False)
+    else:
+        _poly(ctx, [(-12.5, 0.0), (0.6, 0.0), (0.6, 2.4), (-12.5, 2.4)], WOOD_LIT, outline=False)
+    for j in range(6):
+        x = -11.2 + j * 2.0
         _pl(ctx, [(x, -2.4), (x + 1.5, 2.4)], CORD, 0.9, 0.9)
 
-    # pommel đồng
+    # ---- pommel đồng: khối cầu có điểm sáng theo nguồn sáng
     _circle(ctx, pomm[0], pomm[1], 3.0, bronze, lw=1.4)
-    _circle(ctx, pomm[0] - 0.8, pomm[1] - 1.0, 0.9, (1, 0.95, 0.7), outline=False)
+    _circle(ctx, pomm[0] - 1.0, pomm[1] + 1.0 * sign * -1.0, 1.0, (1, 0.95, 0.7), outline=False)
+    _circle(ctx, pomm[0] + 1.2, pomm[1] + 1.2, 1.4, bronze_dark, outline=False)
 
 
 def _flames(ctx, L, ph):
@@ -160,7 +201,6 @@ def _flames(ctx, L, ph):
         ctx.set_source_rgba(1.0, 0.88, 0.35, 0.95)
         ctx.arc(x, y + 0.6, r * 0.55, 0, TAU)
         ctx.fill()
-    # quầng sáng ấm quanh lưỡi
     glow = 0.14 + 0.05 * math.sin(TAU * ph)
     ctx.set_source_rgba(1.0, 0.6, 0.2, glow)
     ctx.arc(L * 0.5, -4, 18, 0, TAU)
@@ -191,6 +231,8 @@ def _tassel(ctx, ang, ph, kit):
     py = -13.6 * math.sin(a)
     sway = 1.2 * math.sin(TAU * ph)
     ex, ey = px - 1.0 + sway, py + 13.0
+    # bóng tua đổ xuống-phải
+    _pl(ctx, [(px + 3.0, py + 4.0), (ex + 3.0, ey + 4.0)], SHADE_RGB, 1.8, SHADOW_CORE)
     _pl(ctx, [(px, py), (ex, ey)], (0.25, 0.08, 0.06), 1.8, 1.0)
     _circle(ctx, ex, ey + 2.0, 2.4, cloth, lw=1.2)
     _pl(ctx, [(ex - 0.5, ey + 4.0), (ex - 1.2 + sway * 0.5, ey + 9.0)], cloth, 2.0)
@@ -204,22 +246,25 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
     ang = _angle(anim, ph)
     broken = state == "broken"
     L = BLADE_L * 0.6 if broken else BLADE_L
+    sign, k = _light_side(ang)
 
     ctx.save()
     if anim in ("attack", "slash") and 0.25 <= ph < 0.6:
         _trail(ctx, ang, ph)
 
-    # bóng đổ: lệch xuống-phải theo nguồn sáng phía trên-trái
-    ctx.save()
-    ctx.translate(3.0, 4.0)
-    ctx.rotate(_rad(ang))
-    _draw_geom(ctx, L, broken, kit, shadow=True)
-    ctx.restore()
+    # bóng đổ hai lớp: lớp mềm rộng lệch xa hơn, lớp đậm sát hơn.
+    # Dịch chuyển trong hệ thế giới (nguồn sáng cố định).
+    for (dx, dy, a) in ((4.6, 5.6, SHADOW_SOFT), (2.6, 3.2, SHADOW_CORE)):
+        ctx.save()
+        ctx.translate(dx, dy)
+        ctx.rotate(_rad(ang))
+        _draw_shadow(ctx, L, broken, a)
+        ctx.restore()
 
     # thân đao
     ctx.save()
     ctx.rotate(_rad(ang))
-    _draw_geom(ctx, L, broken, kit, shadow=False)
+    _draw_geom(ctx, L, broken, kit, sign, k)
     if state == "burning":
         _flames(ctx, L, ph)
     ctx.restore()

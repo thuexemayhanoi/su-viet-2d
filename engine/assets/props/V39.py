@@ -1,289 +1,280 @@
 # -*- coding: utf-8 -*-
-"""V39 - Trống trận (đạo cụ chỉ huy), vẽ kiểu cắt giấy bằng cairo.
+"""V39 - Trống trận (prop, chỉ huy), vẽ bằng cairo theo phong cách cắt giấy "Sử Việt 2D".
 
-Gốc (0, 0) = điểm chạm đất giữa hai chân giá trống. Mặt trống hướng sang phải.
-100 đơn vị = 1,8 m. Không chữ Latin, không máu me.
-Nguồn sáng: phía trên-trái; bóng đổ về phía phải.
-"""
+Gốc tọa độ = điểm chạm đất ở giữa giá trống. Hướng y đi xuống. 100 đơn vị = 1,8 m.
+Ánh sáng chính từ phía trên-trái: mặt trái sáng, mặt phải tối, bóng đổ lệch sang phải."""
 import math
-import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
-
-META = {"id": "V39", "ten": "Trống trận", "length_m": 0.9, "kind": "prop"}
+from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE
 
 TAU = math.tau
-SHADOW_DX = 26
-HEAD = (0.90, 0.82, 0.60)
-WOOD_LIGHT = (0.62, 0.45, 0.25)
-WOOD_DARK = (0.30, 0.19, 0.10)
-SKIN = (0.78, 0.56, 0.36)
-FLAME = ((1.0, 0.85, 0.30), (1.0, 0.55, 0.12), (0.90, 0.25, 0.05))
+META = {"id": "V39", "ten": "Trống trận", "length_m": 1.2, "kind": "prop"}
 
-CY, R = -84.0, 30.0
-X0, X1 = -40.0, 34.0
-PIVOT = (92.0, -120.0)              # khớp cổ tay người đánh, nằm trong khung
-STICK_L = 62.0
-A_UP, A_HIT, A_REST = -75.0, -47.0, -62.0   # góc dùi (độ, 0 = thẳng xuống)
-SHOULDER = (150.0, -112.0)          # khớp vai người đánh
-ELBOW = (138.0, -52.0)              # khuỷu tay (cánh tay trên + cẳng tay)
-TORSO_BACK = (196.0, -4.0)          # đáy thân người đánh (khuất sau trống)
+WOOD = (0.42, 0.28, 0.16)
+WOOD_DARK = (0.27, 0.17, 0.09)
+ROPE = (0.36, 0.23, 0.11)
+STICK = (0.52, 0.35, 0.18)
+HEAD = (0.93, 0.88, 0.74)
+HEAD_LIT = (0.97, 0.94, 0.84)
+HEAD_EDGE = (0.70, 0.62, 0.45)
+FLAME_O = (1.0, 0.55, 0.12)
+FLAME_Y = (1.0, 0.92, 0.45)
+SMOKE = (0.28, 0.27, 0.26)
+SHADOW_INK = (0.05, 0.03, 0.02)
+
+DRUM_X = 52        # bán kính thân trống
+TOP_Y = -100       # tâm mặt trống
+BOT_Y = -52        # đáy thân trống
+PIVOT_Y = -138     # trục dùi (giữ trong khung hình)
+PIVOT_X = 56
+STICK_L = 44
 
 
-def _ell(ctx, x, y, rx, ry, rgb, outline=True, lw=2.0, a=1.0):
+def _ell(ctx, cx, cy, rx, ry, rgb, outline=True, lw=2.0, fill=True, a=1.0):
+    """Elip đặt bằng biến đổi tạm; nét vẽ không bị co giãn theo tỉ lệ."""
     ctx.save()
-    ctx.translate(x, y)
+    ctx.translate(cx, cy)
     ctx.scale(rx, ry)
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
-    if outline:
-        ctx.fill_preserve()
+    if fill:
+        ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
+        if outline:
+            ctx.fill_preserve()
+            ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], a)
+            ctx.set_line_width(lw)
+            ctx.stroke()
+        else:
+            ctx.fill()
+    else:
+        ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
         ctx.set_line_width(lw)
-        ctx.set_source_rgb(*OUTLINE)
         ctx.stroke()
-    else:
-        ctx.fill()
 
 
-def _grad(y0, y1, stops):
-    g = cairo.LinearGradient(0, y0, 0, y1)
-    for t, rgb in stops:
-        g.add_color_stop_rgb(t, rgb[0], rgb[1], rgb[2])
-    return g
-
-
-def _hgrad(x0, x1, stops):
-    g = cairo.LinearGradient(x0, 0, x1, 0)
-    for t, rgba in stops:
-        g.add_color_stop_rgba(t, rgba[0], rgba[1], rgba[2], rgba[3])
-    return g
-
-
-def _ease_in(t):
-    return t * t
-
-
-def _ease_out(t):
-    return 1 - (1 - t) * (1 - t)
-
-
-def _lerp(a, b, t):
-    return a + (b - a) * t
-
-
-def _stick_angle(anim, ph):
-    """Trả về (góc dùi, cường độ va chạm 0..1)."""
-    if anim not in ("attack", "beat"):
-        return A_REST, 0.0
-    p = ph % 1.0
-    impact = max(0.0, 1.0 - abs(p - 0.35) / 0.12)
-    if p < 0.35:
-        a = _lerp(A_UP, A_HIT, _ease_in(p / 0.35))
-    else:
-        a = _lerp(A_HIT, A_UP, _ease_out((p - 0.35) / 0.65))
-    return a, impact
-
-
-def _shadow(ctx):
-    """Bóng đổ mềm về phải + bóng tiếp xúc đậm dưới chân giá."""
+def _half_ell_bottom(ctx, cx, cy, rx, ry, rgb):
+    """Nửa dưới của elip (phần đáy thân trống phình ra)."""
     ctx.save()
-    ctx.translate(SHADOW_DX, 0)
-    ctx.scale(58, 6.5)
-    ctx.arc(0, 0, 1, 0, TAU)
+    ctx.translate(cx, cy)
+    ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1, 0, math.pi)
     ctx.restore()
-    ctx.set_source_rgba(0.05, 0.03, 0.02, 0.28)
-    ctx.fill()
-    ctx.save()
-    ctx.translate(2, -0.5)
-    ctx.scale(46, 3.8)
-    ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
-    ctx.set_source_rgba(0.03, 0.02, 0.01, 0.60)
-    ctx.fill()
-    for fx in (-36.0, 30.0):
-        _ell(ctx, fx, -1, 7, 2.2, (0.02, 0.01, 0.01), outline=False, a=0.7)
-    # bóng người đánh đổ xuống đất, lệch về phải theo nguồn sáng
-    _ell(ctx, 186, -1, 30, 4.0, (0.03, 0.02, 0.01), outline=False, a=0.35)
-
-
-def _stand(ctx, wood):
-    """Giá gỗ hình chữ A, xà ngang đỡ thân trống."""
-    back = shade(wood, 0.55)
-    front = shade(wood, 1.0)
-    _seg(ctx, (26, 0), (6, -52), 8, back)
-    _seg(ctx, (-36, 0), (-12, -52), 9, front)
-    _seg(ctx, (30, 0), (6, -52), 9, front)
-    _seg(ctx, (-25, -22), (19, -22), 4, shade(wood, 0.85))
-    _poly(ctx, [(-24, -56), (14, -56), (14, -50), (-24, -50)], shade(wood, 0.8), lw=1.5)
-    _seg(ctx, (-22, -55), (12, -55), 1.2, mix(wood, (1, 1, 1), 0.35), outline=False)
-    _circle(ctx, -12, -52, 2.5, (0.12, 0.08, 0.05), outline=False)
-    _circle(ctx, 6, -52, 2.5, (0.12, 0.08, 0.05), outline=False)
-    _seg(ctx, (-24, -49), (14, -49), 2, (0.05, 0.03, 0.02), outline=False)
-
-
-def _drum_body(ctx, red, gold):
-    ctx.rectangle(X0, CY - R, X1 - X0, 2 * R)
-    ctx.set_source(_grad(CY - R, CY + R, [
-        (0.0, mix(red, (1, 1, 1), 0.30)),
-        (0.40, red),
-        (1.0, shade(red, 0.45)),
-    ]))
+    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], 1.0)
     ctx.fill_preserve()
-    ctx.set_line_width(2)
-    ctx.set_source_rgb(*OUTLINE)
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+    ctx.set_line_width(2.2)
     ctx.stroke()
-    ctx.rectangle(X0, CY - R, X1 - X0, 2 * R)
-    ctx.set_source(_hgrad(X0, X1, [
-        (0.0, (1, 1, 1, 0.20)),
-        (0.30, (1, 1, 1, 0.0)),
-        (0.68, (0, 0, 0, 0.0)),
-        (1.0, (0.05, 0.02, 0.02, 0.55)),
-    ]))
-    ctx.fill()
-    _seg(ctx, (X0 + 5, CY - R + 5), (X1 - 18, CY - R + 5), 2.6, mix(red, (1, 1, 1), 0.7), outline=False)
-    _seg(ctx, (X0 + 4, CY - R + 10), (X0 + 14, CY - R + 10), 1.6, mix(red, (1, 1, 1), 0.5), outline=False)
-    _seg(ctx, (X0 + 4, CY + R - 3), (X1 - 6, CY + R - 3), 2.5, shade(red, 0.35), outline=False)
-    for bx in (-30.0, 14.0):
-        _poly(ctx, [(bx, CY - R), (bx + 7, CY - R), (bx + 7, CY + R), (bx, CY + R)], gold, lw=1.2)
-        _seg(ctx, (bx + 1.5, CY - R + 3), (bx + 1.5, CY + R - 3), 1.2, mix(gold, (1, 1, 1), 0.55), outline=False)
-        _seg(ctx, (bx + 5.5, CY - R + 3), (bx + 5.5, CY + R - 3), 1.2, shade(gold, 0.6), outline=False)
-    for i in range(7):
-        x = -22 + i * 6.5
-        if -31 < x < -22 or 12 < x < 22:
-            continue
-        _circle(ctx, x, CY, 2.2, gold, outline=False)
-    for i in range(5):
-        x = -18 + i * 10
-        _seg(ctx, (x, CY + 10), (x + 5, CY + 15), 1.6, shade(red, 0.55), outline=False)
-        _seg(ctx, (x + 5, CY + 15), (x + 10, CY + 10), 1.6, shade(red, 0.55), outline=False)
 
 
-def _drum_bands(ctx, wood):
-    _poly(ctx, [(X0 - 5, CY - R - 1), (X0 + 4, CY - R - 1), (X0 + 4, CY + R + 1), (X0 - 5, CY + R + 1)],
-          shade(wood, 0.75), lw=1.8)
-    _seg(ctx, (X0 - 2, CY - R + 2), (X0 - 2, CY + R - 2), 1.2, mix(wood, (1, 1, 1), 0.3), outline=False)
-    for i in range(6):
-        x = -20 + i * 9
-        _seg(ctx, (x, CY - R + 2), (x + 4, CY + R - 2), 0.9, shade(wood, 0.6), outline=False)
+def _shadow(ctx, state):
+    """Bóng đổ dưới đất: thu hẹp lại, lệch về phải vì nguồn sáng ở trên-trái."""
+    k = 0.42 if state != "broken" else 0.32
+    _ell(ctx, 12, 0, 80, 7.5, SHADOW_INK, outline=False, fill=True, a=k)
+    _ell(ctx, 8, 0, 50, 3.6, SHADOW_INK, outline=False, fill=True, a=0.38)
 
 
-def _drum_face(ctx, gold, wood, state):
-    fx = X1
-    _ell(ctx, fx, CY, 14, R + 3, shade(wood, 0.9), lw=2)
-    _ell(ctx, fx, CY, 12, R - 2, shade(HEAD, 0.6))
-    _ell(ctx, fx - 1.5, CY - 2.5, 10, R - 6, HEAD, outline=False)
-    _ell(ctx, fx + 3, CY + 6, 6, R - 14, shade(HEAD, 0.8), outline=False, a=0.55)
-    _ell(ctx, fx - 4, CY - 12, 3.5, 6, mix(HEAD, (1, 1, 1), 0.6), outline=False, a=0.9)
-    for i in range(16):
-        a = TAU * i / 16
-        if math.cos(a) > -0.3:
-            _circle(ctx, fx + 12 * math.cos(a), CY + (R - 2) * math.sin(a), 1.6, gold, outline=False)
+def _contact(ctx, pts):
+    """Bóng tiếp xúc tối dưới mỗi chân giá (ambient occlusion)."""
+    for x, y in pts:
+        _ell(ctx, x + 2, y + 1, 10, 3.2, SHADOW_INK, outline=False, fill=True, a=0.55)
+
+
+def _back_legs(ctx):
+    _seg(ctx, (-24, BOT_Y + 4), (-34, -2), 6, WOOD_DARK)
+    _seg(ctx, (24, BOT_Y + 4), (34, -2), 6, WOOD_DARK)
+    _ell(ctx, -34, -1, 7, 2.6, WOOD_DARK, outline=False)
+    _ell(ctx, 34, -1, 7, 2.6, WOOD_DARK, outline=False)
+
+
+def _front_legs(ctx, broken):
+    lx, rx = (-66, -2), (66, -2)
+    if broken:
+        rx = (88, -2)  # chân phải bị xô xệch
+    _seg(ctx, (-46, BOT_Y + 6), lx, 7, WOOD)
+    _seg(ctx, (46, BOT_Y + 6), rx, 7, WOOD)
+    _seg(ctx, (-40, -18), (40, -18), 3.5, WOOD_DARK, outline=False)
+    _seg(ctx, (-38, -15), (42, -15), 1.2, shade(WOOD, 0.6), outline=False)
+    _ell(ctx, lx[0], -1, 8, 2.8, WOOD_DARK, outline=False)
+    _ell(ctx, rx[0], -1, 8, 2.8, WOOD_DARK, outline=False)
+    _contact(ctx, [(lx[0], 0), (rx[0], 0), (-34, 0), (34, 0)])
+
+
+def _cradle(ctx):
+    """Thanh đỡ thân trống dưới đáy, có dải sáng trên và bóng dưới."""
+    _seg(ctx, (-58, BOT_Y + 4), (58, BOT_Y + 4), 6, WOOD)
+    _seg(ctx, (-54, BOT_Y + 2), (30, BOT_Y + 2), 1.6, shade(WOOD, 1.35), outline=False)
+    _seg(ctx, (-30, BOT_Y + 7), (58, BOT_Y + 7), 1.6, shade(WOOD, 0.55), outline=False)
+
+
+def _body(ctx, body, trim):
+    # đáy phình ra trước, thân che phần trên
+    _half_ell_bottom(ctx, 0, BOT_Y, DRUM_X, 9, shade(body, 0.72))
+    pts = [(-DRUM_X, TOP_Y), (DRUM_X, TOP_Y), (DRUM_X, BOT_Y), (-DRUM_X, BOT_Y)]
+    _poly(ctx, pts, body, lw=2.5)
+    # ánh sáng trái: dải sáng đậm + viền sáng sát mép
+    _poly(ctx, [(-DRUM_X + 4, TOP_Y + 2), (-22, TOP_Y + 2), (-22, BOT_Y - 2), (-DRUM_X + 4, BOT_Y - 2)],
+          mix(body, (1.0, 0.85, 0.6), 0.42), outline=False)
+    _poly(ctx, [(-DRUM_X + 4, TOP_Y + 2), (-36, TOP_Y + 2), (-36, BOT_Y - 2), (-DRUM_X + 4, BOT_Y - 2)],
+          mix(body, (1.0, 0.92, 0.75), 0.32), outline=False)
+    _seg(ctx, (-DRUM_X + 6, TOP_Y + 14), (-DRUM_X + 6, BOT_Y - 14), 3.4,
+         mix(body, (1.0, 0.92, 0.75), 0.6), outline=False)
+    # bóng tối bên phải (hai lớp để chuyển sắc)
+    _poly(ctx, [(14, TOP_Y), (DRUM_X, TOP_Y), (DRUM_X, BOT_Y), (14, BOT_Y)],
+          shade(body, 0.66), outline=False)
+    _poly(ctx, [(32, TOP_Y), (DRUM_X, TOP_Y), (DRUM_X, BOT_Y), (32, BOT_Y)],
+          shade(body, 0.48), outline=False)
+    # cạnh tối đáy thân (ambient)
+    _poly(ctx, [(-DRUM_X + 1, BOT_Y - 6), (DRUM_X - 1, BOT_Y - 6), (DRUM_X - 1, BOT_Y - 1), (-DRUM_X + 1, BOT_Y - 1)],
+          shade(body, 0.45), outline=False)
+    # bóng vành đầu trống hắt xuống thân (lệch phải)
+    _ell(ctx, 6, TOP_Y + 12, DRUM_X - 4, 3.2, (0.05, 0.02, 0.02), outline=False, a=0.38)
+    # vành vàng trên và dưới
+    _poly(ctx, [(-DRUM_X + 1, TOP_Y + 6), (DRUM_X - 1, TOP_Y + 6), (DRUM_X - 1, TOP_Y + 11), (-DRUM_X + 1, TOP_Y + 11)],
+          trim, outline=False)
+    _poly(ctx, [(-DRUM_X + 1, BOT_Y - 11), (DRUM_X - 1, BOT_Y - 11), (DRUM_X - 1, BOT_Y - 6), (-DRUM_X + 1, BOT_Y - 6)],
+          trim, outline=False)
+    _seg(ctx, (14, TOP_Y + 11), (DRUM_X - 1, TOP_Y + 11), 2, shade(trim, 0.6), outline=False)
+    # dây buộc da (zigzag), dây bên phải tối hơn
+    y0, y1 = TOP_Y + 13, BOT_Y - 13
+    for i in range(9):
+        x = -44 + i * 11
+        rc = ROPE if x < 14 else shade(ROPE, 0.6)
+        _seg(ctx, (x, y0), (x + 8, y1), 1.8, rc, outline=False)
+        _seg(ctx, (x + 8, y0), (x, y1), 1.8, rc, outline=False)
+        _circle(ctx, x, y0, 1.8, trim, outline=False)
+        _circle(ctx, x + 8, y1, 1.8, trim, outline=False)
+    # hoa văn thoi đỏ sẫm trên thân
+    for x in (-30, 0, 30):
+        _ell(ctx, x, (TOP_Y + BOT_Y) / 2, 6, 3.2, shade(body, 0.55), outline=False, lw=0.8)
+
+
+def _head(ctx, state, trim, hit_k):
+    col = HEAD
+    if state == "burning":
+        col = (0.20, 0.14, 0.10)
+    elif state == "broken":
+        col = (0.56, 0.47, 0.35)
+    _ell(ctx, 0, TOP_Y, DRUM_X, 10, shade(col, 0.82), lw=2.2)          # nửa tối
+    _ell(ctx, -6, TOP_Y - 1, DRUM_X - 6, 8.6, mix(col, HEAD_LIT, 0.5 if state == "normal" else 0.2), outline=False)
+    _ell(ctx, 0, TOP_Y, DRUM_X - 3, 8.2, HEAD_EDGE, outline=False, fill=False, lw=1.2, a=0.9)
+    _ell(ctx, 0, TOP_Y, 30, 5.2, HEAD_EDGE, outline=False, fill=False, lw=1.0, a=0.7)
+    _circle(ctx, 0, TOP_Y, 4, trim, lw=1.2)
+    if hit_k > 0:  # đầu trống sáng lên khi bị đánh
+        _ell(ctx, 0, TOP_Y, DRUM_X - 2, 9, (1, 1, 0.9), outline=False, a=0.38 * hit_k)
+    if state == "burning":
+        _ell(ctx, 0, TOP_Y, DRUM_X, 10, FLAME_O, outline=False, fill=False, lw=2.6, a=0.9)
     if state == "broken":
-        _ell(ctx, fx + 2, CY + 8, 4, 5, (0.18, 0.10, 0.06), outline=False)
-        _seg(ctx, (fx + 2, CY + 3), (fx - 4, CY - 10), 1.2, (0.22, 0.14, 0.08), outline=False)
-        _seg(ctx, (fx - 4, CY - 10), (fx - 10, CY - 18), 1.2, (0.22, 0.14, 0.08), outline=False)
+        _ell(ctx, 10, TOP_Y + 1, 8, 3, (0.10, 0.07, 0.04), outline=False)
+        _seg(ctx, (4, TOP_Y - 2), (18, TOP_Y + 4), 1.8, (0.20, 0.14, 0.08), outline=False)
+        _seg(ctx, (18, TOP_Y + 4), (24, TOP_Y - 3), 1.4, (0.20, 0.14, 0.08), outline=False)
 
 
-def _tassels(ctx, red, gold, ph):
-    """Tua rủ ngắn dưới mép thân: dải vải mảnh, đầu hạt đồng nhỏ."""
-    for i, x in enumerate((-30.0, -6.0, 18.0)):
-        sway = 1.8 * math.sin(TAU * ph + i * 0.9)
-        top = (x, CY + R - 1)
-        bot = (x + sway, CY + R + 9)
-        _seg(ctx, top, bot, 2.6, shade(red, 0.8))
-        _circle(ctx, bot[0], bot[1] + 1.2, 1.9, gold, outline=False)
+def _ribbons(ctx, co, trim):
+    """Dải lụa đỏ rủ hai bên thân, đuôi vàng; mặt phải tối hơn."""
+    for x, dx in ((-46, -1), (46, 1)):
+        top = TOP_Y + 12
+        c = co if dx < 0 else shade(co, 0.7)
+        _poly(ctx, [(x - 3, top), (x + 3, top), (x + 5 + dx * 2, BOT_Y + 14), (x - 5 + dx * 2, BOT_Y + 14)],
+              c, lw=1.4)
+        _circle(ctx, x + dx * 2, BOT_Y + 16, 3, trim, lw=1.0)
 
 
-def _torso(ctx, sleeve):
-    """Thân người đánh (khuất sau trống, tối hơn) và khớp vai."""
-    dark = shade(sleeve, 0.62)
-    _poly(ctx, [(SHOULDER[0] - 16, SHOULDER[1] + 4), (SHOULDER[0] + 14, SHOULDER[1] + 2),
-                (TORSO_BACK[0] + 8, TORSO_BACK[1]), (TORSO_BACK[0] - 22, TORSO_BACK[1])], dark, lw=2)
-    # vai sáng: ánh sáng trên-trái chiếu vào vai
-    _circle(ctx, SHADOW_DX * 0 + SHOULDER[0], SHOULDER[1], 12, sleeve, lw=2)
-    _seg(ctx, (SHOULDER[0] - 6, SHOULDER[1] - 5), (SHOULDER[0] + 2, SHOULDER[1] - 8), 2.2,
-         mix(sleeve, (1, 1, 1), 0.4), outline=False)
+def _stroke_angle(t):
+    """Góc dùi theo t trong [0,1) của một nhịp đánh.
+    0..0.3 vung xuống (từ -30 đến 36 độ); 0.3..0.42 chạm mặt trống; còn lại thu về."""
+    if t < 0.3:
+        k = (t / 0.3) ** 2
+        return -30 + 66 * k
+    if t < 0.42:
+        return 36.0
+    return 36 - 66 * ((t - 0.42) / 0.58)
 
 
-def _arm(ctx, sleeve, hand):
-    """Cánh tay người đánh: cánh tay trên, khuỷu, cẳng tay; bóng ở mặt dưới."""
-    _seg(ctx, SHOULDER, ELBOW, 14, sleeve)
-    _seg(ctx, ELBOW, hand, 11, shade(sleeve, 0.9))
-    # ánh sáng trên-trái trên thân tay áo
-    _seg(ctx, (SHOULDER[0] - 4, SHOULDER[1] + 1), (ELBOW[0] - 3, ELBOW[1]), 3,
-         mix(sleeve, (1, 1, 1), 0.35), outline=False)
-    _seg(ctx, (ELBOW[0] - 3, ELBOW[1] - 1), (hand[0] - 3, hand[1] + 1), 2.2,
-         mix(sleeve, (1, 1, 1), 0.25), outline=False)
-    # bóng tay áo đổ xuống phía phải
-    _seg(ctx, (SHOULDER[0] + 6, SHOULDER[1] + 4), (ELBOW[0] + 6, ELBOW[1] + 2), 3,
-         shade(sleeve, 0.55), outline=False)
-    # cổ tay có viền áo tối
-    _circle(ctx, ELBOW[0], ELBOW[1], 6.5, shade(sleeve, 0.9), outline=False)
-
-
-def _fist(ctx, hand):
-    """Nắm tay da vẽ SAU dùi để ôm lấy cán dùi."""
-    _circle(ctx, hand[0], hand[1], 5.6, SKIN)
-    _seg(ctx, (hand[0] - 2, hand[1] - 3), (hand[0] + 2, hand[1] - 3), 1.4,
-         mix(SKIN, (1, 1, 1), 0.35), outline=False)
-    _seg(ctx, (hand[0] - 3, hand[1] + 2), (hand[0] + 3, hand[1] + 2), 1.0,
-         shade(SKIN, 0.7), outline=False)
-
-
-def _stick(ctx, a_deg):
-    a = math.radians(a_deg)
-    tip = (PIVOT[0] + STICK_L * math.sin(a), PIVOT[1] + STICK_L * math.cos(a))
-    _seg(ctx, PIVOT, tip, 4, WOOD_LIGHT)
-    _circle(ctx, tip[0], tip[1], 4.5, WOOD_DARK)
+def _stick(ctx, pivot, ang, side, trim):
+    s = math.sin(math.radians(ang)) * side
+    c = math.cos(math.radians(ang))
+    tip = (pivot[0] + STICK_L * s, pivot[1] + STICK_L * c)
+    _seg(ctx, pivot, tip, 4.2, STICK)
+    _seg(ctx, (pivot[0] + 1.5, pivot[1] + 1), (tip[0] + 1.5, tip[1] + 1), 1.4, shade(STICK, 1.3), outline=False)
+    _circle(ctx, tip[0], tip[1], 4.2, (0.30, 0.20, 0.10), lw=1.2)
+    _circle(ctx, pivot[0], pivot[1], 2.6, trim, lw=1.0)
     return tip
 
 
-def _impact_rings(ctx, gold, impact):
-    if impact <= 0.01:
+def _ripple(ctx, x, y, k):
+    """Vòng sóng lan ra từ điểm đánh; k trong [0,1]."""
+    r = 6 + 22 * k
+    _ell(ctx, x, y, r, r * 0.22, (1.0, 0.97, 0.75), outline=False, fill=False, lw=2.0, a=(1 - k) * 1.0)
+
+
+def _stick_shadow(ctx, tip, k):
+    """Bóng dùi đổ xuống mặt trống (lệch phải theo nguồn sáng trên-trái)."""
+    if k <= 0:
         return
-    for k in range(2):
-        grow = 1.0 - impact + k * 0.35
-        ctx.save()
-        ctx.translate(X1 + 2, CY)
-        ctx.scale(12 + 22 * grow, R + 4 + 10 * grow)
-        ctx.arc(0, 0, 1, -1.2, 1.2)
-        ctx.restore()
-        ctx.set_line_width(2.0)
-        ctx.set_source_rgba(gold[0], gold[1], gold[2], 0.7 * impact * (1 - k * 0.4))
-        ctx.stroke()
+    _ell(ctx, tip[0] + 5, TOP_Y + 3, 6, 2.2, (0.05, 0.02, 0.02), outline=False, a=0.45 * k)
 
 
-def _flames(ctx, ph):
-    for i in range(6):
-        x = -30 + i * 12 + 4 * math.sin(TAU * ph + i)
-        y = CY - R - 8 - (i % 3) * 8 - 6 * abs(math.sin(TAU * ph * 2 + i))
-        _circle(ctx, x, y, 7 + 3 * (i % 2), FLAME[i % 3], outline=False)
+def _burn_fx(ctx, ph):
+    """Lửa ở chân giá và khói bốc lên."""
+    for i in range(5):
+        x = -42 + i * 21
+        h = 20 + 8 * math.sin(TAU * ph + i * 1.3)
+        _poly(ctx, [(x - 7, -4), (x + 7, -4), (x + 1, -4 - h)], FLAME_O, outline=False)
+        _poly(ctx, [(x - 3, -4), (x + 3, -4), (x, -4 - h * 0.55)], FLAME_Y, outline=False)
+    for i in range(4):
+        t = (ph + i * 0.25) % 1.0
+        x = -20 + i * 14 + 10 * math.sin(TAU * t)
+        y = TOP_Y - 14 - 70 * t
+        r = 7 + 12 * t
+        _circle(ctx, x, y, r, SMOKE, outline=False)
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
-    """Vẽ trống trận. Gốc = điểm chạm đất giữa chân giá, mặt trống hướng sang phải."""
-    red = hex2rgb(kit.get("mau_co", kit.get("mau_ao", "#B71C1C")))
-    gold = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    wood = hex2rgb(kit.get("mau_giap", "#5D4037"))
-    sleeve = hex2rgb(kit.get("mau_ao", "#884422"))
+    """Vẽ trống trận. Gốc = điểm chạm đất giữa giá. state: normal | burning | broken."""
+    if state not in ("normal", "burning", "broken"):
+        state = "normal"
+    ao = hex2rgb(kit.get("mau_ao", "#B71C1C"))
+    trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
+    co = hex2rgb(kit.get("mau_co", "#B71C1C"))
+    body = mix(ao, (0.22, 0.04, 0.03), 0.25)
+    if state == "burning":
+        body = mix(body, (0.12, 0.08, 0.06), 0.35)  # sơn cháy xỉn màu
+
+    striking = anim in ("attack", "hit", "play", "strike")
     ph = ph % 1.0
+    hit_k, ripple_k, hit_side = 0.0, -1.0, None
+    shadow_k = 0.0
+    if striking:
+        active = 0 if ph < 0.5 else 1
+        local = (ph * 2) % 1.0 if active == 0 else ((ph - 0.5) * 2) % 1.0
+        hit_side = active
+        ang_act = _stroke_angle(local)
+        if 0.3 <= local < 0.42:
+            hit_k = 1.0
+        if 0.3 <= local < 0.6:
+            ripple_k = min(1.0, (local - 0.3) / 0.3)
+            shadow_k = 1.0 - (local - 0.3) / 0.3
+        ang_l = ang_act if active == 0 else -20.0
+        ang_r = ang_act if active == 1 else -20.0
+    else:
+        wob = 2.0 * math.sin(TAU * ph)
+        ang_l = -20 + wob
+        ang_r = -20 - wob
 
     ctx.save()
-    _shadow(ctx)
-    _stand(ctx, wood)
-    _ell(ctx, (X0 + X1) / 2, CY + R, (X1 - X0) / 2 + 4, 5, shade(red, 0.35), outline=False, a=0.8)
-    _drum_body(ctx, red, gold)
-    _drum_bands(ctx, wood)
-    _drum_face(ctx, gold, wood, state)
-    _tassels(ctx, red, gold, ph)
-
-    angle, impact = _stick_angle(anim, ph)
+    _shadow(ctx, state)
+    _back_legs(ctx)
+    _body(ctx, body, trim)
+    _cradle(ctx)
+    _ribbons(ctx, co, trim)
+    _front_legs(ctx, state == "broken")
+    _head(ctx, state, trim, hit_k)
+    if ripple_k >= 0:
+        hx = -30 if hit_side == 0 else 30
+        _ripple(ctx, hx, TOP_Y + 2, ripple_k)
+        _stick_shadow(ctx, (hx, TOP_Y), shadow_k)
+    # dùi trống: trục ở hai bên phía trên, đầu dùi chạm mặt trống khi đánh
+    _stick(ctx, (-PIVOT_X, PIVOT_Y), ang_l, 1, trim)
+    _stick(ctx, (PIVOT_X, PIVOT_Y), ang_r, -1, trim)
     if state == "burning":
-        _flames(ctx, ph)
-    _impact_rings(ctx, gold, impact)
-    # người đánh: thân -> cánh tay -> dùi -> nắm tay (ôm cán dùi, vẽ sau cùng)
-    _torso(ctx, sleeve)
-    _arm(ctx, sleeve, PIVOT)
-    _stick(ctx, angle)
-    _fist(ctx, PIVOT)
+        _burn_fx(ctx, ph)
     ctx.restore()

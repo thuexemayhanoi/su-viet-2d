@@ -1,314 +1,348 @@
 # -*- coding: utf-8 -*-
-"""CV16 - Thuyền độc mộc (phương tiện, phim P07), rev 2. Vẽ bằng cairo theo kiểu cắt giấy 2D.
+"""Prop CV16 - Thuyền độc mộc (dugout), vẽ kiểu cắt giấy 2D bằng cairo.
 
-Gốc tọa độ = điểm chạm mặt nước ở giữa thuyền. Hướng mũi sang phải. 100 đơn vị = 1,8 m.
-Thân thuyền dài ~276 đơn vị (~5 m). Nguồn sáng chính từ phía trên bên trái: mạn trái sáng,
-mạn phải tối, bóng đổ lệch về phải. Chỉ dùng math, random (Random cố định), cairo và engine.rig."""
+Gốc (0, 0) = điểm mặt nước dưới giữa thân thuyền, mũi quay sang phải.
+100 đơn vị = 1,8 m; thân thuyền dài khoảng 4,5 m (250 đơn vị).
+Chỉ dùng math, cairo và các hàm tiện ích của engine.rig.
+Không đọc file, không mạng, không random toàn cục.
+"""
 import math
-import random
 import cairo
-from engine.rig import draw_human, hex2rgb, shade, mix, OUTLINE
+
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, draw_human
+
+META = {"id": "CV16", "ten": "Thuyền độc mộc", "length_m": 4.5, "kind": "prop"}
 
 TAU = math.tau
-META = {"id": "CV16", "ten": "Thuyền độc mộc", "length_m": 4.97, "kind": "vehicle"}
+WOOD = (0.58, 0.40, 0.23)
+WOOD_DARK = (0.30, 0.19, 0.10)
+CHAR = (0.13, 0.10, 0.08)
+STRAW = (0.74, 0.62, 0.36)
+ROPE = (0.86, 0.78, 0.55)
+WATER_LINE = (0.10, 0.12, 0.13)
+SHADOW_RGB = (0.05, 0.03, 0.02)
+RIM_LIGHT = (0.92, 0.74, 0.50)
 
-WOOD = (0.50, 0.34, 0.19)
-WOOD_LIT = mix(WOOD, (1.0, 0.92, 0.72), 0.32)
-WOOD_DARK = shade(WOOD, 0.58)
-INNER = (0.27, 0.18, 0.11)
-INNER_LIT = mix(INNER, (1.0, 0.85, 0.6), 0.22)
-WATER_TINT = (0.20, 0.42, 0.48)
-ROW_SPACING = 60
+# Nguồn sáng duy nhất: phía trên-bên trái. Bóng đổ lệch về phải và xuống dưới.
+CAST = (7.0, 3.0)
 
 
-def _c(ctx, rgb, a=1.0):
+# ---------------------------------------------------------------- tiện ích nội bộ
+def _ellipse(ctx, x, y, rx, ry, rgb, a=1.0):
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1, 0, TAU)
+    ctx.restore()
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
+    ctx.fill()
 
 
-def _line(ctx, p, q, w, rgb, outline=True):
-    ctx.set_line_cap(1)
-    if outline:
-        ctx.set_line_width(w + 2.5)
-        _c(ctx, OUTLINE)
-        ctx.move_to(*p); ctx.line_to(*q); ctx.stroke()
-    ctx.set_line_width(w)
-    _c(ctx, rgb)
-    ctx.move_to(*p); ctx.line_to(*q); ctx.stroke()
+def _shadow(ctx, x, y, rx, ry, a=0.35):
+    """Bóng đổ mờ: lệch theo CAST, alpha được tôn trọng (không đặc)."""
+    _ellipse(ctx, x + CAST[0] * 0.5, y + CAST[1] * 0.4, rx, ry, SHADOW_RGB, a)
 
 
-def _fillp(ctx, pts, rgb, lw=1.8):
-    ctx.move_to(*pts[0])
-    for p in pts[1:]:
-        ctx.line_to(*p)
+def _arc_pts(cx, cy, rx, ry, a0, a1, n=12):
+    out = []
+    for i in range(n + 1):
+        t = a0 + (a1 - a0) * i / n
+        out.append((cx + rx * math.cos(t), cy + ry * math.sin(t)))
+    return out
+
+
+def _hull_path(ctx):
+    ctx.move_to(-125, -46)
+    ctx.curve_to(-70, -40, 70, -40, 128, -52)
+    ctx.curve_to(112, -18, 80, 4, 30, 3)
+    ctx.curve_to(-30, 2, -90, 6, -112, -10)
+    ctx.curve_to(-120, -22, -126, -34, -125, -46)
     ctx.close_path()
-    _c(ctx, rgb)
+
+
+def _opening_path(ctx):
+    ctx.move_to(-108, -46)
+    ctx.curve_to(-40, -36, 40, -36, 118, -50)
+    ctx.curve_to(40, -42, -40, -42, -108, -46)
+    ctx.close_path()
+
+
+def _hull_gradient(state):
+    g = cairo.LinearGradient(-120, -50, 110, 10)
+    if state == "burning":
+        c0, c1, c2 = mix(CHAR, (0.4, 0.2, 0.08), 0.3), CHAR, (0.07, 0.05, 0.04)
+    else:
+        c0 = mix(WOOD, (1.0, 0.9, 0.7), 0.35)
+        c1, c2 = WOOD, WOOD_DARK
+    g.add_color_stop_rgb(0.0, *c0)
+    g.add_color_stop_rgb(0.5, *c1)
+    g.add_color_stop_rgb(1.0, *c2)
+    return g
+
+
+def _interior_gradient(state):
+    """Lòng thuyền: vách xa sáng, đáy tối dần; mép trên bắt sáng."""
+    g = cairo.LinearGradient(0, -48, 0, -6)
+    if state == "burning":
+        g.add_color_stop_rgb(0.0, 0.10, 0.06, 0.03)
+        g.add_color_stop_rgb(1.0, 0.04, 0.02, 0.01)
+    else:
+        g.add_color_stop_rgb(0.0, 0.36, 0.24, 0.13)
+        g.add_color_stop_rgb(0.5, 0.22, 0.14, 0.08)
+        g.add_color_stop_rgb(1.0, 0.12, 0.07, 0.04)
+    return g
+
+
+def _grain(ctx, state):
+    col = shade(WOOD_DARK, 0.9) if state != "burning" else (0.05, 0.04, 0.03)
+    ctx.set_line_cap(1)
+    for i in range(4):
+        y0 = -34 + i * 6.5
+        ctx.move_to(-108, y0 + 2)
+        ctx.curve_to(-50, y0 - 3 + i, 20, y0 + 3 - i, 104, y0 - 2)
+        ctx.set_line_width(1.0)
+        ctx.set_source_rgba(col[0], col[1], col[2], 0.45)
+        ctx.stroke()
+
+
+def _draw_shadow(ctx, state):
+    """Bóng đổ của thân trên mặt nước, lệch phải theo nguồn sáng trái."""
+    sx = 14 if state != "broken" else 22
+    _shadow(ctx, sx, 4, 150, 9, 0.30)
+    _shadow(ctx, sx - 10, 3, 120, 5, 0.28)
+
+
+def _draw_water(ctx, ph):
+    ctx.set_line_cap(1)
+    _seg(ctx, (-150, 2), (150, 2), 2.0, WATER_LINE, outline=False)
+    for i in range(6):
+        span = 40 + (i * 37) % 60
+        x = -140 + ((i * 53 + ph * 60) % 280)
+        y = 9 + (i % 3) * 5
+        ctx.set_line_width(1.6)
+        ctx.set_source_rgba(0.85, 0.95, 1.0, 0.35)
+        ctx.move_to(x, y)
+        ctx.line_to(x + span * 0.5, y)
+        ctx.stroke()
+    _circle(ctx, 118 + 2 * math.sin(TAU * ph), 6, 3.5, (0.95, 0.98, 1.0), outline=False)
+
+
+def _draw_hull(ctx, state):
+    _hull_path(ctx)
+    ctx.set_source(_hull_gradient(state))
     ctx.fill_preserve()
-    _c(ctx, OUTLINE)
-    ctx.set_line_width(lw)
+    ctx.set_line_width(2.6)
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+    ctx.stroke()
+    _grain(ctx, state)
+
+
+def _draw_opening(ctx, state):
+    _opening_path(ctx)
+    ctx.set_source(_interior_gradient(state))
+    ctx.fill_preserve()
+    ctx.set_line_width(1.5)
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+    ctx.stroke()
+    # bóng mép xa đổ xuống lòng thuyền (tối dưới mép phía trên)
+    ctx.set_line_cap(1)
+    ctx.move_to(-104, -44)
+    ctx.curve_to(-40, -35, 40, -35, 114, -47)
+    ctx.set_line_width(3.5)
+    ctx.set_source_rgba(0.02, 0.01, 0.0, 0.45 if state != "burning" else 0.2)
+    ctx.stroke()
+    # mép sáng phía trên (bắt ánh sáng từ trên-trái)
+    ctx.move_to(-106, -48)
+    ctx.curve_to(-40, -39, 40, -39, 116, -52)
+    ctx.set_line_width(2.2)
+    ctx.set_source_rgba(RIM_LIGHT[0], RIM_LIGHT[1], RIM_LIGHT[2], 0.85 if state != "burning" else 0.3)
     ctx.stroke()
 
 
-def _ellipse(ctx, x, y, rx, ry, rgb, a=1.0):
-    """Bóng và chi tiết phẳng, không viền."""
-    ctx.save()
-    ctx.translate(x, y); ctx.scale(rx, ry)
-    ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
-    _c(ctx, rgb, a)
+def _rect(ctx, x, y, w, h):
+    ctx.rectangle(x, y, w, h)
     ctx.fill()
 
 
-def _oellipse(ctx, x, y, rx, ry, rgb, lw=1.4):
-    """Ellipse có viền nâu sẫm, dùng cho đạo cụ."""
+def _clip_interior(ctx):
+    """Mọi bóng bên trong lòng thuyền đều bị cắt theo mép lòng."""
     ctx.save()
-    ctx.translate(x, y); ctx.scale(rx, ry)
-    ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
-    _c(ctx, rgb); ctx.fill_preserve()
-    _c(ctx, OUTLINE); ctx.set_line_width(lw); ctx.stroke()
+    _opening_path(ctx)
+    ctx.clip()
 
 
-def _disc(ctx, x, y, r, rgb, a=1.0):
-    ctx.arc(x, y, r, 0, TAU)
-    _c(ctx, rgb, a)
+def _draw_thwarts(ctx, xs):
+    """Ghế ngang: mặt sáng phía trên, bóng đổ xuống phía dưới bên phải."""
+    for x in xs:
+        _poly(ctx, [(x - 22, -30), (x + 22, -30), (x + 22, -25), (x - 22, -25)], WOOD_DARK, lw=1.2)
+        _seg(ctx, (x - 20, -29), (x + 20, -29), 1.2, shade(WOOD, 1.1), outline=False)
+        ctx.set_source_rgba(SHADOW_RGB[0], SHADOW_RGB[1], SHADOW_RGB[2], 0.35)
+        _rect(ctx, x - 20 + CAST[0] * 0.5, -24, 40, 2.5)
+
+
+def _draw_props(ctx, state):
+    """Đạo cụ nằm trên sàn lòng thuyền: gàu, giỏ tre, chiếu rơm, cuộn dây."""
+    _clip_interior(ctx)
+    # gàu múc nước: thân gỗ, vành sáng, dây buộc
+    _shadow(ctx, -88, -14, 11, 3, 0.40)
+    _seg(ctx, (-96, -46), (-92, -36), 1.4, ROPE)
+    _poly(ctx, [(-100, -33), (-80, -33), (-82, -20), (-98, -20)], (0.46, 0.30, 0.16), lw=1.5)
+    _seg(ctx, (-98, -31), (-82, -31), 1.4, RIM_LIGHT, outline=False)
+    _seg(ctx, (-94, -22), (-86, -22), 2.5, (0.25, 0.16, 0.08), outline=False)
+    # giỏ đan tre
+    _shadow(ctx, -30, -18, 14, 3.5, 0.40)
+    _poly(ctx, _arc_pts(-30, -22, 13, 11, math.pi, 2 * math.pi, 12), STRAW, lw=1.5)
+    for k in (-8, -3, 2, 7):
+        _seg(ctx, (-30 + k, -24), (-30 + k * 0.9, -30), 0.9, (0.45, 0.36, 0.18), outline=False)
+    _seg(ctx, (-38, -23), (-22, -23), 0.9, (0.45, 0.36, 0.18), outline=False)
+    _seg(ctx, (-36, -31), (-24, -31), 1.2, (0.92, 0.84, 0.55), outline=False)  # mép sáng
+    # chiếu rơm trải sàn
+    _shadow(ctx, -40, -16, 34, 3, 0.28)
+    _poly(ctx, [(-70, -22), (-14, -23), (-8, -15), (-66, -14)], (0.70, 0.58, 0.32), outline=False)
+    for k in range(1, 5):
+        _seg(ctx, (-70 + k * 4, -22), (-66 + k * 4, -14), 0.8, (0.45, 0.36, 0.18), outline=False)
+    # cuộn dây thừng ở mũi
+    _shadow(ctx, 92, -12, 11, 3, 0.40)
+    for r, col in ((10, (0.45, 0.35, 0.18)), (6.5, ROPE)):
+        ctx.arc(90, -22, r, 0, TAU)
+        ctx.set_source_rgba(col[0], col[1], col[2], 1.0)
+        ctx.set_line_width(3.0)
+        ctx.stroke()
+    ctx.arc(90, -22, 2.5, 0, TAU)
+    ctx.set_source_rgba(0.45, 0.35, 0.18, 1.0)
     ctx.fill()
-
-
-def _odisc(ctx, x, y, r, rgb, lw=1.5):
-    ctx.arc(x, y, r, 0, TAU)
-    _c(ctx, rgb); ctx.fill_preserve()
-    _c(ctx, OUTLINE); ctx.set_line_width(lw); ctx.stroke()
-
-
-def _sil(ctx):
-    """Đường bao thân thuyền độc mộc: mép trên hơi cong, mũi và lái vểnh."""
-    ctx.new_path()
-    ctx.move_to(-138, -40)
-    ctx.curve_to(-100, -29, -50, -23, 0, -22)
-    ctx.curve_to(50, -23, 100, -29, 138, -42)
-    ctx.curve_to(120, -16, 80, 8, 0, 8)
-    ctx.curve_to(-80, 8, -120, -16, -138, -40)
-    ctx.close_path()
-
-
-def _gradient():
-    """Khối sáng: trái-trên sáng, phải-dưới tối."""
-    lg = cairo.LinearGradient(-110, -30, 110, 8)
-    lg.add_color_stop_rgb(0.0, *WOOD_LIT)
-    lg.add_color_stop_rgb(0.35, *WOOD)
-    lg.add_color_stop_rgb(1.0, *WOOD_DARK)
-    return lg
-
-
-def _rim(ctx):
-    ctx.move_to(-138, -40)
-    ctx.curve_to(-100, -29, -50, -23, 0, -22)
-    ctx.curve_to(50, -23, 100, -29, 138, -42)
-
-
-def _planks(ctx):
-    """Vân ván dọc thân, lệch theo đường cong mạn."""
-    for k, yy in enumerate((-17, -11, -5, 1)):
-        _line(ctx, (-130, yy - 2), (130, yy - 2 - 0.5 * k), 0.9, WOOD_DARK, outline=False)
-
-
-def _seat_x(i, n):
-    return (i - (n - 1) / 2) * ROW_SPACING
-
-
-def _interior(ctx):
-    """Lòng thuyền: vách trong sáng bên trái, tối bên phải, có ván sàn."""
-    ctx.rectangle(-200, -60, 400, 58); _c(ctx, INNER); ctx.fill()
-    # vách trong bên trái nhận sáng từ trên trái
-    lg = cairo.LinearGradient(-140, 0, 140, 0)
-    lg.add_color_stop_rgba(0.0, INNER_LIT[0], INNER_LIT[1], INNER_LIT[2], 0.75)
-    lg.add_color_stop_rgba(0.5, 0, 0, 0, 0.0)
-    lg.add_color_stop_rgba(1.0, 0, 0, 0, 0.55)
-    ctx.rectangle(-200, -60, 400, 58); ctx.set_source(lg); ctx.fill()
-    # ván sàn: các đường ván song song mạn
-    for yy in (-44, -36, -30):
-        _line(ctx, (-132, yy), (132, yy + 1), 0.9, shade(INNER, 0.6), outline=False)
-    # mép trên hắt bóng xuống lòng thuyền
-    lg2 = cairo.LinearGradient(0, -22, 0, -6)
-    lg2.add_color_stop_rgba(0.0, 0, 0, 0, 0.7)
-    lg2.add_color_stop_rgba(1.0, 0, 0, 0, 0.0)
-    ctx.rectangle(-200, -22, 400, 16); ctx.set_source(lg2); ctx.fill()
-
-
-def _props(ctx, ph):
-    """Đạo cụ có viền rõ, đặt ở lái (x<-90) và mũi (x>90), đổ bóng sang phải."""
-    # bóng đổ của đạo cụ lên sàn (nguồn trái-trên nên bóng lệch phải)
-    _ellipse(ctx, -98, -8, 14, 3, (0, 0, 0), 0.35)
-    _ellipse(ctx, -80, -6, 13, 3, (0, 0, 0), 0.35)
-    _ellipse(ctx, 118, -6, 20, 3.5, (0, 0, 0), 0.35)
-    # bầu nước bằng vỏ bầu khô, buộc dây
-    _oellipse(ctx, -106, -17, 9, 8, (0.80, 0.66, 0.36))
-    _disc(ctx, -109, -21, 2.6, (1, 0.95, 0.78), 0.8)
-    _line(ctx, (-114, -24), (-100, -24), 1.8, (0.30, 0.22, 0.12), outline=False)
-    # cuộn dây thừng: nhiều vòng có viền
-    _oellipse(ctx, -84, -9, 12, 6, (0.66, 0.56, 0.32))
-    _oellipse(ctx, -84, -9, 7.5, 3.4, (0.45, 0.34, 0.18), lw=1.0)
-    _oellipse(ctx, -84, -9, 3.5, 1.5, (0.66, 0.56, 0.32), lw=1.0)
-    # gàu tát nước bằng gỗ, hình bán nguyệt
-    ctx.arc(-66, -14, 8, 0, math.pi)
-    ctx.close_path()
-    _c(ctx, WOOD_LIT); ctx.fill_preserve(); _c(ctx, OUTLINE); ctx.set_line_width(1.5); ctx.stroke()
-    _line(ctx, (-74, -14), (-58, -14), 1.2, WOOD_DARK, outline=False)
-    # mái chèo phụ gác ngang sàn, đầu nhô qua mạn trái
-    _line(ctx, (-134, -15), (-78, -12), 4.0, (0.42, 0.30, 0.16))
-    _fillp(ctx, [(-80, -16), (-68, -12), (-80, -8), (-86, -11)], WOOD_LIT, lw=1.2)
-    # giỏ đan cá ở mũi: thân giỏ có ô đan
-    _fillp(ctx, [(96, -26), (128, -26), (124, -6), (100, -6)], (0.62, 0.48, 0.26), lw=1.6)
-    for k in range(1, 4):
-        _line(ctx, (96 + k * 8, -26), (100 + k * 8, -6), 0.9, (0.36, 0.26, 0.14), outline=False)
-    for k in range(1, 3):
-        _line(ctx, (99, -26 + k * 7), (125, -26 + k * 7), 0.9, (0.36, 0.26, 0.14), outline=False)
-    _line(ctx, (96, -26), (128, -26), 1.2, WOOD_LIT, outline=False)
-    # cá trong giỏ: hai đốm bạc
-    _oellipse(ctx, 108, -17, 4.5, 2.2, (0.78, 0.80, 0.82), lw=1.0)
-    _oellipse(ctx, 118, -14, 4.0, 2.0, (0.70, 0.74, 0.76), lw=1.0)
-
-
-def draw(ctx, kit, anim="idle", ph=0.0, state="normal", crew=3):
-    trim = hex2rgb(kit.get("mau_vien", "#FFC107"))
-    flag = hex2rgb(kit.get("mau_co", "#B71C1C"))
-    rowing = anim in ("row", "paddle", "walk", "run", "attack")
-    n = max(2, min(4, int(crew)))
-    if state == "broken":
-        n = min(n, 3)
-    s = math.sin(TAU * ph)
-
-    # ---- bóng đổ trên mặt nước: lệch phải (ánh sáng trái)
-    _ellipse(ctx, 14, 7, 150, 9, (0.05, 0.06, 0.07), 0.28)
-    _ellipse(ctx, -2, 6, 116, 6.5, (0.03, 0.04, 0.05), 0.36)
-    _ellipse(ctx, 0, 7, 128, 3.5, (0.02, 0.03, 0.04), 0.38)
-    for x0, x1, yy, a in ((-120, -92, 11, 0.22), (96, 118, 11, 0.20), (-60, -30, 13, 0.14)):
-        _ellipse(ctx, (x0 + x1) / 2, yy, (x1 - x0) / 2, 1.1, (1, 1, 1), a)
-
-    # ---- nhún và lắc theo nước
-    bob = (1.6 if rowing else 0.8) * s
-    roll = math.radians((0.6 if rowing else 1.2) * math.sin(TAU * ph * (2 if rowing else 1)))
-    ctx.save()
-    ctx.translate(0, bob)
-    ctx.rotate(roll)
-    if state == "broken":
-        ctx.rotate(math.radians(8))
-        ctx.translate(-6, 4)
-
-    # ---- lòng thuyền, ván, ván ngang, đạo cụ
-    ctx.save()
-    _sil(ctx); ctx.clip()
-    ctx.set_source(_gradient()); ctx.paint()
-    _interior(ctx)
-    _planks(ctx)
-    for i in range(n):
-        x = _seat_x(i, n)
-        # bóng ván ngang đổ xuống sàn, lệch phải
-        _ellipse(ctx, x + 10, -4, 24, 4, (0, 0, 0), 0.45)
-        _fillp(ctx, [(x - 26, -18), (x + 26, -18), (x + 26, -13), (x - 26, -13)], WOOD_LIT, lw=1.2)
-        _line(ctx, (x - 24, -16.5), (x + 24, -16.5), 0.9, (1, 0.97, 0.85), outline=False)
-    _props(ctx, ph)
     ctx.restore()
 
-    # ---- mép trên (gunwale) sáng ở phía nguồn sáng
-    ctx.new_path(); _rim(ctx)
-    _c(ctx, WOOD_LIT); ctx.set_line_width(4.5); ctx.stroke()
-    ctx.new_path(); ctx.move_to(-136, -41); ctx.curve_to(-100, -31, -50, -25, 0, -24)
-    _c(ctx, (1, 0.97, 0.85), 0.55); ctx.set_line_width(1.2); ctx.stroke()
 
-    # ---- người chèo ngồi trong lòng thuyền, đổ bóng lên sàn
-    anim_r = "row" if rowing else "idle"
-    for i in range(n):
-        x = _seat_x(i, n)
-        _ellipse(ctx, x + 12, 4, 12, 2.5, (0, 0, 0), 0.30)
+def _draw_crew(ctx, kit, ph, xs):
+    _clip_interior(ctx)
+    for i, x in enumerate(xs):
+        _shadow(ctx, x, -13, 16, 3.5, 0.42)
+    ctx.restore()
+    for i, x in enumerate(xs):
         ctx.save()
-        ctx.translate(x, 8)
-        draw_human(ctx, kit, "civilian", anim_r, (ph + i * 0.17) % 1, 0.8, seated=True)
+        ctx.translate(x, -10)
+        draw_human(ctx, kit, "civilian", "row", (ph + i * 0.11) % 1.0, 0.75)
         ctx.restore()
 
-    # ---- thân gần (che chân người chèo) + dải màu kit
-    ctx.save()
-    _sil(ctx); ctx.clip()
-    ctx.rectangle(-200, -10, 400, 40); ctx.clip()
-    ctx.set_source(_gradient()); ctx.paint()
-    lg3 = cairo.LinearGradient(0, -12, 0, 8)
-    lg3.add_color_stop_rgba(0.0, 0, 0, 0, 0.0)
-    lg3.add_color_stop_rgba(1.0, 0.03, 0.02, 0.01, 0.45)
-    ctx.rectangle(-200, -10, 400, 40); ctx.set_source(lg3); ctx.fill()
-    ctx.rectangle(-200, -8, 400, 4); _c(ctx, trim); ctx.fill()
-    ctx.restore()
 
-    # ---- viền ngoài
-    _sil(ctx); _c(ctx, OUTLINE); ctx.set_line_width(2.5); ctx.stroke()
+def _draw_paddles(ctx, xs, ph):
+    """Mái chèo: cán từ tay xuống nước; lưỡi có bóng trên mặt nước."""
+    for i, x in enumerate(xs):
+        s = math.sin(TAU * ((ph + i * 0.11) % 1.0))
+        pivot = (x + 6, -42)
+        blade = (x + 6 + 46 * s, 4)
+        _seg(ctx, pivot, blade, 3.0, WOOD)
+        _shadow(ctx, blade[0], 4, 8, 2.2, 0.30)
+        _ellipse(ctx, blade[0], blade[1] - 1, 6, 3.5, (0.62, 0.45, 0.26))
+        ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+        ctx.set_line_width(1.2)
+        ctx.arc(blade[0], blade[1] - 1, 6, 0, TAU)
+        ctx.stroke()
 
-    # ---- phần chìm dưới nước
-    ctx.save()
-    _sil(ctx); ctx.clip()
-    ctx.rectangle(-200, 0, 400, 40); _c(ctx, WATER_TINT, 0.35); ctx.fill()
-    ctx.restore()
 
-    # ---- mái chèo: cán có tay nắm, lưỡi có viền, bóng trên nước
-    for i in range(n):
-        x = _seat_x(i, n)
-        th_deg = (62 + 10 * math.sin(TAU * ph + i * 0.6)) if rowing else 100
-        th = math.radians(th_deg)
-        d = (math.sin(th), math.cos(th))
-        nrm = (-d[1], d[0])
-        p0 = (x + 10, -20)
-        tip = (p0[0] + 48 * d[0], p0[1] + 48 * d[1])
-        _ellipse(ctx, tip[0] + 6, 9, 7, 1.6, (0, 0, 0), 0.25)
-        _line(ctx, p0, tip, 3, WOOD)
-        _fillp(ctx, [(tip[0] + d[0] * 8, tip[1] + d[1] * 8), (tip[0] + nrm[0] * 5, tip[1] + nrm[1] * 5),
-                     (tip[0] - d[0] * 4, tip[1] - d[1] * 4), (tip[0] - nrm[0] * 5, tip[1] - nrm[1] * 5)],
-               WOOD_LIT, lw=1.2)
-        # tay nắm ở đầu trong cán (điểm chạm tay người chèo)
-        grip = (p0[0] - d[0] * 14, p0[1] - d[1] * 14)
-        _odisc(ctx, grip[0], grip[1], 2.8, (0.85, 0.70, 0.45), lw=1.0)
-        if rowing and math.cos(th) < 0.45 and s > -0.2:
-            for k, (dx, dy) in enumerate(((-6, -4), (6, -6), (0, -10))):
-                _disc(ctx, tip[0] + dx, 4 + dy * 0.3, 2 + k * 0.4, (1, 1, 1), 0.5)
-
-    # ---- cờ hiệu trên lái + bóng cột cờ
-    wv = 4 * s
-    _ellipse(ctx, -120, -6, 5, 1.5, (0, 0, 0), 0.28)
-    _line(ctx, (-126, -34), (-126, -100), 3, WOOD)
-    ctx.move_to(-126, -100)
-    ctx.curve_to(-142, -100 + wv, -158, -100 - wv, -176, -100 + wv)
-    ctx.line_to(-176, -66 + wv)
-    ctx.curve_to(-158, -66 - wv, -142, -66 + wv, -126, -66)
+def _draw_pennant(ctx, kit, ph, state):
+    flag = hex2rgb(kit.get("mau_co", "#B71C1C"))
+    top = (-122, -118)
+    _seg(ctx, (-122, -46), top, 2.5, WOOD_DARK)
+    w = math.sin(TAU * ph) * 5 if state != "broken" else 0.0
+    ctx.move_to(top[0], top[1])
+    ctx.curve_to(top[0] - 18, top[1] + w, top[0] - 34, top[1] - w, top[0] - 52, top[1] + w)
+    ctx.line_to(top[0] - 46, top[1] + 16 + w)
+    ctx.curve_to(top[0] - 30, top[1] + 16 - w, top[0] - 16, top[1] + 16 + w, top[0], top[1] + 22)
     ctx.close_path()
-    _c(ctx, flag); ctx.fill_preserve()
-    _c(ctx, OUTLINE); ctx.set_line_width(1.5); ctx.stroke()
-    _ellipse(ctx, -140, -34, 16, 2.5, (0, 0, 0), 0.18)
-    chu = kit.get("chu_tren_co") or ""
-    if chu:
-        ctx.select_font_face("Noto Serif CJK SC", 0, 1)
-        ctx.set_font_size(15 if len(chu) <= 2 else 10)
-        ext = ctx.text_extents(chu)
-        ctx.move_to(-151 - ext.width / 2, -81 + wv * 0.4)
-        _c(ctx, trim); ctx.show_text(chu)
+    ctx.set_source_rgba(flag[0], flag[1], flag[2], 1.0)
+    ctx.fill_preserve()
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+    ctx.set_line_width(1.2)
+    ctx.stroke()
 
-    # ---- trạng thái: cháy
-    if state == "burning":
-        rng = random.Random(16)
-        for i in range(16):
-            x = -128 + i * 16 + rng.uniform(-3, 3)
-            hgt = rng.uniform(14, 30)
-            fl = math.sin(TAU * ph * 2 + i * 1.7)
-            base = -20
-            top = base - hgt * (0.8 + 0.2 * fl)
-            _disc(ctx, x, top + 6, 5 + hgt * 0.22, (1.0, 0.45, 0.10), 0.9)
-            _disc(ctx, x, top + 10, 3 + hgt * 0.10, (1.0, 0.9, 0.35), 0.95)
-        for j in range(4):
-            yy = -60 - ((ph * 40 + j * 18) % 60)
-            _disc(ctx, -60 + j * 40 + 6 * math.sin(TAU * ph + j), yy, 8 + j,
-                  (0.25, 0.25, 0.27), 0.35 * (1 - (yy + 60) / -60 * 0.5))
 
-    # ---- trạng thái: vỡ
+def _draw_burning(ctx, ph):
+    _ellipse(ctx, 0, -10, 150, 26, (1.0, 0.45, 0.1), 0.18)
+    for i in range(8):
+        fx = -112 + i * 28
+        fl = 0.8 + 0.2 * math.sin(TAU * (ph * 2 + i * 0.27))
+        h = (34 + 14 * ((i * 7) % 3) / 2) * fl
+        base = -44 + 2 * math.sin(i)
+        ctx.move_to(fx - 9, base)
+        ctx.curve_to(fx - 12, base - h * 0.5, fx - 3, base - h * 0.8, fx + 1, base - h)
+        ctx.curve_to(fx + 4, base - h * 0.7, fx + 11, base - h * 0.4, fx + 9, base)
+        ctx.close_path()
+        ctx.set_source_rgba(1.0, 0.42, 0.08, 0.95)
+        ctx.fill_preserve()
+        ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+        ctx.set_line_width(1.0)
+        ctx.stroke()
+    for j in range(4):
+        t = (ph + j * 0.25) % 1.0
+        x = -60 + j * 40 + 10 * math.sin(TAU * t)
+        y = -95 - 120 * t
+        _circle(ctx, x, y, 10 + 22 * t, (0.35, 0.35, 0.36), outline=False)
+
+
+def _draw_broken_extras(ctx, ph):
+    ctx.set_line_cap(1)
+    ctx.move_to(-22, -46)
+    ctx.line_to(-6, -30)
+    ctx.line_to(8, -12)
+    ctx.set_source_rgba(OUTLINE[0], OUTLINE[1], OUTLINE[2], 1.0)
+    ctx.set_line_width(2.2)
+    ctx.stroke()
+    _poly(ctx, [(60, 2), (92, -6), (96, -2), (64, 6)], shade(WOOD, 0.85), lw=1.5)
+    r = 14 + 6 * math.sin(TAU * ph)
+    ctx.arc(-6, 2, r, math.pi * 1.05, math.pi * 1.95)
+    ctx.set_source_rgba(0.9, 0.96, 1.0, 0.7)
+    ctx.set_line_width(2.0)
+    ctx.stroke()
+
+
+# ---------------------------------------------------------------- hàm chính
+def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
+    """Vẽ thuyền độc mộc tại gốc tọa độ (điểm chạm mặt nước).
+
+    anim: "idle" | "row" (nhịp chèo nhanh hơn).
+    state: "normal" | "burning" | "broken".
+    """
+    ph = ph % 1.0
+    ctx.save()
+    rowing_ph = ph * (1.0 if anim == "row" else 0.5)
+
+    _draw_shadow(ctx, state)
+    _draw_water(ctx, ph)
+
     if state == "broken":
-        _line(ctx, (34, -16), (24, 2), 1.8, INNER, outline=False)
-        _line(ctx, (24, 2), (18, -4), 1.2, INNER, outline=False)
-        for dx, dy, r in ((118, 6, 7), (132, 2, 5), (106, 9, 4)):
-            _disc(ctx, dx, dy, r, (1, 1, 1), 0.6)
+        ctx.rotate(math.radians(6))
 
+    _draw_hull(ctx, state)
+    _draw_opening(ctx, state)
+
+    crew_xs = [-62, -4, 54]
+    if state == "normal":
+        _draw_props(ctx, state)
+        _draw_thwarts(ctx, crew_xs)
+        _draw_crew(ctx, kit, rowing_ph, crew_xs)
+        _draw_pennant(ctx, kit, ph, state)
+        _draw_paddles(ctx, crew_xs, rowing_ph)
+    elif state == "burning":
+        _draw_props(ctx, state)
+        _draw_burning(ctx, ph)
+    elif state == "broken":
+        _draw_props(ctx, state)
+        _draw_broken_extras(ctx, ph)
+    else:
+        _draw_props(ctx, state)
+        _draw_thwarts(ctx, crew_xs)
+        _draw_crew(ctx, kit, rowing_ph, crew_xs)
+        _draw_paddles(ctx, crew_xs, rowing_ph)
+
+    # mép trên sau cùng: bắt sáng và che chân người chèo
+    if state != "burning":
+        ctx.move_to(-106, -48)
+        ctx.curve_to(-40, -39, 40, -39, 116, -52)
+        ctx.set_source_rgba(RIM_LIGHT[0], RIM_LIGHT[1], RIM_LIGHT[2], 0.6)
+        ctx.set_line_width(1.6)
+        ctx.stroke()
+
+    _seg(ctx, (-112, 2), (112, 2), 3.0, WATER_LINE, outline=False)
     ctx.restore()
