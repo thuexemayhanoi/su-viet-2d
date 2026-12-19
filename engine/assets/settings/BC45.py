@@ -7,16 +7,15 @@ import cairo
 
 META = {"id": "BC45", "ten": "Vân Đồn (vịnh đảo đá)", "layers": ["sky", "far", "mid", "near"]}
 
-BASE_W, BASE_H = 1920.0, 1080.0      # khung thiết kế; mọi kích thước nhân với sc = W / BASE_W
-PX_PER_M = 3.0                        # quy đổi cam_x (m) -> pixel ở khung gốc
+BASE_W, BASE_H = 1920.0, 1080.0
+PX_PER_M = 3.0
 PARALLAX = {"far": 0.05, "mid": 0.25, "near": 1.0}
-PERIOD = {"far": 1800.0, "mid": 1400.0, "near": 1100.0}   # chu kỳ lặp (đơn vị gốc)
+PERIOD = {"far": 1800.0, "mid": 1400.0, "near": 1100.0}
 OUTLINE = (0.10, 0.07, 0.05)
-HORIZON = 0.50                        # đường chân trời (tỉ lệ H)
-WATER_MID = 0.62                      # mặt nước lớp mid
-WATER_NEAR = 0.90                     # từ đây trở xuống là nước/đá tiền cảnh
+HORIZON = 0.50
+WATER_MID = 0.62
+WATER_NEAR = 0.90
 
-# Mỗi giờ: màu trời, màu chân trời, màu mặt trời/trăng, vị trí (tỉ lệ W, H), ánh sáng, tông, màu biển, độ sương
 TOD = {
     "dawn":    dict(top=(0.30, 0.38, 0.56), hor=(0.98, 0.72, 0.55), sun=(1.0, 0.72, 0.42),
                     pos=(0.16, 0.44), sun_on=True, light=0.80, tint=(1.0, 0.80, 0.62),
@@ -28,8 +27,8 @@ TOD = {
                     pos=(0.50, 0.10), sun_on=True, light=1.05, tint=(1.0, 1.0, 1.0),
                     sea=(0.18, 0.50, 0.62), fog=0.22),
     "dusk":    dict(top=(0.26, 0.24, 0.44), hor=(0.95, 0.55, 0.34), sun=(1.0, 0.56, 0.28),
-                    pos=(0.84, 0.42), sun_on=True, light=0.70, tint=(1.0, 0.70, 0.50),
-                    sea=(0.28, 0.28, 0.40), fog=0.42),
+                    pos=(0.84, 0.42), sun_on=True, light=0.78, tint=(1.0, 0.72, 0.52),
+                    sea=(0.36, 0.30, 0.36), fog=0.42),
     "night":   dict(top=(0.02, 0.04, 0.10), hor=(0.10, 0.14, 0.26), sun=(0.90, 0.92, 0.84),
                     pos=(0.72, 0.20), sun_on=False, light=0.30, tint=(0.60, 0.70, 1.0),
                     sea=(0.04, 0.08, 0.16), fog=0.25),
@@ -37,11 +36,11 @@ TOD = {
 
 STONE_LIT = (0.66, 0.68, 0.62)
 STONE_SHD = (0.36, 0.40, 0.42)
-LEAF_LIT = (0.26, 0.45, 0.28)
-LEAF_SHD = (0.12, 0.24, 0.16)
+LEAF_LIT = (0.30, 0.52, 0.30)
+LEAF_SHD = (0.12, 0.26, 0.17)
+TRUNK = (0.22, 0.15, 0.09)
 
 
-# ---------------------------------------------------------------- tiện ích màu/hình
 def _set(ctx, c, a=1.0):
     ctx.set_source_rgba(c[0], c[1], c[2], a)
 
@@ -69,7 +68,7 @@ def _glow(ctx, x, y, r, col, a):
 
 
 def _haze(ctx, W, H, y0, y1, col, alpha, t, speed):
-    """Dải sương ngang + các cụm sương trôi chậm."""
+    """Dải sương ngang (một gradient) + 3 cụm sương trôi chậm."""
     g = cairo.LinearGradient(0, y0, 0, y1)
     g.add_color_stop_rgba(0, col[0], col[1], col[2], 0.0)
     g.add_color_stop_rgba(0.5, col[0], col[1], col[2], alpha)
@@ -79,8 +78,8 @@ def _haze(ctx, W, H, y0, y1, col, alpha, t, speed):
     ctx.fill()
     ry = (y1 - y0) * 0.35
     rx = W * 0.20
-    for i in range(5):
-        x = (((i * 0.23 + t * speed * (0.5 + 0.1 * i)) % 1.4) - 0.2) * W
+    for i in range(3):
+        x = (((i * 0.37 + t * speed * (0.5 + 0.1 * i)) % 1.4) - 0.2) * W
         y = (y0 + y1) / 2 + ((i % 2) - 0.5) * (y1 - y0) * 0.3
         ctx.save()
         ctx.translate(x, y)
@@ -91,17 +90,19 @@ def _haze(ctx, W, H, y0, y1, col, alpha, t, speed):
         ctx.set_source(g2)
         ctx.new_path()
         ctx.arc(0, 0, ry, 0, math.tau)
-        ctx.restore()
         ctx.fill()
+        ctx.restore()
 
 
-# ---------------------------------------------------------------- sinh dữ liệu đảo (cố định theo seed)
-def _profile(R, n=10):
+def _profile(R, n=12):
+    """Profile đảo bất đối xứng, nhiều đỉnh nhỏ để đá có tầng."""
     prof = []
+    skew = R.uniform(-0.25, 0.25)
     for j in range(n + 1):
         u = -1 + 2 * j / n
-        hf = (1 - abs(u) ** 2.6) * (0.70 + 0.30 * R.random())
-        prof.append((u, max(0.0, hf)))
+        base = (1 - abs(u + skew) ** 2.4)
+        bump = 0.12 * math.sin(j * 1.7 + R.uniform(0, 3))
+        prof.append((u, max(0.0, min(1.0, base * (0.70 + 0.30 * R.random()) + bump * base))))
     prof[0] = (-1.0, 0.0)
     prof[-1] = (1.0, 0.0)
     return prof
@@ -115,7 +116,7 @@ def _prof_h(prof, u):
     return 0.0
 
 
-def _islands(seed, n, span, wr, hr, tree_p, blobs=(4, 6)):
+def _islands(seed, n, span, wr, hr, tree_p, blobs=(3, 5)):
     R = random.Random(seed)
     out = []
     for _ in range(n):
@@ -123,23 +124,21 @@ def _islands(seed, n, span, wr, hr, tree_p, blobs=(4, 6)):
                "prof": _profile(R), "trees": []}
         if R.random() < tree_p:
             for _k in range(R.randint(1, 3)):
-                u = R.uniform(-0.7, 0.7)
-                s = R.uniform(0.6, 1.2)
-                bl = [(R.uniform(-10, 10), R.uniform(-8, 4), R.uniform(6, 11) * s)
-                      for _b in range(R.randint(*blobs))]
-                isl["trees"].append((u, bl))
+                u = R.uniform(-0.6, 0.6)
+                s = R.uniform(0.6, 1.1)
+                kind = R.randint(*blobs)          # số tầng tán cây
+                isl["trees"].append((u, kind, s))
         out.append(isl)
     return out
 
 
 FAR = _islands(4501, 14, PERIOD["far"], (220, 420), (80, 180), 0.25)
-MID = _islands(4502, 9, PERIOD["mid"], (160, 320), (140, 300), 0.80, (5, 8))
-CLIFF = _islands(4503, 5, PERIOD["near"], (220, 300), (620, 740), 0.90, (6, 9))
+MID = _islands(4502, 9, PERIOD["mid"], (160, 320), (140, 300), 0.80, (2, 4))
+CLIFF = _islands(4503, 5, PERIOD["near"], (220, 300), (620, 740), 0.90, (3, 5))
 ROCK = _islands(4504, 10, PERIOD["near"], (60, 140), (30, 70), 0.20)
-JUNK = {"wx": 520.0, "scale": 1.0}   # thuyền buồm Vân Đồn, trôi cùng lớp mid
+JUNK = {"wx": 520.0, "scale": 1.0}
 
 
-# ---------------------------------------------------------------- vẽ đảo
 def _island_path(ctx, sx, by, isl, sc, hs=1.0):
     w = isl["w"] * sc
     h = isl["h"] * sc * hs
@@ -154,7 +153,7 @@ def _island_path(ctx, sx, by, isl, sc, hs=1.0):
 
 
 def _karst(ctx, sx, by, isl, sc, lit, shd, side, hs=1.0, edge=0.35):
-    """Vẽ một khối đá vôi: mặt sáng + mặt tối (đối diện nguồn sáng) + đường gân đá + viền nâu sẫm."""
+    """Khối đá vôi: mặt sáng, mặt tối đối diện nguồn sáng, gân đá, viền nâu sẫm."""
     w = isl["w"] * sc
     h = isl["h"] * sc * hs
     _island_path(ctx, sx, by, isl, sc, hs)
@@ -170,13 +169,12 @@ def _karst(ctx, sx, by, isl, sc, lit, shd, side, hs=1.0, edge=0.35):
     _set(ctx, shd)
     ctx.rectangle(x0, by - h - 20, x1 - x0, h + 40)
     ctx.fill()
-    # gân đá nằm ngang, mờ
     for k in range(4):
         yy = by - h * (0.18 + 0.2 * k)
         _set(ctx, _mul(shd, 0.8), 0.45)
         ctx.set_line_width(1.2 * sc + 0.4)
-        ctx.move_to(sx - w * 0.5 * side * 0.6, yy)
-        ctx.line_to(sx + w * 0.4 * side * 0.6, yy + 3 * sc)
+        ctx.move_to(sx - w * 0.3 * side, yy)
+        ctx.line_to(sx + w * 0.25 * side, yy + 3 * sc)
         ctx.stroke()
     ctx.restore()
     _island_path(ctx, sx, by, isl, sc, hs)
@@ -185,38 +183,55 @@ def _karst(ctx, sx, by, isl, sc, lit, shd, side, hs=1.0, edge=0.35):
     ctx.stroke()
 
 
+def _tree(ctx, x, y, s, lit, shd, side, tiers):
+    """Cây: thân + tán nhiều tầng, nửa tối đối diện nguồn sáng, viền mỏng."""
+    ctx.set_line_cap(1)
+    ctx.set_line_width(3 * s)
+    _set(ctx, TRUNK)
+    ctx.move_to(x, y)
+    ctx.line_to(x + 2 * s, y - 26 * s)
+    ctx.stroke()
+    for k in range(tiers):
+        ty = y - (24 + k * 11) * s
+        hw = (22 - k * 4.5) * s
+        top = ty - 15 * s
+        for sign, col in ((1, lit), (-1, shd)):
+            pts = [(x, top), (x + sign * hw, ty), (x, ty + 5 * s)]
+            ctx.move_to(*pts[0])
+            for p in pts[1:]:
+                ctx.line_to(*p)
+            ctx.close_path()
+            # nửa phải nhận sáng khi side<0 và ngược lại
+            col_use = col if (sign > 0) == (side < 0) else (shd if col is lit else lit)
+            _set(ctx, col_use)
+            ctx.fill_preserve()
+            _set(ctx, OUTLINE, 0.8)
+            ctx.set_line_width(0.9)
+            ctx.stroke()
+
+
 def _trees(ctx, sx, by, isl, sc, hs, light_lit, light_shd, side):
     w = isl["w"] * sc
     h = isl["h"] * sc * hs
-    for u, bl in isl["trees"]:
+    for u, tiers, s in isl["trees"]:
         tx = sx + u * w / 2
         ty = by - _prof_h(isl["prof"], u) * h
-        for dx, dy, r in bl:
-            x = tx + dx * sc
-            y = ty + dy * sc
-            col = light_lit if dx * side >= 0 else light_shd
-            _set(ctx, col)
-            ctx.new_path()
-            ctx.arc(x, y, r * sc, 0, math.tau)
-            ctx.fill()
+        _tree(ctx, tx, ty + 2 * sc, s * sc * 1.1, light_lit, light_shd, side, tiers)
 
 
 def _each(items, off, period, sc, W, margin, fn):
-    """Lặp mỗi phần tử theo chu kỳ, bỏ qua phần ngoài khung (culling)."""
+    """Lặp theo chu kỳ, chỉ vẽ bản sao nằm trong khung (culling)."""
     for it in items:
         for k in range(-1, 3):
-            sxb = it["wx"] - off + k * period
-            sx = sxb * sc
+            sx = (it["wx"] - off + k * period) * sc
             if -margin <= sx <= W + margin:
                 fn(it, sx)
 
 
 def _offset(cam_x, layer, sc):
-    """Độ lệch thị sai (đơn vị gốc). cam_x đo bằng m."""
     return (cam_x * PX_PER_M * PARALLAX[layer]) % PERIOD[layer]
 
 
-# ---------------------------------------------------------------- các lớp
 def _sky(ctx, W, H, t, c):
     g = cairo.LinearGradient(0, 0, 0, H * HORIZON + H * 0.05)
     g.add_color_stop_rgb(0, *c["top"])
@@ -231,13 +246,12 @@ def _sky(ctx, W, H, t, c):
     ctx.new_path()
     ctx.arc(sx, sy, 34 * sc, 0, math.tau)
     ctx.fill()
-    # mây phẳng đáy, trôi chậm
-    cloud = _mix(c["top"], c["hor"], 0.75)
-    cloud = _mul(cloud, 1.08)
-    for i in range(6):
-        x = (((i * 0.19 + t * 0.004 * (1 + 0.1 * i)) % 1.3) - 0.15) * W
+    cloud = _mul(_mix(c["top"], c["hor"], 0.75), 1.08)
+    for i in range(5):
+        x = (((i * 0.23 + t * 0.004 * (1 + 0.1 * i)) % 1.3) - 0.15) * W
         y = H * (0.10 + 0.05 * ((i * 37) % 5) / 5)
         rw, rh = (150 + 30 * (i % 3)) * sc, (26 + 6 * (i % 2)) * sc
+        # đáy mây phẳng, đỉnh tròn, mặt đáy tối hơn
         _set(ctx, cloud, 0.55)
         for dx, dr in ((-0.5, 0.8), (0.0, 1.0), (0.5, 0.75)):
             ctx.new_path()
@@ -246,6 +260,10 @@ def _sky(ctx, W, H, t, c):
         ctx.new_path()
         ctx.rectangle(x - rw * 0.9, y - 1, rw * 1.8, rh * 0.8)
         ctx.fill()
+        _set(ctx, _mul(cloud, 0.85), 0.35)
+        ctx.new_path()
+        ctx.rectangle(x - rw * 0.9, y + rh * 0.45, rw * 1.8, rh * 0.35)
+        ctx.fill()
     _haze(ctx, W, H, H * HORIZON - H * 0.10, H * HORIZON + H * 0.04, c["hor"], c["fog"] * 0.6, t, 0.02)
 
 
@@ -253,10 +271,8 @@ def _far(ctx, W, H, t, cam_x, c, side):
     sc = W / BASE_W
     off = _offset(cam_x, "far", sc)
     by = H * HORIZON + 4
-    stone = _mix(STONE_LIT, c["hor"], 0.60)
-    shd = _mix(STONE_SHD, c["hor"], 0.70)
-    stone = _tint(stone, c["tint"], c["light"])
-    shd = _tint(shd, c["tint"], c["light"] * 0.9)
+    stone = _tint(_mix(STONE_LIT, c["hor"], 0.60), c["tint"], c["light"])
+    shd = _tint(_mix(STONE_SHD, c["hor"], 0.70), c["tint"], c["light"] * 0.9)
 
     def fn(isl, sx):
         _karst(ctx, sx, by, isl, sc, stone, shd, side, 1.0, 0.18)
@@ -265,31 +281,51 @@ def _far(ctx, W, H, t, cam_x, c, side):
 
 
 def _junk(ctx, sx, by, sc, c, side):
-    """Thuyền buồm nhỏ, bóng tối, viền nâu sẫm."""
-    hull = _tint((0.30, 0.20, 0.14), c["tint"], c["light"] * 0.9)
+    """Thuyền buồm Vân Đồn: thân có mũi nhọn, cột buồm, hai buồm có nửa tối, cờ."""
+    hull = _tint((0.34, 0.22, 0.14), c["tint"], c["light"] * 0.9)
     ctx.new_path()
-    ctx.move_to(sx - 40 * sc, by - 10 * sc)
-    ctx.line_to(sx + 42 * sc, by - 12 * sc)
-    ctx.line_to(sx + 30 * sc, by + 4 * sc)
-    ctx.line_to(sx - 30 * sc, by + 4 * sc)
+    ctx.move_to(sx - 50 * sc, by - 14 * sc)
+    ctx.line_to(sx + 56 * sc, by - 16 * sc)
+    ctx.line_to(sx + 40 * sc, by + 6 * sc)
+    ctx.line_to(sx - 36 * sc, by + 6 * sc)
     ctx.close_path()
     _set(ctx, hull)
     ctx.fill_preserve()
     _set(ctx, OUTLINE)
-    ctx.set_line_width(1.5)
+    ctx.set_line_width(1.6)
     ctx.stroke()
-    sail = _tint((0.92, 0.88, 0.76), c["tint"], c["light"])
-    for k, (x0, top) in enumerate(((-18, 130), (4, 100))):
-        ctx.new_path()
-        ctx.move_to(sx + x0 * sc, by - 10 * sc)
-        ctx.line_to(sx + x0 * sc, by - top * sc)
-        ctx.line_to(sx + (x0 + 26) * sc, by - 14 * sc)
-        ctx.close_path()
-        _set(ctx, sail)
-        ctx.fill_preserve()
-        _set(ctx, OUTLINE)
-        ctx.set_line_width(1.4)
-        ctx.stroke()
+    ctx.set_line_width(3 * sc)
+    _set(ctx, TRUNK)
+    ctx.move_to(sx - 2 * sc, by - 14 * sc)
+    ctx.line_to(sx - 2 * sc, by - 150 * sc)
+    ctx.stroke()
+    sail = _tint((0.94, 0.90, 0.78), c["tint"], c["light"])
+    sail_s = _mul(sail, 0.7)
+    for x0, top, wd in ((-6, 130, 48), (6, 100, 36)):
+        for half, col in ((0, sail), (1, sail_s)):
+            ctx.new_path()
+            ctx.move_to(sx + x0 * sc, by - 16 * sc)
+            ctx.line_to(sx + x0 * sc, by - top * sc)
+            if half == 0:
+                ctx.line_to(sx + (x0 + wd * 0.35) * sc, by - (top * 0.5) * sc)
+                ctx.line_to(sx + x0 * sc + 0.1, by - 16 * sc)
+            else:
+                ctx.line_to(sx + (x0 + wd) * sc, by - 22 * sc)
+                ctx.line_to(sx + (x0 + wd * 0.35) * sc, by - (top * 0.5) * sc)
+                ctx.line_to(sx + x0 * sc, by - 16 * sc)
+            ctx.close_path()
+            _set(ctx, col)
+            ctx.fill_preserve()
+            _set(ctx, OUTLINE)
+            ctx.set_line_width(1.3)
+            ctx.stroke()
+    ctx.new_path()
+    ctx.move_to(sx - 2 * sc, by - 150 * sc)
+    ctx.line_to(sx + 22 * sc, by - 144 * sc)
+    ctx.line_to(sx - 2 * sc, by - 136 * sc)
+    ctx.close_path()
+    _set(ctx, (0.66, 0.12, 0.08))
+    ctx.fill()
 
 
 def _mid(ctx, W, H, t, cam_x, c, side):
@@ -297,7 +333,6 @@ def _mid(ctx, W, H, t, cam_x, c, side):
     off = _offset(cam_x, "mid", sc)
     by = H * WATER_MID
     wy1 = H * WATER_NEAR
-    # nước lớp mid
     g = cairo.LinearGradient(0, by, 0, wy1)
     sea = _tint(c["sea"], c["tint"], c["light"] * 0.9)
     g.add_color_stop_rgb(0, *_mul(sea, 1.15))
@@ -305,50 +340,46 @@ def _mid(ctx, W, H, t, cam_x, c, side):
     ctx.set_source(g)
     ctx.rectangle(0, by, W, wy1 - by)
     ctx.fill()
-    # vệt nắng phản chiếu trên nước
     if c["sun_on"]:
         sx0 = c["pos"][0] * W
-        for k in range(7):
+        for k in range(6):
             yy = by + 14 * sc + k * 22 * sc
-            ww = (120 - k * 13) * sc
-            _set(ctx, c["sun"], 0.22 - 0.02 * k)
+            ww = (120 - k * 15) * sc
+            _set(ctx, c["sun"], 0.22 - 0.025 * k)
             ctx.new_path()
             ctx.rectangle(sx0 - ww / 2 + math.sin(t * 2 + k) * 6 * sc, yy, ww, 3 * sc)
             ctx.fill()
-    # sóng nhỏ trôi
     _set(ctx, (0.9, 0.95, 0.95), 0.22)
-    for k in range(12):
+    for k in range(10):
         x = ((k * 137 + t * 22) % W)
         yy = by + ((k * 53) % 90) * sc + 20 * sc
         ctx.set_line_width(2 * sc)
         ctx.move_to(x, yy)
         ctx.line_to(x + 30 * sc, yy)
         ctx.stroke()
-    # bóng đảo đổ xuống nước + phản chiếu
-    shade_col = _mix(STONE_SHD, c["sea"], 0.5)
-    shade_col = _tint(shade_col, c["tint"], c["light"] * 0.7)
+    shade_col = _tint(_mix(STONE_SHD, c["sea"], 0.5), c["tint"], c["light"] * 0.7)
 
     def refl(isl, sx):
         ctx.save()
         ctx.translate(sx, by + 2 * sc)
         ctx.scale(1.0, -0.30)
         _island_path(ctx, 0, 0, isl, sc)
-        _set(ctx, shade_col, 0.30)
-        ctx.fill()
         ctx.restore()
-        ctx.new_path()
+        _set(ctx, shade_col, 0.30)
+        ctx.fill_preserve() if False else None
+        ctx.save()
+        ctx.translate(sx, by + 2 * sc)
+        ctx.scale(1.0, -0.30)
+        _island_path(ctx, 0, 0, isl, sc)
+        ctx.restore()
+        ctx.fill()
+        # bóng đổ nhẹ dưới chân đảo
         ctx.save()
         ctx.translate(sx - side * isl["w"] * sc * 0.35, by + 6 * sc)
         ctx.scale(1.0, 0.18)
-        ctx.new_path()
         ctx.arc(0, 0, isl["w"] * sc * 0.7, 0, math.tau)
         ctx.restore()
         _set(ctx, (0.02, 0.05, 0.06), 0.28)
-        ctx.save()
-        ctx.translate(sx - side * isl["w"] * sc * 0.35, by + 6 * sc)
-        ctx.scale(1.0, 0.18)
-        ctx.arc(0, 0, isl["w"] * sc * 0.7, 0, math.tau)
-        ctx.restore()
         ctx.fill()
     _each(MID, off, PERIOD["mid"], sc, W, 360 * sc, refl)
 
@@ -361,7 +392,7 @@ def _mid(ctx, W, H, t, cam_x, c, side):
         _karst(ctx, sx, by, isl, sc, stone, shd, side, 1.0, 0.35)
         _trees(ctx, sx, by, isl, sc, 1.0, leaf_l, leaf_s, side)
     _each(MID, off, PERIOD["mid"], sc, W, 360 * sc, fn)
-    _each([JUNK], off * 0.6, PERIOD["mid"], sc, W, 80 * sc,
+    _each([JUNK], off * 0.6, PERIOD["mid"], sc, W, 120 * sc,
           lambda it, sx: _junk(ctx, sx, by + 40 * sc, sc, c, side))
     _haze(ctx, W, H, by - 30 * sc, by + 30 * sc, c["hor"], c["fog"] * 0.4, t, 0.04)
 
@@ -370,7 +401,6 @@ def _near(ctx, W, H, t, cam_x, c, side):
     sc = W / BASE_W
     off = _offset(cam_x, "near", sc)
     y0 = H * WATER_NEAR
-    # nước tiền cảnh
     g = cairo.LinearGradient(0, y0, 0, H)
     sea = _tint(c["sea"], c["tint"], c["light"] * 0.85)
     g.add_color_stop_rgb(0, *_mul(sea, 0.9))
@@ -378,7 +408,23 @@ def _near(ctx, W, H, t, cam_x, c, side):
     ctx.set_source(g)
     ctx.rectangle(0, y0, W, H - y0)
     ctx.fill()
-    # bọt sóng đường mép nước
+    # vệt sáng phản chiếu mặt trời và gợn sóng có khối ở nước tiền cảnh
+    if c["sun_on"]:
+        sx0 = c["pos"][0] * W
+        for k in range(4):
+            _set(ctx, c["sun"], 0.30 - 0.05 * k)
+            ctx.new_path()
+            ctx.rectangle(sx0 - (90 - 15 * k) * sc + math.sin(t * 1.5 + k) * 8 * sc,
+                          y0 + (20 + k * 26) * sc, (180 - 30 * k) * sc, 2.5 * sc)
+            ctx.fill()
+    for k in range(8):
+        x = (k * 173 + math.sin(t * 0.8 + k) * 14) % W
+        yy = y0 + (30 + (k * 29) % 110) * sc
+        _set(ctx, (0.02, 0.03, 0.04), 0.35)
+        ctx.set_line_width(2 * sc)
+        ctx.move_to(x, yy)
+        ctx.line_to(x + 60 * sc, yy)
+        ctx.stroke()
     _set(ctx, (0.95, 0.97, 0.96), 0.55)
     for k in range(18):
         x = (k * 113 + math.sin(t * 1.5 + k) * 10) % W
@@ -391,19 +437,15 @@ def _near(ctx, W, H, t, cam_x, c, side):
     shd = _tint(_mix(STONE_SHD, (0.1, 0.1, 0.12), 0.25), c["tint"], c["light"] * 0.85)
     leaf_l = _tint(LEAF_LIT, c["tint"], c["light"])
     leaf_s = _tint(LEAF_SHD, c["tint"], c["light"] * 0.9)
-    edge_l = 0.16 * W
-    edge_r = 0.84 * W
+    edge_l, edge_r = 0.16 * W, 0.84 * W
 
     def cliff(isl, sx):
         half = isl["w"] * sc / 2
         if not (sx + half < edge_l or sx - half > edge_r):
-            return      # giữ khoảng giữa trống cho nhân vật
+            return
         base = H * 1.02
-        ghost = dict(isl)
         ctx.save()
-        # bóng đổ xuống mặt nước/đất theo hướng ngược nguồn sáng
         _set(ctx, (0.02, 0.03, 0.04), 0.35)
-        ctx.new_path()
         ctx.save()
         ctx.translate(sx - side * half * 0.6, base - 4 * sc)
         ctx.scale(1.0, 0.12)
@@ -411,8 +453,8 @@ def _near(ctx, W, H, t, cam_x, c, side):
         ctx.restore()
         ctx.fill()
         ctx.restore()
-        _karst(ctx, sx, base, ghost, sc, stone, shd, side, 1.0, 0.5)
-        _trees(ctx, sx, base, ghost, sc, 1.0, leaf_l, leaf_s, side)
+        _karst(ctx, sx, base, isl, sc, stone, shd, side, 1.0, 0.5)
+        _trees(ctx, sx, base, isl, sc, 1.0, leaf_l, leaf_s, side)
 
     def rock(isl, sx):
         half = isl["w"] * sc / 2
@@ -421,7 +463,6 @@ def _near(ctx, W, H, t, cam_x, c, side):
         base = H * 1.02
         ctx.save()
         _set(ctx, (0.02, 0.03, 0.04), 0.40)
-        ctx.new_path()
         ctx.save()
         ctx.translate(sx - side * half * 0.7, base - 2 * sc)
         ctx.scale(1.0, 0.14)
@@ -435,10 +476,9 @@ def _near(ctx, W, H, t, cam_x, c, side):
     _each(ROCK, off, PERIOD["near"], sc, W, 120 * sc, rock)
 
 
-# ---------------------------------------------------------------- điểm vào
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
     c = TOD.get(tod, TOD["morning"])
-    side = 1 if c["pos"][0] > 0.5 else -1          # nguồn sáng bên phải -> mặt trái tối
+    side = 1 if c["pos"][0] > 0.5 else -1
     if layer in ("sky", "all"):
         _sky(ctx, W, H, t, c)
     if layer in ("far", "all"):
