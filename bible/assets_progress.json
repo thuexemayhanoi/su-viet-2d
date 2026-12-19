@@ -6908,30 +6908,33 @@
   "kind": "characters",
   "ten": "Ngô Văn Sở",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 5,
-   "Biểu cảm, diễn xuất": 7,
-   "Chuyển động cơ thể": 4,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Kỵ sĩ lơ lửng cách lưng ngựa khoảng 75 đơn vị: hông đặt ở y=-116 cộng với translate -70 nên người không ngồi trên yên. Chuyển động và độ tin cậy của cảnh cưỡi ngựa đều hỏng.",
-   "Râu che khẩu hình: dải râu ở P(-8..8, 9..11.5) nằm ngay trên khoang miệng (y 9–19), nên mọi viseme bị che một phần, đặc biệt A, O, F. Vi phạm yêu cầu khẩu hình tiếng Việt đọc được.",
-   "Có một nét thừa trong _rider: _seg(ctx, hF, (84,-58), ...) vẽ một đường từ tay trước tới điểm cố định, không liên quan đến người.",
-   "Ngựa gần như phẳng: thân chỉ có một vệt sáng và lớp tối mờ, chưa có khối sáng-tối rõ theo nguồn sáng trên trái. Chân ngựa không có bóng dưới chân riêng.",
-   "Mặt khuất sáng của kỵ sĩ và thân chưa đủ tương phản so với nền; khuôn mặt cỡ nhỏ thiếu chi tiết tai và cằm để đọc nhân vật."
+   "Cảnh chết (die/dead): draw_human đã tự xoay thân, nhưng code còn xoay lần thứ hai nên thân và đầu bị lệch; đầu rời khỏi cổ.",
+   "Cảnh chết: draw_human vẽ đầu mặc định của rig nằm dưới đầu _head, có nguy cơ lộ hai đầu chồng nhau ở góc xoay.",
+   "Mặt bust còn đơn giản: mũi chỉ là một nét, tai nhỏ, không có lông mi, mắt chưa đủ sức diễn ở cỡ nhỏ.",
+   "Thân bust (vai, ngực) là các hình thang phẳng, không có độ cong vai nên trông như tấm bảng hơn là người.",
+   "Khẩu hình: khi thu nhỏ (cỡ 30 px) các hình miệng A/E/O/U gần như thành chấm đen; cần tăng độ tương phản và phóng khẩu hình theo cỡ hiển thị.",
+   "Lỗi kỹ thuật nhỏ: dùng lw=0 khi tô (có thể tạo nét hairline không mong muốn trên một số backend cairo).",
+   "Chuyển động ngựa/người ở full view còn cứng, mặt người trên ngựa chưa xoay theo nhịp chạy.",
+   "Bóng đổ: bóng đầu lên cẩm bào và cổ chỉ là một dải tối rất nhẹ; nguồn sáng trên-trái chưa được thể hiện nhất quán trên áo và cẩm bào."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   33446,
-   58460
+   17345,
+   47463
   ],
-  "cost_usd": 0.0332,
-  "file": "engine/assets/characters/NV170.py",
-  "nguong": null
+  "cost_usd": 0.0259,
+  "file": "engine/assets/characters/NV170.py"
  },
  "NV165": {
   "kind": "characters",
@@ -7186,31 +7189,32 @@
   "kind": "characters",
   "ten": "La Sơn Phu Tử (Nguyễn Thiếp)",
   "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 5,
    "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 4,
-   "Khẩu hình tiếng Việt": 5,
-   "Ánh sáng, bóng đổ": 7
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Khẩu hình nằm chồng lên râu dài nên miệng hóa thành một khối đen trên râu, đặc biệt ở cảnh 'shout' và 'fear'. Cần hạ tâm miệng xuống dưới bộ ria và tách râu dài khỏi vùng môi.",
-   "Ở toàn thân, áo the che kín chân nên không thấy chân, bàn chân chỉ là chấm nhỏ. Không đọc được bước đi (walk/run) và không có chuyển động chân.",
-   "Animation 'attack' luôn dùng động tác 'wave' nên nhân vật không có hành động đánh/chỉ rõ ràng. Tư thế chưa khác biệt giữa các trạng thái.",
-   "Mặt quá nhỏ ở cỡ toàn thân: mắt, mày và khẩu hình gần như không đọc được. Râu mép và râu dài cùng màu bạc hòa vào tóc, thiếu đường nét phân tách.",
-   "Tay cử chỉ ở bust là ống trụ đồng đều, thiếu khuỷu và bàn tay rõ ràng.",
-   "Thiếu bóng đổ dưới cằm và cổ, khuôn mặt chỉ có một dải tối bên phải nên khối đầu kém nổi."
+   "Áo the là một khối hình thang cứng, không có tay áo rộng đặc trưng của áo the; tay chỉ là một thanh tròn nên không đọc được trang phục văn nhân.",
+   "Vạt áo kéo quá dài che hết chân, bàn chân và giày không hiện, dáng đứng bị cụt.",
+   "Chân ở cảnh đi/chạy gần như không nhìn thấy, nên động tác bước không đọc được.",
+   "Mặt cận cảnh thiếu tai, gò má và bóng mặt; đầu nhìn như mũ tròn, khuôn mặt phẳng.",
+   "Mã có đoạn thừa: vòng for rỗng khi vẽ lông mày, và _circle bán kính 0 trong mí mắt gây lãng phí.",
+   "Nguồn sáng trên-trái chưa nhất quán: vai trái chưa có ánh sáng, bóng đổ dưới chân chưa có mặt tối tách biệt.",
+   "Quạt ở cảnh cận cảnh nhỏ và lệch khỏi tay, chưa đọc được là vật đang cầm."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
   "tokens": [
-   29447,
-   50671
+   22137,
+   47906
   ],
-  "cost_usd": 0.0289,
-  "file": "engine/assets/characters/NV176.py",
-  "nguong": null
+  "cost_usd": 0.0266,
+  "file": "engine/assets/characters/NV176.py"
  },
  "NV180": {
   "kind": "characters",
