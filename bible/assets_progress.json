@@ -7015,5 +7015,94 @@
   ],
   "cost_usd": 0.0335,
   "file": "engine/assets/characters/NV179.py"
+ },
+ "NV183": {
+  "kind": "characters",
+  "ten": "Ô Đại Kinh",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình quá nhỏ (cỡ khoảng 5 đơn vị) và gần mép má, các nguyên âm A/E/O/U khó phân biệt ở cỡ bust và cỡ ngựa.",
+   "Mũi và ria mép chồng lên nhau, khuôn mặt thiếu cằm rõ nên đường hàm không đọc được.",
+   "Lông mày mỏng (1.5) và mắt nhỏ: ở cỡ nhỏ trên lưng ngựa, biểu cảm giận và sợ gần giống nhau.",
+   "Biểu cảm 'shout' và 'fear' trông như nhăn mặt chung chung, chưa có nếp mũi/má đặc trưng.",
+   "Bóng đổ trên mặt chưa có khối rõ: vùng tối bên phải quá phẳng, thiếu bóng dưới vành mũ và dưới mũi theo nguồn sáng trên-trái.",
+   "Chuyển động: người cưỡi ngựa không có nhịp đầu lên xuống theo bước ngựa đủ rõ; khi attack, đầu chỉ nghiêng nhẹ.",
+   "Khuôn mặt ở chế độ full quá nhỏ so với thân, dễ bị mất chi tiết lông mày và ria."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23073,
+   45796
+  ],
+  "cost_usd": 0.0258,
+  "file": "engine/assets/characters/NV183.py"
+ },
+ "NV186": {
+  "kind": "characters",
+  "ten": "Chiêu Sương",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Ở cảnh toàn thân, đầu chỉ cao khoảng 20 px nên mắt, lông mày và miệng gần như mất, khán giả khó đọc khuôn mặt.",
+   "Mắt chưa có mí dưới và điểm sáng trong tròng nên mặt trông hơi vô hồn khi phóng to.",
+   "Khẩu hình X (ngậm môi) và E trông giống một vệt đỏ nhỏ, không phân biệt được ở cỡ nhỏ; O và U gần giống nhau.",
+   "Thân bust là khối hộp cứng, cổ là hình thang phẳng, thiếu cổ áo và đường viền vai nên trông như con rối bìa.",
+   "Bóng đổ bên phải của mặt và cổ quá đều, thiếu viền sáng cạnh (rim light) và bóng nếp mũi/má để khối mặt nổi.",
+   "Bóng đổ dưới chân toàn thân là ellipse đơn giản, chưa tách rõ lớp bóng khi nhân vật ngồi hoặc chết.",
+   "Thiếu nếp nhăn khóe mắt và má khi giận hoặc cười, nên các biểu cảm angry, smile và fear khác nhau chưa đủ rõ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25924,
+   47925
+  ],
+  "cost_usd": 0.0272,
+  "file": "engine/assets/characters/NV186.py"
+ },
+ "NV185": {
+  "kind": "characters",
+  "ten": "Chiêu Tăng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: thân trên vuông, vai không có khối tròn, trông như khối hộp; áo, giáp và tay áo thiếu chuyển tối rõ theo nguồn sáng trên-trái.",
+   "Không có tai, nên đầu thiếu một cạnh nhận dạng; mũi và cằm còn mờ ở cỡ nhỏ.",
+   "Biểu cảm ở cỡ nhỏ (sad, determined, shout) gần như không đọc được: lông mày và miệng quá mảnh so với đầu.",
+   "Khẩu hình: các chữ A, O, E, U khi thu nhỏ bị dính thành chấm đen; miệng X ngậm gần như không thấy; thiếu bóng nếp mũi-môi.",
+   "Toàn thân: vũ khí và trail vẽ đè lên đầu khi tấn công, và tư thế bị ngã (dead) làm mất đường nét đầu.",
+   "Bóng đổ dưới chân chỉ là một ellipse phẳng, không có bóng khối từ thân lên nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   33998,
+   54812
+  ],
+  "cost_usd": 0.0314,
+  "file": "engine/assets/characters/NV185.py"
  }
 }
