@@ -1741,5 +1741,111 @@
   ],
   "cost_usd": 0.0303,
   "file": "engine/assets/animals/CV09.py"
+ },
+ "CV13": {
+  "kind": "animals",
+  "ten": "Ngỗng",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 7,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Đầu quá nhỏ so với thân, cổ mỏng và đều, nhìn như ống hơn là cổ ngỗng.",
+   "Bàn chân là hai tấm phẳng, không tách ngón xòe và màng bơi.",
+   "Đuôi là ba tam giác trắng xếp đều, thiếu lớp lông và tách mảng sáng tối.",
+   "Cánh là một khối giọt nước với ba lông nhọn, thiếu lớp lông che (covert) và lông bay (secondary) để đọc ra cấu trúc cánh.",
+   "Chuyển động đi bộ: thân và cổ gần như đứng yên, cánh gần như không vỗ, thiếu sức sống.",
+   "Chuyển động chạy: cánh vỗ chưa đủ biên độ để đọc ở cỡ nhỏ.",
+   "Ánh sáng: thiếu viền sáng (rim) trên cạnh thân và cổ phía trên-trái, nên khối thiếu độ nổi.",
+   "Bóng cánh đổ lên thân quá nhạt và không tách rõ khỏi mảng bụng tối.",
+   "Thiếu bóng tiếp xúc (contact shadow) đậm dưới chân để nhân vật bám đất."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23232,
+   46672
+  ],
+  "cost_usd": 0.0263,
+  "file": "engine/assets/animals/CV13.py"
+ },
+ "CV12": {
+  "kind": "animals",
+  "ten": "Quạ chiến trường",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 7,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Thân và đầu là hai khối rời, đường nối cổ không liền nên hình quạ trông như chim cảnh; thân quá vuông ở vùng ngực.",
+   "Cánh chỉ là một tấm lông dài đều, thiếu phân tầng lông bay và lông phủ nên đọc như lưỡi dao.",
+   "Các khung hình idle/walk/attack gần như giống nhau; độ vỗ cánh và nhịp chân quá nhỏ để đọc chuyển động ở cỡ nhỏ.",
+   "Rim light trên-trái quá yếu, không đều; một số mảng bụng và lông đuôi bị chiếu sáng từ phía sai.",
+   "Bóng đổ tiếp xúc chưa đủ đậm ở chỗ móng chạm đất, nên quạ hơi lơ lửng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   23384,
+   52305
+  ],
+  "cost_usd": 0.0291,
+  "file": "engine/assets/animals/CV12.py"
+ },
+ "CV11": {
+  "kind": "animals",
+  "ten": "Cò, vạc",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 5,
+   "Chuyển động cơ thể": 4,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Chân quá ngắn và có dạng gai nhọn ở bàn chân, không giống chân cò; ngón chân bị vẽ như đinh nhọn, và cẳng chân không có khớp gối ngược đặc trưng của loài cò.",
+   "Cánh khi nghỉ dựng thẳng đứng như mái chèo, không gập sát thân; lông bay sơ cấp quá nhọn và đè lên chân, làm hình thể rối.",
+   "Cổ mảnh và thẳng, thiếu đường cong S; đầu nhỏ, thiếu mào lông và mỏ dài tỉ lệ đúng, nên chưa đạt nét 'cò' nhận diện ngay.",
+   "Thân là một elip phẳng, thiếu khối lưng sáng – bụng tối một cách rời rạc; không có bóng cánh đổ lên thân nên khối chưa đọc được.",
+   "Chuyển động đi bộ: cánh chao lên xuống theo góc lớn làm thân lắc; chân vung không có pha nhấc gót rõ, bước đi thiếu nhịp.",
+   "Trạng thái bay vỗ cánh (run) và lao xuống (attack): cánh gập lộn xộn giữa hai trạng thái, bàn chân dài như que, không đọc được nhịp vỗ.",
+   "Thời gian vẽ 11 ms đạt giới hạn, nhưng mẫu cắt giấy thiếu viền sáng/tối đồng nhất giữa các mảng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22733,
+   50969
+  ],
+  "cost_usd": 0.0284,
+  "file": "engine/assets/animals/CV11.py"
+ },
+ "CV14": {
+  "kind": "animals",
+  "ten": "Rùa vàng",
+  "ok": false,
+  "scores": {
+   "Hình thể, trang phục": 8,
+   "Chuyển động cơ thể": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Mặt nước bị cắt cứng thành một khối chữ nhật 480 px (x khoảng 300 đến 800 trên khung render), tạo cạnh nhìn thấy được, làm mất cảm giác mặt nước liền mạch.",
+   "Đường bọt (foam) kết thúc đột ngột ở ±240, cùng lỗi với mặt nước.",
+   "Hoa văn lục giác trên mai có tâm ở ±36 nên một số ô vẽ tràn ra ngoài đường viền mai.",
+   "Chuyển động đi bộ/chạy quá cứng: thân không nghiêng nhịp nhàng theo bước, nên cảm giác lướt nước thiếu trọng lượng.",
+   "Bóng đổ dưới rùa chỉ là hai ellipse đồng tâm, chưa tách khỏi mặt nước khi rùa nhấc mình."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26062,
+   55178
+  ],
+  "cost_usd": 0.0308,
+  "file": "engine/assets/animals/CV14.py"
  }
 }
