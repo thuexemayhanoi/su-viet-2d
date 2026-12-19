@@ -5,7 +5,7 @@
  "setting": "BC71",
  "preset": "fort_small",
  "time_of_day": "dawn",
- "duration": 48,
+ "duration": 51,
  "seed": 1789,
  "width": 420,
  "cam_h": 16,
@@ -81,6 +81,14 @@
     22,
     0.72
    ]
+  ],
+  [
+   51,
+   [
+    249,
+    25,
+    0.7
+   ]
   ]
  ],
  "shake": [
@@ -129,11 +137,11 @@
    0
   ],
   [
-   46.6,
+   49.6,
    0
   ],
   [
-   48,
+   51,
    1
   ]
  ],
@@ -724,47 +732,102 @@
  ],
  "subs": [
   {
-   "t": 8.5,
-   "dur": 5.0,
-   "text": "Mờ sáng mùng 5 Tết, quân Tây Sơn áp sát đồn Ngọc Hồi."
+   "t": 9.0,
+   "dur": 3.96,
+   "text": "Mờ sáng mùng 5 Tết, quân Tây Sơn áp sát đồn Ngọc Hồi.",
+   "vid": "N00"
   },
   {
    "t": 13.8,
-   "dur": 5.0,
-   "text": "Hàng đầu khiêng mộc ghép bọc rơm ướt, tiến lên dưới làn đạn quân Thanh."
+   "dur": 4.02,
+   "text": "Hàng đầu khiêng mộc ghép bọc rơm ướt, tiến lên dưới làn đạn quân Thanh.",
+   "vid": "N01"
   },
   {
-   "t": 19.2,
-   "dur": 4.0,
-   "text": "Theo sau là quân cầm đao, hỏa hổ và voi chiến."
+   "t": 19.0,
+   "dur": 3.22,
+   "text": "Theo sau là quân cầm đao, hỏa hổ và voi chiến.",
+   "vid": "N02"
   },
   {
-   "t": 23.5,
-   "dur": 5.0,
-   "text": "Đến sát lũy, quân Tây Sơn bỏ mộc, xông thẳng vào đồn."
+   "t": 26.0,
+   "dur": 3.71,
+   "text": "Đến sát lũy, quân Tây Sơn bỏ mộc, xông thẳng vào đồn.",
+   "vid": "N03"
   },
   {
-   "t": 29,
-   "dur": 4.5,
-   "text": "Voi chiến phá tan đội hình, quân Thanh tan vỡ bỏ chạy."
+   "t": 30.5,
+   "dur": 3.69,
+   "text": "Voi chiến phá tan đội hình, quân Thanh tan vỡ bỏ chạy.",
+   "vid": "N04"
   },
   {
-   "t": 34,
-   "dur": 4.5,
-   "text": "Đồn Ngọc Hồi thất thủ. Đề đốc Hứa Thế Hanh tử trận."
+   "t": 36.8,
+   "dur": 3.39,
+   "text": "Đồn Ngọc Hồi thất thủ. Đề đốc Hứa Thế Hanh tử trận.",
+   "vid": "N05"
   },
   {
-   "t": 38.8,
-   "dur": 3.5,
-   "text": "Quang Trung thúc quân tiến về Thăng Long."
+   "t": 41.0,
+   "dur": 2.48,
+   "text": "Quang Trung thúc quân tiến về Thăng Long.",
+   "vid": "N06"
   }
  ],
  "titles": [
   {
-   "t": 41,
+   "t": 44.5,
    "dur": 6.5,
    "text": "NGỌC HỒI 1789",
    "sub": "Phim 49 – Hà Hồi, Ngọc Hồi"
   }
- ]
+ ],
+ "shouts": [
+  {
+   "t": 7.7,
+   "who": "Quang Trung",
+   "voice": "Thanh Bình",
+   "text": "Tiến lên!",
+   "vid": "S00",
+   "dur": 0.9
+  },
+  {
+   "t": 22.8,
+   "who": "Quang Trung",
+   "voice": "Thanh Bình",
+   "text": "Bỏ mộc! Xông vào đồn!",
+   "vid": "S01",
+   "dur": 1.87
+  },
+  {
+   "t": 24.6,
+   "who": "Quân Tây Sơn",
+   "crowd": "A",
+   "n": 6,
+   "text": "Giết!",
+   "vid": "S02",
+   "dur": 0.88
+  },
+  {
+   "t": 35.0,
+   "who": "Quan quân Thanh",
+   "voice": "Minh Đức",
+   "pitch": 0.95,
+   "pan": 0.5,
+   "text": "Chạy mau!",
+   "vid": "S03",
+   "dur": 1.07
+  },
+  {
+   "t": 44.2,
+   "who": "Quân Tây Sơn",
+   "crowd": "A",
+   "n": 6,
+   "text": "Thắng rồi!",
+   "sub": false,
+   "vid": "S04",
+   "dur": 1.11
+  }
+ ],
+ "narrator": "Ngọc Linh"
 }

@@ -5,7 +5,7 @@
  "setting": "BC22",
  "preset": "river_estuary",
  "time_of_day": "morning",
- "duration": 50,
+ "duration": 52,
  "seed": 938,
  "width": 420,
  "water": [
@@ -126,6 +126,14 @@
     27,
     0.47
    ]
+  ],
+  [
+   52,
+   [
+    211,
+    27,
+    0.46
+   ]
   ]
  ],
  "shake": [
@@ -174,11 +182,11 @@
    0
   ],
   [
-   48.6,
+   50.6,
    0
   ],
   [
-   50,
+   52,
    1
   ]
  ],
@@ -728,41 +736,96 @@
  "subs": [
   {
    "t": 8.5,
-   "dur": 4.5,
-   "text": "Thuyền chiến Nam Hán do Lưu Hoằng Tháo chỉ huy tiến vào cửa sông Bạch Đằng."
+   "dur": 4.2,
+   "text": "Thuyền chiến Nam Hán do Lưu Hoằng Tháo chỉ huy tiến vào cửa sông Bạch Đằng.",
+   "vid": "N00"
   },
   {
    "t": 13.2,
-   "dur": 4.5,
-   "text": "Ngô Quyền cho thuyền nhẹ ra khiêu chiến rồi giả thua, chạy ngược vào sâu."
+   "dur": 4.25,
+   "text": "Ngô Quyền cho thuyền nhẹ ra khiêu chiến rồi giả thua, chạy ngược vào sâu.",
+   "vid": "N01"
   },
   {
    "t": 17.9,
-   "dur": 5.0,
-   "text": "Nước triều đang lên. Bãi cọc gỗ đầu bịt sắt nằm khuất dưới mặt sông."
+   "dur": 4.26,
+   "text": "Nước triều đang lên. Bãi cọc gỗ đầu bịt sắt nằm khuất dưới mặt sông.",
+   "vid": "N02"
   },
   {
-   "t": 23.2,
-   "dur": 5.0,
-   "text": "Triều rút. Quân Việt từ thượng nguồn và hai bờ đồng loạt đổ ra đánh."
+   "t": 26.0,
+   "dur": 4.07,
+   "text": "Triều rút. Quân Việt từ thượng nguồn và hai bờ đồng loạt đổ ra đánh.",
+   "vid": "N03"
   },
   {
-   "t": 28.4,
-   "dur": 5.5,
-   "text": "Thuyền giặc quay đầu tháo chạy, đâm phải cọc, vỡ và chìm giữa dòng."
+   "t": 33.0,
+   "dur": 4.31,
+   "text": "Thuyền giặc quay đầu tháo chạy, đâm phải cọc, vỡ và chìm giữa dòng.",
+   "vid": "N04"
   },
   {
-   "t": 36,
-   "dur": 5.5,
-   "text": "Lưu Hoằng Tháo tử trận. Quân Nam Hán chết quá nửa."
+   "t": 39.5,
+   "dur": 3.37,
+   "text": "Lưu Hoằng Tháo tử trận. Quân Nam Hán chết quá nửa.",
+   "vid": "N05"
   }
  ],
  "titles": [
   {
-   "t": 42,
+   "t": 44.5,
    "dur": 6.5,
    "text": "BẠCH ĐẰNG 938",
    "sub": "Phim 13 – Ngô Quyền III"
   }
- ]
+ ],
+ "shouts": [
+  {
+   "t": 23.0,
+   "who": "Ngô Quyền",
+   "voice": "Quốc Tuấn",
+   "text": "Triều rút rồi! Các tướng sĩ, đánh!",
+   "vid": "S00",
+   "dur": 2.3
+  },
+  {
+   "t": 25.2,
+   "who": "Quân Việt",
+   "crowd": "A",
+   "n": 6,
+   "text": "Đánh!",
+   "vid": "S01",
+   "dur": 0.88
+  },
+  {
+   "t": 30.8,
+   "who": "Lưu Hoằng Tháo",
+   "voice": "Minh Đức",
+   "pitch": 0.94,
+   "pan": -0.4,
+   "text": "Quay thuyền! Rút ra biển!",
+   "vid": "S02",
+   "dur": 2.15
+  },
+  {
+   "t": 38.2,
+   "who": "Quân Việt",
+   "crowd": "A",
+   "n": 6,
+   "text": "Giết giặc!",
+   "vid": "S03",
+   "dur": 1.01
+  },
+  {
+   "t": 44.0,
+   "who": "Quân Việt",
+   "crowd": "A",
+   "n": 6,
+   "text": "Thắng rồi!",
+   "sub": false,
+   "vid": "S04",
+   "dur": 1.06
+  }
+ ],
+ "narrator": "Ngọc Linh"
 }

@@ -47,6 +47,21 @@ python -m engine.render battles/T44_tay_ket.json --out out/T44.mp4 --res 1920x10
 
 Tốc độ đo được trên máy 2 nhân CPU ở 1280x720: khoảng 25–45 ms/khung với 300–3000 lính, tức 1 phút trận mất khoảng 1 phút render.
 
+## Âm thanh và lồng tiếng
+
+```bash
+python -m engine.audio voice battles/T21_bach_dang_938.json   # sinh giọng, tự căn thời lượng phụ đề theo giọng
+python -m engine.render battles/T21_bach_dang_938.json        # render hình (ghi kèm nhật ký sự kiện cho âm thanh)
+python -m engine.audio mix   battles/T21_bach_dang_938.json   # trộn tiếng -> out/T21_bach_dang_938_final.mp4
+```
+
+- **Giọng dẫn chuyện:** VieNeu-TTS v3 Turbo, giọng nữ **Ngọc Linh** (miền Bắc, kể chuyện), chạy offline, cùng bộ giọng với repo `video-youtube`. Cài một lần bằng skill `vieneu-tts` (`scripts/install.sh`).
+- **Lời trong trận** (`shouts` trong kịch bản): tướng hô lệnh bằng giọng riêng (`voice`, `pitch`, `pan`), quân reo hò `crowd: "A"` ghép 5–6 giọng nam lệch nhịp và vang. Có phụ đề tên người nói phía trên lời dẫn.
+- **Tiếng trận** tổng hợp bằng code từ nhật ký trận: gươm chạm, khiên, tên bay, súng hỏa mai, đại bác, nước bắn, lửa cháy, voi rống, vó ngựa, bước chân, tù và, tiếng gầm đám đông, sóng nước, gió; âm đặt trái/phải theo vị trí trên màn.
+- **Nhạc:** trống trận theo cường độ giao chiến + nền ngũ cung (thang Bắc), dâng lên ở tiêu đề cuối.
+- **Trộn:** tiếng trận tự hạ khoảng 14 dB khi có lời dẫn; master −14 LUFS, đỉnh ≤ −1,5 dBTP đo trên file AAC cuối. Các stem riêng nằm trong `out/<id>_audio/` để chỉnh sau.
+- Theo Luật Trí tuệ nhân tạo 134/2025/QH15, giọng AI phát hành cần được đánh dấu: file đã ghi nhãn trong metadata, khi đăng nhớ ghi thêm "Giọng đọc tạo bằng AI (VieNeu-TTS)" trong mô tả video.
+
 ## Kịch bản trận (battles/*.json)
 
 | Khóa | Ý nghĩa |
@@ -59,6 +74,7 @@ Tốc độ đo được trên máy 2 nhân CPU ở 1280x720: khoảng 25–45 m
 | `props` | tường đồn `palisade` (có `breach` [giây, từ, đến]), `flagpole`, `tent`, `rock` |
 | `camera` | `[[giây, [x, z, zoom]], …]` máy quay lướt mượt giữa các mốc |
 | `events` | `order` (move, charge, fight, hold, advance, flee), `volley` (loạt tên, có thể là tên lửa), `ignite`, `kill`, `cannon` |
+| `shouts` | lời tướng và quân trong trận: `t`, `who`, `text`, `voice` hoặc `crowd`, `pitch`, `pan`, `sub` |
 | `maps`, `captions`, `subs`, `titles`, `fade`, `shake`, `smoke_sky` | bản đồ chiến thuật, chú thích địa danh, phụ đề lời dẫn, tiêu đề, mờ dần, rung, khói trời |
 
 Loại `unit`: `spear`, `sword_shield`, `halberd`, `archer`, `crossbow`, `musket`, `firelance`, `straw_shield`, `flag`, `general`, `cav_spear`, `cav_archer`, `cav_saber`, `general_horse`, `elephant`, `elephant_white`, `boat_light`, `boat_tower`, `boat_cargo`, `boat_fire`, `boat_cannon`, `boat_thai`, `boat_dugout`.
@@ -76,5 +92,5 @@ Loại `unit`: `spear`, `sword_shield`, `halberd`, `archer`, `crossbow`, `musket
 - [x] Demo T21 Bạch Đằng 938, T79 Ngọc Hồi 1789; khung kịch bản cho 79 trận còn lại
 - [ ] Cảnh hội thoại (triều đình, doanh trại) với khẩu hình và biểu cảm cho nhân vật hạng A
 - [ ] Ráp phim: nối cảnh hội thoại + bản đồ + trận đánh theo hồi 1–3 trong sheet Phim, ra phim 20–60 phút
-- [ ] Lồng tiếng Việt offline (VieNeu-TTS / Piper), nhạc nền, tiếng trận, mix -14 LUFS
+- [x] Lồng tiếng Việt offline (VieNeu-TTS, giọng nữ Ngọc Linh), lời tướng và quân, tiếng trận, nhạc, mix −14 LUFS
 - [ ] Phụ đề SRT, thumbnail, Shorts cắt từ phim dài

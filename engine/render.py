@@ -38,6 +38,8 @@ class Director:
         self.events = sorted(script.get("events", []), key=lambda e: e["t"])
         self.ev_i = 0
         self.t = 0.0
+        # nhật ký cho bộ âm thanh: thống kê từng khung + sự kiện có vị trí
+        self.log = {"fps": fps, "preset": preset, "frames": [], "events": []}
 
     # ------------------------------------------------------------ sự kiện
     def _fire_events(self):
@@ -51,6 +53,8 @@ class Director:
                 o["type"] = e.get("order", "move" if "to" in e else "hold")
                 for gid in ([e["group"]] if isinstance(e["group"], str) else e["group"]):
                     w.order(gid, o)
+                    g = w.groups[gid]
+                    self.log["events"].append([round(self.t, 3), "order", o["type"], g.kind, g.team, round(g.cx, 1)])
             elif k == "volley":
                 w.volley(e["group"], e["target"], e.get("n", 40), e.get("fire", False), e.get("hit", 1.0))
             elif k == "ignite":
@@ -77,6 +81,32 @@ class Director:
                         w.effects.append(dict(k="burst", x=v.x, z=v.z, y=0.5, t0=w.t + 0.3, life=0.9))
                         w.effects.append(dict(k="pending_kill", uid=v.id, at=w.t + 0.35))
 
+    def _log_frame(self, t, dt):
+        w = self.world
+        mv = me = cav = el = bo = alive = 0
+        for u in w.units:
+            if not u.visible or not u.alive:
+                continue
+            alive += 1
+            if u.boat:
+                bo += u.group.order["type"] in ("move", "charge", "flee", "advance") and not u.stuck
+            elif u.kind.startswith("elephant"):
+                el += u.moving or u.anim == "attack"
+            elif u.kind.startswith("cav") or u.kind == "general_horse":
+                cav += u.moving
+            elif u.anim == "attack" and u.kind not in ("archer", "crossbow", "musket", "cav_archer"):
+                me += 1
+            elif u.moving:
+                mv += 1
+        fl = sum(1 for e in w.effects if e["k"] == "flame")
+        cx = self.cam.x
+        self.log["frames"].append([round(t, 3), mv, me, cav, el, bo, fl, alive, round(cx, 1), round(self.cam.zoom, 2)])
+        names = {"arrow": "arrow", "bullet": "shot", "flash": "cannon", "splash": "splash", "burst": "impact"}
+        for e in w.effects:
+            k = names.get(e["k"])
+            if k and t - dt < e["t0"] <= t:
+                self.log["events"].append([round(e["t0"], 3), k, round(e.get("x", e.get("x0", 0)), 1), round(e.get("z", e.get("z0", 0)), 1)])
+
     # ------------------------------------------------------------ vẽ
     def frame(self, ctx, dt):
         s, W, H = self.s, self.W, self.H
@@ -86,6 +116,7 @@ class Director:
         tide = keyframes(s.get("tide", [[0, 1.0]]), t)
         self.world.tide = tide
         self.world.step(dt)
+        self._log_frame(t, dt)
         cam = keyframes(s["camera"], t)
         shake = keyframes(s.get("shake", [[0, 0]]), t, ease=False)
         self.cam.set(cam[0], cam[1], cam[2], shake, t)
@@ -105,6 +136,9 @@ class Director:
             hud.title_card(ctx, W, H, c["text"], c.get("sub", ""), hud._alpha(t, c["t"], c.get("dur", 4), 0.8))
         for c in s.get("subs", []):
             hud.subtitle(ctx, W, H, c["text"], hud._alpha(t, c["t"], c.get("dur", 4), 0.3))
+        for c in s.get("shouts", []):
+            if c.get("sub", True):
+                hud.speech(ctx, W, H, c.get("who", ""), c["text"], hud._alpha(t, c["t"], c.get("dur", 2), 0.15))
         fade = keyframes(s.get("fade", [[0, 0]]), t)
         if fade and fade > 0:
             ctx.set_source_rgba(0, 0, 0, fade); ctx.paint()
@@ -368,6 +402,8 @@ def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end
     if proc:
         proc.stdin.close()
         proc.wait()
+        with open(out.replace(".mp4", "") + "_events.json", "w", encoding="utf-8") as f:
+            json.dump(d.log, f)
         print("xong:", out, f"({time.time() - t0:.0f}s)")
 
 

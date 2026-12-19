@@ -182,3 +182,25 @@ def tactical_map(ctx, W, H, spec, t, a=1.0):
     ctx.pop_group_to_source()
     ctx.paint_with_alpha(a)
     ctx.restore()
+
+
+def speech(ctx, W, H, who, text, a):
+    """lời nhân vật trong trận: tên in đậm màu vàng, câu thoại trắng, nằm trên dòng lời dẫn."""
+    if a <= 0 or not text:
+        return
+    ctx.save()
+    ctx.select_font_face(FONT, 0, 1)
+    ctx.set_font_size(H * 0.04)
+    label = (who + ": ") if who else ""
+    w1 = ctx.text_extents(label).x_advance
+    ctx.select_font_face(FONT, 1, 1)
+    w2 = ctx.text_extents(text).x_advance
+    x0 = W / 2 - (w1 + w2) / 2
+    y = H * 0.80
+    ctx.set_source_rgba(0, 0, 0, 0.45 * a)
+    ctx.rectangle(x0 - H * 0.02, y - H * 0.045, w1 + w2 + H * 0.04, H * 0.062); ctx.fill()
+    ctx.select_font_face(FONT, 0, 1)
+    ctx.move_to(x0, y); ctx.set_source_rgba(1.0, 0.82, 0.35, a); ctx.show_text(label)
+    ctx.select_font_face(FONT, 1, 1)
+    ctx.move_to(x0 + w1, y); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(text)
+    ctx.restore()
