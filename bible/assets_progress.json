@@ -2833,5 +2833,126 @@
   ],
   "cost_usd": 0.0283,
   "file": "engine/assets/props/V40.py"
+ },
+ "V43": {
+  "kind": "props",
+  "ten": "Loa truyền",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Thân phễu bị tối do pha 35% màu kit lên đồng thau, nên đọc như gỗ sẫm, không ra chất đồng.",
+   "Bóng đổ quá nhạt (alpha 0.05-0.18), ở cỡ nhỏ gần như mất, không đủ để đọc vị trí nguồn sáng.",
+   "Dải phản quang trên cạnh phễu mờ, không tạo được cảm giác khối tròn rõ ràng.",
+   "Tay cầm thiếu viền sáng ở cạnh hướng về nguồn sáng, nên mặt gỗ phẳng hơn mong muốn.",
+   "Bóng tiếp xúc dưới tay cầm chưa có, nên đạo cụ như lơ lửng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   22081,
+   38677
+  ],
+  "cost_usd": 0.0222,
+  "file": "engine/assets/props/V43.py"
+ },
+ "V41": {
+  "kind": "props",
+  "ten": "Kiếm Thuận Thiên",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Ở cỡ hiển thị thật, quả đốc ngọc bích và dải quấn chuôi chỉ đọc như chấm xanh và sọc nâu nhỏ; cần đốc lớn hơn và dải quấn rõ hơn để nhận ra chất liệu.",
+   "Tua đỏ không đổ bóng lên nền, trong khi lưỡi và bát kiếm có bóng đổ, nên khối vật thể không đồng nhất về ánh sáng.",
+   "Chưa có bóng tiếp xúc (contact shadow/AO) tại chỗ lưỡi gặp bát kiếm, làm cho điểm nối trông như dán vào nhau.",
+   "Trạng thái burning và broken chưa được kiểm chứng trong bản render; quầng vàng cần có độ mờ đều và không che chi tiết lưỡi."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24573,
+   46797
+  ],
+  "cost_usd": 0.0265,
+  "file": "engine/assets/props/V41.py"
+ },
+ "V45": {
+  "kind": "props",
+  "ten": "Bè tre",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Gạo trong thúng hiện như một khối kem phẳng, thiếu đỉnh đống và bóng đổ nên không đọc được là gạo đầy.",
+   "Bóng đổ của thúng, chum, sào dự phòng và người chống sào quá nhạt và thiếu bóng tiếp xúc, nên các đạo cụ như lơ lửng trên bè.",
+   "Chum nước không có nắp đan và không có mép sáng rõ theo nguồn sáng trên-trái, nên khối tròn đọc kém.",
+   "Thúng thiếu viền sáng phía trên-trái và viền tối phía dưới-phải, nên ánh sáng chưa nhất quán trên đạo cụ.",
+   "Mặt nước dưới bè chưa có bóng tiếp xúc đậm đủ và bóng đổ lệch phải-dưới chưa đều giữa các thành phần."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26471,
+   50551
+  ],
+  "cost_usd": 0.0285,
+  "file": "engine/assets/props/V45.py"
+ },
+ "V44": {
+  "kind": "props",
+  "ten": "Cầu phao",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Ở cỡ render, thân phao gần như đọc thành khối xanh: lớp WATER phủ đáy phao làm mất màu gỗ, nên không nhận ra vật liệu.",
+   "Lan can, cọc, dây neo, cờ và khe ván quá nhỏ và mảnh, khó đọc khi thu nhỏ; chưa đạt chi tiết đạo cụ mục tiêu.",
+   "Bóng đổ dưới phao và dưới mặt cầu quá nhạt, gần như không thấy; thiếu bóng tiếp xúc đậm để tạo khối.",
+   "Mép sáng/tối của phao và ván chưa đủ tương phản để thể hiện nguồn sáng trên-trái.",
+   "Trong ảnh render, bốn khung đều là trạng thái bình thường: không thấy lửa, vệt cháy hay đoạn đứt. Cần kiểm tra lại harness hoặc tham số state.",
+   "Mặt nước thiếu chiều sâu; vệt sáng và gợn sóng chưa đủ để đọc là mặt nước buổi chiều."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24880,
+   52674
+  ],
+  "cost_usd": 0.0294,
+  "file": "engine/assets/props/V44.py"
+ },
+ "V42": {
+  "kind": "props",
+  "ten": "Kiếm Thượng phương",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Bóng đổ chỉ có một nét viền 4 px làm nửa bóng; chưa có chuyển mờ thật (penumbra) đủ nhiều lớp.",
+   "Biến `lift` trong draw() là mã chết (nhân với 0), và độ nhạt bóng đang gắn với anim == \"hold\" thay vì độ cao thực của lưỡi.",
+   "SHADOW_OFF là hằng số tách rời LIGHT_TO nên đổi nguồn sáng sẽ làm bóng lệch hướng; bóng tiếp xúc (3,5) không tính từ cùng nguồn sáng.",
+   "Vỏ kiếm thiếu chi tiết: không có vòng cổ vỏ, không có đai giữa, chuôi quấn dây chỉ là vài đường, nên ở cỡ thu nhỏ đạo cụ đọc còn đơn giản.",
+   "Tua đỏ chỉ là 5 đoạn thẳng đồng dạng, thiếu nút buộc và độ thon, chuyển động đung còn cứng.",
+   "Mảnh gãy không nối khớp với đầu lưỡi gãy và không có bóng riêng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24442,
+   54641
+  ],
+  "cost_usd": 0.0304,
+  "file": "engine/assets/props/V42.py"
  }
 }
