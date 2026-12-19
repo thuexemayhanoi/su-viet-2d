@@ -3719,5 +3719,155 @@
   ],
   "cost_usd": 0.0372,
   "file": "engine/assets/characters/NV022.py"
+ },
+ "NV032": {
+  "kind": "characters",
+  "ten": "Tiêu Tư",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Râu dê vẽ bằng vài nét mảnh rời, đọc như vết bẩn chứ không phải chòm râu; cần một khối râu có hình rõ.",
+   "Khẩu hình đặt sát mép cằm (x=4.6, y=7.4), nên ở cỡ nhỏ bị lẫn với viền mặt; viseme A/E/O gần như không đọc được.",
+   "Mắt nhỏ, không có lòng trắng, khó nhận biết ở bust nhỏ; fear và sad gần giống nhau, lông mày chưa đủ tách biểu cảm.",
+   "Cổ là hình chữ nhật cứng, không có bóng cằm đổ xuống, làm đầu tách khỏi thân.",
+   "Ánh sáng cel quá yếu: phần tối chỉ 0,62 và vùng sáng là một dải mỏng, khối tròn của mặt và thân chưa đổ khối rõ.",
+   "Tư thế đi/đánh còn cứng: tay áo rộng vắt ngang thân như ống, chân là hai thanh thẳng, thiếu nhịp cong ở gối và vai.",
+   "Ngực áo vẫn là hình thang phẳng, thiếu nếp gấp để thể hiện quan phục rộng của quan béo."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26261,
+   47243
+  ],
+  "cost_usd": 0.0269,
+  "file": "engine/assets/characters/NV032.py"
+ },
+ "NV035": {
+  "kind": "characters",
+  "ten": "Chử Đồng Tử (hiển linh)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 4
+  },
+  "issues": [
+   "Thời gian vẽ 59 ms vượt giới hạn 50 ms: nhiều RadialGradient, dragon có 22 đốt mỗi đốt vẽ 2-3 lớp tròn, glow lặp lại.",
+   "Da (SKIN) gần trắng và áo (ROBE) gần trắng nên khuôn mặt mất tương phản, đường nét và khối đọc kém ở cỡ nhỏ.",
+   "Ánh sáng gần như phẳng: độ lệch mảng sáng quá nhỏ, bóng tối chỉ là viền mỏng, không đọc được nguồn sáng trên-trái.",
+   "Rồng gồm chuỗi đốt tròn rời, đọc như chuỗi mây hơn là thân rồng; đầu rồng quá nhỏ, không có vảy/đường lưng rõ.",
+   "Chuyển động toàn thân cứng: cánh tay và thân gần như không đổi giữa các khung walk/idle, bóng đất không nhảy theo bob.",
+   "Mắt và lông mày còn nhỏ ở cỡ bust nhỏ, lông mày mảnh nên biểu cảm buồn/giận chỉ đọc được khi phóng to.",
+   "Hình khối bóng đổ dưới chân quá nhạt (alpha 0.30) nên nhân vật như lơ lửng."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   28111,
+   51039
+  ],
+  "cost_usd": 0.029,
+  "file": "engine/assets/characters/NV035.py"
+ },
+ "NV030": {
+  "kind": "characters",
+  "ten": "Lý Thiên Bảo",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Khẩu hình ở cận cảnh quá nhỏ: các viseme A, O, U chỉ hiện thành chấm đen, khó đọc.",
+   "Biểu cảm trong cùng một cảnh gần như giống nhau: lông mày và mắt thay đổi ít, nhiều mặt cùng 'neutral' nên diễn xuất yếu.",
+   "Ngựa thiếu thân hình: chân mảnh như que, không có móng, đầu ngựa tròn, thiếu bờm; khác biệt với mục tiêu cắt giấy đầy khối.",
+   "Chuyển động cưỡi ngựa: người cưỡi gần như đứng yên trên yên, cánh tay kiếm nối với thân chưa tự nhiên; khi đổ (die) kiếm lơ lửng.",
+   "Mũ hình nón đặt cách đỉnh đầu, nhìn như nổi trên đầu; cần gắn vào đầu.",
+   "Khuôn mặt chưa có khác biệt giới tính/tuổi rõ: tóc, râu và đường nét má chưa đủ để nhận dạng tướng quân khi thu nhỏ.",
+   "Chữ 'Vạn Xuân' trên cờ không hiển thị trong cảnh, không kiểm chứng được."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32888,
+   54164
+  ],
+  "cost_usd": 0.031,
+  "file": "engine/assets/characters/NV030.py"
+ },
+ "NV031": {
+  "kind": "characters",
+  "ten": "Lý Phật Tử",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Cận cảnh: khẩu hình quá nhỏ so với đầu, các viseme gần như không đọc được ở cỡ nhỏ (A, O, U gần giống nhau).",
+   "Toàn thân: đầu quá nhỏ (bán kính ~12 px), mặt chỉ là vài chấm; lông mày, mũi, miệng không đủ lớn để nhận ra nhân vật.",
+   "Toàn thân: mũ của rig và khuôn mặt module chồng lên nhau, mép mũ che mất trán và lông mày.",
+   "Cận cảnh: tóc gần như không thấy, không có đường viền tóc mai/gáy nên khuôn mặt trông như miếng dán tròn.",
+   "Biểu cảm: lông mày và khóe miệng quá nhẹ, các trạng thái angry/sad/fear chỉ khác nhau một chút.",
+   "Bóng đổ dưới chân toàn thân còn mờ, chưa tách được khỏi nền; ánh sáng trên-trái chưa đồng nhất giữa đầu và thân.",
+   "Cận cảnh: thân áo bị cắt mép khung ở hai bên, bố cục chưa cân.",
+   "Chuyển động: dáng tấn công slash còn cứng, chưa có độ nghiêng đầu theo động tác kiếm."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26200,
+   51359
+  ],
+  "cost_usd": 0.0289,
+  "file": "engine/assets/characters/NV031.py"
+ },
+ "NV034": {
+  "kind": "characters",
+  "ten": "Dương Phiêu",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Toàn thân trên ngựa: đầu kỵ sĩ bị lơ lửng cao hơn thân khoảng 28 đơn vị vì hy tính sai (thiếu offset hông -28); cổ nối không khớp vai.",
+   "Khẩu hình tiếng Việt (A, E, I, O, U, F) quá nhỏ ở cỡ bust và cỡ toàn thân, khó đọc; răng và môi chưa đủ tương phản.",
+   "Biểu cảm angry/determined/sad khác nhau quá ít ở cỡ nhỏ: thiếu nếp nhăn trán và mí mắt, lông mày chưa đủ đậm.",
+   "Ánh sáng: khuôn mặt bust chỉ có mảng tối phải nhưng thiếu điểm sáng gò má và bóng dưới cằm; bóng đổ dưới ngựa và người chưa tách lớp.",
+   "Râu cằm và mặt cận cảnh còn rời rạc, chưa đủ khối; đường viền đầu bust lộ rõ mép mũ như nắp hộp.",
+   "Vai bust là khối hình hộp, thiếu đường cong vai và gấp nếp áo để đọc hình thể."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24465,
+   51195
+  ],
+  "cost_usd": 0.0287,
+  "file": "engine/assets/characters/NV034.py"
  }
 }
