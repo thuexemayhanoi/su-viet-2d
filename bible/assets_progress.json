@@ -7104,5 +7104,63 @@
   ],
   "cost_usd": 0.0314,
   "file": "engine/assets/characters/NV185.py"
+ },
+ "NV184": {
+  "kind": "characters",
+  "ten": "Càn Long",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 5,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 4,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Ở cận cảnh, tóc (cung 120°–300°) che gần hết nửa mặt, mặt bị đọc thành khối đen; khuôn mặt chưa có đủ tỉ lệ để nhận ra nhân vật.",
+   "Biểu cảm yếu: lông mày, mí mắt và khóe miệng chồng lên mảng tóc đen nên gần như không đọc được ở cỡ nhỏ; 'angry', 'sad', 'fear' trông giống nhau.",
+   "Khẩu hình quá nhỏ so với đầu và bị tóc che; các âm A/O/E/I khác nhau kém rõ, cần phóng to và đẩy miệng sang vùng da.",
+   "Hàm _sleeve có biểu thức pts dư thừa, khó đọc và dễ lỗi khi chỉnh; cần viết gọn.",
+   "Chuyển động toàn thân (view full) chưa có nhịp đi rõ: tay áo bung ra như cánh, thân hơi cứng ở dáng đi và khi tấn công.",
+   "Ánh sáng ổn: nguồn từ trên-trái, mặt tối bên phải và bóng dưới chân; cần thêm bóng đổ của vạt áo lên thân để khối rõ hơn."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32593,
+   58379
+  ],
+  "cost_usd": 0.0331,
+  "file": "engine/assets/characters/NV184.py"
+ },
+ "NV182": {
+  "kind": "characters",
+  "ten": "Thượng Duy Thăng",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Toàn thân cưỡi ngựa: khuôn mặt chỉ khoảng 9 đơn vị nên mắt, mũi, miệng gần như không đọc được ở cỡ khung hình chính.",
+   "Khẩu hình (viseme) quá nhỏ và mảnh, môi trên/dưới gần như trùng màu viền, khó đọc khi xem ở cỡ nhỏ.",
+   "Ngựa: đầu ngựa là một khối ellipse và cổ gập cứng, không có tai, không có bờm rõ; chân là các thanh thẳng đồng đều, thiếu khớp gối và thân hình ngựa chưa có khối.",
+   "Chuyển động: ngựa và người gần như đứng yên ở trạng thái idle/walk; thân người không có độ nghiêng theo nhịp ngựa, chân trước/sau không đổi trọng tâm.",
+   "Ánh sáng: có bóng đổ dưới chân nhưng chưa có vùng sáng rõ từ nguồn trên-trái (chưa có highlight trên vai, mũ, đầu ngựa), mặt tối đổ khối còn yếu.",
+   "Mũ Thanh và đuôi tua vàng nhỏ, đọc được nhưng chưa nổi bật so với nền."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   36621,
+   60006
+  ],
+  "cost_usd": 0.0343,
+  "file": "engine/assets/characters/NV182.py"
  }
 }
