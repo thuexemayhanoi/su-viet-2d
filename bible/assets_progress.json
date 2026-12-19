@@ -5659,5 +5659,156 @@
   ],
   "cost_usd": 0.0387,
   "file": "engine/assets/characters/NV116.py"
+ },
+ "NV127": {
+  "kind": "characters",
+  "ten": "Lữ Nghị",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Mặt quá nhỏ ở cỡ khung: mắt, lông mày và miệng gần như thành chấm, nên không nhận ra được từng nhân vật.",
+   "Chòm râu cằm đặt chồng lên miệng, trông như vết bẩn đen thay vì râu.",
+   "Hai chân ở tư thế đứng dính thành một cột nâu dài, không tách được chân trước và chân sau.",
+   "Áo choàng đỏ dạt ra thành mảng tam giác lớn phía sau lưng, che lấn thân và vùng chân.",
+   "Miệng không đọc được khẩu hình: các dạng A/E/O/X quá nhỏ và không tương phản với da.",
+   "Tư thế đứng và cánh tay cứng, hai tay duỗi thẳng ngang, thiếu lực và nhịp lệch giữa các hàng lính.",
+   "Lưỡi kích khó nhận ra ở cỡ nhỏ, cán kích cắt qua thân và chân nhân vật đứng sau.",
+   "Biểu cảm chủ yếu dựa vào lông mày; mắt và miệng thay đổi chưa đủ để đọc cảm xúc ở cỡ nhỏ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   29272,
+   52085
+  ],
+  "cost_usd": 0.0296,
+  "file": "engine/assets/characters/NV127.py"
+ },
+ "NV121": {
+  "kind": "characters",
+  "ten": "Áo Lỗ Xích",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 4,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Khẩu hình A/E/O/U quá nhỏ và gần giống nhau ở cỡ hiển thị; không đọc được khẩu hình ở khoảng cách bình thường.",
+   "Khẩu hình chưa có răng và lưỡi rõ, nên 'A' và 'E' trông như cùng một lỗ đen.",
+   "Râu dê gần như hòa vào bóng cổ, không nhận ra là râu tướng.",
+   "Khuôn mặt thiếu khối: mảng sáng-tối trên mặt chưa tách rõ theo nguồn sáng trên-trái nên mặt phẳng.",
+   "Mắt nhỏ so với đầu ở cỡ bust, biểu cảm 'sad' và 'fear' khó đọc.",
+   "Mũ che gần hết trán, đầu trông nhỏ; thiếu bóng đổ của vành mũ lên trán.",
+   "Toàn thân: khi 'attack' cánh tay cung và thân không khớp nhau; cảnh 'die' thân và đầu lệch trục, không có bóng đổ gần đất nên tư thế ngã thiếu trọng lượng.",
+   "Khuôn mặt cận cảnh thiếu bóng đổ của cằm lên cổ.",
+   "Chưa có dải mép sáng (rim light) trên vai, nên thân người dẹt."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   24616,
+   52150
+  ],
+  "cost_usd": 0.0292,
+  "file": "engine/assets/characters/NV121.py"
+ },
+ "NV120": {
+  "kind": "characters",
+  "ten": "A Lý Hải Nha",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Lông mày của angry, sad, fear, shout bị đảo chiều: phần trong đang cao hơn phần ngoài ở các biểu cảm buồn, nên đọc thành giận hoặc lo âu lẫn lộn.",
+   "angry và determined gần như giống nhau; sad và fear khó phân biệt ở cỡ nhỏ.",
+   "Khẩu hình O, U và A quá giống nhau ở cỡ nhỏ; U quá nhỏ, không đọc được là môi chu.",
+   "Trạng thái dead: bóng đổ bị xoay theo thân nên lệch xa chân, không còn là bóng dưới chân.",
+   "Bust: thân hình hộp, vai chưa có khối; chưa có bóng đổ dưới nửa người nên cảm giác nổi khối yếu.",
+   "Chuyển động toàn thân còn cứng ở các khung tấn công và chết; kiếm không có quỹ đạo rõ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31886,
+   57977
+  ],
+  "cost_usd": 0.0328,
+  "file": "engine/assets/characters/NV120.py"
+ },
+ "NV128": {
+  "kind": "characters",
+  "ten": "Hoàng Phúc",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Râu bạc gần như không đọc được ở cảnh bust; cằm trơ, khuôn mặt thiếu điểm nhận dạng.",
+   "Mắt và lông mày quá nhỏ so với đầu ở cỡ nhỏ (R≈22), biểu cảm bị mất ở hàng dưới.",
+   "Khẩu hình (visemes) chỉ là chấm nhỏ ở cảnh bust; không đọc được A/E/O/U/F khi thu nhỏ.",
+   "Vai/tay toàn thân còn cứng; đòn tấn công chỉ nghiêng người, thiếu lực vung và trọng tâm.",
+   "Ánh sáng chưa có điểm nhấn: thiếu mảng sáng trên-trái rõ trên gương mặt và phần tối đổ khối bên phải đầu.",
+   "Cằm và cổ không có bóng đổ từ đầu xuống áo, nên đầu như dán lên thân."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31439,
+   60718
+  ],
+  "cost_usd": 0.0341,
+  "file": "engine/assets/characters/NV128.py"
+ },
+ "NV124": {
+  "kind": "characters",
+  "ten": "Hồ Hán Thương",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Khuôn mặt chưa đủ riêng: không có râu hay tóc mai, mắt và lông mày còn đơn điệu, không có mí mắt nên dễ nhầm với nhân vật khác.",
+   "Ở cảnh toàn thân, đầu hoàng đế quá nhỏ (r=9.5) nên biểu cảm và khẩu hình gần như không đọc được khi nhìn từ xa.",
+   "Bóng đổ đặt chính giữa, không lệch theo nguồn sáng trên-trái; bóng ngựa bị vẽ hai lần (trong _shadow của _horse và _draw_full), làm đậm bất thường.",
+   "Ánh sáng chỉ có gradient; thiếu ánh sáng viền (rim) và vùng tối đổ khối rõ ở mặt phải của mũ và thân.",
+   "Chân ngựa mảnh và cứng, đầu ngựa thiếu lỗ mũi và khớp gối, nên chuyển động đi bộ trông như trượt.",
+   "Khẩu hình O, U và X chưa có môi trên rõ, nên ở cỡ nhỏ khó phân biệt m/b/p với u/o.",
+   "Biểu cảm 'sad' và 'fear' chỉ khác nhau ở lông mày, cần thêm má hóp hoặc nếp nhăn trán để đọc được."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32400,
+   61726
+  ],
+  "cost_usd": 0.0347,
+  "file": "engine/assets/characters/NV124.py"
  }
 }
