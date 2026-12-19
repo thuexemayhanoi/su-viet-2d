@@ -26,6 +26,7 @@ sys.path.insert(0, ROOT)
 ASSETS = os.path.join(ROOT, "engine", "assets")
 PREV = os.path.join(ROOT, "out", "previews")
 PROGRESS = os.path.join(ROOT, "bible", "assets_progress.json")
+SPEND = os.path.join(ROOT, "bible", "api_spend.json")   # sổ chi phí API cộng dồn, không bao giờ ghi đè
 LOCK = threading.Lock()
 
 # giá USD / 1 triệu token: (vào, ra, ghi cache 1 giờ, đọc cache)
@@ -195,23 +196,37 @@ def system_blocks():
     return [{"type": "text", "text": text, "cache_control": {"type": "ephemeral", "ttl": "1h"}}]
 
 
-def ask(cl, model, system, content, effort="medium", max_tokens=48000):
+TASK_BUDGET = 40000
+THINK_NOTE = ("\n\nCách làm: lên kế hoạch ngắn (vài dòng) rồi viết code ngay; đừng nháp toàn bộ code trong phần suy nghĩ. "
+              "Toàn bộ câu trả lời (suy nghĩ + code) phải gọn trong khoảng 40 nghìn token; module nên dưới 900 dòng.")
+
+
+def ask(cl, model, system, content, effort="medium", max_tokens=64000):
     import anthropic
     for attempt in range(5):
         with LOCK:
             if SPENT[0] >= BUDGET[0]:
                 raise BudgetExceeded(f"đã tiêu {SPENT[0]:.2f} USD, chạm ngân sách {BUDGET[0]:.2f}")
         try:
-            with cl.messages.stream(model=model, max_tokens=max_tokens, system=system,
-                                    output_config={"effort": effort},
-                                    messages=[{"role": "user", "content": content}]) as st:
+            with cl.beta.messages.stream(model=model, max_tokens=max_tokens, system=system,
+                                         betas=["task-budgets-2026-03-13"],
+                                         output_config={"effort": effort,
+                                                        "task_budget": {"type": "tokens", "total": TASK_BUDGET}},
+                                         messages=[{"role": "user", "content": content}]) as st:
                 msg = st.get_final_message()
             c = cost_of(model, msg.usage)
             with LOCK:
                 SPENT[0] += c
-            if msg.stop_reason == "refusal":
-                print(f"   {model} từ chối yêu cầu", flush=True)
-            return "".join(b.text for b in msg.content if b.type == "text"), msg.usage, c
+                with open(SPEND, "w", encoding="utf-8") as f:
+                    json.dump({"usd": round(SPENT[0], 4)}, f)
+            text = "".join(b.text for b in msg.content if b.type == "text")
+            os.makedirs(os.path.join(ROOT, "out", "logs"), exist_ok=True)
+            with open(os.path.join(ROOT, "out", "logs", f"{int(time.time()*1000)}_{model}.txt"), "w", encoding="utf-8") as f:
+                f.write(f"stop={msg.stop_reason} usage={msg.usage}\n\n{text}")
+            if msg.stop_reason != "end_turn":
+                print(f"   {model}: stop_reason={msg.stop_reason}, ra {msg.usage.output_tokens} token, chữ {len(text)} ký tự",
+                      flush=True)
+            return text, msg.usage, c
         except (anthropic.BadRequestError, anthropic.AuthenticationError, anthropic.PermissionDeniedError):
             raise
         except Exception as e:      # quá tải / giới hạn tốc độ: chờ rồi thử lại
@@ -231,7 +246,7 @@ def build_prompt(kind, iid, row, kit):
             f"Dữ liệu trong series bible:\n{json.dumps(row, ensure_ascii=False, indent=1)}\n"
             f"Quân phục (kit) dùng khi vẽ thử:\n{json.dumps(kit, ensure_ascii=False)}\n\n{CONTRACTS[kind]}\n\n"
             f"Mục tiêu chất lượng (điểm /10, chấm trên ảnh render): {json.dumps(TARGETS[kind], ensure_ascii=False)}\n"
-            "Trả về đúng một khối ```python``` chứa toàn bộ module, không giải thích dài.")
+            "Trả về đúng một khối ```python``` chứa toàn bộ module, không giải thích dài." + THINK_NOTE)
 
 
 def review_prompt(kind, code, err, ms):
@@ -242,7 +257,7 @@ def review_prompt(kind, code, err, ms):
             "thật khắt khe như một đạo diễn phim hoạt hình. Trả lời theo đúng mẫu:\n"
             '```json\n{"scores": {"<hạng mục>": <điểm>, ...}, "issues": ["..."]}\n```\n'
             "Nếu có hạng mục dưới mục tiêu hoặc có lỗi, hãy viết lại TOÀN BỘ module đã sửa trong một khối ```python```. "
-            "Nếu tất cả đã đạt, không cần khối python.\n\nCode hiện tại:\n```python\n" + code + "\n```")
+            "Nếu tất cả đã đạt, không cần khối python." + THINK_NOTE + "\n\nCode hiện tại:\n```python\n" + code + "\n```")
 
 
 def parse_scores(text):
@@ -366,7 +381,7 @@ def main():
         return
     if not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("CLAUDE_API_KEY")):
         sys.exit("Thiếu ANTHROPIC_API_KEY hoặc CLAUDE_API_KEY")
-    SPENT[0] = sum(v.get("cost_usd", 0) for v in prog.values())
+    SPENT[0] = json.load(open(SPEND))["usd"] if os.path.exists(SPEND) else sum(v.get("cost_usd", 0) for v in prog.values())
     BUDGET[0] = a.budget
     if SPENT[0] >= a.budget:
         sys.exit(f"Đã tiêu {SPENT[0]:.2f} USD, chạm ngân sách {a.budget:.2f} USD")
@@ -382,7 +397,7 @@ def main():
     ok = sum(1 for v in prog.values() if v.get("ok"))
     tin = sum(v["tokens"][0] for v in prog.values()); tout = sum(v["tokens"][1] for v in prog.values())
     print(f"Tổng: {ok}/{len(prog)} món đạt mục tiêu. Token đã dùng: vào {tin:,}, ra {tout:,}. "
-          f"Chi phí cộng dồn {SPENT[0]:.2f} USD. Ảnh xem trước: out/previews/")
+          f"Chi phí API cộng dồn {SPENT[0]:.2f} USD. Ảnh xem trước: out/previews/")
 
 
 if __name__ == "__main__":
