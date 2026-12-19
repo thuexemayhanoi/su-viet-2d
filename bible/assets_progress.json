@@ -760,5 +760,153 @@
   ],
   "cost_usd": 0.9692,
   "file": "engine/assets/characters/NV088.py"
+ },
+ "NV111": {
+  "kind": "characters",
+  "ten": "Hốt Tất Liệt",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Thời gian vẽ 80 ms, vượt giới hạn 50 ms. Nguyên nhân: nhiều LinearGradient/RadialGradient vẽ trên vùng phóng to 2.3 lần, cùng một số path được tô hai lần.",
+   "Tai có viền đậm hình 'O' ở sau đầu nên trông như con mắt thứ hai. Mắt thật chỉ là vạch '=' nên mặt đọc sai.",
+   "Lông mày ghép với mí tạo thành hình chữ 'T', không đọc được biểu cảm. Các biểu cảm sad, fear, angry gần như giống nhau ở cỡ nhỏ.",
+   "Khẩu hình ở cỡ cận cảnh quá nhỏ so với mặt và bị ria che. Các âm O, U, A khó phân biệt.",
+   "Cánh tay trước với cổ tay lông chồn trông như nòng pháo. Nhẫn màu xanh lá trông như ngọn lửa ở đầu nòng.",
+   "Khi đi, gấu long bào đứng yên, chỉ mũi giày nhích, nên không thấy người béo đang bước. Thân thiếu đung đưa.",
+   "Bóng nhân vật đổ lên ngai là một ellipse rời rạc. Mặt tối của áo và mặt bị gradient làm loang, không có khối rõ theo một nguồn sáng.",
+   "Sau mũ thiếu tóc/bím rõ ràng. Vành lông chồn mỏng, chưa đủ uy của Hoàng đế Nguyên."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   22914,
+   32854
+  ],
+  "cost_usd": 0.7581,
+  "file": "engine/assets/characters/NV111.py"
+ },
+ "NV093": {
+  "kind": "characters",
+  "ten": "Trần Quang Khải",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bust: hình thân là khối ngũ giác cứng, vai vuông như hộp, không có tay xa; trông như tấm bìa.",
+   "Bust: cánh tay cầm quạt là ống xúc xích to đều, khuỷu cố định (19,18), không có ống tay áo rộng kiểu triều phục Trần.",
+   "Bust (angry/shout/determined): quạt bị vẽ trước tay rồi bị tay che, chỉ còn một nêm nâu lòi ra sau vai trông như vật lạ.",
+   "Mắt nhỏ, chỉ khoảng 2 px ở cỡ bust nhỏ; lông mày mảnh nên biểu cảm sad, fear, determined khó phân biệt ở hàng dưới.",
+   "Miệng: môi không có môi dưới sáng; U/O và E/I gần giống nhau ở cỡ nhỏ; khóe smile quá nhẹ.",
+   "Ánh sáng: chỉ có gradient chéo, chưa có viền sáng (rim) phía nguồn sáng; thiếu bóng cổ áo đổ lên ngực và bóng mũ đổ lên mặt ở bust.",
+   "Chuyển động: tay sau gần như đứng yên khi đi; đầu không có nhịp trễ (follow-through); khi ngã quạt vẫn biến mất đột ngột thay vì rơi xuống đất.",
+   "Hiệu năng 48 ms sát giới hạn: _limb vẽ 3 nét mỗi đoạn, quạt vẽ lại path nhiều lần."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   24828,
+   35560
+  ],
+  "cost_usd": 0.8198,
+  "file": "engine/assets/characters/NV093.py"
+ },
+ "NV091": {
+  "kind": "characters",
+  "ten": "Trần Nhân Tông",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 6,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 5,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
+  "issues": [
+   "Toàn thân: hai cánh tay quá to, vòng tay áo vàng như ống pháo, tay trước chĩa thẳng ra như khúc gỗ",
+   "Tư thế idle dùng IK đặt tay lên chuôi kiếm nhưng thực tế cánh tay chìa ngang, nhìn cứng",
+   "Vỏ kiếm chĩa chéo ra sau như cây gậy, không bám theo hông",
+   "Vệt chém (swoosh) lơ lửng tách khỏi đường vung tay",
+   "Khẩu hình ở cỡ nhỏ khó đọc; thiếu dạng môi tròn chu, môi răng rõ; không có dạng đóng môi M/B/P",
+   "Bóng dưới chân nằm đúng giữa trong khi nguồn sáng ở phải trên; cận cảnh không có bóng đầu đổ lên cổ áo; chân và tay áo thiếu viền sáng",
+   "Tư thế chết: tóc mai, tay áo và vạt áo chồng lên nhau, chân vẫn đá sang hai bên"
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   26389,
+   36484
+  ],
+  "cost_usd": 0.8446,
+  "file": "engine/assets/characters/NV091.py"
+ },
+ "NV108": {
+  "kind": "characters",
+  "ten": "Ngột Lương Hợp Thai",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 5,
+   "Ánh sáng, bóng đổ": 7
+  },
+  "issues": [
+   "Bust: tay giơ nắm đấm thành một ống áo xanh thò xuống dưới đáy khung ngực. Khung bị phá vỡ, đọc như một cái ống chứ không phải cánh tay.",
+   "Khẩu hình quá nhỏ và bị bộ ria che gần hết. Các âm A/O/U/I gần như không phân biệt được ở cỡ nhỏ.",
+   "Mắt và đồng tử nhỏ, lông mày mảnh. Ở bản bust nhỏ, biểu cảm angry/sad/fear trông gần giống nhau.",
+   "Bust chưa có bóng đầu đổ lên cổ áo lông, cũng chưa có viền sáng ven theo nguồn sáng. Khối đầu bị bẹt so với thân.",
+   "Mặt tối trên áo khoác bust là một mảng cắt cứng toàn chiều cao, không theo khối vai/ngực."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   28103,
+   39310
+  ],
+  "cost_usd": 0.9079,
+  "file": "engine/assets/characters/NV108.py"
+ },
+ "NV092": {
+  "kind": "characters",
+  "ten": "Trần Hưng Đạo (Trần Quốc Tuấn)",
+  "ok": false,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 8,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Vượt ngân sách thời gian: 139 ms so với giới hạn 50 ms. Vảy giáp vẽ bằng hàng trăm cung tròn riêng lẻ, mỗi cung kèm một lần tô highlight, và còn phủ gradient bằng paint.",
+   "Miệng quá nhỏ và chìm trong khối râu xám. Ở cỡ nhỏ gần như không đọc được khẩu hình A/O/U.",
+   "Lông mày mảnh, biên độ nhỏ, nên giận, buồn và quyết tâm nhìn khá giống nhau ở khung bust nhỏ.",
+   "Râu che gần hết nửa dưới mặt, không có vùng da quanh môi. Mắt nhỏ so với mặt.",
+   "Ánh sáng: thiếu rim light ở mép phải mũ và vai, nên mặt sáng/tối chưa tách rõ. Bóng dưới chân hơi nhạt."
+  ],
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": [
+   29287,
+   42525
+  ],
+  "cost_usd": 0.977,
+  "file": "engine/assets/characters/NV092.py"
  }
 }
