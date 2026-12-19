@@ -473,7 +473,7 @@
  "NV071": {
   "kind": "characters",
   "ten": "Lý Thường Kiệt",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Khuôn mặt nhân vật": 8,
    "Hình thể, trang phục": 8,
@@ -618,7 +618,7 @@
  "NV083": {
   "kind": "characters",
   "ten": "Triệu Tiết",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Khuôn mặt nhân vật": 8,
    "Hình thể, trang phục": 8,
@@ -1141,7 +1141,7 @@
  "NV126": {
   "kind": "characters",
   "ten": "Mộc Thạnh",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Khuôn mặt nhân vật": 8,
    "Hình thể, trang phục": 8,
@@ -1813,7 +1813,7 @@
  "CV14": {
   "kind": "animals",
   "ten": "Rùa vàng",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Hình thể, trang phục": 8,
    "Chuyển động cơ thể": 7,
@@ -1838,7 +1838,7 @@
  "V01": {
   "kind": "props",
   "ten": "Giáo đồng",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -1863,7 +1863,7 @@
  "V02": {
   "kind": "props",
   "ten": "Giáo sắt",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -1887,7 +1887,7 @@
  "V05": {
   "kind": "props",
   "ten": "Nỏ Hán",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -1911,7 +1911,7 @@
  "V03": {
   "kind": "props",
   "ten": "Nỏ liên châu",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -1951,7 +1951,7 @@
  "V10": {
   "kind": "props",
   "ten": "Hỏa tiễn",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -1976,7 +1976,7 @@
  "V09": {
   "kind": "props",
   "ten": "Tên độc",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2002,7 +2002,7 @@
  "V08": {
   "kind": "props",
   "ten": "Cung phức hợp Mông Cổ",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2099,7 +2099,7 @@
  "V11": {
   "kind": "props",
   "ten": "Kiếm đồng",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2148,7 +2148,7 @@
  "V14": {
   "kind": "props",
   "ten": "Đại đao (yển nguyệt đao)",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2200,7 +2200,7 @@
  "V18": {
   "kind": "props",
   "ten": "Dao găm",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2226,7 +2226,7 @@
  "V20": {
   "kind": "props",
   "ten": "Câu liêm",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2251,7 +2251,7 @@
  "V19": {
   "kind": "props",
   "ten": "Gậy sắt",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2325,7 +2325,7 @@
  "V23": {
   "kind": "props",
   "ten": "Khiên da tròn",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 8,
    "Ánh sáng, bóng đổ": 8
@@ -2348,7 +2348,7 @@
  "V21": {
   "kind": "props",
   "ten": "Khiên mây tròn",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2373,7 +2373,7 @@
  "V22": {
   "kind": "props",
   "ten": "Khiên gỗ chữ nhật",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2452,7 +2452,7 @@
  "V27": {
   "kind": "props",
   "ten": "Lũy đất",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2529,7 +2529,7 @@
  "V26": {
   "kind": "props",
   "ten": "Chông tre",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2578,7 +2578,7 @@
  "V32": {
   "kind": "props",
   "ten": "Hỏa hổ",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2602,7 +2602,7 @@
  "V31": {
   "kind": "props",
   "ten": "Súng thần cơ",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2627,7 +2627,7 @@
  "V35": {
   "kind": "props",
   "ten": "Hỏa thuyền",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2676,7 +2676,7 @@
  "V34": {
   "kind": "props",
   "ten": "Đại bác",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2725,7 +2725,7 @@
  "V37": {
   "kind": "props",
   "ten": "Lao, phóng lao",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 8,
    "Ánh sáng, bóng đổ": 7
@@ -2799,7 +2799,7 @@
  "V40": {
   "kind": "props",
   "ten": "Tù và, chiêng",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2848,7 +2848,7 @@
  "V41": {
   "kind": "props",
   "ten": "Kiếm Thuận Thiên",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2871,7 +2871,7 @@
  "V45": {
   "kind": "props",
   "ten": "Bè tre",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -2920,7 +2920,7 @@
  "V42": {
   "kind": "props",
   "ten": "Kiếm Thượng phương",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2945,7 +2945,7 @@
  "CV18": {
   "kind": "props",
   "ten": "Thuyền lương",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2970,7 +2970,7 @@
  "CV15": {
   "kind": "props",
   "ten": "Thuyền nhẹ Việt",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -2994,7 +2994,7 @@
  "CV19": {
   "kind": "props",
   "ten": "Thuyền chiến Tây Sơn",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 8
@@ -3093,7 +3093,7 @@
  "CV22": {
   "kind": "props",
   "ten": "Xe chở súng",
-  "ok": false,
+  "ok": true,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
