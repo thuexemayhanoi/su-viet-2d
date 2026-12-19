@@ -2587,5 +2587,127 @@
   ],
   "cost_usd": 0.0297,
   "file": "engine/assets/props/V29.py"
+ },
+ "V32": {
+  "kind": "props",
+  "ten": "Hỏa hổ",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Đầu hổ đọc như mèo: tai nhỏ, thiếu vằn đen trên trán và má, chưa có bờm hay mõm trắng rõ ở cỡ nhỏ.",
+   "Thiếu bờm/vòng lông tối sau đầu nên đầu hổ thiếu khối và thiếu trọng lượng so với nòng sắt.",
+   "Quầng sáng của ngòi lửa yếu, vệt hắt lên mặt đất chưa đủ để đọc là nguồn sáng ấm.",
+   "Lửa còn nhỏ và nhạt so với nòng; các lớp chưa đủ tương phản để đọc khi phun.",
+   "Bóng tiếp xúc dưới cán còn mờ, chưa tách khỏi bóng đổ chính."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25168,
+   44819
+  ],
+  "cost_usd": 0.0255,
+  "file": "engine/assets/props/V32.py"
+ },
+ "V31": {
+  "kind": "props",
+  "ten": "Súng thần cơ",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Báng gỗ là khối hộp bầu, thiếu đường cong của báng súng thật và không có bản đệm sắt ở đuôi báng.",
+   "_muzzle gọi ctx.arc lần đầu rồi không xóa path, nên họng bị vẽ chồng hai elip; cũng có nhánh xf không nhất quán.",
+   "Ruồi ngắm và chảo mồi quá nhỏ, không đọc được ở cỡ nhỏ; lẫy cò và ngòi cháy chưa rõ hình dạng.",
+   "Cần thông nòng ở trạng thái tĩnh không xuất hiện, và tua đỏ chỉ là một chấm tròn, chưa có sợi.",
+   "Bóng đổ phẳng, mép sáng của nòng chưa tách khỏi mặt tối đủ rõ; vùng terminator của báng và nòng chưa có chuyển tiếp mềm.",
+   "Quầng sáng ngòi cháy và khói chưa có điểm nhấn khi bắn, nên ánh sáng thứ cấp còn yếu."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   26354,
+   50200
+  ],
+  "cost_usd": 0.0284,
+  "file": "engine/assets/props/V31.py"
+ },
+ "V35": {
+  "kind": "props",
+  "ten": "Hỏa thuyền",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Cờ hiệu dùng chữ Latin \"Trần\", trái với quy ước không chữ Latin; nên dùng chữ Hán 陳 hoặc để trống.",
+   "Bó cỏ, chum, bếp than và cuộn dây quá nhỏ và ít chi tiết, nên ở cỡ nhỏ khó đọc là đạo cụ thời Trần.",
+   "Thiếu bánh lái, đinh tán và thùng dầu: boong và đuôi thiếu vật đặc trưng của hỏa thuyền.",
+   "Ánh sáng trên thân thuyền chưa đủ rõ ở cỡ nhỏ: dải sáng cạnh trên và vùng tối mặt phải gần như biến mất.",
+   "Dải sáng nắng chưa tạo được cảm giác nguồn sáng chính; bóng đổ trên nước đúng hướng nhưng còn mờ."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   31498,
+   52482
+  ],
+  "cost_usd": 0.03,
+  "file": "engine/assets/props/V35.py"
+ },
+ "V33": {
+  "kind": "props",
+  "ten": "Súng hỏa mai",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 5
+  },
+  "issues": [
+   "Nòng và báng là các mảng phẳng, không có gradient theo trục nên không thấy khối tròn.",
+   "Nguồn sáng không nhất quán: highlight là các nét rời, không gắn với bề mặt; mặt tối chỉ là đổi màu cứng.",
+   "Bóng đổ gồm hai bản sao lệch nhau, đọc như ảnh ma (ghosting) thay vì một bóng mềm.",
+   "Khóa súng (cò, búa, chảo mồi) gộp thành khối đen, khó nhận ra ở cỡ nhỏ.",
+   "Vân gỗ quá mờ, báng thiếu chất liệu gỗ đọc được.",
+   "Ốp đồng và đai nòng không có bóng đổ riêng nên nổi kém."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   32835,
+   53284
+  ],
+  "cost_usd": 0.0307,
+  "file": "engine/assets/props/V33.py"
+ },
+ "V34": {
+  "kind": "props",
+  "ten": "Đại bác",
+  "ok": false,
+  "scores": {
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 8
+  },
+  "issues": [
+   "Đuôi càng (trail) kết thúc bằng một mẩu sắt đơn giản, thiếu bàn/mũi cắm đất và bóng tiếp xúc riêng nên đạo cụ trông lơ lửng ở đầu càng.",
+   "Đống đạn chỉ nằm trên không có khay gỗ, thiếu chi tiết đạo cụ để đọc được đây là kho đạn.",
+   "Mép trên khung pháo thiếu dải sáng nên khối gỗ kém nổi, bóng đổ dưới khung chưa đủ đậm ở cạnh tiếp đất.",
+   "Bóng đổ của nòng kéo dài tới mép phải khung hình nhưng chưa có bóng tiếp xúc riêng cho đầu càng, làm lệch cảm giác mặt đất.",
+   "Các trạng thái burning/broken/fire chưa được kiểm chứng trong ảnh render; chỉ thấy trạng thái idle."
+  ],
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "tokens": [
+   25848,
+   53647
+  ],
+  "cost_usd": 0.03,
+  "file": "engine/assets/props/V34.py"
  }
 }
