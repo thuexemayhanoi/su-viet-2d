@@ -1,0 +1,556 @@
+{
+  "id": "T46",
+  "asset_ids": [
+    "BC45",
+    "K15",
+    "K16",
+    "NV097",
+    "NV119"
+  ],
+  "sources": [
+    "S49",
+    "S57",
+    "S56"
+  ],
+  "context": "Vân Đồn là vùng thương cảng và cửa biển trọng yếu; quân Nguyên tổ chức vận tải lớn cho cuộc xâm lược 1287–1288. Trần Khánh Dư ban đầu thất lợi, sau giành thắng lợi đánh đoàn lương.",
+  "outcome": "Đoàn vận tải của Trương Văn Hổ thất bại, gây khó khăn lớn về tiếp tế cho quân Nguyên.",
+  "historical_limits": "Không khẳng định Trương Văn Hổ tử trận (nguồn tóm tắt khác nhau); không gán số thuyền hoặc lịch trình cụ thể, không dựng tuyến phục kích.",
+  "pronunciation": "Vân Đồn; Trần Khánh Dư; Trương Văn Hổ; Mậu Tý.",
+  "issues": [
+    "Cần đối chiếu Nguyên sử về số phận Văn Hổ; cờ và thương cảng mỹ thuật cần chuyên gia duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Toàn thư và tổng hợp S57 xác nhận thất lợi đầu và thắng đoàn lương"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Arc lỗi lầm, chịu trách nhiệm, lập công"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích sức nặng hậu cần"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Tái dựng trách nhiệm không bịa nguyên văn"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thương cảng và biển đảo"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không tô trắng khuyết điểm Khánh Dư"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chưa có adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Lời thoại phân bổ sơ bộ"
+    }
+  },
+  "minutes": 16,
+  "title": "Vân Đồn",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P29",
+  "engine_id": "T46",
+  "engine_file": "battles/T46_van_don.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV097"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T46-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC45",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Rạng sáng trên đảo, nước bạc",
+      "beats": [
+        "Các đảo xa chồng lớp",
+        "Bến gỗ và hàng hóa tượng trưng",
+        "Thuyền qua vùng biển",
+        "Chữ Vân Đồn"
+      ],
+      "audio_direction": "Sóng, chim biển, tiếng gỗ",
+      "lines": [
+        {
+          "start": 15,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Vân Đồn có lịch sử của một vùng giao thương ven biển lâu trước ngày diễn ra trận đánh này. Những con thuyền đến mang theo hàng hóa, tin tức, những câu chuyện từ phương xa. Nhưng khi nhà Nguyên mở cuộc xâm lược thứ ba, vùng biển ấy mang một ý nghĩa khác.",
+          "label": "narration"
+        },
+        {
+          "start": 52,
+          "end": 65,
+          "speaker": "Ngọc Linh",
+          "text": "Đoàn quân từ xa tới phải có lương thực để tồn tại. Nhà Nguyên tổ chức một lực lượng vận tải lớn, trong đó sử sách nhắc tên Trương Văn Hổ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Các đảo xa chồng lớp"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Bến gỗ và hàng hóa tượng trưng"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Thuyền qua vùng biển"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ Vân Đồn"
+        }
+      ]
+    },
+    {
+      "id": "T46-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC45",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Mây xám, sóng nặng",
+      "beats": [
+        "Quân Trần ở vùng bến",
+        "Tấm cờ chùng, thuyền sửa chữa",
+        "Khánh Dư đi giữa người bị mệt",
+        "Cảnh trống không giữa hai dải đảo"
+      ],
+      "audio_direction": "Tiếng sóng gấp, nhạc trầm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 151,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Khánh Dư giữ trách nhiệm ở vùng biển Đông Bắc. Không phải mọi trận của ông đều thắng. Toàn thư ghi rằng sau một thất lợi, ông đứng trước nguy cơ bị đưa về trị tội.",
+          "label": "narration"
+        },
+        {
+          "start": 166,
+          "end": 185,
+          "speaker": "Ngọc Linh",
+          "text": "Chi tiết ấy rất quan trọng. Câu chuyện Vân Đồn không bắt đầu từ một vị tướng luôn đúng, mà từ một người đang phải đối diện với hậu quả của lần trước. Khả năng sửa sai sẽ được thử thách trong hoàn cảnh khó khăn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Quân Trần ở vùng bến"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tấm cờ chùng, thuyền sửa chữa"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Khánh Dư đi giữa người bị mệt"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cảnh trống không giữa hai dải đảo"
+        }
+      ]
+    },
+    {
+      "id": "T46-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC45",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh xuyên qua rèm thuyền",
+      "beats": [
+        "Khánh Dư ngồi cạnh tấm áo ướt",
+        "Quân sĩ tránh nhìn thẳng",
+        "Ông đặt lại một chén nước",
+        "Nhịp lặng trước lời"
+      ],
+      "audio_direction": "Nước nhỏ, gỗ kẽo kẹt",
+      "lines": [
+        {
+          "start": 255,
+          "end": 260,
+          "speaker": "NV097",
+          "text": "Có bao nhiêu chiếc áo đã khô rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264,
+          "end": 269,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, còn nhiều người chưa có áo thay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 273,
+          "end": 283,
+          "speaker": "NV097",
+          "text": "Những người mệt phải được nghỉ trước. Ta không vì sợ tội mà coi sức của quân sĩ như chẳng đáng gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 287,
+          "end": 291,
+          "speaker": "Quân lính",
+          "text": "Ngài sẽ phải về triều chăng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 295,
+          "end": 308,
+          "speaker": "NV097",
+          "text": "Việc ấy do triều đình quyết. Phần việc ở đây còn chưa hoàn tất. Ta phải chịu trách nhiệm với cả việc đã qua lẫn việc còn trước mặt.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Khánh Dư ngồi cạnh tấm áo ướt"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Quân sĩ tránh nhìn thẳng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Ông đặt lại một chén nước"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Nhịp lặng trước lời"
+        }
+      ]
+    },
+    {
+      "id": "T46-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC45",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh lạnh mô tả biển khơi",
+      "beats": [
+        "Bao lương, dây thừng trên thuyền tải tượng trưng",
+        "Tên Trương Văn Hổ",
+        "Thủy thủ làm việc, không gán mệnh lệnh",
+        "Mặt nước rộng"
+      ],
+      "audio_direction": "Sóng đều, âm gỗ và vải",
+      "lines": [
+        {
+          "start": 375,
+          "end": 391,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cuộc chiến trước, vấn đề tiếp tế đã gây trở ngại nặng nề cho quân Nguyên. Lần này đoàn vận tải giữ vị trí đặc biệt. Người chỉ huy được nhắc tên là Trương Văn Hổ.",
+          "label": "narration"
+        },
+        {
+          "start": 406,
+          "end": 424,
+          "speaker": "Ngọc Linh",
+          "text": "Đừng chỉ nhìn những cánh buồm như biểu tượng một đạo quân. Sau mỗi chuyến thuyền là khối lượng lớn công sức của người làm lương thực và người chuyên chở. Chiến tranh kéo dài tới đâu, nhu cầu ấy lớn tới đó.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Bao lương, dây thừng trên thuyền tải tượng trưng"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Tên Trương Văn Hổ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Thủy thủ làm việc, không gán mệnh lệnh"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Mặt nước rộng"
+        }
+      ]
+    },
+    {
+      "id": "T46-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC45",
+      "camera": "high",
+      "label": "historical",
+      "light": "Sóng hắt sáng, mây thấp",
+      "beats": [
+        "Dải thuyền hai phía ở xa",
+        "Cờ và màn hơi nước",
+        "Nghiêng mặt nước tương trưng xung đột",
+        "Hòa sang bến sau giao chiến"
+      ],
+      "audio_direction": "Tiếng nước và trống dồn ngắn, không mô phỏng đòn đánh",
+      "lines": [
+        {
+          "start": 495,
+          "end": 515,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi của Trần Khánh Dư trước đoàn vận tải là bước ngoặt của vùng biển Đông Bắc. Lương thực và vật tư quý giá của quân Nguyên không đến được nơi mong đợi. Toàn thư nhấn mạnh việc quân Trần thu được nhiều nguồn tiếp tế.",
+          "label": "narration"
+        },
+        {
+          "start": 519,
+          "end": 521,
+          "speaker": "Quân lính",
+          "text": "Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 525,
+          "end": 539,
+          "speaker": "Ngọc Linh",
+          "text": "Không cần xác quyết số lượng từng thuyền chìm hoặc số người có mặt. Ý nghĩa của sự kiện nằm ở hậu quả mà nó gây ra cho toàn bộ cuộc xâm lược.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Dải thuyền hai phía ở xa"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Cờ và màn hơi nước"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Nghiêng mặt nước tương trưng xung đột"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa sang bến sau giao chiến"
+        }
+      ]
+    },
+    {
+      "id": "T46-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC45",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Sáng ấm phía bến",
+      "beats": [
+        "Người quân sĩ nâng bao lương tượng trưng",
+        "Khánh Dư nhìn vết rách",
+        "Hàng người kiệt sức",
+        "Cận tay viết báo tin, không phô nội dung giả"
+      ],
+      "audio_direction": "Mái chèo xa, bút trên giấy",
+      "lines": [
+        {
+          "start": 615,
+          "end": 622,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, tin này đưa về triều chắc sẽ giải được tội cũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 626,
+          "end": 634,
+          "speaker": "NV097",
+          "text": "Tin mừng phải nói đúng là tin mừng. Còn cái sai trước đó cũng đừng xóa đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 638,
+          "end": 641,
+          "speaker": "Quân lính",
+          "text": "Vậy ghi thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 645,
+          "end": 656,
+          "speaker": "NV097",
+          "text": "Việc gì đã xảy ra cứ ghi việc ấy. Không có chiến công nào khiến những người đã chịu thiệt hôm trước bỗng nhiên trở lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 660,
+          "end": 667,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại hư cấu, thể hiện một lựa chọn kể chuyện về trách nhiệm.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Người quân sĩ nâng bao lương tượng trưng"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Khánh Dư nhìn vết rách"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Hàng người kiệt sức"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Cận tay viết báo tin, không phô nội dung giả"
+        }
+      ]
+    },
+    {
+      "id": "T46-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC45",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng lặng trên mặt vịnh",
+      "beats": [
+        "Chữ Trần Khánh Dư",
+        "Cảnh thuyền lương đã mất kiểm soát nói khái quát",
+        "Ngựa đưa tin chỉ mang tính chuyển cảnh",
+        "Cờ Đại Việt"
+      ],
+      "audio_direction": "Nhạc thâm trầm, nhịp chân xa",
+      "lines": [
+        {
+          "start": 735,
+          "end": 755,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Thượng hoàng đã không truy cứu thất lợi trước sau khi nhận tin thắng trận. Nhưng sử cũng ghi những điều không tốt về Khánh Dư trong đời làm tướng. Một nhân vật lịch sử có thể vừa lập công lớn, vừa để lại khuyết điểm.",
+          "label": "narration"
+        },
+        {
+          "start": 770,
+          "end": 783,
+          "speaker": "Ngọc Linh",
+          "text": "Hiểu được cả hai không làm giảm tầm quan trọng của Vân Đồn. Nó giúp chúng ta nhìn một con người thật trong những lựa chọn phức tạp của thời đại.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Chữ Trần Khánh Dư"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Cảnh thuyền lương đã mất kiểm soát nói khái quát"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Ngựa đưa tin chỉ mang tính chuyển cảnh"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Cờ Đại Việt"
+        }
+      ]
+    },
+    {
+      "id": "T46-S08",
+      "start": 840,
+      "end": 960,
+      "setting": "BC45",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều vàng chuyển sang sắc xám đồng bằng",
+      "beats": [
+        "Toàn cảnh đảo",
+        "Chữ Vạn Kiếp, 1287 hồi cố",
+        "Hòa từ biển đến vùng đồi sông",
+        "Khuôn hình trống vài nhịp"
+      ],
+      "audio_direction": "Sáo biển chuyển âm trống đất",
+      "lines": [
+        {
+          "start": 855,
+          "end": 877,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Vân Đồn làm suy yếu một phần thiết yếu của cuộc xâm lược. Nhưng ở đất liền, quân Nguyên đã có những bước tiến đáng kể. Để hiểu tình thế lúc đó, chúng ta phải trở lại giai đoạn cuối năm một nghìn hai trăm tám mươi bảy tại Vạn Kiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 892,
+          "end": 903,
+          "speaker": "Ngọc Linh",
+          "text": "Hai câu chuyện đất liền và biển chồng lên nhau trong thời gian. Chúng chỉ trở thành một bức tranh đầy đủ khi nhìn cùng nhau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Toàn cảnh đảo"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Chữ Vạn Kiếp, 1287 hồi cố"
+        },
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Hòa từ biển đến vùng đồi sông"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Khuôn hình trống vài nhịp"
+        }
+      ]
+    }
+  ]
+}

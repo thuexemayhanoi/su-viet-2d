@@ -1,0 +1,305 @@
+{
+  "id": "T48",
+  "asset_ids": [
+    "BC36",
+    "K15",
+    "K16",
+    "NV092"
+  ],
+  "sources": [
+    "S57",
+    "S56"
+  ],
+  "context": "Đầu 1288, quân Nguyên chiếm Thăng Long nhưng thiếu tiếp tế, chịu sức kháng cự của quân dân Đại Việt.",
+  "outcome": "Sức ép tích lũy của thiếu lương, chống cự và khó duy trì chiếm đóng góp phần dẫn đến quyết định rút quân.",
+  "historical_limits": "Đây là montage chiến tranh nhân dân tổng hợp, không phải sự kiện phục kích đơn lẻ có ngày, tướng, đội hình được xác nhận.",
+  "pronunciation": "Thăng Long; dân binh; Nguyên Mông.",
+  "issues": [
+    "Preset ambush_field là minh họa, không khẳng định một trận duy nhất."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S57 và S56 nêu bối cảnh thiếu lương, dân binh"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Đời sống đô thành và áp lực chiến tranh"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Khái niệm kiểm soát khác chiến thắng"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời dân binh hư cấu"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Âm thanh không gian và nhà vắng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Tránh cụ thể hóa tướng không có tên"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Montage cần adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Phân bổ dự kiến"
+    }
+  },
+  "minutes": 8,
+  "title": "Du kích quanh Thăng Long",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P30",
+  "engine_id": "T48",
+  "engine_file": "battles/T48_du_kich_quanh_thang_long.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T48-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng trắng lạnh",
+      "beats": [
+        "Thành vắng, cửa đóng",
+        "Chợ không người",
+        "Cờ Nguyên trên nền xa",
+        "Những khoảng trống dài"
+      ],
+      "audio_direction": "Gió, cánh cửa kẽo kẹt",
+      "lines": [
+        {
+          "start": 15,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Thăng Long đã từng trải qua cảnh này. Đầu năm một nghìn hai trăm tám mươi tám, triều đình nhà Trần lại tạm rời kinh thành, nhưng cuộc kháng chiến vẫn tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 44,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếm một thành phố không có nghĩa chiếm được đất nước. Muốn giữ sự hiện diện lâu dài, đạo quân từ xa còn cần lương thực, khả năng liên lạc và sự ổn định. Quanh Thăng Long, những điều ấy không có được như quân Nguyên mong muốn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Thành vắng, cửa đóng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chợ không người"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ Nguyên trên nền xa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Những khoảng trống dài"
+        }
+      ]
+    },
+    {
+      "id": "T48-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh hiên dịu phía trong",
+      "beats": [
+        "Cận người dân binh cùng quân sĩ",
+        "Bát rỗng được úp",
+        "Cửa gỗ đóng nhẹ",
+        "Nhìn chiếc chiếu cũ"
+      ],
+      "audio_direction": "Âm mộc, hơi thở",
+      "lines": [
+        {
+          "start": 135,
+          "end": 141,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi có một cái cối đá. Chắc giờ vẫn còn ở sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "speaker": "Quân lính",
+          "text": "Tôi nhớ cái cối, nhớ giọng con bé gọi ăn cơm. Chứ nhà trống thế này đâu có phải nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 163,
+          "speaker": "Quân lính",
+          "text": "Phải qua được những ngày này rồi hãy trở lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167,
+          "end": 183,
+          "speaker": "Ngọc Linh",
+          "text": "Những gia đình tưởng tượng đại diện cho nỗi xáo trộn của dân cư giữa chiến tranh. Sử liệu không ghi tên họ. Câu chuyện này không được dùng như một tài liệu xác định vị trí kháng cự.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Cận người dân binh cùng quân sĩ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Bát rỗng được úp"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cửa gỗ đóng nhẹ"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Nhìn chiếc chiếu cũ"
+        }
+      ]
+    },
+    {
+      "id": "T48-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "historical",
+      "light": "Màu trung tính, nắng yếu",
+      "beats": [
+        "Bao lương lép, sân trống tượng trưng",
+        "Cờ Nguyên trên hậu cảnh",
+        "Cắt qua bản đồ chữ Vân Đồn",
+        "Các lớp cảnh thu nhỏ lại"
+      ],
+      "audio_direction": "Dây căng rồi dịu",
+      "lines": [
+        {
+          "start": 255,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Việc mất đoàn vận tải ở Vân Đồn khiến khó khăn về tiếp tế thêm nghiêm trọng. Các hình thức kháng cự của quân Trần và dân binh cũng làm cho việc duy trì chiếm đóng trở nên bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 303,
+          "speaker": "Ngọc Linh",
+          "text": "Hai yếu tố ấy tác động lâu dài chứ không phải một khoảnh khắc. Những tháng ngày ấy cho thấy vì sao quân sự phải được nhìn cùng với kinh tế và sức chịu đựng của cả xã hội.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Bao lương lép, sân trống tượng trưng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cờ Nguyên trên hậu cảnh"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cắt qua bản đồ chữ Vân Đồn"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Các lớp cảnh thu nhỏ lại"
+        }
+      ]
+    },
+    {
+      "id": "T48-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Mây nhạt, hoàng hôn trên nhà",
+      "beats": [
+        "Hưng Đạo bên một tấm vải bản đồ không chi tiết",
+        "Quân sĩ đặt bát xuống",
+        "Hòa cảnh sông nước",
+        "Cờ Đại Việt ở chân trời"
+      ],
+      "audio_direction": "Gió và trống một phách",
+      "lines": [
+        {
+          "start": 375,
+          "end": 386,
+          "speaker": "NV092",
+          "text": "Không ai muốn nhìn kinh thành thế này mãi. Hãy nhớ mục tiêu là cho người dân sống lại những ngày không phải lánh đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 390,
+          "end": 411,
+          "speaker": "Ngọc Linh",
+          "text": "Khi việc duy trì chiến tranh trở nên ngày càng khó khăn, quân Nguyên phải tính đến rút lui. Lần này, ở một vùng cửa sông, cuộc chiến sẽ đi đến bước ngoặt nổi tiếng nhất. Tên vùng sông ấy đã gắn với lịch sử Đại Việt từ nhiều thế kỷ trước.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Hưng Đạo bên một tấm vải bản đồ không chi tiết"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Quân sĩ đặt bát xuống"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hòa cảnh sông nước"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cờ Đại Việt ở chân trời"
+        }
+      ]
+    }
+  ]
+}

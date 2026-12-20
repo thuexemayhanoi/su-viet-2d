@@ -49,3 +49,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 9 • T41–T45
 
 34 cảnh/68 phút mới. 45/81 bản nháp, 347 cảnh, 460 phút, 24.248 đơn vị từ; 37 DRAFT_REVIEW, 8 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 35 NOT_WRITTEN. 55 nguồn. T41 ghi vai trò Nhật Duật và Triệu Trung, không xác quyết vị trí Toa Đô/Quốc Toản tại Hàm Tử. T42 theo danh sách tướng Toàn thư, chưa xác nhận Phạm Ngũ Lão. T43 phân biệt chiến thắng và hồi kinh, diễn giải ý thơ Quang Khải. T44 tách hai giao chiến Tây Kết. T45 chặn tích hợp: chưa xác nhận toàn bộ sự kiện diễn ra tại một trận độc lập sông Cầu. Validator qua; không TEXT_QA_PASS. 0/50 phim dài. Tiếp theo T46–T50; không render/TTS/merge.
+
+## Lô 10 • T46–T50
+
+31 cảnh/61 phút mới; tổng 50/81 bản nháp văn học, 378 cảnh, 521 phút, 26.782 đơn vị từ. 42 DRAFT_REVIEW, 8 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 30 NOT_WRITTEN. 58 nguồn. T46 Khánh Dư thất lợi rồi thắng đoàn lương; không khẳng định Văn Hổ chết. T47 hồi cố Vạn Kiếp cuối 1287. T48 là montage chiến tranh nhân dân, không đặt tên một trận cụ thể khi thiếu sử liệu. T49 là đoạn mở T50. T50 12 cảnh/24 phút, đối chiếu Toàn thư mục Trùng Hưng 4 với bài tổng hợp S57 và nghiên cứu bãi cọc Cao Quỳ S59; phân biệt NV118 với dạng tên Tích Lệ Cơ Ngọc, không gán mọi bãi cọc vào một sơ đồ đã chứng minh. Chưa QA độc lập, chưa đo thời lượng đọc, không TEXT_QA_PASS. 0/50 phim dài. Kế tiếp T51–T55, khóa render/TTS/merge.

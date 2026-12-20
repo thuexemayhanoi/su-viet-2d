@@ -1,0 +1,257 @@
+{
+  "id": "T49",
+  "asset_ids": [
+    "BC22",
+    "K15",
+    "K16",
+    "NV092",
+    "NV114"
+  ],
+  "sources": [
+    "S58",
+    "S57"
+  ],
+  "context": "Chuyển đoạn dẫn vào trận Bạch Đằng 1288 trong bối cảnh quân Nguyên tìm cách rút khỏi Đại Việt.",
+  "outcome": "Đưa khán giả vào không gian Bạch Đằng, chuẩn bị cho T50, không tính một thắng lợi độc lập.",
+  "historical_limits": "T49 là đoạn mở của T50 theo cách chia Bible, không mô tả hành động dụ địch chi tiết hoặc đường tiến của tàu; không coi giả thuyết địa hình là chắc chắn.",
+  "pronunciation": "Bạch Đằng; Ô Mã Nhi; Trần Quốc Tuấn.",
+  "issues": [
+    "Trùng sự kiện T50 nếu xem như trận độc lập; giữ ID như chuyển đoạn."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S58 ghi cuộc giao chiến Bạch Đằng; phạm vi T49 là biên tập"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Tạo chờ đợi không kể trước cao trào"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Dẫn tự nhiên vào sông"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại ngắn phía Đại Việt"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Nước, đồi, cờ"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Phân ranh T50"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset naval_stakes cần chuyển đoạn"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Nhịp dự kiến"
+    }
+  },
+  "minutes": 5,
+  "title": "Nhử địch cửa sông 1288",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P31",
+  "engine_id": "T49",
+  "engine_file": "battles/T49_nhu_dich_cua_song_1288.json",
+  "engine_baseline_seconds": 60,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV092"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T49-S01",
+      "start": 0,
+      "end": 100,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương mỏng, xám bạc",
+      "beats": [
+        "Mở trên mặt nước rộng",
+        "Dòng sông và vùng cửa biển",
+        "Chữ Bạch Đằng năm 1288",
+        "Gió thổi trên mặt nước"
+      ],
+      "audio_direction": "Nước, âm tre đơn",
+      "lines": [
+        {
+          "start": 15,
+          "end": 31,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng là một vùng sông đã hiện diện trong những trang sử trước nhà Trần. Nhưng cuộc chiến năm một nghìn hai trăm tám mươi tám là một sự kiện khác, với hoàn cảnh và con người khác.",
+          "label": "narration"
+        },
+        {
+          "start": 46,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Đoàn thủy quân nhà Nguyên do Ô Mã Nhi cùng các tướng chỉ huy đang đứng trước sự kết thúc của cuộc chiến. Nhà Trần vẫn tiếp tục bảo vệ nền độc lập trước khi mọi nguy hiểm qua đi.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 25,
+          "description": "Mở trên mặt nước rộng"
+        },
+        {
+          "start": 25,
+          "end": 50,
+          "description": "Dòng sông và vùng cửa biển"
+        },
+        {
+          "start": 50,
+          "end": 75,
+          "description": "Chữ Bạch Đằng năm 1288"
+        },
+        {
+          "start": 75,
+          "end": 100,
+          "description": "Gió thổi trên mặt nước"
+        }
+      ]
+    },
+    {
+      "id": "T49-S02",
+      "start": 100,
+      "end": 200,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh phản nước lên áo",
+      "beats": [
+        "Một quân sĩ nhìn dải sương",
+        "Hưng Đạo đứng cạnh",
+        "Hình khuôn mặt rồi lá cờ xa",
+        "Bàn tay giữ lan can"
+      ],
+      "audio_direction": "Gỗ kẽo kẹt, nhạc nhẹ",
+      "lines": [
+        {
+          "start": 115,
+          "end": 121,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, tôi đã nghe người lớn kể về sông này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 125,
+          "end": 132,
+          "speaker": "NV092",
+          "text": "Chuyện người xưa là điều đáng nhớ. Nhưng mỗi thời có việc của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 141,
+          "speaker": "Quân lính",
+          "text": "Liệu con cháu sẽ nhớ đến chúng ta chăng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "speaker": "NV092",
+          "text": "Hãy nghĩ đến việc để chúng có thể sống yên ổn trước đã. Việc nhớ hay không thuộc về chúng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 165,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một đối thoại tưởng tượng giữa người lính và người chỉ huy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 100,
+          "end": 125,
+          "description": "Một quân sĩ nhìn dải sương"
+        },
+        {
+          "start": 125,
+          "end": 150,
+          "description": "Hưng Đạo đứng cạnh"
+        },
+        {
+          "start": 150,
+          "end": 175,
+          "description": "Hình khuôn mặt rồi lá cờ xa"
+        },
+        {
+          "start": 175,
+          "end": 200,
+          "description": "Bàn tay giữ lan can"
+        }
+      ]
+    },
+    {
+      "id": "T49-S03",
+      "start": 200,
+      "end": 300,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "historical",
+      "light": "Sáng dần trên gợn sóng",
+      "beats": [
+        "Gợn nước phủ bóng gỗ",
+        "Cờ Nguyên phía xa chỉ làm dấu nhận biết",
+        "Hòa cận bàn tay giữ mạn thuyền",
+        "Cắt đen và tên T50"
+      ],
+      "audio_direction": "Trống trầm, kết im",
+      "lines": [
+        {
+          "start": 215,
+          "end": 229,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi chép về Bạch Đằng kể một trận thủy chiến nổi bật. Những phát hiện khảo cổ sau này còn giúp đặt thêm nhiều câu hỏi về cảnh quan vùng sông cổ.",
+          "label": "narration"
+        },
+        {
+          "start": 244,
+          "end": 262,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn phim này chỉ là bước mở. Câu chuyện chính của chiến thắng Bạch Đằng năm một nghìn hai trăm tám mươi tám bắt đầu ở phần tiếp theo, với cả sử liệu thành văn và những dấu tích còn lại qua thời gian.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 200,
+          "end": 225,
+          "description": "Gợn nước phủ bóng gỗ"
+        },
+        {
+          "start": 225,
+          "end": 250,
+          "description": "Cờ Nguyên phía xa chỉ làm dấu nhận biết"
+        },
+        {
+          "start": 250,
+          "end": 275,
+          "description": "Hòa cận bàn tay giữ mạn thuyền"
+        },
+        {
+          "start": 275,
+          "end": 300,
+          "description": "Cắt đen và tên T50"
+        }
+      ]
+    }
+  ]
+}

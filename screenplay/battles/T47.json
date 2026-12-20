@@ -1,0 +1,309 @@
+{
+  "id": "T47",
+  "asset_ids": [
+    "BC41",
+    "K15",
+    "K16",
+    "NV092",
+    "NV112"
+  ],
+  "sources": [
+    "S49",
+    "S57",
+    "S56"
+  ],
+  "context": "Hồi cố Vạn Kiếp cuối 1287, trước hoặc đồng thời chiến sự đường biển Vân Đồn, quân Nguyên tiến vào và lập trại.",
+  "outcome": "Thế trận trước mắt bất lợi cho nhà Trần nhưng lực lượng chủ yếu còn được bảo toàn.",
+  "historical_limits": "Không lẫn T38 Vạn Kiếp 1285, không xác định một trận dàn hàng lớn riêng biệt hoặc quân số cụ thể.",
+  "pronunciation": "Vạn Kiếp; Hưng Đạo Vương; Thoát Hoan.",
+  "issues": [
+    "Cần đoạn hồi cố rõ khi nối T46; không dùng pha giằng co làm kết luận về toàn cuộc chiến."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S57, S56 đối chiếu cuộc tiến công và Vạn Kiếp"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Sức ép mất địa bàn nhưng còn lực lượng"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Trật tự kể phi tuyến minh bạch"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại về niềm tin"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sông đồi, doanh trại xa"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Phân biệt năm 1285"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Engine preset chưa nối"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước lượng"
+    }
+  },
+  "minutes": 8,
+  "title": "Vạn Kiếp 1287",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P29",
+  "engine_id": "T47",
+  "engine_file": "battles/T47_van_kiep_1287.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV092",
+    "tuong_B_NV112"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T47-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương đồi, sáng xám",
+      "beats": [
+        "Chữ hồi cố cuối 1287",
+        "Vùng sông đồi Vạn Kiếp",
+        "Cờ Nguyên tại hậu cảnh tượng trưng",
+        "Hình chuyển sang quân Trần"
+      ],
+      "audio_direction": "Trống nhẹ, tiếng gió",
+      "lines": [
+        {
+          "start": 15,
+          "end": 34,
+          "speaker": "Ngọc Linh",
+          "text": "Ta lùi lại một chút trong thời gian. Vạn Kiếp từng chứng kiến những ngày hiểm nghèo của năm một nghìn hai trăm tám mươi lăm. Cuối năm một nghìn hai trăm tám mươi bảy, cuộc chiến mới lại đẩy vùng này vào sóng gió.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Nguyên do Thoát Hoan nắm trọng trách tiến tới và lập doanh trại. Giữ từng vùng đất bằng mọi giá hay giữ được sức mạnh để chống trả lâu dài là vấn đề triều Trần lại phải đối diện.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Chữ hồi cố cuối 1287"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Vùng sông đồi Vạn Kiếp"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ Nguyên tại hậu cảnh tượng trưng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình chuyển sang quân Trần"
+        }
+      ]
+    },
+    {
+      "id": "T47-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC41",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh xiên, màu vải và bùn",
+      "beats": [
+        "Hưng Đạo đi ngang hàng quân nghỉ",
+        "Một quân sĩ nhìn ngọn đồi",
+        "Tấm bao lương được gấp lại",
+        "Góc nhìn ngang"
+      ],
+      "audio_direction": "Gió, tiếng đai vải",
+      "lines": [
+        {
+          "start": 135,
+          "end": 145,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, lần trước chúng ta cũng đã phải rời vùng này. Người trong làng hỏi sao giặc lại đến được nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 160,
+          "speaker": "NV092",
+          "text": "Cuộc chiến chưa kết thúc ở lần trước, dù ta đã đuổi được quân xâm lược. Hôm nay phải nhìn vào việc hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 164,
+          "end": 169,
+          "speaker": "Quân lính",
+          "text": "Nếu mất đất thì dân sẽ nghĩ ta bỏ họ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 173,
+          "end": 183,
+          "speaker": "NV092",
+          "text": "Phải để họ biết rằng đất còn có thể lấy lại, và việc giữ người là một phần bảo vệ đất.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Hưng Đạo đi ngang hàng quân nghỉ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một quân sĩ nhìn ngọn đồi"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Tấm bao lương được gấp lại"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Góc nhìn ngang"
+        }
+      ]
+    },
+    {
+      "id": "T47-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC41",
+      "camera": "close",
+      "label": "historical",
+      "light": "Mây thấp, nét sáng trên giấy",
+      "beats": [
+        "Chữ Vạn Kiếp 1287",
+        "Hai khung hình ký ức và hiện tại",
+        "Cờ Nguyên chỉ mang tính tượng trưng",
+        "Bờ sông vắng"
+      ],
+      "audio_direction": "Âm dây trầm",
+      "lines": [
+        {
+          "start": 255,
+          "end": 277,
+          "speaker": "Ngọc Linh",
+          "text": "Những tài liệu tổng hợp về kháng chiến lần thứ ba ghi việc Thoát Hoan tiến đến Vạn Kiếp và củng cố sự hiện diện tại đó. Đó là một thắng thế trước mắt của quân Nguyên. Nhưng đạo quân chủ yếu nhà Trần và bộ máy triều đình chưa bị khuất phục.",
+          "label": "narration"
+        },
+        {
+          "start": 292,
+          "end": 305,
+          "speaker": "Ngọc Linh",
+          "text": "Không nên chỉ thấy một vùng đất bị chiếm mà coi cuộc chiến đã ngã ngũ. Sức kháng cự và khả năng duy trì cuộc chiến là vấn đề lớn hơn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Chữ Vạn Kiếp 1287"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hai khung hình ký ức và hiện tại"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cờ Nguyên chỉ mang tính tượng trưng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Bờ sông vắng"
+        }
+      ]
+    },
+    {
+      "id": "T47-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời chiều, người nhỏ dưới đồi",
+      "beats": [
+        "Cờ ở chân trời xa",
+        "Cảnh sông đổi sắc",
+        "Hòa cảnh thành Thăng Long",
+        "Chữ 1288"
+      ],
+      "audio_direction": "Nhạc chuyển căng nhẹ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 396,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng thời gian ấy, ở vùng biển Đông Bắc, đoàn vận tải của quân Nguyên gặp thất bại. Hai diễn biến trái ngược ấy báo trước rằng một lực lượng có thể kiểm soát nhiều địa bàn mà vẫn đứng trước nguy cơ thiếu điều kiện duy trì chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 411,
+          "end": 425,
+          "speaker": "Ngọc Linh",
+          "text": "Khi quân Nguyên tiến vào kinh thành, họ chưa đạt được thắng lợi cuối cùng. Câu chuyện sau đó là những ngày thiếu lương, chống cự và chịu đựng quanh Thăng Long.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ ở chân trời xa"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cảnh sông đổi sắc"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hòa cảnh thành Thăng Long"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Chữ 1288"
+        }
+      ]
+    }
+  ]
+}
