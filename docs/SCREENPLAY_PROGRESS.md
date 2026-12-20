@@ -5,3 +5,7 @@
 Master Matrix có đủ 131 ID. Bản văn học ở screenplay/battles và screenplay/films. Dữ liệu Excel và JSON gốc không sửa. Tiến độ đầu kỳ 0/81 bản đầy đủ (2 demo kỹ thuật), 0/50 phim. Thang điểm và giới hạn tích hợp xem screenplay/README.md. Lượt kế tiếp T01–T05, sau đó T06–T10; ưu tiên đối chiếu nguồn trước khi viết. Phát hiện sơ bộ T10: Bible gọi đối phương là nhà Lương, nhưng nguồn S07 ghi Phạm Tu chống Lâm Ấp năm 543, trước thời quốc hiệu Vạn Xuân. Cần giữ ID T10, đánh dấu bất nhất và sửa nội dung văn học theo nguồn, chưa ghi đè Bible.
 
 **Khóa sản xuất:** chưa render, chưa tạo giọng, chưa tạo phim, không merge.
+
+## Lô 1 • T01–T05
+
+Đã viết 5 bản văn học, 48 cảnh, 2.880 giây và 2.494 đơn vị từ tách bằng khoảng trắng. Có đầy đủ câu MC và lời thoại tái dựng, ID và mốc cue, mô tả hình, ánh sáng và âm thanh. Đã đối chiếu khảo cổ Cổ Loa, Cục Di sản, Bảo tàng Lịch sử quốc gia và Toàn thư số hóa (S01–S04, S08, S11). T01/T02 tách truyền thuyết; T04 phân loại chuyển đoạn chiến dịch. Khung T02 và T05 kết quả lệnh mặc định trái kết cục, ghi lỗi trong matrix. Nguồn và QA còn hạn chế, tất cả 5 DRAFT_REVIEW, chưa có TEXT_QA_PASS. Tiến độ 5/81 bản nháp có timeline, 0/50 phim; kế tiếp T06–T10. Không render.

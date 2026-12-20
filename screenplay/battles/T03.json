@@ -1,0 +1,407 @@
+{
+  "id": "T03",
+  "asset_ids": [
+    "BC06",
+    "CV01",
+    "K03",
+    "K04",
+    "NV008",
+    "NV009",
+    "NV012"
+  ],
+  "sources": [
+    "S03",
+    "S04",
+    "S08"
+  ],
+  "context": "Mùa xuân năm 40, phong trào chống sự cai trị của Đông Hán do Trưng Trắc và Trưng Nhị lãnh đạo; Luy Lâu là một trung tâm chính quyền.",
+  "outcome": "Chính quyền Đông Hán sụp đổ tại vùng khởi nghĩa, Trưng Trắc dựng chính quyền tại Mê Linh.",
+  "historical_limits": "Không vẽ Tô Định cải trang hay chết như sự kiện đã xác minh; tránh khẳng định Thi Sách chết làm nguyên nhân duy nhất. Số thành chỉ có thể nói theo sử liệu khi đã đối chiếu; ở đây không ghi con số. Voi và cờ là hình tượng phục dựng.",
+  "pronunciation": "Trưng Trắc; Trưng Nhị; Luy Lâu; Mê Linh; Đông Hán; năm bốn mươi sau Công nguyên.",
+  "issues": [
+    "Toàn thư chép cái chết Thi Sách, chưa đối chiếu Hậu Hán thư; không đưa vào như nguyên nhân duy nhất.",
+    "Engine hiện dùng cảnh giao tranh mặc định; cần adapter cảnh thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S03 xác nhận mốc 40–43, S04 xác nhận phong trào và sự sụp đổ của chính quyền ở Luy Lâu. Đã đối chiếu bản sử số hóa tương ứng; không lấy chi tiết truyền bản làm chứng cứ độc lập."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Tập trung vào tiếng nói dân và sự thay đổi từ lo sợ sang trách nhiệm trị nước."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích nguyên nhân chính trị rộng, không quy mọi sự vào thù nhà."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Hai chị em có đối thoại về người dân và mừng thắng lợi; lời hiệu triệu gắn nhãn."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cận tay, trung cảnh hội tụ, toàn cảnh thành và cờ."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K03/K04 và NV008–009, dẫn sang chính quyền Trưng Vương."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã hợp lệ; phần hội thoại cần biên tập riêng."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây có cue dự kiến và nhịp không lời, chưa đo đọc."
+    }
+  },
+  "minutes": 10,
+  "title": "Hạ thành Luy Lâu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P02",
+  "engine_id": "T03",
+  "engine_file": "battles/T03_ha_thanh_luy_lau.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV008",
+    "tuong_A_NV009",
+    "tuong_B_NV012"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T03-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC06",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng nhạt, thành và đường làng",
+      "beats": [
+        "Mở bằng gánh hàng và nhà cửa quanh thành",
+        "Cắt đến cờ chính quyền Đông Hán",
+        "Lắng ở dân đứng nhìn cửa thành"
+      ],
+      "audio_direction": "Tiếng chợ xa, nhạc trầm",
+      "lines": [
+        {
+          "start": 5,
+          "end": 28,
+          "speaker": "Ngọc Linh",
+          "text": "Năm bốn mươi sau Công nguyên, Giao Chỉ đang chịu sự cai trị của nhà Đông Hán. Những bất bình tích tụ trong đời sống và trong quan hệ với các thủ lĩnh bản địa. Cuộc nổi dậy do Trưng Trắc và Trưng Nhị lãnh đạo quy tụ nhiều người đang mong thoát khỏi tình cảnh ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T03-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC06",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Sáng mềm, bóng bao quanh gương mặt",
+      "beats": [
+        "Hai chị em dừng trước nhóm dân",
+        "Một người im lặng đưa bọc vải",
+        "Trưng Nhị lắng nghe rồi nhìn sang chị"
+      ],
+      "audio_direction": "Âm đàn nhẹ; gió, lời rõ",
+      "lines": [
+        {
+          "start": 65,
+          "end": 73,
+          "speaker": "NV009",
+          "text": "Chị nghe họ nói không? Có người còn chẳng dám nhắc đến điều mình bị mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 78,
+          "end": 88,
+          "speaker": "NV008",
+          "text": "Ta đã nghe. Chỉ lòng giận dữ của riêng một nhà thì không thể thay đổi được đời sống cả vùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 98,
+          "speaker": "NV009",
+          "text": "Vậy hãy để những người ấy được nói.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T03-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC06",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng thoáng rộng, tách nhân vật bằng ánh viền",
+      "beats": [
+        "Những nhóm người xuất hiện từ các nền địa phương cách điệu",
+        "Hai chị em ở giữa vòng người",
+        "Cờ K03 lên trong khung minh họa"
+      ],
+      "audio_direction": "Trống tay thưa, tiếng gọi nhau",
+      "lines": [
+        {
+          "start": 125,
+          "end": 147,
+          "speaker": "Ngọc Linh",
+          "text": "Phong trào năm bốn mươi phát triển nhanh trong nhiều địa phương. Các lực lượng hưởng ứng cùng hướng đến mục tiêu giành quyền tự chủ. Tài liệu ghi lại quy mô rộng của cuộc nổi dậy, nhưng hình ảnh những người tập hợp và những lá cờ ở đây là tái dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 152,
+          "end": 159,
+          "speaker": "NV008",
+          "text": "Chúng ta cùng đứng lên vì một cuộc sống do chính mình làm chủ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T03-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC06",
+      "camera": "low",
+      "label": "dramatization",
+      "light": "Ánh xiên ấm trên vải cờ",
+      "beats": [
+        "Cận chân người bước có nhịp",
+        "Máy nâng theo cờ, voi ở xa như hình tượng",
+        "Trưng Nhị nhìn các hàng người đang chờ"
+      ],
+      "audio_direction": "Tiếng trống và vải cờ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 193,
+          "speaker": "NV009",
+          "text": "Mọi người hãy nghe nhau. Ai có người thân đi cùng thì đừng để lạc nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198,
+          "end": 201,
+          "speaker": "Quân lính",
+          "text": "Cùng giữ lấy quê hương!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 206,
+          "end": 215,
+          "speaker": "NV008",
+          "text": "Chúng ta đi vì những làng xóm đang tin tưởng. Hãy mang sự tin cậy ấy đi cùng mình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T03-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC06",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây phủ nhẹ, màu áo hai phía tách rõ",
+      "beats": [
+        "Đường thành và cờ ở hai khoảng hình",
+        "Dùng dissolve thể hiện sự thay đổi quyền lực, không vẽ diễn biến chi tiết chưa chứng minh",
+        "Qua khung cửa thành, người dân nhìn ra"
+      ],
+      "audio_direction": "Nhịp trống tăng rồi ngắt",
+      "lines": [
+        {
+          "start": 245,
+          "end": 269,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn tổng hợp lịch sử ghi rằng chính quyền Đông Hán ở Luy Lâu bị lật đổ trong cuộc khởi nghĩa. Đây là một bước ngoặt quan trọng. Không có cơ sở để phim mô tả chính xác mọi bước của cuộc giao tranh, nên đoạn này thể hiện thay đổi quyền lực bằng những hình ảnh rộng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T03-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC06",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày trong, bụi nhẹ ở xa",
+      "beats": [
+        "Cửa thành trống, cờ mới được dựng như biểu tượng",
+        "Người dân bước ra thăm dò",
+        "Trưng Trắc và Trưng Nhị dừng lại nhìn họ"
+      ],
+      "audio_direction": "Trống hết, tiếng người ở xa",
+      "lines": [
+        {
+          "start": 305,
+          "end": 310,
+          "speaker": "NV009",
+          "text": "Chúng ta đã làm được điều tưởng như không thể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 315,
+          "end": 324,
+          "speaker": "NV008",
+          "text": "Hôm nay mới chỉ bước qua một ngưỡng cửa. Người dân đang hỏi ngày mai họ sẽ sống thế nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329,
+          "end": 334,
+          "speaker": "NV009",
+          "text": "Ta phải trả lời bằng việc mình làm.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T03-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC06",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh mặt bên cửa, nền nhẹ",
+      "beats": [
+        "Một lá cờ đặt xuống bên người mệt",
+        "Hai chị em trao nước cho nhau",
+        "Máy dịch sang khoảng sân có những người chờ"
+      ],
+      "audio_direction": "Nhạc mộc, tiếng bầu nước",
+      "lines": [
+        {
+          "start": 365,
+          "end": 371,
+          "speaker": "NV008",
+          "text": "Ngày vui cũng phải nhớ những nhà đang chờ người thân trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 376,
+          "end": 381,
+          "speaker": "NV009",
+          "text": "Em sẽ cùng họ thu xếp những việc trước mắt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 386,
+          "end": 390,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi xin phụ một tay!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 395,
+          "end": 403,
+          "speaker": "NV008",
+          "text": "Chúng ta cần giữ yên cuộc sống của mọi nhà, đó là lời hứa có ý nghĩa nhất.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T03-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC06",
+      "camera": "high",
+      "label": "historical",
+      "light": "Sáng đều, bản đồ cách điệu",
+      "beats": [
+        "Minh họa vùng hưởng ứng chứ không vẽ quân số",
+        "Chuyển sang biểu tượng Mê Linh",
+        "Lược hình một triều đình mới"
+      ],
+      "audio_direction": "Sáo và nhạc nền nhỏ",
+      "lines": [
+        {
+          "start": 425,
+          "end": 448,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi lan rộng đưa đến việc Trưng Trắc được tôn làm vua. Mê Linh trở thành trung tâm của chính quyền mới. Đây là bước phục hồi quyền tự chủ sau thời kỳ bị cai trị. Sự kiện ấy cũng cho thấy vai trò nổi bật của phụ nữ trong đời sống chính trị thời cổ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T03-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC06",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hoàng hôn ấm trên cổng",
+      "beats": [
+        "Người dân thu dọn sân",
+        "Hai chị em nhìn lá cờ mới",
+        "Cận những bàn tay đang cùng sửa một mái hiên"
+      ],
+      "audio_direction": "Tiếng gỗ, nhạc nhẹ",
+      "lines": [
+        {
+          "start": 485,
+          "end": 491,
+          "speaker": "NV009",
+          "text": "Chị nhìn xem, họ đã lại bắt đầu công việc thường ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 496,
+          "end": 507,
+          "speaker": "NV008",
+          "text": "Đó là điều ta mong từ đầu. Nhưng sức mạnh của một chính quyền còn ở cách đối xử với họ khi tiếng trống đã ngừng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 512,
+          "end": 516,
+          "speaker": "NV009",
+          "text": "Ta còn rất nhiều việc phải làm.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T03-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC06",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều rút dần, trời sáng ở xa",
+      "beats": [
+        "Toàn cảnh thành yên hơn",
+        "Dissolve về Mê Linh tượng trưng",
+        "Tiêu đề kết, hướng về tập sau"
+      ],
+      "audio_direction": "Nhạc dâng nhẹ rồi thưa",
+      "lines": [
+        {
+          "start": 545,
+          "end": 568,
+          "speaker": "Ngọc Linh",
+          "text": "Năm bốn mươi, cuộc khởi nghĩa giành thắng lợi. Hai Bà Trưng trở thành biểu tượng của khả năng lãnh đạo và khát vọng tự quyết. Nhưng chính quyền mới còn phải xây dựng trong một hoàn cảnh nhiều sức ép. Chương sau sẽ theo chân Trưng Vương khi thử thách từ phía Đông Hán lại đến.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

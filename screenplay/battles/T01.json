@@ -1,0 +1,345 @@
+{
+  "id": "T01",
+  "asset_ids": [
+    "BC01",
+    "K01",
+    "K02",
+    "NV001",
+    "NV002",
+    "NV005",
+    "NV007",
+    "V01"
+  ],
+  "sources": [
+    "S01",
+    "S02",
+    "S11"
+  ],
+  "context": "Âu Lạc thời Đông Sơn, Cổ Loa và sức ép từ Nam Việt; lớp chuyện lần đánh đầu theo truyền thuyết.",
+  "outcome": "Theo truyện kể, Âu Lạc giữ được thành trong cuộc đụng độ đầu; mở đường cho việc cầu hòa trong T02. Không xác định được từng trận độc lập từ khảo cổ.",
+  "historical_limits": "Chỉ chứng cứ thành và hiện vật có thể khẳng định theo khảo cổ. Không dựng khả năng thần kỳ của nỏ như công nghệ thật; không khẳng định niên đại tuyệt đối, số lần đánh hay số người chết.",
+  "pronunciation": "Âu Lạc; Cổ Loa; Cao Lỗ; Triệu Đà; thế kỷ thứ hai trước Công nguyên.",
+  "issues": [
+    "Đã đọc chú dẫn Nam Việt Chí trong bản sử số hóa; cần đối chiếu Sử ký về niên đại và xác định phạm vi truyền thuyết.",
+    "Khung engine 96 giây, cần biên tập lại sau duyệt. Cảnh thành và đối thoại chưa có bộ dựng dài."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S01 xác nhận thành đất, S02 phân biệt chuyện nỏ và hiện vật; cuộc đụng độ chỉ ghi là truyền thuyết. Đã đối chiếu bản sử số hóa tương ứng; không lấy chi tiết truyền bản làm chứng cứ độc lập."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Hình ảnh hạt đất và cổng thành mở/đóng dẫn từ đời sống tới hòa ước mong manh."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Lời mở phân loại bằng chứng, giải thích thành và sức mạnh cộng đồng."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Cao Lỗ đặt sinh mạng dân trên vẻ oai thành, An Dương Vương đáp lại; lời mới có nhãn."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Lũy xa, lòng bàn tay và cổng thành tạo thay đổi quy mô."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K01/K02, NV001/NV002 đồng nhất, cổng mở kết nối T02."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Có mã và thời gian rõ; chưa biên dịch phân cảnh thoại vào engine."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "8 phút chính xác trên timeline nhưng chưa đọc thử để đo nhịp."
+    }
+  },
+  "minutes": 8,
+  "title": "Triệu Đà đánh Cổ Loa lần đầu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P01",
+  "engine_id": "T01",
+  "engine_file": "battles/T01_trieu_da_danh_co_loa_lan_dau.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV001",
+    "tuong_A_NV002",
+    "tuong_B_NV005"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T01-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh vàng nhạt, bờ lũy còn ướt",
+      "beats": [
+        "Máy lướt theo lũy đất cong",
+        "Bóng người chuyển thúng, vá bờ",
+        "Từ đường chân trời về cổng thành, chữ Cổ Loa"
+      ],
+      "audio_direction": "Gió cỏ, tiếng đất và tiếng sáo thấp",
+      "lines": [
+        {
+          "start": 5,
+          "end": 24,
+          "speaker": "Ngọc Linh",
+          "text": "Cổ Loa là một dấu mốc lớn của thời kỳ dựng nước. Từ những lớp đất và dấu tích vật chất, các nhà khảo cổ nhận ra sức tổ chức của cộng đồng cư dân xưa. Đằng sau một vòng thành là rất nhiều đôi tay.",
+          "label": "narration"
+        },
+        {
+          "start": 29,
+          "end": 37,
+          "speaker": "NV007",
+          "text": "Phần đất này mềm sau mưa. Để ta cùng mọi người sửa cho chắc trước khi về.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T01-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC01",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Sáng dịu, viền sáng trên bàn tay",
+      "beats": [
+        "Một chiếc thúng chuyền từ tay này sang tay kia",
+        "Cao Lỗ kiểm tra việc tu bổ thành",
+        "Vua dừng lại trò chuyện ở bờ đất"
+      ],
+      "audio_direction": "Nhạc dây mộc; nghe nhịp thúng chạm đất",
+      "lines": [
+        {
+          "start": 65,
+          "end": 73,
+          "speaker": "NV001",
+          "text": "Cao Lỗ, trông thành cao thế này, dân ta có thể yên tâm làm ruộng được chăng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 78,
+          "end": 88,
+          "speaker": "NV002",
+          "text": "Tâu vua, thành dẫu cao cũng phải có người coi sóc. Xin cho người dân nghỉ một buổi sau lúc sửa xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 99,
+          "speaker": "NV001",
+          "text": "Được. Chớ để người xây thành không còn sức dựng nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T01-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC01",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh nắng chia mặt lũy thành hai mảng",
+      "beats": [
+        "Chuyển cảnh từ mảnh đồng cũ sang nhà thợ minh họa",
+        "Những người thợ trao đổi bên bếp",
+        "Cận mặt Cao Lỗ, ngừng ở hiện vật"
+      ],
+      "audio_direction": "Tiếng lò và thớ gỗ, nhạc nhường lời",
+      "lines": [
+        {
+          "start": 125,
+          "end": 145,
+          "speaker": "Ngọc Linh",
+          "text": "Hiện vật đồng và dấu tích sản xuất ở Cổ Loa cho thấy kỹ nghệ của cư dân Âu Lạc. Truyền thuyết lưu lại tên Cao Lỗ, gắn ông với chiếc nỏ bảo vệ kinh đô. Phim sẽ kể truyền thuyết ấy bằng hình ảnh tượng trưng.",
+          "label": "narration"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "speaker": "NV002",
+          "text": "Đồ dùng có tốt, người dùng vẫn cần trách nhiệm. Hãy giữ lòng bình tĩnh.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T01-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "tradition",
+      "light": "Ánh chiều ngả xám; mây thấp",
+      "beats": [
+        "Cờ hai phía hiện xa, không ghi số quân",
+        "Trên lũy dân thu dọn công việc",
+        "Cổng thành khép, hình chuyển sang tranh kể"
+      ],
+      "audio_direction": "Nhịp trống thưa, tiếng cửa gỗ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 203,
+          "speaker": "Ngọc Linh",
+          "text": "Chuyện dân gian kể rằng Triệu Đà từ Nam Việt nhiều lần gây sức ép lên Âu Lạc. Cuộc đối đầu đầu tiên trong phim thuộc lớp truyền thuyết ấy. Chúng ta không biết chắc ngày giờ, quân số hoặc từng bước diễn biến.",
+          "label": "narration"
+        },
+        {
+          "start": 208,
+          "end": 213,
+          "speaker": "Quân lính",
+          "text": "Giữ vững lòng! Cùng nhau bảo vệ làng thành!",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T01-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC01",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Bóng đứt đoạn trên gương mặt, phản quang mềm",
+      "beats": [
+        "Cận tay người lính nắm cờ",
+        "Người bên cạnh chỉnh lại áo, nhìn vào cổng",
+        "Hai người trao nhau một bầu nước; máy chuyển lên mặt vua"
+      ],
+      "audio_direction": "Tiếng trống mờ sau lời nói",
+      "lines": [
+        {
+          "start": 245,
+          "end": 250,
+          "speaker": "NV007",
+          "text": "Tôi nghe tiếng trống ngoài xa, ai cũng lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 255,
+          "end": 263,
+          "speaker": "NV002",
+          "text": "Lo là chuyện thường. Ta nhớ người ở trong thành đang chờ chúng ta trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268,
+          "end": 274,
+          "speaker": "NV001",
+          "text": "Chớ vì nỗi sợ mà bỏ mặc nhau. Bình tĩnh, giữ lấy nhau.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T01-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC01",
+      "camera": "high",
+      "label": "tradition",
+      "light": "Nắng bị mây che; sáng ở vòng thành",
+      "beats": [
+        "Lược hình thành từ cao, bia chữ truyền thuyết",
+        "Chỉ thấy bóng cờ và chuyển động xa, không mô tả thao tác đánh",
+        "Máy lên qua mái nhà, nhạc dừng khi tiếng trống lắng xuống"
+      ],
+      "audio_direction": "Trống dồn chuyển tiếng gió; không máu me",
+      "lines": [
+        {
+          "start": 305,
+          "end": 326,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyện kể, sức chống giữ của Âu Lạc khiến Nam Việt chưa đạt được mục đích. Nỏ thần trong ký ức dân gian là hình tượng của sức mạnh bảo vệ xứ sở. Khảo cổ giúp ta hiểu nền tảng vật chất, còn phép màu thuộc về truyện kể.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T01-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC01",
+      "camera": "medium",
+      "label": "tradition",
+      "light": "Hoàng hôn, sắc đồng tắt dần",
+      "beats": [
+        "Bên ngoài lũy bóng cờ xa dần",
+        "Trong thành người dân gặp lại nhau",
+        "Cao Lỗ nghe tin có ý cầu hòa, nhìn về cổng"
+      ],
+      "audio_direction": "Tiếng trống dừng, tiếng người gọi nhau",
+      "lines": [
+        {
+          "start": 365,
+          "end": 378,
+          "speaker": "Ngọc Linh",
+          "text": "Trong truyền thuyết, sau khi không khuất phục được Âu Lạc bằng binh lực, Triệu Đà tìm cách hòa hiếu. Từ đây câu chuyện rẽ sang một lựa chọn khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 383,
+          "end": 389,
+          "speaker": "NV001",
+          "text": "Nếu tránh được cuộc binh đao, dân ta sẽ bớt khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 394,
+          "end": 403,
+          "speaker": "NV002",
+          "text": "Hòa hiếu là điều đáng quý. Xin vua đừng để sự yên ả làm ta quên công sức giữ thành.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T01-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Tối tím, đèn trong làng dần sáng",
+      "beats": [
+        "Cổng mở hé, người dân trở về",
+        "Lũy đất trong ánh chiều muộn",
+        "Dissolve từ cờ Âu Lạc sang khoảng trời trống"
+      ],
+      "audio_direction": "Một chủ âm sáo dài rồi im",
+      "lines": [
+        {
+          "start": 425,
+          "end": 445,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng trong câu chuyện mới chỉ là một quãng yên bình. Điều đáng nhớ không nằm ở lời kể về sức mạnh vô hạn của một vật báu, mà ở khả năng chung sức bảo vệ cuộc sống. Nhưng ở Cổ Loa, một thử thách khác đang chờ.",
+          "label": "narration"
+        },
+        {
+          "start": 450,
+          "end": 458,
+          "speaker": "NV001",
+          "text": "Hãy để tiếng chày trở lại trong làng. Chuyện hòa hiếu, chúng ta còn phải suy xét.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    }
+  ]
+}

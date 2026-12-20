@@ -1,0 +1,266 @@
+{
+  "id": "T04",
+  "asset_ids": [
+    "BC08",
+    "K03",
+    "K04",
+    "NV008",
+    "NV009",
+    "NV013",
+    "NV016"
+  ],
+  "sources": [
+    "S03",
+    "S04",
+    "S08"
+  ],
+  "context": "Sau thắng lợi năm 40, Đông Hán chuẩn bị phản công. Năm 42 Mã Viện chỉ huy cuộc tiến quân; cảnh biên giới chỉ là chuyển đoạn tổng hợp.",
+  "outcome": "Cuộc phản công tiếp tục, đặt chính quyền Trưng Vương trước thử thách lớn dẫn đến Lãng Bạc.",
+  "historical_limits": "Mốc 41–42 là khoảng chuẩn bị và cuộc phản công, không có nguồn ở đây xác nhận một trận chặn biên giới riêng theo tên T04. Không tái dựng đường tiến cụ thể hoặc đặt lời của Mã Viện như nguyên văn. Toàn thư ghi chuẩn bị vào năm 41 và giao tranh năm 42; không xác nhận riêng tên trận T04.",
+  "pronunciation": "Mã Viện; Trưng Vương; Đông Hán; năm bốn mươi hai.",
+  "issues": [
+    "Cần phân loại T04 thành cảnh chuyển đoạn chiến dịch trong Bible; chưa có bằng chứng một trận độc lập.",
+    "NV016 thuộc P03 nhưng vai trò trực tiếp trong cảnh chỉ là tái dựng; engine thiếu nhóm nhân vật này."
+  ],
+  "qa": {
+    "history": {
+      "score": 8,
+      "evidence": "S04 xác nhận cuộc tiến quân năm 42; tách rõ tên cảnh biên giới khỏi sự kiện đã xác nhận. Đã đối chiếu bản sử số hóa tương ứng; không lấy chi tiết truyền bản làm chứng cứ độc lập."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ đời sống được khôi phục tới tin phản công, người xem thấy điều có thể mất."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Mốc thời gian tách chuẩn bị và phản công, không dùng mô tả chi tiết thiếu nguồn."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lê Chân và chị em bàn nỗi lo người dân bằng lời hư cấu."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh rộng đường núi, cận người đưa tin và nhịp im."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối từ Mê Linh tới Lãng Bạc, không thêm nhân vật ngoài Bible."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "ID đúng; cần cảnh hội thoại và phân loại lại sự kiện."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "360 giây trên giấy; chưa đo nhịp diễn."
+    }
+  },
+  "minutes": 6,
+  "title": "Chặn quân Hán ở biên giới",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P03",
+  "engine_id": "T04",
+  "engine_file": "battles/T04_chan_quan_han_o_bien_gioi.json",
+  "engine_baseline_seconds": 72,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_B_NV013"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T04-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC08",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời sáng nhưng mây dày ở xa",
+      "beats": [
+        "Nhịp sinh hoạt vùng núi minh họa",
+        "Chữ năm 42 hiện trên nền",
+        "Cờ Đông Hán phía xa"
+      ],
+      "audio_direction": "Gió cây, tiếng nhạc thưa",
+      "lines": [
+        {
+          "start": 5,
+          "end": 28,
+          "speaker": "Ngọc Linh",
+          "text": "Quyền tự chủ được khôi phục năm bốn mươi không còn yên ổn lâu. Triều Đông Hán chuẩn bị một cuộc phản công, và năm bốn mươi hai Mã Viện được giao chỉ huy lực lượng đánh Trưng Vương. Không khí bình yên của những năm đầu bị thay thế bằng nỗi lo chiến tranh trở lại.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T04-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC08",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh nghiêng qua lá, bóng mềm",
+      "beats": [
+        "Người đưa tin minh họa xuất hiện",
+        "Lê Chân đọc dấu hiệu trên mặt người ấy",
+        "Máy giữ phản ứng của Trưng Nhị"
+      ],
+      "audio_direction": "Tiếng lá, nhạc ngừng khi có tin",
+      "lines": [
+        {
+          "start": 65,
+          "end": 72,
+          "speaker": "NV016",
+          "text": "Tin từ phía xa đã đến. Những người ở vùng đó rất lo lắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 77,
+          "end": 88,
+          "speaker": "NV009",
+          "text": "Chúng ta chưa thể biết mọi việc sẽ diễn ra thế nào. Trước hết cần giữ bình tĩnh để người dân khỏi hoảng sợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 97,
+          "speaker": "NV016",
+          "text": "Vâng, tôi sẽ ở cùng mọi người.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T04-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC08",
+      "camera": "medium",
+      "label": "uncertain",
+      "light": "Trời xám, ánh viền nhẹ trên cờ",
+      "beats": [
+        "Hàng người đứng bên đường, không định vị địa lý chính xác",
+        "Cờ khác hiện từ xa",
+        "Chữ minh họa cuộc phản công, không mô tả giao chiến cụ thể"
+      ],
+      "audio_direction": "Nhịp trống xa; tiếng bước chân",
+      "lines": [
+        {
+          "start": 125,
+          "end": 146,
+          "speaker": "Ngọc Linh",
+          "text": "Series Bible gọi đoạn này là chặn quân Hán ở biên giới. Tư liệu đã kiểm xác nhận cuộc phản công, nhưng chưa cho phép khẳng định một trận riêng với từng bước diễn biến. Vì thế cảnh phim mô tả tình hình căng thẳng nói chung, bằng hình ảnh ước lệ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T04-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC08",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Mặt người sáng, rừng phía sau sẫm",
+      "beats": [
+        "Trưng Trắc nghe Lê Chân",
+        "Hai chị em trao ánh nhìn",
+        "Máy giữ bàn tay đặt gọn lá cờ"
+      ],
+      "audio_direction": "Nhạc thấp; lời rõ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 196,
+          "speaker": "NV008",
+          "text": "Những người đã cùng ta đứng lên năm trước đang nhìn về đây. Ta không thể để họ nghĩ rằng mình bị quên lãng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 201,
+          "end": 206,
+          "speaker": "NV016",
+          "text": "Thưa Vương, chúng tôi sẽ nhắc nhau điều ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 211,
+          "end": 217,
+          "speaker": "NV009",
+          "text": "Chúng ta phải cùng chịu trách nhiệm cho những gì đã chọn.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T04-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC08",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh ngày lạnh, cảnh lớp xa",
+      "beats": [
+        "Bản đồ vùng khái quát không có mũi chỉ cụ thể",
+        "Hai lực lượng hiện như ký hiệu",
+        "Chuyển nền núi sang mặt nước xa"
+      ],
+      "audio_direction": "Tiếng gió cao và trống nhịp nhẹ",
+      "lines": [
+        {
+          "start": 245,
+          "end": 268,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Hán là một đế chế có nguồn lực lớn. Chính quyền Trưng Vương vừa hình thành phải đối mặt với sức ép ấy. Cuộc phản công tiếp tục và những cuộc giao tranh lớn sẽ diễn ra. Đây là bối cảnh để hiểu Lãng Bạc, nơi hai lực lượng tiến vào một giai đoạn quyết liệt.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T04-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC08",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Chiều tàn, sáng đường chân trời",
+      "beats": [
+        "Đường núi mờ, giữ bóng người với cờ K03",
+        "Trưng Nhị đứng cạnh chị",
+        "Dissolve sang tên Lãng Bạc ở khung kế"
+      ],
+      "audio_direction": "Gió, một nhịp trống chuyển cảnh",
+      "lines": [
+        {
+          "start": 305,
+          "end": 310,
+          "speaker": "NV009",
+          "text": "Chị ơi, con đường trước mặt còn dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 315,
+          "end": 323,
+          "speaker": "NV008",
+          "text": "Ừ. Dù thế nào, ta cũng không quên vì sao mọi người đã chọn đứng bên nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 328,
+          "end": 341,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những tín hiệu đầu tiên của cuộc phản công, thử thách lớn của chính quyền Trưng Vương đang tới gần. Lãng Bạc sẽ là bước ngoặt đau đớn.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

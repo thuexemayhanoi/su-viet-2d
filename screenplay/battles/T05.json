@@ -1,0 +1,534 @@
+{
+  "id": "T05",
+  "asset_ids": [
+    "BC09",
+    "CV01",
+    "K03",
+    "K04",
+    "NV008",
+    "NV009",
+    "NV013",
+    "NV014",
+    "NV016"
+  ],
+  "sources": [
+    "S03",
+    "S04",
+    "S08"
+  ],
+  "context": "Cuộc kháng chiến của chính quyền Trưng Vương chống Đông Hán năm 42, địa danh Lãng Bạc được sử liệu nhắc; vị trí chính xác không khẳng định.",
+  "outcome": "Lực lượng Trưng Vương thất bại ở Lãng Bạc và phải tiếp tục kháng chiến trong thế khó tại Cấm Khê.",
+  "historical_limits": "S04 là bài tổng hợp, không chứng minh chính xác địa hình, quân số, trận tuyến hoặc thời điểm trong ngày; hình minh họa không thể coi là bản đồ lịch sử. Không tái dựng lời nói Mã Viện hay các hành vi bạo lực cụ thể.",
+  "pronunciation": "Lãng Bạc; Trưng Vương; Trưng Trắc; Trưng Nhị; Lưu Long; Mã Viện; Cấm Khê; năm bốn mươi hai.",
+  "issues": [
+    "Toàn thư và Bảo tàng xác nhận kết cục Lãng Bạc, khác cách giải thích vị trí; giữ mô tả địa hình ước lệ.",
+    "Khung engine mặc định phe Hán bỏ chạy, trái kết quả; cần chuyển động đúng kết cục sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S04 xác nhận sự kiện và kết quả; giữ địa danh thận trọng và bối cảnh minh họa. Đã đối chiếu bản sử số hóa tương ứng; không lấy chi tiết truyền bản làm chứng cứ độc lập."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Trọng tâm từ niềm tin đến mất thế, lựa chọn tiếp tục giữ người."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Câu kể giải thích tương quan và ý nghĩa thất bại, phân loại nguồn."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Trưng Trắc, Trưng Nhị và Lê Chân tương tác có mục tiêu khác nhau; lời hư cấu."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Toàn cảnh nước xen gần bàn tay và trung cảnh dấu hiệu rối loạn."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Cờ và nhân vật nối T04, chuyển sang Cấm Khê."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Khớp ID cơ bản; chưa sửa hành vi mặc định và chưa có cảnh thoại."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "840 giây gồm 14 cảnh, giờ lời dự kiến chưa thử đọc."
+    }
+  },
+  "minutes": 14,
+  "title": "Lãng Bạc",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P04",
+  "engine_id": "T05",
+  "engine_file": "battles/T05_lang_bac.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV008",
+    "tuong_A_NV009",
+    "tuong_B_NV013",
+    "tuong_B_NV014"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T05-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC09",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng bạc qua sương, mặt nước mờ",
+      "beats": [
+        "Toàn cảnh vùng nước minh họa",
+        "Chữ Lãng Bạc, năm 42",
+        "Hai mảng cờ rất xa, giữ tầm nhìn bao quát"
+      ],
+      "audio_direction": "Gió nước, tiếng trống thưa",
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Năm bốn mươi hai, cuộc phản công của Đông Hán đặt Trưng Vương trước một thử thách lớn. Tư liệu tổng hợp nhắc đến cuộc giao tranh ở Lãng Bạc. Cảnh trí trong phim chỉ giúp hình dung một miền sông nước; vị trí cụ thể của trận đánh cần tiếp tục khảo cứu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T05-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC09",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh bình minh phía sau vai",
+      "beats": [
+        "Trưng Nhị quan sát người đang nghỉ",
+        "Lê Chân ở phía trước, không mô tả vị trí lịch sử",
+        "Máy đến Trưng Trắc đang lắng nghe"
+      ],
+      "audio_direction": "Nhạc thấp, tiếng người thở",
+      "lines": [
+        {
+          "start": 65,
+          "end": 75,
+          "speaker": "NV016",
+          "text": "Mọi người đều biết thử thách hôm nay khó hơn trước. Có người nhớ gia đình, có người không ngủ được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "speaker": "NV009",
+          "text": "Đừng trách họ vì sợ hãi. Em cũng nhớ những ngày yên ổn ở Mê Linh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 99,
+          "speaker": "NV008",
+          "text": "Hãy nhắc nhau rằng chúng ta đang bảo vệ cuộc sống ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC09",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Nắng nhạt trên hai bàn tay",
+      "beats": [
+        "Người lính đưa bầu nước, Trưng Nhị nhận",
+        "Cận áo K03 thấm sương",
+        "Một lá cờ lay rồi đứng yên"
+      ],
+      "audio_direction": "Tiếng nước, tiếng vải, khoảng im",
+      "lines": [
+        {
+          "start": 125,
+          "end": 130,
+          "speaker": "NV009",
+          "text": "Cầm lấy nước đi. Ta thấy mọi người đã mệt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "speaker": "Quân lính",
+          "text": "Thưa nhị tướng, chúng tôi vẫn ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "speaker": "NV009",
+          "text": "Còn ở đây thì còn phải quan tâm đến nhau. Hôm nay mỗi người đều có người thân dõi theo.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC09",
+      "camera": "high",
+      "label": "historical",
+      "light": "Sáng lạnh, các lớp xa mờ",
+      "beats": [
+        "Hình hai phía trên nền khái quát",
+        "Xen cờ Đông Hán và cờ Trưng Vương",
+        "Giữ khung rộng vài nhịp, không vẽ số quân"
+      ],
+      "audio_direction": "Nhịp trống trái và phải, hạ khi kể",
+      "lines": [
+        {
+          "start": 185,
+          "end": 209,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lực lượng bước vào cuộc giao tranh trong thế không cân bằng. Một bên là chính quyền mới hình thành, bên kia là lực lượng được đế chế Đông Hán huy động cho cuộc phản công. Tư liệu không cho ta đủ chi tiết để khôi phục từng trận tuyến. Bộ phim chỉ giữ cái nhìn toàn cảnh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T05-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC09",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Mây dịch qua gương mặt",
+      "beats": [
+        "Lính cầm cờ nhìn về phía chị em",
+        "Trưng Trắc bước qua khung, đứng giữa nhóm người",
+        "Chuyển sang mặt nước gợn"
+      ],
+      "audio_direction": "Trống nhịp vừa, âm nền lùi",
+      "lines": [
+        {
+          "start": 245,
+          "end": 255,
+          "speaker": "NV008",
+          "text": "Những ngày yên ổn vừa qua là điều đáng giữ gìn. Chúng ta đã từng cùng nhau làm nên điều đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 260,
+          "end": 263,
+          "speaker": "Quân lính",
+          "text": "Cùng vững lòng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268,
+          "end": 273,
+          "speaker": "NV008",
+          "text": "Chớ để người bên cạnh phải một mình chịu đựng.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC09",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Màu xám mờ, tương phản ở cờ",
+      "beats": [
+        "Chuyển động đám đông xa",
+        "Bụi và nước lẫn nhau trong lớp hình",
+        "Tiếng trống bị cắt, máy dừng trên một vùng nước trống"
+      ],
+      "audio_direction": "Trống dồn rồi mờ, tiếng nước, không máu me",
+      "lines": [
+        {
+          "start": 305,
+          "end": 328,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn ghi nhận cuộc giao tranh quyết liệt. Những khoảnh khắc được kể sau đây không có biên bản chi tiết để đối chiếu. Hình ảnh xa, những lá cờ và tiếng động thay cho một lời khẳng định về từng đòn đánh. Điều đã biết là thế trận dần bất lợi cho lực lượng Trưng Vương.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T05-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC09",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh dịu trên vai áo",
+      "beats": [
+        "Trưng Nhị đỡ một người đã kiệt sức trong hình minh họa",
+        "Lê Chân nhìn nhóm người tụ lại",
+        "Dừng hình ở bầu nước gần cạn"
+      ],
+      "audio_direction": "Tiếng thở, gió trầm",
+      "lines": [
+        {
+          "start": 365,
+          "end": 370,
+          "speaker": "NV016",
+          "text": "Có người đã mệt lả, xin để họ nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 375,
+          "end": 380,
+          "speaker": "NV009",
+          "text": "Được. Ai còn sức hãy giúp người bên cạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 385,
+          "end": 389,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi có thể đỡ nhau đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 394,
+          "end": 401,
+          "speaker": "NV009",
+          "text": "Chúng ta đã cùng nhau đến đây. Đừng để một người bị bỏ quên.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC09",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời nặng, sương giảm độ tương phản",
+      "beats": [
+        "Cảnh xa cho thấy sức ép hai phía bằng lớp bóng",
+        "Máy trở về phía quân Trưng",
+        "Qua mảng cờ nghiêng, nhịp hình chậm lại"
+      ],
+      "audio_direction": "Trống xa, dây trầm dưới lời",
+      "lines": [
+        {
+          "start": 425,
+          "end": 450,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu ghi rằng lực lượng của Hai Bà Trưng không giữ được thắng lợi ở Lãng Bạc. Thất bại ấy đặt chính quyền mới vào thế nguy hiểm. Không nên hiểu kết cục chỉ là chuyện của một khoảnh khắc. Nó phản ánh chênh lệch nguồn lực và sức ép mà cuộc kháng chiến non trẻ phải đối mặt.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T05-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC09",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Mặt nhân vật lọt vào vùng sáng hẹp",
+      "beats": [
+        "Hai chị em ở cạnh nhau",
+        "Trưng Nhị nhìn những người đứng đợi",
+        "Trưng Trắc gấp mảnh vải cờ, nhạc tạm ngừng"
+      ],
+      "audio_direction": "Không trống; tiếng vải và gió",
+      "lines": [
+        {
+          "start": 485,
+          "end": 490,
+          "speaker": "NV009",
+          "text": "Chị, họ đang chờ chúng ta nói điều gì đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 495,
+          "end": 505,
+          "speaker": "NV008",
+          "text": "Ta không muốn hứa những điều chưa biết chắc. Hãy nói rằng chúng ta sẽ ở bên họ trong lúc khó khăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 510,
+          "end": 514,
+          "speaker": "NV009",
+          "text": "Em sẽ cùng chị gặp mọi người.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC09",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng yếu, cờ màu cũ ở hậu cảnh",
+      "beats": [
+        "Lê Chân nói với nhóm người",
+        "Họ nhặt đồ vật cá nhân",
+        "Máy lướt qua gương mặt không có tiếng reo"
+      ],
+      "audio_direction": "Âm bước chân lẫn nhạc thấp",
+      "lines": [
+        {
+          "start": 545,
+          "end": 554,
+          "speaker": "NV016",
+          "text": "Mọi người có thể buồn vì hôm nay không như điều mình mong đợi. Xin hãy giữ gìn sức lực.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 559,
+          "end": 564,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi còn gia đình ở phía sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 569,
+          "end": 576,
+          "speaker": "NV008",
+          "text": "Gia đình của mọi người là điều chúng ta phải nhớ đến trước hết.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S11",
+      "start": 600,
+      "end": 660,
+      "setting": "BC09",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều nhạt; xa gần theo sương",
+      "beats": [
+        "Lược hình rừng và mặt nước chuyển màu",
+        "Không vẽ hướng rút quân chi tiết",
+        "Chữ Cấm Khê xuất hiện trước nền mới"
+      ],
+      "audio_direction": "Nhịp nhạc chuyển, gió tăng",
+      "lines": [
+        {
+          "start": 605,
+          "end": 628,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Lãng Bạc, cuộc kháng chiến tiếp tục trong hoàn cảnh khó khăn hơn ở Cấm Khê. Nguồn chép kết cục chung, còn từng cuộc trò chuyện hoặc cảnh rút lui trong phim mang tính tái dựng. Thất bại tại một địa điểm chưa làm mất ngay mọi lực lượng chống lại cuộc tái xâm lược.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T05-S12",
+      "start": 660,
+      "end": 720,
+      "setting": "BC09",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh chiều ấm trên bầu nước",
+      "beats": [
+        "Bầu nước lúc đầu lại hiện ra",
+        "Trưng Nhị đưa cho người cạnh mình",
+        "Cận cờ được gấp, chuyển động rất nhỏ"
+      ],
+      "audio_direction": "Một tiếng đàn rồi khoảng im",
+      "lines": [
+        {
+          "start": 665,
+          "end": 672,
+          "speaker": "NV009",
+          "text": "Hôm nay chúng ta đã đi qua một ngày rất khác những ngày tháng trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 677,
+          "end": 684,
+          "speaker": "NV008",
+          "text": "Chị biết. Ta cần nhớ những người không thể đi cùng dễ dàng như xưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 689,
+          "end": 693,
+          "speaker": "NV016",
+          "text": "Chúng tôi sẽ ở bên họ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T05-S13",
+      "start": 720,
+      "end": 780,
+      "setting": "BC09",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Vùng sáng nhỏ giữa nền tối",
+      "beats": [
+        "Bản đồ khái quát vị trí trong ký ức, chỉ tên vùng",
+        "Chuyển về hình chị em, không thêm lời trích dẫn",
+        "Cờ vẫn hiện dù giảm màu"
+      ],
+      "audio_direction": "Nhạc thưa, tiếng gió nước",
+      "lines": [
+        {
+          "start": 725,
+          "end": 750,
+          "speaker": "Ngọc Linh",
+          "text": "Lãng Bạc cho thấy khó khăn của việc giữ một nền tự chủ vừa giành được. Cuộc khởi nghĩa do Hai Bà Trưng lãnh đạo đã tạo ra một thay đổi lớn, nhưng sau đó lại đối mặt với một đế chế mạnh. Chính sự kiên trì trong thế bất lợi làm cho câu chuyện được ghi nhớ lâu dài.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T05-S14",
+      "start": 780,
+      "end": 840,
+      "setting": "BC09",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Hoàng hôn, ánh sáng rút trên mặt sông",
+      "beats": [
+        "Bóng người tụ lại",
+        "Máy nâng khỏi cờ để thấy khoảng trời",
+        "Tiêu đề Lãng Bạc tan sang tên Cấm Khê"
+      ],
+      "audio_direction": "Tiếng sáo thấp, gió kéo dài",
+      "lines": [
+        {
+          "start": 785,
+          "end": 795,
+          "speaker": "NV008",
+          "text": "Ta chưa thể nói trước ngày mai sẽ ra sao. Nhưng ta có thể giữ lời với người đã tin tưởng mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 800,
+          "end": 815,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây câu chuyện bước sang Cấm Khê. Thử thách của Hai Bà Trưng không còn là giành lại một thành trì, mà là giữ gìn những gì cuộc khởi nghĩa từng đem đến.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}
