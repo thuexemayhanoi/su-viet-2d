@@ -1,0 +1,917 @@
+{
+  "id": "P37",
+  "title": "Lam Sơn II – Lê Lai cứu chúa",
+  "minutes": 45,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC53",
+    "BC55",
+    "K20",
+    "K21",
+    "NV136",
+    "NV138"
+  ],
+  "sources": [
+    "S64",
+    "S65"
+  ],
+  "context": "Buổi đầu Lam Sơn gặp nhiều khó khăn ở vùng núi Chí Linh. Truyền thuật về sự hy sinh của Lê Lai được Bảo tàng Lịch sử quốc gia giới thiệu ở mốc 1418, trong khi Bible ghi khoảng 1418–1419.",
+  "outcome": "Giới thiệu công lao Lê Lai, truyền thống tưởng niệm và giá trị của sự hy sinh, giữ mốc chưa thống nhất; dẫn sang các năm 1420–1423.",
+  "historical_limits": "Không tái hiện phương thức đánh lạc hướng, hành vi bắt giữ và xử tử, số quân, phương tiện hoặc vị trí. Không tự gán lời nói hoặc suy nghĩ cho Lê Lai và Lê Lợi. S64 có một mục năm 1427 về người mang tên Lê Lai, chưa đồng nhất với nhân vật được tưởng niệm năm 1418. Lệ giỗ nhắc theo S65 và truyền thống, phần hiện đại có nhãn hồi tưởng; không đặt nghi thức hậu thế ngay năm 1418.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Kiểm bản Lam Sơn thực lục/Đại Việt thông sử và vấn đề tên trùng; không tự quyết niên đại.",
+    "BC55 chỉ minh họa núi, cần variant không gian tưởng niệm và cast A/B; cảnh dân sự tách với người thật. Chưa có đạo cụ bàn lễ riêng.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S64/S65; phân biệt truyền thuật, niên biểu và ký ức của hậu thế."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Chiếc khăn được giữ lại, người em hỏi vì sao tưởng niệm, không diễn bạo lực."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh, nhịp cảm thông chứ không hô hào."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai chị em hư cấu ở không gian hồi tưởng có nhãn; không phải thân nhân Lê Lai."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn núi, cận đồ vật, trung đối thoại và khung giấy tên."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T58 một lần, không lẫn năm 1427 hoặc giỗ hậu thế với 1418."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Casting, vật dụng tưởng niệm, kiểm mốc năm và bối cảnh chưa hoàn tất."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "45 phút = 10 phút trận + 35 phút riêng; cần kiểm nhịp thật."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương xanh nhẹ, núi rõ lớp xa gần; chữ không lấn cảnh",
+      "audio_direction": "Gió, tiếng lá rơi, chủ đề dây từ tập trước",
+      "beats": [
+        "Toàn núi tượng trưng",
+        "Thẻ buổi đầu Lam Sơn 1418–1419",
+        "Chân dung Lê Lợi",
+        "Chữ hoàn cảnh khó khăn",
+        "Nhắc Lạc Thủy ở tập trước",
+        "Mở tên Lê Lai"
+      ],
+      "id": "P37-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn núi tượng trưng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ buổi đầu Lam Sơn 1418–1419"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chân dung Lê Lợi"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ hoàn cảnh khó khăn"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Nhắc Lạc Thủy ở tập trước"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Mở tên Lê Lai"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 24,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ban đầu ở Lạc Thủy không khiến những hiểm nguy của Lam Sơn biến mất. Cuộc khởi nghĩa còn phải trải qua một thời gian dài gian nan, và Chí Linh là một địa danh thường được nhắc khi kể về những năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 129,
+          "speaker": "Ngọc Linh",
+          "text": "Tập hôm nay mang tên Lê Lai. Trong ký ức lịch sử, ông gắn với sự hy sinh đã giúp bảo toàn phong trào. Nhưng để hiểu vì sao tên ông được nhiều thế hệ tưởng nhớ, chúng ta cần trở về hoàn cảnh của buổi đầu, phân biệt câu chuyện được truyền lại với những chi tiết đã có nguồn rõ ràng. Ngọc Linh sẽ vừa theo dõi phần sự kiện, vừa mở một lớp hồi tưởng hư cấu ở thời gian về sau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC53",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng trên bàn vải; nhãn hồi tưởng hư cấu hậu thế hiển thị suốt cảnh",
+      "audio_direction": "Tiếng vải và chim, không nhạc lúc nói",
+      "beats": [
+        "Hai chị em vô danh chuẩn bị một góc tưởng niệm",
+        "Em gấp khăn chệch mép",
+        "Chị đặt lại tờ giấy tên",
+        "Em dừng tay, nhìn ghế bên",
+        "Trung cảnh hai vai cùng trục",
+        "Cận khăn gấp và dòng nhãn"
+      ],
+      "id": "P37-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hai chị em vô danh chuẩn bị một góc tưởng niệm"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Em gấp khăn chệch mép"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Chị đặt lại tờ giấy tên"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Em dừng tay, nhìn ghế bên"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Trung cảnh hai vai cùng trục"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cận khăn gấp và dòng nhãn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 182,
+          "end": 204,
+          "speaker": "Ngọc Linh",
+          "text": "Ở lớp hồi tưởng hư cấu, hai chị em chuẩn bị một góc nhỏ để tưởng niệm những người đã khuất. Họ không phải con cháu được sử sách xác nhận của Lê Lai. Em gái đặt chiếc khăn xuống bàn rồi hỏi vì sao tên một người vẫn được nhắc qua nhiều đời.",
+          "label": "narration"
+        },
+        {
+          "start": 215,
+          "end": 225,
+          "speaker": "Quân lính",
+          "text": "Chị ơi, em cứ tưởng chỉ có tên vua mới được người ta kể mãi. Sao hôm nay chị ghi thêm tên Lê Lai?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 245,
+          "end": 258,
+          "speaker": "Quân lính",
+          "text": "Người làm nên một thời đại không chỉ có người đứng đầu. Có những người đã chịu mất mát để người khác còn cơ hội sống và làm tiếp công việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275,
+          "end": 280,
+          "speaker": "Quân lính",
+          "text": "Vậy mình có biết hết những điều ông đã làm không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 305,
+          "end": 312,
+          "speaker": "Quân lính",
+          "text": "Không hết. Mình nhớ công của ông, song điều chưa rõ vẫn phải để là chưa rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335,
+          "end": 341,
+          "speaker": "Ngọc Linh",
+          "text": "Em gấp lại chiếc khăn cẩn thận. Tờ giấy tên nằm riêng ở bên cạnh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC53",
+      "camera": "close",
+      "label": "historical",
+      "light": "Chân dung Lê Lai minh họa với chữ lớn, màu trung tính",
+      "audio_direction": "Tiếng giấy, đàn bầu thưa",
+      "beats": [
+        "Cận thẻ Lê Lai",
+        "Chữ quê Thanh Hóa và cộng đồng Mường",
+        "Bảng Lũng Nhai năm 1416",
+        "Thẻ gia đình tham gia phong trào theo giới thiệu bảo tàng",
+        "Cận chữ không rõ năm sinh",
+        "Hòa sang núi"
+      ],
+      "id": "P37-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cận thẻ Lê Lai"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Chữ quê Thanh Hóa và cộng đồng Mường"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Bảng Lũng Nhai năm 1416"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Thẻ gia đình tham gia phong trào theo giới thiệu bảo tàng"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Cận chữ không rõ năm sinh"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Hòa sang núi"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 390,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lai được giới thiệu là người Mường, gắn với vùng đất thuộc Thanh Hóa. Ông cùng những người thân tham gia phong trào Lam Sơn. Tư liệu tưởng niệm nhắc đến việc ông có mặt trong hội thề Lũng Nhai. Những thông tin này cho ta biết thêm bối cảnh về con người đứng sau một câu chuyện đã rất quen thuộc.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 477,
+          "speaker": "Ngọc Linh",
+          "text": "Không rõ chính xác năm sinh của ông. Những hình ảnh chân dung trong phim là minh họa, không phải ảnh hay tượng đương thời đã xác nhận diện mạo. Hãy ghi nhớ tên Lê Lai, chứ không nhận mặt lịch sử bằng một thiết kế trang phục được dựng nhiều thế kỷ sau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Tông mây bạc, nền núi trừu tượng, không sơ đồ vòng vây",
+      "audio_direction": "Gió và mưa rất nhẹ, nhạc dây trầm",
+      "beats": [
+        "Toàn núi Chí Linh",
+        "Thẻ Lam Sơn buổi đầu",
+        "Chữ thiếu thốn và bất ổn",
+        "Chân dung Lê Lợi/Lê Lai tách nền",
+        "Bảng ghi hai mốc 1418 và khoảng 1418–1419",
+        "Để một nhịp tĩnh rồi cắt"
+      ],
+      "id": "P37-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Toàn núi Chí Linh"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Thẻ Lam Sơn buổi đầu"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Chữ thiếu thốn và bất ổn"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Chân dung Lê Lợi/Lê Lai tách nền"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Bảng ghi hai mốc 1418 và khoảng 1418–1419"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Để một nhịp tĩnh rồi cắt"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 566,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu về những ngày đầu Lam Sơn nhắc đến hoàn cảnh lực lượng còn hạn chế và nhiều lần gặp sức ép. Trong mạch kể này, Chí Linh tượng trưng cho một giai đoạn khó khăn chứ không phải một trận duy nhất với tất cả chi tiết đã được biết.",
+          "label": "narration"
+        },
+        {
+          "start": 635,
+          "end": 662,
+          "speaker": "Ngọc Linh",
+          "text": "Ở câu chuyện được tưởng niệm về Lê Lai, điều cốt lõi là sự hy sinh để phong trào có thể tiếp tục. Bảo tàng Lịch sử quốc gia giới thiệu sự kiện vào năm một nghìn bốn trăm mười tám. Một số cách lập niên biểu đặt nó trong khoảng đầu khởi nghĩa. Ta giữ chú thích niên đại thay vì tự chọn một ngày chắc chắn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC53",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh trưa dịu, khăn và giấy cùng vị trí khi hồi tưởng",
+      "audio_direction": "Âm phòng, vải, tiếng chén đặt nhẹ",
+      "beats": [
+        "Em ngồi bên bàn, đọc lại tên",
+        "Chị đưa cuốn sổ gia đình hư cấu",
+        "Em nhìn trang thiếu chữ",
+        "Chị lấy tờ giấy khác, không viết vào bản cũ",
+        "Hai người soạn phần ghi nhớ",
+        "Cận bàn tay giữ khăn"
+      ],
+      "id": "P37-S05",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Em ngồi bên bàn, đọc lại tên"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chị đưa cuốn sổ gia đình hư cấu"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Em nhìn trang thiếu chữ"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Chị lấy tờ giấy khác, không viết vào bản cũ"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Hai người soạn phần ghi nhớ"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Cận bàn tay giữ khăn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 744,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện hồi tưởng, người em lấy ra một cuốn sổ cũ của nhà mình. Nhiều trang đã phai, một số tên vẫn còn nguyên, nhưng ngày tháng không phải trang nào cũng có. Cô muốn viết thêm tên người được tưởng niệm lên khoảng giấy trống.",
+          "label": "narration"
+        },
+        {
+          "start": 761,
+          "end": 769,
+          "speaker": "Quân lính",
+          "text": "Chị cho em ghi một ngày thật đẹp nhé. Có ngày tháng hẳn, sau này em sẽ nhớ được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 797,
+          "end": 811,
+          "speaker": "Quân lính",
+          "text": "Em có thể ghi mốc năm đang được dùng. Nếu chưa biết ngày thì đừng đặt ngày. Cái mình cần giữ là sự thật đang có, không phải một trang giấy nhìn thật đầy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 833,
+          "end": 841,
+          "speaker": "Quân lính",
+          "text": "Vậy em để ngày ở trang ghi chú, còn tên ở đây. Sau này có bản rõ hơn mình sửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 869,
+          "end": 876,
+          "speaker": "Ngọc Linh",
+          "text": "Người chị kéo cuốn sổ lại gần, cùng em sắp hai tờ giấy theo thứ tự.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC55",
+      "camera": "close",
+      "label": "historical",
+      "light": "Chân dung trung tính, thẻ nguồn bên cạnh; không dựng trao vật",
+      "audio_direction": "Tiếng giấy, nhạc rất nhẹ; im trước phần chuyển",
+      "beats": [
+        "Thẻ tên Lê Lai và Lê Lợi",
+        "Chữ ký ức cứu chúa",
+        "Tên tài liệu giới thiệu",
+        "Thẻ kết quả bảo toàn lãnh tụ",
+        "Ô chưa xác quyết lời nói nguyên văn",
+        "Chuyển vào đoạn về Lê Lai"
+      ],
+      "id": "P37-S06",
+      "start": 900,
+      "end": 1080,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Thẻ tên Lê Lai và Lê Lợi"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Chữ ký ức cứu chúa"
+        },
+        {
+          "start": 960,
+          "end": 990,
+          "description": "Tên tài liệu giới thiệu"
+        },
+        {
+          "start": 990,
+          "end": 1020,
+          "description": "Thẻ kết quả bảo toàn lãnh tụ"
+        },
+        {
+          "start": 1020,
+          "end": 1050,
+          "description": "Ô chưa xác quyết lời nói nguyên văn"
+        },
+        {
+          "start": 1050,
+          "end": 1080,
+          "description": "Chuyển vào đoạn về Lê Lai"
+        }
+      ],
+      "lines": [
+        {
+          "start": 905,
+          "end": 928,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện lưu truyền về buổi đầu Lam Sơn, Lê Lai chấp nhận hy sinh và trở thành một nhân vật đặc biệt trong ký ức về cuộc khởi nghĩa. Người đời sau dùng hình tượng ấy để nói về sự gắn bó với mục đích chung, và về công lao mà cộng đồng không được quên.",
+          "label": "narration"
+        },
+        {
+          "start": 995,
+          "end": 1015,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta không có bản ghi nguyên vẹn từng lời nói hay từng hình ảnh của sự kiện. Phần dưới đây giữ trọng tâm vào sự kiện, ý nghĩa và kết quả được ghi nhớ; cảnh tượng bạo lực không cần xuất hiện để khán giả cảm nhận sự mất mát.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T58",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T58",
+      "id": "P37-S07",
+      "start": 1080,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1280,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T58"
+        },
+        {
+          "start": 1280,
+          "end": 1480,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1480,
+          "end": 1680,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu xám dịu, mặt núi sáng hơn cuối cảnh; không thi thể",
+      "audio_direction": "Gió thưa, một nốt đàn ngân, tắt nhạc khi đọc",
+      "beats": [
+        "Chữ tưởng niệm Lê Lai",
+        "Dòng ý nghĩa bảo toàn phong trào",
+        "Chân dung Lê Lai minh họa đứng riêng",
+        "Chữ Lam Sơn tiếp diễn",
+        "Nhịp trống có chủ đích",
+        "Hòa về bàn vải"
+      ],
+      "id": "P37-S08",
+      "start": 1680,
+      "end": 1860,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1710,
+          "description": "Chữ tưởng niệm Lê Lai"
+        },
+        {
+          "start": 1710,
+          "end": 1740,
+          "description": "Dòng ý nghĩa bảo toàn phong trào"
+        },
+        {
+          "start": 1740,
+          "end": 1770,
+          "description": "Chân dung Lê Lai minh họa đứng riêng"
+        },
+        {
+          "start": 1770,
+          "end": 1800,
+          "description": "Chữ Lam Sơn tiếp diễn"
+        },
+        {
+          "start": 1800,
+          "end": 1830,
+          "description": "Nhịp trống có chủ đích"
+        },
+        {
+          "start": 1830,
+          "end": 1860,
+          "description": "Hòa về bàn vải"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1685,
+          "end": 1709,
+          "speaker": "Ngọc Linh",
+          "text": "Trong truyền thuật vừa kể, công lao của Lê Lai gắn với việc giúp phong trào giữ được người lãnh đạo và cơ hội tiếp tục. Không nên xem sự hy sinh ấy như chi tiết kịch tính để lặp nhiều lần, cũng không nên đánh giá giá trị của nó bằng cảnh giao tranh hay số lượng hình ảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 1775,
+          "end": 1794,
+          "speaker": "Ngọc Linh",
+          "text": "Ký ức về một con người còn sống trong tên đất, trong nơi tưởng niệm, trong cách hậu thế nhắc đến họ. Từ đây bộ phim chuyển sang câu hỏi: những thông tin nào còn cần đối chiếu, và truyền thống tưởng niệm đã gìn giữ điều gì?",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC53",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Giấy sáng, hai dòng năm khác nhau có nhãn riêng",
+      "audio_direction": "Tiếng lật trang, không nhạc trong phần giải thích",
+      "beats": [
+        "Hai ô 1418 và 1427",
+        "Thẻ giới thiệu Lê Lai của bảo tàng",
+        "Thẻ ĐVSKTT ghi tên Lê Lai năm 1427",
+        "Chữ chưa đồng nhất hai nhân vật",
+        "Phóng gần thẻ ghi cần đối chiếu",
+        "Chuyển về tên tưởng niệm"
+      ],
+      "id": "P37-S09",
+      "start": 1860,
+      "end": 2040,
+      "beat_timeline": [
+        {
+          "start": 1860,
+          "end": 1890,
+          "description": "Hai ô 1418 và 1427"
+        },
+        {
+          "start": 1890,
+          "end": 1920,
+          "description": "Thẻ giới thiệu Lê Lai của bảo tàng"
+        },
+        {
+          "start": 1920,
+          "end": 1950,
+          "description": "Thẻ ĐVSKTT ghi tên Lê Lai năm 1427"
+        },
+        {
+          "start": 1950,
+          "end": 1980,
+          "description": "Chữ chưa đồng nhất hai nhân vật"
+        },
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "Phóng gần thẻ ghi cần đối chiếu"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "Chuyển về tên tưởng niệm"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1865,
+          "end": 1888,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đọc sử liệu, có một điểm cần chú ý. Một đoạn trong Đại Việt sử ký toàn thư ở năm một nghìn bốn trăm hai mươi bảy còn ghi một người mang tên Lê Lai. Điều này cần được đối chiếu với các tài liệu về người được tưởng niệm qua sự kiện buổi đầu Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 1955,
+          "end": 1981,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta chưa đủ cơ sở ở đây để đồng nhất hai người chỉ vì trùng tên, cũng không dùng ghi chép muộn ấy để bác bỏ một cách vội vàng truyền thống tưởng niệm. Cả hai dòng được giữ riêng trong niên biểu, chờ nghiên cứu sâu hơn. Đó là cách để một bộ phim tôn trọng cả ký ức lẫn chứng cứ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC53",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng chiều ấm, khăn và cuốn sổ không đổi",
+      "audio_direction": "Tiếng vải, nhạc dây rất thấp; giữa lời không nhạc",
+      "beats": [
+        "Hai chị em gấp khăn xong",
+        "Em đặt hai thẻ ngày liền nhau có nhãn lệ giỗ",
+        "Chị kiểm tên rồi đẩy tờ giấy về",
+        "Em ngẩng nhìn chị",
+        "Hai người giữ im lặng ngắn",
+        "Cận khăn và tờ ghi chú"
+      ],
+      "id": "P37-S10",
+      "start": 2040,
+      "end": 2220,
+      "beat_timeline": [
+        {
+          "start": 2040,
+          "end": 2070,
+          "description": "Hai chị em gấp khăn xong"
+        },
+        {
+          "start": 2070,
+          "end": 2100,
+          "description": "Em đặt hai thẻ ngày liền nhau có nhãn lệ giỗ"
+        },
+        {
+          "start": 2100,
+          "end": 2130,
+          "description": "Chị kiểm tên rồi đẩy tờ giấy về"
+        },
+        {
+          "start": 2130,
+          "end": 2160,
+          "description": "Em ngẩng nhìn chị"
+        },
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "Hai người giữ im lặng ngắn"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "Cận khăn và tờ ghi chú"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2045,
+          "end": 2060,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp hồi tưởng, chiếc khăn đã được gấp xong. Người chị cho em xem hai thẻ ghi ngày theo truyền thống tưởng niệm. Cô em hiểu vì sao hai tên thường được nhắc gần nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2081,
+          "end": 2089,
+          "speaker": "Quân lính",
+          "text": "Em đã hiểu. Người ta nhắc công của ông trước khi đến ngày giỗ người đứng đầu phong trào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2117,
+          "end": 2128,
+          "speaker": "Quân lính",
+          "text": "Đúng, đó là điều dân gian ghi nhớ. Mình phải nói đó là truyền thống về sau, không phải hôm nay đang đứng ở năm khởi nghĩa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2153,
+          "end": 2159,
+          "speaker": "Quân lính",
+          "text": "Thế em sẽ ghi ở trang tưởng niệm. Trang sử vẫn để riêng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2189,
+          "end": 2197,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người khép cuốn sổ. Trên màn hình, nhãn hồi tưởng vẫn còn cho tới khi cảnh kết thúc.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC53",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Thẻ tưởng niệm rõ, hình ảnh biểu tượng trang nhã",
+      "audio_direction": "Âm chuông rất nhẹ, đàn bầu, không mô phỏng nghi thức cụ thể",
+      "beats": [
+        "Chữ lệ giỗ dân gian",
+        "Hai thẻ 21 và 22 tháng tám âm lịch",
+        "Tên Lê Lai trước Lê Lợi",
+        "Nhãn truyền thống hậu thế",
+        "Cận họ tên trên giấy",
+        "Hòa sang phong cảnh đồi"
+      ],
+      "id": "P37-S11",
+      "start": 2220,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Chữ lệ giỗ dân gian"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Hai thẻ 21 và 22 tháng tám âm lịch"
+        },
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Tên Lê Lai trước Lê Lợi"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Nhãn truyền thống hậu thế"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Cận họ tên trên giấy"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Hòa sang phong cảnh đồi"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2225,
+          "end": 2247,
+          "speaker": "Ngọc Linh",
+          "text": "Dân gian còn truyền câu “Hăm mốt Lê Lai, hăm hai Lê Lợi”. Cách nhắc ấy gắn với lệ tưởng niệm công lao Lê Lai trước ngày giỗ Lê Lợi. Điều đáng nhớ là sự ghi ơn, chứ không phải biến một câu truyền khẩu thành bằng chứng cho toàn bộ diễn biến của sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 2315,
+          "end": 2337,
+          "speaker": "Ngọc Linh",
+          "text": "Những đền thờ và việc tưởng niệm của hậu thế cho thấy câu chuyện tiếp tục có ý nghĩa vượt qua thời đại của cuộc khởi nghĩa. Phim giữ lớp truyền thống ở vị trí riêng, tránh đưa các nghi thức được biết ngày nay vào một cảnh ở đầu thế kỷ mười lăm.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Toàn núi lúc trời sáng vừa, chữ năm 1420–1423 cuối cảnh",
+      "audio_direction": "Chủ đề Lam Sơn trở lại ở nhịp chậm, gió, đoạn kết nhạc riêng",
+      "beats": [
+        "Phong cảnh núi Chí Linh tượng trưng",
+        "Tên Lê Lai và mốc tham chiếu",
+        "Bảng ba điều ghi nhớ",
+        "Thẻ câu hỏi về niên đại",
+        "Chuyển dần sang 1420–1423",
+        "Tựa Những ngày Chí Linh"
+      ],
+      "id": "P37-S12",
+      "start": 2400,
+      "end": 2700,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2450,
+          "description": "Phong cảnh núi Chí Linh tượng trưng"
+        },
+        {
+          "start": 2450,
+          "end": 2500,
+          "description": "Tên Lê Lai và mốc tham chiếu"
+        },
+        {
+          "start": 2500,
+          "end": 2550,
+          "description": "Bảng ba điều ghi nhớ"
+        },
+        {
+          "start": 2550,
+          "end": 2600,
+          "description": "Thẻ câu hỏi về niên đại"
+        },
+        {
+          "start": 2600,
+          "end": 2650,
+          "description": "Chuyển dần sang 1420–1423"
+        },
+        {
+          "start": 2650,
+          "end": 2700,
+          "description": "Tựa Những ngày Chí Linh"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2425,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lai vẫn là một cái tên đặc biệt trong lịch sử Lam Sơn. Qua sự kiện được tưởng niệm và những truyền thống về sau, chúng ta nhìn thấy một cách cộng đồng gìn giữ công lao của những người không chứng kiến ngày thắng lợi cuối cùng.",
+          "label": "narration"
+        },
+        {
+          "start": 2505,
+          "end": 2533,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc khởi nghĩa còn phải vượt qua nhiều năm khó khăn. Tập tiếp theo sẽ theo dõi chặng một nghìn bốn trăm hai mươi đến một nghìn bốn trăm hai mươi ba, với những vấn đề về thiếu thốn, sự mất mát và một thời kỳ hòa hoãn. Hãy nhớ rằng các mốc ấy là một chặng tổng hợp nhiều sự kiện, không nên kể thành một trận duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2605,
+          "end": 2621,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin hẹn các bạn ở tập sau. Chiếc khăn và cuốn sổ trong hồi tưởng là hư cấu nghệ thuật, còn cái tên Lê Lai được giữ trong lịch sử và sự tưởng nhớ của nhiều thế hệ.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai chị em trong hồi tưởng tưởng niệm hậu thế trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}
