@@ -1,0 +1,514 @@
+{
+  "id": "T45",
+  "asset_ids": [
+    "BC41",
+    "K15",
+    "K16",
+    "NV092",
+    "NV112",
+    "NV115"
+  ],
+  "sources": [
+    "S49",
+    "S56"
+  ],
+  "context": "Chặng quân Nguyên rút khỏi Đại Việt năm 1285, gắn Vạn Kiếp và vùng Đông Bắc; tên Truy kích sông Cầu lấy nguyên từ Bible.",
+  "outcome": "Quân xâm lược thất bại, Thoát Hoan thoát về phía nhà Nguyên; độc lập Đại Việt được bảo vệ.",
+  "historical_limits": "Tên trận đơn nhất Truy kích sông Cầu và diễn biến Lý Hằng tại chính địa điểm này chưa xác định đủ. Không minh họa chuyện ống đồng thành chứng cứ chắc chắn, không mô tả hành trình truy kích cụ thể.",
+  "pronunciation": "Sông Cầu; Thoát Hoan; Lý Hằng; Vạn Kiếp.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "S56 nhắc nhiều khu vực Vạn Kiếp và Lạng Sơn; cần xác nhận cách quy địa danh sông Cầu, địa điểm Lý Hằng tử vong và gần gũi T38; giữ ID, chặn dựng theo pha gốc."
+  ],
+  "qa": {
+    "history": {
+      "score": 7.5,
+      "evidence": "Kết cục chung có căn cứ nhưng nhan đề và địa danh chưa đủ"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Hậu chiến và hồi hương"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu rõ giới hạn chứng cứ"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại dân binh, không đặt lời địch"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Khung sông đồi và tái thiết"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không nhập chiến dịch 1288"
+    },
+    "integration": {
+      "score": 6,
+      "evidence": "Preset và địa danh cần sửa"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Chỉ có dự kiến thời gian"
+    }
+  },
+  "minutes": 14,
+  "title": "Truy kích sông Cầu",
+  "narrator": "Ngọc Linh",
+  "film": "P28",
+  "engine_id": "T45",
+  "engine_file": "battles/T45_truy_kich_song_cau.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV092",
+    "tuong_B_NV112",
+    "tuong_B_NV115"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T45-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây mùa hè qua vùng đồi",
+      "beats": [
+        "Bề mặt sông và đồi xanh",
+        "Chữ Vạn Kiếp và Đông Bắc",
+        "Hình cờ Nguyên mờ đứng xa",
+        "Không vẽ tuyến truy kích"
+      ],
+      "audio_direction": "Gió, tiếng nước, trống nền nhỏ",
+      "lines": [
+        {
+          "start": 15,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối cuộc chiến năm một nghìn hai trăm tám mươi lăm, quân Nguyên không giữ được thế chiếm đóng trước kia. Các nguồn nhắc những cuộc giao tranh ở vùng Vạn Kiếp và Đông Bắc khi lực lượng xâm lược rời Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Tên sông Cầu được dùng cho đoạn phim này theo danh mục dự án. Tuy vậy, nguồn còn lại chưa cho phép xác định mọi tình tiết thuộc một trận độc lập trên một khúc sông duy nhất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Bề mặt sông và đồi xanh"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Vạn Kiếp và Đông Bắc"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hình cờ Nguyên mờ đứng xa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Không vẽ tuyến truy kích"
+        }
+      ]
+    },
+    {
+      "id": "T45-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC41",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng qua rặng cây",
+      "beats": [
+        "Quân sĩ ngồi xoa bắp chân",
+        "Chiếc dép rách được đặt cạnh",
+        "Người trưởng toán nói với mọi người",
+        "Hưng Đạo lắng nghe"
+      ],
+      "audio_direction": "Tiếng vải, chim, không nhạc",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "Quân lính",
+          "text": "Đường làng tôi có cây đa, giờ không biết còn cây ấy nữa không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 153,
+          "speaker": "Quân lính",
+          "text": "Tôi ở bên kia sông. Khi nào yên, tôi muốn đi xem cùng anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 157,
+          "end": 167,
+          "speaker": "NV092",
+          "text": "Người nào bị thương, phải được chăm nom. Người nào có quê bị phá, hãy nghĩ đến lúc giúp dựng lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 171,
+          "end": 177,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, người dân có thật được yên rồi chăng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 181,
+          "end": 188,
+          "speaker": "NV092",
+          "text": "Chỉ khi việc bảo vệ bờ cõi đã xong mới có thể nói như thế.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Quân sĩ ngồi xoa bắp chân"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Chiếc dép rách được đặt cạnh"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Người trưởng toán nói với mọi người"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Hưng Đạo lắng nghe"
+        }
+      ]
+    },
+    {
+      "id": "T45-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC41",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh rọi gián tiếp trên giấy",
+      "beats": [
+        "Tên Thoát Hoan và Lý Hằng",
+        "Dải trang sử tượng trưng, không vẽ vũ khí",
+        "Phù hiệu Nguyên ở trung cảnh",
+        "Mặt sông trầm"
+      ],
+      "audio_direction": "Một âm dây kéo dài",
+      "lines": [
+        {
+          "start": 255,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Thoát Hoan là người giữ vai trò chỉ huy lớn trong cuộc xâm lược này. Lý Hằng là một tướng của quân Nguyên. Những câu chuyện lưu truyền về cuộc tháo lui của họ có nhiều chi tiết thường được kể lại.",
+          "label": "narration"
+        },
+        {
+          "start": 288,
+          "end": 306,
+          "speaker": "Ngọc Linh",
+          "text": "Ta không nên lấy câu chuyện sinh động nhất thay cho điều đã được đối chiếu chắc chắn. Kết cục về sự thất bại của chiến dịch rõ ràng hơn nhiều so với từng tình tiết ở một địa điểm cụ thể.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Thoát Hoan và Lý Hằng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Dải trang sử tượng trưng, không vẽ vũ khí"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Phù hiệu Nguyên ở trung cảnh"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mặt sông trầm"
+        }
+      ]
+    },
+    {
+      "id": "T45-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC41",
+      "camera": "high",
+      "label": "historical",
+      "light": "Haze xanh, ánh tản",
+      "beats": [
+        "Hai miền đồi và vực nước trong tranh toàn cảnh",
+        "Cờ và chuyển động giao tranh rất xa",
+        "Khung vắng người",
+        "Chữ Kết thúc cuộc chiến lần thứ hai"
+      ],
+      "audio_direction": "Trống ngắn, tắt dần",
+      "lines": [
+        {
+          "start": 375,
+          "end": 390,
+          "speaker": "Ngọc Linh",
+          "text": "Những trận cuối ở vùng Đông Bắc góp phần chấm dứt sự hiện diện của đạo quân xâm lược. Thoát Hoan thoát về bên kia biên giới, nhưng mục tiêu của cuộc chiến không đạt được.",
+          "label": "narration"
+        },
+        {
+          "start": 394,
+          "end": 396,
+          "speaker": "Quân lính",
+          "text": "Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 400,
+          "end": 418,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Trần đã giữ được nền tự chủ. Cái giá của chiến tranh không thể chỉ nói bằng những con số quân lính trong một bức hình. Những người còn lại bắt đầu tính cách khôi phục cuộc sống đã bị đảo lộn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Hai miền đồi và vực nước trong tranh toàn cảnh"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cờ và chuyển động giao tranh rất xa"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Khung vắng người"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Chữ Kết thúc cuộc chiến lần thứ hai"
+        }
+      ]
+    },
+    {
+      "id": "T45-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC41",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều lọc qua cỏ",
+      "beats": [
+        "Một chiếc cáng trống",
+        "Quân sĩ cất tấm khăn",
+        "Nhìn sang bờ sông vắng bóng hàng quán",
+        "Hưng Đạo đứng yên"
+      ],
+      "audio_direction": "Gió, tiếng khăn gấp",
+      "lines": [
+        {
+          "start": 495,
+          "end": 501,
+          "speaker": "Quân lính",
+          "text": "Năm ngoái tôi còn nghĩ cả đời chỉ quanh quẩn ruộng nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 505,
+          "end": 510,
+          "speaker": "NV092",
+          "text": "Quanh quẩn ruộng nhà không phải điều đáng hổ thẹn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 514,
+          "end": 520,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ mong được cày một mùa mà không nghe tin giặc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 524,
+          "end": 531,
+          "speaker": "NV092",
+          "text": "Thì ngày mai, việc giữ lấy mùa cày ấy cũng quan trọng như hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 535,
+          "end": 545,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại tưởng tượng hướng về người dân bình thường, không phải lời chép nguyên văn của vị Quốc công.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Một chiếc cáng trống"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Quân sĩ cất tấm khăn"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Nhìn sang bờ sông vắng bóng hàng quán"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hưng Đạo đứng yên"
+        }
+      ]
+    },
+    {
+      "id": "T45-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC41",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Nắng thấp trên mặt nước",
+      "beats": [
+        "Quân sĩ bước qua bậc đá",
+        "Hai bàn tay rửa bụi",
+        "Khăn áo treo hong",
+        "Một nét mặt nhẹ đi"
+      ],
+      "audio_direction": "Nước chảy, sáo ngắn",
+      "lines": [
+        {
+          "start": 615,
+          "end": 623,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ về thăm cha trước. Nếu lúa nhà anh chưa gieo thì tôi sang giúp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 627,
+          "end": 633,
+          "speaker": "Quân lính",
+          "text": "Đừng quên lời đấy. Mùa tới nhà tôi còn thiếu tay làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 637,
+          "end": 659,
+          "speaker": "Ngọc Linh",
+          "text": "Đi qua chiến tranh khiến những việc đơn sơ như một bữa cơm đủ người trở nên đáng quý. Với người sống trong thế kỷ mười ba, thắng lợi mở lại khả năng đó. Còn với triều đình, nó mở đầu những việc khác: bang giao, khôi phục làng mạc, giữ vững đất nước.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Quân sĩ bước qua bậc đá"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Hai bàn tay rửa bụi"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Khăn áo treo hong"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Một nét mặt nhẹ đi"
+        }
+      ]
+    },
+    {
+      "id": "T45-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hòa chiều thành sáng mới",
+      "beats": [
+        "Sông uốn quanh núi",
+        "Tiêu đề 1285",
+        "Hòa qua hai mùa bằng cảnh cây",
+        "Tiêu đề 1287 hiện"
+      ],
+      "audio_direction": "Nhạc tĩnh sau chiến thắng, rồi sắc thái bất an",
+      "lines": [
+        {
+          "start": 735,
+          "end": 757,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi năm một nghìn hai trăm tám mươi lăm không phải dấu chấm cuối của mọi cuộc xâm lược từ nhà Nguyên. Chỉ ít năm sau, Đại Việt lại đứng trước thử thách lớn. Lần này, câu chuyện của lương thực, đường biển và các cửa sông trở nên đặc biệt quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 772,
+          "end": 782,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta chuyển sang cuộc kháng chiến lần thứ ba, với trận Vân Đồn và một địa danh đã rất quen: Vạn Kiếp.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Sông uốn quanh núi"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Tiêu đề 1285"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Hòa qua hai mùa bằng cảnh cây"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Tiêu đề 1287 hiện"
+        }
+      ]
+    }
+  ]
+}

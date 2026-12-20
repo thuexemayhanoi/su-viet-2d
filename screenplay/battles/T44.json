@@ -1,0 +1,578 @@
+{
+  "id": "T44",
+  "asset_ids": [
+    "BC44",
+    "K15",
+    "K16",
+    "NV090",
+    "NV091",
+    "NV092",
+    "NV113",
+    "NV114"
+  ],
+  "sources": [
+    "S49",
+    "S56"
+  ],
+  "context": "Tây Kết năm 1285 có hơn một lần giao chiến được sử nhắc; T44 tập trung đoạn thắng lợi sau phản công Chương Dương, khi lực lượng Toa Đô thất bại.",
+  "outcome": "Toa Đô tử trận, Ô Mã Nhi thoát được; quân Trần làm tan rã mối đe dọa lớn còn lại.",
+  "historical_limits": "Không gộp lần giao chiến Tây Kết trước với lần Toa Đô tử trận. Không gán từng đơn vị, lời trăn trối hay tâm lý cho Toa Đô, không tái hiện thi thể.",
+  "pronunciation": "Tây Kết; Toa Đô; Ô Mã Nhi; Thiên Mạc.",
+  "issues": [
+    "Duyệt phân vai chỉ huy với nguồn bổ sung; tránh gọi hai trận thành một."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S49 và S56 cùng xác nhận kết quả; cần đối chiếu niên đại hai chặng"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Kết nối chiến thắng với hậu quả"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC rõ ranh giới các trận"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Tái dựng phía Trần không bịa lời địch"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Bãi sông, khói, chiều"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Phân biệt hai lần Tây Kết"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Không có adapter cảnh hậu chiến"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Cue ước lượng"
+    }
+  },
+  "minutes": 16,
+  "title": "Tây Kết",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P28",
+  "engine_id": "T44",
+  "engine_file": "battles/T44_tay_ket.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV092",
+    "tuong_A_NV091",
+    "tuong_B_NV113",
+    "tuong_B_NV114"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T44-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC44",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mù sáng trên vùng bãi sông",
+      "beats": [
+        "Đồng bãi ở gần dòng nước",
+        "Hai lớp thời gian bằng tiêu đề",
+        "Tên Tây Kết hiện hai lần riêng",
+        "Khói xa dưới đường chân trời"
+      ],
+      "audio_direction": "Gió bãi, trống trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Tây Kết không chỉ xuất hiện một lần trong ghi chép cuộc chiến năm một nghìn hai trăm tám mươi lăm. Trước đó sử đã nhắc giao chiến tại đây trong chặng phản công. Lần chúng ta đang tìm hiểu gắn với sự thất bại của lực lượng Toa Đô.",
+          "label": "narration"
+        },
+        {
+          "start": 51,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cuộc giao chiến không nên nhập thành một chỉ vì mang chung tên địa danh. Chúng thuộc một cuộc chiến mà tình thế thay đổi nhanh trên khắp đồng bằng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Đồng bãi ở gần dòng nước"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Hai lớp thời gian bằng tiêu đề"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Tên Tây Kết hiện hai lần riêng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Khói xa dưới đường chân trời"
+        }
+      ]
+    },
+    {
+      "id": "T44-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC44",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Mây dày, ánh loang trên mặt đất",
+      "beats": [
+        "Sơ đồ khái niệm hai lực lượng Nguyên tách biệt",
+        "Phông sông và ruộng",
+        "Cờ tượng trưng nhà Nguyên",
+        "Dòng chữ mất liên hệ, không vạch hướng di chuyển"
+      ],
+      "audio_direction": "Âm dây trầm, nhịp đều",
+      "lines": [
+        {
+          "start": 135,
+          "end": 155,
+          "speaker": "Ngọc Linh",
+          "text": "Đạo quân Toa Đô từng gây sức ép từ phía nam. Sau thắng lợi ở khu vực kinh thành, cuộc kháng chiến vẫn chưa hết nguy hiểm vì lực lượng ấy còn tồn tại. Chính sử nhắc Toa Đô và Ô Mã Nhi trong giai đoạn này.",
+          "label": "narration"
+        },
+        {
+          "start": 170,
+          "end": 184,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta không biết nội dung mọi mệnh lệnh phía họ. Điều có thể nói là nỗ lực liên kết giữa các lực lượng quân Nguyên không cứu vãn được tình thế.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Sơ đồ khái niệm hai lực lượng Nguyên tách biệt"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Phông sông và ruộng"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cờ tượng trưng nhà Nguyên"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Dòng chữ mất liên hệ, không vạch hướng di chuyển"
+        }
+      ]
+    },
+    {
+      "id": "T44-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC44",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh bên trên bùn và vải",
+      "beats": [
+        "Nhân Tông xem một mảnh vải bẩn",
+        "Quân sĩ trình báo khái quát tình hình",
+        "Hưng Đạo đứng bên cạnh",
+        "Một khoảng im trước câu đáp"
+      ],
+      "audio_direction": "Tiếng gió, bước chân nặng",
+      "lines": [
+        {
+          "start": 255,
+          "end": 264,
+          "speaker": "Quân lính",
+          "text": "Tâu bệ hạ, các làng vùng bãi còn chưa yên. Người chạy loạn hỏi liệu có thể về được chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268,
+          "end": 277,
+          "speaker": "NV091",
+          "text": "Chưa nên hứa là hết nguy hiểm khi chiến cuộc chưa xong. Hãy nói thật để dân khỏi lầm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 281,
+          "end": 287,
+          "speaker": "NV092",
+          "text": "Kinh thành đã có tin mừng. Nhưng còn việc nặng ở trước mặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 291,
+          "end": 299,
+          "speaker": "NV091",
+          "text": "Khi báo tin thắng, cũng phải nhớ báo nơi người dân có thể nhận trợ giúp.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Nhân Tông xem một mảnh vải bẩn"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Quân sĩ trình báo khái quát tình hình"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hưng Đạo đứng bên cạnh"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Một khoảng im trước câu đáp"
+        }
+      ]
+    },
+    {
+      "id": "T44-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC44",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh phẳng dưới mây",
+      "beats": [
+        "Cờ hai phe giữa màn bụi",
+        "Người và vật ở trung cảnh, không vẽ đường bao vây",
+        "Chuyển động bãi sông mờ",
+        "Cắt thẳng sang nhịp lắng"
+      ],
+      "audio_direction": "Trống gấp thoáng, tiếng chân, im dần",
+      "lines": [
+        {
+          "start": 375,
+          "end": 394,
+          "speaker": "Ngọc Linh",
+          "text": "Tây Kết đánh dấu sự đổ vỡ của một trong những lực lượng xâm lược lớn năm ấy. Quân Trần giành thắng lợi trong cuộc giao chiến. Toa Đô tử trận. Ô Mã Nhi thoát đi và sẽ còn xuất hiện trong cuộc chiến sau.",
+          "label": "narration"
+        },
+        {
+          "start": 398,
+          "end": 401,
+          "speaker": "Quân lính",
+          "text": "Vững lòng, Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 405,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Ta nhắc kết cục mà không tái dựng lời cuối của người đã chết hoặc gán một khoảnh khắc cụ thể khi không có chứng cứ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ hai phe giữa màn bụi"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Người và vật ở trung cảnh, không vẽ đường bao vây"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chuyển động bãi sông mờ"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cắt thẳng sang nhịp lắng"
+        }
+      ]
+    },
+    {
+      "id": "T44-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC44",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Chiều hắt, màu đất và nước",
+      "beats": [
+        "Quân sĩ quay lại điểm nghỉ",
+        "Một người đỡ bạn lên",
+        "Nhân Tông dừng cạnh người đưa tin",
+        "Cận mặt lặng"
+      ],
+      "audio_direction": "Nhạc mộc, tiếng bước chân ngắt",
+      "lines": [
+        {
+          "start": 495,
+          "end": 502,
+          "speaker": "Quân lính",
+          "text": "Bệ hạ, tôi nghĩ mình phải reo. Mà giờ chỉ nghe tiếng thở của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 506,
+          "end": 511,
+          "speaker": "NV091",
+          "text": "Không cần phải reo nếu ngươi thấy mệt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 515,
+          "end": 520,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn về thấy cha vẫn ở nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 524,
+          "end": 534,
+          "speaker": "NV091",
+          "text": "Hãy nghỉ. Ngày bình an tới gần, nhưng người ta còn phải vượt qua những mất mát của ngày hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 538,
+          "end": 547,
+          "speaker": "Ngọc Linh",
+          "text": "Những người vô danh ở đây là tưởng tượng nghệ thuật, nhằm nhìn chiến tranh từ thân phận con người.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Quân sĩ quay lại điểm nghỉ"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Một người đỡ bạn lên"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Nhân Tông dừng cạnh người đưa tin"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Cận mặt lặng"
+        }
+      ]
+    },
+    {
+      "id": "T44-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC44",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh nến ấm, vùng tối yên",
+      "beats": [
+        "Cận tờ sử ký tượng trưng",
+        "Chữ Toa Đô, Ô Mã Nhi",
+        "Hình dải vải trắng phi biểu tượng chính trị",
+        "Màn hình tối dịu"
+      ],
+      "audio_direction": "Một âm trầm kéo rồi lặng",
+      "lines": [
+        {
+          "start": 615,
+          "end": 633,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư không chỉ lưu kết quả trận đánh mà còn ghi sự nhìn nhận của vua Trần đối với người tướng đã chết. Sử thần đời sau bàn về câu chuyện ấy từ quan niệm đạo đức của thời quân chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 648,
+          "end": 665,
+          "speaker": "Ngọc Linh",
+          "text": "Ta không cần dựng thành cảnh khoe chiến công trên thi thể. Thắng lợi có ý nghĩa khi nó chấm dứt cuộc xâm lược, và việc ghi nhận số phận con người không làm giảm ý nghĩa bảo vệ đất nước.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Cận tờ sử ký tượng trưng"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Chữ Toa Đô, Ô Mã Nhi"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Hình dải vải trắng phi biểu tượng chính trị"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Màn hình tối dịu"
+        }
+      ]
+    },
+    {
+      "id": "T44-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC44",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng chiều xuyên mây",
+      "beats": [
+        "Cờ hạ nhịp",
+        "Hưng Đạo trao đổi với Thánh Tông",
+        "Hai người nhìn bãi ruộng",
+        "Người quân sĩ thu lại tấm vải"
+      ],
+      "audio_direction": "Sáo thấp, gió",
+      "lines": [
+        {
+          "start": 735,
+          "end": 741,
+          "speaker": "NV090",
+          "text": "Chúng ta đã đi qua những ngày phải rời cả kinh đô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 745,
+          "end": 755,
+          "speaker": "NV092",
+          "text": "Những ngày ấy còn trong lòng nhiều người. Không được nghĩ thắng một trận là mọi lo toan sẽ biến mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 759,
+          "end": 766,
+          "speaker": "NV090",
+          "text": "Rồi còn việc với phương Bắc, với trăm họ, với từng vùng bị tàn phá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 770,
+          "end": 776,
+          "speaker": "NV092",
+          "text": "Phải cân nhắc mỗi việc cho đến khi bờ cõi thực sự yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 780,
+          "end": 787,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là lời tái dựng, đặt trong bối cảnh một cuộc chiến sắp kết thúc.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Cờ hạ nhịp"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Hưng Đạo trao đổi với Thánh Tông"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Hai người nhìn bãi ruộng"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Người quân sĩ thu lại tấm vải"
+        }
+      ]
+    },
+    {
+      "id": "T44-S08",
+      "start": 840,
+      "end": 960,
+      "setting": "BC44",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn không bão hòa",
+      "beats": [
+        "Sông trở lại yên",
+        "Các địa danh Hàm Tử, Chương Dương, Tây Kết hiện riêng",
+        "Hình thành Thăng Long xa",
+        "Khép bằng dải đồi phương Bắc"
+      ],
+      "audio_direction": "Dây mở nhẹ rồi trống đơn",
+      "lines": [
+        {
+          "start": 855,
+          "end": 875,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc phản công năm ấy đã lật ngược tình thế. Những chiến thắng ở Hàm Tử, Chương Dương, Tây Kết góp phần đưa cuộc kháng chiến lần thứ hai đến thắng lợi. Phía bắc, việc quân Nguyên rời Đại Việt cũng diễn ra trong những cuộc giao tranh khác.",
+          "label": "narration"
+        },
+        {
+          "start": 890,
+          "end": 902,
+          "speaker": "Ngọc Linh",
+          "text": "Ta sẽ chuyển tới chặng ấy, không nhầm rằng tất cả các sự kiện đều diễn ra sau Tây Kết theo một đường thời gian duy nhất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Sông trở lại yên"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Các địa danh Hàm Tử, Chương Dương, Tây Kết hiện riêng"
+        },
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Hình thành Thăng Long xa"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Khép bằng dải đồi phương Bắc"
+        }
+      ]
+    }
+  ]
+}

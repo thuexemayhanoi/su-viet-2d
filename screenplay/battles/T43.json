@@ -1,0 +1,377 @@
+{
+  "id": "T43",
+  "asset_ids": [
+    "BC36",
+    "K15",
+    "K16",
+    "NV090",
+    "NV091",
+    "NV093"
+  ],
+  "sources": [
+    "S49",
+    "S45",
+    "S56"
+  ],
+  "context": "Sau chặng Chương Dương và phản công kinh thành năm 1285, hai vua nhà Trần trở về Thăng Long.",
+  "outcome": "Thăng Long được khôi phục quyền kiểm soát; bài thơ Quang Khải gợi trách nhiệm dựng lại thái bình.",
+  "historical_limits": "Hai vua về kinh vào tháng sáu âm lịch theo Toàn thư; cảnh người trở về là tái dựng. Không gán chiến đấu từng phố, không sử dụng preset vây thành như tái hiện được chứng minh.",
+  "pronunciation": "Thăng Long; Trần Thánh Tông; Trần Nhân Tông; Quang Khải.",
+  "issues": [
+    "Cần tách cảnh hồi kinh khỏi mốc chiến thắng Chương Dương và tránh lặp T42."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "Toàn thư ghi hồi kinh và thơ"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Đi từ thắng lợi đến tái thiết"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "Ý nghĩa thái bình tự nhiên"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Hai vua trao đổi chuyện dân"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh đô thành và nhịp đối lập"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Phân biệt vua và thượng hoàng"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset siege không khớp đoạn hồi kinh"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Khoảng lặng cần duyệt"
+    }
+  },
+  "minutes": 10,
+  "title": "Giải phóng Thăng Long",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P27",
+  "engine_id": "T43",
+  "engine_file": "battles/T43_giai_phong_thang_long.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV093"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T43-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng mát, sương trên mái",
+      "beats": [
+        "Cổng thành và mái nhà yên ắng",
+        "Bóng người trở về",
+        "Cờ nhà Trần trên nền xa",
+        "Khuôn hình tĩnh trên con đường"
+      ],
+      "audio_direction": "Gió qua mái, mõ mộc thưa",
+      "lines": [
+        {
+          "start": 15,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Thăng Long đã từng là nơi triều đình phải rời bỏ để bảo toàn lực lượng. Sau những thắng lợi ở Hàm Tử, Chương Dương và vùng kinh thành, người Đại Việt có thể trở về. Trận chiến giành lại kinh thành không kết thúc bằng việc đổi một lá cờ đơn thuần.",
+          "label": "narration"
+        },
+        {
+          "start": 52,
+          "end": 65,
+          "speaker": "Ngọc Linh",
+          "text": "Một kinh đô trở lại với chủ nhân của mình còn phải tìm lại tiếng người, nhịp chợ, mái nhà và công việc của cả bộ máy cai trị.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Cổng thành và mái nhà yên ắng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Bóng người trở về"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ nhà Trần trên nền xa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Khuôn hình tĩnh trên con đường"
+        }
+      ]
+    },
+    {
+      "id": "T43-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh nắng qua hàng hiên",
+      "beats": [
+        "Hai vua đứng cạnh mái hiên hư cấu",
+        "Một quân sĩ mang chiếc chum",
+        "Bàn tay vua Nhân Tông gạt bụi",
+        "Ánh mắt Thánh Tông theo người dân"
+      ],
+      "audio_direction": "Bước chân, chim sẻ thưa",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "NV091",
+          "text": "Khi rời thành, con chỉ mong còn ngày nhìn lại những mái nhà này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 154,
+          "speaker": "NV090",
+          "text": "Ngày ấy đến rồi. Nhưng nhìn thấy mái nhà không có nghĩa chủ nhà đã trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 165,
+          "speaker": "NV091",
+          "text": "Phải hỏi các lộ còn bao nhiêu ruộng bỏ và ai đang thiếu thóc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 169,
+          "end": 179,
+          "speaker": "NV090",
+          "text": "Việc ấy phải làm bằng lòng kiên nhẫn hơn cả lúc cầm quân. Hãy bắt đầu từ việc nghe họ kể.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Hai vua đứng cạnh mái hiên hư cấu"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một quân sĩ mang chiếc chum"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Bàn tay vua Nhân Tông gạt bụi"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Ánh mắt Thánh Tông theo người dân"
+        }
+      ]
+    },
+    {
+      "id": "T43-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng trong và viền ấm",
+      "beats": [
+        "Quang Khải nhìn bụi trên nghiên mực",
+        "Viết vài nét không hiển thị chữ ngụy tạo",
+        "Khung cửa hé mở",
+        "Vua Nhân Tông lặng nhìn"
+      ],
+      "audio_direction": "Đàn dây một câu, nhẹ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 265,
+          "speaker": "NV093",
+          "text": "Thần đã thấy nước sông cuộn lên những ngày giao chiến. Hôm nay nghe tiếng quét sân, lòng mới thật sự lắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269,
+          "end": 273,
+          "speaker": "NV091",
+          "text": "Thế nào là thái bình, thưa chú?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 277,
+          "end": 288,
+          "speaker": "NV093",
+          "text": "Khi người dân đi chợ mà không phải ngoái xem phía sau. Khi chúng ta còn nhớ những ngày này mà không để chúng lặp lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 292,
+          "end": 301,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại là tái dựng. Bài thơ Quang Khải được sử ghi lại thì thuộc về lịch sử.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Quang Khải nhìn bụi trên nghiên mực"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Viết vài nét không hiển thị chữ ngụy tạo"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Khung cửa hé mở"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Vua Nhân Tông lặng nhìn"
+        }
+      ]
+    },
+    {
+      "id": "T43-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Mây cao, vàng dịu",
+      "beats": [
+        "Chữ tên bài thơ Phò giá về kinh",
+        "Hình ảnh hồi tưởng bến Chương Dương và Hàm Tử",
+        "Người dân dựng lại cửa hàng",
+        "Một trẻ nhỏ chạy qua sân"
+      ],
+      "audio_direction": "Nhạc trang nghiêm, không ngâm giả cổ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 398,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư ghi hai vua trở về kinh sư và lưu bài thơ của Quang Khải. Hai câu đầu nhắc lại thắng lợi ở Chương Dương và Hàm Tử. Hai câu sau hướng về một điều xa hơn chiến thắng: phải tiếp tục dốc sức trong thời bình để non sông bền vững.",
+          "label": "narration"
+        },
+        {
+          "start": 413,
+          "end": 424,
+          "speaker": "Ngọc Linh",
+          "text": "Đó không phải lời mời sống mãi trong chiến trận. Đó là lời chuyển từ trách nhiệm bảo vệ đất nước sang trách nhiệm dựng xây.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Chữ tên bài thơ Phò giá về kinh"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Hình ảnh hồi tưởng bến Chương Dương và Hàm Tử"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Người dân dựng lại cửa hàng"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Một trẻ nhỏ chạy qua sân"
+        }
+      ]
+    },
+    {
+      "id": "T43-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều thanh, bóng mái nhà",
+      "beats": [
+        "Toàn cảnh thành với dân trở lại",
+        "Chiếc cửa gỗ được mở",
+        "Nhịp chân qua bến",
+        "Hòa tối, tiêu đề Tây Kết"
+      ],
+      "audio_direction": "Âm thanh phố dần rõ rồi tắt",
+      "lines": [
+        {
+          "start": 495,
+          "end": 516,
+          "speaker": "Ngọc Linh",
+          "text": "Kinh thành giành lại không đồng nghĩa mọi mối đe dọa đã biến mất. Trong thời gian phản công ấy, lực lượng Toa Đô còn là vấn đề lớn. Để hiểu kết thúc cuộc chiến năm một nghìn hai trăm tám mươi lăm, phải nhìn rộng ra cả những vùng ngoài thành.",
+          "label": "narration"
+        },
+        {
+          "start": 531,
+          "end": 541,
+          "speaker": "Ngọc Linh",
+          "text": "Tập tiếp theo trở lại câu chuyện Tây Kết, nơi cục diện kháng chiến lần thứ hai đi đến hồi kết.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Toàn cảnh thành với dân trở lại"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chiếc cửa gỗ được mở"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Nhịp chân qua bến"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa tối, tiêu đề Tây Kết"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "id": "T41",
+  "asset_ids": [
+    "BC42",
+    "K13",
+    "K15",
+    "K16",
+    "NV094",
+    "NV106"
+  ],
+  "sources": [
+    "S49",
+    "S55",
+    "S56"
+  ],
+  "context": "Năm 1285, quân Trần chuyển sang phản công sau giai đoạn bảo toàn lực lượng; Hàm Tử trên hệ thống sông Hồng thuộc chặng phản công.",
+  "outcome": "Đạo quân Trần Nhật Duật và lực lượng có người Tống lưu vong giành thắng lợi, tạo điều kiện phản công tiếp vào Chương Dương.",
+  "historical_limits": "Toàn thư ghi Nhật Duật và người Tống như Triệu Trung; không xác nhận Quốc Toản hoặc Toa Đô có mặt trực tiếp tại trận Hàm Tử. Kit Tống chỉ là tham khảo áo người lưu vong, không phải nhà Tống còn tồn tại.",
+  "pronunciation": "Hàm Tử; Nhật Duật; Triệu Trung; 1285: một nghìn hai trăm tám mươi lăm.",
+  "issues": [
+    "Không đưa Quốc Toản, Toa Đô vào khuôn hình sự kiện vì chứng cứ chưa xác định vị trí. Cần kiểm kit K13 với người Tống lưu vong."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Toàn thư và tiểu sử Nhật Duật; hạn chế địa điểm chỉ huy"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Khác biệt ngôn ngữ, hội nhập, thắng lợi"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Dẫn từ đời sống đến địa chính trị"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại tái dựng nhật dụng"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Không gian sông và thuyền"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Triệu Trung cùng Nhật Duật"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Kit áo Tống chưa xác nhận và thiếu adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước lượng cue, cần duyệt nhịp cảnh"
+    }
+  },
+  "minutes": 14,
+  "title": "Hàm Tử",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P26",
+  "engine_id": "T41",
+  "engine_file": "battles/T41_ham_tu.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV094",
+    "tuong_A_NV095"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T41-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây mỏng, sáng tản từ phía sông",
+      "beats": [
+        "Dòng nước qua bãi bồi",
+        "Thuyền dân xa xa",
+        "Bản đồ địa danh Hàm Tử, không vẽ tuyến đánh",
+        "Cờ Đại Việt ở chân trời"
+      ],
+      "audio_direction": "Sáo trầm, nước vỗ mạn",
+      "lines": [
+        {
+          "start": 15,
+          "end": 42,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu năm ấy, nhìn đâu cũng thấy dấu vết của những đoàn quân đã đi qua. Nhưng đến lúc mùa nóng tràn về miền đồng bằng, Đại Việt vẫn còn quân đội, triều đình và những người dân sẵn lòng góp sức. Những chiến thắng phản công trên sông Hồng làm thay đổi cục diện. Hàm Tử là một cái tên bước ra từ thời khắc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 57,
+          "end": 68,
+          "speaker": "Ngọc Linh",
+          "text": "Trong một cuộc chiến tưởng chỉ có hai bên, ở đây lại hiện diện những con người đến từ một vương triều đã mất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Dòng nước qua bãi bồi"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thuyền dân xa xa"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Bản đồ địa danh Hàm Tử, không vẽ tuyến đánh"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Đại Việt ở chân trời"
+        }
+      ]
+    },
+    {
+      "id": "T41-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC42",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày xuyên mui, viền sáng dịu",
+      "beats": [
+        "Nhật Duật và Triệu Trung ngồi đối diện",
+        "Hai chén nước khác kiểu",
+        "Triệu Trung chỉ chữ trên mảnh giấy",
+        "Hai người cùng nhìn mặt sông"
+      ],
+      "audio_direction": "Mộc âm, tiếng giấy, mái chèo xa",
+      "lines": [
+        {
+          "start": 135,
+          "end": 145,
+          "speaker": "NV106",
+          "text": "Chữ ấy ở quê tôi cũng có nghĩa là nhà. Nhưng viết ra rồi, có khi không biết nhà mình ở đâu nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 157,
+          "speaker": "NV094",
+          "text": "Người ta có thể sống ở một nơi khác mà không quên nơi mình sinh ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 161,
+          "end": 170,
+          "speaker": "NV106",
+          "text": "Điều tôi sợ nhất không phải quên tiếng cũ, mà là không còn chỗ để nói với con mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 174,
+          "end": 182,
+          "speaker": "NV094",
+          "text": "Vậy người hãy giữ lấy lời ấy. Trên thuyền này, chúng ta hiểu nhau là đủ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Nhật Duật và Triệu Trung ngồi đối diện"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Hai chén nước khác kiểu"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Triệu Trung chỉ chữ trên mảnh giấy"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Hai người cùng nhìn mặt sông"
+        }
+      ]
+    },
+    {
+      "id": "T41-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC42",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh hắt nước lên lớp vải",
+      "beats": [
+        "Bàn tay vá áo",
+        "Đường chỉ cũ và mới",
+        "Quân sĩ người Tống xen với quân sĩ Đại Việt",
+        "Pan sang khuôn mặt Nhật Duật"
+      ],
+      "audio_direction": "Kim chạm vải, nhạc dây thấp",
+      "lines": [
+        {
+          "start": 255,
+          "end": 270,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Tống đã mất vài năm trước cuộc xâm lược này. Một số người tìm nơi nương náu ở Đại Việt và góp sức với nhà Trần. Sử chép Triệu Trung trong số ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 274,
+          "end": 281,
+          "speaker": "NV106",
+          "text": "Cái áo đã theo ta qua bao mùa, vá một lần nữa vẫn mặc được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 285,
+          "end": 289,
+          "speaker": "Quân lính",
+          "text": "Để tôi buộc hộ ông mối chỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 299,
+          "speaker": "NV106",
+          "text": "Cảm ơn. Mối chỉ nhỏ thôi mà giữ được hai mép áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 303,
+          "end": 309,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng một việc phải làm, họ không nhất thiết nói cùng một tiếng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Bàn tay vá áo"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Đường chỉ cũ và mới"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Quân sĩ người Tống xen với quân sĩ Đại Việt"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Pan sang khuôn mặt Nhật Duật"
+        }
+      ]
+    },
+    {
+      "id": "T41-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC42",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bầu trời trắng, phản quang nhẹ",
+      "beats": [
+        "Sông rộng, các cụm cờ hai bên mang tính tượng trưng",
+        "Mạn thuyền bị nước hắt",
+        "Mờ khói phía xa, tránh đồ họa vị trí chiến thuật",
+        "Chuyển sang hàng quân Đại Việt"
+      ],
+      "audio_direction": "Trống dồn rồi ngắt, tiếng nước",
+      "lines": [
+        {
+          "start": 375,
+          "end": 403,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư đặt thắng lợi Hàm Tử trong loạt phản công mùa hè năm một nghìn hai trăm tám mươi lăm. Bên cạnh quân Trần Nhật Duật có cả người Tống. Sự tham gia ấy là một phần đặc biệt của lịch sử trận này. Không nên vì vài dòng ghi lại mà tưởng rằng chúng ta biết tên tất cả những ai đã có mặt.",
+          "label": "narration"
+        },
+        {
+          "start": 407,
+          "end": 410,
+          "speaker": "Quân lính",
+          "text": "Giữ vững hàng quân!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 414,
+          "end": 416,
+          "speaker": "Quân lính",
+          "text": "Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Sông rộng, các cụm cờ hai bên mang tính tượng trưng"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Mạn thuyền bị nước hắt"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Mờ khói phía xa, tránh đồ họa vị trí chiến thuật"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Chuyển sang hàng quân Đại Việt"
+        }
+      ]
+    },
+    {
+      "id": "T41-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC42",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sương nước, sáng chiều lệch",
+      "beats": [
+        "Thuyền lắc trong sóng",
+        "Triệu Trung và một quân sĩ đỡ người ướt áo",
+        "Cờ sẫm lại vì nước",
+        "Nhịp hình chậm, không chi tiết sát thương"
+      ],
+      "audio_direction": "Chèo gỗ, trống lắng",
+      "lines": [
+        {
+          "start": 495,
+          "end": 500,
+          "speaker": "NV106",
+          "text": "Ngồi xuống, thở đã. Đừng vội đứng dậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 504,
+          "end": 509,
+          "speaker": "Quân lính",
+          "text": "Tôi đánh rơi cái khăn của mẹ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 513,
+          "end": 520,
+          "speaker": "NV106",
+          "text": "Khăn mất còn có thể dệt lại. Người về được, mẹ mới yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 524,
+          "end": 532,
+          "speaker": "NV094",
+          "text": "Việc của chúng ta chưa xong, nhưng không ai phải bỏ đồng đội chỉ vì thắng trận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 536,
+          "end": 548,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt sông trở lại với âm thanh tưởng như rất bình thường. Đối với người sống sót, cái bình thường ấy quý hơn bất cứ tiếng reo nào.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Thuyền lắc trong sóng"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Triệu Trung và một quân sĩ đỡ người ướt áo"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Cờ sẫm lại vì nước"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Nhịp hình chậm, không chi tiết sát thương"
+        }
+      ]
+    },
+    {
+      "id": "T41-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC42",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nắng nhạt qua bụi nước",
+      "beats": [
+        "Màn khói dịu xuống",
+        "Lá cờ ướt phấp phới",
+        "Bờ bãi hiện dần",
+        "Dòng chữ Hàm Tử, 1285"
+      ],
+      "audio_direction": "Nhạc chuyển ấm, không reo kéo dài",
+      "lines": [
+        {
+          "start": 615,
+          "end": 641,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt ghi Hàm Tử là một thắng lợi. Kết quả ấy đáng kể không chỉ vì quân xâm lược mất thế chủ động; nó còn mở ra hy vọng rằng kinh thành sẽ không phải nằm mãi dưới quyền quân Nguyên. Nhưng mỗi địa danh tiếp theo là một phần khác của chiến dịch, với những con người và hoàn cảnh riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 656,
+          "end": 665,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhớ tên Nhật Duật, nhớ cả Triệu Trung, người mang theo ký ức của một quê hương khác.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Màn khói dịu xuống"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Lá cờ ướt phấp phới"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Bờ bãi hiện dần"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Dòng chữ Hàm Tử, 1285"
+        }
+      ]
+    },
+    {
+      "id": "T41-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Hoàng hôn phản chiếu",
+      "beats": [
+        "Hai chiếc chén được thu lại",
+        "Thuyền Đại Việt về phía sông mở",
+        "Cắt sang cảnh nước chảy liên tục",
+        "Chữ Chương Dương hiện sau khoảng lặng"
+      ],
+      "audio_direction": "Nhạc tre và dây, nước vỗ",
+      "lines": [
+        {
+          "start": 735,
+          "end": 741,
+          "speaker": "NV106",
+          "text": "Ngày nào yên, tôi muốn dạy lũ trẻ một bài hát cũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 745,
+          "end": 751,
+          "speaker": "NV094",
+          "text": "Rồi chúng cũng sẽ dạy lại người bài hát ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 755,
+          "end": 778,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một cuộc trò chuyện tưởng tượng, nhưng câu chuyện của những người Tống trong hàng ngũ Đại Việt là có thật. Khi đất nước đứng trước thử thách, sức mạnh đôi khi đến từ những mối liên hệ ít được nhắc tới. Từ Hàm Tử, câu chuyện chúng ta tiếp tục đến Chương Dương.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Hai chiếc chén được thu lại"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Thuyền Đại Việt về phía sông mở"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Cắt sang cảnh nước chảy liên tục"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Chữ Chương Dương hiện sau khoảng lặng"
+        }
+      ]
+    }
+  ]
+}

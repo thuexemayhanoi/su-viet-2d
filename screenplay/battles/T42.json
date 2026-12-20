@@ -1,0 +1,509 @@
+{
+  "id": "T42",
+  "asset_ids": [
+    "BC43",
+    "K15",
+    "K16",
+    "NV093",
+    "NV095"
+  ],
+  "sources": [
+    "S49",
+    "S56"
+  ],
+  "context": "Phản công năm 1285 tại Chương Dương và khu vực kinh thành. Toàn thư nêu Quang Khải, Quốc Toản, Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền cùng dân binh.",
+  "outcome": "Thắng lợi Chương Dương làm thế chiếm đóng Thăng Long của quân Nguyên sụp đổ.",
+  "historical_limits": "Chưa xác nhận Phạm Ngũ Lão trực tiếp chỉ huy tại Chương Dương; không mô phỏng hỏa công hay đội hình chi tiết; danh sách tướng của nguồn không đồng nghĩa tất cả đứng cùng chỗ.",
+  "pronunciation": "Chương Dương; Quang Khải; Khả Lạp; Nguyễn Truyền.",
+  "issues": [
+    "Bible ghi Phạm Ngũ Lão nhưng chưa có đối chứng tại trận này; bổ sung Quốc Toản đúng Toàn thư, chưa sửa dữ liệu gốc."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Danh sách tướng theo S49, chưa đối chiếu nguồn đối phương"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Bến sông và sức dân"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải nghĩa tước và dân binh"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Quang Khải và Quốc Toản đối thoại có nhãn"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Bến, dấu vết lao động, cờ, nước"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không gán Phạm Ngũ Lão"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset hỏa công cần adapter và kiểm nguồn"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Phút đủ theo Bible, nhịp dựng sơ bộ"
+    }
+  },
+  "minutes": 14,
+  "title": "Chương Dương",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P27",
+  "engine_id": "T42",
+  "engine_file": "battles/T42_chuong_duong.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV093",
+    "tuong_A_NV098"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T42-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC43",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng qua mù hơi nước",
+      "beats": [
+        "Vết nước trên cọc bến",
+        "Nhà ven sông vắng tiếng chợ",
+        "Cảnh bản đồ địa danh Chương Dương",
+        "Không gian thuyền quân phía xa"
+      ],
+      "audio_direction": "Gió, hơi dây đàn thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Chương Dương nằm bên dòng sông nuôi sống kinh thành. Thuyền lúa, thuyền hàng từng qua lại những bến như thế. Khi chiến tranh tới, con đường giao thương cũng trở thành không gian quân sự. Năm một nghìn hai trăm tám mươi lăm, cuộc phản công của nhà Trần đã tiến vào khu vực này.",
+          "label": "narration"
+        },
+        {
+          "start": 53,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Tướng được sử nhắc đến là Thượng tướng Trần Quang Khải, cùng nhiều người khác và lực lượng dân binh từ các lộ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Vết nước trên cọc bến"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Nhà ven sông vắng tiếng chợ"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cảnh bản đồ địa danh Chương Dương"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Không gian thuyền quân phía xa"
+        }
+      ]
+    },
+    {
+      "id": "T42-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC43",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng dịu trên gương mặt trẻ",
+      "beats": [
+        "Quang Khải quan sát người kéo thuyền dân",
+        "Quốc Toản nhìn một giỏ đựng lúa rách",
+        "Hai người ngồi xuống bậc bến",
+        "Bàn tay nhặt từng hạt"
+      ],
+      "audio_direction": "Tiếng tre, giỏ sột soạt, không nhạc",
+      "lines": [
+        {
+          "start": 135,
+          "end": 147,
+          "speaker": "NV095",
+          "text": "Thưa Thượng tướng, con cứ nghĩ thắng trận là việc lớn hơn mọi chuyện khác. Giờ nhìn cả nắm gạo này, con lại không biết nói gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 151,
+          "end": 158,
+          "speaker": "NV093",
+          "text": "Tiểu hầu thấy một nắm gạo. Người trồng nó đã thấy cả mùa mưa nắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 162,
+          "end": 168,
+          "speaker": "NV095",
+          "text": "Nếu kinh thành trở về thì họ sẽ gieo lại chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 172,
+          "end": 179,
+          "speaker": "NV093",
+          "text": "Chúng ta phải làm cho họ tin rằng ngày mai còn có thể gieo.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Quang Khải quan sát người kéo thuyền dân"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Quốc Toản nhìn một giỏ đựng lúa rách"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hai người ngồi xuống bậc bến"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Bàn tay nhặt từng hạt"
+        }
+      ]
+    },
+    {
+      "id": "T42-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC43",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh phản chiếu làm nổi đường khâu",
+      "beats": [
+        "Các binh phục Trần có khác lớp tuổi",
+        "Cờ và mạn gỗ, không gán số đơn vị",
+        "Dân binh mang đồ sinh hoạt",
+        "Chữ tên các tướng lần lượt hiện"
+      ],
+      "audio_direction": "Trống chậm, tiếng chân trên gỗ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư nêu cả Hoài Văn hầu Trần Quốc Toản và những người ít được nhớ tên hơn: Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền. Sử còn nhắc dân binh các lộ. Các địa phương không chỉ đứng ngoài chờ triều đình thắng trận.",
+          "label": "narration"
+        },
+        {
+          "start": 288,
+          "end": 301,
+          "speaker": "Ngọc Linh",
+          "text": "Quang Khải thuộc hoàng tộc, là người đảm nhiệm trọng trách của triều Trần. Quốc Toản còn rất trẻ. Cả hai được ghi tên trong cùng chặng phản công này.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Các binh phục Trần có khác lớp tuổi"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cờ và mạn gỗ, không gán số đơn vị"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Dân binh mang đồ sinh hoạt"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Chữ tên các tướng lần lượt hiện"
+        }
+      ]
+    },
+    {
+      "id": "T42-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC43",
+      "camera": "high",
+      "label": "historical",
+      "light": "Gió và khói tán trong ánh trắng",
+      "beats": [
+        "Thuyền và cờ giao tranh khái quát",
+        "Khói phủ một phần hậu cảnh",
+        "Cận nước động mạnh",
+        "Cắt qua người quân Trần ở bến"
+      ],
+      "audio_direction": "Trống gấp, gỗ va, tiếng hô thoáng",
+      "lines": [
+        {
+          "start": 375,
+          "end": 391,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép còn lại cho ta biết kết cục lớn nhưng không phải bản đồ từng mái chèo hay từng khoảnh khắc chiến đấu. Chương Dương và vùng kinh thành chứng kiến quân Nguyên thất thế nghiêm trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 395,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Vững lòng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 401,
+          "end": 403,
+          "speaker": "Quân lính",
+          "text": "Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 407,
+          "end": 422,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng là cục diện đổi chiều. Những người từng phải rời quê nhà nay có cơ hội trở lại. Từ bến sông, ý nghĩa của thắng lợi lan đến tận Thăng Long.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thuyền và cờ giao tranh khái quát"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Khói phủ một phần hậu cảnh"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cận nước động mạnh"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cắt qua người quân Trần ở bến"
+        }
+      ]
+    },
+    {
+      "id": "T42-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC43",
+      "camera": "low",
+      "label": "dramatization",
+      "light": "Mây tan, ánh ngang",
+      "beats": [
+        "Một quân sĩ giữ tấm ván bến",
+        "Quốc Toản kéo tay đồng đội",
+        "Người gánh giỏ lương trống",
+        "Quang Khải bước lại, không khoa trương"
+      ],
+      "audio_direction": "Nước, nhịp thở, dây trầm",
+      "lines": [
+        {
+          "start": 495,
+          "end": 503,
+          "speaker": "Quân lính",
+          "text": "Tôi ở lộ xa, nghe tiếng gọi thì đi. Chưa có lần nào nhìn thấy kinh thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 507,
+          "end": 512,
+          "speaker": "NV095",
+          "text": "Vậy khi vào đó, anh muốn thấy gì trước?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 516,
+          "end": 524,
+          "speaker": "Quân lính",
+          "text": "Một hàng quán mở cửa. Tôi đã quên mất tiếng người mặc cả ngoài chợ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 528,
+          "end": 538,
+          "speaker": "NV093",
+          "text": "Muốn có phiên chợ thì trước tiên phải có người bình an trở về. Hãy cùng nhau giữ lấy ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 542,
+          "end": 547,
+          "speaker": "Ngọc Linh",
+          "text": "Những mong ước nhỏ nối chiến thắng với cuộc sống.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Một quân sĩ giữ tấm ván bến"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Quốc Toản kéo tay đồng đội"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Người gánh giỏ lương trống"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Quang Khải bước lại, không khoa trương"
+        }
+      ]
+    },
+    {
+      "id": "T42-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC43",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Chiều dịu, bóng dài bờ",
+      "beats": [
+        "Từng ngọn cờ đứng yên hơn",
+        "Phản chiếu nền trời",
+        "Dòng chữ Thăng Long và Chương Dương",
+        "Bến nước khôi phục ngoài khung hình"
+      ],
+      "audio_direction": "Giai điệu trầm chuyển mở",
+      "lines": [
+        {
+          "start": 615,
+          "end": 636,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép quân Trần giành thắng lợi tại Chương Dương và vùng kinh thành, trong lúc Thoát Hoan phải rời bỏ thế chiếm giữ trước đó. Không phải tất cả những cuộc giao chiến ấy đều có thể phân tách rành rọt theo những mốc phút của một bộ phim.",
+          "label": "narration"
+        },
+        {
+          "start": 651,
+          "end": 665,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng về ý nghĩa lịch sử, thắng lợi này là một bước ngoặt. Kinh thành không còn là biểu tượng của thất bại. Nó lại trở thành đích đến của người trở về.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Từng ngọn cờ đứng yên hơn"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Phản chiếu nền trời"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Dòng chữ Thăng Long và Chương Dương"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Bến nước khôi phục ngoài khung hình"
+        }
+      ]
+    },
+    {
+      "id": "T42-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC43",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Hoàng hôn trên nước",
+      "beats": [
+        "Giỏ gạo rách được khâu",
+        "Quốc Toản đặt nó ở bậc bến",
+        "Quang Khải nhìn về không gian thành",
+        "Hòa cảnh với mái nhà Thăng Long"
+      ],
+      "audio_direction": "Tiếng nước, hai nét đàn, ngừng nhẹ",
+      "lines": [
+        {
+          "start": 735,
+          "end": 739,
+          "speaker": "NV095",
+          "text": "Con sẽ nhớ nắm gạo ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 743,
+          "end": 752,
+          "speaker": "NV093",
+          "text": "Nhớ cả người gieo. Binh đao qua rồi, đồng ruộng mới thật sự cho ta biết đất nước còn sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 756,
+          "end": 775,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng, Quang Khải để lại một bài thơ nổi tiếng nhắc Chương Dương và Hàm Tử, gắn niềm vui với bổn phận gìn giữ thái bình. Chúng ta sẽ gặp lại ý thơ ấy khi hai vua nhà Trần trở về kinh thành.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Giỏ gạo rách được khâu"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Quốc Toản đặt nó ở bậc bến"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Quang Khải nhìn về không gian thành"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Hòa cảnh với mái nhà Thăng Long"
+        }
+      ]
+    }
+  ]
+}

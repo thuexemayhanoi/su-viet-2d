@@ -45,3 +45,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 8 • T36–T40
 
 21 cảnh/41 phút mới. 40/81 bản nháp văn học, 313 cảnh, 392 phút, 21.628 đơn vị từ; 33 DRAFT_REVIEW, 7 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 40 NOT_WRITTEN. 53 mục sử liệu, S49 là bản dịch Toàn thư quyển V(b) đã mở, S52 công trình Lịch sử Việt Nam tập 2 được đối chiếu. T36 ghi duyệt binh là chuyển đoạn chứ không phải trận; T37–38 phân biệt Nội Bàng/Vạn Kiếp và thất thế đầu chiến dịch, ghi Ô Mã Nhi theo Toàn thư; T39 phân biệt Đà Mạc/Thiên Mạc và ghi chép lời từ chối của Trần Bình Trọng, không gán huyết thống; T40 là hồi cố cùng giai đoạn vì vị trí trong Bible không bảo đảm thứ tự sự kiện. Kiểm ID, cue, beat timeline và phút; chưa QA độc lập. Tiếp theo T41–T45; khóa render/TTS/merge còn hiệu lực.
+
+## Lô 9 • T41–T45
+
+34 cảnh/68 phút mới. 45/81 bản nháp, 347 cảnh, 460 phút, 24.248 đơn vị từ; 37 DRAFT_REVIEW, 8 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 35 NOT_WRITTEN. 55 nguồn. T41 ghi vai trò Nhật Duật và Triệu Trung, không xác quyết vị trí Toa Đô/Quốc Toản tại Hàm Tử. T42 theo danh sách tướng Toàn thư, chưa xác nhận Phạm Ngũ Lão. T43 phân biệt chiến thắng và hồi kinh, diễn giải ý thơ Quang Khải. T44 tách hai giao chiến Tây Kết. T45 chặn tích hợp: chưa xác nhận toàn bộ sự kiện diễn ra tại một trận độc lập sông Cầu. Validator qua; không TEXT_QA_PASS. 0/50 phim dài. Tiếp theo T46–T50; không render/TTS/merge.

@@ -39,11 +39,11 @@ T37,battles,Ải Nội Bàng,12,6,560,BC40 K15 K16 NV092 NV112,S49 S52 S53,DRAFT
 T38,battles,Rút lui Vạn Kiếp,8,4,421,BC41 K15 K16 K17 NV090 NV091 NV092 NV112 NV114,S49 S52 S53,DRAFT_REVIEW,Preset và cue engine phải giữ kết quả bất lợi; chưa adapter.,screenplay/battles/T38.json,96,9,8,8,8,8,8,7,7.5
 T39,battles,Thiên Mạc,10,5,545,BC37 K15 K16 NV091 NV096,S49 S52 S54,DRAFT_REVIEW,Cần khảo cứu địa danh lịch sử; không tự tạo ID. | Preset giao chiến phải tránh dựng cảnh bạo lực; chưa adapter.,screenplay/battles/T39.json,120,9,8.5,8,7.5,8,8,7,7.5
 T40,battles,Thăng Long vườn không,5,3,295,BC36 K15 K16 NV090 NV091 NV092 NV112,S45 S49 S52,DRAFT_REVIEW,"T40 không phải giao chiến độc lập; cần cảnh dân sinh, chưa có adapter. | Giữ label hồi cố trong phim P25.",screenplay/battles/T40.json,60,8.5,8,8,8,8,8,6.5,7.5
-T41,battles,Hàm Tử,14,0,0,BC42 K15 K16 NV094 NV095,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T42,battles,Chương Dương,14,0,0,BC43 K15 K16 NV093 NV098,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T43,battles,Giải phóng Thăng Long,10,0,0,BC36 K15 K16 NV093,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T44,battles,Tây Kết,16,0,0,BC44 K15 K16 NV091 NV092 NV113 NV114,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T45,battles,Truy kích sông Cầu,14,0,0,BC41 K15 K16 NV092 NV112 NV115,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
+T41,battles,Hàm Tử,14,7,558,BC42 K13 K15 K16 NV094 NV106,S49 S55 S56,DRAFT_REVIEW,"Không đưa Quốc Toản, Toa Đô vào khuôn hình sự kiện vì chứng cứ chưa xác định vị trí. Cần kiểm kit K13 với người Tống lưu vong.",screenplay/battles/T41.json,120,8.5,8,8,8,8,8,7,7.5
+T42,battles,Chương Dương,14,7,524,BC43 K15 K16 NV093 NV095,S49 S56,DRAFT_REVIEW,"Bible ghi Phạm Ngũ Lão nhưng chưa có đối chứng tại trận này; bổ sung Quốc Toản đúng Toàn thư, chưa sửa dữ liệu gốc.",screenplay/battles/T42.json,120,8.5,8,8,8,8,8,7,7.5
+T43,battles,Giải phóng Thăng Long,10,5,378,BC36 K15 K16 NV090 NV091 NV093,S49 S45 S56,DRAFT_REVIEW,Cần tách cảnh hồi kinh khỏi mốc chiến thắng Chương Dương và tránh lặp T42.,screenplay/battles/T43.json,120,9,8,8.5,8,8,8,7,7.5
+T44,battles,Tây Kết,16,8,610,BC44 K15 K16 NV090 NV091 NV092 NV113 NV114,S49 S56,DRAFT_REVIEW,Duyệt phân vai chỉ huy với nguồn bổ sung; tránh gọi hai trận thành một.,screenplay/battles/T44.json,120,8.5,8,8,8,8,8,7,7.5
+T45,battles,Truy kích sông Cầu,14,7,550,BC41 K15 K16 NV092 NV112 NV115,S49 S56,REVISION_REQUIRED,"S56 nhắc nhiều khu vực Vạn Kiếp và Lạng Sơn; cần xác nhận cách quy địa danh sông Cầu, địa điểm Lý Hằng tử vong và gần gũi T38; giữ ID, chặn dựng theo pha gốc.",screenplay/battles/T45.json,120,7.5,8,8,8,8,8,6,7.5
 T46,battles,Vân Đồn,16,0,0,BC45 K15 K16 NV097,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 T47,battles,Vạn Kiếp 1287,8,0,0,BC41 K15 K16 NV092 NV112,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T48,battles,Du kích quanh Thăng Long,8,0,0,BC36 K15 K16,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
