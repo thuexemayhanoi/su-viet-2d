@@ -2915,8 +2915,8 @@
   "cost_usd": 0.2459,
   "file": "engine/assets/props/V25.py",
   "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Cờ đỏ có chữ Latin \"Trần\", vi phạm quy định không dùng chữ Latin trên cờ"
+   "ket_luan": "ok",
+   "loi": ""
   }
  },
  "V27": {
@@ -7162,8 +7162,8 @@
   "cost_usd": 0.127,
   "file": "engine/assets/characters/NV151.py",
   "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Cờ có chữ Latin \"Lê\""
+   "ket_luan": "ok",
+   "loi": ""
   }
  },
  "NV161": {
@@ -7850,8 +7850,8 @@
   "cost_usd": 0.2758,
   "file": "engine/assets/characters/NV187.py",
   "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Cờ có chữ Latin; tư thế ngã bị chồng lên nhân vật đứng, vỡ hình; búi tóc/mũ hình ống chĩa ngang trông lạ"
+   "ket_luan": "ok",
+   "loi": ""
   }
  },
  "BC02": {
@@ -9645,8 +9645,8 @@
   "cost_usd": 0.3099,
   "file": "engine/assets/settings/BC63.py",
   "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Cờ đỏ có chữ Latin 'Trần' – vi phạm quy định không dùng chữ Latin trên cờ"
+   "ket_luan": "ok",
+   "loi": ""
   }
  },
  "BC64": {

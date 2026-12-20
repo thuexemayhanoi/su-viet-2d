@@ -13,7 +13,7 @@
   "mau_vien": "#FFB300",
   "mau_da": "#C68E5A",
   "mau_co": "#FFB300",
-  "chu_tren_co": "Âu Lạc",
+  "chu_tren_co": "甌雒",
   "ghi_chu": "Áo ngắn, khố, mũ lông chim, hoa văn trống đồng"
  },
  "K02": {
@@ -47,7 +47,7 @@
   "mau_vien": "#E53935",
   "mau_da": "#C68E5A",
   "mau_co": "#C62828",
-  "chu_tren_co": "Trưng",
+  "chu_tren_co": "徵",
   "ghi_chu": "Khăn đỏ, áo nâu, chân quấn xà cạp"
  },
  "K04": {
@@ -98,7 +98,7 @@
   "mau_vien": "#FFD54F",
   "mau_da": "#C68E5A",
   "mau_co": "#B71C1C",
-  "chu_tren_co": "Vạn Xuân",
+  "chu_tren_co": "萬春",
   "ghi_chu": "Đỏ đất, mũ đồng chóp"
  },
  "K07": {
@@ -132,7 +132,7 @@
   "mau_vien": "#FF7043",
   "mau_da": "#B07A4F",
   "mau_co": "#3E2723",
-  "chu_tren_co": "Mai",
+  "chu_tren_co": "梅",
   "ghi_chu": "Áo vải thô, khăn đen"
  },
  "K09": {
@@ -166,7 +166,7 @@
   "mau_vien": "#FFCA28",
   "mau_da": "#C68E5A",
   "mau_co": "#0D47A1",
-  "chu_tren_co": "Ngô",
+  "chu_tren_co": "吳",
   "ghi_chu": "Tông lam, nón đồng"
  },
  "K11": {
@@ -200,7 +200,7 @@
   "mau_vien": "#FFEB3B",
   "mau_da": "#C68E5A",
   "mau_co": "#E65100",
-  "chu_tren_co": "Lê",
+  "chu_tren_co": "黎",
   "ghi_chu": "Vàng đồng, có thể thích chữ 'Thiên tử quân' trên trán (cần kiểm chứng niên đại)"
  },
  "K13": {
@@ -234,7 +234,7 @@
   "mau_vien": "#FFD600",
   "mau_da": "#C68E5A",
   "mau_co": "#FFD600",
-  "chu_tren_co": "Lý",
+  "chu_tren_co": "李",
   "ghi_chu": "Đỏ vàng"
  },
  "K15": {
@@ -251,7 +251,7 @@
   "mau_vien": "#FFC107",
   "mau_da": "#C68E5A",
   "mau_co": "#B71C1C",
-  "chu_tren_co": "Trần",
+  "chu_tren_co": "陳",
   "ghi_chu": "Thích chữ 'Sát Thát' trên cánh tay"
  },
  "K16": {
@@ -302,7 +302,7 @@
   "mau_vien": "#FFD54F",
   "mau_da": "#C68E5A",
   "mau_co": "#4A148C",
-  "chu_tren_co": "Hồ",
+  "chu_tren_co": "胡",
   "ghi_chu": "Tím vàng"
  },
  "K19": {
@@ -319,7 +319,7 @@
   "mau_vien": "#FFCA28",
   "mau_da": "#C68E5A",
   "mau_co": "#0D47A1",
-  "chu_tren_co": "Trần",
+  "chu_tren_co": "陳",
   "ghi_chu": "Lam, trang bị thiếu thốn"
  },
  "K20": {
@@ -353,7 +353,7 @@
   "mau_vien": "#A5D6A7",
   "mau_da": "#B07A4F",
   "mau_co": "#1B5E20",
-  "chu_tren_co": "Bình Định Vương",
+  "chu_tren_co": "平定王",
   "ghi_chu": "Áo vải xanh lá, khăn"
  },
  "K22": {
@@ -370,7 +370,7 @@
   "mau_vien": "#FFD54F",
   "mau_da": "#B07A4F",
   "mau_co": "#1B5E20",
-  "chu_tren_co": "Lê",
+  "chu_tren_co": "黎",
   "ghi_chu": "Lục đậm, mũ đồng"
  },
  "K23": {
@@ -387,7 +387,7 @@
   "mau_vien": "#FFEB3B",
   "mau_da": "#B07A4F",
   "mau_co": "#C62828",
-  "chu_tren_co": "Tây Sơn",
+  "chu_tren_co": "西山",
   "ghi_chu": "Khăn đỏ, áo chẽn đen đỏ"
  },
  "K24": {
@@ -404,7 +404,7 @@
   "mau_vien": "#D50000",
   "mau_da": "#B07A4F",
   "mau_co": "#D50000",
-  "chu_tren_co": "Xiêm",
+  "chu_tren_co": "暹",
   "ghi_chu": "Mũ nhọn, áo vàng"
  },
  "K25": {
@@ -455,7 +455,7 @@
   "mau_vien": "#FFFFFF",
   "mau_da": "#C68E5A",
   "mau_co": "#1565C0",
-  "chu_tren_co": "Nguyễn",
+  "chu_tren_co": "阮",
   "ghi_chu": "Lam"
  },
  "K28": {

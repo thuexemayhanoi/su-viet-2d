@@ -181,7 +181,7 @@ def _pennant(ctx, q, flag, trim, txt, ph):
     ctx.set_source_rgba(0.0, 0.0, 0.0, 0.22)
     ctx.fill()
     if txt:
-        ctx.select_font_face("sans-serif", 0, 1)
+        ctx.select_font_face("Noto Serif CJK SC", 0, 1)
         ctx.set_font_size(11)
         ext = ctx.text_extents(txt)
         ctx.move_to(x0 - 26 - ext.width / 2, y0 + 14 + w * 0.3)
