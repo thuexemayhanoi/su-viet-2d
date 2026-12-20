@@ -1,0 +1,903 @@
+{
+  "id": "P13",
+  "asset_ids": [
+    "BC21",
+    "BC22",
+    "BC23",
+    "K10",
+    "K11",
+    "K28",
+    "NV053",
+    "NV054",
+    "NV055",
+    "NV056",
+    "NV057",
+    "NV058"
+  ],
+  "sources": [
+    "S14",
+    "S15",
+    "S24",
+    "S29",
+    "S59"
+  ],
+  "context": "Cuộc chiến Bạch Đằng 938 giữa lực lượng Ngô Quyền và Nam Hán diễn ra sau biến cố 937–938 ở Đại La. Sử ghi thắng lợi, Lưu Hoằng Tháo mất và năm 939 Ngô Quyền xưng vương, định đô Cổ Loa.",
+  "outcome": "Nam Hán thất bại; Ngô Quyền xưng vương, dựng chính quyền tự chủ năm 939; chiến thắng là mốc quan trọng kết thúc thời Bắc thuộc lâu dài và mở thời kỳ độc lập. Hậu vận nhà Ngô cần nhắc khái quát riêng, không biến thành nguyên nhân trận.",
+  "historical_limits": "Không xác nhận khu vực bãi cọc khảo cổ 1288 thuộc 938, không phục dựng chính xác số quân, thương vong, cách Lưu Hoằng Tháo chết, hoạt động cụ thể của các đoàn thuyền hay ý nghĩ phía Nam Hán. Không xem câu nói nhân vật là trích lịch sử; NV057/NV058 hư cấu. Cổ Loa 939 dùng BC23 minh họa, không khẳng định kiến trúc nguyên trạng.",
+  "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Lưu Cung; Nam Hán; Cổ Loa; Dương hậu; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín.",
+  "issues": [
+    "T21 có demo 52 giây nhưng văn học 22 phút; cần adapter, không thay thế. P13 38 phút cảnh bổ sung, cần kiểm nhịp và kiến trúc Cổ Loa. BC22/K10/K11 chỉ là ước lệ; không dùng lại tài sản sai niên đại. Không tái hiện dàn trận chi tiết."
+  ],
+  "status": "DRAFT_REVIEW",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Chính sử, nguồn bảo tàng, phân biệt 938/1288/939"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Người dân sông nước tới khôi phục chính quyền"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giải thích vai trò độc lập, không phóng đại"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Nhân vật có mục tiêu gắn với đời sống, không giả trích"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Nước, gỗ, đèn và Cổ Loa kết nối"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối ba phần Ngô Quyền và P14"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "T21 demo và adapter chưa đủ"
+    },
+    "timing": {
+      "score": 7,
+      "evidence": "60 phút ước tính, nhiều hình không lời cần kiểm nhịp"
+    }
+  },
+  "minutes": 60,
+  "title": "Ngô Quyền III – Bạch Đằng 938",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P13-S01",
+      "start": 0,
+      "end": 240,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng xanh xám, phản quang mờ",
+      "beats": [
+        "Cửa nước rộng tượng trưng",
+        "Chữ 938 xuất hiện, nhắc hai tập trước qua mốc năm",
+        "Mặt nước và thuyền dân xa",
+        "Cận một vạt lau và bát nước",
+        "Tên Nam Hán, Ngô Quyền, không đường tiến",
+        "Hòa cảnh chân trời sang gương mặt người dân"
+      ],
+      "audio_direction": "Gió sông, sáo chủ đề từ P12, nhạc nền thưa",
+      "lines": [
+        {
+          "start": 15,
+          "end": 43,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tập trước đưa chúng ta từ biến cố Đại La tới vùng sông Bạch Đằng. Năm chín trăm ba mươi tám, lực lượng Ngô Quyền đối diện lực lượng Nam Hán do Lưu Hoằng Tháo chỉ huy. Đây là một cuộc đối đầu mà kết quả có ý nghĩa không chỉ với những người có mặt trên sông, mà với vận mệnh của chính quyền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 58,
+          "end": 78,
+          "speaker": "Ngọc Linh",
+          "text": "Trong tập này, trận được kể bằng lời sử liệu, cảnh minh họa và hình tượng nhân vật. Chúng ta không có bản ghi từng chuyển động, từng thời điểm của đoàn thuyền. Không sử dụng chiều cao sóng hay sắc trời như bằng chứng lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 93,
+          "end": 126,
+          "speaker": "Ngọc Linh",
+          "text": "Khán giả từng nghe người đưa tin và lão ngư nói chuyện ở tập trước. Họ là những nhân vật hư cấu, đại diện cho cộng đồng ven sông. Trước khi đi tới cuộc đối đầu, ta sẽ gặp lại họ, những người không biết ngày mai nhưng có điều muốn gìn giữ. Chính sử không biết tên họ, còn phim có thể dùng hình tượng ấy để nhắc rằng lịch sử có cả đời sống của những người bình thường.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Cửa nước rộng tượng trưng"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Chữ 938 xuất hiện, nhắc hai tập trước qua mốc năm"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Mặt nước và thuyền dân xa"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Cận một vạt lau và bát nước"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Tên Nam Hán, Ngô Quyền, không đường tiến"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Hòa cảnh chân trời sang gương mặt người dân"
+        }
+      ]
+    },
+    {
+      "id": "P13-S02",
+      "start": 240,
+      "end": 480,
+      "setting": "BC21",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng qua lau, da người viền ấm",
+      "beats": [
+        "Lão ngư đặt giỏ xuống, nghe người trẻ",
+        "Cận khăn vải nhà người trẻ",
+        "Mặt nước phản sáng, hai người ngồi nghỉ",
+        "Người trẻ nghe tin từ thành, không thông tin hành động",
+        "Lão ngư nhìn đứa trẻ minh họa ngoài xa",
+        "Cắt sang bát nước cùng motif P11"
+      ],
+      "audio_direction": "Gió, tiếng vải, âm nhạc ngừng khi đối thoại",
+      "lines": [
+        {
+          "start": 255,
+          "end": 263,
+          "speaker": "NV058",
+          "text": "Cụ còn nhớ lần cháu nói mình muốn có một chuyện để kể cho con không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267,
+          "end": 274,
+          "speaker": "NV057",
+          "text": "Nhớ. Nhưng hôm ấy tôi nói cháu cần nhớ cả người cho cháu bát nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 278,
+          "end": 288,
+          "speaker": "NV058",
+          "text": "Cháu gặp một người chỉ muốn biết có thể về nhà chứ không hỏi hôm nay có bao nhiêu người đã làm việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 292,
+          "end": 306,
+          "speaker": "NV057",
+          "text": "Thì đó là điều thật dễ hiểu. Với nhà chài, con sông là nơi đi làm và nơi trở về. Chúng tôi không muốn nó chỉ còn được nhắc cùng chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 310,
+          "end": 318,
+          "speaker": "NV058",
+          "text": "Cháu mong sau những chuyện này có thể đi dọc bờ mà gặp lại những người đã quen.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322,
+          "end": 332,
+          "speaker": "NV057",
+          "text": "Cháu hãy nhớ điều ấy, kể cả khi sau này người ta muốn nghe một câu chuyện đẹp hơn đời thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 336,
+          "end": 351,
+          "speaker": "Ngọc Linh",
+          "text": "Đối thoại hoàn toàn sáng tác. Chừng nào chưa có tư liệu về các cư dân cụ thể của Bạch Đằng năm 938, không biến các nhân vật này thành những nhân chứng được xác thực.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Lão ngư đặt giỏ xuống, nghe người trẻ"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Cận khăn vải nhà người trẻ"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Mặt nước phản sáng, hai người ngồi nghỉ"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Người trẻ nghe tin từ thành, không thông tin hành động"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Lão ngư nhìn đứa trẻ minh họa ngoài xa"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Cắt sang bát nước cùng motif P11"
+        }
+      ]
+    },
+    {
+      "id": "P13-S03",
+      "start": 480,
+      "end": 720,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh trung tính, phông nước xanh",
+      "beats": [
+        "Tên Ngô Quyền trên nền chữ sử",
+        "Ngô Quyền đứng cạnh Dương hậu trong cảnh biểu tượng không xác nhận gặp",
+        "Cận sổ Dương Đình Nghệ tượng trưng",
+        "Gương mặt người lính, không nhóm quân",
+        "Mốc 931, 937, 938 nối nhau",
+        "Cắt tới sông rộng"
+      ],
+      "audio_direction": "Nhạc chủ đề tự chủ, tiếng nước",
+      "lines": [
+        {
+          "start": 495,
+          "end": 517,
+          "speaker": "Ngọc Linh",
+          "text": "Trước Bạch Đằng, Ngô Quyền đã tiếp nối một sự nghiệp có nhiều thế hệ. Từ họ Khúc đến Dương Đình Nghệ, quyền tự quản từng được giành lấy, rồi bị đe dọa. Đó là bối cảnh của việc chống Nam Hán, không đơn thuần là câu chuyện một nhân vật giỏi chiến đấu.",
+          "label": "narration"
+        },
+        {
+          "start": 521,
+          "end": 532,
+          "speaker": "NV055",
+          "text": "Ta đã nhìn sổ cũ rất nhiều lần. Cha em từng không muốn người dân phải nghe những điều khác nhau từ mỗi người cai trị.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 536,
+          "end": 548,
+          "speaker": "NV054",
+          "text": "Ta không thể nói chuyện sau này sẽ dễ dàng. Nhưng ta biết quyền tự quyết về những việc ấy không nên bị lấy đi một lần nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 552,
+          "end": 564,
+          "speaker": "NV055",
+          "text": "Em muốn người ta có thể nhớ về những năm này bằng cả điều họ được làm sau đó, không chỉ những điều đã mất trước đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 568,
+          "end": 576,
+          "speaker": "NV054",
+          "text": "Điều ấy sẽ còn cần nhiều việc, kể cả sau khi nguy cơ trước mắt qua đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 580,
+          "end": 594,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh Dương hậu và Ngô Quyền là sáng tác, không khẳng định Dương hậu có mặt ở Bạch Đằng. Nó chỉ nối chủ đề về chính quyền tự chủ từ các tập trước.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Tên Ngô Quyền trên nền chữ sử"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Ngô Quyền đứng cạnh Dương hậu trong cảnh biểu tượng không xác nhận gặp"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Cận sổ Dương Đình Nghệ tượng trưng"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Gương mặt người lính, không nhóm quân"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Mốc 931, 937, 938 nối nhau"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Cắt tới sông rộng"
+        }
+      ]
+    },
+    {
+      "id": "P13-S04",
+      "start": 720,
+      "end": 960,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây thấp, viền sáng mềm trên mặt sông",
+      "beats": [
+        "Màn tên Lưu Hoằng Tháo và Nam Hán",
+        "Đồ họa thuyền cách điệu không cấu hình hay hướng",
+        "Cận dòng chữ kết quả trong nguồn, không ghi quân số",
+        "Khung sông rộng không diễn vị trí",
+        "Dòng chú chiến thắng Bạch Đằng năm 938",
+        "Màn chuyển T21"
+      ],
+      "audio_direction": "Gió lớn dần, trống rất thấp, không nhịp tấn công",
+      "lines": [
+        {
+          "start": 735,
+          "end": 756,
+          "speaker": "Ngọc Linh",
+          "text": "Nam Hán cử Lưu Hoằng Tháo sang Giao Châu sau lời cầu viện. Triều đình này muốn tái lập quyền kiểm soát từng đã mất năm 931. Khi tới Bạch Đằng, lực lượng ấy phải đối diện Ngô Quyền. Sử ghi thắng lợi thuộc về lực lượng của Ngô Quyền.",
+          "label": "narration"
+        },
+        {
+          "start": 771,
+          "end": 799,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều yếu tố của cuộc đối đầu được kể lại trong chính sử, trong đó có điều kiện sông nước và hình tượng cọc. Các nguồn về số người tham chiến, thương vong và một số tình tiết không nên được chuyển thành những con số chính xác trên màn hình. Mục tiêu ở đây là kể diễn biến chung và kết quả, không tái dựng phương án cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 814,
+          "end": 835,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối đầu nối tiếp chặng chuẩn bị ở tập trước. Những người ở bờ sông khi ấy phải sống với tình thế chưa biết kết quả. Ta sẽ tìm hiểu sự kiện được chính sử ghi lại, thận trọng khi gặp những chi tiết chưa có chứng cứ đầy đủ.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Màn tên Lưu Hoằng Tháo và Nam Hán"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Đồ họa thuyền cách điệu không cấu hình hay hướng"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Cận dòng chữ kết quả trong nguồn, không ghi quân số"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "Khung sông rộng không diễn vị trí"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Dòng chú chiến thắng Bạch Đằng năm 938"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Màn chuyển T21"
+        }
+      ]
+    },
+    {
+      "id": "P13-S05",
+      "act": 2,
+      "start": 960,
+      "end": 2280,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "beats": [
+        "Chuyển vào cảnh đầu của T21",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T21",
+        "Chuyển từ cảnh cuối của T21 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T21",
+      "lines": []
+    },
+    {
+      "id": "P13-S06",
+      "start": 2280,
+      "end": 2520,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh chiều xám dịu, nước lặng hơn",
+      "beats": [
+        "Mặt nước và vạt vải ướt tượng trưng không có thi thể",
+        "Chữ Nam Hán thất bại",
+        "Tên Lưu Hoằng Tháo, sự mất mát nêu bằng chữ",
+        "Cận giọt nước trên mái chèo dân",
+        "Hình sông trống, không dựng bạo lực",
+        "Dần chuyển tới lão ngư"
+      ],
+      "audio_direction": "Nước nhẹ, im nhạc dài, sáo thấp",
+      "lines": [
+        {
+          "start": 2295,
+          "end": 2321,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối đầu năm 938 kết thúc với thất bại của Nam Hán. Lưu Hoằng Tháo không trở về; các nguồn có những cách ghi khác về kết cục cụ thể của ông. Không cần tái dựng hành động gây chết hoặc xác định một con số thương vong chính xác để hiểu rằng đây là một biến cố làm thay đổi cục diện.",
+          "label": "narration"
+        },
+        {
+          "start": 2336,
+          "end": 2354,
+          "speaker": "Ngọc Linh",
+          "text": "Chính quyền Nam Hán không đạt mục tiêu thiết lập lại quyền kiểm soát ở Giao Châu. Cuộc khủng hoảng bắt đầu sau biến cố Dương Đình Nghệ giờ bước vào một chặng khác. Đây là phần kết quả được sử sách lưu lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2369,
+          "end": 2402,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chiến tranh kết thúc, người còn sống phải xử lý những điều đã đổi khác. Với cộng đồng ven sông, câu chuyện không nên khép lại bằng những hình ảnh gây choáng ngợp. Nó còn là việc trở về nhà, biết tin người thân, tiếp tục sinh kế và nhìn dòng nước trở lại với nhịp đời thường. Những cảnh tiếp theo lấy điểm nhìn ấy, không giả định chúng ta có lời kể nguyên văn của một người đã ở đó.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2320,
+          "description": "Mặt nước và vạt vải ướt tượng trưng không có thi thể"
+        },
+        {
+          "start": 2320,
+          "end": 2360,
+          "description": "Chữ Nam Hán thất bại"
+        },
+        {
+          "start": 2360,
+          "end": 2400,
+          "description": "Tên Lưu Hoằng Tháo, sự mất mát nêu bằng chữ"
+        },
+        {
+          "start": 2400,
+          "end": 2440,
+          "description": "Cận giọt nước trên mái chèo dân"
+        },
+        {
+          "start": 2440,
+          "end": 2480,
+          "description": "Hình sông trống, không dựng bạo lực"
+        },
+        {
+          "start": 2480,
+          "end": 2520,
+          "description": "Dần chuyển tới lão ngư"
+        }
+      ]
+    },
+    {
+      "id": "P13-S07",
+      "start": 2520,
+      "end": 2760,
+      "setting": "BC21",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng vàng nhạt, bờ sông sáng dịu",
+      "beats": [
+        "Lão ngư ngồi cạnh giỏ cũ",
+        "Người đưa tin đặt vải xuống, nghe lời dân",
+        "Cận tay cầm bát nước",
+        "Hai người nhìn thuyền dân ở xa",
+        "Người trẻ đứng lên đi về nhà, không tuyên bố nguyên mẫu",
+        "Hòa cảnh mặt đất khô ráo"
+      ],
+      "audio_direction": "Âm giỏ, nước, nền sáo trở lại mềm",
+      "lines": [
+        {
+          "start": 2535,
+          "end": 2548,
+          "speaker": "NV058",
+          "text": "Cụ ơi, Nam Hán đã thất bại. Cháu đã nghe tin ấy. Cháu muốn về báo với người nhà, lần này không phải đem theo một điều chưa biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2552,
+          "end": 2559,
+          "speaker": "NV057",
+          "text": "Vậy cháu về đi. Khi có tin rõ ràng, hãy nói cho người nhà nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2563,
+          "end": 2567,
+          "speaker": "NV058",
+          "text": "Cụ còn chiếc giỏ này sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2571,
+          "end": 2589,
+          "speaker": "NV057",
+          "text": "Còn. Tôi nghĩ mình có thể sửa nó thêm một lần nữa. Cháu từng hỏi sao tôi vẫn nhìn sông lâu. Bây giờ tôi muốn ngồi đây vì hôm nay có thể chỉ nhìn nước, chẳng phải nghe quá nhiều tiếng gọi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2593,
+          "end": 2601,
+          "speaker": "NV058",
+          "text": "Cháu sẽ nhớ chiếc giỏ, bát nước và lời cụ bảo đừng nói thay người chưa gặp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2605,
+          "end": 2628,
+          "speaker": "Ngọc Linh",
+          "text": "Lời nói là tái dựng nghệ thuật. Chúng ta không có tư liệu cho thấy một người chài và một người đưa tin như vậy tồn tại. Những hình ảnh bình dị diễn đạt ý nghĩa của hòa bình đối với người dân, không thay thế nội dung lịch sử về thất bại của Nam Hán.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 2520,
+          "end": 2560,
+          "description": "Lão ngư ngồi cạnh giỏ cũ"
+        },
+        {
+          "start": 2560,
+          "end": 2600,
+          "description": "Người đưa tin đặt vải xuống, nghe lời dân"
+        },
+        {
+          "start": 2600,
+          "end": 2640,
+          "description": "Cận tay cầm bát nước"
+        },
+        {
+          "start": 2640,
+          "end": 2680,
+          "description": "Hai người nhìn thuyền dân ở xa"
+        },
+        {
+          "start": 2680,
+          "end": 2720,
+          "description": "Người trẻ đứng lên đi về nhà, không tuyên bố nguyên mẫu"
+        },
+        {
+          "start": 2720,
+          "end": 2760,
+          "description": "Hòa cảnh mặt đất khô ráo"
+        }
+      ]
+    },
+    {
+      "id": "P13-S08",
+      "start": 2760,
+      "end": 3000,
+      "setting": "BC23",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh vàng, đồi lũy ước lệ xanh",
+      "beats": [
+        "Chuyển dòng sông thành cảnh Cổ Loa",
+        "Chữ năm 939, Ngô Quyền xưng vương",
+        "Thành cổ được minh họa, không giống di tích nguyên trạng",
+        "Nhân vật Ngô Quyền ở sân tượng trưng",
+        "Cận thẻ quan chức, không văn bản giả",
+        "Khung rộng dân sinh phía ngoài thành"
+      ],
+      "audio_direction": "Nhạc chủ đề mới, tiếng chim, trống nghi lễ rất nhỏ",
+      "lines": [
+        {
+          "start": 2775,
+          "end": 2802,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi chín, Ngô Quyền xưng vương và định đô ở Cổ Loa. Đây là biến cố chính trị tiếp nối chiến thắng Bạch Đằng, có mốc năm riêng. Cổ Loa từng gắn với Âu Lạc trong lịch sử và truyền thuyết nhiều thế kỷ trước; nay địa danh ấy lại xuất hiện trong câu chuyện xây dựng một chính quyền độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 2806,
+          "end": 2830,
+          "speaker": "Ngọc Linh",
+          "text": "Việc xưng vương thể hiện một bước tiến so với danh nghĩa Tiết độ sứ của các thời họ Khúc và Dương Đình Nghệ. Sử Việt còn ghi Ngô Quyền đặt quan chức và quy định lễ nghi, y phục. Tuy nhiên ta không có đủ tài liệu để tái tạo từng loại mũ, áo hoặc nghi lễ.",
+          "label": "narration"
+        },
+        {
+          "start": 2834,
+          "end": 2847,
+          "speaker": "NV054",
+          "text": "Ta đã nghe người dân mong có một nơi chịu trách nhiệm khi họ đưa chuyện của mình tới. Nay từ Cổ Loa, công việc ấy vẫn chưa kết thúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2851,
+          "end": 2865,
+          "speaker": "Ngọc Linh",
+          "text": "Câu nói là sáng tác, không phải lời Ngô Quyền lúc đăng vị. Ý nghĩa lịch sử nằm ở việc chính quyền tự chủ được xây dựng và duy trì sau chiến thắng.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2760,
+          "end": 2800,
+          "description": "Chuyển dòng sông thành cảnh Cổ Loa"
+        },
+        {
+          "start": 2800,
+          "end": 2840,
+          "description": "Chữ năm 939, Ngô Quyền xưng vương"
+        },
+        {
+          "start": 2840,
+          "end": 2880,
+          "description": "Thành cổ được minh họa, không giống di tích nguyên trạng"
+        },
+        {
+          "start": 2880,
+          "end": 2920,
+          "description": "Nhân vật Ngô Quyền ở sân tượng trưng"
+        },
+        {
+          "start": 2920,
+          "end": 2960,
+          "description": "Cận thẻ quan chức, không văn bản giả"
+        },
+        {
+          "start": 2960,
+          "end": 3000,
+          "description": "Khung rộng dân sinh phía ngoài thành"
+        }
+      ]
+    },
+    {
+      "id": "P13-S09",
+      "start": 3000,
+      "end": 3240,
+      "setting": "BC23",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh nắng cân bằng, đèn trong phòng nhẹ",
+      "beats": [
+        "Dương hậu và Ngô Quyền trước sổ tượng trưng",
+        "Bát nước P11 đặt bên cửa",
+        "Hai người trao đổi chuyện sau chiến tranh",
+        "Cận văn tự trắng, không phục dựng chiếu thư",
+        "Người đến hỏi việc ở sân",
+        "Ngô Quyền nhìn về ngoài thành"
+      ],
+      "audio_direction": "Bút, gió, sáo chủ đề trước quay lại",
+      "lines": [
+        {
+          "start": 3015,
+          "end": 3030,
+          "speaker": "NV055",
+          "text": "Người ở Cổ Loa đem chuyện của họ tới rất nhiều. Có người muốn hỏi vì sao ta gọi tên chính quyền mới, có người chỉ muốn biết việc của họ sẽ được nghe ở đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3034,
+          "end": 3046,
+          "speaker": "NV054",
+          "text": "Hôm trước ta nghĩ tới người đã giúp mình vượt qua nguy cơ. Hôm nay ta nhớ rằng mỗi người còn một đời sống phải chăm lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3050,
+          "end": 3058,
+          "speaker": "NV055",
+          "text": "Vậy khi nhắc chiến thắng, em mong người ta cũng nhắc được những việc làm sau đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3062,
+          "end": 3073,
+          "speaker": "NV054",
+          "text": "Ta không thể chỉ nói với người dân hãy nhớ một ngày trên sông. Ta muốn họ có thể nói về những năm sau ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3077,
+          "end": 3099,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại hư cấu. Sử liệu xác nhận Ngô Quyền dựng chính quyền và định đô Cổ Loa, nhưng không lưu lại biên bản từng cuộc làm việc hay đời sống gia đình. Bộ phim dùng tấm sổ như một hình tượng nối sự nghiệp họ Khúc, Dương Đình Nghệ và Ngô Quyền.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3000,
+          "end": 3040,
+          "description": "Dương hậu và Ngô Quyền trước sổ tượng trưng"
+        },
+        {
+          "start": 3040,
+          "end": 3080,
+          "description": "Bát nước P11 đặt bên cửa"
+        },
+        {
+          "start": 3080,
+          "end": 3120,
+          "description": "Hai người trao đổi chuyện sau chiến tranh"
+        },
+        {
+          "start": 3120,
+          "end": 3160,
+          "description": "Cận văn tự trắng, không phục dựng chiếu thư"
+        },
+        {
+          "start": 3160,
+          "end": 3200,
+          "description": "Người đến hỏi việc ở sân"
+        },
+        {
+          "start": 3200,
+          "end": 3240,
+          "description": "Ngô Quyền nhìn về ngoài thành"
+        }
+      ]
+    },
+    {
+      "id": "P13-S10",
+      "start": 3240,
+      "end": 3480,
+      "setting": "BC23",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều vàng nhạt, hậu cảnh xanh",
+      "beats": [
+        "Dòng thời gian Bắc thuộc và các mốc tự chủ trước 938",
+        "Bạch Đằng 938 rồi Cổ Loa 939",
+        "Chữ hơn một thiên niên kỷ Bắc thuộc có gián đoạn",
+        "Cận hai cái tên Trưng Vương, Vạn Xuân trên lớp chữ hồi tưởng",
+        "Nhân vật Ngô Quyền tan vào mặt thành",
+        "Bản đồ thời kỳ khái quát không ranh hiện đại"
+      ],
+      "audio_direction": "Nhạc chủ đề kết hợp P02/P06/P13, tiết chế",
+      "lines": [
+        {
+          "start": 3255,
+          "end": 3282,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nói chiến thắng Bạch Đằng năm 938 kết thúc hơn một nghìn năm Bắc thuộc, chúng ta nói về một bước ngoặt lâu dài trong lịch sử. Giai đoạn Bắc thuộc trước đó có những thời điểm giành được quyền tự chủ, chẳng hạn dưới Trưng Vương hoặc Vạn Xuân. Không phải suốt hơn một nghìn năm mọi năm đều có cùng một chế độ.",
+          "label": "narration"
+        },
+        {
+          "start": 3297,
+          "end": 3316,
+          "speaker": "Ngọc Linh",
+          "text": "Họ Khúc và Dương Đình Nghệ trước Ngô Quyền cũng đã có những bước quan trọng. Bởi vậy chiến thắng năm 938 nên được nhìn như một mốc quyết định trong tiến trình ấy, chứ không phải một sự kiện từ hư không xuất hiện.",
+          "label": "narration"
+        },
+        {
+          "start": 3331,
+          "end": 3359,
+          "speaker": "Ngọc Linh",
+          "text": "Sau năm 939, chính quyền của Ngô Quyền còn phải trải qua nhiều vấn đề. Việc độc lập là bước mở; giữ ổn định, tổ chức người dân và giải quyết mâu thuẫn bên trong là trách nhiệm kéo dài của những thế hệ sau. Điều đó giải thích vì sao câu chuyện sử Việt không thể dừng lại ở hình ảnh một dòng sông hay một chiến thắng.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3240,
+          "end": 3280,
+          "description": "Dòng thời gian Bắc thuộc và các mốc tự chủ trước 938"
+        },
+        {
+          "start": 3280,
+          "end": 3320,
+          "description": "Bạch Đằng 938 rồi Cổ Loa 939"
+        },
+        {
+          "start": 3320,
+          "end": 3360,
+          "description": "Chữ hơn một thiên niên kỷ Bắc thuộc có gián đoạn"
+        },
+        {
+          "start": 3360,
+          "end": 3400,
+          "description": "Cận hai cái tên Trưng Vương, Vạn Xuân trên lớp chữ hồi tưởng"
+        },
+        {
+          "start": 3400,
+          "end": 3440,
+          "description": "Nhân vật Ngô Quyền tan vào mặt thành"
+        },
+        {
+          "start": 3440,
+          "end": 3480,
+          "description": "Bản đồ thời kỳ khái quát không ranh hiện đại"
+        }
+      ]
+    },
+    {
+      "id": "P13-S11",
+      "start": 3480,
+      "end": 3600,
+      "setting": "BC23",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn tan sang ánh sáng Hoa Lư ước lệ",
+      "beats": [
+        "Chữ 939, 944, 968, 979 theo trục năm",
+        "Núi và đồng tượng trưng cho Hoa Lư",
+        "Tên Đinh Bộ Lĩnh và Đại Cồ Việt",
+        "Màn chuyển P14 – Áo long cổn"
+      ],
+      "audio_direction": "Sáo cuối, trống nghi lễ thấp",
+      "lines": [
+        {
+          "start": 3495,
+          "end": 3521,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền mất năm 944. Những biến động sau đó dẫn tới thời cát cứ, thường được gọi là loạn mười hai sứ quân. Đinh Bộ Lĩnh thống nhất đất nước và lập Đại Cồ Việt năm 968, đặt kinh đô Hoa Lư. Những sự kiện này nối hai giai đoạn; không coi chúng là một hệ quả tức thì của trận đánh năm 938.",
+          "label": "narration"
+        },
+        {
+          "start": 3536,
+          "end": 3563,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm 979, triều Đinh đối diện một khủng hoảng lớn. Triều Tống ở phía bắc lại trở thành sức ép bên ngoài. Tập tiếp theo sẽ kể chặng chuyển giao từ nhà Đinh sang nhà Tiền Lê, với Dương thái hậu và Lê Hoàn. Câu hỏi về việc bảo vệ nền độc lập sẽ xuất hiện lần nữa, trong một hoàn cảnh chính trị khác.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3480,
+          "end": 3510,
+          "description": "Chữ 939, 944, 968, 979 theo trục năm"
+        },
+        {
+          "start": 3510,
+          "end": 3540,
+          "description": "Núi và đồng tượng trưng cho Hoa Lư"
+        },
+        {
+          "start": 3540,
+          "end": 3570,
+          "description": "Tên Đinh Bộ Lĩnh và Đại Cồ Việt"
+        },
+        {
+          "start": 3570,
+          "end": 3600,
+          "description": "Màn chuyển P14 – Áo long cổn"
+        }
+      ]
+    }
+  ]
+}

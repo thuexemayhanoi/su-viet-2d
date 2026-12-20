@@ -1,0 +1,993 @@
+{
+  "id": "P14",
+  "asset_ids": [
+    "BC24",
+    "BC25",
+    "K12",
+    "K13",
+    "K28",
+    "NV059",
+    "NV060",
+    "NV061",
+    "NV062",
+    "NV063",
+    "NV064",
+    "NV065",
+    "NV070"
+  ],
+  "sources": [
+    "S30",
+    "S32",
+    "S33",
+    "S85"
+  ],
+  "context": "Năm 979 Đinh Tiên Hoàng và Đinh Liễn mất trong biến cố cung đình. Đinh Toàn còn nhỏ; Lê Hoàn giữ vai trò nhiếp chính, bất đồng với Đinh Điền, Nguyễn Bặc. Năm 980 trước nguy cơ nhà Tống, Lê Hoàn được tôn lên ngôi.",
+  "outcome": "Chuyển giao nhà Đinh sang nhà Tiền Lê trong hoàn cảnh xung đột nội bộ và nguy cơ bên ngoài. Lê Đại Hành đứng đầu Đại Cồ Việt trong cuộc chiến 981.",
+  "historical_limits": "Không phục dựng vụ sát hại, cách chết hoặc giờ. Việt sử lược và nguồn tổng hợp ghi sự bất đồng; không quyết định động cơ riêng, kết tội một phe bằng ngôn ngữ hiện đại. Áo long cổn trao cho Lê Hoàn thuộc ghi chép truyền thống, chi tiết nghi lễ và lời nói không được xác nhận từng hành động. Không tái tạo trang phục cụ thể của Dương thái hậu, Đinh Toàn, Lê Hoàn theo trí tưởng tượng mà coi là chứng cứ.",
+  "pronunciation": "Đinh Tiên Hoàng; Đinh Liễn; Đinh Toàn (Đinh Tuệ); Dương Vân Nga; Lê Hoàn; Lê Đại Hành; Đinh Điền; Nguyễn Bặc; Phạm Cự Lượng; Hoa Lư; Đại Cồ Việt; long cổn; năm chín trăm bảy mươi chín, chín trăm tám mươi.",
+  "issues": [
+    "T22 mới đối chiếu thêm Việt sử lược; hình tượng áo long cổn và nội cảnh cần nhãn minh họa. Chưa xác nhận chi tiết nơi giao chiến nội bộ. K12 chữ Lê chưa dùng cho nhà Đinh; tránh cờ khi minh họa chặng 979."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Việt sử lược 979–980, Việt Nam sử lược và nguồn tổng hợp"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Ba điểm nhìn thái hậu, trẻ nhỏ, giới đứng đầu"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "Điều phối tranh luận chính trị không phán xét"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại gia đình và trách nhiệm hư cấu rõ"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi đá Hoa Lư, sổ, áo và nội điện"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối P13 tới 979, 980, P15 981"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Cờ và tái dựng nội cảnh chưa sẵn"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "40 phút ước lượng"
+    }
+  },
+  "minutes": 40,
+  "title": "Lê Hoàn I – Áo long cổn",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P14-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh trong núi đá, sương mỏng",
+      "beats": [
+        "Hoa Lư ước lệ, lũy và đồng phía xa",
+        "Chữ 968 và Đại Cồ Việt",
+        "Hình tượng Đinh Tiên Hoàng, không dùng cờ chữ Lê",
+        "Cận bát và thẻ hành chính tượng trưng",
+        "Chuyển mốc 979 và cung điện"
+      ],
+      "audio_direction": "Gió núi, chim, nhạc trầm từ P13",
+      "lines": [
+        {
+          "start": 15,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời nhà Ngô và những biến động cát cứ, Đinh Bộ Lĩnh thống nhất đất nước, xưng đế năm 968, đặt quốc hiệu Đại Cồ Việt và kinh đô Hoa Lư. Một chính quyền độc lập đã được xây dựng. Nhưng việc duy trì sự ổn định không phải một công việc có thể hoàn thành chỉ trong một đời vua.",
+          "label": "narration"
+        },
+        {
+          "start": 55,
+          "end": 72,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm bảy mươi chín, Đinh Tiên Hoàng và con là Đinh Liễn bị sát hại. Phim không diễn lại hành động ấy; chỉ giữ kết quả và việc triều đình phải đối diện một khủng hoảng kế vị.",
+          "label": "narration"
+        },
+        {
+          "start": 87,
+          "end": 112,
+          "speaker": "Ngọc Linh",
+          "text": "Đinh Toàn, còn gặp tên Đinh Tuệ trong một số tài liệu, được đưa lên ngôi khi còn nhỏ. Lê Hoàn, người giữ vai trò quân sự quan trọng dưới nhà Đinh, tham gia nhiếp chính. Dương thái hậu có vai trò trong chặng chuyển giao chính trị. Các lực lượng ở triều đình không thống nhất cách xử lý tình thế.",
+          "label": "narration"
+        },
+        {
+          "start": 127,
+          "end": 145,
+          "speaker": "Ngọc Linh",
+          "text": "Ở tập này, thay vì phán xét bằng một câu đơn giản ai đúng ai sai, ta sẽ nhìn vấn đề kế vị, trách nhiệm của người trưởng thành với một vị vua nhỏ tuổi và nguy cơ xâm lược bên ngoài.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Hoa Lư ước lệ, lũy và đồng phía xa"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Chữ 968 và Đại Cồ Việt"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Hình tượng Đinh Tiên Hoàng, không dùng cờ chữ Lê"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Cận bát và thẻ hành chính tượng trưng"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Chuyển mốc 979 và cung điện"
+        }
+      ]
+    },
+    {
+      "id": "P14-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC25",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Đèn dầu ấm, bóng núi lạnh qua cửa",
+      "beats": [
+        "Ghế lớn trống, Đinh Toàn đứng cạnh thái hậu",
+        "Dương Vân Nga đặt bát cơm nhỏ xuống",
+        "Cận tay trẻ nhìn vật tượng trưng ngôi vua",
+        "Ngoài cửa người hầu chỉ bóng, không dữ kiện cung",
+        "Dương ôm cuộn áo, không áo thật"
+      ],
+      "audio_direction": "Tiếng vải, bát, nhạc một nốt",
+      "lines": [
+        {
+          "start": 195,
+          "end": 205,
+          "speaker": "NV062",
+          "text": "Mẹ, hôm nay mọi người đến rồi lại đi. Có người không nói với con, chỉ nói với những người đứng ngoài cửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209,
+          "end": 218,
+          "speaker": "NV060",
+          "text": "Con còn nhỏ. Việc họ đang bàn là những điều rất khó, và không phải ai cũng hiểu giống nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 222,
+          "end": 227,
+          "speaker": "NV062",
+          "text": "Con có phải ngồi ở chỗ cha từng ngồi không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 231,
+          "end": 239,
+          "speaker": "NV060",
+          "text": "Có những việc người lớn phải giúp con hiểu. Con không cần biết hết ngay hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 243,
+          "end": 248,
+          "speaker": "NV062",
+          "text": "Con muốn người ta đừng nói lớn trước cửa nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 252,
+          "end": 258,
+          "speaker": "NV060",
+          "text": "Ta sẽ nhắc họ. Con hãy ăn một chút trước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 262,
+          "end": 291,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại giữa Dương thái hậu và Đinh Toàn là hư cấu. Chúng ta không có chứng cứ về những lời bà nói với con trong những ngày ấy. Cảnh không giải thích chính sách bằng một tâm lý được gán cho bà, mà nhấn vào một thực tế chính trị: một người còn nhỏ tuổi giữ ngôi vua trong lúc người lớn phải đưa ra quyết định về triều đình.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Ghế lớn trống, Đinh Toàn đứng cạnh thái hậu"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Dương Vân Nga đặt bát cơm nhỏ xuống"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Cận tay trẻ nhìn vật tượng trưng ngôi vua"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Ngoài cửa người hầu chỉ bóng, không dữ kiện cung"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Dương ôm cuộn áo, không áo thật"
+        }
+      ]
+    },
+    {
+      "id": "P14-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC25",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng lạnh ngoài cửa, đèn trong ấm",
+      "beats": [
+        "Lê Hoàn, Dương thái hậu và Đinh Toàn ở ba khung riêng mang tính minh họa",
+        "Phụ đề Phó Vương, nhiếp chính",
+        "Trang Việt sử lược ghi mốc 979",
+        "Lê Hoàn gặp người trình việc, không xác nhận buổi họp",
+        "Khung cuối là cuộn sổ chưa hoàn thành"
+      ],
+      "audio_direction": "Gió, âm giấy, dây rất thấp",
+      "lines": [
+        {
+          "start": 375,
+          "end": 398,
+          "speaker": "Ngọc Linh",
+          "text": "Việt sử lược ghi sau biến cố, Lê Hoàn nắm việc quốc chính, xưng Phó Vương. Đó là một vai trò quan trọng trong chính quyền vừa mất người đứng đầu. Nhưng địa vị mới cũng gây tranh luận về việc bảo vệ quyền của Đinh Toàn và giới hạn quyền lực của người nhiếp chính.",
+          "label": "narration"
+        },
+        {
+          "start": 402,
+          "end": 416,
+          "speaker": "NV059",
+          "text": "Thưa thái hậu, có những công việc phải có người xử lý ngay. Có người lo rằng khi tôi nhận việc ấy, người ta sẽ nghĩ ngôi vua không còn được tôn trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 420,
+          "end": 434,
+          "speaker": "NV060",
+          "text": "Ta cần những người đứng đầu công việc nói rõ trách nhiệm của mình. Vua còn nhỏ, những người lớn không được lợi dụng việc đó để bỏ qua điều dân đang lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 438,
+          "end": 445,
+          "speaker": "NV059",
+          "text": "Việc khó là nhiều người đánh giá một quyết định theo cách khác nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 449,
+          "end": 455,
+          "speaker": "NV060",
+          "text": "Đừng tưởng rằng chỉ một câu nói sẽ khiến tất cả đồng ý.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 459,
+          "end": 474,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là đối thoại nghệ thuật, không phải cuộc bàn việc được nguồn ghi lại. Phim giữ rõ sự khác biệt giữa các sự kiện chính trị và lời diễn giải do biên kịch viết.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Lê Hoàn, Dương thái hậu và Đinh Toàn ở ba khung riêng mang tính minh họa"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Phụ đề Phó Vương, nhiếp chính"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Trang Việt sử lược ghi mốc 979"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Lê Hoàn gặp người trình việc, không xác nhận buổi họp"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Khung cuối là cuộn sổ chưa hoàn thành"
+        }
+      ]
+    },
+    {
+      "id": "P14-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây đi qua núi, màu đất lạnh",
+      "beats": [
+        "Tên Đinh Điền, Nguyễn Bặc và Lê Hoàn trên ba thẻ",
+        "Hình thành Hoa Lư ước lệ, không điểm giao chiến",
+        "Trang Việt sử lược chép bất đồng",
+        "Hai cảnh quan đứng tách, không dựng động cơ hoặc tranh cãi có thật",
+        "Tắt vào mốc xung đột nội bộ"
+      ],
+      "audio_direction": "Gió núi, trống trầm rất thưa",
+      "lines": [
+        {
+          "start": 555,
+          "end": 585,
+          "speaker": "Ngọc Linh",
+          "text": "Đinh Điền và Nguyễn Bặc là những người có vị trí quan trọng dưới nhà Đinh. Việt sử lược ghi họ khởi binh chống Lê Hoàn vì lo ngại quyền lợi của vị vua nhỏ tuổi. Đây là cách nguồn cổ giải thích biến cố; các tài liệu khác có cách nhìn khác nhau. Không cần gọi họ bằng một nhãn kết tội, cũng không cần suy diễn một âm mưu không được chứng minh.",
+          "label": "narration"
+        },
+        {
+          "start": 600,
+          "end": 618,
+          "speaker": "Ngọc Linh",
+          "text": "Sự bất đồng cuối cùng không dừng ở triều chính mà chuyển thành xung đột. Dương thái hậu, Đinh Toàn và những người giữ vai trò quân sự đang ở một thời điểm mà quyền lực trong nước có thể bị rạn nứt.",
+          "label": "narration"
+        },
+        {
+          "start": 633,
+          "end": 654,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không đặt Đinh Điền, Nguyễn Bặc và Lê Hoàn vào một cuộc cãi vã giả rồi coi đó là nguyên nhân trực tiếp. Chặng tiếp theo kể dữ kiện được ghi và hậu quả của cuộc xung đột, không xác định địa điểm hay hành động cá nhân cụ thể.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Tên Đinh Điền, Nguyễn Bặc và Lê Hoàn trên ba thẻ"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Hình thành Hoa Lư ước lệ, không điểm giao chiến"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Trang Việt sử lược chép bất đồng"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Hai cảnh quan đứng tách, không dựng động cơ hoặc tranh cãi có thật"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Tắt vào mốc xung đột nội bộ"
+        }
+      ]
+    },
+    {
+      "id": "P14-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1200,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "beats": [
+        "Chuyển vào cảnh đầu của T22",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T22",
+        "Chuyển từ cảnh cuối của T22 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T22",
+      "lines": []
+    },
+    {
+      "id": "P14-S06",
+      "start": 1200,
+      "end": 1380,
+      "setting": "BC25",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh xám, một ngọn đèn không rực",
+      "beats": [
+        "Sân vắng, chữ kết quả xung đột",
+        "Tên Đinh Điền, Nguyễn Bặc hiện rồi chuyển",
+        "Dương thái hậu nhận tin chính trị, không lời tuyên bố thật",
+        "Cận khăn và sổ, không đồ bạo lực",
+        "Khung hoàng cung lặng"
+      ],
+      "audio_direction": "Tiếng gió núi, nền nhạc thấp",
+      "lines": [
+        {
+          "start": 1215,
+          "end": 1234,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Hoàn thắng trong cuộc xung đột. Đinh Điền và Nguyễn Bặc mất, chính quyền tiếp tục do những người còn lại điều hành. Các nguồn chép những chi tiết khác nhau về những giờ phút cuối, phim không đưa chúng thành một cảnh bạo lực.",
+          "label": "narration"
+        },
+        {
+          "start": 1238,
+          "end": 1252,
+          "speaker": "NV060",
+          "text": "Người bên ngoài cửa lại hỏi có phải mọi việc đã được giải quyết. Ta không muốn trả lời rằng việc trong nước không còn vấn đề khi người ta vẫn đang lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1256,
+          "end": 1264,
+          "speaker": "NV059",
+          "text": "Thưa thái hậu, một xung đột kết thúc không có nghĩa là mọi lòng người đã thống nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1268,
+          "end": 1277,
+          "speaker": "NV060",
+          "text": "Và chúng ta đang nghe thêm tin từ phía bắc. Có điều không thể chỉ giữ trong nội điện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1281,
+          "end": 1287,
+          "speaker": "NV059",
+          "text": "Khi việc ấy rõ ràng, chúng ta phải nói đúng điều đã biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1291,
+          "end": 1305,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn trao đổi là hư cấu, không phải lời của Dương thái hậu hay Lê Hoàn sau xung đột. Bước ngoặt tiếp theo xảy ra khi nhà Tống chuẩn bị can thiệp.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1236,
+          "description": "Sân vắng, chữ kết quả xung đột"
+        },
+        {
+          "start": 1236,
+          "end": 1272,
+          "description": "Tên Đinh Điền, Nguyễn Bặc hiện rồi chuyển"
+        },
+        {
+          "start": 1272,
+          "end": 1308,
+          "description": "Dương thái hậu nhận tin chính trị, không lời tuyên bố thật"
+        },
+        {
+          "start": 1308,
+          "end": 1344,
+          "description": "Cận khăn và sổ, không đồ bạo lực"
+        },
+        {
+          "start": 1344,
+          "end": 1380,
+          "description": "Khung hoàng cung lặng"
+        }
+      ]
+    },
+    {
+      "id": "P14-S07",
+      "start": 1380,
+      "end": 1560,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời mây trên núi, vùng sáng xa",
+      "beats": [
+        "Chữ 980, nhà Tống và Đại Cồ Việt",
+        "Hình địa lý khu vực khái quát, không đường tiến",
+        "Tên Hầu Nhân Bảo xuất hiện",
+        "Phạm Cự Lượng minh họa nhận trọng trách",
+        "Cận việc dân còn dở",
+        "Màn chuyển câu hỏi kế vị"
+      ],
+      "audio_direction": "Gió, âm trống thấp, tiếng giấy",
+      "lines": [
+        {
+          "start": 1395,
+          "end": 1416,
+          "speaker": "Ngọc Linh",
+          "text": "Trong thời gian Hoa Lư có khủng hoảng, nhà Tống ở phương bắc chuẩn bị cuộc chiến. Việt sử lược ghi Hầu Nhân Bảo đề nghị đưa quân đánh Đại Cồ Việt năm 980. Sử Việt còn nhắc việc Phạm Cự Lượng được trao vai trò trong việc chống quân Tống.",
+          "label": "narration"
+        },
+        {
+          "start": 1420,
+          "end": 1435,
+          "speaker": "NV065",
+          "text": "Điều người trong vùng hỏi chúng tôi hôm nay không phải chỉ có chuyện triều đình. Họ đã nghe tin bên ngoài, muốn biết ai sẽ chịu trách nhiệm với việc bảo vệ đất nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1439,
+          "end": 1449,
+          "speaker": "NV059",
+          "text": "Ai có việc nấy, nhưng công việc phải có người chịu trách nhiệm sau cùng. Chúng ta đang ở tình thế không dễ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1453,
+          "end": 1462,
+          "speaker": "NV065",
+          "text": "Người đứng trong hàng ngũ cũng lo. Nhiều người muốn biết việc họ làm sẽ được nhìn nhận ra sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1466,
+          "end": 1484,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu nói không phải lời hiệu triệu lịch sử của Phạm Cự Lượng. Điều được ghi là việc nhà Tống chuẩn bị tiến công, sự ủng hộ của các tướng và chuyển giao quyền lực cho Lê Hoàn vào năm 980.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1380,
+          "end": 1410,
+          "description": "Chữ 980, nhà Tống và Đại Cồ Việt"
+        },
+        {
+          "start": 1410,
+          "end": 1440,
+          "description": "Hình địa lý khu vực khái quát, không đường tiến"
+        },
+        {
+          "start": 1440,
+          "end": 1470,
+          "description": "Tên Hầu Nhân Bảo xuất hiện"
+        },
+        {
+          "start": 1470,
+          "end": 1500,
+          "description": "Phạm Cự Lượng minh họa nhận trọng trách"
+        },
+        {
+          "start": 1500,
+          "end": 1530,
+          "description": "Cận việc dân còn dở"
+        },
+        {
+          "start": 1530,
+          "end": 1560,
+          "description": "Màn chuyển câu hỏi kế vị"
+        }
+      ]
+    },
+    {
+      "id": "P14-S08",
+      "start": 1560,
+      "end": 1740,
+      "setting": "BC25",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Đèn ấm chiếu lên vải, nền cửa lạnh",
+      "beats": [
+        "Đinh Toàn ngồi trong nội điện minh họa",
+        "Dương thái hậu gấp một mảnh vải thường",
+        "Cận tay Đinh Toàn ở cạnh bát",
+        "Dương nhìn ra sân, không mô phỏng quyết định có thật",
+        "Chuyển từ vải thường tới áo nghi lễ biểu trưng"
+      ],
+      "audio_direction": "Tiếng vải, im nhạc giữa lời",
+      "lines": [
+        {
+          "start": 1575,
+          "end": 1580,
+          "speaker": "NV062",
+          "text": "Mẹ, bên ngoài đã bớt tiếng người nói lớn chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1584,
+          "end": 1593,
+          "speaker": "NV060",
+          "text": "Còn nhiều việc. Con không phải là người có thể trả lời tất cả những câu hỏi ấy bây giờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1597,
+          "end": 1600,
+          "speaker": "NV062",
+          "text": "Vậy con sẽ làm gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1604,
+          "end": 1612,
+          "speaker": "NV060",
+          "text": "Con sẽ được lớn lên. Những người lớn còn phải giải quyết việc họ đã nhận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1616,
+          "end": 1633,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại hư cấu không được xem là lời Dương thái hậu nói trước khi tôn Lê Hoàn. Nhân vật Đinh Toàn được nhìn như một đứa trẻ, không gán cho cậu quyết định chính trị mà không có nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 1637,
+          "end": 1665,
+          "speaker": "Ngọc Linh",
+          "text": "Có nhiều cách đánh giá vai trò Dương thái hậu trong giai đoạn này, nhất là khi đặt giữa quyền kế vị của nhà Đinh và nhu cầu đối diện nguy cơ bên ngoài. Phim không thay thế công việc đánh giá của sử học bằng một đoạn tâm lý kịch tính. Điều được ghi là sự tham gia của thái hậu trong việc đưa Lê Hoàn lên ngôi.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1596,
+          "description": "Đinh Toàn ngồi trong nội điện minh họa"
+        },
+        {
+          "start": 1596,
+          "end": 1632,
+          "description": "Dương thái hậu gấp một mảnh vải thường"
+        },
+        {
+          "start": 1632,
+          "end": 1668,
+          "description": "Cận tay Đinh Toàn ở cạnh bát"
+        },
+        {
+          "start": 1668,
+          "end": 1704,
+          "description": "Dương nhìn ra sân, không mô phỏng quyết định có thật"
+        },
+        {
+          "start": 1704,
+          "end": 1740,
+          "description": "Chuyển từ vải thường tới áo nghi lễ biểu trưng"
+        }
+      ]
+    },
+    {
+      "id": "P14-S09",
+      "start": 1740,
+      "end": 1920,
+      "setting": "BC25",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng nghi lễ tiết chế, màu vàng nhạt",
+      "beats": [
+        "Phụ đề Phạm Cự Lượng và các tướng tôn Lê Hoàn",
+        "Dương thái hậu và Lê Hoàn trên nền áo biểu tượng",
+        "Chữ ghi chép truyền thống, thoại hư cấu",
+        "Cận áo long cổn cách điệu, không phục chế",
+        "Khung toàn triều đình ước lệ"
+      ],
+      "audio_direction": "Trống nghi lễ trầm, âm vải",
+      "lines": [
+        {
+          "start": 1755,
+          "end": 1779,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt kể Phạm Cự Lượng cùng các tướng tôn Lê Hoàn trong tình thế vua Đinh còn nhỏ, nguy cơ nhà Tống đang rõ hơn. Truyền thống sử học ghi hình ảnh thái hậu trao áo long cổn. Không có đủ chứng cứ để phục chế chính xác chiếc áo hay từng cử chỉ trong nghi thức.",
+          "label": "narration"
+        },
+        {
+          "start": 1783,
+          "end": 1793,
+          "speaker": "NV065",
+          "text": "Thưa các vị, người nhận trách nhiệm hôm nay sẽ phải đứng trước cả việc trong nước và mối đe dọa bên ngoài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1797,
+          "end": 1802,
+          "speaker": "NV059",
+          "text": "Tôi hiểu trách nhiệm đó không dừng ở danh hiệu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1806,
+          "end": 1818,
+          "speaker": "NV060",
+          "text": "Việc làm hôm nay sẽ được những người đến sau nhìn nhận bằng nhiều cách. Trước mắt đất nước đang có những việc không thể để mặc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1822,
+          "end": 1845,
+          "speaker": "Ngọc Linh",
+          "text": "Lời nói vừa rồi do biên kịch xây dựng, không trích câu nói trong nguồn. Hình ảnh áo long cổn là minh họa sự chuyển giao, không phải một tuyên bố rằng mọi chi tiết được ghi ở các nguồn đều thống nhất. Năm 980, Lê Hoàn lên ngôi, sử thường gọi ông là Lê Đại Hành.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1740,
+          "end": 1776,
+          "description": "Phụ đề Phạm Cự Lượng và các tướng tôn Lê Hoàn"
+        },
+        {
+          "start": 1776,
+          "end": 1812,
+          "description": "Dương thái hậu và Lê Hoàn trên nền áo biểu tượng"
+        },
+        {
+          "start": 1812,
+          "end": 1848,
+          "description": "Chữ ghi chép truyền thống, thoại hư cấu"
+        },
+        {
+          "start": 1848,
+          "end": 1884,
+          "description": "Cận áo long cổn cách điệu, không phục chế"
+        },
+        {
+          "start": 1884,
+          "end": 1920,
+          "description": "Khung toàn triều đình ước lệ"
+        }
+      ]
+    },
+    {
+      "id": "P14-S10",
+      "start": 1920,
+      "end": 2100,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng mới trên núi đá Hoa Lư",
+      "beats": [
+        "Chữ 980 – nhà Tiền Lê",
+        "Hoa Lư dưới chân núi, cờ K12 ở lớp biểu trưng sau chuyển giao",
+        "Lê Hoàn đứng ở sân, không nghi lễ phục chế",
+        "Người dân tiếp tục trình việc",
+        "Cận thẻ Đại Cồ Việt"
+      ],
+      "audio_direction": "Nhạc nghi lễ chuyển nhẹ, âm đời thường",
+      "lines": [
+        {
+          "start": 1935,
+          "end": 1955,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm tám mươi, Lê Hoàn lên ngôi, mở đầu nhà Tiền Lê. Quốc hiệu Đại Cồ Việt vẫn được giữ. Việc chuyển giao không có nghĩa là biến mất tất cả những gì nhà Đinh đã xây dựng. Hoa Lư tiếp tục là trung tâm chính trị.",
+          "label": "narration"
+        },
+        {
+          "start": 1959,
+          "end": 1967,
+          "speaker": "NV059",
+          "text": "Việc lớn trước mắt còn ở phía bắc, nhưng không phải vì thế việc trong nước ngừng lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1971,
+          "end": 1983,
+          "speaker": "NV065",
+          "text": "Có những người đã hỏi về ruộng và việc gia đình. Nếu chúng ta để họ đợi mà không nói, lời đồn sẽ đến trước câu trả lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1987,
+          "end": 1998,
+          "speaker": "NV059",
+          "text": "Hãy để người nhận việc ghi lại điều họ hỏi. Đừng coi việc cai quản là chuyện chỉ có thể làm khi không còn khó khăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2002,
+          "end": 2023,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn trao đổi là sáng tác. Điều cốt lõi là một triều đại mới đứng trước một cuộc chiến với nhà Tống, trong khi đất nước mới thống nhất hơn mười năm. Sự tiếp nối với nhà Đinh và việc giữ quyền độc lập là chủ đề của hồi tiếp.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1956,
+          "description": "Chữ 980 – nhà Tiền Lê"
+        },
+        {
+          "start": 1956,
+          "end": 1992,
+          "description": "Hoa Lư dưới chân núi, cờ K12 ở lớp biểu trưng sau chuyển giao"
+        },
+        {
+          "start": 1992,
+          "end": 2028,
+          "description": "Lê Hoàn đứng ở sân, không nghi lễ phục chế"
+        },
+        {
+          "start": 2028,
+          "end": 2064,
+          "description": "Người dân tiếp tục trình việc"
+        },
+        {
+          "start": 2064,
+          "end": 2100,
+          "description": "Cận thẻ Đại Cồ Việt"
+        }
+      ]
+    },
+    {
+      "id": "P14-S11",
+      "start": 2100,
+      "end": 2280,
+      "setting": "BC25",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lạnh trên văn thư, đèn vàng",
+      "beats": [
+        "Văn thư ngoại giao chỉ hình dáng tượng trưng",
+        "Chữ Tống Thái Tông và Đại Cồ Việt",
+        "Phạm Cự Lượng nghe tin từ phía bắc",
+        "Lê Hoàn nhìn văn thư, không giả nguyên văn",
+        "Cắt ra chân trời núi"
+      ],
+      "audio_direction": "Âm giấy, gió trầm, nhạc ngừng",
+      "lines": [
+        {
+          "start": 2115,
+          "end": 2139,
+          "speaker": "Ngọc Linh",
+          "text": "Triều Tống ở phía bắc nhìn thấy khủng hoảng kế vị của Đại Cồ Việt. Sử lược kể cả sự qua lại văn thư và việc nhà Tống không chấp nhận tình thế chính trị đã thay đổi ở Hoa Lư. Không phải mọi chi tiết của văn thư đều được giữ nguyên dưới dạng tài liệu gốc.",
+          "label": "narration"
+        },
+        {
+          "start": 2143,
+          "end": 2152,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, người ta hỏi liệu văn thư qua lại có thể giúp cuộc chiến không xảy ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2156,
+          "end": 2166,
+          "speaker": "NV059",
+          "text": "Ta chưa biết họ sẽ chấp nhận điều gì. Ta muốn giữ đường nói chuyện, nhưng không thể coi nguy cơ đã qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2170,
+          "end": 2176,
+          "speaker": "NV065",
+          "text": "Người dân sẽ cần biết việc nào ở trong nước phải tiếp tục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2180,
+          "end": 2188,
+          "speaker": "NV059",
+          "text": "Ta hiểu. Những người đứng đầu phải chịu cả trách nhiệm đối với điều chưa thể đoán trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2192,
+          "end": 2213,
+          "speaker": "Ngọc Linh",
+          "text": "Lời nói là hư cấu. Sự chuẩn bị của nhà Tống, tình thế của Lê Hoàn và cuộc kháng chiến năm 981 là các dữ kiện mà tập sau sẽ đi sâu. Không xây dựng cuộc chiến như hệ quả của một câu nói hoặc một cá tính đơn lẻ.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2100,
+          "end": 2136,
+          "description": "Văn thư ngoại giao chỉ hình dáng tượng trưng"
+        },
+        {
+          "start": 2136,
+          "end": 2172,
+          "description": "Chữ Tống Thái Tông và Đại Cồ Việt"
+        },
+        {
+          "start": 2172,
+          "end": 2208,
+          "description": "Phạm Cự Lượng nghe tin từ phía bắc"
+        },
+        {
+          "start": 2208,
+          "end": 2244,
+          "description": "Lê Hoàn nhìn văn thư, không giả nguyên văn"
+        },
+        {
+          "start": 2244,
+          "end": 2280,
+          "description": "Cắt ra chân trời núi"
+        }
+      ]
+    },
+    {
+      "id": "P14-S12",
+      "start": 2280,
+      "end": 2400,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn chậm chuyển sáng",
+      "beats": [
+        "Mốc 968, 979, 980, 981 trên núi Hoa Lư",
+        "Tên Lê Đại Hành",
+        "Hình sông và ải tượng trưng, chú chưa xác định",
+        "Màn P15 – kháng Tống 981"
+      ],
+      "audio_direction": "Gió núi, trống thấp, dừng ở cuối",
+      "lines": [
+        {
+          "start": 2295,
+          "end": 2323,
+          "speaker": "Ngọc Linh",
+          "text": "Việc nhà Tiền Lê thành lập năm 980 xảy ra từ một khủng hoảng kế vị và nguy cơ chiến tranh. Trong những năm sau, nền độc lập của Đại Cồ Việt vẫn phải được bảo vệ và việc cai quản vẫn cần tiếp tục. Khi xem lại chặng này, ta cần nhớ cả Đinh Toàn, Dương thái hậu, những quan tướng có lựa chọn khác nhau và Lê Hoàn.",
+          "label": "narration"
+        },
+        {
+          "start": 2338,
+          "end": 2363,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm chín trăm tám mươi mốt, nhà Tống đưa quân sang. Những địa danh và chi tiết của cuộc chiến còn được các nhà nghiên cứu đối chiếu. Tập tới sẽ kể chiến thắng của Đại Cồ Việt và ý nghĩa chính trị sau cuộc chiến, đồng thời thận trọng với câu chuyện về Chi Lăng và Bạch Đằng.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Mốc 968, 979, 980, 981 trên núi Hoa Lư"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Tên Lê Đại Hành"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Hình sông và ải tượng trưng, chú chưa xác định"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Màn P15 – kháng Tống 981"
+        }
+      ]
+    }
+  ]
+}

@@ -364,9 +364,9 @@
       "lines": [
         {
           "start": 555,
-          "end": 593,
+          "end": 591,
           "speaker": "Ngọc Linh",
-          "text": "Chính quyền Nam Hán tiếp quản Đại La sau biến cố Khúc Thừa Mỹ. Lý Tiến là tên một viên quan được sử nhắc gắn với việc cai trị. Sử Việt kể Dương Đình Nghệ khôi phục quyền lực tại Đại La năm chín trăm ba mươi mốt. Nguồn Toàn thư còn ghi viên tướng tới cứu lực lượng Nam Hán bằng dạng tên Trần Bảo, trong khi danh mục phim dùng Trình Bảo. Đây là vấn đề đối chiếu tên, không phải hai nhân vật riêng mà bộ phim được tự tạo thêm.",
+          "text": "Chính quyền Nam Hán tiếp quản Đại La sau biến cố Khúc Thừa Mỹ. Lý Tiến là tên một viên quan được sử nhắc gắn với việc cai trị. Sử Việt kể Dương Đình Nghệ khôi phục quyền lực tại Đại La năm chín trăm ba mươi mốt. Nguồn Toàn thư còn ghi viên tướng tới cứu lực lượng Nam Hán bằng dạng tên Trần Bảo, còn có cách gọi Trình Bảo. Đó là hai cách ghi tên trong các tài liệu, không phải hai nhân vật chắc chắn khác nhau.",
           "label": "narration"
         },
         {
@@ -394,7 +394,7 @@
           "start": 652,
           "end": 658,
           "speaker": "Ngọc Linh",
-          "text": "Thoại hư cấu; phần trận T18 giữ diễn biến chung theo chính sử.",
+          "text": "Thoại hư cấu; diễn biến tiếp theo được kể ở mức chính sử xác nhận.",
           "label": "narration"
         }
       ],

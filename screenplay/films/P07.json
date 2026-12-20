@@ -440,7 +440,7 @@
           "start": 1725,
           "end": 1741,
           "speaker": "Ngọc Linh",
-          "text": "Thoại là hư cấu. T13 tiếp theo mô tả bối cảnh kháng chiến lâu dài ở đầm và sự dai dẳng của mục tiêu tự chủ, thay vì diễn lại chi tiết tác chiến không thể kiểm chứng.",
+          "text": "Thoại là hư cấu. Chặng tiếp theo kể về bối cảnh kháng chiến lâu dài ở đầm và sự dai dẳng của mục tiêu tự chủ, thay vì diễn lại chi tiết tác chiến không thể kiểm chứng.",
           "label": "narration"
         }
       ],
@@ -526,7 +526,7 @@
           "start": 2576,
           "end": 2586,
           "speaker": "Quân lính",
-          "text": "Thưa ông, những người từng nghe Lý Nam Đế xưng vương có lẽ sẽ hỏi bây giờ ai là người tiếp tục.",
+          "text": "Thưa ông, những người từng nghe Lý Nam Đế xưng đế có lẽ sẽ hỏi bây giờ ai là người tiếp tục.",
           "label": "hư cấu nghệ thuật"
         },
         {
@@ -613,9 +613,9 @@
         },
         {
           "start": 2740,
-          "end": 2761,
+          "end": 2757,
           "speaker": "Ngọc Linh",
-          "text": "Sử Việt kể tới một viên tướng tên Dương Sàn trong chặng Long Biên về sau. Đó không phải tên Dương Phiêu trong những năm phản công ban đầu; thư viện nhân vật hiện chưa có mã riêng cho Dương Sàn, vì vậy không dùng gương mặt người khác thay thế.",
+          "text": "Sử Việt kể tới một viên tướng tên Dương Sàn trong chặng Long Biên về sau. Đó không phải tên Dương Phiêu trong những năm phản công ban đầu; ta cần phân biệt rõ hai tên này khi đọc sử.",
           "label": "narration"
         },
         {

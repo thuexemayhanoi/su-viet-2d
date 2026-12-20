@@ -1,0 +1,898 @@
+{
+  "id": "P15",
+  "asset_ids": [
+    "BC22",
+    "BC24",
+    "BC25",
+    "BC26",
+    "K12",
+    "K13",
+    "K28",
+    "NV059",
+    "NV060",
+    "NV065",
+    "NV066",
+    "NV067",
+    "NV068",
+    "NV069",
+    "NV070"
+  ],
+  "sources": [
+    "S30",
+    "S32",
+    "S33",
+    "S34",
+    "S85"
+  ],
+  "context": "Sau chuyển giao 980, Lê Hoàn đứng đầu Đại Cồ Việt đối mặt cuộc đánh của Tống năm 981. Sử ghi các địa danh Bạch Đằng, Lạng Sơn và Tây Kết với những khác biệt cách đọc và xác định địa điểm; chiến tranh kết thúc với thất bại của Tống.",
+  "outcome": "Đại Cồ Việt giữ nền độc lập; quan hệ với nhà Tống chuyển dần sang ngoại giao. Không biến kết quả thành khẳng định một hòa ước tức thì có văn bản rõ ngày giờ.",
+  "historical_limits": "T23/T24 có thể lặp sự kiện tùy cách giải thích. S33 lập luận khác S34 về sông Chi Lăng/Bạch Đằng; không xác quyết địa điểm Chi Lăng (Lạng Sơn) năm 981. Việt sử lược bản dịch ghi Lưu Thăng (chữ 劉澄), thư viện Lưu Trừng; Hầu Nhân Bảo/Trần Khâm Tộ/Tôn Toàn Hưng theo Bible. Không tái diễn kế đánh, vị trí quân, cái chết Hầu Nhân Bảo, số quân hoặc trình tự tác chiến; không bê mô tả 938 sang 981.",
+  "pronunciation": "Lê Hoàn; Lê Đại Hành; Phạm Cự Lượng; Hầu Nhân Bảo; Lưu Trừng (Lưu Thăng trong một bản dịch); Tôn Toàn Hưng; Trần Khâm Tộ; Bạch Đằng; Lạng Sơn; Tây Kết; Chi Lăng; Tống Thái Tông; năm chín trăm tám mươi mốt.",
+  "issues": [
+    "BLOCK T24: Bible coi trận Chi Lăng ở ải Lạng Sơn là chắc chắn, chưa thống nhất với nguồn S33/S34/S85. T23/T24 có nguy cơ lặp sự kiện, vẫn giữ nguyên phút và ID nhưng khi dựng cần chủ dự án duyệt lại căn nguyên. BC26 chỉ minh họa giả thuyết. Tên Lưu Trừng/Lưu Thăng cần chuẩn hóa. Không tích hợp hoặc sửa Bible."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S85, S32–34; đối chiếu điểm tranh luận địa danh"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Từ khủng hoảng 980 tới độc lập và ngoại giao"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC nhận diện dị bản và tách 938–981"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Trao đổi trách nhiệm chính trị, không giả lời chiến thuật"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi Hoa Lư, sông, bản sử, cửa ngoại giao"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối P14 và thời Lý, giữ địa danh khác nguồn"
+    },
+    "integration": {
+      "score": 6,
+      "evidence": "T24 có thể lặp T23 và sai BC; chưa adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "55 phút ước lượng, không kiểm đọc bằng giọng"
+    }
+  },
+  "minutes": 55,
+  "title": "Lê Hoàn II – Phá Tống năm 981",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P15-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh trong núi đá, sương lạnh",
+      "beats": [
+        "Hoa Lư ước lệ nối P14",
+        "Chữ năm 981 Đại Cồ Việt",
+        "Tên Lê Đại Hành",
+        "Sân dân sinh đang hoạt động",
+        "Màn chữ triều Tống, không địa đồ quân sự"
+      ],
+      "audio_direction": "Chim, gió, chủ đề Tiền Lê",
+      "lines": [
+        {
+          "start": 15,
+          "end": 41,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm tám mươi, Lê Hoàn lên ngôi trong tình thế Đại Cồ Việt mới trải qua một cuộc khủng hoảng. Đến năm chín trăm tám mươi mốt, nhà Tống đưa lực lượng sang. Cuộc kháng chiến này không phải trận Bạch Đằng năm 938. Hai bên đối đầu khác, chính quyền độc lập đang có một quốc hiệu và kinh đô khác.",
+          "label": "narration"
+        },
+        {
+          "start": 45,
+          "end": 68,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Cồ Việt được lập từ thời Đinh Bộ Lĩnh và tiếp tục dưới nhà Tiền Lê. Hoa Lư vẫn giữ vai trò trung tâm. Nhà Tống lúc ấy muốn mở rộng quyền lực và không chấp nhận tình thế chính trị ở vùng phía nam như những người đang cai trị ở Hoa Lư mong muốn.",
+          "label": "narration"
+        },
+        {
+          "start": 72,
+          "end": 82,
+          "speaker": "NV059",
+          "text": "Những việc ở Hoa Lư chưa xong. Ta muốn người có trách nhiệm vẫn nhớ dân đã đưa những câu hỏi nào đến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 86,
+          "end": 96,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, nhiều người lo trước tình hình phía bắc. Họ sẽ cần tin rõ ràng khi có điều đã xác nhận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 100,
+          "end": 111,
+          "speaker": "Ngọc Linh",
+          "text": "Các câu nói là sáng tác. Mốc lịch sử là năm 981, khi Đại Cồ Việt phải đối diện cuộc tiến công của nhà Tống.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Hoa Lư ước lệ nối P14"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Chữ năm 981 Đại Cồ Việt"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Tên Lê Đại Hành"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Sân dân sinh đang hoạt động"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Màn chữ triều Tống, không địa đồ quân sự"
+        }
+      ]
+    },
+    {
+      "id": "P15-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC25",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh cửa sáng lạnh, tông giấy ấm",
+      "beats": [
+        "Lê Hoàn nhận văn thư tượng trưng",
+        "Phạm Cự Lượng nói về các việc chưa giải quyết",
+        "Dương thái hậu nhìn khoảng sân, không khẳng định cuộc họp",
+        "Cận giấy không chữ giả",
+        "Bát gạo minh họa công việc dân"
+      ],
+      "audio_direction": "Tiếng bút, gió, nhạc trầm",
+      "lines": [
+        {
+          "start": 195,
+          "end": 206,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, ngoài kia có người hỏi liệu sự thay đổi người đứng đầu năm trước có khiến cuộc chiến trở nên khó hơn không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 210,
+          "end": 220,
+          "speaker": "NV059",
+          "text": "Ta không thể thay đổi điều đã xảy ra. Ta chỉ có thể chịu trách nhiệm với việc đang có trước mắt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224,
+          "end": 239,
+          "speaker": "NV060",
+          "text": "Người ta đã sống qua những chuyện mất mát trong triều. Giờ họ còn phải lo một mối đe dọa bên ngoài. Đừng để những việc nhỏ của họ trở thành điều không ai nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 243,
+          "end": 254,
+          "speaker": "NV059",
+          "text": "Ta hiểu. Việc giữ nền tự chủ có nghĩa là để người ở đây còn có thể quyết định những công việc của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 258,
+          "end": 266,
+          "speaker": "NV065",
+          "text": "Tôi sẽ không báo rằng tất cả đều đồng ý khi vẫn còn những người lo lắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 270,
+          "end": 287,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh đối thoại là nghệ thuật. Không có nguồn ghi một cuộc họp với nguyên văn này. Nó diễn giải trách nhiệm chính trị trong chặng chuyển giao sang một cuộc chiến mà nhà nước mới thống nhất phải đối diện.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Lê Hoàn nhận văn thư tượng trưng"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Phạm Cự Lượng nói về các việc chưa giải quyết"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Dương thái hậu nhìn khoảng sân, không khẳng định cuộc họp"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Cận giấy không chữ giả"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Bát gạo minh họa công việc dân"
+        }
+      ]
+    },
+    {
+      "id": "P15-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC26",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Ánh núi lạnh, sương che xa",
+      "beats": [
+        "Rặng núi minh họa không xác định ải thật",
+        "Tên Hầu Nhân Bảo, Tôn Toàn Hưng",
+        "Chữ Lạng Sơn trong nguồn và chú địa danh cần đối chiếu",
+        "Màn chữ Tây Kết, Bạch Đằng tách riêng",
+        "Cắt sang trang Việt sử lược"
+      ],
+      "audio_direction": "Gió núi, âm giấy, trống không nhịp",
+      "lines": [
+        {
+          "start": 375,
+          "end": 396,
+          "speaker": "Ngọc Linh",
+          "text": "Sử về cuộc chiến 981 ghi các tướng Tống như Hầu Nhân Bảo, Tôn Toàn Hưng, Trần Khâm Tộ và Lưu Trừng. Bản dịch Việt sử lược còn có dạng Lưu Thăng bên cạnh chữ Hán tương ứng. Cần nhớ có cách đọc tên khác nhau giữa các bản dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 415,
+          "end": 438,
+          "speaker": "Ngọc Linh",
+          "text": "Các địa danh Lạng Sơn, Tây Kết và Bạch Đằng xuất hiện trong nguồn. Việc định vị một số tên cổ, trong đó có Chi Lăng, chưa thống nhất. Ngay cả khi trùng một tên địa lý, không thể lập tức coi hiện trường thế kỷ thứ mười chính là địa điểm được gọi vậy hiện nay.",
+          "label": "narration"
+        },
+        {
+          "start": 453,
+          "end": 472,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh núi trước mắt là minh họa cho vấn đề địa danh chứ không phải sơ đồ chiến trường. Việc xác định đúng nguồn, đúng thời đại cũng có ý nghĩa đối với trang phục, cờ hiệu và thiết kế bối cảnh trong phim lịch sử.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Rặng núi minh họa không xác định ải thật"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Tên Hầu Nhân Bảo, Tôn Toàn Hưng"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Chữ Lạng Sơn trong nguồn và chú địa danh cần đối chiếu"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Màn chữ Tây Kết, Bạch Đằng tách riêng"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Cắt sang trang Việt sử lược"
+        }
+      ]
+    },
+    {
+      "id": "P15-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sông lam rộng, ánh phản nhạt",
+      "beats": [
+        "Cửa sông tượng trưng, dòng chữ 981",
+        "So sánh hai thẻ năm 938 và 981, không so sơ đồ",
+        "Cận nước và phục trang K12 sau 980, K13 của Tống ở lớp chữ",
+        "Lê Hoàn nhìn trang tin",
+        "Màn chuyển vào T23"
+      ],
+      "audio_direction": "Tiếng nước, gió, nhạc chủ đề mới",
+      "lines": [
+        {
+          "start": 555,
+          "end": 575,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng được nhắc trong nguồn về cuộc kháng chiến năm chín trăm tám mươi mốt. Nhưng ta không thể đem nguyên câu chuyện Ngô Quyền, cờ hiệu, nhân vật hay niên đại của bãi cọc năm 938 sang cuộc chiến này. Mỗi sự kiện cần đối chiếu riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 579,
+          "end": 591,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, người đưa tin nói rằng tình thế ở vùng sông còn thay đổi. Có điều họ biết, có điều họ chỉ được nghe kể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 595,
+          "end": 607,
+          "speaker": "NV059",
+          "text": "Hãy ghi riêng hai thứ đó. Việc chưa xác nhận không nên trở thành điều chắc chắn chỉ vì người nghe muốn có câu trả lời nhanh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 611,
+          "end": 614,
+          "speaker": "NV065",
+          "text": "Tôi sẽ giữ điều ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 618,
+          "end": 636,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trao đổi hư cấu, không phải mệnh lệnh. Phần tiếp theo kể chặng Bạch Đằng trong năm 981 theo các nguồn đã kiểm, đồng thời ghi rõ có cách kể khác nhau về diễn biến và việc ai chỉ huy từng giao tranh.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Cửa sông tượng trưng, dòng chữ 981"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "So sánh hai thẻ năm 938 và 981, không so sơ đồ"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Cận nước và phục trang K12 sau 980, K13 của Tống ở lớp chữ"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Lê Hoàn nhìn trang tin"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Màn chuyển vào T23"
+        }
+      ]
+    },
+    {
+      "id": "P15-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1440,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T23",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T23",
+        "Chuyển từ cảnh cuối của T23 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T23",
+      "lines": []
+    },
+    {
+      "id": "P15-S06",
+      "start": 1440,
+      "end": 1620,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "uncertain",
+      "light": "Nắng xám, mặt nước đục",
+      "beats": [
+        "Mặt sông sau biến cố ước lệ",
+        "Chữ nguồn khác nhau về diễn biến",
+        "Trang Việt Nam sử lược và tên Việt sử lược hiện riêng",
+        "Không hình thuyền chìm hay người bị hại",
+        "Cận bát nước người lính, hướng về đời sống"
+      ],
+      "audio_direction": "Gió sông, nhạc dây rất nhẹ",
+      "lines": [
+        {
+          "start": 1455,
+          "end": 1485,
+          "speaker": "Ngọc Linh",
+          "text": "Một số cách kể về Bạch Đằng 981 mô tả tình hình ban đầu không thuận lợi cho lực lượng Đại Cồ Việt. Nghiên cứu về toàn cuộc chiến có những cách giải thích khác về thứ tự và địa điểm. Khi các nguồn khác trọng tâm, không thể lấy một chi tiết kể ở nguồn này ghép với một chi tiết ở nguồn kia rồi khẳng định có một trình tự đầy đủ.",
+          "label": "narration"
+        },
+        {
+          "start": 1489,
+          "end": 1498,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, người ta đã nghe nhiều tin. Có người nói cuộc chiến sắp kết thúc, có người nói không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1502,
+          "end": 1510,
+          "speaker": "NV065",
+          "text": "Tôi cũng chưa thể trả lời mọi chuyện. Điều đã rõ đến đâu sẽ nói đến đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1514,
+          "end": 1522,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn về báo nhà rằng tôi vẫn còn sống. Họ chưa nghe gì chắc chắn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1526,
+          "end": 1533,
+          "speaker": "NV065",
+          "text": "Khi có dịp, hãy gửi đúng tin ấy. Không nói thay điều chưa biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1537,
+          "end": 1553,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại là hư cấu, dùng câu chuyện người đưa tin để diễn đạt mức độ bất định. Địa danh và kết quả tổng thể mới là những điều có thể trình bày với mức tự tin phù hợp.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1476,
+          "description": "Mặt sông sau biến cố ước lệ"
+        },
+        {
+          "start": 1476,
+          "end": 1512,
+          "description": "Chữ nguồn khác nhau về diễn biến"
+        },
+        {
+          "start": 1512,
+          "end": 1548,
+          "description": "Trang Việt Nam sử lược và tên Việt sử lược hiện riêng"
+        },
+        {
+          "start": 1548,
+          "end": 1584,
+          "description": "Không hình thuyền chìm hay người bị hại"
+        },
+        {
+          "start": 1584,
+          "end": 1620,
+          "description": "Cận bát nước người lính, hướng về đời sống"
+        }
+      ]
+    },
+    {
+      "id": "P15-S07",
+      "start": 1620,
+      "end": 1800,
+      "setting": "BC26",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Nền mây xám, ánh trên trang sử",
+      "beats": [
+        "Hai tên Chi Lăng và Bạch Đằng hiện như hai cách giải thích",
+        "Trích tên công trình S33/S34 không trích dài",
+        "Dòng chữ Lạng Sơn trong Việt sử lược",
+        "Địa hình núi chuyển thành sông một cách tượng trưng",
+        "Cận dấu hỏi trên chú thích, không bản đồ"
+      ],
+      "audio_direction": "Âm giấy, một khoảng lặng, nền dây nhẹ",
+      "lines": [
+        {
+          "start": 1635,
+          "end": 1666,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cách kể truyền thống, Chi Lăng ở Lạng Sơn thường được gắn với chặng thất bại của Hầu Nhân Bảo. Một công trình về lịch sử tư tưởng quân sự đối chiếu Việt sử lược và Toàn thư, đưa ra cách giải thích khác: địa danh sông Chi Lăng có thể liên hệ Bạch Đằng, rồi kể tới Tây Kết. Kỷ yếu nghiên cứu Chi Lăng lại giữ cách giải thích tại vùng Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 1681,
+          "end": 1702,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cách đọc không thể cùng biến thành hai trận độc lập chắc chắn nếu chúng có khả năng mô tả một phần của cùng biến cố. Bởi vậy chúng ta kể hai chặng theo các cách giải thích còn lưu lại, không coi đó là hai trận độc lập chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 1721,
+          "end": 1739,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu phim đứng trước một ải đá đẹp và nói chắc trận diễn ra ở đó, hình ảnh sẽ lấn át sự thận trọng của chứng cứ. Bởi vậy cảnh này giữ địa danh và tranh luận thay vì xác nhận một địa điểm.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1620,
+          "end": 1656,
+          "description": "Hai tên Chi Lăng và Bạch Đằng hiện như hai cách giải thích"
+        },
+        {
+          "start": 1656,
+          "end": 1692,
+          "description": "Trích tên công trình S33/S34 không trích dài"
+        },
+        {
+          "start": 1692,
+          "end": 1728,
+          "description": "Dòng chữ Lạng Sơn trong Việt sử lược"
+        },
+        {
+          "start": 1728,
+          "end": 1764,
+          "description": "Địa hình núi chuyển thành sông một cách tượng trưng"
+        },
+        {
+          "start": 1764,
+          "end": 1800,
+          "description": "Cận dấu hỏi trên chú thích, không bản đồ"
+        }
+      ]
+    },
+    {
+      "id": "P15-S08",
+      "start": 1800,
+      "end": 1980,
+      "setting": "BC25",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Đèn ấm trong phòng, nền trời lạnh",
+      "beats": [
+        "Lê Hoàn nghe báo cáo từ người dân, không sơ đồ",
+        "Phạm Cự Lượng đặt hai tờ ghi tin tượng trưng",
+        "Mặt người lặng sau một khoảng nghỉ",
+        "Dương thái hậu nhắc việc nhà",
+        "Chuyển khung núi và sông không mũi tên"
+      ],
+      "audio_direction": "Âm giấy, nhạc chủ đề trầm",
+      "lines": [
+        {
+          "start": 1815,
+          "end": 1828,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, tin đến nhiều nhưng những người kể không đứng ở cùng một nơi. Chúng tôi chưa biết hết điều nào nói về cùng một biến cố.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1832,
+          "end": 1841,
+          "speaker": "NV059",
+          "text": "Đừng gom các tin chỉ vì nghe có vẻ liền mạch. Hãy giữ phần nào người khác trực tiếp biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1845,
+          "end": 1855,
+          "speaker": "NV060",
+          "text": "Người ở Hoa Lư còn hỏi về nhà cửa và người thân. Ta không nên đưa họ thêm điều chưa có căn cứ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1859,
+          "end": 1869,
+          "speaker": "NV059",
+          "text": "Ta hiểu. Có điều phải quyết định khi không biết hết, nhưng không vì vậy mà được quyền đoán thành sự thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1873,
+          "end": 1898,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh hư cấu, không phải buổi họp được ghi lại. Sau chặng giao tranh còn nhiều vấn đề địa danh, kết quả của cuộc chiến ngày càng rõ: nhà Tống không đạt mục tiêu đưa Đại Cồ Việt về dưới sự kiểm soát của họ. Chặng quyết định tiếp theo được kể ở mức khái quát, địa danh Chi Lăng vẫn là vấn đề còn tranh luận.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1800,
+          "end": 1836,
+          "description": "Lê Hoàn nghe báo cáo từ người dân, không sơ đồ"
+        },
+        {
+          "start": 1836,
+          "end": 1872,
+          "description": "Phạm Cự Lượng đặt hai tờ ghi tin tượng trưng"
+        },
+        {
+          "start": 1872,
+          "end": 1908,
+          "description": "Mặt người lặng sau một khoảng nghỉ"
+        },
+        {
+          "start": 1908,
+          "end": 1944,
+          "description": "Dương thái hậu nhắc việc nhà"
+        },
+        {
+          "start": 1944,
+          "end": 1980,
+          "description": "Chuyển khung núi và sông không mũi tên"
+        }
+      ]
+    },
+    {
+      "id": "P15-S09",
+      "act": 3,
+      "start": 1980,
+      "end": 2820,
+      "setting": "BC26",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T24",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T24",
+        "Chuyển từ cảnh cuối của T24 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T24",
+      "lines": []
+    },
+    {
+      "id": "P15-S10",
+      "start": 2820,
+      "end": 3000,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh vàng nhạt, bóng núi xanh",
+      "beats": [
+        "Hoa Lư ước lệ, dòng chữ kết quả 981",
+        "Tên Hầu Nhân Bảo được ghi trong nguồn, không dựng cái chết",
+        "Lê Hoàn ở sân, người dân trở về",
+        "Cận bút và bát gạo",
+        "Màn cảnh dân sinh không lễ quá mức"
+      ],
+      "audio_direction": "Gió núi, sáo, không trống chiến thắng quá lớn",
+      "lines": [
+        {
+          "start": 2835,
+          "end": 2858,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến 981 kết thúc với thất bại của lực lượng nhà Tống. Hầu Nhân Bảo mất trong chặng chiến tranh; nguồn có chi tiết khác nhau, và bộ phim không tái diễn hành động gây chết. Đại Cồ Việt giữ được nền độc lập sau cuộc khủng hoảng chuyển giao nhà Đinh sang Tiền Lê.",
+          "label": "narration"
+        },
+        {
+          "start": 2862,
+          "end": 2872,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, người ở ngoài sân nói họ mong sau những ngày khó khăn có thể trở lại công việc thường ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2876,
+          "end": 2887,
+          "speaker": "NV059",
+          "text": "Ta cũng mong vậy. Việc giữ đất nước không thể dừng ở một tin chiến thắng. Những việc chưa được xử lý vẫn ở đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2891,
+          "end": 2901,
+          "speaker": "NV060",
+          "text": "Người đã về nhà cần thời gian để sống lại nhịp bình thường. Có khi họ muốn im lặng trước khi kể lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2905,
+          "end": 2925,
+          "speaker": "Ngọc Linh",
+          "text": "Lời nói là hư cấu nghệ thuật, không phải lễ mừng thắng lợi được sử ghi. Ý nghĩa lịch sử chắc chắn hơn là việc nền độc lập được bảo vệ, và không thể đánh giá nó chỉ bằng một địa danh hoặc một đoạn kịch tính.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2856,
+          "description": "Hoa Lư ước lệ, dòng chữ kết quả 981"
+        },
+        {
+          "start": 2856,
+          "end": 2892,
+          "description": "Tên Hầu Nhân Bảo được ghi trong nguồn, không dựng cái chết"
+        },
+        {
+          "start": 2892,
+          "end": 2928,
+          "description": "Lê Hoàn ở sân, người dân trở về"
+        },
+        {
+          "start": 2928,
+          "end": 2964,
+          "description": "Cận bút và bát gạo"
+        },
+        {
+          "start": 2964,
+          "end": 3000,
+          "description": "Màn cảnh dân sinh không lễ quá mức"
+        }
+      ]
+    },
+    {
+      "id": "P15-S11",
+      "start": 3000,
+      "end": 3180,
+      "setting": "BC25",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng trung tính trên văn thư",
+      "beats": [
+        "Văn thư hai bên chỉ hiện tên không giả chữ",
+        "Tấm thẻ Đại Cồ Việt và Tống",
+        "Lê Đại Hành làm việc trong khung ước lệ",
+        "Cận cuộn sổ trở lại việc quản trị",
+        "Dương thái hậu và sân dân tách cảnh"
+      ],
+      "audio_direction": "Âm giấy, dây nhẹ, tiếng chim",
+      "lines": [
+        {
+          "start": 3015,
+          "end": 3039,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến tranh, quan hệ Đại Cồ Việt và nhà Tống chuyển dần sang ngoại giao. Việc một bên không đạt mục tiêu quân sự không có nghĩa tất cả vấn đề giữa hai chính quyền chấm dứt ngay. Những năm sau, Lê Hoàn tiếp tục xử lý nhiều công việc trong nước và quan hệ với láng giềng.",
+          "label": "narration"
+        },
+        {
+          "start": 3043,
+          "end": 3050,
+          "speaker": "NV065",
+          "text": "Có người tưởng từ bây giờ ta sẽ không còn phải nghe tin khó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3054,
+          "end": 3066,
+          "speaker": "NV059",
+          "text": "Không. Chỉ là một việc lớn đã có kết quả. Ta vẫn phải để người dân biết ai chịu trách nhiệm với lời nói của chính quyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3070,
+          "end": 3075,
+          "speaker": "NV065",
+          "text": "Vậy các tờ việc cũ sẽ được mở lại?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3079,
+          "end": 3086,
+          "speaker": "NV059",
+          "text": "Phải. Việc dựng nước không thể chỉ có những trang chép về chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3090,
+          "end": 3113,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là lời thoại sáng tác, không phải văn thư ngoại giao hay biên bản hành chính. Ta không xác nhận một hòa ước với thời điểm và điều khoản chưa có nguồn rõ trong tập. Điều được biết là nhà Tiền Lê tiếp tục tồn tại, với kinh nghiệm giữ độc lập từ năm 981.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3000,
+          "end": 3036,
+          "description": "Văn thư hai bên chỉ hiện tên không giả chữ"
+        },
+        {
+          "start": 3036,
+          "end": 3072,
+          "description": "Tấm thẻ Đại Cồ Việt và Tống"
+        },
+        {
+          "start": 3072,
+          "end": 3108,
+          "description": "Lê Đại Hành làm việc trong khung ước lệ"
+        },
+        {
+          "start": 3108,
+          "end": 3144,
+          "description": "Cận cuộn sổ trở lại việc quản trị"
+        },
+        {
+          "start": 3144,
+          "end": 3180,
+          "description": "Dương thái hậu và sân dân tách cảnh"
+        }
+      ]
+    },
+    {
+      "id": "P15-S12",
+      "start": 3180,
+      "end": 3300,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn chuyển nắng, màu vàng ấm",
+      "beats": [
+        "Mốc 939, 968, 980, 981 nối nhau",
+        "Hoa Lư và hình thành mới tượng trưng",
+        "Chữ thời Tiền Lê sang thời Lý",
+        "Màn P16 mở sang những biến chuyển tiếp"
+      ],
+      "audio_direction": "Nhạc sáo tự chủ, tiếng gió núi cuối",
+      "lines": [
+        {
+          "start": 3195,
+          "end": 3216,
+          "speaker": "Ngọc Linh",
+          "text": "Từ chiến thắng Bạch Đằng năm 938, sự thành lập Đại Cồ Việt năm 968 đến cuộc kháng chiến năm 981, nền độc lập đã đi qua nhiều thử thách. Những biến cố này đều có bối cảnh riêng; không lấy chiến thắng của đời trước làm bản sao của đời sau.",
+          "label": "narration"
+        },
+        {
+          "start": 3231,
+          "end": 3265,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời Lê Đại Hành, những biến chuyển kế vị và sự hình thành nhà Lý đưa Đại Cồ Việt sang một chặng khác. Từ Hoa Lư, kinh đô sẽ chuyển dần trong lịch sử tới Thăng Long. Tập tiếp theo sẽ mở ra những vấn đề mới về triều chính và việc bảo vệ một đất nước độc lập. Chúng ta sẽ tiếp tục theo đúng mốc lịch sử, và nơi nào tư liệu còn tranh luận sẽ giữ nguyên giới hạn ấy.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3180,
+          "end": 3210,
+          "description": "Mốc 939, 968, 980, 981 nối nhau"
+        },
+        {
+          "start": 3210,
+          "end": 3240,
+          "description": "Hoa Lư và hình thành mới tượng trưng"
+        },
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Chữ thời Tiền Lê sang thời Lý"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "Màn P16 mở sang những biến chuyển tiếp"
+        }
+      ]
+    }
+  ]
+}

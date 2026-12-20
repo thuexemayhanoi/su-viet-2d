@@ -1,0 +1,831 @@
+{
+  "id": "P11",
+  "asset_ids": [
+    "BC18",
+    "BC19",
+    "BC20",
+    "BC21",
+    "K10",
+    "K11",
+    "K28",
+    "NV048",
+    "NV049",
+    "NV053",
+    "NV054",
+    "NV055",
+    "NV056",
+    "NV057"
+  ],
+  "sources": [
+    "S14",
+    "S15",
+    "S21",
+    "S22",
+    "S93"
+  ],
+  "context": "Sau biến cố Kiều Công Tiễn đoạt quyền năm 937, Ngô Quyền từ Ái Châu khôi phục chính quyền tại Đại La. Kiều Công Tiễn cầu viện Nam Hán; nhà Nam Hán cử Lưu Hoằng Tháo sang, tạo bối cảnh Bạch Đằng 938.",
+  "outcome": "Ngô Quyền làm chủ Đại La trước cuộc đối đầu Nam Hán. Biến cố nội bộ chuyển thành vấn đề bảo vệ quyền tự chủ; P12–P13 tiếp theo.",
+  "historical_limits": "Không mô tả sát hại Kiều Công Tiễn, nội tâm hoặc lời thú nhận. Lưu Cung/Lưu Nghiễm là các tên của vua Nam Hán; cách gọi Dương hậu dùng theo thư viện, cuộc trao đổi hư cấu. Không xác định giờ, vị trí cụ thể, hành trình quân hay cảnh công thành. Không biến cuộc khủng hoảng thành câu chuyện trả thù cá nhân đơn thuần.",
+  "pronunciation": "Ngô Quyền; Kiều Công Tiễn; Dương Đình Nghệ; Dương hậu; Lưu Cung (Lưu Nghiễm); Lưu Hoằng Tháo; Giao vương; Đại La; Ái Châu; Bạch Đằng; năm chín trăm ba mươi tám.",
+  "issues": [
+    "T19 preset siege chưa hợp chứng cứ, thiếu BC nội/ngoại; tránh sử dụng. Cần duyệt tính chất lời thoại Dương hậu và nhu cầu bảo vệ tự chủ. Chưa khai triển adapter."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S14–15, phân biệt nguyên nhân và kết quả"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Từ tin mất Dương đến trách nhiệm bảo vệ quyền tự chủ"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "Tách sự kiện chính trị khỏi hư cấu"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Dương hậu và Ngô Quyền có vai khác nhau"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sổ, cửa thành, khoảng trống và sông"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối P10 và P12 đúng"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Preset T19 và BC chưa phù hợp"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "35 phút, chưa kiểm nhịp thực"
+    }
+  },
+  "minutes": 35,
+  "title": "Ngô Quyền I – Báo thù",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P11-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC19",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh mưa nhạt qua cửa",
+      "beats": [
+        "Cuộn sổ từ P10 đặt trên bàn",
+        "Ngô Quyền ngồi với Dương hậu",
+        "Cận chén nước chưa uống",
+        "Ngoài cửa, một người đem tin dân",
+        "Dương hậu cầm lại sổ, im lặng"
+      ],
+      "audio_direction": "Tiếng mưa, tiếng bát khẽ đặt",
+      "lines": [
+        {
+          "start": 15,
+          "end": 41,
+          "speaker": "Ngọc Linh",
+          "text": "Năm 937, Dương Đình Nghệ bị Kiều Công Tiễn giết, chính quyền ở Đại La đổi chủ. Người con rể của ông là Ngô Quyền ở Ái Châu. Chúng ta không có biên bản lời nói giữa Ngô Quyền và gia đình khi nghe tin. Phim mở đầu bằng một cuộc đối thoại hư cấu của hai người chịu hệ quả từ biến cố.",
+          "label": "narration"
+        },
+        {
+          "start": 45,
+          "end": 56,
+          "speaker": "NV055",
+          "text": "Người tới hỏi em rằng từ nay họ phải nghe ai. Em không thể trả lời, bởi ở Đại La mọi việc đã đổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 60,
+          "end": 73,
+          "speaker": "NV054",
+          "text": "Ta nghĩ tới công việc mà cha em đã để lại. Không chỉ tên chức Tiết độ sứ, còn những việc người ở các nơi tự quyết định được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 77,
+          "end": 88,
+          "speaker": "NV055",
+          "text": "Cha từng nhắc ta phải nghe người ở ngoài thành. Nếu chỉ nhìn một chiếc ghế đã mất, liệu ta có quên điều ấy không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 92,
+          "end": 102,
+          "speaker": "NV054",
+          "text": "Ta sẽ không quên. Việc chúng ta đang đối diện không thể chỉ dừng ở nỗi mất mát của một nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 106,
+          "end": 118,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại nghệ thuật, không trích lời của Dương hậu hay Ngô Quyền. Từ biến cố nội bộ, câu chuyện sẽ mở sang nguy cơ bên ngoài.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Cuộn sổ từ P10 đặt trên bàn"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Ngô Quyền ngồi với Dương hậu"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Cận chén nước chưa uống"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Ngoài cửa, một người đem tin dân"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Dương hậu cầm lại sổ, im lặng"
+        }
+      ]
+    },
+    {
+      "id": "P11-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng nhạt sau mưa",
+      "beats": [
+        "Nghĩa binh mang thẻ việc dân",
+        "Ngô Quyền lắng nghe từng người",
+        "Dương hậu trao chén, không khẳng định vai trò quân sự",
+        "Cận danh sách trống có chữ chú giải",
+        "Cắt ra sân người sinh hoạt"
+      ],
+      "audio_direction": "Gỗ, tiếng đất ướt, nền đàn nhỏ",
+      "lines": [
+        {
+          "start": 195,
+          "end": 209,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, người ở nhà tôi nghe tin không giống nhau. Có người bảo phải chờ, có người muốn biết việc họ Khúc và Dương công dựng nên liệu còn giữ được không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213,
+          "end": 219,
+          "speaker": "NV054",
+          "text": "Anh đã trực tiếp gặp ai? Hãy kể phần mình nhìn thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 223,
+          "end": 230,
+          "speaker": "Quân lính",
+          "text": "Tôi thấy người đến hỏi rất nhiều. Tôi không thể nói hết việc ở thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 234,
+          "end": 245,
+          "speaker": "NV054",
+          "text": "Vậy ta sẽ không coi những lời chưa rõ là chuyện đã xác nhận. Điều đã biết là quyền ở Đại La bị đoạt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249,
+          "end": 258,
+          "speaker": "NV055",
+          "text": "Và người nhà muốn nghe câu trả lời về đời sống, chứ không phải tin đồn mới mỗi ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 262,
+          "end": 272,
+          "speaker": "NV054",
+          "text": "Phải. Ta muốn người đi việc chung nhớ rằng đó là những người sẽ sống tiếp với mọi quyết định của chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 289,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời vừa rồi đặt trách nhiệm của một người lãnh đạo vào trung tâm, là sáng tác. Chúng không phải bản ghi những giờ trước khi Ngô Quyền khởi sự.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Nghĩa binh mang thẻ việc dân"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Ngô Quyền lắng nghe từng người"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Dương hậu trao chén, không khẳng định vai trò quân sự"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Cận danh sách trống có chữ chú giải"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Cắt ra sân người sinh hoạt"
+        }
+      ]
+    },
+    {
+      "id": "P11-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC20",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bóng mây phủ phủ Đại La",
+      "beats": [
+        "Tên Kiều Công Tiễn trên nền chữ trung tính",
+        "Thành Đại La ước lệ với khoảng sân lặng",
+        "Phụ đề cầu viện Nam Hán",
+        "Chuyển qua trang Toàn thư, không hiện hành trình sứ",
+        "Bóng cửa đóng, không đưa Kiều vào thoại"
+      ],
+      "audio_direction": "Gió đêm, nhịp dây trầm",
+      "lines": [
+        {
+          "start": 375,
+          "end": 402,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Kiều Công Tiễn cầu viện Nam Hán. Từ đây, cuộc tranh giành quyền lực ở Đại La có thể dẫn tới sự can thiệp của một chính quyền bên ngoài. Không phải tất cả những người sống tại Đại La đã chọn cùng một phía. Chính sử chủ yếu ghi người đứng đầu và biến cố, ít ghi ý kiến của dân cư.",
+          "label": "narration"
+        },
+        {
+          "start": 417,
+          "end": 440,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Nam Hán trước đó từng đánh chiếm Đại La và làm chấm dứt quyền cai quản của họ Khúc. Sau thắng lợi của Dương Đình Nghệ năm 931, mối đe dọa từ phía này chưa biến mất. Việc cầu viện tạo cơ hội cho Nam Hán tìm cách mở rộng quyền kiểm soát một lần nữa.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 481,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không viết một đoạn Kiều Công Tiễn tự thú nhận suy nghĩ hoặc miêu tả cuộc sát hại. Những điều còn biết được là hành động đoạt quyền, cầu viện và kết quả chính trị. Ta không cần phát minh lời nói để giải thích vì sao một cuộc khủng hoảng nội bộ lại đe dọa nền tự chủ vừa được phục hồi.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Tên Kiều Công Tiễn trên nền chữ trung tính"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Thành Đại La ước lệ với khoảng sân lặng"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Phụ đề cầu viện Nam Hán"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Chuyển qua trang Toàn thư, không hiện hành trình sứ"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Bóng cửa đóng, không đưa Kiều vào thoại"
+        }
+      ]
+    },
+    {
+      "id": "P11-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng lạnh, bóng người rõ",
+      "beats": [
+        "Ngô Quyền nghe tin Nam Hán",
+        "Người nghĩa binh đặt thẻ tên Đại La trên bàn",
+        "Dương hậu nhìn sổ nhà Khúc tượng trưng",
+        "Cận bàn tay mở sổ",
+        "Cắt ra trời rộng"
+      ],
+      "audio_direction": "Môi trường đất, nhạc chủ đề P10",
+      "lines": [
+        {
+          "start": 555,
+          "end": 563,
+          "speaker": "NV054",
+          "text": "Tin cầu viện đã tới. Việc ở Đại La không còn ở riêng trong vùng này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 567,
+          "end": 574,
+          "speaker": "Quân lính",
+          "text": "Nếu chính quyền Nam Hán trở lại, người ở đó sẽ sống ra sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 578,
+          "end": 593,
+          "speaker": "NV054",
+          "text": "Ta không thể nói trước chuyện chưa xảy ra. Nhưng chúng ta đã biết việc họ Khúc bị chấm dứt và việc Dương công khôi phục. Nay khả năng tự quyết ấy lại bị đe dọa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 597,
+          "end": 609,
+          "speaker": "NV055",
+          "text": "Vậy có lẽ người dân muốn hỏi không chỉ ai đứng đầu, mà nếu có người từ nơi khác can thiệp, ai bảo vệ quyền của họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 613,
+          "end": 617,
+          "speaker": "NV054",
+          "text": "Em nói đúng điều ta cần nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 621,
+          "end": 638,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trao đổi hư cấu. Bước tiếp theo trong nguồn sử là việc Nam Hán chấp nhận can thiệp, đưa lực lượng dưới quyền hoàng tử Lưu Hoằng Tháo tới, trong khi Ngô Quyền đấu tranh giành lại Đại La.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Ngô Quyền nghe tin Nam Hán"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Người nghĩa binh đặt thẻ tên Đại La trên bàn"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Dương hậu nhìn sổ nhà Khúc tượng trưng"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Cận bàn tay mở sổ"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Cắt ra trời rộng"
+        }
+      ]
+    },
+    {
+      "id": "P11-S05",
+      "start": 720,
+      "end": 900,
+      "setting": "BC20",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh lạnh, nền thành phủ sương",
+      "beats": [
+        "Chữ Lưu Cung và Lưu Hoằng Tháo",
+        "Hình phục trang K11 biểu trưng không cung xác định",
+        "Màn chữ Giao vương theo chính sử",
+        "Bản đồ khu vực Hoa Nam và Đại La khái quát không đường tiến",
+        "Hòa cảnh cửa thành Đại La"
+      ],
+      "audio_direction": "Trống xa nhỏ, dây đều",
+      "lines": [
+        {
+          "start": 735,
+          "end": 764,
+          "speaker": "Ngọc Linh",
+          "text": "Lưu Cung, còn được gọi bằng những tên khác như Lưu Nghiễm trong truyền thống sử học, đứng đầu Nam Hán. Lưu Hoằng Tháo là con ông, được giao vai trò trong cuộc can thiệp. Sử Việt ghi tước Giao vương gắn với việc này. Tước hiệu đó thể hiện ý định của triều đình Nam Hán đối với Giao Châu, không phải sự công nhận của dân cư ở đây.",
+          "label": "narration"
+        },
+        {
+          "start": 779,
+          "end": 797,
+          "speaker": "Ngọc Linh",
+          "text": "Khi dựng cảnh Nam Hán, phim giữ tên và chức, tránh viết lời vua tự nhận cảm xúc hay tái dựng cung điện không có tài liệu tạo hình. Không một màu cờ nào được coi là chứng minh phục trang thế kỷ X.",
+          "label": "narration"
+        },
+        {
+          "start": 812,
+          "end": 837,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu sức nặng của biến cố, hãy đặt nó cạnh việc Dương Đình Nghệ đánh đuổi chính quyền Nam Hán năm 931. Chỉ sáu, bảy năm sau, quyền lực bên ngoài lại có cơ hội quay lại vì sự rạn nứt ở Đại La. Ngô Quyền phải xử lý cả tình thế trong vùng lẫn mối đe dọa ngoài vùng.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 756,
+          "description": "Chữ Lưu Cung và Lưu Hoằng Tháo"
+        },
+        {
+          "start": 756,
+          "end": 792,
+          "description": "Hình phục trang K11 biểu trưng không cung xác định"
+        },
+        {
+          "start": 792,
+          "end": 828,
+          "description": "Màn chữ Giao vương theo chính sử"
+        },
+        {
+          "start": 828,
+          "end": 864,
+          "description": "Bản đồ khu vực Hoa Nam và Đại La khái quát không đường tiến"
+        },
+        {
+          "start": 864,
+          "end": 900,
+          "description": "Hòa cảnh cửa thành Đại La"
+        }
+      ]
+    },
+    {
+      "id": "P11-S06",
+      "start": 900,
+      "end": 1080,
+      "setting": "BC19",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng trong, nắng trên tấm vải",
+      "beats": [
+        "Người nghĩa binh gấp áo, nhớ nhà",
+        "Dương hậu đặt gói đồ bên cửa",
+        "Ngô Quyền nghe lời ông báo tin",
+        "Cận bát cơm chia đều",
+        "Từ mái nhà sang nền Đại La"
+      ],
+      "audio_direction": "Tiếng vải, tiếng bát, sáo rất nhẹ",
+      "lines": [
+        {
+          "start": 915,
+          "end": 930,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, tôi đã ở bên Dương công nhiều năm. Nay tôi muốn cùng làm việc mà ông ấy từng làm. Nhưng tôi vẫn phải báo cho người nhà rằng tôi có thể xa họ lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 934,
+          "end": 944,
+          "speaker": "NV054",
+          "text": "Anh không cần chứng minh lòng mình bằng việc để gia đình không có tin. Hãy nhớ họ có quyền biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 948,
+          "end": 957,
+          "speaker": "NV055",
+          "text": "Có những người đến xin đi không thể bỏ cha mẹ già. Có người muốn góp phần bằng việc khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 961,
+          "end": 969,
+          "speaker": "NV054",
+          "text": "Ta hiểu. Khát vọng giữ quyền tự chủ không chỉ thuộc về người có sức đứng ở sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 973,
+          "end": 982,
+          "speaker": "Quân lính",
+          "text": "Vậy tôi sẽ kể với họ rằng những việc ta tiếp nối không phải chuyện của một họ thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 986,
+          "end": 1002,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại không phải lời hiệu triệu từ thế kỷ thứ mười. Nó tạo một điểm nhìn riêng của người lính và gia đình, trước khi chuyển về các sự kiện chính trị được xác nhận tại Đại La.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 936,
+          "description": "Người nghĩa binh gấp áo, nhớ nhà"
+        },
+        {
+          "start": 936,
+          "end": 972,
+          "description": "Dương hậu đặt gói đồ bên cửa"
+        },
+        {
+          "start": 972,
+          "end": 1008,
+          "description": "Ngô Quyền nghe lời ông báo tin"
+        },
+        {
+          "start": 1008,
+          "end": 1044,
+          "description": "Cận bát cơm chia đều"
+        },
+        {
+          "start": 1044,
+          "end": 1080,
+          "description": "Từ mái nhà sang nền Đại La"
+        }
+      ]
+    },
+    {
+      "id": "P11-S07",
+      "start": 1080,
+      "end": 1260,
+      "setting": "BC20",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh xám sắp sáng",
+      "beats": [
+        "Ngoại thành chỉ dạng silhouette từ xa",
+        "Chữ Đại La và năm 938",
+        "Ngô Quyền nghe tin về tình thế chính trị",
+        "Cận các tên từ chính sử, không bản đồ công thành",
+        "Chuyển tiêu đề T19"
+      ],
+      "audio_direction": "Tiếng gió, nhạc dừng ngay trước trận",
+      "lines": [
+        {
+          "start": 1095,
+          "end": 1120,
+          "speaker": "Ngọc Linh",
+          "text": "Chính sử ghi Ngô Quyền giải quyết cuộc tranh giành quyền ở Đại La trước khi lực lượng Nam Hán tới. Không đủ tài liệu để lập bản đồ công thành, tính giờ từng sự kiện, hoặc quyết định Kiều Công Tiễn bị sát hại ra sao. Vì thế, chúng ta tập trung vào sự đổi quyền và hệ quả chính trị.",
+          "label": "narration"
+        },
+        {
+          "start": 1124,
+          "end": 1139,
+          "speaker": "NV054",
+          "text": "Ngày hôm nay, người dân vẫn muốn biết sẽ có ai chịu trách nhiệm khi họ mang việc tới. Ta không muốn họ phải nghe thêm những lời hứa không có người thực hiện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1143,
+          "end": 1148,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, có tin Nam Hán đã cử người sang.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1152,
+          "end": 1158,
+          "speaker": "NV054",
+          "text": "Ta sẽ không coi việc ở Đại La là kết thúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1162,
+          "end": 1177,
+          "speaker": "Ngọc Linh",
+          "text": "Các lời nói ngắn gọn trên màn hình là hư cấu. Cốt lõi lịch sử: Kiều Công Tiễn mất quyền, Ngô Quyền nắm Đại La, và mối đe dọa Nam Hán vẫn tồn tại.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1116,
+          "description": "Ngoại thành chỉ dạng silhouette từ xa"
+        },
+        {
+          "start": 1116,
+          "end": 1152,
+          "description": "Chữ Đại La và năm 938"
+        },
+        {
+          "start": 1152,
+          "end": 1188,
+          "description": "Ngô Quyền nghe tin về tình thế chính trị"
+        },
+        {
+          "start": 1188,
+          "end": 1224,
+          "description": "Cận các tên từ chính sử, không bản đồ công thành"
+        },
+        {
+          "start": 1224,
+          "end": 1260,
+          "description": "Chuyển tiêu đề T19"
+        }
+      ]
+    },
+    {
+      "id": "P11-S08",
+      "act": 3,
+      "start": 1260,
+      "end": 1740,
+      "setting": "BC20",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T19",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T19",
+        "Chuyển từ cảnh cuối của T19 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T19",
+      "lines": []
+    },
+    {
+      "id": "P11-S09",
+      "start": 1740,
+      "end": 1920,
+      "setting": "BC20",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Sáng dịu trên sân thành",
+      "beats": [
+        "Sân phủ có ghế trống, người dân lui tới",
+        "Chữ Ngô Quyền làm chủ Đại La",
+        "Cận sổ việc, không lễ tôn vương trước 939",
+        "Dương hậu nhìn việc dân",
+        "Cắt ra sông xa"
+      ],
+      "audio_direction": "Âm chợ, nhạc sáng lên rồi hạ thấp",
+      "lines": [
+        {
+          "start": 1755,
+          "end": 1784,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền làm chủ Đại La, nhưng chưa phải giai đoạn ông xưng vương tại Cổ Loa năm 939. Nguy cơ trước mắt là lực lượng Nam Hán do Lưu Hoằng Tháo chỉ huy. Trong nhiều câu chuyện, khúc ngoặt tại Đại La được xem như một việc báo thù. Ý nghĩa lịch sử của nó rộng hơn: chấm dứt cuộc đoạt quyền và đối diện một cuộc can thiệp từ ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 1788,
+          "end": 1800,
+          "speaker": "NV055",
+          "text": "Giờ có người tới hỏi ta rằng mọi việc đã ổn chưa. Em muốn nói thật với họ, vẫn còn điều trước mắt không thể coi nhẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1804,
+          "end": 1815,
+          "speaker": "NV054",
+          "text": "Vậy hãy nói đúng như thế. Ta chỉ muốn người dân biết họ không bị bỏ quên khi những người có quyền xử lý chuyện lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1819,
+          "end": 1825,
+          "speaker": "NV055",
+          "text": "Còn những điều cha từng làm, liệu có tiếp tục được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1829,
+          "end": 1837,
+          "speaker": "NV054",
+          "text": "Đó là việc ta muốn giữ. Ta sẽ không nói rằng mọi khó khăn đã hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1841,
+          "end": 1849,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại là sáng tác. Chính sử sau đó đưa câu chuyện đến sông Bạch Đằng.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1740,
+          "end": 1776,
+          "description": "Sân phủ có ghế trống, người dân lui tới"
+        },
+        {
+          "start": 1776,
+          "end": 1812,
+          "description": "Chữ Ngô Quyền làm chủ Đại La"
+        },
+        {
+          "start": 1812,
+          "end": 1848,
+          "description": "Cận sổ việc, không lễ tôn vương trước 939"
+        },
+        {
+          "start": 1848,
+          "end": 1884,
+          "description": "Dương hậu nhìn việc dân"
+        },
+        {
+          "start": 1884,
+          "end": 1920,
+          "description": "Cắt ra sông xa"
+        }
+      ]
+    },
+    {
+      "id": "P11-S10",
+      "start": 1920,
+      "end": 2100,
+      "setting": "BC21",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Gió sông, hoàng hôn xanh bạc",
+      "beats": [
+        "Dolly từ đất sang lòng sông rộng",
+        "Lão ngư xuất hiện như nhân vật hư cấu ở bờ",
+        "Ngô Quyền cùng nhìn nước, không dựng phương án",
+        "Cận những con sóng và thuyền dân tĩnh",
+        "Màn chữ Bạch Đằng 938"
+      ],
+      "audio_direction": "Tiếng nước, lau, nhạc chuyển P12",
+      "lines": [
+        {
+          "start": 1935,
+          "end": 1961,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng là một vùng sông nước gắn với các chiến thắng trong lịch sử. Trong năm 938, Ngô Quyền phải đối diện cuộc xâm nhập của Nam Hán. Từ nhiều nguồn, ta biết môi trường sông nước và các bãi cọc giữ vai trò trong câu chuyện chiến thắng. Ta không có một bộ bản đồ khảo cổ hoàn chỉnh của trận năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1976,
+          "end": 1997,
+          "speaker": "Ngọc Linh",
+          "text": "Những nhân vật như lão ngư hay người đưa tin trong tập kế sẽ là hình tượng tái dựng, không phải nhân chứng còn được ghi tên. Họ giúp chúng ta hình dung quan hệ giữa cộng đồng ven sông với môi trường sống, thay vì dựng lại chỉ dẫn tác chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2012,
+          "end": 2033,
+          "speaker": "Ngọc Linh",
+          "text": "Ở tập tới, ta sẽ nhìn dòng sông qua ba lớp: địa lý, lời kể trong chính sử và di sản khảo cổ. Cần phân biệt lịch sử năm 938 với những trận Bạch Đằng về sau. Và chỉ khi rõ điều ấy, ta mới đi tới câu chuyện chiến thắng.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1956,
+          "description": "Dolly từ đất sang lòng sông rộng"
+        },
+        {
+          "start": 1956,
+          "end": 1992,
+          "description": "Lão ngư xuất hiện như nhân vật hư cấu ở bờ"
+        },
+        {
+          "start": 1992,
+          "end": 2028,
+          "description": "Ngô Quyền cùng nhìn nước, không dựng phương án"
+        },
+        {
+          "start": 2028,
+          "end": 2064,
+          "description": "Cận những con sóng và thuyền dân tĩnh"
+        },
+        {
+          "start": 2064,
+          "end": 2100,
+          "description": "Màn chữ Bạch Đằng 938"
+        }
+      ]
+    }
+  ]
+}
