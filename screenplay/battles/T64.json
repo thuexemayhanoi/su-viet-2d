@@ -1,0 +1,388 @@
+{
+  "id": "T64",
+  "asset_ids": [
+    "BC58",
+    "K20",
+    "K22",
+    "NV136",
+    "NV141",
+    "NV142",
+    "NV145"
+  ],
+  "sources": [
+    "S64"
+  ],
+  "context": "Năm 1425, Lê Lợi cử Trần Nguyên Hãn và Lê Nỗ mở chiến dịch Tân Bình–Thuận Hóa; sau có Lê Ngân, Lê Bôi, Lê Văn An tiếp sức.",
+  "outcome": "Nhiều vùng Tân Bình, Thuận Hóa quy thuận Lam Sơn, quân Minh còn cố giữ một số thành; mở rộng địa bàn và nguồn lực.",
+  "historical_limits": "Không bỏ vai trò Lê Nỗ vì thiếu mã; không tuyên bố tất cả thành hạ ngay, không thể hiện đường tiến quân cụ thể.",
+  "pronunciation": "Tân Bình; Thuận Hóa; Trần Nguyên Hãn; Lê Nỗ; Lê Ngân.",
+  "issues": [
+    "Lê Nỗ, Lê Bôi, Nhậm Năng chưa có NV xác nhận; dùng MC."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S64 có danh sách tướng và kết quả vùng đất"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Câu chuyện dân cư miền Trung"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC giải thích phân biệt đất và thành"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại về lòng dân"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồng, sông, cửa biển"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Đúng vai Lê Ngân hỗ trợ"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Thiếu NV phụ, chưa adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước tính"
+    }
+  },
+  "minutes": 10,
+  "title": "Tân Bình – Thuận Hóa",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P40",
+  "engine_id": "T64",
+  "engine_file": "battles/T64_tan_binh_thuan_hoa.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV142",
+    "tuong_A_NV141"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T64-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC58",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng ấm trên sông miền Trung",
+      "beats": [
+        "Ruộng và sông",
+        "Chữ Tân Bình, Thuận Hóa",
+        "Cờ Lam Sơn ở xa",
+        "Làng với mái nhà tượng trưng"
+      ],
+      "audio_direction": "Sáo, nước, gió",
+      "lines": [
+        {
+          "start": 15,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi lăm, Lam Sơn mở chiến dịch hướng tới Tân Bình và Thuận Hóa. Đây là những vùng đất ở miền Trung với dân cư, sản vật và lịch sử riêng. Việc phát triển tại đây mở rộng phạm vi của phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 65,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư nhắc Trần Nguyên Hãn và Lê Nỗ trong lực lượng đảm nhiệm công việc ban đầu, sau đó còn có sự tiếp sức của Lê Ngân, Lê Bôi và Lê Văn An.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Ruộng và sông"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Tân Bình, Thuận Hóa"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ Lam Sơn ở xa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Làng với mái nhà tượng trưng"
+        }
+      ]
+    },
+    {
+      "id": "T64-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC58",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh phản mặt sông dịu",
+      "beats": [
+        "Trần Nguyên Hãn trao đổi với Lê Lợi trong cảnh trước khi rời",
+        "Cận sổ ghi việc dân",
+        "Gương mặt hai người",
+        "Hòa sông miền Trung"
+      ],
+      "audio_direction": "Mộc âm, giấy",
+      "lines": [
+        {
+          "start": 135,
+          "end": 141,
+          "speaker": "NV136",
+          "text": "Đi đến vùng mới, trước hết phải hiểu người ở đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 152,
+          "speaker": "NV142",
+          "text": "Thần sẽ không coi nơi ấy chỉ là một vùng tô thêm trên bản đồ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 156,
+          "end": 165,
+          "speaker": "NV136",
+          "text": "Những người ở đó đã sống qua nhiều năm khó nhọc. Họ có quyền được đối xử công bằng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 169,
+          "end": 175,
+          "speaker": "NV142",
+          "text": "Nếu họ tự nguyện giúp sức, ấy mới là điều bền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 179,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Lời hư cấu, thể hiện mục đích chính trị của việc thu phục dân cư.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trần Nguyên Hãn trao đổi với Lê Lợi trong cảnh trước khi rời"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cận sổ ghi việc dân"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Gương mặt hai người"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Hòa sông miền Trung"
+        }
+      ]
+    },
+    {
+      "id": "T64-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC58",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh nắng mù",
+      "beats": [
+        "Tên Nhậm Năng",
+        "Tên Trần Hãn, Lê Nỗ",
+        "Dấu cờ và nước động khái quát",
+        "Chữ thắng lợi chặng đầu"
+      ],
+      "audio_direction": "Trống nhẹ, nước",
+      "lines": [
+        {
+          "start": 255,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chiến dịch, các lực lượng Lam Sơn giành kết quả thuận lợi trước quân Minh ở vùng Bố Chính. Sử chép Trần Nguyên Hãn và Lê Nỗ trong cuộc chiến, đồng thời ghi việc xin thêm quân tiếp sức.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 301,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Ngân, Lê Bôi và Lê Văn An được cử hỗ trợ. Chiến công ở Tân Bình, Thuận Hóa thuộc về nhiều người và cả một quá trình, không chỉ một cá nhân.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Nhậm Năng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Trần Hãn, Lê Nỗ"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Dấu cờ và nước động khái quát"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Chữ thắng lợi chặng đầu"
+        }
+      ]
+    },
+    {
+      "id": "T64-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC58",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều ấm",
+      "beats": [
+        "Lê Ngân và Lê Văn An nghe người dân",
+        "Giỏ cá và gạo",
+        "Người quân sĩ đỡ thúng",
+        "Trần Nguyên Hãn nhìn làng"
+      ],
+      "audio_direction": "Tiếng chợ nhỏ, nước",
+      "lines": [
+        {
+          "start": 375,
+          "end": 383,
+          "speaker": "Quân lính",
+          "text": "Chỗ tôi có người muốn góp lương, có người còn sợ đến mùa tới chẳng đủ ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 387,
+          "end": 390,
+          "speaker": "NV141",
+          "text": "Phải nghe cả hai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 394,
+          "end": 407,
+          "speaker": "NV145",
+          "text": "Ta có thể nhờ người biết vùng này chỉ cho những nơi cần giúp. Đừng lấy sự đón tiếp của một làng mà coi mọi làng đều có một hoàn cảnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 411,
+          "end": 416,
+          "speaker": "NV142",
+          "text": "Người theo chúng ta phải được đối xử tử tế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 420,
+          "end": 430,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại dựng lại tinh thần thu phục người dân, không đại diện lời thật của bất cứ nhân chứng nào.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Lê Ngân và Lê Văn An nghe người dân"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Giỏ cá và gạo"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Người quân sĩ đỡ thúng"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Trần Nguyên Hãn nhìn làng"
+        }
+      ]
+    },
+    {
+      "id": "T64-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC58",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bầu trời xanh, nước ấm",
+      "beats": [
+        "Sông miền Trung mở ra",
+        "Cảnh dân sinh",
+        "Cờ Lam Sơn và thành còn đóng cửa ở nền xa",
+        "Hòa ra miền Bắc"
+      ],
+      "audio_direction": "Nhạc dây mở",
+      "lines": [
+        {
+          "start": 495,
+          "end": 510,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi nhiều vùng Tân Bình và Thuận Hóa quy thuận, trong khi một số quân Minh còn rút vào thành cố thủ. Việc ấy khác với việc mọi cứ điểm được giải quyết ngay.",
+          "label": "narration"
+        },
+        {
+          "start": 525,
+          "end": 541,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng là Lam Sơn đã có thêm sức người và vùng đất làm chỗ dựa. Năm sau, phong trào tiến ra vùng Đông Quan, nơi một loạt cuộc giao tranh lớn sẽ quyết định bước chuyển mới.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Sông miền Trung mở ra"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Cảnh dân sinh"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Cờ Lam Sơn và thành còn đóng cửa ở nền xa"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa ra miền Bắc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "T63",
+  "asset_ids": [
+    "BC49",
+    "K20",
+    "K22",
+    "NV136",
+    "NV140",
+    "NV147",
+    "NV149"
+  ],
+  "sources": [
+    "S64"
+  ],
+  "context": "Năm 1425, Lam Sơn gây sức ép ở Tây Đô; Toàn thư ghi Lê Lễ, Lê Sát, Lê Nhân Chú, Lê Triện, Lê Bị tham gia; thành Minh cố thủ.",
+  "outcome": "Vây Tây Đô, thu phục vùng ngoài thành và được dân hưởng ứng; không khẳng định thành thất thủ ngay 1425.",
+  "historical_limits": "Nhân Chú/Lưu Nhân Chú và Lê Triện/Lý Triện có dạng tên trong nguồn. Thiếu mã tướng phụ, không tạo ID; Lê Lợi chỉ là lãnh tụ chiến dịch, không xác quyết chỉ huy trực tiếp tại thành.",
+  "pronunciation": "Tây Đô; Lê Sát; Lưu Nhân Chú; Lý Triện.",
+  "issues": [
+    "Cần giữ kết quả vây chứ không dùng preset chiếm thành; các dạng tên cần duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S64 ghi đúng vây và cố thủ"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Áp lực thành và dân ngoài thành"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải nghĩa vây khác hạ"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Tái dựng quan hệ dân quân"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thành và ngoại vi"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không nhầm Tây Đô nhà Hồ với sự kiện nhà Hồ"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset cần giữ kết quả chưa hạ"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước lượng"
+    }
+  },
+  "minutes": 8,
+  "title": "Vây Tây Đô",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P40",
+  "engine_id": "T63",
+  "engine_file": "battles/T63_vay_tay_do.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T63-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC49",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng tản trên thành",
+      "beats": [
+        "Toàn cảnh thành Tây Đô minh họa",
+        "Cửa đóng",
+        "Vùng dân cư ngoài thành",
+        "Chữ 1425"
+      ],
+      "audio_direction": "Gió, tiếng chim",
+      "lines": [
+        {
+          "start": 15,
+          "end": 32,
+          "speaker": "Ngọc Linh",
+          "text": "Tây Đô là kinh đô thời nhà Hồ, sau đó trở thành một trong những cứ điểm của quân Minh. Vào năm một nghìn bốn trăm hai mươi lăm, lực lượng Lam Sơn gây sức ép tới khu vực này.",
+          "label": "narration"
+        },
+        {
+          "start": 47,
+          "end": 67,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi cuộc giao tranh và việc quân Minh đóng cửa thành cố thủ, trong khi người dân vùng ngoài thành được thu phục. Không nên gọi đây là lúc toàn bộ thành đã bị hạ. Một cuộc vây có thể kéo dài và có nhiều giai đoạn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn cảnh thành Tây Đô minh họa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Cửa đóng"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Vùng dân cư ngoài thành"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ 1425"
+        }
+      ]
+    },
+    {
+      "id": "T63-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC49",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày ấm phía ngoại thành",
+      "beats": [
+        "Lê Sát gặp người dân binh",
+        "Lý Triện đứng cạnh",
+        "Người mang giỏ rau",
+        "Khung cửa nhà mở"
+      ],
+      "audio_direction": "Tiếng chợ thưa, vải",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "Quân lính",
+          "text": "Thưa các tướng quân, mấy hôm trước nhà tôi còn không dám mở cửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 154,
+          "speaker": "NV147",
+          "text": "Giờ việc của chúng ta là để mọi người yên tâm. Ai cần giúp đỡ hãy báo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 163,
+          "speaker": "NV140",
+          "text": "Không lấy đồ của dân mà không có phép.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167,
+          "end": 172,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn góp gạo, để quân sĩ có cái ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 176,
+          "end": 184,
+          "speaker": "NV147",
+          "text": "Ta ghi nhớ cái tình ấy. Nhưng còn phải để gia đình anh ăn qua những ngày tới.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Sát gặp người dân binh"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Lý Triện đứng cạnh"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Người mang giỏ rau"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Khung cửa nhà mở"
+        }
+      ]
+    },
+    {
+      "id": "T63-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC49",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh trung tính trên mặt thành",
+      "beats": [
+        "Tên Lê Sát, Lê Triện, Lê Nhân Chú",
+        "Cờ Lam Sơn bên ngoài thành biểu trưng",
+        "Cửa vẫn đóng",
+        "Dân ở nền riêng"
+      ],
+      "audio_direction": "Trống thấp, gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 271,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi nhiều tướng tham gia, trong đó có Lê Sát và người được gọi là Lê Triện trong bản dịch, thường được biết đến là Lý Triện. Sự tham gia của dân cư ngoài thành được nhấn mạnh.",
+          "label": "narration"
+        },
+        {
+          "start": 286,
+          "end": 302,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa lúc quân Minh cố thủ, nghĩa quân có khả năng mở rộng ảnh hưởng ra những vùng chung quanh. Kết quả như vậy khác với việc kéo cờ trên thành rồi tuyên bố mọi việc đã hoàn tất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Lê Sát, Lê Triện, Lê Nhân Chú"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cờ Lam Sơn bên ngoài thành biểu trưng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cửa vẫn đóng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Dân ở nền riêng"
+        }
+      ]
+    },
+    {
+      "id": "T63-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC49",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều vàng nhẹ ngoài thành",
+      "beats": [
+        "Cửa thành vẫn ở xa",
+        "Làng và đồng ruộng lớn dần trong khung",
+        "Chữ Tân Bình, Thuận Hóa",
+        "Chuyển cảnh về phía nam"
+      ],
+      "audio_direction": "Sáo, dây mở",
+      "lines": [
+        {
+          "start": 375,
+          "end": 393,
+          "speaker": "Ngọc Linh",
+          "text": "Từ việc gây sức ép ở Tây Đô, ta thấy cuộc khởi nghĩa không còn bị giới hạn trong những vùng núi ban đầu. Trong cùng năm một nghìn bốn trăm hai mươi lăm, Lam Sơn mở rộng xuống Tân Bình và Thuận Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 408,
+          "end": 420,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một chặng khác của cuộc chiến, cần nhìn riêng để hiểu vai trò của Trần Nguyên Hãn và những lực lượng được cử đến hỗ trợ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cửa thành vẫn ở xa"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Làng và đồng ruộng lớn dần trong khung"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chữ Tân Bình, Thuận Hóa"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Chuyển cảnh về phía nam"
+        }
+      ]
+    }
+  ]
+}

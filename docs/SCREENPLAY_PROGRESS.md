@@ -61,3 +61,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 12 • T56–T60
 
 20 cảnh/40 phút mới; tổng 60/81 bản nháp, 430 cảnh, 625 phút, 30.961 đơn vị từ. 50 DRAFT_REVIEW, 10 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 20 NOT_WRITTEN; 65 nguồn. T56 tách chấm dứt Hậu Trần khỏi chấm dứt mọi kháng cự. T57 dùng tên Lạc Thủy theo Toàn thư, chưa định vị chính xác; T58 đối chiếu tiểu sử Lê Lai với mục 1427 có người trùng tên, không giải quyết khi thiếu nguồn gốc; T59 chặn tích hợp vì Bible gộp nhiều địa điểm 1420–1422, ghi rõ Lê Thạch mất 1421 và quan hệ Ai Lao biến đổi. T60 bổ sung nghiên cứu Viện Sử học về tranh luận vị trí Đa Căng và kế hoạch Nguyễn Chích. Validator qua; không TEXT_QA_PASS. 0/50 phim dài. Tiếp T61–T65, không render/TTS/merge.
+
+## Lô 13 • T61–T65
+
+26 cảnh/52 phút mới; tổng 65/81 bản nháp, 456 cảnh, 677 phút, 32.992 đơn vị từ; 54 DRAFT_REVIEW, 11 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 15 NOT_WRITTEN; 65 nguồn. T61–62 dựa S64/S66, tách Trà Lân/Trà Long và hai trận Khả Lưu–Bồ Ải, ghi chặng chuyển 1424–1425 và thiếu ID Cầm Bành. T63 vây Tây Đô không coi đã hạ thành. T64 bổ sung Lê Nỗ (MC, chưa có mã), Lê Ngân hỗ trợ, không đồng nhất vùng quy thuận với mọi thành đầu hàng. T65 chặn tích hợp do chỉ huy Bible khác danh sách S64 (Lê Triện, Lê Khả, Lê Bí), không gán Đinh Lễ và Nguyễn Xí trực tiếp. Validator qua, không TEXT_QA_PASS. 0/50 phim dài. Tiếp T66–T70. Không render/TTS/merge.

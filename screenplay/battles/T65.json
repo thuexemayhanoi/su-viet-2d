@@ -1,0 +1,380 @@
+{
+  "id": "T65",
+  "asset_ids": [
+    "BC59",
+    "K20",
+    "K22",
+    "NV143",
+    "NV144",
+    "NV147",
+    "NV159",
+    "NV162"
+  ],
+  "sources": [
+    "S64"
+  ],
+  "context": "Ninh Kiều 1426 gắn với chặng nghĩa quân Lam Sơn tiến ra Bắc, các cuộc đối đầu gần Đông Quan.",
+  "outcome": "Quân Lam Sơn giành thắng lợi ở Ninh Kiều, gây sức ép lên Đông Quan.",
+  "historical_limits": "Toàn thư ghi Lê Triện, Lê Khả và Lê Bí ở Ninh Kiều trong mục tháng 9. Bible gán Đinh Lễ/Nguyễn Xí, chưa đủ đối chứng trực tiếp; không trộn với Tốt Động–Chúc Động.",
+  "pronunciation": "Ninh Kiều; Lý Triện (Lê Triện trong bản dịch); Lê Khả; Lê Bí; Đông Quan.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "Gán chỉ huy Bible khác S64; giữ NV144/NV143 ở tham chiếu nhưng không đặt trực tiếp tại trận, chưa dựng pha gốc."
+  ],
+  "qa": {
+    "history": {
+      "score": 8,
+      "evidence": "S64 xác định trận và tướng, khác Bible"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Đông Quan chịu sức ép"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC rõ phân biệt hai trận"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời Lý Triện và quân sĩ"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cầu, sông, ruộng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không lẫn T66"
+    },
+    "integration": {
+      "score": 6,
+      "evidence": "Danh sách chỉ huy cần đối chiếu"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline dự kiến"
+    }
+  },
+  "minutes": 10,
+  "title": "Ninh Kiều",
+  "narrator": "Ngọc Linh",
+  "film": "P41",
+  "engine_id": "T65",
+  "engine_file": "battles/T65_ninh_kieu.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV144",
+    "tuong_A_NV143",
+    "tuong_B_NV162",
+    "tuong_B_NV159"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T65-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC59",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng dịu trên ruộng nước",
+      "beats": [
+        "Ruộng đồng ven sông",
+        "Chữ Ninh Kiều, 1426",
+        "Kinh thành Đông Quan hiện tên ở nền xa",
+        "Cờ Lam Sơn"
+      ],
+      "audio_direction": "Gió, nước, trống nhỏ",
+      "lines": [
+        {
+          "start": 15,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi sáu, lực lượng Lam Sơn tiến ra miền Bắc. Vùng Đông Quan là trung tâm quan trọng của bộ máy nhà Minh. Ninh Kiều thuộc khu vực được chú giải với vùng Chương Mỹ ngày nay, là một địa danh gắn với những cuộc giao tranh trong năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 53,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Ta cần tách trận ở Ninh Kiều khỏi trận lớn tại Tốt Động, Chúc Động diễn ra sau đó, dù các địa danh gần nhau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Ruộng đồng ven sông"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Ninh Kiều, 1426"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Kinh thành Đông Quan hiện tên ở nền xa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Lam Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T65-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC59",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng qua mái nhà thấp",
+      "beats": [
+        "Lý Triện trò chuyện với quân sĩ",
+        "Một người đặt cuốc bên tường",
+        "Bàn tay đưa giỏ nhỏ",
+        "Khung dân cư tiếp đón"
+      ],
+      "audio_direction": "Mộc âm, bước chân",
+      "lines": [
+        {
+          "start": 135,
+          "end": 144,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, tôi nghe dân ở ngoài Đông Quan mong quân mình đến, nhưng họ vẫn e ngại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148,
+          "end": 155,
+          "speaker": "NV147",
+          "text": "Trải qua lâu ngày chịu chiến tranh, họ có lý do để thận trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 163,
+          "speaker": "Quân lính",
+          "text": "Ta nên nói gì cho họ tin?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167,
+          "end": 178,
+          "speaker": "NV147",
+          "text": "Không phải nói nhiều. Đừng làm hỏng một mái nhà, đừng lấy của họ tùy tiện. Những việc mỗi ngày sẽ nói rõ hơn lời hứa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 188,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh hư cấu, gắn với ghi chép sử về kỷ luật quân đội.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lý Triện trò chuyện với quân sĩ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một người đặt cuốc bên tường"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Bàn tay đưa giỏ nhỏ"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Khung dân cư tiếp đón"
+        }
+      ]
+    },
+    {
+      "id": "T65-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC59",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh tản trên bảng tên",
+      "beats": [
+        "Chữ Lê Triện, Lê Khả, Lê Bí",
+        "NV Lý Triện minh họa",
+        "Tên Trần Trí và Phương Chính ở bối cảnh chung, không xác định tại trận",
+        "Hòa cờ"
+      ],
+      "audio_direction": "Trống nhẹ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 268,
+          "speaker": "Ngọc Linh",
+          "text": "Trong mục năm ấy, Toàn thư ghi Lê Triện, Lê Khả và Lê Bí trong cuộc giao chiến ở Ninh Kiều. Sau thất bại, quân Minh phải lo giữ Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 283,
+          "end": 304,
+          "speaker": "Ngọc Linh",
+          "text": "Đinh Lễ và Nguyễn Xí có vai trò quan trọng trong chặng Bắc tiến, nhưng chưa đủ chứng cứ từ nguồn đang dùng để gán họ là người chỉ huy trực tiếp trận Ninh Kiều. Cần giữ những phân biệt ấy để tránh làm lẫn lịch sử của các tướng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Chữ Lê Triện, Lê Khả, Lê Bí"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "NV Lý Triện minh họa"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Tên Trần Trí và Phương Chính ở bối cảnh chung, không xác định tại trận"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hòa cờ"
+        }
+      ]
+    },
+    {
+      "id": "T65-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC59",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây thấp, ánh đều",
+      "beats": [
+        "Cờ và bụi nước giao tranh xa",
+        "Cận mặt ruộng có gió",
+        "Cảnh trống sau xung đột",
+        "Cờ Lam Sơn rõ dần"
+      ],
+      "audio_direction": "Trống ngắn, gió",
+      "lines": [
+        {
+          "start": 375,
+          "end": 387,
+          "speaker": "Ngọc Linh",
+          "text": "Nghĩa quân giành thắng lợi tại Ninh Kiều, tạo thêm sức ép lên lực lượng giữ Đông Quan. Quân Minh phải tìm cách đối phó tình hình mới.",
+          "label": "narration"
+        },
+        {
+          "start": 391,
+          "end": 394,
+          "speaker": "Quân lính",
+          "text": "Lam Sơn! Vì non sông!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 398,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Không phải cứ đánh thắng ở một nơi thì ngay hôm đó thành lớn bên cạnh sẽ mất. Nhưng kết quả như vậy cho thấy lực lượng Lam Sơn đã có thể tạo sức ép ở vùng trung tâm cai trị của nhà Minh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ và bụi nước giao tranh xa"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cận mặt ruộng có gió"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cảnh trống sau xung đột"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cờ Lam Sơn rõ dần"
+        }
+      ]
+    },
+    {
+      "id": "T65-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC59",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều lạnh, mây kéo",
+      "beats": [
+        "Ruộng đồng và vùng dân cư",
+        "Chữ 1426",
+        "Tên Vương Thông xuất hiện",
+        "Hòa sang Tốt Động–Chúc Động"
+      ],
+      "audio_direction": "Dây trầm chuyển căng",
+      "lines": [
+        {
+          "start": 495,
+          "end": 508,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Minh cử thêm lực lượng do Vương Thông giữ vai trò chỉ huy quan trọng. Cuộc chiến ở vùng Đông Quan bước vào một chặng mới đầy quyết liệt.",
+          "label": "narration"
+        },
+        {
+          "start": 523,
+          "end": 544,
+          "speaker": "Ngọc Linh",
+          "text": "Tốt Động và Chúc Động sẽ trở thành tên gọi của một trong những thắng lợi lớn của Lam Sơn năm một nghìn bốn trăm hai mươi sáu. Đó là câu chuyện tiếp theo, cần tách riêng những gì nguồn sử ghi và những điều chưa thể tái dựng chính xác.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Ruộng đồng và vùng dân cư"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chữ 1426"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Tên Vương Thông xuất hiện"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa sang Tốt Động–Chúc Động"
+        }
+      ]
+    }
+  ]
+}

@@ -59,11 +59,11 @@ T57,battles,Phục kích đầu tiên của Lam Sơn,8,4,315,BC54 K20 K21 NV136 
 T58,battles,Lê Lai phá vòng vây,10,5,410,BC55 K20 K21 NV136 NV138,S64 S65,DRAFT_REVIEW,"Cần đối chiếu Lam Sơn thực lục, Đại Việt thông sử và vấn đề trùng tên Lê Lai; mốc 1418 theo S65, không tự quyết 1419.",screenplay/battles/T58.json,120,8,8.5,8,8,8,8,7,7.5
 T59,battles,Trận trên núi Chí Linh,8,4,315,BC55 K20 K21 NV136 NV146 NV160 NV162,S64,REVISION_REQUIRED,"Bible ghi trận Chí Linh 1420–1422; chính sử cho nhiều địa điểm, nên dùng chặng tổng hợp, không dựng như một sự kiện độc lập. BC55 là núi Chí Linh, không thay mã.",screenplay/battles/T59.json,96,8,8,8,8,8,8,6.5,7.5
 T60,battles,Thành Đa Căng,6,3,253,BC56 K20 K21 NV136 NV139,S64 S66,DRAFT_REVIEW,"Tên thành trong Bible, sử gọi đồn; không dựng thành lớn. Thiếu ID Lương Nhữ Hốt/Nguyễn Suất Anh, nêu MC nếu cần.",screenplay/battles/T60.json,72,9,8,8,8,8,8,7,7.5
-T61,battles,Trà Lân,10,0,0,BC56 K20 K21 NV136 NV144 NV159 NV161,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T62,battles,Khả Lưu – Bồ Ải,14,0,0,BC57 K20 K21 NV136 NV159,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T63,battles,Vây Tây Đô,8,0,0,BC49 K20 K22 NV136,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T64,battles,Tân Bình – Thuận Hóa,10,0,0,BC58 K20 K22 NV141 NV142,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T65,battles,Ninh Kiều,10,0,0,BC59 K20 K22 NV143 NV144 NV159 NV162,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
+T61,battles,Trà Lân,10,5,397,BC56 K20 K21 NV136 NV144 NV159 NV161,S64 S66,DRAFT_REVIEW,Cầm Bành là nhân vật quan trọng còn thiếu ID; chưa tạo mã. Cần đối chiếu mốc kết thúc vây theo âm lịch.,screenplay/battles/T61.json,120,8.5,8,8,8,8,8,7,7.5
+T62,battles,Khả Lưu – Bồ Ải,14,7,542,BC57 K20 K21 K22 NV136 NV141 NV145 NV159 NV161 NV162,S64 S66,DRAFT_REVIEW,Cần duyệt mốc lịch và kit chuyển tiếp K21/K22; không sửa dữ liệu gốc.,screenplay/battles/T62.json,120,8.5,8,8,8,8,8,7,7.5
+T63,battles,Vây Tây Đô,8,4,307,BC49 K20 K22 NV136 NV140 NV147 NV149,S64,DRAFT_REVIEW,Cần giữ kết quả vây chứ không dùng preset chiếm thành; các dạng tên cần duyệt.,screenplay/battles/T63.json,96,9,8,8,8,8,8,7,7.5
+T64,battles,Tân Bình – Thuận Hóa,10,5,386,BC58 K20 K22 NV136 NV141 NV142 NV145,S64,DRAFT_REVIEW,"Lê Nỗ, Lê Bôi, Nhậm Năng chưa có NV xác nhận; dùng MC.",screenplay/battles/T64.json,120,9,8,8,8,8,8,7,7.5
+T65,battles,Ninh Kiều,10,5,399,BC59 K20 K22 NV143 NV144 NV147 NV159 NV162,S64,REVISION_REQUIRED,"Gán chỉ huy Bible khác S64; giữ NV144/NV143 ở tham chiếu nhưng không đặt trực tiếp tại trận, chưa dựng pha gốc.",screenplay/battles/T65.json,120,8,8,8,8,8,8,6,7.5
 T66,battles,Tốt Động – Chúc Động,22,0,0,BC60 K20 K22 NV143 NV144 NV154,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 T67,battles,Vây Đông Quan,8,0,0,BC61 K20 K22 NV136 NV154,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T68,battles,Hạ thành Xương Giang,12,0,0,BC62 K20 K22 NV140 NV142,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,

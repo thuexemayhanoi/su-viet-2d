@@ -1,0 +1,395 @@
+{
+  "id": "T61",
+  "asset_ids": [
+    "BC56",
+    "K20",
+    "K21",
+    "NV136",
+    "NV144",
+    "NV159",
+    "NV161"
+  ],
+  "sources": [
+    "S64",
+    "S66"
+  ],
+  "context": "Chặng cuối 1424–đầu 1425, nghĩa quân Lam Sơn thu phục Trà Lân sau việc Cầm Bành cố thủ rồi quy hàng.",
+  "outcome": "Lam Sơn củng cố thế đứng ở miền núi Nghệ An, tạo điều kiện cho Khả Lưu–Bồ Ải.",
+  "historical_limits": "Tên Trà Lân/Trà Long theo nguồn, giai đoạn vây kéo dài sang năm sau tùy cách ghi; không xác định Đinh Lễ trực tiếp chỉ huy từng phần, không gán thoại Cầm Bành thiếu NV.",
+  "pronunciation": "Trà Lân, Trà Long; Cầm Bành; Phương Chính; Sơn Thọ.",
+  "issues": [
+    "Cầm Bành là nhân vật quan trọng còn thiếu ID; chưa tạo mã. Cần đối chiếu mốc kết thúc vây theo âm lịch."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 và S66 xác nhận Cầm Bành quy hàng, niên đại chặng cần đối chiếu"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Căng thẳng chờ đợi rồi thay đổi quyền kiểm soát"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC giải thích ý nghĩa vùng đất"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại Lê Lợi và dân binh"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Rừng, đồn và cửa mở"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Tách Đa Căng với Trà Lân"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Thiếu NV Cầm Bành"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline dự kiến"
+    }
+  },
+  "minutes": 10,
+  "title": "Trà Lân",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P39",
+  "engine_id": "T61",
+  "engine_file": "battles/T61_tra_lan.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136",
+    "tuong_A_NV144",
+    "tuong_B_NV159",
+    "tuong_B_NV161"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T61-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC56",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng sớm trên vùng đồi",
+      "beats": [
+        "Núi sông Nghệ An",
+        "Chữ Trà Lân, Trà Long",
+        "Đồn minh họa nhìn xa",
+        "Cờ Lam Sơn"
+      ],
+      "audio_direction": "Nước núi, sáo trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Đa Căng, cuộc khởi nghĩa Lam Sơn tiếp tục phát triển ở Nghệ An. Trà Lân, có tài liệu gọi Trà Long, là một vùng quan trọng trong chặng này. Người giữ thành dưới quyền nhà Minh là Cầm Bành, không chịu quy hàng ngay khi được chiêu dụ.",
+          "label": "narration"
+        },
+        {
+          "start": 51,
+          "end": 62,
+          "speaker": "Ngọc Linh",
+          "text": "Việc làm chủ một vùng đất không chỉ liên quan đến thành lũy mà còn tới những người sống ở các làng bản quanh đó.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Núi sông Nghệ An"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Trà Lân, Trà Long"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Đồn minh họa nhìn xa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Lam Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T61-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC56",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Bóng cây dịu trên nơi nghỉ",
+      "beats": [
+        "Lê Lợi ngồi cạnh người quân sĩ",
+        "Bát cơm nhỏ",
+        "Quân sĩ nói về vùng đất quê",
+        "Khung làng xa"
+      ],
+      "audio_direction": "Chim, tiếng bát chạm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 144,
+          "speaker": "Quân lính",
+          "text": "Tôi đến từ một làng ở vùng núi này. Cha tôi từng mang hàng đến chợ ở dưới kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148,
+          "end": 153,
+          "speaker": "NV136",
+          "text": "Người ở làng anh mong điều gì nhất?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 157,
+          "end": 164,
+          "speaker": "Quân lính",
+          "text": "Muốn còn giữ được thóc giống. Còn sống được bằng mảnh đất mình có.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168,
+          "end": 176,
+          "speaker": "NV136",
+          "text": "Vậy khi vùng ấy được yên, quân ta phải giữ cho họ cả thóc giống lẫn ngày mùa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 180,
+          "end": 188,
+          "speaker": "Ngọc Linh",
+          "text": "Đối thoại hư cấu về ý nghĩa dân sinh của việc mở rộng vùng căn cứ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Lợi ngồi cạnh người quân sĩ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Bát cơm nhỏ"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Quân sĩ nói về vùng đất quê"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Khung làng xa"
+        }
+      ]
+    },
+    {
+      "id": "T61-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC56",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh xám trầm",
+      "beats": [
+        "Tên Cầm Bành",
+        "Cửa đồn đóng minh họa",
+        "Chữ Phương Chính, Sơn Thọ ở khung riêng",
+        "Mây trôi"
+      ],
+      "audio_direction": "Trống thấp, gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Cầm Bành cố thủ trong một thời gian và mong viện quân. Sự đối đầu quanh Trà Lân kéo dài, trong bối cảnh quân Minh ở Nghệ An cũng gặp khó khăn trong việc duy trì thế giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 305,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối cùng Cầm Bành mở cửa quy hàng. Sử chép Lê Lợi ra lệnh không xâm phạm những người đầu hàng. Ta không tái hiện chi tiết đàm phán như một lời nói đã được ghi âm hay văn bản nguyên gốc.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Cầm Bành"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cửa đồn đóng minh họa"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chữ Phương Chính, Sơn Thọ ở khung riêng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mây trôi"
+        }
+      ]
+    },
+    {
+      "id": "T61-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC56",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng dịu trên lối vào đồn",
+      "beats": [
+        "Người quân sĩ đặt bát nước xuống",
+        "Cánh cửa mở trong hình tượng",
+        "Lê Lợi nói với người bên cạnh",
+        "Dân bản đứng xa"
+      ],
+      "audio_direction": "Gỗ, tiếng bước chân",
+      "lines": [
+        {
+          "start": 375,
+          "end": 381,
+          "speaker": "Quân lính",
+          "text": "Đã mở cửa rồi, chúng ta có được nghỉ ngơi chăng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 385,
+          "end": 397,
+          "speaker": "NV136",
+          "text": "Trước hết phải để mọi người an tâm. Nếu họ vẫn sợ quân ta như sợ ngày trước, ta đã làm hỏng ý nghĩa của việc hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 401,
+          "end": 405,
+          "speaker": "Quân lính",
+          "text": "Những người trong đồn thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 409,
+          "end": 419,
+          "speaker": "NV136",
+          "text": "Việc đối xử với họ phải có phép. Không để một niềm vui thắng trận trở thành cái cớ xâm phạm người khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 423,
+          "end": 431,
+          "speaker": "Ngọc Linh",
+          "text": "Lời diễn ý hư cấu, gắn với ghi chép chính sử về lệnh không xâm phạm.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Người quân sĩ đặt bát nước xuống"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cánh cửa mở trong hình tượng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Lê Lợi nói với người bên cạnh"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Dân bản đứng xa"
+        }
+      ]
+    },
+    {
+      "id": "T61-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC56",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều mở, màu xanh của đồng ruộng",
+      "beats": [
+        "Bản làng có người",
+        "Cờ và dòng chữ Trà Lân",
+        "Hòa cảnh vùng sông Khả Lưu",
+        "Nhịp cảnh rộng"
+      ],
+      "audio_direction": "Dây và sáo nhấc dần",
+      "lines": [
+        {
+          "start": 495,
+          "end": 516,
+          "speaker": "Ngọc Linh",
+          "text": "Trà Lân trở thành một bước quan trọng để mở rộng thế đứng của nghĩa quân ở miền núi Nghệ An. Các nghiên cứu đặt chiến thắng này sau Đa Căng và trước Khả Lưu, Bồ Ải. Chặng thắng lợi không diễn ra chỉ trong một buổi hoặc một mùa.",
+          "label": "narration"
+        },
+        {
+          "start": 531,
+          "end": 544,
+          "speaker": "Ngọc Linh",
+          "text": "Lam Sơn đang thay đổi từ một lực lượng phải tìm cách tồn tại sang một phong trào có thêm sức người, sức của và điều kiện để phát triển.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Bản làng có người"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Cờ và dòng chữ Trà Lân"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Hòa cảnh vùng sông Khả Lưu"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Nhịp cảnh rộng"
+        }
+      ]
+    }
+  ]
+}

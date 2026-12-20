@@ -1,0 +1,504 @@
+{
+  "id": "T62",
+  "asset_ids": [
+    "BC57",
+    "K20",
+    "K21",
+    "K22",
+    "NV136",
+    "NV141",
+    "NV145",
+    "NV159",
+    "NV161",
+    "NV162"
+  ],
+  "sources": [
+    "S64",
+    "S66"
+  ],
+  "context": "Sau Trà Lân, nghĩa quân giành thắng lợi tại Khả Lưu – Bồ Ải trong chặng 1424–1425; sử ghi áp lực quân Minh và thiếu lương.",
+  "outcome": "Quân Minh thất thế, phải giữ thành Nghệ An; Lam Sơn có điều kiện mở rộng chiến dịch.",
+  "historical_limits": "Bible ghi 1424 nhưng chính sử xếp diễn biến tiếp theo sau Trà Lân, cần chú thích chặng 1424–1425. Không gộp hai lần giao chiến thành một, không tạo quân số.",
+  "pronunciation": "Khả Lưu; Bồ Ải; Trần Trí; Sơn Thọ; Phương Chính.",
+  "issues": [
+    "Cần duyệt mốc lịch và kit chuyển tiếp K21/K22; không sửa dữ liệu gốc."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 và S66, chiến thắng nối tiếp Trà Lân"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Trọng tâm thử thách thiếu lương và kết quả"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC làm rõ chặng chuyển"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại về trách nhiệm với dân"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sông núi Nghệ An nhiều lớp"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Phân ranh 1424–1425"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Hai kit thời chuyển, cần adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "7 cảnh 14 phút"
+    }
+  },
+  "minutes": 14,
+  "title": "Khả Lưu – Bồ Ải",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P39",
+  "engine_id": "T62",
+  "engine_file": "battles/T62_kha_luu_bo_ai.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136",
+    "tuong_B_NV159"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T62-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC57",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây cao trên núi, sông xanh xám",
+      "beats": [
+        "Dải sông vùng Nghệ An",
+        "Tên Khả Lưu và Bồ Ải riêng",
+        "Hồi tưởng Trà Lân",
+        "Cờ Lam Sơn ở khoảng xa"
+      ],
+      "audio_direction": "Tiếng sông, đàn tre",
+      "lines": [
+        {
+          "start": 15,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Trà Lân mở thêm điều kiện phát triển cho nghĩa quân Lam Sơn, nhưng quân Minh vẫn nắm nhiều thành và còn lực lượng đối đầu. Trong chặng cuối năm một nghìn bốn trăm hai mươi bốn sang năm sau, sử ghi những cuộc giao chiến ở vùng Khả Lưu và Bồ Ải.",
+          "label": "narration"
+        },
+        {
+          "start": 52,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Hai địa danh không nên bị thu gọn thành một cuộc đánh duy nhất. Chúng gắn với thế trận đang thay đổi ở Nghệ An.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Dải sông vùng Nghệ An"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Tên Khả Lưu và Bồ Ải riêng"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hồi tưởng Trà Lân"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Lam Sơn ở khoảng xa"
+        }
+      ]
+    },
+    {
+      "id": "T62-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC57",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng yếu trên vạt rừng",
+      "beats": [
+        "Cờ hai bên ở hai nền khác nhau",
+        "Tên Trần Trí, Phương Chính, Sơn Thọ",
+        "Túi lương và đồ sinh hoạt tượng trưng",
+        "Mặt sông đầy hơi nước"
+      ],
+      "audio_direction": "Dây trầm, âm gỗ",
+      "lines": [
+        {
+          "start": 135,
+          "end": 149,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Lam Sơn đã phát triển hơn những năm đầu, song việc cung cấp lương thực vẫn là thách thức. Toàn thư đặt vấn đề thiếu lương trong diễn biến vùng Khả Lưu.",
+          "label": "narration"
+        },
+        {
+          "start": 164,
+          "end": 184,
+          "speaker": "Ngọc Linh",
+          "text": "Thiếu lương không chỉ có nghĩa bữa ăn ít đi. Nó ảnh hưởng khả năng duy trì lực lượng, sức khỏe con người và cả niềm tin vào cuộc chiến. Hiểu được điều ấy mới thấy thắng lợi trong hoàn cảnh khó khăn có ý nghĩa thế nào.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Cờ hai bên ở hai nền khác nhau"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tên Trần Trí, Phương Chính, Sơn Thọ"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Túi lương và đồ sinh hoạt tượng trưng"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Mặt sông đầy hơi nước"
+        }
+      ]
+    },
+    {
+      "id": "T62-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC57",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh bên trên bát cơm",
+      "beats": [
+        "Lê Ngân chia phần ăn tượng trưng",
+        "Lê Văn An quan sát",
+        "Quân sĩ giữ bát",
+        "Hình nương lúa xa"
+      ],
+      "audio_direction": "Tiếng bát gỗ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 260,
+          "speaker": "NV141",
+          "text": "Phần này để người đã làm việc cả buổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264,
+          "end": 270,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, tôi còn khỏe. Xin chia thêm cho người đang sốt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 274,
+          "end": 283,
+          "speaker": "NV145",
+          "text": "Chúng ta cùng một việc, nhưng mỗi người có nhu cầu khác nhau. Phải liệu sao họ còn sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 287,
+          "end": 292,
+          "speaker": "Quân lính",
+          "text": "Thóc trong làng đã khó mà ta còn cần thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 296,
+          "end": 307,
+          "speaker": "NV141",
+          "text": "Đừng để người trồng lúa chịu thiệt. Khi huy động của họ phải nhớ đó là sự giúp sức, không phải của vô chủ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Lê Ngân chia phần ăn tượng trưng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Lê Văn An quan sát"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Quân sĩ giữ bát"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hình nương lúa xa"
+        }
+      ]
+    },
+    {
+      "id": "T62-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC57",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh mờ trong hơi nước",
+      "beats": [
+        "Giao chiến khái quát qua cờ và bụi nước",
+        "Núi làm nền, không thể hiện địa hình chiến thuật",
+        "Chuyển qua bờ yên",
+        "Chữ Khả Lưu"
+      ],
+      "audio_direction": "Trống, nước, âm tắt",
+      "lines": [
+        {
+          "start": 375,
+          "end": 394,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc giao chiến ở vùng Khả Lưu giành kết quả thuận lợi cho nghĩa quân. Toàn thư còn mô tả các nỗ lực duy trì cuộc chiến sau đó. Quân Minh vẫn giữ lực lượng, nên thắng lợi đầu tiên chưa khép lại sự đối đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 398,
+          "end": 401,
+          "speaker": "Quân lính",
+          "text": "Vì non sông!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 405,
+          "end": 415,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng Khả Lưu nối tiếp Bồ Ải, làm nổi rõ sự thay đổi về thế trận của Lam Sơn ở Nghệ An.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Giao chiến khái quát qua cờ và bụi nước"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Núi làm nền, không thể hiện địa hình chiến thuật"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chuyển qua bờ yên"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Chữ Khả Lưu"
+        }
+      ]
+    },
+    {
+      "id": "T62-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC57",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng xiên trên mặt nước",
+      "beats": [
+        "Lê Lợi ngồi cạnh quân sĩ nghỉ",
+        "Một mảnh khăn sờn",
+        "Nhìn dòng sông không nói",
+        "Nét mặt lắng"
+      ],
+      "audio_direction": "Gió, âm dây mộc",
+      "lines": [
+        {
+          "start": 495,
+          "end": 503,
+          "speaker": "Quân lính",
+          "text": "Chúa công, lúc ở Thanh Hóa chúng tôi từng nghĩ chỉ cần có gạo ăn đã là mừng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 507,
+          "end": 517,
+          "speaker": "NV136",
+          "text": "Còn nhớ những ngày ấy thì tốt. Hôm nay có thắng thế cũng không được quên người từng chia cho mình bát cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 521,
+          "end": 526,
+          "speaker": "Quân lính",
+          "text": "Người ở vùng này liệu sẽ theo lâu dài không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 530,
+          "end": 540,
+          "speaker": "NV136",
+          "text": "Phải để họ thấy công việc của chúng ta có ích cho làng bản, chứ không chỉ có ích cho người cầm quân.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Lê Lợi ngồi cạnh quân sĩ nghỉ"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Một mảnh khăn sờn"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Nhìn dòng sông không nói"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Nét mặt lắng"
+        }
+      ]
+    },
+    {
+      "id": "T62-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC57",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nắng chiều trên bờ",
+      "beats": [
+        "Chữ Bồ Ải",
+        "Tên các tướng trong ghi chép",
+        "Hòa hình Khả Lưu ra khỏi khung",
+        "Cờ Lam Sơn và vùng thành Nghệ An xa"
+      ],
+      "audio_direction": "Trống nhỏ rồi nhạc mở",
+      "lines": [
+        {
+          "start": 615,
+          "end": 630,
+          "speaker": "Ngọc Linh",
+          "text": "Những cuộc giao chiến tiếp theo làm lực lượng quân Minh gặp thêm bất lợi, phải tập trung giữ thành Nghệ An. Nghĩa quân Lam Sơn có cơ hội mở rộng ở những vùng khác.",
+          "label": "narration"
+        },
+        {
+          "start": 645,
+          "end": 663,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn Sử học hiện đại nhìn Đa Căng, Trà Lân, Khả Lưu, Bồ Ải trong một quá trình chuyển biến. Ta không nên đem chiến thắng kể rời khỏi điều kiện kinh tế, lòng dân và khả năng duy trì quân đội.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Chữ Bồ Ải"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Tên các tướng trong ghi chép"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Hòa hình Khả Lưu ra khỏi khung"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Cờ Lam Sơn và vùng thành Nghệ An xa"
+        }
+      ]
+    },
+    {
+      "id": "T62-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC57",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều chuyển sáng mới",
+      "beats": [
+        "Sông núi mở rộng",
+        "Dòng chữ 1425",
+        "Hình thành Tây Đô ở xa",
+        "Chữ Nghệ An và Thanh Hóa tách riêng"
+      ],
+      "audio_direction": "Dây mở nhẹ",
+      "lines": [
+        {
+          "start": 735,
+          "end": 751,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi lăm, thế đứng của nghĩa quân đã khác trước. Những vùng từng chứng kiến cuộc khởi nghĩa trong tình thế khó khăn nay xuất hiện trong các bước phát triển mới.",
+          "label": "narration"
+        },
+        {
+          "start": 766,
+          "end": 786,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Thanh Hóa, thành Tây Đô là một cứ điểm của nhà Minh. Lam Sơn gây sức ép và vây thành, trong khi chiến dịch ở Nghệ An vẫn tiếp tục. Câu chuyện tiếp theo sẽ cho thấy ý nghĩa của một cuộc vây chưa kết thúc ngay.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Sông núi mở rộng"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Dòng chữ 1425"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Hình thành Tây Đô ở xa"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Chữ Nghệ An và Thanh Hóa tách riêng"
+        }
+      ]
+    }
+  ]
+}
