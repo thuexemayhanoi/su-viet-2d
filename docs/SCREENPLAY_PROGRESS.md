@@ -1,0 +1,7 @@
+# Checkpoint screenplay-production
+
+20/12/2026 — gốc main 9d2884d97ffc9cc8d979e890383ca81196a73ec0. Đã đọc README, CLAUDE, AGENTS, MC_VOICE_GUIDE. Đã duyệt bảng Excel gồm 10 sheet, đối chiếu nguyên vẹn bảy JSON xuất dữ liệu và phân tích 81 JSON trận. Phân bố phim đúng 2×35, 5×40, 12×45, 12×50, 10×55, 9×60 = 2.500 phút. Trận 881 phút nằm trong phim; JSON engine chỉ thể hiện khoảng 141,5 phút thử nghiệm. T21 (52s) và T79 (51s) là bản demo chi tiết, chưa đủ 22 phút theo Bible.
+
+Master Matrix có đủ 131 ID. Bản văn học ở screenplay/battles và screenplay/films. Dữ liệu Excel và JSON gốc không sửa. Tiến độ đầu kỳ 0/81 bản đầy đủ (2 demo kỹ thuật), 0/50 phim. Thang điểm và giới hạn tích hợp xem screenplay/README.md. Lượt kế tiếp T01–T05, sau đó T06–T10; ưu tiên đối chiếu nguồn trước khi viết. Phát hiện sơ bộ T10: Bible gọi đối phương là nhà Lương, nhưng nguồn S07 ghi Phạm Tu chống Lâm Ấp năm 543, trước thời quốc hiệu Vạn Xuân. Cần giữ ID T10, đánh dấu bất nhất và sửa nội dung văn học theo nguồn, chưa ghi đè Bible.
+
+**Khóa sản xuất:** chưa render, chưa tạo giọng, chưa tạo phim, không merge.

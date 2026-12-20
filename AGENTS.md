@@ -18,3 +18,7 @@
 - Giữ V3 ở chế độ tùy chọn. Đã kiểm khởi tạo và lập kế hoạch cho 81 kịch bản. Không mở sản xuất hàng loạt hay merge từ kết quả của một clip. Cần duyệt trên điện thoại thật, chú ý độ rõ lời đầu câu hai và lính ở xa.
 - Việc còn lại về hình là đa dạng dáng chiến binh, cụm lửa và độ nổi vật liệu ở góc ngang. Khi chỉnh, so lại các mốc 4,5 / 10,5 / 13 / 15,5 giây, cả sáu bối cảnh và góc tự động. Giữ kết quả đo riêng cho từng lượt.
 - tools/v3_narrator.py và chốt kiểm nguồn engine/audio_v3.py chỉ dành cho T21 thử nghiệm. Không dùng chúng để thay quy trình kiểm duyệt giọng cho 81 phim. Chưa kiểm chứng lại sinh tiếng sau thay đổi tắt telemetry. Không thử gửi dữ liệu đo sử dụng ra ngoài.
+
+## Giai đoạn văn bản • screenplay-production
+
+Chỉ nghiên cứu, sáng tác và QA trên nhánh screenplay-production. Đọc docs/SCREENPLAY_PROGRESS.md và screenplay/README.md. Không render, không TTS, không sản xuất video, không merge. Giữ dữ liệu Excel và JSON engine gốc. Mỗi lô 5 văn bản chạy tools/screenplay_matrix.py, cập nhật checkpoint, commit/push nhánh. Chỉ chấm QA đạt khi có bằng chứng. Không biến số sprite thành quân số. Giữ nguồn lịch sử kiểm được, nhãn truyền thuyết và hư cấu nghệ thuật.
