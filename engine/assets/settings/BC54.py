@@ -62,11 +62,11 @@ def _poly(ctx, pts, rgb, a=1.0, ol=True, lw=1.6):
 
 
 def _ell(ctx, x, y, rx, ry, rgb, a=1.0, ol=True, lw=1.4):
-    m = ctx.get_matrix()
+    ctx.save()
     ctx.translate(x, y)
     ctx.scale(max(rx, 0.5), max(ry, 0.5))
     ctx.arc(0, 0, 1, 0, TAU)
-    ctx.set_matrix(m)
+    ctx.restore()
     ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
     if ol:
         ctx.fill_preserve()
@@ -95,25 +95,25 @@ def _world(W):
     rng = random.Random(SEED * 1000 + W)
     w = dict(P=P, ph=[rng.uniform(0, TAU) for _ in range(8)])
     w["trees"] = sorted(
-        [dict(x=rng.uniform(0, P), d=rng.uniform(0.67, 0.76), s=rng.uniform(0.8, 1.2), k=rng.random() < 0.35)
-         for _ in range(max(12, int(P / 120)))], key=lambda o: o["d"])
-    w["stones"] = [dict(x=rng.uniform(0, P), bank=rng.random() < 0.5, r=rng.uniform(0.012, 0.022),
-                        v=rng.uniform(-1, 1)) for _ in range(int(P / 100))]
-    w["ripples"] = [dict(x=rng.uniform(0, P), yo=rng.random(), ln=rng.uniform(10, 30))
-                    for _ in range(int(P / 80))]
+        [dict(x=rng.uniform(0, P), d=rng.uniform(0.67, 0.76), s=rng.uniform(0.9, 1.3), k=rng.random() < 0.35)
+         for _ in range(max(10, int(P / 170)))], key=lambda o: o["d"])
+    w["stones"] = [dict(x=rng.uniform(0, P), bank=rng.random() < 0.5, r=rng.uniform(0.014, 0.024),
+                        v=rng.uniform(-1, 1)) for _ in range(int(P / 150))]
+    w["ripples"] = [dict(x=rng.uniform(0, P), yo=rng.random(), ln=rng.uniform(12, 30))
+                    for _ in range(int(P / 130))]
     w["trunks"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.85, 1.25), bam=rng.random() < 0.35)
-                   for _ in range(int(P / 170))]
-    w["bushes"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.7, 1.3)) for _ in range(int(P / 120))]
-    w["tufts"] = [dict(x=rng.uniform(0, P), h=rng.uniform(0.02, 0.045)) for _ in range(int(P / 80))]
-    w["logs"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.8, 1.2), flip=rng.random() < 0.5)
+                   for _ in range(int(P / 220))]
+    w["bushes"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.8, 1.3)) for _ in range(int(P / 180))]
+    w["tufts"] = [dict(x=rng.uniform(0, P), h=rng.uniform(0.02, 0.045)) for _ in range(int(P / 140))]
+    w["logs"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.9, 1.3), flip=rng.random() < 0.5)
                  for _ in range(int(P / 330))]
     w["posts"] = [dict(x=rng.uniform(0, P), s=rng.uniform(0.9, 1.1)) for _ in range(int(P / 420))]
     w["steps"] = [dict(x=rng.uniform(0, P), r=rng.uniform(0.018, 0.026), v=rng.uniform(-0.4, 0.4))
-                  for _ in range(int(P / 500))]
+                  for _ in range(int(P / 600))]
     w["clouds"] = [dict(x=rng.uniform(0, W), y=rng.uniform(0.08, 0.30), r=rng.uniform(0.6, 1.2))
-                   for _ in range(6)]
+                   for _ in range(4)]
     w["stars"] = [dict(x=rng.uniform(0, W), y=rng.uniform(0, 0.4), r=rng.uniform(0.8, 1.6),
-                       p=rng.uniform(0, TAU)) for _ in range(30)]
+                       p=rng.uniform(0, TAU)) for _ in range(24)]
     _CACHE[W] = w
     return w
 
@@ -171,41 +171,39 @@ def _sky(ctx, W, H, t, tp, w):
     ctx.fill()
     if tp["shl"] > 0.3:
         tx = W * 0.5 + (W * 0.5 - cx) * 0.4
-        for k in range(-2, 3):
-            bx = tx + k * 0.11 * W
-            _poly(ctx, [(cx, cy), (bx - 0.04 * W, H), (bx + 0.04 * W, H)], tp["scol"], a=0.06, ol=False)
+        for k in (-1, 0, 1):
+            bx = tx + k * 0.16 * W
+            _poly(ctx, [(cx, cy), (bx - 0.05 * W, H), (bx + 0.05 * W, H)], tp["scol"], a=0.06, ol=False)
     _ell(ctx, cx, cy, 0.035 * H, 0.035 * H, tp["scol"], ol=False)
     _ell(ctx, cx, cy, 0.022 * H, 0.022 * H, _mix(tp["scol"], (1, 1, 1), 0.5), ol=False)
-    # mây nhận màu ấm của mặt trời, mặt dưới tối hơn
     cl = _mix(_mul((0.98, 0.97, 0.94), 0.6 + 0.4 * tp["amb"]), tp["scol"], 0.3 if tp["shl"] > 0.8 else 0.05)
     cl = _mix(cl, (0.25, 0.32, 0.50), tp["night"] * 0.4)
+    under = _mix(_mul(cl, 0.78), tp["top"], 0.25)
     for c in w["clouds"]:
         for cxx in _objs((c["x"] + t * 8) % W, 0, W, W, pad=0):
             r = c["r"] * 0.07 * H
-            _ell(ctx, cxx + r * 0.2, c["y"] * H + r * 0.2, r * 2.2, r * 0.7, _mul(cl, 0.82), a=0.92)
-            _ell(ctx, cxx - r * 0.3, c["y"] * H - r * 0.2, r * 1.5, r * 0.6, cl, a=0.95)
-            _ell(ctx, cxx + r, c["y"] * H, r * 1.0, r * 0.45, _mix(cl, tp["scol"], 0.2), a=0.95)
+            y = c["y"] * H
+            _ell(ctx, cxx + r * 0.2, y + r * 0.25, r * 2.2, r * 0.7, under, a=0.95)
+            _ell(ctx, cxx - r * 0.3, y - r * 0.2, r * 1.5, r * 0.6, cl, a=0.97)
+            _ell(ctx, cxx + r, y - r * 0.05, r * 1.0, r * 0.45, _mix(cl, tp["scol"], 0.2), a=0.97)
 
 
 def _far(ctx, W, H, tp, w, off):
     P, ph = w["P"], w["ph"]
-    xs = _steps(P, 48)
+    xs = _steps(P, 64)
     for base, amp, col, hz in ((HZ * H + 0.02 * H, 0.14 * H, (0.55, 0.66, 0.66), 0.45),
                                (GY * H - 0.03 * H, 0.09 * H, (0.32, 0.46, 0.40), 0.20)):
         rgb = _lit(col, tp, haze=hz)
-        hi = _mix(_mul(rgb, 1.15), tp["scol"], 0.15)
         for sh in _copies(off, P, W):
             ridge = [(x + sh, _ridge(x, P, ph[:3], base, amp)) for x in xs]
             _poly(ctx, ridge + [(xs[-1] + sh, GY * H), (xs[0] + sh, GY * H)], rgb, lw=1.2)
-            band = [(x, y + 7) for x, y in ridge]
-            _poly(ctx, ridge + band[::-1], hi, a=0.4, ol=False)
 
 
 def _tree(ctx, x, yb, s, conifer, H, tp, cols, sdx, ox):
     th = 0.16 * H * s * (0.8 if conifer else 1.0)
     R = 0.07 * H * s
     leaf, dark, light, shade_c, bark = cols
-    _ell(ctx, x + sdx * (th + R) * 0.9, yb + 2, R * 1.4, R * 0.24, shade_c, a=0.5 * tp["shd"] + 0.12, ol=False)
+    _ell(ctx, x + sdx * (th + R) * 0.5, yb + 2, R * 1.2, R * 0.2, shade_c, a=0.28 * tp["shd"] + 0.08, ol=False)
     _poly(ctx, [(x - 4 * s, yb), (x + 4 * s, yb), (x + 3 * s, yb - th), (x - 3 * s, yb - th)], bark, lw=1.2)
     if conifer:
         for i in range(3):
@@ -242,7 +240,7 @@ def _mid(ctx, W, H, t, tp, w, off):
         cols = cols_con if tr["k"] else cols_leaf
         for c in _objs(tr["x"], off, P, W, pad=H * 0.3):
             _tree(ctx, c, tr["d"] * H, tr["s"], tr["k"], H, tp, cols, sdx, ox)
-    xs = _steps(P, 32)
+    xs = _steps(P, 48)
     water = _lit((0.34, 0.56, 0.62), tp, haze=0.1)
     refl = _lit(tp["bot"], tp)
     bank = _lit((0.42, 0.34, 0.22), tp)
@@ -253,10 +251,14 @@ def _mid(ctx, W, H, t, tp, w, off):
         _poly(ctx, top + bot[::-1], water, lw=1.8)
         band = [(x, y + 0.008 * H) for x, y in top]
         _poly(ctx, top + band[::-1], refl, a=0.4, ol=False)
+    ctx.set_source_rgba(0.92, 0.97, 0.98, 0.6)
+    ctx.set_line_width(2)
+    ctx.set_line_cap(1)
     for r in w["ripples"]:
         for c in _objs(r["x"] - t * 35, off, P, W, pad=40):
             y = _stream_top(r["x"], P, ph, H) + (0.01 + 0.035 * r["yo"]) * H
-            _seg(ctx, (c, y), (c + r["ln"], y), 2, (0.92, 0.97, 0.98), a=0.6, ol=False)
+            ctx.move_to(c, y); ctx.line_to(c + r["ln"], y)
+    ctx.stroke()
     stone_c = _lit((0.50, 0.46, 0.40), tp)
     for st in w["stones"]:
         for c in _objs(st["x"], off, P, W, pad=40):
@@ -272,7 +274,7 @@ def _mid(ctx, W, H, t, tp, w, off):
         for c in _objs(lg["x"], off, P, W, pad=120):
             y = 0.76 * H
             L = 0.18 * H * lg["s"]
-            _ell(ctx, c + sdx * 12, y + 0.026 * H, L * 0.6, 0.012 * H, shade_c, a=0.4 * tp["shd"] + 0.1, ol=False)
+            _ell(ctx, c + sdx * 10, y + 0.028 * H, L * 0.55, 0.01 * H, shade_c, a=0.25 * tp["shd"] + 0.06, ol=False)
             _seg(ctx, (c - L / 2, y), (c + L / 2, y), 0.05 * H * lg["s"], wood)
             _seg(ctx, (c - L / 2, y + 0.014 * H), (c + L / 2, y + 0.014 * H), 0.02 * H, _mul(wood, 0.7), ol=False)
             _ell(ctx, c + (L / 2 if lg["flip"] else -L / 2), y, 0.025 * H, 0.025 * H, cut, lw=1.2)
@@ -280,46 +282,46 @@ def _mid(ctx, W, H, t, tp, w, off):
         for c in _objs(ps["x"], off, P, W, pad=60):
             y = 0.74 * H
             h = 0.10 * H * ps["s"]
-            _ell(ctx, c + sdx * h * 0.5, y + 1, h * 0.5, 3, shade_c, a=0.4 * tp["shd"] + 0.1, ol=False)
+            _ell(ctx, c + sdx * h * 0.4, y + 1, h * 0.4, 3, shade_c, a=0.25 * tp["shd"] + 0.06, ol=False)
             _poly(ctx, [(c - 3, y), (c + 3, y), (c + 3, y - h), (c - 3, y - h)], wood, lw=1.2)
             _poly(ctx, [(c - 8, y - h + 4), (c + 8, y - h + 4), (c + 8, y - h + 9), (c - 8, y - h + 9)], wood, lw=1.2)
 
 
 def _near_trunk(ctx, c, H, tp, s, sdx, ox):
     base = H * 1.02
-    top = H * 0.12
+    top = H * 0.14
     wb, wt = 0.055 * H * s, 0.035 * H * s
     bark = _lit((0.36, 0.24, 0.15), tp)
     shade = _mul(bark, 0.62)
     h = base - top
-    _ell(ctx, c + sdx * h * 0.5, H * 0.985, wb * 4, H * 0.012, _lit((0.05, 0.08, 0.04), tp),
-         a=0.4 * tp["shd"], ol=False)
+    _ell(ctx, c + sdx * h * 0.3, H * 0.985, wb * 3.5, H * 0.012, _lit((0.05, 0.08, 0.04), tp),
+         a=0.28 * tp["shd"], ol=False)
     _poly(ctx, [(c - wb, base), (c + wb, base), (c + wt, top), (c - wt, top)], bark, lw=2.2)
     sx0 = c + (wb * 0.25 if ox > 0 else -wb * 0.75)
     _poly(ctx, [(sx0, base), (sx0 + wb * 0.75, base), (sx0 + wt * 0.75, top), (sx0 + wt * 0.1, top)], shade, ol=False)
-    for i in range(3):
-        yy = base - h * (0.2 + 0.25 * i)
+    for i in range(2):
+        yy = base - h * (0.25 + 0.3 * i)
         _seg(ctx, (c - wb * 0.3, yy), (c - wb * 0.1, yy - 0.04 * H), 1.2, _mul(bark, 0.5), ol=False)
     R = 0.11 * H * s
     cy = top + R * 0.2
     leaf = _lit((0.20, 0.44, 0.22), tp)
     dark = _mul(leaf, 0.66)
-    offs = [(-1.0, -0.2), (0.2, -0.6), (1.0, -0.1), (-0.4, 0.5), (0.6, 0.4), (0.0, 0.0)]
+    offs = [(-1.0, -0.2), (0.2, -0.6), (1.0, -0.1), (-0.4, 0.5), (0.6, 0.4)]
     for dx, dy in offs:
         _ell(ctx, c + dx * R * 0.8, cy + dy * R * 0.5, R * 0.6, R * 0.45, leaf)
-    for dx, dy in offs[1:5]:
+    for dx, dy in offs[1:4]:
         _ell(ctx, c + dx * R * 0.8 + ox * R * 0.22, cy + dy * R * 0.5 + R * 0.12, R * 0.4, R * 0.28, dark, ol=False)
 
 
 def _near_bamboo(ctx, c, H, tp, s):
     cols = [_lit((0.40, 0.56, 0.26), tp), _lit((0.32, 0.48, 0.22), tp)]
-    for i in range(4):
-        x = c + (i - 1.5) * 0.02 * H * s
+    for i in range(3):
+        x = c + (i - 1) * 0.022 * H * s
         hgt = H * (0.55 + 0.12 * ((i * 7) % 3)) * s
         top = H * 1.02 - hgt
         _seg(ctx, (x, H * 1.02), (x + 0.01 * H, top), 0.016 * H * s + 2, cols[i % 2])
-        for j in range(3):
-            yy = H * 1.02 - hgt * (0.3 + 0.25 * j)
+        for j in range(2):
+            yy = H * 1.02 - hgt * (0.35 + 0.3 * j)
             _seg(ctx, (x - 3, yy), (x + 3, yy), 1.2, _mul(cols[0], 0.6), ol=False)
         _poly(ctx, [(x, top), (x + 0.07 * H, top - 0.02 * H), (x + 0.01 * H, top + 0.04 * H)],
               _mul(cols[0], 1.1), lw=1.1)
@@ -330,8 +332,7 @@ def _near_bush(ctx, c, H, tp, s):
     R = 0.07 * H * s
     _ell(ctx, c, H * 0.97, R * 1.3, R * 0.6, g)
     _ell(ctx, c + R * 0.35, H * 0.99, R * 0.8, R * 0.35, _mul(g, 0.65), ol=False)
-    _ell(ctx, c - R * 0.3, H * 0.94, R * 0.5, R * 0.25, _mix(g, (1, 1, 0.8), 0.2), ol=False)
-    _ell(ctx, c - R * 0.5, H * 0.92, R * 0.25, R * 0.15, _mix(g, (1, 1, 0.8), 0.45), ol=False)
+    _ell(ctx, c - R * 0.3, H * 0.94, R * 0.5, R * 0.25, _mix(g, (1, 1, 0.8), 0.25), ol=False)
 
 
 def _near(ctx, W, H, tp, w, off):
@@ -355,7 +356,6 @@ def _near(ctx, W, H, tp, w, off):
         for c in _objs(g["x"], off, P, W, pad=20):
             hh = g["h"] * H
             _poly(ctx, [(c - 6, H), (c, H - hh), (c + 6, H)], gcol, lw=1.2)
-            _poly(ctx, [(c + 2, H), (c + 6, H - hh * 0.7), (c + 9, H)], _mul(gcol, 1.15), ol=False)
 
 
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):

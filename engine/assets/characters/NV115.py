@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """NV115 - Lý Hằng, Tướng quân Nguyên Mông (năm 1285).
 Cutout cairo: giáp, kiếm và khiên gỗ theo kit K17, cưỡi ngựa trắng.
-Nguồn sáng: phía trên bên trái. Chỉ dùng math và engine.rig.
+Nguồn sáng: phía trên bên trái. Chỉ dùng math, cairo và engine.rig.
 Không đọc file, không mạng, không random toàn cục."""
 import math
+import cairo
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
                         draw_human, draw_horse, pose, _helmet)
 
@@ -51,21 +52,24 @@ def _head(p, sit):
     return _pt(sh, 180 + p["lean"], 12)
 
 
-def _soft_ellipse(ctx, cx, cy, rx, ry, alpha, layers=4):
-    for i in range(layers):
-        k = 1.0 - i / layers
-        ctx.save()
-        ctx.translate(cx, cy)
-        ctx.scale(max(0.01, rx * k), max(0.01, ry * k))
-        ctx.arc(0, 0, 1, 0, TAU)
-        ctx.restore()
-        ctx.set_source_rgba(0.0, 0.0, 0.0, alpha / layers)
-        ctx.fill()
+def _soft_ellipse(ctx, cx, cy, rx, ry, alpha, layers=1):
+    """Bóng mềm: một lần fill với gradient xuyên tâm (nhanh hơn nhiều lớp elip)."""
+    ctx.save()
+    ctx.translate(cx, cy)
+    ctx.scale(max(0.01, rx), max(0.01, ry))
+    g = cairo.RadialGradient(0, 0, 0, 0, 0, 1)
+    g.add_color_stop_rgba(0.0, 0, 0, 0, alpha)
+    g.add_color_stop_rgba(0.55, 0, 0, 0, alpha * 0.7)
+    g.add_color_stop_rgba(1.0, 0, 0, 0, 0.0)
+    ctx.set_source(g)
+    ctx.arc(0, 0, 1, 0, TAU)
+    ctx.fill()
+    ctx.restore()
 
 
 def _cast_shadow(ctx, cx, rx, ry):
-    _soft_ellipse(ctx, cx + SHADOW_OFF * rx, 0, rx, ry, 0.30, layers=5)
-    _soft_ellipse(ctx, cx, 0, rx * 0.5, ry * 0.5, 0.22, layers=3)
+    _soft_ellipse(ctx, cx + SHADOW_OFF * rx, 0, rx, ry, 0.34)
+    _soft_ellipse(ctx, cx, 0, rx * 0.5, ry * 0.5, 0.26)
 
 
 def _shaded_disc(ctx, x, y, r, rgb, lw=1.5):
@@ -91,14 +95,14 @@ def _mouth(ctx, cx, cy, vis, ex, zoom=1.0):
         ctx.move_to(cx - 2.6 * zoom, ey)
         ctx.curve_to(cx - 0.9, cy + sm * 1.5, cx + 0.9, cy + sm * 1.5, cx + 2.6 * zoom, ey)
         ctx.set_line_cap(1)
-        ctx.set_line_width(1.2 * zoom)
+        ctx.set_line_width(1.4 * zoom)
         _c(ctx, MOUTH_DARK)
         ctx.stroke()
         return
     if vis == "F":
         _poly(ctx, [(cx - 2.2 * zoom, cy - 0.9), (cx + 2.2 * zoom, cy - 0.9),
-                    (cx + 2.2 * zoom, cy + 0.7), (cx - 2.2 * zoom, cy + 0.7)], TEETH, lw=0.5)
-        _seg(ctx, (cx - 2.6 * zoom, cy + 1.5), (cx + 2.6 * zoom, cy + 1.5), 1.0 * zoom, MOUTH_DARK, outline=False)
+                    (cx + 2.2 * zoom, cy + 0.7), (cx - 2.2 * zoom, cy + 0.7)], TEETH, lw=0.6)
+        _seg(ctx, (cx - 2.6 * zoom, cy + 1.5), (cx + 2.6 * zoom, cy + 1.5), 1.1 * zoom, MOUTH_DARK, outline=False)
         return
     rx, ry = MOUTH_SHAPE[vis]
     rx = rx * zoom
@@ -111,7 +115,7 @@ def _mouth(ctx, cx, cy, vis, ex, zoom=1.0):
     ctx.restore()
     _c(ctx, MOUTH_DARK)
     ctx.fill_preserve()
-    ctx.set_line_width(0.7)
+    ctx.set_line_width(0.9)
     _c(ctx, OUTLINE)
     ctx.stroke()
     if ry > 0.8 * zoom:
@@ -157,7 +161,7 @@ def _face(ctx, expr, vis, front, skin, beard=False, zoom=1.0):
         _circle(ctx, -1.2, 1.4, 2.2, skin_d, lw=0.6)
 
     for a, b in brows:
-        _seg(ctx, a, b, 1.25 * bw, HAIR, outline=False)
+        _seg(ctx, a, b, 1.3 * bw, HAIR, outline=False)
 
     for x, y in eyes:
         _circle(ctx, x, y, er + 0.5, (0.95, 0.93, 0.88), outline=False)
@@ -232,7 +236,7 @@ def _full(ctx, k, anim, ph, expr, vis):
     k2 = dict(k)
     k2["khien"] = "none"
     if anim in ("die", "dead"):
-        _cast_shadow(ctx, 14, 60, 8)
+        _cast_shadow(ctx, 10, 48, 7)
         draw_human(ctx, k2, "sword_shield", anim, ph, 1.0, cape=True, beard=True)
         p = pose(anim, ph, "slash")
         ctx.save()
@@ -250,12 +254,15 @@ def _full(ctx, k, anim, ph, expr, vis):
     ranim = "attack" if hanim == "attack" else "idle"
     _cast_shadow(ctx, 14, 125, 12)
     draw_horse(ctx, k2, hanim, ph, rider_unit="sword_shield", general=True)
-    bob = (6 if hanim in ("run", "attack") else 2) * abs(math.sin(TAU * ph))
+    run = hanim in ("run", "attack")
+    bob = (6 if run else 2) * abs(math.sin(TAU * ph))
     rp = pose(ranim, ph, "slash")
     hx, hy = _head(rp, True)
     ctx.save()
     ctx.translate(-4, -70 - bob)
     ctx.translate(hx, hy)
+    if run:                                   # đầu gật theo nhịp phi
+        ctx.rotate(math.radians(3.0 * math.sin(TAU * ph)))
     ctx.scale(1.6, 1.6)
     _side_patch(ctx, skin, k)
     _face(ctx, expr, vis, False, skin, zoom=1.25)
@@ -271,9 +278,10 @@ def _bust(ctx, k, ph, expr, vis, beard):
     skin_d = shade(skin, 0.8)
     armor_d = shade(armor, 0.62)
     armor_l = shade(armor, 1.15)
+    s = math.sin(TAU * ph)
 
-    ctx.translate(0, 1.2 * math.sin(TAU * ph))
-    _soft_ellipse(ctx, 14, 100, 78, 9, 0.35, layers=5)
+    ctx.translate(0, 1.2 * s)
+    _soft_ellipse(ctx, 14, 100, 78, 9, 0.38)
 
     _poly(ctx, [(-58, -12), (58, -12), (66, 95), (-66, 95)], cloth)
     _poly(ctx, [(-40, -10), (40, -10), (44, 95), (-44, 95)], armor, lw=2)
@@ -287,14 +295,16 @@ def _bust(ctx, k, ph, expr, vis, beard):
     _poly(ctx, [(-10, -8), (10, -8), (6, -2), (-8, -2)], shade(skin, 0.6), outline=False)
     _seg(ctx, (-50, 36), (50, 38), 9, CHAR_RGB)
     _seg(ctx, (-50, 32), (50, 34), 1.5, shade(CHAR_RGB, 1.3), outline=False)
-    _circle(ctx, -50, -10, 14, armor_l, lw=1.8)
-    _circle(ctx, 50, -10, 14, armor_d, lw=1.8)
-    _seg(ctx, (-56, -14), (-44, -6), 1.2, trim, outline=False)
+    _circle(ctx, -50, -10 - 1.5 * s, 14, armor_l, lw=1.8)     # vai nhấp nhô theo nhịp thở
+    _circle(ctx, 50, -10 - 1.5 * s, 14, armor_d, lw=1.8)
+    _seg(ctx, (-56, -14 - 1.5 * s), (-44, -6 - 1.5 * s), 1.2, trim, outline=False)
     _circle(ctx, 0, 30, 10, flag, lw=1.5)
     _circle(ctx, 0, 30, 6, trim, outline=False)
 
     ctx.save()
-    ctx.translate(0, -45)
+    ctx.translate(0, -30)
+    ctx.rotate(math.radians(1.6 * math.sin(TAU * ph + 0.8)))   # đầu nghiêng nhẹ
+    ctx.translate(0, -15)
     ctx.scale(2.5, 2.5)
     _circle(ctx, -9.3, 1.0, 2.3, skin, lw=0.8)       # tai
     _circle(ctx, 9.3, 1.0, 2.3, skin_d, lw=0.8)
