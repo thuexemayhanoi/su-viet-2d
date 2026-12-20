@@ -16,8 +16,15 @@ class Direction(unittest.TestCase):
 
     def test_auto_beats(self):
         beats = plan(self.script)
-        self.assertIn("high", [b["angle"] for b in beats])
-        self.assertIn("low", [b["angle"] for b in beats])
+        self.assertTrue(
+            {"high", "low", "wide", "close", "medium", "reveal"}.issubset(
+                {b["angle"] for b in beats}
+            )
+        )
+        volley = next(e for e in self.script["events"] if e["type"] == "volley")
+        shot = next(b for b in beats if b["angle"] == "high")
+        self.assertEqual(shot["group"], volley["target"])
+        self.assertAlmostEqual(shot["t"], volley["t"] - 0.28)
         self.assertTrue(
             all(b["t"] - a["t"] >= 2.25 for a, b in itertools.pairwise(beats))
         )

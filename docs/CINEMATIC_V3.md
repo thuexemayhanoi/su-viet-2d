@@ -33,3 +33,58 @@ V2 đo riêng trên 9e9e0d8 mất 109,17 s cho 480 frame, CPU 142,80 s, RSS đ�
 - Thu bớt nền trống BC08 và vệt chớp BC71, dựng lại sáu cảnh. Đã giải mã đủ 480 khung của từng bản T21 và 360 khung của cuộn kiểm tra. Bản 480p thêm giới hạn 20 giây để loại phần dư 10 ms khi đóng gói.
 - Thêm kiểm tra nguồn WAV cho bản phối thử T21 V3. Lượt thử biến thể đọc bị hệ thống duyệt tự động từ chối do thư viện định gửi dữ liệu đo sử dụng đến Microsoft. Dừng lượt này, không đổi MC. Hai WAV đã kiểm tra trước đó được giữ nguyên. Đã bổ sung lệnh tắt telemetry khi khởi chạy, chưa chạy lại sinh giọng để kiểm chứng thay đổi này.
 - Dùng tools/v3_measure.py với psutil để đo lại trên Linux. Chi tiết điểm, giới hạn và cách tái lập nằm ở checkpoint QA cuối. Khóa sản xuất vẫn giữ.
+
+## 06 • Tái lập bản kiểm thử
+
+Đã lưu [điểm từng tiêu chí, phép đo và dấu vân tay WAV](QA_CINEMATIC_V3.md) cho T21. Không sửa mẫu gốc. Dùng Python có cairo, numpy, scipy, soundfile, ffmpeg và ffprobe theo README. Công cụ đo cần thêm psutil. Có thể thay python bằng đường dẫn trình thông dịch tương ứng. Chạy từ gốc kho. Luôn đọc docs/MC_VOICE_GUIDE.md trước các bước có tiếng.
+
+~~~bash
+python -m unittest discover -s tests -v
+mkdir -p out
+cp examples/T21_cinematic20.json out/T21.json
+~~~
+
+Để kiểm tra hình khi chưa có giọng, bỏ qua bước voice và mix. Đánh dấu bản đó là kiểm tra hình im tiếng, chữ vẫn giữ thời lượng V2. Để dựng có tiếng, cần môi trường VieNeu 3.9.0 đã có đầy đủ mô hình ONNX int8, codec OpenMOSS và preset gốc đúng quyền. Đặt VIENEU_PY trỏ đến Python của môi trường này, VIENEU_ONNX_DIR trỏ đến thư mục chứa vieneu_backbone_shared.data và các tệp ONNX. Không lưu khóa hay đường dẫn máy cá nhân trong repo. Đảm bảo môi trường đã tắt đo sử dụng và không gửi dữ liệu ra ngoài. Chưa xác minh lượt sinh mới với cấu hình tắt telemetry của checkpoint 05.
+
+~~~bash
+export VIENEU_SCRIPT="$PWD/tools/v3_narrator.py"
+export HF_HUB_OFFLINE=1
+python -m engine.audio voice out/T21.json
+~~~
+
+Chỉ áp dụng adapter này cho N00 và N01 của ví dụ. Kiểm tra out/T21_cinematic20_audio/voices/qa_report.json, nghe từng WAV và đối chiếu nội dung, danh tính, thời lượng. Nếu chạy mới, ghi riêng dấu vân tay và đánh giá lại. Không dùng điểm nghe cũ để duyệt tiếng mới. Mẫu đã kiểm có dur trong out/T21.json lần lượt là 4.92 và 4.20. Không tiếp tục phối nếu thiếu bằng chứng. Tệp dùng cho phối phải khớp tệp đã dùng để dựng hình.
+
+~~~bash
+python tools/v3_measure.py out/render.json python -m engine.render out/T21.json --cinematic-v3 examples/T21_v3.json --res 1280x720 --fps 24 --out out/v3.mp4
+python tools/v3_measure.py out/mix.json python -m engine.audio mix out/T21.json --video out/v3.mp4
+python tools/v3_measure.py out/mobile.json ffmpeg -v error -i out/v3_final.mp4 -vf "scale=854:480:flags=lanczos,setsar=1" -t 20 -c:v libx264 -threads 4 -preset medium -crf 24 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart out/phone.mp4
+ffmpeg -hide_banner -xerror -i out/phone.mp4 -af loudnorm=I=-14:TP=-1.5:print_format=json -f null -
+~~~
+
+Để lặp lại V2, dùng worktree rời ở 9e9e0d8, dựng examples/T21_cinematic20.json theo docs/CINEMATIC_V2.md ở 1280×720 và 24 fps. Khi phối, dùng bản sao có đủ vid và hai WAV đã kiểm chứng trong thư mục audio của worktree đó. Không thay đổi ví dụ V2 trong Git.
+
+Chạy chế độ máy tự chọn góc bằng cách không truyền đường dẫn profile sau cờ. Với sáu cảnh thử, phiên bản 3 đã nằm trong JSON do công cụ tạo ra.
+
+~~~bash
+python -m engine.render out/T21.json --cinematic-v3 --res 854x480 --fps 24 --out out/auto.mp4
+python tools/v3_scenes.py
+for f in out/scenes/QA_BC??.json
+do
+    python -m engine.render "$f" --res 854x480 --fps 24 --out "${f%.json}.mp4"
+done
+~~~
+
+Khi đổi hình, seed hoặc góc quay, phải dựng lại hình và log tương ứng. Nếu chỉ đổi nhạc nền, nhịp trống hay mức SFX, có thể phối lại trên log đã xác minh. Không đưa out/, WAV, model, ảnh xuất hoặc video vào Git.
+
+## 07 • Tự chọn góc theo giao chiến
+
+Trong lượt tự động 640×360, một lệnh di chuyển sát loạt tên đã chiếm lần đổi góc. Máy giữ góc thấp quá sáu giây, sau đó nhìn sang thuyền khác khi bắt đầu bắn. Đã cho hành động sắp diễn ra trong 0,65 giây được ưu tiên hơn lệnh di chuyển, tránh chọn liên tiếp cùng góc và nhóm, thêm trung cảnh khi đoạn bám thấp kéo quá dài.
+
+T21 tự chọn lần lượt toàn 0 s, thấp 2,797 s, trung 6,066 s, cao theo mục tiêu 9,335 s, cận 11,643 s, trung 14,335 s và mở rộng 16,7 s. Test so góc cao với mục tiêu và thời điểm loạt tên đầu tiên trong kịch bản. Bản có profile vẫn giữ nguyên cả 480 bản ghi camera, mô phỏng và toàn bộ sự kiện âm thanh sau thay đổi.
+
+Kiểm tra từng tệp giao bằng tools/v3_verify.py. Công cụ chỉ kiểm thông số, giải mã và đo âm lượng, không suy ra điểm hình hoặc điểm giọng. Phải nghe và xem lại khi có thay đổi.
+
+~~~bash
+python tools/v3_verify.py out/v3_final.mp4 out/phone.mp4
+python tools/v3_verify.py --reel out/six.mp4
+~~~

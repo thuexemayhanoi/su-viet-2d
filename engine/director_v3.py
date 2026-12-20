@@ -72,9 +72,31 @@ def plan(script):
                     {"t": max(0.0, e["t"] - 0.28), "angle": angle, "group": group}
                 )
         cues += [{"t": e["t"], "angle": "reveal"} for e in script.get("titles", [])]
-        for cue in sorted(cues, key=lambda e: e["t"]):
-            if cue["t"] - beats[-1]["t"] >= 2.25 and duration - cue["t"] >= 1.6:
-                beats.append(cue)
+        cues.sort(key=lambda e: e["t"])
+        # Leave time to read a shot. A movement order just before an attack
+        # must not consume the cut that shows the target being hit.
+        for i, cue in enumerate(cues):
+            if cue["t"] - beats[-1]["t"] < 2.25 or duration - cue["t"] < 1.6:
+                continue
+            if cue["angle"] == "low":
+                defer = False
+                for j in range(i + 1, len(cues)):
+                    following = cues[j]
+                    if following["t"] - cue["t"] > 0.65:
+                        break
+                    if following["angle"] != "low" and duration - following["t"] >= 1.6:
+                        defer = True
+                        break
+                if defer:
+                    continue
+            prev = beats[-1]
+            if cue["angle"] == prev["angle"] and cue.get("group") == prev.get("group"):
+                continue
+            if cue["t"] - prev["t"] >= 6 and prev["angle"] == "low":
+                beats.append(dict(prev, angle="medium", t=(prev["t"] + cue["t"]) / 2))
+            if cue["angle"] == beats[-1]["angle"] == "close":
+                cue = dict(cue, angle="medium")
+            beats.append(cue)
     if not beats or beats[0]["t"] != 0:
         raise ValueError("V3 beats must start at 0")
     groups = {g["id"]: g for g in script.get("groups", [])}
