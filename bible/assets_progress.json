@@ -1872,34 +1872,29 @@
  "CV06": {
   "kind": "animals",
   "ten": "Ngựa chiến phương Bắc",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
-   "Hình thể, trang phục": 5,
-   "Chuyển động cơ thể": 5,
-   "Ánh sáng, bóng đổ": 6
+   "Hình thể, trang phục": 6,
+   "Chuyển động cơ thể": 6,
+   "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Chân là các ống tròn đều nét, có cục tròn ở khớp, trông như ngựa gỗ/robot; không thon dần từ đùi xuống cổ chân.",
-   "Chân sau thiếu khớp hock gập ngược nên giải phẫu sai; chân trước và chân sau ở nhịp đứng thẳng đơ, thiếu trọng lượng.",
-   "Đỉnh chân là các vòng tròn có viền, dán lên thân thay vì nối liền vào vai và mông.",
-   "Mảng bóng bụng (COAT_DD) lòi ra ngoài viền thân, tạo vệt xám lơ lửng sau chân.",
-   "Bờm răng cưa quá đều, lông mày nhìn như dấu gạch rời khỏi mắt.",
-   "Đổ khối trên chân chỉ có vệt sáng mảnh, chưa có mặt tối rõ ở phía phải.",
-   "Opus duyệt ảnh: Đầu ngựa bị cắt ở mép trên khung, chân ghép rời rạc như khớp gỗ, dáng ngựa vỡ, khó đọc"
+   "Chân quá mảnh như que, các khớp gối/cổ chân là cục tròn tách rời nên nhìn như robot",
+   "Vệt sáng trên chân tạo hai sọc song song giống xương",
+   "Chân nhấc cao thành một đoạn thẳng mảnh, hơi lìa khỏi thân và không có độ gập tự nhiên",
+   "Chân tư thế idle thẳng đứng cứng, đùi không nối mềm vào thân",
+   "Bóng đổ dưới chân hai lớp lệch nhau, nhìn lem nhem",
+   "Đầu hơi to và thô, mũi/miệng nhỏ, nhìn gần giống lừa"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   25963,
-   19751
+   25938,
+   17610
   ],
-  "cost_usd": 0.2541,
-  "file": "engine/assets/animals/CV06.py",
-  "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Đầu ngựa bị cắt ở mép trên khung, chân ghép rời rạc như khớp gỗ, dáng ngựa vỡ, khó đọc"
-  }
+  "cost_usd": 0.2326,
+  "file": "engine/assets/animals/CV06.py"
  },
  "CV07": {
   "kind": "animals",
@@ -1969,32 +1964,27 @@
  "CV10": {
   "kind": "animals",
   "ten": "Cá sấu đầm lầy",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
-   "Hình thể, trang phục": 5,
+   "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Con vật quá dài: từ mút đuôi (-228) đến mũi (177) là hơn 400 đơn vị, tức hơn 7 m, trong khi height_m chỉ 0,9. Vì vậy đầu con sau đè lên đuôi con trước và thân bị cắt ở mép khung.",
-   "Hình nằm lệch tâm, phần lớn nằm ở bên trái gốc nên dễ bị cắt ở mép trái khung.",
-   "Hàm dưới khi mở bị tách khỏi đầu, làm hình vỡ ở cỡ nhỏ.",
-   "Bóng đổ rất dài (bán kính 170) nên chồng sang con bên cạnh.",
-   "Opus duyệt ảnh: Thân cá sấu bị cắt ở mép trái, hai con chồng lấn nhau, chân tách rời lệch khỏi thân"
+   "Thân dài khoảng 405 đơn vị (đuôi -228 đến mũi 177) nên tràn khung: bị cắt ở mép trái và đầu con này chồng lên đuôi con kia",
+   "Chân bắt đầu ở mép bụng, không có khối vai/hông nên trông tách rời khỏi thân",
+   "Chân quá dài và dựng thẳng xuống, không hợp tư thế bơi",
+   "Thời gian vẽ 49 ms, sát giới hạn 50 ms"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   28099,
-   19591
+   27889,
+   20605
   ],
-  "cost_usd": 0.2568,
-  "file": "engine/assets/animals/CV10.py",
-  "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Thân cá sấu bị cắt ở mép trái, hai con chồng lấn nhau, chân tách rời lệch khỏi thân"
-  }
+  "cost_usd": 0.2665,
+  "file": "engine/assets/animals/CV10.py"
  },
  "CV09": {
   "kind": "animals",
@@ -3999,38 +3989,29 @@
  "NV015": {
   "kind": "characters",
   "ten": "Đoàn Chí",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
-   "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 6,
+   "Hình thể, trang phục": 5,
+   "Biểu cảm, diễn xuất": 5,
+   "Chuyển động cơ thể": 7,
    "Khẩu hình tiếng Việt": 6,
    "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Mắt quá nhỏ và mũi gần như không đọc được ở cỡ nhỏ, nên khuôn mặt thiếu nét riêng.",
-   "Các biểu cảm neutral/determined/angry gần như giống nhau; mày angry và sad chưa đủ cường điệu.",
-   "Miệng E và I chỉ là khe mỏng, khó phân biệt với X; A và O chưa đủ khác nhau. Miệng cần to hơn và rõ viền hơn.",
-   "Mắt cười smile chỉ là nét mảnh, trông như mắt nhắm lệch.",
-   "Tư thế dead/die: chân gập xuống dưới mặt đất, đầu lơ lửng trên nền, không tiếp đất đúng.",
-   "Đòn chém thiếu đà: đầu không theo thân, thiếu độ giật và đón đà (anticipation).",
-   "Ánh sáng trên mặt còn yếu: thiếu rim light bên trái và bóng mũi.",
-   "Opus duyệt ảnh: Bust vỡ bố cục: thân quá to, bị cắt ở mép dưới ô, chồng lấn lên hàng bust nhỏ; mặt bị mũ che nửa trên, khó đọc biểu cảm"
+   "Bust: thân kéo xuống tới hông nên quá to, bị cắt ở mép dưới ô và chồng lên hàng bust nhỏ.",
+   "Mũ che mất lông mày vì mép mũ nằm ở y=-3, thấp hơn lông mày, nên mặt khó đọc biểu cảm.",
+   "Tổng thời gian vẽ 137 ms, vượt giới hạn."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   32644,
-   21207
+   33023,
+   22467
   ],
-  "cost_usd": 0.3426,
-  "file": "engine/assets/characters/NV015.py",
-  "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Bust vỡ bố cục: thân quá to, bị cắt ở mép dưới ô, chồng lấn lên hàng bust nhỏ; mặt bị mũ che nửa trên, khó đọc biểu cảm"
-  }
+  "cost_usd": 0.2954,
+  "file": "engine/assets/characters/NV015.py"
  },
  "NV014": {
   "kind": "characters",
@@ -4310,36 +4291,33 @@
  "NV028": {
   "kind": "characters",
   "ten": "Triệu Túc",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 7,
+   "Hình thể, trang phục": 6,
    "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 7,
-   "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 7
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 6
   },
   "issues": [
-   "Hai quai nón vàng chạy thẳng qua mắt, mũi và miệng nên mặt bị rối, mất đọc biểu cảm ở cỡ nhỏ.",
-   "Vệt xám ngang trên miệng giống một vạch kẻ chứ không giống ria mép, và đè lên môi trên khiến khẩu hình A/E/I khó đọc.",
-   "Khuôn mặt cận cảnh thiếu chi tiết biểu cảm phụ (nếp trán khi giận, giọt mồ hôi khi sợ).",
-   "Cổ và cằm chưa có bóng đổ nên đầu trông rời khỏi thân.",
-   "Mặt người cưỡi ngựa ở view full quá nhỏ; phần hạ cánh của lính ngã chưa rõ hình dáng.",
-   "Opus duyệt ảnh: Mặt bị các vạch vàng/đen đè lên, mắt và miệng lệch, không đọc được biểu cảm; ngựa chồng chéo nhau, rối hình"
+   "Quai nón vàng cắt ngang mặt, nhìn như vết sẹo.",
+   "Mũi là tam giác nâu đen quá nặng, che phần má.",
+   "Râu cằm là khối xám vuông như cà vạt, không có cảm giác râu hào trưởng.",
+   "Toàn thân: đầu người cưỡi quá nhỏ ở cỡ nhỏ nên không đọc được mặt. Đầu mới vẽ chồng lên đầu của rig, hai lớp lệch nhau.",
+   "Cảnh die/dead: đầu dán lệch so với thân, chưa có bóng đổ trên người.",
+   "Mặt tối chỉ là một mảng phẳng, thiếu bóng nón đổ xuống cổ và ngực.",
+   "Biểu cảm giận và quyết tâm chỉ khác nhau ở độ nghiêng lông mày, thiếu nếp nhăn giữa trán."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   29958,
-   22130
+   29726,
+   20436
   ],
-  "cost_usd": 0.3465,
-  "file": "engine/assets/characters/NV028.py",
-  "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Mặt bị các vạch vàng/đen đè lên, mắt và miệng lệch, không đọc được biểu cảm; ngựa chồng chéo nhau, rối hình"
-  }
+  "cost_usd": 0.2685,
+  "file": "engine/assets/characters/NV028.py"
  },
  "NV027": {
   "kind": "characters",
@@ -5676,24 +5654,31 @@
  "NV077": {
   "kind": "characters",
   "ten": "Hoàng tử Chiêu Văn",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 5,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00"
+   "Thời gian vẽ 138 ms, vượt giới hạn 50 ms: có quá nhiều ellipse save/restore và nét phụ ở khung toàn thân cỡ nhỏ.",
+   "Khung 'dead' và 'die' chìm dưới mặt đất khoảng 12 đơn vị, và bóng đổ vẫn là hình bầu dục đứng chân nên không khớp với thân đang nằm.",
+   "Chân dài 53 trong khi hông cao 50, nên bàn chân lún xuống dưới đất 3 đơn vị khi đứng.",
+   "Cỡ nhỏ: các chi tiết mắt và tóc mai phụ không đọc được nhưng vẫn tốn thời gian vẽ.",
+   "Nhân vật thiếu một dấu hiệu nhận diện riêng ngoài giáp đỏ, nên đã thêm ngọc bội trước ngực ở cận cảnh."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   31309,
+   21536
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV077.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.2826,
+  "file": "engine/assets/characters/NV077.py"
  },
  "NV081": {
   "kind": "characters",
@@ -5732,24 +5717,32 @@
  "NV079": {
   "kind": "characters",
   "ten": "Lưu Kỷ",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 7,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00"
+   "Cận cảnh: râu quai nón đen là một mảng lớn che gần hết nửa mặt dưới. Môi và miệng chỉ còn nổi trên nền đen, nên ở cỡ nhỏ các khẩu hình A/E/I/O/U khó phân biệt (U và O gần giống nhau).",
+   "Cận cảnh: hai tai và búi tóc hai bên đầu hơi rối. Mũi chỉ là nét ngắn, chưa tạo khối rõ.",
+   "Toàn thân: mặt chỉ có một chấm mắt từ rig gốc, không có lông mày, mũi, miệng. Ở cỡ nhỏ khó nhận ra Lưu Kỷ, chỉ nhận qua khăn nâu và lông chim.",
+   "Toàn thân: áo, giáp và váy dùng chung rig, thiếu nét riêng của thủ lĩnh miền núi (thắt lưng, vòng cổ, họa tiết).",
+   "Toàn thân: hoạt ảnh 'die' xoay quanh điểm cố định nên thân ngã hơi lơ lửng, bóng đất chưa khớp tư thế nằm.",
+   "Ánh sáng: mặt tối bên phải chỉ là một lớp mờ 30%, chưa có bóng đổ dưới cằm lên cổ hay dưới khăn lên trán. Đây là điểm nên cải thiện tiếp để vượt mức 7."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   18665,
+   9735
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV079.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.1378,
+  "file": "engine/assets/characters/NV079.py"
  },
  "NV080": {
   "kind": "characters",
@@ -8112,32 +8105,30 @@
  "BC10": {
   "kind": "settings",
   "ten": "Rừng núi Cấm Khê",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Kiến trúc phim trường": 6,
-   "Cây cối, thiên nhiên": 7,
-   "Nội thái, đạo cụ": 7,
-   "Ánh sáng, bóng đổ": 6
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Thời gian vẽ 59 ms, vượt giới hạn 50 ms: quá nhiều cây, tán lá, hạt mưa và điểm đường đồi.",
-   "Cảnh mưa nhưng vẫn có mặt trời rực sáng, bóng đổ dài và sắc nét, trời xanh trong. Thiếu lớp mây phủ u ám nên ánh sáng mâu thuẫn với thời tiết.",
-   "Cây near bên phải quá to, che gần hết khoảng trống giữa khung, làm bố cục nặng bên phải.",
-   "Bóng đổ của cây quá đậm khi trời mưa; cần mềm và nhạt hơn."
+   "Thời gian vẽ 57 ms, vượt giới hạn 50 ms; cần giảm số vật thể, số hạt mưa và số mảng mây",
+   "Tán lá lớp near là các quả cầu xanh to lơ lửng sát mép trên, không có cành nối nên trông như bóng bay và che mất bầu trời",
+   "Cây near bên trái chồng cây thông lên cây lá rộng, hình khối rối và khó đọc",
+   "Nền cỏ là một mảng xanh tối phẳng, không có chi tiết và không có bờ nước tách cỏ khỏi nước",
+   "Khúc gỗ, tảng đá và cỏ dương xỉ nhỏ, màu gần trùng nền nên khó đọc ở cỡ nhỏ",
+   "Hạt mưa mảnh, chưa có vệt nước bắn nên chưa đủ cảm giác trời mưa"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   34880,
-   22742
+   35853,
+   23645
   ],
-  "cost_usd": 0.3018,
-  "file": "engine/assets/settings/BC10.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.3128,
+  "file": "engine/assets/settings/BC10.py"
  },
  "BC09": {
   "kind": "settings",
