@@ -1,0 +1,447 @@
+{
+  "id": "T13",
+  "asset_ids": [
+    "BC15",
+    "K06",
+    "K07",
+    "NV025",
+    "NV029",
+    "NV033",
+    "NV034"
+  ],
+  "sources": [
+    "S12",
+    "S13"
+  ],
+  "context": "Sau thất bại của Lý Nam Đế, Triệu Quang Phục tiếp tục kháng chiến; sử chép căn cứ Dạ Trạch từ năm 547. Lý Nam Đế mất năm 548 trong khi cuộc kháng chiến tiếp diễn.",
+  "outcome": "Dạ Trạch trở thành biểu tượng sức bền của lực lượng kháng chiến; Triệu Quang Phục xưng Triệu Việt Vương và giữ vai trò quyết định trong việc khôi phục nền tự chủ.",
+  "historical_limits": "Bible 548–550 chưa gồm mốc 547; giải thích bằng lời MC. Chử Đồng Tử hiển linh thuộc truyền thuyết, chỉ nhắc như ký ức dân gian, không coi phép màu là nguyên nhân thắng lợi. Không dựng lịch đột kích, số quân hoặc vị trí tác chiến.",
+  "pronunciation": "Dạ Trạch; Chu Diên; Chử Đồng Tử; Tiên Dung; Triệu Quang Phục; Triệu Việt Vương; năm năm trăm bốn mươi tám.",
+  "issues": [
+    "Cần xác nhận điều chỉnh khoảng năm trong Bible.",
+    "BC15 và thuyền là hình ước lệ; không lấy cá sấu trong Bible làm dữ kiện lịch sử.",
+    "Adapter lời thoại và chuyển cảnh chưa có."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S12 ghi Dạ Trạch 547, Lý Nam Đế mất 548, kết quả 550; phân biệt huyền thoại."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Sức bền, việc chăm sóc nhau, tin mất vua, tiếp nối trách nhiệm."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu rõ tên gọi và độ bất định, giải thích lịch sử bằng cuộc sống."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời người lính và Triệu Quang Phục tạo mạch mất mát và hy vọng."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sương, lau và nước tạo chiều sâu; đối thoại gần, biểu tượng cờ xa."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Đúng vai trò sau chuyển giao, không để Lý Nam Đế sống qua 548."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã hợp lệ, thời kỳ cần cập nhật và cue chưa có adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "720 giây chia 12 cảnh, cue hợp lệ; cần rà nhịp ngắt văn học."
+    }
+  },
+  "minutes": 12,
+  "title": "Du kích đầm Dạ Trạch",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P07",
+  "engine_id": "T13",
+  "engine_file": "battles/T13_du_kich_dam_da_trach.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV029",
+    "tuong_B_NV033",
+    "tuong_B_NV034"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T13-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trăng bạc và sương nhẹ, tách rõ ba lớp",
+      "beats": [
+        "Tiền cảnh lau, trung cảnh mặt nước, hậu cảnh gò xa",
+        "Tên Dạ Trạch",
+        "Mốc 547 mở trước các năm 548–550"
+      ],
+      "audio_direction": "Tiếng côn trùng, sáo hơi, nước nhẹ",
+      "lines": [
+        {
+          "start": 5,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những năm nhà Lương tưởng rằng cuộc nổi dậy đã bị khuất phục, một câu chuyện khác lại diễn ra ở Dạ Trạch. Năm năm trăm bốn mươi bảy, sử ghi Triệu Quang Phục giữ vùng đầm này, thuộc địa bàn Chu Diên thời xưa. Cảnh sắc đầm lầy không chỉ là phông nền. Nó nhắc ta rằng thiên nhiên và đời sống của con người gắn bó chặt chẽ với lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T13-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC15",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh vàng mềm dưới bóng lau",
+      "beats": [
+        "Một người lính ngồi vá vạt áo",
+        "Triệu Quang Phục hỏi chuyện",
+        "Cận bàn tay thô ráp"
+      ],
+      "audio_direction": "Tiếng lau, tiếng vải, nền rất nhỏ",
+      "lines": [
+        {
+          "start": 65,
+          "end": 77,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, trước khi có chiến sự tôi chỉ biết ruộng đồng. Đến đây lâu ngày, nhìn nước với cỏ lại nhớ nơi mình từng sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 82,
+          "end": 96,
+          "speaker": "NV029",
+          "text": "Quê hương không phải chỉ có những tên đất ghi trên giấy. Nó còn là điều khiến người ta nhớ bữa ăn, mái nhà và cả những tiếng gọi rất bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 101,
+          "end": 106,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi muốn được nghe lại những tiếng ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T13-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC15",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Màu da tự nhiên, phản sáng xanh từ nước",
+      "beats": [
+        "Hai quân lính chia phần ăn",
+        "Triệu Quang Phục nhận một bát rồi nhường lại",
+        "Cắt sang mặt nước gợn"
+      ],
+      "audio_direction": "Tiếng bát gỗ, một câu sáo ngắn",
+      "lines": [
+        {
+          "start": 125,
+          "end": 131,
+          "speaker": "Quân lính",
+          "text": "Phần của chúng tôi còn đủ. Tướng quân dùng một ít kẻo mệt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 146,
+          "speaker": "NV029",
+          "text": "Hãy đem cho người đang trong cơn bệnh trước. Ta mong đến một ngày không ai phải đong từng miếng ăn như vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 151,
+          "end": 156,
+          "speaker": "Quân lính",
+          "text": "Được, chúng tôi sẽ lo cho người ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T13-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC15",
+      "camera": "high",
+      "label": "historical",
+      "light": "Sáng mờ, sương tạo chiều sâu khí quyển",
+      "beats": [
+        "Khái quát địa hình đầm nước và cỏ",
+        "Cờ nhỏ biểu thị lực lượng kháng chiến",
+        "Chuyển mềm qua vài mùa bằng đổi ánh sáng"
+      ],
+      "audio_direction": "Gió mùa, nhạc dây chậm",
+      "lines": [
+        {
+          "start": 185,
+          "end": 213,
+          "speaker": "Ngọc Linh",
+          "text": "Dạ Trạch cho Triệu Quang Phục một môi trường mà lực lượng của ông hiểu rõ hơn đối phương. Sử kể cuộc chiến kéo dài, quân Lương không chấm dứt được sức kháng cự ở đây. Không thể từ một đoạn sử ngắn mà biết chính xác từng ngày có bao nhiêu người tham gia. Điều đáng nhớ là khả năng tồn tại trong điều kiện rất bất lợi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T13-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC15",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh xế trên mặt người, nền xa dịu",
+      "beats": [
+        "Quân lính ngồi nghe câu chuyện quê cũ",
+        "Một tiếng cười nhỏ rồi ngừng",
+        "Triệu Quang Phục bước tới chậm"
+      ],
+      "audio_direction": "Tiếng nước, tiếng người rất xa",
+      "lines": [
+        {
+          "start": 245,
+          "end": 253,
+          "speaker": "Quân lính",
+          "text": "Con tôi khi ấy vừa biết chạy quanh sân. Không biết bây giờ đã cao đến đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 258,
+          "end": 266,
+          "speaker": "NV029",
+          "text": "Ta mong một ngày anh được trở lại sân nhà, được nghe con gọi như trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 271,
+          "end": 276,
+          "speaker": "Quân lính",
+          "text": "Chỉ vậy cũng đủ để tôi nghĩ đến ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T13-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời xám nhạt, chuyển màu chậm",
+      "beats": [
+        "Chữ 548 trên mặt đầm",
+        "Bóng cờ lặng, không dựng cái chết",
+        "Một khoảng trống hình thay cho hình nhà vua"
+      ],
+      "audio_direction": "Nhạc dây thấp, sau đó lặng",
+      "lines": [
+        {
+          "start": 305,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi tám, Lý Nam Đế qua đời, khi việc giành lại những nơi đã mất vẫn chưa hoàn thành. Người lập nên quốc hiệu Vạn Xuân không được nhìn thấy thắng lợi sau cùng của giai đoạn kháng chiến này. Triệu Quang Phục tiếp nhận trách nhiệm lớn hơn. Việc một người lãnh đạo qua đời không làm mất đi những lý do khiến cuộc đấu tranh bắt đầu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T13-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC15",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng lạnh, viền sáng ở vai áo",
+      "beats": [
+        "Triệu Quang Phục nhận tin, giữ khung tĩnh",
+        "Quân lính hạ mắt",
+        "Cắt sang khuôn mặt đang lắng nghe"
+      ],
+      "audio_direction": "Im vài nhịp, sáo đơn rất nhẹ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 375,
+          "speaker": "NV029",
+          "text": "Những việc nhà vua từng mong làm vẫn còn dang dở. Ta không biết phải nói thế nào để mọi người bớt buồn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 380,
+          "end": 385,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi vẫn nhớ ngày có quốc hiệu Vạn Xuân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 390,
+          "end": 400,
+          "speaker": "NV029",
+          "text": "Vậy hãy nhớ cả những người đã giúp dựng nên nó, dù tên của họ không được ghi trong sử sách.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T13-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "tradition",
+      "light": "Ánh trăng phản nước, màu khác rõ với cảnh sử",
+      "beats": [
+        "Phong cảnh đầm phủ sương, bóng đền tưởng niệm ở lớp cách điệu không đồng nhất với thế kỷ VI",
+        "Chữ truyền thuyết Chử Đồng Tử và Tiên Dung",
+        "Hòa tan trở lại đầm tự nhiên"
+      ],
+      "audio_direction": "Đàn gảy nhẹ, không âm thanh kỳ ảo áp đảo",
+      "lines": [
+        {
+          "start": 425,
+          "end": 455,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ký ức dân gian về Dạ Trạch còn có truyền thuyết Chử Đồng Tử, Tiên Dung và chuyện được thần trợ giúp. Đó là phần ký ức văn hóa đã được lưu truyền qua nhiều thế hệ. Ta trân trọng truyền thuyết nhưng không dùng nó làm bằng chứng về nguyên nhân thắng trận. Lịch sử kháng chiến có thể được kể mà không cần biến phép màu thành sự kiện có thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T13-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC15",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều mềm, nền lau sáng viền",
+      "beats": [
+        "Hai quân lính sửa lại chỗ nghỉ",
+        "Triệu Quang Phục nghe họ nhắc đến Dạ Trạch",
+        "Tiếng gọi qua một khung rộng"
+      ],
+      "audio_direction": "Tiếng gió, tiếng người tự nhiên",
+      "lines": [
+        {
+          "start": 485,
+          "end": 491,
+          "speaker": "Quân lính",
+          "text": "Người quanh đây nhắc đến tướng quân rồi gọi là vua Dạ Trạch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 496,
+          "end": 507,
+          "speaker": "NV029",
+          "text": "Ta nhớ những người đã cho chúng ta nơi ở trong lúc gian nan. Dù người ta gọi thế nào thì điều ấy vẫn không đổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 512,
+          "end": 515,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi cũng vậy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T13-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC15",
+      "camera": "high",
+      "label": "historical",
+      "light": "Màu từ lạnh sang trung tính, mặt đầm phản sáng",
+      "beats": [
+        "Các mùa đổi trên cùng một phong cảnh",
+        "Cuộn chữ Triệu Việt Vương xuất hiện",
+        "Không minh họa quân số"
+      ],
+      "audio_direction": "Trống thưa, nhạc mở rộng",
+      "lines": [
+        {
+          "start": 545,
+          "end": 574,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách gọi Triệu Quang Phục là Triệu Việt Vương và lưu lại tên gọi vua Dạ Trạch. Đây là thời kỳ kéo dài trong đó sức kháng cự không bị dập tắt. Khi đọc sử ta thấy tên người đứng đầu, nhưng trong cuộc sống thực còn có rất nhiều người đã phải giúp nhau tồn tại. Những con người vô danh ấy là phần không thể thiếu trong câu chuyện.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T13-S11",
+      "start": 600,
+      "end": 660,
+      "setting": "BC15",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng ngày dần ấm, mặt nhân vật rõ",
+      "beats": [
+        "Cận bát nước được đưa cho một người",
+        "Triệu Quang Phục đứng giữa nhóm nhỏ",
+        "Mọi người cùng lặng nhìn bầu trời"
+      ],
+      "audio_direction": "Tiếng nước, câu hô ngắn không lấn giọng",
+      "lines": [
+        {
+          "start": 605,
+          "end": 623,
+          "speaker": "NV029",
+          "text": "Đã có những ngày chúng ta nghĩ rằng chỉ cần vượt qua được một mùa giông là đủ. Hôm nay ta thấy những khuôn mặt vẫn còn ở đây. Mong anh em giữ lấy những điều tốt đẹp đã dành cho nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 628,
+          "end": 631,
+          "speaker": "Quân lính",
+          "text": "Cùng nhau vượt qua!",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T13-S12",
+      "start": 660,
+      "end": 720,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh nhẹ, đường chân trời sáng dần",
+      "beats": [
+        "Đầm xa chuyển thành phông thành Long Biên",
+        "Mốc năm 550 hiện",
+        "Cờ Vạn Xuân làm điểm nối"
+      ],
+      "audio_direction": "Nhạc chuyển với trống nhỏ và gió",
+      "lines": [
+        {
+          "start": 665,
+          "end": 692,
+          "speaker": "Ngọc Linh",
+          "text": "Đến khoảng năm năm trăm năm mươi, tình hình nhà Lương chuyển biến do biến cố ở chính triều đình của họ. Triệu Quang Phục có cơ hội giành lại quyền kiểm soát vùng đất cũ. Dạ Trạch đã đi vào lịch sử như một biểu tượng của cuộc kháng chiến không bị dập tắt. Chặng tiếp theo sẽ đưa câu chuyện trở về Long Biên.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "T14",
+  "asset_ids": [
+    "BC13",
+    "BC15",
+    "K06",
+    "K07",
+    "NV029",
+    "NV033"
+  ],
+  "sources": [
+    "S12",
+    "S13"
+  ],
+  "context": "Khoảng 550, biến loạn Hầu Cảnh làm triều Lương suy yếu. Trần Bá Tiên trở về phương Bắc, Triệu Quang Phục đánh bại phần quân Lương còn lại và lấy lại Long Biên.",
+  "outcome": "Triệu Việt Vương khôi phục chính quyền tự chủ; mâu thuẫn nội bộ về sau với Lý Phật Tử cần kể ở phần phim, không lẫn vào trận này.",
+  "historical_limits": "Dương Sàn (khác Dương Phiêu) chưa có NV riêng tương ứng; không dùng nhân vật NV034 thay. Không mô tả bản đồ thành hoặc xác định sơ đồ công thành.",
+  "pronunciation": "Hầu Cảnh; Trần Bá Tiên; Dương Sàn; Triệu Việt Vương; Long Biên; năm năm trăm năm mươi.",
+  "issues": [
+    "Thiếu NV Dương Sàn; chưa được tự tạo ID.",
+    "Cảnh công thành hiện có là khung mẫu, cần điều chỉnh về chuyển quyền.",
+    "Chưa có adapter lời thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S12, S13 ghi biến Hầu Cảnh, Trần Bá Tiên rời đi và Long Biên trở lại quyền Triệu Việt Vương."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Kết hành trình Dạ Trạch qua cảnh trở về và niềm tin phục hồi."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Kết nối biến động ở Lương với diễn biến địa phương."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời người trở về, thay đổi từ mong sống sót sang mong dựng lại nhà."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Khung mở đầm, đối thoại cận, thành và sân phố rộng."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Triệu Quang Phục nhất quán; không nhầm hai tên tướng Lương."
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Thiếu mã nhân vật Dương Sàn, không lấy NV034 thay thế."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, cue ước lượng; cần rehearsal văn bản."
+    }
+  },
+  "minutes": 8,
+  "title": "Lấy lại Long Biên",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P07",
+  "engine_id": "T14",
+  "engine_file": "battles/T14_lay_lai_long_bien.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV029"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T14-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sớm trên lau, nước trong hơn T13",
+      "beats": [
+        "Đầm rộng với cờ ở trung cảnh",
+        "Chữ khoảng 550",
+        "Chuyển sang hình nền sông và thành"
+      ],
+      "audio_direction": "Tiếng nước, nhạc mở rộng nhẹ",
+      "lines": [
+        {
+          "start": 5,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Đến khoảng năm năm trăm năm mươi, cuộc kháng chiến của Triệu Quang Phục đứng trước một cơ hội mới. Nhà Lương đang gặp biến loạn do Hầu Cảnh gây ra. Những biến động ở triều đình ấy ảnh hưởng tới khả năng duy trì lực lượng của nhà Lương ở phương Nam. Đây là lúc sức kháng cự đã tồn tại nhiều năm tại Dạ Trạch có thể phát huy tác dụng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T14-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC15",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng ban ngày ấm nhẹ",
+      "beats": [
+        "Triệu Quang Phục nghe người đưa tin",
+        "Hai quân lính nhìn nhau",
+        "Bàn tay đặt bát nước xuống bàn"
+      ],
+      "audio_direction": "Tiếng gió, nhạc thấp",
+      "lines": [
+        {
+          "start": 65,
+          "end": 73,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, có tin triều Lương đang gặp biến lớn. Nhiều người mong ngày trở lại quê.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 78,
+          "end": 89,
+          "speaker": "NV029",
+          "text": "Tin mới chưa có nghĩa mọi nỗi lo đã hết. Ta cũng mong được thấy người dân trở lại những công việc bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 94,
+          "end": 99,
+          "speaker": "Quân lính",
+          "text": "Ở đây ai cũng mong đến ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T14-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC13",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh trung tính, thành xa mờ theo khí quyển",
+      "beats": [
+        "Hai lớp biểu tượng chính quyền Lương và Vạn Xuân",
+        "Tên Trần Bá Tiên rồi chữ rời Giao Châu",
+        "Cờ K07 nhỏ ở nền, không dựng lộ trình"
+      ],
+      "audio_direction": "Nhạc dây chuyển giọng, tiếng gió",
+      "lines": [
+        {
+          "start": 125,
+          "end": 152,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sử Việt, Trần Bá Tiên trở về khi nhà Lương gặp khó khăn. Phần quân còn lại do Dương Sàn phụ trách. Ông không phải là Dương Phiêu, người từng được nhắc tới trong đợt tiến quân năm năm trăm bốn mươi lăm. Những tên gọi gần nhau rất dễ dẫn đến nhầm nhân vật, nhất là trong một bộ phim dài có nhiều trận đánh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T14-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng sau mây, tường đất ước lệ",
+      "beats": [
+        "Sắc cờ đối lập xuất hiện phía xa",
+        "Âm xung đột thoáng qua, chuyển sang khoảng thành trống",
+        "Cờ Vạn Xuân là biểu tượng kết quả"
+      ],
+      "audio_direction": "Trống trầm, âm xung đột xa rồi hạ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 215,
+          "speaker": "Ngọc Linh",
+          "text": "Triệu Quang Phục đánh thắng lực lượng nhà Lương còn lại và giành lại Long Biên. Đây là kết quả được ghi trong các sách sử. Tác phẩm chỉ minh họa sự thay đổi quyền kiểm soát vùng đất, không vẽ lại một cuộc công thành theo từng đội quân khi tư liệu chưa cho phép. Sau những năm ở đầm nước, chính quyền tự chủ có được một nơi đứng chân mới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T14-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC13",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh viền ấm, nền thành dịu",
+      "beats": [
+        "Người lính nhìn một mái nhà phía ngoài thành",
+        "Triệu Quang Phục đứng cạnh",
+        "Khoảng lặng trước lời đáp"
+      ],
+      "audio_direction": "Tiếng chim, bát gỗ đặt nhẹ",
+      "lines": [
+        {
+          "start": 245,
+          "end": 255,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, nhìn mái nhà ấy tôi lại nghĩ đến căn nhà của mình. Không biết người thân còn chờ không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 260,
+          "end": 271,
+          "speaker": "NV029",
+          "text": "Những ngày khó khăn không thể xóa đi trong một buổi. Nhưng hãy mong rằng từ đây nhiều gia đình được sống gần nhau hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 279,
+          "speaker": "Quân lính",
+          "text": "Tôi cũng mong như vậy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T14-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC13",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng dịu trên sân, sắc da tự nhiên",
+      "beats": [
+        "Một nhóm người dọn sân và kê lại đồ",
+        "Triệu Quang Phục tới hỏi thăm",
+        "Máy theo bước chân ở mức chậm"
+      ],
+      "audio_direction": "Âm sân sinh hoạt, không nhạc dày",
+      "lines": [
+        {
+          "start": 305,
+          "end": 318,
+          "speaker": "NV029",
+          "text": "Việc trước mắt là để người ta sống yên ổn. Nếu chỉ đổi cờ trên thành mà đời sống không đổi, điều chúng ta theo đuổi vẫn còn dang dở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 323,
+          "end": 329,
+          "speaker": "Quân lính",
+          "text": "Những người ở Dạ Trạch sẽ không quên những ngày đã qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 334,
+          "end": 337,
+          "speaker": "NV029",
+          "text": "Ta cũng không quên.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T14-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC13",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng ấm, cờ K06 mềm sau chữ",
+      "beats": [
+        "Tên Triệu Việt Vương cạnh niên đại",
+        "Hình Long Biên cổ ước lệ",
+        "Chuyển sang cảnh người dân làm việc"
+      ],
+      "audio_direction": "Sáo ấm, trống nhẹ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 394,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi này phục hồi chính quyền do người Việt đứng đầu sau thời kỳ mất những căn cứ quan trọng. Tuy nhiên, lịch sử tự chủ không tiến theo một đường thẳng. Về sau, quan hệ giữa Triệu Việt Vương và Lý Phật Tử dẫn đến xung đột. Cần kể câu chuyện ấy theo trình tự riêng, thay vì coi việc lấy lại Long Biên là đoạn kết vĩnh viễn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T14-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều vàng trên thành, vùng sông xa sáng",
+      "beats": [
+        "Sân rộng và cổng thành hình tượng",
+        "Cờ đứng yên",
+        "Dòng kết về Vạn Xuân cùng chuyển cảnh thời đại"
+      ],
+      "audio_direction": "Nhạc chủ đề trở lại chậm",
+      "lines": [
+        {
+          "start": 425,
+          "end": 453,
+          "speaker": "Ngọc Linh",
+          "text": "Vạn Xuân là một dấu mốc trong lịch sử đấu tranh tự chủ của người Việt. Từ Lý Bí đến Triệu Quang Phục, những thay đổi về người lãnh đạo không xóa đi khát vọng ban đầu. Sau đó là một thời kỳ nhiều biến động khác. Sang thế kỷ thứ tám, cuộc đấu tranh chống chính quyền nhà Đường lại gắn với một tên tuổi lớn: Mai Thúc Loan.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

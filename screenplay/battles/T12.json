@@ -1,0 +1,317 @@
+{
+  "id": "T12",
+  "asset_ids": [
+    "BC14",
+    "K06",
+    "K07",
+    "NV025",
+    "NV029",
+    "NV030",
+    "NV033"
+  ],
+  "sources": [
+    "S12",
+    "S13"
+  ],
+  "context": "Năm 546 Gia Ninh thất thủ; Lý Nam Đế tập hợp lại lực lượng tại Điển Triệt nhưng tiếp tục thất bại.",
+  "outcome": "Lý Nam Đế rời đi và giao việc kháng chiến cho Triệu Quang Phục; Vạn Xuân mất nhiều điều kiện bảo vệ chính quyền nhưng cuộc kháng chiến tiếp diễn.",
+  "historical_limits": "Sử có kể biến động nước hồ và thất bại, không phục dựng trình tự tác chiến. Vị trí hồ có các cách xác định; không gắn tọa độ hoặc kiến trúc hiện đại. Các câu trao trách nhiệm là hư cấu, không phải lời di chúc.",
+  "pronunciation": "Điển Triệt; Gia Ninh; Tân Xương; Triệu Quang Phục; Lý Thiên Bảo; năm năm trăm bốn mươi sáu.",
+  "issues": [
+    "BC14 chung với T11, cần nhãn hồ riêng.",
+    "Thiếu adapter cho chuyển giao vai trò và kết quả thất bại."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S12 và S13 ghi Gia Ninh, Điển Triệt, chuyển giao kháng chiến; tránh chắc chắn địa điểm."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Trọng tâm là khoảng cách giữa giấc mơ Vạn Xuân và khả năng tiếp tục."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Năm, địa danh và giới hạn hiểu biết được nói rõ."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Trao trách nhiệm và chia sẻ mất mát có động cơ rõ, không gán nguyên văn."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Màu hồ lạnh, góc cao chia lớp, chuyển cảnh im lặng."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Triệu Quang Phục kế tiếp T11, chuyển sang T13."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chỉ kiểm mã, engine không có cue hội thoại."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây khớp Bible; cue đọc ước tính."
+    }
+  },
+  "minutes": 8,
+  "title": "Hồ Điển Triệt",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P07",
+  "engine_id": "T12",
+  "engine_file": "battles/T12_ho_dien_triet.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV025"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T12-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng lạnh, bóng mây trôi trên hồ",
+      "beats": [
+        "Phong cảnh hồ ước lệ, không đặt tọa độ",
+        "Chữ 546, Điển Triệt",
+        "Bóng cờ Vạn Xuân đan qua lớp sương"
+      ],
+      "audio_direction": "Tiếng nước nhẹ, dây trầm",
+      "lines": [
+        {
+          "start": 5,
+          "end": 34,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi sáu, cuộc kháng chiến của Lý Nam Đế lại trải qua một bước ngoặt. Sau khi Gia Ninh không giữ được, nhà vua tập hợp lực lượng ở hồ Điển Triệt. Các sách sử có những chỉ dẫn khác nhau về nơi hồ từng tồn tại. Điều có thể kể chắc hơn là cuộc đụng độ tại đây khiến Vạn Xuân chịu một thất bại nặng nề.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T12-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh mặt nước mềm chiếu lên gương mặt",
+      "beats": [
+        "Lý Nam Đế nhìn quân lính nghỉ",
+        "Một người chỉnh lại áo vải",
+        "Lý Thiên Bảo đến ngồi cạnh em"
+      ],
+      "audio_direction": "Tiếng gió nhỏ, không nhạc trong đối thoại",
+      "lines": [
+        {
+          "start": 65,
+          "end": 75,
+          "speaker": "NV030",
+          "text": "Những người đi theo em từ ngày trước vẫn còn nhớ lời hẹn được sống trên quê mình mà không chịu áp bức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 80,
+          "end": 90,
+          "speaker": "NV025",
+          "text": "Em cũng nhớ. Bởi vậy mỗi lần nhìn những người đã phải chịu gian khó, em không sao thấy lòng thanh thản.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 95,
+          "end": 103,
+          "speaker": "NV030",
+          "text": "Đừng quên rằng dù chuyện đã diễn ra thế nào, vẫn còn nhiều người cần tới chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T12-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC14",
+      "camera": "high",
+      "label": "historical",
+      "light": "Nước một màu xám, nền núi xa mờ",
+      "beats": [
+        "Lớp sóng rộng, thuyền cách nhau không biểu thị bố trí",
+        "Hai sắc cờ đối diện trong bố cục tượng trưng",
+        "Hình tối dần sang mặt nước tĩnh"
+      ],
+      "audio_direction": "Âm nước tăng rồi hạ, tiếng trống xa",
+      "lines": [
+        {
+          "start": 125,
+          "end": 155,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách Việt Nam gắn Điển Triệt với một biến động của mặt nước và sự thất bại của lực lượng do Lý Nam Đế chỉ huy. Ta không biết đủ để mô phỏng chính xác mực nước, số thuyền hay từng diễn biến tại hồ. Hình ảnh ở đây làm rõ sự bất ổn của hoàn cảnh, thay vì biến một bản ghi ngắn thành một bản tường thuật chắc chắn về trận đánh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T12-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh tối dịu, viền sáng bên má",
+      "beats": [
+        "Cận một cuộn áo ướt và bàn tay vắt nước",
+        "Triệu Quang Phục ngồi ở cạnh quân lính",
+        "Khoảng trống sau câu hỏi"
+      ],
+      "audio_direction": "Tiếng vải, giọt nước, khoảng lặng",
+      "lines": [
+        {
+          "start": 185,
+          "end": 193,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, chúng ta còn có thể trở lại như những ngày đầu được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198,
+          "end": 208,
+          "speaker": "NV029",
+          "text": "Không ai biết trước những năm sắp tới. Nhưng ta biết người còn sống hôm nay đang cần một người để nương tựa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213,
+          "end": 218,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ mong tin tức về nhà được gửi đi.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T12-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm nhỏ giữa nền xanh xám",
+      "beats": [
+        "Lý Nam Đế gặp Triệu Quang Phục",
+        "Hai người nhìn nhau ngang tầm mắt",
+        "Cắt cận cờ gấp đặt cạnh"
+      ],
+      "audio_direction": "Nhạc dây mảnh, tiếng lửa rất nhẹ",
+      "lines": [
+        {
+          "start": 245,
+          "end": 258,
+          "speaker": "NV025",
+          "text": "Quang Phục, ta đã không giữ được những nơi từng đặt nhiều hy vọng. Công việc chung không thể chỉ vì một người phải rời đi mà chấm dứt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 263,
+          "end": 271,
+          "speaker": "NV029",
+          "text": "Thần hiểu việc này không thể dễ dàng. Thần xin nhận phần trách nhiệm còn có thể gánh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 281,
+          "speaker": "NV025",
+          "text": "Hãy nhớ người dân đã phải chịu đựng những gì.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T12-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng nhạt, đường chân trời phân tầng",
+      "beats": [
+        "Lý Nam Đế ở một lớp hình xa, không tái dựng đường rút",
+        "Cờ Triệu Quang Phục hiện rõ ở lớp khác",
+        "Mốc 546 giữ trên màn hình"
+      ],
+      "audio_direction": "Sáo trầm, tiếng gió",
+      "lines": [
+        {
+          "start": 305,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Điển Triệt, sử Việt ghi Lý Nam Đế giao trách nhiệm tiếp tục kháng chiến cho Triệu Quang Phục. Việc chuyển giao này là một bước chuyển quan trọng. Nhà vua vẫn còn sống lúc bấy giờ, nhưng Triệu Quang Phục trở thành người lãnh đạo trực tiếp một phần quan trọng của cuộc đấu tranh. Lời trao gửi vừa nghe là đối thoại sáng tác để diễn tả ý nghĩa ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T12-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Mặt nhân vật sáng nhẹ, nền sương mềm",
+      "beats": [
+        "Triệu Quang Phục lặng nhìn các quân lính",
+        "Một người nâng cốc nước",
+        "Khung hình rời gương mặt để thấy cả nhóm"
+      ],
+      "audio_direction": "Tiếng bước chân nhẹ, không hô hào lớn",
+      "lines": [
+        {
+          "start": 365,
+          "end": 381,
+          "speaker": "NV029",
+          "text": "Ta không có lời hứa nào khiến những gì đã mất trở lại ngay lập tức. Nhưng anh em đã cùng trải qua những ngày rất khó khăn. Hãy đối xử với nhau như người cùng quê hương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 386,
+          "end": 390,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi hiểu, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T12-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương tan dần, màu xanh lau hiện ra",
+      "beats": [
+        "Chuyển hòa tan mặt hồ sang vùng đầm",
+        "Chữ Dạ Trạch cùng năm 547",
+        "Cò xa và bóng người nhỏ trong phong cảnh"
+      ],
+      "audio_direction": "Tiếng chim nước, nhạc chuyển nhẹ",
+      "lines": [
+        {
+          "start": 425,
+          "end": 455,
+          "speaker": "Ngọc Linh",
+          "text": "Điển Triệt đánh dấu sự suy yếu nghiêm trọng của lực lượng Lý Nam Đế, nhưng cũng mở ra thời kỳ kháng chiến gắn liền với Triệu Quang Phục. Sử sách đặt Dạ Trạch vào câu chuyện những năm tiếp theo. Không phải mọi thắng lợi của lịch sử đều khởi đầu bằng một thế mạnh. Có những thắng lợi được chuẩn bị bằng việc cộng đồng vượt qua những tháng năm gian khó.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "T15",
+  "asset_ids": [
+    "BC17",
+    "K08",
+    "K09",
+    "NV036",
+    "NV041"
+  ],
+  "sources": [
+    "S16",
+    "S17",
+    "S18"
+  ],
+  "context": "Đầu thế kỷ VIII, Mai Thúc Loan lãnh đạo khởi nghĩa chống chính quyền đô hộ nhà Đường, lập trung tâm Vạn An vùng Hoan Châu. Có các cách ghi niên đại bắt đầu và kết thúc, thường nhắc 713–722 hoặc năm 722.",
+  "outcome": "Khởi nghĩa bị nhà Đường dập tắt; Vạn An và Mai Hắc Đế vẫn là dấu mốc của phong trào tự chủ.",
+  "historical_limits": "Không coi truyện gánh vải cho Dương Quý Phi là nguyên nhân thật: niên đại không phù hợp. Không xác quyết quân số, hình dáng thành, màu da hoặc chi tiết chết của Mai Hắc Đế. Không đồng nhất hình tượng K08/K09 với khảo cổ trang phục đã xác nhận.",
+  "pronunciation": "Mai Thúc Loan; Mai Hắc Đế; Vạn An; Hoan Châu; Dương Tư Húc; Nam Đàn; năm bảy trăm mười ba, năm bảy trăm hai mươi hai.",
+  "issues": [
+    "Niên đại còn tranh luận, giữ nhãn khoảng đầu thế kỷ VIII.",
+    "Thiếu căn cứ phục dựng kiến trúc Vạn An; dùng cảnh ước lệ.",
+    "Engine chiến thắng mặc định không đúng kết cục, thiếu hội thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S16–S18 xác nhận bối cảnh và tranh luận 713/722, bác bỏ chuyện Dương Quý Phi; cần thêm chính sử Đường trực tiếp."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ mong muốn tự chủ đến hệ quả khi thành thất thủ."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích niên đại và nhận diện truyền thuyết bằng cách dễ hiểu."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Hội thoại về cuộc sống dân, tâm nguyện và hậu quả, ghi tái dựng."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi, thành đất, cận cảnh sinh hoạt, khung biểu trưng đổi quyền."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Dùng Mai Thúc Loan K08, Đường K09, không đưa Dương Quý Phi."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Kit và mã có trong data, kết cục và nhãn năm cần adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây, cue khớp, chưa rà đọc và nhịp hình từng đoạn."
+    }
+  },
+  "minutes": 10,
+  "title": "Thành Vạn An",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P08",
+  "engine_id": "T15",
+  "engine_file": "battles/T15_thanh_van_an.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV036",
+    "tuong_B_NV041"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T15-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC17",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sớm trên núi, sương bạc lớp xa",
+      "beats": [
+        "Thành đất ước lệ bên núi",
+        "Chữ Hoan Châu, đầu thế kỷ VIII",
+        "Người dân trong thung lũng, không dựng di tích hiện đại"
+      ],
+      "audio_direction": "Tiếng chim và sáo, nhạc mở trang nghiêm",
+      "lines": [
+        {
+          "start": 5,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu thế kỷ thứ tám, vùng Hoan Châu trở thành một trung tâm quan trọng của phong trào chống chính quyền đô hộ nhà Đường. Tên gọi gắn với thời kỳ ấy là Mai Thúc Loan, còn được biết đến với hiệu Mai Hắc Đế. Vùng đất quanh Nam Đàn ngày nay giữ nhiều dấu tích tưởng niệm ông. Câu chuyện bắt đầu từ những con người sống trong một thời đại nhiều nghĩa vụ và bất an.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T15-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC17",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh nắng qua cửa, màu đất và áo vải",
+      "beats": [
+        "Mai Thúc Loan ngồi nghe người dân",
+        "Một người đặt dụng cụ làm ruộng xuống",
+        "Máy chuyển từ bàn tay lên gương mặt"
+      ],
+      "audio_direction": "Tiếng gió, tiếng đồ vật đặt trên đất",
+      "lines": [
+        {
+          "start": 64,
+          "end": 73,
+          "speaker": "Quân lính",
+          "text": "Một mùa mà không được yên làm ăn thì cả nhà khó lòng sống đủ qua những tháng sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 77,
+          "end": 87,
+          "speaker": "NV036",
+          "text": "Ta hiểu. Người từ nhiều nơi kể những chuyện khác nhau, nhưng ai cũng mong đời sống đỡ phần nặng nhọc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi mong có người chịu nghe điều ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 100,
+          "end": 110,
+          "speaker": "NV036",
+          "text": "Vậy hãy nói để mọi người cùng hiểu, đừng để việc của một người bị coi là việc không quan trọng.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T15-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC17",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng tự nhiên, nền núi dịu",
+      "beats": [
+        "Tên Mai Hắc Đế nổi trên nền chữ",
+        "Mốc 713 và 722 đặt song song",
+        "Chữ ghi chép khác nhau, không tạo niên biểu chắc chắn"
+      ],
+      "audio_direction": "Sáo nhỏ ngắt đúng cuối câu",
+      "lines": [
+        {
+          "start": 125,
+          "end": 156,
+          "speaker": "Ngọc Linh",
+          "text": "Về niên đại khởi nghĩa, có nguồn đặt thời điểm bắt đầu vào năm bảy trăm mười ba, có cách ghi tập trung vào sự kiện năm bảy trăm hai mươi hai. Các nghiên cứu về sử liệu và thần tích tiếp tục bàn luận về thời gian tồn tại của chính quyền Mai Hắc Đế. Vì vậy không nên bắt người xem ghi nhớ một mốc duy nhất rồi coi mọi cách ghi khác là sai.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T15-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC17",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời trong, núi xanh nhạt theo độ xa",
+      "beats": [
+        "Cảnh Vạn An ước lệ với nhóm người khác nhau",
+        "Cờ K08 đánh dấu chính quyền",
+        "Hình chữ Vạn An, không dựng số quân"
+      ],
+      "audio_direction": "Nhạc trống đều nhưng nhỏ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 214,
+          "speaker": "Ngọc Linh",
+          "text": "Mai Thúc Loan xây dựng thế lực kháng cự ở Hoan Châu, gắn với trung tâm Vạn An. Nhiều nguồn cũng nhắc đến sự liên kết với những lực lượng bên ngoài. Chi tiết quy mô và thời điểm của từng mối liên hệ còn khác nhau trong các tài liệu. Điều quan trọng là phong trào đã tạo ra một thách thức không nhỏ đối với chính quyền nhà Đường.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T15-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC17",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm trên vách đất",
+      "beats": [
+        "Mai Thúc Loan nhìn người thân và quân lính trong sân",
+        "Một người mang bát nước ra",
+        "Họ ngồi xuống thay cho lời hô"
+      ],
+      "audio_direction": "Tiếng bát, tiếng trẻ ở xa",
+      "lines": [
+        {
+          "start": 245,
+          "end": 259,
+          "speaker": "NV036",
+          "text": "Những người đứng trước ta hôm nay có người đã rời ruộng, có người đã rời nhà. Điều họ mong không giống nhau hết, nhưng ai cũng mong được sống bình yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264,
+          "end": 268,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi nhớ người ở quê.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 273,
+          "end": 281,
+          "speaker": "NV036",
+          "text": "Mong tất cả còn có ngày trở về và làm những việc vốn rất bình thường.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T15-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC17",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Ánh sáng trung tính, không tạo cảnh huyền thoại",
+      "beats": [
+        "Nền giấy ghi chữ truyền khẩu và niên đại",
+        "Hai mốc lịch sử cách nhau",
+        "Quay lại khuôn mặt người kể chuyện không dùng hình Dương Quý Phi"
+      ],
+      "audio_direction": "Nhạc dừng, lời kể rõ",
+      "lines": [
+        {
+          "start": 305,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Trong một số câu chuyện phổ biến, người ta gắn khởi nghĩa Mai Thúc Loan với việc gánh vải cho Dương Quý Phi. Nhưng các mốc thời gian không phù hợp: bà chưa thể là nhân vật gây ra cuộc khởi nghĩa này. Những câu chuyện về lao dịch cần được phân biệt với một nguyên nhân cụ thể chưa có bằng chứng. Tác phẩm không dựng chuyện gánh vải ấy như sự thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T15-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC17",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây kéo qua núi, vùng thành nổi rõ",
+      "beats": [
+        "Cờ nhà Đường và Mai Hắc Đế ở hai lớp xa",
+        "Tên Dương Tư Húc",
+        "Chuyển cắt sang thành trong cảnh mây che"
+      ],
+      "audio_direction": "Trống thấp, không mô tả thao tác vũ khí",
+      "lines": [
+        {
+          "start": 365,
+          "end": 392,
+          "speaker": "Ngọc Linh",
+          "text": "Triều Đường phát động cuộc đàn áp do Dương Tư Húc tham gia chỉ huy. Vạn An và lực lượng của Mai Thúc Loan phải đối diện sức ép rất lớn. Những nguồn chép quân số khác nhau không đủ để khẳng định con số chính xác. Hình minh họa không sử dụng số lượng nhân vật trên màn hình như một phép đo quân lực thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T15-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC17",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều xám, viền ấm ở vai",
+      "beats": [
+        "Mai Thúc Loan cùng người lính trước sân vắng",
+        "Một người nhìn về xóm làng",
+        "Cận bát nước và áo phủ vai"
+      ],
+      "audio_direction": "Tiếng gió, khoảng lặng giữa lời",
+      "lines": [
+        {
+          "start": 425,
+          "end": 431,
+          "speaker": "Quân lính",
+          "text": "Người ở nhà tôi vẫn nghĩ sẽ có ngày cuộc sống khác đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 436,
+          "end": 447,
+          "speaker": "NV036",
+          "text": "Ta biết những người đã gửi niềm hy vọng vào việc này. Nếu ngày ấy chưa tới, điều họ mong vẫn đáng được ghi nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 452,
+          "end": 458,
+          "speaker": "Quân lính",
+          "text": "Vậy xin đừng để mọi người quên những ngày đã cố gắng.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T15-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC17",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh trời xám, cờ hiện dần rồi biến",
+      "beats": [
+        "Cảnh thành sau biến động, không tái dựng hành vi gây thương vong",
+        "Cờ nhà Đường biểu thị quyền đô hộ trở lại",
+        "Mốc khoảng 722, ghi còn dị biệt"
+      ],
+      "audio_direction": "Nhạc trầm, tiếng gió nhẹ",
+      "lines": [
+        {
+          "start": 485,
+          "end": 515,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối cùng, lực lượng nhà Đường dập tắt cuộc khởi nghĩa của Mai Thúc Loan. Những cách chép về thời điểm và kết cục cụ thể có khác biệt, nên tác phẩm không dựng lời cuối hay cảnh cái chết của ông như một sự kiện đã xác minh. Tuy phong trào không duy trì được chính quyền tự chủ lâu dài, ý nghĩa của nó không vì thế mà bị xóa bỏ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T15-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC17",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn trên núi, sắc ấm vừa phải",
+      "beats": [
+        "Phong cảnh trở lại bình lặng",
+        "Dòng tên Mai Hắc Đế, Vạn An",
+        "Chuyển sang mốc Phùng Hưng, cuối thế kỷ VIII"
+      ],
+      "audio_direction": "Sáo và đàn nhẹ, âm thanh làng quê",
+      "lines": [
+        {
+          "start": 545,
+          "end": 576,
+          "speaker": "Ngọc Linh",
+          "text": "Mai Hắc Đế được tưởng nhớ vì đã đứng lên chống lại quyền đô hộ từ phương Bắc và xây dựng một chính quyền kháng cự. Câu chuyện của ông còn sống trong các di tích và ký ức cộng đồng. Nhiều thập niên sau, thời nhà Đường, một phong trào khác do Phùng Hưng lãnh đạo lại đặt ra câu hỏi về quyền quyết định vận mệnh của người dân trên chính quê hương mình.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

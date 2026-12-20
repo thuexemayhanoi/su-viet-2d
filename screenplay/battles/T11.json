@@ -1,0 +1,381 @@
+{
+  "id": "T11",
+  "asset_ids": [
+    "BC14",
+    "K06",
+    "K07",
+    "NV025",
+    "NV026",
+    "NV029",
+    "NV033",
+    "NV034"
+  ],
+  "sources": [
+    "S06",
+    "S12",
+    "S13"
+  ],
+  "context": "Sau khi Vạn Xuân thành lập 544, nhà Lương phái quân phản công năm 545. Lý Nam Đế thất thế ở Chu Diên và vùng Tô Lịch, tiếp tục kháng cự tại Gia Ninh.",
+  "outcome": "Mất vị trí ở Tô Lịch, lực lượng Vạn Xuân phải rời vùng đồng bằng; cuộc kháng chiến chưa kết thúc.",
+  "historical_limits": "Chỉ tái hiện các địa danh và kết quả; không khẳng định sơ đồ thành, quân số, hướng tấn công, trang phục chính xác. Gia Ninh là bước trung gian trước Điển Triệt; không chuyển thẳng từ Tô Lịch đến Điển Triệt.",
+  "pronunciation": "Lý Nam Đế; Lý Bí; Chu Diên; Tô Lịch; Gia Ninh; Trần Bá Tiên; Dương Phiêu; năm năm trăm bốn mươi lăm.",
+  "issues": [
+    "BC14 gộp hai địa điểm, cần tách nhãn cảnh bằng lớp tiêu đề.",
+    "Không dùng mẫu thắng mặc định; chưa có adapter hội thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S12 và S13 ghi thất bại tại Chu Diên và Tô Lịch, sau đó Gia Ninh."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Quốc hiệu còn mới đối lập với khó khăn bảo vệ chính quyền."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Làm rõ sự chuyển từ khởi nghĩa sang kháng chiến giữ độc lập."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Ba nhân vật nói về trách nhiệm và hậu quả, không trích lời lịch sử."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Mở sông rộng, đối thoại bàn việc, hình biểu trưng thành và kết lặng."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Giữ trang phục Tiền Lý, diễn biến nối T09 và T12."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng nhưng thắng thua và nhãn địa danh cần adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây, cue tính theo tốc độ đọc giả định; cần nhịp hình chi tiết."
+    }
+  },
+  "minutes": 10,
+  "title": "Cửa sông Tô Lịch",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P07",
+  "engine_id": "T11",
+  "engine_file": "battles/T11_cua_song_to_lich.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV025"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T11-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh buổi sớm bạc trên mặt sông",
+      "beats": [
+        "Mặt nước và làng xóm chậm hiện qua sương",
+        "Cờ Vạn Xuân ở lớp trung cảnh",
+        "Chữ năm 545, tên Tô Lịch"
+      ],
+      "audio_direction": "Sáo trầm, mái chèo xa, tiếng chim",
+      "lines": [
+        {
+          "start": 5,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Mới một năm trước, Lý Bí xưng đế và đặt quốc hiệu Vạn Xuân. Người dân đã có một chính quyền do người ở địa phương đứng đầu. Nhưng nhà Lương không chấp nhận sự thay đổi ấy. Năm năm trăm bốn mươi lăm, chiến sự lại bùng lên. Sự tồn tại của một quốc hiệu mới giờ đây đứng trước một thử thách lớn hơn việc thành lập nó.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T11-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng cửa hắt lên vách đất",
+      "beats": [
+        "Lý Nam Đế nhìn ra sân tĩnh",
+        "Tinh Thiều đặt một cuộn giấy ước lệ",
+        "Hai người đứng im nghe tiếng người ngoài sân"
+      ],
+      "audio_direction": "Tiếng giấy, dây trầm nhỏ, không lấn giọng",
+      "lines": [
+        {
+          "start": 65,
+          "end": 76,
+          "speaker": "NV026",
+          "text": "Thưa bệ hạ, mới đây dân còn hỏi những ngày sắp tới có yên ổn không. Nay tin về quân Lương lại khiến họ lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 81,
+          "end": 94,
+          "speaker": "NV025",
+          "text": "Ta không muốn lời hứa về một mùa yên bình trở thành điều quá xa xôi. Dù triều đình gặp biến, những người dân thường vẫn cần được gìn giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 99,
+          "end": 104,
+          "speaker": "NV026",
+          "text": "Vậy thần xin lo những công việc còn dang dở.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T11-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC14",
+      "camera": "high",
+      "label": "historical",
+      "light": "Nắng qua mây, vùng đất xa giảm bão hòa",
+      "beats": [
+        "Hai không gian biểu tượng Chu Diên và Tô Lịch nối bằng chuyển hòa tan",
+        "Cờ K07 xuất hiện đối diện K06",
+        "Cảnh người dân dọn lại vật dụng, không mô tả lộ trình quân sự"
+      ],
+      "audio_direction": "Nhịp trống thấp, âm nền nước",
+      "lines": [
+        {
+          "start": 125,
+          "end": 156,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt chép Dương Phiêu và Trần Bá Tiên tham gia cuộc phản công của nhà Lương. Lý Nam Đế giao tranh với quân Lương ở Chu Diên rồi tại vùng Tô Lịch. Những thất bại liên tiếp khiến chính quyền Vạn Xuân không còn giữ được chỗ đứng như lúc vừa thành lập. Địa danh được giữ theo sử sách, còn hình dáng cụ thể của vùng sông ở thế kỷ thứ sáu là phục dựng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T11-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh lạnh mặt nước, viền sáng vai áo",
+      "beats": [
+        "Triệu Quang Phục lắng nghe",
+        "Cận nét mặt mệt mỏi của quân lính phía xa",
+        "Cắt về Lý Nam Đế nhìn chiếc cờ"
+      ],
+      "audio_direction": "Trống dừng, tiếng nước gần",
+      "lines": [
+        {
+          "start": 185,
+          "end": 192,
+          "speaker": "NV029",
+          "text": "Những người còn ở đây muốn biết mình sẽ phải đối mặt với điều gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197,
+          "end": 209,
+          "speaker": "NV025",
+          "text": "Ta không thể hứa rằng khó khăn sẽ hết. Chỉ có thể nói rằng nhà nước này không dựng lên để bỏ mặc người dân khi có biến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 214,
+          "end": 217,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi còn ở đây!",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T11-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh trời nặng mây, cờ tương phản rõ",
+      "beats": [
+        "Toàn cảnh vùng sông và những sắc cờ đối lập",
+        "Bóng người chuyển động ở hậu cảnh, không đếm đội hình",
+        "Cắt sang khoảng đất trống, không miêu tả thương vong"
+      ],
+      "audio_direction": "Tiếng gió, tiếng xung đột xa, không âm thanh ghê rợn",
+      "lines": [
+        {
+          "start": 245,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Tô Lịch, lực lượng Lý Nam Đế chịu thất bại. Sử liệu cho biết kết cục của cuộc đối đầu, song không cho ta một bản vẽ đủ rõ để phục dựng từng vị trí. Vì vậy, cảnh này giữ cuộc đối đầu ở mức khái quát và tập trung vào hệ quả: vị vua cùng lực lượng của mình không còn được ở lại vùng đất ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T11-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng xám, mặt nhân vật rõ",
+      "beats": [
+        "Một toán quân ngồi lại nghỉ",
+        "Triệu Quang Phục đưa nước cho người đã kiệt sức",
+        "Lý Nam Đế bước vào khung giữa"
+      ],
+      "audio_direction": "Tiếng thở, bát gỗ, nhạc buồn nhẹ",
+      "lines": [
+        {
+          "start": 305,
+          "end": 312,
+          "speaker": "Quân lính",
+          "text": "Từ hôm rời nhà tới nay, tôi chỉ mong biết gia đình có bình an.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317,
+          "end": 325,
+          "speaker": "NV029",
+          "text": "Không ai ở đây không có điều để lo. Hãy để người mệt được ngồi xuống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 340,
+          "speaker": "NV025",
+          "text": "Những người gánh chịu biến động của thời cuộc không chỉ là các tướng lĩnh. Ta mong anh em nhớ điều đó.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T11-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "historical",
+      "light": "Mặt trời nhạt sau dải mây",
+      "beats": [
+        "Chữ Gia Ninh xuất hiện trên nền phong cảnh ước lệ",
+        "Cờ Vạn Xuân vẫn hiện diện nhưng nhỏ",
+        "Chuyển từ sông sang đường chân trời"
+      ],
+      "audio_direction": "Dây trầm, tiếng lá",
+      "lines": [
+        {
+          "start": 365,
+          "end": 391,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thất bại, Lý Nam Đế tiếp tục chống cự tại Gia Ninh. Đây là một chặng quan trọng thường bị bỏ qua nếu chỉ kể Tô Lịch rồi chuyển ngay tới Điển Triệt. Việc mất một nơi đứng chân không có nghĩa Vạn Xuân đã hoàn toàn biến mất. Cuộc kháng chiến vẫn tiếp tục trong những điều kiện ngày càng khó khăn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T11-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều phản chiếu trên áo",
+      "beats": [
+        "Tinh Thiều ngồi cùng Lý Nam Đế trước bát cơm",
+        "Cận bát không đầy",
+        "Lý Nam Đế nhìn ra ngoài, nhường khung cho quân lính"
+      ],
+      "audio_direction": "Tiếng bếp nhỏ, nhạc thưa",
+      "lines": [
+        {
+          "start": 425,
+          "end": 433,
+          "speaker": "NV026",
+          "text": "Những việc thần có thể làm lúc này không nhiều. Nhưng còn những người cần được giúp đỡ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 438,
+          "end": 453,
+          "speaker": "NV025",
+          "text": "Trước đây ta nghĩ ngày dựng được quốc hiệu là ngày vui nhất. Nay mới thấy phải làm sao để dân còn có thể sống những ngày bình thường, đó mới là điều quan trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 458,
+          "end": 460,
+          "speaker": "NV026",
+          "text": "Thần hiểu.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T11-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC14",
+      "camera": "low",
+      "label": "dramatization",
+      "light": "Hoàng hôn ấm nhẹ phía đường chân trời",
+      "beats": [
+        "Cờ K06 rủ trong gió",
+        "Triệu Quang Phục đứng bên các quân lính",
+        "Họ cùng dọn chỗ nghỉ, không dựng thao tác đánh trận"
+      ],
+      "audio_direction": "Tiếng vải phần phật rồi im",
+      "lines": [
+        {
+          "start": 485,
+          "end": 499,
+          "speaker": "NV029",
+          "text": "Hôm nay không có lời nào làm mất được nỗi vất vả của mọi người. Song ta vẫn còn có việc để làm. Người mệt thì nghỉ, người khỏe đỡ người yếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 504,
+          "end": 508,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi sẽ chăm nom nhau!",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T11-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều tắt, mặt nước phản xanh",
+      "beats": [
+        "Chữ 545 chuyển sang 546",
+        "Núi và vùng hồ hiện qua lớp sương",
+        "Tiêu đề Điển Triệt chuẩn bị xuất hiện"
+      ],
+      "audio_direction": "Sáo đơn, nốt kết mở",
+      "lines": [
+        {
+          "start": 545,
+          "end": 573,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại năm năm trăm bốn mươi lăm, ta thấy Vạn Xuân đã bước vào cuộc đấu tranh để giữ nền tự chủ. Tô Lịch là một thất bại, không phải dấu chấm hết. Năm sau, tình hình tại Gia Ninh và Điển Triệt càng trở nên bất lợi. Câu chuyện còn tiếp tục, và một người khác sẽ dần gánh lấy trách nhiệm mà Lý Nam Đế đang mang.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

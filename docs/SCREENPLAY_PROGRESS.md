@@ -13,3 +13,7 @@ Master Matrix có đủ 131 ID. Bản văn học ở screenplay/battles và scre
 ## Lô 2 • T06–T10
 
 Đã viết thêm 48 cảnh, 48 phút; tổng 10/81 bản nháp, 96 cảnh, 96 phút, 5.057 đơn vị từ tách bằng khoảng trắng. Đã mở và đối chiếu Toàn thư, Việt Nam sử lược, Bảo tàng Lịch sử quốc gia, Cục Di sản. T06 xử lý dị bản kết cục, T07/T08 tránh xác quyết ngày mất và nguyên nhân Triệu Quốc Đạt mất. T09 ghi đúng sự rời đi của Tiêu Tư. T10 đã xác định lỗi rõ trong Bible bằng S12 và S13: Phạm Tu đánh Lâm Ấp ở Cửu Đức năm 543, trước quốc hiệu Vạn Xuân 544. Giữ ID và 10 phút, không lấy quân phục Lương làm Lâm Ấp. Chặn tích hợp T10 đến khi mẫu tài sản, bối cảnh và nguồn Excel được sửa. Các timeline và mã qua kiểm tra cấu trúc; chưa có TEXT_QA_PASS. Phiên tiếp theo T11–T15; ưu tiên thêm đối chiếu phần sử liệu sau năm 545 và Mai Thúc Loan. 0 phim dài hoàn chỉnh.
+
+## Lô 3 • T11–T15
+
+48 cảnh, 48 phút, 3.034 đơn vị từ lời thoại/lời dẫn. Tổng 15/81 bản nháp văn học, 144 cảnh, 144 phút và 8.091 đơn vị từ; 0/50 phim dài, 0 bản TEXT_QA_PASS. Đã đối chiếu Toàn thư phần Tiền Lý và Việt Nam sử lược, thêm nguồn Bảo tàng Lịch sử quốc gia S16–S18 về Mai Hắc Đế. T11/T12 khôi phục chặng Gia Ninh, tránh gộp Tô Lịch với hồ Điển Triệt; T13 bổ sung mốc 547 và phân biệt truyền thuyết; T14 phát hiện thiếu ID Dương Sàn (không thay bằng Dương Phiêu); T15 giữ dị biệt niên đại và không dùng chuyện cống vải cho Dương Quý Phi như sử thật. Validator qua 131 hàng và 15 tài liệu, chưa kiểm engine thực tế theo khóa sản xuất. Kế tiếp: rà hai demo T21/T79; T16–T20.
