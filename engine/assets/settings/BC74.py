@@ -14,16 +14,15 @@ META = {"id": "BC74", "ten": "Đại Đô (triều Nguyên)", "layers": ["sky", 
 
 TAU = math.tau
 _R = random.Random(74)
-STARS = [(_R.random(), _R.random() * 0.45, 0.4 + 0.6 * _R.random()) for _ in range(60)]
+STARS = [(_R.random(), _R.random() * 0.45, 0.4 + 0.6 * _R.random()) for _ in range(40)]
 CLOUDS = [(_R.random(), 0.08 + 0.2 * _R.random(), 0.7 + 0.6 * _R.random(), 0.5 + 0.5 * _R.random())
-          for _ in range(7)]
-TUFTS = [(_R.random(), _R.random(), _R.random()) for _ in range(80)]
-# cây phía xa: (vị trí tỉ lệ W, chiều cao tỉ lệ H, độ đậm)
+          for _ in range(6)]
+TUFTS = [(_R.random(), _R.random(), _R.random()) for _ in range(50)]
 PINES = [(_R.random(), 0.10 + 0.08 * _R.random(), 0.8 + 0.4 * _R.random()) for _ in range(14)]
 
-# Bảng màu triều Nguyên: son, vàng, lam, sứ trắng-xanh, gỗ sẫm, thảm nỉ đỏ
 VERM = (0.62, 0.15, 0.12)
 VERM_D = (0.40, 0.09, 0.08)
+VERM_L = (0.74, 0.24, 0.17)
 GOLD = (0.86, 0.68, 0.28)
 WOOD = (0.32, 0.19, 0.11)
 WOOD_D = (0.20, 0.11, 0.07)
@@ -35,11 +34,12 @@ FLOOR = (0.46, 0.43, 0.38)
 SHADOW_RGB = (0.10, 0.06, 0.04)
 PINE = (0.16, 0.30, 0.20)
 HILL = (0.30, 0.40, 0.42)
+HILL2 = (0.38, 0.48, 0.48)
 LEAF = (0.22, 0.42, 0.24)
 
 PX_PER_M = 30.0
 PARALLAX = {"sky": 0.0, "far": 0.05, "mid": 0.25, "near": 1.0}
-FLOOR_Y = 0.80  # tỉ lệ chiều cao H
+FLOOR_Y = 0.80
 
 TOD = {
     "dawn": {"sky": ((0.98, 0.78, 0.66), (0.80, 0.74, 0.86), (0.42, 0.46, 0.66)),
@@ -69,8 +69,18 @@ def _poly_a(ctx, pts, rgb, a):
     ctx.fill()
 
 
+def _lines(ctx, segs, w, rgb, a=1.0):
+    """Vẽ nhiều đoạn thẳng bằng một lệnh stroke (nhanh)."""
+    for p, q in segs:
+        ctx.move_to(*p)
+        ctx.line_to(*q)
+    ctx.set_line_width(w)
+    ctx.set_line_cap(0)
+    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
+    ctx.stroke()
+
+
 def _shadow(ctx, bx, by, h, w, lean, k):
-    """Bóng đổ trên sàn: lệch theo hướng nắng, dài theo độ thấp của mặt trời."""
     dx = lean * h * 0.45 * k
     dy = h * 0.08 * k
     _poly_a(ctx, [(bx - w / 2, by), (bx + w / 2, by), (bx + w / 2 + dx, by + dy), (bx - w / 2 + dx, by + dy)],
@@ -78,7 +88,6 @@ def _shadow(ctx, bx, by, h, w, lean, k):
 
 
 def _contact(ctx, x, y, w):
-    """Bóng tiếp xúc nhỏ dưới chân đồ vật, giúp đồ không bị lơ lửng."""
     _poly_a(ctx, [(x - w, y - 2), (x + w, y - 2), (x + w * 0.8, y + 3), (x - w * 0.8, y + 3)], SHADOW_RGB, 0.45)
 
 
@@ -86,9 +95,10 @@ def _column(ctx, x, top, base, w, H, lean, k):
     if k > 0:
         _shadow(ctx, x, base, base - top, w, lean, k)
     _rect(ctx, x - w / 2, top, x + w / 2, base, VERM, 2.0)
-    _rect(ctx, x - w / 2, top, x - w * 0.15, base, VERM_D, 0)  # mảng tối đổ khối bên trái
+    _rect(ctx, x - w / 2, top, x - w * 0.15, base, VERM_D, 0)
+    _rect(ctx, x + w * 0.22, top, x + w * 0.34, base, VERM_L, 0)  # vệt sáng bên phải
     _rect(ctx, x - w * 0.8, base - 0.03 * H, x + w * 0.8, base, GOLD, 2.0)
-    # đầu cột: cụm đấu củng (dougong) và xà ngang vàng
+    _rect(ctx, x - w * 0.5, base - 0.1 * H, x + w * 0.5, base - 0.085 * H, GOLD, 1.0)  # đai vàng
     _rect(ctx, x - w * 1.1, top + 0.035 * H, x + w * 1.1, top + 0.06 * H, WOOD_D, 1.2)
     for j in range(4):
         bx = x - w * 0.9 + j * w * 0.6
@@ -102,11 +112,12 @@ def _vase(ctx, x, base, s):
             (-0.18, -0.95), (-0.22, -0.75), (-0.5, -0.45)]
     pts = [(x + px * s, base + py * s) for px, py in prof]
     _poly(ctx, pts, PORC, lw=1.6)
+    _poly_a(ctx, [(x - 0.5 * s, base - 0.45 * s), (x - 0.2 * s, base - 0.7 * s), (x - 0.2 * s, base - 0.1 * s),
+                  (x - 0.35 * s, base)], (0.5, 0.55, 0.62), 0.5)
     _seg(ctx, (x - 0.45 * s, base - 0.3 * s), (x + 0.45 * s, base - 0.3 * s), 0.09 * s, LAPIS, outline=False)
 
 
 def _potted(ctx, x, base, s):
-    """Chậu cây cảnh sơn son với tán lá tròn: đạo cụ xanh trong điện đỏ."""
     _contact(ctx, x, base, 0.22 * s)
     _poly(ctx, [(x - 0.25 * s, base - 0.25 * s), (x + 0.25 * s, base - 0.25 * s),
                 (x + 0.18 * s, base), (x - 0.18 * s, base)], VERM_D, lw=1.5)
@@ -114,6 +125,7 @@ def _potted(ctx, x, base, s):
     _seg(ctx, (x, base - 0.28 * s), (x - 0.05 * s, base - 0.9 * s), 0.05 * s, WOOD, outline=False)
     for dx, dy, r in ((0, -1.05, 0.38), (-0.3, -0.85, 0.28), (0.3, -0.8, 0.3), (0.05, -1.35, 0.26)):
         _circle(ctx, x + dx * s, base + dy * s, r * s, LEAF, lw=1.2)
+    _circle(ctx, x + 0.12 * s, base - 1.1 * s, 0.14 * s, mix(LEAF, (1, 1, 0.6), 0.35), outline=False)
 
 
 def _brazier(ctx, x, y, s, glow):
@@ -139,13 +151,13 @@ def _sky(ctx, W, H, t, cfg, tod):
     g.add_color_stop_rgb(0.55, *mid)
     g.add_color_stop_rgb(1, *low)
     ctx.set_source(g)
-    ctx.rectangle(0, 0, W, H)  # chỉ phủ đúng khung hình để tiết kiệm thời gian vẽ
+    ctx.rectangle(0, 0, W, H)
     ctx.fill()
     if tod == "night":
         for fx, fy, b in STARS:
-            ctx.arc(fx * W, fy * H, 1.0 + 0.8 * b, 0, TAU)
-            ctx.set_source_rgba(1, 1, 0.95, 0.5 + 0.5 * b)
-            ctx.fill()
+            ctx.rectangle(fx * W, fy * H, 1.5 + b, 1.5 + b)
+        ctx.set_source_rgba(1, 1, 0.95, 0.85)
+        ctx.fill()
         _circle(ctx, 0.78 * W, 0.16 * H, 0.035 * H, (0.95, 0.95, 0.88), outline=False)
         return
     sx = cfg["sun"] * W
@@ -159,27 +171,29 @@ def _sky(ctx, W, H, t, cfg, tod):
     ctx.fill()
     _circle(ctx, sx, sy, 0.045 * H, (1.0, 0.97, 0.85), outline=False)
     cc = mix(low, (1, 1, 1), 0.7)
+    ctx.set_source_rgb(*cc)
     for fx, fy, sc, sp in CLOUDS:
         cx = ((fx * W + t * sp * 18.0) % (1.6 * W)) - 0.3 * W
         cy = fy * H
         r = 0.035 * H * sc
         for dx, dy, rr in ((0, 0, 1.0), (r * 0.9, -r * 0.3, 0.8), (-r * 0.8, -r * 0.2, 0.7)):
-            _circle(ctx, cx + dx, cy + dy, r * rr, cc, outline=False)
+            ctx.new_sub_path()
+            ctx.arc(cx + dx, cy + dy, r * rr, 0, TAU)
+    ctx.fill()
 
 
 # ---------------------------------------------------------------- lớp xa
 def _scenery(ctx, W, H, off, cfg, tod):
-    """Đồi và tùng xa: vẽ sau tường nên chỉ lộ qua các ô cửa sổ."""
-    tint = mix(HILL, cfg["light"], 0.12 * cfg["la"])
-    ctx.move_to(-0.4 * W + off, 0.5 * H)
-    for i in range(0, 12):
-        x = -0.4 * W + off + i * 0.15 * W
-        ctx.line_to(x, 0.42 * H - 0.05 * H * math.sin(i * 1.7))
-    ctx.line_to(1.4 * W + off, 0.5 * H)
-    ctx.close_path()
-    _c = ctx.set_source_rgb
-    _c(*tint)
-    ctx.fill()
+    """Hai lớp đồi và rừng tùng, chỉ lộ qua cửa sổ."""
+    for col, amp, ph, y0 in ((mix(HILL2, cfg["light"], 0.1 * cfg["la"]), 0.03, 0.6, 0.38),
+                             (mix(HILL, cfg["light"], 0.12 * cfg["la"]), 0.05, 1.7, 0.44)):
+        ctx.move_to(-0.4 * W + off, 0.56 * H)
+        for i in range(0, 12):
+            ctx.line_to(-0.4 * W + off + i * 0.15 * W, y0 * H - amp * H * math.sin(i * ph * 2.7 + ph))
+        ctx.line_to(1.4 * W + off, 0.56 * H)
+        ctx.close_path()
+        ctx.set_source_rgb(*col)
+        ctx.fill()
     for fx, hh, dk in PINES:
         x = off + fx * 1.6 * W - 0.3 * W
         base = 0.5 * H
@@ -206,17 +220,21 @@ def _far(ctx, W, H, off, cfg, tod):
     ctx.set_source_rgb(*VERM_D)
     ctx.fill()
     ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    segs = []
     for wx in wins:
         wr, wb = wx + 0.1 * W, 0.52 * H
         for k in range(1, 4):
             xx = wx + 0.1 * W * k / 4
-            _seg(ctx, (xx, 0.2 * H), (xx, wb), 2.5, WOOD, outline=False)
-        for k in range(1, 4):
+            segs.append(((xx, 0.2 * H), (xx, wb)))
             yy = 0.2 * H + 0.32 * H * k / 4
-            _seg(ctx, (wx, yy), (wr, yy), 2.5, WOOD, outline=False)
-        for p, q in (((wx, 0.2 * H), (wr, 0.2 * H)), ((wx, wb), (wr, wb)),
-                     ((wx, 0.2 * H), (wx, wb)), ((wr, 0.2 * H), (wr, wb))):
-            _seg(ctx, p, q, 5, WOOD, outline=False)
+            segs.append(((wx, yy), (wr, yy)))
+    _lines(ctx, segs, 2.5, WOOD)
+    frame = []
+    for wx in wins:
+        wr, wb = wx + 0.1 * W, 0.52 * H
+        frame += [((wx, 0.2 * H), (wr, 0.2 * H)), ((wx, wb), (wr, wb)),
+                  ((wx, 0.2 * H), (wx, wb)), ((wr, 0.2 * H), (wr, wb))]
+    _lines(ctx, frame, 5, WOOD)
     for i in range(-2, 7):
         bx = off + W * (0.16 + i * 0.2)
         _rect(ctx, bx, 0.15 * H, bx + 0.05 * W, 0.72 * H, INDIGO, 1.5)
@@ -224,7 +242,10 @@ def _far(ctx, W, H, off, cfg, tod):
         _seg(ctx, (bx + 0.025 * W, 0.3 * H), (bx + 0.025 * W, 0.7 * H), 2, GOLD, outline=False)
     for i in range(-3, 9):
         for j in range(3):
-            _circle(ctx, off + W * i * 0.1 + 0.05 * W, 0.58 * H + j * 0.04 * H, 2.0, GOLD, outline=False)
+            ctx.new_sub_path()
+            ctx.arc(off + W * i * 0.1 + 0.05 * W, 0.58 * H + j * 0.04 * H, 2.0, 0, TAU)
+    ctx.set_source_rgb(*GOLD)
+    ctx.fill()
     _rect(ctx, x0, 0, x1, 0.12 * H, WOOD_D, 1.5)
     for i in range(-2, 8):
         bx = off + W * (i * 0.25)
@@ -232,13 +253,9 @@ def _far(ctx, W, H, off, cfg, tod):
         _circle(ctx, bx + 0.025 * W, 0.065 * H, 0.012 * H, GOLD, outline=False)
     _rect(ctx, x0, fy, x1, H + 4, FLOOR, 0)
     vpx, vpy = W * 0.5 + off, fy - 0.1 * H
-    for k in range(-10, 11):
-        bxp = W * 0.5 + k * 0.18 * W + off
-        _seg(ctx, (vpx, vpy), (bxp, H + 4), 1.3, shade(FLOOR, 0.78), outline=False)
-    for s in (0.15, 0.4, 0.7):
-        yy = fy + (H - fy) * s
-        _seg(ctx, (x0, yy), (x1, yy), 1.3, shade(FLOOR, 0.78), outline=False)
-    # vệt nắng từ cửa sổ, nghiêng theo cùng hướng với bóng cột (lean)
+    fl = [((vpx, vpy), (W * 0.5 + k * 0.18 * W + off, H + 4)) for k in range(-10, 11)]
+    fl += [((x0, fy + (H - fy) * s), (x1, fy + (H - fy) * s)) for s in (0.15, 0.4, 0.7)]
+    _lines(ctx, fl, 1.3, shade(FLOOR, 0.78))
     la = cfg["la"]
     if la > 0:
         far_y = fy + 0.12 * H
@@ -260,16 +277,17 @@ def _mid(ctx, W, H, off, cfg, tod):
     dx0, dx1 = off + 0.36 * W, off + 0.64 * W
     if k > 0:
         _shadow(ctx, (dx0 + dx1) / 2, fy, 0.07 * H, dx1 - dx0, lean, k)
+    _rect(ctx, dx0 - 0.02 * W, fy - 0.03 * H, dx1 + 0.02 * W, fy, VERM_D, 2.0)  # bậc thềm phụ
     _rect(ctx, dx0, fy - 0.07 * H, dx1, fy, VERM, 2.0)
     _rect(ctx, dx0, fy - 0.07 * H, dx1, fy - 0.06 * H, GOLD, 1.5)
     cx = off + 0.5 * W
     _rect(ctx, cx - 0.06 * W, fy - 0.26 * H, cx + 0.06 * W, fy - 0.2 * H, INDIGO, 1.5)
     _rect(ctx, cx - 0.09 * W, fy - 0.2 * H, cx + 0.09 * W, fy - 0.07 * H, VERM, 1.5)
+    _rect(ctx, cx - 0.09 * W, fy - 0.2 * H, cx - 0.06 * W, fy - 0.07 * H, VERM_D, 0)
     _rect(ctx, cx - 0.1 * W, fy - 0.3 * H, cx + 0.1 * W, fy - 0.27 * H, GOLD, 1.5)
     for sgn in (-1, 1):
         _seg(ctx, (cx + sgn * 0.09 * W, fy - 0.2 * H), (cx + sgn * 0.09 * W, fy - 0.12 * H), 5, GOLD)
         _circle(ctx, cx + sgn * 0.09 * W, fy - 0.2 * H, 0.012 * H, (0.9, 0.5, 0.2), outline=False)
-    # cây cảnh hai bên điện, ngoài hàng cột
     for px in (0.04, 0.96):
         _potted(ctx, off + px * W, fy, 0.09 * H)
     for vx in (0.12, 0.88):
@@ -297,25 +315,36 @@ def _near(ctx, W, H, off, cfg, tod):
     _seg(ctx, (-0.2 * W + off, ry + 0.045 * H), (1.2 * W + off, ry + 0.045 * H), 2, GOLD, outline=False)
     for i in range(-2, 16):
         cxm = off + W * i * 0.09
-        _circle(ctx, cxm, ry + 0.07 * H, 0.011 * H, GOLD, outline=False)
-        _circle(ctx, cxm + 0.045 * W, ry + 0.07 * H, 0.006 * H, INDIGO, outline=False)
+        ctx.new_sub_path()
+        ctx.arc(cxm, ry + 0.07 * H, 0.011 * H, 0, TAU)
+    ctx.set_source_rgb(*GOLD)
+    ctx.fill()
+    for i in range(-2, 16):
+        ctx.new_sub_path()
+        ctx.arc(off + W * i * 0.09 + 0.045 * W, ry + 0.07 * H, 0.006 * H, 0, TAU)
+    ctx.set_source_rgb(*INDIGO)
+    ctx.fill()
     tc = mix(FELT, (1, 1, 1), 0.15)
+    tf = []
     for fx, fy2, fz in TUFTS:
         x = -0.2 * W + off + fx * 1.4 * W
         y = ry + 0.02 * H + fy2 * (H - ry)
-        _seg(ctx, (x, y), (x + 2 + 2 * fz, y - 4 - 3 * fz), 1.2, tc, outline=False)
+        tf.append(((x, y), (x + 2 + 2 * fz, y - 4 - 3 * fz)))
+    _lines(ctx, tf, 1.2, tc)
     for px in (0.035, 0.965):
         _column(ctx, off + px * W, -0.05 * H, ry + 0.03 * H, 0.06 * W, H, lean, k)
     _vase(ctx, off + 0.09 * W, ry + 0.02 * H, 0.09 * H)
     if k > 0:
         _shadow(ctx, off + 0.09 * W, ry + 0.02 * H, 0.09 * H, 0.1 * W, lean, k * 0.6)
     _brazier(ctx, off + 0.91 * W, ry + 0.04 * H, 0.03 * H, 1.0 if tod == "night" else 0.0)
-    vg = cairo.RadialGradient(W / 2, H / 2, 0.35 * H, W / 2, H / 2, 0.8 * W)
-    vg.add_color_stop_rgba(0, 0, 0, 0, 0.0)
-    vg.add_color_stop_rgba(1, 0.05, 0.02, 0.02, 0.28)
-    ctx.set_source(vg)
-    ctx.rectangle(0, 0, W, H)
-    ctx.fill()
+    # tối góc: hai dải gradient tuyến tính (rẻ hơn gradient radial toàn khung)
+    for x0, x1 in ((0, 0.12 * W), (W, 0.88 * W)):
+        vg = cairo.LinearGradient(x0, 0, x1, 0)
+        vg.add_color_stop_rgba(0, 0.05, 0.02, 0.02, 0.28)
+        vg.add_color_stop_rgba(1, 0.05, 0.02, 0.02, 0.0)
+        ctx.set_source(vg)
+        ctx.rectangle(min(x0, x1), 0, abs(x1 - x0), H)
+        ctx.fill()
 
 
 # ---------------------------------------------------------------- điểm vào

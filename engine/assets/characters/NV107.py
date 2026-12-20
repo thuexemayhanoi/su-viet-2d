@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """NV107 - Bô lão Diên Hồng (Việt, dân). Cutout 2D bằng cairo.
-Chỉ dùng math, cairo và engine.rig (hàm tiện ích + pose)."""
+Chỉ dùng math, cairo và engine.rig (hàm tiện ích + pose). Không dùng clip để vẽ nhanh."""
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose
 
@@ -50,22 +50,21 @@ def _ell(ctx, x, y, rx, ry, rgb, lw=0.0, lw_rgb=OUTLINE, outline=True):
 
 
 def _ball(ctx, x, y, r, rgb, dark, lw=1.8):
-    ctx.save()
-    ctx.arc(x, y, r, 0, TAU); ctx.clip()
-    _c(ctx, dark); ctx.paint()
-    ctx.arc(x + LIGHT[0] * 0.35 * r, y + LIGHT[1] * 0.35 * r, r * 0.92, 0, TAU)
+    """Hình cầu đổ khối, không dùng clip: nền tối + mảng sáng nhỏ hơn nằm trong."""
+    ctx.arc(x, y, r, 0, TAU); _c(ctx, dark); ctx.fill()
+    ctx.arc(x + LIGHT[0] * 0.26 * r, y + LIGHT[1] * 0.26 * r, r * 0.72, 0, TAU)
     _c(ctx, rgb); ctx.fill()
-    ctx.restore()
+    ctx.arc(x + LIGHT[0] * 0.14 * r, y + LIGHT[1] * 0.14 * r, r * 0.86, 0, TAU)
+    _c(ctx, mix(rgb, dark, 0.15)); ctx.set_line_width(max(1.0, 0.1 * r)); ctx.stroke()
     ctx.arc(x, y, r, 0, TAU); ctx.set_line_width(lw); _c(ctx, OUTLINE); ctx.stroke()
 
 
 def _robe(ctx, pts, rgb, lw=2.0):
-    ctx.save()
-    _path(ctx, pts); ctx.clip()
-    _c(ctx, shade(rgb, 0.56)); ctx.paint()
-    ctx.translate(-6, -2)
-    _path(ctx, pts); _c(ctx, rgb); ctx.fill()
-    ctx.restore()
+    """Áo: nền tối, mảng sáng co về phía trái (nguồn sáng), không clip."""
+    _path(ctx, pts); _c(ctx, shade(rgb, 0.56)); ctx.fill()
+    x0 = min(p[0] for p in pts)
+    lit = [(x0 + (p[0] - x0) * 0.84, p[1]) for p in pts]
+    _path(ctx, lit); _c(ctx, rgb); ctx.fill()
     _seg(ctx, (pts[0][0] + 5, pts[0][1] + 6), (pts[-1][0] + 5, pts[-1][1] - 6), 2.5, shade(rgb, 1.3), outline=False)
     _path(ctx, pts); ctx.set_line_width(lw); _c(ctx, OUTLINE); ctx.stroke()
 
@@ -183,7 +182,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     hip = (0, -52 - p["bob"])
     lean = p["lean"] + 6
     sh = _pt(hip, 180 + lean, 30)
-    hc = _pt(sh, 180 + lean - 10, 14)
+    hc = _pt(sh, 180 + lean - 10, 15)
     n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
 
     def leg(lg, col):
@@ -218,7 +217,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
         _seg(ctx, bot, top, 3.2, WOOD)
         _seg(ctx, (bot[0] - 1, bot[1] - 4), (top[0] - 1, top[1] + 4), 1.0, shade(WOOD, 1.4), outline=False)
         _ell(ctx, bot[0], bot[1] + 1, 3.6, 1.4, (0.25, 0.16, 0.08))
-    _head(ctx, hc[0], hc[1], 11.0, skin, expr, mouth)
+    _head(ctx, hc[0], hc[1], 11.5, skin, expr, mouth)
     _ell(ctx, hF[0], hF[1], 3.6, 3.6, skin, lw=1)
     ctx.restore()
     if lying:   # gậy nằm dưới đất, không xoay theo thân
