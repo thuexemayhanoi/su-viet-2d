@@ -92,3 +92,7 @@ python tools/v3_verify.py --reel out/six.mp4
 ## 08 • Điểm dừng bàn giao
 
 Đã dựng lại chế độ tự chọn ở 480p, nghe và giải mã đầy đủ. Xem phần bổ sung trong docs/QA_CINEMATIC_V3.md. Đã có MP4 T21 V2, V3 720p, V3 480p nhẹ, bản xếp dọc, sáu cảnh im tiếng và bản tự chọn 480p. Chỉ đưa mã cùng tài liệu vào Git. Bản PDF tóm tắt năm tệp đầu, kết quả chế độ tự chọn được lưu ở báo cáo Git. Hãy dùng HEAD của cinematic-v3. Không cần dựng lại từ V2 để tiếp tục. Chưa merge hoặc triển khai hàng loạt.
+
+## 09 • Duyệt hợp nhất ngày 20/12/2026
+
+Chủ dự án đã duyệt đưa cinematic-v3 vào main. Bản đã kiểm 1f97961 chứa toàn bộ lịch sử V2 từ PR #15. Kiểm tra trước hợp nhất trên nền main dc90815 cho kết quả 19/19 test đạt, Ruff đạt với các mô-đun V3. Thay đổi sau bản đã kiểm chỉ cập nhật hướng dẫn bàn giao. Sau khi hợp nhất, lấy main mới nhất làm mốc để tiếp tục. V3 vẫn bật theo yêu cầu và chưa có lệnh sản xuất 81 phim.
