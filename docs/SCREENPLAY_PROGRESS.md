@@ -77,3 +77,19 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 16 • T76–T80
 
 30 cảnh/58 phút mới; tổng 80/81 bản nháp, 553 cảnh, 869 phút, 40.656 đơn vị từ; 67 DRAFT_REVIEW, 13 REVISION_REQUIRED, 1 NOT_WRITTEN; 82 nguồn. T76 là đoạn lui Tam Điệp; validator phát hiện thiếu góc cận, đã sửa thành 3 cảnh tổng 4 phút, chạy lại đạt cấu trúc. T77 giữ Gián Khẩu trong nhóm tiền tiêu, chưa xác định thành phần quân cụ thể; T78 Hà Hồi đầu hàng. T79 Ngọc Hồi hoàn thành bản văn học 22 phút, 11 cảnh, giữ demo engine 51 giây nguyên trạng. T80 ghi tranh luận Đô đốc Long/Đặng Tiến Đông theo nghiên cứu GS Phan Huy Lê và các nhận định khác, chặn tích hợp chưa xác định. Không TEXT_QA_PASS, 0/50 phim dài. T81 là bản còn lại; sau đó cần checkpoint 81 và chuyển phim dài theo Bible, giữ QA chưa đạt. Không render/TTS/merge.
+
+## Lô 17 • T81 (lô cuối trận, 1 ID)
+
+T81 thêm 6 cảnh/12 phút, vai trò đoạn hậu chiến; chặn tích hợp do cầu phao sông Hồng không được nguồn S77 xác nhận là một trận độc lập (preset bridge_collapse chưa phù hợp). Bổ sung S84 về bang giao Ngô Thì Nhậm. Không render, không TTS.
+
+### Checkpoint hoàn thành bản nháp văn học trận
+
+- **81/81** bản nháp, 559 cảnh, **881 phút**, 41.187 đơn vị từ tách bằng khoảng trắng; 83 mục nguồn đã tra.
+- **67 DRAFT_REVIEW, 14 REVISION_REQUIRED:** T10, T14, T24, T29, T30, T34, T35, T45, T51, T59, T65, T70, T80, T81. Không còn demo-only hay NOT_WRITTEN ở trận. T21/T79 đầy đủ timeline văn học, file engine gốc giữ nguyên.
+- **0 TEXT_QA_PASS**, không phải 81 thành phẩm đạt QA. Điểm trung bình sơ bộ do người viết chấm, không phải độc lập: lịch sử 8,61; chuyện 8,10; MC 8,05; thoại 8,00; camera 8,03; nhất quán 8,00; tích hợp 6,79; thời lượng 7,50. Validator qua ID, tồn tại tài sản NV/BC, timeline, nhãn thoại và nguồn.
+- Tổng cue lời dự kiến 17.872/52.860 giây (33,81% thời lượng); phần còn lại dành cho hình, nhạc, khoảng lặng. Đây là **ước lượng**, nhiều beat còn khái quát; cần kiểm nhịp và bổ sung nội dung hình/thoại phù hợp, chưa chứng minh đủ thời lượng xem hấp dẫn. Không tạo giọng để đo.
+- Kiểm tra diff với main: battles/, data/, bible/, engine/, .github/, README.md, CLAUDE.md không đổi. Main 9d2884d97ffc9cc8d979e890383ca81196a73ec0.
+
+### Tiếp nối giai đoạn phim dài
+
+**0/50 kịch bản phim dài hoàn chỉnh**. Bắt đầu P01–P05 theo thứ tự Bible, giữ từng phút gốc và tổng 2.500 phút; khai triển đầy đủ ba hồi, câu thoại riêng, timeline, asset ID và battle_ref (không sao chép toàn bộ Txx để đếm lặp phút). Đối chiếu hai bản chất sử/truyền thuyết/hư cấu; dự kiến thời lượng đọc và nhịp hình; không coi đề cương hoặc lời dẫn chung chung là kịch bản hoàn chỉnh. Các trận chưa qua QA vẫn phải được rà tiếp khi tích hợp văn học vào phim, không tự nâng điểm và không sửa engine. Push mỗi lô 5 phim, checkpoint và matrix; lô cuối T81 là ngoại lệ 1 vì kết thúc danh mục trận. Khóa sản xuất, render, TTS, merge main tiếp tục tuyệt đối.

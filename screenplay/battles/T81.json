@@ -1,0 +1,449 @@
+{
+  "id": "T81",
+  "asset_ids": [
+    "BC73",
+    "K23",
+    "K25",
+    "K26",
+    "NV164",
+    "NV166",
+    "NV177",
+    "NV178"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S80",
+    "S84"
+  ],
+  "context": "Kết cục cuộc kháng chiến chống Thanh dịp Tết Kỷ Dậu 1789, khi thắng lợi Ngọc Hồi và Khương Thượng–Đống Đa làm quân Thanh rời Thăng Long. Hoàng Lê nhất thống chí kể sự hỗn loạn ở cầu phao sông Hồng.",
+  "outcome": "Quân Thanh thất bại, Thăng Long được giải phóng; triều Tây Sơn chuyển sang việc ổn định và bang giao.",
+  "historical_limits": "T81 là đoạn hậu chiến, không đủ chứng cứ coi cầu phao là trận truy kích độc lập. Nguồn văn học ghi cầu phao đứt, không mô phỏng sự hỗn loạn, hành trình cá nhân, chết đuối, hoặc quy trách nhiệm cụ thể. Không gán tâm lý Tôn Sĩ Nghị/Lê Chiêu Thống. Không coi hòa bình chấm dứt mọi xung đột nội bộ.",
+  "pronunciation": "Sông Hồng; Tôn Sĩ Nghị; Lê Chiêu Thống; Ngô Thì Nhậm; Thăng Long.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "Preset bridge_collapse giả định trận truy kích, nguồn S77 kể hậu quả tháo lui; cần chuyển chức năng và duyệt trước tích hợp. Giữ BC73 và ID T81."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S77, S78 và S80 xác nhận kết cục; không chứng minh trận cầu phao riêng"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Khép chiến dịch qua đời sống, hòa bình và bang giao"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC tiết chế, phân biệt văn học và lịch sử"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại tái dựng Ngô Thì Nhậm và Quang Trung"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sông, thành phố, nhịp hậu chiến"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Tách hai trận trước với đoạn kết"
+    },
+    "integration": {
+      "score": 6,
+      "evidence": "Preset cần chuyển mục đích"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "6 cảnh 12 phút"
+    }
+  },
+  "minutes": 12,
+  "title": "Cầu phao sông Hồng",
+  "narrator": "Ngọc Linh",
+  "film": "P50",
+  "engine_id": "T81",
+  "engine_file": "battles/T81_cau_phao_song_hong.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV164",
+    "tuong_B_NV178"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T81-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC73",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng xuân, mây bạc",
+      "beats": [
+        "Sông Hồng rộng nhìn từ xa",
+        "Thành Thăng Long ở nền tượng trưng",
+        "Chữ Tết Kỷ Dậu 1789",
+        "Khung nước lặng"
+      ],
+      "audio_direction": "Nước, tiếng gió, dây trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi tại Ngọc Hồi và Khương Thượng, Đống Đa đã làm tình thế chiếm giữ Thăng Long của quân Thanh sụp đổ. Tôn Sĩ Nghị phải rời Đại Việt; Lê Chiêu Thống cũng không giữ được địa vị ở kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí kể lại sự hỗn loạn liên quan đến cầu phao trên sông Hồng. Phần này là câu chuyện về hậu quả của thất bại, không phải xác nhận tồn tại một trận đánh mới mang tên cầu phao.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Sông Hồng rộng nhìn từ xa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thành Thăng Long ở nền tượng trưng"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ Tết Kỷ Dậu 1789"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Khung nước lặng"
+        }
+      ]
+    },
+    {
+      "id": "T81-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC73",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh tản trên mặt nước và giấy",
+      "beats": [
+        "Chữ Hoàng Lê nhất thống chí",
+        "Tên Tôn Sĩ Nghị và Lê Chiêu Thống",
+        "Hình cầu phao ở khoảng xa như biểu tượng",
+        "Không chiếu cảnh người bị nạn"
+      ],
+      "audio_direction": "Gió, tiếng nước, khoảng lặng",
+      "lines": [
+        {
+          "start": 135,
+          "end": 160,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí là tác phẩm chương hồi gắn với nhiều biến động cuối thế kỷ mười tám. Khi đọc, ta có thể thấy sự thay đổi của thời thế qua cách tác giả khắc họa nhân vật. Nhưng không nên coi mọi miêu tả tâm lý và lời thoại là sự thật được xác nhận độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 175,
+          "end": 187,
+          "speaker": "Ngọc Linh",
+          "text": "Điều vững chắc hơn là kết cục chính trị: quân Thanh thất bại và sự can thiệp nhằm khôi phục địa vị của Lê Chiêu Thống không thành.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Chữ Hoàng Lê nhất thống chí"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tên Tôn Sĩ Nghị và Lê Chiêu Thống"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hình cầu phao ở khoảng xa như biểu tượng"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Không chiếu cảnh người bị nạn"
+        }
+      ]
+    },
+    {
+      "id": "T81-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC73",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng chiếu trên bờ",
+      "beats": [
+        "Quân sĩ Tây Sơn nhìn thành ở xa",
+        "Hai người cất đồ dùng",
+        "Một người đỡ chén nước",
+        "Hình thuyền dân ở nền"
+      ],
+      "audio_direction": "Tiếng vải và nước",
+      "lines": [
+        {
+          "start": 255,
+          "end": 263,
+          "speaker": "Quân lính",
+          "text": "Nghe nói kinh thành đã yên. Tôi cứ nghĩ đến những người còn ở trong nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267,
+          "end": 274,
+          "speaker": "Quân lính",
+          "text": "Họ đã chịu nhiều lo lắng. Bây giờ có khi còn chưa dám mở cửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 278,
+          "end": 283,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn trông thấy một phiên chợ trở lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 287,
+          "end": 293,
+          "speaker": "Quân lính",
+          "text": "Rồi người bán hàng lại gọi nhau, trẻ con lại chạy ra đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 297,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cuộc đối thoại của hai người vô danh hư cấu, tượng trưng cho hy vọng trở về đời sống thường ngày.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Quân sĩ Tây Sơn nhìn thành ở xa"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hai người cất đồ dùng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Một người đỡ chén nước"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hình thuyền dân ở nền"
+        }
+      ]
+    },
+    {
+      "id": "T81-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC73",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ấm trên bàn và người",
+      "beats": [
+        "Ngô Thì Nhậm và Quang Trung trong không gian hậu chiến tượng trưng",
+        "Tờ giấy không có chữ",
+        "Chén trà",
+        "Góc ngang hai người"
+      ],
+      "audio_direction": "Giấy, dây mộc",
+      "lines": [
+        {
+          "start": 375,
+          "end": 384,
+          "speaker": "NV164",
+          "text": "Nhà Thanh đã thất bại trong cuộc chiến này. Nhưng việc sau chiến thắng cũng phải được lo cẩn thận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 388,
+          "end": 396,
+          "speaker": "NV166",
+          "text": "Muốn dân được yên lâu dài, cần xử lý quan hệ với phương Bắc bằng việc bang giao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 400,
+          "end": 408,
+          "speaker": "NV164",
+          "text": "Đất nước phải được tôn trọng, đồng thời người dân không phải lại chịu một cuộc chiến mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 412,
+          "end": 418,
+          "speaker": "NV166",
+          "text": "Thần hiểu. Việc ấy cần công sức và sự cân nhắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 422,
+          "end": 428,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại hư cấu, không phải văn thư hoặc biên bản triều nghị.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Ngô Thì Nhậm và Quang Trung trong không gian hậu chiến tượng trưng"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Tờ giấy không có chữ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chén trà"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Góc ngang hai người"
+        }
+      ]
+    },
+    {
+      "id": "T81-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC73",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh xuân trên trang giấy",
+      "beats": [
+        "Tên Ngô Thì Nhậm",
+        "Chữ bang giao sau 1789",
+        "Hình thành và làng xa",
+        "Hình cây nảy lộc"
+      ],
+      "audio_direction": "Sáo dịu, tiếng gió",
+      "lines": [
+        {
+          "start": 495,
+          "end": 512,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thắng lợi đầu xuân, Ngô Thì Nhậm được giao giữ vai trò quan trọng trong công việc ngoại giao với nhà Thanh. Sự kiện ấy nhắc rằng bảo vệ nền độc lập không chỉ diễn ra trên chiến trường.",
+          "label": "narration"
+        },
+        {
+          "start": 527,
+          "end": 547,
+          "speaker": "Ngọc Linh",
+          "text": "Giữ hòa bình, lập lại trật tự và ổn định đời sống đều cần những quyết định chính trị về sau. Tuy nhiên, đất nước còn những mâu thuẫn nội bộ; thắng quân Thanh không có nghĩa tất cả cuộc chiến trong thời Tây Sơn đều đã kết thúc.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Tên Ngô Thì Nhậm"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chữ bang giao sau 1789"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Hình thành và làng xa"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hình cây nảy lộc"
+        }
+      ]
+    },
+    {
+      "id": "T81-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC73",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh ấm trên sông",
+      "beats": [
+        "Sông Hồng và Thăng Long",
+        "Người dân làm việc tượng trưng",
+        "Hòa lại hình đồng bãi Bạch Đằng và Chi Lăng từ xa",
+        "Khép trên dòng sông"
+      ],
+      "audio_direction": "Nhạc tổng kết trang nghiêm, kết lặng",
+      "lines": [
+        {
+          "start": 615,
+          "end": 643,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng đầu xuân Kỷ Dậu ghi dấu một cuộc kháng chiến bảo vệ quyền tự chủ của đất nước. Từ những câu chuyện rất xa của Âu Lạc đến các cuộc kháng chiến thời nhà Trần, Lam Sơn và Tây Sơn, lịch sử chứa nhiều biến đổi, không chỉ có chiến thắng mà còn có thất bại, lựa chọn khó khăn và câu hỏi chưa giải được.",
+          "label": "narration"
+        },
+        {
+          "start": 658,
+          "end": 677,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin khép lại phần chiến trường của câu chuyện Sử Việt bằng hình ảnh con sông chảy qua những làng quê. Điều quý giá nhất của việc giữ nước là để người dân được sống và xây dựng quê hương trong hòa bình.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Sông Hồng và Thăng Long"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Người dân làm việc tượng trưng"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Hòa lại hình đồng bãi Bạch Đằng và Chi Lăng từ xa"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Khép trên dòng sông"
+        }
+      ]
+    }
+  ]
+}
