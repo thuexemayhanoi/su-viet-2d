@@ -1,0 +1,323 @@
+{
+  "id": "T57",
+  "asset_ids": [
+    "BC54",
+    "K20",
+    "K21",
+    "NV136",
+    "NV141",
+    "NV146",
+    "NV160"
+  ],
+  "sources": [
+    "S64"
+  ],
+  "context": "Lê Lợi khởi binh Lam Sơn đầu 1418, xưng Bình Định Vương; thắng lợi Lạc Thủy ghi trong Toàn thư có Lê Thạch, Lê Ngân và các tướng.",
+  "outcome": "Nghĩa quân thắng cuộc giao tranh đầu 1418 nhưng tiếp tục gặp hiểm nguy và thiếu lương.",
+  "historical_limits": "Lạc Thủy có các giả thuyết vị trí; BC54 chỉ minh họa rừng Lam Sơn. Dị bản quan hệ Lê Thạch với Lê Lợi không đặt thành lời xác quyết.",
+  "pronunciation": "Lam Sơn; Lạc Thủy; Bình Định Vương; Mã Kỳ; Lê Thạch.",
+  "issues": [
+    "Cần thêm nguồn khảo địa danh Lạc Thủy; dùng BC54 tượng trưng."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 mục 1418, chú giải 1387"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Mở khởi nghĩa rồi thử thách"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC rõ bối cảnh"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời nói giản dị của người mới tụ nghĩa"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Rừng Thanh Hóa, ánh sớm"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không dùng tước vua trước 1428"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Không có BC riêng Lạc Thủy"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước tính"
+    }
+  },
+  "minutes": 8,
+  "title": "Phục kích đầu tiên của Lam Sơn",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P36",
+  "engine_id": "T57",
+  "engine_file": "battles/T57_phuc_kich_dau_tien_cua_lam_son.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T57-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh qua lớp rừng",
+      "beats": [
+        "Rừng núi Thanh Hóa",
+        "Bóng người làm nương",
+        "Cờ Lam Sơn quy ước",
+        "Chữ 1418"
+      ],
+      "audio_direction": "Chim rừng, sáo trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 34,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu năm một nghìn bốn trăm mười tám, Lê Lợi dựng cờ khởi nghĩa tại Lam Sơn, xưng Bình Định Vương. Đất nước đã chịu sự cai trị của nhà Minh hơn mười năm. Nhiều cuộc nổi dậy đã diễn ra và không thành công.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 67,
+          "speaker": "Ngọc Linh",
+          "text": "Lực lượng Lam Sơn còn ít và phải đối diện với một bộ máy cai trị có quân đội. Toàn thư ghi trận thắng đầu ở Lạc Thủy, nơi việc xác định địa điểm cụ thể vẫn có ý kiến khác nhau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Rừng núi Thanh Hóa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Bóng người làm nương"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ Lam Sơn quy ước"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ 1418"
+        }
+      ]
+    },
+    {
+      "id": "T57-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC54",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh rừng lọc qua lá",
+      "beats": [
+        "Lê Lợi đứng trước người mới tới",
+        "Lê Thạch đặt chiếc giỏ xuống",
+        "Lê Ngân trao nước",
+        "Cờ phía sau không phô lớn"
+      ],
+      "audio_direction": "Tiếng lá, tiếng chân",
+      "lines": [
+        {
+          "start": 135,
+          "end": 140,
+          "speaker": "Quân lính",
+          "text": "Tôi là người làm nương. Chưa từng ở trong quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 144,
+          "end": 155,
+          "speaker": "NV136",
+          "text": "Người biết trồng cây, biết nuôi gia đình, biết sống cùng xóm làng thì đã có việc đáng quý của mình. Đến đây sẽ học thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 164,
+          "speaker": "NV146",
+          "text": "Anh uống nước đi. Đường núi còn vất vả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168,
+          "end": 178,
+          "speaker": "NV141",
+          "text": "Ta còn phải cùng nhau chịu đói rét. Đừng nghĩ có cờ nghĩa rồi thì mọi việc tự nhiên dễ dàng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 185,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi xin ở lại.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Lợi đứng trước người mới tới"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Lê Thạch đặt chiếc giỏ xuống"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Lê Ngân trao nước"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cờ phía sau không phô lớn"
+        }
+      ]
+    },
+    {
+      "id": "T57-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC54",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nắng xuyên cành trên áo",
+      "beats": [
+        "Chữ Lạc Thủy",
+        "Tên Lê Thạch, Lê Ngân",
+        "Cờ Minh và Lam Sơn quy ước",
+        "Mờ giao tranh ở hậu cảnh"
+      ],
+      "audio_direction": "Trống thoáng, gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 268,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi lực lượng của Mã Kỳ đối đầu nghĩa quân. Lê Thạch, Lê Ngân, Đinh Bồ cùng các tướng khác được nêu tên trong thắng lợi Lạc Thủy.",
+          "label": "narration"
+        },
+        {
+          "start": 272,
+          "end": 275,
+          "speaker": "Quân lính",
+          "text": "Giữ lòng vì quê hương!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 279,
+          "end": 299,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là một kết quả đáng khích lệ đối với cuộc khởi nghĩa mới bắt đầu. Nhưng sử cũng chép ngay sau đó lực lượng Lam Sơn gặp tình thế rất nguy hiểm. Thắng một trận chưa đủ để an toàn trước một đối phương lớn hơn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Chữ Lạc Thủy"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Lê Thạch, Lê Ngân"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cờ Minh và Lam Sơn quy ước"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mờ giao tranh ở hậu cảnh"
+        }
+      ]
+    },
+    {
+      "id": "T57-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều chuyển lạnh",
+      "beats": [
+        "Rừng xuôi về dãy núi",
+        "Bao lương vơi",
+        "Chữ Chí Linh",
+        "Hòa sương dày"
+      ],
+      "audio_direction": "Nhạc chậm, tiếng gió",
+      "lines": [
+        {
+          "start": 375,
+          "end": 388,
+          "speaker": "Ngọc Linh",
+          "text": "Nghĩa quân phải chịu thiếu thốn nghiêm trọng và những mất mát ngay trong thời gian đầu. Lê Lợi và những người còn lại tìm cách duy trì lực lượng.",
+          "label": "narration"
+        },
+        {
+          "start": 403,
+          "end": 422,
+          "speaker": "Ngọc Linh",
+          "text": "Giai đoạn ấy còn gắn với một nhân vật được tưởng niệm đặc biệt trong lịch sử nhà Lê: Lê Lai. Câu chuyện về ông có nhiều truyền kể, và cần được đọc cùng những nguồn sử ghi người, việc của buổi đầu Lam Sơn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Rừng xuôi về dãy núi"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Bao lương vơi"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chữ Chí Linh"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hòa sương dày"
+        }
+      ]
+    }
+  ]
+}

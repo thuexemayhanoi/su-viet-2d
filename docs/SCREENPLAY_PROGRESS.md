@@ -57,3 +57,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 11 • T51–T55
 
 32 cảnh/64 phút mới; tổng 55/81 bản nháp, 410 cảnh, 585 phút, 29.343 đơn vị từ. 46 DRAFT_REVIEW, 9 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 25 NOT_WRITTEN. 62 nguồn. T51 chặn tích hợp vì thiếu đối chứng gán Phạm Ngũ Lão và Nguyễn Khoái cùng chỉ huy Nội Bàng 1288; phân biệt ghi chép Nguyễn Khoái ở Bạch Đằng. T52 ghi tháng 12 Bính Tuất thuộc 1407 dương lịch, giữ niên đại gốc trong Bible; T53 tách Hàm Tử 1407 khỏi 1285 và 1409. T54 ghi chính sử về bất đồng Giản Định–Đặng Tất và hai cách bình luận sử thần, biến cố 1409. T55 ghi dạng địa danh Sái Già/Thái Đà và thiếu ID Nguyễn Súy, không tạo ID. Validator qua, không TEXT_QA_PASS; 0/50 phim dài. Tiếp theo T56–T60, từ Hậu Trần sang Lam Sơn. Không render/TTS/merge.
+
+## Lô 12 • T56–T60
+
+20 cảnh/40 phút mới; tổng 60/81 bản nháp, 430 cảnh, 625 phút, 30.961 đơn vị từ. 50 DRAFT_REVIEW, 10 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 20 NOT_WRITTEN; 65 nguồn. T56 tách chấm dứt Hậu Trần khỏi chấm dứt mọi kháng cự. T57 dùng tên Lạc Thủy theo Toàn thư, chưa định vị chính xác; T58 đối chiếu tiểu sử Lê Lai với mục 1427 có người trùng tên, không giải quyết khi thiếu nguồn gốc; T59 chặn tích hợp vì Bible gộp nhiều địa điểm 1420–1422, ghi rõ Lê Thạch mất 1421 và quan hệ Ai Lao biến đổi. T60 bổ sung nghiên cứu Viện Sử học về tranh luận vị trí Đa Căng và kế hoạch Nguyễn Chích. Validator qua; không TEXT_QA_PASS. 0/50 phim dài. Tiếp T61–T65, không render/TTS/merge.

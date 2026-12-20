@@ -1,0 +1,390 @@
+{
+  "id": "T58",
+  "asset_ids": [
+    "BC55",
+    "K20",
+    "K21",
+    "NV136",
+    "NV138"
+  ],
+  "sources": [
+    "S64",
+    "S65"
+  ],
+  "context": "Truyền thống sử liệu về Lê Lai cứu Lê Lợi trong buổi đầu Lam Sơn, được Bảo tàng Lịch sử quốc gia ghi năm 1418, Bible 1418–1419.",
+  "outcome": "Lê Lai được tưởng niệm vì hy sinh góp phần bảo toàn lãnh tụ và lực lượng nghĩa quân.",
+  "historical_limits": "Dị bản niên đại và nhắc một Tư mã Lê Lai ở mục 1427: không nhập hai ghi chép thành một tiểu sử chắc chắn; không dàn dựng hành trình phá vây, cảnh tự hy sinh hay hành hình trực diện, không coi thoại là nguyên văn.",
+  "pronunciation": "Lê Lai; Lũng Nhai; Dựng Tú; Bình Định Vương.",
+  "issues": [
+    "Cần đối chiếu Lam Sơn thực lục, Đại Việt thông sử và vấn đề trùng tên Lê Lai; mốc 1418 theo S65, không tự quyết 1419."
+  ],
+  "qa": {
+    "history": {
+      "score": 8,
+      "evidence": "S65 và S64; mốc và trùng tên cần bổ sung"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Lòng trung thành qua nghĩa tình"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích ký ức cộng đồng và dị bản"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Độc thoại và lời trao đổi hư cấu tiết chế"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Chiếc áo, ánh lửa, khoảng trống"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không nhầm với Tư mã cùng tên"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Không gán vị trí núi tuyệt đối"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Cue dự kiến"
+    }
+  },
+  "minutes": 10,
+  "title": "Lê Lai phá vòng vây",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P37",
+  "engine_id": "T58",
+  "engine_file": "battles/T58_le_lai_pha_vong_vay.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV138"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T58-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương núi, sáng xanh",
+      "beats": [
+        "Đường chân trời vùng rừng núi",
+        "Tên Lê Lai",
+        "Cảnh ký ức Lũng Nhai tượng trưng",
+        "Người nghĩa quân nhỏ trước núi"
+      ],
+      "audio_direction": "Gió, đàn dây thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lai là người gắn bó với Lê Lợi từ buổi đầu chuẩn bị khởi nghĩa. Tư liệu Bảo tàng Lịch sử quốc gia nhắc ông là người Mường, quê vùng Dựng Tú, và gia đình có nhiều người tham gia Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ký ức lịch sử, tên ông gắn với một sự hy sinh đặc biệt để bảo toàn người lãnh đạo khởi nghĩa. Niên đại có cách ghi khác nhau; ở đây ta đặt câu chuyện trong những năm đầu đầy khó khăn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Đường chân trời vùng rừng núi"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Tên Lê Lai"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cảnh ký ức Lũng Nhai tượng trưng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Người nghĩa quân nhỏ trước núi"
+        }
+      ]
+    },
+    {
+      "id": "T58-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC55",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Lửa hắt mềm, nền lạnh",
+      "beats": [
+        "Lê Lai ngồi cùng Lê Lợi",
+        "Một chiếc áo được gấp",
+        "Hai người im bên lửa",
+        "Góc trung giữ khoảng cách"
+      ],
+      "audio_direction": "Lửa nhỏ, gió",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "NV138",
+          "text": "Ngày tụ nghĩa, chúng ta đã nói sẽ cùng nhau vượt qua việc lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 154,
+          "speaker": "NV136",
+          "text": "Ta còn nhớ những người từ nhiều làng tìm đến. Giờ ai cũng phải chịu khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 169,
+          "speaker": "NV138",
+          "text": "Vậy đừng để lời hẹn ấy mất đi. Dù có chuyện gì, xin người nhớ cả những gia đình không còn được đoàn tụ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 173,
+          "end": 178,
+          "speaker": "NV136",
+          "text": "Ta nợ họ nhiều hơn lời cảm tạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 190,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trò chuyện tưởng tượng, không phải lời ghi chính xác trước một hành động cụ thể.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Lai ngồi cùng Lê Lợi"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một chiếc áo được gấp"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hai người im bên lửa"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Góc trung giữ khoảng cách"
+        }
+      ]
+    },
+    {
+      "id": "T58-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC55",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lửa trên đường may",
+      "beats": [
+        "Cận tấm áo biểu tượng",
+        "Chữ Lê Lai cứu chúa",
+        "Hình một ngọn lửa và tay giữ vải",
+        "Không dựng hành động hy sinh"
+      ],
+      "audio_direction": "Nhạc một câu, rồi lặng",
+      "lines": [
+        {
+          "start": 255,
+          "end": 270,
+          "speaker": "Ngọc Linh",
+          "text": "Những tài liệu kể về Lê Lai ghi việc ông chấp nhận nguy hiểm thay người lãnh đạo trong lúc nghĩa quân ngặt nghèo. Câu chuyện thường được gọi là Lê Lai cứu chúa.",
+          "label": "narration"
+        },
+        {
+          "start": 285,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Không cần thuật lại từng động tác hoặc cái chết để hiểu giá trị của sự kiện: ký ức về ông thể hiện lòng gắn bó với cuộc khởi nghĩa và mong muốn giữ lại cơ hội cho phong trào. Đây là một trong những câu chuyện có sức sống lâu dài của lịch sử Lam Sơn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cận tấm áo biểu tượng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chữ Lê Lai cứu chúa"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hình một ngọn lửa và tay giữ vải"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Không dựng hành động hy sinh"
+        }
+      ]
+    },
+    {
+      "id": "T58-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC55",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh rạng ngày trên chỗ ngồi trống",
+      "beats": [
+        "Chiếc áo khác nằm bên bếp",
+        "Quân sĩ nhìn chỗ ngồi trống",
+        "Lê Lợi nhìn ngọn đồi",
+        "Một chén nước để đó"
+      ],
+      "audio_direction": "Gió sớm, không nhạc vài nhịp",
+      "lines": [
+        {
+          "start": 375,
+          "end": 379,
+          "speaker": "Quân lính",
+          "text": "Chỗ ngồi ấy bây giờ trống rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 383,
+          "end": 390,
+          "speaker": "NV136",
+          "text": "Hãy để nó trống một lúc. Có những người ta không thể gọi trở lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 394,
+          "end": 398,
+          "speaker": "Quân lính",
+          "text": "Chúng ta còn bao nhiêu người?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 402,
+          "end": 413,
+          "speaker": "NV136",
+          "text": "Đừng quên mỗi người còn có một nhà. Việc chúng ta đang làm phải có ngày đem lại bình an cho những nhà ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 417,
+          "end": 426,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cảnh tưởng niệm hư cấu; nó không tái dựng một phản ứng đã được sử xác nhận.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Chiếc áo khác nằm bên bếp"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Quân sĩ nhìn chỗ ngồi trống"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Lê Lợi nhìn ngọn đồi"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Một chén nước để đó"
+        }
+      ]
+    },
+    {
+      "id": "T58-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh mai lặng trên sườn núi",
+      "beats": [
+        "Hình rừng mở",
+        "Chữ ghi nhớ Lê Lai",
+        "Hòa sang chặng núi 1420–1422",
+        "Cờ Lam Sơn nhỏ trong mây"
+      ],
+      "audio_direction": "Sáo trầm, khoảng lặng",
+      "lines": [
+        {
+          "start": 495,
+          "end": 515,
+          "speaker": "Ngọc Linh",
+          "text": "Các bản sử còn có mục nhắc một người mang tên Lê Lai về sau, khiến việc đối chiếu các tài liệu và cách dùng tên có ý nghĩa quan trọng. Ta không tự ghép mọi dòng thành một người khi chưa giải được điểm bất nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 530,
+          "end": 545,
+          "speaker": "Ngọc Linh",
+          "text": "Điều được tưởng niệm trong câu chuyện Lê Lai cứu chúa tồn tại sâu đậm trong truyền thống nhà Lê. Lam Sơn vẫn phải tiếp tục qua nhiều năm sống trong thiếu thốn và hiểm nguy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Hình rừng mở"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chữ ghi nhớ Lê Lai"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Hòa sang chặng núi 1420–1422"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Cờ Lam Sơn nhỏ trong mây"
+        }
+      ]
+    }
+  ]
+}

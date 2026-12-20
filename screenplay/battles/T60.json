@@ -1,0 +1,261 @@
+{
+  "id": "T60",
+  "asset_ids": [
+    "BC56",
+    "K20",
+    "K21",
+    "NV136",
+    "NV139"
+  ],
+  "sources": [
+    "S64",
+    "S66"
+  ],
+  "context": "Năm 1424, nghĩa quân phá đồn Đa Căng trước chặng mở rộng vào Nghệ An theo kế hoạch Nguyễn Chích.",
+  "outcome": "Thắng lợi Đa Căng tạo điều kiện chuẩn bị lực lượng và mở chặng phát triển mới.",
+  "historical_limits": "Địa điểm Đa Căng còn tranh luận (Cương mục ghi giả thuyết Quan Hóa, Phan Huy Lê–Phan Đại Doãn đề xuất Bất Căng Thọ Xuân). Chỉ dùng BC56 tượng trưng, không khẳng định vị trí chính xác.",
+  "pronunciation": "Đa Căng; Bất Căng; Nguyễn Chích; Lương Nhữ Hốt.",
+  "issues": [
+    "Tên thành trong Bible, sử gọi đồn; không dựng thành lớn. Thiếu ID Lương Nhữ Hốt/Nguyễn Suất Anh, nêu MC nếu cần."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S64 và nghiên cứu Viện Sử học S66; địa danh được ghi giới hạn"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Bước chuyển từ sinh tồn sang phát triển"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC đưa rõ ý nghĩa chiến lược"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Nguyễn Chích và Lê Lợi thảo luận ở mức chủ trương"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồn tượng trưng và núi sông"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K21 phù hợp mốc 1424"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "BC56 địa điểm khái quát"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "3 cảnh 6 phút dự kiến"
+    }
+  },
+  "minutes": 6,
+  "title": "Thành Đa Căng",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P39",
+  "engine_id": "T60",
+  "engine_file": "battles/T60_thanh_da_cang.json",
+  "engine_baseline_seconds": 72,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T60-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC56",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng mới, nắng trên đồi",
+      "beats": [
+        "Khung núi và sông",
+        "Chữ Đa Căng 1424",
+        "Đồn nhỏ minh họa phi địa đồ",
+        "Hình chuyển từ rừng sang làng"
+      ],
+      "audio_direction": "Sáo và trống chậm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 32,
+          "speaker": "Ngọc Linh",
+          "text": "Sau nhiều năm hoạt động phần lớn ở miền núi Thanh Hóa, nghĩa quân Lam Sơn chuẩn bị một bước chuyển. Nguyễn Chích đề xuất mở rộng vào Nghệ An, vùng có khả năng tạo chỗ dựa mới cho phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 47,
+          "end": 65,
+          "speaker": "Ngọc Linh",
+          "text": "Trước chặng ấy, Lê Lợi chỉ huy nghĩa quân giành thắng lợi tại đồn Đa Căng. Sử ghi sự kiện năm một nghìn bốn trăm hai mươi bốn. Vị trí Đa Căng còn là câu hỏi được giới nghiên cứu tiếp tục khảo chứng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Khung núi và sông"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Đa Căng 1424"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Đồn nhỏ minh họa phi địa đồ"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình chuyển từ rừng sang làng"
+        }
+      ]
+    },
+    {
+      "id": "T60-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC56",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ấm trên hai gương mặt",
+      "beats": [
+        "Lê Lợi nghe Nguyễn Chích",
+        "Túi thóc đặt giữa họ",
+        "Khung làng tượng trưng sau vải",
+        "Cận tay chỉ hạt thóc"
+      ],
+      "audio_direction": "Mộc âm, tiếng vải",
+      "lines": [
+        {
+          "start": 135,
+          "end": 146,
+          "speaker": "NV139",
+          "text": "Chúa công, chỉ sống qua từng mùa khốn khó thì chưa đủ. Nghĩa quân còn cần một nơi có thể dựa vào nhiều người hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 150,
+          "end": 156,
+          "speaker": "NV136",
+          "text": "Ý ông là phải mở rộng chỗ đứng cho phong trào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 160,
+          "end": 170,
+          "speaker": "NV139",
+          "text": "Phải có sức dân và khả năng nuôi quân lâu dài. Nếu không, một trận thắng rồi lại trở về cảnh thiếu thốn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 174,
+          "end": 179,
+          "speaker": "NV136",
+          "text": "Điều ông nói đáng để mọi người cùng bàn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 183,
+          "end": 189,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là lời tái dựng tóm ý chủ trương, không phải nguyên văn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Lợi nghe Nguyễn Chích"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Túi thóc đặt giữa họ"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Khung làng tượng trưng sau vải"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận tay chỉ hạt thóc"
+        }
+      ]
+    },
+    {
+      "id": "T60-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC56",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nắng nhạt trên đất và cờ",
+      "beats": [
+        "Cờ Lam Sơn rõ hơn",
+        "Tên Đa Căng, Trà Lân, Nghệ An theo từng thẻ",
+        "Mờ cảnh đồn sau giao tranh",
+        "Hòa sang dải đồi mới"
+      ],
+      "audio_direction": "Trống ngắn rồi tiếng gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 271,
+          "speaker": "Ngọc Linh",
+          "text": "Việc phá đồn Đa Căng cho nghĩa quân một thắng lợi quan trọng. Nghiên cứu của Viện Sử học đặt sự kiện trong cả quá trình chuyển biến thế trận, thay vì xem đó là một trận biệt lập.",
+          "label": "narration"
+        },
+        {
+          "start": 286,
+          "end": 306,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi giúp chuẩn bị thêm điều kiện để bước sang chiến dịch Nghệ An. Sau Đa Căng còn có Trà Lân, Khả Lưu và Bồ Ải. Đó là những địa danh của giai đoạn Lam Sơn từ chỗ chống đỡ dần vươn lên giành thế chủ động.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cờ Lam Sơn rõ hơn"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Đa Căng, Trà Lân, Nghệ An theo từng thẻ"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Mờ cảnh đồn sau giao tranh"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hòa sang dải đồi mới"
+        }
+      ]
+    }
+  ]
+}

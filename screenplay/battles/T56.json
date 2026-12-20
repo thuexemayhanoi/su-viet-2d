@@ -1,0 +1,317 @@
+{
+  "id": "T56",
+  "asset_ids": [
+    "BC51",
+    "K19",
+    "K20",
+    "NV125",
+    "NV132",
+    "NV133",
+    "NV134"
+  ],
+  "sources": [
+    "S62",
+    "S63"
+  ],
+  "context": "Sau thất bại 1413, lực lượng Trùng Quang suy sụp, các lãnh đạo bị bắt, bị giải về Đông Quan và phương Bắc trong 1414.",
+  "outcome": "Phong trào Hậu Trần chấm dứt, nhà Minh duy trì cai trị; các phong trào chống Minh khác tiếp tục.",
+  "historical_limits": "Không xác quyết tháng bắt từng người do nguồn S62 và S63 khác nhau; không diễn giải cái chết chi tiết, không coi chấm dứt Hậu Trần là chấm dứt mọi kháng cự.",
+  "pronunciation": "Trùng Quang; Trần Quý Khoáng; Nguyễn Cảnh Dị; Đặng Dung.",
+  "issues": [
+    "Timeline là đoạn chuyển chiến dịch, không phải một trận riêng."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Nguồn S62, S63 xác nhận giai đoạn thất bại"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Khép bi kịch Hậu Trần"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt triều đại và kháng cự"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời thoại giả định trước biến cố"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Không gian vùng núi chuyển sang làng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Phân biệt người đã mất và bị bắt"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset cần đánh dấu chuyển đoạn"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước tính"
+    }
+  },
+  "minutes": 8,
+  "title": "Hậu Trần thất bại",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P35",
+  "engine_id": "T56",
+  "engine_file": "battles/T56_hau_tran_that_bai.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV132",
+    "tuong_B_NV125"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T56-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC51",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mưa nhạt trên vùng đất miền Trung",
+      "beats": [
+        "Đồi và sông",
+        "Mốc cuối 1413",
+        "Cờ Hậu Trần mờ",
+        "Khung làng xa"
+      ],
+      "audio_direction": "Gió, dây trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chống Minh dưới danh nghĩa Hậu Trần đi tới chặng cuối. Sau những cuộc giao tranh năm một nghìn bốn trăm mười ba, lực lượng Trùng Quang suy yếu. Đặng Dung, Nguyễn Cảnh Dị và các nhân vật lãnh đạo khác lần lượt không còn khả năng tiếp tục việc kháng cự như trước.",
+          "label": "narration"
+        },
+        {
+          "start": 53,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chính sử, sự kiện những người đứng đầu bị bắt được đặt vào cuối năm ấy; năm sau còn có việc đưa họ về Đông Quan và phương Bắc.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Đồi và sông"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Mốc cuối 1413"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ Hậu Trần mờ"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Khung làng xa"
+        }
+      ]
+    },
+    {
+      "id": "T56-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC51",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh đèn yếu, mưa ngoài hiên",
+      "beats": [
+        "Trùng Quang ngồi cạnh Cảnh Dị và Đặng Dung trong cảnh hồi tưởng",
+        "Chén nước không đầy",
+        "Họ nghe tiếng mưa",
+        "Hòa tối"
+      ],
+      "audio_direction": "Tiếng mưa, không nhạc",
+      "lines": [
+        {
+          "start": 135,
+          "end": 141,
+          "speaker": "NV132",
+          "text": "Trẫm đã nhiều lần tưởng có thể dựng lại một thời đã qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "speaker": "NV134",
+          "text": "Thời trước không thể trở lại giống hệt như cũ. Người dân chỉ mong không còn chịu sai khiến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 167,
+          "speaker": "NV133",
+          "text": "Việc ấy chưa thành. Nhưng không phải vì chưa thành mà công sức đã bỏ ra thành vô nghĩa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 171,
+          "end": 177,
+          "speaker": "NV132",
+          "text": "Những điều khanh nói, trẫm mong người ở đời sau cũng hiểu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 181,
+          "end": 187,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh tưởng tượng, không phải lời nói cuối cùng của các nhân vật.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trùng Quang ngồi cạnh Cảnh Dị và Đặng Dung trong cảnh hồi tưởng"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Chén nước không đầy"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Họ nghe tiếng mưa"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Hòa tối"
+        }
+      ]
+    },
+    {
+      "id": "T56-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC51",
+      "camera": "close",
+      "label": "historical",
+      "light": "Trung tính, ánh lặng",
+      "beats": [
+        "Tên Trùng Quang, Đặng Dung, Nguyễn Súy",
+        "Mốc 1414",
+        "Hình tờ sử ký tượng trưng",
+        "Không hiện cảnh bắt hay chết"
+      ],
+      "audio_direction": "Âm dây rất nhỏ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 275,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi sự chấm dứt của lực lượng Hậu Trần. Các nguồn nghiên cứu có khác biệt nhỏ về tháng bắt giữ từng người. Điều thống nhất là đến năm một nghìn bốn trăm mười bốn, phong trào này không còn giữ được vị thế trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 306,
+          "speaker": "Ngọc Linh",
+          "text": "Thất bại của họ là một mất mát lớn trong lịch sử chống Minh. Nó cũng cho thấy dựng lại một triều đại không thể chỉ dựa vào danh nghĩa hoàng tộc và lòng dũng cảm của vài người.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Trùng Quang, Đặng Dung, Nguyễn Súy"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Mốc 1414"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hình tờ sử ký tượng trưng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Không hiện cảnh bắt hay chết"
+        }
+      ]
+    },
+    {
+      "id": "T56-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC51",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mưa tan, sườn núi xanh mới",
+      "beats": [
+        "Cờ mờ biến vào sương",
+        "Dân đi qua ruộng",
+        "Chữ Thanh Hóa",
+        "Mốc 1418"
+      ],
+      "audio_direction": "Sáo mộc, âm chủ đề Lam Sơn",
+      "lines": [
+        {
+          "start": 375,
+          "end": 390,
+          "speaker": "Ngọc Linh",
+          "text": "Dưới quyền cai trị của nhà Minh, các cuộc nổi dậy không chỉ có Hậu Trần. Chính trong những năm khó khăn ấy, một lực lượng khác được chuẩn bị ở miền tây Thanh Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 405,
+          "end": 423,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm mười tám, Lê Lợi khởi binh tại Lam Sơn. Chúng ta sẽ bước sang câu chuyện của cuộc khởi nghĩa kéo dài mười năm, bắt đầu từ những thắng lợi nhỏ xen lẫn rất nhiều gian nan.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ mờ biến vào sương"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Dân đi qua ruộng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chữ Thanh Hóa"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Mốc 1418"
+        }
+      ]
+    }
+  ]
+}

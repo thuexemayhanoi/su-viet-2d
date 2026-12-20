@@ -1,0 +1,324 @@
+{
+  "id": "T59",
+  "asset_ids": [
+    "BC55",
+    "K20",
+    "K21",
+    "NV136",
+    "NV146",
+    "NV160",
+    "NV162"
+  ],
+  "sources": [
+    "S64"
+  ],
+  "context": "Những năm gian nan 1420–1422 của Lam Sơn, nhiều lần bị vây ép ở vùng núi, gồm các sự kiện 1421 và 1422 ghi trong Toàn thư.",
+  "outcome": "Nghĩa quân vượt qua nhiều thử thách, Lê Thạch mất năm 1421; giữ được lực lượng đủ để tìm hướng phát triển sau đó.",
+  "historical_limits": "Không gộp Kính Lộng, Sách Thủy, Quan Da, sách Khôi thành một trận trên núi Chí Linh. Quan hệ Ai Lao từng trợ giúp và sau xung đột; không gán thù hằn dân tộc.",
+  "pronunciation": "Chí Linh (núi Pù Rinh theo chú giải S64); Lê Thạch; Ai Lao; Kính Lộng.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "Bible ghi trận Chí Linh 1420–1422; chính sử cho nhiều địa điểm, nên dùng chặng tổng hợp, không dựng như một sự kiện độc lập. BC55 là núi Chí Linh, không thay mã."
+  ],
+  "qa": {
+    "history": {
+      "score": 8,
+      "evidence": "Các mốc có sử nhưng tiêu đề Bible gộp"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Gian nan, hụt mất người đồng hành"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Tách các năm và quan hệ Ai Lao"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại về khó khăn"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi rừng và sự thiếu thốn"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Lê Thạch không xuất hiện sau khi mất"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Cần adapter montage và BC"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước tính"
+    }
+  },
+  "minutes": 8,
+  "title": "Trận trên núi Chí Linh",
+  "narrator": "Ngọc Linh",
+  "film": "P38",
+  "engine_id": "T59",
+  "engine_file": "battles/T59_tran_tren_nui_chi_linh.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136",
+    "tuong_A_NV146"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T59-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây sát rừng, ánh lạnh",
+      "beats": [
+        "Mốc 1420–1422",
+        "Núi Chí Linh biểu trưng giai đoạn",
+        "Tên các địa danh lần lượt ở trang riêng",
+        "Quân sĩ người nhỏ trước rừng"
+      ],
+      "audio_direction": "Gió, đàn tre",
+      "lines": [
+        {
+          "start": 15,
+          "end": 30,
+          "speaker": "Ngọc Linh",
+          "text": "Lam Sơn đã có những chiến thắng nhỏ, nhưng trong những năm đầu vẫn nhiều lần ở thế bị dồn ép. Chuyện núi Chí Linh thường được nhắc như biểu tượng của lúc gian nan.",
+          "label": "narration"
+        },
+        {
+          "start": 45,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Không phải mọi cuộc giao tranh từ năm một nghìn bốn trăm hai mươi đến một nghìn bốn trăm hai mươi hai đều diễn ra trên ngọn núi này. Toàn thư còn nêu Kính Lộng, Sách Thủy và sách Khôi. Ta nhìn đây như một chặng của cuộc khởi nghĩa.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Mốc 1420–1422"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Núi Chí Linh biểu trưng giai đoạn"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Tên các địa danh lần lượt ở trang riêng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Quân sĩ người nhỏ trước rừng"
+        }
+      ]
+    },
+    {
+      "id": "T59-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC55",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh lửa mờ trong sương",
+      "beats": [
+        "Lê Lợi ngồi cạnh Lê Thạch trước mốc 1421",
+        "Chén nước ấm",
+        "Quân sĩ xoa tay",
+        "Cận vạt áo vá"
+      ],
+      "audio_direction": "Lửa nhỏ, gió rì rào",
+      "lines": [
+        {
+          "start": 135,
+          "end": 141,
+          "speaker": "NV146",
+          "text": "Người mới đến hỏi ta ngày nào sẽ xuống được núi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 151,
+          "speaker": "NV136",
+          "text": "Ta cũng muốn cho họ một ngày chắc chắn, nhưng không thể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 155,
+          "end": 160,
+          "speaker": "NV146",
+          "text": "Vậy phải nói sao để họ không mất lòng tin?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 164,
+          "end": 173,
+          "speaker": "NV136",
+          "text": "Nói rằng chúng ta còn ở cùng nhau. Còn ngày thắng, chính mọi người phải góp sức làm nên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 177,
+          "end": 180,
+          "speaker": "NV146",
+          "text": "Thần sẽ nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 184,
+          "end": 191,
+          "speaker": "Ngọc Linh",
+          "text": "Lời đối thoại được sáng tác cho giai đoạn trước khi Lê Thạch mất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Lợi ngồi cạnh Lê Thạch trước mốc 1421"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Chén nước ấm"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Quân sĩ xoa tay"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận vạt áo vá"
+        }
+      ]
+    },
+    {
+      "id": "T59-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC55",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền lạnh, đèn ấm trên giấy",
+      "beats": [
+        "Tên Lê Thạch và mốc 1421",
+        "Tên Sách Thủy, không minh họa vị trí",
+        "Hình chén nước bỏ trống",
+        "Mốc 1422"
+      ],
+      "audio_direction": "Âm dây đơn",
+      "lines": [
+        {
+          "start": 255,
+          "end": 271,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Thạch mất trong cuộc chiến năm một nghìn bốn trăm hai mươi mốt, theo Toàn thư. Sử cũng ghi rằng lực lượng Ai Lao từng có lúc cứu giúp Lê Lợi, sau lại phát sinh xung đột.",
+          "label": "narration"
+        },
+        {
+          "start": 286,
+          "end": 306,
+          "speaker": "Ngọc Linh",
+          "text": "Những quan hệ chính trị ấy biến đổi theo hoàn cảnh và không nên được kể thành mối thù cố định giữa các dân tộc. Năm sau, nghĩa quân vẫn phải đối diện với áp lực rất lớn và tiếp tục vượt qua nhiều cuộc giao tranh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Lê Thạch và mốc 1421"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Sách Thủy, không minh họa vị trí"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hình chén nước bỏ trống"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mốc 1422"
+        }
+      ]
+    },
+    {
+      "id": "T59-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC55",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hòa từ sương sang mùa ấm",
+      "beats": [
+        "Đường núi mờ rồi trời sáng",
+        "Cờ Lam Sơn",
+        "Tên 1424 và Nghệ An",
+        "Hình núi sông xa"
+      ],
+      "audio_direction": "Nhạc chuyển quyết tâm",
+      "lines": [
+        {
+          "start": 375,
+          "end": 398,
+          "speaker": "Ngọc Linh",
+          "text": "Qua những năm khốn khó, người Lam Sơn cần một bước chuyển không chỉ giúp thoát hiểm trước mắt mà mở ra điều kiện phát triển lâu dài. Tới năm một nghìn bốn trăm hai mươi bốn, đề xuất của Nguyễn Chích về hướng Nghệ An trở thành một bước ngoặt của cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 413,
+          "end": 423,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện tiếp theo bắt đầu ở Đa Căng, một địa danh còn có vấn đề cần khảo cứu chính xác.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Đường núi mờ rồi trời sáng"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cờ Lam Sơn"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Tên 1424 và Nghệ An"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hình núi sông xa"
+        }
+      ]
+    }
+  ]
+}
