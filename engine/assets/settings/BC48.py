@@ -37,12 +37,12 @@ TOD = {
 }
 
 _R = random.Random(48)
-_STARS = [(_R.random(), _R.random() * 0.5, 0.5 + _R.random() * 1.6, _R.random() * TAU)
-          for _ in range(150)]
+_STARS = [(_R.random(), _R.random() * 0.5, 0.5 + _R.random() * 1.4, _R.random() * TAU)
+          for _ in range(70)]
 _R = random.Random(49)
-_CLOUDS = [(_R.random(), 0.10 + _R.random() * 0.25, 0.7 + _R.random() * 0.6) for _ in range(7)]
+_CLOUDS = [(_R.random(), 0.10 + _R.random() * 0.25, 0.7 + _R.random() * 0.6) for _ in range(5)]
 _R = random.Random(50)
-_BAMBOO = [_R.random() for _ in range(16)]
+_BAMBOO = [_R.random() for _ in range(10)]
 
 
 def _clamp(v):
@@ -165,16 +165,15 @@ def _sky(ctx, W, H, E, t, off):
     else:
         _glow(ctx, sx, sy, H * 0.30, E["sun"], 0.45)
         _ellipse(ctx, sx, sy, H * 0.05, H * 0.05, E["sun"])
-    cloud_col_hi = _lit(E, (0.98, 0.98, 1.0), 1.0)
-    cloud_col_lo = _mix(cloud_col_hi, E["bot"], 0.45)
+    hi = _lit(E, (0.98, 0.98, 1.0), 1.0)
+    lo = _mix(hi, E["bot"], 0.45)
     P = PERIOD_K * W
     for fx, fy, sz in _CLOUDS:
-        bx = fx * P
-        for cx in _xs(bx, off * 0.6 + t * 14.0, W, m=200):
+        for cx in _xs(fx * P, off * 0.6 + t * 14.0, W, m=200):
             cy = fy * H
             for dx, dy, r in ((-40, 0, 22), (-10, -10, 28), (22, -4, 22), (46, 4, 16)):
-                _ellipse(ctx, cx + dx * sz, cy + dy * sz, r * sz, r * sz * 0.7, cloud_col_lo, a=0.85)
-            _ellipse(ctx, cx - 6 * sz, cy - 14 * sz, 22 * sz, 14 * sz, cloud_col_hi, a=0.85)
+                _ellipse(ctx, cx + dx * sz, cy + dy * sz, r * sz, r * sz * 0.7, lo, a=0.85)
+            _ellipse(ctx, cx - 6 * sz, cy - 14 * sz, 22 * sz, 14 * sz, hi, a=0.85)
 
 
 def _far(ctx, W, H, E, t, off):
@@ -182,15 +181,14 @@ def _far(ctx, W, H, E, t, off):
     layers = ((0.50, 0.16, 0.45, (0.34, 0.42, 0.44)), (0.56, 0.08, 0.6, (0.26, 0.34, 0.36)))
     for base, amp, haze_t, col in layers:
         c = _mix(_lit(E, col, 1.0), haze, haze_t)
-        pts = [(x, _ridge_y(x, off, W, base * H, amp * H)) for x in range(-20, W + 40, 16)]
-        pts = [(-20, H)] + pts + [(W + 40, H)]
-        _poly(ctx, pts, c, outline=False)
+        pts = [(x, _ridge_y(x, off, W, base * H, amp * H)) for x in range(-20, W + 40, 28)]
+        _poly(ctx, [(-20, H)] + pts + [(W + 40, H)], c, outline=False)
     tc = _mix(_lit(E, (0.30, 0.44, 0.30)), haze, 0.5)
     P = PERIOD_K * W
     for fr in _BAMBOO:
         for cx in _xs(fr * P, off, W, m=60):
             by = _ridge_y(cx, off, W, 0.56 * H, 0.02 * H)
-            for k in range(5):
+            for k in range(4):
                 x = cx + k * 7 - 14
                 hgt = (0.07 + 0.02 * ((k * 37) % 5) / 5) * H
                 _line(ctx, (x, by), (x + 1.5, by - hgt), 2.2, tc)
@@ -203,11 +201,12 @@ def _roof(ctx, cx, y, w, h, E):
            (cx + w * 0.30, y - h * 0.25), (cx + w / 2, y + h * 0.25),
            (cx + w * 0.36, y + h * 0.05), (cx - w * 0.36, y + h * 0.05)]
     _poly(ctx, pts, tile)
-    lit_side = cx - w * 0.2 if E["sx"] < 0.5 else cx + w * 0.2
-    _poly(ctx, [(lit_side, y - h * 0.2), (lit_side + w * 0.22, y - h * 0.2),
-                (lit_side + w * 0.22, y + h * 0.03), (lit_side, y + h * 0.03)],
+    ls = cx - w * 0.2 if E["sx"] < 0.5 else cx + w * 0.2
+    _poly(ctx, [(ls, y - h * 0.2), (ls + w * 0.22, y - h * 0.2), (ls + w * 0.22, y + h * 0.03), (ls, y + h * 0.03)],
           _lit(E, (0.62, 0.34, 0.24)), a=0.8, outline=False)
     _line(ctx, (cx - w * 0.30, y - h * 0.25), (cx + w * 0.30, y - h * 0.25), 2, _lit(E, (0.25, 0.14, 0.10)))
+    _line(ctx, (cx - w * 0.5, y + h * 0.25), (cx - w * 0.56, y + h * 0.05), 2, tile)
+    _line(ctx, (cx + w * 0.5, y + h * 0.25), (cx + w * 0.56, y + h * 0.05), 2, tile)
 
 
 def _tower(ctx, cx, base, tw, th, E, t, gate=False):
@@ -219,14 +218,30 @@ def _tower(ctx, cx, base, tw, th, E, t, gate=False):
         _rect(ctx, cx + tw * 0.28, top, tw * 0.22, th, dark, outline=False)
     else:
         _rect(ctx, cx - tw * 0.50, top, tw * 0.22, th, dark, outline=False)
+    for i in range(1, 6):
+        _line(ctx, (cx - tw / 2, top + th * i / 6), (cx + tw / 2, top + th * i / 6), 0.8, _lit(E, (0.40, 0.33, 0.27)), a=0.6)
+    _rect(ctx, cx - tw * 0.55, base - 3, tw * 1.1, 3, dark, outline=False)
     _roof(ctx, cx, top + th * 0.30, tw * 1.55, th * 0.22, E)
     _roof(ctx, cx, top, tw * 1.10, th * 0.22, E)
     for i in range(2):
         wy = top + th * (0.45 + 0.2 * i)
         _rect(ctx, cx - 2, wy, 4, th * 0.07, _lit(E, (0.12, 0.08, 0.06)), outline=False)
     if gate:
-        aw, ah = tw * 0.36, th * 0.42
-        _rect(ctx, cx - aw / 2, base - ah, aw, ah, _lit(E, (0.10, 0.07, 0.06), 0.6), outline=False)
+        aw, ah = tw * 0.42, th * 0.44
+        gx, gy0 = cx - aw / 2, base - ah
+        ctx.move_to(gx, base)
+        ctx.line_to(gx, gy0 + aw / 2)
+        ctx.arc(cx, gy0 + aw / 2, aw / 2, math.pi, TAU)
+        ctx.line_to(gx + aw, base)
+        ctx.close_path()
+        _setc(ctx, _lit(E, (0.10, 0.07, 0.06), 0.6))
+        ctx.fill()
+        door = _lit(E, (0.34, 0.20, 0.12))
+        _rect(ctx, gx + 2, gy0 + aw / 2 + 2, aw / 2 - 2, ah - aw / 2 - 2, door, lw=1.0)
+        _rect(ctx, cx, gy0 + aw / 2 + 2, aw / 2 - 2, ah - aw / 2 - 2, shade_(door), lw=1.0)
+        for k in range(3):
+            _ellipse(ctx, cx - 4, gy0 + aw / 2 + 8 + k * 9, 1.6, 1.6, _lit(E, GOLD))
+            _ellipse(ctx, cx + 4, gy0 + aw / 2 + 8 + k * 9, 1.6, 1.6, _lit(E, GOLD))
         if E["lamp"] > 0:
             _glow(ctx, cx, base - ah * 0.8, tw * 0.9, (1.0, 0.72, 0.35), 0.55 * E["lamp"])
     px = cx + tw * 0.30
@@ -239,11 +254,16 @@ def _tower(ctx, cx, base, tw, th, E, t, gate=False):
     _line(ctx, (px, py_top - 8), (px + 46, py_top - 4 + w), 3, _lit(E, GOLD), a=0.9)
 
 
+def shade_(c):
+    return tuple(v * 0.8 for v in c)
+
+
 def _fortress(ctx, cx, gy, W, H, E, t):
     wl, wh = 0.46 * W, 0.12 * H
     x0, x1, top = cx - wl / 2, cx + wl / 2, gy - wh
     stone = _lit(E, (0.56, 0.48, 0.40))
     dark = _lit(E, (0.56, 0.48, 0.40), 0.68)
+    joint = _lit(E, (0.40, 0.33, 0.27))
     _shadow(ctx, cx, gy, wh * 0.6, wl, E, 0.8)
     _rect(ctx, x0, top, wl, wh, stone)
     if E["sx"] < 0.5:
@@ -251,9 +271,17 @@ def _fortress(ctx, cx, gy, W, H, E, t):
     else:
         _rect(ctx, x0, top, wl * 0.20, wh, dark, outline=False)
     yy = top + wh * 0.18
+    row = 0
     while yy < gy - 2:
-        _line(ctx, (x0, yy), (x1, yy), 1.0, _lit(E, (0.40, 0.33, 0.27)), a=0.7)
+        _line(ctx, (x0, yy), (x1, yy), 1.0, joint, a=0.7)
+        ctx.set_line_width(0.8)
+        _setc(ctx, joint, 0.5)
+        for xx in range(int(x0) + (row % 2) * 12, int(x1), 24):
+            ctx.move_to(xx, yy)
+            ctx.line_to(xx, yy + 0.035 * H)
+        ctx.stroke()
         yy += 0.035 * H
+        row += 1
     n = int(wl / 20)
     for i in range(0, n, 2):
         _rect(ctx, x0 + i * wl / n, top - 0.016 * H, wl / n, 0.016 * H, stone)
@@ -276,7 +304,7 @@ def _river(ctx, W, H, E, t, off):
         if E["lamp"] > 0:
             _glow(ctx, c, y0 + 0.02 * H, 0.10 * W, (1.0, 0.7, 0.3), 0.25 * E["lamp"])
     sheen = _mix(rc, (1, 1, 1), 0.35)
-    for i in range(14):
+    for i in range(9):
         yy = y0 + (0.02 + 0.09 * ((i * 0.37) % 1.0)) * H
         xx = ((i * 173.0) + t * 40.0 * (1 + i % 3) + off * 0.25) % (W + 200) - 100
         _line(ctx, (xx, yy), (xx + 36, yy), 1.6, sheen, a=0.35)
@@ -287,6 +315,7 @@ def _boat(ctx, x, y, s, E, t):
     L = 110 * s
     _shadow(ctx, x, y + 4, 40 * s, L, E, 0.6)
     _poly(ctx, [(x - L / 2, y - 14 * s), (x + L / 2 + 16 * s, y - 24 * s), (x + L / 2 - 8 * s, y), (x - L / 2 + 14 * s, y + 2)], wood)
+    _line(ctx, (x - L / 2, y - 14 * s), (x + L / 2 + 16 * s, y - 24 * s), 2.5, _lit(E, GOLD), a=0.8)
     _line(ctx, (x - 10 * s, y - 16 * s), (x - 10 * s, y - 76 * s), 3, wood)
     w = math.sin(t * 3.2 + x) * 3
     _poly(ctx, [(x - 10 * s, y - 76 * s), (x + 22 * s, y - 70 * s + w), (x - 10 * s, y - 60 * s)], _lit(E, RED), lw=1.0)
@@ -296,17 +325,26 @@ def _elephant(ctx, x, yb, s, E, t):
     u = 0.20 * s * E.get("_H", 720)
     body = _lit(E, (0.48, 0.46, 0.45))
     dark = _lit(E, (0.48, 0.46, 0.45), 0.7)
+    ivory = _lit(E, (0.95, 0.92, 0.82))
     _shadow(ctx, x, yb, u * 0.7, u * 1.2, E, 1.0)
     sw = math.sin(t * 2.0) * 0.04 * u
     for dx in (-0.36, -0.10, 0.18, 0.40):
         _rect(ctx, x + dx * u, yb - 0.30 * u, 0.12 * u, 0.30 * u, dark)
+        _rect(ctx, x + dx * u, yb - 0.04 * u, 0.12 * u, 0.04 * u, ivory, outline=False)
     _ellipse(ctx, x, yb - 0.55 * u, 0.52 * u, 0.32 * u, body, outline=True)
-    _rect(ctx, x - 0.30 * u, yb - 0.82 * u, 0.56 * u, 0.12 * u, RED)
-    _line(ctx, (x + 0.44 * u, yb - 0.68 * u), (x + 0.66 * u + sw, yb - 0.42 * u), 0.12 * u, dark, cap=1)
+    _ellipse(ctx, x - 0.05 * u, yb - 0.45 * u, 0.45 * u, 0.14 * u, dark, a=0.45)
+    _rect(ctx, x - 0.34 * u, yb - 0.84 * u, 0.62 * u, 0.12 * u, _lit(E, RED))
+    _rect(ctx, x - 0.34 * u, yb - 0.74 * u, 0.62 * u, 0.025 * u, _lit(E, GOLD), outline=False)
+    _poly(ctx, [(x - 0.2 * u, yb - 0.84 * u), (x + 0.1 * u, yb - 0.84 * u), (x + 0.05 * u, yb - 1.0 * u),
+                (x - 0.15 * u, yb - 1.0 * u)], _lit(E, (0.55, 0.36, 0.2)), lw=1.2)
+    _ellipse(ctx, x - 0.05 * u, yb - 1.04 * u, 0.06 * u, 0.06 * u, _lit(E, (0.78, 0.55, 0.36)), outline=True)
+    _ellipse(ctx, x + 0.18 * u, yb - 0.92 * u, 0.05 * u, 0.05 * u, _lit(E, (0.78, 0.55, 0.36)), outline=True)
+    _line(ctx, (x + 0.44 * u, yb - 0.68 * u), (x + 0.66 * u + sw, yb - 0.42 * u), 0.12 * u, dark)
     _ellipse(ctx, x + 0.52 * u, yb - 0.70 * u, 0.24 * u, 0.22 * u, body, outline=True)
-    _ellipse(ctx, x + 0.44 * u, yb - 0.72 * u, 0.20 * u, 0.26 * u, dark)
+    _ellipse(ctx, x + 0.44 * u, yb - 0.72 * u, 0.20 * u, 0.26 * u, dark, outline=True)
     _line(ctx, (x + 0.70 * u, yb - 0.66 * u), (x + 0.82 * u + sw, yb - 0.38 * u), 0.08 * u, dark)
-    _line(ctx, (x - 0.52 * u, yb - 0.62 * u), (x - 0.50 * u, yb - 0.44 * u), 0.03 * u, OUTLINE)
+    _poly(ctx, [(x + 0.64 * u, yb - 0.58 * u), (x + 0.86 * u, yb - 0.52 * u), (x + 0.68 * u, yb - 0.54 * u)], ivory, lw=1.0)
+    _ellipse(ctx, x + 0.60 * u, yb - 0.76 * u, 0.018 * u, 0.018 * u, OUTLINE)
 
 
 def _mid(ctx, W, H, E, t, off):
@@ -320,12 +358,11 @@ def _mid(ctx, W, H, E, t, off):
     pts = [(-20, 0.70 * H)] + [(x, 0.70 * H + 6 * math.sin(x * 0.02)) for x in range(0, W + 40, 40)] + [(W + 40, H), (-20, H)]
     _poly(ctx, pts, bank, outline=False)
     E["_H"] = H
-    for x in _xs(0.30 * P, off * 1.0, W, m=200):
+    for x in _xs(0.30 * P, off, W, m=200):
         _elephant(ctx, x, 0.78 * H, 1.0, E, t)
 
 
 def _banyan(ctx, x, yb, s, E, t, H):
-    """Cây đa: thân xoắn tỏa nhiều trụ, rễ khí treo xuống, tán có khối sáng-tối."""
     rng = random.Random(int(x) + 7)
     trunk = _lit(E, (0.30, 0.22, 0.16))
     trunk_hi = _lit(E, (0.42, 0.32, 0.24))
@@ -333,28 +370,25 @@ def _banyan(ctx, x, yb, s, E, t, H):
     leaf_dk = _lit(E, (0.12, 0.26, 0.13))
     leaf_hi = _lit(E, (0.34, 0.56, 0.28))
     th = 0.30 * H * s
-    _shadow(ctx, x, yb, 0.5 * H * s, 0.28 * H * s, E, 1.0)
-    # tán (vẽ trước để thân nằm trên): cụm lớn, viền tối, khối sáng ở phía nguồn sáng
     lx = -1 if E["sx"] < 0.5 else 1
+    _shadow(ctx, x, yb, 0.5 * H * s, 0.28 * H * s, E, 1.0)
     cy_top = yb - th - 0.20 * H * s
-    for i in range(12):
+    for i in range(7):
+        rx = x + (rng.random() - 0.5) * 0.30 * H * s
+        _line(ctx, (rx, cy_top + 0.04 * H * s), (rx + (rng.random() - 0.5) * 5, yb - 0.02 * H * s), 1.6, trunk)
+    for i in range(9):
         cx = x + (rng.random() - 0.5) * 0.36 * H * s
         cy = cy_top + (rng.random() - 0.5) * 0.10 * H * s
         r = (0.06 + 0.03 * rng.random()) * H * s
         _ellipse(ctx, cx, cy + r * 0.25, r * 1.05, r * 0.85, leaf_dk, outline=True)
-        _ellipse(ctx, cx, cy, r, r * 0.8, leaf, outline=True)
+        _ellipse(ctx, cx, cy, r, r * 0.8, leaf)
         _ellipse(ctx, cx + lx * r * 0.28, cy - r * 0.3, r * 0.55, r * 0.35, leaf_hi, a=0.85)
-    # rễ khí buông từ tán xuống đất
-    for i in range(7):
-        rx = x + (rng.random() - 0.5) * 0.30 * H * s
-        ry = cy_top + 0.04 * H * s
-        _line(ctx, (rx, ry), (rx + (rng.random() - 0.5) * 5, yb - 0.02 * H * s), 1.6, trunk)
-    # thân chính: 4 trụ tỏa ra, thuôn dần lên, có bóng và viền nâu
     for k in range(-2, 3):
         bx0 = x + k * 16 * s
         tx = x + k * 6 * s
         _poly(ctx, [(bx0 - 9 * s, yb), (bx0 + 9 * s, yb), (tx + 4 * s, yb - th), (tx - 4 * s, yb - th)],
               trunk if k % 2 else trunk_hi, lw=1.3)
+        _line(ctx, (bx0 + lx * 5 * s, yb), (tx + lx * 2 * s, yb - th), 2, trunk_hi, a=0.6)
     _line(ctx, (x - 20 * s, yb - 4), (x + 20 * s, yb - 4), 3, OUTLINE, a=0.4)
 
 
@@ -363,22 +397,29 @@ def _near(ctx, W, H, E, t, off):
     grass = _lit(E, (0.30, 0.46, 0.22))
     gtop = 0.87 * H
     pts = [(-20, H)] + [(x, gtop + 5 * math.sin(x * 0.03 + 1.3)) for x in range(-20, W + 40, 30)] + [(W + 40, H)]
-    _poly(ctx, pts, grass, lw=2.0)
+    _poly(ctx, pts, grass, outline=False)
+    ctx.move_to(*pts[1])
+    for p in pts[2:-1]:
+        ctx.line_to(*p)
+    _setc(ctx, OUTLINE)
+    ctx.set_line_width(2.0)
+    ctx.stroke()
     for fr in (0.05, 0.37, 0.61, 0.93):
         for x in _xs(fr * P, off, W, m=60):
             _line(ctx, (x, gtop + 4), (x - 5, gtop - 10), 2.0, _lit(E, (0.26, 0.42, 0.20)))
-    for x in _xs(0.05 * P, off, W, m=180):
-        _banyan(ctx, x, gtop + 30, 1.0, E, t, H)
-    for x in _xs(0.97 * P, off, W, m=180):
-        _banyan(ctx, x, gtop + 30, 1.0, E, t, H)
+    for fr in (0.05, 0.97):
+        for x in _xs(fr * P, off, W, m=180):
+            _banyan(ctx, x, gtop + 30, 1.0, E, t, H)
+    wood = _lit(E, (0.42, 0.30, 0.18))
     for x in _xs(0.13 * W, off, W, m=120):
         yb = 0.94 * H
         _shadow(ctx, x, yb, 0.16 * H, 0.10 * W, E, 0.9)
         _rect(ctx, x - 0.03 * W, yb - 0.16 * H, 0.06 * W, 0.02 * H, BROWN)
+        _rect(ctx, x - 0.03 * W, yb - 0.16 * H, 0.06 * W, 0.006 * H, _lit(E, BROWN, 1.3), outline=False)
         for i in range(4):
             sx = x - 0.024 * W + i * 0.016 * W
-            _line(ctx, (sx, yb - 0.16 * H), (sx, yb - 0.30 * H), 2.5, _lit(E, (0.42, 0.30, 0.18)))
-            _poly(ctx, [(sx - 3, yb - 0.30 * H), (sx + 3, yb - 0.30 * H), (sx, yb - 0.33 * H)],
+            _line(ctx, (sx, yb - 0.16 * H), (sx, yb - 0.30 * H), 3, wood)
+            _poly(ctx, [(sx - 3, yb - 0.30 * H), (sx + 3, yb - 0.30 * H), (sx, yb - 0.34 * H)],
                   _lit(E, (0.75, 0.75, 0.78)), lw=1.0)
     for x in _xs(0.87 * W, off, W, m=120):
         yb = 0.95 * H

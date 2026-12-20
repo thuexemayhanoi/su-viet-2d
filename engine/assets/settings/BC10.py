@@ -25,6 +25,7 @@ MID_HILL = (0.24, 0.39, 0.30)
 WATER = (0.30, 0.42, 0.46)
 GRASS = (0.26, 0.42, 0.19)
 LOG_COL = (0.40, 0.26, 0.14)
+OVERCAST = (0.60, 0.63, 0.67)
 
 TOD = {
     "dawn":    {"top": (0.34, 0.36, 0.52), "bot": (0.96, 0.66, 0.48), "sun": (1.00, 0.62, 0.35),
@@ -50,20 +51,20 @@ def _scatter(n, h_lo, h_hi, kinds):
     return [(_R.random() * WORLD, _R.uniform(h_lo, h_hi), _R.choice(kinds), _R.random()) for _ in range(n)]
 
 
-HARM_FAR = _harm(5, 70.0)
-HARM_MID = _harm(5, 40.0)
-TREES_FAR = _scatter(16, 40, 70, ["pine"])
-TREES_MID = _scatter(14, 120, 200, ["pine", "broad"])
-TREES_NEAR = _scatter(10, 0.75, 1.05, ["pine", "broad"])
-CANOPY = [(_R.random() * WORLD, _R.uniform(60, 110), _R.uniform(0.85, 1.15)) for _ in range(8)]
-STARS = [(_R.random(), _R.random() * 0.45, _R.uniform(0.8, 1.6), _R.random()) for _ in range(30)]
-CLOUDS = [(_R.random(), _R.uniform(0.08, 0.26), _R.uniform(0.10, 0.18), _R.uniform(0.6, 1.2)) for _ in range(4)]
-RAIN = [(_R.random(), _R.random(), _R.uniform(0.9, 1.3), _R.uniform(14, 26)) for _ in range(60)]
-RIPPLES = [(_R.random(), _R.random(), _R.random()) for _ in range(8)]
+HARM_FAR = _harm(4, 70.0)
+HARM_MID = _harm(4, 40.0)
+TREES_FAR = _scatter(9, 40, 70, ["pine"])
+TREES_MID = _scatter(9, 120, 200, ["pine", "broad"])
+TREES_NEAR = [(WORLD * 0.03, 0.62, "broad", 0), (WORLD * 0.95, 0.80, "pine", 0)]
+CANOPY = [(_R.random() * WORLD, _R.uniform(60, 100), _R.uniform(0.85, 1.15)) for _ in range(6)]
+STARS = [(_R.random(), _R.random() * 0.45, _R.uniform(0.8, 1.6), _R.random()) for _ in range(20)]
+CLOUDS = [(_R.random(), _R.uniform(0.04, 0.22), _R.uniform(0.25, 0.4), _R.uniform(0.6, 1.2)) for _ in range(5)]
+RAIN = [(_R.random(), _R.random(), _R.uniform(0.9, 1.3), _R.uniform(14, 26)) for _ in range(45)]
+RIPPLES = [(_R.random(), _R.random(), _R.random()) for _ in range(6)]
 CLIFFS = [(WORLD * 0.35, 170.0, 120.0), (WORLD * 0.82, 120.0, 90.0)]
-BOULDERS = [(WORLD * 0.12, 26.0), (WORLD * 0.30, 14.0), (WORLD * 0.47, 18.0), (WORLD * 0.71, 34.0), (WORLD * 0.93, 22.0)]
+BOULDERS = [(WORLD * 0.12, 26.0), (WORLD * 0.30, 14.0), (WORLD * 0.47, 18.0), (WORLD * 0.71, 34.0)]
 LOGS = [(WORLD * 0.58, 120.0), (WORLD * 0.20, 70.0)]
-FERNS = [(_R.random() * WORLD, _R.uniform(14, 24)) for _ in range(10)]
+FERNS = [(_R.random() * WORLD, _R.uniform(14, 24)) for _ in range(8)]
 
 
 def _c(ctx, rgb, a=1.0):
@@ -136,22 +137,10 @@ def _light(tod, W):
     return ldir, (1 if ldir >= 0 else -1)
 
 
-# ---------------------------------------------------------------- cây & đạo cụ
-def _shadow(ctx, x, yb, h, wid, tod, ldir, long=True):
-    p = TOD[tod]
-    a = 0.20 if tod == "night" else 0.36
-    _ellipse(ctx, x, yb, wid * 1.6, max(2.0, wid * 0.35), (0.04, 0.04, 0.03), a=a + 0.1)
-    if not long:
-        return
-    L = h * p["shadow"] * 0.5
-    dx = -ldir * L
-    ctx.move_to(x - wid * 0.6, yb)
-    ctx.line_to(x + wid * 0.6, yb)
-    ctx.line_to(x + wid * 0.6 + dx, yb + L * 0.08)
-    ctx.line_to(x - wid * 0.6 + dx, yb + L * 0.08)
-    ctx.close_path()
-    _c(ctx, (0.04, 0.04, 0.03), a)
-    ctx.fill()
+def _shadow(ctx, x, yb, wid, tod):
+    # trời mưa: ánh sáng khuếch tán, chỉ còn vệt tối mềm dưới chân
+    a = 0.22 if tod == "night" else 0.34
+    _ellipse(ctx, x, yb, wid * 1.7, max(2.0, wid * 0.36), (0.04, 0.04, 0.03), a=a)
 
 
 def _pine(ctx, x, yb, h, col, tod, side, lw, tiers=4):
@@ -180,9 +169,9 @@ def _broad(ctx, x, yb, h, col, tod, side, lw):
     _disc(ctx, x + side * r * 0.62, cy - r * 0.48, r * 0.22, _mix(lit, (1, 1, 1), 0.2), outline=False)
 
 
-def _tree(ctx, x, yb, h, kind, col, tod, ldir, side, lw=1.6, wid=None, long=True, tiers=4):
+def _tree(ctx, x, yb, h, kind, col, tod, side, lw=1.6, wid=None, tiers=4):
     wid = wid if wid is not None else max(4.0, h * 0.18)
-    _shadow(ctx, x, yb, h, wid, tod, ldir, long)
+    _shadow(ctx, x, yb, wid, tod)
     if kind == "pine":
         _pine(ctx, x, yb, h, col, tod, side, lw, tiers)
     else:
@@ -217,8 +206,7 @@ def _boulder(ctx, x, y, r, tod, side):
 
 def _log(ctx, x, y, L, tod, side):
     _ellipse(ctx, x, y, L * 0.58, 5, (0.04, 0.04, 0.03), a=0.38)
-    col = _lit(LOG_COL, tod)
-    _poly(ctx, [(x - L / 2, y - 12), (x + L / 2, y - 12), (x + L / 2, y), (x - L / 2, y)], col, lw=1.5)
+    _poly(ctx, [(x - L / 2, y - 12), (x + L / 2, y - 12), (x + L / 2, y), (x - L / 2, y)], _lit(LOG_COL, tod), lw=1.5)
     _poly(ctx, [(x - L / 2, y - 12), (x + L / 2, y - 12), (x + L / 2, y - 8), (x - L / 2, y - 8)],
           _lit(LOG_COL, tod, 1.4), outline=False)
     _c(ctx, OUTLINE, 0.6)
@@ -237,7 +225,7 @@ def _log(ctx, x, y, L, tod, side):
     _disc(ctx, x + L / 2, y - 6, 2.5, _lit((0.5, 0.35, 0.2), tod), outline=False)
 
 
-def _fern(ctx, x, y, s, tod, side):
+def _fern(ctx, x, y, s, tod):
     _c(ctx, _lit(MOSS, tod, 1.1))
     for a in (-1.0, -0.5, 0.0, 0.5, 1.0):
         ctx.move_to(x, y)
@@ -250,43 +238,50 @@ def _fern(ctx, x, y, s, tod, side):
 # ---------------------------------------------------------------- các lớp
 def _sky(ctx, W, H, t, tod):
     p = TOD[tod]
+    top = _mix(p["top"], _lit(OVERCAST, tod, 0.8), 0.5)
+    bot = _mix(p["bot"], _lit(OVERCAST, tod, 1.1), 0.45)
     g = cairo.LinearGradient(0, 0, 0, H)
-    g.add_color_stop_rgb(0, *p["top"])
-    g.add_color_stop_rgb(1, *p["bot"])
+    g.add_color_stop_rgb(0, *top)
+    g.add_color_stop_rgb(1, *bot)
     ctx.set_source(g)
     ctx.paint()
     s = H / REF_H
     sx, sy = W * p["sx"], H * (0.16 + 0.35 * (1 - p["sh"]))
     if p["moon"]:
-        for fx, fy, r, tw in STARS:
-            a = 0.35 + 0.5 * (0.5 + 0.5 * math.sin(TAU * (t * 0.25 + tw)))
+        for fx, fy, r, tw in STARS[:10]:
+            a = 0.2 + 0.25 * (0.5 + 0.5 * math.sin(TAU * (t * 0.25 + tw)))
             _disc(ctx, fx * W, fy * H, r * s, (0.92, 0.93, 0.86), outline=False, a=a)
-        _disc(ctx, sx, sy, 24 * s, (0.92, 0.93, 0.86))
-    else:
-        rg = cairo.RadialGradient(sx, sy, 0, sx, sy, 180 * s)
-        rg.add_color_stop_rgba(0, *p["sun"], 0.55)
-        rg.add_color_stop_rgba(1, *p["sun"], 0.0)
-        ctx.set_source(rg)
-        ctx.arc(sx, sy, 180 * s, 0, TAU)
-        ctx.fill()
-        _disc(ctx, sx, sy, 22 * s, p["sun"])
-    # mây mưa xám phủ phía trên
-    cloud = _lit((0.72, 0.74, 0.78), tod, 1.0)
-    for bx, by, cw, sp in CLOUDS:
+        _disc(ctx, sx, sy, 22 * s, (0.80, 0.82, 0.78), outline=False, a=0.5)
+    # mặt trời mờ sau mây: chỉ còn quầng sáng nhạt
+    rg = cairo.RadialGradient(sx, sy, 0, sx, sy, 150 * s)
+    rg.add_color_stop_rgba(0, *p["sun"], 0.28)
+    rg.add_color_stop_rgba(1, *p["sun"], 0.0)
+    ctx.set_source(rg)
+    ctx.rectangle(sx - 150 * s, sy - 150 * s, 300 * s, 300 * s)
+    ctx.fill()
+    # dải mây mưa dày, tối ở trên
+    band = cairo.LinearGradient(0, 0, 0, H * 0.35)
+    band.add_color_stop_rgba(0, *_lit((0.35, 0.37, 0.42), tod), 0.75)
+    band.add_color_stop_rgba(1, *_lit((0.35, 0.37, 0.42), tod), 0.0)
+    ctx.set_source(band)
+    ctx.rectangle(0, 0, W, H * 0.35)
+    ctx.fill()
+    for i, (bx, by, cw, sp) in enumerate(CLOUDS):
         cx = ((bx * W + t * sp * W * 0.012) % (W * 1.4)) - W * 0.2
         w = cw * W
+        cloud = _lit((0.62, 0.64, 0.69) if i % 2 else (0.72, 0.74, 0.78), tod)
         for dx, rx in ((-0.3, 0.35), (0.05, 0.45), (0.35, 0.3)):
-            _ellipse(ctx, cx + dx * w, by * H, rx * w * 0.5, rx * w * 0.2, cloud, a=0.85)
+            _ellipse(ctx, cx + dx * w, by * H, rx * w * 0.5, rx * w * 0.18, cloud, a=0.9)
 
 
 def _far(ctx, W, H, t, tod, off):
     sxs, sys_ = W / REF_W, H / REF_H
-    top = TOD[tod]["top"]
+    top = _mix(TOD[tod]["top"], _lit(OVERCAST, tod, 0.8), 0.5)
     ldir, side = _light(tod, W)
     pts, x = [], -12.0
     while x <= W + 12:
         pts.append((x, _ridge((x + off) / sxs, HARM_FAR, 300.0) * sys_))
-        x += 24
+        x += 32
     _poly(ctx, pts + [(W + 12, H * 0.75), (-12, H * 0.75)], _mix(_lit(FAR_ROCK, tod), top, 0.45), lw=1.5)
     for wx, w, h in CLIFFS:
         for b in _screen_copies(wx, off, sxs):
@@ -296,11 +291,11 @@ def _far(ctx, W, H, t, tod, off):
     for wx, h, kind, v in TREES_FAR:
         for b in _screen_copies(wx, off, sxs):
             if -60 < b < W + 60:
-                _tree(ctx, b, _ridge(wx, HARM_FAR, 300.0) * sys_ + 26 * sys_, h * sys_, kind, fc, tod, 0, 1,
-                      lw=1.0, wid=3, long=False, tiers=3)
+                _tree(ctx, b, _ridge(wx, HARM_FAR, 300.0) * sys_ + 26 * sys_, h * sys_, kind, fc, tod, 1,
+                      lw=1.0, wid=3, tiers=3)
     mist = cairo.LinearGradient(0, H * 0.40, 0, H * 0.62)
     mist.add_color_stop_rgba(0, *top, 0.0)
-    mist.add_color_stop_rgba(1, *top, 0.5)
+    mist.add_color_stop_rgba(1, *top, 0.55)
     ctx.set_source(mist)
     ctx.rectangle(0, H * 0.40, W, H * 0.22)
     ctx.fill()
@@ -311,9 +306,8 @@ def _mid(ctx, W, H, t, tod, off, ldir, side):
     pts, x = [], -12.0
     while x <= W + 12:
         pts.append((x, _ridge((x + off) / sxs, HARM_MID, 480.0) * sys_))
-        x += 20
+        x += 32
     _poly(ctx, pts + [(W + 12, H), (-12, H)], _lit(MID_HILL, tod), lw=1.8)
-    # vệt sáng ở sườn đồi phía nguồn sáng + sương chân đồi
     sh = cairo.LinearGradient(0, H * 0.55, 0, H * 0.9)
     sh.add_color_stop_rgba(0, *_lit((0.10, 0.18, 0.14), tod), 0.0)
     sh.add_color_stop_rgba(1, *_lit((0.10, 0.18, 0.14), tod), 0.45)
@@ -324,7 +318,7 @@ def _mid(ctx, W, H, t, tod, off, ldir, side):
         for b in _screen_copies(wx, off, sxs):
             if -120 < b < W + 120:
                 _tree(ctx, b, _ridge(wx, HARM_MID, 480.0) * sys_ + 6 * sys_, h * sys_, kind, FOL[kind],
-                      tod, ldir, side, lw=1.6)
+                      tod, side, lw=1.6)
 
 
 def _near(ctx, W, H, t, tod, off, ldir, side):
@@ -333,36 +327,27 @@ def _near(ctx, W, H, t, tod, off, ldir, side):
         for b in _screen_copies(wx, off, sxs):
             if -150 < b < W + 150:
                 rr = r * sxs * k
-                _disc(ctx, b, -6 * sys_, rr, _lit(FOL["broad"], tod, 0.8))
-                ctx.save()
-                ctx.rectangle(b - rr, -20, rr * 2, 20 + rr)
-                ctx.clip()
-                _disc(ctx, b + side * rr * 0.25, -6 * sys_ + rr * 0.18, rr * 0.7, _lit(FOL["broad"], tod, 1.15),
+                _disc(ctx, b, -10 * sys_, rr, _lit(FOL["broad"], tod, 0.7))
+                _disc(ctx, b + side * rr * 0.25, -10 * sys_ + rr * 0.2, rr * 0.55, _lit(FOL["broad"], tod, 1.0),
                       outline=False)
-                ctx.restore()
     gy = H * 0.90
     _poly(ctx, [(-10, gy), (W + 10, gy), (W + 10, H + 10), (-10, H + 10)], _lit(GRASS, tod, 0.9), lw=2.0)
     wave, x = [], -10.0
     while x <= W + 10:
         wave.append((x, gy + H * 0.012 * math.sin(TAU * (x / W * 2 - t * 0.35))))
-        x += 32
+        x += 48
     _poly(ctx, wave + [(W + 10, H + 10), (-10, H + 10)], _lit(WATER, tod, 1.0), lw=2.0)
-    # ánh phản chiếu trời trên mặt nước ướt
-    ctx.save()
-    ctx.rectangle(0, gy + 4, W, H - gy)
-    ctx.clip()
-    _c(ctx, _mix(TOD[tod]["bot"], (1, 1, 1), 0.3), 0.18)
+    _c(ctx, _mix(TOD[tod]["bot"], (1, 1, 1), 0.3), 0.2)
     ctx.set_line_width(2.0)
     for i in range(5):
-        yy = gy + H * (0.025 + 0.02 * i)
+        yy = gy + H * (0.03 + 0.02 * i)
         ctx.move_to(W * (0.1 + 0.17 * i), yy)
         ctx.line_to(W * (0.1 + 0.17 * i) + 50 * sxs, yy)
     ctx.stroke()
-    ctx.restore()
     for wx, s in FERNS:
         for b in _screen_copies(wx, off, sxs):
             if -30 < b < W + 30:
-                _fern(ctx, b, gy + 2, s * sys_, tod, side)
+                _fern(ctx, b, gy + 2, s * sys_, tod)
     for wx, sz in BOULDERS:
         for b in _screen_copies(wx, off, sxs):
             if -60 < b < W + 60:
@@ -373,22 +358,19 @@ def _near(ctx, W, H, t, tod, off, ldir, side):
                 _log(ctx, b, gy + H * 0.06, L * sxs, tod, side)
     for wx, hh, kind, v in TREES_NEAR:
         for b in _screen_copies(wx, off, sxs):
-            if (-0.12 * W < b < 0.18 * W) or (0.82 * W < b < 1.12 * W):
-                _tree(ctx, b, H * 1.03, hh * H, kind, FOL[kind], tod, ldir, side, lw=2.4, wid=H * 0.03)
-    # gợn nước (một lần stroke)
+            if -0.15 * W < b < 1.15 * W:
+                _tree(ctx, b, H * 1.03, hh * H, kind, FOL[kind], tod, side, lw=2.4, wid=H * 0.03)
     _c(ctx, (0.9, 0.95, 1.0), 0.4)
     ctx.set_line_width(1.0)
     for fx, fy, ph in RIPPLES:
         r = 3 + 7 * ((t * 0.7 + ph) % 1.0)
-        cx, cy = fx * W, gy + H * (0.02 + 0.07 * fy)
         ctx.new_sub_path()
         ctx.save()
-        ctx.translate(cx, cy)
+        ctx.translate(fx * W, gy + H * (0.02 + 0.07 * fy))
         ctx.scale(2.2, 1.0)
         ctx.arc(0, 0, r, 0, TAU)
         ctx.restore()
     ctx.stroke()
-    # mưa (một lần stroke)
     ctx.set_line_width(1.3)
     _c(ctx, (0.85, 0.90, 0.96), 0.6)
     for rx, ry, sp, ln in RAIN:

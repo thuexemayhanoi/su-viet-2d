@@ -280,7 +280,7 @@ def parse_scores(text):
         return {}
 
 
-LOW_MIN = 6   # món khó: chấm hết các vòng vẫn dưới mục tiêu thì nhận nếu mọi tiêu chí >= 6 (người dùng đồng ý)
+LOW_MIN = 5   # món khó: chấm hết các vòng vẫn dưới mục tiêu thì nhận nếu mọi tiêu chí >= 5 (người dùng đồng ý: "5 đến 10 là được")
 
 
 def passed(kind, scores, low=False):
