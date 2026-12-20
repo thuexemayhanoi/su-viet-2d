@@ -61,12 +61,17 @@ class Camera:
     def __init__(self, W, H, cam_h=CAM_H):
         self.W, self.H = W, H
         self.cam_h = cam_h
+        self.anchor = 0.62
         self.x, self.z, self.zoom = 0.0, 15.0, 1.0
         self.shake = 0.0
         self._sx = self._sy = 0.0
         self.update()
 
-    def set(self, x, z, zoom, shake=0.0, t=0.0):
+    def set(self, x, z, zoom, shake=0.0, t=0.0, cam_h=None, anchor=None):
+        if cam_h is not None:
+            self.cam_h = cam_h
+        if anchor is not None:
+            self.anchor = anchor
         self.x, self.z, self.zoom, self.shake = x, z, zoom, shake
         if shake > 0:
             self._sx = math.sin(t * 53.0) * shake * self.H * 0.004
@@ -78,7 +83,7 @@ class Camera:
     def update(self):
         self.F = self.H * 0.74 * self.zoom
         # giữ điểm mặt đất ở độ sâu z của camera tại 62% chiều cao khung hình
-        self.horizon = self.H * 0.62 - self.cam_h * self.F / (self.z + D0)
+        self.horizon = self.H * self.anchor - self.cam_h * self.F / (self.z + D0)
 
     def scale(self, z):
         """số pixel cho 1 mét ở độ sâu z"""

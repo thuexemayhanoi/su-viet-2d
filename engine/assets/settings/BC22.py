@@ -7,7 +7,7 @@ import random
 import cairo
 
 META = {"id": "BC22", "ten": "Cửa sông Bạch Đằng – thủy chiến",
-        "layers": ["sky", "far", "mid", "near"]}
+        "layers": ["sky", "far", "mid", "near"], "horizon_ratio": 0.44, "cinematic_style": True}
 
 TAU = math.tau
 OUTLINE = (0.10, 0.07, 0.05)
@@ -251,6 +251,63 @@ def _far(ctx, W, H, t, ox, s, pal, tod):
               1.0, _lit(pal["rock_dark"], pal), a=0.8)
 
 
+def _far_cinematic(ctx, W, H, t, ox, s, pal, tod):
+    """Layered limestone silhouettes, lit ridges and valley haze."""
+    hz = HZ * H
+    lit_left = pal["sun_x"] < 0.5
+    # Far silhouettes with muted atmospheric contrast. Rounded uneven crests
+    # avoid the old row of identical triangular peaks.
+    for x, (_, h, w, k) in _tiles(PEAKS, PER["far"] * s, ox * .50 + 210*s, s, W, 400*s):
+        ww, hh = w*s*1.34, h*s*.73
+        top = hz - hh
+        ctx.move_to(x-ww*.62,hz)
+        ctx.curve_to(x-ww*.52,hz-hh*.22,x-ww*.34,top+hh*.21,x-ww*.21,top+hh*.10)
+        ctx.curve_to(x-ww*.15,top+hh*.02,x+ww*.05,top-hh*.05,x+ww*.13,top+hh*.08)
+        ctx.curve_to(x+ww*.28,top+hh*.28,x+ww*.48,hz-hh*.12,x+ww*.68,hz)
+        ctx.close_path()
+        g=cairo.LinearGradient(0,top,0,hz)
+        g.add_color_stop_rgb(0,*_mix(_lit(pal["rock_dark"],pal),pal["bot"],.42))
+        g.add_color_stop_rgb(1,*_mix(_lit(pal["rock_dark"],pal),pal["bot"],.76))
+        ctx.set_source(g);ctx.fill()
+    # Foreground karst: softened angular contour with varied cliff ledges.
+    for x, (_, h, w, k) in _tiles(PEAKS, PER["far"] * s, ox, s, W, 400*s):
+        ww, hh=w*s,h*s
+        d=(k-.5)*ww*.19
+        top=hz-hh
+        def ridge_path():
+            ctx.move_to(x-ww*.53,hz)
+            ctx.line_to(x-ww*.42,hz-hh*.22)
+            ctx.curve_to(x-ww*.35,hz-hh*.42,x-ww*.33,top+hh*.26,x+d-ww*.17,top+hh*.15)
+            ctx.curve_to(x+d-ww*.11,top+hh*.02,x+d+ww*.06,top-hh*.01,x+d+ww*.14,top+hh*.12)
+            ctx.line_to(x+d+ww*.20,top+hh*.31)
+            ctx.curve_to(x+ww*.30,top+hh*.44,x+ww*.30,hz-hh*.14,x+ww*.57,hz)
+            ctx.close_path()
+        ridge_path()
+        g=cairo.LinearGradient(x-ww*.52,top,x+ww*.52,hz)
+        dark=_lit(pal["rock_dark"],pal)
+        light=_mix(_lit(pal["rock_lit"],pal),_lit(pal["forest"],pal),.16)
+        if not lit_left:light,dark=dark,light
+        g.add_color_stop_rgb(0,*light);g.add_color_stop_rgb(.46,*_mix(light,dark,.43));g.add_color_stop_rgb(1,*dark)
+        ctx.set_source(g);ctx.fill()
+        ctx.save();ridge_path();ctx.clip()
+        for j in range(3):
+            base_x=x+d+(j-1)*ww*.11
+            y0=top+hh*(.19+.13*j)
+            ctx.move_to(base_x,y0);ctx.curve_to(base_x-ww*.05,y0+hh*.2,base_x+ww*.13,y0+hh*.44,base_x+ww*.17,hz)
+            ctx.set_source_rgba(*_lit(pal["rock_dark"],pal),.20);ctx.set_line_width(max(.7,s*(1.8+j*.8)));ctx.stroke()
+        # Vegetated base transitions into distant mist.
+        g=cairo.LinearGradient(0,hz-hh*.31,0,hz)
+        g.add_color_stop_rgba(0,*pal["forest"],0)
+        g.add_color_stop_rgba(.72,*pal["forest"],.32 if not pal["night"] else .18)
+        g.add_color_stop_rgba(1,*pal["bot"],.55)
+        ctx.rectangle(x-ww,hz-hh*.31,ww*2,hh*.31);ctx.set_source(g);ctx.fill()
+        ctx.restore()
+    haze=cairo.LinearGradient(0,hz-H*.045,0,hz)
+    haze.add_color_stop_rgba(0,*pal["bot"],0)
+    haze.add_color_stop_rgba(1,*pal["bot"],.48)
+    ctx.rectangle(0,hz-H*.045,W,H*.045);ctx.set_source(haze);ctx.fill()
+
+
 def _mid(ctx, W, H, t, ox, s, pal, tod):
     hz = HZ * H
     sh_y = hz + 0.05 * H
@@ -343,7 +400,7 @@ FN = {"sky": _sky, "far": _far, "mid": _mid, "near": _near}
 
 
 # ---------------------------------------------------------------- điểm vào
-def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
+def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning", cinematic=False):
     """Vẽ bối cảnh BC22. cam_x (m) -> lệch px theo tỉ lệ từng lớp (sky 1%, far 5%, mid 25%, near 100%)."""
     pal = PAL.get(tod, PAL["morning"])
     s = H / 1080.0
@@ -351,7 +408,7 @@ def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
     ctx.save()
     try:
         for name in names:
-            fn = FN.get(name)
+            fn = _far_cinematic if cinematic and name == "far" else FN.get(name)
             if fn is None:
                 continue
             ox = cam_x * PX_PER_M * RATIO[name] * s

@@ -290,6 +290,11 @@ def cmd_mix(path, video=None):
     if not os.path.exists(evp):
         sys.exit(f"Thiếu {evp}: hãy render video trước (python -m engine.render {path})")
     log = json.load(open(evp, encoding="utf-8"))
+    v3 = bool(log.get("camera_v3"))
+    if v3 and sc.get("id")=="T21_cinematic20":
+        from .audio_v3 import validate_cues
+        status = validate_cues(sc, os.path.join(odir,"voices"))
+        print("T21 V3 preview only, listening QA:", status)
     dur = sc["duration"]
     n = int(dur * SR)
     fr = log["frames"]
@@ -348,7 +353,15 @@ def cmd_mix(path, video=None):
         elif k == "cannon":
             sfx.add(s_cannon(), t, 0.9, p)
         elif k == "splash":
-            sfx.add(bank["splash"][int(rng.integers(6))], t, 0.5 * near, p)
+            if v3:
+                # Low body, spray and timber on contact. Avoid repeating tonal bubbles.
+                length = int(.72 * SR)
+                spray = bp(noise(length), 380, 4100) * env(length, .018, .15)
+                swell = lp(noise(length), 320) * env(length, .007, .23)
+                sfx.add(.26 * spray + .86 * swell, t, .29 * near, p)
+                sfx.add(s_thud(), t, .59 * near, p)
+            else:
+                sfx.add(bank["splash"][int(rng.integers(6))], t, 0.5 * near, p)
         elif k == "impact":
             sfx.add(s_thud(), t, 0.6 * near, p)
     # --- tiếng cận chiến theo mật độ người đang đánh
@@ -386,15 +399,21 @@ def cmd_mix(path, video=None):
     crackle = lp(hp(crackle, 1500), 7000) * 1.5 + lp(noise(n), 500) * 0.6
     crackle *= np.clip(fire / 40, 0, 1.0)
     wind = lp(noise(n), 350) * 0.25 * (1 + 0.5 * np.sin(2 * np.pi * 0.07 * np.arange(n) / SR))
+    if v3:
+        crackle *= .3
+        wind *= .58
     amb = roar + steps + crackle + wind
     if water:
-        amb += lp(noise(n), 700) * 0.35 * (1 + 0.4 * np.sin(2 * np.pi * 0.13 * np.arange(n) / SR))
+        amb += lp(noise(n), 700) * (.23 if v3 else .35) * (1 + 0.4 * np.sin(2 * np.pi * 0.13 * np.arange(n) / SR))
     for ch in (0, 1):
         bed.x[:, ch] += (amb if ch == 0 else np.roll(amb, 311)).astype(np.float32)
     # --- trống trận: nổi lên khi có lệnh tiến quân đầu tiên
     starts = [e[0] for e in log["events"] if e[1] == "order" and e[2] in ("move", "charge", "advance")]
     t0 = min(starts) if starts else dur * 0.2
     inten = np.clip(bed_from(fr, 2, n, 2.0) / 200 + bed_from(fr, 1, n, 2.0) / 400, 0.15, 1.0)
+    if v3 and water:
+        # A naval battle has little infantry movement. Use oars and fire instead.
+        inten = np.maximum(inten, np.clip(.22 + bed_from(fr, 5, n, .6) / 55 + fire / 250, .22, .92))
     beat = 60 / 96
     pattern = [1.0, 0.0, 0.6, 0.0, 1.0, 0.4, 0.6, 0.4]
     t, i = t0, 0
@@ -404,10 +423,14 @@ def cmd_mix(path, video=None):
             music.add(s_drum(1.0 + 0.4 * (i % 8 == 0)), t, 0.55 * a, -0.15 if i % 2 else 0.15)
         t += beat / 2; i += 1
     # --- nền ngũ cung: nhẹ lúc đầu, lặng khi giao chiến, dâng lên ở tiêu đề cuối
-    end_t = sc.get("titles", [{"t": dur - 6}])[-1]["t"]
+    end_t = (sc.get("titles") or [{"t": dur - 6}])[-1]["t"]
     tt = np.arange(n) / SR
     sw = 0.8 * np.clip(1 - (tt - t0) / 3, 0.25, 1) + 0.9 * np.clip((tt - end_t + 1) / 2, 0, 1)
     pad = pentatonic_pad(n, swell=sw)
+    if v3:
+        pad *= .60
+        if water and dur > 5:
+            music.add(s_drum(1.45), end_t, .56, 0)
     music.x[:, 0] += pad.astype(np.float32); music.x[:, 1] += np.roll(pad, 240).astype(np.float32)
     # --- nhường chỗ cho lời dẫn: tính đường bao giọng, hạ các lớp khác ~9 dB
     v = np.abs(voice.x[:, 0]) + np.abs(voice.x[:, 1])

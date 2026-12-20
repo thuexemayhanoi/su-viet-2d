@@ -194,7 +194,10 @@ class World:
             fl = self.shoot(u, v, "arrow", fire)
             if v.boat:
                 if fire and self.rng.random() < 0.25:
-                    v.burn = max(v.burn, 0.3)
+                    if (self.s.get('cinematic') or {}).get('version') == 3:
+                        self.effects.append(dict(k="pending_fire", uid=v.id, at=self.t+fl))
+                    else:
+                        v.burn = max(v.burn, 0.3)
                 if self.rng.random() < 0.15 * spread:
                     v.hp -= 1
             elif self.rng.random() < 0.18 * spread:
@@ -319,13 +322,16 @@ class World:
         # hiệu ứng
         alive = []
         for e in self.effects:
-            if e["k"] == "pending_kill":
+            if e["k"] in ("pending_kill", "pending_fire"):
                 if t >= e["at"]:
                     if by_id is None:
                         by_id = {u.id: u for u in self.units}
                     v = by_id.get(e["uid"])
                     if v is not None:
-                        self.kill(v)
+                        if e["k"] == "pending_fire":
+                            v.burn = max(v.burn,.3)
+                        else:
+                            self.kill(v)
                     continue
                 alive.append(e)
                 continue

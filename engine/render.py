@@ -11,6 +11,8 @@ import cairo
 from .core import Camera, keyframes, clamp, smooth, hex2rgb
 from .background import Background
 from .setting_bg import SettingBackground
+from .cinematic import ShotTrack, CinematicLight
+from .director_v3 import DollyCamera, ActionTrack
 from .world import World
 from .sprites import SpriteCache
 from . import hud
@@ -34,10 +36,23 @@ class Director:
         self.bg = Background(preset, script.get("time_of_day", "morning"), script.get("width", 400), script.get("seed", 1),
                              water=script.get("water"))
         # có engine/assets/settings/<BC>.py thì vẽ trời, núi xa, cảnh giữa và tiền cảnh bằng tài sản; không có thì như cũ
-        self.bg = SettingBackground(self.bg, script.get("setting", ""), script.get("time_of_day", "morning"))
+        self.bg = SettingBackground(self.bg, script.get("setting", ""), script.get("time_of_day", "morning"), align_horizon=bool(script.get("cinematic")))
         self.world = World(script, self.bg, script.get("seed", 1))
         self.cam = Camera(W, H, script.get("cam_h", 12.0))
+        cinema = script.get("cinematic") or {}
+        self.shots = ShotTrack(cinema["shots"], script["duration"]) if cinema.get("shots") else None
+        self.light = CinematicLight(cinema.get("lighting", {}), script.get("time_of_day", "morning")) if cinema.get("lighting") else None
+        self.v3 = cinema.get("version") == 3
+        if self.v3:
+            self.cam = DollyCamera(W, H)
+            self.shots = ActionTrack(script)
+            for unit in self.world.units:
+                unit.visible = unit.group.visible_from <= 0
         self.sprites = SpriteCache(self.kits)
+        if self.v3:
+            from .lighting_v3 import LightingV3, shade_sprite
+            self.light = LightingV3(cinema.get("lighting", {}), self.bg, script.get("seed",1))
+            self.sprites.shader = lambda surf, body, oy: shade_sprite(surf, self.light, body, oy)
         self.events = sorted(script.get("events", []), key=lambda e: e["t"])
         self.ev_i = 0
         self.t = 0.0
@@ -59,7 +74,11 @@ class Director:
                     g = w.groups[gid]
                     self.log["events"].append([round(self.t, 3), "order", o["type"], g.kind, g.team, round(g.cx, 1)])
             elif k == "volley":
-                w.volley(e["group"], e["target"], e.get("n", 40), e.get("fire", False), e.get("hit", 1.0))
+                gids = e["group"] if isinstance(e["group"], list) else [e["group"]]
+                for i, gid in enumerate(gids):
+                    n = e.get("n", 40) // len(gids) + (i < e.get("n", 40) % len(gids))
+                    if n > 0:
+                        w.volley(gid, e["target"], n, e.get("fire", False), e.get("hit", 1.0))
             elif k == "ignite":
                 for u in w.groups[e["group"]].units:
                     if w.rng.random() < e.get("p", 1.0):
@@ -107,7 +126,13 @@ class Director:
         names = {"arrow": "arrow", "bullet": "shot", "flash": "cannon", "splash": "splash", "burst": "impact"}
         for e in w.effects:
             k = names.get(e["k"])
-            if k and t - dt < e["t0"] <= t:
+            # Orders are dispatched before world.step, so projectiles can have
+            # a birth time exactly one dt before the first frame that sees them.
+            if k and getattr(self, "v3", False):
+                if e.get("_logged") or e["t0"] > t:
+                    continue
+                e["_logged"] = True
+            if k and (self.v3 or t - dt < e["t0"] <= t):
                 self.log["events"].append([round(e["t0"], 3), k, round(e.get("x", e.get("x0", 0)), 1), round(e.get("z", e.get("z0", 0)), 1)])
 
     # ------------------------------------------------------------ vẽ
@@ -119,16 +144,41 @@ class Director:
         tide = keyframes(s.get("tide", [[0, 1.0]]), t)
         self.world.tide = tide
         self.world.step(dt)
-        self._log_frame(t, dt)
-        cam = keyframes(s["camera"], t)
         shake = keyframes(s.get("shake", [[0, 0]]), t, ease=False)
-        self.cam.set(cam[0], cam[1], cam[2], shake, t)
+        shot = {}
+        if self.v3:
+            shot = self.shots.update(self.cam, self.world, t, dt)
+            self.log.setdefault("camera_v3", []).append(
+                [round(t,4), shot["angle"], round(self.cam.x,4), round(self.cam.z,4),
+                 round(self.cam.horizon/H,5), round(self.cam.travel,4)])
+        elif self.shots:
+            pose, shot = self.shots.at(t)
+            self.cam.set(*pose[:3], shake * shot.get("shake", 1.0), t, cam_h=pose[3], anchor=pose[4])
+        else:
+            cam = keyframes(s["camera"], t)
+            self.cam.set(cam[0], cam[1], cam[2], shake, t)
+        self._log_frame(t, dt)
+        if ctx is None:  # Deterministic audio replay without painting pixels.
+            return
         smoke = keyframes(s.get("smoke_sky", [[0, 0]]), t)
-        self.bg.draw_sky(ctx, self.cam, t, smoke)
-        self.bg.draw_ground(ctx, self.cam, t, tide)
-        self.bg.draw_decor(ctx, self.cam, t, -100, 1000)
+        if self.v3:
+            self.light.begin(ctx,self.cam,t,self.world,smoke)
+        else:
+            self.bg.draw_sky(ctx, self.cam, t, smoke)
+            self.bg.draw_ground(ctx, self.cam, t, tide)
+            if self.light:
+                self.light.background(ctx, self.cam, self.bg, tide, t)
+            self.bg.draw_decor(ctx, self.cam, t, -100, 1000)
         self._draw_world(ctx, t)
-        self.bg.draw_near(ctx, self.cam, t)
+        if not self.v3 and shot.get("foreground", True):
+            self.bg.draw_near(ctx, self.cam, t)
+        if self.v3:
+            self.light.post(ctx,self.cam,self.world,t,smoke,shot)
+            if self.shots.dip:
+                ctx.set_source_rgba(.04,.056,.065,self.shots.dip)
+                ctx.paint()
+        elif self.light:
+            self.light.finish(ctx, self.cam, self.world, t, smoke)
         # bản đồ, chữ
         for m in s.get("maps", []):
             a = hud._alpha(t, m["t0"], m["t1"] - m["t0"], 0.6)
@@ -139,7 +189,8 @@ class Director:
         for c in s.get("titles", []):
             hud.title_card(ctx, W, H, c["text"], c.get("sub", ""), hud._alpha(t, c["t"], c.get("dur", 4), 0.8))
         for c in s.get("subs", []):
-            hud.subtitle(ctx, W, H, c["text"], hud._alpha(t, c["t"], c.get("dur", 4), 0.3))
+            subtitle = hud.mobile_subtitle if self.v3 else hud.subtitle
+            subtitle(ctx, W, H, c["text"], hud._alpha(t,c["t"],c.get("dur",4),.14 if self.v3 else .3))
         for c in s.get("shouts", []):
             if c.get("sub", True):
                 hud.speech(ctx, W, H, c.get("who", ""), c["text"], hud._alpha(t, c["t"], c.get("dur", 2), 0.15))
@@ -181,6 +232,8 @@ class Director:
 
     def _draw_unit(self, ctx, u, t, wl):
         cam = self.cam
+        if self.v3:
+            return self.light.draw_unit(ctx,cam,self.sprites,u,t,wl)
         y = u.y if u.boat else 0.0
         sx, sy, s = cam.project(u.x, y, u.z)
         if sx < -s * 25 or sx > self.W + s * 25 or sy < cam.horizon - 5 or sy > self.H + s * 4:
@@ -189,6 +242,8 @@ class Director:
         flip = u.face < 0
         anim = u.anim if not u.boat else "row"
         surf, ox, oy = self.sprites.get(u.kind, u.kit, anim, u.ph, s, flip, fog)
+        if self.light:
+            self.light.ground_shadow(ctx, cam, u, wl)
         if u.boat and (u.tilt or u.sink):
             ctx.save()
             if u.sink > 0 and self.bg.water_band(self.world.tide):
@@ -198,12 +253,18 @@ class Director:
                 ctx.clip()
             ctx.translate(sx, sy)
             ctx.rotate(math.radians(u.tilt * (1 if not flip else -1)))
-            ctx.set_source_surface(surf, -ox, -oy)
-            ctx.paint()
+            if self.light:
+                self.light.sprite(ctx, surf, -ox, -oy, u.burn)
+            else:
+                ctx.set_source_surface(surf, -ox, -oy)
+                ctx.paint()
             ctx.restore()
         else:
-            ctx.set_source_surface(surf, sx - ox, sy - oy)
-            ctx.paint()
+            if self.light:
+                self.light.sprite(ctx, surf, sx - ox, sy - oy, u.burn)
+            else:
+                ctx.set_source_surface(surf, sx - ox, sy - oy)
+                ctx.paint()
         if u.boat:   # gợn nước quanh thân thuyền
             wy = cam.project(u.x, wl, u.z)[1]
             ctx.set_source_rgba(0.9, 0.95, 1, 0.35)
@@ -237,6 +298,8 @@ class Director:
     def _draw_prop(self, ctx, p, t):
         cam = self.cam
         k = p["type"]
+        if self.v3 and k == "torch":
+            return self.light.torch(ctx,cam,p,t)
         if k == "post":         # một cọc của tường đồn (kèm ụ đất)
             if p.get("gone") is not None and t >= p["gone"]:
                 return
@@ -305,6 +368,8 @@ class Director:
 
     def _draw_effect(self, ctx, e, t):
         cam = self.cam
+        if self.v3 and self.light.effect(ctx,cam,e,t):
+            return
         age = t - e["t0"]
         if age < 0:
             return
@@ -365,9 +430,17 @@ class Director:
             ctx.set_source_rgba(0.45, 0.38, 0.30, 0.7 * (1 - u)); ctx.arc(sx, sy, s * (0.6 + 2.5 * u), 0, math.tau); ctx.fill()
 
 
-def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end=None):
+def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end=None, cinematic_v3=None):
     with open(script_path, encoding="utf-8") as f:
         script = json.load(f)
+    if cinematic_v3:
+        config = {"version": 3}
+        if cinematic_v3 != "auto":
+            with open(cinematic_v3, encoding="utf-8") as f:
+                config.update(json.load(f))
+            if config["version"] != 3:
+                raise ValueError("Expected a version 3 camera/lighting profile")
+        script["cinematic"] = config
     W, H = map(int, res.lower().split("x"))
     d = Director(script, W, H, fps)
     dur = end if end is not None else script["duration"]
@@ -405,7 +478,8 @@ def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end
                   f"{sum(1 for u in d.world.units if u.alive)}", flush=True)
     if proc:
         proc.stdin.close()
-        proc.wait()
+        if proc.wait():
+            raise RuntimeError("ffmpeg failed to encode the video")
         with open(out.replace(".mp4", "") + "_events.json", "w", encoding="utf-8") as f:
             json.dump(d.log, f)
         print("xong:", out, f"({time.time() - t0:.0f}s)")
@@ -419,9 +493,11 @@ def main():
     ap.add_argument("--fps", type=int, default=24)
     ap.add_argument("--stills", default=None, help="danh sách giây để xuất PNG, vd 3,10,20")
     ap.add_argument("--end", type=float, default=None)
+    ap.add_argument("--cinematic-v3", nargs="?", const="auto", metavar="PROFILE",
+                    help="V3: tự dựng theo events hoặc dùng tệp cấu hình riêng")
     a = ap.parse_args()
     out = a.out or os.path.join(ROOT, "out", os.path.splitext(os.path.basename(a.script))[0] + ".mp4")
-    render(a.script, out, a.res, a.fps, a.stills, end=a.end)
+    render(a.script, out, a.res, a.fps, a.stills, end=a.end, cinematic_v3=a.cinematic_v3)
 
 
 if __name__ == "__main__":

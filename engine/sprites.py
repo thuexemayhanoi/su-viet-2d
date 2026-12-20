@@ -51,6 +51,7 @@ class SpriteCache:
         self.cache = {}
         self.max_items = max_items
         self.pick = {}
+        self.shader = None
 
     @staticmethod
     def body_of(unit):
@@ -175,6 +176,8 @@ class SpriteCache:
         ox, oy = 2 - x0 * k, 2 - y0 * k
         if flip:
             ox = w - ox
+        if self.shader:
+            self.shader(surf, body, oy)
         item = (surf, ox, oy)
         self.cache[key] = item
         return item
