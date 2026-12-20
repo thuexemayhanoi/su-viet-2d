@@ -1,0 +1,23 @@
+{
+  "framing": {
+    "graphic": "Giữ vùng chữ/đồ họa ổn định, đủ thời gian đọc; không tự thêm quân số hoặc địa danh.",
+    "performance": "Giữ đường mắt, cận vừa biểu cảm; người nghe có phản ứng nhẹ theo câu.",
+    "detail": "Chỉ cận chi tiết được mô tả, không đưa hiện vật hoặc nhân vật chưa có nguồn vào khung.",
+    "action": "Bám chuyển động đã viết, giữ hướng màn hình; không dựng động tác hoặc kết quả khác kịch bản.",
+    "space": "Tạo lớp gần–giữa–xa, giữ chân trời và trục không gian.",
+    "context": "Ưu tiên chủ thể của nhịp gốc, không thêm sự kiện; đổi cỡ khung khi cần."
+  },
+  "performance": {
+    "dialogue": "Dựa đường mắt người nói/người nghe; giữ vị trí giữa các góc, khẩu hình theo WAV sau duyệt.",
+    "action": "Chỉ thực hiện động tác ghi trong nhịp; tránh lặp cứng, kiểm tiếp đất/va chạm và hướng.",
+    "detail": "Động tác nhỏ chỉ khi cần cho vật/đối tượng trong nhịp; không thêm vai diễn.",
+    "context": "Giữ chuyển động nền có chủ đích; phản ứng nhỏ khi nhịp đã chỉ rõ chủ thể."
+  },
+  "lighting": {
+    "scene_continuity": "Giữ nguồn sáng và độ tương phản cảnh gốc, kiểm chi tiết chủ thể/viền bóng; chưa thiết lập đèn engine."
+  },
+  "audio": {
+    "speech_duck": "Ưu tiên thoại, duck nhạc/SFX; không định vị sự kiện trước hình.",
+    "nonverbal": "Giữ nhạc/nền theo hướng dẫn cảnh, gắn SFX vào sự kiện nhìn thấy."
+  }
+}

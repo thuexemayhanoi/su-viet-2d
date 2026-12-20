@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "note": "Reviewed source_sha256 and plan_sha256 must match the current matrix. No automatic approvals or self-scored QA.",
+  "reviews": {}
+}
