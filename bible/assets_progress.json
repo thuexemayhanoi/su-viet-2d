@@ -1894,7 +1894,11 @@
    17610
   ],
   "cost_usd": 0.2326,
-  "file": "engine/assets/animals/CV06.py"
+  "file": "engine/assets/animals/CV06.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV07": {
   "kind": "animals",
@@ -1964,8 +1968,8 @@
  "CV10": {
   "kind": "animals",
   "ten": "Cá sấu đầm lầy",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
@@ -1975,7 +1979,8 @@
    "Thân dài khoảng 405 đơn vị (đuôi -228 đến mũi 177) nên tràn khung: bị cắt ở mép trái và đầu con này chồng lên đuôi con kia",
    "Chân bắt đầu ở mép bụng, không có khối vai/hông nên trông tách rời khỏi thân",
    "Chân quá dài và dựng thẳng xuống, không hợp tư thế bơi",
-   "Thời gian vẽ 49 ms, sát giới hạn 50 ms"
+   "Thời gian vẽ 49 ms, sát giới hạn 50 ms",
+   "Opus duyệt ảnh: Hai con cá sấu chồng lên nhau, con trái bị cắt mép khung; chân rời rạc, treo lơ lửng dưới thân, lệch khớp"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -1984,7 +1989,11 @@
    20605
   ],
   "cost_usd": 0.2665,
-  "file": "engine/assets/animals/CV10.py"
+  "file": "engine/assets/animals/CV10.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Hai con cá sấu chồng lên nhau, con trái bị cắt mép khung; chân rời rạc, treo lơ lửng dưới thân, lệch khớp"
+  }
  },
  "CV09": {
   "kind": "animals",
@@ -4011,7 +4020,11 @@
    22467
   ],
   "cost_usd": 0.2954,
-  "file": "engine/assets/characters/NV015.py"
+  "file": "engine/assets/characters/NV015.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV014": {
   "kind": "characters",
@@ -4317,7 +4330,11 @@
    20436
   ],
   "cost_usd": 0.2685,
-  "file": "engine/assets/characters/NV028.py"
+  "file": "engine/assets/characters/NV028.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV027": {
   "kind": "characters",
@@ -5678,7 +5695,11 @@
    21536
   ],
   "cost_usd": 0.2826,
-  "file": "engine/assets/characters/NV077.py"
+  "file": "engine/assets/characters/NV077.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV081": {
   "kind": "characters",
@@ -5742,7 +5763,11 @@
    9735
   ],
   "cost_usd": 0.1378,
-  "file": "engine/assets/characters/NV079.py"
+  "file": "engine/assets/characters/NV079.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV080": {
   "kind": "characters",
@@ -5874,7 +5899,11 @@
    22235
   ],
   "cost_usd": 0.2934,
-  "file": "engine/assets/characters/NV085.py"
+  "file": "engine/assets/characters/NV085.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV089": {
   "kind": "characters",
@@ -5903,7 +5932,11 @@
    25075
   ],
   "cost_usd": 0.3284,
-  "file": "engine/assets/characters/NV089.py"
+  "file": "engine/assets/characters/NV089.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV086": {
   "kind": "characters",
@@ -5932,7 +5965,11 @@
    22414
   ],
   "cost_usd": 0.2947,
-  "file": "engine/assets/characters/NV086.py"
+  "file": "engine/assets/characters/NV086.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV096": {
   "kind": "characters",
@@ -5962,7 +5999,11 @@
    21148
   ],
   "cost_usd": 0.2727,
-  "file": "engine/assets/characters/NV096.py"
+  "file": "engine/assets/characters/NV096.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV099": {
   "kind": "characters",
@@ -6142,8 +6183,8 @@
  "NV102": {
   "kind": "characters",
   "ten": "Đỗ Hành",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6158,7 +6199,8 @@
    "Khẩu hình đặt sát mép phải của đầu (5.8, 5.8) và phóng 1.7 nên tràn ra ngoài mặt; ria mép cũng lòi ra khỏi vòng tròn đầu.",
    "Mũi chỉ là một nét mảnh, không có khối nên khuôn mặt ở dạng nhìn nghiêng thiếu đặc điểm.",
    "Thiếu mảng tóc mái sau mũ nên đầu trông trọc, không giống người Việt thời Trần.",
-   "Mắt vừa nhỏ vừa nằm sát mép nên ở cỡ nhỏ trông như đeo kính."
+   "Mắt vừa nhỏ vừa nằm sát mép nên ở cỡ nhỏ trông như đeo kính.",
+   "Opus duyệt ảnh: Bust: nón và mặt lệch, chồng lên nhau, mặt méo khó đọc; nhân vật như bị ép bẹp."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6167,7 +6209,11 @@
    20436
   ],
   "cost_usd": 0.2685,
-  "file": "engine/assets/characters/NV102.py"
+  "file": "engine/assets/characters/NV102.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust: nón và mặt lệch, chồng lên nhau, mặt méo khó đọc; nhân vật như bị ép bẹp."
+  }
  },
  "NV100": {
   "kind": "characters",
@@ -6197,7 +6243,11 @@
    21656
   ],
   "cost_usd": 0.2838,
-  "file": "engine/assets/characters/NV100.py"
+  "file": "engine/assets/characters/NV100.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV104": {
   "kind": "characters",
@@ -6227,7 +6277,11 @@
    22897
   ],
   "cost_usd": 0.2966,
-  "file": "engine/assets/characters/NV104.py"
+  "file": "engine/assets/characters/NV104.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV101": {
   "kind": "characters",
@@ -6351,7 +6405,11 @@
    12316
   ],
   "cost_usd": 0.1732,
-  "file": "engine/assets/characters/NV106.py"
+  "file": "engine/assets/characters/NV106.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV105": {
   "kind": "characters",
@@ -6381,7 +6439,11 @@
    22052
   ],
   "cost_usd": 0.2892,
-  "file": "engine/assets/characters/NV105.py"
+  "file": "engine/assets/characters/NV105.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV110": {
   "kind": "characters",
