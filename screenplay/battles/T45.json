@@ -14,11 +14,13 @@
   ],
   "context": "Chặng quân Nguyên rút khỏi Đại Việt năm 1285, gắn Vạn Kiếp và vùng Đông Bắc; tên Truy kích sông Cầu lấy nguyên từ Bible.",
   "outcome": "Quân xâm lược thất bại, Thoát Hoan thoát về phía nhà Nguyên; độc lập Đại Việt được bảo vệ.",
-  "historical_limits": "Tên trận đơn nhất Truy kích sông Cầu và diễn biến Lý Hằng tại chính địa điểm này chưa xác định đủ. Không minh họa chuyện ống đồng thành chứng cứ chắc chắn, không mô tả hành trình truy kích cụ thể.",
-  "pronunciation": "Sông Cầu; Thoát Hoan; Lý Hằng; Vạn Kiếp.",
+  "historical_limits": "Toàn thư (S49, mục 1285) chép Hưng Đạo Vương đánh Thoát Hoan và Lý Hằng ở Vạn Kiếp; Lý Hằng hộ vệ Thoát Hoan chạy về Tư Minh, trúng tên tẩm độc ở đầu gối và chết; Lý Quán giấu Thoát Hoan trong một đồ đồng chạy về Bắc, bị Hưng Vũ Vương đuổi kịp ở Tư Minh và bắn chết. Toàn thư không nhắc sông Cầu cho chặng này và không ghi nơi Lý Hằng chết; tên đơn nhất Truy kích sông Cầu lấy từ Bible. Chuyện đồ đồng chỉ kể bằng lời MC theo sử chép, không dựng thành cảnh; không mô tả vết thương, hành trình truy kích hay quân số.",
+  "pronunciation": "Sông Cầu; Thoát Hoan; Lý Hằng; Vạn Kiếp; Tư Minh.",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "S56 nhắc nhiều khu vực Vạn Kiếp và Lạng Sơn; cần xác nhận cách quy địa danh sông Cầu, địa điểm Lý Hằng tử vong và gần gũi T38; giữ ID, chặn dựng theo pha gốc."
+    "S56 nhắc nhiều khu vực Vạn Kiếp và Lạng Sơn; cần xác nhận cách quy địa danh sông Cầu, địa điểm Lý Hằng tử vong và gần gũi T38; giữ ID, chặn dựng theo pha gốc.",
+    "Sửa 20/12/2026: đối chiếu S49 (Toàn thư mục 1285, vnthuquan chương 19): trận cuối ở Vạn Kiếp, Lý Hằng chết trên đường hộ vệ Thoát Hoan về Tư Minh, Thoát Hoan giấu trong đồ đồng; sửa hai lời MC S03 @255 và @288, nêu rõ sông Cầu không có trong Toàn thư cho chặng này.",
+    "Còn chặn: tên trận và preset truy kích trong Bible (Tran_danh T45) đặt một trận độc lập ở sông Cầu, sử liệu đã kiểm không xác nhận; cần chủ dự án quyết đổi tên/chức năng trong Excel. Điểm history 7,5 chưa đạt rubric; cần duyệt độc lập."
   ],
   "qa": {
     "history": {
@@ -225,14 +227,14 @@
           "start": 255,
           "end": 273,
           "speaker": "Ngọc Linh",
-          "text": "Thoát Hoan là người giữ vai trò chỉ huy lớn trong cuộc xâm lược này. Lý Hằng là một tướng của quân Nguyên. Những câu chuyện lưu truyền về cuộc tháo lui của họ có nhiều chi tiết thường được kể lại.",
+          "text": "Toàn thư chép Hưng Đạo Vương giao chiến với Thoát Hoan và Lý Hằng ở Vạn Kiếp. Lý Hằng hộ vệ Thoát Hoan rút về Tư Minh, trúng tên và chết trên đường rút; sử còn chép Thoát Hoan được giấu trong một đồ đồng để chạy về Bắc.",
           "label": "narration"
         },
         {
           "start": 288,
           "end": 306,
           "speaker": "Ngọc Linh",
-          "text": "Ta không nên lấy câu chuyện sinh động nhất thay cho điều đã được đối chiếu chắc chắn. Kết cục về sự thất bại của chiến dịch rõ ràng hơn nhiều so với từng tình tiết ở một địa điểm cụ thể.",
+          "text": "Sử không ghi chặng ấy diễn ra ở khúc sông Cầu nào, nên tên Truy kích sông Cầu là tên chương của bộ phim, không phải một địa điểm đã xác định. Kết cục thất bại của chiến dịch rõ ràng hơn nhiều so với từng tình tiết ở một nơi cụ thể.",
           "label": "narration"
         }
       ],

@@ -15,16 +15,18 @@
     "S14",
     "S15",
     "S24",
-    "S29"
+    "S29",
+    "S59"
   ],
   "context": "Năm 938, sau khi Kiều Công Tiễn chiếm quyền và cầu cứu Nam Hán, Ngô Quyền làm chủ tình hình Đại La. Lực lượng Nam Hán do Lưu Hoằng Tháo chỉ huy bị đánh bại trên sông Bạch Đằng.",
   "outcome": "Nam Hán thất bại, Lưu Hoằng Tháo chết; năm 939 Ngô Quyền xưng vương, định đô Cổ Loa, mở đầu thời kỳ độc lập lâu dài. Không đồng nhất sở hữu chính quyền 938 với nghi lễ 939.",
-  "historical_limits": "Chỉ xác nhận kết quả và bối cảnh cuộc đối đầu. Biểu tượng bãi cọc Bạch Đằng thuộc truyền thống sử học; không phục dựng cấu tạo, trình tự, địa điểm bố trí, thủy triều chính xác hay số quân. Các nguồn chép cái chết Hoằng Tháo khác nhau; không diễn lại hành vi gây chết. NV057/NV058 là nhân vật đại diện sáng tác, không phải nhân chứng đã xác minh. Không gán chính xác bãi cọc khảo cổ niên đại 1288 cho năm 938.",
-  "pronunciation": "Ngô Quyền; Bạch Đằng; Lưu Hoằng Tháo; Tĩnh Hải quân; Cổ Loa; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín.",
+  "historical_limits": "Trình tự kế cọc – nhử khi triều lên – đánh khi triều rút – thuyền mắc cọc kể theo lời Toàn thư (S14), có ghi nguồn trong lời dẫn. Không phục dựng vị trí, số lượng, cấu tạo từng hàng cọc, giờ triều chính xác hay số quân. Cái chết của Hoằng Tháo có dị bản (Toàn thư: bị bắt và giết; Cương mục: chết đuối); không diễn lại hành vi gây chết. NV057/NV058 là nhân vật đại diện sáng tác, không phải nhân chứng đã xác minh. Không gán bãi cọc khảo cổ Cao Quỳ (nghiên cứu gắn với 1288, S59) cho năm 938.",
+  "pronunciation": "Ngô Quyền; Bạch Đằng; Lưu Hoằng Tháo; Tĩnh Hải quân; Cổ Loa; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín; Lưu Cung; Hải Môn; Tiêu Ích; Cương mục; Cao Quỳ; năm một nghìn hai trăm tám mươi tám.",
   "issues": [
     "Thay văn học 22 phút cho demo 52 giây nhưng không ghi đè engine; cần adapter.",
     "Cần kiểm chứng riêng hình dáng tàu, quân phục và cờ hiệu thế kỷ X.",
-    "Lời kể và cảnh không lời còn cần duyệt nhịp hình trước TEXT_QA_PASS."
+    "Lời kể và cảnh không lời còn cần duyệt nhịp hình trước TEXT_QA_PASS.",
+    "Sửa 20/12/2026: S05/S07/S09 bổ sung diễn biến theo Toàn thư (S14) — Lưu Cung đóng Hải Môn, lời can Tiêu Ích, lời Ngô Quyền với các tướng, kế cọc bịt sắt, nhử khi triều lên, đánh khi triều rút, quân Nam Hán chết đuối quá nửa, dị bản Cương mục; hình trận chỉ dùng bản đồ ước lệ và thuyền mắc cọc khung rộng. Chưa có review độc lập nên giữ DRAFT_REVIEW."
   ],
   "qa": {
     "history": {
@@ -234,9 +236,9 @@
       "light": "Mặt sông rộng, lớp xa sáng mờ",
       "beats": [
         "Góc cao phong cảnh cửa biển không chứa tọa độ",
-        "Tên Nam Hán và Lưu Hoằng Tháo trên một lớp chữ",
+        "Tên Nam Hán, Lưu Cung và Lưu Hoằng Tháo trên một lớp chữ",
         "Cờ K10 và K11 xuất hiện ở hai hình riêng",
-        "Chuyển qua một khoảng mây trôi"
+        "Bản đồ ước lệ: mũi tên thủy quân Nam Hán từ biển vào cửa sông, Hải Môn chỉ là nhãn chữ"
       ],
       "audio_direction": "Gió, nhạc thấp, tiếng sóng",
       "lines": [
@@ -244,7 +246,7 @@
           "start": 365,
           "end": 404,
           "speaker": "Ngọc Linh",
-          "text": "Ở thời điểm ấy, Nam Hán là một chính quyền ở phía Nam Trung Hoa, có ý định mở rộng ảnh hưởng xuống vùng đất từng chịu cai trị của các triều đại phương Bắc. Lưu Hoằng Tháo là người chỉ huy lực lượng sang đối đầu với Ngô Quyền. Không nên đồng nhất quân đội và chính quyền của một thời đại với người dân của bất kỳ quốc gia hiện đại nào. Điều mà cuộc chiến này đặt lên hàng đầu là quyền tự quyết của cộng đồng sống trên vùng đất Tĩnh Hải quân.",
+          "text": "Theo Đại Việt sử ký toàn thư, nhận lời cầu cứu của Kiều Công Tiễn, vua Nam Hán là Lưu Cung muốn nhân dịp ấy lấy lại vùng đất này. Ông sai con là Lưu Hoằng Tháo đem thủy quân theo đường sông Bạch Đằng, còn tự mình đóng quân ở Hải Môn để tiếp ứng. Sử chép có người trong triều Nam Hán là Tiêu Ích can rằng đường biển hiểm trở và Ngô Quyền không phải người dễ coi thường, nhưng lời can không được nghe. Trong khi ấy Ngô Quyền đã giết Kiều Công Tiễn, nên quân Nam Hán sang không còn người làm nội ứng.",
           "label": "narration"
         }
       ]
@@ -311,18 +313,18 @@
       "label": "historical",
       "light": "Mây dày hơn, màu sông xám xanh",
       "beats": [
-        "Toàn cảnh vùng sông, vệt sáng giữa nước",
-        "Tên Bạch Đằng và năm 938",
-        "Bóng cờ hai phía ở các khung diễn giải tách rời",
-        "Hình nước và cờ chuyển sang khoảng tối ngắn"
+        "Ngô Quyền giữa các tướng bên tấm bản đồ vẽ tay ước lệ",
+        "Cận tay người vót cọc gỗ, đầu cọc bịt sắt theo lời Toàn thư",
+        "Bản đồ ước lệ cửa sông: hàng cọc là ký hiệu, không ghi tọa độ",
+        "Nước triều lên phủ kín ký hiệu cọc, chuyển sang khoảng tối ngắn"
       ],
-      "audio_direction": "Tiếng sóng lớn hơn, xung đột âm thanh xa, không hiệu ứng thương tích",
+      "audio_direction": "Sóng lớn dần, tiếng gỗ và búa đóng cọc xa, trống thấp; không hiệu ứng thương tích",
       "lines": [
         {
           "start": 545,
           "end": 582,
           "speaker": "Ngọc Linh",
-          "text": "Sử sách gắn chiến thắng Bạch Đằng với sự hiểu biết sâu sắc về vùng sông nước, và hình tượng bãi cọc đã trở thành một phần rất quen thuộc trong ký ức lịch sử. Nhưng các di tích, dấu tích khảo cổ và hình ảnh mô phỏng phải được phân biệt theo niên đại. Không thể lấy tất cả những phát hiện ở vùng Bạch Đằng rồi gán cho trận năm chín trăm ba mươi tám. Điều được ghi nhận là quân Nam Hán đã chịu thất bại quyết định tại đây.",
+          "text": "Toàn thư chép lời Ngô Quyền với các tướng: Hoằng Tháo còn non dại, đem quân từ xa tới, lính đã mỏi mệt, lại nghe Công Tiễn đã chết nên mất chỗ dựa. Nhưng địch mạnh về thuyền, không phòng bị trước thì khó nói thắng thua. Ông sai người đóng cọc lớn vót nhọn, đầu bịt sắt, cắm ngầm ở cửa biển. Sử không ghi vị trí hay số lượng cọc. Các bãi cọc khảo cổ phát hiện ở vùng Bạch Đằng, như ở Cao Quỳ, được nghiên cứu gắn với trận năm một nghìn hai trăm tám mươi tám, không gán cho năm chín trăm ba mươi tám.",
           "label": "narration"
         }
       ]
@@ -382,18 +384,18 @@
       "label": "historical",
       "light": "Ánh sáng dần trở lại sau mây, tương phản có kiểm soát",
       "beats": [
-        "Toàn cảnh nước và đường chân trời",
-        "Hình tượng cờ Nam Hán mờ dần trong chuyển cảnh",
-        "Khung sông yên hơn, không dựng hành vi gây thương vong",
+        "Bản đồ ước lệ: thuyền nhẹ Việt nhử, mũi tên thuyền Nam Hán đuổi vào khi triều lên",
+        "Triều rút, ký hiệu cọc nhô lên; thuyền Việt từ thượng lưu và hai bờ ra đánh",
+        "Thuyền lớn Nam Hán nghiêng, mắc cọc và vỡ mạn; khung rộng, không cận người bị thương",
         "Chữ kết quả thắng lợi năm 938"
       ],
-      "audio_direction": "Nhạc trầm lên rồi dứt; tiếng nước giữ liên tục",
+      "audio_direction": "Trống trận, mái chèo, gỗ va gãy, nước xiết khi triều rút; không hiệu ứng thương tích; nhạc dứt khi chữ kết quả hiện",
       "lines": [
         {
           "start": 725,
           "end": 760,
           "speaker": "Ngọc Linh",
-          "text": "Cuộc đối đầu kết thúc bằng thắng lợi của lực lượng do Ngô Quyền chỉ huy. Nam Hán không đạt được mục đích, Lưu Hoằng Tháo không trở về. Có sự khác nhau trong cách ghi chép kết cục của vị tướng Nam Hán này. Ta không cần biến sự khác nhau đó thành một cảnh bạo lực tưởng tượng. Thất bại của Nam Hán có ý nghĩa lớn: nền chính quyền tự chủ ở vùng đất này vượt qua một thử thách đặc biệt nghiêm trọng.",
+          "text": "Theo Toàn thư, khi nước triều lên, Ngô Quyền cho thuyền nhẹ ra khiêu chiến rồi giả thua để nhử. Hoằng Tháo đuổi theo, thuyền lớn vượt qua vùng cọc còn chìm dưới nước. Khi triều rút, cọc nhô lên, Ngô Quyền mới tung quân ra đánh. Thuyền Nam Hán quay ra thì vướng cọc, vỡ và lật; sử chép quân Nam Hán chết đuối quá nửa. Hoằng Tháo bị bắt và bị giết, Cương mục thì chép ông chết đuối. Vua Nam Hán đau xót, thu quân còn lại rút về.",
           "label": "narration"
         }
       ]

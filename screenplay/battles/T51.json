@@ -14,11 +14,13 @@
   ],
   "context": "Chặng quân Nguyên rút khỏi Đại Việt năm 1288, Nội Bàng được bài tổng hợp Bảo tàng Lịch sử quốc gia liệt kê trong các vùng giao chiến.",
   "outcome": "Quân Nguyên thất bại và phải rút về nước; kết thúc kháng chiến lần ba.",
-  "historical_limits": "Chưa có nguồn đủ chắc về Nguyễn Khoái trực tiếp chỉ huy tại Nội Bàng (Toàn thư ghi tại Bạch Đằng); Phạm Ngũ Lão tham gia kháng chiến, chưa xác nhận vai trò chính xác tại cảnh này.",
-  "pronunciation": "Nội Bàng; Phạm Ngũ Lão; Nguyễn Khoái; Thoát Hoan.",
+  "historical_limits": "Toàn thư (S58) các mục năm 1288 không nhắc Nội Bàng (chỉ có chú thích 833 về ải Nội Bàng, bản doanh Hưng Đạo Vương ở lần kháng chiến trước) và không nhắc Phạm Ngũ Lão (tên ông xuất hiện ở mục năm 1290). Toàn thư ghi Nguyễn Khoái ở Bạch Đằng (bắt Áo Lỗ Xích; chú thích 899 nói thực ra Áo Lỗ Xích thoát). Thoát Hoan trốn về Tư Minh; chú thích 902: theo đường bộ, đã thoát. Nội Bàng 1288 chỉ dựa vào bài tổng hợp S57; không dựng hai tướng giao chiến tại đây.",
+  "pronunciation": "Nội Bàng; Phạm Ngũ Lão; Nguyễn Khoái; Thoát Hoan; Tư Minh.",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "Thiếu đối chứng tên hai người chỉ huy tại Nội Bàng, chưa dựng họ giao chiến ở đây."
+    "Thiếu đối chứng tên hai người chỉ huy tại Nội Bàng, chưa dựng họ giao chiến ở đây.",
+    "Sửa 20/12/2026: đối chiếu S58 (Toàn thư, bản dịch vnthuquan chương 20) — mục 1288 không có Nội Bàng và Phạm Ngũ Lão; sửa lời MC S03 @290 và S04 @375 cho khớp (Thoát Hoan trốn về Tư Minh, chú thích bản dịch: đã thoát theo đường bộ).",
+    "Còn chặn: Bible gán NV098 Phạm Ngũ Lão và NV101 Nguyễn Khoái làm tướng (engine_group_refs tuong_A_NV098, tuong_A_NV101) nên engine sẽ dựng họ chỉ huy tại Nội Bàng; cần chủ dự án quyết trong Excel (bỏ vai chỉ huy hoặc tìm nguồn khác như Cương mục/Nguyên sử) rồi chạy lại excel_to_json; điểm history 7,5 chưa đạt rubric."
   ],
   "qa": {
     "history": {
@@ -232,7 +234,7 @@
           "start": 290,
           "end": 305,
           "speaker": "Ngọc Linh",
-          "text": "Ở Nội Bàng, chưa đủ căn cứ để xác định hai vị tướng trực tiếp cùng chỉ huy. Kể đúng điều biết được tốt hơn lấp khoảng trống của sử liệu bằng phỏng đoán.",
+          "text": "Trong các mục về năm một nghìn hai trăm tám mươi tám, Toàn thư không nhắc Nội Bàng và không nhắc Phạm Ngũ Lão. Vì thế phim không dựng hai vị tướng cùng chỉ huy ở đây, không lấp khoảng trống bằng phỏng đoán.",
           "label": "narration"
         }
       ],
@@ -279,7 +281,7 @@
           "start": 375,
           "end": 395,
           "speaker": "Ngọc Linh",
-          "text": "Quân Nguyên gặp chống cự trong quá trình rút khỏi Đại Việt. Kết cục của chiến dịch là sự thất bại của mục đích xâm lược. Thoát Hoan thoát về phía nhà Nguyên nhưng không thể biến Đại Việt thành vùng thuộc quyền cai trị của họ.",
+          "text": "Quân Nguyên gặp chống cự trong quá trình rút khỏi Đại Việt. Toàn thư chép Thoát Hoan dẫn quân trốn về Tư Minh; chú thích của bản dịch cho biết ông theo đường bộ và đã thoát. Mục đích biến Đại Việt thành vùng thuộc quyền cai trị của nhà Nguyên không thành.",
           "label": "narration"
         },
         {

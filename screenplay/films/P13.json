@@ -23,10 +23,12 @@
   ],
   "context": "Cuộc chiến Bạch Đằng 938 giữa lực lượng Ngô Quyền và Nam Hán diễn ra sau biến cố 937–938 ở Đại La. Sử ghi thắng lợi, Lưu Hoằng Tháo mất và năm 939 Ngô Quyền xưng vương, định đô Cổ Loa.",
   "outcome": "Nam Hán thất bại; Ngô Quyền xưng vương, dựng chính quyền tự chủ năm 939; chiến thắng là mốc quan trọng kết thúc thời Bắc thuộc lâu dài và mở thời kỳ độc lập. Hậu vận nhà Ngô cần nhắc khái quát riêng, không biến thành nguyên nhân trận.",
-  "historical_limits": "Không xác nhận khu vực bãi cọc khảo cổ 1288 thuộc 938, không phục dựng chính xác số quân, thương vong, cách Lưu Hoằng Tháo chết, hoạt động cụ thể của các đoàn thuyền hay ý nghĩ phía Nam Hán. Không xem câu nói nhân vật là trích lịch sử; NV057/NV058 hư cấu. Cổ Loa 939 dùng BC23 minh họa, không khẳng định kiến trúc nguyên trạng.",
-  "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Lưu Cung; Nam Hán; Cổ Loa; Dương hậu; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín.",
+  "historical_limits": "Trình tự kế cọc – nhử khi triều lên – đánh khi triều rút kể theo Toàn thư (S14) qua T21; không phục dựng vị trí, số lượng cọc, giờ triều, số quân, thương vong cụ thể hay cách Lưu Hoằng Tháo chết (Toàn thư: bị bắt và giết; Cương mục: chết đuối). Không xác nhận khu vực bãi cọc khảo cổ 1288 thuộc 938, không dựng ý nghĩ phía Nam Hán. Không xem câu nói nhân vật là trích lịch sử; NV057/NV058 hư cấu. Cổ Loa 939 dùng BC23 minh họa, không khẳng định kiến trúc nguyên trạng.",
+  "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Lưu Cung; Nam Hán; Cổ Loa; Dương hậu; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín; Hải Môn; Cương mục.",
   "issues": [
-    "T21 có demo 52 giây nhưng văn học 22 phút; cần adapter, không thay thế. P13 38 phút cảnh bổ sung, cần kiểm nhịp và kiến trúc Cổ Loa. BC22/K10/K11 chỉ là ước lệ; không dùng lại tài sản sai niên đại. Không tái hiện dàn trận chi tiết."
+    "T21 có demo 52 giây nhưng văn học 22 phút; cần adapter, không thay thế. P13 38 phút cảnh bổ sung, cần kiểm nhịp và kiến trúc Cổ Loa. BC22/K10/K11 chỉ là ước lệ; không dùng lại tài sản sai niên đại.",
+    "Sửa 20/12/2026 (pilot): trận kể theo Toàn thư (S14) bằng sơ đồ ước lệ và thuyền mắc cọc khung rộng (T21-S05/S07/S09, P13-S04); bỏ ý 'không tái dựng phương án'. Vẫn không phục dựng vị trí/số lượng cọc, quân số, thương vong. P13-S01/S04/S06 bớt lời MC giải thích kỹ thuật.",
+    "Còn lại: năm lời MC tự nhận 'hư cấu' (S02, S03, S07, S08, S09) có thể thay bằng thẻ chữ trên màn khi duyệt nhịp; chưa có review độc lập nên giữ DRAFT_REVIEW."
   ],
   "status": "DRAFT_REVIEW",
   "qa": {
@@ -98,7 +100,7 @@
           "start": 58,
           "end": 78,
           "speaker": "Ngọc Linh",
-          "text": "Trong tập này, trận được kể bằng lời sử liệu, cảnh minh họa và hình tượng nhân vật. Chúng ta không có bản ghi từng chuyển động, từng thời điểm của đoàn thuyền. Không sử dụng chiều cao sóng hay sắc trời như bằng chứng lịch sử.",
+          "text": "Tập phim kể trận đánh theo những gì chính sử chép lại, cùng bản đồ ước lệ và các cảnh minh họa. Diễn biến, tên người và mốc năm được đối chiếu với sử liệu; những người dân ven sông trong phim là nhân vật sáng tác.",
           "label": "narration"
         },
         {
@@ -350,7 +352,7 @@
       "light": "Mây thấp, viền sáng mềm trên mặt sông",
       "beats": [
         "Màn tên Lưu Hoằng Tháo và Nam Hán",
-        "Đồ họa thuyền cách điệu không cấu hình hay hướng",
+        "Sơ đồ ước lệ cửa sông: nhãn Bạch Đằng, biển và ký hiệu cọc, không tọa độ",
         "Cận dòng chữ kết quả trong nguồn, không ghi quân số",
         "Khung sông rộng không diễn vị trí",
         "Dòng chú chiến thắng Bạch Đằng năm 938",
@@ -369,7 +371,7 @@
           "start": 771,
           "end": 799,
           "speaker": "Ngọc Linh",
-          "text": "Nhiều yếu tố của cuộc đối đầu được kể lại trong chính sử, trong đó có điều kiện sông nước và hình tượng cọc. Các nguồn về số người tham chiến, thương vong và một số tình tiết không nên được chuyển thành những con số chính xác trên màn hình. Mục tiêu ở đây là kể diễn biến chung và kết quả, không tái dựng phương án cụ thể.",
+          "text": "Đại Việt sử ký toàn thư chép khá rõ kế sách của Ngô Quyền: đóng cọc lớn đầu bịt sắt ở cửa biển, nhử thuyền địch vào lúc triều lên và đánh khi triều rút. Phim kể theo trình tự ấy. Nhưng sử không ghi số lượng hay vị trí từng hàng cọc, nên bản đồ trên màn chỉ là sơ đồ ước lệ, không có tọa độ thật.",
           "label": "narration"
         },
         {
@@ -390,7 +392,7 @@
         {
           "start": 760,
           "end": 800,
-          "description": "Đồ họa thuyền cách điệu không cấu hình hay hướng"
+          "description": "Sơ đồ ước lệ cửa sông: nhãn Bạch Đằng, biển và ký hiệu cọc, không tọa độ"
         },
         {
           "start": 800,
@@ -454,7 +456,7 @@
           "start": 2295,
           "end": 2321,
           "speaker": "Ngọc Linh",
-          "text": "Cuộc đối đầu năm 938 kết thúc với thất bại của Nam Hán. Lưu Hoằng Tháo không trở về; các nguồn có những cách ghi khác về kết cục cụ thể của ông. Không cần tái dựng hành động gây chết hoặc xác định một con số thương vong chính xác để hiểu rằng đây là một biến cố làm thay đổi cục diện.",
+          "text": "Thất bại ở Bạch Đằng làm kế hoạch của Nam Hán đổ vỡ: thủy quân tan, người chỉ huy không trở về, còn vua Nam Hán đang đóng ở Hải Môn phải thu quân rút lui. Không cần dựng lại cái chết hay một con số thương vong chính xác để hiểu rằng đây là biến cố làm thay đổi cục diện.",
           "label": "narration"
         },
         {

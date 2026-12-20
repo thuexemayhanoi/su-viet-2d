@@ -19,7 +19,8 @@
   "pronunciation": "Mã Yên; núi Yên Ngựa; Liễu Thăng; Lương Minh; Cần Trạm.",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "Trùng sự kiện T69; gộp Lương Minh sai chặng; giữ ID và phút nhưng đổi chức năng văn học, chặn tích hợp."
+    "Trùng sự kiện T69; gộp Lương Minh sai chặng; giữ ID và phút nhưng đổi chức năng văn học, chặn tích hợp.",
+    "Sửa 20/12/2026: cảnh tradition T70-S02 thêm nhãn \"truyền thuyết\" trong lời MC (@135, @164) theo quy định CLAUDE.md; đối chiếu S64 (Toàn thư chương 26): chính văn chép chém Lương Minh khi tiếp viện ải núi Mã Yên, chú thích 1525 ghi trận ấy ở Cần Trạm — giữ cách kể hiện tại. Còn chặn: preset và chức năng trận trong Bible trùng T69, cần chủ dự án quyết."
   ],
   "qa": {
     "history": {
@@ -141,7 +142,7 @@
       "light": "Ánh tản trên đá",
       "beats": [
         "Bề mặt đá tượng trưng",
-        "Chữ truyền tích Liễu Thăng thạch",
+        "Chữ \"truyền thuyết\" và tên Liễu Thăng thạch",
         "Cảnh núi và tán cây",
         "Không hóa đá trong cảnh lịch sử"
       ],
@@ -151,14 +152,14 @@
           "start": 135,
           "end": 149,
           "speaker": "Ngọc Linh",
-          "text": "Ở vùng Chi Lăng có truyền tích kể về tảng đá gắn với Liễu Thăng. Một bài nghiên cứu văn hóa tín ngưỡng nhắc đến cách người dân kể câu chuyện ấy.",
+          "text": "Ở vùng Chi Lăng có một truyền thuyết, người dân quen gọi là truyền tích, kể về tảng đá gắn với Liễu Thăng. Một bài nghiên cứu văn hóa tín ngưỡng nhắc đến cách người dân kể câu chuyện ấy.",
           "label": "narration"
         },
         {
           "start": 164,
           "end": 186,
           "speaker": "Ngọc Linh",
-          "text": "Truyền tích giúp hiểu một sự kiện được ghi nhớ qua các thế hệ như thế nào. Ta không coi việc hóa đá là sự thật lịch sử. Và ta không cần kể lại hình ảnh bạo lực để người xem hiểu ý nghĩa thất bại của lực lượng viện binh nhà Minh.",
+          "text": "Truyền thuyết ấy giúp hiểu một sự kiện được ghi nhớ qua các thế hệ như thế nào. Ta không coi việc hóa đá là sự thật lịch sử. Và ta không cần kể lại hình ảnh bạo lực để người xem hiểu ý nghĩa thất bại của lực lượng viện binh nhà Minh.",
           "label": "narration"
         }
       ],
@@ -171,7 +172,7 @@
         {
           "start": 150,
           "end": 180,
-          "description": "Chữ truyền tích Liễu Thăng thạch"
+          "description": "Chữ \"truyền thuyết\" và tên Liễu Thăng thạch"
         },
         {
           "start": 180,
