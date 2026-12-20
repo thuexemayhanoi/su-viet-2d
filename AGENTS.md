@@ -11,3 +11,10 @@
 - MC duy nhất của series: **Ngọc Linh**, giọng nữ Việt Nam, dùng VieNeu-TTS v3 Turbo offline với đúng preset/voice reference đã được cấp quyền trong bộ VieNeu-TTS hoặc repo `video-youtube`. Không tự ý thay bằng MiniMax, Edge TTS, gTTS, giọng mặc định của hệ điều hành hay một giọng AI khác. Không gọi API TTS trả phí.
 - Phải đọc và thực hiện `docs/MC_VOICE_GUIDE.md` trước mọi tác vụ sinh giọng, phối âm hoặc xuất bản. Thiếu model, preset, tệp reference hợp lệ, QA hoặc bằng chứng nguồn giọng: **BLOCKED_VOICE**, dừng xuất bản phim hoàn chỉnh; báo lỗi và khắc phục. Không trộn giọng thay thế và không đổi tên file/metadata để giả danh Ngọc Linh.
 - Chỉ dựng hàng loạt sau khi mẫu 20–30 giây bằng đúng Ngọc Linh đạt QA giọng ≥ 8/10. Giữ nguyên một nhận diện MC cho 81 kịch bản; nhân vật/tiếng hô riêng không thay MC. Chỉ đổi MC khi chủ dự án yêu cầu rõ ràng.
+
+## Bàn giao sau QA T21 • 20/12/2026
+
+- Đọc docs/QA_CINEMATIC_V3.md để lấy điểm, dấu vân tay và giới hạn kiểm thử. Xem mục 06 trong docs/CINEMATIC_V3.md để tái lập trên máy mới. Mẫu đối chiếu dùng examples/T21_v3.json. Cờ --cinematic-v3 không kèm profile dùng máy tự chọn góc, cần kiểm riêng.
+- Giữ V3 ở chế độ tùy chọn. Đã kiểm khởi tạo và lập kế hoạch cho 81 kịch bản. Không mở sản xuất hàng loạt hay merge từ kết quả của một clip. Cần duyệt trên điện thoại thật, chú ý độ rõ lời đầu câu hai và lính ở xa.
+- Việc còn lại về hình là đa dạng dáng chiến binh, cụm lửa và độ nổi vật liệu ở góc ngang. Khi chỉnh, so lại các mốc 4,5 / 10,5 / 13 / 15,5 giây, cả sáu bối cảnh và góc tự động. Giữ kết quả đo riêng cho từng lượt.
+- tools/v3_narrator.py và chốt kiểm nguồn engine/audio_v3.py chỉ dành cho T21 thử nghiệm. Không dùng chúng để thay quy trình kiểm duyệt giọng cho 81 phim. Chưa kiểm chứng lại sinh tiếng sau thay đổi tắt telemetry. Không thử gửi dữ liệu đo sử dụng ra ngoài.

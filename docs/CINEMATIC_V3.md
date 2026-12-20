@@ -88,3 +88,7 @@ Kiểm tra từng tệp giao bằng tools/v3_verify.py. Công cụ chỉ kiểm 
 python tools/v3_verify.py out/v3_final.mp4 out/phone.mp4
 python tools/v3_verify.py --reel out/six.mp4
 ~~~
+
+## 08 • Điểm dừng bàn giao
+
+Đã dựng lại chế độ tự chọn ở 480p, nghe và giải mã đầy đủ. Xem phần bổ sung trong docs/QA_CINEMATIC_V3.md. Đã có MP4 T21 V2, V3 720p, V3 480p nhẹ, bản xếp dọc, sáu cảnh im tiếng và bản tự chọn 480p. Chỉ đưa mã cùng tài liệu vào Git. Bản PDF tóm tắt năm tệp đầu, kết quả chế độ tự chọn được lưu ở báo cáo Git. Hãy dùng HEAD của cinematic-v3. Không cần dựng lại từ V2 để tiếp tục. Chưa merge hoặc triển khai hàng loạt.
