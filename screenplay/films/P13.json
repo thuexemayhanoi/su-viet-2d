@@ -28,7 +28,8 @@
   "issues": [
     "T21 có demo 52 giây nhưng văn học 22 phút; cần adapter, không thay thế. P13 38 phút cảnh bổ sung, cần kiểm nhịp và kiến trúc Cổ Loa. BC22/K10/K11 chỉ là ước lệ; không dùng lại tài sản sai niên đại.",
     "Sửa 20/12/2026 (pilot): trận kể theo Toàn thư (S14) bằng sơ đồ ước lệ và thuyền mắc cọc khung rộng (T21-S05/S07/S09, P13-S04); bỏ ý 'không tái dựng phương án'. Vẫn không phục dựng vị trí/số lượng cọc, quân số, thương vong. P13-S01/S04/S06 bớt lời MC giải thích kỹ thuật.",
-    "Còn lại: năm lời MC tự nhận 'hư cấu' (S02, S03, S07, S08, S09) có thể thay bằng thẻ chữ trên màn khi duyệt nhịp; chưa có review độc lập nên giữ DRAFT_REVIEW."
+    "Còn lại: năm lời MC tự nhận 'hư cấu' (S02, S03, S07, S08, S09) có thể thay bằng thẻ chữ trên màn khi duyệt nhịp; chưa có review độc lập nên giữ DRAFT_REVIEW.",
+    "PROD 20/12/2026: viết lại 29 cue (thoại hư cấu cụ thể, đời thường; thay 5 câu đính chính lặp bằng lời dẫn theo Toàn thư: Kiều Công Tiễn cầu viện, nhận định của Ngô Quyền, Hải Môn, lập Dương hậu, lời bàn Ngô Sĩ Liên). Giữ mốc thời gian, nhãn và ID. Cần duyệt độc lập."
   ],
   "status": "DRAFT_REVIEW",
   "qa": {
@@ -167,49 +168,49 @@
           "start": 255,
           "end": 263,
           "speaker": "NV058",
-          "text": "Cụ còn nhớ lần cháu nói mình muốn có một chuyện để kể cho con không?",
+          "text": "Cụ ơi, mấy đêm nay trên rừng người ta chặt cây lớn suốt. Cụ có biết để làm gì không?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 267,
           "end": 274,
           "speaker": "NV057",
-          "text": "Nhớ. Nhưng hôm ấy tôi nói cháu cần nhớ cả người cho cháu bát nước.",
+          "text": "Không ai nói ra đâu. Nhưng tôi thấy thuyền chở cọc xuôi về phía cửa biển.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 278,
           "end": 288,
           "speaker": "NV058",
-          "text": "Cháu gặp một người chỉ muốn biết có thể về nhà chứ không hỏi hôm nay có bao nhiêu người đã làm việc.",
+          "text": "Cháu vừa ở trên kia xuống. Người ta bảo quân Nam Hán sắp vượt biển sang, đi bằng thuyền lớn, đông lắm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 292,
           "end": 306,
           "speaker": "NV057",
-          "text": "Thì đó là điều thật dễ hiểu. Với nhà chài, con sông là nơi đi làm và nơi trở về. Chúng tôi không muốn nó chỉ còn được nhắc cùng chiến tranh.",
+          "text": "Thuyền lớn mà không thuộc con nước thì cũng như người mù đi đêm. Sông này lên xuống thất thường, nước rút nhanh như rút tay khỏi giỏ. Ai sống ở đây đều biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 310,
           "end": 318,
           "speaker": "NV058",
-          "text": "Cháu mong sau những chuyện này có thể đi dọc bờ mà gặp lại những người đã quen.",
+          "text": "Cụ nói như thể cụ biết tướng ta định làm gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 322,
           "end": 332,
           "speaker": "NV057",
-          "text": "Cháu hãy nhớ điều ấy, kể cả khi sau này người ta muốn nghe một câu chuyện đẹp hơn đời thật.",
+          "text": "Tôi chỉ biết sông. Việc của các ông tướng, để các ông ấy lo. Cháu ăn bát cơm rồi lên đường cho kịp con nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 336,
           "end": 351,
           "speaker": "Ngọc Linh",
-          "text": "Đối thoại hoàn toàn sáng tác. Chừng nào chưa có tư liệu về các cư dân cụ thể của Bạch Đằng năm 938, không biến các nhân vật này thành những nhân chứng được xác thực.",
+          "text": "Sử chép: năm chín trăm ba mươi bảy, Kiều Công Tiễn giết Dương Đình Nghệ. Ngô Quyền, người được Dương Đình Nghệ gả con gái và giao giữ Ái Châu, đem quân ra hỏi tội. Công Tiễn sai người mang của sang cầu cứu Nam Hán.",
           "label": "narration"
         }
       ],
@@ -276,35 +277,35 @@
           "start": 521,
           "end": 532,
           "speaker": "NV055",
-          "text": "Ta đã nhìn sổ cũ rất nhiều lần. Cha em từng không muốn người dân phải nghe những điều khác nhau từ mỗi người cai trị.",
+          "text": "Từ ngày cha thiếp mất, đêm nào thiếp cũng chờ tin. Nay lại nghe thuyền Hán sắp vượt biển.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 536,
           "end": 548,
           "speaker": "NV054",
-          "text": "Ta không thể nói chuyện sau này sẽ dễ dàng. Nhưng ta biết quyền tự quyết về những việc ấy không nên bị lấy đi một lần nữa.",
+          "text": "Kẻ giết cha nàng đã rước người Hán vào. Ta đã trừ được hắn, nhưng thuyền Hán thì vẫn đang tới.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 552,
           "end": 564,
           "speaker": "NV055",
-          "text": "Em muốn người ta có thể nhớ về những năm này bằng cả điều họ được làm sau đó, không chỉ những điều đã mất trước đó.",
+          "text": "Thuyền họ lớn, quân họ đông. Chàng định đánh họ trên bộ hay trên sông?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 568,
           "end": 576,
           "speaker": "NV054",
-          "text": "Điều ấy sẽ còn cần nhiều việc, kể cả sau khi nguy cơ trước mắt qua đi.",
+          "text": "Trên sông. Sông Bạch Đằng có con nước của nó, ta sẽ để con nước đánh trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 580,
           "end": 594,
           "speaker": "Ngọc Linh",
-          "text": "Cảnh Dương hậu và Ngô Quyền là sáng tác, không khẳng định Dương hậu có mặt ở Bạch Đằng. Nó chỉ nối chủ đề về chính quyền tự chủ từ các tập trước.",
+          "text": "Cảnh hai người trò chuyện là sáng tác. Theo Toàn thư, Ngô Quyền cho rằng Hoằng Tháo đem quân từ xa tới, binh lính mỏi mệt, lại mất người nội ứng; nhưng quân Hán mạnh về chiến thuyền, nên phải phòng bị trước.",
           "label": "narration"
         }
       ],
@@ -378,7 +379,7 @@
           "start": 814,
           "end": 835,
           "speaker": "Ngọc Linh",
-          "text": "Cuộc đối đầu nối tiếp chặng chuẩn bị ở tập trước. Những người ở bờ sông khi ấy phải sống với tình thế chưa biết kết quả. Ta sẽ tìm hiểu sự kiện được chính sử ghi lại, thận trọng khi gặp những chi tiết chưa có chứng cứ đầy đủ.",
+          "text": "Còn Kiều Công Tiễn, người đã gọi quân Nam Hán sang, không đợi được viện binh. Sử chép Ngô Quyền đã giết Công Tiễn trước khi đoàn thuyền Nam Hán tới, khiến Hoằng Tháo mất người làm nội ứng.",
           "label": "narration"
         }
       ],
@@ -456,21 +457,21 @@
           "start": 2295,
           "end": 2321,
           "speaker": "Ngọc Linh",
-          "text": "Thất bại ở Bạch Đằng làm kế hoạch của Nam Hán đổ vỡ: thủy quân tan, người chỉ huy không trở về, còn vua Nam Hán đang đóng ở Hải Môn phải thu quân rút lui. Không cần dựng lại cái chết hay một con số thương vong chính xác để hiểu rằng đây là biến cố làm thay đổi cục diện.",
+          "text": "Hoằng Tháo bị bắt, không trở về. Vua Nam Hán Lưu Cung đang đóng quân ở Hải Môn để tiếp ứng, được tin thua trận thì thu nhặt quân còn lại, rút về nước. Ý định nhân lúc rối ren mà chiếm lại Giao Châu của Nam Hán đến đây chấm dứt.",
           "label": "narration"
         },
         {
           "start": 2336,
           "end": 2354,
           "speaker": "Ngọc Linh",
-          "text": "Chính quyền Nam Hán không đạt mục tiêu thiết lập lại quyền kiểm soát ở Giao Châu. Cuộc khủng hoảng bắt đầu sau biến cố Dương Đình Nghệ giờ bước vào một chặng khác. Đây là phần kết quả được sử sách lưu lại.",
+          "text": "Năm chín trăm ba mươi mốt, Dương Đình Nghệ đã đuổi quân Nam Hán khỏi thành Đại La. Bảy năm sau, ở Bạch Đằng, mưu đồ quay lại của họ thất bại lần nữa, và lần này thất bại hoàn toàn.",
           "label": "narration"
         },
         {
           "start": 2369,
           "end": 2402,
           "speaker": "Ngọc Linh",
-          "text": "Khi chiến tranh kết thúc, người còn sống phải xử lý những điều đã đổi khác. Với cộng đồng ven sông, câu chuyện không nên khép lại bằng những hình ảnh gây choáng ngợp. Nó còn là việc trở về nhà, biết tin người thân, tiếp tục sinh kế và nhìn dòng nước trở lại với nhịp đời thường. Những cảnh tiếp theo lấy điểm nhìn ấy, không giả định chúng ta có lời kể nguyên văn của một người đã ở đó.",
+          "text": "Khi tiếng reo trên sông lắng xuống, cuộc sống ven sông dần trở lại với con nước và mùa cá. Phần tiếp theo là cảnh minh họa: ta gặp lại hai nhân vật hư cấu của phim, lão ngư và người đưa tin, trong buổi chiều sau trận.",
           "label": "narration"
         }
       ],
@@ -530,42 +531,42 @@
           "start": 2535,
           "end": 2548,
           "speaker": "NV058",
-          "text": "Cụ ơi, Nam Hán đã thất bại. Cháu đã nghe tin ấy. Cháu muốn về báo với người nhà, lần này không phải đem theo một điều chưa biết.",
+          "text": "Cụ ơi, thắng rồi! Thuyền Nam Hán mắc cọc cả, quân họ tan rồi. Người ta đang kéo nhau ra bến xem.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2552,
           "end": 2559,
           "speaker": "NV057",
-          "text": "Vậy cháu về đi. Khi có tin rõ ràng, hãy nói cho người nhà nghe.",
+          "text": "Tôi nghe tiếng reo từ lúc nước rút. Cháu về báo cho nhà đi, kẻo mẹ cháu mong.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2563,
           "end": 2567,
           "speaker": "NV058",
-          "text": "Cụ còn chiếc giỏ này sao?",
+          "text": "Cụ vẫn ngồi vá giỏ sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2571,
           "end": 2589,
           "speaker": "NV057",
-          "text": "Còn. Tôi nghĩ mình có thể sửa nó thêm một lần nữa. Cháu từng hỏi sao tôi vẫn nhìn sông lâu. Bây giờ tôi muốn ngồi đây vì hôm nay có thể chỉ nhìn nước, chẳng phải nghe quá nhiều tiếng gọi.",
+          "text": "Giặc đến rồi giặc đi, cá vẫn phải bắt, giỏ thủng vẫn phải vá. Mai nước lên, tôi lại thả lưới. Con sông này nuôi người ta, chứ đâu phải chỉ để đánh nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2593,
           "end": 2601,
           "speaker": "NV058",
-          "text": "Cháu sẽ nhớ chiếc giỏ, bát nước và lời cụ bảo đừng nói thay người chưa gặp.",
+          "text": "Cháu sẽ kể cho con cháu nghe về hôm nay, và về cụ nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2605,
           "end": 2628,
           "speaker": "Ngọc Linh",
-          "text": "Lời nói là tái dựng nghệ thuật. Chúng ta không có tư liệu cho thấy một người chài và một người đưa tin như vậy tồn tại. Những hình ảnh bình dị diễn đạt ý nghĩa của hòa bình đối với người dân, không thay thế nội dung lịch sử về thất bại của Nam Hán.",
+          "text": "Với người dân hai bờ, chiến thắng trước hết là những chuyến thuyền chài lại ra sông. Với sử Việt, Bạch Đằng năm chín trăm ba mươi tám trở thành một mốc lớn; hơn ba trăm năm sau, năm một nghìn hai trăm tám mươi tám, cọc lại được đóng trên chính dòng sông này.",
           "label": "narration"
         }
       ],
@@ -639,14 +640,14 @@
           "start": 2834,
           "end": 2847,
           "speaker": "NV054",
-          "text": "Ta đã nghe người dân mong có một nơi chịu trách nhiệm khi họ đưa chuyện của mình tới. Nay từ Cổ Loa, công việc ấy vẫn chưa kết thúc.",
+          "text": "Từ nay việc trong nước do người nước này định. Ta đóng đô ở Cổ Loa, nơi thành cũ của An Dương Vương.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2851,
           "end": 2865,
           "speaker": "Ngọc Linh",
-          "text": "Câu nói là sáng tác, không phải lời Ngô Quyền lúc đăng vị. Ý nghĩa lịch sử nằm ở việc chính quyền tự chủ được xây dựng và duy trì sau chiến thắng.",
+          "text": "Câu nói trên là sáng tác. Toàn thư chép cùng năm ấy, Ngô Quyền lập bà họ Dương, con gái Dương Đình Nghệ, làm hoàng hậu.",
           "label": "narration"
         }
       ],
@@ -706,35 +707,35 @@
           "start": 3015,
           "end": 3030,
           "speaker": "NV055",
-          "text": "Người ở Cổ Loa đem chuyện của họ tới rất nhiều. Có người muốn hỏi vì sao ta gọi tên chính quyền mới, có người chỉ muốn biết việc của họ sẽ được nghe ở đâu.",
+          "text": "Trăm quan đã có, áo mũ đã định. Nhưng thiếp vẫn lo, chàng ạ. Đất này mới yên, lòng người còn chưa quen có vua của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 3034,
           "end": 3046,
           "speaker": "NV054",
-          "text": "Hôm trước ta nghĩ tới người đã giúp mình vượt qua nguy cơ. Hôm nay ta nhớ rằng mỗi người còn một đời sống phải chăm lo.",
+          "text": "Thắng một trận trên sông thì nhanh. Giữ cho dân yên mấy chục năm mới khó.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 3050,
           "end": 3058,
           "speaker": "NV055",
-          "text": "Vậy khi nhắc chiến thắng, em mong người ta cũng nhắc được những việc làm sau đó.",
+          "text": "Vậy chàng định bắt đầu từ đâu?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 3062,
           "end": 3073,
           "speaker": "NV054",
-          "text": "Ta không thể chỉ nói với người dân hãy nhớ một ngày trên sông. Ta muốn họ có thể nói về những năm sau ngày ấy.",
+          "text": "Từ những người đã đóng cọc, chèo thuyền ở Bạch Đằng. Họ phải được trở về ruộng, về thuyền của họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 3077,
           "end": 3099,
           "speaker": "Ngọc Linh",
-          "text": "Lời thoại hư cấu. Sử liệu xác nhận Ngô Quyền dựng chính quyền và định đô Cổ Loa, nhưng không lưu lại biên bản từng cuộc làm việc hay đời sống gia đình. Bộ phim dùng tấm sổ như một hình tượng nối sự nghiệp họ Khúc, Dương Đình Nghệ và Ngô Quyền.",
+          "text": "Thoại trên là sáng tác. Hơn năm trăm năm sau, sử thần Ngô Sĩ Liên viết trong Đại Việt sử ký toàn thư rằng Ngô Quyền tuy chỉ xưng vương, chưa xưng đế hay đặt niên hiệu, nhưng nhờ ông mà chính thống nước Việt đã được nối lại.",
           "label": "narration"
         }
       ],
