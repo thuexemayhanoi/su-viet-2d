@@ -49,8 +49,7 @@ def _hex(h):
 
 
 def _lit(c, env):
-    tp = env["tp"]
-    a, L = tp["amb"], tp["light"]
+    a, L = env["tp"]["amb"], env["tp"]["light"]
     return tuple(_clamp(c[i] * (a + (1 - a) * L[i])) for i in range(3))
 
 
@@ -88,46 +87,29 @@ def _spots(x, P):
     return (b, b - P, b + P)
 
 
-def _faded(ctx, a, fn):
-    if a <= 0.0:
-        return
-    if a >= 0.999:
-        fn()
-        return
-    ctx.push_group()
-    fn()
-    ctx.pop_group_to_source()
-    ctx.paint_with_alpha(a)
-
-
-def _edge_alpha(x, W):
-    d = min(x, W - x)
-    return _clamp((0.26 * W - d) / (0.08 * W))
-
-
-def _shadow(ctx, x, y, h, env, wid=None):
-    """Bóng đổ dẹt trên mặt nước, lệch theo hướng nắng."""
-    a = env["tp"]["sh"]
-    if a <= 0:
-        return
-    dxs = env["sdir"] * env["slen"] * h * 0.35
-    w = wid if wid is not None else max(8.0, h * 0.35)
+def _ell(ctx, x, y, w, h, rgb, a):
     ctx.save()
-    ctx.translate(x + dxs, y)
-    ctx.scale(w, max(2.0, h * 0.05))
+    ctx.translate(x, y)
+    ctx.scale(w, h)
     ctx.new_path()
     ctx.arc(0, 0, 1, 0, TAU)
     ctx.restore()
-    ctx.set_source_rgba(0.05, 0.04, 0.03, a)
+    ctx.set_source_rgba(rgb[0], rgb[1], rgb[2], a)
     ctx.fill()
 
 
+def _shadow(ctx, x, y, h, env, wid=None):
+    """Bóng đổ dẹt trên mặt nước/đất, lệch theo hướng nắng."""
+    a = env["tp"]["sh"]
+    dxs = env["sdir"] * env["slen"] * h * 0.35
+    w = wid if wid is not None else max(8.0, h * 0.35)
+    _ell(ctx, x + dxs, y, w, max(2.0, h * 0.05), (0.05, 0.04, 0.03), a)
+
+
 def _canopy(ctx, x, y, r, base, env):
-    """Tán cắt giấy: khối sáng, vành tối phía đối diện nắng (không dùng clip)."""
     _circ(ctx, x, y, r, _lit(_shade(base, 0.68), env))
     _circ(ctx, x - env["sdir"] * r * 0.22, y - r * 0.12, r * 0.86, _lit(base, env), outline=False)
     _circ(ctx, x - env["sdir"] * r * 0.5, y - r * 0.45, r * 0.30, _lit(_shade(base, 1.3), env), outline=False, alpha=0.55)
-    _circ(ctx, x, y, r, OUTLINE, outline=False, alpha=0.0)
 
 
 def _frond(ctx, top, a, L, rgb, env):
@@ -146,12 +128,16 @@ def _frond(ctx, top, a, L, rgb, env):
     ctx.set_line_width(1.1)
     ctx.set_source_rgb(*OUTLINE)
     ctx.stroke()
+    ctx.set_line_width(0.8)
+    ctx.set_source_rgb(*_lit(_shade(rgb, 0.65), env))
+    ctx.move_to(*top)
+    ctx.curve_to(c1[0], c1[1], c2[0], c2[1], *tip)
+    ctx.stroke()
 
 
-def _palm(ctx, x, y, h, lean, env, var=0):
-    _shadow(ctx, x, y, h, env)
+def _palm(ctx, x, y, h, lean, env, var=0, shadow_w=None):
+    _shadow(ctx, x, y, h, env, wid=shadow_w)
     top = (x + lean * h * 0.25, y - h)
-    trunk = _lit((0.45, 0.31, 0.18), env)
     w = max(2.0, h * 0.05)
     ctx.set_line_cap(1)
     ctx.new_path()
@@ -161,11 +147,28 @@ def _palm(ctx, x, y, h, lean, env, var=0):
     ctx.set_source_rgb(*OUTLINE)
     ctx.stroke_preserve()
     ctx.set_line_width(w)
-    ctx.set_source_rgb(*trunk)
+    ctx.set_source_rgb(*_lit((0.45, 0.31, 0.18), env))
+    ctx.stroke_preserve()
+    # sườn tối phía đối diện nắng
+    ctx.save()
+    ctx.translate(-env["sdir"] * w * 0.28, 0)
+    ctx.set_line_width(w * 0.35)
+    ctx.set_source_rgba(0.12, 0.07, 0.04, 0.45)
     ctx.stroke()
+    ctx.restore()
+    for i in range(1, 5):
+        yy = y - h * i * 0.2
+        xx = x + lean * h * 0.25 * (i * 0.2) ** 1.4
+        ctx.set_line_width(1.0)
+        ctx.set_source_rgba(0.15, 0.09, 0.05, 0.6)
+        ctx.move_to(xx - w * 0.5, yy)
+        ctx.line_to(xx + w * 0.5, yy + 1)
+        ctx.stroke()
     leaf = (0.22, 0.42, 0.22) if var % 2 == 0 else (0.28, 0.46, 0.20)
     for k, deg in enumerate((-170, -120, -70, -15, 35)):
         _frond(ctx, top, math.radians(deg + lean * 10), h * (0.42 + 0.06 * ((k + var) % 2)), leaf, env)
+    for dx in (-3, 3):
+        _circ(ctx, top[0] + dx, top[1] + 4, max(2.0, h * 0.03), _lit((0.40, 0.50, 0.18), env), lw=0.8)
 
 
 def _nipa(ctx, x, y, h, n, seed_k, env):
@@ -178,14 +181,12 @@ def _nipa(ctx, x, y, h, n, seed_k, env):
         mid = (x + sx * L * 0.55, y + sy * L * 0.6)
         nx, ny = -sy, sx
         wd = 0.05 * h
-        shade_k = 0.85 if i % 2 else 1.0
         _poly(ctx, [(x - wd, y), (mid[0] + nx * wd * 2, mid[1] + ny * wd * 2), tip,
                     (mid[0] - nx * wd * 2, mid[1] - ny * wd * 2), (x + wd, y)],
-              _lit(_shade(base, shade_k), env), lw=1.0)
+              _lit(_shade(base, 0.85 if i % 2 else 1.0), env), lw=1.0)
 
 
 def _person(ctx, x, y, s, env, rgb):
-    """Người nhỏ ngồi/chèo: thân, đầu và nón lá."""
     _poly(ctx, [(x - 6 * s, y - 14 * s), (x + 6 * s, y - 14 * s), (x + 5 * s, y - 2 * s), (x - 5 * s, y - 2 * s)],
           _lit(rgb, env), lw=0.9)
     _circ(ctx, x, y - 19 * s, 4.5 * s, _lit((0.78, 0.55, 0.36), env), lw=0.9)
@@ -193,9 +194,9 @@ def _person(ctx, x, y, s, env, rgb):
 
 
 def _sampan(ctx, x, y, s, env):
-    """Xuồng ba lá: thân gỗ, mui lá, người chèo, hàng hóa và mái chèo dài."""
     wood = _lit((0.42, 0.28, 0.16), env)
     _shadow(ctx, x, y + 4 * s, 60 * s, env, wid=70 * s)
+    _ell(ctx, x, y + 8 * s, 52 * s, 3 * s, (0.05, 0.1, 0.1), 0.25)
     _poly(ctx, [(x - 60 * s, y - 14 * s), (x + 60 * s, y - 14 * s), (x + 46 * s, y + 4 * s), (x - 46 * s, y + 4 * s)], wood)
     _poly(ctx, [(x - 30 * s, y - 14 * s), (x + 30 * s, y - 14 * s), (x + 22 * s, y - 20 * s), (x - 22 * s, y - 20 * s)],
           _lit((0.90, 0.80, 0.50), env), lw=1.0)
@@ -212,7 +213,6 @@ def _sampan(ctx, x, y, s, env):
 
 
 def _hut(ctx, x, y, s, env):
-    """Nhà sàn lợp lá: cột sàn chạm nước, bóng đổ, vách ván và mái lá có mảng sáng."""
     stilt = _lit((0.36, 0.24, 0.14), env)
     _shadow(ctx, x, y + 6 * s, 90 * s, env, wid=60 * s)
     for dx in (-30, -10, 14, 32):
@@ -229,7 +229,6 @@ def _hut(ctx, x, y, s, env):
 
 
 def _dang(ctx, x, y, s, env):
-    """Đăng: hàng cọc tre cắm nghiêng, phao tre và lưới mắc giữa."""
     stake = _lit((0.55, 0.42, 0.22), env)
     net = _lit((0.86, 0.84, 0.74), env)
     tops = []
@@ -252,15 +251,15 @@ def _layout():
         return _cache["L"]
     r = random.Random(67)
     L = {
-        "far_trees": [(r.uniform(0, PERIOD_U), r.uniform(0.025, 0.045)) for _ in range(14)],
+        "far_trees": [(r.uniform(0, PERIOD_U), r.uniform(0.025, 0.045)) for _ in range(10)],
         "far_isl": [(r.uniform(0, PERIOD_U), r.uniform(0.25, 0.40), r.uniform(0.04, 0.07)) for _ in range(4)],
-        "isl": [(0.20, 0.95, 0.22), (1.30, 0.60, 0.14), (2.20, 1.10, 0.26)],
+        "isl": [(0.55, 0.95, 0.22), (1.50, 0.60, 0.14), (2.30, 1.10, 0.26)],
         "palms": [],
-        "ripples": [(r.uniform(0, PERIOD_U), r.uniform(0.05, 0.95), r.uniform(0.02, 0.07)) for _ in range(14)],
+        "ripples": [(r.uniform(0, PERIOD_U), r.uniform(0.05, 0.95), r.uniform(0.02, 0.07)) for _ in range(10)],
         "glitter": [(r.uniform(-0.06, 0.06), r.uniform(0.0, 1.0), r.uniform(0.01, 0.03)) for _ in range(8)],
-        "mid_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.10, 0.16), r.randint(4, 6)) for _ in range(6)],
-        "near_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.28, 0.42), r.randint(5, 7)) for _ in range(4)],
-        "near_palm": [(r.uniform(0, PERIOD_U), r.uniform(0.40, 0.55), r.uniform(-0.3, 0.3)) for _ in range(3)],
+        "mid_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.10, 0.16), r.randint(4, 6)) for _ in range(5)],
+        "near_nipa": [(0.05, 0.30, 6), (1.2, 0.36, 5), (2.1, 0.32, 7), (2.7, 0.40, 5)],
+        "near_palm": [(0.12, 0.40, 0.2), (1.05, 0.34, -0.25), (2.0, 0.44, 0.15)],
         "clouds": [(r.uniform(0, PERIOD_U), r.uniform(0.08, 0.26), r.uniform(0.05, 0.09)) for _ in range(6)],
         "stars": [(r.uniform(0, PERIOD_U), r.uniform(0.02, 0.40), r.uniform(0.6, 1.6)) for _ in range(24)],
         "props": [(0.62, "sampan", 0.70, 1.3), (2.05, "dang", 0.78, 1.4), (1.55, "sampan", 0.86, 1.1),
@@ -289,8 +288,8 @@ def _sky(ctx, W, H, env, t, L):
                     _circ(ctx, xx, v * H, s * 1.2, (1, 1, 0.92), outline=False, alpha=0.55)
         _circ(ctx, sx, sy, 0.035 * H, (0.95, 0.96, 0.98), outline=False)
     else:
-        for k in range(5, 0, -1):
-            _circ(ctx, sx, sy, 0.04 * H * k * 1.5, tp["scol"], outline=False, alpha=0.08)
+        for k in range(4, 0, -1):
+            _circ(ctx, sx, sy, 0.04 * H * k * 1.6, tp["scol"], outline=False, alpha=0.09)
         _circ(ctx, sx, sy, 0.05 * H, tp["scol"], outline=False)
     cl = _lit((1.0, 0.99, 0.97), env)
     for u, v, s in L["clouds"]:
@@ -299,6 +298,12 @@ def _sky(ctx, W, H, env, t, L):
                 y = v * H
                 for dx, dy, rr in ((0, 0, 1.0), (0.9, 0.15, 0.75), (-0.9, 0.2, 0.7)):
                     _circ(ctx, xx + dx * s * H, y + dy * s * H, rr * s * H, cl, outline=False, alpha=0.85)
+                _ell(ctx, xx, y + 0.5 * s * H, 1.7 * s * H, 0.22 * s * H, _shade(cl, 0.8), 0.35)
+
+
+def _island_top(cx, ys, w, h, dx):
+    r = max(1e-6, w / 2.0)
+    return ys - h * math.sqrt(max(0.0, 1.0 - (dx / r) ** 2))
 
 
 def _far(ctx, W, H, env, off, L):
@@ -309,8 +314,8 @@ def _far(ctx, W, H, env, off, L):
         for xx in _spots(u * H - off, P):
             if xx + w * H < 0 or xx - w * H > W:
                 continue
-            pts = [(xx - w * H / 2 + i * w * H / 12, _island_top(xx, yh, w * H, h * H, -w * H / 2 + i * w * H / 12))
-                   for i in range(13)]
+            pts = [(xx - w * H / 2 + i * w * H / 8, _island_top(xx, yh, w * H, h * H, -w * H / 2 + i * w * H / 8))
+                   for i in range(9)]
             pts += [(xx + w * H / 2, yh + 0.02 * H), (xx - w * H / 2, yh + 0.02 * H)]
             _poly(ctx, pts, haze, lw=0.8)
     ctx.set_source_rgb(*haze)
@@ -324,26 +329,29 @@ def _far(ctx, W, H, env, off, L):
                 _circ(ctx, xx, yh - rad * 0.3, rad, tree, outline=False)
 
 
-def _island_top(cx, ys, w, h, dx):
-    r = max(1e-6, w / 2.0)
-    return ys - h * math.sqrt(max(0.0, 1.0 - (dx / r) ** 2))
-
-
 def _mid(ctx, W, H, env, off, L):
     yw0, yw1 = 0.50 * H, 0.92 * H
     P = PERIOD_U * H
+    tp = env["tp"]
     g = cairo.LinearGradient(0, yw0, 0, yw1)
     g.add_color_stop_rgb(0, *_lit(_hex("#9CC0C8"), env))
     g.add_color_stop_rgb(1, *_lit(_hex("#2F5D62"), env))
     ctx.set_source(g)
     ctx.rectangle(0, yw0, W, yw1 - yw0)
     ctx.fill()
-    tp = env["tp"]
+    g2 = cairo.LinearGradient(0, yw0 - 0.02 * H, 0, yw0 + 0.06 * H)
+    g2.add_color_stop_rgba(0, tp["bot"][0], tp["bot"][1], tp["bot"][2], 0.0)
+    g2.add_color_stop_rgba(0.3, tp["bot"][0], tp["bot"][1], tp["bot"][2], 0.45)
+    g2.add_color_stop_rgba(1, tp["bot"][0], tp["bot"][1], tp["bot"][2], 0.0)
+    ctx.set_source(g2)
+    ctx.rectangle(0, yw0 - 0.02 * H, W, 0.08 * H)
+    ctx.fill()
     if not tp["moon"]:
         sxp = tp["sun"][0] * W
+        sc = _lit(tp["scol"], env)
         for dx, v, ln in L["glitter"]:
             y = yw0 + v * (yw1 - yw0) * 0.5 + 0.03 * H
-            ctx.set_source_rgba(*_lit(tp["scol"], env), 0.8)
+            ctx.set_source_rgba(*sc, 0.8)
             ctx.set_line_width(max(1.0, 0.006 * H))
             ctx.move_to(sxp + dx * W, y)
             ctx.line_to(sxp + dx * W + ln * H, y)
@@ -364,21 +372,28 @@ def _mid(ctx, W, H, env, off, L):
             wp, hp = w * H, h * H
             if xx + wp / 2 < -0.05 * W or xx - wp / 2 > 1.05 * W:
                 continue
-            pts = [(xx - wp / 2 + i * wp / 12, _island_top(xx, ys, wp, hp, -wp / 2 + i * wp / 12)) for i in range(13)]
+            _ell(ctx, xx - env["sdir"] * wp * 0.05, ys + 0.03 * H, wp * 0.55, 0.018 * H, (0.03, 0.07, 0.07), 0.35)
+            pts = [(xx - wp / 2 + i * wp / 8, _island_top(xx, ys, wp, hp, -wp / 2 + i * wp / 8)) for i in range(9)]
             pts += [(xx + wp / 2, ys + 0.015 * H), (xx - wp / 2, ys + 0.015 * H)]
             _poly(ctx, pts, _lit((0.30, 0.46, 0.25), env), lw=1.6)
+            # mặt tối phía đối diện nắng + dải bờ ẩm
+            sd = env["sdir"]
+            side = [p for p in pts[:9] if (p[0] - xx) * sd < 0] if sd != 0 else []
+            if len(side) > 1:
+                _poly(ctx, side + [(side[-1][0], ys + 0.015 * H), (side[0][0], ys + 0.015 * H)],
+                      _lit((0.18, 0.30, 0.17), env), outline=False)
+            ctx.set_source_rgba(*_lit((0.35, 0.25, 0.15), env), 0.8)
+            ctx.rectangle(xx - wp / 2, ys + 0.008 * H, wp, 0.007 * H)
+            ctx.fill()
             for dx_c, cr in ((-0.25, 0.10), (0.0, 0.12), (0.28, 0.09)):
-                cx = xx + dx_c * wp
-                _canopy(ctx, cx, _island_top(xx, ys, wp, hp, dx_c * wp) - cr * H * 0.5, cr * H,
+                _canopy(ctx, xx + dx_c * wp, _island_top(xx, ys, wp, hp, dx_c * wp) - cr * H * 0.5, cr * H,
                         (0.24, 0.40, 0.22), env)
             for j, (kk, dfrac, ph, lean) in enumerate(L["palms"]):
-                if kk != k:
-                    continue
-                bx = xx + dfrac * wp
-                _palm(ctx, bx, _island_top(xx, ys, wp, hp, dfrac * wp) + 0.01 * H, ph * H, lean, env, var=j)
+                if kk == k:
+                    _palm(ctx, xx + dfrac * wp, _island_top(xx, ys, wp, hp, dfrac * wp) + 0.01 * H, ph * H, lean,
+                          env, var=j, shadow_w=ph * H * 0.2)
             if k == 0:
-                hx = xx - 0.12 * wp
-                _hut(ctx, hx, _island_top(xx, ys, wp, hp, -0.12 * wp) + 0.06 * H, 1.3, env)
+                _hut(ctx, xx - 0.05 * wp, _island_top(xx, ys, wp, hp, -0.05 * wp) + 0.06 * H, 1.3, env)
     for u, h, n in L["mid_nipa"]:
         for xx in _spots(u * H - off, P):
             if -0.2 * W < xx < 1.2 * W:
@@ -396,7 +411,7 @@ def _mid(ctx, W, H, env, off, L):
 def _near(ctx, W, H, env, off, L):
     P = PERIOD_U * H
     top = []
-    step = max(8, W // 50)
+    step = max(8, W // 40)
     for i in range(0, W + 1, step):
         y = 0.90 * H + 0.012 * H * math.sin(TAU * (i + off) / (0.9 * H)) \
             + 0.008 * H * math.sin(TAU * (i + off) / (0.37 * H))
@@ -407,18 +422,18 @@ def _near(ctx, W, H, env, off, L):
     ctx.fill()
     for u, h, n in L["near_nipa"]:
         for xx in _spots(u * H - off, P):
-            a = _edge_alpha(xx, W)
-            _faded(ctx, a, lambda x=xx, hh=h, nn=n, uu=u: _nipa(ctx, x, 0.93 * H, hh * H, nn, uu, env))
+            if -0.2 * W < xx < 1.2 * W:
+                _nipa(ctx, xx, 0.93 * H, h * H, n, u, env)
     for u, h, lean in L["near_palm"]:
         for xx in _spots(u * H - off, P):
-            a = _edge_alpha(xx, W)
-            _faded(ctx, a, lambda x=xx, hh=h, ll=lean: _palm(ctx, x, 0.93 * H, hh * H, ll, env))
+            if -0.2 * W < xx < 1.2 * W:
+                _palm(ctx, xx, 0.93 * H, h * H, lean, env)
 
 
 def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="dawn"):
     """Vẽ bối cảnh BC67 trên khung W x H.
     layer: sky | far | mid | near | all ; cam_x: độ lệch máy (m) -> far 5%, mid 25%, near 100%.
-    tod: dawn (mặc định, khớp 'sáng sớm') | morning | noon | dusk | night."""
+    tod: dawn (mặc định) | morning | noon | dusk | night."""
     tp = TOD.get(tod, TOD["dawn"])
     L = _layout()
     env = {"tp": tp, "sdir": (0.5 - tp["sun"][0]) * 2.0, "slen": tp["slen"]}

@@ -14,6 +14,7 @@ PARALLAX = {"sky": 0.0, "far": 0.05, "mid": 0.25, "near": 1.0}
 TRUNK = (0.36, 0.24, 0.14)
 LEAF = (0.27, 0.46, 0.25)
 LEAF2 = (0.36, 0.55, 0.30)
+PALM = (0.42, 0.58, 0.30)
 BAMBOO = (0.46, 0.62, 0.30)
 THATCH = (0.76, 0.58, 0.28)
 WALL = (0.86, 0.78, 0.60)
@@ -99,25 +100,28 @@ def _seg(ctx, p0, p1, w, rgb, outline=True, lw=2.0):
     ctx.move_to(*p0); ctx.line_to(*p1); ctx.stroke()
 
 
-def _ball(ctx, x, y, r, base, p):
+def _ball(ctx, x, y, r, base, p, outline=True):
     ldx, ldy = _light_dir(p)
-    _disk(ctx, x, y, r, _lt(base, p, 0.62))
+    _disk(ctx, x, y, r, _lt(base, p, 0.62), outline)
     _disk(ctx, x + ldx * r * 0.22, y + ldy * r * 0.22, r * 0.78, _lt(base, p, 1.12), outline=False)
 
 
 def _cast(ctx, x, y, h, w, p, strength=1.0):
     k = p["shadow"]
     dxh = 0.0 if p["night"] else -(p["sx"] - 0.5) * 2.0 * k * 0.9
-    a = (0.14 if p["night"] else 0.30) * strength
+    a = (0.14 if p["night"] else 0.26) * strength
     ctx.set_source_rgba(0.05, 0.03, 0.02, a)
     ctx.move_to(x - w / 2, y)
     ctx.line_to(x + w / 2, y)
-    ctx.line_to(x + w / 2 + dxh * h * 0.5, y + 4)
-    ctx.line_to(x - w / 2 + dxh * h * 0.5, y + 4)
+    ctx.line_to(x + w / 2 + dxh * h * 0.5, y + 3)
+    ctx.line_to(x - w / 2 + dxh * h * 0.5, y + 3)
     ctx.close_path(); ctx.fill()
+    ctx.set_source_rgba(0.05, 0.03, 0.02, a * 1.3)
+    ctx.save(); ctx.translate(x, y + 1); ctx.scale(w * 0.6, 5)
+    ctx.arc(0, 0, 1, 0, TAU); ctx.restore(); ctx.fill()
 
 
-def _ridge(W, base, amp, shift, P, seed_ph, step=24):
+def _ridge(W, base, amp, shift, P, seed_ph, step=16):
     key = (W, round(base), round(amp, 1), round(shift, 1), P, seed_ph, step)
     r = _RC.get(key)
     if r is not None:
@@ -148,13 +152,13 @@ def _inst(xs, P, shift, W, pad=120):
 
 
 # ---------------------------------------------------------------- vật
-def _tree(ctx, x, y, h, base, p):
+def _tree(ctx, x, y, h, base, p, outline=True):
     tw = 0.045 * h
     _poly(ctx, [(x - tw, y), (x + tw, y), (x + tw * 0.5, y - h * 0.5), (x - tw * 0.5, y - h * 0.5)], _lt(TRUNK, p), 1.6)
     cy = y - h * 0.66
     r = h * 0.24
-    for dx, dy, k in ((-0.55, 0.15, 0.85), (0.5, 0.2, 0.8), (0.0, -0.28, 1.0)):
-        _ball(ctx, x + dx * r, cy + dy * r, r * k, base, p)
+    for dx, dy, k in ((-0.55, 0.15, 0.85), (0.5, 0.2, 0.8), (0.0, -0.28, 1.0), (0.1, 0.25, 0.8)):
+        _ball(ctx, x + dx * r, cy + dy * r, r * k, base, p, outline)
 
 
 def _bamboo(ctx, x, y, h, p, n=4):
@@ -162,86 +166,78 @@ def _bamboo(ctx, x, y, h, p, n=4):
         dx = (i - (n - 1) / 2) * 12
         hh = h * (0.8 + 0.2 * ((i * 37) % 5) / 5)
         _seg(ctx, (x + dx, y), (x + dx + 3, y - hh), 6, _lt(BAMBOO, p), lw=1.4)
-        for k in (2, 4):
+        for k in range(1, 5):
             yy = y - hh * k / 5
             _seg(ctx, (x + dx, yy), (x + dx + 3, yy - 2), 1, OUT, outline=False)
-        for a in (-40, 0, 40):
+        for a in (-40, -15, 15, 40):
             ar = math.radians(a - 90)
             tip = (x + dx + 3 + math.cos(ar) * h * 0.14, y - hh + math.sin(ar) * h * 0.12)
             _seg(ctx, (x + dx + 3, y - hh), tip, 3, _lt(LEAF2, p), lw=1.0)
 
 
 def _house(ctx, x, y, w, h, p, lamp=False):
-    side = 1 if _light_dir(p)[0] >= 0 else -1
-    _poly(ctx, [(x - w / 2, y), (x + w / 2, y), (x + w / 2, y - h), (x - w / 2, y - h)], _lt(WALL, p), 2.2)
-    sx0, sx1 = x - side * w / 2, x - side * w * 0.12
+    """Nhà tranh vách đất: mặt khuất nắng tối hơn, cửa, đòn nóc, thềm."""
+    ldx = _light_dir(p)[0]
+    side = 1 if ldx >= 0 else -1
+    wall = _lt(WALL, p)
+    _poly(ctx, [(x - w / 2, y), (x + w / 2, y), (x + w / 2, y - h), (x - w / 2, y - h)], wall, 2.2)
+    # mặt khuất nắng
+    sx0 = x - side * w / 2
+    sx1 = x - side * w * 0.12
     _poly(ctx, [(sx0, y), (sx1, y), (sx1, y - h), (sx0, y - h)], _lt(WALL, p, 0.74), outline=False)
-    _poly(ctx, [(x - w * 0.68, y - h * 0.95), (x + w * 0.68, y - h * 0.95), (x + w * 0.18, y - h * 1.6), (x - w * 0.18, y - h * 1.6)],
-          _lt(THATCH, p, 0.8), 2.2)
-    _poly(ctx, [(x + side * w * 0.68, y - h * 0.95), (x + side * w * 0.18, y - h * 1.6), (x, y - h * 1.6), (x, y - h * 0.95)],
-          _lt(THATCH, p, 1.2), outline=False)
-    for i in (1, 2):
-        t = i / 3
-        yy = y - h * (0.95 + 0.65 * t)
-        hw = w * 0.68 * (1 - t) + w * 0.18 * t
-        _seg(ctx, (x - hw, yy), (x + hw, yy), 1, _lt(THATCH, p, 0.55), outline=False)
-    _seg(ctx, (x - w * 0.2, y - h * 1.6), (x + w * 0.2, y - h * 1.6), 3, _lt(THATCH, p, 0.5), outline=False)
-    _poly(ctx, [(x - w * 0.1, y), (x + w * 0.1, y), (x + w * 0.1, y - h * 0.55), (x - w * 0.1, y - h * 0.55)],
+    rf = [(x - w * 0.68, y - h * 0.95), (x + w * 0.68, y - h * 0.95), (x + w * 0.18, y - h * 1.6), (x - w * 0.18, y - h * 1.6)]
+    _poly(ctx, rf, _lt(THATCH, p, 0.8), 2.2)
+    lit = [(x + side * w * 0.68, y - h * 0.95), (x + side * w * 0.18, y - h * 1.6), (x, y - h * 1.6), (x, y - h * 0.95)]
+    _poly(ctx, lit, _lt(THATCH, p, 1.2), outline=False)
+    for i in range(1, 4):
+        t = i / 4
+        _seg(ctx, (x - w * 0.68 * (1 - t) - w * 0.18 * t, y - h * (0.95 + 0.65 * t)),
+             (x + w * 0.68 * (1 - t) + w * 0.18 * t, y - h * (0.95 + 0.65 * t)), 1, _lt(THATCH, p, 0.55), outline=False)
+    _seg(ctx, (x - w * 0.18, y - h * 1.6), (x + w * 0.18, y - h * 1.6), 3, _lt(THATCH, p, 0.5), outline=False)
+    _poly(ctx, [(x - w * 0.1, y), (x + w * 0.1, y), (x + w * 0.1, y - h * 0.5), (x - w * 0.1, y - h * 0.5)],
           (0.30, 0.20, 0.12) if not lamp else (1.0, 0.80, 0.35), 1.2)
-    _poly(ctx, [(x - w * 0.56, y + 3), (x + w * 0.56, y + 3), (x + w * 0.56, y - 3), (x - w * 0.56, y - 3)], _lt(SAND, p, 0.8), 1.0)
-    _cast(ctx, x, y + 3, h, w, p, 0.9)
+    _poly(ctx, [(x - w * 0.56, y + 2), (x + w * 0.56, y + 2), (x + w * 0.56, y - 3), (x - w * 0.56, y - 3)],
+          _lt(SAND, p, 0.8), 1.0)
+    _cast(ctx, x, y, h, w, p, 0.9)
 
 
 def _rack(ctx, x, y, w, p):
-    """Giàn phơi lưới cá."""
+    """Giàn phơi lưới/cá của làng chài."""
     for dx in (-w / 2, w / 2):
         _seg(ctx, (x + dx, y), (x + dx, y - w * 0.7), 3, _lt(TRUNK, p), lw=1.2)
     _seg(ctx, (x - w / 2 - 3, y - w * 0.66), (x + w / 2 + 3, y - w * 0.66), 3, _lt(TRUNK, p), lw=1.2)
     _poly(ctx, [(x - w * 0.45, y - w * 0.64), (x + w * 0.45, y - w * 0.64), (x + w * 0.38, y - w * 0.30), (x - w * 0.38, y - w * 0.28)],
           _lt((0.62, 0.55, 0.40), p), 1.2)
-    for i in (1, 2, 3):
-        _seg(ctx, (x - w * 0.45 + i * w * 0.22, y - w * 0.63), (x - w * 0.42 + i * w * 0.21, y - w * 0.30), 1, _lt(TRUNK, p, 0.8), outline=False)
-    _cast(ctx, x, y, w * 0.7, w, p, 0.6)
+    for i in range(1, 5):
+        _seg(ctx, (x - w * 0.45 + i * w * 0.18, y - w * 0.63), (x - w * 0.42 + i * w * 0.17, y - w * 0.30), 1, _lt(TRUNK, p, 0.8), outline=False)
+    _cast(ctx, x, y, w * 0.7, w, p, 0.5)
 
 
 def _jar(ctx, x, y, r, p):
+    """Chum sành và rổ."""
     _poly(ctx, [(x - r * 0.6, y - r * 1.6), (x + r * 0.6, y - r * 1.6), (x + r, y - r * 0.7), (x + r * 0.6, y), (x - r * 0.6, y), (x - r, y - r * 0.7)],
           _lt((0.58, 0.34, 0.20), p), 1.6)
-    sg = 1 if _light_dir(p)[0] > 0 else -1
-    _seg(ctx, (x + 0.35 * sg * r, y - r * 1.3), (x + 0.55 * sg * r, y - r * 0.4), 2, _lt((0.78, 0.50, 0.30), p), outline=False)
-    _cast(ctx, x, y, r * 1.5, r * 1.8, p, 0.7)
-
-
-def _basket_boat(ctx, x, y, r, p):
-    """Thuyền thúng úp bên bờ cát."""
-    ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.55)
-    ctx.arc(0, 0, r, math.pi, TAU); ctx.close_path(); ctx.restore()
-    ctx.set_source_rgb(*_lt((0.55, 0.36, 0.18), p)); ctx.fill_preserve()
-    ctx.set_line_width(2); ctx.set_source_rgb(*OUT); ctx.stroke()
-    for i in (-2, -1, 0, 1, 2):
-        _seg(ctx, (x + i * r * 0.35, y), (x + i * r * 0.22, y - r * 0.5), 1, _lt(TRUNK, p, 0.7), outline=False)
-    _cast(ctx, x, y, r * 0.5, r * 2, p, 0.8)
-
-
-def _post(ctx, x, y, h, p):
-    _seg(ctx, (x, y), (x, y - h), 7, _lt(TRUNK, p), lw=1.4)
-    _disk(ctx, x, y - h, 5, _lt((0.5, 0.35, 0.2), p), lw=1.2)
-    _cast(ctx, x, y, h, 10, p, 0.7)
+    ldx = _light_dir(p)[0]
+    _seg(ctx, (x + (0.35 if ldx > 0 else -0.35) * r, y - r * 1.3), (x + (0.55 if ldx > 0 else -0.55) * r, y - r * 0.4), 2,
+         _lt((0.78, 0.50, 0.30), p), outline=False)
+    _cast(ctx, x, y, r * 1.5, r * 1.8, p, 0.6)
 
 
 def _boat(ctx, x, y, w, p, sail=True, lamp=False):
+    # bóng và phản chiếu dưới nước
     ctx.set_source_rgba(0.05, 0.05, 0.08, 0.25)
     ctx.save(); ctx.translate(x, y + w * 0.05); ctx.scale(w * 0.5, w * 0.05)
     ctx.arc(0, 0, 1, 0, TAU); ctx.restore(); ctx.fill()
-    _poly(ctx, [(x - w / 2, y - w * 0.10), (x + w / 2, y - w * 0.12), (x + w * 0.38, y + w * 0.02), (x - w * 0.36, y + w * 0.02)], _lt(HULL, p), 2.2)
+    hull = [(x - w / 2, y - w * 0.10), (x + w / 2, y - w * 0.12), (x + w * 0.38, y + w * 0.02), (x - w * 0.36, y + w * 0.02)]
+    _poly(ctx, hull, _lt(HULL, p), 2.2)
     _poly(ctx, [(x - w * 0.43, y - w * 0.04), (x + w * 0.42, y - w * 0.06), (x + w * 0.38, y + w * 0.02), (x - w * 0.36, y + w * 0.02)],
           _lt(HULL, p, 0.65), outline=False)
     if sail:
-        ms, top = (x, y - w * 0.10), (x, y - w * 0.95)
+        ms = (x, y - w * 0.10)
+        top = (x, y - w * 0.95)
         _seg(ctx, ms, top, 3, _lt(TRUNK, p), lw=1.4)
-        sp = [top, (x + w * 0.36, y - w * 0.55), (x + w * 0.30, y - w * 0.14), ms]
-        _poly(ctx, sp, _lt(SAIL, p), 2.0)
-        _poly(ctx, sp, _lt(SAIL, p, 0.8), outline=False, a=0.35)
+        _poly(ctx, [top, (x + w * 0.36, y - w * 0.55), (x + w * 0.30, y - w * 0.14), ms], _lt(SAIL, p), 2.0)
+        _poly(ctx, [top, (x + w * 0.36, y - w * 0.55), (x + w * 0.30, y - w * 0.14), ms], _lt(SAIL, p, 0.8), outline=False, a=0.35)
         _seg(ctx, (x + w * 0.02, y - w * 0.80), (x + w * 0.30, y - w * 0.30), 2, _lt(HULL, p, 1.2), outline=False)
     if lamp:
         _disk(ctx, x, y - w * 0.22, 3, (1.0, 0.82, 0.35), outline=False)
@@ -272,96 +268,96 @@ def _sky(ctx, W, H, t, p, s):
     sx, sy = p["sx"] * W, p["sy"] * H
     if p["star"] > 0:
         rng = random.Random(58)
-        for i in range(36):
+        for i in range(60):
             x, y = rng.random() * W, rng.random() * H * 0.52
             r = (0.7 + rng.random() * 1.3) * s
             a = p["star"] * (0.55 + 0.45 * math.sin(t * 2.0 + i))
             ctx.set_source_rgba(1, 1, 0.92, a * 0.9)
             ctx.rectangle(x, y, r * 2, r * 2); ctx.fill()
-    halo = cairo.RadialGradient(sx, sy, 10 * s, sx, sy, 300 * s)
+    halo = cairo.RadialGradient(sx, sy, 10 * s, sx, sy, 320 * s)
     sc = p["sun"]
     halo.add_color_stop_rgba(0, sc[0], sc[1], sc[2], 0.75)
     halo.add_color_stop_rgba(1, sc[0], sc[1], sc[2], 0.0)
     ctx.set_source(halo)
-    ctx.rectangle(sx - 300 * s, sy - 300 * s, 600 * s, 600 * s); ctx.fill()
+    ctx.rectangle(sx - 320 * s, sy - 320 * s, 640 * s, 640 * s); ctx.fill()
     _disk(ctx, sx, sy, 42 * s, sc, outline=not p["night"], lw=2.0)
     if p["night"]:
         _disk(ctx, sx + 14 * s, sy - 6 * s, 36 * s, _sh(p["top"], 1.6), outline=False, a=0.9)
     rng = random.Random(581)
-    for i in range(5):
+    for i in range(6):
         cx = rng.random() * 1.4 * W
         cy = (0.08 + 0.22 * rng.random()) * H
         sz = (34 + rng.random() * 28) * s
         spd = (0.8 + rng.random() * 0.8) * 14 * s
-        _cloud(ctx, (cx + t * spd) % (1.4 * W) - 0.2 * W, cy, sz, p)
+        x = (cx + t * spd) % (1.4 * W) - 0.2 * W
+        _cloud(ctx, x, cy, sz, p)
 
 
 def _far(ctx, W, H, shift, p, s):
     P = 2.0 * W
     back = _ridge(W, 0.50 * H, 0.22 * H, shift * 0.6, P, 0.7)
-    _poly(ctx, back + [(W + 10, 0.66 * H), (-10, 0.66 * H)], _mix(p["bot"], _lt(MOUNT, p), 0.45), 1.5)
+    hz = _mix(p["bot"], _lt(MOUNT, p), 0.45)
+    _poly(ctx, back + [(W + 10, 0.66 * H), (-10, 0.66 * H)], hz, 1.5)
     front = _ridge(W, 0.58 * H, 0.14 * H, shift, P, 2.1)
     _poly(ctx, front + [(W + 10, 0.66 * H), (-10, 0.66 * H)], _lt(MOUNT, p, 0.9), 2.0)
-    if _light_dir(p)[0] > 0.2:
-        for (x, y) in front[::4]:
+    ldx, _ = _light_dir(p)
+    if ldx > 0.2:
+        for (x, y) in front[::3]:
             if y < 0.55 * H:
                 _seg(ctx, (x, y + 3), (x + 14 * s, y + 7 * s), 3, _lt(MOUNT, p, 1.3), outline=False)
 
 
 def _mid(ctx, W, H, shift, p, s):
     P = 2.0 * W
-    water = cairo.LinearGradient(0, 0.55 * H, 0, 0.70 * H)
+    water = cairo.LinearGradient(0, 0.55 * H, 0, 0.72 * H)
     water.add_color_stop_rgb(0, *_lt(RIVER, p)); water.add_color_stop_rgb(1, *_sh(_lt(SEA, p), 0.85))
-    ctx.rectangle(0, 0.56 * H, W, 0.15 * H); ctx.set_source(water); ctx.fill()
-    # biển mở ra phía phải, mép cong mềm như cửa sông
-    ctx.move_to(W + 10, 0.56 * H)
-    ctx.curve_to(0.78 * W, 0.56 * H, 0.66 * W, 0.60 * H, 0.70 * W, 0.70 * H)
-    ctx.line_to(W + 10, 0.70 * H); ctx.close_path()
-    ctx.set_source_rgba(*_lt(SEA, p, 0.9), 0.85); ctx.fill()
+    ctx.rectangle(0, 0.56 * H, W, 0.18 * H); ctx.set_source(water); ctx.fill()
+    sea_edge = 0.62 * W
+    _poly(ctx, [(sea_edge, 0.50 * H), (W + 10, 0.50 * H), (W + 10, 0.72 * H), (sea_edge + 40 * s, 0.72 * H)],
+          _lt(SEA, p), 1.5)
+    # vệt phản chiếu mặt trời/trăng
     sc = p["sun"]
     rx = p["sx"] * W
-    for i in range(5):
-        yy = 0.575 * H + i * 0.024 * H
+    for i in range(6):
+        yy = 0.575 * H + i * 0.022 * H
         ww = (40 - i * 4 + 14 * (i % 2)) * s
-        ctx.set_source_rgba(sc[0], sc[1], sc[2], 0.55 - i * 0.08)
+        ctx.set_source_rgba(sc[0], sc[1], sc[2], 0.55 - i * 0.07)
         ctx.rectangle(rx - ww / 2 + (i % 3 - 1) * 8 * s, yy, ww, 3 * s); ctx.fill()
-    for i in range(7):
-        x = 0.74 * W + i * 38 * s
-        y = 0.60 * H + (i % 3) * 8 * s
-        _seg(ctx, (x, y), (x + 22 * s, y + 2), 2, (0.95, 0.97, 0.98), outline=False)
-    # đất liền
+    for i in range(14):
+        x = sea_edge + 30 * s + i * 40 * s
+        _seg(ctx, (x, 0.60 * H + (i % 3) * 6 * s), (x + 24 * s, 0.60 * H + (i % 3) * 6 * s + 3),
+             2, (0.95, 0.97, 0.98), outline=False)
+    # nền đất liền mạch phía dưới (không để lộ trời)
     gr = cairo.LinearGradient(0, 0.68 * H, 0, H)
     gr.add_color_stop_rgb(0, *_lt(SAND, p, 1.02)); gr.add_color_stop_rgb(1, *_lt(SAND, p, 0.88))
     ctx.move_to(0, 0.70 * H); ctx.line_to(W, 0.68 * H); ctx.line_to(W, H); ctx.line_to(0, H); ctx.close_path()
     ctx.set_source(gr); ctx.fill()
     ctx.set_source_rgba(*OUT, 1); ctx.set_line_width(1.5)
     ctx.move_to(0, 0.70 * H); ctx.line_to(W, 0.68 * H); ctx.stroke()
-    for i, (bx, by, k) in enumerate([(0.10 * W, 0.62 * H, 1.0), (0.42 * W, 0.645 * H, 0.8), (0.82 * W, 0.62 * H, 1.1)]):
+    boats = [(0.10 * W, 0.62 * H, 1.0), (0.42 * W, 0.64 * H, 0.8), (0.78 * W, 0.61 * H, 1.1)]
+    for i, (bx, by, k) in enumerate(boats):
         for x, _ in _inst([bx], P, shift * 0.5, W, 100):
             _boat(ctx, x, by, 130 * s * k, p, sail=(i != 1), lamp=p["night"])
-    # bờ cỏ liền với nền, làng nằm trên bờ
-    ridge = _ridge(W, 0.700 * H, 4 * s, shift * 0.5, P, 1.1)
-    _poly(ctx, ridge + [(W + 10, 0.74 * H), (-10, 0.74 * H)], _lt(GRASS, p, 0.9), 1.6)
-    for xf in (0.05, 0.31, 0.64, 0.92):
+    for xf in (0.05, 0.19, 0.31, 0.56, 0.64, 0.92):
         for x, _ in _inst([xf * P * 0.5], P, shift * 0.5, W, 100):
-            _house(ctx, x, 0.745 * H, 120 * s, 58 * s, p, lamp=p["night"])
-    for xf, kind in ((0.14, 0), (0.25, 1), (0.47, 0), (0.78, 1)):
+            _house(ctx, x, 0.66 * H, 90 * s, 44 * s, p, lamp=p["night"])
+    for xf, kind in ((0.12, 0), (0.25, 1), (0.47, 0), (0.60, 1), (0.85, 0), (0.97, 1)):
         for x, _ in _inst([xf * P * 0.5], P, shift * 0.5, W, 100):
             if kind == 0:
-                _rack(ctx, x, 0.76 * H, 70 * s, p)
+                _rack(ctx, x, 0.665 * H, 56 * s, p)
             else:
-                _jar(ctx, x, 0.765 * H, 14 * s, p)
-    for x, _ in _inst([i * 0.14 * P for i in range(14)], P, shift * 0.5, W, 100):
-        _tree(ctx, x, 0.735 * H, 130 * s, LEAF, p)
+                _jar(ctx, x, 0.668 * H, 11 * s, p)
+    xs = [i * 0.1 * P for i in range(20)]
+    for x, _ in _inst(xs, P, shift * 0.5, W, 100):
+        _tree(ctx, x, 0.66 * H, 120 * s, LEAF, p)
+    ridge = _ridge(W, 0.635 * H, 4 * s, shift * 0.5, P, 1.1, step=24)
+    _poly(ctx, ridge + [(W + 10, 0.70 * H), (-10, 0.70 * H)], _lt(GRASS, p, 0.9), 1.6)
 
 
 def _near(ctx, W, H, shift, p, s):
     P = 2.0 * W
-    ground = _ridge(W, 0.90 * H, 0.012 * H, shift, P, 0.4)
+    ground = _ridge(W, 0.90 * H, 0.012 * H, shift, P, 0.4, step=24)
     _poly(ctx, ground + [(W + 10, H + 10), (-10, H + 10)], _lt(SAND, p, 0.95), 3.0)
-    for i in range(7):  # vệt sóng cát
-        x = (i * 0.15 + 0.03) * W
-        _seg(ctx, (x, 0.935 * H + (i % 2) * 8 * s), (x + 60 * s, 0.935 * H + (i % 2) * 8 * s), 2, _lt(SAND, p, 0.78), outline=False)
     _poly(ctx, [(0, 0.97 * H), (W, 0.95 * H), (W, H), (0, H)], _lt(GRASS, p, 0.9), 2.4)
     rng = random.Random(58)
     for x, _ in _inst([0.92 * P], P, shift, W, 60):
@@ -372,15 +368,23 @@ def _near(ctx, W, H, shift, p, s):
         if x < 0.18 * W:
             _cast(ctx, x, 0.93 * H, 0.42 * H, 0.12 * H, p, 0.8)
             _bamboo(ctx, x, 0.93 * H, 0.42 * H, p, n=5)
-    for xf in (0.25, 0.55, 0.88):
-        _bamboo(ctx, xf * W, 0.94 * H, 0.2 * H * (0.8 + 0.4 * rng.random()), p, n=2)
-    for x, _ in _inst([0.36 * P * 0.5, 0.80 * P * 0.5], P, shift, W, 80):
-        _post(ctx, x, 0.93 * H, 46 * s, p)
-    for x, _ in _inst([0.45 * P * 0.5], P, shift, W, 120):
-        _basket_boat(ctx, x, 0.935 * H, 56 * s, p)
-    for x, _ in _inst([0.6 * P * 0.5], P, shift, W, 120):
-        _rack(ctx, x, 0.925 * H, 100 * s, p)
-    _cast(ctx, 0.12 * W, 0.97 * H, 40 * s, 40 * s, p, 0.9)
+    for i in range(12):
+        xs = (i / 11.0) * W
+        if 0.2 * W < xs < 0.8 * W or xs < 0.2 * W and i < 2:
+            continue
+        hh = (0.05 + 0.03 * rng.random()) * H
+        if i % 4 == 0:
+            _tree(ctx, xs, 0.93 * H, hh * 3.0, GRASS, p)
+        else:
+            _bamboo(ctx, xs, 0.94 * H, hh * 2.4, p, n=2)
+    for i in range(20):
+        x = rng.random() * W
+        y = (0.95 + rng.random() * 0.04) * H
+        hh = 40 * s * (0.5 + rng.random())
+        if 0.2 * W < x < 0.8 * W:
+            continue
+        _seg(ctx, (x, y), (x + 6 * s, y - hh), 4, _lt(LEAF2, p, 0.9), lw=1.2)
+    _cast(ctx, 0.12 * W, 0.97 * H, 40 * s, 40 * s, p, 0.7)
     _disk(ctx, 0.12 * W, 0.97 * H, 22 * s, _lt((0.45, 0.42, 0.38), p), lw=2.4)
     _jar(ctx, 0.17 * W, 0.975 * H, 16 * s, p)
 
