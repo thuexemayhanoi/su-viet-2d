@@ -8,3 +8,7 @@ PR #15 vẫn là draft. Đã đọc ba tài liệu của commit 9e9e0d8 và ki�
 - 12,5 s có thuyền xuyên bờ, giáo chắn mạn và khói tròn. Tỷ lệ sprite nhảy theo nấc 6%. Cần bám chủ thể và cắt thân theo mặt nước.
 - Không có giọng trong Git. Câu dẫn thứ hai của ví dụ thiếu vid. Dùng bản sao trong out/ cho kiểm thử âm thanh.
 - Chặng tiếp theo là camera, ánh sáng, kiểm thử đa cảnh rồi đo MP4. Giữ khóa sản xuất.
+
+## 02 • Quy định giọng MC, 20/12/2026
+
+Chủ dự án yêu cầu cố định giọng nữ Ngọc Linh (VieNeu-TTS offline). Thêm docs/MC_VOICE_GUIDE.md và quy định bắt buộc trong AGENTS.md/CLAUDE.md: cấm fallback, kiểm nguồn WAV, QA nghe mẫu ≥ 8/10 và chặn xuất bản khi thiếu giọng. Đây là thay đổi tài liệu; chưa sinh hay xác minh giọng Ngọc Linh trong checkpoint này.

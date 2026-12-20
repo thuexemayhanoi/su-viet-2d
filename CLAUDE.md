@@ -9,3 +9,9 @@
 - Giọng dẫn chuyện của series là VieNeu-TTS giọng nữ "Ngọc Linh"; giữ nguyên cho mọi phim trừ khi người dùng đổi. Khi chỉ đổi giọng: chạy lại `engine.audio voice` rồi `mix`, không cần render lại hình nếu phụ đề không đổi thời điểm.
 - Âm thanh giao phải đạt −14 LUFS, đỉnh ≤ −1,5 dBTP đo trên file cuối (lệnh `mix` tự kiểm).
 - Tài sản (nhân vật, đạo cụ, con vật, bối cảnh) nằm ở engine/assets/<loại>/<ID>.py; kiểm tra bằng tools/asset_check.py, lệnh làm hàng loạt ở docs/PROMPT_DUNG_TAI_SAN.md.
+
+## Quy định bắt buộc — MC Ngọc Linh
+
+- MC duy nhất của series: **Ngọc Linh**, giọng nữ Việt Nam, dùng VieNeu-TTS v3 Turbo offline với đúng preset/voice reference đã được cấp quyền trong bộ VieNeu-TTS hoặc repo `video-youtube`. Không tự ý thay bằng MiniMax, Edge TTS, gTTS, giọng mặc định của hệ điều hành hay một giọng AI khác. Không gọi API TTS trả phí.
+- Phải đọc và thực hiện `docs/MC_VOICE_GUIDE.md` trước mọi tác vụ sinh giọng, phối âm hoặc xuất bản. Thiếu model, preset, tệp reference hợp lệ, QA hoặc bằng chứng nguồn giọng: **BLOCKED_VOICE**, dừng xuất bản phim hoàn chỉnh; báo lỗi và khắc phục. Không trộn giọng thay thế và không đổi tên file/metadata để giả danh Ngọc Linh.
+- Chỉ dựng hàng loạt sau khi mẫu 20–30 giây bằng đúng Ngọc Linh đạt QA giọng ≥ 8/10. Giữ nguyên một nhận diện MC cho 81 kịch bản; nhân vật/tiếng hô riêng không thay MC. Chỉ đổi MC khi chủ dự án yêu cầu rõ ràng.
