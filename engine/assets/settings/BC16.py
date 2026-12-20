@@ -28,20 +28,20 @@ PAL = {
                   sx=0.70, sy=0.18, light=0.30, shadow=1.0, amb=(0.45, 0.55, 0.72), disc=0.55, rays=0.0),
 }
 COMMON = dict(far_col="5F7470", rock="7A7770", grass="4E6B3A", bark="4A3626",
-              leaf_d="2F4A2E", leaf_l="6F9A4A", wood="6B4A2E", brass="A88A3A")
+              leaf_d="2F4A2E", leaf_l="6F9A4A", wood="6B4A2E", brass="A88A3A", moss="5C7A3C")
 
 _r = random.Random(1616)
 TREES = [(_r.uniform(0, PER), _r.uniform(110, 180), _r.random() < 0.5, _r.uniform(0, 14),
-          _r.randrange(3), _r.uniform(0.85, 1.15)) for _ in range(26)]
-TREES = [t for t in TREES if abs(t[0] - CAVE_X) > 220]
-FAR_TOPS = [(_r.uniform(0, PER), _r.uniform(28, 66)) for _ in range(50)]
+          _r.randrange(3), _r.uniform(0.85, 1.15)) for _ in range(20)]
+TREES = [t for t in TREES if abs(t[0] - CAVE_X) > 240]
+FAR_TOPS = [(_r.uniform(0, PER), _r.uniform(28, 66)) for _ in range(34)]
 GRASS = [(_r.uniform(0, PER), _r.uniform(0.91, 0.99) * BH, _r.uniform(10, 26), _r.uniform(-0.35, 0.35))
-         for _ in range(45)]
+         for _ in range(30)]
 NEAR_TRUNK = [(_r.uniform(0, PER), _r.uniform(26, 44), _r.uniform(0.7, 1.0)) for _ in range(4)]
 RAIN = [(_r.uniform(0, BW), _r.uniform(0, BH * 1.2), _r.uniform(14, 26), _r.uniform(520, 760))
-        for _ in range(60)]
+        for _ in range(55)]
 CLOUDS = [(_r.uniform(0, BW), _r.uniform(0.04, 0.28) * BH, _r.uniform(170, 280), _r.uniform(0.8, 1.1))
-          for _ in range(6)]
+          for _ in range(5)]
 
 
 def _h(hx):
@@ -91,11 +91,11 @@ def _poly(ctx, pts, c, a=1.0, ol=True, lw=1.4):
 
 
 def _ell(ctx, x, y, rx, ry, c, a=1.0, ol=False):
-    ctx.save()
+    m = ctx.get_matrix()
     ctx.translate(x, y)
     ctx.scale(max(rx, 0.1), max(ry, 0.1))
     ctx.arc(0, 0, 1, 0, TAU)
-    ctx.restore()
+    ctx.set_matrix(m)
     _setc(ctx, c, a)
     if ol:
         ctx.fill_preserve()
@@ -126,20 +126,19 @@ def _ridge(wx, base, amp, ph):
 
 
 def _cloud(ctx, P, x, y, L, sc, sun_x):
-    # mây cắt giấy: khối lồi nhiều bướu, đáy phẳng có viền, mặt sáng phía nắng
-    n = 7
+    n = 6
     pts = []
     for i in range(n + 1):
         u = i / n
         bump = math.sin(math.pi * u) * (0.55 + 0.25 * math.sin(i * 2.3))
         pts.append((x - L * 0.5 + L * u, y - L * 0.12 * sc * bump))
     pts += [(x + L * 0.5, y + L * 0.06 * sc), (x - L * 0.5, y + L * 0.06 * sc)]
-    _poly(ctx, pts, _col(P["cloud"], P, 0.78), a=0.97, lw=1.3)
-    lit = _mix(P["cloud"], P["glow"], 0.35)
+    _poly(ctx, pts, _mix(_col(P["cloud"], P, 0.85), P["bot"], 0.25), a=0.95, lw=1.3)
+    lit = _mix(P["cloud"], P["glow"], 0.45)
     d = 1 if sun_x > x else -1
     lpts = [(x - L * 0.3 + d * 0.05 * L, y - L * 0.10 * sc), (x + d * L * 0.25, y - L * 0.16 * sc),
             (x + d * L * 0.35, y - L * 0.02 * sc), (x - L * 0.2, y - L * 0.02 * sc)]
-    _poly(ctx, lpts, _col(lit, P, 1.05), a=0.85, ol=False)
+    _poly(ctx, lpts, _col(lit, P, 1.1), a=0.85, ol=False)
 
 
 def _sky(ctx, P, t):
@@ -153,7 +152,7 @@ def _sky(ctx, P, t):
     rg = cairo.RadialGradient(sx, sy, 2, sx, sy, 340)
     rg.add_color_stop_rgba(0, *P["glow"], 0.55)
     rg.add_color_stop_rgba(1, *P["glow"], 0.0)
-    ctx.rectangle(0, 0, BW, BH)
+    ctx.rectangle(max(0, sx - 340), max(0, sy - 340), 680, 680)
     ctx.set_source(rg)
     ctx.fill()
     _ell(ctx, sx, sy, 30, 30, P["glow"], P["disc"])
@@ -177,7 +176,7 @@ def _far(ctx, P, t, cam):
     off = cam * PX_PER_M * DEPTH["far"]
     ridges = ((300, 45, 0.7, 0.55), (345, 38, 2.1, 0.35))
     for i, (base, amp, ph, fogf) in enumerate(ridges):
-        pts = [(sx, _ridge(sx + off, base, amp, ph)) for sx in range(-20, int(BW) + 40, 60)]
+        pts = [(sx, _ridge(sx + off, base, amp, ph)) for sx in range(-20, int(BW) + 40, 80)]
         pts += [(BW + 40, BH), (-20, BH)]
         _poly(ctx, pts, _mix(_col(P["far_col"], P), P["fog"], fogf), ol=False)
         if i == 0:
@@ -191,32 +190,45 @@ def _far(ctx, P, t, cam):
 def _cave(ctx, P, off, t):
     sr = 1 if P["sun_x"] > BW * 0.5 else -1
     rock = _col(P["rock"], P)
-    rock_l = _col(P["rock"], P, 1.22)
-    rock_d = _col(P["rock"], P, 0.62)
+    rock_l = _col(P["rock"], P, 1.25)
+    rock_d = _col(P["rock"], P, 0.6)
+    fl = 0.5 + 0.5 * math.sin(t * 9.0)
+    dim = P["night"] or P["light"] < 0.7
     for sx in _copies(CAVE_X, off, m=320):
-        # bóng đổ về phía đối diện nắng
         _poly(ctx, [(sx - 250 * sr, GY + 24), (sx - 260, GY + 18), (sx + 260, GY + 18),
                     (sx + 320 * sr, GY + 30)], (0.05, 0.06, 0.05), a=P["sh_a"], ol=False)
-        # khối đá lớn, đường viền gồ ghề
         body = [(sx - 280, GY + 20), (sx - 230, GY - 60), (sx - 170, GY - 120), (sx - 110, GY - 170),
                 (sx - 40, GY - 205), (sx + 30, GY - 200), (sx + 100, GY - 160), (sx + 170, GY - 110),
                 (sx + 240, GY - 50), (sx + 280, GY + 20)]
         _poly(ctx, body, rock, lw=2)
-        # mặt sáng (phía nắng) và mặt tối (đổ khối)
         _poly(ctx, [(sx + 30 * sr, GY - 200), (sx + 100 * sr, GY - 160), (sx + 170 * sr, GY - 110),
                     (sx + 240 * sr, GY - 50), (sx + 150 * sr, GY - 70), (sx + 60 * sr, GY - 130)],
               rock_l, ol=False)
         _poly(ctx, [(sx - 230 * sr, GY - 60), (sx - 170 * sr, GY - 120), (sx - 110 * sr, GY - 170),
                     (sx - 60 * sr, GY - 110), (sx - 150 * sr, GY - 40)], rock_d, ol=False)
-        for k in range(3):                       # vân đá nằm ngang
+        for k in range(3):
             y = GY - 50 - k * 44
             _line(ctx, sx - 190, y, sx + 190, y + 5, rock_d, 1.6, 0.5)
-        # thềm đá bậc thang
+        # rêu trên đỉnh
+        moss = _col(P["moss"], P, 1.0)
+        _poly(ctx, [(sx - 110, GY - 170), (sx - 40, GY - 205), (sx + 30, GY - 200), (sx + 60, GY - 182),
+                    (sx - 10, GY - 190), (sx - 70, GY - 170)], moss, a=0.9, ol=False)
+        # gờ đá quanh cửa hang
+        ctx.new_path()
+        ctx.move_to(sx - 92, GY)
+        ctx.line_to(sx - 92, GY - 92)
+        ctx.arc(sx, GY - 92, 92, math.pi, TAU)
+        ctx.line_to(sx + 92, GY)
+        ctx.close_path()
+        _setc(ctx, _col(P["rock"], P, 0.85))
+        ctx.fill_preserve()
+        ctx.set_line_width(2)
+        _setc(ctx, OUT)
+        ctx.stroke()
         for k in range(3):
-            w = 90 - k * 12
+            w = 96 - k * 12
             _poly(ctx, [(sx - w, GY + 6 - k * 6), (sx + w, GY + 6 - k * 6), (sx + w - 6, GY - k * 6),
-                        (sx - w + 6, GY - k * 6)], _col(P["rock"], P, 1.05 - 0.06 * k), lw=1)
-        # cửa vòm tối
+                        (sx - w + 6, GY - k * 6)], _col(P["rock"], P, 1.1 - 0.07 * k), lw=1)
         ctx.new_path()
         ctx.move_to(sx - 78, GY)
         ctx.line_to(sx - 78, GY - 92)
@@ -231,33 +243,39 @@ def _cave(ctx, P, off, t):
         ctx.set_line_width(2.4)
         _setc(ctx, OUT)
         ctx.stroke()
-        # bàn thờ gỗ lớn, rõ hơn
+        # nhũ đá trong vòm
+        for dx in (-50, -22, 30, 56):
+            _poly(ctx, [(sx + dx - 6, GY - 150 + abs(dx) * 0.35), (sx + dx + 6, GY - 150 + abs(dx) * 0.35),
+                        (sx + dx, GY - 128 + abs(dx) * 0.3)], (0.30, 0.28, 0.28), lw=0.8)
+        # ánh sáng đèn hắt lên vách trong hang
+        _ell(ctx, sx, GY - 45, 62, 40, (1.0, 0.65, 0.25), 0.16 + 0.04 * fl)
+        # bàn thờ
         _poly(ctx, [(sx - 62, GY - 46), (sx + 62, GY - 46), (sx + 58, GY - 32), (sx - 58, GY - 32)],
               _col(P["wood"], P, 1.15), lw=1.4)
         _poly(ctx, [(sx - 52, GY - 32), (sx + 52, GY - 32), (sx + 52, GY), (sx - 52, GY)],
               _col(P["wood"], P, 0.7), lw=1.4)
+        _line(ctx, sx - 30, GY - 20, sx + 30, GY - 20, (1.0, 0.7, 0.3), 1.5, 0.5)
         _poly(ctx, [(sx - 34, GY - 46), (sx + 34, GY - 46), (sx + 34, GY - 49), (sx - 34, GY - 49)],
               _col(P["brass"], P), lw=1)
         _poly(ctx, [(sx - 20, GY - 52), (sx - 12, GY - 52), (sx - 12, GY - 72), (sx - 20, GY - 72)],
-              _col(P["brass"], P), lw=1)              # đèn đồng
-        _ell(ctx, sx - 16, GY - 78, 3.5, 4.5, (1.0, 0.7, 0.3), 0.95)
-        for i in range(3):                        # hương cắm trên lư
+              _col(P["brass"], P), lw=1)
+        _ell(ctx, sx - 16, GY - 78, 3.5 + fl, 5, (1.0, 0.7, 0.3), 0.95)
+        for i in range(3):
             x = sx + 8 + i * 10
             _line(ctx, x, GY - 46, x, GY - 66, (0.25, 0.18, 0.12), 2.2)
             _ell(ctx, x, GY - 68, 2, 2, (0.95, 0.4, 0.1), 0.9)
-        for i in range(3):                        # khói hương
+        for i in range(3):
             yy = GY - 74 - i * 22 - (t * 14) % 22
             _ell(ctx, sx + 16 + 6 * math.sin(t + i), yy, 5 + i * 3, 4 + i * 2, (0.85, 0.83, 0.8), 0.25 - i * 0.05)
-        # đuốc hai bên cửa
-        fl = 0.5 + 0.5 * math.sin(t * 9.0 + sx * 0.01)
         for tx in (sx - 104, sx + 104):
             _line(ctx, tx, GY, tx, GY - 66, _col(P["wood"], P), 6)
             _poly(ctx, [(tx - 7, GY - 64), (tx + 7, GY - 64), (tx + 5, GY - 72), (tx - 5, GY - 72)],
                   _col(P["brass"], P), lw=1)
             _ell(ctx, tx, GY - 80, 5 + 2 * fl, 8 + 3 * fl, (1.0, 0.7, 0.25), 0.95)
             _ell(ctx, tx, GY - 82, 2.5 + fl, 4, (1.0, 0.95, 0.7), 0.9)
-        if P["night"] or P["light"] < 0.7:
-            _ell(ctx, sx, GY - 30, 110 + 10 * fl, 70, (1.0, 0.6, 0.25), 0.10 + 0.05 * fl)
+            _ell(ctx, tx, GY + 4, 34, 7, (1.0, 0.65, 0.25), (0.28 if dim else 0.10) + 0.04 * fl)
+        if dim:
+            _ell(ctx, sx, GY - 30, 130 + 10 * fl, 80, (1.0, 0.6, 0.25), 0.10 + 0.05 * fl)
         _ell(ctx, sx, GY + 6, 120, 7, (0.05, 0.06, 0.05), P["sh_a"])
 
 
@@ -276,6 +294,8 @@ def _tree(ctx, P, sx, by, h, conifer, var, hv):
     s = h / 150.0
     _poly(ctx, [(sx - 3 * s, by), (sx + 3 * s, by), (sx + 2 * s, by - h * 0.45), (sx - 2 * s, by - h * 0.45)],
           bark, lw=1.2)
+    _poly(ctx, [(sx - sun_dir * 3 * s, by), (sx - sun_dir * 0.5 * s, by), (sx - sun_dir * 0.5 * s, by - h * 0.45),
+                (sx - sun_dir * 2 * s, by - h * 0.45)], _col(P["bark"], P, 0.6), ol=False)
     if conifer:
         tiers = 3 + (var == 1)
         for lvl in range(tiers):
@@ -289,14 +309,13 @@ def _tree(ctx, P, sx, by, h, conifer, var, hv):
             _poly(ctx, [(sx, yt + 3), (sx - sun_dir * w * 0.85, yb - 2), (sx, yb - 4)], shade_d, a=0.8, ol=False)
     else:
         cx, cy = sx, by - h * 0.65
-        blobs = [(0, 0, 0.42), (-0.3, 0.1, 0.3), (0.3, 0.08, 0.32), (0.05, -0.28, 0.3)]
+        blobs = [(-0.3, 0.1, 0.3), (0.3, 0.08, 0.32), (0, 0, 0.42), (0.05, -0.28, 0.3)]
         if var == 2:
-            blobs = [(0, 0.05, 0.36), (-0.42, 0.22, 0.22), (0.4, 0.2, 0.26), (0.0, -0.22, 0.26)]
+            blobs = [(-0.42, 0.22, 0.22), (0.4, 0.2, 0.26), (0, 0.05, 0.36), (0.0, -0.22, 0.26)]
         for ox, oy, r in blobs:
             x, y, rr = cx + ox * h, cy + oy * h, r * h
             _ell(ctx, x, y, rr, rr * 0.9, dark, ol=True)
-            _ell(ctx, x + sun_dir * rr * 0.35, y - rr * 0.35, rr * 0.55, rr * 0.45, light, 0.6)
-            _ell(ctx, x - sun_dir * rr * 0.4, y + rr * 0.45, rr * 0.7, rr * 0.3, shade_d, 0.5)
+            _ell(ctx, x + sun_dir * rr * 0.3, y - rr * 0.3, rr * 0.55, rr * 0.45, light, 0.65)
 
 
 def _mid(ctx, P, t, cam):
@@ -309,12 +328,14 @@ def _mid(ctx, P, t, cam):
     ctx.fill()
     _cave(ctx, P, off, t)
     _rays(ctx, P, t)
+    vis = []
     for wx, h, conifer, lby, var, hv in TREES:
-        for sx in _copies(wx, off, m=h):
-            _tree_shadow(ctx, P, sx, GY + lby, h)
-    for wx, h, conifer, lby, var, hv in TREES:
-        for sx in _copies(wx, off, m=h):
-            _tree(ctx, P, sx, GY + lby, h, conifer, var, hv)
+        for sx in _copies(wx, off, m=h * 0.6):
+            vis.append((sx, h, conifer, lby, var, hv))
+    for sx, h, conifer, lby, var, hv in vis:
+        _tree_shadow(ctx, P, sx, GY + lby, h)
+    for sx, h, conifer, lby, var, hv in vis:
+        _tree(ctx, P, sx, GY + lby, h, conifer, var, hv)
     fg = _mix(P["fog"], (1, 1, 1), 0.1)
     fg_g = cairo.LinearGradient(0, GY - 70, 0, GY + 50)
     fg_g.add_color_stop_rgba(0, *fg, 0.0)
@@ -338,8 +359,8 @@ def _near(ctx, P, t, cam):
             tc = _col(P["bark"], P, 0.85 * hh + 0.15)
             _poly(ctx, [(sx - w / 2, -20), (sx + w / 2, -20), (sx + w * 0.4, BH + 20), (sx - w * 0.4, BH + 20)],
                   tc, lw=2)
-            for i in range(4):
-                _ell(ctx, sx + (i - 1.5) * w * 0.7, 40 + i * 24, w * 0.8, 18, _col(P["leaf_d"], P), 0.9, ol=True)
+            for i in range(3):
+                _ell(ctx, sx + (i - 1) * w * 0.8, 40 + i * 30, w * 0.8, 18, _col(P["leaf_d"], P), 0.9, ol=True)
     ctx.set_line_width(1.1)
     _setc(ctx, (0.78, 0.84, 0.88), 0.45)
     for x0, y0, L, sp in RAIN:
