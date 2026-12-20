@@ -42,7 +42,7 @@ TOD = {
     "noon": dict(top=(0.30, 0.56, 0.86), bot=(0.78, 0.90, 1.0), sx=0.50, sy=0.08,
                  disc=(1.0, 1.0, 0.92), lit=(1.0, 1.0, 0.95), amb=1.0, sdx=0.15,
                  slen=0.4, stars=0.0, glow=0.0, moon=False),
-    "dusk": dict(top=(0.18, 0.14, 0.34), bot=(0.92, 0.42, 0.26), sx=0.86, sy=0.48,
+    "dusk": dict(top=(0.18, 0.14, 0.34), bot=(0.92, 0.42, 0.26), sx=0.70, sy=0.40,
                  disc=(1.0, 0.60, 0.35), lit=(1.0, 0.66, 0.40), amb=0.55, sdx=-0.9,
                  slen=2.0, stars=0.4, glow=0.8, moon=False),
     "night": dict(top=(0.02, 0.03, 0.09), bot=(0.09, 0.11, 0.19), sx=0.82, sy=0.16,
@@ -58,17 +58,17 @@ DRUM_F = [0.76]
 SACK_F = [0.36, 0.64]
 POT_F = [0.42]
 FIRE_F = [0.50]
-STAKE_F = [i * 0.012 for i in range(0, 18)] + [1.0 - i * 0.012 for i in range(0, 18)]
-TREE_F = [0.03, 0.11, 0.19, 0.27, 0.36, 0.45, 0.58, 0.66, 0.74, 0.83, 0.92, 1.0, 1.08, 1.2, 1.35]
+STAKE_F = [i * 0.015 for i in range(0, 14)] + [1.0 - i * 0.015 for i in range(0, 14)]
+TREE_F = [0.03, 0.13, 0.24, 0.36, 0.48, 0.60, 0.72, 0.84, 0.95, 1.1, 1.25, 1.4]
 TREE_KIND = ["round", "pine", "round", "bush", "round"]
 BAMBOO_F = [0.02, 0.95, 1.28]
-STARS = [(_RNG.random(), _RNG.random() * 0.5, _RNG.random()) for _ in range(40)]
+STARS = [(_RNG.random(), _RNG.random() * 0.5, _RNG.random()) for _ in range(24)]
 CLOUDS = [(_RNG.random(), 0.12 + 0.2 * _RNG.random(), 0.6 + 0.4 * _RNG.random()) for _ in range(4)]
 STAKE_H = [0.9 + 0.1 * _RNG.random() for _ in STAKE_F]
 TREE_S = [0.8 + 0.4 * _RNG.random() for _ in TREE_F]
 TREE_K = [TREE_KIND[_RNG.randrange(len(TREE_KIND))] for _ in TREE_F]
-PEBBLES = [(_RNG.random(), _RNG.random(), 2 + 3 * _RNG.random()) for _ in range(60)]
-TUFTS = [(_RNG.random(), _RNG.random()) for _ in range(30)]
+PEBBLES = [(_RNG.random(), _RNG.random(), 2 + 3 * _RNG.random()) for _ in range(24)]
+TUFTS = [(_RNG.random(), _RNG.random()) for _ in range(14)]
 
 
 def _tod(tod):
@@ -118,7 +118,6 @@ def _cast(ctx, x, gy, w, h, L, a=0.30):
 
 
 def _light_cone(ctx, x, y, L, s=1.0):
-    """Nón sáng từ đuốc hoặc lửa xuống mặt đất: cộng sáng ấm, không đè màu."""
     ctx.save()
     ctx.set_operator(cairo.OPERATOR_ADD)
     g = cairo.LinearGradient(0, y, 0, y + 160 * s)
@@ -161,7 +160,10 @@ def _sky(ctx, W, H, t, cam_x, L):
     if L["stars"] > 0:
         for fx, fy, ph in STARS:
             a = L["stars"] * (0.45 + 0.55 * math.sin(t * 2.0 + ph * TAU))
-            _ell(ctx, fx * W, fy * H, 1.6, 1.6, (1, 1, 0.95), max(0.0, a))
+            if a > 0.02:
+                ctx.set_source_rgba(1, 1, 0.95, a)
+                ctx.rectangle(fx * W - 1, fy * H - 1, 2.4, 2.4)
+                ctx.fill()
 
     dx, dy = W * L["sx"], H * L["sy"]
     r = H * (0.035 if L["moon"] else 0.055)
@@ -198,7 +200,7 @@ def _far(ctx, W, H, cam_x, L):
         (0.60 * H, 0.06 * H, (0.16, 0.24, 0.22), 0.25, 0.85),
     )
     for base, amp, col, hz, bright in layers:
-        pts = [(x, _ridge((x - off) % 1800.0, base, amp)) for x in range(-20, W + 40, 20)]
+        pts = [(x, _ridge((x - off) % 1800.0, base, amp)) for x in range(-20, W + 40, 24)]
         pts += [(W + 40, H), (-20, H)]
         c = mix(_lit(col, L), haze, hz)
         _poly(ctx, pts, shade(c, bright), outline=False)
@@ -209,6 +211,9 @@ def _tree(ctx, x, ry, s, kind, L, seed):
     trunk = shade((0.30, 0.22, 0.14), L["amb"] * 0.9)
     cc = _lit((0.16, 0.34, 0.20), L)
     lean = (seed - 0.5) * 6 * s
+    d = L["sdx"] * L["slen"]
+    sg = 1 if d > 0 else -1
+    _ell(ctx, x + sg * 26 * s, ry + 6, 42 * s + abs(d) * 8, 5, (0, 0, 0), 0.28)
     if kind == "pine":
         _seg(ctx, (x, ry + 2), (x + lean * 0.3, ry - 58 * s), 5 * s, trunk)
         for k in range(4):
@@ -223,16 +228,27 @@ def _tree(ctx, x, ry, s, kind, L, seed):
         _seg(ctx, (x, ry + 2), (x + lean, ry - 50 * s), 7 * s, trunk)
         for dx, dy, rr in ((0, -72, 32), (-20, -58, 23), (22, -60, 25), (4, -92, 19), (-8, -40, 14)):
             _circle(ctx, x + dx * s + lean, ry + dy * s, rr * s, shade(cc, 0.92 + 0.12 * seed), lw=1.5)
-        _circle(ctx, x + 8 * s, ry - 84 * s, 13 * s, shade(cc, 1.12), outline=False)
+        # mảng sáng phía nguồn sáng, mảng tối phía đối diện
+        _circle(ctx, x - sg * 10 * s + lean, ry - 84 * s, 13 * s, shade(cc, 1.15), outline=False)
+        _circle(ctx, x + sg * 14 * s + lean, ry - 52 * s, 10 * s, shade(cc, 0.72), outline=False)
 
 
 def _mid(ctx, W, H, t, cam_x, L):
     off = cam_x * PX_PER_M * PARA["mid"]
     ry = 0.655 * H
-    pts = [(x, ry + 3 * math.sin(x * 0.03 + t * 1.2)) for x in range(-20, W + 40, 24)]
+    pts = [(x, ry + 3 * math.sin(x * 0.03 + t * 1.2)) for x in range(-20, W + 40, 32)]
     pts += [(W + 40, 0.73 * H), (-20, 0.73 * H)]
     water = _lit(mix(L["top"], L["bot"], 0.55), L)
     _poly(ctx, pts, shade(water, 0.9), outline=False)
+
+    # phản chiếu nguồn sáng chính xuống mặt hồ
+    sx = W * L["sx"]
+    ctx.set_source_rgba(*L["disc"], 0.22 * (0.4 + 0.6 * L["glow"]))
+    for i in range(5):
+        wv = math.sin(t * 2 + i) * 4
+        ww = 30 - i * 4
+        ctx.rectangle(sx + wv - ww / 2, ry + 8 + i * 9, ww, 2.5)
+    ctx.fill()
 
     ctx.set_source_rgba(*L["lit"], 0.45 * L["glow"])
     for fx in TORCH_F:
@@ -245,15 +261,15 @@ def _mid(ctx, W, H, t, cam_x, L):
         for x in _copies(fx, W, off, 1.7):
             _tree(ctx, x, ry, TREE_S[i], TREE_K[i], L, (i * 0.37) % 1.0)
 
+    col = _lit((0.25, 0.42, 0.22), L)
     for fx in BAMBOO_F:
         for x in _copies(fx, W, off, 1.7):
-            for j in range(4):
+            for j in range(3):
                 bx = x + j * 6 - 9
                 hgt = 95 + 16 * ((j * 7) % 3)
-                col = _lit((0.25, 0.42, 0.22), L)
                 _seg(ctx, (bx, ry + 2), (bx + (j % 2) * 4 - 2, ry - hgt), 3, col, outline=False)
                 yy = ry - hgt * 0.6
-                _seg(ctx, (bx, yy), (bx + 9, yy - 5), 2, _lit((0.22, 0.38, 0.20), L), outline=False)
+                _seg(ctx, (bx, yy), (bx + 9, yy - 5), 2, col, outline=False)
 
 
 # ---------------------------------------------------------------- near
@@ -266,12 +282,10 @@ def _tent(ctx, x, gy, L, H=720):
     _cast(ctx, x, gy, w, h, L, 0.40)
     apex = (x, gy - h)
     bl, br, mid = (x - w / 2, gy), (x + w / 2, gy), (x, gy)
-    # dây neo hai bên
     _seg(ctx, (bl[0] - 22 * s, gy - 2), (x - w * 0.3, gy - h * 0.55), 1.2, BARK, outline=False)
     _seg(ctx, (br[0] + 22 * s, gy - 2), (x + w * 0.3, gy - h * 0.55), 1.2, BARK, outline=False)
     _poly(ctx, [apex, bl, mid], lit_c if lit_left else dark_c)
     _poly(ctx, [apex, mid, br], dark_c if lit_left else lit_c)
-    # viền đỏ chạy ngang và cửa lều tối
     _seg(ctx, (x - w * 0.42, gy - h * 0.18), (x + w * 0.42, gy - h * 0.18), 4, _lit(RED, L), outline=False)
     _poly(ctx, [(x - 16 * s, gy), (x, gy - h * 0.48), (x + 16 * s, gy)], (0.10, 0.08, 0.06), outline=False)
     _seg(ctx, (x - 2, gy - h - 3), apex, 2.5, _lit(WOOD, L))
@@ -288,7 +302,7 @@ def _pot(ctx, x, gy, L):
 
 def _sacks(ctx, x, gy, L):
     _cast(ctx, x, gy, 60, 26, L, 0.3)
-    for row, (cx, cy) in enumerate(((-18, -6), (14, -6), (-2, -18))):
+    for cx, cy in ((-18, -6), (14, -6), (-2, -18)):
         _poly(ctx, [(x + cx - 11, gy + cy + 2), (x + cx + 11, gy + cy + 2),
                     (x + cx + 9, gy + cy - 10), (x + cx - 9, gy + cy - 10)], _lit(SAND, L), lw=1.5)
         _seg(ctx, (x + cx - 6, gy + cy - 9), (x + cx + 6, gy + cy - 9), 1, shade(_lit(SAND, L), 0.7), outline=False)
@@ -354,8 +368,9 @@ def _fire(ctx, x, gy, t, L, H=720):
 
 
 def _palisade(ctx, W, gy, off, H, L):
-    """Cọc gộp một path, có khoảng cổng ở giữa; đỉnh nhọn."""
+    """Cọc gộp một path, có cổng ở giữa; thêm mảng tối một nửa cọc để đổ khối."""
     ctx.new_path()
+    dk = []
     for i, fx in enumerate(STAKE_F):
         hh = 0.20 * H * STAKE_H[i]
         for x in _copies(fx, W, off, 1.0):
@@ -367,11 +382,23 @@ def _palisade(ctx, W, gy, off, H, L):
             ctx.line_to(x + 5, gy - hh)
             ctx.line_to(x + 5, gy + 4)
             ctx.close_path()
+            dk.append((x, hh))
     ctx.set_source_rgb(*_lit(WOOD, L))
     ctx.fill_preserve()
     ctx.set_line_width(1.2)
     ctx.set_source_rgb(*OUTLINE)
     ctx.stroke()
+    sg = -1 if L["sdx"] > 0 else 1
+    ctx.new_path()
+    for x, hh in dk:
+        xa, xb = (x, x + 5) if sg > 0 else (x - 5, x)
+        ctx.move_to(xa, gy + 4)
+        ctx.line_to(xa, gy - hh - (9 if sg < 0 else 0) * 0)
+        ctx.line_to(xb, gy - hh)
+        ctx.line_to(xb, gy + 4)
+        ctx.close_path()
+    ctx.set_source_rgba(0, 0, 0, 0.28)
+    ctx.fill()
 
 
 def _near(ctx, W, H, t, cam_x, L):
@@ -384,15 +411,28 @@ def _near(ctx, W, H, t, cam_x, L):
     ctx.rectangle(-10, gy, W + 20, H - gy + 10)
     ctx.fill()
 
-    # sỏi và cỏ tất định trên mặt đất
+    # sỏi và cỏ gộp một path mỗi loại
+    pc = shade(_lit(EARTH, L), 0.78)
+    ctx.set_source_rgba(pc[0], pc[1], pc[2], 0.85)
     for u, v, r in PEBBLES:
-        _ell(ctx, u * W, gy + 6 + v * (H - gy - 10), r, r * 0.5, shade(_lit(EARTH, L), 0.8 + 0.3 * v), 0.8)
+        x, y = u * W, gy + 6 + v * (H - gy - 10)
+        ctx.move_to(x - r, y)
+        ctx.line_to(x - r * 0.4, y - r * 0.5)
+        ctx.line_to(x + r * 0.4, y - r * 0.5)
+        ctx.line_to(x + r, y)
+        ctx.line_to(x + r * 0.4, y + r * 0.4)
+        ctx.line_to(x - r * 0.4, y + r * 0.4)
+        ctx.close_path()
+    ctx.fill()
+    ctx.set_source_rgb(*_lit((0.22, 0.30, 0.14), L))
+    ctx.set_line_width(1.2)
     for u, v in TUFTS:
         x, y = u * W, gy + 4 + v * (H - gy - 10)
         for k in (-4, 0, 4):
-            _seg(ctx, (x + k, y), (x + k * 1.6, y - 6), 1.2, _lit((0.22, 0.30, 0.14), L), outline=False)
+            ctx.move_to(x + k, y)
+            ctx.line_to(x + k * 1.6, y - 6)
+    ctx.stroke()
 
-    # nón sáng dưới đuốc và lửa (cộng sáng)
     for fx in FIRE_F:
         for x in _copies(fx, W, off, 1.0):
             _glow(ctx, x, gy + 6, 170, (1.0, 0.55, 0.2), 0.32 * L["glow"] + 0.05)
