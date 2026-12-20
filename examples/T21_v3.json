@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "lighting": {"strength": 1.0, "vignette": 0.26, "water_glints": true, "shadows": true},
+  "beats": [
+    {"t": 0, "angle": "wide", "group": "nh_tower", "index": 1, "pan": [4, 19], "zoom": 0.76},
+    {"t": 3, "angle": "low", "group": "nh_tower", "index": 2, "pan": [7, 3], "zoom": 2.05, "anchor": 0.66},
+    {"t": 6.5, "angle": "high", "group": "nh_tower", "index": 2, "pan": [-4, 5], "height": 21, "zoom": 1.18, "anchor": 0.60},
+    {"t": 9.375, "angle": "medium", "group": "nh_tower", "index": 1, "pan": [-3, 4], "anchor": 0.57, "height": 11},
+    {"t": 11.75, "angle": "close", "group": "nh_tower", "index": 0, "pan": [-2, 2], "zoom": 3.06, "anchor": 0.64},
+    {"t": 14.25, "angle": "medium", "group": "nh_chu", "index": 0, "pan": [9, 1], "height": 12, "zoom": 1.57, "anchor": 0.52},
+    {"t": 16.666667, "angle": "reveal", "group": "nh_chu", "index": 0, "pan": [-7, -14], "zoom": 0.88}
+  ]
+}

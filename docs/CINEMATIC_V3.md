@@ -12,3 +12,9 @@ PR #15 vẫn là draft. Đã đọc ba tài liệu của commit 9e9e0d8 và ki�
 ## 02 • Quy định giọng MC, 20/12/2026
 
 Chủ dự án yêu cầu cố định giọng nữ Ngọc Linh (VieNeu-TTS offline). Thêm docs/MC_VOICE_GUIDE.md và quy định bắt buộc trong AGENTS.md/CLAUDE.md: cấm fallback, kiểm nguồn WAV, QA nghe mẫu ≥ 8/10 và chặn xuất bản khi thiếu giọng. Đây là thay đổi tài liệu; chưa sinh hay xác minh giọng Ngọc Linh trong checkpoint này.
+
+## 03 • Máy quay
+
+Dùng --cinematic-v3 để chọn góc theo events. Dùng --cinematic-v3 examples/T21_v3.json cho nhịp cắt đã biên tập, khóa mục tiêu theo group và index. Đã tách khoảng chạy dolly khỏi tiêu cự, bám bằng lọc mũ, tắt rung, giữ chân trời và tôn trọng appear trong V3. T36 và T76 có đội quân rỗng nên máy tự động bỏ qua nhóm đó. Không đổi dữ liệu trận.
+
+V2 đo riêng trên 9e9e0d8 mất 109,17 s cho 480 frame, CPU 142,80 s, RSS đỉnh lấy mẫu cả cây tiến trình 671,7 MiB. Dùng VieNeu v3 Turbo ONNX int8, Ngọc Linh, 48 kHz, hai câu 4,32 và 3,60 s. V2 sau mix đạt −14,03 LUFS, −4,29 dBTP. Chặng tới kiểm tra phối sáng, sprite, mặt nước, phụ đề.

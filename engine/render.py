@@ -12,6 +12,7 @@ from .core import Camera, keyframes, clamp, smooth, hex2rgb
 from .background import Background
 from .setting_bg import SettingBackground
 from .cinematic import ShotTrack, CinematicLight
+from .director_v3 import DollyCamera, ActionTrack
 from .world import World
 from .sprites import SpriteCache
 from . import hud
@@ -41,6 +42,12 @@ class Director:
         cinema = script.get("cinematic") or {}
         self.shots = ShotTrack(cinema["shots"], script["duration"]) if cinema.get("shots") else None
         self.light = CinematicLight(cinema.get("lighting", {}), script.get("time_of_day", "morning")) if cinema.get("lighting") else None
+        self.v3 = cinema.get("version") == 3
+        if self.v3:
+            self.cam = DollyCamera(W, H)
+            self.shots = ActionTrack(script)
+            for unit in self.world.units:
+                unit.visible = unit.group.visible_from <= 0
         self.sprites = SpriteCache(self.kits)
         self.events = sorted(script.get("events", []), key=lambda e: e["t"])
         self.ev_i = 0
@@ -129,7 +136,12 @@ class Director:
         self.world.step(dt)
         shake = keyframes(s.get("shake", [[0, 0]]), t, ease=False)
         shot = {}
-        if self.shots:
+        if self.v3:
+            shot = self.shots.update(self.cam, self.world, t, dt)
+            self.log.setdefault("camera_v3", []).append(
+                [round(t,4), shot["angle"], round(self.cam.x,4), round(self.cam.z,4),
+                 round(self.cam.horizon/H,5), round(self.cam.travel,4)])
+        elif self.shots:
             pose, shot = self.shots.at(t)
             self.cam.set(*pose[:3], shake * shot.get("shake", 1.0), t, cam_h=pose[3], anchor=pose[4])
         else:
@@ -391,9 +403,17 @@ class Director:
             ctx.set_source_rgba(0.45, 0.38, 0.30, 0.7 * (1 - u)); ctx.arc(sx, sy, s * (0.6 + 2.5 * u), 0, math.tau); ctx.fill()
 
 
-def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end=None):
+def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end=None, cinematic_v3=None):
     with open(script_path, encoding="utf-8") as f:
         script = json.load(f)
+    if cinematic_v3:
+        config = {"version": 3}
+        if cinematic_v3 != "auto":
+            with open(cinematic_v3, encoding="utf-8") as f:
+                config.update(json.load(f))
+            if config["version"] != 3:
+                raise ValueError("Expected a version 3 camera/lighting profile")
+        script["cinematic"] = config
     W, H = map(int, res.lower().split("x"))
     d = Director(script, W, H, fps)
     dur = end if end is not None else script["duration"]
@@ -431,7 +451,8 @@ def render(script_path, out, res="1280x720", fps=24, stills=None, start=0.0, end
                   f"{sum(1 for u in d.world.units if u.alive)}", flush=True)
     if proc:
         proc.stdin.close()
-        proc.wait()
+        if proc.wait():
+            raise RuntimeError("ffmpeg failed to encode the video")
         with open(out.replace(".mp4", "") + "_events.json", "w", encoding="utf-8") as f:
             json.dump(d.log, f)
         print("xong:", out, f"({time.time() - t0:.0f}s)")
@@ -445,9 +466,11 @@ def main():
     ap.add_argument("--fps", type=int, default=24)
     ap.add_argument("--stills", default=None, help="danh sách giây để xuất PNG, vd 3,10,20")
     ap.add_argument("--end", type=float, default=None)
+    ap.add_argument("--cinematic-v3", nargs="?", const="auto", metavar="PROFILE",
+                    help="V3: tự dựng theo events hoặc dùng tệp cấu hình riêng")
     a = ap.parse_args()
     out = a.out or os.path.join(ROOT, "out", os.path.splitext(os.path.basename(a.script))[0] + ".mp4")
-    render(a.script, out, a.res, a.fps, a.stills, end=a.end)
+    render(a.script, out, a.res, a.fps, a.stills, end=a.end, cinematic_v3=a.cinematic_v3)
 
 
 if __name__ == "__main__":
