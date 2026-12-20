@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Bối cảnh BC59 'Ninh Kiều' (P41, ban ngày): đồng ruộng, kênh nước, làng nhà tranh vách tre.
-Phong cách cắt giấy 2D bằng cairo. Chỉ dùng math, random.Random(seed) cố định và cairo.
-Không chữ Latin, không biển hiệu, không đọc file, không mạng."""
+"""Bối cảnh BC59 'Ninh Kiều' (P41): đồng ruộng, kênh nước, làng nhà tranh vách tre.
+Phong cách cắt giấy 2D bằng cairo. Chỉ dùng math, random.Random(seed) cố định và cairo."""
 import math
 import random
 
@@ -24,25 +23,25 @@ BASE = {
     "trunk": (0.46, 0.33, 0.20), "wall": (0.82, 0.68, 0.46), "roof": (0.80, 0.68, 0.36),
     "roof_d": (0.50, 0.38, 0.20), "soil": (0.62, 0.50, 0.32), "path": (0.78, 0.66, 0.46),
     "door": (0.20, 0.12, 0.07), "bamboo": (0.58, 0.56, 0.26), "straw": (0.84, 0.72, 0.38),
-    "boat": (0.44, 0.28, 0.16),
+    "boat": (0.44, 0.28, 0.16), "jar": (0.62, 0.34, 0.20),
 }
 
 TOD = {
     "dawn": dict(top=(0.42, 0.50, 0.70), bot=(0.98, 0.74, 0.55), haze=(0.96, 0.80, 0.66),
                  sun=(1.0, 0.78, 0.50), sun_xy=(0.12, 0.42), bright=0.78, tint=(0.9, 0.6, 0.5),
-                 tint_a=0.12, shk=1.5, sha=0.34, stars=0.0),
+                 tint_a=0.12, shk=1.5, sha=0.38, stars=0.0),
     "morning": dict(top=(0.45, 0.70, 0.92), bot=(0.82, 0.92, 0.98), haze=(0.90, 0.94, 0.90),
                     sun=(1.0, 0.96, 0.78), sun_xy=(0.22, 0.22), bright=1.0, tint=(0.6, 0.8, 1.0),
-                    tint_a=0.0, shk=0.9, sha=0.42, stars=0.0),
+                    tint_a=0.0, shk=0.9, sha=0.46, stars=0.0),
     "noon": dict(top=(0.30, 0.62, 0.92), bot=(0.75, 0.90, 1.0), haze=(0.85, 0.92, 0.95),
                  sun=(1.0, 1.0, 0.92), sun_xy=(0.50, 0.06), bright=1.05, tint=(1.0, 1.0, 1.0),
-                 tint_a=0.0, shk=0.2, sha=0.45, stars=0.0),
+                 tint_a=0.0, shk=0.2, sha=0.48, stars=0.0),
     "dusk": dict(top=(0.30, 0.28, 0.50), bot=(0.96, 0.52, 0.32), haze=(0.98, 0.62, 0.40),
                  sun=(1.0, 0.55, 0.30), sun_xy=(0.86, 0.40), bright=0.72, tint=(0.7, 0.4, 0.5),
-                 tint_a=0.18, shk=1.6, sha=0.36, stars=0.2),
+                 tint_a=0.18, shk=1.6, sha=0.40, stars=0.2),
     "night": dict(top=(0.04, 0.05, 0.14), bot=(0.14, 0.16, 0.30), haze=(0.18, 0.20, 0.32),
                   sun=(0.85, 0.88, 0.95), sun_xy=(0.78, 0.18), bright=0.35, tint=(0.4, 0.5, 0.9),
-                  tint_a=0.35, shk=1.0, sha=0.18, stars=1.0),
+                  tint_a=0.35, shk=1.0, sha=0.22, stars=1.0),
 }
 
 
@@ -113,10 +112,10 @@ def _seg(ctx, pts, rgb, w, outline=True):
     ctx.stroke()
 
 
-def _inst(x, cam, layer, W):
+def _inst(x, cam, layer, W, m=180):
     s = -cam * PX_PER_M * PARALLAX[layer]
     b = (x + s) % PERIOD
-    return [v for v in (b - PERIOD, b, b + PERIOD) if -400 < v < W + 400]
+    return [v for v in (b - PERIOD, b, b + PERIOD) if -m < v < W + m]
 
 
 def _shadow(ctx, pal, x, y, w, h, a=None):
@@ -136,28 +135,28 @@ def _layout():
         L = {"clouds": [], "stars": [], "far_trees": [], "far_smoke": [], "dikes": [],
              "round": [], "palms": [], "areca": [], "houses": [], "clumps": [], "tufts": [],
              "ripples": [], "props": []}
-        for _ in range(7):
+        for _ in range(6):
             L["clouds"].append((r.uniform(0, PERIOD), r.uniform(0.08, 0.30), r.uniform(0.8, 1.4)))
-        for _ in range(40):
+        for _ in range(30):
             L["stars"].append((r.uniform(0, PERIOD), r.uniform(0.02, 0.36), r.uniform(0, TAU)))
         x = 0.0
         while x < PERIOD:
             L["far_trees"].append((x, r.uniform(16, 26), r.randint(3, 4), r.uniform(0, TAU)))
-            x += r.uniform(70, 110)
-        for _ in range(4):
+            x += r.uniform(100, 150)
+        for _ in range(3):
             L["far_smoke"].append((r.uniform(0, PERIOD), r.uniform(0, 1)))
-        for _ in range(12):
+        for _ in range(8):
             L["dikes"].append((r.uniform(0, PERIOD), r.uniform(0.50, 0.62), r.uniform(120, 260)))
-        for _ in range(12):
+        for _ in range(7):
             L["ripples"].append((r.uniform(0, PERIOD), r.uniform(0.0, 1.0)))
         x = 60.0
         while x < PERIOD:
             kind = r.random()
             if kind < 0.45:
                 w = r.uniform(150, 190)
-                L["houses"].append((x, w, r.uniform(88, 112), r.random() < 0.6, r.uniform(0, TAU)))
-                # sân đất và hàng rào tre trước nhà
+                L["houses"].append((x, w, r.uniform(92, 116), r.random() < 0.6, r.uniform(0, TAU)))
                 L["props"].append((x + w * 0.9, "fence", r.uniform(0, TAU)))
+                L["props"].append((x - w * 0.62, "jar", r.uniform(0, TAU)))
                 x += w + r.uniform(110, 180)
             elif kind < 0.75:
                 L["round"].append((x, r.uniform(34, 52), r.uniform(0, TAU)))
@@ -169,13 +168,13 @@ def _layout():
         while x < PERIOD:
             L["areca"].append((x, r.uniform(160, 220), r.uniform(0, TAU)))
             x += r.uniform(260, 360)
-        for _ in range(6):
+        for _ in range(5):
             L["props"].append((r.uniform(0, PERIOD), "straw", r.uniform(0, TAU)))
         for _ in range(3):
             L["props"].append((r.uniform(0, PERIOD), "boat", r.uniform(0, TAU)))
-        for _ in range(10):
+        for _ in range(9):
             L["clumps"].append((r.uniform(0, PERIOD), r.choice(["banana", "reed"]), r.uniform(0.8, 1.2), r.uniform(0, TAU)))
-        for _ in range(24):
+        for _ in range(16):
             L["tufts"].append((r.uniform(0, PERIOD), r.uniform(1.0, 1.8)))
         _LAYOUT = L
     return _LAYOUT
@@ -190,13 +189,11 @@ def _sky(ctx, W, H, pal, t, cam):
     ctx.rectangle(0, 0, W, top_y)
     ctx.set_source(g)
     ctx.fill()
-
     if pal["stars"] > 0:
         for (x, yf, ph) in L["stars"]:
-            for sx in _inst(x, cam, "sky", W):
+            for sx in _inst(x, cam, "sky", W, 10):
                 a = pal["stars"] * (0.55 + 0.45 * math.sin(t * 2.0 + ph))
                 _disc(ctx, sx, yf * H, 1.4, (1, 1, 0.95), a=a, outline=False)
-
     sx, sy = pal["sun_xy"][0] * W, pal["sun_y"] * H
     rg = cairo.RadialGradient(sx, sy, 0, sx, sy, 230)
     c = pal["sun"]
@@ -206,11 +203,10 @@ def _sky(ctx, W, H, pal, t, cam):
     ctx.set_source(rg)
     ctx.fill()
     _disc(ctx, sx, sy, 34 if pal["stars"] == 0 else 28, c, outline=False)
-
     cloud_lit = _mix(pal["bot"], (1, 1, 1), 0.75)
     cloud_dk = _mix(pal["bot"], (0.7, 0.72, 0.78), 0.35)
     for (x, yf, s) in L["clouds"]:
-        for cx in _inst(x, cam, "sky", W):
+        for cx in _inst(x, cam, "sky", W, 60):
             cy = yf * H
             _disc(ctx, cx, cy + 6 * s, 26 * s, cloud_dk, a=0.9, outline=False)
             _disc(ctx, cx - 20 * s, cy + 2 * s, 22 * s, cloud_lit, a=0.95, outline=False)
@@ -221,21 +217,20 @@ def _far(ctx, W, H, pal, t, cam):
     L = _layout()
     yh = H * HORIZON
     haze = pal["haze"]
-    ground = _mix(haze, _col(pal, "field"), 0.35)
     ctx.rectangle(0, yh, W, H * 0.12)
-    _fill(ctx, ground)
+    _fill(ctx, _mix(haze, _col(pal, "field"), 0.35))
     ctx.fill()
     tree_c = _mix(haze, _col(pal, "leaf_d"), 0.55)
     tree_l = _mix(haze, _col(pal, "leaf"), 0.45)
     for (x, r, n, ph) in L["far_trees"]:
-        for sx in _inst(x, cam, "far", W):
+        for sx in _inst(x, cam, "far", W, 60):
             for k in range(n):
                 dx = (k - (n - 1) / 2) * r * 0.9
                 dy = -r * (0.4 + 0.25 * math.sin(ph + k))
                 _disc(ctx, sx + dx, yh + 2 + dy, r * 0.8, tree_c, outline=False)
             _disc(ctx, sx - r * 0.25, yh + 2 - r * 0.6, r * 0.5, tree_l, a=0.8, outline=False)
     for (x, ph) in L["far_smoke"]:
-        for sx in _inst(x, cam, "far", W):
+        for sx in _inst(x, cam, "far", W, 40):
             k = (t * 12.0 + ph * 80.0) % 80.0
             _disc(ctx, sx + k * 0.3, yh - 30 - k, 6 + k * 0.15, (0.85, 0.85, 0.85),
                   a=0.30 * (1 - k / 80.0), outline=False)
@@ -250,25 +245,47 @@ def _house(ctx, pal, x, base, w, h, smoke, ph, t):
           _col(pal, "wall"))
     d = w * 0.22 * sgn
     _poly(ctx, [(x + w / 2 * sgn, wall_t), (x + w / 2 * sgn + d, wall_t - 6),
-                (x + w / 2 * sgn + d, base - 4), (x + w / 2 * sgn, base)], _col(pal, "wall", 0.66))
+                (x + w / 2 * sgn + d, base - 4), (x + w / 2 * sgn, base)], _col(pal, "wall", 0.62))
     n = int(w // 9)
     for i in range(1, n):
         xx = x - w / 2 + i * w / n
         _seg(ctx, [(xx, wall_t + 4), (xx, base - 3)], _col(pal, "wall", 0.72), 1.0, outline=False)
-    _poly(ctx, [(x - 14, base - 40), (x + 6, base - 40), (x + 6, base), (x - 14, base)], _col(pal, "door"), lw=1.2)
-    _poly(ctx, [(x + 20, wall_t + 14), (x + 40, wall_t + 14), (x + 40, wall_t + 30), (x + 20, wall_t + 30)],
-          _col(pal, "door", 1.4), lw=1.2)
+    for yy in (wall_t + 16, base - 14):
+        _seg(ctx, [(x - w / 2, yy), (x + w / 2, yy)], _col(pal, "bamboo", 0.85), 2.0, outline=False)
+    # bóng mái hắt lên vách
+    _poly(ctx, [(x - w / 2, wall_t), (x + w / 2, wall_t), (x + w / 2, wall_t + 12), (x - w / 2, wall_t + 12)],
+          (0.05, 0.04, 0.03), a=pal["sha"] * 0.8, outline=False)
+    # cửa có khung, bậc thềm
+    _poly(ctx, [(x - 16, base - 42), (x + 8, base - 42), (x + 8, base), (x - 16, base)], _col(pal, "bamboo", 0.8), lw=1.2)
+    _poly(ctx, [(x - 13, base - 39), (x + 5, base - 39), (x + 5, base), (x - 13, base)], _col(pal, "door"), lw=1.0)
+    _poly(ctx, [(x - 20, base), (x + 12, base), (x + 14, base + 5), (x - 22, base + 5)], _col(pal, "soil", 0.8), lw=1.2)
+    # cửa sổ có cánh chống
+    wx, wy = x + 22, wall_t + 16
+    _poly(ctx, [(wx, wy), (wx + 20, wy), (wx + 20, wy + 16), (wx, wy + 16)], _col(pal, "door", 1.5), lw=1.2)
+    _seg(ctx, [(wx + 10, wy), (wx + 10, wy + 16)], _col(pal, "bamboo", 0.8), 1.2, outline=False)
+    _poly(ctx, [(wx - 2, wy - 2), (wx + 22, wy - 2), (wx + 24, wy - 14), (wx, wy - 12)], _col(pal, "straw", 0.85), lw=1.0)
     rx, ry = w / 2 + w * 0.14, h * 0.55
     ridge = (x - w * 0.02, wall_t - ry)
     left_lit = lx <= 0
     left_c = _col(pal, "roof") if left_lit else _col(pal, "roof_d")
     right_c = _col(pal, "roof_d") if left_lit else _col(pal, "roof")
-    _poly(ctx, [(x - rx, wall_t + 4), ridge, (x - rx * 0.1 + w * 0.02, wall_t + 4)], left_c)
-    _poly(ctx, [ridge, (x + rx, wall_t + 4), (x - rx * 0.1 + w * 0.02, wall_t + 4)], right_c)
-    for i in range(1, 5):
-        yy = wall_t + 4 - ry * i / 5
-        half = (rx * (1 - i / 5))
+    mx = x - rx * 0.1 + w * 0.02
+    _poly(ctx, [(x - rx, wall_t + 4), ridge, (mx, wall_t + 4)], left_c)
+    _poly(ctx, [ridge, (x + rx, wall_t + 4), (mx, wall_t + 4)], right_c)
+    # diềm tranh răng cưa
+    fr = _col(pal, "roof_d", 0.75)
+    pts = [(x - rx, wall_t + 4)]
+    m = 14
+    for i in range(m):
+        pts.append((x - rx + (i + 0.5) * 2 * rx / m, wall_t + 11))
+        pts.append((x - rx + (i + 1) * 2 * rx / m, wall_t + 4))
+    pts.append((x - rx, wall_t + 4))
+    _poly(ctx, pts, fr, lw=1.0)
+    for i in range(1, 6):
+        yy = wall_t + 4 - ry * i / 6
+        half = rx * (1 - i / 6)
         _seg(ctx, [(ridge[0] - half, yy), (ridge[0] + half, yy)], _col(pal, "roof_d", 0.9), 1.0, outline=False)
+    _seg(ctx, [(ridge[0] - 5, ridge[1] + 1), (ridge[0] + 5, ridge[1] + 1)], _col(pal, "roof_d", 0.7), 3.0)
     if smoke:
         for k in range(3):
             tt = (t * 18.0 + ph * 50.0 + k * 22.0) % 66.0
@@ -291,7 +308,17 @@ def _palm(ctx, pal, x, base, h, lean, ph, t, n, lenf, droop):
     top = (x + lean + sw, base - h)
     mid = (x + (lean + sw) * 0.4, base - h * 0.5)
     _shadow(ctx, pal, x, base, 40, h * 0.9, a=pal["sha"] * 0.8)
-    _seg(ctx, [(x, base), mid, top], _col(pal, "trunk"), 7)
+    tr = _col(pal, "trunk")
+    _poly(ctx, [(x - 6, base), (mid[0] - 4, mid[1]), (top[0] - 3, top[1]), (top[0] + 3, top[1]),
+                (mid[0] + 4, mid[1]), (x + 6, base)], tr, lw=1.6)
+    side = -1 if pal["lx"] > 0 else 1
+    _seg(ctx, [(x + side * 3, base - 4), (mid[0] + side * 2, mid[1]), (top[0] + side * 1.5, top[1] + 4)],
+         _col(pal, "trunk", 0.7), 2.0, outline=False)
+    for i in range(1, 9):
+        f = i / 9.0
+        px = x + (mid[0] - x) * f * 2 if f < 0.5 else mid[0] + (top[0] - mid[0]) * (f - 0.5) * 2
+        py = base + (top[1] - base) * f
+        _seg(ctx, [(px - 5 + 2 * f, py), (px + 5 - 2 * f, py + 1)], _col(pal, "trunk", 0.65), 1.0, outline=False)
     L = h * lenf
     for i in range(n):
         a = -math.pi / 2 + (i / max(1, n - 1) - 0.5) * 2.7 + 0.08 * math.sin(t * 2 + ph + i)
@@ -300,16 +327,17 @@ def _palm(ctx, pal, x, base, h, lean, ph, t, n, lenf, droop):
         m = (top[0] + (tip[0] - top[0]) * 0.5, top[1] + (tip[1] - top[1]) * 0.5)
         nx, ny = -(tip[1] - top[1]), (tip[0] - top[0])
         ln = math.hypot(nx, ny) or 1.0
-        wl = L * 0.10
+        wl = L * 0.13
         nx, ny = nx / ln * wl, ny / ln * wl
         lit = (dx * -pal["lx"]) > 0 or dy < -0.3
         col = _col(pal, "leaf") if lit else _col(pal, "leaf_d")
         _poly(ctx, [top, (m[0] + nx, m[1] + ny), tip, (m[0] - nx, m[1] - ny)], col, lw=1.2)
-    _disc(ctx, top[0], top[1] + 4, 5, _col(pal, "trunk", 0.8), outline=False)
+        _seg(ctx, [top, tip], _col(pal, "leaf_d", 0.7), 1.0, outline=False)
+    for k in (-4, 3):
+        _disc(ctx, top[0] + k, top[1] + 7, 4.5, _col(pal, "bamboo", 0.9))
 
 
 def _prop(ctx, pal, kind, x, base, ph):
-    """Đạo cụ đồng quê: hàng rào tre, đống rơm, thuyền nhỏ trên kênh."""
     if kind == "fence":
         _shadow(ctx, pal, x, base + 2, 70, 12, a=pal["sha"] * 0.6)
         for i in range(6):
@@ -321,6 +349,15 @@ def _prop(ctx, pal, kind, x, base, ph):
         _poly(ctx, [(x - 30, base), (x - 22, base - 22), (x + 22, base - 22), (x + 30, base)], _col(pal, "straw"))
         for i in range(4):
             _seg(ctx, [(x - 18 + i * 12, base - 20), (x - 16 + i * 12, base - 5)], _col(pal, "straw", 0.75), 1.0, outline=False)
+    elif kind == "jar":
+        _shadow(ctx, pal, x, base + 2, 26, 12, a=pal["sha"] * 0.7)
+        ctx.save()
+        ctx.translate(x, base - 12)
+        ctx.scale(0.8, 1.0)
+        _disc(ctx, 0, 0, 12, _col(pal, "jar"))
+        ctx.restore()
+        _poly(ctx, [(x - 6, base - 22), (x + 6, base - 22), (x + 5, base - 27), (x - 5, base - 27)], _col(pal, "jar", 0.8), lw=1.2)
+        _disc(ctx, x - pal["lx"] * 4 - 2, base - 15, 3, _col(pal, "jar", 1.3), outline=False)
     elif kind == "boat":
         bob = 1.5 * math.sin(TAU * ph)
         _poly(ctx, [(x - 36, base - 8 + bob), (x + 36, base - 8 + bob), (x + 26, base + 2 + bob), (x - 26, base + 2 + bob)],
@@ -345,7 +382,6 @@ def _mid(ctx, W, H, pal, t, cam):
         ctx.fill()
         y += gap
         gap *= 1.12
-    # sân đất và đồng ruộng phía trước (lấp khoảng trống giữa chân nhà và mép đất gần)
     _rect(0, yb, W, gy - yb + 6)
     _fill(ctx, _col(pal, "field"))
     ctx.fill()
@@ -353,7 +389,7 @@ def _mid(ctx, W, H, pal, t, cam):
     _fill(ctx, _col(pal, "soil", 0.9))
     ctx.fill()
     for (x, yf, ln) in L["dikes"]:
-        for sx in _inst(x, cam, "mid", W):
+        for sx in _inst(x, cam, "mid", W, 260):
             yy = yf * H
             _seg(ctx, [(sx, yy), (sx + ln, yy + 3)], _col(pal, "field_d"), 4.0, outline=False)
     ky0, ky1 = H * 0.56, H * 0.60
@@ -367,25 +403,25 @@ def _mid(ctx, W, H, pal, t, cam):
             if rx2 < W + 40:
                 yy = ky0 + (ky1 - ky0) * (0.25 + 0.25 * k + 0.1 * ph)
                 _seg(ctx, [(rx2 - 18, yy), (rx2 + 18, yy)], (0.95, 0.97, 1.0), 1.3, outline=False)
-    for (x, ph, kind) in [(p[0], p[2], p[1]) for p in L["props"] if p[1] == "boat"]:
-        for sx in _inst(x, cam, "mid", W):
-            _prop(ctx, pal, "boat", sx, ky1 - 6, (ph + t * 0.2) % 1)
+    for p in L["props"]:
+        if p[1] == "boat":
+            for sx in _inst(p[0], cam, "mid", W, 60):
+                _prop(ctx, pal, "boat", sx, ky1 - 6, (p[2] + t * 0.2) % 1)
     for (x, r, ph) in L["round"]:
-        for sx in _inst(x, cam, "mid", W):
+        for sx in _inst(x, cam, "mid", W, 70):
             _round_tree(ctx, pal, sx, yb + 10, r, ph)
     for (x, w, h, smoke, ph) in L["houses"]:
-        for sx in _inst(x, cam, "mid", W):
-            if -w < sx < W + w:
-                _house(ctx, pal, sx, yb + 14, w, h, smoke, ph, t)
-    for (x, kind, ph) in [p for p in L["props"] if p[1] != "boat"]:
-        for sx in _inst(x, cam, "mid", W):
-            if -80 < sx < W + 80:
+        for sx in _inst(x, cam, "mid", W, w):
+            _house(ctx, pal, sx, yb + 14, w, h, smoke, ph, t)
+    for (x, kind, ph) in L["props"]:
+        if kind != "boat":
+            for sx in _inst(x, cam, "mid", W, 80):
                 _prop(ctx, pal, kind, sx, yb + 22, ph)
     for (x, h, ph) in L["areca"]:
-        for sx in _inst(x, cam, "mid", W):
+        for sx in _inst(x, cam, "mid", W, 120):
             _palm(ctx, pal, sx, yb + 18, h, 6, ph, t, 6, 0.36, 0.10)
     for (x, h, lean, ph) in L["palms"]:
-        for sx in _inst(x, cam, "mid", W):
+        for sx in _inst(x, cam, "mid", W, 140):
             _palm(ctx, pal, sx, yb + 20, h, lean, ph, t, 7, 0.48, 0.30)
 
 
@@ -398,6 +434,7 @@ def _banana(ctx, pal, x, base, s, ph, t):
         nx, ny = -(math.sin(a)) * L * 0.16, math.cos(a) * L * 0.16
         col = _col(pal, "leaf") if i % 2 == 0 else _col(pal, "leaf_d")
         _poly(ctx, [(x, base), (m[0] + nx, m[1] + ny), tip, (m[0] - nx, m[1] - ny)], col, lw=2.0)
+        _seg(ctx, [(x, base), tip], _col(pal, "leaf_d", 0.6), 1.0, outline=False)
 
 
 def _reed(ctx, pal, x, base, s, ph, t):
@@ -415,14 +452,23 @@ def _near(ctx, W, H, pal, t, cam):
     _fill(ctx, _col(pal, "field_d"))
     ctx.fill()
     _poly(ctx, [(W * 0.30, gy), (W * 0.70, gy), (W * 0.98, H), (W * 0.02, H)], _col(pal, "path"), lw=2.0)
+    for fx in (0.42, 0.58):
+        _seg(ctx, [(W * (0.5 + (fx - 0.5) * 0.5), gy + 4), (W * (0.5 + (fx - 0.5) * 2.4), H - 3)],
+             _col(pal, "soil", 0.8), 2.0, outline=False)
+    g = cairo.LinearGradient(0, gy, 0, H)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.0)
+    g.add_color_stop_rgba(1, 0.03, 0.03, 0.02, 0.28)
+    ctx.rectangle(0, gy, W, H - gy)
+    ctx.set_source(g)
+    ctx.fill()
     for (x, s) in L["tufts"]:
-        for sx in _inst(x, cam, "near", W):
+        for sx in _inst(x, cam, "near", W, 20):
             if W * 0.16 < sx < W * 0.84:
                 _shadow(ctx, pal, sx, gy + 8, 22 * s, 10)
             _poly(ctx, [(sx - 7 * s, gy + 6), (sx, gy - 13 * s), (sx + 7 * s, gy + 6)],
                   _col(pal, "leaf_d"), lw=1.0)
     for (x, kind, s, ph) in L["clumps"]:
-        for sx in _inst(x, cam, "near", W):
+        for sx in _inst(x, cam, "near", W, 120):
             if W * 0.16 < sx < W * 0.84:
                 continue
             base = gy + 12

@@ -6573,24 +6573,31 @@
  "NV119": {
   "kind": "characters",
   "ten": "Trương Văn Hổ",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 5,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "Lông mày quá dài và dốc, cắt chéo qua mũ sắt như một vết gạch, làm biểu cảm giận và quyết tâm bị nhiễu.",
+   "Mắt nhỏ và dính sát mũi, ở cỡ nhỏ chỉ còn là chấm nên khó đọc cảm xúc.",
+   "Chòm râu quá nhỏ, gần như dính vào cằm, nên đặc điểm nhận dạng yếu.",
+   "Khẩu hình A/E/I/O/U/F ở cỡ nhỏ còn nhỏ, các hình khó phân biệt nhau.",
+   "Ở chế độ full, đầu nhỏ so với thân nên khuôn mặt khó đọc."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   34067,
+   21472
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV119.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.2875,
+  "file": "engine/assets/characters/NV119.py"
  },
  "NV116": {
   "kind": "characters",
@@ -6623,42 +6630,32 @@
  "NV127": {
   "kind": "characters",
   "ten": "Lữ Nghị",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
-   "Hình thể, trang phục": 6,
+   "Hình thể, trang phục": 7,
    "Biểu cảm, diễn xuất": 6,
-   "Chuyển động cơ thể": 5,
+   "Chuyển động cơ thể": 6,
    "Khẩu hình tiếng Việt": 6,
-   "Ánh sáng, bóng đổ": 6
+   "Ánh sáng, bóng đổ": 7
   },
   "issues": [
-   "Ảnh render là lưới nhiều khung (bust phóng to 3,4 lần và full) nên khó thấy nhân vật đơn lẻ. Ở cỡ nhỏ, mặt và biểu cảm gần như không đọc được.",
-   "Khuôn mặt chưa có cá tính riêng của Lữ Nghị. Mặt tròn như các lính khác, đều là mũ sắt nhọn, giáp xám, áo đỏ. Chưa có chi tiết nhận diện tướng: râu rõ, mũ có tua, giáp tướng khác lính thường.",
-   "Râu là một tam giác nhỏ dưới cằm, ria mảnh gần như biến mất. Chúng dính vào miệng và cằm thành một mảng đỏ-nâu khó đọc, trông như vết máu hoặc lưỡi thè. Đây là lỗi tương phản màu, vì MOUTH_DARK đỏ sẫm nằm cạnh ria đen.",
-   "Lông mày là hai nét tách rời đặt sát mắt và dính vào viền mũ. Mắt bị che bởi vành mũ và lông mày nên đọc thành vệt đen. Biểu cảm 'angry' và 'determined' không khác nhau nhiều ở cỡ nhỏ.",
-   "Khẩu hình: các dạng A, O, U là vòng tròn đỏ sẫm to, trông như quả cầu đỏ dính vào mặt. Chưa thấy răng hay lưỡi. E và I chỉ là nét cong mảnh, khó phân biệt với X. Nên tăng tương phản miệng mở (nền tối hơn, răng trắng) và khác biệt hình dạng giữa E, I, U.",
-   "Tư thế: thân trên, đầu và tay cứng và không có độ trễ giữa các khớp. Tay cầm kích trong tư thế idle luôn ở góc 140° cố định, chỉ lắc 2°, nên kích không phản ánh động tác tấn công (thrust/slash). Chuyển động tấn công của ngựa và người chưa ăn khớp.",
-   "Người cưỡi: chân cưỡi chỉ dao động 3 đơn vị, không ôm bụng ngựa. Hông đặt cao (-100) làm người trông đứng trên yên, hơi lơ lửng. Người nhỏ so với ngựa và dễ lẫn vào thân ngựa.",
-   "Tư thế chết (die/dead): thân xoay quanh điểm sai, người nằm đè lên chân và bóng, trông như đang trượt, không có vũ khí rơi. Đây là cảnh duy nhất có dùng nên cần chỉnh.",
-   "Ánh sáng: dùng một đường chia sáng/tối dọc cố định (LIGHT_SPLIT) cho mọi bộ phận, nên khối tròn như đầu và khiên bị cắt thẳng, không có chuyển sắc theo hình khối. Chưa có ánh sáng rìa (rim light) hay bóng đổ của đầu lên cổ, của mũ lên mặt. Bóng dưới chân chỉ là một elip đen mờ.",
-   "Trang phục: màu đỏ và xám khá đơn điệu, giáp chỉ là vài đường kẻ ngang. Thiếu vai giáp, hộ tâm kính, dải tua, hay hoa văn thời Minh. Mặt trong áo choàng (cape) quá nhỏ nên gần như không thấy, không tạo được dáng tướng soái.",
-   "Vũ khí: lưỡi kích nhỏ hơn cán, nhìn như giáo. Nhánh kích phụ ngắn và dẹt nên không nhận ra là kích. Chưa có tua đỏ hay vật trang trí cuối cán.",
-   "Opus duyệt ảnh: Bust vỡ tỉ lệ: giáo, khiên và thân tràn khung, chồng lên bust bên cạnh; mặt bị mũ che gần hết nên khó đọc biểu cảm"
+   "Lông mày quá dày và sát mắt nên dính thành một vệt đen, mất biểu cảm ở cỡ nhỏ.",
+   "Râu cằm đè lên miệng: các khẩu hình O/U thành cục đỏ lớn, khó đọc.",
+   "Khi chết, kích vẫn dính trong tay xác chết và xuyên qua thân ngựa/người.",
+   "Người cưỡi không nhún theo nhịp ngựa nên cảm giác dán lên lưng ngựa.",
+   "Kích luôn ở một góc cố định, động tác attack không có cú đâm.",
+   "Mắt có mí quá đậm, làm mặt như đang cau mày ở mọi biểu cảm."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   32062,
-   21933
+   32713,
+   22768
   ],
-  "cost_usd": 0.2881,
-  "file": "engine/assets/characters/NV127.py",
-  "opus_duyet": {
-   "ket_luan": "loi",
-   "loi": "Bust vỡ tỉ lệ: giáo, khiên và thân tràn khung, chồng lên bust bên cạnh; mặt bị mũ che gần hết nên khó đọc biểu cảm"
-  }
+  "cost_usd": 0.2978,
+  "file": "engine/assets/characters/NV127.py"
  },
  "NV121": {
   "kind": "characters",
@@ -6730,24 +6727,32 @@
  "NV128": {
   "kind": "characters",
   "ten": "Hoàng Phúc",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 5,
+  "scores": {
+   "Khuôn mặt nhân vật": 6,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 6,
+   "Chuyển động cơ thể": 6,
+   "Khẩu hình tiếng Việt": 6,
+   "Ánh sáng, bóng đổ": 6
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "Ria mép bạc dày, viền đậm, trông như một nắm tay xám che mũi và miệng, làm mất khẩu hình.",
+   "Chòm râu phủ lên vùng miệng nên khẩu hình bị nhỏ và khó đọc ở cỡ nhỏ.",
+   "Mắt nhỏ, khác biệt giữa các biểu cảm chưa đủ mạnh khi thu nhỏ.",
+   "Cảnh ngã: thân sau khi xoay chìm xuống dưới mặt đất và đầu lệch khỏi thân.",
+   "Đi bộ: chân bị áo choàng che gần hết, không có nhấc chân nên chuyển động nghèo.",
+   "Thiếu bóng đổ của vành mũ lên trán và bóng râu lên ngực, thiếu viền sáng phía nguồn sáng."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   32467,
+   22500
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV128.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.2946,
+  "file": "engine/assets/characters/NV128.py"
  },
  "NV124": {
   "kind": "characters",
@@ -6785,24 +6790,34 @@
  "NV131": {
   "kind": "characters",
   "ten": "Nguyễn Cảnh Chân",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 7,
+  "scores": {
+   "Khuôn mặt nhân vật": 7,
+   "Hình thể, trang phục": 7,
+   "Biểu cảm, diễn xuất": 7,
+   "Chuyển động cơ thể": 7,
+   "Khẩu hình tiếng Việt": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "Cả sáu hạng mục vừa chạm mục tiêu nên không sửa code. Điểm số đã chấm khắt khe và các lỗi dưới đây chưa được xử lý.",
+   "Cảnh toàn thân: tướng cưỡi ngựa rất nhỏ, khuôn mặt gần như không đọc được ở cỡ này. Cần đầu phóng to hơn hoặc nét mày và miệng đậm hơn.",
+   "Cảnh toàn thân: cặp chân sau của ngựa chồng lên nhau và lộn xộn, khối ngựa trắng hơi phẳng, phần bụng thiếu mảng tối.",
+   "Cảnh ngã ngựa (die/dead): thân người xoay quanh gốc lệch nên lơ lửng trên bóng đổ, chưa nằm sát đất. Chiếc đầu phóng to cũng hơi lệch khỏi cổ.",
+   "Bust: vai là một khối phẳng, hai tay không rõ, dải bóng dưới chân bị cắt cạnh dưới khung.",
+   "Bust: cổ và thân chuyển tiếp hơi cứng, giáp lam chỉ có một mảng tối bên phải nên khối còn ít tầng.",
+   "Khẩu hình: các âm A/E/O/U khác nhau đủ để phân biệt, nhưng ở cỡ nhỏ A và E gần giống nhau, F và I khó thấy.",
+   "Chuyển động: pose chủ yếu dùng lại từ rig, ngựa phi và tay cầm giáo chưa có độ trễ theo sau (follow-through), nên diễn xuất hơi cơ học."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   20030,
+   12367
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV131.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.1668,
+  "file": "engine/assets/characters/NV131.py"
  },
  "NV134": {
   "kind": "characters",
@@ -9706,24 +9721,30 @@
  "BC55": {
   "kind": "settings",
   "ten": "Núi Chí Linh",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 5,
+  "scores": {
+   "Kiến trúc phim trường": 7,
+   "Cây cối, thiên nhiên": 6,
+   "Nội thất, đạo cụ": 6,
+   "Ánh sáng, bóng đổ": 7
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "Thời gian vẽ 67 ms vượt giới hạn 50 ms: quá nhiều fill rời của cây thông (56 cây × 3 lần lặp × 6 đa giác) và gradient radial phủ toàn khung.",
+   "Hai cây thông trên vách đá lơ lửng, không có gờ đá hay đất để đứng.",
+   "Lớp rừng giữa là các cây nhỏ rải rác, hơi lộn xộn, thiếu tầng sau trước.",
+   "Mặt đất thiếu đạo cụ: chỉ có vài tảng đá nhỏ, không có bụi cỏ, dương xỉ hay khúc gỗ đổ.",
+   "Ánh sáng chỉ có bóng vách đổ lên lối đi, chưa có tia nắng xuyên khe núi nên chưa đủ khối và không khí.",
+   "Các dải sương phẳng che phần chân núi giữa quá đậm."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   30360,
+   20865
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC55.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.274,
+  "file": "engine/assets/settings/BC55.py"
  },
  "BC56": {
   "kind": "settings",
@@ -9750,24 +9771,29 @@
  "BC57": {
   "kind": "settings",
   "ten": "Khả Lưu – Bồ Ải",
-  "ok": false,
-  "nguong": null,
-  "scores": {},
+  "ok": true,
+  "nguong": 7,
+  "scores": {
+   "Kiến trúc phim trường": 7,
+   "Cây cối, thiên nhiên": 7,
+   "Nội thất, đạo cụ": 7,
+   "Ánh sáng, bóng đổ": 7
+  },
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "Thời gian vẽ 56 ms, vượt giới hạn 50 ms: phải giảm số lệnh vẽ (bụi tre tiền cảnh, vòng lặp sao, nhiều lần set nét).",
+   "Nhà sàn nhỏ chồng lên nhà lớn, mái đè nhau, bố cục cụm nhà hơi rối.",
+   "Tre tiền cảnh dày che gần hết hai mép, lá tre còn thô và đều nhau.",
+   "Mặt trời hoàng hôn bị tre che một nửa, hướng sáng đọc chưa rõ.",
+   "Đạo cụ (sào phơi lưới, rổ, đống củi) nhỏ, thiếu chi tiết ở cỡ nhỏ."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
   "tokens": [
-   0,
-   0
+   13591,
+   11905
   ],
-  "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC57.py",
-  "opus_duyet": {
-   "ket_luan": "ok",
-   "loi": ""
-  }
+  "cost_usd": 0.1478,
+  "file": "engine/assets/settings/BC57.py"
  },
  "BC58": {
   "kind": "settings",

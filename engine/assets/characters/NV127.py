@@ -109,19 +109,15 @@ def _face(ctx, hx, hy, r, skin, expr, mouth):
     sk = _rgb(skin)
     by = hy - 0.10 * r + e["lift"] * r
     b = e["brow"] * r * 0.5
-    # má sáng nhẹ
     _lit(ctx, _ell(hx - 0.25 * r, hy + 0.35 * r, 0.22 * r, 0.3 * r), shade(sk, 1.0), lw=0.0, sx=hx + 8)
-    # râu (sau miệng) – tóc đen, nằm trong cằm
     _poly(ctx, [(hx + 0.38 * r, hy + 0.80 * r), (hx + 0.80 * r, hy + 0.74 * r), (hx + 0.62 * r, hy + 1.22 * r)],
           HAIR, lw=0.7)
-    # lông mày: hai nét tách nhau
     _seg(ctx, (hx + 0.10 * r, by - b), (hx + 0.42 * r, by + b), 2.6, HAIR, outline=False)
     _seg(ctx, (hx + 0.52 * r, by + b), (hx + 0.88 * r, by - b), 2.6, HAIR, outline=False)
     for ex, ey in ((hx + 0.26 * r, hy + 0.16 * r), (hx + 0.70 * r, hy + 0.16 * r)):
         _eye(ctx, ex, ey, 0.20 * r, e["eye"], e["lid"])
     _poly(ctx, [(hx + 0.88 * r, hy + 0.12 * r), (hx + 1.02 * r, hy + 0.40 * r), (hx + 0.80 * r, hy + 0.44 * r)],
           shade(sk, 0.82), lw=0.8)
-    # ria mảnh
     _poly(ctx, [(hx + 0.36 * r, hy + 0.58 * r), (hx + 0.84 * r, hy + 0.54 * r),
                 (hx + 0.80 * r, hy + 0.64 * r), (hx + 0.42 * r, hy + 0.68 * r)], HAIR, lw=0.5)
     _mouth(ctx, hx + 0.60 * r, hy + 0.84 * r, r, mouth, e["corner"], shout=(expr == "shout"))
@@ -242,8 +238,9 @@ def _bust(ctx, K, ph, expr, mouth):
     cloth = hex2rgb(K["mau_ao"]); armor = hex2rgb(K["mau_giap"]); trim = hex2rgb(K["mau_vien"])
     skin = hex2rgb(K["mau_da"])
     br = 0.6 * math.sin(TAU * ph)
-    _seg(ctx, (-33, 40), (-26, -66), 3.2, WOOD)
-    _blade(ctx, (-26, -66), (0.07, -1.0), K)
+    # giáo ngắn, nằm gọn trong khung
+    _seg(ctx, (-35, 40), (-36, -26), 3.0, WOOD)
+    _blade(ctx, (-36, -26), (0.03, -1.0), K)
     _lit_poly(ctx, [(-24, 6), (-8, -6), (10, -6), (20, 8), (24, 40), (-30, 40)], shade(_rgb(MAU), 0.85), lw=1.6)
     _lit_poly(ctx, [(-34, 40 + br), (-31, 6 + br), (-17, -2 + br), (17, -2 + br), (31, 6 + br), (35, 40 + br)],
               cloth, lw=2)
@@ -258,10 +255,14 @@ def _bust(ctx, K, ph, expr, mouth):
         _seg(ctx, (sx_ * 30 - 7, 9 + br), (sx_ * 30 + 7, 9 + br), 1.6, trim, outline=False)
     _lit_poly(ctx, [(-6, 4 + br), (7, 4 + br), (6, -8 + br), (-4, -8 + br)], shade(skin, 0.8), lw=1.6, sx=9)
     _seg(ctx, (-11, 1 + br), (13, 1 + br), 3, trim, outline=False)
-    hx, hy = -3.0, -27.0 + br
-    _lit(ctx, _ell(hx, hy, 10.5, 10.5), skin, lw=2, sx=hx + 7)
-    _helmet(ctx, K.get("mu", "pointed_iron"), hx, hy, K)
-    _face(ctx, hx, hy, 10.5, skin, expr, mouth)
+    # đầu phóng to 1,2 lần; mũ nâng cao để lộ trán, lông mày, mắt
+    ctx.save()
+    ctx.translate(-3.0, -19.0 + br)
+    ctx.scale(1.2, 1.2)
+    _lit(ctx, _ell(0, 0, 10.5, 10.5), skin, lw=1.8, sx=7)
+    _face(ctx, 0, 0, 10.5, skin, expr, mouth)
+    _helmet(ctx, K.get("mu", "pointed_iron"), 0, -5.5, K)
+    ctx.restore()
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
@@ -272,8 +273,8 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         expr = "neutral"
     ctx.save()
     if view == "bust":
-        ctx.scale(3.4, 3.4)
-        ctx.rectangle(-62, -82, 124, 112); ctx.clip()
+        ctx.scale(2.4, 2.4)
+        ctx.rectangle(-44, -58, 88, 88); ctx.clip()
         _bust(ctx, K, ph, expr, mouth)
     else:
         dead = anim in ("die", "dead")
