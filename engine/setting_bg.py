@@ -84,3 +84,37 @@ class SettingBackground:
         except Exception as e:
             _warn(f"lớp near của {self.sid} lỗi ({e}); bỏ qua")
             self.layers.discard("near")
+
+    def draw_backdrop(self,ctx,cam,t,smoke,depth):
+        """Fit the painted ground line to the far plane, even in a high shot."""
+        if not self.mod:
+            self.draw_sky(ctx,cam,t,smoke)
+            return
+        ratio = {'BC01':.68,'BC08':.66,'BC10':.55,'BC45':.51,'BC70':.695,'BC71':.75}
+        hz = ratio.get(self.sid,getattr(self.mod,'META',{}).get('horizon_ratio',.61))
+        width,height = cam.W,cam.H
+        # Offset from the first camera pose rather than absolute coordinates.
+        # BC71 and other fortifications are finite, unlike the tiled landscape.
+        if not hasattr(self,'origin'):
+            self.origin = cam.x
+        offset = (cam.x-self.origin)*.45
+        ctx.save()
+        try:
+            ctx.rectangle(0,0,width,depth+1)
+            ctx.clip()
+            ctx.scale(1,depth/max(1,height*hz))
+            for layer in ('sky','far','mid'):
+                if layer in self.layers:
+                    surf = self._layer(layer,width,height,t,offset)
+                    ctx.set_source_surface(surf,0,0)
+                    ctx.paint()
+            if smoke:
+                ctx.set_source_rgba(.28,.26,.24,.31*smoke)
+                ctx.paint()
+        except Exception as exc:
+            _warn(f'V3 {self.sid}: {exc}')
+            self.mod = None
+        finally:
+            ctx.restore()
+        if not self.mod:
+            self.draw_sky(ctx,cam,t,smoke)

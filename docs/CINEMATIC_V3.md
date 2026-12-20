@@ -18,3 +18,11 @@ Chủ dự án yêu cầu cố định giọng nữ Ngọc Linh (VieNeu-TTS offl
 Dùng --cinematic-v3 để chọn góc theo events. Dùng --cinematic-v3 examples/T21_v3.json cho nhịp cắt đã biên tập, khóa mục tiêu theo group và index. Đã tách khoảng chạy dolly khỏi tiêu cự, bám bằng lọc mũ, tắt rung, giữ chân trời và tôn trọng appear trong V3. T36 và T76 có đội quân rỗng nên máy tự động bỏ qua nhóm đó. Không đổi dữ liệu trận.
 
 V2 đo riêng trên 9e9e0d8 mất 109,17 s cho 480 frame, CPU 142,80 s, RSS đỉnh lấy mẫu cả cây tiến trình 671,7 MiB. Dùng VieNeu v3 Turbo ONNX int8, Ngọc Linh, 48 kHz, hai câu 4,32 và 3,60 s. V2 sau mix đạt −14,03 LUFS, −4,29 dBTP. Chặng tới kiểm tra phối sáng, sprite, mặt nước, phụ đề.
+
+## 04 • Hình, ánh sáng và âm thanh
+
+Đã kiểm tra 7 mốc T21 ở 720p và 6 nền bổ sung. Lượt đầu lộ vệt ngang ở chân núi, nền đất thừa ở BC45, cắt mất thành ở BC01, lửa rời boong và hình chữ nhật dưới CV17. Đã sửa phối cảnh nền theo từng BC, dựng lại địa hình, cắt lớp nước vẽ sẵn khi dùng V3, ghép phản xạ gợn sóng, đặt lửa theo trục boong và chờ tên chạm đích. Phụ đề lớn có viền, tránh lẫn vào lau. Tất cả thay đổi hình ảnh được bật riêng. Không thay file asset.
+
+17 test đạt, gồm khởi tạo 81 Director cũ, lập góc tự động cho 81 kịch bản, khung hình 6 BC, bóng viền alpha và thời điểm bén lửa. Chưa chạy phim sản xuất. Xem tools/v3_scenes.py để tái tạo 6 bài thử lấy từ T01/04/06/46/78/79. Đây là cảnh rút gọn thay quân số, lệnh và giờ trong ngày để kiểm tra hình.
+
+Đã chạy engine.audio voice trên bản sao với tools/v3_narrator.py, VieNeu 3.9.0 CPU ONNX int8, tokenizers 0.22.2. Preset Ngọc Linh có trong danh sách gốc. Hai WAV khớp SHA-256 của bản đã nghe. Báo cáo tự sinh chỉ được ghi PENDING_LISTEN, xem QA nghe riêng. Chặng tiếp theo là đo video đã giải mã, giọng sau phối, kiểm tra bản 480p và chốt điểm.

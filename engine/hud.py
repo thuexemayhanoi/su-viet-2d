@@ -204,3 +204,31 @@ def speech(ctx, W, H, who, text, a):
     ctx.select_font_face(FONT, 1, 1)
     ctx.move_to(x0 + w1, y); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(text)
     ctx.restore()
+
+
+def mobile_subtitle(ctx,W,H,text,a):
+    """Balance one or two lines above the bottom inset and below the shouts."""
+    if a <= 0 or not text:
+        return
+    ctx.save()
+    ctx.select_font_face("DejaVu Sans",0,1)
+    ctx.set_font_size(H*.043)
+    width = lambda s: ctx.text_extents(s).x_advance
+    lines = [text]
+    if width(text) > W*.84:
+        words = text.split()
+        choices = [(' '.join(words[:i]),' '.join(words[i:])) for i in range(1,len(words))]
+        if choices:
+            lines = min(choices,key=lambda ab:max(map(width,ab)) - (.035*W if ab[0].endswith(',') else 0))
+    ctx.set_font_size(H*.043*min(1,W*.88/max(1,max(map(width,lines)))))
+    for i,ln in enumerate(lines):
+        y = H*(.933-(len(lines)-1-i)*.056)
+        ctx.move_to((W-width(ln))*.5,y)
+        ctx.text_path(ln)
+        ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+        ctx.set_source_rgba(.018,.023,.03,.87*a)
+        ctx.set_line_width(H*.006)
+        ctx.stroke_preserve()
+        ctx.set_source_rgba(1,.976,.90,a)
+        ctx.fill()
+    ctx.restore()

@@ -49,6 +49,10 @@ class Director:
             for unit in self.world.units:
                 unit.visible = unit.group.visible_from <= 0
         self.sprites = SpriteCache(self.kits)
+        if self.v3:
+            from .lighting_v3 import LightingV3, shade_sprite
+            self.light = LightingV3(cinema.get("lighting", {}), self.bg, script.get("seed",1))
+            self.sprites.shader = lambda surf, body, oy: shade_sprite(surf, self.light, body, oy)
         self.events = sorted(script.get("events", []), key=lambda e: e["t"])
         self.ev_i = 0
         self.t = 0.0
@@ -149,15 +153,23 @@ class Director:
             self.cam.set(cam[0], cam[1], cam[2], shake, t)
         self._log_frame(t, dt)
         smoke = keyframes(s.get("smoke_sky", [[0, 0]]), t)
-        self.bg.draw_sky(ctx, self.cam, t, smoke)
-        self.bg.draw_ground(ctx, self.cam, t, tide)
-        if self.light:
-            self.light.background(ctx, self.cam, self.bg, tide, t)
-        self.bg.draw_decor(ctx, self.cam, t, -100, 1000)
+        if self.v3:
+            self.light.begin(ctx,self.cam,t,self.world,smoke)
+        else:
+            self.bg.draw_sky(ctx, self.cam, t, smoke)
+            self.bg.draw_ground(ctx, self.cam, t, tide)
+            if self.light:
+                self.light.background(ctx, self.cam, self.bg, tide, t)
+            self.bg.draw_decor(ctx, self.cam, t, -100, 1000)
         self._draw_world(ctx, t)
-        if shot.get("foreground", True):
+        if not self.v3 and shot.get("foreground", True):
             self.bg.draw_near(ctx, self.cam, t)
-        if self.light:
+        if self.v3:
+            self.light.post(ctx,self.cam,self.world,t,smoke,shot)
+            if self.shots.dip:
+                ctx.set_source_rgba(.04,.056,.065,self.shots.dip)
+                ctx.paint()
+        elif self.light:
             self.light.finish(ctx, self.cam, self.world, t, smoke)
         # bản đồ, chữ
         for m in s.get("maps", []):
@@ -169,7 +181,8 @@ class Director:
         for c in s.get("titles", []):
             hud.title_card(ctx, W, H, c["text"], c.get("sub", ""), hud._alpha(t, c["t"], c.get("dur", 4), 0.8))
         for c in s.get("subs", []):
-            hud.subtitle(ctx, W, H, c["text"], hud._alpha(t, c["t"], c.get("dur", 4), 0.3))
+            subtitle = hud.mobile_subtitle if self.v3 else hud.subtitle
+            subtitle(ctx, W, H, c["text"], hud._alpha(t,c["t"],c.get("dur",4),.14 if self.v3 else .3))
         for c in s.get("shouts", []):
             if c.get("sub", True):
                 hud.speech(ctx, W, H, c.get("who", ""), c["text"], hud._alpha(t, c["t"], c.get("dur", 2), 0.15))
@@ -211,6 +224,8 @@ class Director:
 
     def _draw_unit(self, ctx, u, t, wl):
         cam = self.cam
+        if self.v3:
+            return self.light.draw_unit(ctx,cam,self.sprites,u,t,wl)
         y = u.y if u.boat else 0.0
         sx, sy, s = cam.project(u.x, y, u.z)
         if sx < -s * 25 or sx > self.W + s * 25 or sy < cam.horizon - 5 or sy > self.H + s * 4:
@@ -275,6 +290,8 @@ class Director:
     def _draw_prop(self, ctx, p, t):
         cam = self.cam
         k = p["type"]
+        if self.v3 and k == "torch":
+            return self.light.torch(ctx,cam,p,t)
         if k == "post":         # một cọc của tường đồn (kèm ụ đất)
             if p.get("gone") is not None and t >= p["gone"]:
                 return
@@ -343,6 +360,8 @@ class Director:
 
     def _draw_effect(self, ctx, e, t):
         cam = self.cam
+        if self.v3 and self.light.effect(ctx,cam,e,t):
+            return
         age = t - e["t0"]
         if age < 0:
             return
