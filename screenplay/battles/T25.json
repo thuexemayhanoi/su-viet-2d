@@ -1,0 +1,263 @@
+{
+  "id": "T25",
+  "asset_ids": [
+    "BC27",
+    "K13",
+    "K14",
+    "K28",
+    "NV071",
+    "NV072",
+    "NV073",
+    "NV074"
+  ],
+  "sources": [
+    "S35",
+    "S36"
+  ],
+  "context": "Năm 1075, nhà Lý nhận thấy nguy cơ chiến tranh với nhà Tống. Lý Thường Kiệt giữ vai trò chỉ huy trong cuộc tiến công lên vùng Khâm, Liêm, Ung; đây là đoạn Khâm Châu theo Bible.",
+  "outcome": "Khâm Châu bị lực lượng Đại Việt chiếm; cuộc chiến gây hậu quả cho người dân. Sự kiện là một phần chiến dịch 1075–1076 và không kết thúc chiến tranh Đại Việt–Tống.",
+  "historical_limits": "Không khẳng định số quân, phương thức đánh thành, thời điểm, vị trí hoặc tuyến đường; phân biệt chủ trương của triều Lý và người dân nhà Tống, tránh lời miệt thị. Không biến lập luận chính trị thành khẳng định mọi hành động trong chiến tranh đều chính đáng.",
+  "pronunciation": "Lý Thường Kiệt; Tông Đản, cũng có bản Tôn Đản; Khâm Châu; Liêm Châu; Ung Châu; Đại Việt; năm một nghìn không trăm bảy mươi lăm.",
+  "issues": [
+    "Cần nghiên cứu thêm chính sử và nguồn phía Tống, bản đồ hành chính lịch sử.",
+    "Nhân vật dân thường trong địa điểm chưa có mã phù hợp; không tùy tiện thêm ID."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S35/S36 xác nhận chủ trương và địa danh chiến dịch; chưa đối chiếu chính sử hai phía."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Bối cảnh chính trị, cuộc chiến vượt biên giới, hậu quả và chuyển tiếp."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt năm 1075 với kháng chiến 1077, nhắc hậu quả với dân."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lý Thường Kiệt và lính nói về trách nhiệm, không gán lời chính sử."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh thành và sông, cận đồ sinh hoạt, chuyển từ sống thường tới vắng."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nhà Lý K14, Tống K13, giữ tên Tông Đản."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã thư viện đúng; cần adapter và tài liệu kiểm tạo hình."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây đầy đủ cue; cần chi tiết nhịp hình."
+    }
+  },
+  "minutes": 8,
+  "title": "Khâm Châu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P16",
+  "engine_id": "T25",
+  "engine_file": "battles/T25_kham_chau.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV071"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T25-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC27",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng mờ trên vùng ven biển, núi và thành xa",
+      "beats": [
+        "Hình thành Khâm Châu cách điệu, không dùng thành hiện đại",
+        "Chữ 1075, nhà Lý và nhà Tống",
+        "Chuyển sang tài liệu lịch sử biểu tượng",
+        "Cảnh dân sinh ở nền xa"
+      ],
+      "audio_direction": "Gió, tiếng sóng xa, nhạc thấp",
+      "lines": [
+        {
+          "start": 5,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Đến thế kỷ thứ mười một, đất nước sang thời nhà Lý, với quốc hiệu Đại Việt. Quan hệ với nhà Tống dần trở nên căng thẳng, trong khi triều đình nhà Lý nhận thấy nguy cơ một cuộc tiến quân từ phía Bắc. Năm một nghìn không trăm bảy mươi lăm, Lý Thường Kiệt được giao trọng trách trong cuộc chiến diễn ra trên vùng đất nhà Tống. Những địa danh thường được sử sách nhắc tới là Khâm Châu, Liêm Châu và Ung Châu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T25-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC27",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng qua màn mây, mặt rõ",
+      "beats": [
+        "Lý Thường Kiệt đứng cạnh một nhóm lính",
+        "Một người hỏi về gia đình",
+        "Cận tay gấp áo, khung dừng sau câu đáp",
+        "Lớp núi phía xa"
+      ],
+      "audio_direction": "Tiếng vải và gió",
+      "lines": [
+        {
+          "start": 95,
+          "end": 104,
+          "speaker": "Quân lính",
+          "text": "Thưa Thái úy, từ khi nghe tin chiến sự có thể xảy ra, người ở nhà rất lo lắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 109,
+          "end": 124,
+          "speaker": "NV071",
+          "text": "Ta biết bình yên ở mỗi nhà phụ thuộc nhiều vào việc của triều đình. Nhưng chiến tranh, dù xảy ra ở đâu, cũng ảnh hưởng đến những người không tham gia quyết định.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 129,
+          "end": 133,
+          "speaker": "Quân lính",
+          "text": "Thần mong cuộc chiến không kéo dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 138,
+          "end": 143,
+          "speaker": "NV071",
+          "text": "Ta cũng mong đất nước sớm yên ổn.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T25-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC27",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh sáng lạnh, bờ và thành có lớp",
+      "beats": [
+        "Tên Khâm, Liêm, Ung ở ba thẻ chữ, không đường hành quân",
+        "Tên Lý Thường Kiệt và Tông Đản",
+        "Cờ K14 và K13 trong hai khung tách biệt",
+        "Chuyển sang Khâm Châu"
+      ],
+      "audio_direction": "Nhạc dây nhỏ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 217,
+          "speaker": "Ngọc Linh",
+          "text": "Những chính sách và căng thẳng ở vùng biên giới tạo nên hoàn cảnh của cuộc chiến. Sử Việt ghi triều Lý chủ động đưa lực lượng sang vùng đất do nhà Tống quản lý. Lý Thường Kiệt và Tông Đản là những tên tuổi gắn với chiến dịch. Việc xác định bối cảnh chính trị giải thích vì sao cuộc chiến xảy ra, nhưng không có nghĩa mọi hậu quả của chiến tranh đều có thể được xem nhẹ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T25-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC27",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời xám, thành ước lệ tách rõ nền trời",
+      "beats": [
+        "Hình Khâm Châu trước chiến sự, bóng dân sinh xa",
+        "Chuyển ngắt sang cảnh thành vắng, không mô tả tiến công",
+        "Chữ Khâm Châu bị chiếm",
+        "Giữ vài giây trên đồ dùng sinh hoạt bỏ lại"
+      ],
+      "audio_direction": "Tiếng gió, âm xung đột xa rồi lặng",
+      "lines": [
+        {
+          "start": 275,
+          "end": 312,
+          "speaker": "Ngọc Linh",
+          "text": "Khâm Châu là một trong những nơi bị lực lượng Đại Việt chiếm trong chiến dịch năm ấy. Các nguồn ghi nhận tổn thất lớn và sự đảo lộn đời sống của người dân nhà Tống. Không nên kể một cuộc chiến chỉ bằng tên các thành chiếm được, mà bỏ qua những người sống trong những thành ấy. Tác phẩm giữ cái nhìn lịch sử về chủ trương chống nguy cơ xâm lược, đồng thời thừa nhận chiến tranh gây đau khổ cho cả những người không trực tiếp tham chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T25-S05",
+      "start": 360,
+      "end": 420,
+      "setting": "BC27",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng dịu trên đồ bỏ lại, nền vắng",
+      "beats": [
+        "Một người lính nhìn dụng cụ sinh hoạt trên mặt đất",
+        "Lý Thường Kiệt dừng cạnh",
+        "Máy chậm chuyển lên gương mặt"
+      ],
+      "audio_direction": "Gió, nhạc rất nhỏ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 373,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, nhìn đồ vật ở đây tôi lại nhớ những vật tương tự ở nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 378,
+          "end": 388,
+          "speaker": "NV071",
+          "text": "Ở nơi nào con người cũng có người thân và cuộc sống họ muốn giữ. Chiến tranh không làm điều ấy biến mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 393,
+          "end": 395,
+          "speaker": "Quân lính",
+          "text": "Thần hiểu.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T25-S06",
+      "start": 420,
+      "end": 480,
+      "setting": "BC27",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều nhạt, chữ trên trời rõ",
+      "beats": [
+        "Thành Khâm Châu ước lệ",
+        "Dòng 1075, chiến dịch còn tiếp tục",
+        "Chuyển sang tên Liêm Châu và Ung Châu"
+      ],
+      "audio_direction": "Nhạc nối, tiếng gió biển",
+      "lines": [
+        {
+          "start": 425,
+          "end": 455,
+          "speaker": "Ngọc Linh",
+          "text": "Việc Khâm Châu thất thủ không phải là kết thúc cuộc chiến với nhà Tống. Những biến cố tiếp theo diễn ra ở Liêm Châu và Ung Châu, rồi triều Tống tiến quân sang Đại Việt. Chặng cuối cuộc chiến sẽ gắn với phòng tuyến Như Nguyệt năm một nghìn không trăm bảy mươi bảy. Cần kể đúng thứ tự các sự kiện để hiểu tại sao cả giai đoạn kéo dài qua nhiều năm.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

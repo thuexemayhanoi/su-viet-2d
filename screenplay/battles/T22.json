@@ -1,0 +1,274 @@
+{
+  "id": "T22",
+  "asset_ids": [
+    "BC24",
+    "K12",
+    "K28",
+    "NV059",
+    "NV060",
+    "NV062",
+    "NV063",
+    "NV064"
+  ],
+  "sources": [
+    "S30",
+    "S32",
+    "S33"
+  ],
+  "context": "Năm 979, sau khi vua Đinh và Đinh Liễn bị sát hại, Đinh Toàn còn nhỏ lên ngôi. Lê Hoàn giữ vai trò nhiếp chính và đối đầu với Đinh Điền, Nguyễn Bặc trong khủng hoảng quyền lực.",
+  "outcome": "Đinh Điền và Nguyễn Bặc thất bại và qua đời; quyền lực Lê Hoàn được củng cố; Đại Cồ Việt vẫn đứng trước nguy cơ từ nhà Tống.",
+  "historical_limits": "Không phán xét ai là phản quốc, không gán động cơ cá nhân hoặc diễn thoại mang danh lời thật; tránh miêu tả vụ sát hại hay cơ chế chết. Không đặt vị trí chính xác trận khi chưa có nguồn.",
+  "pronunciation": "Lê Hoàn; Đinh Toàn, cũng ghi Đinh Tuệ; Đinh Điền; Nguyễn Bặc; Dương Thái hậu; Hoa Lư; năm chín trăm bảy mươi chín.",
+  "issues": [
+    "BC24 là bối cảnh ước lệ; nội cảnh và chuyển vai chưa có adapter.",
+    "QA cần thêm mục chính sử riêng về khủng hoảng 979."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S30, S32, S33 xác nhận biến cố và bối cảnh; cần chính sử trực tiếp."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Đặt trẻ thơ ở trung tâm khủng hoảng, phân biệt tranh chấp với xâm lược."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Tên khác của Đinh Toàn, trách nhiệm triều đình và thời điểm thay ngôi."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời Dương Thái hậu và Đinh Toàn về đời sống; đại thần bàn trách nhiệm."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cận khung trẻ thơ, chuyển sân phủ sang bóng cờ ước lệ."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Lê Hoàn chưa xưng đế 979; K12/K28."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Data đúng mã, chưa adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây với 6 cảnh; cần duyệt nhịp hình."
+    }
+  },
+  "minutes": 8,
+  "title": "Lê Hoàn phá Đinh Điền – Nguyễn Bặc",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P14",
+  "engine_id": "T22",
+  "engine_file": "battles/T22_le_hoan_pha_dinh_dien_nguyen_bac.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV059",
+    "tuong_B_NV063",
+    "tuong_B_NV064"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T22-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng nhạt trên núi, nền thành cách điệu",
+      "beats": [
+        "Hoa Lư gợi bằng núi và thành, không dựng chính xác cung điện",
+        "Mốc 979",
+        "Cờ nhà Đinh, sân trống",
+        "Cận cửa gỗ tượng trưng"
+      ],
+      "audio_direction": "Tiếng gió, nhạc trầm, khoảng im",
+      "lines": [
+        {
+          "start": 5,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi Đinh Bộ Lĩnh thống nhất đất nước và lập quốc hiệu Đại Cồ Việt, triều Đinh đứng trước một biến cố lớn năm chín trăm bảy mươi chín. Đinh Tiên Hoàng và người con Đinh Liễn bị sát hại. Đinh Toàn, còn được một số sách gọi là Đinh Tuệ, lên ngôi khi còn nhỏ. Những người từng góp sức dựng nên chính quyền nay phải giải quyết một câu hỏi không dễ: ai sẽ điều hành đất nước trong lúc vua chưa đủ tuổi?",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T22-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC24",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm mềm ở khuôn mặt, hậu cảnh dịu",
+      "beats": [
+        "Đinh Toàn ngồi nhìn đồ vật sinh hoạt",
+        "Dương Thái hậu đưa áo và bát nước",
+        "Trẻ hỏi về việc ra sân",
+        "Dương Thái hậu ngồi ngang tầm"
+      ],
+      "audio_direction": "Tiếng áo vải, chim rất nhỏ",
+      "lines": [
+        {
+          "start": 95,
+          "end": 103,
+          "speaker": "NV062",
+          "text": "Mẹ ơi, sao hôm nay mọi người nói chuyện nhỏ thế? Con muốn ra sân như trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 108,
+          "end": 117,
+          "speaker": "NV060",
+          "text": "Ở ngoài đang có nhiều việc mà người lớn phải bàn. Con cứ ngồi đây với mẹ một lát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 122,
+          "end": 126,
+          "speaker": "NV062",
+          "text": "Khi nào con lại được chơi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 131,
+          "end": 141,
+          "speaker": "NV060",
+          "text": "Mẹ mong sớm được thấy con chơi như trước. Con uống nước đi, rồi kể mẹ nghe chuyện hôm qua con làm.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T22-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC24",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng trung tính, bóng cờ tách nhau",
+      "beats": [
+        "Biểu tượng Lê Hoàn, Đinh Điền, Nguyễn Bặc cùng nhắc nhà Đinh",
+        "Tên chức và quan hệ với nhà Đinh",
+        "Các hình tách ra, không dùng bản đồ đối đầu",
+        "Cận những cuộn sổ"
+      ],
+      "audio_direction": "Nhạc dây trầm",
+      "lines": [
+        {
+          "start": 185,
+          "end": 223,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Hoàn giữ vai trò quan trọng trong quân đội và việc điều hành triều đình. Đinh Điền và Nguyễn Bặc là những đại thần có công với Đinh Tiên Hoàng. Ban đầu các nhân vật đều liên quan tới việc tôn lập Đinh Toàn, nhưng sau đó bất đồng về quyền lực dẫn tới xung đột. Khi kể biến cố này, ta cần tránh coi một phía chỉ là người tốt và bên kia chỉ là người xấu. Sử sách cho biết hậu quả nhiều hơn những suy nghĩ riêng của từng người.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T22-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC24",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng xế, mặt người rõ",
+      "beats": [
+        "Đinh Điền và Nguyễn Bặc đứng trước sân ước lệ",
+        "Một cuộn ghi chép về việc triều đình",
+        "Cắt giữa hai người ở ngang tầm, không làm phản diện",
+        "Máy lùi vào khoảng trống"
+      ],
+      "audio_direction": "Tiếng chân chậm, nhạc rút",
+      "lines": [
+        {
+          "start": 275,
+          "end": 284,
+          "speaker": "NV063",
+          "text": "Những năm trước đây, việc khó đến đâu chúng ta cũng bàn với tiên đế. Nay người không còn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 289,
+          "end": 297,
+          "speaker": "NV064",
+          "text": "Triều đình vẫn còn nhà vua nhỏ tuổi, còn những người từng cùng gây dựng cơ nghiệp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 302,
+          "end": 308,
+          "speaker": "NV063",
+          "text": "Điều chúng ta làm sẽ ảnh hưởng đến rất nhiều người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 313,
+          "end": 322,
+          "speaker": "NV064",
+          "text": "Ta mong người đời sau hiểu rằng những việc của năm này không dễ được phân định bằng vài câu.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T22-S05",
+      "start": 360,
+      "end": 420,
+      "setting": "BC24",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây nhẹ, cờ tương phản vừa phải",
+      "beats": [
+        "Hình tượng hai nhóm quyền lực, không thể hiện bố trí quân",
+        "Hòa tan sang cảnh sân trống",
+        "Tên Đinh Điền, Nguyễn Bặc và năm 979"
+      ],
+      "audio_direction": "Trống thấp rồi dừng, nhạc lặng",
+      "lines": [
+        {
+          "start": 365,
+          "end": 395,
+          "speaker": "Ngọc Linh",
+          "text": "Lực lượng chống Lê Hoàn chịu thất bại. Đinh Điền và Nguyễn Bặc đều qua đời trong biến cố này. Sự kiện làm mất đi hai đại thần từng có công lớn thời nhà Đinh, đồng thời củng cố vai trò của Lê Hoàn. Chiến thắng trong cuộc xung đột nội bộ không tự nó đem lại yên bình, vì Đại Cồ Việt còn đứng trước một thử thách rất lớn từ phía nhà Tống.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T22-S06",
+      "start": 420,
+      "end": 480,
+      "setting": "BC24",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng nhạt sau núi, màu chuyển sáng",
+      "beats": [
+        "Một bát nước đặt trên bàn, không dựng lễ chuyển ngôi",
+        "Mốc 979 sang 980",
+        "Cờ và tên Đại Cồ Việt ở màn cuối"
+      ],
+      "audio_direction": "Nhạc chủ đề chuyển, tiếng gió",
+      "lines": [
+        {
+          "start": 425,
+          "end": 453,
+          "speaker": "Ngọc Linh",
+          "text": "Sang năm chín trăm tám mươi, Lê Hoàn được tôn lên ngôi trong hoàn cảnh đất nước đứng trước nguy cơ bị nhà Tống xâm lược. Đó là một bước chuyển triều đại, cần được phân biệt với cuộc tranh chấp vừa kể ở năm trước. Tiếp theo là câu chuyện về một trong những cuộc kháng chiến quan trọng nhất của những thập niên đầu thời độc lập.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

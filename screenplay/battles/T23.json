@@ -1,0 +1,323 @@
+{
+  "id": "T23",
+  "asset_ids": [
+    "BC22",
+    "K12",
+    "K13",
+    "K28",
+    "NV059",
+    "NV060",
+    "NV066",
+    "NV067",
+    "NV068",
+    "NV069"
+  ],
+  "sources": [
+    "S30",
+    "S32",
+    "S33",
+    "S34"
+  ],
+  "context": "Triều Tống lợi dụng khủng hoảng sau thời Đinh để xâm lược Đại Cồ Việt. Năm 981 diễn ra chiến sự đường thủy và đường bộ, Bạch Đằng là một địa danh quan trọng trong nhiều nghiên cứu.",
+  "outcome": "Các lực lượng Tống không đạt mục tiêu xâm lược, chiến tranh kết thúc với thắng lợi của Đại Cồ Việt. Không coi phần Bạch Đằng là toàn bộ chiến dịch.",
+  "historical_limits": "Không sao chép chiến thuật hay địa hình năm 938 sang 981. Nguồn ghi diễn biến và người chỉ huy ở Bạch Đằng khác nhau. Sử lược ghi có thời điểm quân Lê phải lùi, nghiên cứu hiện đại có cách giải thích khác. Không khẳng định chính xác thứ tự, vị trí hoặc số quân.",
+  "pronunciation": "Lê Đại Hành; Hầu Nhân Bảo; Lưu Trừng; Tôn Toàn Hưng; Trần Khâm Tộ; Đại Cồ Việt; Bạch Đằng; năm chín trăm tám mươi mốt.",
+  "issues": [
+    "Nguồn khác nhau về chỉ huy từng giao tranh và địa danh cuối chiến dịch; liên hệ T24.",
+    "BC22 trùng T21 nhưng cờ K12/K13 thay đổi; không dùng lại mô tả 938."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S32/S33 cho các cách tường thuật khác về Bạch Đằng 981; cần thêm Toàn thư và Tống sử."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Bối cảnh Hoa Lư và cuộc thử thách độc lập, kết nối với toàn chiến dịch."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt 938 và 981, tránh kết luận quá sớm từ một trận."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lê Hoàn và quân lính đối thoại về cuộc sống, Dương Thái hậu gắn thời chuyển triều."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Toàn cảnh cửa sông, góc cao cảnh quan, cận mặt người, thẻ thời kỳ."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K12/K13, quốc hiệu Đại Cồ Việt, Lê Hoàn xưng đế."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã hợp lệ, cần đổi kịch bản preset, thêm thoại."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "720 giây/8 cảnh, cue kiểm đúng."
+    }
+  },
+  "minutes": 12,
+  "title": "Bạch Đằng 981",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P15",
+  "engine_id": "T23",
+  "engine_file": "battles/T23_bach_dang_981.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV059"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T23-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng mùa mây, sông rộng và núi xa",
+      "beats": [
+        "Cảnh Bạch Đằng sau một thế hệ",
+        "Chữ 981, Đại Cồ Việt",
+        "Cờ K12 khác với K10 ở T21",
+        "Cận mặt nước trong khung ổn định"
+      ],
+      "audio_direction": "Gió và sóng, nhạc chủ đề nhà Tiền Lê",
+      "lines": [
+        {
+          "start": 5,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Bốn mươi ba năm sau thắng lợi của Ngô Quyền, vùng sông Bạch Đằng lại xuất hiện trong câu chuyện giữ nền độc lập. Đất nước lúc này mang quốc hiệu Đại Cồ Việt, trải qua nhà Đinh và bước tới thời Lê Hoàn. Năm chín trăm tám mươi mốt, lực lượng nhà Tống tiến sang. Đây là một cuộc chiến khác, do những nhân vật khác lãnh đạo, trong một hoàn cảnh chính trị khác hẳn năm chín trăm ba mươi tám.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T23-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng dịu trên gương mặt, nước làm nền",
+      "beats": [
+        "Lê Hoàn nhìn một người lính sửa áo vải",
+        "Người lính hỏi về thời ở Hoa Lư",
+        "Vị vua lắng nghe rồi đưa bát nước",
+        "Cắt ra đường chân trời"
+      ],
+      "audio_direction": "Tiếng vải, sóng, không nhạc trong lời",
+      "lines": [
+        {
+          "start": 95,
+          "end": 106,
+          "speaker": "Quân lính",
+          "text": "Thưa bệ hạ, ở Hoa Lư nhiều người vẫn còn kể những biến động năm trước. Nay lại nghe nói quân nhà Tống sang.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111,
+          "end": 123,
+          "speaker": "NV059",
+          "text": "Những việc vừa qua chưa ai quên được. Người dân không thể vì hết một nỗi lo mà ngay lập tức phải chịu thêm một nỗi lo khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128,
+          "end": 133,
+          "speaker": "Quân lính",
+          "text": "Gia đình thần cũng mong có ngày được yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 138,
+          "end": 144,
+          "speaker": "NV059",
+          "text": "Ta hiểu. Đó là điều chúng ta đang phải bảo vệ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T23-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Màu lạnh, hậu cảnh núi mờ theo khoảng cách",
+      "beats": [
+        "Tên các tướng nhà Tống trong khung chữ riêng",
+        "Hai không gian sông và đất liền tách riêng, không vẽ lộ trình",
+        "Cờ K13 và K12 theo quy ước",
+        "Chuyển nhịp tĩnh"
+      ],
+      "audio_direction": "Nhạc dây thấp",
+      "lines": [
+        {
+          "start": 185,
+          "end": 218,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Tống đưa các lực lượng do Hầu Nhân Bảo, Tôn Toàn Hưng, Lưu Trừng, Trần Khâm Tộ và những tướng khác chỉ huy tham gia cuộc tiến quân. Tư liệu kể về nhiều đợt giao tranh, chứ không chỉ một trận xảy ra đúng một địa điểm. Trong các cuộc chiến thời cổ, danh xưng địa phương cũng có thể thay đổi theo thế kỷ, khiến việc đối chiếu những ghi chép về địa danh trở thành công việc rất quan trọng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T23-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh nước xanh xám, cờ ở nền xa",
+      "beats": [
+        "Dòng năm 938 và 981 phân cách bằng thẻ chữ",
+        "Hình sông ở hai thời kỳ, không mô tả bố trí",
+        "Tên Lê Đại Hành hiện rõ",
+        "Chuyển sang nước gợn"
+      ],
+      "audio_direction": "Sáo thấp, tiếng sóng",
+      "lines": [
+        {
+          "start": 275,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều người khi nghe tên Bạch Đằng thường nhớ tới Ngô Quyền. Nhưng chiến thắng năm chín trăm ba mươi tám không được phép thay thế cho tư liệu của cuộc kháng chiến năm chín trăm tám mươi mốt. Các nguồn có cách trình bày khác nhau về lực lượng nhà Tống tại vùng sông và về kết quả từng đợt giao tranh. Tác phẩm giữ sự khác biệt của hai thời kỳ, đồng thời chưa xác quyết một sơ đồ trận đánh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T23-S05",
+      "start": 360,
+      "end": 450,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mặt sông tối dưới mây, ánh sáng đều",
+      "beats": [
+        "Cờ hai phía trong hai hình rộng riêng",
+        "Nước động và âm thanh xa, không thương tích",
+        "Khung nước tĩnh vài nhịp",
+        "Hình khái quát cả chiến dịch"
+      ],
+      "audio_direction": "Gió, sóng, xung đột xa rồi hạ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 398,
+          "speaker": "Ngọc Linh",
+          "text": "Có tài liệu mô tả thời điểm lực lượng nhà Lê gặp khó khăn tại vùng sông, trong khi một số nghiên cứu hiện đại đặt Bạch Đằng vào một chuỗi giao tranh rộng lớn hơn. Vì vậy, kết quả của toàn bộ cuộc kháng chiến không đồng nghĩa mọi lần giao tranh đều diễn ra thuận lợi. Những đoạn sử ngắn cần được đọc trong mối liên hệ với các nguồn khác trước khi khẳng định một diễn biến cụ thể.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T23-S06",
+      "start": 450,
+      "end": 540,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng dịu trên nước, mặt nhân vật rõ",
+      "beats": [
+        "Một người lính nhận phần ăn",
+        "Lê Hoàn ngồi hỏi người mới trở lại",
+        "Máy chậm chuyển sang nhóm đang nghỉ",
+        "Khoảng lặng sau lời cuối"
+      ],
+      "audio_direction": "Tiếng áo vải, bát gỗ",
+      "lines": [
+        {
+          "start": 455,
+          "end": 463,
+          "speaker": "Quân lính",
+          "text": "Thưa bệ hạ, đi qua nhiều ngày mà có khi không biết tin người cùng làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 468,
+          "end": 474,
+          "speaker": "NV059",
+          "text": "Ta mong từng người có thể báo tin về nhà khi được yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 479,
+          "end": 489,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi đã nghe nhiều chuyện về những năm trước, về cách đất nước này từng giành lại quyền tự chủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 494,
+          "end": 501,
+          "speaker": "NV059",
+          "text": "Điều mà thế hệ trước làm được, thế hệ này phải biết giữ gìn.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T23-S07",
+      "start": 540,
+      "end": 630,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh trời chuyển sáng, vùng sông rõ tầng",
+      "beats": [
+        "Tên Bạch Đằng, năm 981",
+        "Hình cờ Đại Cồ Việt giữ trên nền",
+        "Tên các địa danh cần đối chiếu, không đặt tọa độ",
+        "Chuyển sang sắc đất núi ước lệ"
+      ],
+      "audio_direction": "Nhạc mở nhẹ",
+      "lines": [
+        {
+          "start": 545,
+          "end": 577,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối cùng, cuộc xâm lược của nhà Tống không đạt được mục đích. Lực lượng Đại Cồ Việt bảo vệ được nền độc lập. Tuy nhiên, nếu chỉ dừng ở một cảnh thắng lợi trên sông, ta sẽ bỏ qua các diễn biến khác của chiến dịch và sự khác nhau giữa các nguồn. Đặc biệt, cái chết của Hầu Nhân Bảo và địa danh Chi Lăng là vấn đề cần đọc kỹ trước khi làm một đoạn phim riêng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T23-S08",
+      "start": 630,
+      "end": 720,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều dịu trên sông, hình chuyển trầm",
+      "beats": [
+        "Sông Bạch Đằng nhìn xa",
+        "Chữ 981 giữ nguyên, tên chiến dịch chống Tống lần thứ nhất",
+        "Chuyển tới tiêu đề phần T24, có chú thích tranh luận địa danh",
+        "Dừng ở khoảng trời"
+      ],
+      "audio_direction": "Nhạc nối, tiếng sóng hạ",
+      "lines": [
+        {
+          "start": 635,
+          "end": 669,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng trước nhà Tống cho thấy Đại Cồ Việt đã có thể đứng vững trong những thập niên đầu độc lập. Sau cuộc chiến, ngoại giao vẫn có vai trò lớn để giữ môi trường hòa bình. Phần tiếp theo sẽ kể giai đoạn dẫn tới kết thúc chiến dịch, đồng thời làm rõ vì sao các nhà nghiên cứu không phải lúc nào cũng xác định giống nhau về địa điểm của một sự kiện cách chúng ta hơn một nghìn năm.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

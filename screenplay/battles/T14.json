@@ -59,7 +59,7 @@
   "minutes": 8,
   "title": "Lấy lại Long Biên",
   "narrator": "Ngọc Linh",
-  "status": "DRAFT_REVIEW",
+  "status": "REVISION_REQUIRED",
   "film": "P07",
   "engine_id": "T14",
   "engine_file": "battles/T14_lay_lai_long_bien.json",

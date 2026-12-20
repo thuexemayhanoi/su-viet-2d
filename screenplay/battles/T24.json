@@ -1,0 +1,389 @@
+{
+  "id": "T24",
+  "asset_ids": [
+    "BC22",
+    "BC26",
+    "K12",
+    "K13",
+    "NV059",
+    "NV066",
+    "NV067",
+    "NV068",
+    "NV069"
+  ],
+  "sources": [
+    "S32",
+    "S33",
+    "S34"
+  ],
+  "context": "Giai đoạn kết thúc kháng chiến chống Tống 981, Hầu Nhân Bảo chết, quân Tống thất bại. Tên Chi Lăng ở Bible dựa trên cách diễn giải truyền thống nhưng có tranh luận sử học.",
+  "outcome": "Đại Cồ Việt bảo vệ được nền độc lập; không xác quyết trận quyết định diễn ra ở ải Chi Lăng Lạng Sơn. Kết thúc chiến dịch rồi nối ngoại giao thời Tiền Lê.",
+  "historical_limits": "Việt Nam sử lược xác định Chi Lăng theo cách truyền thống; Lịch sử tư tưởng quân sự Việt Nam tập 1 đối chiếu Việt sử lược/Toàn thư và giải thích có thể là Bạch Đằng, rồi nhắc Tây Kết. Không dựng ải, phục kích, hành vi gây chết hay sơ đồ chính xác như dữ kiện. BC26 chỉ dùng khi nêu giả thuyết, ghi chữ chưa chắc; không biến thành cảnh đánh trận đã được kiểm chứng.",
+  "pronunciation": "Chi Lăng; Bạch Đằng; Ninh Giang; Tây Kết; Hầu Nhân Bảo; Lê Đại Hành; năm chín trăm tám mươi mốt.",
+  "issues": [
+    "BLOCK: tiêu đề/BC26 và pha quân sự trong Bible cần chủ dự án quyết định sau nghiên cứu chính sử; chưa đủ căn cứ coi là trận Chi Lăng 981 tại Lạng Sơn.",
+    "T23 và T24 có nguy cơ lặp một sự kiện, cần duyệt lại phân chia P15.",
+    "Thiếu bộ cảnh kết thúc và đối thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 8,
+      "evidence": "S32 và S33 trực tiếp thể hiện dị biệt Chi Lăng/Bạch Đằng; chưa có kết luận khảo cứu độc lập."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ căng thẳng cuối chiến dịch đến hòa bình và ngoại giao."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Thừa nhận tranh luận địa danh bằng cách dễ hiểu, không đánh tráo sự kiện."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Quân lính và Lê Hoàn nói về việc trở lại đời sống, ý nghĩa hòa bình."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh núi chỉ trong đoạn giả thuyết, sông là nền cho kết quả chung."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K12/K13 đúng thời Tiền Lê; duy trì Hầu Nhân Bảo theo ghi nhận lịch sử."
+    },
+    "integration": {
+      "score": 5,
+      "evidence": "BC26 và tên trận còn tranh luận; chặn dùng cảnh ải làm kết quả xác định."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "840 giây đúng Bible, cue kiểm hợp lệ; cần xử lý lặp T23."
+    }
+  },
+  "minutes": 14,
+  "title": "Chi Lăng 981",
+  "narrator": "Ngọc Linh",
+  "status": "REVISION_REQUIRED",
+  "film": "P15",
+  "engine_id": "T24",
+  "engine_file": "battles/T24_chi_lang_981.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV059",
+    "tuong_B_NV066"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T24-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC26",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Ánh núi bạc, sắc đất trung tính",
+      "beats": [
+        "Cảnh núi ải ước lệ, không có lực lượng giao chiến",
+        "Chú thích một cách xác định địa danh",
+        "Tên Chi Lăng, đầu mối văn bản",
+        "Cắt sang trang chữ"
+      ],
+      "audio_direction": "Gió vùng núi, sáo đơn",
+      "lines": [
+        {
+          "start": 5,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tìm hiểu cuộc kháng chiến năm chín trăm tám mươi mốt, nhiều người từng đọc rằng chiến công của Lê Đại Hành gắn với Chi Lăng. Cách kể ấy xuất hiện rõ trong Việt Nam sử lược và một số tài liệu phổ biến. Tuy nhiên, các nhà nghiên cứu khác lưu ý rằng địa danh được ghi trong sử cổ không nhất thiết tương ứng với vị trí ải Chi Lăng mà ta quen biết hiện nay. Đây là vấn đề cần phân biệt.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T24-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng nước trung tính, hậu cảnh mềm",
+      "beats": [
+        "Hai thẻ chữ Toàn thư và Việt sử lược",
+        "Tên Chi Lăng, Ninh Giang, Bạch Đằng đặt riêng",
+        "Hiện chú thích các cách đọc khác nhau",
+        "Hòa tan về sông"
+      ],
+      "audio_direction": "Tiếng giấy, nhạc nhẹ",
+      "lines": [
+        {
+          "start": 95,
+          "end": 129,
+          "speaker": "Ngọc Linh",
+          "text": "Một công trình về lịch sử tư tưởng quân sự Việt Nam đối chiếu các ghi chép cũ và giải thích địa điểm của trận đánh quyết định có thể là vùng Bạch Đằng, thay vì ải Chi Lăng ở Lạng Sơn. Các nghiên cứu không nhất trí về việc xác định mọi địa danh. Thừa nhận điều chưa rõ không làm giảm ý nghĩa của chiến thắng; trái lại, nó giúp ta biết giới hạn của tư liệu mà mình đang sử dụng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T24-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh mặt nước lên khuôn mặt, nền nhẹ",
+      "beats": [
+        "Quân lính nhìn một người giữ vật nhỏ từ quê",
+        "Lê Hoàn hỏi tên làng, lời thoại ngang tầm",
+        "Người lính đáp rồi nhìn đường chân trời",
+        "Hình rộng ra"
+      ],
+      "audio_direction": "Tiếng sóng, tiếng vải",
+      "lines": [
+        {
+          "start": 185,
+          "end": 194,
+          "speaker": "Quân lính",
+          "text": "Ở quê thần, mỗi khi nói đến chuyện đi xa người ta đều hỏi đã có tin gì chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199,
+          "end": 204,
+          "speaker": "NV059",
+          "text": "Người ở quê anh vẫn mong anh trở về?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209,
+          "end": 219,
+          "speaker": "Quân lính",
+          "text": "Vâng. Mẹ thần đã trải qua nhiều năm lo lắng, còn mong có được một mùa không phải nghe tin quân lính.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224,
+          "end": 229,
+          "speaker": "NV059",
+          "text": "Ta mong cuộc sống ấy lại đến với mọi người.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T24-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây xám, mặt nước phong cảnh tách rõ",
+      "beats": [
+        "Tên Hầu Nhân Bảo và các tướng khác trong thẻ lịch sử",
+        "Dòng chiến dịch 981",
+        "Màu cờ Tống nhạt trong chuyển hòa tan",
+        "Không mô tả hành động riêng"
+      ],
+      "audio_direction": "Nhạc dây thấp, sau đó khoảng im",
+      "lines": [
+        {
+          "start": 275,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Hầu Nhân Bảo là một nhân vật quan trọng trong lực lượng nhà Tống. Các nguồn đều gắn thất bại của quân Tống với cái chết của ông, dù cách ghi về địa điểm và một số chi tiết không hoàn toàn giống nhau. Bộ phim chỉ khẳng định phần có đủ chứng cứ chung. Một mẩu ghi chép trong sử không phải giấy phép để dựng thêm lời nói, nét mặt hoặc hoàn cảnh cuối đời của một nhân vật lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T24-S05",
+      "start": 360,
+      "end": 450,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng mây tách, sông dịu",
+      "beats": [
+        "Cờ của hai chính quyền ở hai khung",
+        "Hình mây và nước thay cho hành động chiến trận",
+        "Dòng kết quả Đại Cồ Việt bảo vệ nền độc lập",
+        "Chuyển sang phong cảnh vắng"
+      ],
+      "audio_direction": "Nhạc lên vừa, tiếng gió và nước",
+      "lines": [
+        {
+          "start": 365,
+          "end": 396,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Tống không duy trì được cuộc xâm lược. Cuộc kháng chiến đi đến thắng lợi của Đại Cồ Việt. Điều này không chỉ liên quan đến kết quả của một cuộc đụng độ, mà còn tới việc chính quyền non trẻ đã vượt qua một thử thách lớn sau biến cố cuối triều Đinh. Sau nhiều năm quyền lực trong nước thay đổi, đất nước vẫn giữ được khả năng tự quyết định công việc của mình.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T24-S06",
+      "start": 450,
+      "end": 540,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều ấm, người và nước tách lớp",
+      "beats": [
+        "Nhóm quân lính ngồi nghỉ, chuyền bát nước",
+        "Lê Hoàn hỏi thăm người mệt",
+        "Một người nhắc ruộng bị bỏ",
+        "Máy chậm lùi ra"
+      ],
+      "audio_direction": "Tiếng bát, gió và đàn nhỏ",
+      "lines": [
+        {
+          "start": 455,
+          "end": 463,
+          "speaker": "Quân lính",
+          "text": "Khi rời nhà, thần nhờ người khác trông ruộng. Giờ chẳng biết cỏ đã mọc đến đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 468,
+          "end": 478,
+          "speaker": "NV059",
+          "text": "Anh đã có người trông nom giúp thì còn may. Nhiều người ra đi mà không ai thay được công việc ở nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 483,
+          "end": 487,
+          "speaker": "Quân lính",
+          "text": "Thần mong được gặp họ, bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 492,
+          "end": 499,
+          "speaker": "NV059",
+          "text": "Ta cũng mong người dân sớm trở lại cuộc sống trước lúc có chiến sự.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T24-S07",
+      "start": 540,
+      "end": 630,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh ấm nhỏ, nền nước rất nhẹ",
+      "beats": [
+        "Bản ghi chữ hòa bình và ngoại giao",
+        "Cận phong cảnh nước ngừng động",
+        "Tên Tống và Đại Cồ Việt trong bố cục cân bằng",
+        "Hòa tan sang cảnh sinh hoạt tượng trưng"
+      ],
+      "audio_direction": "Sáo nhẹ, tiếng nước đều",
+      "lines": [
+        {
+          "start": 545,
+          "end": 576,
+          "speaker": "Ngọc Linh",
+          "text": "Sau cuộc kháng chiến, quan hệ với nhà Tống vẫn là điều chính quyền Lê Hoàn phải xử lý. Việt Nam sử lược kể việc cử sứ và trả người bị bắt, rồi quá trình bang giao được nối lại. Hòa bình không thể chỉ dựa vào kết quả trên chiến trường. Việc giữ một quan hệ đối ngoại phù hợp trở thành phần quan trọng của công việc bảo vệ nền độc lập lâu dài.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T24-S08",
+      "start": 630,
+      "end": 720,
+      "setting": "BC22",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng bình thường trở lại, màu da ấm",
+      "beats": [
+        "Người lính nhặt lại vật dụng sinh hoạt",
+        "Một người hỏi chuyện về nhà",
+        "Lê Hoàn lắng nghe, không diễn mừng chiến thắng lớn",
+        "Máy dừng bên bờ"
+      ],
+      "audio_direction": "Tiếng vải, gió nhẹ",
+      "lines": [
+        {
+          "start": 635,
+          "end": 645,
+          "speaker": "Quân lính",
+          "text": "Thưa bệ hạ, hôm trước tôi kể chuyện ruộng nhà. Giờ điều mong nhất là được thấy mẹ và các con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 650,
+          "end": 663,
+          "speaker": "NV059",
+          "text": "Người đã trải qua những ngày này không nhất thiết phải ghi nhớ chỉ tiếng trống hay tiếng hô. Hãy nhớ cả lý do khiến mình luôn mong trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 668,
+          "end": 671,
+          "speaker": "Quân lính",
+          "text": "Thần sẽ nhớ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T24-S09",
+      "start": 720,
+      "end": 780,
+      "setting": "BC26",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Ánh núi nhạt, chữ đọc rõ",
+      "beats": [
+        "Khung núi ải ước lệ có nhãn còn tranh luận",
+        "Không xuất hiện đội quân",
+        "Chuyển hòa tan về dòng năm 981"
+      ],
+      "audio_direction": "Sáo đơn, lời kể rõ",
+      "lines": [
+        {
+          "start": 725,
+          "end": 754,
+          "speaker": "Ngọc Linh",
+          "text": "Với những tư liệu hiện có, Chi Lăng năm chín trăm tám mươi mốt là tên gọi cần chú giải, không nên biến thành một cảnh chiến trận tại ải đã được xác nhận chắc chắn. Cũng không nên gộp sự kiện này với chiến thắng Chi Lăng năm một nghìn bốn trăm hai mươi bảy. Hai thời kỳ cách nhau rất xa, với bối cảnh và nhân vật khác nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T24-S10",
+      "start": 780,
+      "end": 840,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn sáng dịu, sông tĩnh",
+      "beats": [
+        "Bạch Đằng và mốc 981",
+        "Chữ kháng chiến chống Tống lần thứ nhất",
+        "Chuyển sang thế kỷ XI, nhà Lý"
+      ],
+      "audio_direction": "Nhạc kết nhẹ",
+      "lines": [
+        {
+          "start": 785,
+          "end": 817,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi của Lê Đại Hành là một phần quan trọng trong lịch sử giữ nền độc lập sau năm chín trăm ba mươi tám. Đại Cồ Việt tiếp tục tồn tại, rồi bước sang nhà Lý. Gần một thế kỷ sau, mối quan hệ Đại Việt và nhà Tống lại trở nên căng thẳng. Cuộc chiến năm một nghìn không trăm bảy mươi lăm đến một nghìn không trăm bảy mươi bảy sẽ đặt ra những thử thách mới.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}
