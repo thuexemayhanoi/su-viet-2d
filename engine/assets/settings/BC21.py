@@ -260,11 +260,11 @@ def _stake(ctx, s, mx, lit_left, pal):
               _sh(IRON, 1.1 + 0.5 * amb), lw=1.2)
 
 
-def _shadows(ctx, tiles, off, Wd, k, alpha):
+def _shadows(ctx, tiles, off, Wd, k, alpha, stakes=True):
     # toàn bộ bóng gộp trong một path, một lần fill
     ctx.new_path()
     for kk in tiles:
-        for s in STAKES:
+        for s in (STAKES if stakes else ()):
             bx = s["x"] + kk * P - off
             if -80 < bx < Wd + 80:
                 h, w, yb = s["h"], s["w"], s["yb"]
@@ -397,21 +397,142 @@ def _draw_near(ctx, Wd, off, t, pal):
                 ctx.stroke()
 
 
-def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
-    """Vẽ bối cảnh BC21. layer: sky|far|mid|near|all. cam_x tính bằng m."""
+# ---------------------------------------------------------------- biến thể "lau" (thêm cho P13-S02/S07)
+# Bờ bãi lau yên ả trước/sau trận: không cọc, không bóng cọc; thêm khóm lau có bông trắng ở trung cảnh,
+# bờ đất khô hơn ở tiền cảnh. variant=None giữ nguyên hình cũ.
+_RV = random.Random(1289)
+LAU_MID = [dict(x=_RV.uniform(0, P), yb=_RV.uniform(585, 700), n=_RV.randint(9, 14), h=_RV.uniform(110, 200),
+                ph=_RV.uniform(0, math.tau)) for _ in range(22)]
+LAU_NEAR = [dict(x=_RV.uniform(0, P), n=_RV.randint(5, 8), h=_RV.uniform(170, 280), ph=_RV.uniform(0, math.tau))
+            for _ in range(14)]
+TUFTS = [(_RV.uniform(0, P), _RV.uniform(950, 1060)) for _ in range(24)]
+
+
+def _lau_clump(ctx, bx, yb, n, h, ph, t, pal, lit_left, scale=1.0, near=False):
+    """Khóm lau: lá mảnh gom một nét, bông lau trắng ngà rủ ở ngọn."""
+    amb = pal["amb"]
+    blade_c = _sh(pal["leafl"] if (bx < 960) == lit_left else pal["leaf"], 0.55 + 0.45 * amb)
+    plume_c = _mix((0.93, 0.91, 0.84), pal["light"], 0.25)
+    plume_c = _sh(plume_c, 0.6 + 0.4 * amb)
+    tips = []
+    ctx.new_path()
+    for j in range(n):
+        u = (j - (n - 1) / 2) / max(1, n - 1)
+        hh = h * (0.75 + 0.25 * math.cos(u * 2.5 + ph)) * scale
+        sway = (5 if near else 3) * math.sin(t * 1.4 + ph + j * 0.7) * scale
+        x0 = bx + u * 16 * scale
+        tip = (x0 + u * hh * 0.35 + sway, yb - hh)
+        ctx.move_to(x0, yb)
+        ctx.curve_to(x0, yb - hh * 0.5, tip[0] - u * 6, tip[1] + hh * 0.2, tip[0], tip[1])
+        if j % 2 == 0:
+            tips.append((tip, u))
+    ctx.set_line_width((3.0 if near else 1.8) * scale)
+    _set(ctx, blade_c)
+    ctx.stroke()
+    ctx.new_path()
+    for (tx, ty), u in tips:
+        d = 1.0 if u >= 0 else -1.0
+        ctx.move_to(tx, ty)
+        ctx.curve_to(tx + d * 8 * scale, ty - 5 * scale, tx + d * 18 * scale, ty + 2 * scale, tx + d * 22 * scale, ty + 14 * scale)
+    ctx.set_line_width((7.0 if near else 4.5) * scale)
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    _set(ctx, plume_c, 0.92)
+    ctx.stroke()
+    ctx.set_line_cap(cairo.LINE_CAP_BUTT)
+
+
+def _draw_mid_lau(ctx, Wd, off, t, pal):
+    lit_left = pal["k"] <= 0
+    k = pal["k"]
+    g = cairo.LinearGradient(0, WATER_LINE, 0, HD)
+    g.add_color_stop_rgb(0, *_mix(pal["mud"], pal["bot"], 0.25))
+    g.add_color_stop_rgb(1, *_mix(pal["mud"], (0.80, 0.70, 0.52), 0.25))     # đất khô dần về phía người xem
+    ctx.rectangle(0, WATER_LINE - 2, Wd, HD - WATER_LINE + 2)
+    ctx.set_source(g)
+    ctx.fill()
+    tiles = list(_tiles(off, Wd))
+    pc = _mix(pal["river"], pal["top"], 0.3)
+    ctx.new_path()
+    for px, py, rx, ry in POOLS:
+        for kk in tiles:
+            sx = px + kk * P - off
+            if -rx < sx < Wd + rx:
+                ctx.move_to(sx + rx, py)
+                ctx.curve_to(sx + rx, py + ry * 1.3, sx - rx, py + ry * 1.3, sx - rx, py)
+                ctx.curve_to(sx - rx, py - ry * 1.3, sx + rx, py - ry * 1.3, sx + rx, py)
+    _set(ctx, pc, 0.85)
+    ctx.fill()
+    _shadows(ctx, tiles, off, Wd, k, 0.30 if not pal["moon"] else 0.2, stakes=False)
+    for kk in tiles:
+        mx = kk * P - off
+        for tr in TREES:
+            if -120 < tr["x"] + mx < Wd + 120:
+                _tree(ctx, tr, mx, t, lit_left, pal)
+    for kk in tiles:
+        mx = kk * P - off
+        for c in sorted(LAU_MID, key=lambda c: c["yb"]):
+            bx = c["x"] + mx
+            if -60 < bx < Wd + 60:
+                _lau_clump(ctx, bx, c["yb"], c["n"], c["h"], c["ph"], t, pal, lit_left, scale=0.8 + (c["yb"] - 585) / 400)
+    lw = cairo.LinearGradient(0, 0, Wd, 0) if lit_left else cairo.LinearGradient(Wd, 0, 0, 0)
+    lw.add_color_stop_rgba(0.0, *pal["light"], 0.22)
+    lw.add_color_stop_rgba(0.6, *pal["light"], 0.0)
+    ctx.rectangle(0, WATER_LINE, Wd, HD - WATER_LINE)
+    ctx.set_source(lw)
+    ctx.fill()
+    if pal["amb"] < 1.0:
+        ctx.rectangle(0, WATER_LINE, Wd, HD - WATER_LINE)
+        _set(ctx, (0.05, 0.07, 0.16), (1.0 - pal["amb"]) * 0.45)
+        ctx.fill()
+
+
+def _draw_near_lau(ctx, Wd, off, t, pal):
+    lit_left = pal["k"] <= 0
+    mx = -off
+    edge = 0.15 * Wd
+    rim = [(0, HD)]
+    x = 0.0
+    while x <= Wd + 16:
+        rim.append((x, 940 + 8 * math.sin(x * 0.012 + 0.6) + 4 * math.sin(x * 0.031)))
+        x += 24
+    rim.append((Wd, HD))
+    _poly(ctx, rim, _sh(_mix(pal["mud"], (0.82, 0.72, 0.52), 0.35), 0.7 + 0.25 * pal["amb"]))
+    ctx.new_path()                                       # cỏ thấp trên bờ khô
+    for kk in _tiles(off, Wd):
+        for tx, ty in TUFTS:
+            bx = tx + kk * P + mx
+            if -20 < bx < Wd + 20:
+                for j in range(3):
+                    ctx.move_to(bx + j * 5, ty)
+                    ctx.line_to(bx + (j - 1) * 7, ty - 16 - 4 * j)
+    ctx.set_line_width(2.4)
+    _set(ctx, _sh(pal["leafl"], 0.5 + 0.45 * pal["amb"]))
+    ctx.stroke()
+    for kk in _tiles(off, Wd):
+        for c in LAU_NEAR:
+            bx = c["x"] + kk * P + mx
+            if not (bx < edge or bx > Wd - edge):
+                continue
+            _lau_clump(ctx, bx, HD - 20, c["n"], c["h"], c["ph"], t, pal, lit_left, scale=1.6, near=True)
+
+
+def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning", variant=None):
+    """Vẽ bối cảnh BC21. layer: sky|far|mid|near|all. cam_x tính bằng m.
+    variant=None: bãi cọc như cũ; "lau": bờ bãi lau không cọc (cảnh dân sinh)."""
     pal = _pal(tod)
     sc = H / HD
     Wd = W / sc
     ctx.save()
     ctx.scale(sc, sc)
     layers = META["layers"] if layer == "all" else [layer]
+    lau = variant == "lau"
     for name in layers:
         if name == "sky":
             _draw_sky(ctx, Wd, t, pal)
         elif name == "far":
             _draw_far(ctx, Wd, cam_x * PX_PER_M * PARALLAX["far"], t, pal)
         elif name == "mid":
-            _draw_mid(ctx, Wd, cam_x * PX_PER_M * PARALLAX["mid"], t, pal)
+            (_draw_mid_lau if lau else _draw_mid)(ctx, Wd, cam_x * PX_PER_M * PARALLAX["mid"], t, pal)
         elif name == "near":
-            _draw_near(ctx, Wd, cam_x * PX_PER_M * PARALLAX["near"], t, pal)
+            (_draw_near_lau if lau else _draw_near)(ctx, Wd, cam_x * PX_PER_M * PARALLAX["near"], t, pal)
     ctx.restore()

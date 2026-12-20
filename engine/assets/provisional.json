@@ -1,0 +1,145 @@
+{
+  "_ghi_chu": "Sổ mã tạm cho tài sản dựng trước khi có mã chính thức trong bible/Su_Viet_2D_Series_Bible.xlsx. Chủ dự án cấp mã trong Excel, chạy tools/excel_to_json.py, rồi đổi tên file theo mã mới và xóa dòng ở đây. Tất cả vẽ bằng code trong repo (stdlib + cairo), không dùng ảnh ngoài, không gọi API. tools/asset_inventory.py đọc file này.",
+  "DC01": {
+    "kind": "props",
+    "ten": "Bát nước gốm",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "motif bát nước P11–P13; state normal|broken",
+    "p13": [
+      "P13-S01",
+      "P13-S02",
+      "P13-S07",
+      "P13-S09",
+      "T21-S04",
+      "T21-S10"
+    ]
+  },
+  "DC02": {
+    "kind": "props",
+    "ten": "Giỏ tre đan hai quai",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "giỏ của lão ngư; kwarg quai_moi=True cho quai tre tươi",
+    "p13": [
+      "P13-S02",
+      "P13-S07",
+      "T21-S02",
+      "T21-S06",
+      "T21-S08",
+      "T21-S11",
+      "T21-S14"
+    ]
+  },
+  "DC03": {
+    "kind": "props",
+    "ten": "Mái chèo gỗ",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "gốc ở tay cầm; kwarg wet=True nhỏ giọt",
+    "p13": [
+      "P13-S06"
+    ]
+  },
+  "DC04": {
+    "kind": "props",
+    "ten": "Tay nải / khăn vải",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form tay_nai|khan; uot=True; color='#hex'",
+    "p13": [
+      "P13-S02",
+      "P13-S06",
+      "P13-S07",
+      "T21-S02"
+    ]
+  },
+  "DC05": {
+    "kind": "props",
+    "ten": "Văn thư để trắng (sổ, sổ mở, cuộn)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form so|so_mo|cuon; KHÔNG có chữ (kịch bản cấm văn bản giả)",
+    "p13": [
+      "P13-S03",
+      "P13-S09"
+    ]
+  },
+  "DC06": {
+    "kind": "props",
+    "ten": "Hốt / thẻ quan để trắng (ước lệ)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form hot|the; không chữ; hình dáng ước lệ, không phục dựng phẩm phục thế kỷ X",
+    "p13": [
+      "P13-S08"
+    ]
+  },
+  "DC07": {
+    "kind": "props",
+    "ten": "Đèn dầu đĩa gốm",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "lửa chập chờn theo ph; glow=False để tắt quầng sáng",
+    "p13": [
+      "P13-S09"
+    ]
+  },
+  "DC08": {
+    "kind": "props",
+    "ten": "Lưới đánh cá",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form phoi|dong; chì lưới đất nung ở mép dưới; state broken = lưới rách",
+    "p13": [
+      "P13-S07"
+    ]
+  },
+  "QC01": {
+    "kind": "characters",
+    "ten": "Quân lính / vai quần chúng theo kit",
+    "needs_excel_id": true,
+    "licence": "code trong repo (dùng hàm engine.rig)",
+    "dung": "draw(..., unit=spear|archer|flag|halberd|sword_shield|civilian|general, variant=0..5); bust có biểu cảm và khẩu hình; cờ để trơn",
+    "p13": [
+      "T21-S06",
+      "T21-S10"
+    ]
+  },
+  "MAP_P13": {
+    "kind": "maps",
+    "ten": "Bản đồ minh họa P13 (cửa sông ước lệ; khái quát thế kỷ X)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='cua_song'|'thoi_ky',a) hoặc spec(preset) cho hud.tactical_map",
+    "p13": [
+      "P13-S04",
+      "P13-S10"
+    ]
+  },
+  "GFX_TL_P13": {
+    "kind": "graphics",
+    "ten": "Trục năm P13",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S03'|'S10'|'S11',a) hoặc events=[(năm, nhãn)]",
+    "p13": [
+      "P13-S01",
+      "P13-S03",
+      "P13-S10",
+      "P13-S11"
+    ]
+  },
+  "_setting_variants": {
+    "BC21": {
+      "lau": "bờ bãi lau, không cọc, không bóng cọc; cho cảnh dân sinh P13-S02, P13-S07"
+    },
+    "BC22": {
+      "calm": "sông rộng yên, núi đá vôi, không cọc, không cờ, không chòi canh",
+      "lang": "như calm + làng ven sông ước lệ (nhà sàn mái lá, tre, cầu gỗ), tiền cảnh tre và hiên nhà"
+    },
+    "BC23": {
+      "noi_that": "nội thất nhà gỗ ước lệ nhìn ra sân và lũy; kwarg den=True|False|None (None: tự bật lúc dusk/night)"
+    }
+  }
+}

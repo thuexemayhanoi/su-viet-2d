@@ -268,7 +268,8 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     kit = kit or {}
     skin = _rgb(kit.get("mau_da"), (0.776, 0.557, 0.353))
     trim = _rgb(kit.get("mau_vien"), GOLD_DEF)
-    robe = _rgb(kit.get("mau_ao"), _mix(_rgb(ROBE_BASE, (0.33, 0.6, 0.78)), (1, 1, 1), 0.22))
+    # màu áo theo bible (NV055 "Áo lam nhạt" #5499C7), không lấy mau_ao của kit dân thường K28
+    robe = _mix(_rgb(ROBE_BASE, (0.33, 0.6, 0.78)), (1, 1, 1), 0.22)
     ex = EXPR.get(expr, EXPR["neutral"])
     vi = VIS.get(mouth, VIS["X"])
     ctx.save()

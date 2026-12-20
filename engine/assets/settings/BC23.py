@@ -456,21 +456,276 @@ def _jar(ctx, x, y, L):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning"):
-    """Vẽ bối cảnh Cổ Loa thời Ngô. layer: sky|far|mid|near|all."""
+# ---------------------------------------------------------------- biến thể "noi_that" (thêm cho P13-S09)
+# Nội thất nhà gỗ ước lệ thời Ngô: vách khung gỗ, cửa sổ song gỗ có mành tre, cửa lớn mở ra sân và lũy.
+# Không phục dựng một công trình cụ thể; không chữ. variant=None giữ nguyên cảnh ngoài thành như cũ.
+WALL_IN = (0.62, 0.50, 0.36)
+TIMBER = (0.40, 0.25, 0.14)
+FLOOR_IN = (0.56, 0.41, 0.27)
+RAMPART = (0.38, 0.54, 0.30)
+YARD = (0.66, 0.56, 0.40)
+DOOR_IN = (0.56, 0.17, 0.82, 0.70)        # x0, y0, x1, y1 theo tỉ lệ khung
+WIN_IN = (0.10, 0.24, 0.30, 0.47)
+FLOOR_Y = 0.70
+
+
+def _in_k(L):
+    return 0.80 if not L.cfg["moon"] else 0.70
+
+
+def _rect(fr, W, H, dx=0.0):
+    return (fr[0] * W + dx, fr[1] * H, fr[2] * W + dx, fr[3] * H)
+
+
+def _yard_view(ctx, W, H, t, L, box, s):
+    """Cảnh sân và lũy đất nhìn qua ô cửa (đã có trời từ lớp sky)."""
+    x0, y0, x1, y1 = box
+    ctx.save()
+    ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
+    ctx.clip()
+    crest = []
+    n = 12
+    for i in range(n + 1):
+        x = x0 - 20 + (x1 - x0 + 40) * i / n
+        crest.append((x, H * 0.47 + 10 * s * math.sin(x * 0.011) + 6 * s * math.sin(x * 0.029 + 1.0)))
+    _poly(ctx, crest + [(x1 + 20, H), (x0 - 20, H)], L.tone(RAMPART), lw=1.6 * s)
+    _poly(ctx, [(p[0], p[1] + 14 * s) for p in crest] + [(x1 + 20, H), (x0 - 20, H)],
+          L.face_dark(RAMPART), outline=False, alpha=0.45)
+    _poly(ctx, [(x0 - 20, H * 0.585), (x1 + 20, H * 0.575), (x1 + 20, H), (x0 - 20, H)], L.tone(YARD), lw=1.4 * s)
+    tx = x0 + (x1 - x0) * 0.72                       # một cây xa ngoài sân
+    _seg(ctx, (tx, H * 0.58), (tx, H * 0.47), 5 * s, L.tone(TIMBER))
+    for dx, dy, r in ((-14, -4, 22), (12, -8, 24), (0, -22, 24)):
+        _circle(ctx, tx + dx * s, H * 0.46 + dy * s, r * s, L.tone((0.30, 0.48, 0.24)), outline=True, lw=1.2 * s)
+    ctx.restore()
+
+
+def _far_in(ctx, W, H, t, L, off):
+    s = H / 1080.0
+    k = _in_k(L)
+    fy = FLOOR_Y * H
+    door = _rect(DOOR_IN, W, H, -off)
+    win = _rect(WIN_IN, W, H, -off)
+    for box in (door, win):
+        _yard_view(ctx, W, H, t, L, box, s)
+    # vách với hai ô trống (even-odd)
+    ctx.new_path()
+    ctx.rectangle(-10, -10, W + 20, fy + 10)
+    for x0, y0, x1, y1 in (door, win):
+        ctx.rectangle(x0, y0, x1 - x0, y1 - y0)
+    ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+    _rgb(ctx, L.tone(WALL_IN, k))
+    ctx.fill()
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.new_path()                                   # thớ vách đất trộn rơm
+    for i in range(1, 14):
+        y = fy * i / 14
+        for x0 in range(-int(off) % 160 - 160, int(W) + 160, 160):
+            if door[0] - 4 < x0 + 60 < door[2] + 4 and door[1] < y < door[3]:
+                continue
+            if win[0] - 4 < x0 + 60 < win[2] + 4 and win[1] < y < win[3]:
+                continue
+            ctx.move_to(x0 + 20 + (i % 3) * 30, y)
+            ctx.line_to(x0 + 90 + (i % 3) * 30, y + 2)
+    ctx.set_line_width(1.2 * s)
+    _rgb(ctx, L.face_dark(WALL_IN), 0.45)
+    ctx.stroke()
+    wood = L.tone(TIMBER, k)
+    wood_d = L.face_dark(TIMBER)
+    for fx in (0.36, 0.90):                           # cột vách
+        x = fx * W - off
+        _poly(ctx, [(x - 14 * s, 0), (x + 14 * s, 0), (x + 14 * s, fy), (x - 14 * s, fy)], wood, lw=1.6 * s)
+        _poly(ctx, [(x + 4 * s, 0), (x + 14 * s, 0), (x + 14 * s, fy), (x + 4 * s, fy)], wood_d, outline=False, alpha=0.6)
+    _poly(ctx, [(-10, 0.08 * H), (W + 10, 0.08 * H), (W + 10, 0.11 * H), (-10, 0.11 * H)], wood, lw=1.6 * s)  # xà vách
+    _poly(ctx, [(-10, fy - 12 * s), (W + 10, fy - 12 * s), (W + 10, fy), (-10, fy)], wood_d, lw=1.2 * s)       # bậu chân vách
+    # khung cửa lớn + hai cánh mở áp vào vách
+    x0, y0, x1, y1 = door
+    for xa, xb in ((x0 - 16 * s, x0), (x1, x1 + 16 * s)):
+        _poly(ctx, [(xa, y0 - 16 * s), (xb, y0 - 16 * s), (xb, y1), (xa, y1)], wood, lw=1.4 * s)
+    _poly(ctx, [(x0 - 26 * s, y0 - 22 * s), (x1 + 26 * s, y0 - 22 * s), (x1 + 26 * s, y0), (x0 - 26 * s, y0)], wood, lw=1.4 * s)
+    leaf_w = (x1 - x0) * 0.42
+    for xa in (x0 - 16 * s - leaf_w, x1 + 16 * s):
+        _poly(ctx, [(xa, y0 + 4 * s), (xa + leaf_w, y0 + 4 * s), (xa + leaf_w, y1 - 4 * s), (xa, y1 - 4 * s)],
+              L.tone((0.47, 0.30, 0.17), k), lw=1.4 * s)
+        ctx.new_path()
+        for j in range(1, 5):
+            xx = xa + leaf_w * j / 5
+            ctx.move_to(xx, y0 + 8 * s)
+            ctx.line_to(xx, y1 - 8 * s)
+        ctx.set_line_width(1.2 * s)
+        _rgb(ctx, wood_d, 0.7)
+        ctx.stroke()
+    # cửa sổ: khung, song gỗ, mành tre buông nửa trên
+    x0, y0, x1, y1 = win
+    _poly(ctx, [(x0 - 12 * s, y0 - 12 * s), (x1 + 12 * s, y0 - 12 * s), (x1 + 12 * s, y0), (x0 - 12 * s, y0)], wood, lw=1.2 * s)
+    _poly(ctx, [(x0 - 12 * s, y1), (x1 + 12 * s, y1), (x1 + 12 * s, y1 + 12 * s), (x0 - 12 * s, y1 + 12 * s)], wood, lw=1.2 * s)
+    for xa in (x0 - 12 * s, x1):
+        _poly(ctx, [(xa, y0), (xa + 12 * s, y0), (xa + 12 * s, y1), (xa, y1)], wood, lw=1.2 * s)
+    blind_h = (y1 - y0) * (0.36 + 0.02 * math.sin(t * 0.5))
+    _poly(ctx, [(x0, y0), (x1, y0), (x1, y0 + blind_h), (x0, y0 + blind_h)], L.tone((0.74, 0.62, 0.38), k), lw=1.0 * s)
+    ctx.new_path()
+    for j in range(1, 24):
+        xx = x0 + (x1 - x0) * j / 24
+        ctx.move_to(xx, y0)
+        ctx.line_to(xx, y0 + blind_h)
+    ctx.set_line_width(0.9 * s)
+    _rgb(ctx, L.face_dark((0.74, 0.62, 0.38)), 0.6)
+    ctx.stroke()
+    _seg(ctx, (x0, y0 + blind_h), (x1, y0 + blind_h), 4 * s, L.tone((0.70, 0.58, 0.34), k))
+    for j in range(1, 6):
+        xx = x0 + (x1 - x0) * j / 6
+        _seg(ctx, (xx, y0 + blind_h), (xx, y1), 6 * s, wood)
+
+
+def _lamp_glow(ctx, W, H, t, L, x, y, amount):
+    r = 0.42 * W
+    fl = 1.0 + 0.05 * math.sin(t * 9.0) + 0.03 * math.sin(t * 13.7)
+    g = cairo.RadialGradient(x, y, 0, x, y, r * fl)
+    g.add_color_stop_rgba(0.0, 1.0, 0.76, 0.42, 0.55 * amount)
+    g.add_color_stop_rgba(0.35, 1.0, 0.66, 0.30, 0.22 * amount)
+    g.add_color_stop_rgba(1.0, 1.0, 0.60, 0.25, 0.0)
+    ctx.rectangle(0, 0, W, H)
+    ctx.set_source(g)
+    ctx.fill()
+
+
+def _mid_in(ctx, W, H, t, L, off, den):
+    s = H / 1080.0
+    k = _in_k(L)
+    fy = FLOOR_Y * H
+    g = cairo.LinearGradient(0, fy, 0, H)
+    g.add_color_stop_rgb(0, *L.tone(FLOOR_IN, k * 0.85))
+    g.add_color_stop_rgb(1, *L.tone(FLOOR_IN, k * 1.05))
+    ctx.rectangle(-10, fy, W + 20, H - fy + 10)
+    ctx.set_source(g)
+    ctx.fill()
+    ctx.new_path()                                   # ván sàn, giãn dần về phía người xem
+    y = fy
+    step = 10 * s
+    while y < H:
+        y += step
+        step *= 1.22
+        ctx.move_to(0, y)
+        ctx.line_to(W, y)
+    ctx.set_line_width(1.3 * s)
+    _rgb(ctx, L.face_dark(FLOOR_IN), 0.55)
+    ctx.stroke()
+    door = _rect(DOOR_IN, W, H, -off * 0.2)
+    win = _rect(WIN_IN, W, H, -off * 0.2)
+    _poly(ctx, [(door[0] - 26 * s, fy - 4 * s), (door[2] + 26 * s, fy - 4 * s), (door[2] + 30 * s, fy + 10 * s),
+                (door[0] - 30 * s, fy + 10 * s)], L.tone(TIMBER, k), lw=1.4 * s)       # ngưỡng cửa
+    if not L.cfg["moon"]:                             # vệt nắng qua cửa và cửa sổ
+        sun = L.cfg["sun"]
+        dx = (L.dirn - 0.5) * 0.30 * W
+        for (x0, y0, x1, y1), a in ((door, 0.20), (win, 0.14)):
+            yb = H * 0.97
+            pts = [(x0, y1), (x1, y1), (x1 + dx * 1.2, yb), (x0 + dx * 1.2 - (x1 - x0) * 0.1, yb)]
+            lg = cairo.LinearGradient(0, y1, 0, yb)
+            lg.add_color_stop_rgba(0, sun[0], sun[1], sun[2], a)
+            lg.add_color_stop_rgba(1, sun[0], sun[1], sun[2], a * 0.25)
+            ctx.new_path()
+            ctx.move_to(*pts[0])
+            for p in pts[1:]:
+                ctx.line_to(*p)
+            ctx.close_path()
+            ctx.set_source(lg)
+            ctx.fill()
+    # chiếu cói + án thư thấp ở bên trái (giữa khung để trống cho nhân vật)
+    mx = -off
+    mat = [(0.08 * W + mx, 0.79 * H), (0.36 * W + mx, 0.79 * H), (0.40 * W + mx, 0.88 * H), (0.04 * W + mx, 0.88 * H)]
+    _poly(ctx, mat, L.tone((0.78, 0.68, 0.44), k), lw=1.2 * s)
+    ctx.new_path()
+    for j in range(1, 9):
+        f = j / 9
+        ctx.move_to(0.08 * W + mx - 0.04 * W * f, 0.79 * H + 0.09 * H * f)
+        ctx.line_to(0.36 * W + mx + 0.04 * W * f, 0.79 * H + 0.09 * H * f)
+    ctx.set_line_width(1.0 * s)
+    _rgb(ctx, L.face_dark((0.78, 0.68, 0.44)), 0.5)
+    ctx.stroke()
+    _poly(ctx, [(0.07 * W + mx, 0.80 * H), (0.37 * W + mx, 0.80 * H), (0.37 * W + mx, 0.81 * H), (0.07 * W + mx, 0.81 * H)],
+          L.tone((0.80, 0.24, 0.20), k), outline=False, alpha=0.7)                      # viền chiếu
+    tw = L.tone((0.36, 0.20, 0.11), k)
+    tx0, tx1, ty = 0.13 * W + mx, 0.31 * W + mx, 0.755 * H
+    L.cast(ctx, (tx0 + tx1) / 2, 0.83 * H, 40 * s, tx1 - tx0)
+    for lx in (tx0 + 10 * s, tx1 - 10 * s):
+        _poly(ctx, [(lx - 6 * s, ty), (lx + 6 * s, ty), (lx + 8 * s, 0.83 * H), (lx - 8 * s, 0.83 * H)], tw, lw=1.2 * s)
+    _poly(ctx, [(tx0 - 8 * s, ty - 14 * s), (tx1 + 8 * s, ty - 14 * s), (tx1 + 8 * s, ty), (tx0 - 8 * s, ty)], tw, lw=1.4 * s)
+    _poly(ctx, [(tx0 - 8 * s, ty - 14 * s), (tx1 + 8 * s, ty - 14 * s), (tx1 + 2 * s, ty - 18 * s), (tx0 - 2 * s, ty - 18 * s)],
+          L.rim((0.36, 0.20, 0.11)), lw=1.0 * s)
+    if den:                                          # đèn dầu đĩa gốm nhỏ trên án thư
+        lx, ly = tx1 - 30 * s, ty - 18 * s
+        _poly(ctx, [(lx - 16 * s, ly), (lx + 16 * s, ly), (lx + 10 * s, ly - 7 * s), (lx - 10 * s, ly - 7 * s)],
+              L.tone((0.62, 0.42, 0.26), 1.0), lw=1.0 * s)
+        fl = 1.0 + 0.12 * math.sin(t * 11.0) + 0.06 * math.sin(t * 17.3)
+        ctx.new_path()
+        ctx.move_to(lx + 4 * s, ly - 7 * s)
+        ctx.curve_to(lx + 12 * s, ly - 12 * s, lx + 8 * s, ly - 22 * s * fl, lx + 6 * s, ly - 26 * s * fl)
+        ctx.curve_to(lx + 2 * s, ly - 18 * s, lx - 2 * s, ly - 11 * s, lx + 4 * s, ly - 7 * s)
+        _rgb(ctx, (1.0, 0.80, 0.35))
+        ctx.fill()
+        amt = {"night": 1.0, "dusk": 0.6}.get(L.tod, 0.30)
+        _lamp_glow(ctx, W, H, t, L, lx + 6 * s, ly - 16 * s, amt)
+    if L.cfg["moon"]:                                # đêm: tối dần ra xa nguồn đèn
+        _poly(ctx, [(-10, -10), (W + 10, -10), (W + 10, H + 10), (-10, H + 10)], (0.03, 0.04, 0.10),
+              outline=False, alpha=0.18 if den else 0.30)
+
+
+def _near_in(ctx, W, H, t, L, off):
+    s = H / 1080.0
+    k = _in_k(L) * 0.8
+    wood = L.tone(TIMBER, k)
+    wood_d = L.face_dark(TIMBER)
+    _poly(ctx, [(-10, -10), (W + 10, -10), (W + 10, 0.045 * H), (-10, 0.045 * H)], wood, lw=2.0 * s)   # xà tiền cảnh
+    per = 1.3 * W
+    for base in (0.015 * W, 0.985 * W):              # cột tiền cảnh trên chân tảng đá
+        for kk in range(-2, 3):
+            x = base + kk * per - off
+            if not (-60 * s < x < W + 60 * s):
+                continue
+            cw = 42 * s
+            _poly(ctx, [(x - cw, -10), (x + cw, -10), (x + cw, H * 0.94), (x - cw, H * 0.94)], wood, lw=2.0 * s)
+            _poly(ctx, [(x + cw * 0.3, -10), (x + cw, -10), (x + cw, H * 0.94), (x + cw * 0.3, H * 0.94)], wood_d,
+                  outline=False, alpha=0.6)
+            _poly(ctx, [(x - cw * 1.5, H * 0.94), (x + cw * 1.5, H * 0.94), (x + cw * 1.8, H + 10), (x - cw * 1.8, H + 10)],
+                  L.tone((0.55, 0.53, 0.50), k), lw=2.0 * s)
+    ctx.new_path()                                   # tua mành tre rủ hai bên xà
+    for i in range(60):
+        f = i / 59.0
+        x = f * W
+        if 0.30 * W < x < 0.70 * W:
+            continue
+        ln = (26 + 10 * ((i * 7) % 3)) * s + 3 * s * math.sin(t * 0.8 + i)
+        ctx.move_to(x, 0.045 * H)
+        ctx.line_to(x + 1.5 * s, 0.045 * H + ln)
+    ctx.set_line_width(3.0 * s)
+    _rgb(ctx, L.tone((0.72, 0.60, 0.36), k))
+    ctx.stroke()
+
+
+def draw(ctx, W, H, t=0.0, cam_x=0.0, layer="all", tod="morning", variant=None, den=None):
+    """Vẽ bối cảnh Cổ Loa thời Ngô. layer: sky|far|mid|near|all.
+    variant=None: ngoài thành như cũ; "noi_that": nội thất nhà gỗ ước lệ nhìn ra sân.
+    den (chỉ với noi_that): đèn dầu trên án thư; None = tự bật lúc chiều tối và đêm."""
     W, H = float(W), float(H)
     L = _Light(tod, W, H)
     if layer not in ("sky", "far", "mid", "near", "all"):
         return
     layers = ["sky", "far", "mid", "near"] if layer == "all" else [layer]
     cam_px = cam_x * PX_PER_M
+    inside = variant == "noi_that"
+    if inside:
+        L.tod = tod if tod in TOD else "morning"
+        if den is None:
+            den = L.tod in ("dusk", "night")
     for name in layers:
         off = cam_px * PARALLAX[name]
         if name == "sky":
             _sky(ctx, W, H, t, L)
         elif name == "far":
-            _far(ctx, W, H, t, L, off)
+            (_far_in if inside else _far)(ctx, W, H, t, L, off)
         elif name == "mid":
-            _mid(ctx, W, H, t, L, off)
+            if inside:
+                _mid_in(ctx, W, H, t, L, off, den)
+            else:
+                _mid(ctx, W, H, t, L, off)
         elif name == "near":
-            _near(ctx, W, H, t, L, off)
+            (_near_in if inside else _near)(ctx, W, H, t, L, off)
