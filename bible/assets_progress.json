@@ -1968,8 +1968,8 @@
  "CV10": {
   "kind": "animals",
   "ten": "Cá sấu đầm lầy",
-  "ok": true,
-  "nguong": 5,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Hình thể, trang phục": 5,
    "Chuyển động cơ thể": 6,
@@ -1979,7 +1979,8 @@
    "Hai con cá sấu chồng lên nhau và con trái bị cắt mép khung vì nhân vật quá dài (~400 đơn vị, từ đuôi đến mõm)",
    "Chân to, dài và chìa thẳng xuống như treo lơ lửng dưới thân, không khớp vào hông/vai",
    "Chân không có dáng bơi (gập ra sau sát thân), đầu gối quá to",
-   "Đuôi quá dài làm tổng bề ngang phình ra"
+   "Đuôi quá dài làm tổng bề ngang phình ra",
+   "Opus duyệt ảnh: Các động tác chồng lên nhau: đầu con bên trái đè lên đuôi con bên phải. Đuôi và thân con bên trái bị cắt ra ngoài mép khung. Chân thõng xuống dưới bụng như rời khỏi thân, không bò bám đất như cá sấu. Con vật vượt khỏi kích thước ô, cần thu nhỏ hoặc căn lại khung."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -1988,7 +1989,11 @@
    18099
   ],
   "cost_usd": 0.3004,
-  "file": "engine/assets/animals/CV10.py"
+  "file": "engine/assets/animals/CV10.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Các động tác chồng lên nhau: đầu con bên trái đè lên đuôi con bên phải. Đuôi và thân con bên trái bị cắt ra ngoài mép khung. Chân thõng xuống dưới bụng như rời khỏi thân, không bò bám đất như cá sấu. Con vật vượt khỏi kích thước ô, cần thu nhỏ hoặc căn lại khung."
+  }
  },
  "CV09": {
   "kind": "animals",
@@ -6203,7 +6208,11 @@
    21165
   ],
   "cost_usd": 0.337,
-  "file": "engine/assets/characters/NV102.py"
+  "file": "engine/assets/characters/NV102.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV100": {
   "kind": "characters",
@@ -6346,8 +6355,8 @@
  "NV107": {
   "kind": "characters",
   "ten": "Bô lão Diên Hồng",
-  "ok": true,
-  "nguong": 5,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -6361,7 +6370,8 @@
    "Mặt cầu có vòng nét mảnh bên trong tạo cảm giác vân quả dừa, làm khuôn mặt bẩn ở cỡ nhỏ.",
    "Đầu ở khung toàn thân hơi nhỏ, biểu cảm khó đọc.",
    "Cận cảnh khi nói thì đầu chỉ lắc nhẹ theo nhịp thở, không gật theo khẩu hình.",
-   "Bóng dưới chân khi nằm vẫn là elip nhỏ đặt dưới chân đứng."
+   "Bóng dưới chân khi nằm vẫn là elip nhỏ đặt dưới chân đứng.",
+   "Opus duyệt ảnh: Bust quá to, các bust tràn và chồng lên nhau, hàng dưới bị cắt mép; mặt bô lão mờ, khó đọc."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6370,7 +6380,11 @@
    21511
   ],
   "cost_usd": 0.3423,
-  "file": "engine/assets/characters/NV107.py"
+  "file": "engine/assets/characters/NV107.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust quá to, các bust tràn và chồng lên nhau, hàng dưới bị cắt mép; mặt bô lão mờ, khó đọc."
+  }
  },
  "NV106": {
   "kind": "characters",
@@ -6504,13 +6518,17 @@
    1513
   ],
   "cost_usd": 0.0392,
-  "file": "engine/assets/characters/NV117.py"
+  "file": "engine/assets/characters/NV117.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV115": {
   "kind": "characters",
   "ten": "Lý Hằng",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -6533,7 +6551,11 @@
    21718
   ],
   "cost_usd": 0.343,
-  "file": "engine/assets/characters/NV115.py"
+  "file": "engine/assets/characters/NV115.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV118": {
   "kind": "characters",
@@ -6573,8 +6595,8 @@
  "NV119": {
   "kind": "characters",
   "ten": "Trương Văn Hổ",
-  "ok": true,
-  "nguong": 5,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6588,7 +6610,8 @@
    "Mắt nhỏ và dính sát mũi, ở cỡ nhỏ chỉ còn là chấm nên khó đọc cảm xúc.",
    "Chòm râu quá nhỏ, gần như dính vào cằm, nên đặc điểm nhận dạng yếu.",
    "Khẩu hình A/E/I/O/U/F ở cỡ nhỏ còn nhỏ, các hình khó phân biệt nhau.",
-   "Ở chế độ full, đầu nhỏ so với thân nên khuôn mặt khó đọc."
+   "Ở chế độ full, đầu nhỏ so với thân nên khuôn mặt khó đọc.",
+   "Opus duyệt ảnh: Bust vỡ hình: đầu tách rời, lơ lửng phía trên thân áo giáp, không có cổ nối; thân to tràn ô, chồng lên hàng dưới."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6597,13 +6620,17 @@
    21472
   ],
   "cost_usd": 0.2875,
-  "file": "engine/assets/characters/NV119.py"
+  "file": "engine/assets/characters/NV119.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: đầu tách rời, lơ lửng phía trên thân áo giáp, không có cổ nối; thân to tràn ô, chồng lên hàng dưới."
+  }
  },
  "NV116": {
   "kind": "characters",
   "ten": "Lý Quán",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -6625,13 +6652,17 @@
    19314
   ],
   "cost_usd": 0.3141,
-  "file": "engine/assets/characters/NV116.py"
+  "file": "engine/assets/characters/NV116.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV127": {
   "kind": "characters",
   "ten": "Lữ Nghị",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6655,7 +6686,11 @@
    22768
   ],
   "cost_usd": 0.2978,
-  "file": "engine/assets/characters/NV127.py"
+  "file": "engine/assets/characters/NV127.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV121": {
   "kind": "characters",
@@ -6722,13 +6757,17 @@
    1089
   ],
   "cost_usd": 0.0353,
-  "file": "engine/assets/characters/NV120.py"
+  "file": "engine/assets/characters/NV120.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV128": {
   "kind": "characters",
   "ten": "Hoàng Phúc",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6752,7 +6791,11 @@
    22500
   ],
   "cost_usd": 0.2946,
-  "file": "engine/assets/characters/NV128.py"
+  "file": "engine/assets/characters/NV128.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV124": {
   "kind": "characters",
@@ -6817,7 +6860,11 @@
    12367
   ],
   "cost_usd": 0.1668,
-  "file": "engine/assets/characters/NV131.py"
+  "file": "engine/assets/characters/NV131.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV134": {
   "kind": "characters",
@@ -6857,7 +6904,7 @@
   "kind": "characters",
   "ten": "Nguyễn Chích",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -6879,7 +6926,11 @@
    21139
   ],
   "cost_usd": 0.2819,
-  "file": "engine/assets/characters/NV139.py"
+  "file": "engine/assets/characters/NV139.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV140": {
   "kind": "characters",
@@ -6952,7 +7003,7 @@
   "kind": "characters",
   "ten": "Trần Nguyên Hãn",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -6977,7 +7028,11 @@
    20976
   ],
   "cost_usd": 0.2768,
-  "file": "engine/assets/characters/NV142.py"
+  "file": "engine/assets/characters/NV142.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV145": {
   "kind": "characters",
@@ -7008,13 +7063,17 @@
    11561
   ],
   "cost_usd": 0.1643,
-  "file": "engine/assets/characters/NV145.py"
+  "file": "engine/assets/characters/NV145.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV141": {
   "kind": "characters",
   "ten": "Lê Ngân",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -7038,13 +7097,17 @@
    22193
   ],
   "cost_usd": 0.2873,
-  "file": "engine/assets/characters/NV141.py"
+  "file": "engine/assets/characters/NV141.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV143": {
   "kind": "characters",
   "ten": "Nguyễn Xí",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -7066,7 +7129,11 @@
    22315
   ],
   "cost_usd": 0.2938,
-  "file": "engine/assets/characters/NV143.py"
+  "file": "engine/assets/characters/NV143.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV144": {
   "kind": "characters",
@@ -7098,7 +7165,11 @@
    1132
   ],
   "cost_usd": 0.0369,
-  "file": "engine/assets/characters/NV144.py"
+  "file": "engine/assets/characters/NV144.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV150": {
   "kind": "characters",
@@ -7172,8 +7243,8 @@
  "NV147": {
   "kind": "characters",
   "ten": "Lý Triện",
-  "ok": true,
-  "nguong": 7,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -7189,7 +7260,8 @@
    "Toàn thân: người cưỡi hơi cứng. Chân gập gần như thẳng đứng và không ôm bụng ngựa, thân không nhún theo nhịp phi. Giáo ở các khung idle, walk, run gần như cùng một góc, ít khác biệt giữa các động tác.",
    "Tư thế die/dead: nhân vật xoay -95° trông như đang bay lơ lửng sát mép bóng, đầu chưa chạm đất và bóng dưới chân chưa khớp với thân nằm. Nên hạ gốc xoay và kéo dài bóng theo thân nằm.",
    "Ngựa: ánh sáng chỉ có vài vệt sáng và vệt tối ở thân, cổ và đùi chưa đổ khối rõ. Bóng ngựa là một elip phẳng chưa đổ lệch theo hướng sáng, và các chân xa chỉ tối hơn màu thân, chưa có bóng đổ lên bụng.",
-   "Hiệu năng 23 ms, nằm trong giới hạn 50 ms. Chưa phát hiện lỗi chạy, nên chưa cần viết lại module."
+   "Hiệu năng 23 ms, nằm trong giới hạn 50 ms. Chưa phát hiện lỗi chạy, nên chưa cần viết lại module.",
+   "Opus duyệt ảnh: Thân áo phình to quá khổ, tràn và chồng lên nhau giữa các bust; cận cảnh bị cắt mất đầu/vai, vỡ hình"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -7198,13 +7270,17 @@
    12779
   ],
   "cost_usd": 0.1763,
-  "file": "engine/assets/characters/NV147.py"
+  "file": "engine/assets/characters/NV147.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Thân áo phình to quá khổ, tràn và chồng lên nhau giữa các bust; cận cảnh bị cắt mất đầu/vai, vỡ hình"
+  }
  },
  "NV146": {
   "kind": "characters",
   "ten": "Lê Thạch",
-  "ok": true,
-  "nguong": 5,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -7219,7 +7295,8 @@
    "Mũi quá mờ, không có lỗ mũi nên mặt thiếu nhận diện.",
    "Lưỡi vẽ lòi ra ngoài miệng (fear/shout/O), trông như lỗi.",
    "Cảnh ngã ngựa: người ngã đè lên chân ngựa, silhouette rối.",
-   "Ria và râu quá nhỏ, mất đặc trưng của tướng."
+   "Ria và râu quá nhỏ, mất đặc trưng của tướng.",
+   "Opus duyệt ảnh: Ngựa và người cưỡi lệch nhau, kỵ sĩ lơ lửng/không ngồi đúng trên lưng ngựa; ở bust cây giáo cắm xuyên ngang người và mặt, vỡ bố cục"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -7228,7 +7305,11 @@
    24052
   ],
   "cost_usd": 0.3083,
-  "file": "engine/assets/characters/NV146.py"
+  "file": "engine/assets/characters/NV146.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Ngựa và người cưỡi lệch nhau, kỵ sĩ lơ lửng/không ngồi đúng trên lưng ngựa; ở bust cây giáo cắm xuyên ngang người và mặt, vỡ bố cục"
+  }
  },
  "NV148": {
   "kind": "characters",
@@ -7258,7 +7339,11 @@
    12642
   ],
   "cost_usd": 0.179,
-  "file": "engine/assets/characters/NV148.py"
+  "file": "engine/assets/characters/NV148.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV156": {
   "kind": "characters",
@@ -7361,13 +7446,17 @@
    12848
   ],
   "cost_usd": 0.1789,
-  "file": "engine/assets/characters/NV152.py"
+  "file": "engine/assets/characters/NV152.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV157": {
   "kind": "characters",
   "ten": "Lý Khánh",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -7390,7 +7479,11 @@
    20843
   ],
   "cost_usd": 0.2727,
-  "file": "engine/assets/characters/NV157.py"
+  "file": "engine/assets/characters/NV157.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV151": {
   "kind": "characters",
@@ -7427,7 +7520,7 @@
   "kind": "characters",
   "ten": "Sơn Thọ",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -7449,7 +7542,11 @@
    23951
   ],
   "cost_usd": 0.311,
-  "file": "engine/assets/characters/NV161.py"
+  "file": "engine/assets/characters/NV161.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV159": {
   "kind": "characters",
@@ -7478,7 +7575,11 @@
    20826
   ],
   "cost_usd": 0.2679,
-  "file": "engine/assets/characters/NV159.py"
+  "file": "engine/assets/characters/NV159.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV162": {
   "kind": "characters",
@@ -7584,7 +7685,7 @@
   "kind": "characters",
   "ten": "Võ Văn Dũng",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -7608,13 +7709,17 @@
    21092
   ],
   "cost_usd": 0.277,
-  "file": "engine/assets/characters/NV169.py"
+  "file": "engine/assets/characters/NV169.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV167": {
   "kind": "characters",
   "ten": "Trần Quang Diệu",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -7639,13 +7744,17 @@
    22112
   ],
   "cost_usd": 0.2875,
-  "file": "engine/assets/characters/NV167.py"
+  "file": "engine/assets/characters/NV167.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV170": {
   "kind": "characters",
   "ten": "Ngô Văn Sở",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -7668,7 +7777,11 @@
    19646
   ],
   "cost_usd": 0.2561,
-  "file": "engine/assets/characters/NV170.py"
+  "file": "engine/assets/characters/NV170.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV165": {
   "kind": "characters",
@@ -7708,7 +7821,7 @@
   "kind": "characters",
   "ten": "Bùi Thị Xuân",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -7731,7 +7844,11 @@
    21846
   ],
   "cost_usd": 0.2892,
-  "file": "engine/assets/characters/NV168.py"
+  "file": "engine/assets/characters/NV168.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV173": {
   "kind": "characters",
@@ -7762,7 +7879,11 @@
    11715
   ],
   "cost_usd": 0.1587,
-  "file": "engine/assets/characters/NV173.py"
+  "file": "engine/assets/characters/NV173.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV174": {
   "kind": "characters",
@@ -7835,8 +7956,8 @@
  "NV171": {
   "kind": "characters",
   "ten": "Phan Văn Lân",
-  "ok": true,
-  "nguong": 5,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -7850,7 +7971,8 @@
    "Cờ cắm sát đầu tướng, chồng lên mặt và khăn nên khuôn mặt bị rối ở cỡ full.",
    "Đầu tướng ở cỡ full quá nhỏ (R 10.5), mắt và miệng khó đọc.",
    "Ngựa thiếu bờm và bóng đổ khối ở bụng và mông, nên trông phẳng hơn so với nhân vật.",
-   "Ở khung die, tay người cưỡi không có động tác phản ứng."
+   "Ở khung die, tay người cưỡi không có động tác phản ứng.",
+   "Opus duyệt ảnh: Toàn thân: ngựa và người chồng chéo, tư thế ngã vỡ hình (ngựa dựng ngược, cờ và khiên rời rạc); bust có thân hình hộp, mặt không có tóc/đầu rõ, khó đọc"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -7859,7 +7981,11 @@
    23759
   ],
   "cost_usd": 0.3105,
-  "file": "engine/assets/characters/NV171.py"
+  "file": "engine/assets/characters/NV171.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Toàn thân: ngựa và người chồng chéo, tư thế ngã vỡ hình (ngựa dựng ngược, cờ và khiên rời rạc); bust có thân hình hộp, mặt không có tóc/đầu rõ, khó đọc"
+  }
  },
  "NV175": {
   "kind": "characters",
@@ -7925,13 +8051,17 @@
    12555
   ],
   "cost_usd": 0.1759,
-  "file": "engine/assets/characters/NV181.py"
+  "file": "engine/assets/characters/NV181.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV176": {
   "kind": "characters",
   "ten": "La Sơn Phu Tử (Nguyễn Thiếp)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -7955,13 +8085,17 @@
    22650
   ],
   "cost_usd": 0.2963,
-  "file": "engine/assets/characters/NV176.py"
+  "file": "engine/assets/characters/NV176.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV180": {
   "kind": "characters",
   "ten": "Hứa Thế Hanh",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -7984,13 +8118,17 @@
    21735
   ],
   "cost_usd": 0.2903,
-  "file": "engine/assets/characters/NV180.py"
+  "file": "engine/assets/characters/NV180.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV177": {
   "kind": "characters",
   "ten": "Lê Chiêu Thống",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -8013,7 +8151,11 @@
    22550
   ],
   "cost_usd": 0.2919,
-  "file": "engine/assets/characters/NV177.py"
+  "file": "engine/assets/characters/NV177.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV179": {
   "kind": "characters",
@@ -8045,13 +8187,17 @@
    12012
   ],
   "cost_usd": 0.1681,
-  "file": "engine/assets/characters/NV179.py"
+  "file": "engine/assets/characters/NV179.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV183": {
   "kind": "characters",
   "ten": "Ô Đại Kinh",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -8077,7 +8223,11 @@
    19500
   ],
   "cost_usd": 0.249,
-  "file": "engine/assets/characters/NV183.py"
+  "file": "engine/assets/characters/NV183.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV186": {
   "kind": "characters",
@@ -8152,7 +8302,7 @@
   "kind": "characters",
   "ten": "Càn Long",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -8175,13 +8325,17 @@
    22996
   ],
   "cost_usd": 0.2995,
-  "file": "engine/assets/characters/NV184.py"
+  "file": "engine/assets/characters/NV184.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV182": {
   "kind": "characters",
   "ten": "Thượng Duy Thăng",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -8203,7 +8357,11 @@
    24942
   ],
   "cost_usd": 0.3284,
-  "file": "engine/assets/characters/NV182.py"
+  "file": "engine/assets/characters/NV182.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV187": {
   "kind": "characters",
@@ -9856,7 +10014,7 @@
   "kind": "settings",
   "ten": "Doanh trại Trương Phụ (đêm)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9877,13 +10035,17 @@
    25182
   ],
   "cost_usd": 0.3965,
-  "file": "engine/assets/settings/BC52.py"
+  "file": "engine/assets/settings/BC52.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC53": {
   "kind": "settings",
   "ten": "Lũng Nhai",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9903,13 +10065,17 @@
    24498
   ],
   "cost_usd": 0.3821,
-  "file": "engine/assets/settings/BC53.py"
+  "file": "engine/assets/settings/BC53.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC54": {
   "kind": "settings",
   "ten": "Rừng Lam Sơn",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 7,
@@ -9930,13 +10096,17 @@
    23936
   ],
   "cost_usd": 0.3787,
-  "file": "engine/assets/settings/BC54.py"
+  "file": "engine/assets/settings/BC54.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC55": {
   "kind": "settings",
   "ten": "Núi Chí Linh",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 7,
    "Cây cối, thiên nhiên": 6,
@@ -9958,13 +10128,17 @@
    20865
   ],
   "cost_usd": 0.274,
-  "file": "engine/assets/settings/BC55.py"
+  "file": "engine/assets/settings/BC55.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC56": {
   "kind": "settings",
   "ten": "Đa Căng – Trà Lân",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9985,7 +10159,11 @@
    26575
   ],
   "cost_usd": 0.3491,
-  "file": "engine/assets/settings/BC56.py"
+  "file": "engine/assets/settings/BC56.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC57": {
   "kind": "settings",
@@ -10012,13 +10190,17 @@
    11905
   ],
   "cost_usd": 0.1478,
-  "file": "engine/assets/settings/BC57.py"
+  "file": "engine/assets/settings/BC57.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC58": {
   "kind": "settings",
   "ten": "Tân Bình – Thuận Hóa",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10040,13 +10222,17 @@
    25614
   ],
   "cost_usd": 0.3349,
-  "file": "engine/assets/settings/BC58.py"
+  "file": "engine/assets/settings/BC58.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC59": {
   "kind": "settings",
   "ten": "Ninh Kiều",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10066,13 +10252,17 @@
    27678
   ],
   "cost_usd": 0.3646,
-  "file": "engine/assets/settings/BC59.py"
+  "file": "engine/assets/settings/BC59.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC60": {
   "kind": "settings",
   "ten": "Đồng lầy Tốt Động – Chúc Động",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 7,
@@ -10093,13 +10283,17 @@
    25996
   ],
   "cost_usd": 0.3363,
-  "file": "engine/assets/settings/BC60.py"
+  "file": "engine/assets/settings/BC60.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC61": {
   "kind": "settings",
   "ten": "Thành Đông Quan – Bồ Đề",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10120,7 +10314,11 @@
    27294
   ],
   "cost_usd": 0.3555,
-  "file": "engine/assets/settings/BC61.py"
+  "file": "engine/assets/settings/BC61.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC62": {
   "kind": "settings",
@@ -10147,7 +10345,11 @@
    1073
   ],
   "cost_usd": 0.0401,
-  "file": "engine/assets/settings/BC62.py"
+  "file": "engine/assets/settings/BC62.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC63": {
   "kind": "settings",
@@ -10185,7 +10387,7 @@
   "kind": "settings",
   "ten": "Lê Hoa (biên giới Vân Nam)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 7,
@@ -10207,7 +10409,11 @@
    24013
   ],
   "cost_usd": 0.3193,
-  "file": "engine/assets/settings/BC64.py"
+  "file": "engine/assets/settings/BC64.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC65": {
   "kind": "settings",
@@ -10269,13 +10475,17 @@
    13607
   ],
   "cost_usd": 0.1908,
-  "file": "engine/assets/settings/BC66.py"
+  "file": "engine/assets/settings/BC66.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC67": {
   "kind": "settings",
   "ten": "Sông Mỹ Tho – Rạch Gầm, Xoài Mút",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10296,13 +10506,17 @@
    26360
   ],
   "cost_usd": 0.3472,
-  "file": "engine/assets/settings/BC67.py"
+  "file": "engine/assets/settings/BC67.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC68": {
   "kind": "settings",
   "ten": "Núi Bân (Phú Xuân)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10324,13 +10538,17 @@
    24578
   ],
   "cost_usd": 0.3255,
-  "file": "engine/assets/settings/BC68.py"
+  "file": "engine/assets/settings/BC68.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC69": {
   "kind": "settings",
   "ten": "Đèo Tam Điệp – sông Gián Khẩu",
-  "ok": true,
-  "nguong": 5,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 6,
@@ -10341,7 +10559,8 @@
    "Khối tam giác kem giữa tiền cảnh trông như kim tự tháp, không đọc là đường đèo và che vùng giữa dưới dành cho nhân vật",
    "Thời gian vẽ 80 ms, vượt giới hạn 50 ms",
    "Đường đi không nối với yên ngựa đèo và không liên hệ với sông",
-   "Bia đá có đoạn code mặt sáng rối, mặt sáng chỉ hiện một phía"
+   "Bia đá có đoạn code mặt sáng rối, mặt sáng chỉ hiện một phía",
+   "Opus duyệt ảnh: Khối tam giác trắng lớn ở giữa tiền cảnh trông như vỡ hình hoặc lều lạc chỗ, che khoảng giữa dưới dành cho nhân vật; thiếu chi tiết đèo và sông đọc được."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -10350,13 +10569,17 @@
    24543
   ],
   "cost_usd": 0.3248,
-  "file": "engine/assets/settings/BC69.py"
+  "file": "engine/assets/settings/BC69.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Khối tam giác trắng lớn ở giữa tiền cảnh trông như vỡ hình hoặc lều lạc chỗ, che khoảng giữa dưới dành cho nhân vật; thiếu chi tiết đèo và sông đọc được."
+  }
  },
  "BC71": {
   "kind": "settings",
   "ten": "Đồn Ngọc Hồi",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10378,13 +10601,17 @@
    25899
   ],
   "cost_usd": 0.3355,
-  "file": "engine/assets/settings/BC71.py"
+  "file": "engine/assets/settings/BC71.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC70": {
   "kind": "settings",
   "ten": "Đồn Hà Hồi",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 7,
    "Cây cối, thiên nhiên": 6,
@@ -10406,13 +10633,17 @@
    23866
   ],
   "cost_usd": 0.3181,
-  "file": "engine/assets/settings/BC70.py"
+  "file": "engine/assets/settings/BC70.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC72": {
   "kind": "settings",
   "ten": "Đồn Khương Thượng – gò Đống Đa",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10434,13 +10665,17 @@
    24537
   ],
   "cost_usd": 0.3252,
-  "file": "engine/assets/settings/BC72.py"
+  "file": "engine/assets/settings/BC72.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC74": {
   "kind": "settings",
   "ten": "Đại Đô (triều Nguyên)",
-  "ok": true,
-  "nguong": 7,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 7,
    "Cây cối, thiên nhiên": 7,
@@ -10452,7 +10687,8 @@
    "Chùm sáng từ cửa sổ rơi xuống nền còn mờ ở buổi sáng và trưa. Bóng cột trên sàn chưa khớp hẳn với hướng ánh sáng ở hoàng hôn.",
    "Cột gần hai mép bị cắt khá sát nên khung hình hơi chật. Dải hoa văn thảm phía trước lặp đều, thiếu nhấn.",
    "Nội thất còn thưa: ngai, hai bàn thấp, bình sứ và lư hương đã đủ nhưng chưa có bình phong hay trướng lông phía sau ngai để nhận ra điện Đại Đô rõ hơn.",
-   "Thời gian vẽ 41 ms, sát ngưỡng 50 ms, nên không thể thêm chi tiết nếu chưa tối ưu: gộp các lệnh stroke của khung cửa và cột."
+   "Thời gian vẽ 41 ms, sát ngưỡng 50 ms, nên không thể thêm chi tiết nếu chưa tối ưu: gộp các lệnh stroke của khung cửa và cột.",
+   "Opus duyệt ảnh: Cửa sổ khung kính kiểu phương Tây, rèm xanh dương; thiếu bầu trời/lớp xa, không đọc được là cung điện Đại Đô thời Nguyên"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -10461,7 +10697,11 @@
    12008
   ],
   "cost_usd": 0.1714,
-  "file": "engine/assets/settings/BC74.py"
+  "file": "engine/assets/settings/BC74.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Cửa sổ khung kính kiểu phương Tây, rèm xanh dương; thiếu bầu trời/lớp xa, không đọc được là cung điện Đại Đô thời Nguyên"
+  }
  },
  "BC73": {
   "kind": "settings",
@@ -10492,13 +10732,17 @@
    1331
   ],
   "cost_usd": 0.0407,
-  "file": "engine/assets/settings/BC73.py"
+  "file": "engine/assets/settings/BC73.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC75": {
   "kind": "settings",
   "ten": "Kinh đô nhà Minh",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 7,
    "Cây cối, thiên nhiên": 6,
@@ -10519,13 +10763,17 @@
    25300
   ],
   "cost_usd": 0.3315,
-  "file": "engine/assets/settings/BC75.py"
+  "file": "engine/assets/settings/BC75.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC76": {
   "kind": "settings",
   "ten": "Tử Cấm Thành (triều Thanh)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -10546,6 +10794,10 @@
    25132
   ],
   "cost_usd": 0.3292,
-  "file": "engine/assets/settings/BC76.py"
+  "file": "engine/assets/settings/BC76.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  }
 }
