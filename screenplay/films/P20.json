@@ -1,0 +1,1032 @@
+{
+  "id": "P20",
+  "title": "Như Nguyệt III – Giảng hòa trên thế thắng",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC31",
+    "BC32",
+    "BC33",
+    "K13",
+    "K14",
+    "K28",
+    "NV071",
+    "NV073",
+    "NV076",
+    "NV077",
+    "NV078",
+    "NV082",
+    "NV083"
+  ],
+  "sources": [
+    "S35",
+    "S36",
+    "S39",
+    "S40",
+    "S41",
+    "S42",
+    "S43"
+  ],
+  "context": "Năm 1077, cuộc kháng chiến đi tới chặng phản công ở Như Nguyệt, rồi giảng hòa. Phim nối với P19, tập trung vào hậu quả của chiến tranh, vai trò của nhiều người và ý nghĩa của việc khôi phục bang giao.",
+  "outcome": "Quân Tống rút, Đại Việt giữ được nền tự chủ. Các vấn đề lãnh thổ hậu chiến còn tiếp tục được xử lý; không coi mọi tranh chấp đã kết thúc trong năm 1077.",
+  "historical_limits": "S35–S36, S39–S43 cung cấp bối cảnh chung; cần đối chiếu thêm chính sử hai bên. Không dựng điều khoản hiệp định, cuộc gặp, lời nói, chi tiết tấn công, số quân, thời điểm trong ngày hay cách các nhân vật lịch sử tử trận. Đồ họa là minh họa không gian. Các vai vô danh là hư cấu nghệ thuật.",
+  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần độc lập kiểm chứng vai trò và kết cục của Hoằng Chân, Chiêu Văn theo nhiều nguồn; không khẳng định chi tiết còn tranh luận.",
+    "Cần xác nhận adapter cho hậu chiến, đạo cụ sinh hoạt và phần đồ họa bang giao; T32/T33 vẫn cần duyệt nội dung.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "Các nhận định bám T32, T33 và S35–S36, S39–S43; phân biệt kết quả chiến tranh và vấn đề hậu chiến."
+    },
+    "story": {
+      "score": 8.0,
+      "evidence": "Ba hồi: bối cảnh kéo dài → cuộc chiến chuyển biến → giảng hòa và đời sống."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh giữ nhịp chuyển tiếp từ P19, không lặp nội dung thơ."
+    },
+    "dialogue": {
+      "score": 7.5,
+      "evidence": "Hai vai vô danh có lời thoại riêng về vật dụng và tương lai; không mạo danh lời lịch sử."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Mở rộng địa cảnh, cận chi tiết, trung cảnh đối thoại; đồ họa dùng nhãn rõ."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "Giữ liên tục chiếc giỏ và mảnh vải qua P18–P20; T32/T33 chỉ xuất hiện một lần."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Chưa có adapter và QA kỹ thuật cho cảnh dân sự/hậu chiến."
+    },
+    "timing": {
+      "score": 7.0,
+      "evidence": "55 phút gồm 18 phút trận tham chiếu, 37 phút cảnh văn học; cần đo thời lượng lời thật."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương xanh nhẹ, hậu cảnh ít chi tiết; tên địa danh tương phản cao",
+      "audio_direction": "Tiếng nước, gió nhẹ, dây đàn dài; không trống thúc",
+      "beats": [
+        "Dòng sông mở màn, tiếp motif cuối P19",
+        "Tựa chương Như Nguyệt III, năm 1077",
+        "Chữ Đại Việt và nhà Tống trên lớp giấy trung tính",
+        "Hòa hình từ bờ nước sang chân dung minh họa NV071",
+        "Đồ họa ba ô chống giữ, phản công, giảng hòa",
+        "Khung rộng trước nhịp sinh hoạt"
+      ],
+      "id": "P20-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Dòng sông mở màn, tiếp motif cuối P19"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Tựa chương Như Nguyệt III, năm 1077"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Chữ Đại Việt và nhà Tống trên lớp giấy trung tính"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Hòa hình từ bờ nước sang chân dung minh họa NV071"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Đồ họa ba ô chống giữ, phản công, giảng hòa"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Khung rộng trước nhịp sinh hoạt"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 30,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta trở lại Như Nguyệt năm một nghìn không trăm bảy mươi bảy. Ở hai chương trước, dòng sông là nơi những sự kiện lịch sử và ký ức văn học gặp nhau. Nhưng câu chuyện của cuộc chiến vẫn chưa kết thúc. Nay bộ phim đi vào chặng cuối và những việc xảy ra sau khi chiến sự dừng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 91,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn từ xa, nước vẫn trôi như mọi ngày. Với những người sống trong thời chiến, thời gian không còn đều đặn như thế. Việc kiếm sống, chăm sóc người thân và giữ lại những đồ vật thân thuộc đều bị ảnh hưởng. Một cuộc chiến kéo dài làm thay đổi nhiều hơn những gì ta có thể nhìn thấy qua tranh vẽ chủ tướng.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 149,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu ghi nhận quân Tống không đạt mục tiêu ban đầu trong cuộc kháng chiến. Phía Đại Việt chuyển sang phản công, rồi đưa ra đề nghị hòa giải. Đó là những mốc chính của chương này; các chi tiết về tình hình từng lực lượng cần được đối chiếu thay vì lấy hình ảnh minh họa làm bằng chứng.",
+          "label": "narration"
+        },
+        {
+          "start": 185,
+          "end": 205,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh sẽ cùng các bạn nhìn lại cả kết quả ấy và ý nghĩa của việc chiến tranh chấm dứt. Một bản tóm lược lịch sử cần nói ai giành được mục tiêu, nhưng một bộ phim cũng cần hỏi đời sống con người được trả lại như thế nào.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh tản sáng qua tán cây; nền và mặt giữ cân bằng",
+      "audio_direction": "Tiếng vải, quai giỏ, gió; không lời nhạc",
+      "beats": [
+        "Cận đường may giỏ đã có ở tập trước",
+        "Hai vai vô danh nhìn vật rồi nhìn nhau",
+        "Một người kê chiếc giỏ, người kia giữ mảnh vải",
+        "Đổi cỡ trung giữ đường mắt",
+        "Vệt sáng đi qua mặt gỗ",
+        "Giữ cảnh im trước lời MC"
+      ],
+      "id": "P20-S02",
+      "start": 240,
+      "end": 420,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cận đường may giỏ đã có ở tập trước"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hai vai vô danh nhìn vật rồi nhìn nhau"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Một người kê chiếc giỏ, người kia giữ mảnh vải"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Đổi cỡ trung giữ đường mắt"
+        },
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Vệt sáng đi qua mặt gỗ"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Giữ cảnh im trước lời MC"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 268,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người không tên của những tập trước trở lại với một chiếc giỏ đã được sửa nhiều lần. Đối với họ, công việc nhỏ này đã trở thành một thói quen. Họ không phải nhân vật có hồ sơ trong sử sách; họ giúp người xem hình dung sự lâu dài của những ngày bất định.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 307,
+          "speaker": "Quân lính",
+          "text": "Lần này tôi buộc quai chắc hơn rồi. Hồi trước ở nhà, tôi nghĩ thứ gì cũ thì đổi thứ khác. Bây giờ một vật quen thuộc cũng làm mình nhớ đến căn nhà, đến việc sửa đồ cùng người thân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335,
+          "end": 352,
+          "speaker": "Quân lính",
+          "text": "Tôi giữ lại mảnh vải này. Khi có dịp trở về, tôi sẽ dùng nó gói vài món nhỏ. Không phải quà quý, chỉ là muốn có thứ gì đó trong tay khi gặp lại những người đã lâu không gặp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 380,
+          "end": 397,
+          "speaker": "Ngọc Linh",
+          "text": "Không có lời tiên báo chiến thắng trong cuộc đối thoại. Hãy để họ tiếp tục việc làm bình thường, để phần sau của phim kể kết quả bằng nguồn lịch sử, không bằng những suy nghĩ được đặt vào đầu người thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC32",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng chữ trên nền giấy xám ấm, các vùng sáng đồng đều",
+      "audio_direction": "Nhạc dây nhẹ, tiếng giấy; một nhịp lặng giữa hai tên",
+      "beats": [
+        "Chữ Hoằng Chân và Chiêu Văn hiện cạnh nhau",
+        "Hai chân dung minh họa tách riêng NV076 và NV077",
+        "Chú thích vai trò thủy quân theo nguồn",
+        "Hai ô tư liệu và vấn đề nghiên cứu",
+        "Chuyển hình nước BC31 không tái hiện vị trí",
+        "Giữ tên hai nhân vật trong nhịp chuyển"
+      ],
+      "id": "P20-S03",
+      "start": 420,
+      "end": 600,
+      "beat_timeline": [
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chữ Hoằng Chân và Chiêu Văn hiện cạnh nhau"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hai chân dung minh họa tách riêng NV076 và NV077"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Chú thích vai trò thủy quân theo nguồn"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Hai ô tư liệu và vấn đề nghiên cứu"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Chuyển hình nước BC31 không tái hiện vị trí"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Giữ tên hai nhân vật trong nhịp chuyển"
+        }
+      ],
+      "lines": [
+        {
+          "start": 425,
+          "end": 444,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những công trình viết về cuộc kháng chiến, Hoằng Chân và Chiêu Văn là hai tên thường xuất hiện cùng với hoạt động của thủy quân. Việc nhắc tới họ nhắc chúng ta rằng những sự kiện lớn không chỉ có một nhân vật trung tâm.",
+          "label": "narration"
+        },
+        {
+          "start": 470,
+          "end": 490,
+          "speaker": "Ngọc Linh",
+          "text": "Các bản kể khác nhau có thể dành độ dài khác nhau cho từng người. Ngay cả khi một kết quả chung đã được xác lập, những câu hỏi về vai trò cụ thể hoặc kết cục của các nhân vật vẫn cần được so sánh với văn bản lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 515,
+          "end": 534,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình cho thấy hai chân dung được thiết kế theo quy ước tạo hình của dự án. Không có căn cứ để nói đó là diện mạo thật, cũng không có lời nói được xác nhận để diễn như một cảnh đối thoại lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 560,
+          "end": 577,
+          "speaker": "Ngọc Linh",
+          "text": "Chương phim giữ tên của họ trong mạch kể chung, rồi chuyển sang sự kiện Như Nguyệt. Như vậy người xem nhận biết được vai trò lịch sử mà không phải ghi nhớ những chi tiết do điện ảnh tự tạo ra.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng trung tính trên chữ, cảnh nước giảm bão hòa nhẹ",
+      "audio_direction": "Nền nước, âm đàn nhỏ, dừng nền khi tên nguồn hiện",
+      "beats": [
+        "Cận trang mục lục có tên Như Nguyệt",
+        "Đồ họa hai vế mục tiêu ban đầu và kết quả",
+        "Tên Quách Quỳ, Triệu Tiết và Lý Thường Kiệt hiện riêng",
+        "Cận nếp giấy, hòa hình sang sông",
+        "Hiện nhãn minh họa không phải chứng cứ hiện trường",
+        "Tựa T32, chuyển âm theo nhịp cuối"
+      ],
+      "id": "P20-S04",
+      "start": 600,
+      "end": 840,
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Cận trang mục lục có tên Như Nguyệt"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Đồ họa hai vế mục tiêu ban đầu và kết quả"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Tên Quách Quỳ, Triệu Tiết và Lý Thường Kiệt hiện riêng"
+        },
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Cận nếp giấy, hòa hình sang sông"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Hiện nhãn minh họa không phải chứng cứ hiện trường"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Tựa T32, chuyển âm theo nhịp cuối"
+        }
+      ],
+      "lines": [
+        {
+          "start": 605,
+          "end": 629,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép về cuộc chiến giúp chúng ta nhận ra sự khác biệt giữa mục tiêu ban đầu và kết quả sau cùng. Việc Đại Việt giữ được nền tự chủ là điều quan trọng đối với lịch sử của giai đoạn này. Những diễn biến cụ thể phải được đọc trong bối cảnh của toàn bộ cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 665,
+          "end": 688,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt dưới triều Lý và nhà Tống là hai chính thể có lịch sử, bộ máy và quan hệ ngoại giao riêng. Không nên biến họ thành hai nhóm nhân vật chỉ có một màu tính cách. Những quyết định quân sự và ngoại giao có hậu quả đối với nhiều cộng đồng ở cả hai phía.",
+          "label": "narration"
+        },
+        {
+          "start": 725,
+          "end": 744,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đoạn phim kế tiếp, lời dẫn sẽ trình bày sự chuyển biến của cuộc chiến tại Như Nguyệt. Hình ảnh không thay thế các tài liệu còn phải khảo cứu, đặc biệt khi chúng ta chưa có sự thống nhất về một số chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 785,
+          "end": 799,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, ta sẽ trở lại với câu hỏi lớn hơn: khi đã đạt được mục tiêu bảo vệ đất nước, điều gì làm cho sự chấm dứt chiến tranh có ý nghĩa lâu dài?",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T32",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T32",
+      "id": "P20-S05",
+      "start": 840,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 1120,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T32"
+        },
+        {
+          "start": 1120,
+          "end": 1400,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1400,
+          "end": 1680,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời dịu sau đoạn cao trào; giữ tông lạnh nhất quán",
+      "audio_direction": "Hạ nhạc, nước và tiếng gió; không hiệu ứng chiến đấu",
+      "beats": [
+        "Trở lại cảnh sông cuối T32",
+        "Chữ sự chuyển biến của cuộc chiến",
+        "Hòa hai bảng tên T32 và T33",
+        "Giữ trống không gian nhìn ra nước",
+        "Chân dung minh họa NV071 xuất hiện riêng",
+        "Chuyển sang cảnh đôi nhân vật vô danh"
+      ],
+      "id": "P20-S06",
+      "start": 1680,
+      "end": 1860,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1710,
+          "description": "Trở lại cảnh sông cuối T32"
+        },
+        {
+          "start": 1710,
+          "end": 1740,
+          "description": "Chữ sự chuyển biến của cuộc chiến"
+        },
+        {
+          "start": 1740,
+          "end": 1770,
+          "description": "Hòa hai bảng tên T32 và T33"
+        },
+        {
+          "start": 1770,
+          "end": 1800,
+          "description": "Giữ trống không gian nhìn ra nước"
+        },
+        {
+          "start": 1800,
+          "end": 1830,
+          "description": "Chân dung minh họa NV071 xuất hiện riêng"
+        },
+        {
+          "start": 1830,
+          "end": 1860,
+          "description": "Chuyển sang cảnh đôi nhân vật vô danh"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1685,
+          "end": 1703,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc phản công tại Như Nguyệt là một bước ngoặt trong câu chuyện của chương này. Qua những ghi nhận về kết quả, có thể thấy mục tiêu của quân Tống không đạt được và điều kiện để kết thúc cuộc chiến dần hình thành.",
+          "label": "narration"
+        },
+        {
+          "start": 1730,
+          "end": 1750,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy nhiên kết quả trên chiến trường và việc khôi phục đời sống là hai câu chuyện khác nhau. Câu chuyện thứ nhất cho biết bên nào đã đạt mục tiêu. Câu chuyện thứ hai kéo dài qua những ngày, những mùa và cả những nỗ lực ngoại giao về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1775,
+          "end": 1794,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây chúng ta không thêm một đoạn hành động lớn chỉ để nối hai mốc lịch sử. Nhịp phim chuyển từ sự căng thẳng sang hậu quả; nếu chiến sự đã thay đổi, những con người trong đó cũng cần thời gian để trở lại đời thường.",
+          "label": "narration"
+        },
+        {
+          "start": 1820,
+          "end": 1833,
+          "speaker": "Ngọc Linh",
+          "text": "Phần giảng hòa sẽ được kể ở đúng vị trí trong dòng thời gian. Trước khi đến đó, hãy nhìn thêm một lần vào những con người không được ghi tên.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều tán mềm; khuôn mặt rõ, không dùng màu bi kịch quá mức",
+      "audio_direction": "Tiếng giỏ đặt xuống, nước, không nhạc trong lời đáp",
+      "beats": [
+        "Chiếc giỏ đặt trên nền khô",
+        "Người thứ nhất tháo dây thừa, đường tay rõ",
+        "Người thứ hai gấp mảnh vải thành bốn",
+        "Trung cảnh hai người trao đổi không đổi trục",
+        "Cận mặt người nghe lắng lại",
+        "Giữ âm nước trong nhịp cuối"
+      ],
+      "id": "P20-S07",
+      "start": 1860,
+      "end": 2100,
+      "beat_timeline": [
+        {
+          "start": 1860,
+          "end": 1900,
+          "description": "Chiếc giỏ đặt trên nền khô"
+        },
+        {
+          "start": 1900,
+          "end": 1940,
+          "description": "Người thứ nhất tháo dây thừa, đường tay rõ"
+        },
+        {
+          "start": 1940,
+          "end": 1980,
+          "description": "Người thứ hai gấp mảnh vải thành bốn"
+        },
+        {
+          "start": 1980,
+          "end": 2020,
+          "description": "Trung cảnh hai người trao đổi không đổi trục"
+        },
+        {
+          "start": 2020,
+          "end": 2060,
+          "description": "Cận mặt người nghe lắng lại"
+        },
+        {
+          "start": 2060,
+          "end": 2100,
+          "description": "Giữ âm nước trong nhịp cuối"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1865,
+          "end": 1885,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc giỏ của hai nhân vật hư cấu đã đi qua nhiều chương. Lúc đầu nó là vật dụng bị hỏng; bây giờ nó trở thành biểu tượng của việc gìn giữ. Hai người ngồi cạnh nhau, tiếp tục công việc, không chứng kiến một cuộc hành động lịch sử nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1925,
+          "end": 1941,
+          "speaker": "Quân lính",
+          "text": "Nếu một ngày được về nhà, tôi muốn tự sửa lại cái mái trước. Một mùa mưa nữa đến, không biết chỗ dột cũ đã hỏng hơn chưa. Tôi chỉ mong người ở nhà vẫn có chỗ khô để ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1985,
+          "end": 2004,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn làm một cái giỏ khác cho đứa nhỏ. Nó hay nhặt những thứ con con rồi giấu vào túi. Lâu nay tôi chỉ nghĩ đến những việc phải làm ngay. Giờ nhắc đến mùa mưa, tôi mới thấy mình còn nhiều việc muốn làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2045,
+          "end": 2065,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời đó không phải tư liệu về một người lính cụ thể. Chúng là phần hư cấu của bộ phim, đặt bên cạnh những mốc lịch sử đã biết để nhắc rằng chiến tranh và hòa bình đều được con người trải nghiệm trong đời sống hằng ngày.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC32",
+      "camera": "high",
+      "label": "historical",
+      "light": "Phông giấy sạch, ba lớp chữ cùng tông trắng ngà",
+      "audio_direction": "Âm bút, nhạc nền tối giản; giữ khoảng lặng cuối",
+      "beats": [
+        "Ba ô kết quả quân sự, chấm dứt chiến sự, bang giao",
+        "Từng ô sáng nhẹ theo lời MC",
+        "Dấu ngoặc chú thích không phải văn bản hiệp ước",
+        "Hai tên triều đại trên hai nền cân bằng",
+        "Hòa hình bảng chữ về sông",
+        "Tựa giảng hòa chưa hiện chi tiết"
+      ],
+      "id": "P20-S08",
+      "start": 2100,
+      "end": 2280,
+      "beat_timeline": [
+        {
+          "start": 2100,
+          "end": 2130,
+          "description": "Ba ô kết quả quân sự, chấm dứt chiến sự, bang giao"
+        },
+        {
+          "start": 2130,
+          "end": 2160,
+          "description": "Từng ô sáng nhẹ theo lời MC"
+        },
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "Dấu ngoặc chú thích không phải văn bản hiệp ước"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "Hai tên triều đại trên hai nền cân bằng"
+        },
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Hòa hình bảng chữ về sông"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Tựa giảng hòa chưa hiện chi tiết"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2105,
+          "end": 2124,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nói tới cuối cuộc chiến, cần phân biệt ba việc. Đó là kết quả cuộc kháng chiến, sự chấm dứt chiến sự và quá trình xử lý quan hệ giữa hai triều đình. Chúng gắn với nhau nhưng không diễn ra như một sự kiện duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2150,
+          "end": 2174,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn ghi nhận phía Đại Việt chủ động đề nghị hòa giải sau những chuyển biến của cuộc chiến, và quân Tống rút. Đó là mạch chính mà bộ phim sẽ kể. Chúng ta không giả định đã có một cuộc gặp trực tiếp hoặc một văn bản còn nguyên đủ điều khoản để quay như cảnh ký kết.",
+          "label": "narration"
+        },
+        {
+          "start": 2195,
+          "end": 2212,
+          "speaker": "Ngọc Linh",
+          "text": "Những chuyện liên quan đến lãnh thổ hay trao đổi sau chiến tranh cần được đặt ở thời gian tương ứng. Việc một giai đoạn chiến sự chấm dứt không có nghĩa mọi vấn đề ngoại giao biến mất ngay hôm đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2240,
+          "end": 2254,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, dòng thời gian chuyển sang đoạn giảng hòa. Tên các nhân vật xuất hiện để xác định vai trò, còn lời kể sẽ tránh gán những câu nói không có chứng cứ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T33",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T33",
+      "id": "P20-S09",
+      "start": 2280,
+      "end": 2520,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2360,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T33"
+        },
+        {
+          "start": 2360,
+          "end": 2440,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2440,
+          "end": 2520,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC32",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Bảng thời gian sáng dịu, nền xanh xám; chữ đủ đọc trên điện thoại",
+      "audio_direction": "Âm thanh giấy, nước xa, nhạc chủ đề tiết chế",
+      "beats": [
+        "Tiếp từ chữ giảng hòa ở T33",
+        "Hiện năm 1077 trên nền giấy",
+        "Ô thứ hai ghi hậu chiến, không gán ngày cụ thể",
+        "Chữ ngoại giao và lãnh thổ hiện rõ",
+        "Minh họa trang tư liệu không giả chiếu thư",
+        "Hòa hình sang cảnh nước bình lặng"
+      ],
+      "id": "P20-S10",
+      "start": 2520,
+      "end": 2760,
+      "beat_timeline": [
+        {
+          "start": 2520,
+          "end": 2560,
+          "description": "Tiếp từ chữ giảng hòa ở T33"
+        },
+        {
+          "start": 2560,
+          "end": 2600,
+          "description": "Hiện năm 1077 trên nền giấy"
+        },
+        {
+          "start": 2600,
+          "end": 2640,
+          "description": "Ô thứ hai ghi hậu chiến, không gán ngày cụ thể"
+        },
+        {
+          "start": 2640,
+          "end": 2680,
+          "description": "Chữ ngoại giao và lãnh thổ hiện rõ"
+        },
+        {
+          "start": 2680,
+          "end": 2720,
+          "description": "Minh họa trang tư liệu không giả chiếu thư"
+        },
+        {
+          "start": 2720,
+          "end": 2760,
+          "description": "Hòa hình sang cảnh nước bình lặng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2525,
+          "end": 2547,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng giảng hòa trong lịch sử thường được hiểu cùng với kết quả thắng lợi của cuộc kháng chiến chống Tống. Việc giữ vững nền tự chủ tạo điều kiện để Đại Việt bước vào một giai đoạn khác, không chỉ đối phó với chiến sự mà còn khôi phục quan hệ bang giao.",
+          "label": "narration"
+        },
+        {
+          "start": 2585,
+          "end": 2604,
+          "speaker": "Ngọc Linh",
+          "text": "Các vấn đề liên quan tới vùng đất biên giới trong những năm về sau không nên được đưa hết vào một cảnh năm một nghìn không trăm bảy mươi bảy. Để hiểu trọn vẹn chúng, phải đọc tiếp các nguồn về quá trình ngoại giao hậu chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2645,
+          "end": 2671,
+          "speaker": "Ngọc Linh",
+          "text": "Đôi khi phim lịch sử dùng một cảnh trao văn thư như hình ảnh kết thúc. Với chương này, lựa chọn tốt hơn là lời dẫn và dòng thời gian. Chúng ta không có lý do để chế một bản hiệp định, một ấn tín hay một cuộc đối đáp rồi để người xem tưởng đó là hình ảnh dựa trên văn bản thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2705,
+          "end": 2722,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói chắc ở mức khái quát là cuộc kháng chiến đã bảo vệ được nền tự chủ. Ý nghĩa đó vẫn có thể được diễn đạt rõ ràng mà không cần lấp những khoảng trống trong tư liệu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Nắng ấm hơn từng lớp nhưng không giả một thời khắc lịch sử",
+      "audio_direction": "Tiếng dây giỏ, bước nhẹ, nền sáo mộc",
+      "beats": [
+        "Cận mảnh vải được gói gọn",
+        "Người thứ nhất đưa đoạn dây cho bạn",
+        "Trung hai người sắp đồ cùng trục",
+        "Người thứ hai đặt phần dây vào giỏ",
+        "Nhìn rộng ra khoảng trống bên nước",
+        "Giữ hình giỏ trước chuyển tiếp"
+      ],
+      "id": "P20-S11",
+      "start": 2760,
+      "end": 2940,
+      "beat_timeline": [
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Cận mảnh vải được gói gọn"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Người thứ nhất đưa đoạn dây cho bạn"
+        },
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Trung hai người sắp đồ cùng trục"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Người thứ hai đặt phần dây vào giỏ"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Nhìn rộng ra khoảng trống bên nước"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Giữ hình giỏ trước chuyển tiếp"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2765,
+          "end": 2783,
+          "speaker": "Ngọc Linh",
+          "text": "Trong đoạn hư cấu cuối, hai người chỉ còn một việc với chiếc giỏ: buộc lại đồ dùng. Họ không biết hết những gì sử sách sẽ ghi, nhưng những mong muốn nhỏ mà họ đã nhắc tới từ các tập trước vẫn còn.",
+          "label": "narration"
+        },
+        {
+          "start": 2810,
+          "end": 2824,
+          "speaker": "Quân lính",
+          "text": "Anh cầm phần dây còn lại đi. Nếu về nhà được, nhớ sửa cái mái trước khi mùa mưa tới. Đừng để chiếc giỏ này chỉ nằm một góc; còn dùng được thì cứ dùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2855,
+          "end": 2873,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ giữ nó. Tôi muốn một ngày nào đó kể cho đứa nhỏ nghe chuyện có lúc người ta mong nhất chỉ là trở về và ngồi ăn một bữa cơm yên ổn. Chuyện ấy không cần có người thắng trong lời kể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2900,
+          "end": 2918,
+          "speaker": "Ngọc Linh",
+          "text": "Máy giữ lại khoảng lặng khi họ xếp xong đồ. Một đoạn phim về cuộc chiến không nhất thiết kết bằng hành động lớn. Tiếng nước, một món đồ quen và ý nghĩ về đời sống bình thường đủ để mở đường cho lời kết.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng tổng kết chữ tối trên nền giấy sáng; hình nước mờ bên dưới",
+      "audio_direction": "Nhạc nền nhẹ có khoảng thở; âm giấy",
+      "beats": [
+        "Dòng chữ giai đoạn 1075–1077",
+        "Nối các tên Khâm–Liêm–Ung, Như Nguyệt bằng niên biểu, không tuyến hành quân",
+        "Ô văn học ghi Nam quốc sơn hà, dị bản",
+        "Ô kết quả ghi bảo vệ nền tự chủ",
+        "Ô hậu chiến ghi tiếp tục khảo cứu bang giao",
+        "Thu nhỏ đồ họa và trở lại sông"
+      ],
+      "id": "P20-S12",
+      "start": 2940,
+      "end": 3120,
+      "beat_timeline": [
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Dòng chữ giai đoạn 1075–1077"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Nối các tên Khâm–Liêm–Ung, Như Nguyệt bằng niên biểu, không tuyến hành quân"
+        },
+        {
+          "start": 3000,
+          "end": 3030,
+          "description": "Ô văn học ghi Nam quốc sơn hà, dị bản"
+        },
+        {
+          "start": 3030,
+          "end": 3060,
+          "description": "Ô kết quả ghi bảo vệ nền tự chủ"
+        },
+        {
+          "start": 3060,
+          "end": 3090,
+          "description": "Ô hậu chiến ghi tiếp tục khảo cứu bang giao"
+        },
+        {
+          "start": 3090,
+          "end": 3120,
+          "description": "Thu nhỏ đồ họa và trở lại sông"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2945,
+          "end": 2966,
+          "speaker": "Ngọc Linh",
+          "text": "Qua năm chương của phần nhà Lý chống Tống, người xem đã gặp những địa danh từ Khâm, Liêm và Ung đến Như Nguyệt. Mạch kể chung là cuộc chiến diễn ra trong nhiều hoàn cảnh khác nhau, rồi khép lại bằng kết quả bảo vệ nền tự chủ của Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 2990,
+          "end": 3013,
+          "speaker": "Ngọc Linh",
+          "text": "Nam quốc sơn hà là một phần ký ức văn học gắn với lịch sử. Việc phân biệt các dị bản, tác giả chưa chắc chắn và câu chuyện truyền tụng không làm giảm giá trị của tác phẩm. Ngược lại, nó giúp người xem hiểu vì sao văn học và lịch sử có quan hệ đặc biệt.",
+          "label": "narration"
+        },
+        {
+          "start": 3035,
+          "end": 3057,
+          "speaker": "Ngọc Linh",
+          "text": "Những hình ảnh về bối cảnh, quần áo và đồ vật trong phim được xây dựng theo quy ước mỹ thuật. Mỗi vai hư cấu không phải người lịch sử có tên. Đó là hai lớp kể riêng biệt, giúp ta vừa theo dõi câu chuyện vừa nhận ra giới hạn của kiến thức hiện nay.",
+          "label": "narration"
+        },
+        {
+          "start": 3080,
+          "end": 3093,
+          "speaker": "Ngọc Linh",
+          "text": "Khi xem lại phần này, hãy giữ trong trí nhớ cả kết quả của cuộc kháng chiến lẫn ý nghĩa của hòa bình và việc tiếp tục xây dựng đất nước.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu nước và trời ấm dịu, chữ nguồn không lẫn nền",
+      "audio_direction": "Giai điệu chủ đề nhẹ, tiếng nước, kết không giật",
+      "beats": [
+        "Toàn sông tĩnh có lớp lau gần",
+        "Chữ khép phần nhà Lý, tên các tập P16–P20",
+        "Cận dòng ghi nguồn tham khảo, ghi phạm vi",
+        "Hòa hình chiếc giỏ ước lệ rồi biến mất",
+        "Khung rộng không còn nhân vật",
+        "Chữ kết và một nhịp im"
+      ],
+      "id": "P20-S13",
+      "start": 3120,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3120,
+          "end": 3150,
+          "description": "Toàn sông tĩnh có lớp lau gần"
+        },
+        {
+          "start": 3150,
+          "end": 3180,
+          "description": "Chữ khép phần nhà Lý, tên các tập P16–P20"
+        },
+        {
+          "start": 3180,
+          "end": 3210,
+          "description": "Cận dòng ghi nguồn tham khảo, ghi phạm vi"
+        },
+        {
+          "start": 3210,
+          "end": 3240,
+          "description": "Hòa hình chiếc giỏ ước lệ rồi biến mất"
+        },
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Khung rộng không còn nhân vật"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "Chữ kết và một nhịp im"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3125,
+          "end": 3146,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta khép lại chương Như Nguyệt ở dòng sông đã trở thành hình ảnh xuyên suốt ba tập phim. Dòng nước vẫn trôi. Những sự kiện có thể lùi xa hàng thế kỷ, nhưng câu hỏi về việc gìn giữ đất nước, cuộc sống và sự bình yên vẫn có ý nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 3185,
+          "end": 3205,
+          "speaker": "Ngọc Linh",
+          "text": "Không có một bộ phim nào thay thế được tất cả sử liệu. Những phần chưa chắc chắn cần được tiếp tục khảo cứu, những cảnh hư cấu cần được nhận biết là hư cấu. Sự cẩn trọng ấy giúp việc kể chuyện lịch sử trở nên đáng tin hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 3245,
+          "end": 3269,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin khép lại phần nhà Lý chống Tống tại đây. Những chương tiếp theo sẽ mở ra thời đại khác với bối cảnh và con người khác. Hãy nhớ điều giản dị của chiếc giỏ: những thứ người bình thường muốn giữ lại đôi khi chính là điều lịch sử lớn lao có ý nghĩa bảo vệ.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

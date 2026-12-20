@@ -1,0 +1,867 @@
+{
+  "id": "P17",
+  "title": "Lý Thường Kiệt II – Vây Ung Châu 42 ngày",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC29",
+    "BC30",
+    "K13",
+    "K14",
+    "NV071",
+    "NV072",
+    "NV080",
+    "NV081"
+  ],
+  "sources": [
+    "S35",
+    "S36"
+  ],
+  "context": "Chiến dịch năm 1075–1076 tiếp diễn ở vùng Ung Châu. Tô Giám giữ thành, còn Trương Thủ Tiết là người được sử liệu nhắc trong lực lượng ứng cứu.",
+  "outcome": "Sau một thời gian bị vây, Ung Châu thất thủ, Tô Giám chết và dân cư chịu tổn thất. Đại Việt trở về, quan hệ Lý–Tống vẫn căng thẳng.",
+  "historical_limits": "S35 kể thời gian 42 ngày theo một cách ghi; tên phim giữ Bible nhưng lời dẫn quy nguồn, không dựng lịch hằng ngày. Không mô tả công phá, tàn sát, cách chết hay lời cuối; các cảnh dân thường chỉ tượng trưng và chờ asset đúng.",
+  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "T27/T28 chưa đủ nguồn trực tiếp từ phía Tống; không dùng preset mặc định diễn chi tiết công phá hoặc thiệt hại.",
+    "Tên phim 42 ngày cần duyệt đối chiếu nguồn trước khi coi là số ngày chắc chắn; BC29/BC30 là minh họa.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S35/S36 và bản T27/T28; giữ giới hạn sử liệu."
+    },
+    "story": {
+      "score": 8.0,
+      "evidence": "Mạch truyện từ tin ứng cứu, thời gian kéo dài, đến hậu quả và chuyển về phòng tuyến."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Dẫn lịch sử, đặt câu hỏi về thời gian, tổn thất và người dân."
+    },
+    "dialogue": {
+      "score": 7.5,
+      "evidence": "Đối thoại lính vô danh là hư cấu, không diễn nội tâm Tô Giám."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn cảnh thành, bộ đếm ngày biểu tượng, vật dụng và ánh sáng thay đổi."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T27/T28 đúng thứ tự, không lặp kết quả."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần duyệt adapter cảnh thời gian dài và asset dân sự."
+    },
+    "timing": {
+      "score": 7.0,
+      "evidence": "55 phút, gồm 26 phút trận, thời lượng lời dự kiến."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng tản trên hình thành ước lệ; khói và lửa mặc định tắt",
+      "audio_direction": "Gió cao, tiếng nền gỗ, đàn trầm; chữ hiện khi nhạc nhỏ",
+      "beats": [
+        "Tiêu đề Vây Ung Châu, phụ chú thời lượng theo nguồn",
+        "Dòng thời gian 1075–1076, nối từ P16",
+        "Toàn thành xa, không chỉ rõ cửa hay lối",
+        "Cận bề mặt tường như vật tượng trưng",
+        "Chân dung nhận diện Tô Giám, không nội tâm",
+        "Lùi máy để thấy thành trong môi trường rộng"
+      ],
+      "id": "P17-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Tiêu đề Vây Ung Châu, phụ chú thời lượng theo nguồn"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Dòng thời gian 1075–1076, nối từ P16"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Toàn thành xa, không chỉ rõ cửa hay lối"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cận bề mặt tường như vật tượng trưng"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Chân dung nhận diện Tô Giám, không nội tâm"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Lùi máy để thấy thành trong môi trường rộng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Khi Khâm Châu và Liêm Châu đã đi qua trong mạch kể, Ung Châu trở thành địa danh trung tâm của tập phim này. Trong lịch sử, nơi đây gắn với một cuộc vây hãm kéo dài và những hậu quả nghiêm trọng. Bộ phim không lấy vẻ hùng vĩ của tường thành để che đi hậu quả ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 70,
+          "speaker": "Ngọc Linh",
+          "text": "Tô Giám là viên quan nhà Tống được nhắc tới trong ghi chép về việc giữ Ung Châu. Chúng ta có tên và vai trò của ông, nhưng không có căn cứ để dựng lời cuối, suy nghĩ riêng hoặc từng quyết định của ông trong một căn phòng nào.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 114,
+          "speaker": "Ngọc Linh",
+          "text": "Một tài liệu của Bảo tàng Lịch sử quốc gia kể khoảng thời gian vây thành là bốn mươi hai ngày. Tên phim giữ cách gọi quen thuộc ấy, nhưng bộ phim không giả vờ có đầy đủ nhật ký mỗi ngày để dựng lại chúng.",
+          "label": "narration"
+        },
+        {
+          "start": 140,
+          "end": 158,
+          "speaker": "Ngọc Linh",
+          "text": "Một khoảng thời gian dài trong chiến tranh có ý nghĩa rất khác đối với những người có tên trong sử và đối với những người bình thường. Tập này sẽ giữ cả hai bình diện trong phạm vi những gì chúng ta biết.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC29",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Sương xám trên dãy núi minh họa, không sơ đồ vị trí chiến đấu",
+      "audio_direction": "Tiếng gió qua lá, nốt nhạc căng nhẹ nhưng không trống thúc",
+      "beats": [
+        "Khung núi chậm, tên Côn Lôn quan hiện độc lập",
+        "Cận dòng chữ Trương Thủ Tiết và chức vụ",
+        "Chân dung NV081 trên phông trung tính",
+        "Chữ ứng cứu Ung Châu, không mũi tên hay đường đi",
+        "Góc rộng núi và giấy ghi nguồn",
+        "Cắt dịu sang lời dẫn vùng chiến dịch"
+      ],
+      "id": "P17-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Khung núi chậm, tên Côn Lôn quan hiện độc lập"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận dòng chữ Trương Thủ Tiết và chức vụ"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Chân dung NV081 trên phông trung tính"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chữ ứng cứu Ung Châu, không mũi tên hay đường đi"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Góc rộng núi và giấy ghi nguồn"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cắt dịu sang lời dẫn vùng chiến dịch"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 207,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi kể kết quả tại Ung Châu, sử liệu còn nhắc tới một lực lượng nhà Tống được cử ứng cứu, gắn với tên Trương Thủ Tiết. Sự kiện ở Côn Lôn quan là một phần của diễn biến này. Nhận diện đúng địa danh là điều quan trọng trước khi minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 230,
+          "end": 250,
+          "speaker": "Ngọc Linh",
+          "text": "Côn Lôn quan được nhắc trong ngữ cảnh khu vực Ung Châu. Tên gọi có thể khiến người xem liên tưởng tới những địa danh khác có chữ Côn Lôn. Vì thế chúng ta không sử dụng một bản đồ hiện đại để tùy tiện thế vào vị trí lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 275,
+          "end": 292,
+          "speaker": "Ngọc Linh",
+          "text": "Tài sản núi của phim chỉ cung cấp một hình nền gợi không gian. Nó không chứng minh đường đi, vị trí hay cấu trúc của một trận đánh. Những điều như thế cần nguồn tư liệu và khảo cứu riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 320,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo là bản văn học của sự kiện Côn Lôn quan. Khi trở lại, câu chuyện không dừng ở một lực lượng ứng cứu mà tiếp tục với những ngày dài của cuộc vây thành.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC29",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sớm xám dịu, tay và bình nước nổi trên nền",
+      "audio_direction": "Tiếng vải, nước trong bầu, lá khô; khoảng thoại không nhạc",
+      "beats": [
+        "Cận bầu nước trên đá, không có dấu bố trí",
+        "Hai lính vô danh kiểm đồ dùng",
+        "Người thứ nhất nhường bình cho người kia",
+        "Trung cảnh nghe nhau, không gán đơn vị/thời điểm",
+        "Cận vết gấp vải như nhịp nghỉ",
+        "Kết bằng cảnh đồi xa trước trận tham chiếu"
+      ],
+      "id": "P17-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cận bầu nước trên đá, không có dấu bố trí"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Hai lính vô danh kiểm đồ dùng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Người thứ nhất nhường bình cho người kia"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Trung cảnh nghe nhau, không gán đơn vị/thời điểm"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Cận vết gấp vải như nhịp nghỉ"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Kết bằng cảnh đồi xa trước trận tham chiếu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 386,
+          "speaker": "Ngọc Linh",
+          "text": "Trước phần sự kiện, một đoạn tái dựng cho thấy hai con người vô danh đang sửa soạn đồ dùng cá nhân. Họ không đại diện cho một nhân chứng có thật. Cảnh chỉ giúp người xem cảm nhận sự kéo dài và bất định của một chuyến đi trong chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 410,
+          "end": 425,
+          "speaker": "Quân lính",
+          "text": "Anh giữ bình nước này đi. Tôi còn một ít trong bầu cũ. Đừng để vỡ chiếc bình chỉ vì muốn đặt nó cho đẹp. Đồ dùng còn nguyên thì ngày mai người khác vẫn có thể dùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455,
+          "end": 471,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ bọc lại bằng miếng vải. Mỗi lần rời một chỗ, tôi lại kiểm xem còn đủ đồ đạc không. Chẳng ai ghi tên chúng ta vào một cuốn sách, nhưng việc nhỏ trước mắt vẫn phải làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 500,
+          "end": 520,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời ấy do người viết kịch bản đặt ra, không phải hồ sơ về chiến dịch. Bộ phim không dùng chúng để giải thích quyết định của các tướng lĩnh, chỉ để cho khán giả nhìn thấy một nhịp sống khác với những dòng ghi chép quân sự.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC29",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T27",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T27",
+      "id": "P17-S04",
+      "start": 540,
+      "end": 1140,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 740,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T27"
+        },
+        {
+          "start": 740,
+          "end": 940,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 940,
+          "end": 1140,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sắc sáng dần chuyển qua nhiều sắc trời biểu tượng, không khẳng định ngày cụ thể",
+      "audio_direction": "Lớp gió và âm nền biến đổi nhẹ; nhạc tiết chế; không tiếng va chạm trong cảnh tư liệu",
+      "beats": [
+        "Toàn thành giữ khoảng cách, không trình bày sơ đồ công trình",
+        "Chữ thời gian kéo dài xuất hiện",
+        "Chuyển qua các sắc trời sáng và chiều",
+        "Cận trang lịch cách điệu không đánh số từng ngày",
+        "Bóng thành dần trầm khi MC nhắc hậu quả",
+        "Tách phần tư liệu và minh họa bằng tiêu đề"
+      ],
+      "id": "P17-S05",
+      "start": 1140,
+      "end": 1380,
+      "beat_timeline": [
+        {
+          "start": 1140,
+          "end": 1180,
+          "description": "Toàn thành giữ khoảng cách, không trình bày sơ đồ công trình"
+        },
+        {
+          "start": 1180,
+          "end": 1220,
+          "description": "Chữ thời gian kéo dài xuất hiện"
+        },
+        {
+          "start": 1220,
+          "end": 1260,
+          "description": "Chuyển qua các sắc trời sáng và chiều"
+        },
+        {
+          "start": 1260,
+          "end": 1300,
+          "description": "Cận trang lịch cách điệu không đánh số từng ngày"
+        },
+        {
+          "start": 1300,
+          "end": 1340,
+          "description": "Bóng thành dần trầm khi MC nhắc hậu quả"
+        },
+        {
+          "start": 1340,
+          "end": 1380,
+          "description": "Tách phần tư liệu và minh họa bằng tiêu đề"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1145,
+          "end": 1170,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi chép về Ung Châu mô tả một cuộc vây thành kéo dài. Khi đọc chữ ngày, người xem có thể lướt qua rất nhanh. Nhưng trong đời sống, một ngày nối tiếp một ngày có nghĩa là sự chờ đợi, nguồn lực giảm dần và nỗi bất định tăng lên. Không cần tái tạo công phá để nhận ra điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1205,
+          "end": 1227,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc bốn mươi hai ngày được ghi trong một bài tổng hợp của Bảo tàng Lịch sử quốc gia. Chúng ta giữ nó như một cách ghi và cần đối chiếu thêm những nguồn khác. Bộ phim không thiết kế một đồng hồ đếm ngược như thể biết chính xác sự việc mỗi giờ.",
+          "label": "narration"
+        },
+        {
+          "start": 1265,
+          "end": 1287,
+          "speaker": "Ngọc Linh",
+          "text": "Các biến đổi sắc trời trên thành chỉ biểu trưng cho thời gian trôi. Không có chứng cứ từng ngày trời sáng, tối hay có khói đúng như hình. Một hình ảnh tốt phải phục vụ cách hiểu giới hạn của tư liệu, chứ không khiến người xem tin vào chi tiết chưa được kiểm tra.",
+          "label": "narration"
+        },
+        {
+          "start": 1325,
+          "end": 1345,
+          "speaker": "Ngọc Linh",
+          "text": "Khi sự việc kéo dài, những người không tham chiến cũng chịu ảnh hưởng. Họ không phải một phần phụ trang trí của lịch sử. Trong chương này, âm nhạc sẽ giữ sắc thái nghiêm trang và không làm hoàn cảnh của họ trở thành cảnh tượng để giải trí.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC30",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Phông thành ước lệ, ánh qua bóng mái che; vật dụng không mang dấu hiệu khảo cổ khẳng định",
+      "audio_direction": "Tiếng bát gỗ, vải, hơi thở; nhạc dừng khi thoại",
+      "beats": [
+        "Cận một miếng vải được gấp làm đệm",
+        "Hai người vô danh ngồi xa nhau đủ không gian",
+        "Người thứ nhất đặt bát, không tái hiện nạn nhân cụ thể",
+        "Góc thấp vào bàn tay, tránh phô diễn đau khổ",
+        "Chỉ còn khung vắng và đồ dùng",
+        "Rời cảnh qua tiếng gió"
+      ],
+      "id": "P17-S06",
+      "start": 1380,
+      "end": 1560,
+      "beat_timeline": [
+        {
+          "start": 1380,
+          "end": 1410,
+          "description": "Cận một miếng vải được gấp làm đệm"
+        },
+        {
+          "start": 1410,
+          "end": 1440,
+          "description": "Hai người vô danh ngồi xa nhau đủ không gian"
+        },
+        {
+          "start": 1440,
+          "end": 1470,
+          "description": "Người thứ nhất đặt bát, không tái hiện nạn nhân cụ thể"
+        },
+        {
+          "start": 1470,
+          "end": 1500,
+          "description": "Góc thấp vào bàn tay, tránh phô diễn đau khổ"
+        },
+        {
+          "start": 1500,
+          "end": 1530,
+          "description": "Chỉ còn khung vắng và đồ dùng"
+        },
+        {
+          "start": 1530,
+          "end": 1560,
+          "description": "Rời cảnh qua tiếng gió"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1385,
+          "end": 1405,
+          "speaker": "Ngọc Linh",
+          "text": "Ở một lớp minh họa tượng trưng, phim đặt hai nhân vật vô danh cạnh những vật dụng rất bình thường. Không tuyên bố họ là dân cư của một gia đình cụ thể tại Ung Châu, bởi bộ tài sản và nguồn tư liệu chưa đủ cho việc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1430,
+          "end": 1446,
+          "speaker": "Quân lính",
+          "text": "Tôi mang thêm chiếc bát. Cái cũ bị sứt một góc, đặt xuống phải nhẹ tay. Có khi chăm một món đồ lại khiến người ta nhớ những ngày trước đây, lúc chẳng ai phải nghĩ về chuyện đường xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1475,
+          "end": 1492,
+          "speaker": "Quân lính",
+          "text": "Để tôi đặt nó lên miếng vải. Nếu người khác dùng sau, ít nhất họ không gặp một chiếc bát bị vỡ. Chúng ta không biết mọi việc sẽ kéo dài đến đâu; đừng để những điều nhỏ bé mất thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1520,
+          "end": 1536,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời hư cấu không giải thích sự lựa chọn của bất kỳ người lịch sử nào. Chúng chỉ tạo một nhịp chậm, để người xem không lẫn một cuộc chiến dài với chuỗi khung hành động nối nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC30",
+      "camera": "high",
+      "label": "uncertain",
+      "light": "Bảng chữ và ảnh thành minh họa tương phản thấp vừa phải",
+      "audio_direction": "Tiếng giấy và dây đàn kéo ngắn; không tạo tiếng trận ngoài cảnh",
+      "beats": [
+        "Phông giấy, tên Ung Châu hiện lại",
+        "Chân dung Tô Giám được giới thiệu như dữ kiện vai trò",
+        "Chữ khoảng thời gian theo bài tổng hợp",
+        "Cận chú thích giới hạn nguồn",
+        "Thành được làm mờ dưới tiêu đề T28",
+        "Ngắt nhạc đưa vào bản trận"
+      ],
+      "id": "P17-S07",
+      "start": 1560,
+      "end": 1740,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1590,
+          "description": "Phông giấy, tên Ung Châu hiện lại"
+        },
+        {
+          "start": 1590,
+          "end": 1620,
+          "description": "Chân dung Tô Giám được giới thiệu như dữ kiện vai trò"
+        },
+        {
+          "start": 1620,
+          "end": 1650,
+          "description": "Chữ khoảng thời gian theo bài tổng hợp"
+        },
+        {
+          "start": 1650,
+          "end": 1680,
+          "description": "Cận chú thích giới hạn nguồn"
+        },
+        {
+          "start": 1680,
+          "end": 1710,
+          "description": "Thành được làm mờ dưới tiêu đề T28"
+        },
+        {
+          "start": 1710,
+          "end": 1740,
+          "description": "Ngắt nhạc đưa vào bản trận"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1565,
+          "end": 1585,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi chép về Ung Châu nhắc tới Tô Giám. Những trang sử ấy cho ta biết một số sự kiện, nhưng đời sống của từng con người trong thành vẫn có nhiều điều chưa được ghi lại. Câu chuyện ở đây dừng ở những gì có thể xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 1610,
+          "end": 1630,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc hơn là kết quả chung được nhắc trong các tư liệu: sau cuộc vây kéo dài, thành thất thủ. Những mô tả về số người, tình huống và cách xảy ra sự việc cần đối chiếu kỹ. Bộ phim không chuyển chúng thành các hình ảnh giật gân.",
+          "label": "narration"
+        },
+        {
+          "start": 1655,
+          "end": 1673,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn Việt và Tống cần được đọc trong bối cảnh mục đích xuất bản và ngôn ngữ của từng thời. Một bài tổng hợp có thể hướng dẫn người xem hiểu đại ý, nhưng không đủ để tái tạo mọi chi tiết thực địa.",
+          "label": "narration"
+        },
+        {
+          "start": 1700,
+          "end": 1715,
+          "speaker": "Ngọc Linh",
+          "text": "Ung Châu là một chặng của cuộc chiến kéo dài qua nhiều năm. Hãy cùng nhìn lại sự kiện này, trước khi trở về những thay đổi trong đời sống và quan hệ giữa hai triều đình.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T28",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T28",
+      "id": "P17-S08",
+      "start": 1740,
+      "end": 2700,
+      "beat_timeline": [
+        {
+          "start": 1740,
+          "end": 2060,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T28"
+        },
+        {
+          "start": 2060,
+          "end": 2380,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2380,
+          "end": 2700,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC30",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Thành xa, trời lạnh, không thi thể hoặc cảnh phá hủy thật",
+      "audio_direction": "Gió trống, nền mỏng; không khải hoàn",
+      "beats": [
+        "Dòng chữ Ung Châu thất thủ",
+        "Cận tên Tô Giám trên hồ sơ chữ",
+        "Làm mờ hình thành, không mô tả cách chết",
+        "Các ô hình tượng đời sống trống vắng, không tái hiện nạn nhân",
+        "Chú thích hậu quả với dân cư",
+        "Chuyển từ thành sang nền giấy thời gian"
+      ],
+      "id": "P17-S09",
+      "start": 2700,
+      "end": 2880,
+      "beat_timeline": [
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Dòng chữ Ung Châu thất thủ"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Cận tên Tô Giám trên hồ sơ chữ"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Làm mờ hình thành, không mô tả cách chết"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Các ô hình tượng đời sống trống vắng, không tái hiện nạn nhân"
+        },
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Chú thích hậu quả với dân cư"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Chuyển từ thành sang nền giấy thời gian"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2705,
+          "end": 2724,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi Ung Châu thất thủ, các nguồn ghi nhận Tô Giám chết. Chúng ta dừng ở thông tin đó, không đưa ra một cảnh dựng chi tiết về cái chết, và không biến biến cố của một gia đình thành một hình ảnh giải trí.",
+          "label": "narration"
+        },
+        {
+          "start": 2750,
+          "end": 2770,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến gây tổn thất nặng nề cho dân cư. Những con người ấy không được kể ở đây bằng con số chưa đối chiếu hoặc những hình ảnh gây sốc. Một câu chuyện lịch sử có thể thừa nhận đau khổ mà không cần biến nó thành cảnh tượng.",
+          "label": "narration"
+        },
+        {
+          "start": 2795,
+          "end": 2814,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi trong một chặng chiến dịch không đưa hai nước ngay tới hòa bình. Bối cảnh sau Ung Châu vẫn là quan hệ căng thẳng. Bởi vậy mạch kể từ đây chuyển khỏi thành và hướng tới những gì Đại Việt phải đối mặt về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2840,
+          "end": 2858,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhìn lại chuỗi sự kiện, người xem có thể thấy một kết quả quân sự và một hậu quả xã hội đồng thời tồn tại. Bộ phim cần giữ cả hai, tránh cách kể đơn giản chỉ còn một phía trên trang giấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC30",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh hạ chậm, vật dụng như motif của P16, không ghi địa điểm thật",
+      "audio_direction": "Âm dây, bát chạm vải; khoảng im giữa câu",
+      "beats": [
+        "Cận chiếc bát bọc vải từ cảnh trước",
+        "Người vô danh gỡ nút, không biểu diễn sự kiện lịch sử",
+        "Người kia chờ, đặt tay xuống",
+        "Hai người xếp đồ và rời khung",
+        "Giữ chiếc vải trên bàn",
+        "Cắt sang dòng thời gian kế tiếp"
+      ],
+      "id": "P17-S10",
+      "start": 2880,
+      "end": 3060,
+      "beat_timeline": [
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Cận chiếc bát bọc vải từ cảnh trước"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Người vô danh gỡ nút, không biểu diễn sự kiện lịch sử"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Người kia chờ, đặt tay xuống"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Hai người xếp đồ và rời khung"
+        },
+        {
+          "start": 3000,
+          "end": 3030,
+          "description": "Giữ chiếc vải trên bàn"
+        },
+        {
+          "start": 3030,
+          "end": 3060,
+          "description": "Cắt sang dòng thời gian kế tiếp"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2885,
+          "end": 2904,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đoạn nối cuối tập, hai nhân vật vô danh trở lại qua chiếc bát. Không đặt cho họ một tiểu sử lịch sử và không gắn họ với một người đã mất. Đây chỉ là hình tượng về việc giữ gìn những điều còn lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2930,
+          "end": 2945,
+          "speaker": "Quân lính",
+          "text": "Miếng vải đã cũ đi nhiều. Tôi sẽ giặt khi có thể, rồi lại dùng tiếp. Đến khi mọi sự yên, chắc mỗi người sẽ có rất nhiều chuyện nhỏ muốn làm trước cả những việc lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2975,
+          "end": 2989,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn được ngồi một lúc bên bếp mà không nhìn xem ngoài kia có gì. Nếu có người còn được trở về, hãy nhớ đừng để câu chuyện của những người khác chìm đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3020,
+          "end": 3039,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không kết luận rằng cuộc thoại ấy đã xảy ra. Người xem chỉ cần hiểu rằng sau một thời gian chiến tranh, ý nghĩa của hòa bình không phải một khẩu hiệu xuất hiện ở cuối bài kể, mà là khả năng sống lại đời thường.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng đổi từ xám sang nền nước trung tính; không gán ngày cụ thể",
+      "audio_direction": "Nốt đàn chậm, gió dần nhường cho tiếng nước; nhạc cuối mở nhẹ",
+      "beats": [
+        "Khung thành mờ, timeline 1075–1076",
+        "Chữ chiến dịch kết thúc, quan hệ vẫn căng",
+        "Những tên địa danh lọt dần khỏi màn",
+        "Hòa hình biểu tượng nước vào tiêu đề Như Nguyệt",
+        "Mở chân trời sông ước lệ qua bảng chữ, không bản đồ tác chiến",
+        "Hiện nhãn tập tiếp theo và nguồn"
+      ],
+      "id": "P17-S11",
+      "start": 3060,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3060,
+          "end": 3100,
+          "description": "Khung thành mờ, timeline 1075–1076"
+        },
+        {
+          "start": 3100,
+          "end": 3140,
+          "description": "Chữ chiến dịch kết thúc, quan hệ vẫn căng"
+        },
+        {
+          "start": 3140,
+          "end": 3180,
+          "description": "Những tên địa danh lọt dần khỏi màn"
+        },
+        {
+          "start": 3180,
+          "end": 3220,
+          "description": "Hòa hình biểu tượng nước vào tiêu đề Như Nguyệt"
+        },
+        {
+          "start": 3220,
+          "end": 3260,
+          "description": "Mở chân trời sông ước lệ qua bảng chữ, không bản đồ tác chiến"
+        },
+        {
+          "start": 3260,
+          "end": 3300,
+          "description": "Hiện nhãn tập tiếp theo và nguồn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3065,
+          "end": 3087,
+          "speaker": "Ngọc Linh",
+          "text": "Giai đoạn 1075–1076 là một phần của cuộc đối đầu dài hơn giữa Đại Việt và nhà Tống. Sau Ung Châu, lực lượng Đại Việt trở về. Chúng ta không dùng một cảnh đường đi chính xác, bởi những gì cần cho mạch kể lúc này là sự chuyển tiếp giữa hai giai đoạn.",
+          "label": "narration"
+        },
+        {
+          "start": 3125,
+          "end": 3149,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chương sau, người xem sẽ gặp lại tên Lý Thường Kiệt trong hoàn cảnh khác: cuộc kháng chiến trên đất Đại Việt. Những lựa chọn trước đó chỉ có thể được hiểu đầy đủ khi đặt bên những sự kiện tiếp nối vào năm một nghìn không trăm bảy mươi sáu và một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 3185,
+          "end": 3202,
+          "speaker": "Ngọc Linh",
+          "text": "Như Nguyệt là tên sẽ xuất hiện xuyên suốt ba tập tiếp theo. Đây là nơi ký ức lịch sử và văn học cùng trở lại; cần tách rõ những gì tài liệu ghi nhận với những truyền thuyết được kể về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 3245,
+          "end": 3263,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta kết tập ở chuyển động nhẹ của mặt nước. Đừng chỉ nhớ tên một thành hoặc số ngày thường được nhắc tới. Hãy nhớ sự liên hệ giữa chiến sự, đời sống và việc một xã hội mong trở lại hòa bình.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

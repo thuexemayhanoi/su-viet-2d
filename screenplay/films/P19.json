@@ -1,0 +1,986 @@
+{
+  "id": "P19",
+  "title": "Như Nguyệt II – Nam quốc sơn hà",
+  "minutes": 50,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC31",
+    "BC33",
+    "K13",
+    "K14",
+    "NV071",
+    "NV076",
+    "NV077",
+    "NV082",
+    "NV083"
+  ],
+  "sources": [
+    "S35",
+    "S36",
+    "S39",
+    "S40",
+    "S41",
+    "S42",
+    "S43"
+  ],
+  "context": "Tại Như Nguyệt năm 1077, quân Tống không đạt mục tiêu đã đặt ra; việc chống giữ được ghi trong sử. Nam quốc sơn hà thuộc mạch ký ức văn học, còn tranh luận về tác giả và thời điểm.",
+  "outcome": "Phần chống giữ kết thúc với phòng tuyến vẫn tồn tại. Tập phim hướng tới sự phản công ở P20, không gán thắng lợi cho một bài thơ hay diễn toàn bộ kết quả sớm.",
+  "historical_limits": "S39–S43 hỗ trợ bối cảnh và truyền thống văn học. Không xác quyết tác giả bài thơ, nguyên văn duy nhất hay thời điểm đọc. BC33 là đền ước lệ; không dựng thần hiện hình hoặc lời có thật của nhân vật. Không mô tả cách đánh, vị trí, giờ hay số quân.",
+  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần đối chiếu nguyên văn chính sử hai phía; T31 chưa TEXT_QA_PASS.",
+    "Cần duyệt biểu diễn bài thơ và nhãn truyền thuyết, asset đền chưa xác nhận niên đại. Phần T32 giữ ở P20, không đếm lặp.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S39–S43 và T31; phân biệt dữ kiện, dị bản và truyền thuyết."
+    },
+    "story": {
+      "score": 8.0,
+      "evidence": "Hai tuyến: cuộc đối đầu và ký ức văn học; kết nối bằng hai nhân vật vô danh."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Lời MC phân tích ý nghĩa văn học chứ không xác quyết tác giả."
+    },
+    "dialogue": {
+      "score": 7.5,
+      "evidence": "Đối thoại hư cấu nhỏ, hạn chế lặp lời, cần nghe thử."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Sông qua nhiều sắc trời, bảng chữ, nội cảnh đền ước lệ, cận diễn xuất."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T31 giữ nguyên; không lấy T32 sang tập này."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần adapter, asset đền và duyệt hình."
+    },
+    "timing": {
+      "score": 7.0,
+      "evidence": "50 phút gồm 12 phút T31; timeline trên giấy."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Rạng đông nhạt, ánh phản chiếu có lớp gần và xa",
+      "audio_direction": "Nước, lá tre, nhạc ba nốt; giọng đi trước nền",
+      "beats": [
+        "Mở sông qua bụi cỏ tiền cảnh",
+        "Bảng năm 1077 và Như Nguyệt",
+        "Máy nâng vừa để thấy nhiều tầng cảnh quan không lực lượng",
+        "Cận gợn nước va vào bờ đất",
+        "Chữ hai triều hiện theo timeline",
+        "Cắt sang phông chân dung"
+      ],
+      "id": "P19-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Mở sông qua bụi cỏ tiền cảnh"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Bảng năm 1077 và Như Nguyệt"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Máy nâng vừa để thấy nhiều tầng cảnh quan không lực lượng"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Cận gợn nước va vào bờ đất"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Chữ hai triều hiện theo timeline"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Cắt sang phông chân dung"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Một dòng sông có thể mang rất nhiều câu chuyện. Người dân đi qua nó, gieo trồng gần nó, lưu giữ tên nó trong ký ức. Như Nguyệt còn gắn với một cuộc kháng chiến có ý nghĩa đặc biệt trong lịch sử Đại Việt. Tập phim này bắt đầu ở dòng nước ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 85,
+          "speaker": "Ngọc Linh",
+          "text": "Các sự kiện vừa kể ở vùng biên và vùng biển là bối cảnh của cuộc đối đầu tại Như Nguyệt. Chúng không biến mất khi camera chuyển về một con sông. Mỗi đoạn lịch sử được nhìn trong mối liên hệ với giai đoạn trước và sau của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 145,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng không phải là làm cho hình ảnh nhiều người nhất hay âm thanh lớn nhất. Điều cần giữ là ý nghĩa của sự chống giữ, tác động của chiến tranh và cách ký ức về những năm tháng ấy được kể lại cho các thế hệ sau.",
+          "label": "narration"
+        },
+        {
+          "start": 185,
+          "end": 204,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh sử liệu, chúng ta sẽ gặp một tác phẩm văn học thường được gọi là Nam quốc sơn hà. Lịch sử của cuộc chiến và truyền thống văn học sẽ đi song song trong phim, không trộn lẫn thành một khẳng định thiếu căn cứ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày mềm, người diễn đủ tách lớp nền sông",
+      "audio_direction": "Dây tre, thúng đặt nhẹ, nước; nhạc nghỉ trong thoại",
+      "beats": [
+        "Trung hai nhân vật vô danh thu xếp đồ dùng",
+        "Cận chiếc giỏ đã được nối quai ở P16",
+        "Người thứ hai nhìn dòng nước, quay lại đáp",
+        "Giữ hai mặt theo một trục trong đoạn thoại",
+        "Chèn toàn nước chảy và lá rung",
+        "Kết bằng bàn tay đặt vật xuống"
+      ],
+      "id": "P19-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Trung hai nhân vật vô danh thu xếp đồ dùng"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Cận chiếc giỏ đã được nối quai ở P16"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Người thứ hai nhìn dòng nước, quay lại đáp"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Giữ hai mặt theo một trục trong đoạn thoại"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Chèn toàn nước chảy và lá rung"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Kết bằng bàn tay đặt vật xuống"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 265,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc giỏ cũ trở lại bên dòng sông. Hai nhân vật vô danh là người kể bằng hành động trong lớp hư cấu này. Chúng ta không gán cho họ ngày tháng hay một đơn vị cụ thể; điều họ quan tâm là những việc nhỏ làm nên đời sống.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 311,
+          "speaker": "Quân lính",
+          "text": "Nhìn dòng nước, tôi nhớ những buổi sáng ở nhà. Người lớn ra bờ từ sớm, trẻ con tìm chỗ có bóng mát. Chẳng ai khi ấy nghĩ tới chuyện một cái tên trên dòng sông sẽ đi vào câu chuyện của nhiều đời sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 359,
+          "speaker": "Quân lính",
+          "text": "Ở nhà tôi có một con đường đất chạy cạnh ruộng. Đi xa rồi mới nhận ra mình quen cả những chỗ lồi lõm trên đó. Khi được trở về, tôi muốn đi hết con đường ấy chỉ để nghe tiếng người gọi nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 406,
+          "speaker": "Quân lính",
+          "text": "Nếu một ngày có người hỏi chúng ta đã sống thế nào, tôi muốn họ biết còn có những buổi ngồi cùng nhau, chia một mảnh vải hay một bát nước, không phải chỉ có những lúc mọi thứ trở nên ồn ào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 448,
+          "speaker": "Ngọc Linh",
+          "text": "Máy quay không cắt ngay sau câu cuối. Để người xem nghe tiếng nước và thấy vật dụng bình thường trở thành dấu nối giữa các tập phim.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "high",
+      "label": "historical",
+      "light": "Phông nền mát, chân dung văn học và sử liệu ở ô riêng",
+      "audio_direction": "Âm giấy, đàn nhẹ; không tiếng hò",
+      "beats": [
+        "Bảng chữ 1077 và Lý Thường Kiệt",
+        "Ô chân dung minh họa NV071",
+        "Ô tên Quách Quỳ, không xuất hiện trong cùng cuộc đối thoại",
+        "Toàn cảnh nước hòa với dòng chữ chống giữ",
+        "Cận chú thích không mô phỏng đường hành động",
+        "Hạ chữ sang cảnh nhịp sống"
+      ],
+      "id": "P19-S03",
+      "start": 480,
+      "end": 660,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Bảng chữ 1077 và Lý Thường Kiệt"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Ô chân dung minh họa NV071"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Ô tên Quách Quỳ, không xuất hiện trong cùng cuộc đối thoại"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Toàn cảnh nước hòa với dòng chữ chống giữ"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Cận chú thích không mô phỏng đường hành động"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Hạ chữ sang cảnh nhịp sống"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 508,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu đặt Lý Thường Kiệt ở vai trò nổi bật trong cuộc kháng chiến năm một nghìn không trăm bảy mươi bảy. Các ghi chép về Quách Quỳ và lực lượng nhà Tống tạo nên bối cảnh của sự đối đầu. Bộ phim dùng tên và vai trò, không dựng cuộc trò chuyện không có chứng cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 530,
+          "end": 546,
+          "speaker": "Ngọc Linh",
+          "text": "Khi người xem nhìn các màu trang phục, hãy hiểu đó là ký hiệu của bộ phim hoạt hình. Chúng không phải xác nhận từng loại vải hoặc hình dáng quân phục của tất cả những người tham gia.",
+          "label": "narration"
+        },
+        {
+          "start": 575,
+          "end": 596,
+          "speaker": "Ngọc Linh",
+          "text": "Tại Như Nguyệt, cuộc chống giữ của Đại Việt gắn liền với những ghi nhận về sự đối đầu năm một nghìn không trăm bảy mươi bảy. Những tư liệu còn lưu lại không giống nhau về mọi chi tiết; điều chung là quân Tống không đạt được mục tiêu của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 620,
+          "end": 636,
+          "speaker": "Ngọc Linh",
+          "text": "Sự căng thẳng của câu chuyện không cần dựa vào số lượng hoặc kỹ thuật chiến đấu. Nhịp kể nên tạo cảm giác thời gian còn dài và kết quả chưa thể coi là đã định ngay từ đầu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC31",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Ánh mây trung tính, không âm u quá mức",
+      "audio_direction": "Gió, tiếng nước; giữ một khoảng yên trước T31",
+      "beats": [
+        "Cận một tờ giấy ghi Như Nguyệt",
+        "Đổi góc về mặt nước không có điểm định vị",
+        "Hai chữ lịch sử và truyền tụng xuất hiện riêng",
+        "Dòng chữ 1077 giữ đủ đọc",
+        "Cận gợn sóng, giảm âm nhạc",
+        "Cắt sang bản T31"
+      ],
+      "id": "P19-S04",
+      "start": 660,
+      "end": 840,
+      "beat_timeline": [
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cận một tờ giấy ghi Như Nguyệt"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Đổi góc về mặt nước không có điểm định vị"
+        },
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Hai chữ lịch sử và truyền tụng xuất hiện riêng"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Dòng chữ 1077 giữ đủ đọc"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Cận gợn sóng, giảm âm nhạc"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Cắt sang bản T31"
+        }
+      ],
+      "lines": [
+        {
+          "start": 665,
+          "end": 682,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đọc về Như Nguyệt, nhiều người nhớ ngay tới bài thơ nổi tiếng. Tuy vậy, phần chống giữ phải được kể trước theo bối cảnh lịch sử. Không nên dùng một truyền thuyết để thay thế các ghi chép về diễn biến.",
+          "label": "narration"
+        },
+        {
+          "start": 725,
+          "end": 745,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tư liệu có những cách mô tả khác nhau, người viết phim không tự chọn một mốc quá chi tiết rồi biến nó thành hình ảnh. Một lời dẫn trung thực có thể làm câu chuyện rõ hơn mà không cần đưa ra điều chưa thể xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 785,
+          "end": 800,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Như Nguyệt, câu chuyện cũng dẫn tới một phần ký ức văn học của dân tộc. Sau chặng lịch sử ấy, Ngọc Linh sẽ cùng các bạn tìm hiểu những câu thơ đã được truyền lại.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T31",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T31",
+      "id": "P19-S05",
+      "start": 840,
+      "end": 1560,
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 1080,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T31"
+        },
+        {
+          "start": 1080,
+          "end": 1320,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1320,
+          "end": 1560,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh ngày hạ, mặt nước không có cảnh hậu quả giả",
+      "audio_direction": "Nước, nhạc rất thấp; không lặp âm trận",
+      "beats": [
+        "Mặt nước sau đoạn T31, không xác nhận thời điểm",
+        "Tiêu đề chống giữ tại Như Nguyệt",
+        "Chân dung NV071 xuất hiện thoáng",
+        "Cận trang giấy của người kể",
+        "Hai khung cảnh sông đối chiếu với nhau",
+        "Hòa sang nội dung văn học"
+      ],
+      "id": "P19-S06",
+      "start": 1560,
+      "end": 1800,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1600,
+          "description": "Mặt nước sau đoạn T31, không xác nhận thời điểm"
+        },
+        {
+          "start": 1600,
+          "end": 1640,
+          "description": "Tiêu đề chống giữ tại Như Nguyệt"
+        },
+        {
+          "start": 1640,
+          "end": 1680,
+          "description": "Chân dung NV071 xuất hiện thoáng"
+        },
+        {
+          "start": 1680,
+          "end": 1720,
+          "description": "Cận trang giấy của người kể"
+        },
+        {
+          "start": 1720,
+          "end": 1760,
+          "description": "Hai khung cảnh sông đối chiếu với nhau"
+        },
+        {
+          "start": 1760,
+          "end": 1800,
+          "description": "Hòa sang nội dung văn học"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1565,
+          "end": 1584,
+          "speaker": "Ngọc Linh",
+          "text": "Phần vừa qua kể một giai đoạn của cuộc kháng chiến. Các tài liệu cho biết lực lượng nhà Tống không đạt được mục tiêu mong muốn tại Như Nguyệt ở những đợt giao tranh được nhắc tới. Đây chưa phải kết quả cuối cùng của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1625,
+          "end": 1644,
+          "speaker": "Ngọc Linh",
+          "text": "Có những mốc được ghi ở các văn bản khác nhau. Để hiểu chắc, người nghiên cứu phải đặt chúng cạnh nhau. Nhưng điều có thể kể ở đây là sự chống giữ vẫn tiếp tục, và câu chuyện chưa chuyển ngay từ đối đầu sang hòa bình.",
+          "label": "narration"
+        },
+        {
+          "start": 1685,
+          "end": 1704,
+          "speaker": "Ngọc Linh",
+          "text": "Người ta thường nhớ các biến cố lớn bằng hình tượng. Với Như Nguyệt, một hình tượng đặc biệt là những lời thơ gắn với chủ quyền và ý chí bảo vệ đất nước. Hình tượng ấy sống trong văn học và ký ức qua nhiều thế hệ.",
+          "label": "narration"
+        },
+        {
+          "start": 1745,
+          "end": 1759,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây bộ phim sẽ chậm lại, chuyển từ điều sử liệu ghi về cuộc chiến sang lịch sử tiếp nhận một tác phẩm. Sự chuyển đổi ấy được đánh dấu rõ trên màn hình.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC33",
+      "camera": "wide",
+      "label": "tradition",
+      "light": "Ánh đèn ấm trên lớp khói hương cách điệu, nền đền là minh họa nghệ thuật",
+      "audio_direction": "Một tiếng chuông ngân xa, không hiện nguồn thần bí; đàn nền thu nhỏ",
+      "beats": [
+        "Bảng nhãn TRUYỀN THUYẾT xuất hiện trước cảnh đền",
+        "Toàn mái đền ước lệ, không xác nhận kiến trúc thời Lý",
+        "Cận khói hương và ánh đèn",
+        "Chữ Trương Hống, Trương Hát trên phông đọc",
+        "Chuyển sang trang thơ như biểu tượng, không thần hiện",
+        "Giữ nhãn suốt cảnh và rời bằng hòa hình"
+      ],
+      "id": "P19-S07",
+      "start": 1800,
+      "end": 2040,
+      "beat_timeline": [
+        {
+          "start": 1800,
+          "end": 1840,
+          "description": "Bảng nhãn TRUYỀN THUYẾT xuất hiện trước cảnh đền"
+        },
+        {
+          "start": 1840,
+          "end": 1880,
+          "description": "Toàn mái đền ước lệ, không xác nhận kiến trúc thời Lý"
+        },
+        {
+          "start": 1880,
+          "end": 1920,
+          "description": "Cận khói hương và ánh đèn"
+        },
+        {
+          "start": 1920,
+          "end": 1960,
+          "description": "Chữ Trương Hống, Trương Hát trên phông đọc"
+        },
+        {
+          "start": 1960,
+          "end": 2000,
+          "description": "Chuyển sang trang thơ như biểu tượng, không thần hiện"
+        },
+        {
+          "start": 2000,
+          "end": 2040,
+          "description": "Giữ nhãn suốt cảnh và rời bằng hòa hình"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1805,
+          "end": 1827,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết gắn bài thơ với hai vị thần Trương Hống và Trương Hát đã trở thành một phần ký ức văn hóa về sông Như Nguyệt. Các câu chuyện được kể lại qua nhiều dạng văn bản. Chúng ta bước vào lớp truyền tụng ấy, không coi hình ảnh đền là bằng chứng khảo cổ.",
+          "label": "narration"
+        },
+        {
+          "start": 1865,
+          "end": 1885,
+          "speaker": "Ngọc Linh",
+          "text": "Có người biết đến bài thơ từ sách giáo khoa, có người nghe câu chuyện từ người khác. Cách bài thơ được nhớ có thể thay đổi tùy thời đại. Điều thú vị là một văn bản ngắn vẫn có sức sống lâu dài trong đời sống tinh thần.",
+          "label": "narration"
+        },
+        {
+          "start": 1925,
+          "end": 1941,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không dựng một vị thần xuất hiện trên màn hình để tuyên bố biến cố đã xảy ra thật. Hình ảnh đèn, khói và dòng chữ chỉ dùng để mở ra không gian kể chuyện dân gian.",
+          "label": "narration"
+        },
+        {
+          "start": 1985,
+          "end": 2000,
+          "speaker": "Ngọc Linh",
+          "text": "Và khi trở lại với lịch sử văn bản, một câu hỏi còn được đặt ra: bài thơ được sáng tác bởi ai, vào thời điểm nào, và các dị bản có quan hệ thế nào với nhau?",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC33",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Ánh sáng tập trung trên chữ lớn, không hiện bản chép giả như cổ vật",
+      "audio_direction": "Tiếng giấy nhẹ; giọng rõ, nhạc không lấn",
+      "beats": [
+        "Tựa Nam quốc sơn hà hiển thị trên phông mới",
+        "Chữ tác giả chưa xác định hiện riêng",
+        "Ô văn bản thứ nhất và thứ hai chỉ ghi khác biệt dạng văn bản, không bản chép giả",
+        "Cận từ khóa chủ quyền và sông núi",
+        "Hạ hình ngôi đền, còn lớp giấy",
+        "Nhấn câu hỏi tác giả"
+      ],
+      "id": "P19-S08",
+      "start": 2040,
+      "end": 2280,
+      "beat_timeline": [
+        {
+          "start": 2040,
+          "end": 2080,
+          "description": "Tựa Nam quốc sơn hà hiển thị trên phông mới"
+        },
+        {
+          "start": 2080,
+          "end": 2120,
+          "description": "Chữ tác giả chưa xác định hiện riêng"
+        },
+        {
+          "start": 2120,
+          "end": 2160,
+          "description": "Ô văn bản thứ nhất và thứ hai chỉ ghi khác biệt dạng văn bản, không bản chép giả"
+        },
+        {
+          "start": 2160,
+          "end": 2200,
+          "description": "Cận từ khóa chủ quyền và sông núi"
+        },
+        {
+          "start": 2200,
+          "end": 2240,
+          "description": "Hạ hình ngôi đền, còn lớp giấy"
+        },
+        {
+          "start": 2240,
+          "end": 2280,
+          "description": "Nhấn câu hỏi tác giả"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2045,
+          "end": 2069,
+          "speaker": "Ngọc Linh",
+          "text": "Các nghiên cứu lưu ý rằng Nam quốc sơn hà có nhiều dị bản và tác giả chưa được xác định chắc chắn. Cách gọi quen thuộc ngày nay là một phần lịch sử tiếp nhận của tác phẩm. Không nên chỉ vì bài thơ gắn với một nhân vật nổi tiếng mà khẳng định người ấy là tác giả.",
+          "label": "narration"
+        },
+        {
+          "start": 2105,
+          "end": 2127,
+          "speaker": "Ngọc Linh",
+          "text": "Có những câu chuyện về bài thơ liên hệ với các giai đoạn lịch sử khác nhau. Từ đời này sang đời khác, chúng trở thành một phần của ký ức văn hóa. Giá trị của truyền thuyết không nhất thiết phụ thuộc vào việc mọi chi tiết đều có thể được xác minh.",
+          "label": "narration"
+        },
+        {
+          "start": 2165,
+          "end": 2184,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa được nhiều thế hệ nhắc tới là khẳng định sông núi, quyền tự chủ và tinh thần bảo vệ đất nước. Có thể giải thích ý nghĩa ấy mà không tự đặt một người đọc cụ thể vào một thời điểm chính xác của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2225,
+          "end": 2244,
+          "speaker": "Ngọc Linh",
+          "text": "Những bản thơ được truyền lại khác nhau đôi chút về từ ngữ. Điều đó cũng làm cho việc đọc và tìm hiểu tác phẩm thêm phong phú. Dù đọc bản nào, người đọc cũng nhận ra mối liên hệ giữa sông núi và quyền tự chủ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều nghiêng, hai nhân vật nổi trên nền nước",
+      "audio_direction": "Tiếng lá, nước, ngắt nhạc khi thoại",
+      "beats": [
+        "Hai nhân vật vô danh ngồi sửa giỏ",
+        "Người thứ nhất lắng nghe từ xa nhưng không giả tiếng thơ lịch sử",
+        "Cận bàn tay dừng lại, ngước nhìn",
+        "Người thứ hai trả lời, đường mắt rõ",
+        "Khung rộng họ và dòng nước",
+        "Giữ tiếng nền rồi chuyển ra"
+      ],
+      "id": "P19-S09",
+      "start": 2280,
+      "end": 2460,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Hai nhân vật vô danh ngồi sửa giỏ"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Người thứ nhất lắng nghe từ xa nhưng không giả tiếng thơ lịch sử"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Cận bàn tay dừng lại, ngước nhìn"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Người thứ hai trả lời, đường mắt rõ"
+        },
+        {
+          "start": 2400,
+          "end": 2430,
+          "description": "Khung rộng họ và dòng nước"
+        },
+        {
+          "start": 2430,
+          "end": 2460,
+          "description": "Giữ tiếng nền rồi chuyển ra"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2285,
+          "end": 2304,
+          "speaker": "Ngọc Linh",
+          "text": "Một lớp hư cấu tiếp nối câu chuyện đồ dùng của hai nhân vật. Họ không phải người đọc bài thơ trong lịch sử. Cảnh này nói về cách những lời có ý nghĩa có thể được người bình thường nhớ, không tái dựng một lần đọc thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2330,
+          "end": 2345,
+          "speaker": "Quân lính",
+          "text": "Có những lời nghe xong không nhớ được từng chữ, nhưng mình nhớ cảm giác muốn giữ những điều quý giá ở nhà. Tôi nghĩ đó cũng là lý do người ta kể chuyện cho nhau rất lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2375,
+          "end": 2392,
+          "speaker": "Quân lính",
+          "text": "Tôi thì nhớ cả tiếng người kể. Một ngày nào đó, nếu kể lại cho người khác, tôi sẽ nói rõ điều mình nghe được và điều mình chỉ tưởng tượng thêm. Như thế câu chuyện mới không đi lạc xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2420,
+          "end": 2432,
+          "speaker": "Ngọc Linh",
+          "text": "Giữ lại ánh mắt của người nghe sau lời đáp. Cuộc đối thoại thuộc kịch bản hư cấu, không cho biết ai đã đọc thơ hoặc đọc vào lúc nào.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "high",
+      "label": "historical",
+      "light": "Phông nước thành nền đồ họa nhạt; nhãn chữ rõ ở kích thước nhỏ",
+      "audio_direction": "Nhạc dây nhẹ, âm giấy; không trống trận",
+      "beats": [
+        "Ba cột lịch sử, văn bản, truyền thuyết",
+        "Mỗi cột có một câu chủ đề do MC diễn giải",
+        "Dòng chữ nguồn và dị bản giữ đủ đọc",
+        "Hòa hình đèn từ BC33 trở lại sông",
+        "Cận nước và chữ quyền tự chủ",
+        "Kết khung rộng"
+      ],
+      "id": "P19-S10",
+      "start": 2460,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2490,
+          "description": "Ba cột lịch sử, văn bản, truyền thuyết"
+        },
+        {
+          "start": 2490,
+          "end": 2520,
+          "description": "Mỗi cột có một câu chủ đề do MC diễn giải"
+        },
+        {
+          "start": 2520,
+          "end": 2550,
+          "description": "Dòng chữ nguồn và dị bản giữ đủ đọc"
+        },
+        {
+          "start": 2550,
+          "end": 2580,
+          "description": "Hòa hình đèn từ BC33 trở lại sông"
+        },
+        {
+          "start": 2580,
+          "end": 2610,
+          "description": "Cận nước và chữ quyền tự chủ"
+        },
+        {
+          "start": 2610,
+          "end": 2640,
+          "description": "Kết khung rộng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2465,
+          "end": 2485,
+          "speaker": "Ngọc Linh",
+          "text": "Thử đặt ba lớp kể vừa qua cạnh nhau. Một lớp là những sự kiện được ghi trong sử; một lớp là các văn bản bài thơ; một lớp là truyền thống kể về nguồn gốc và ý nghĩa của chúng. Ba lớp có liên hệ, nhưng không đồng nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2525,
+          "end": 2542,
+          "speaker": "Ngọc Linh",
+          "text": "Khi một bộ phim phân biệt rõ các lớp đó, khán giả có thể hiểu thêm cả lịch sử lẫn văn học. Chúng ta không cần gắn nhãn một truyền thuyết là sự thật để nó trở nên có ý nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 2585,
+          "end": 2604,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu thơ về sông núi trở thành ký ức chung, nhưng kết quả cuộc chiến còn gắn với rất nhiều người và rất nhiều điều kiện. Vì vậy phim không dùng sức mạnh của một lời thơ làm nguyên nhân duy nhất của thắng lợi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh tối dần, tấm vải ấm màu, mặt người không chìm",
+      "audio_direction": "Nước và sáo nhỏ; cảnh thoại gần như chỉ có nền",
+      "beats": [
+        "Cận chiếc giỏ, dây buộc còn nguyên",
+        "Một người trao giỏ cho bạn",
+        "Trung cảnh hai người im lặng nghe tiếng nước",
+        "Đặt tập giấy cách điệu xuống cạnh vật",
+        "Hạ góc vào đường may, không vật lịch sử thật",
+        "Lùi về bóng người và sông"
+      ],
+      "id": "P19-S11",
+      "start": 2640,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Cận chiếc giỏ, dây buộc còn nguyên"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Một người trao giỏ cho bạn"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Trung cảnh hai người im lặng nghe tiếng nước"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Đặt tập giấy cách điệu xuống cạnh vật"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Hạ góc vào đường may, không vật lịch sử thật"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Lùi về bóng người và sông"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2645,
+          "end": 2666,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đoạn cuối, hai nhân vật vô danh xếp lại đồ đạc. Những thay đổi nhỏ trong hành động, từ chiếc giỏ bị sút quai tới chiếc giỏ được giữ cẩn thận, tạo một mạch cảm xúc xuyên suốt các tập. Không cần thêm một biến cố để kết thúc một chương.",
+          "label": "narration"
+        },
+        {
+          "start": 2690,
+          "end": 2706,
+          "speaker": "Quân lính",
+          "text": "Anh giữ giỏ đi. Tôi còn một mảnh vải, đủ gói những món nhỏ. Lần tới gặp nhau, tôi muốn mình có thể nói về những ngày bình thường, không phải chỉ chuyện phải rời một nơi nào đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2735,
+          "end": 2751,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ giữ. Chuyện mình kể cho người sau cũng vậy, phải giữ đủ điều thật và đừng tự thêm những điều không biết. Có những thứ trở về không dễ, nên còn giữ được thì hãy trân trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2780,
+          "end": 2791,
+          "speaker": "Ngọc Linh",
+          "text": "Máy không bám thêm theo họ. Để chiếc giỏ rời khung, còn tiếng nước tiếp tục, rồi lời dẫn trở lại với đoạn kết lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời chuyển xanh thẫm; không cần đêm chính xác",
+      "audio_direction": "Nhạc chủ đề nối tập, nước; lặng một nhịp trước chữ",
+      "beats": [
+        "Dòng sông không người, lớp lau trước; chân trời ổn định",
+        "Tên Nam quốc sơn hà thu về góc dưới",
+        "Chữ cuộc kháng chiến còn tiếp diễn",
+        "Hai ô tên P20 và giảng hòa",
+        "Cận nhãn tác giả chưa xác định",
+        "Chuyển tối dần"
+      ],
+      "id": "P19-S12",
+      "start": 2820,
+      "end": 3000,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Dòng sông không người, lớp lau trước; chân trời ổn định"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Tên Nam quốc sơn hà thu về góc dưới"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Chữ cuộc kháng chiến còn tiếp diễn"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Hai ô tên P20 và giảng hòa"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Cận nhãn tác giả chưa xác định"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Chuyển tối dần"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2844,
+          "speaker": "Ngọc Linh",
+          "text": "Như Nguyệt năm 1077 là một sự kiện lịch sử còn được nhớ qua văn học. Tập này đã đi từ cuộc đối đầu đến cách một bài thơ được truyền lại, và quay về câu hỏi vì sao những lời ấy còn có sức sống.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2904,
+          "speaker": "Ngọc Linh",
+          "text": "Tài liệu lịch sử không cho phép khép cuộc chiến chỉ bằng hình ảnh này. Đoạn phản công và việc giảng hòa được dành cho tập tiếp theo. Chúng ta sẽ không lấy kết quả ở đó để biến mọi khoảnh khắc trước thành điều chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 2945,
+          "end": 2967,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh sẽ kể tiếp chặng cuối, nơi câu chuyện không chỉ là kết quả trên chiến trường mà còn là việc làm thế nào để chiến tranh dừng lại. Đó là lúc ý nghĩa của những ngày bình thường mà hai nhân vật hư cấu luôn nhắc tới sẽ trở nên rõ hơn.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}
