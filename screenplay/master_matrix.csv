@@ -69,11 +69,11 @@ T67,battles,Vây Đông Quan,8,4,324,BC61 K20 K22 NV136 NV137 NV154,S64 S67,DRAF
 T68,battles,Hạ thành Xương Giang,12,6,471,BC62 K20 K22 NV136 NV140 NV142,S64 S68 S69,DRAFT_REVIEW,"Cần giải bất nhất Lê Triện trong S64; tướng Kim Dận/Lý Nhậm chưa có NV, nêu MC.",screenplay/battles/T68.json,120,8.5,8,8,8,8,8,7,7.5
 T69,battles,Chi Lăng 1427,18,9,709,BC63 K20 K22 NV136 NV140 NV149 NV150 NV155 NV156,S64 S70,DRAFT_REVIEW,"Giữ NV150 theo Bible, ghi dị dạng tên; tách T69/T70/T72.",screenplay/battles/T69.json,120,8.5,8.5,8,8,8.5,8,7,7.5
 T70,battles,Núi Mã Yên,8,4,318,BC63 K20 K22 NV140 NV149 NV155 NV156,S64 S70,REVISION_REQUIRED,"Trùng sự kiện T69; gộp Lương Minh sai chặng; giữ ID và phút nhưng đổi chức năng văn học, chặn tích hợp.",screenplay/battles/T70.json,96,8.5,8,8.5,8,8,8,6,7.5
-T71,battles,Lê Hoa,8,0,0,BC64 K20 K22 NV126 NV148,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T72,battles,Cần Trạm – Phố Cát,8,0,0,BC65 K20 K22 NV140 NV158,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T73,battles,Xương Giang,20,0,0,BC65 K20 K22 NV128 NV136 NV140 NV158,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T74,battles,Chiếm thành Quy Nhơn,10,0,0,BC66 K23 K27 NV163,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T75,battles,Rạch Gầm – Xoài Mút,20,0,0,BC67 K23 K24 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
+T71,battles,Lê Hoa,8,4,307,BC64 K20 K22 NV126 NV148,S64 S67,DRAFT_REVIEW,"Thiếu ID Trịnh Khả/Lê Khả, cần đối chiếu mã; lời dẫn làm rõ diễn biến đồng thời T72–T73.",screenplay/battles/T71.json,96,8.5,8,8,8,8,8,7,7.5
+T72,battles,Cần Trạm – Phố Cát,8,4,311,BC65 K20 K22 NV128 NV140 NV149 NV156 NV157 NV158,S64 S71,DRAFT_REVIEW,"BC65 dùng chung Xương Giang, cần ghi chú minh họa vùng đồng bằng, không xác định chính xác Cần Trạm/Phố Cát.",screenplay/battles/T72.json,96,9,8,8,8,8,8,7,7.5
+T73,battles,Xương Giang,20,10,800,BC65 K20 K22 NV128 NV136 NV137 NV140 NV142 NV143 NV145 NV154 NV158,S64 S71,DRAFT_REVIEW,Cần đối chiếu thư từ Nguyễn Trãi và bản Bình Ngô đại cáo trước viết phim đầy đủ; không trích dài.,screenplay/battles/T73.json,120,9,8.5,8.5,8,8,8,7,7.5
+T74,battles,Chiếm thành Quy Nhơn,10,5,414,BC66 K23 NV163 NV164 NV165,S72 S73 S74,DRAFT_REVIEW,"Kiểm BC66 tránh nhầm Đồ Bàn với phủ thành Châu Thành; không có kit riêng quan quân chúa Nguyễn giai đoạn 1773, không thay bằng K27 quân Nguyễn Ánh.",screenplay/battles/T74.json,120,8.5,8,8,8,8,8,7,7.5
+T75,battles,Rạch Gầm – Xoài Mút,20,10,820,BC67 K23 K24 K27 NV164 NV185 NV186,S73 S75 S76,DRAFT_REVIEW,"Kiểm K27 đúng hệ quân Nguyễn Ánh 1784–1785; NV185/NV186 đối phương chỉ dùng bảng tên không lời. Cần đối chiếu sử liệu Tây Sơn, Xiêm.",screenplay/battles/T75.json,120,8.5,8.5,8.5,8,8.5,8,7,7.5
 T76,battles,Rút về Tam Điệp,4,0,0,BC69 K23 K25 NV166 NV170 NV178,,NOT_WRITTEN,Engine stub retained; full text pending,,48,,,,,,,,
 T77,battles,Gián Khẩu,8,0,0,BC69 K23 K25 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T78,battles,Hà Hồi,10,0,0,BC70 K23 K25 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,

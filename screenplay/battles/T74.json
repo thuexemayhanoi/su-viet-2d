@@ -1,0 +1,370 @@
+{
+  "id": "T74",
+  "asset_ids": [
+    "BC66",
+    "K23",
+    "NV163",
+    "NV164",
+    "NV165"
+  ],
+  "sources": [
+    "S72",
+    "S73",
+    "S74"
+  ],
+  "context": "Phong trào Tây Sơn nổi lên ở Đàng Trong từ đầu thập niên 1770; Nguyễn Nhạc chiếm phủ thành Quy Nhơn năm 1773.",
+  "outcome": "Tây Sơn mở rộng ảnh hưởng ở Quy Nhơn, trở thành lực lượng lớn ở Đàng Trong.",
+  "historical_limits": "Nguồn S72 phân biệt phủ thành đã dời Châu Thành năm 1744 với thành Đồ Bàn; sách kể Nguyễn Nhạc trong cũi là giai thoại ghi lại qua tài liệu sau này, không chắc từng chi tiết. Không dựng cách đột nhập hoặc trình tự chiếm thành.",
+  "pronunciation": "Quy Nhơn; Châu Thành; Nguyễn Nhạc; Đàng Trong; Trương Phúc Loan.",
+  "issues": [
+    "Kiểm BC66 tránh nhầm Đồ Bàn với phủ thành Châu Thành; không có kit riêng quan quân chúa Nguyễn giai đoạn 1773, không thay bằng K27 quân Nguyễn Ánh."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S72 xác nhận phủ thành, S73 bối cảnh, S74 giai thoại"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Tây Sơn từ địa phương thành lực lượng chính trị"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC làm rõ đất nước phân tranh"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại dân và Nguyễn Nhạc"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thành, cảnh miền Trung"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không gọi Quang Trung ở 1773"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Cần duyệt kit đối phương và kiến trúc"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "5 cảnh"
+    }
+  },
+  "minutes": 10,
+  "title": "Chiếm thành Quy Nhơn",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P46",
+  "engine_id": "T74",
+  "engine_file": "battles/T74_chiem_thanh_quy_nhon.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV163"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T74-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng ấm trên vùng duyên hải",
+      "beats": [
+        "Đồi và làng miền Trung",
+        "Chữ Đàng Trong thế kỷ XVIII",
+        "Hình chợ và ruộng",
+        "Cờ Tây Sơn quy ước"
+      ],
+      "audio_direction": "Sáo, tiếng chợ xa",
+      "lines": [
+        {
+          "start": 15,
+          "end": 39,
+          "speaker": "Ngọc Linh",
+          "text": "Đất nước thế kỷ mười tám trải qua thời kỳ chia cắt giữa các tập đoàn quyền lực Trịnh và Nguyễn. Ở Đàng Trong, chính quyền chúa Nguyễn đứng trước những khó khăn và mâu thuẫn trong xã hội. Trong bối cảnh ấy, phong trào do anh em Tây Sơn lãnh đạo nổi lên tại vùng Quy Nhơn.",
+          "label": "narration"
+        },
+        {
+          "start": 54,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bảy trăm bảy mươi ba, Nguyễn Nhạc chiếm phủ thành Quy Nhơn, một bước quan trọng trong việc mở rộng ảnh hưởng của phong trào.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Đồi và làng miền Trung"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Đàng Trong thế kỷ XVIII"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hình chợ và ruộng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Tây Sơn quy ước"
+        }
+      ]
+    },
+    {
+      "id": "T74-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC66",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh xiên qua mái hiên",
+      "beats": [
+        "Nguyễn Nhạc nghe người quân sĩ",
+        "Một giỏ hàng ở nền",
+        "Người dân vắng chợ tượng trưng",
+        "Góc ngang"
+      ],
+      "audio_direction": "Tiếng giỏ, mộc âm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 145,
+          "speaker": "Quân lính",
+          "text": "Tôi ở gần chợ, nghe người ta nói phong trào ngày càng đông. Họ hỏi Tây Sơn muốn thay đổi điều gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 157,
+          "speaker": "NV163",
+          "text": "Người ở làng đã chịu nhiều điều bất công, không nên để họ chỉ nghe thêm lời hứa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 161,
+          "end": 166,
+          "speaker": "Quân lính",
+          "text": "Vậy ngày tới nếu thành về tay chúng ta?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 170,
+          "end": 177,
+          "speaker": "NV163",
+          "text": "Càng phải để họ thấy cuộc sống không phải chỉ đổi người sai khiến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 181,
+          "end": 189,
+          "speaker": "Ngọc Linh",
+          "text": "Lời đối thoại tưởng tượng, không phải tuyên ngôn được lưu nguyên văn của phong trào.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Nguyễn Nhạc nghe người quân sĩ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một giỏ hàng ở nền"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Người dân vắng chợ tượng trưng"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Góc ngang"
+        }
+      ]
+    },
+    {
+      "id": "T74-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC66",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh mờ trên đồ gỗ",
+      "beats": [
+        "Hình chiếc cũi gỗ trống như biểu tượng câu chuyện",
+        "Chữ giai thoại Nguyễn Nhạc",
+        "Hòa hình cổng thành ở xa",
+        "Không tái dựng cách vào thành"
+      ],
+      "audio_direction": "Âm gỗ, nhạc nhẹ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 276,
+          "speaker": "Ngọc Linh",
+          "text": "Có câu chuyện nổi tiếng về Nguyễn Nhạc và chiếc cũi, được nhiều sách kể lại khi nói đến việc chiếm Quy Nhơn. Nhưng ta cần phân biệt câu chuyện đã lưu truyền qua tài liệu sau này với những gì có thể xác nhận độc lập từ nguồn đương thời.",
+          "label": "narration"
+        },
+        {
+          "start": 291,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là hình ảnh có sức sống trong ký ức về Tây Sơn. Trong bản phim, chiếc cũi chỉ xuất hiện như biểu tượng câu chuyện, không coi toàn bộ tình tiết là phục dựng chính xác.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Hình chiếc cũi gỗ trống như biểu tượng câu chuyện"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chữ giai thoại Nguyễn Nhạc"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hòa hình cổng thành ở xa"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Không tái dựng cách vào thành"
+        }
+      ]
+    },
+    {
+      "id": "T74-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC66",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng sáng trên thành minh họa",
+      "beats": [
+        "Chữ phủ thành Quy Nhơn tại Châu Thành",
+        "Hình khu thành và làng ở hai lớp",
+        "Cờ Tây Sơn",
+        "Cửa thành tĩnh"
+      ],
+      "audio_direction": "Trống ngắn, tiếng gió",
+      "lines": [
+        {
+          "start": 375,
+          "end": 401,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu về các đơn vị hành chính Bình Định lưu ý rằng phủ thành Quy Nhơn từng đặt tại thành Đồ Bàn, rồi chuyển tới Châu Thành vào năm một nghìn bảy trăm bốn mươi bốn. Vì vậy, không nên tự động coi nơi Nguyễn Nhạc chiếm năm một nghìn bảy trăm bảy mươi ba chính là toàn bộ thành cổ Đồ Bàn.",
+          "label": "narration"
+        },
+        {
+          "start": 416,
+          "end": 425,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả sự kiện làm Tây Sơn phát triển thêm về thế lực và ảnh hưởng ở Đàng Trong.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Chữ phủ thành Quy Nhơn tại Châu Thành"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Hình khu thành và làng ở hai lớp"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cờ Tây Sơn"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cửa thành tĩnh"
+        }
+      ]
+    },
+    {
+      "id": "T74-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều ấm chuyển nhiều mùa",
+      "beats": [
+        "Hình Quy Nhơn và cờ Tây Sơn",
+        "Mốc 1773 rồi 1784",
+        "Chữ Gia Định",
+        "Hòa sông Tiền"
+      ],
+      "audio_direction": "Sáo chuyển âm nước",
+      "lines": [
+        {
+          "start": 495,
+          "end": 516,
+          "speaker": "Ngọc Linh",
+          "text": "Phong trào Tây Sơn còn trải qua nhiều biến động, trong đó có cuộc đối đầu lâu dài với lực lượng Nguyễn Ánh. Những mâu thuẫn trong nước dẫn đến việc có lực lượng nước ngoài tham gia. Năm một nghìn bảy trăm tám mươi bốn, Nguyễn Ánh cầu viện Xiêm.",
+          "label": "narration"
+        },
+        {
+          "start": 531,
+          "end": 543,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ chuyển tới vùng sông nước Nam Bộ, nơi Nguyễn Huệ giữ vai trò chính trong chiến thắng Rạch Gầm – Xoài Mút năm sau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Hình Quy Nhơn và cờ Tây Sơn"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Mốc 1773 rồi 1784"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Chữ Gia Định"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa sông Tiền"
+        }
+      ]
+    }
+  ]
+}

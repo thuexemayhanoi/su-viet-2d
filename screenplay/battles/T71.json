@@ -1,0 +1,315 @@
+{
+  "id": "T71",
+  "asset_ids": [
+    "BC64",
+    "K20",
+    "K22",
+    "NV126",
+    "NV148"
+  ],
+  "sources": [
+    "S64",
+    "S67"
+  ],
+  "context": "Mặt trận Lê Hoa năm 1427, song song chặng Chi Lăng–Xương Giang: Phạm Văn Xảo, Lê Khả và các tướng Lam Sơn đối diện lực lượng Mộc Thạnh.",
+  "outcome": "Đạo quân Mộc Thạnh thất bại và rút lui khi tình thế viện binh phía đông đổ vỡ.",
+  "historical_limits": "T71 kể song song, không đặt kết cục trước Chi Lăng/Xương Giang trong thời gian lịch sử. Bible gọi Trịnh Khả, Toàn thư dùng Lê Khả; chưa xác nhận mã NV Trịnh Khả riêng, không tự tạo mã. Không dựng đường truy kích.",
+  "pronunciation": "Lê Hoa; Phạm Văn Xảo; Trịnh Khả, dạng Lê Khả trong Toàn thư; Mộc Thạnh.",
+  "issues": [
+    "Thiếu ID Trịnh Khả/Lê Khả, cần đối chiếu mã; lời dẫn làm rõ diễn biến đồng thời T72–T73."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 xác nhận tướng và kết cục"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Mặt trận song song"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC làm rõ thời gian"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại dân binh và Phạm Văn Xảo"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Vùng núi, đường chân trời"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không gộp Bô Cô 1408"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Thiếu mã Lê Khả"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "4 cảnh"
+    }
+  },
+  "minutes": 8,
+  "title": "Lê Hoa",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P44",
+  "engine_id": "T71",
+  "engine_file": "battles/T71_le_hoa.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV148",
+    "tuong_B_NV126"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T71-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC64",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương mỏng trên núi",
+      "beats": [
+        "Chữ Lê Hoa 1427, mặt trận song song",
+        "Dải núi và cây",
+        "Tên Mộc Thạnh",
+        "Hình cờ Lam Sơn"
+      ],
+      "audio_direction": "Gió, mộc âm thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 30,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi lực lượng Liễu Thăng đối đầu với nghĩa quân ở Chi Lăng, một lực lượng viện binh khác của nhà Minh do Mộc Thạnh chỉ huy. Mặt trận gắn với họ là Lê Hoa.",
+          "label": "narration"
+        },
+        {
+          "start": 45,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư đặt Phạm Văn Xảo, Lê Khả, Lê Trung và Lê Khuyển trong cuộc đối đầu ở vùng này. Hai mặt trận có liên quan tới nhau. Ta tạm chuyển sang phía Lê Hoa, đồng thời nhớ rằng chặng chiến dịch ở Chi Lăng, Xương Giang vẫn đang diễn ra.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Chữ Lê Hoa 1427, mặt trận song song"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Dải núi và cây"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Tên Mộc Thạnh"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình cờ Lam Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T71-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC64",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh nắng qua cành cây",
+      "beats": [
+        "Phạm Văn Xảo đứng cạnh người quân sĩ miền núi",
+        "Cận gùi nước",
+        "Nhìn vùng bản làng xa",
+        "Gió lay cờ"
+      ],
+      "audio_direction": "Tiếng gùi tre, gió",
+      "lines": [
+        {
+          "start": 135,
+          "end": 143,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, người nơi tôi lo rằng viện quân đông thì chiến tranh phải kéo dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147,
+          "end": 155,
+          "speaker": "NV148",
+          "text": "Từ lúc dựng cờ nghĩa đến nay đã nhiều năm. Ai cũng mong cho việc ấy kết thúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 163,
+          "speaker": "Quân lính",
+          "text": "Có tin bên Chi Lăng chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167,
+          "end": 174,
+          "speaker": "NV148",
+          "text": "Chưa nên truyền tin chưa chắc. Ở nơi này chúng ta còn việc phải làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 178,
+          "end": 185,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại hư cấu, nhằm diễn tả khó khăn liên lạc giữa các vùng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Phạm Văn Xảo đứng cạnh người quân sĩ miền núi"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cận gùi nước"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Nhìn vùng bản làng xa"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Gió lay cờ"
+        }
+      ]
+    },
+    {
+      "id": "T71-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC64",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh tản trên giấy",
+      "beats": [
+        "Tên Lê Khả và Phạm Văn Xảo",
+        "Hình Mộc Thạnh ở nền riêng",
+        "Chữ tin các thất bại phía đông",
+        "Cờ Minh mờ"
+      ],
+      "audio_direction": "Dây trầm, nhịp gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư đặt việc Mộc Thạnh rút chạy trong liên hệ với thất bại của đạo viện binh phía đông. Quân Lam Sơn giành kết quả thuận lợi tại những vùng được sử gọi là Lãnh Câu và Đan Xá.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 303,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nghe tên Mộc Thạnh, ta còn nhớ ông từng xuất hiện trong câu chuyện chống Minh của Hậu Trần, ở Bô Cô. Nhưng ở đây là năm một nghìn bốn trăm hai mươi bảy, trong hoàn cảnh khác.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Lê Khả và Phạm Văn Xảo"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hình Mộc Thạnh ở nền riêng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chữ tin các thất bại phía đông"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cờ Minh mờ"
+        }
+      ]
+    },
+    {
+      "id": "T71-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC64",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều quang, núi lùi",
+      "beats": [
+        "Chữ hai lực lượng viện binh thất bại",
+        "Hòa từ Lê Hoa sang Chi Lăng",
+        "Tên Cần Trạm – Phố Cát",
+        "Cảnh núi xa"
+      ],
+      "audio_direction": "Sáo ngắn, dây trầm",
+      "lines": [
+        {
+          "start": 375,
+          "end": 391,
+          "speaker": "Ngọc Linh",
+          "text": "Phần kể Lê Hoa đã cho thấy kết cục của mặt trận song song. Để hoàn chỉnh câu chuyện lịch sử, ta quay trở lại các sự kiện sau Chi Lăng trước thắng lợi cuối cùng ở Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 406,
+          "end": 419,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía đông, quân viện binh còn lại vẫn tiếp tục đối đầu với Lam Sơn. Cần Trạm và Phố Cát là những địa danh có ý nghĩa trong chặng này.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Chữ hai lực lượng viện binh thất bại"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Hòa từ Lê Hoa sang Chi Lăng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Tên Cần Trạm – Phố Cát"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cảnh núi xa"
+        }
+      ]
+    }
+  ]
+}

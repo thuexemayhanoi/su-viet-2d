@@ -1,0 +1,319 @@
+{
+  "id": "T72",
+  "asset_ids": [
+    "BC65",
+    "K20",
+    "K22",
+    "NV128",
+    "NV140",
+    "NV149",
+    "NV156",
+    "NV157",
+    "NV158"
+  ],
+  "sources": [
+    "S64",
+    "S71"
+  ],
+  "context": "Sau Chi Lăng, các cuộc giao tranh Cần Trạm và Phố Cát năm 1427 làm suy yếu lực lượng viện binh Minh; Lương Minh tử trận, Lý Khánh chết sau đó.",
+  "outcome": "Thôi Tụ và Hoàng Phúc còn tiếp tục, nhưng viện binh bị tổn thất nghiêm trọng trước Xương Giang.",
+  "historical_limits": "S64 ghi hai mốc riêng và chú giải 1525–1526; không gộp Lương Minh vào Mã Yên, không mô tả vị trí hoặc cách chết chi tiết.",
+  "pronunciation": "Cần Trạm; Phố Cát; Lương Minh; Lý Khánh; Thôi Tụ; Hoàng Phúc.",
+  "issues": [
+    "BC65 dùng chung Xương Giang, cần ghi chú minh họa vùng đồng bằng, không xác định chính xác Cần Trạm/Phố Cát."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S64 và S71 xác nhận chuỗi kết quả"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Sức ép tăng dần"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC phân biệt hai mốc"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại tướng Lam Sơn hư cấu"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồi, vùng đồng bằng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không trùng T70/T73"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "BC65 cần đối chiếu địa hình"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline sơ bộ"
+    }
+  },
+  "minutes": 8,
+  "title": "Cần Trạm – Phố Cát",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P45",
+  "engine_id": "T72",
+  "engine_file": "battles/T72_can_tram_pho_cat.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV140",
+    "tuong_B_NV158"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T72-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây nhạt trên vùng đồi đồng bằng",
+      "beats": [
+        "Tên Chi Lăng, Cần Trạm, Phố Cát xuất hiện ở các khung khác nhau",
+        "Đồi thấp",
+        "Cờ hai lực lượng tượng trưng",
+        "Chữ 1427"
+      ],
+      "audio_direction": "Gió, dây thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thất bại ở Chi Lăng, lực lượng viện binh của nhà Minh vẫn còn tiếp tục cuộc đối đầu. Sử ghi Lương Minh tử trận trong một cuộc giao chiến tiếp theo, sau đó là cái chết của Lý Khánh. Chú giải bản dịch Toàn thư liên hệ hai mốc với Cần Trạm và Phố Cát.",
+          "label": "narration"
+        },
+        {
+          "start": 53,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Đây không phải các tên khác của cùng một trận Chi Lăng, mà là những đoạn riêng của chặng chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Tên Chi Lăng, Cần Trạm, Phố Cát xuất hiện ở các khung khác nhau"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Đồi thấp"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ hai lực lượng tượng trưng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ 1427"
+        }
+      ]
+    },
+    {
+      "id": "T72-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC65",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh xiên, trời nhiều mây",
+      "beats": [
+        "Lê Sát và Lưu Nhân Chú gặp quân sĩ nghỉ",
+        "Một người gỡ chiếc khăn",
+        "Bát nước đặt giữa",
+        "Cận người nghe"
+      ],
+      "audio_direction": "Tiếng gió, vải",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "Quân lính",
+          "text": "Khi nghe tin Liễu Thăng đã mất, nhiều người tưởng viện quân không còn nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 152,
+          "speaker": "NV140",
+          "text": "Tin ấy quan trọng, nhưng lực lượng còn lại vẫn ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 156,
+          "end": 164,
+          "speaker": "NV149",
+          "text": "Người ở các nơi cũng chưa được yên. Phải biết việc nào đã xong, việc nào chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168,
+          "end": 174,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi sẽ không nói với làng rằng đã hết chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 178,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Lời tái dựng, nhấn mạnh khác biệt giữa thắng một trận và kết thúc cả chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Lê Sát và Lưu Nhân Chú gặp quân sĩ nghỉ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một người gỡ chiếc khăn"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Bát nước đặt giữa"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận người nghe"
+        }
+      ]
+    },
+    {
+      "id": "T72-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC65",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh trung tính",
+      "beats": [
+        "Tên Lương Minh ở thẻ Cần Trạm",
+        "Tên Lý Khánh ở thẻ Phố Cát",
+        "Hai thẻ không chồng lên nhau",
+        "Tên Thôi Tụ, Hoàng Phúc"
+      ],
+      "audio_direction": "Trống nhẹ ngắt, nhạc trầm",
+      "lines": [
+        {
+          "start": 255,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chặng Cần Trạm và Phố Cát, quân Minh chịu thêm thất bại. Toàn thư ghi Lương Minh tử trận, Lý Khánh chết sau đó. Thôi Tụ và Hoàng Phúc vẫn được nhắc đến trong các diễn biến tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 306,
+          "speaker": "Ngọc Linh",
+          "text": "Ta không có đủ căn cứ để kể chính xác lời nói, tâm lý hoặc hành động từng người tại mỗi thời điểm. Nhưng việc phân biệt các nhân vật và những chặng khác nhau là điều quan trọng đối với một phim lịch sử.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Lương Minh ở thẻ Cần Trạm"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Lý Khánh ở thẻ Phố Cát"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hai thẻ không chồng lên nhau"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Tên Thôi Tụ, Hoàng Phúc"
+        }
+      ]
+    },
+    {
+      "id": "T72-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều thấp trên đồng",
+      "beats": [
+        "Đường chân trời đồng bằng",
+        "Thành Xương Giang hiện xa như hình biểu trưng",
+        "Chữ thành đã hạ",
+        "Hòa cảnh ngoài thành"
+      ],
+      "audio_direction": "Nhạc căng nhẹ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 390,
+          "speaker": "Ngọc Linh",
+          "text": "Thành Xương Giang đã bị quân Lam Sơn hạ từ trước. Khi lực lượng viện binh phải tìm cách tiếp tục cuộc chiến trong hoàn cảnh đó, tình thế càng trở nên bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 405,
+          "end": 422,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng tiếp theo là trận Xương Giang trên vùng đồng ruộng ngoài thành. Việc giành thành và việc đánh bại lực lượng viện binh là hai sự kiện khác nhau, nhưng có quan hệ rất chặt chẽ trong kết quả chung.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Đường chân trời đồng bằng"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Thành Xương Giang hiện xa như hình biểu trưng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chữ thành đã hạ"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hòa cảnh ngoài thành"
+        }
+      ]
+    }
+  ]
+}
