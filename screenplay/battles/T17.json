@@ -1,0 +1,247 @@
+{
+  "id": "T17",
+  "asset_ids": [
+    "BC18",
+    "K10",
+    "K11",
+    "NV046",
+    "NV047",
+    "NV048"
+  ],
+  "sources": [
+    "S14",
+    "S21",
+    "S22",
+    "S23"
+  ],
+  "context": "Họ Khúc xây dựng quyền tự chủ từ đầu thế kỷ X; Khúc Thừa Mỹ kế nghiệp Khúc Hạo. Nam Hán tiến sang chiếm Đại La và bắt Khúc Thừa Mỹ. Bible chọn 930; có nguồn Việt ghi 923.",
+  "outcome": "Quyền cai quản của họ Khúc chấm dứt; Dương Đình Nghệ tiếp tục đấu tranh giành lại quyền tự chủ.",
+  "historical_limits": "Giữ mốc 930 của Bible nhưng MC thừa nhận dị biệt 923. Không xác quyết hình dáng thành, giờ, số người hay chi tiết Khúc Thừa Mỹ bị bắt. Tên tướng Nam Hán khác nhau giữa nguồn Việt và nguồn Trung Quốc được S23 tổng hợp; NV047 theo tên trong Bible, không khẳng định duy nhất.",
+  "pronunciation": "Khúc Thừa Dụ; Khúc Hạo; Khúc Thừa Mỹ; Nam Hán; Lý Khắc Chính; Đại La; Tĩnh Hải quân; năm chín trăm ba mươi.",
+  "issues": [
+    "Các nguồn S21 và S22 khác năm 923/930; tránh ép một nguồn duy nhất.",
+    "Engine stub kết cục mặc định không đúng.",
+    "Tên Lý Khắc Chính có các dị bản; cần chú thích trong Bible."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S21, S22, S23 có cách ghi 923/930 và thống nhất kết quả, chính quyền họ Khúc."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Mất quyền tự chủ và mối nối với Dương Đình Nghệ."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích tên Tĩnh Hải quân, các mốc sử chép."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Khúc Thừa Mỹ và người dân chia sẻ nỗi lo, không gán lời thực."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thành xa, hoạt cảnh trong phủ, cận giấy, cổng trống."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Giữ K10/K11; không gọi quốc hiệu Đại Cồ Việt."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chưa có adapter lời thoại và kết cục."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "360 giây, cue hợp lệ."
+    }
+  },
+  "minutes": 6,
+  "title": "Nam Hán đánh Đại La",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P09",
+  "engine_id": "T17",
+  "engine_file": "battles/T17_nam_han_danh_dai_la.json",
+  "engine_baseline_seconds": 72,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV046",
+    "tuong_B_NV047"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T17-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng buổi sớm trên sông",
+      "beats": [
+        "Thành Đại La ước lệ, chợ ở tầng trung cảnh",
+        "Mốc đầu thế kỷ X",
+        "Chữ họ Khúc, Tĩnh Hải quân"
+      ],
+      "audio_direction": "Sáo nhẹ, tiếng sinh hoạt",
+      "lines": [
+        {
+          "start": 5,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu thế kỷ thứ mười, khi quyền lực nhà Đường suy yếu rồi tan rã, họ Khúc xây dựng một chính quyền tự chủ ở Tĩnh Hải quân. Khúc Thừa Dụ và Khúc Hạo là hai tên tuổi quan trọng của quá trình ấy. Đến đời Khúc Thừa Mỹ, phía Bắc xuất hiện những chính quyền mới. Trong số đó, Nam Hán là một mối đe dọa trực tiếp đối với quyền tự chủ vừa được gây dựng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T17-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh cửa trong, viền sáng khuôn mặt",
+      "beats": [
+        "Khúc Thừa Mỹ nhìn bản ghi việc địa phương",
+        "Người lính mang tin đến",
+        "Hai người đứng trước mái hiên"
+      ],
+      "audio_direction": "Tiếng giấy và gió, không nhạc lấn lời",
+      "lines": [
+        {
+          "start": 65,
+          "end": 74,
+          "speaker": "Quân lính",
+          "text": "Thưa Tiết độ sứ, người dân vẫn mong những việc đã ổn định từ thời trước được tiếp tục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 79,
+          "end": 91,
+          "speaker": "NV046",
+          "text": "Điều cha ông để lại không chỉ là một chức danh. Ta hiểu rằng việc cai quản vùng đất này liên quan đến cuộc sống của nhiều người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 96,
+          "end": 101,
+          "speaker": "Quân lính",
+          "text": "Vâng, mọi người đang chờ tin yên ổn.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T17-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC18",
+      "camera": "high",
+      "label": "historical",
+      "light": "Màu trời chuyển xám, thành sáng rõ",
+      "beats": [
+        "Chữ Nam Hán cạnh biểu tượng chính quyền",
+        "Cờ Lý Khắc Chính ở lớp xa, không tả sơ đồ tấn công",
+        "Cắt sang mặt thành vắng"
+      ],
+      "audio_direction": "Trống thấp, nhạc ngắn",
+      "lines": [
+        {
+          "start": 125,
+          "end": 155,
+          "speaker": "Ngọc Linh",
+          "text": "Nam Hán tiến quân sang và đánh bại lực lượng của Khúc Thừa Mỹ. Niên đại cuộc tiến quân được ghi khác nhau: có nguồn chép năm chín trăm hai mươi ba, có công trình nghiên cứu chọn năm chín trăm ba mươi. Trong mạch phim này ta theo mốc chín trăm ba mươi, đồng thời ghi nhận sự khác nhau của tư liệu. Kết quả sự kiện là điều các nguồn cùng xác nhận.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T17-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh lạnh ở sân, bóng nhẹ",
+      "beats": [
+        "Một người lính giữ cuộn giấy, nhìn cửa thành",
+        "Sân trống phía sau",
+        "Máy giữ khuôn mặt khi lời dứt"
+      ],
+      "audio_direction": "Tiếng gió, nhạc dây rất nhỏ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 194,
+          "speaker": "Quân lính",
+          "text": "Những người từng tới đây để bàn việc ruộng và việc làng giờ không còn biết sẽ hỏi ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199,
+          "end": 208,
+          "speaker": "Quân lính",
+          "text": "Một hôm trước ta vẫn nghĩ ngày mai sẽ giống hôm nay. Thật không ngờ mọi việc đã đổi khác.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T17-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng xám nhạt, không khói dày",
+      "beats": [
+        "Cờ Nam Hán biểu thị quyền kiểm soát thành",
+        "Chữ Khúc Thừa Mỹ bị bắt, không diễn cảnh bắt giữ",
+        "Chuyển sang mặt sông"
+      ],
+      "audio_direction": "Nhạc trầm, gió xa",
+      "lines": [
+        {
+          "start": 245,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Khúc Thừa Mỹ bị bắt và chính quyền họ Khúc chấm dứt. Sự kiện này cho thấy nền tự chủ đầu thế kỷ thứ mười vẫn rất mong manh. Tuy vậy, những mối liên hệ và lực lượng đã hình thành dưới thời họ Khúc không biến mất cùng một lúc. Sau biến cố, Dương Đình Nghệ, một người từng phụng sự họ Khúc, bước lên giữ vai trò mới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T17-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh chiều ấm, thành dần khuất",
+      "beats": [
+        "Tên Dương Đình Nghệ ở khung tiếp nối",
+        "Hình Ái Châu ước lệ chuyển dần vào phông",
+        "Mốc 931 hiện rõ"
+      ],
+      "audio_direction": "Sáo thấp chuyển sang nhạc chủ đề",
+      "lines": [
+        {
+          "start": 305,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Dương Đình Nghệ là một hào trưởng gắn với vùng Ái Châu. Ông từng tham gia bộ máy của họ Khúc và giờ đây đứng trước nhiệm vụ khôi phục quyền tự chủ. Sự thất bại tại Đại La không phải là kết thúc của quá trình đã bắt đầu với họ Khúc. Năm sau, theo niên biểu đang dùng, một chính quyền mới do người Việt lại được xác lập ở thành này.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "T18",
+  "asset_ids": [
+    "BC18",
+    "BC19",
+    "K10",
+    "K11",
+    "K29",
+    "NV048",
+    "NV049",
+    "NV050",
+    "NV051",
+    "NV052",
+    "NV054"
+  ],
+  "sources": [
+    "S14",
+    "S21",
+    "S22",
+    "S23"
+  ],
+  "context": "Dương Đình Nghệ, tướng cũ của họ Khúc, tập hợp lực lượng ở Ái Châu. Năm 931 đánh đuổi chính quyền Nam Hán tại Đại La; quân tiếp viện do Trình Bảo (có nguồn chép Trần Bảo) không đảo ngược kết quả.",
+  "outcome": "Lấy lại Đại La, Dương Đình Nghệ tự xưng Tiết độ sứ, tiếp tục chính quyền tự chủ đến biến cố 937.",
+  "historical_limits": "Sử kể có các nghĩa tử nhưng không dùng số liệu để bố trí màn hình. Giữ NV052 theo Bible là Trình Bảo, ghi dị bản Trần Bảo; không lẫn hai người hoặc tạo ID mới. Không phục dựng đường hành quân, trình tự trận hay đội hình chính xác.",
+  "pronunciation": "Dương Đình Nghệ; Ái Châu; Đại La; Lý Tiến; Trình Bảo, có nguồn chép Trần Bảo; Ngô Quyền; năm chín trăm ba mươi mốt.",
+  "issues": [
+    "Tên Trình Bảo/Trần Bảo cần ghi chú dữ liệu; không đổi ID.",
+    "BC18 và BC19 dùng hai địa điểm, cần hỗ trợ chuyển cảnh đối thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S14, S22, S23 xác nhận thắng lợi 931, Lý Tiến rời thành và quân viện thất bại; phân biệt dị bản."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ họ Khúc thất bại tới mục tiêu khôi phục, kết với đời sống Đại La."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Bối cảnh, ý nghĩa Tiết độ sứ và sự tiếp nối."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Dương Đình Nghệ, Ngô Quyền, Đinh Công Trứ và người lính có mục tiêu cụ thể."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh trại, lời riêng và thành mở; thay đổi thang cảnh."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Ngô Quyền trước 937 là nha tướng; K10/K11."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng, chưa có adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây, cue hợp lệ."
+    }
+  },
+  "minutes": 10,
+  "title": "Dương Đình Nghệ đánh Đại La",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P10",
+  "engine_id": "T18",
+  "engine_file": "battles/T18_duong_dinh_nghe_danh_dai_la.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV048",
+    "tuong_B_NV051",
+    "tuong_B_NV052"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T18-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC19",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng, lớp đất và cây xa",
+      "beats": [
+        "Ái Châu với sinh hoạt làng quê ước lệ",
+        "Mốc 931",
+        "Dương Đình Nghệ đứng trong nhóm người"
+      ],
+      "audio_direction": "Tiếng chim và trống mềm",
+      "lines": [
+        {
+          "start": 5,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Khi Khúc Thừa Mỹ bị Nam Hán bắt, Dương Đình Nghệ là một trong những người có khả năng tập hợp lực lượng tiếp tục công việc của họ Khúc. Ông gắn với Ái Châu, vùng Thanh Hóa ngày nay. Từ những mối liên hệ đã hình thành qua nhiều năm, một phong trào được gây dựng nhằm giành lại Đại La và khôi phục quyền tự chủ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T18-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng mềm ở hiên, gương mặt rõ",
+      "beats": [
+        "Dương Đình Nghệ và Ngô Quyền nghe một người kể tin",
+        "Dương Đình Nghệ đặt bát nước xuống",
+        "Cận Ngô Quyền lắng nghe"
+      ],
+      "audio_direction": "Tiếng nước và lá",
+      "lines": [
+        {
+          "start": 65,
+          "end": 76,
+          "speaker": "NV048",
+          "text": "Những người từng làm việc với họ Khúc nay phải rời chỗ cũ. Có người hỏi ta liệu còn có ngày trở về không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 81,
+          "end": 88,
+          "speaker": "NV054",
+          "text": "Điều họ mong là việc đã được gây dựng trước kia không mất hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 102,
+          "speaker": "NV048",
+          "text": "Ta mong chúng ta hiểu rõ việc chung ấy để không ai chỉ nghĩ đến phần của riêng mình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T18-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC19",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh phản nhẹ từ đất, hậu cảnh mềm",
+      "beats": [
+        "Đinh Công Trứ ngồi cạnh quân lính",
+        "Một người nhận phần cơm",
+        "Đinh Công Trứ đáp chậm"
+      ],
+      "audio_direction": "Tiếng bát, gió nhẹ",
+      "lines": [
+        {
+          "start": 125,
+          "end": 134,
+          "speaker": "Quân lính",
+          "text": "Tôi nghe người ta gọi nhiều người theo ngài Dương là con nuôi. Chúng tôi vốn chẳng cùng một họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 139,
+          "end": 149,
+          "speaker": "NV050",
+          "text": "Người ở đây từ nhiều vùng khác nhau. Điều đáng quý là họ biết mình phải có trách nhiệm với nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 154,
+          "end": 160,
+          "speaker": "Quân lính",
+          "text": "Vậy tôi yên lòng hơn khi nghĩ đến những người mới tới.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T18-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC19",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh ban ngày trong, nền sắc dịu",
+      "beats": [
+        "Những nhóm người tập hợp, không đếm biên chế",
+        "Tên Ngô Quyền, Đinh Công Trứ, Kiều Công Tiễn",
+        "Chuyển sang hình Đại La bằng hòa tan"
+      ],
+      "audio_direction": "Nhạc chủ đề quả quyết nhỏ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 214,
+          "speaker": "Ngọc Linh",
+          "text": "Sử kể Dương Đình Nghệ nhận các nghĩa tử và có nhiều nha tướng dưới quyền. Trong số những tên tuổi được nhắc đến có Ngô Quyền và những nhân vật sẽ xuất hiện trong các biến cố sau này. Sự tập hợp ấy có ý nghĩa chính trị, vì một chính quyền tự chủ không thể được duy trì chỉ bằng việc thay một người giữ chức Tiết độ sứ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T18-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng mây, thành tách khỏi nền sông",
+      "beats": [
+        "Đại La với cờ Nam Hán ở lớp xa",
+        "Hai sắc cờ biểu thị xung đột, tiếng động xa",
+        "Cảnh thành thay đổi quyền kiểm soát"
+      ],
+      "audio_direction": "Trống ngắn giảm nhanh, tiếng gió",
+      "lines": [
+        {
+          "start": 245,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi mốt, Dương Đình Nghệ giành lại Đại La. Lý Tiến, người giữ quyền cai trị cho Nam Hán, rời đi. Đây là bước ngoặt của cuộc đấu tranh, song Nam Hán vẫn còn ý định duy trì ảnh hưởng. Vì thế thắng lợi ở thành không lập tức giải quyết hết những thử thách mà chính quyền tự chủ phải đối diện.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T18-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng trong sân, màu da tự nhiên",
+      "beats": [
+        "Ngô Quyền gặp Dương Đình Nghệ",
+        "Người lính đứng cạnh, áo sờn",
+        "Máy lùi để thấy sân thành"
+      ],
+      "audio_direction": "Tiếng chân, nhạc nhẹ",
+      "lines": [
+        {
+          "start": 305,
+          "end": 313,
+          "speaker": "NV054",
+          "text": "Những người từng phải rời thành đang hỏi khi nào họ có thể trở về làm việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 318,
+          "end": 325,
+          "speaker": "NV048",
+          "text": "Hãy để họ biết rằng chuyện cần lo nhất vẫn là cuộc sống ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 340,
+          "speaker": "Quân lính",
+          "text": "Tôi nhớ trước kia đi qua sân thành nghe tiếng người bàn việc làng. Mong lại có những ngày như vậy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T18-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC18",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời xám nhẹ, sắc cờ rõ",
+      "beats": [
+        "Hình biểu tượng lực lượng Nam Hán còn xuất hiện",
+        "Dòng tên Trình Bảo, chú thích dị bản Trần Bảo",
+        "Cắt sang cảnh Đại La vẫn thuộc chính quyền Dương"
+      ],
+      "audio_direction": "Trống thưa, nhạc giải tỏa",
+      "lines": [
+        {
+          "start": 365,
+          "end": 392,
+          "speaker": "Ngọc Linh",
+          "text": "Nam Hán đưa quân tiếp viện, do người được nhiều nguồn gọi là Trình Bảo chỉ huy; cũng có tài liệu chép Trần Bảo. Cuộc tiếp viện không giúp Nam Hán giành lại Đại La. Dương Đình Nghệ tiếp tục nắm quyền. Ta giữ tên Trình Bảo theo cách ghi của bộ niên biểu, đồng thời ghi nhận tên khác để người xem không nhầm lẫn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T18-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh ấm trên mặt, tường thành mờ",
+      "beats": [
+        "Dương Đình Nghệ nhìn người chép việc",
+        "Ngô Quyền đưa một cuộn giấy lên",
+        "Bàn tay mở giấy, máy giữ ổn định"
+      ],
+      "audio_direction": "Tiếng giấy, tiếng sân",
+      "lines": [
+        {
+          "start": 425,
+          "end": 438,
+          "speaker": "NV048",
+          "text": "Khi được gọi là Tiết độ sứ, điều trước tiên ta phải nhớ là việc của vùng đất này. Những người không có tên trong sổ công vẫn phải sống được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 443,
+          "end": 446,
+          "speaker": "NV054",
+          "text": "Tôi xin nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 451,
+          "end": 460,
+          "speaker": "NV048",
+          "text": "Những người từ Ái Châu tới cũng mong thấy gia đình ở đây bình yên như gia đình mình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T18-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng sáng dịu, sinh hoạt thành rõ",
+      "beats": [
+        "Chữ Tiết độ sứ Dương Đình Nghệ",
+        "Người dân trao đổi hàng hóa tượng trưng",
+        "Cờ ở nền nhỏ, không phô trương"
+      ],
+      "audio_direction": "Tiếng sinh hoạt, đàn nhẹ",
+      "lines": [
+        {
+          "start": 485,
+          "end": 512,
+          "speaker": "Ngọc Linh",
+          "text": "Dương Đình Nghệ tự xưng Tiết độ sứ, giữ quyền cai quản của người Việt. Tên gọi chức vụ vẫn thuộc hệ thống danh nghĩa của thời đại, nhưng thực quyền tại địa phương đã do chính quyền tự chủ nắm giữ. Đó là sự tiếp nối quan trọng sau thời họ Khúc. Trong những năm tiếp theo, Nam Hán không lật đổ được chính quyền ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T18-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều sáng, màu dần trầm về cuối",
+      "beats": [
+        "Toàn Đại La ước lệ",
+        "Dòng 931 chuyển sang 937",
+        "Nhân vật Ngô Quyền trong khung chuyển cảnh"
+      ],
+      "audio_direction": "Nhạc chủ đề ngừng trên nốt lửng",
+      "lines": [
+        {
+          "start": 545,
+          "end": 572,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi năm chín trăm ba mươi mốt tạo nền tảng để người Việt tiếp tục xây dựng quyền tự chủ. Song biến động lớn lại đến từ bên trong chính quyền. Năm chín trăm ba mươi bảy, Dương Đình Nghệ bị Kiều Công Tiễn sát hại. Cuộc tranh chấp ấy sẽ dẫn tới sự xuất hiện của Ngô Quyền với vai trò lãnh đạo mới.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

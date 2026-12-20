@@ -11,7 +11,8 @@
   ],
   "sources": [
     "S12",
-    "S13"
+    "S13",
+    "S25"
   ],
   "context": "Sau thất bại của Lý Nam Đế, Triệu Quang Phục tiếp tục kháng chiến; sử chép căn cứ Dạ Trạch từ năm 547. Lý Nam Đế mất năm 548 trong khi cuộc kháng chiến tiếp diễn.",
   "outcome": "Dạ Trạch trở thành biểu tượng sức bền của lực lượng kháng chiến; Triệu Quang Phục xưng Triệu Việt Vương và giữ vai trò quyết định trong việc khôi phục nền tự chủ.",
@@ -25,7 +26,7 @@
   "qa": {
     "history": {
       "score": 9,
-      "evidence": "S12 ghi Dạ Trạch 547, Lý Nam Đế mất 548, kết quả 550; phân biệt huyền thoại."
+      "evidence": "S12 ghi Dạ Trạch 547, Lý Nam Đế mất 548, kết quả 550; phân biệt huyền thoại. S25 bổ sung đoạn chính sử về 548–550."
     },
     "story": {
       "score": 8,

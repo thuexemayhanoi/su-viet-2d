@@ -1,0 +1,301 @@
+{
+  "id": "T19",
+  "asset_ids": [
+    "BC18",
+    "BC20",
+    "K10",
+    "NV048",
+    "NV049",
+    "NV054"
+  ],
+  "sources": [
+    "S14",
+    "S15",
+    "S21",
+    "S22"
+  ],
+  "context": "Năm 937 Kiều Công Tiễn sát hại Dương Đình Nghệ và chiếm quyền, sau đó cầu cứu Nam Hán. Năm 938 Ngô Quyền đánh bại Kiều Công Tiễn trước khi lực lượng Nam Hán can thiệp thành công.",
+  "outcome": "Kiều Công Tiễn bị giết, quyền kiểm soát Đại La trở về lực lượng do Ngô Quyền lãnh đạo. Nguy cơ Nam Hán xâm lược còn đó.",
+  "historical_limits": "Không dựng cảnh sát hại, lời thú nhận hay nội tâm Kiều Công Tiễn; không giả định cơ chế xử tử, thiết kế cổng hoặc một cuộc công thành chi tiết không được nguồn xác nhận. Phân biệt xung đột nội bộ và cuộc chiến với Nam Hán.",
+  "pronunciation": "Kiều Công Tiễn; Dương Đình Nghệ; Ngô Quyền; Nam Hán; Đại La; năm chín trăm ba mươi bảy, năm chín trăm ba mươi tám.",
+  "issues": [
+    "BC20 là nội cảnh; cần BC18 khi minh họa thành rộng; giữ nhãn ước lệ.",
+    "Không sử dụng default siege phá cổng và cảnh sát hại."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S14/S15 xác nhận sát hại 937, cầu cứu Nam Hán và Ngô Quyền trở lại nắm quyền."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Khủng hoảng chính trị chuyển sang nguy cơ can thiệp bên ngoài."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt hai năm và lý do Nam Hán xuất hiện."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Ngô Quyền và người dân bàn việc giữ yên đời sống, không độc thoại thủ phạm."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Khung phủ im, cận biểu tượng, thành và cảnh nối."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Dương Đình Nghệ chỉ được nhắc, không có thoại sau 937."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng nhưng cần adapter và chỉnh kết cục mặc định."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, cue hợp lệ."
+    }
+  },
+  "minutes": 8,
+  "title": "Ngô Quyền hạ Đại La",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P11",
+  "engine_id": "T19",
+  "engine_file": "battles/T19_ngo_quyen_ha_dai_la.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV054",
+    "tuong_B_NV049"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T19-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC20",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh đèn thấp, sân phủ vắng",
+      "beats": [
+        "Nội cảnh phủ Đại La ước lệ",
+        "Mốc 937",
+        "Chỗ ngồi bỏ trống và cờ không chuyển động"
+      ],
+      "audio_direction": "Tiếng gió, nhạc dây trầm",
+      "lines": [
+        {
+          "start": 5,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi bảy, Dương Đình Nghệ bị Kiều Công Tiễn sát hại. Sự kiện làm đứt quãng nền chính quyền tự chủ mà ông đã gây dựng từ năm chín trăm ba mươi mốt. Đại La rơi vào một cuộc tranh chấp quyền lực. Sau những năm đánh đuổi Nam Hán, người dân lại phải đối mặt với viễn cảnh chính quyền ở đây bị đặt dưới ảnh hưởng của thế lực bên ngoài.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T19-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC20",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng cửa nghiêng, nền dịu tối",
+      "beats": [
+        "Ngô Quyền đứng cạnh bàn, người lính báo tin",
+        "Bàn tay đặt cuộn giấy xuống",
+        "Máy giữ khoảng lặng"
+      ],
+      "audio_direction": "Tiếng vải, sau đó nhạc thấp",
+      "lines": [
+        {
+          "start": 65,
+          "end": 73,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, những người từng theo Tiết độ sứ Dương Đình Nghệ đang rất bất an.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 78,
+          "end": 90,
+          "speaker": "NV054",
+          "text": "Ta biết tin ấy không chỉ là chuyện một gia đình. Những năm vừa qua có rất nhiều người đã góp sức để giữ quyền tự chủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 95,
+          "end": 101,
+          "speaker": "Quân lính",
+          "text": "Họ chỉ mong những gì đã có không một lần nữa mất đi.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T19-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC20",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng trung tính trên nền phủ",
+      "beats": [
+        "Chữ Kiều Công Tiễn, Nam Hán",
+        "Hình một văn thư tượng trưng, không dựng sự kiện trao nhận",
+        "Cắt sang Đại La nhìn xa"
+      ],
+      "audio_direction": "Nhạc thấp, tiếng gió",
+      "lines": [
+        {
+          "start": 125,
+          "end": 154,
+          "speaker": "Ngọc Linh",
+          "text": "Kiều Công Tiễn cầu cứu Nam Hán. Đây là một biến cố có hệ quả rất lớn, bởi Nam Hán từng chiếm Đại La ở thời Khúc Thừa Mỹ và vẫn muốn mở rộng quyền lực xuống phía Nam. Cuộc tranh chấp nội bộ vì thế không còn là việc riêng của những người đang giữ quyền ở Đại La. Nguy cơ can thiệp từ bên ngoài xuất hiện một lần nữa.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T19-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời nhiều mây, thành sáng vừa",
+      "beats": [
+        "Cảnh Đại La ước lệ, cờ cùng thời K10",
+        "Dòng năm 938",
+        "Hình thành đổi quyền, không dựng hành động bạo lực"
+      ],
+      "audio_direction": "Nhạc trầm chuyển sáng vừa phải",
+      "lines": [
+        {
+          "start": 185,
+          "end": 215,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi tám, Ngô Quyền đánh bại Kiều Công Tiễn. Theo sử Việt, Kiều Công Tiễn bị giết trước khi sự can thiệp của Nam Hán có thể giúp ông giữ được quyền lực. Các ghi chép không đủ để tái hiện chính xác mọi diễn biến trong thành. Điều đã thay đổi là vai trò lãnh đạo của Ngô Quyền và sự kết thúc quyền lực của Kiều Công Tiễn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T19-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng sân, mặt nhân vật rõ",
+      "beats": [
+        "Một người lính đứng ở cửa thành",
+        "Ngô Quyền đến cạnh người ấy",
+        "Cắt sang người dân đem đồ trở lại sân"
+      ],
+      "audio_direction": "Tiếng chân, tiếng chợ xa",
+      "lines": [
+        {
+          "start": 245,
+          "end": 252,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, có người hỏi liệu từ nay thành đã thực sự bình yên chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 257,
+          "end": 273,
+          "speaker": "NV054",
+          "text": "Ta mong điều ấy, nhưng không thể nói rằng mọi lo lắng đã qua. Nhiều gia đình đã phải rời nơi họ sống. Điều cần nhớ là họ vẫn đang chờ trở lại những công việc bình thường.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T19-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC20",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Đèn dầu ấm trên mặt, tách nền tối",
+      "beats": [
+        "Ngô Quyền ngồi trước cuộn sổ đã cũ",
+        "Người lính hỏi về câu chuyện trước đây",
+        "Máy chậm dịch sang cửa"
+      ],
+      "audio_direction": "Tiếng trang giấy, một nhịp đàn",
+      "lines": [
+        {
+          "start": 305,
+          "end": 316,
+          "speaker": "Quân lính",
+          "text": "Người ta nhắc đến những năm Tiết độ sứ Dương Đình Nghệ giữ thành. Có người vẫn còn muốn kể lại cho con cái nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 321,
+          "end": 331,
+          "speaker": "NV054",
+          "text": "Hãy để họ kể. Rất nhiều người đã góp sức để có được những năm ấy. Ta nhớ điều đó cũng như họ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T19-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC18",
+      "camera": "high",
+      "label": "historical",
+      "light": "Chân trời sáng, nền thành xa giảm tương phản",
+      "beats": [
+        "Cờ Đại La, tên Ngô Quyền",
+        "Biểu tượng Nam Hán xuất hiện ngoài phông",
+        "Chuyển sang cảnh sông qua hòa tan"
+      ],
+      "audio_direction": "Nhạc chuyển từ dây sang tiếng nước",
+      "lines": [
+        {
+          "start": 365,
+          "end": 394,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi đánh bại Kiều Công Tiễn, Ngô Quyền vẫn phải đối diện Nam Hán. Nhìn lại các sự kiện từ họ Khúc đến Dương Đình Nghệ, có thể thấy mối đe dọa này đã xuất hiện nhiều lần. Năm chín trăm ba mươi tám sẽ là bước ngoặt lớn hơn: không chỉ giành lại một chính quyền ở Đại La, mà còn bảo vệ khả năng tự chủ lâu dài.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T19-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn vàng nhẹ trên sông",
+      "beats": [
+        "Thành xa và sông rộng",
+        "Tên Bạch Đằng, năm 938",
+        "Cờ nhỏ ở lớp giữa rồi chuyển sang mặt nước"
+      ],
+      "audio_direction": "Tiếng nước rõ, nhạc mở",
+      "lines": [
+        {
+          "start": 425,
+          "end": 453,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện chuyển tới vùng cửa sông Bạch Đằng, một địa danh đã đi vào lịch sử nhiều lần. Ở đây, Ngô Quyền lãnh đạo cuộc đối đầu với lực lượng Nam Hán. Những gì sẽ xảy ra có ý nghĩa vượt xa một trận thắng của riêng một người chỉ huy. Đó là bước tiến quyết định để chấm dứt thời kỳ lệ thuộc kéo dài nhiều thế kỷ.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

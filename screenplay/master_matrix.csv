@@ -11,15 +11,15 @@ T09,battles,Đánh Long Biên,8,8,440,BC13 K06 K07 NV025 NV026 NV027 NV028 NV032
 T10,battles,Phạm Tu đánh quân Lương,10,10,503,BC14 K06 NV025 NV027,S07 S12 S13,DRAFT_REVIEW,"Bắt buộc chỉnh Excel T10 từ đối phương Lương thành Lâm Ấp, kết quả trước quốc hiệu Vạn Xuân; giữ ID và thời lượng. | Chưa có kit và bối cảnh Cửu Đức đã kiểm, BC14 chỉ lớp trung tính. Không dùng K07 hoặc dựng trận.",screenplay/battles/T10.json,120,9,8,8,8,8,8,5,7.5
 T11,battles,Cửa sông Tô Lịch,10,10,609,BC14 K06 K07 NV025 NV026 NV029 NV033 NV034,S06 S12 S13,DRAFT_REVIEW,"BC14 gộp hai địa điểm, cần tách nhãn cảnh bằng lớp tiêu đề. | Không dùng mẫu thắng mặc định; chưa có adapter hội thoại.",screenplay/battles/T11.json,120,9,8,8,8,8,8,7,7.5
 T12,battles,Hồ Điển Triệt,8,8,507,BC14 K06 K07 NV025 NV029 NV030 NV033,S12 S13,DRAFT_REVIEW,"BC14 chung với T11, cần nhãn hồ riêng. | Thiếu adapter cho chuyển giao vai trò và kết quả thất bại.",screenplay/battles/T12.json,96,9,8,8,8,8,8,7,7.5
-T13,battles,Du kích đầm Dạ Trạch,12,12,726,BC15 K06 K07 NV025 NV029 NV033 NV034,S12 S13,DRAFT_REVIEW,Cần xác nhận điều chỉnh khoảng năm trong Bible. | BC15 và thuyền là hình ước lệ; không lấy cá sấu trong Bible làm dữ kiện lịch sử. | Adapter lời thoại và chuyển cảnh chưa có.,screenplay/battles/T13.json,120,9,8,8,8,8,8,7,7.5
-T14,battles,Lấy lại Long Biên,8,8,502,BC13 BC15 K06 K07 NV029 NV033,S12 S13,DRAFT_REVIEW,"Thiếu NV Dương Sàn; chưa được tự tạo ID. | Cảnh công thành hiện có là khung mẫu, cần điều chỉnh về chuyển quyền. | Chưa có adapter lời thoại.",screenplay/battles/T14.json,96,9,8,8,8,8,8,6.5,7.5
+T13,battles,Du kích đầm Dạ Trạch,12,12,726,BC15 K06 K07 NV025 NV029 NV033 NV034,S12 S13 S25,DRAFT_REVIEW,Cần xác nhận điều chỉnh khoảng năm trong Bible. | BC15 và thuyền là hình ước lệ; không lấy cá sấu trong Bible làm dữ kiện lịch sử. | Adapter lời thoại và chuyển cảnh chưa có.,screenplay/battles/T13.json,120,9,8,8,8,8,8,7,7.5
+T14,battles,Lấy lại Long Biên,8,8,502,BC13 BC15 K06 K07 NV029 NV033,S12 S13 S25,DRAFT_REVIEW,"Thiếu NV Dương Sàn; chưa được tự tạo ID. | Cảnh công thành hiện có là khung mẫu, cần điều chỉnh về chuyển quyền. | Chưa có adapter lời thoại.",screenplay/battles/T14.json,96,9,8,8,8,8,8,6.5,7.5
 T15,battles,Thành Vạn An,10,10,690,BC17 K08 K09 NV036 NV041,S16 S17 S18,DRAFT_REVIEW,"Niên đại còn tranh luận, giữ nhãn khoảng đầu thế kỷ VIII. | Thiếu căn cứ phục dựng kiến trúc Vạn An; dùng cảnh ước lệ. | Engine chiến thắng mặc định không đúng kết cục, thiếu hội thoại.",screenplay/battles/T15.json,120,8.5,8,8,8,8,8,7,7.5
-T16,battles,Vây Tống Bình,8,0,0,BC18 K08 K09 NV037 NV038 NV042,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T17,battles,Nam Hán đánh Đại La,6,0,0,BC18 K10 K11 NV046 NV047,,NOT_WRITTEN,Engine stub retained; full text pending,,72,,,,,,,,
-T18,battles,Dương Đình Nghệ đánh Đại La,10,0,0,BC18 K10 K11 NV048 NV051 NV052,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T19,battles,Ngô Quyền hạ Đại La,8,0,0,BC20 K10 K11 NV049 NV054,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T20,battles,Khiêu chiến nhử địch,5,0,0,BC21 K10 K11 NV054,,NOT_WRITTEN,Engine stub retained; full text pending,,60,,,,,,,,
-T21,battles,Bạch Đằng 938,22,0,0,BC22 K10 K11 NV054,,TECH_DEMO_ONLY,"T21/T79: existing technical demo, full text review pending",,52,,,,,,,,
+T16,battles,Vây Tống Bình,8,8,529,BC18 K08 K09 K29 NV037 NV038 NV039 NV040 NV042,S19 S20,DRAFT_REVIEW,"NV042 dùng K29, không mặc nhiên là phục trang đã kiểm chứng; kết cục engine mẫu cần thay. | Niên đại chính xác chưa thống nhất.",screenplay/battles/T16.json,96,8.5,8,8,8,8,8,7,7.5
+T17,battles,Nam Hán đánh Đại La,6,6,391,BC18 K10 K11 NV046 NV047 NV048,S14 S21 S22 S23,DRAFT_REVIEW,Các nguồn S21 và S22 khác năm 923/930; tránh ép một nguồn duy nhất. | Engine stub kết cục mặc định không đúng. | Tên Lý Khắc Chính có các dị bản; cần chú thích trong Bible.,screenplay/battles/T17.json,72,9,8,8,8,8,8,7,7.5
+T18,battles,Dương Đình Nghệ đánh Đại La,10,10,621,BC18 BC19 K10 K11 K29 NV048 NV049 NV050 NV051 NV052 NV054,S14 S21 S22 S23,DRAFT_REVIEW,"Tên Trình Bảo/Trần Bảo cần ghi chú dữ liệu; không đổi ID. | BC18 và BC19 dùng hai địa điểm, cần hỗ trợ chuyển cảnh đối thoại.",screenplay/battles/T18.json,120,9,8,8,8,8,8,7,7.5
+T19,battles,Ngô Quyền hạ Đại La,8,8,521,BC18 BC20 K10 NV048 NV049 NV054,S14 S15 S21 S22,DRAFT_REVIEW,BC20 là nội cảnh; cần BC18 khi minh họa thành rộng; giữ nhãn ước lệ. | Không sử dụng default siege phá cổng và cảnh sát hại.,screenplay/battles/T19.json,96,9,8,8,8,8,8,7,7.5
+T20,battles,Khiêu chiến nhử địch,5,5,319,BC21 K10 K11 K28 NV054 NV056 NV057 NV058,S14 S15 S24,DRAFT_REVIEW,"Bible tách T20 và T21, cần giữ như chuyển đoạn chứ không đếm hai trận độc lập. | T20 cần đồng nhất BC21/BC22 và màu cờ ở phần kế tiếp.",screenplay/battles/T20.json,60,9,8,8,8,8,8,7,7.5
+T21,battles,Bạch Đằng 938,22,0,0,BC22 K10 K11 NV054,S14 S15,TECH_DEMO_REVIEWED,"Demo audited, not full script; see docs/SCREENPLAY_DEMO_REVIEW.md",docs/SCREENPLAY_DEMO_REVIEW.md,52,,,,,,,,
 T22,battles,Lê Hoàn phá Đinh Điền – Nguyễn Bặc,8,0,0,BC24 K12 K13 NV059 NV063 NV064,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T23,battles,Bạch Đằng 981,12,0,0,BC22 K12 K13 NV059,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 T24,battles,Chi Lăng 981,14,0,0,BC26 K12 K13 NV059 NV066,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
@@ -77,7 +77,7 @@ T75,battles,Rạch Gầm – Xoài Mút,20,0,0,BC67 K23 K24 NV164,,NOT_WRITTEN,E
 T76,battles,Rút về Tam Điệp,4,0,0,BC69 K23 K25 NV166 NV170 NV178,,NOT_WRITTEN,Engine stub retained; full text pending,,48,,,,,,,,
 T77,battles,Gián Khẩu,8,0,0,BC69 K23 K25 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T78,battles,Hà Hồi,10,0,0,BC70 K23 K25 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T79,battles,Ngọc Hồi,22,0,0,BC71 K23 K25 K26 NV164 NV180,,TECH_DEMO_ONLY,"T21/T79: existing technical demo, full text review pending",,51,,,,,,,,
+T79,battles,Ngọc Hồi,22,0,0,BC71 K23 K25 K26 NV164 NV180,S26 S27 S28,TECH_DEMO_REVIEWED,"Demo audited, not full script; see docs/SCREENPLAY_DEMO_REVIEW.md",docs/SCREENPLAY_DEMO_REVIEW.md,51,,,,,,,,
 T80,battles,Khương Thượng – Đống Đa,14,0,0,BC72 K23 K25 NV172 NV179,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 T81,battles,Cầu phao sông Hồng,12,0,0,BC73 K23 K25 NV164 NV178,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 P01,films,Nỏ thần Cổ Loa,45,0,0,,,NOT_WRITTEN,,,,,,,,,,,

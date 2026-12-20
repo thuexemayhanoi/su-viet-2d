@@ -20,6 +20,11 @@ def check(script,kind,item,sources):
     assert script["sources"] and all(s in sources for s in script["sources"]),ident
     known=script["asset_ids"]
     assert len(set(known))==len(known) and all(a in ASSETS for a in known),ident
+    # File presence only; never import assets or renderer.
+    for a in known:
+        sub={"NV":"characters","BC":"settings"}.get(a[:2])
+        if sub:
+            assert (ROOT/"engine"/"assets"/sub/(a+".py")).is_file(),(ident,a)
     assert all(script[k].strip() for k in ("context","outcome","historical_limits","pronunciation")),ident
     assert set(script["qa"])==set(RUBRIC),ident
     assert all(0<=v["score"]<=10 and v["evidence"].strip() for v in script["qa"].values()),ident
@@ -77,7 +82,11 @@ def main():
             if kind=="battles":
                 base["asset_ids"]=" ".join(sorted({ENGINE[ident]["setting"]}|{g["kit"] for g in ENGINE[ident]["groups"]}|{g["unit"] for g in ENGINE[ident]["groups"] if g["unit"] in ASSETS}))
                 base["issues"]="T21/T79: existing technical demo, full text review pending" if ident in ("T21","T79") else "Engine stub retained; full text pending"
-                if ident in ("T21","T79"):base["status"]="TECH_DEMO_ONLY"
+                if ident in ("T21","T79"):
+                    base["status"]="TECH_DEMO_REVIEWED"
+                    base["issues"]="Demo audited, not full script; see docs/SCREENPLAY_DEMO_REVIEW.md"
+                    base["file"]="docs/SCREENPLAY_DEMO_REVIEW.md"
+                    base["sources"]="S14 S15" if ident=="T21" else "S26 S27 S28"
             if p.exists():
                 script=read(p);base["words"]=check(script,kind,item,sources)
                 base.update(scene_count=len(script["scenes"]),asset_ids=" ".join(script["asset_ids"]),

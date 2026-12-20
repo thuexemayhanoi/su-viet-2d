@@ -1,0 +1,233 @@
+{
+  "id": "T20",
+  "asset_ids": [
+    "BC21",
+    "K10",
+    "K11",
+    "K28",
+    "NV054",
+    "NV056",
+    "NV057",
+    "NV058"
+  ],
+  "sources": [
+    "S14",
+    "S15",
+    "S24"
+  ],
+  "context": "Năm 938, sau biến cố Đại La, Ngô Quyền đối diện lực lượng Nam Hán. T20 là đoạn chuyển nhập trận Bạch Đằng theo cấu trúc Bible P12, không phải trận độc lập có niên đại riêng.",
+  "outcome": "Khán giả hiểu bối cảnh sông, vai trò người địa phương và nguy cơ cuộc đối đầu. Kết quả chính kể một lần ở T21/P13.",
+  "historical_limits": "Không mô tả kế hoạch hành động, vị trí, thời điểm/hướng di chuyển các lực lượng hoặc kỹ thuật cụ thể. Nhân vật lão ngư và trinh sát là vai tái dựng từ thư viện, không người lịch sử đã xác định. Không coi T20 là chiến thắng độc lập hay gán lời thật.",
+  "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Nam Hán; năm chín trăm ba mươi tám.",
+  "issues": [
+    "Bible tách T20 và T21, cần giữ như chuyển đoạn chứ không đếm hai trận độc lập.",
+    "T20 cần đồng nhất BC21/BC22 và màu cờ ở phần kế tiếp."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S14/S15/S24 xác nhận bối cảnh Bạch Đằng; phân biệt mẩu chuyển đoạn."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Người dân sống bên sông và sự chuyển từ đời thường sang biến động."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu đúng ý nghĩa bối cảnh; không kể kết quả trước."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lão ngư và trinh sát là vai sáng tác được đánh dấu; lời trò chuyện cụ thể."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Toàn cảnh cửa sông, cận nét mặt, góc cao môi trường."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K10/K11, BC21 nối T21, giữ tên nhân vật."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng, cần chuyển đoạn văn học không tự phát chiến thắng."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "300 giây, cue ước tính."
+    }
+  },
+  "minutes": 5,
+  "title": "Khiêu chiến nhử địch",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P12",
+  "engine_id": "T20",
+  "engine_file": "battles/T20_khieu_chien_nhu_dich.json",
+  "engine_baseline_seconds": 60,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV054"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T20-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC21",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mặt sông màu bạc, sương tầng xa",
+      "beats": [
+        "Tiền cảnh lau, trung cảnh nước, hậu cảnh núi",
+        "Chữ năm 938, Bạch Đằng",
+        "Hình người đi làm công việc thường ngày"
+      ],
+      "audio_direction": "Tiếng chim nước, gió, mái chèo",
+      "lines": [
+        {
+          "start": 5,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng là vùng sông cửa biển gắn bó lâu đời với đời sống của những cộng đồng ven nước. Năm chín trăm ba mươi tám, nơi đây trở thành một địa danh quyết định trong cuộc đấu tranh do Ngô Quyền lãnh đạo. Những con người quen với dòng sông trước hết là người sống bằng sông: họ làm ăn, nuôi gia đình và gìn giữ những tập quán của quê hương.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T20-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC21",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh phản nước trên vạt áo, màu da tự nhiên",
+      "beats": [
+        "Lão ngư gỡ vật dụng sinh hoạt, trinh sát ngồi cạnh",
+        "Hai người nhìn chiếc thuyền làng",
+        "Cận bàn tay cũ của lão ngư"
+      ],
+      "audio_direction": "Tiếng gỗ, nước, sáo nhỏ",
+      "lines": [
+        {
+          "start": 65,
+          "end": 77,
+          "speaker": "NV057",
+          "text": "Cha ta sống bên sông, đến đời con ta cũng vậy. Những ngày trời yên, nhìn mấy đứa nhỏ chạy trên bờ thấy lòng nhẹ hơn nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 82,
+          "end": 92,
+          "speaker": "NV058",
+          "text": "Ở nhà tôi cũng vậy. Khi đi xa, những điều rất bình thường lại là những thứ làm mình nhớ nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 97,
+          "end": 103,
+          "speaker": "NV057",
+          "text": "Mong mấy đứa nhỏ vẫn được ra bờ chơi sau những ngày này.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T20-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC21",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng dịu trong sương, viền rõ",
+      "beats": [
+        "Ngô Quyền dừng bên nhóm người địa phương",
+        "Lão ngư nói rồi đưa bát nước",
+        "Ngô Quyền nhận và cảm ơn"
+      ],
+      "audio_direction": "Gió thưa, tiếng bát",
+      "lines": [
+        {
+          "start": 125,
+          "end": 133,
+          "speaker": "NV054",
+          "text": "Những người sống ở ven sông đã phải chịu nhiều biến động trong những năm qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 138,
+          "end": 143,
+          "speaker": "NV057",
+          "text": "Chúng tôi chỉ mong còn được làm ăn ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148,
+          "end": 158,
+          "speaker": "NV054",
+          "text": "Ta hiểu. Đất này có được những ngày bình yên thì mọi người mới có thể cùng nhau gây dựng cuộc sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 163,
+          "end": 166,
+          "speaker": "NV057",
+          "text": "Mong đến ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T20-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC21",
+      "camera": "high",
+      "label": "historical",
+      "light": "Sông rộng, sương xa làm dịu hình",
+      "beats": [
+        "Mặt nước và bờ ở góc cao, không dựng vị trí lực lượng",
+        "Hai sắc cờ hiện ở hai khung hình tách biệt",
+        "Chữ Ngô Quyền và Nam Hán"
+      ],
+      "audio_direction": "Tiếng nước dần trầm, nhạc chủ đề",
+      "lines": [
+        {
+          "start": 185,
+          "end": 210,
+          "speaker": "Ngọc Linh",
+          "text": "Nam Hán đưa lực lượng do Lưu Hoằng Tháo chỉ huy sang. Ngô Quyền nhận lấy trách nhiệm bảo vệ chính quyền tự chủ. Sử sách lưu lại tên hai phía và gắn cuộc đối đầu với sông Bạch Đằng. Những tháng năm từ lúc họ Khúc gây dựng chính quyền địa phương đã dẫn tới thời khắc rất quan trọng này.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T20-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC21",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng cuối cảnh, sắc xanh đồng nhất BC22",
+      "beats": [
+        "Hình dòng sông giữ yên trong vài nhịp",
+        "Hòa tan thành cảnh cửa biển",
+        "Tên phim Bạch Đằng 938 hiện sau khi hết lời"
+      ],
+      "audio_direction": "Nhạc mở rồi khoảng lặng, tiếng sóng",
+      "lines": [
+        {
+          "start": 245,
+          "end": 274,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi kể kết quả ở phần tiếp theo, hãy nhớ rằng đây không phải là hai trận đánh khác nhau. Những cảnh vừa qua là phần dẫn vào trận Bạch Đằng, giúp ta hiểu vùng đất và những con người liên quan đến biến cố năm ấy. Điều đang bị thử thách là khả năng người Việt tự quyết định công việc của mình sau nhiều thế kỷ lệ thuộc.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

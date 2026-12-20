@@ -17,3 +17,11 @@ Master Matrix có đủ 131 ID. Bản văn học ở screenplay/battles và scre
 ## Lô 3 • T11–T15
 
 48 cảnh, 48 phút, 3.034 đơn vị từ lời thoại/lời dẫn. Tổng 15/81 bản nháp văn học, 144 cảnh, 144 phút và 8.091 đơn vị từ; 0/50 phim dài, 0 bản TEXT_QA_PASS. Đã đối chiếu Toàn thư phần Tiền Lý và Việt Nam sử lược, thêm nguồn Bảo tàng Lịch sử quốc gia S16–S18 về Mai Hắc Đế. T11/T12 khôi phục chặng Gia Ninh, tránh gộp Tô Lịch với hồ Điển Triệt; T13 bổ sung mốc 547 và phân biệt truyền thuyết; T14 phát hiện thiếu ID Dương Sàn (không thay bằng Dương Phiêu); T15 giữ dị biệt niên đại và không dùng chuyện cống vải cho Dương Quý Phi như sử thật. Validator qua 131 hàng và 15 tài liệu, chưa kiểm engine thực tế theo khóa sản xuất. Kế tiếp: rà hai demo T21/T79; T16–T20.
+
+## Lô 4 • T16–T20 + rà 2 demo
+
+37 cảnh, 37 phút mới. Tổng **20/81 bản nháp văn học**, 181 cảnh, 181 phút, 10.472 đơn vị từ lời dẫn/thoại; 0/50 phim dài và 0 TEXT_QA_PASS. T16 đối chiếu Toàn thư mục 791, giải thích niên đại bắt đầu chưa chắc. T17 phân biệt 923/930 trong hai nhóm nguồn (chọn 930 theo Bible và Lịch sử Việt Nam tập 2), ghi dị bản tên người. T18 ghi dị bản Trình Bảo/Trần Bảo. T19 phân biệt biến cố 937 và kết quả 938. T20 là đoạn dẫn vào Bạch Đằng, không đếm thành một trận lịch sử độc lập. Bổ sung S25 cho T13–T14 về các mục 548–550.
+
+Đã rà cả hai demo gốc T21 (52 giây) và T79 (51 giây) với nguồn, cue và thời lượng, báo cáo ở docs/SCREENPLAY_DEMO_REVIEW.md. Hai demo có trạng thái TECH_DEMO_REVIEWED (chưa phải bản đầy đủ); 5 cue MC của mỗi demo vượt 3,25 đơn vị từ/giây và lời hô thiếu nhãn hư cấu. Bổ sung kiểm tra tồn tại 60 mã NV/BC đã sử dụng dưới engine/assets, không nhập renderer; không có tệp NV/BC thiếu trong số các mã này. Đây không xác nhận tạo hình đúng thời đại.
+
+Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC kiểu giải thích quy ước kỹ thuật, làm đối thoại cụ thể và đa dạng hơn theo từng nhân vật, chia nhịp hình chi tiết ở các cảnh 60 giây, đánh giá tốc độ đọc văn bản không dùng TTS và xử lý các vấn đề tích hợp; điểm rải theo tiêu chí hiện là đánh giá sơ bộ của người viết. T21–T25 là lô kế tiếp (khởi đầu viết trọn T21 22 phút); ưu tiên sử liệu chính và tài liệu khảo cổ. Không thay đổi Bible, data, battles/engine; không render, không giọng, không merge.

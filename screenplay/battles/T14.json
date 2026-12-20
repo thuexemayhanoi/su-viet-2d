@@ -10,7 +10,8 @@
   ],
   "sources": [
     "S12",
-    "S13"
+    "S13",
+    "S25"
   ],
   "context": "Khoảng 550, biến loạn Hầu Cảnh làm triều Lương suy yếu. Trần Bá Tiên trở về phương Bắc, Triệu Quang Phục đánh bại phần quân Lương còn lại và lấy lại Long Biên.",
   "outcome": "Triệu Việt Vương khôi phục chính quyền tự chủ; mâu thuẫn nội bộ về sau với Lý Phật Tử cần kể ở phần phim, không lẫn vào trận này.",
@@ -24,7 +25,7 @@
   "qa": {
     "history": {
       "score": 9,
-      "evidence": "S12, S13 ghi biến Hầu Cảnh, Trần Bá Tiên rời đi và Long Biên trở lại quyền Triệu Việt Vương."
+      "evidence": "S12, S13 ghi biến Hầu Cảnh, Trần Bá Tiên rời đi và Long Biên trở lại quyền Triệu Việt Vương. S25 bổ sung đoạn chính sử về 548–550."
     },
     "story": {
       "score": 8,
