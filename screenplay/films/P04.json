@@ -1,0 +1,1007 @@
+{
+  "id": "P04",
+  "asset_ids": [
+    "BC04",
+    "BC05",
+    "BC08",
+    "BC09",
+    "BC10",
+    "BC12",
+    "CV01",
+    "K03",
+    "K04",
+    "K28",
+    "NV008",
+    "NV009",
+    "NV013",
+    "NV014",
+    "NV016",
+    "NV017",
+    "NV018",
+    "NV019",
+    "NV020"
+  ],
+  "sources": [
+    "S03",
+    "S04",
+    "S08",
+    "S09",
+    "S85",
+    "S87"
+  ],
+  "context": "Năm 42–43, quân Đông Hán do Mã Viện chỉ huy phản công quyền tự chủ của Trưng Vương. Lãng Bạc và Cấm Khê được chính sử ghi, những chi tiết địa hình và cuộc chiến ít xác định.",
+  "outcome": "Trưng Vương thất bại năm 43; quyền tự chủ kết thúc. Việc tưởng nhớ Hai Bà tồn tại lâu dài, không đồng nhất các địa điểm thờ với nơi mất chắc chắn.",
+  "historical_limits": "Đối chiếu Hậu Hán thư, Việt sử lược, Toàn thư và nguồn di sản. Không xác quyết địa điểm hiện đại Lãng Bạc/Cấm Khê, quân số, đội hình, thời gian từng trận hoặc lời nói. Hát Môn là truyền thống tưởng niệm; nguồn khác nhau về kết cục. Thiều Hoa và các nữ tướng theo thần tích, Đô Dương gắn với chặng Cửu Chân sau. Không dựng cái chết hoặc cột đồng như sự thật đã khảo cổ. Không lấy con số 1.400 sprite Bible làm quân số.",
+  "pronunciation": "Lãng Bạc; Cấm Khê; Hát Môn; Trưng Trắc; Trưng Nhị; Mã Viện; Lưu Long; Đô Dương; Cửu Chân; năm bốn mươi hai; năm bốn mươi ba.",
+  "issues": [
+    "T05/T06 đều cần nhịp dựng và adapter lời thoại, T06 preset engine trái kết quả. Địa danh và các nữ tướng cần tư vấn sử học. Chưa có bối cảnh riêng của đền Hát Môn qua các thế kỷ; dùng BC05 tượng trưng, không giả danh di tích chính xác."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Sử Hán và nguồn Việt đối chiếu; địa điểm và thần tích còn giới hạn"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Từ việc dân tại Mê Linh đến lựa chọn, thất bại, ký ức"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giữ rõ sự kiện và dị bản"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Hai chị em có giọng riêng, thoại tái dựng"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồng và rừng đối lập, kết qua cửa sông, cận đồ vật"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Kế tiếp P03, đúng nhân vật và thời đại"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "T06 có lỗi preset; cần adapter và kiểm tài sản"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "55 phút, phân bổ dựng chưa kiểm bằng đọc thử"
+    }
+  },
+  "minutes": 55,
+  "title": "Hai Bà Trưng III – Lãng Bạc, Cấm Khê",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P04-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC04",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Sáng xám, ánh phản trên mái tranh",
+      "beats": [
+        "Cận bát nước trên bàn, tiếng lá",
+        "Dolly ra sân Mê Linh với người dân",
+        "Trưng Trắc và Trưng Nhị đứng trước một tấm chiếu trống",
+        "Người nghĩa binh đem tin về sức ép, dừng ngoài cửa",
+        "Cắt về bát nước rung nhẹ, không dùng hình ảnh địa đồ quân sự"
+      ],
+      "audio_direction": "Mưa nhỏ, nhạc dây trầm gợi lại chủ đề P03",
+      "lines": [
+        {
+          "start": 15,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Trong tập trước, chúng ta đã thấy Trưng Trắc xưng vương sau cuộc khởi nghĩa năm bốn mươi. Nhưng giành được quyền tự chủ không có nghĩa là đã giành được những năm tháng bình yên. Đông Hán chưa chấp nhận mất Giao Châu. Năm bốn mươi hai, binh lửa một lần nữa lan tới vùng đất của Hai Bà.",
+          "label": "narration"
+        },
+        {
+          "start": 44,
+          "end": 57,
+          "speaker": "NV009",
+          "text": "Chị đã ngồi đây từ khi trời còn tối. Bên ngoài, người mang tin vẫn đến. Có người chỉ muốn hỏi liệu ruộng nhà họ có còn được cấy vụ này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 61,
+          "end": 75,
+          "speaker": "NV008",
+          "text": "Người ta không hỏi ta sẽ làm vua bao lâu. Người ta hỏi có thể sống yên bao lâu. Ta hiểu. Những việc ấy ta không thể trả lời bằng một tiếng trống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 79,
+          "end": 88,
+          "speaker": "Quân lính",
+          "text": "Thưa Trưng Vương, nhiều gia đình đã gửi người đến giúp, nhưng nhà họ cũng thiếu bàn tay làm ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 92,
+          "end": 102,
+          "speaker": "NV009",
+          "text": "Những người đã ở đây hãy được nghỉ ngơi, uống nước. Chúng ta không thể quên những người đang chờ họ ở nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 106,
+          "end": 114,
+          "speaker": "NV008",
+          "text": "Em lo cho họ. Chị sẽ nghe các trưởng làng nói hết, rồi mới quyết định.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 118,
+          "end": 134,
+          "speaker": "Ngọc Linh",
+          "text": "Lời trò chuyện là phần tái dựng của bộ phim. Chính sử không ghi lại buổi họp này; điều được xác nhận là chính quyền do Trưng Trắc đứng đầu phải đối diện cuộc phản công của Đông Hán.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Cận bát nước trên bàn, tiếng lá"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Dolly ra sân Mê Linh với người dân"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Trưng Trắc và Trưng Nhị đứng trước một tấm chiếu trống"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Người nghĩa binh đem tin về sức ép, dừng ngoài cửa"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Cắt về bát nước rung nhẹ, không dùng hình ảnh địa đồ quân sự"
+        }
+      ]
+    },
+    {
+      "id": "P04-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC08",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây thấp, núi xanh xa mờ",
+      "beats": [
+        "Toàn cảnh rặng núi theo quy ước địa hình",
+        "Chi tiết giáp K04 và cờ biểu tượng mờ, không trình bày bố trí tấn công",
+        "Tên Mã Viện, Lưu Long xuất hiện dưới phụ đề",
+        "Tấm bản đồ hành chính khái quát không có mũi tên",
+        "Cắt sang những mái làng nằm ngoài vùng núi"
+      ],
+      "audio_direction": "Gió núi, tiếng trống xa nhỏ dần, không nhịp đe dọa quá mức",
+      "lines": [
+        {
+          "start": 195,
+          "end": 226,
+          "speaker": "Ngọc Linh",
+          "text": "Mã Viện là tướng của nhà Đông Hán, được giao nhiệm vụ đàn áp cuộc khởi nghĩa. Trong các sách sử cổ, chúng ta gặp tên ông cùng Lưu Long. Những ghi chép ấy cho phép nhận ra quy mô một cuộc chiến giữa bộ máy của đế chế và quyền lực mới hình thành ở Giao Châu. Tuy nhiên, chúng không cho ta bản đồ chi tiết từng chặng hành quân hay hình dáng mỗi lá cờ.",
+          "label": "narration"
+        },
+        {
+          "start": 241,
+          "end": 264,
+          "speaker": "Ngọc Linh",
+          "text": "Ở vùng đất phía nam, khí hậu, đầm nước, rừng núi và đường đi có ảnh hưởng lớn đến sự sống của cư dân cũng như lực lượng quân sự. Không phải lúc nào quyền lực ghi trong một bản chiếu của hoàng đế cũng lập tức trở thành quyền lực trên từng ngôi làng.",
+          "label": "narration"
+        },
+        {
+          "start": 279,
+          "end": 310,
+          "speaker": "Ngọc Linh",
+          "text": "Có thể hiểu phản công như một nỗ lực khôi phục sự kiểm soát của triều đình Hán, trong khi người đứng đầu cuộc khởi nghĩa phải giữ sự liên kết giữa những cộng đồng chưa từng được cai quản chung bằng một nhà nước tự chủ lâu dài. Đó là thế khó của Trưng Vương. Hình ảnh núi, đoàn người và phục trang ở đây minh họa thời đại, không xác định lại hành trình cụ thể.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Toàn cảnh rặng núi theo quy ước địa hình"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Chi tiết giáp K04 và cờ biểu tượng mờ, không trình bày bố trí tấn công"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Tên Mã Viện, Lưu Long xuất hiện dưới phụ đề"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Tấm bản đồ hành chính khái quát không có mũi tên"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Cắt sang những mái làng nằm ngoài vùng núi"
+        }
+      ]
+    },
+    {
+      "id": "P04-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC09",
+      "camera": "medium",
+      "label": "uncertain",
+      "light": "Hơi nước phủ mặt đồng, nắng trắng",
+      "beats": [
+        "Lãng Bạc hiện ra trên đồng ước lệ",
+        "Góc ngang lá lau và mặt nước",
+        "Chị em quan sát cảnh rộng từ khoảng trống, không sơ đồ tác chiến",
+        "Mờ dần sang trang sử ghi tên Lãng Bạc",
+        "Bản đồ hiện đại chỉ hiện nhãn địa danh tranh luận, không đặt ghim"
+      ],
+      "audio_direction": "Tiếng côn trùng, vỗ nước, một nốt đàn dài",
+      "lines": [
+        {
+          "start": 375,
+          "end": 396,
+          "speaker": "Ngọc Linh",
+          "text": "Trong Hậu Hán thư, Lãng Bạc là địa danh gắn với một trận đánh của cuộc phản công. Việc đồng nhất tên cổ này với một vị trí hiện tại vẫn cần nghiên cứu. Vì thế, bộ phim không tuyên bố đồng nước trước mắt chính là nơi Hai Bà từng đứng.",
+          "label": "narration"
+        },
+        {
+          "start": 400,
+          "end": 413,
+          "speaker": "NV009",
+          "text": "Nhìn nước và nhìn ruộng, em nhớ lúc người ta kéo đến Mê Linh xin cùng đi việc nghĩa. Nhiều người trong số họ chưa từng rời làng xa như thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 417,
+          "end": 425,
+          "speaker": "NV008",
+          "text": "Lần ấy ta nói sẽ giữ quyền sống của chúng ta. Bây giờ lời ấy nặng hơn trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 429,
+          "end": 440,
+          "speaker": "NV009",
+          "text": "Em không sợ phải ở lại nơi khó khăn, nhưng nếu ta mất thêm người, ai sẽ chăm sóc những người không còn đủ sức?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 444,
+          "end": 459,
+          "speaker": "NV008",
+          "text": "Điều khó nhất là quyết định trong khi chưa biết ngày mai. Đừng để họ tin rằng ta đã biết trước kết quả. Hãy nói điều ta thực sự biết, để họ còn có thể chọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 463,
+          "end": 479,
+          "speaker": "Ngọc Linh",
+          "text": "Hai nhân vật được đặt vào một khoảnh khắc hư cấu, không phải lời truyền lại. Sức ép mà cuộc phản công gây ra là thật; tâm trạng cụ thể của họ không còn được lưu trong tài liệu.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Lãng Bạc hiện ra trên đồng ước lệ"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Góc ngang lá lau và mặt nước"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Chị em quan sát cảnh rộng từ khoảng trống, không sơ đồ tác chiến"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Mờ dần sang trang sử ghi tên Lãng Bạc"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Bản đồ hiện đại chỉ hiện nhãn địa danh tranh luận, không đặt ghim"
+        }
+      ]
+    },
+    {
+      "id": "P04-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC04",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Đèn dầu hổ phách, cửa có ánh sáng lạnh",
+      "beats": [
+        "Bàn gỗ với mấy bát cơm, không vật dụng hiện đại",
+        "Cận Trưng Nhị ngồi xuống cạnh một nghĩa binh",
+        "Trưng Trắc lắng nghe người báo tin",
+        "Bà Lê Chân xuất hiện như nhân vật truyền thống",
+        "Từng khuôn mặt sáng rồi tắt khi đèn lụi"
+      ],
+      "audio_direction": "Tiếng bát chạm chiếu, dừng nhạc khi người lính nói",
+      "lines": [
+        {
+          "start": 555,
+          "end": 582,
+          "speaker": "Ngọc Linh",
+          "text": "Trong nhiều thế kỷ, các làng thờ những nữ tướng gắn với cuộc khởi nghĩa Hai Bà Trưng. Lê Chân, Thánh Thiên, Bát Nàn và Thiều Hoa là các tên lưu trong truyền thống địa phương. Các truyện về từng người không có mức chứng cứ như nhau; bộ phim đặt họ trong không gian tưởng nhớ, không khẳng định tất cả từng họp tại một nơi.",
+          "label": "narration"
+        },
+        {
+          "start": 586,
+          "end": 601,
+          "speaker": "Quân lính",
+          "text": "Thưa bà, tôi đã đi từ khi mẹ còn đan dở chiếc giỏ. Mỗi ngày nhìn người khác sửa đồ dùng, tôi lại nhớ chiếc giỏ ấy. Tôi chỉ mong mẹ biết tôi vẫn còn sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 605,
+          "end": 614,
+          "speaker": "NV016",
+          "text": "Vậy đừng giấu tên mình. Hãy để người nhà biết con em họ ở đâu khi có người về làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 618,
+          "end": 625,
+          "speaker": "NV009",
+          "text": "Nghe người ấy nói, em thấy một cuộc chiến đâu chỉ có hai vị tướng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 629,
+          "end": 637,
+          "speaker": "NV008",
+          "text": "Đúng. Dân giúp ta dựng nên việc lớn; ta phải nhớ từng mái nhà phía sau tiếng trống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 641,
+          "end": 646,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi xin cùng giữ việc làng, giữ nhà!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 650,
+          "end": 667,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng hô vừa rồi là sáng tác. Nó đặt những người thường, những người chắc chắn có mặt trong lịch sử nhưng ít được ghi tên, vào trung tâm câu chuyện. Từ khoảnh khắc này, phim bước vào đoạn Lãng Bạc.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Bàn gỗ với mấy bát cơm, không vật dụng hiện đại"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Cận Trưng Nhị ngồi xuống cạnh một nghĩa binh"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Trưng Trắc lắng nghe người báo tin"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Bà Lê Chân xuất hiện như nhân vật truyền thống"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Từng khuôn mặt sáng rồi tắt khi đèn lụi"
+        }
+      ]
+    },
+    {
+      "id": "P04-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1560,
+      "setting": "BC09",
+      "camera": "wide",
+      "label": "historical",
+      "beats": [
+        "Chuyển vào cảnh đầu của T05",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T05",
+        "Chuyển từ cảnh cuối của T05 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T05",
+      "lines": []
+    },
+    {
+      "id": "P04-S06",
+      "start": 1560,
+      "end": 1740,
+      "setting": "BC09",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Chiều muộn, phản quang mặt nước xám",
+      "beats": [
+        "Không gian Lãng Bạc sau trận, không tái dựng thương vong",
+        "Cận vải ướt phủ chiếc bát",
+        "Trưng Nhị gọi nghĩa binh, nhìn những khoảng trống",
+        "Trưng Trắc lặng lẽ ngồi cạnh người mệt",
+        "Cắt qua mặt nước đến trời chiều"
+      ],
+      "audio_direction": "Nước nhỏ, gió, tiếng trống không nhịp chiến thắng",
+      "lines": [
+        {
+          "start": 1575,
+          "end": 1599,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ban đầu không giúp cho cuộc kháng chiến chống phản công trở nên dễ dàng. Các nguồn sử chép về thất bại ở Lãng Bạc và sự tiếp tục chống cự. Không có đủ chứng cứ để xây dựng một danh sách giờ, một bảng quân số, hay từng chuyển động của nhân vật trên đồng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 1603,
+          "end": 1617,
+          "speaker": "NV009",
+          "text": "Người đi cùng em hôm trước, giờ chỉ còn một vài khuôn mặt quen. Từng ấy người, từng ấy câu chuyện, chẳng thể ghi hết vào một dấu nhỏ trên tấm vải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1621,
+          "end": 1632,
+          "speaker": "NV008",
+          "text": "Chúng ta không thể gọi tên thay tất cả những người vắng mặt, nhưng ta có thể biết mình còn trách nhiệm với người sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1636,
+          "end": 1646,
+          "speaker": "Quân lính",
+          "text": "Tôi có thể đứng dậy rồi. Xin cho tôi một bát nước, và để tôi gửi lời tới nhà khi có dịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1650,
+          "end": 1659,
+          "speaker": "NV009",
+          "text": "Ngồi đây thêm một chút. Em không muốn hôm nay mọi người phải chứng minh điều gì với ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1663,
+          "end": 1681,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu nói không phải trích từ sử. Chúng cho thấy một lựa chọn nghệ thuật: thay vì phô bày nỗi đau bằng hình ảnh bạo lực, bộ phim nói về sự mất mát qua khoảng trống và những đồ vật vẫn còn. ",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1596,
+          "description": "Không gian Lãng Bạc sau trận, không tái dựng thương vong"
+        },
+        {
+          "start": 1596,
+          "end": 1632,
+          "description": "Cận vải ướt phủ chiếc bát"
+        },
+        {
+          "start": 1632,
+          "end": 1668,
+          "description": "Trưng Nhị gọi nghĩa binh, nhìn những khoảng trống"
+        },
+        {
+          "start": 1668,
+          "end": 1704,
+          "description": "Trưng Trắc lặng lẽ ngồi cạnh người mệt"
+        },
+        {
+          "start": 1704,
+          "end": 1740,
+          "description": "Cắt qua mặt nước đến trời chiều"
+        }
+      ]
+    },
+    {
+      "id": "P04-S07",
+      "start": 1740,
+      "end": 1920,
+      "setting": "BC10",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Sườn rừng tối, ánh xuyên tán lá",
+      "beats": [
+        "Rặng cây và những đường nét núi ước lệ",
+        "Chuyển tiêu cự từ giọt nước tới bóng nhóm người",
+        "Màn chữ Cấm Khê, không chỉ vị trí chắc chắn",
+        "Trưng Trắc hỏi em về tin từ dân",
+        "Cảnh người dân gói đồ, dùng K28 không khẳng định phục sức"
+      ],
+      "audio_direction": "Rừng, bước chân thưa, sáo trầm",
+      "lines": [
+        {
+          "start": 1755,
+          "end": 1775,
+          "speaker": "Ngọc Linh",
+          "text": "Cấm Khê là tên một địa điểm khác được sử cổ nhắc tới trong chặng cuối của cuộc kháng chiến. Có nhiều nghiên cứu tìm cách xác định địa danh này. Chúng ta giữ cách gọi trong chính sử, còn cảnh rừng trước mắt là hình ảnh quy ước.",
+          "label": "narration"
+        },
+        {
+          "start": 1779,
+          "end": 1787,
+          "speaker": "NV008",
+          "text": "Em thấy bao nhiêu người còn đủ sức nói với ta rằng họ có thể tiếp tục?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1791,
+          "end": 1806,
+          "speaker": "NV009",
+          "text": "Em không thể đếm bằng một cái nhìn. Người còn sức đứng không có nghĩa là họ còn sức làm tất cả. Họ đã đi nhiều ngày, nhớ nhà, nhớ những người không có tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1810,
+          "end": 1819,
+          "speaker": "NV008",
+          "text": "Vậy đừng để một người phải giả vờ mạnh mẽ chỉ vì nhìn thấy ta. Ta cần biết sự thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1823,
+          "end": 1836,
+          "speaker": "Quân lính",
+          "text": "Thưa bà, ở làng tôi có người không muốn bỏ nhà, cũng có người chỉ muốn đưa con đi nơi yên ổn. Tôi không biết nên bảo họ thế nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1840,
+          "end": 1848,
+          "speaker": "NV008",
+          "text": "Đừng buộc họ nói giống nhau. Việc của họ là bảo vệ những người họ thương yêu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1852,
+          "end": 1870,
+          "speaker": "Ngọc Linh",
+          "text": "Phần đối thoại là hư cấu. Một chiến thắng có thể được ghi trong vài dòng; sống sau một thất bại là câu chuyện khác. Sử cổ không cho phép ta biết từng lời Trưng Vương nói khi cuộc chiến đi về cuối.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1740,
+          "end": 1776,
+          "description": "Rặng cây và những đường nét núi ước lệ"
+        },
+        {
+          "start": 1776,
+          "end": 1812,
+          "description": "Chuyển tiêu cự từ giọt nước tới bóng nhóm người"
+        },
+        {
+          "start": 1812,
+          "end": 1848,
+          "description": "Màn chữ Cấm Khê, không chỉ vị trí chắc chắn"
+        },
+        {
+          "start": 1848,
+          "end": 1884,
+          "description": "Trưng Trắc hỏi em về tin từ dân"
+        },
+        {
+          "start": 1884,
+          "end": 1920,
+          "description": "Cảnh người dân gói đồ, dùng K28 không khẳng định phục sức"
+        }
+      ]
+    },
+    {
+      "id": "P04-S08",
+      "start": 1920,
+      "end": 2100,
+      "setting": "BC10",
+      "camera": "medium",
+      "label": "tradition",
+      "light": "Đêm xanh, một ít ánh lửa an toàn",
+      "beats": [
+        "Mặt rừng và trời đêm yên",
+        "Các gương mặt nữ tướng hiện lần lượt như ký ức, không hội quân khẳng định",
+        "Cận một bàn tay đặt tấm vải xuống",
+        "Trưng Nhị hướng nhìn khoảng sáng",
+        "Cắt thẳng ra đêm rồi ánh sớm"
+      ],
+      "audio_direction": "Chủ đề Lê Chân giản dị, không lời, tiếng rừng",
+      "lines": [
+        {
+          "start": 1935,
+          "end": 1960,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu chuyện truyền miệng về các nữ tướng giúp con cháu của nhiều địa phương nối cuộc khởi nghĩa với chính quê hương mình. Có nơi gắn tên Thiều Hoa, có nơi tôn thờ Bát Nàn, Thánh Thiên. Những ký ức ấy đáng được trân trọng, song không phải bản danh sách quân đội còn nguyên từ năm bốn mươi ba.",
+          "label": "narration"
+        },
+        {
+          "start": 1964,
+          "end": 1971,
+          "speaker": "NV009",
+          "text": "Chị còn nhớ khi em hỏi tại sao có nhiều người đến Mê Linh không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1975,
+          "end": 1986,
+          "speaker": "NV008",
+          "text": "Lúc ấy chị nghĩ rằng có những điều họ chưa nói ra được. Khi họ đến, ta biết không chỉ riêng nhà mình mong đổi khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1990,
+          "end": 2003,
+          "speaker": "NV009",
+          "text": "Em từng nghĩ mình chỉ cần làm một việc lớn, rồi mọi thứ sẽ trở nên dễ dàng. Giờ em hiểu việc lớn không xóa được từng việc nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2007,
+          "end": 2015,
+          "speaker": "NV008",
+          "text": "Nhưng từng việc nhỏ có thể khiến người khác nhớ vì sao ta đã bắt đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2019,
+          "end": 2039,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trò chuyện vừa rồi cùng những hình ảnh nữ tướng là sáng tác dựa trên truyền thống tưởng niệm, không phải cuộc gặp được xác nhận. Ở hồi cuối, sự chống cự tiếp diễn tại Cấm Khê và chính quyền Trưng Vương không tồn tại được lâu hơn.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1956,
+          "description": "Mặt rừng và trời đêm yên"
+        },
+        {
+          "start": 1956,
+          "end": 1992,
+          "description": "Các gương mặt nữ tướng hiện lần lượt như ký ức, không hội quân khẳng định"
+        },
+        {
+          "start": 1992,
+          "end": 2028,
+          "description": "Cận một bàn tay đặt tấm vải xuống"
+        },
+        {
+          "start": 2028,
+          "end": 2064,
+          "description": "Trưng Nhị hướng nhìn khoảng sáng"
+        },
+        {
+          "start": 2064,
+          "end": 2100,
+          "description": "Cắt thẳng ra đêm rồi ánh sớm"
+        }
+      ]
+    },
+    {
+      "id": "P04-S09",
+      "act": 3,
+      "start": 2100,
+      "end": 2700,
+      "setting": "BC10",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T06",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T06",
+        "Chuyển từ cảnh cuối của T06 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T06",
+      "lines": []
+    },
+    {
+      "id": "P04-S10",
+      "start": 2700,
+      "end": 2880,
+      "setting": "BC05",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Sáng mờ bên cửa sông, ánh ngọc trai",
+      "beats": [
+        "Mặt nước trống, không có nhân vật làm hành động tự hại",
+        "Bóng cây bên bờ",
+        "Phụ đề năm 43, sự kết thúc quyền tự chủ",
+        "Cắt sang tên Hai Bà trong trang sử",
+        "Cận ngọn đèn tưởng niệm, không đóng giả di tích thật"
+      ],
+      "audio_direction": "Gió nước, một khoảng 10 giây chỉ âm môi trường",
+      "lines": [
+        {
+          "start": 2715,
+          "end": 2748,
+          "speaker": "Ngọc Linh",
+          "text": "Năm bốn mươi ba, triều đình Đông Hán giành lại quyền kiểm soát. Chính quyền do Trưng Vương đứng đầu chấm dứt. Nguồn sử Việt và sử Hán đồng ý về kết quả lớn ấy, nhưng khi kể kết cục của Hai Bà thì có những dị bản khác nhau. Truyền thống gắn Hai Bà với sông Hát và vùng Hát Môn; các tài liệu không đủ để chúng ta biến mọi chi tiết tưởng niệm thành một bản ghi tận mắt.",
+          "label": "narration"
+        },
+        {
+          "start": 2763,
+          "end": 2788,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, trên mặt nước này, bộ phim không tái hiện hành động cuối của Hai Bà. Chỉ để lại gió, ánh sáng và tên của hai người đã trở thành biểu tượng. Từ thất bại năm bốn mươi ba, câu chuyện còn một phần tiếp theo quan trọng: những người sống dưới sự kiểm soát được khôi phục của nhà Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 2803,
+          "end": 2825,
+          "speaker": "Ngọc Linh",
+          "text": "Chính sử Hán còn nhắc tới sự chống cự tại Cửu Chân. Điều đó nhắc chúng ta rằng câu chuyện không thể giản lược thành một ngày, một nơi hoặc một cảnh kết duy nhất. Lịch sử được tạo nên từ nhiều chặng, và mỗi chặng để lại lượng tư liệu rất khác nhau.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2700,
+          "end": 2736,
+          "description": "Mặt nước trống, không có nhân vật làm hành động tự hại"
+        },
+        {
+          "start": 2736,
+          "end": 2772,
+          "description": "Bóng cây bên bờ"
+        },
+        {
+          "start": 2772,
+          "end": 2808,
+          "description": "Phụ đề năm 43, sự kết thúc quyền tự chủ"
+        },
+        {
+          "start": 2808,
+          "end": 2844,
+          "description": "Cắt sang tên Hai Bà trong trang sử"
+        },
+        {
+          "start": 2844,
+          "end": 2880,
+          "description": "Cận ngọn đèn tưởng niệm, không đóng giả di tích thật"
+        }
+      ]
+    },
+    {
+      "id": "P04-S11",
+      "start": 2880,
+      "end": 3060,
+      "setting": "BC04",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Màu đất nhạt, nắng qua phên",
+      "beats": [
+        "Một chiếc giỏ còn dở đặt trên chiếu",
+        "Người về làng gặp người thân, không xác định danh tính",
+        "Cận hai bàn tay đỡ chiếc giỏ",
+        "Cảnh chợ và ruộng được gợi lại",
+        "Hòa cảnh mái nhà về chiều"
+      ],
+      "audio_direction": "Tiếng tre, chân người, nhạc hồi tưởng thưa",
+      "lines": [
+        {
+          "start": 2895,
+          "end": 2915,
+          "speaker": "Ngọc Linh",
+          "text": "Một bản sử có thể ghi năm mất của người đứng đầu cuộc khởi nghĩa, nhưng ít khi cho biết từng làng đã sống những ngày sau đó ra sao. Đoạn sau là một cảnh đời sống hư cấu, lấy lại hình ảnh chiếc giỏ ở đầu phim.",
+          "label": "narration"
+        },
+        {
+          "start": 2919,
+          "end": 2930,
+          "speaker": "Quân lính",
+          "text": "Tôi trở về. Có lẽ mẹ tôi đã nghĩ không còn gặp được tôi. Chiếc giỏ này vẫn ở đây, sao chưa ai đan nốt?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2934,
+          "end": 2948,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn kể với những người nhỏ tuổi trong làng rằng chúng tôi từng có những năm tháng tự quyết định việc của mình. Tôi không muốn họ chỉ nhớ sợ hãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2952,
+          "end": 2968,
+          "speaker": "Ngọc Linh",
+          "text": "Người lính không có tên lịch sử cụ thể. Anh là hình tượng của nhiều con người bình thường, những người vẫn phải làm ruộng, nuôi gia đình, học cách sống tiếp khi một chính quyền sụp đổ.",
+          "label": "narration"
+        },
+        {
+          "start": 2972,
+          "end": 2986,
+          "speaker": "Quân lính",
+          "text": "Khi chăm ruộng, có khi nào ta sẽ lại được nghe kể chuyện hai chị em đứng lên không? Tôi sẽ nhớ tên họ. Nếu còn lời kể khác, tôi cũng muốn nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2990,
+          "end": 3008,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những giai đoạn Bắc thuộc tiếp theo, các cuộc đấu tranh vẫn xuất hiện. Không phải cuộc nào cũng giành chính quyền, nhưng mỗi lần đều phản ánh mối quan hệ giữa quyền lực ngoại trị và những cộng đồng địa phương.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2880,
+          "end": 2916,
+          "description": "Một chiếc giỏ còn dở đặt trên chiếu"
+        },
+        {
+          "start": 2916,
+          "end": 2952,
+          "description": "Người về làng gặp người thân, không xác định danh tính"
+        },
+        {
+          "start": 2952,
+          "end": 2988,
+          "description": "Cận hai bàn tay đỡ chiếc giỏ"
+        },
+        {
+          "start": 2988,
+          "end": 3024,
+          "description": "Cảnh chợ và ruộng được gợi lại"
+        },
+        {
+          "start": 3024,
+          "end": 3060,
+          "description": "Hòa cảnh mái nhà về chiều"
+        }
+      ]
+    },
+    {
+      "id": "P04-S12",
+      "start": 3060,
+      "end": 3240,
+      "setting": "BC05",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Nắng vàng nhẹ, đèn tưởng niệm ấm",
+      "beats": [
+        "Cận bóng đèn thờ cách điệu, không dựng đền hiện đại",
+        "Hình ảnh Hai Bà trên nền tượng trưng",
+        "Chữ Hát Môn, Mê Linh và truyền thống thờ được ghi chú",
+        "Đối chiếu trang sử nhạt mờ với hình tượng",
+        "Màn hình trở lại bờ sông, giữ tĩnh"
+      ],
+      "audio_direction": "Sáo, âm chuông rất nhẹ tượng trưng, rồi im",
+      "lines": [
+        {
+          "start": 3075,
+          "end": 3103,
+          "speaker": "Ngọc Linh",
+          "text": "Hát Môn, Mê Linh và nhiều nơi khác có truyền thống tưởng niệm Hai Bà. Việc hình thành và duy trì những không gian thờ tự qua thời gian cho thấy sức sống của ký ức lịch sử. Không phải mọi nơi thờ đều là nơi diễn ra một trận đánh, và một câu chuyện ở đền cũng có thể mang nghĩa khác với ghi chép trong chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 3118,
+          "end": 3146,
+          "speaker": "Ngọc Linh",
+          "text": "Có truyền thuyết về cột đồng liên hệ với Mã Viện. Đến nay, chúng ta không coi hình ảnh một chiếc cột cụ thể là chứng cứ vật chất đã được xác nhận. Truyền thuyết có thể nói lên nỗi đau và thái độ của cộng đồng đối với một thời kỳ bị cai trị; lịch sử phải giải thích nó bằng cả sự tôn trọng lẫn thận trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 3161,
+          "end": 3194,
+          "speaker": "Ngọc Linh",
+          "text": "Trưng Trắc, Trưng Nhị được nhớ không chỉ vì một khoảnh khắc chiến đấu mà còn vì họ đã lãnh đạo một cuộc khởi nghĩa và dựng nên quyền tự chủ trong khoảng thời gian ngắn. Những thế hệ sau tiếp tục gọi tên Hai Bà, kể lại câu chuyện của họ bằng sử, thần tích, lễ hội và lời kể của gia đình. Ý nghĩa lâu dài ấy không cần một tình tiết bi tráng hư cấu để trở nên lớn lao.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3060,
+          "end": 3096,
+          "description": "Cận bóng đèn thờ cách điệu, không dựng đền hiện đại"
+        },
+        {
+          "start": 3096,
+          "end": 3132,
+          "description": "Hình ảnh Hai Bà trên nền tượng trưng"
+        },
+        {
+          "start": 3132,
+          "end": 3168,
+          "description": "Chữ Hát Môn, Mê Linh và truyền thống thờ được ghi chú"
+        },
+        {
+          "start": 3168,
+          "end": 3204,
+          "description": "Đối chiếu trang sử nhạt mờ với hình tượng"
+        },
+        {
+          "start": 3204,
+          "end": 3240,
+          "description": "Màn hình trở lại bờ sông, giữ tĩnh"
+        }
+      ]
+    },
+    {
+      "id": "P04-S13",
+      "start": 3240,
+      "end": 3300,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sớm dâng, núi xa xanh",
+      "beats": [
+        "Cắt từ sóng sông Hát sang rặng núi Thanh Hóa ước lệ",
+        "Chữ hơn hai thế kỷ sau, năm 248",
+        "Khung rộng cửa mở về tập P05"
+      ],
+      "audio_direction": "Hai nốt sáo nối chủ đề, gió đồng",
+      "lines": [
+        {
+          "start": 3247,
+          "end": 3277,
+          "speaker": "Ngọc Linh",
+          "text": "Quyền tự chủ của Trưng Vương kết thúc năm bốn mươi ba. Nhưng sự chống đối của cư dân địa phương không kết thúc ở đó. Hơn hai thế kỷ sau, một người phụ nữ ở Cửu Chân lại trở thành biểu tượng của cuộc nổi dậy. Bà được hậu thế gọi bằng cái tên kính trọng: Bà Triệu. Trong tập tới, chúng ta sẽ theo lịch sử đến năm hai trăm bốn mươi tám.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3240,
+          "end": 3260,
+          "description": "Cắt từ sóng sông Hát sang rặng núi Thanh Hóa ước lệ"
+        },
+        {
+          "start": 3260,
+          "end": 3280,
+          "description": "Chữ hơn hai thế kỷ sau, năm 248"
+        },
+        {
+          "start": 3280,
+          "end": 3300,
+          "description": "Khung rộng cửa mở về tập P05"
+        }
+      ]
+    }
+  ]
+}

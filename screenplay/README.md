@@ -11,3 +11,5 @@ QA văn bản gồm tám tiêu chí. Điểm dưới ngưỡng giữ DRAFT_REVIE
 Các file engine battles giữ nguyên trong giai đoạn nghiên cứu. Một số khung chỉ dài 30–120 giây hoặc có kết quả mặc định sai. Kịch bản văn học dùng số phút Bible và nêu đề xuất sửa ở mục historical_limits/issues. Sau duyệt văn bản mới lập adapter và chỉnh Bible nếu cần. Không dùng công cụ để gọi dịch vụ tốn phí, không tạo video và không merge nhánh này.
 
 Từ T31, beat_timeline phân bổ nhịp hình cụ thể phủ kín cảnh; đây là lịch dựng dự kiến, không phải bằng chứng thời lượng đọc thực. Sử dụng các nhịp để phát triển hình ảnh và khoảng nghỉ, không kéo dài cảnh tĩnh nhằm đủ phút. Validator chỉ kiểm tính liên tục.
+
+Phim P01–P05 dùng các cue lời mới và tham chiếu tới toàn bộ file trận. Nhãn của cảnh chứa battle_ref là nhãn khái quát của đoạn; khi đọc phải giữ nhãn và thời lượng của từng cảnh/cue trong file trận được tham chiếu. Không coi cue dự kiến là câu chuyện đã dựng. Khi phát hiện tài sản sai thời kỳ hoặc trận preset sai kết quả, ghi issues và REVISION_REQUIRED, giữ nguyên thư viện engine trong giai đoạn văn bản.

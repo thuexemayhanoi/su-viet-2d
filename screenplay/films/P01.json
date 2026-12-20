@@ -1,0 +1,1266 @@
+{
+  "id": "P01",
+  "asset_ids": [
+    "BC01",
+    "BC02",
+    "BC03",
+    "K01",
+    "K02",
+    "K28",
+    "NV001",
+    "NV002",
+    "NV003",
+    "NV004",
+    "NV005",
+    "NV006",
+    "NV007",
+    "V01"
+  ],
+  "sources": [
+    "S01",
+    "S02",
+    "S11"
+  ],
+  "context": "Cổ Loa cuối thời Đông Sơn; sự hình thành Âu Lạc, quan hệ với Nam Việt trong niên đại còn tranh luận. Bộ phim kể song song chứng cứ khảo cổ và truyền thuyết An Dương Vương–Mỵ Châu–Trọng Thủy.",
+  "outcome": "Khép lại truyền thuyết sự mất Âu Lạc; giải thích giá trị lịch sử, văn hóa và việc không đồng nhất truyền thuyết với chứng cứ thực chứng. Dẫn sang Bắc thuộc và cuộc khởi nghĩa Hai Bà.",
+  "historical_limits": "Bible chọn khoảng 208–179 TCN; mốc và trình tự chính trị còn tranh luận. Rùa vàng, nỏ thần, lông ngỗng, ngọc trai giếng nước là truyền thuyết, phải hiện nhãn xuyên suốt. Không mô tả hành vi tấn công, tự hại hoặc cái chết bạo lực. Không gán tâm lý lịch sử của Triệu Đà/Trọng Thủy; tình tiết và đối thoại gia đình là sáng tác trong khung truyền thuyết.",
+  "pronunciation": "Cổ Loa; Âu Lạc; Thục Phán; Cao Lỗ; Mỵ Châu; Trọng Thủy; Kim Quy; TCN đọc trước Công nguyên. Nhịp MC ấm, tò mò ở mở đầu, nghiêm trang ở phần kết.",
+  "issues": [
+    "T01/T02 còn DRAFT_REVIEW, chưa QA độc lập. Thiếu BC riêng giếng và cảnh hiện đại khảo cổ, dùng BC01/BC03 tượng trưng, không tự tạo ID. Timeline thoại cần tiếp tục kiểm nhịp và phân cảnh chi tiết."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S01 bố cục thành và khảo cổ, S02/S11 truyền thuật; mốc còn tranh luận"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Ba hồi, chủ đề giữ niềm tin và trách nhiệm"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC tách hai lớp kể bằng chuyển giọng và nhãn"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Cao Lỗ, Mỵ Châu có đường dây riêng, lời hư cấu"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Không gian thành, sân, biển, vật chứng; nhiều góc"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "T01/T02 duy nhất, trật tự theo Bible"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chưa adapter, các ref chưa pass"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "45 phút tính cả trận, cue dự kiến"
+    }
+  },
+  "minutes": 45,
+  "title": "Nỏ thần Cổ Loa",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P01-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh sương thấp; công cụ khảo cổ chỉ hiện dạng chữ và vật chứng biểu tượng",
+      "beats": [
+        "Toàn cảnh các vòng thành đất trong ánh sớm, trục chân trời thấp cho thấy chiều sâu",
+        "Cắt cận bề mặt đất, lớp gốm và mũi tên đồng tượng trưng, không sao chép hiện vật cụ thể",
+        "Dòng chữ Cổ Loa, dấu tích và truyền thuyết, chữ đứng yên đủ đọc",
+        "Hòa hình từ đất cổ sang thành cách điệu thời Âu Lạc",
+        "Giữ khung rộng để người xem phân biệt hiện tại tượng trưng với cảnh quá khứ"
+      ],
+      "audio_direction": "Gió thổi cỏ, ba nốt sáo mộc, không nhạc lúc MC chuyển lớp kể",
+      "lines": [
+        {
+          "start": 14,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Có những nơi lịch sử hiện ra trước mắt chúng ta không phải bằng một pho sách, mà bằng đất. Một bờ thành cao, những lớp đất chồng lên nhau, những mảnh vật dụng còn sót sau hàng thế kỷ. Ở Cổ Loa, những dấu tích ấy mở ra một câu chuyện về một trung tâm cư trú và quyền lực thời cổ.",
+          "label": "narration"
+        },
+        {
+          "start": 54,
+          "end": 77,
+          "speaker": "Ngọc Linh",
+          "text": "Và cũng ở Cổ Loa, người ta kể về một vị vua, một chiếc nỏ kỳ lạ và một người con gái đứng giữa tình yêu với trách nhiệm. Câu chuyện ấy không phải toàn bộ điều khoa học có thể chứng minh. Nhưng nó thuộc về ký ức văn hóa đã sống qua nhiều thế hệ.",
+          "label": "narration"
+        },
+        {
+          "start": 91,
+          "end": 106,
+          "speaker": "Ngọc Linh",
+          "text": "Hôm nay, Ngọc Linh mời các bạn bước vào hai lớp của câu chuyện: một lớp là dấu tích lịch sử, một lớp là truyền thuyết. Chúng sẽ đi bên nhau, nhưng không thay thế nhau.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 24,
+          "description": "Toàn cảnh các vòng thành đất trong ánh sớm, trục chân trời thấp cho thấy chiều sâu"
+        },
+        {
+          "start": 24,
+          "end": 48,
+          "description": "Cắt cận bề mặt đất, lớp gốm và mũi tên đồng tượng trưng, không sao chép hiện vật cụ thể"
+        },
+        {
+          "start": 48,
+          "end": 72,
+          "description": "Dòng chữ Cổ Loa, dấu tích và truyền thuyết, chữ đứng yên đủ đọc"
+        },
+        {
+          "start": 72,
+          "end": 96,
+          "description": "Hòa hình từ đất cổ sang thành cách điệu thời Âu Lạc"
+        },
+        {
+          "start": 96,
+          "end": 120,
+          "description": "Giữ khung rộng để người xem phân biệt hiện tại tượng trưng với cảnh quá khứ"
+        }
+      ]
+    },
+    {
+      "id": "P01-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC01",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng sớm trên thành đất, ánh phản nhẹ từ mặt ruộng",
+      "beats": [
+        "Tracking thấp qua người đắp đất mang giỏ không quay thành sơ đồ xây, nền người làm việc cách điệu",
+        "Cao Lỗ đứng cạnh Lạc tướng nhìn thành, không xuất hiện thiết bị hiện đại",
+        "Cận tay xoa đất, một người gõ nhẹ hòn đất đã khô",
+        "Đổi trung cảnh vua Thục Phán tới, người làm việc nghỉ nói chuyện",
+        "Khép bằng bóng thành dài trên đồng"
+      ],
+      "audio_direction": "Tiếng đất, giỏ tre, chim, nhạc mộc rất nhỏ",
+      "lines": [
+        {
+          "start": 132,
+          "end": 141,
+          "speaker": "NV007",
+          "text": "Đất ngày qua còn ẩm. Đêm mưa, sáng nhìn lại cứ ngỡ cả công việc hôm trước trôi mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "speaker": "NV002",
+          "text": "Đắp thành là việc lâu dài. Đất phải qua nhiều mùa khô mưa. Người cũng phải có sức mà làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 163,
+          "speaker": "NV001",
+          "text": "Hai ông đang bàn việc thành hay việc người?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167,
+          "end": 172,
+          "speaker": "NV007",
+          "text": "Thưa vua, hai việc ấy khó tách nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 176,
+          "end": 193,
+          "speaker": "NV001",
+          "text": "Ta muốn thành đứng được qua nhiều năm. Nhưng người làm thành cũng phải còn sức về cày ruộng. Nếu vì dựng thành mà làng mạc kiệt sức, thì thành có cao cũng chẳng còn ai được hưởng yên bình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197,
+          "end": 207,
+          "speaker": "NV002",
+          "text": "Thần sẽ nhớ. Những việc cần làm phải được cân nhắc, không cứ nhìn thành cao bao nhiêu mà coi việc đã xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 211,
+          "end": 227,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn đối thoại là sáng tác để hình dung thời dựng nước. Khảo cổ Cổ Loa giúp hiểu thành đất là công trình có quy mô lớn, nhưng không cho biết nguyên văn mệnh lệnh của người xây dựng.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 144,
+          "description": "Tracking thấp qua người đắp đất mang giỏ không quay thành sơ đồ xây, nền người làm việc cách điệu"
+        },
+        {
+          "start": 144,
+          "end": 168,
+          "description": "Cao Lỗ đứng cạnh Lạc tướng nhìn thành, không xuất hiện thiết bị hiện đại"
+        },
+        {
+          "start": 168,
+          "end": 192,
+          "description": "Cận tay xoa đất, một người gõ nhẹ hòn đất đã khô"
+        },
+        {
+          "start": 192,
+          "end": 216,
+          "description": "Đổi trung cảnh vua Thục Phán tới, người làm việc nghỉ nói chuyện"
+        },
+        {
+          "start": 216,
+          "end": 240,
+          "description": "Khép bằng bóng thành dài trên đồng"
+        }
+      ]
+    },
+    {
+      "id": "P01-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC02",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh đèn ấm trong họa cảnh cung, bóng rùa cách điệu không giả động vật tư liệu",
+      "beats": [
+        "Màn chữ truyền thuyết giữ rõ",
+        "Tấm rèm nhẹ, tiếng mưa, Thục Phán nhìn ra sân",
+        "Kim Quy xuất hiện như lớp ánh sáng tưởng tượng với ranh giới hình ảnh rõ",
+        "Vua lắng nghe, cận chén nước rung nhẹ",
+        "Hòa rùa thành họa tiết trên nền truyện kể, trở lại vua"
+      ],
+      "audio_direction": "Mưa nhỏ, đàn mộc thưa, âm huyền ảo riêng cho lớp truyện",
+      "lines": [
+        {
+          "start": 252,
+          "end": 270,
+          "speaker": "Ngọc Linh",
+          "text": "Trong truyền thuyết, nhà vua nhiều lần xây thành mà công việc không thuận lợi. Một nhân vật kỳ ảo xuất hiện: Rùa vàng Kim Quy. Người xưa gửi vào hình tượng ấy ước mong được giúp sức trong công việc lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 274,
+          "end": 282,
+          "speaker": "NV001",
+          "text": "Thành dựng mãi còn đổ. Ta đã dốc công mà vẫn chưa biết điều gì thiếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 286,
+          "end": 298,
+          "speaker": "NV006",
+          "text": "Nhà vua nhìn thành mà quên hỏi lòng người sao? Thành là đất. Điều giữ cho tường thành bền còn có sức người và sự hiểu biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 302,
+          "end": 309,
+          "speaker": "NV001",
+          "text": "Nếu vậy, ta không thể chỉ mong một phép thần kỳ làm thay mọi việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 313,
+          "end": 328,
+          "speaker": "NV006",
+          "text": "Nhà vua hãy nhớ điều ấy khi thành đã đứng vững. Đôi khi việc khó nhất không phải xây một bức tường mà là giữ được sự sáng suốt khi mọi việc đang thuận lợi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 332,
+          "end": 342,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời Kim Quy ở đây thuộc phần sáng tác truyền thuyết, không phải lời chép từ một văn bản cổ.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 264,
+          "description": "Màn chữ truyền thuyết giữ rõ"
+        },
+        {
+          "start": 264,
+          "end": 288,
+          "description": "Tấm rèm nhẹ, tiếng mưa, Thục Phán nhìn ra sân"
+        },
+        {
+          "start": 288,
+          "end": 312,
+          "description": "Kim Quy xuất hiện như lớp ánh sáng tưởng tượng với ranh giới hình ảnh rõ"
+        },
+        {
+          "start": 312,
+          "end": 336,
+          "description": "Vua lắng nghe, cận chén nước rung nhẹ"
+        },
+        {
+          "start": 336,
+          "end": 360,
+          "description": "Hòa rùa thành họa tiết trên nền truyện kể, trở lại vua"
+        }
+      ]
+    },
+    {
+      "id": "P01-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC02",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày qua cửa hẹp, ánh ấm trên đồng và gỗ",
+      "beats": [
+        "Bàn làm việc cổ đại tượng trưng, gỗ, vật đồng không đi vào cấu tạo kỹ thuật",
+        "Cao Lỗ trình mẫu vật biểu tượng cho nỏ, vua đưa mắt nhìn rồi đặt xuống",
+        "Mỵ Châu ở cửa nhìn hai người trao đổi",
+        "Cận họa tiết đồng và dấu tay, không minh họa chế tạo",
+        "Cắt sang sân rộng, người lao động được nhìn thấy"
+      ],
+      "audio_direction": "Tiếng gỗ chạm nhẹ, nhạc dây mộc",
+      "lines": [
+        {
+          "start": 372,
+          "end": 385,
+          "speaker": "NV002",
+          "text": "Thưa vua, việc bảo vệ thành không thể chỉ trông vào sự may mắn. Người làm việc này phải học, phải biết giới hạn của đồ vật mình có.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 396,
+          "speaker": "NV001",
+          "text": "Người đời sẽ nói có thứ vũ khí tốt thì thành sẽ không thể mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 400,
+          "end": 411,
+          "speaker": "NV002",
+          "text": "Thần không muốn vua tin lời ấy. Dù đồ vật tốt đến đâu cũng còn phụ thuộc người giữ nó và công việc của cả nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 415,
+          "end": 422,
+          "speaker": "NV003",
+          "text": "Thưa cha, con nghe nói chú Cao Lỗ suốt ngày làm việc chẳng chịu nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 426,
+          "end": 435,
+          "speaker": "NV002",
+          "text": "Công chúa, sống giữa thành tốt, có người biết chăm lo cho thành, đó đã là điều đáng quý.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439,
+          "end": 447,
+          "speaker": "NV003",
+          "text": "Vậy con mong mọi người không phải dùng đến những thứ làm ra chỉ để bảo vệ mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 451,
+          "end": 454,
+          "speaker": "NV001",
+          "text": "Cha cũng mong vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 458,
+          "end": 469,
+          "speaker": "Ngọc Linh",
+          "text": "Những dấu tích đồ đồng và thành Cổ Loa là đối tượng khảo cổ; câu chuyện Cao Lỗ và nỏ thần đã đi vào truyền thuyết.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 384,
+          "description": "Bàn làm việc cổ đại tượng trưng, gỗ, vật đồng không đi vào cấu tạo kỹ thuật"
+        },
+        {
+          "start": 384,
+          "end": 408,
+          "description": "Cao Lỗ trình mẫu vật biểu tượng cho nỏ, vua đưa mắt nhìn rồi đặt xuống"
+        },
+        {
+          "start": 408,
+          "end": 432,
+          "description": "Mỵ Châu ở cửa nhìn hai người trao đổi"
+        },
+        {
+          "start": 432,
+          "end": 456,
+          "description": "Cận họa tiết đồng và dấu tay, không minh họa chế tạo"
+        },
+        {
+          "start": 456,
+          "end": 480,
+          "description": "Cắt sang sân rộng, người lao động được nhìn thấy"
+        }
+      ]
+    },
+    {
+      "id": "P01-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC01",
+      "camera": "high",
+      "label": "historical",
+      "light": "Nắng ngày rõ lớp thành, màu đất nung tiết chế",
+      "beats": [
+        "Máy nâng từ mặt đất qua các vòng thành cách điệu, không biểu diễn bố trí quân sự",
+        "Chữ khảo cổ: thành đất, vật dụng, đồng",
+        "Cận bề mặt vật chứng tượng trưng",
+        "Chuyển sang họa đồ lịch sử khái quát tên Âu Lạc và Nam Việt tách riêng, không vẽ biên giới chính xác",
+        "Nhịp hình dừng ở chữ niên đại còn tranh luận"
+      ],
+      "audio_direction": "Sáo nền, tiếng gió, không âm giao tranh",
+      "lines": [
+        {
+          "start": 494,
+          "end": 520,
+          "speaker": "Ngọc Linh",
+          "text": "Trong các nghiên cứu về Cổ Loa, người ta tìm hiểu cấu trúc thành, các lớp đất và đồ vật để hiểu công trình được xây dựng qua những thời kỳ nào. Cổ Loa không chỉ là một địa danh của câu chuyện nỏ thần. Nó là một dấu tích rất quan trọng đối với việc tìm hiểu xã hội cuối thời Đông Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 534,
+          "end": 549,
+          "speaker": "Ngọc Linh",
+          "text": "Những hiện vật liên quan đến nỏ gợi một nền kỹ thuật đã phát triển. Nhưng điều đó không chứng minh rằng có một chiếc nỏ với khả năng thần kỳ đúng như lời kể.",
+          "label": "narration"
+        },
+        {
+          "start": 563,
+          "end": 586,
+          "speaker": "Ngọc Linh",
+          "text": "Âu Lạc và Nam Việt là hai tên gọi gắn với những chuyển biến chính trị vào cuối những thế kỷ trước Công nguyên. Các nguồn không hoàn toàn thống nhất về mốc năm hay diễn biến chính xác. Bộ phim giữ khoảng niên đại của Series Bible, đồng thời để ngỏ câu hỏi còn tranh luận.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 504,
+          "description": "Máy nâng từ mặt đất qua các vòng thành cách điệu, không biểu diễn bố trí quân sự"
+        },
+        {
+          "start": 504,
+          "end": 528,
+          "description": "Chữ khảo cổ: thành đất, vật dụng, đồng"
+        },
+        {
+          "start": 528,
+          "end": 552,
+          "description": "Cận bề mặt vật chứng tượng trưng"
+        },
+        {
+          "start": 552,
+          "end": 576,
+          "description": "Chuyển sang họa đồ lịch sử khái quát tên Âu Lạc và Nam Việt tách riêng, không vẽ biên giới chính xác"
+        },
+        {
+          "start": 576,
+          "end": 600,
+          "description": "Nhịp hình dừng ở chữ niên đại còn tranh luận"
+        }
+      ]
+    },
+    {
+      "id": "P01-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Hoàng hôn ấm trên bờ thành, âm chuyển dần căng",
+      "beats": [
+        "Mỵ Châu bước cạnh vua trên sân thành, người ở chợ tượng trưng bên dưới",
+        "Cận gói vải nhỏ cô mang, vua hỏi chuyện",
+        "Góc rộng thành ở cuối đường, Cao Lỗ gặp đoàn người tới báo tin khái quát",
+        "Vua nhìn ra phía sông, Mỵ Châu đứng lại, hai người nghe gió",
+        "Chữ Hồi II hiện sau nhịp lặng"
+      ],
+      "audio_direction": "Chợ xa, sáo nhẹ chuyển dây trầm",
+      "lines": [
+        {
+          "start": 613,
+          "end": 619,
+          "speaker": "NV003",
+          "text": "Cha, người ở ngoài kia mỗi ngày có biết chuyện trong cung không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 623,
+          "end": 634,
+          "speaker": "NV001",
+          "text": "Họ biết việc có ảnh hưởng đến bữa cơm và mùa cày của mình. Những chuyện khác có khi chỉ nghe qua lời đồn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 638,
+          "end": 643,
+          "speaker": "NV003",
+          "text": "Con chỉ mong họ được sống bình yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 647,
+          "end": 656,
+          "speaker": "NV001",
+          "text": "Đó là điều người làm vua phải lo. Nhưng bình yên không có nghĩa bỏ hết trách nhiệm đề phòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 660,
+          "end": 668,
+          "speaker": "NV002",
+          "text": "Thưa vua, bên Nam Việt có biến động. Chúng ta cần cùng nhau xem xét tình thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 672,
+          "end": 679,
+          "speaker": "NV001",
+          "text": "Ta nghe ông. Việc ấy không chỉ là chuyện của những người ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 683,
+          "end": 690,
+          "speaker": "NV003",
+          "text": "Con sẽ về trước. Khi cha rảnh, cha lại đi cùng con ra sân nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 694,
+          "end": 709,
+          "speaker": "Ngọc Linh",
+          "text": "Trong truyền thuyết, cuộc đối đầu với Triệu Đà mở đầu phần khó khăn nhất trong câu chuyện Cổ Loa. Những chi tiết tiếp theo được đặt trong lớp truyện kể của người xưa.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 624,
+          "description": "Mỵ Châu bước cạnh vua trên sân thành, người ở chợ tượng trưng bên dưới"
+        },
+        {
+          "start": 624,
+          "end": 648,
+          "description": "Cận gói vải nhỏ cô mang, vua hỏi chuyện"
+        },
+        {
+          "start": 648,
+          "end": 672,
+          "description": "Góc rộng thành ở cuối đường, Cao Lỗ gặp đoàn người tới báo tin khái quát"
+        },
+        {
+          "start": 672,
+          "end": 696,
+          "description": "Vua nhìn ra phía sông, Mỵ Châu đứng lại, hai người nghe gió"
+        },
+        {
+          "start": 696,
+          "end": 720,
+          "description": "Chữ Hồi II hiện sau nhịp lặng"
+        }
+      ]
+    },
+    {
+      "id": "P01-S07",
+      "act": 2,
+      "start": 720,
+      "end": 1200,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "tradition",
+      "beats": [
+        "Chuyển vào cảnh đầu của T01",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T01",
+        "Chuyển từ cảnh cuối của T01 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T01",
+      "lines": []
+    },
+    {
+      "id": "P01-S08",
+      "start": 1200,
+      "end": 1320,
+      "setting": "BC02",
+      "camera": "medium",
+      "label": "tradition",
+      "light": "Ánh chiều trong cung, lửa nhỏ phản trên gỗ",
+      "beats": [
+        "Nhãn truyền thuyết",
+        "Nhà vua và Cao Lỗ ở trong cung sau cuộc giao tranh, chỗ ngồi cách nhau",
+        "Một người Lạc tướng đưa tin cầu hòa, không mô tả mục tiêu tư riêng phía địch",
+        "Vua đặt chiếc chén xuống, nhìn ra sân",
+        "Cao Lỗ ở khung cận im lặng trước lời cuối"
+      ],
+      "audio_direction": "Gió qua cửa, tiếng chén, dây trầm",
+      "lines": [
+        {
+          "start": 1213,
+          "end": 1218,
+          "speaker": "NV007",
+          "text": "Thưa vua, có tin phía Nam Việt muốn cầu hòa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1222,
+          "end": 1232,
+          "speaker": "NV001",
+          "text": "Người dân đã chịu những ngày lo sợ. Nếu có thể không còn giao tranh, đó là việc nên cân nhắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1236,
+          "end": 1246,
+          "speaker": "NV002",
+          "text": "Thần không phản đối việc giảng hòa. Nhưng việc hòa hiếu và việc giữ trách nhiệm với đất nước phải cùng tồn tại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1250,
+          "end": 1256,
+          "speaker": "NV001",
+          "text": "Ông nghĩ hòa hiếu sẽ làm ta mất sự tỉnh táo?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1260,
+          "end": 1272,
+          "speaker": "NV002",
+          "text": "Thần nghĩ bất cứ ai, khi thấy sự yên ổn trước mắt, cũng dễ quên những việc cần làm lâu dài. Xin vua giữ điều ấy trong lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1276,
+          "end": 1284,
+          "speaker": "NV001",
+          "text": "Ta đã nghe. Để việc của hai bên được giải quyết, ta sẽ cho bàn tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1288,
+          "end": 1302,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết kể Triệu Đà cầu hòa, gắn với cuộc hôn nhân của Mỵ Châu và Trọng Thủy. Sử liệu không xác nhận được đầy đủ mọi tình tiết của câu chuyện.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1224,
+          "description": "Nhãn truyền thuyết"
+        },
+        {
+          "start": 1224,
+          "end": 1248,
+          "description": "Nhà vua và Cao Lỗ ở trong cung sau cuộc giao tranh, chỗ ngồi cách nhau"
+        },
+        {
+          "start": 1248,
+          "end": 1272,
+          "description": "Một người Lạc tướng đưa tin cầu hòa, không mô tả mục tiêu tư riêng phía địch"
+        },
+        {
+          "start": 1272,
+          "end": 1296,
+          "description": "Vua đặt chiếc chén xuống, nhìn ra sân"
+        },
+        {
+          "start": 1296,
+          "end": 1320,
+          "description": "Cao Lỗ ở khung cận im lặng trước lời cuối"
+        }
+      ]
+    },
+    {
+      "id": "P01-S09",
+      "start": 1320,
+      "end": 1440,
+      "setting": "BC02",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh ấm trên vải, tiếng sân vắng",
+      "beats": [
+        "Nhãn truyền thuyết",
+        "Mỵ Châu chọn dải vải, đặt cạnh hoa, người đứng nền xa",
+        "Trọng Thủy và Mỵ Châu trong khung đôi tượng trưng, không trao bí mật",
+        "Cận dải vải thắt lại",
+        "Hòa đến cánh cửa mở ra khu vực sân"
+      ],
+      "audio_direction": "Nhạc tre mềm, tiếng vải",
+      "lines": [
+        {
+          "start": 1334,
+          "end": 1342,
+          "speaker": "NV003",
+          "text": "Ở quê anh, khi người ta làm lễ cưới, có buộc dải vải như thế này không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1346,
+          "end": 1354,
+          "speaker": "NV004",
+          "text": "Những điều người ta kể về cuộc hôn nhân này, rồi sẽ có nhiều cách kể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1358,
+          "end": 1371,
+          "speaker": "NV003",
+          "text": "Con người ở hai nơi có thể học cách sống cùng nhau chứ? Con thường nghĩ nếu mỗi nhà không còn phải lo chiến tranh, việc ấy sẽ tốt hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1375,
+          "end": 1378,
+          "speaker": "NV004",
+          "text": "Đó là điều đáng mong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1382,
+          "end": 1392,
+          "speaker": "NV003",
+          "text": "Em không biết hết những việc các bậc làm vua bàn. Em chỉ muốn trong nhà không ai phải giấu nỗi buồn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1396,
+          "end": 1403,
+          "speaker": "NV004",
+          "text": "Đôi khi lời người ta nói và việc họ có thể làm không giống nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1407,
+          "end": 1420,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại thuộc lớp truyện truyền thuyết được sáng tác. Không thể xác nhận lịch sử mối quan hệ riêng tư này từ những ghi chép còn lại.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1320,
+          "end": 1344,
+          "description": "Nhãn truyền thuyết"
+        },
+        {
+          "start": 1344,
+          "end": 1368,
+          "description": "Mỵ Châu chọn dải vải, đặt cạnh hoa, người đứng nền xa"
+        },
+        {
+          "start": 1368,
+          "end": 1392,
+          "description": "Trọng Thủy và Mỵ Châu trong khung đôi tượng trưng, không trao bí mật"
+        },
+        {
+          "start": 1392,
+          "end": 1416,
+          "description": "Cận dải vải thắt lại"
+        },
+        {
+          "start": 1416,
+          "end": 1440,
+          "description": "Hòa đến cánh cửa mở ra khu vực sân"
+        }
+      ]
+    },
+    {
+      "id": "P01-S10",
+      "start": 1440,
+      "end": 1560,
+      "setting": "BC02",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh xiên chia gương mặt, nền yên",
+      "beats": [
+        "Cao Lỗ đứng ngoài hiên, vua Thục Phán đến",
+        "Chén nước đã nguội, hai người nhìn thành mờ",
+        "Cận tay Cao Lỗ đặt tờ báo biểu trưng",
+        "Vua đứng im rồi quay nhìn sân, không phô mệnh lệnh",
+        "Hình bóng thành kéo dài"
+      ],
+      "audio_direction": "Mộc âm, gió, nhạc tắt",
+      "lines": [
+        {
+          "start": 1454,
+          "end": 1467,
+          "speaker": "NV002",
+          "text": "Thưa vua, điều thần lo không phải việc một người đến từ nơi khác. Điều thần lo là chúng ta không còn tự nhắc nhau trách nhiệm của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1471,
+          "end": 1475,
+          "speaker": "NV001",
+          "text": "Ông đã nói điều này nhiều lần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1479,
+          "end": 1492,
+          "speaker": "NV002",
+          "text": "Thần biết. Khi công việc thuận, nhắc điều bất trắc dễ làm người ta khó chịu. Nhưng nếu không ai nói thì người làm vua chỉ còn nghe lời thuận tai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1496,
+          "end": 1501,
+          "speaker": "NV001",
+          "text": "Chuyện của nhà ta cũng là chuyện của đất nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1505,
+          "end": 1516,
+          "speaker": "NV002",
+          "text": "Chính vì thế càng khó lựa chọn. Thần chỉ mong vua phân biệt việc của gia đình với việc giữ sự yên ổn cho mọi nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1520,
+          "end": 1523,
+          "speaker": "NV001",
+          "text": "Ta sẽ suy nghĩ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1527,
+          "end": 1539,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cảnh hư cấu gợi chủ đề của truyền thuyết: lời can gián, lòng tin và trách nhiệm. Không ghi nhận nguyên văn một buổi triều nghị.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1464,
+          "description": "Cao Lỗ đứng ngoài hiên, vua Thục Phán đến"
+        },
+        {
+          "start": 1464,
+          "end": 1488,
+          "description": "Chén nước đã nguội, hai người nhìn thành mờ"
+        },
+        {
+          "start": 1488,
+          "end": 1512,
+          "description": "Cận tay Cao Lỗ đặt tờ báo biểu trưng"
+        },
+        {
+          "start": 1512,
+          "end": 1536,
+          "description": "Vua đứng im rồi quay nhìn sân, không phô mệnh lệnh"
+        },
+        {
+          "start": 1536,
+          "end": 1560,
+          "description": "Hình bóng thành kéo dài"
+        }
+      ]
+    },
+    {
+      "id": "P01-S11",
+      "start": 1560,
+      "end": 1680,
+      "setting": "BC02",
+      "camera": "wide",
+      "label": "tradition",
+      "light": "Ánh ngày nhạt, màu sắc chuyển từ ấm sang xám",
+      "beats": [
+        "Nhãn truyền thuyết",
+        "Sân cung vắng hơn, chiếc dải vải từ cảnh cưới cũ nằm trên bàn",
+        "Mỵ Châu nhìn cánh cửa đóng, không có cảnh lấy hay thay bộ phận nỏ",
+        "Vua nhìn ra thành và lắng nghe tin giao tranh trở lại",
+        "Chuyển thành Cổ Loa mờ trong mây đen, chuẩn bị T02"
+      ],
+      "audio_direction": "Dây trầm, gió, tiếng cửa gỗ",
+      "lines": [
+        {
+          "start": 1574,
+          "end": 1595,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những cách kể về nỏ thần, Trọng Thủy được gắn với việc bí mật của nỏ không còn được giữ. Có bản kể về chiếc lẫy nỏ bị đánh tráo. Nhưng không có bằng chứng khảo cổ chứng minh tình tiết ấy đã diễn ra đúng như truyền thuyết.",
+          "label": "narration"
+        },
+        {
+          "start": 1599,
+          "end": 1605,
+          "speaker": "NV003",
+          "text": "Cha, những ngày vừa qua con cứ nghĩ nhà mình sẽ được yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1609,
+          "end": 1617,
+          "speaker": "NV001",
+          "text": "Cha cũng mong điều đó. Nhưng bây giờ có tin cuộc đối đầu lại diễn ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1621,
+          "end": 1624,
+          "speaker": "NV003",
+          "text": "Con có thể làm gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1628,
+          "end": 1636,
+          "speaker": "NV001",
+          "text": "Con hãy ở nơi có người chăm sóc. Việc của đất nước, cha phải chịu trách nhiệm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1640,
+          "end": 1655,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết đưa câu chuyện sang một bi kịch. Điều ta có thể hình dung qua lớp truyện không được dùng để buộc tội một người lịch sử bằng những tình tiết chưa được chứng minh.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1584,
+          "description": "Nhãn truyền thuyết"
+        },
+        {
+          "start": 1584,
+          "end": 1608,
+          "description": "Sân cung vắng hơn, chiếc dải vải từ cảnh cưới cũ nằm trên bàn"
+        },
+        {
+          "start": 1608,
+          "end": 1632,
+          "description": "Mỵ Châu nhìn cánh cửa đóng, không có cảnh lấy hay thay bộ phận nỏ"
+        },
+        {
+          "start": 1632,
+          "end": 1656,
+          "description": "Vua nhìn ra thành và lắng nghe tin giao tranh trở lại"
+        },
+        {
+          "start": 1656,
+          "end": 1680,
+          "description": "Chuyển thành Cổ Loa mờ trong mây đen, chuẩn bị T02"
+        }
+      ]
+    },
+    {
+      "id": "P01-S12",
+      "act": 3,
+      "start": 1680,
+      "end": 2280,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "tradition",
+      "beats": [
+        "Chuyển vào cảnh đầu của T02",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T02",
+        "Chuyển từ cảnh cuối của T02 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T02",
+      "lines": []
+    },
+    {
+      "id": "P01-S13",
+      "start": 2280,
+      "end": 2400,
+      "setting": "BC03",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh lạnh trên biển, nhãn truyền thuyết nổi rõ, không bạo lực",
+      "beats": [
+        "Mặt biển chiếm nửa khung, chiếc khăn vải đặt trên cát, không hiện cảnh chết",
+        "Hình ảnh Kim Quy cách điệu thoáng xuất hiện rồi hòa nước",
+        "Cận dấu chân không định hướng, sóng xóa dần",
+        "Hình mây và bờ biển tượng trưng khép bi kịch",
+        "Chữ kết cục truyền thuyết"
+      ],
+      "audio_direction": "Sóng và gió, nhạc dây lặng",
+      "lines": [
+        {
+          "start": 2294,
+          "end": 2312,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đoạn cuối, người xưa kể Rùa vàng xuất hiện để chỉ ra sự mất mát gắn với việc nhà vua đã không bảo vệ được bí mật. Truyền thuyết về Mỵ Châu, Trọng Thủy khép lại bằng những lựa chọn bi kịch.",
+          "label": "narration"
+        },
+        {
+          "start": 2326,
+          "end": 2344,
+          "speaker": "Ngọc Linh",
+          "text": "Những bản kể không phải chứng cứ vật lý cho lời nói hay cách thức cái chết. Bộ phim không tái hiện bạo lực. Ta giữ lại câu hỏi mà truyền thuyết đặt ra: lòng tin cần đi cùng trách nhiệm như thế nào?",
+          "label": "narration"
+        },
+        {
+          "start": 2358,
+          "end": 2383,
+          "speaker": "Ngọc Linh",
+          "text": "Một con người có thể tin người thân. Một người đứng đầu đất nước còn phải biết rằng những quyết định của mình ảnh hưởng tới nhiều gia đình khác. Đó là ý nghĩa người đời có thể suy ngẫm từ câu chuyện, không phải đạo luật bất biến để phán xét một nhân vật có thật hay chưa xác minh.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2304,
+          "description": "Mặt biển chiếm nửa khung, chiếc khăn vải đặt trên cát, không hiện cảnh chết"
+        },
+        {
+          "start": 2304,
+          "end": 2328,
+          "description": "Hình ảnh Kim Quy cách điệu thoáng xuất hiện rồi hòa nước"
+        },
+        {
+          "start": 2328,
+          "end": 2352,
+          "description": "Cận dấu chân không định hướng, sóng xóa dần"
+        },
+        {
+          "start": 2352,
+          "end": 2376,
+          "description": "Hình mây và bờ biển tượng trưng khép bi kịch"
+        },
+        {
+          "start": 2376,
+          "end": 2400,
+          "description": "Chữ kết cục truyền thuyết"
+        }
+      ]
+    },
+    {
+      "id": "P01-S14",
+      "start": 2400,
+      "end": 2520,
+      "setting": "BC03",
+      "camera": "medium",
+      "label": "tradition",
+      "light": "Ánh nước nhạt, màu trắng của ngọc tượng trưng",
+      "beats": [
+        "Nhãn truyền thuyết",
+        "Viên ngọc cách điệu đặt cạnh mặt nước, không dựng giếng thật ở bờ biển",
+        "Hình vòng nước hòa sang bóng thành Cổ Loa",
+        "Chữ ngọc trai – giếng nước, truyền thuyết",
+        "Cảnh vải và hoa từ hồi II hiện mờ rồi tan"
+      ],
+      "audio_direction": "Nước nhỏ, âm tre mềm",
+      "lines": [
+        {
+          "start": 2415,
+          "end": 2432,
+          "speaker": "Ngọc Linh",
+          "text": "Có một hình ảnh nổi tiếng khác trong truyền thuyết: ngọc trai và giếng nước. Người đời thường kể câu chuyện ấy như một lời nhắc về tình yêu, sự hiểu lầm và hậu quả của việc đánh mất niềm tin.",
+          "label": "narration"
+        },
+        {
+          "start": 2447,
+          "end": 2472,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng một hình tượng đẹp trong truyện không chứng minh được rằng những con người ấy đã sống, nói, hoặc qua đời chính xác theo cách được kể. Cũng không thể chỉ vì một tình tiết nổi tiếng mà quên câu hỏi chính trị lớn của thời đại: sự tồn tại và mất đi của một nền tự chủ cổ xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 2487,
+          "end": 2504,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện Mỵ Châu thường khiến người nghe vừa thương vừa suy nghĩ. Chúng ta có thể đọc lại nó bằng lòng trắc ẩn, thay vì đơn giản đổ mọi trách nhiệm của việc nước lên một người con gái. ",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2424,
+          "description": "Nhãn truyền thuyết"
+        },
+        {
+          "start": 2424,
+          "end": 2448,
+          "description": "Viên ngọc cách điệu đặt cạnh mặt nước, không dựng giếng thật ở bờ biển"
+        },
+        {
+          "start": 2448,
+          "end": 2472,
+          "description": "Hình vòng nước hòa sang bóng thành Cổ Loa"
+        },
+        {
+          "start": 2472,
+          "end": 2496,
+          "description": "Chữ ngọc trai – giếng nước, truyền thuyết"
+        },
+        {
+          "start": 2496,
+          "end": 2520,
+          "description": "Cảnh vải và hoa từ hồi II hiện mờ rồi tan"
+        }
+      ]
+    },
+    {
+      "id": "P01-S15",
+      "start": 2520,
+      "end": 2640,
+      "setting": "BC01",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng ấm trở lại, các lớp thành rõ, không tái tạo hiện đại chính xác",
+      "beats": [
+        "Trở lại vòng thành từ mở đầu",
+        "Bề mặt đất và hiện vật tượng trưng",
+        "Chữ khảo cổ khác với truyền thuyết",
+        "Hình làng và đồng ruộng ở nền",
+        "Tên Cổ Loa trên cảnh mở rộng"
+      ],
+      "audio_direction": "Sáo mở chủ đề, gió và chim",
+      "lines": [
+        {
+          "start": 2533,
+          "end": 2553,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại Cổ Loa, điều đáng quý là chúng ta có thể tiếp tục tìm hiểu vùng đất này bằng khoa học. Thành lũy, di vật, bằng chứng về kỹ thuật thời cổ cho ta một con đường tiếp cận những người đã tạo dựng nơi đây.",
+          "label": "narration"
+        },
+        {
+          "start": 2566,
+          "end": 2586,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện nỏ thần lại cho ta một con đường khác: hiểu cách cộng đồng qua nhiều thế hệ kể về sự mất nước, trách nhiệm của người đứng đầu và lòng tin. Hai con đường ấy có thể song hành nếu ta không đánh tráo chúng.",
+          "label": "narration"
+        },
+        {
+          "start": 2599,
+          "end": 2624,
+          "speaker": "Ngọc Linh",
+          "text": "Khi kể lịch sử Sử Việt, Ngọc Linh sẽ nhắc rõ nơi nào là sử liệu, nơi nào là truyền thuyết, nơi nào là hình ảnh và lời thoại được sáng tác để giúp khán giả hình dung. Lịch sử còn nhiều vấn đề chưa giải được; tôn trọng điều chưa biết cũng là một cách gìn giữ lịch sử.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2520,
+          "end": 2544,
+          "description": "Trở lại vòng thành từ mở đầu"
+        },
+        {
+          "start": 2544,
+          "end": 2568,
+          "description": "Bề mặt đất và hiện vật tượng trưng"
+        },
+        {
+          "start": 2568,
+          "end": 2592,
+          "description": "Chữ khảo cổ khác với truyền thuyết"
+        },
+        {
+          "start": 2592,
+          "end": 2616,
+          "description": "Hình làng và đồng ruộng ở nền"
+        },
+        {
+          "start": 2616,
+          "end": 2640,
+          "description": "Tên Cổ Loa trên cảnh mở rộng"
+        }
+      ]
+    },
+    {
+      "id": "P01-S16",
+      "start": 2640,
+      "end": 2700,
+      "setting": "BC01",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nắng nhạt trên đất và hoa cỏ",
+      "beats": [
+        "Tấm hình tượng trưng thành đất",
+        "Chữ Âu Lạc và thời Bắc thuộc",
+        "Hòa về làng Mê Linh trong khung tiêu đề"
+      ],
+      "audio_direction": "Dây nhẹ rồi im",
+      "lines": [
+        {
+          "start": 2647,
+          "end": 2672,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời đại của Âu Lạc, lịch sử vùng đất này trải qua nhiều biến chuyển và thời kỳ chịu sự cai trị từ phương Bắc. Nhưng khát vọng tự chủ không biến mất. Câu chuyện tiếp theo sẽ đưa chúng ta đến Mê Linh, nơi hai người phụ nữ đã ghi tên mình vào lịch sử: Trưng Trắc và Trưng Nhị.",
+          "label": "narration"
+        },
+        {
+          "start": 2681,
+          "end": 2687,
+          "speaker": "Ngọc Linh",
+          "text": "Hẹn gặp lại các bạn trong phần Sử Việt tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2660,
+          "description": "Tấm hình tượng trưng thành đất"
+        },
+        {
+          "start": 2660,
+          "end": 2680,
+          "description": "Chữ Âu Lạc và thời Bắc thuộc"
+        },
+        {
+          "start": 2680,
+          "end": 2700,
+          "description": "Hòa về làng Mê Linh trong khung tiêu đề"
+        }
+      ]
+    }
+  ]
+}

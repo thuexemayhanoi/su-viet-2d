@@ -1,0 +1,1095 @@
+{
+  "id": "P03",
+  "asset_ids": [
+    "BC04",
+    "BC07",
+    "BC08",
+    "BC09",
+    "CV01",
+    "K03",
+    "K04",
+    "K28",
+    "NV008",
+    "NV009",
+    "NV013",
+    "NV014",
+    "NV015",
+    "NV016",
+    "NV017",
+    "NV018"
+  ],
+  "sources": [
+    "S03",
+    "S04",
+    "S08",
+    "S85",
+    "S87"
+  ],
+  "context": "Sau thắng lợi năm 40, Trưng Trắc xưng vương tại Mê Linh. Nhà Đông Hán chuẩn bị phản công, Mã Viện được giao trọng trách với Lưu Long và Đoàn Chí, chiến tranh trở lại năm 42.",
+  "outcome": "Trưng Vương củng cố quyền tự chủ trong thời gian ngắn, chuẩn bị đối phó cuộc phản công của Đông Hán. T04 là chuyển đoạn, không tự khẳng định trận chặn biên giới độc lập.",
+  "historical_limits": "Nguồn ghi hơn sáu mươi thành/65 thành; không coi số ấy đã kiểm kê độc lập. Việc tha thuế và các nữ tướng chủ yếu trong nguồn truyền thống, không xác nhận chính sách chi tiết. S87 ghi con số hơn hai nghìn thuyền và hơn hai vạn quân trong chặng đánh Cửu Chân sau, không lấy làm số lúc chuẩn bị. Không tái dựng tâm lý, lời nói hay đường tiến của phía Hán.",
+  "pronunciation": "Trưng Vương; Mê Linh; Lê Chân; Thánh Thiên; Bát Nàn; Mã Viện; Phục Ba tướng quân; Lưu Long; Đoàn Chí; Hợp Phố; Lãng Bạc.",
+  "issues": [
+    "T04 chưa đủ nguồn xác nhận là trận riêng; Bible đặt quân số/thuyền vào chuẩn bị, cần đối chứng và điều chỉnh trước tích hợp. Lê Chân/Thánh Thiên/Bát Nàn nhãn thần tích/phục dựng. Không sửa Bible."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S87 nguyên văn và S85/S08; xác định lệch ngữ cảnh con số, chưa chứng thực toàn bộ chính sách"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Ba hồi từ việc nước đến sức ép ngoại xâm"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giải thích nguồn và bối cảnh"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại quản trị và nữ tướng gắn nhãn"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Mê Linh, Lạc Dương biểu trưng, đường núi"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Chính quyền trước khi Mã Viện tới"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "T04 + lệch Bible cần sửa"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "40 phút ước tính"
+    }
+  },
+  "minutes": 40,
+  "title": "Hai Bà Trưng II – Trưng Vương",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P03-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC04",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng xuân dịu, sương phía đồng",
+      "beats": [
+        "Mê Linh tượng trưng sau thắng lợi, người dân trở lại chợ",
+        "Cờ khởi nghĩa trên nền xa không khẳng định mẫu cờ",
+        "Chữ năm 40 và Trưng Vương",
+        "Cận tay mở cửa nhà, bát gạo, những người đi qua",
+        "Hòa cảnh hai chị em ở sân trung tâm hành chính minh họa"
+      ],
+      "audio_direction": "Chim, tiếng chợ, sáo chủ đề Hai Bà",
+      "lines": [
+        {
+          "start": 15,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thắng lợi năm bốn mươi, Trưng Trắc xưng vương. Các bộ sử chép Mê Linh gắn với chính quyền mới do bà đứng đầu. Đây là một thời khắc đặc biệt: một người phụ nữ cùng em gái lãnh đạo cuộc khởi nghĩa và giành lại quyền tự chủ từ nhà Đông Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 52,
+          "end": 71,
+          "speaker": "Ngọc Linh",
+          "text": "Trên trang sử, việc xưng vương chỉ được ghi bằng vài câu ngắn. Nhưng đằng sau sự kiện là câu hỏi rất lớn: người dân sẽ được cai quản thế nào? Ai thu xếp công việc làng mạc, bảo vệ đường sông, giúp vùng mất mùa?",
+          "label": "narration"
+        },
+        {
+          "start": 86,
+          "end": 110,
+          "speaker": "Ngọc Linh",
+          "text": "Ta không có bản kê đầy đủ bộ máy hay mọi quy định của chính quyền Trưng Vương. Bộ phim sẽ không dựng chúng thành tài liệu chắc chắn. Những câu chuyện sinh hoạt và đối thoại sau đây được sáng tác để hình dung các vấn đề của một chính quyền vừa giành lại quyền tự quản.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Mê Linh tượng trưng sau thắng lợi, người dân trở lại chợ"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Cờ khởi nghĩa trên nền xa không khẳng định mẫu cờ"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Chữ năm 40 và Trưng Vương"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Cận tay mở cửa nhà, bát gạo, những người đi qua"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Hòa cảnh hai chị em ở sân trung tâm hành chính minh họa"
+        }
+      ]
+    },
+    {
+      "id": "P03-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC04",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày qua hiên, màu đất và vải dịu",
+      "beats": [
+        "Trưng Vương và Trưng Nhị ngồi nghe người đưa tin địa phương",
+        "Một giỏ thóc đặt giữa họ",
+        "Góc cận bàn tay khi Trưng Nhị ghi nhớ",
+        "Người quân sĩ trình chuyện chợ và giống lúa",
+        "Nhịp cảnh chuyển sang hình người làm ruộng ngoài làng"
+      ],
+      "audio_direction": "Tiếng gió, bát gỗ, mộc âm",
+      "lines": [
+        {
+          "start": 195,
+          "end": 205,
+          "speaker": "Quân lính",
+          "text": "Tâu nữ vương, vùng nhà tôi mới mở lại chợ. Người có hàng muốn bán, nhưng nhiều nhà đã hết thóc dự trữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209,
+          "end": 215,
+          "speaker": "NV008",
+          "text": "Những nhà nào thiếu giống, có người trong làng biết chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219,
+          "end": 225,
+          "speaker": "Quân lính",
+          "text": "Có. Họ còn e ngại đến nói với người có quyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229,
+          "end": 236,
+          "speaker": "NV009",
+          "text": "Vậy đừng để họ phải mang quà mới được nghe. Ai có việc cứ trình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 240,
+          "end": 255,
+          "speaker": "NV008",
+          "text": "Việc trước hết là giúp họ tự lo được mùa mới. Nếu nói giành được quyền tự chủ mà trăm họ chẳng thấy gì đổi khác, lời ta nói ngày khởi nghĩa sẽ mất ý nghĩa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 259,
+          "end": 264,
+          "speaker": "Quân lính",
+          "text": "Người trong làng nghe câu ấy sẽ yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268,
+          "end": 273,
+          "speaker": "NV009",
+          "text": "Phải để họ thấy bằng công việc, không chỉ nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 277,
+          "end": 290,
+          "speaker": "NV008",
+          "text": "Em nói đúng. Còn nhiều vùng, có nơi việc khá hơn, có nơi còn khó. Không được làm một việc cho tất cả như thể ai cũng giống nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 294,
+          "end": 304,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là hội thoại hư cấu, không xác nhận quy trình hành chính hay chính sách thuế nguyên văn của thời Trưng Vương.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Trưng Vương và Trưng Nhị ngồi nghe người đưa tin địa phương"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Một giỏ thóc đặt giữa họ"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Góc cận bàn tay khi Trưng Nhị ghi nhớ"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Người quân sĩ trình chuyện chợ và giống lúa"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Nhịp cảnh chuyển sang hình người làm ruộng ngoài làng"
+        }
+      ]
+    },
+    {
+      "id": "P03-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC04",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh trung tính trên đồ vật tượng trưng",
+      "beats": [
+        "Hai cách ghi hơn sáu mươi và 65 trên bảng chữ riêng",
+        "Hình Mê Linh, Cửu Chân và Nhật Nam chỉ bằng tên, không vẽ biên giới chính xác",
+        "Cận cảnh vật phẩm và hình đồng ruộng",
+        "Chữ chính quyền tự chủ",
+        "Hình cảnh làng mờ"
+      ],
+      "audio_direction": "Dây mộc, tiếng giấy rất nhẹ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 392,
+          "speaker": "Ngọc Linh",
+          "text": "Việt sử lược chép sáu mươi lăm thành bị thu phục, còn Hậu Hán thư nêu hơn sáu mươi thành. Một số truyền thống sử Việt kể về chính sách giảm hoặc tha thuế trong thời kỳ ngắn ngủi này.",
+          "label": "narration"
+        },
+        {
+          "start": 407,
+          "end": 425,
+          "speaker": "Ngọc Linh",
+          "text": "Những con số và chính sách cần được đọc đúng phạm vi sử liệu. Ta không biết danh sách đầy đủ các thành với ranh giới hiện nay, cũng không thể dựng một bộ máy thu thuế cụ thể chỉ từ dòng chép ngắn.",
+          "label": "narration"
+        },
+        {
+          "start": 440,
+          "end": 467,
+          "speaker": "Ngọc Linh",
+          "text": "Điều rõ ràng hơn là Trưng Trắc được ghi nhận là người xưng vương sau thắng lợi. Việc ấy thể hiện mong muốn tự chủ, không thể thu gọn vào một cuộc nổi dậy địa phương đơn thuần. Từ Mê Linh, ta nhìn thấy ý nghĩa chính trị của cuộc khởi nghĩa năm bốn mươi: thay đổi người có quyền quyết định việc lớn của vùng đất.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Hai cách ghi hơn sáu mươi và 65 trên bảng chữ riêng"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Hình Mê Linh, Cửu Chân và Nhật Nam chỉ bằng tên, không vẽ biên giới chính xác"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Cận cảnh vật phẩm và hình đồng ruộng"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Chữ chính quyền tự chủ"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Hình cảnh làng mờ"
+        }
+      ]
+    },
+    {
+      "id": "P03-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC04",
+      "camera": "medium",
+      "label": "tradition",
+      "light": "Ánh sớm ấm trên cờ và giỏ, nhãn thần tích rõ",
+      "beats": [
+        "Tên Lê Chân, Thánh Thiên, Bát Nàn hiện riêng",
+        "Ba nữ tướng trong khung tái dựng theo truyền thống, không xác quyết cùng họp",
+        "Trưng Nhị nói chuyện với họ về dân cư và trách nhiệm",
+        "Cận tấm vải và gùi lương",
+        "Kết sau cảnh họ nhìn về các làng tượng trưng"
+      ],
+      "audio_direction": "Sáo mộc, gió, nhịp lời chậm",
+      "lines": [
+        {
+          "start": 555,
+          "end": 582,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ký ức dân gian và thần tích nhiều địa phương, người ta tưởng niệm những nữ tướng tham gia phong trào Hai Bà. Lê Chân, Thánh Thiên, Bát Nàn là những tên thường được nhắc. Các cảnh có những nhân vật ấy phải giữ rõ lớp truyền thống tưởng niệm, vì nguồn cổ không cho phép xác nhận mọi hoạt động và địa bàn của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 586,
+          "end": 595,
+          "speaker": "NV016",
+          "text": "Vùng tôi có nhiều người sống nhờ nước. Khi việc đi lại yên, họ mới kiếm được cái ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 599,
+          "end": 606,
+          "speaker": "NV017",
+          "text": "Người ở vùng tôi hỏi không biết cuộc tự chủ sẽ kéo dài bao lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 610,
+          "end": 617,
+          "speaker": "NV018",
+          "text": "Không ai biết chắc. Nhưng có thể cùng nhau giữ việc đã giành được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 621,
+          "end": 630,
+          "speaker": "NV009",
+          "text": "Chúng ta nên nghe người ở mỗi vùng nói chuyện của họ. Không thể chỉ nhìn từ Mê Linh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 634,
+          "end": 645,
+          "speaker": "NV008",
+          "text": "Ai có việc ở quê mình hãy nói rõ. Ta cần nhiều người có khả năng làm việc, không chỉ nhiều người đứng bên cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 649,
+          "end": 659,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc gặp và lời thoại hoàn toàn tái dựng từ truyền thống nữ tướng, không phải cuộc họp có tài liệu ghi lại.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Tên Lê Chân, Thánh Thiên, Bát Nàn hiện riêng"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Ba nữ tướng trong khung tái dựng theo truyền thống, không xác quyết cùng họp"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Trưng Nhị nói chuyện với họ về dân cư và trách nhiệm"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Cận tấm vải và gùi lương"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Kết sau cảnh họ nhìn về các làng tượng trưng"
+        }
+      ]
+    },
+    {
+      "id": "P03-S05",
+      "start": 720,
+      "end": 900,
+      "setting": "BC07",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng lạnh, kiến trúc Lạc Dương chỉ biểu trưng",
+      "beats": [
+        "Chữ nhà Đông Hán, năm 41",
+        "Cung điện minh họa, không xác nhận từng kiến trúc",
+        "Tên Hán Quang Vũ Đế, Mã Viện trên thẻ lịch sử",
+        "Hình Lưu Long và Đoàn Chí riêng khung, không đặt thoại",
+        "Hòa cảnh bản sách với dòng chữ bổ nhiệm"
+      ],
+      "audio_direction": "Âm trầm, tiếng giấy, không mô phỏng hội nghị phía Hán",
+      "lines": [
+        {
+          "start": 735,
+          "end": 751,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Đông Hán không chấp nhận sự thay đổi quyền cai trị tại Giao Chỉ. Năm bốn mươi mốt, các nguồn ghi việc Mã Viện được trao chức Phục Ba tướng quân để đối phó cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 766,
+          "end": 782,
+          "speaker": "Ngọc Linh",
+          "text": "Hậu Hán thư chép Lưu Long giữ vai trò phó, Đoàn Chí là tướng quản lực lượng thuyền. Sau đó sử ghi Đoàn Chí mất vì bệnh tại Hợp Phố và Mã Viện kiêm quản lực lượng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 797,
+          "end": 830,
+          "speaker": "Ngọc Linh",
+          "text": "Không có đủ cơ sở để gán nguyên văn vài lời ra lệnh hoặc cảm xúc của từng nhân vật tại triều Hán. Ta đặt họ trong một bối cảnh chính trị: triều Đông Hán tìm cách tái lập quyền cai trị ở vùng đất đã giành tự chủ. Đó là vấn đề mà chính quyền Trưng Vương phải đối diện. Các cảnh về cung điện chỉ minh họa thiết chế thời đại, không coi là phục dựng cung điện nguyên dạng.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 756,
+          "description": "Chữ nhà Đông Hán, năm 41"
+        },
+        {
+          "start": 756,
+          "end": 792,
+          "description": "Cung điện minh họa, không xác nhận từng kiến trúc"
+        },
+        {
+          "start": 792,
+          "end": 828,
+          "description": "Tên Hán Quang Vũ Đế, Mã Viện trên thẻ lịch sử"
+        },
+        {
+          "start": 828,
+          "end": 864,
+          "description": "Hình Lưu Long và Đoàn Chí riêng khung, không đặt thoại"
+        },
+        {
+          "start": 864,
+          "end": 900,
+          "description": "Hòa cảnh bản sách với dòng chữ bổ nhiệm"
+        }
+      ]
+    },
+    {
+      "id": "P03-S06",
+      "start": 900,
+      "end": 1080,
+      "setting": "BC04",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng yếu trên hiên, bóng mây đi qua",
+      "beats": [
+        "Người đưa tin đến Mê Linh, trao gói tượng trưng",
+        "Trưng Vương nghe Trưng Nhị đọc tin khái quát",
+        "Cận bát nước chưa chạm",
+        "Người trong làng đứng ngoài sân nhìn hai chị em",
+        "Mọi người được mời ngồi nghe, không bàn đường bố trí quân"
+      ],
+      "audio_direction": "Gió, tiếng chân, nhạc lặng",
+      "lines": [
+        {
+          "start": 915,
+          "end": 926,
+          "speaker": "Quân lính",
+          "text": "Tâu nữ vương, ở phương Bắc có tin triều Hán đang chuẩn bị lực lượng sang. Người ở các làng nghe vậy rất lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 930,
+          "end": 933,
+          "speaker": "NV009",
+          "text": "Tin có chắc không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 937,
+          "end": 943,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi chỉ biết có sự chuẩn bị, chưa biết khi nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 947,
+          "end": 955,
+          "speaker": "NV008",
+          "text": "Vậy hãy nói đúng điều đã biết. Không truyền thêm những điều chưa chắc để dân hoảng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 959,
+          "end": 964,
+          "speaker": "NV009",
+          "text": "Chị, người muốn báo cho các vùng biết thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 968,
+          "end": 981,
+          "speaker": "NV008",
+          "text": "Phải để họ chuẩn bị bảo vệ gia đình mình và cùng chính quyền lo việc chung. Cần nghe người ở từng vùng xem họ còn khó khăn gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 985,
+          "end": 992,
+          "speaker": "Quân lính",
+          "text": "Nhiều người đã dốc hết sức vào cuộc khởi nghĩa trước. Họ sẽ thêm lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 996,
+          "end": 1005,
+          "speaker": "NV008",
+          "text": "Việc ấy ta biết. Không thể chỉ yêu cầu họ dốc thêm sức rồi coi đó là điều đương nhiên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1009,
+          "end": 1019,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh đưa tin và đối thoại sáng tác, không xác định người đưa tin thật hoặc nội dung mệnh lệnh cụ thể.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 936,
+          "description": "Người đưa tin đến Mê Linh, trao gói tượng trưng"
+        },
+        {
+          "start": 936,
+          "end": 972,
+          "description": "Trưng Vương nghe Trưng Nhị đọc tin khái quát"
+        },
+        {
+          "start": 972,
+          "end": 1008,
+          "description": "Cận bát nước chưa chạm"
+        },
+        {
+          "start": 1008,
+          "end": 1044,
+          "description": "Người trong làng đứng ngoài sân nhìn hai chị em"
+        },
+        {
+          "start": 1044,
+          "end": 1080,
+          "description": "Mọi người được mời ngồi nghe, không bàn đường bố trí quân"
+        }
+      ]
+    },
+    {
+      "id": "P03-S07",
+      "start": 1080,
+      "end": 1260,
+      "setting": "BC08",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh tản trên giấy, màu lạnh",
+      "beats": [
+        "Chữ Hậu Hán thư, Mã Viện truyện",
+        "Tên năm 41 và 42 ở hai khung",
+        "Chữ số thuyền/quân nằm trong đoạn sau của văn bản, không hiện số không cần thiết",
+        "Hình thuyền chung chung và mây",
+        "Khung cờ nhà Đông Hán nền xa"
+      ],
+      "audio_direction": "Âm giấy, nước, nhịp dây",
+      "lines": [
+        {
+          "start": 1095,
+          "end": 1109,
+          "speaker": "Ngọc Linh",
+          "text": "Trong nhiều câu chuyện lịch sử, người kể thích đưa con số để người xem hiểu quy mô một đạo quân. Nhưng phải đọc con số ấy đúng vị trí trong văn bản.",
+          "label": "narration"
+        },
+        {
+          "start": 1124,
+          "end": 1148,
+          "speaker": "Ngọc Linh",
+          "text": "Hậu Hán thư có đoạn kể hơn hai nghìn thuyền và hơn hai vạn quân trong chặng đánh Cửu Chân sau khi lực lượng Hai Bà đã thất bại. Không nên chuyển nguyên con số đó lên cảnh chuẩn bị phản công năm bốn mươi mốt, rồi coi đó là số đã được xác nhận tại Lãng Bạc.",
+          "label": "narration"
+        },
+        {
+          "start": 1163,
+          "end": 1188,
+          "speaker": "Ngọc Linh",
+          "text": "Các bộ sử chép theo thể biên niên hoặc truyện nhân vật, có thể nhắc một chi tiết ở đoạn sau với ý nghĩa riêng. Khi viết phim, cần giữ trật tự ngữ cảnh ấy. Điều chắc chắn là nhà Hán cử một lực lượng để tái lập quyền cai trị, và việc đó dẫn tới cuộc chiến năm bốn mươi hai.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1116,
+          "description": "Chữ Hậu Hán thư, Mã Viện truyện"
+        },
+        {
+          "start": 1116,
+          "end": 1152,
+          "description": "Tên năm 41 và 42 ở hai khung"
+        },
+        {
+          "start": 1152,
+          "end": 1188,
+          "description": "Chữ số thuyền/quân nằm trong đoạn sau của văn bản, không hiện số không cần thiết"
+        },
+        {
+          "start": 1188,
+          "end": 1224,
+          "description": "Hình thuyền chung chung và mây"
+        },
+        {
+          "start": 1224,
+          "end": 1260,
+          "description": "Khung cờ nhà Đông Hán nền xa"
+        }
+      ]
+    },
+    {
+      "id": "P03-S08",
+      "start": 1260,
+      "end": 1440,
+      "setting": "BC04",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều ấm trên người và vải",
+      "beats": [
+        "Trưng Nhị cùng Trưng Vương xem người tập hợp để lo việc sinh hoạt",
+        "Một người quân sĩ giữ gùi, người khác trao khăn",
+        "Nhân vật Bát Nàn được nhắc trong khung thần tích không tham dự nghị quyết chắc chắn",
+        "Hai chị em nhìn cánh đồng và sông",
+        "Chuyển cảnh sườn núi xa"
+      ],
+      "audio_direction": "Tiếng bước, gió, sáo trầm",
+      "lines": [
+        {
+          "start": 1275,
+          "end": 1288,
+          "speaker": "NV009",
+          "text": "Chị, khi cuộc khởi nghĩa mới bắt đầu, em chỉ mong mọi người có cùng một lòng. Bây giờ lại phải nghĩ đến chuyện giữ được những gì đã giành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1292,
+          "end": 1299,
+          "speaker": "NV008",
+          "text": "Em đã thấy sao việc làm chính quyền khó hơn một tiếng hô rồi đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1303,
+          "end": 1314,
+          "speaker": "Quân lính",
+          "text": "Tâu nữ vương, có người vừa chăm ruộng vừa muốn góp sức. Họ hỏi nếu đi lo việc chung thì ai chăm gia đình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1318,
+          "end": 1324,
+          "speaker": "NV009",
+          "text": "Phải thu xếp để không ai bỏ cả việc nuôi nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1328,
+          "end": 1339,
+          "speaker": "NV008",
+          "text": "Chúng ta cần người, nhưng mỗi người còn một trách nhiệm khác. Hãy nhớ mùa lúa và những người già không tự làm được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1343,
+          "end": 1348,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi sẽ nói lại với các làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1352,
+          "end": 1356,
+          "speaker": "NV009",
+          "text": "Và hãy hỏi xem họ cần gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1360,
+          "end": 1373,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại sáng tác, giúp khán giả hình dung đời sống và tinh thần tự chủ, không phải quy định tuyển quân hay chính sách có tài liệu đầy đủ.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1260,
+          "end": 1296,
+          "description": "Trưng Nhị cùng Trưng Vương xem người tập hợp để lo việc sinh hoạt"
+        },
+        {
+          "start": 1296,
+          "end": 1332,
+          "description": "Một người quân sĩ giữ gùi, người khác trao khăn"
+        },
+        {
+          "start": 1332,
+          "end": 1368,
+          "description": "Nhân vật Bát Nàn được nhắc trong khung thần tích không tham dự nghị quyết chắc chắn"
+        },
+        {
+          "start": 1368,
+          "end": 1404,
+          "description": "Hai chị em nhìn cánh đồng và sông"
+        },
+        {
+          "start": 1404,
+          "end": 1440,
+          "description": "Chuyển cảnh sườn núi xa"
+        }
+      ]
+    },
+    {
+      "id": "P03-S09",
+      "start": 1440,
+      "end": 1620,
+      "setting": "BC04",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Hoàng hôn, màu dần lạnh",
+      "beats": [
+        "Hai chị em đứng ở sân, phía xa là làng và sông",
+        "Người dân thu đồ trước khi trời tối",
+        "Hai chị em và dân quân nhìn về vùng làng",
+        "Máy chậm chuyển từ người về nhà tới cờ",
+        "Chữ năm 42 hiện ở cuối"
+      ],
+      "audio_direction": "Tiếng chợ tắt dần, chuông mộc, gió",
+      "lines": [
+        {
+          "start": 1455,
+          "end": 1463,
+          "speaker": "NV009",
+          "text": "Em còn nhớ khi người ở làng hỏi ta có được tự quyết việc của mình hay không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1467,
+          "end": 1476,
+          "speaker": "NV008",
+          "text": "Chị cũng nhớ. Ta đã giành được điều ấy trong một thời gian, nhưng còn phải bảo vệ nó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1480,
+          "end": 1487,
+          "speaker": "NV009",
+          "text": "Chị có thấy tiếc vì chưa làm xong những việc đang muốn làm không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1491,
+          "end": 1502,
+          "speaker": "NV008",
+          "text": "Việc của đất nước không bao giờ xong trong một ngày. Nếu mọi việc cứ được thuận thì ta còn có nhiều thời gian hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1506,
+          "end": 1509,
+          "speaker": "NV009",
+          "text": "Em sẽ không rời chị.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1513,
+          "end": 1525,
+          "speaker": "NV008",
+          "text": "Điều chị mong không chỉ là có em bên cạnh. Mà là mỗi người hiểu việc của mình có ý nghĩa với cả những người không quen biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1529,
+          "end": 1546,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời này thuộc sáng tác. Sử liệu không lưu những cuộc trò chuyện riêng của Hai Bà trong thời gian trị vì. Điều ta biết là chỉ ít năm sau thắng lợi, một cuộc phản công lớn lại bắt đầu.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1476,
+          "description": "Hai chị em đứng ở sân, phía xa là làng và sông"
+        },
+        {
+          "start": 1476,
+          "end": 1512,
+          "description": "Người dân thu đồ trước khi trời tối"
+        },
+        {
+          "start": 1512,
+          "end": 1548,
+          "description": "Hai chị em và dân quân nhìn về vùng làng"
+        },
+        {
+          "start": 1548,
+          "end": 1584,
+          "description": "Máy chậm chuyển từ người về nhà tới cờ"
+        },
+        {
+          "start": 1584,
+          "end": 1620,
+          "description": "Chữ năm 42 hiện ở cuối"
+        }
+      ]
+    },
+    {
+      "id": "P03-S10",
+      "start": 1620,
+      "end": 1800,
+      "setting": "BC08",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây mưa thấp, nền đường núi tượng trưng",
+      "beats": [
+        "Chữ 42 sau Công nguyên",
+        "Tên Mã Viện và Lưu Long",
+        "Núi, biển hiện qua lớp cảnh tách biệt",
+        "Tên Hợp Phố ở thẻ ghi chép",
+        "Khung trời mưa và đường vắng, không vẽ tuyến quân"
+      ],
+      "audio_direction": "Mưa, gió, âm trầm",
+      "lines": [
+        {
+          "start": 1635,
+          "end": 1653,
+          "speaker": "Ngọc Linh",
+          "text": "Năm bốn mươi hai, lực lượng do Mã Viện chỉ huy tiến vào vùng đất do chính quyền Trưng Vương giữ. Hậu Hán thư ghi chặng di chuyển trong điều kiện địa hình khó khăn và việc Đoàn Chí mất vì bệnh trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1668,
+          "end": 1685,
+          "speaker": "Ngọc Linh",
+          "text": "Tiến quân từ xa là một công việc tốn sức người và vật chất. Nhưng ta không cần dựng lại lộ trình, các điểm tập trung hoặc những hành động cụ thể để hiểu sự thay đổi của tình thế.",
+          "label": "narration"
+        },
+        {
+          "start": 1700,
+          "end": 1727,
+          "speaker": "Ngọc Linh",
+          "text": "Trong danh mục phim của dự án, T04 được gọi là một trận chặn ở biên giới. Sử liệu đang dùng không xác định rõ một trận độc lập đúng tên gọi và thời điểm ấy. Vì vậy, đoạn này được kể như chặng chuyển vào cuộc chiến năm bốn mươi hai, chứ không thêm một trận đánh vào lịch sử khi chưa có căn cứ.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1620,
+          "end": 1656,
+          "description": "Chữ 42 sau Công nguyên"
+        },
+        {
+          "start": 1656,
+          "end": 1692,
+          "description": "Tên Mã Viện và Lưu Long"
+        },
+        {
+          "start": 1692,
+          "end": 1728,
+          "description": "Núi, biển hiện qua lớp cảnh tách biệt"
+        },
+        {
+          "start": 1728,
+          "end": 1764,
+          "description": "Tên Hợp Phố ở thẻ ghi chép"
+        },
+        {
+          "start": 1764,
+          "end": 1800,
+          "description": "Khung trời mưa và đường vắng, không vẽ tuyến quân"
+        }
+      ]
+    },
+    {
+      "id": "P03-S11",
+      "act": 3,
+      "start": 1800,
+      "end": 2160,
+      "setting": "BC08",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T04",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T04",
+        "Chuyển từ cảnh cuối của T04 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T04",
+      "lines": []
+    },
+    {
+      "id": "P03-S12",
+      "start": 2160,
+      "end": 2340,
+      "setting": "BC04",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng lạnh trên vải, nền mờ",
+      "beats": [
+        "Trưng Vương nghe người quân sĩ mệt kể tin vùng ngoài",
+        "Trưng Nhị đặt bát nước cạnh",
+        "Cửa sân mở với cảnh người dân trông tin",
+        "Góc cận hai chị em lắng nghe nhau",
+        "Hình cờ trên nền trời mưa"
+      ],
+      "audio_direction": "Mưa xa, mộc âm",
+      "lines": [
+        {
+          "start": 2175,
+          "end": 2186,
+          "speaker": "Quân lính",
+          "text": "Tâu nữ vương, đã có tin lực lượng nhà Hán tiến sang. Các làng phía ngoài muốn biết có nên dừng việc đang làm không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2190,
+          "end": 2201,
+          "speaker": "NV008",
+          "text": "Ta chưa thể nói mọi nơi đều nguy hiểm như nhau. Hãy hỏi rõ điều kiện từng vùng, đừng truyền lệnh qua lời đồn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2205,
+          "end": 2212,
+          "speaker": "NV009",
+          "text": "Chị, có người báo họ đã mệt, nhiều nhà chưa kịp thu xếp mùa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2216,
+          "end": 2226,
+          "speaker": "NV008",
+          "text": "Vậy càng cần nghe họ. Khi người dân phải lo việc nhà và việc nước cùng lúc, ai cũng gánh nặng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2230,
+          "end": 2234,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi vẫn nhớ ngày tụ nghĩa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2238,
+          "end": 2245,
+          "speaker": "NV009",
+          "text": "Ngày ấy ta còn nhớ. Bây giờ phải giữ niềm tin bằng việc thực tế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2249,
+          "end": 2259,
+          "speaker": "NV008",
+          "text": "Đừng để nỗi sợ làm người ta không dám nói điều khó khăn. Hãy đưa tin đúng, rồi cùng tìm cách giúp họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2263,
+          "end": 2274,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại dựng lại tâm thế của một chính quyền trước cuộc chiến, không xác quyết trình tự đưa tin hay chỉ thị thật.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2160,
+          "end": 2196,
+          "description": "Trưng Vương nghe người quân sĩ mệt kể tin vùng ngoài"
+        },
+        {
+          "start": 2196,
+          "end": 2232,
+          "description": "Trưng Nhị đặt bát nước cạnh"
+        },
+        {
+          "start": 2232,
+          "end": 2268,
+          "description": "Cửa sân mở với cảnh người dân trông tin"
+        },
+        {
+          "start": 2268,
+          "end": 2304,
+          "description": "Góc cận hai chị em lắng nghe nhau"
+        },
+        {
+          "start": 2304,
+          "end": 2340,
+          "description": "Hình cờ trên nền trời mưa"
+        }
+      ]
+    },
+    {
+      "id": "P03-S13",
+      "start": 2340,
+      "end": 2400,
+      "setting": "BC09",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lạnh trên mặt hồ mờ",
+      "beats": [
+        "Chữ Lãng Bạc, 42",
+        "Cờ Trưng Vương ở nền xa",
+        "Hòa tối sang phần sau"
+      ],
+      "audio_direction": "Dây trầm, tiếng nước",
+      "lines": [
+        {
+          "start": 2348,
+          "end": 2376,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến trước sự phản công của nhà Đông Hán sẽ diễn ra trong những điều kiện rất khó khăn. Lãng Bạc và Cấm Khê là hai địa danh được cả nguồn sử Việt và Hán nhắc tới. Phần sau sẽ kể về thất bại và sự kết thúc của thời Trưng Vương, với sự phân biệt rõ giữa điều sử ghi và ký ức tưởng niệm.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2340,
+          "end": 2360,
+          "description": "Chữ Lãng Bạc, 42"
+        },
+        {
+          "start": 2360,
+          "end": 2380,
+          "description": "Cờ Trưng Vương ở nền xa"
+        },
+        {
+          "start": 2380,
+          "end": 2400,
+          "description": "Hòa tối sang phần sau"
+        }
+      ]
+    }
+  ]
+}

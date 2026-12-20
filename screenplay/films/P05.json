@@ -1,0 +1,838 @@
+{
+  "id": "P05",
+  "asset_ids": [
+    "BC11",
+    "BC12",
+    "CV01",
+    "K03",
+    "K05",
+    "K28",
+    "NV021",
+    "NV022",
+    "NV023",
+    "NV024"
+  ],
+  "sources": [
+    "S05",
+    "S10",
+    "S88"
+  ],
+  "context": "Năm 248, dưới quyền Đông Ngô, người dân ở Cửu Chân nổi dậy. Truyền thống sử Việt gắn cuộc khởi nghĩa với Triệu Thị Trinh, Triệu Quốc Đạt và núi Nưa; Tam quốc chí xác nhận Giao Chỉ, Cửu Chân nổi dậy và Lục Dận được cử đến, nhưng không nêu Bà Triệu đích danh.",
+  "outcome": "Phong trào bị đàn áp, Bà Triệu mất năm 248. Núi Tùng và khu di tích gắn với ký ức về bà; gợi chuyển tiếp tới Lý Bí thế kỷ VI.",
+  "historical_limits": "S05 và S10 khác nhau về cái chết Triệu Quốc Đạt và tháng Bà Triệu mất; không chọn một dị bản. Voi trắng, áo giáp vàng, lời hiệu triệu nổi tiếng là hình tượng truyền thống; không khẳng định màu, lời nói nguyên văn hoặc quân số. S88 chép từ phía Ngô, không đồng nhất số gia đình quy thuận hoặc số quân của chặng khác với quân số trận. Không tái hiện hành động tự hại. NV024 là hư cấu nghệ thuật.",
+  "pronunciation": "Cửu Chân; Đông Ngô; Triệu Thị Trinh; Triệu Quốc Đạt; Nhụy Kiều; núi Nưa; Lục Dận; núi Tùng; Xích Ô; năm hai trăm bốn mươi tám; Lý Bí.",
+  "issues": [
+    "K03 dùng chung Hai Bà và Bà Triệu, cờ chữ Trưng không hợp năm 248; chỉ tham chiếu kit, không xác nhận dùng cờ đó. T08 preset engine trái kết quả, cần điều chỉnh khi dự án duyệt tích hợp. Bối cảnh BC11/12 chưa phải bản đồ khảo cổ chính xác; không thay tài sản."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S88 và hai nguồn Việt, làm rõ dị bản, còn cần đối chiếu Toàn thư"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Từ hai anh em và người nghĩa binh tới ký ức"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC phân biệt tiếng nói chính sử và ký ức địa phương"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Người nghĩa binh có bi kịch riêng, đối thoại không giả trích"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi Nưa và bờ ruộng, motif vải và ánh sáng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không trộn Hai Bà thế kỷ I với năm 248"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Sai cờ K03 và kết quả preset T08"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "45 phút ước lượng, chưa đọc thử độc lập"
+    }
+  },
+  "minutes": 45,
+  "title": "Bà Triệu – Cưỡi voi đánh giặc",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P05-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh trên đồng, hơi sương",
+      "beats": [
+        "Toàn ảnh đồng Cửu Chân minh họa",
+        "Cận một bàn tay đong gạo và bện quai giỏ",
+        "Chữ năm 248 và Đông Ngô",
+        "Bản đồ hành chính khái quát Giao Châu, không ranh tuyệt đối",
+        "Cắt về con đường giữa làng và rặng núi"
+      ],
+      "audio_direction": "Gió lúa, tiếng tre, sáo chủ đề mới",
+      "lines": [
+        {
+          "start": 15,
+          "end": 48,
+          "speaker": "Ngọc Linh",
+          "text": "Hơn hai trăm năm đã qua kể từ cuộc khởi nghĩa Hai Bà Trưng. Ở phương bắc, nhà Hán đã sụp đổ; thời Tam Quốc mở ra với các thế lực tranh quyền. Giao Châu khi ấy thuộc phạm vi cai quản của nhà Đông Ngô. Những cư dân ở Cửu Chân không phải đang sống dưới đúng triều đại từng đối đầu Hai Bà. Quyền lực đổi tên, nhưng vấn đề lệ thuộc vào chính quyền từ bên ngoài vẫn còn.",
+          "label": "narration"
+        },
+        {
+          "start": 63,
+          "end": 92,
+          "speaker": "Ngọc Linh",
+          "text": "Năm hai trăm bốn mươi tám, một cuộc nổi dậy khiến vùng Giao Chỉ và Cửu Chân được nhắc tới trong Tam quốc chí, ở truyện Lục Dận. Sách ấy viết từ phía chính quyền Ngô. Tư liệu và truyền thống Việt Nam lưu lại câu chuyện một người phụ nữ gắn với núi Nưa và núi Tùng, thuộc vùng Thanh Hóa ngày nay. Người ấy được gọi là Bà Triệu.",
+          "label": "narration"
+        },
+        {
+          "start": 107,
+          "end": 137,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phim, ta sẽ gặp cả những nhân vật có tên trong nguồn và một người nghĩa binh hư cấu. Điểm nhìn của người thường giúp chúng ta nhận ra lý do vì sao một cuộc nổi dậy có thể trở thành ký ức của cộng đồng. Đồng ruộng, nhà cửa và phục trang là những hình ảnh minh họa, không phải bản sao một làng cụ thể của thế kỷ thứ ba.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Toàn ảnh đồng Cửu Chân minh họa"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Cận một bàn tay đong gạo và bện quai giỏ"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Chữ năm 248 và Đông Ngô"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Bản đồ hành chính khái quát Giao Châu, không ranh tuyệt đối"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Cắt về con đường giữa làng và rặng núi"
+        }
+      ]
+    },
+    {
+      "id": "P05-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC11",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng qua tán cây; vải nâu ấm",
+      "beats": [
+        "Triệu Quốc Đạt nhìn dòng người giữa núi",
+        "Triệu Thị Trinh bước từ khoảng sáng, không giáp lễ",
+        "Hai người cùng ngồi cạnh tấm chiếu",
+        "Nghĩa binh núi Nưa sửa chiếc quai giỏ",
+        "Cận ba người trao đổi, không bản đồ chiến thuật"
+      ],
+      "audio_direction": "Gió lá, dao chạm tre nhẹ, không nhạc dưới lời thoại",
+      "lines": [
+        {
+          "start": 195,
+          "end": 217,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thống Việt Nam kể rằng Bà Triệu có người anh là Triệu Quốc Đạt, cả hai gắn với phong trào ở Cửu Chân. Những năm tháng trẻ tuổi, tính tình và nhiều lời đối đáp của bà được kể qua các dị bản. Cuộc trò chuyện này là tái dựng nghệ thuật.",
+          "label": "narration"
+        },
+        {
+          "start": 221,
+          "end": 232,
+          "speaker": "NV022",
+          "text": "Em vẫn tới nghe chuyện từng nhà ở vùng núi sao? Đã có người từ đồng lên, có người đến chỉ để hỏi rồi trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 236,
+          "end": 253,
+          "speaker": "NV021",
+          "text": "Vì nếu em chỉ nghe những người đã đồng ý với mình, em sẽ không biết những người còn lại đang lo điều gì. Có người muốn giữ ruộng, có người muốn giữ con ở nhà, có người không dám nói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 257,
+          "end": 265,
+          "speaker": "NV022",
+          "text": "Anh hiểu. Nhưng mong thay đổi một nếp sống đâu phải chỉ hỏi một câu là đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269,
+          "end": 282,
+          "speaker": "NV024",
+          "text": "Tôi đan chiếc quai mới cho giỏ. Hôm qua có người đưa gạo đến, hôm nay lại phải về chăm cha. Tôi không biết họ còn đến được bao nhiêu lần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 286,
+          "end": 297,
+          "speaker": "NV021",
+          "text": "Người giúp việc chung không phải lúc nào cũng đứng trước chúng ta. Khi họ về nuôi cha mẹ, hãy nhớ phần họ đã góp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 301,
+          "end": 307,
+          "speaker": "NV022",
+          "text": "Vậy ta sẽ nghe thêm ý kiến từ những người còn ngần ngại.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Triệu Quốc Đạt nhìn dòng người giữa núi"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Triệu Thị Trinh bước từ khoảng sáng, không giáp lễ"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Hai người cùng ngồi cạnh tấm chiếu"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Nghĩa binh núi Nưa sửa chiếc quai giỏ"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Cận ba người trao đổi, không bản đồ chiến thuật"
+        }
+      ]
+    },
+    {
+      "id": "P05-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC11",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh chiều đỏ đất, bề mặt vải mềm",
+      "beats": [
+        "Voi biểu trưng ở xa, không xác định màu thật",
+        "Cận tay sửa vải áo và khăn",
+        "Nhân vật Bà Triệu dưới tán cây",
+        "Chuyển sang hình bóng cách điệu áo giáp vàng",
+        "Mờ về màu vải đời thường"
+      ],
+      "audio_direction": "Nhạc sáo và trống nhẹ, ngừng trước lời Bà",
+      "lines": [
+        {
+          "start": 375,
+          "end": 405,
+          "speaker": "Ngọc Linh",
+          "text": "Một câu nói nổi tiếng thường được truyền tụng về Bà Triệu, gắn khát vọng sống tự do với gió lớn, với sóng biển và việc thoát khỏi sự lệ thuộc. Chúng ta không đọc lời truyền tụng như một bản ghi phát ngôn có người chép tại chỗ. Trong văn bản và tưởng tượng của hậu thế, đó là hình ảnh một người phụ nữ không chịu sống theo sự áp đặt.",
+          "label": "narration"
+        },
+        {
+          "start": 409,
+          "end": 421,
+          "speaker": "NV024",
+          "text": "Có người kể với tôi rằng bà chẳng chấp nhận những điều người khác nói một cô gái phải làm. Bà có thật sự không sợ họ sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 425,
+          "end": 438,
+          "speaker": "NV021",
+          "text": "Tôi cũng là người, làm sao không biết lo. Điều tôi muốn là người ta được nói về cuộc đời mình, không phải nhận hết điều kẻ khác đã đặt sẵn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 442,
+          "end": 449,
+          "speaker": "NV024",
+          "text": "Vậy nếu có ngày chúng tôi không làm được điều mong muốn thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 453,
+          "end": 464,
+          "speaker": "NV021",
+          "text": "Chúng ta không có quyền hứa trước kết quả. Chúng ta chỉ có thể biết điều mình làm hôm nay và vì sao lại làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 468,
+          "end": 489,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu vừa nghe là sáng tác, không thay thế câu truyền tụng. Trong mỹ thuật hiện đại, bà thường xuất hiện trên voi với sắc vàng rực rỡ; đó là biểu tượng văn hóa, không phải kết luận về một bộ giáp hoặc một con voi đã được tìm thấy.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Voi biểu trưng ở xa, không xác định màu thật"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Cận tay sửa vải áo và khăn"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Nhân vật Bà Triệu dưới tán cây"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Chuyển sang hình bóng cách điệu áo giáp vàng"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Mờ về màu vải đời thường"
+        }
+      ]
+    },
+    {
+      "id": "P05-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC12",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh nắng trắng phản trên ruộng",
+      "beats": [
+        "Góc cao xóm làng và dòng người tập hợp tượng trưng",
+        "Tấm thẻ tên Xích Ô năm 11",
+        "Cận những bàn tay đặt bát và giỏ cạnh nhau",
+        "Bà Triệu và anh gặp nghĩa binh, không triển khai đội hình",
+        "Chữ Cửu Chân đưa vào T07"
+      ],
+      "audio_direction": "Tiếng chợ thưa, tiếng trống mộc, sáo xuống thấp",
+      "lines": [
+        {
+          "start": 555,
+          "end": 587,
+          "speaker": "Ngọc Linh",
+          "text": "Xích Ô là một niên hiệu của nước Ngô. Năm Xích Ô thứ mười một tương ứng với năm hai trăm bốn mươi tám. Trong phần chép về Lục Dận, Tam quốc chí xác nhận sự nổi dậy ở Giao Chỉ và Cửu Chân, cùng sự xáo động trong phạm vi Giao Châu. Dù nguồn không ghi tên Bà Triệu trong đoạn này, nó đem lại mốc thời gian và bối cảnh để đối chiếu với các nguồn Việt Nam.",
+          "label": "narration"
+        },
+        {
+          "start": 591,
+          "end": 602,
+          "speaker": "NV022",
+          "text": "Những lời nói trên núi đã đi tới nhiều nhà. Anh thấy người ta nhắc tới chuyện thay đổi cả khi đang làm việc thường ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 606,
+          "end": 616,
+          "speaker": "NV021",
+          "text": "Điều ấy có nghĩa là họ không chỉ tới xem chúng ta. Mỗi người mang câu chuyện riêng của làng họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 620,
+          "end": 631,
+          "speaker": "NV024",
+          "text": "Tôi từng nghĩ việc của tôi chỉ là đan giỏ, đưa gạo. Giờ tôi muốn nghe người khác kể vì sao họ có mặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 635,
+          "end": 643,
+          "speaker": "NV021",
+          "text": "Vậy hãy gọi họ ngồi cùng. Đừng bắt người ở làng khác phải nói như mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 647,
+          "end": 650,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy việc chung!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 654,
+          "end": 669,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là lời hiệu triệu hư cấu của nhân vật tập thể. Sử liệu xác nhận tình trạng nổi dậy, không xác định được hình thức buổi tập hợp, câu hô hay số người cụ thể.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Góc cao xóm làng và dòng người tập hợp tượng trưng"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Tấm thẻ tên Xích Ô năm 11"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Cận những bàn tay đặt bát và giỏ cạnh nhau"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Bà Triệu và anh gặp nghĩa binh, không triển khai đội hình"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Chữ Cửu Chân đưa vào T07"
+        }
+      ]
+    },
+    {
+      "id": "P05-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1200,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T07",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T07",
+        "Chuyển từ cảnh cuối của T07 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T07",
+      "lines": []
+    },
+    {
+      "id": "P05-S06",
+      "start": 1200,
+      "end": 1380,
+      "setting": "BC11",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Mưa rừng xám, một khoảng ánh ấm",
+      "beats": [
+        "Mái che lá ước lệ, giỏ được đặt bên cửa",
+        "Nghĩa binh ngồi lặng",
+        "Bà Triệu nhìn nơi anh từng ngồi, không tái dựng cái chết",
+        "Giọt mưa đọng trên vạt áo",
+        "Dolly chậm ra, những người còn lại tụ họp"
+      ],
+      "audio_direction": "Mưa nhỏ, trống dừng, tiếng thở nhẹ",
+      "lines": [
+        {
+          "start": 1215,
+          "end": 1243,
+          "speaker": "Ngọc Linh",
+          "text": "Trong quá trình khởi nghĩa, các nguồn tổng hợp về Bà Triệu kể Triệu Quốc Đạt không còn. Song Bảo tàng Lịch sử quốc gia và một nguồn về di sản ghi khác nhau về nguyên nhân. Một bài nói ông mất trong chiến đấu, bài khác kể ông mắc bệnh. Bộ phim không chọn chi tiết chưa đồng nhất ấy, cũng không xác định lời trăng trối.",
+          "label": "narration"
+        },
+        {
+          "start": 1247,
+          "end": 1257,
+          "speaker": "NV024",
+          "text": "Chiếc chỗ ngồi bên cửa còn trống. Tôi vẫn quen nghe hai người nói qua nói lại mỗi lần có tin mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1261,
+          "end": 1271,
+          "speaker": "NV021",
+          "text": "Tôi cũng vậy. Có những chuyện hôm qua ta còn nghĩ sẽ nói tiếp vào ngày mai, bây giờ lại chẳng còn dịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1275,
+          "end": 1282,
+          "speaker": "NV024",
+          "text": "Chúng tôi phải làm gì khi người từng đứng cùng bà không còn nữa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1286,
+          "end": 1302,
+          "speaker": "NV021",
+          "text": "Đừng quên vì sao các anh em từng tìm tới đây. Tôi không phải người duy nhất có thể nhớ điều đó. Tôi muốn nghe tất cả những điều mọi người đang lo, không chỉ lời tán thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1306,
+          "end": 1326,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cuộc trao đổi hư cấu về sự mất mát, đặt ở mức khái quát. Truyền thống kể Bà Triệu tiếp tục lãnh đạo nghĩa quân; không đủ tài liệu để xác định một nghi lễ trao quyền đúng từng lời hay từng người tham gia.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1236,
+          "description": "Mái che lá ước lệ, giỏ được đặt bên cửa"
+        },
+        {
+          "start": 1236,
+          "end": 1272,
+          "description": "Nghĩa binh ngồi lặng"
+        },
+        {
+          "start": 1272,
+          "end": 1308,
+          "description": "Bà Triệu nhìn nơi anh từng ngồi, không tái dựng cái chết"
+        },
+        {
+          "start": 1308,
+          "end": 1344,
+          "description": "Giọt mưa đọng trên vạt áo"
+        },
+        {
+          "start": 1344,
+          "end": 1380,
+          "description": "Dolly chậm ra, những người còn lại tụ họp"
+        }
+      ]
+    },
+    {
+      "id": "P05-S07",
+      "start": 1380,
+      "end": 1560,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời đục, viền sáng phía xa",
+      "beats": [
+        "Phụ đề Lục Dận, thứ sử Giao Châu",
+        "Áo giáp K05 hiện trong hình minh họa trung tính",
+        "Trang nguyên văn Tam quốc chí hiện đoạn tên và niên hiệu",
+        "Chuyển cảnh dấu hiệu dân làng lo lắng",
+        "Cận nghĩa binh gấp tấm vải"
+      ],
+      "audio_direction": "Gió, âm giấy nhẹ, nền trầm không gợi phấn khích",
+      "lines": [
+        {
+          "start": 1395,
+          "end": 1432,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Ngô đối phó với biến động ở Giao Châu bằng cách cử Lục Dận tới, giữ chức thứ sử Giao Châu và An Nam hiệu úy. Tam quốc chí mô tả ông dùng cả biện pháp chiêu dụ, quà tặng và sức mạnh của chính quyền để đạt sự quy phục của nhiều cộng đồng. Cách kể đó phản ánh góc nhìn của phía chiến thắng. Những con số ghi ở các chặng trong tiểu truyện không thể tự động coi là quân số đối đầu trực tiếp với Bà Triệu.",
+          "label": "narration"
+        },
+        {
+          "start": 1436,
+          "end": 1446,
+          "speaker": "NV024",
+          "text": "Biết có người đã thay đổi lựa chọn, tôi thấy hoang mang. Có phải trước đây chúng ta đã nghe họ chưa đủ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1450,
+          "end": 1464,
+          "speaker": "NV021",
+          "text": "Không phải ai cũng đứng trong cùng một hoàn cảnh. Người có con nhỏ, người có mẹ đau, người sợ mất ruộng, đều có lý do riêng. Tôi không biết hết được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1468,
+          "end": 1473,
+          "speaker": "NV024",
+          "text": "Tôi muốn biết mình còn được tin tưởng không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1477,
+          "end": 1487,
+          "speaker": "NV021",
+          "text": "Anh hãy làm điều anh cho là đúng đối với người đang dựa vào anh, và nói thật với chúng tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1491,
+          "end": 1504,
+          "speaker": "Ngọc Linh",
+          "text": "Phần đối thoại mở ra từ tình thế lịch sử nhưng là sáng tác. Phim không tái tạo lời nói, tâm lý hoặc hành trình cụ thể của Lục Dận.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1380,
+          "end": 1416,
+          "description": "Phụ đề Lục Dận, thứ sử Giao Châu"
+        },
+        {
+          "start": 1416,
+          "end": 1452,
+          "description": "Áo giáp K05 hiện trong hình minh họa trung tính"
+        },
+        {
+          "start": 1452,
+          "end": 1488,
+          "description": "Trang nguyên văn Tam quốc chí hiện đoạn tên và niên hiệu"
+        },
+        {
+          "start": 1488,
+          "end": 1524,
+          "description": "Chuyển cảnh dấu hiệu dân làng lo lắng"
+        },
+        {
+          "start": 1524,
+          "end": 1560,
+          "description": "Cận nghĩa binh gấp tấm vải"
+        }
+      ]
+    },
+    {
+      "id": "P05-S08",
+      "start": 1560,
+      "end": 1740,
+      "setting": "BC11",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh chiều nghiêng, viền vàng rất nhẹ",
+      "beats": [
+        "Hình tượng áo vàng và voi trên phông núi quy ước",
+        "Cắt ngang đàn voi xa, không cảnh cưỡi cụ thể có chứng cứ",
+        "Cận áo vải và khuôn mặt nghĩa binh",
+        "Bà Triệu nhắc người lính nhớ gia đình",
+        "Chuyển mờ theo tấm khăn"
+      ],
+      "audio_direction": "Trống nhịp chậm, tiếng chim, nhạc lui khi nói",
+      "lines": [
+        {
+          "start": 1575,
+          "end": 1601,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ký ức dân gian, Bà Triệu trở thành Nhụy Kiều tướng quân, một hình ảnh thường được kể cùng voi và áo giáp. Trang phục vàng, voi trắng và những chi tiết tạo hình đặc sắc không được xem là dữ kiện khảo cổ chắc chắn. Vì vậy cảnh này là lớp hình tượng, khác về ánh sáng với các cảnh đời sống.",
+          "label": "narration"
+        },
+        {
+          "start": 1605,
+          "end": 1616,
+          "speaker": "NV024",
+          "text": "Người ta kể về bà bằng những hình ảnh lớn đến mức tôi đôi khi quên bà cũng biết mệt, cũng cần ăn một bữa cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1620,
+          "end": 1631,
+          "speaker": "NV021",
+          "text": "Vậy đừng quên. Khi người ta nhắc tới những người đứng đầu, họ cũng nên nhớ tới bàn tay đã làm ra bữa cơm ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1635,
+          "end": 1643,
+          "speaker": "NV024",
+          "text": "Đôi khi một lời kể giúp tôi tin rằng mình không phải một người đơn độc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1647,
+          "end": 1659,
+          "speaker": "NV021",
+          "text": "Anh không đơn độc. Nhưng lời kể đẹp đến đâu cũng không thể sống thay những người đang có mặt. Hãy nhớ tên những người từng giúp anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1663,
+          "end": 1682,
+          "speaker": "Ngọc Linh",
+          "text": "Từ hình tượng trở lại sự kiện, phong trào phải đối mặt với sức ép của chính quyền Ngô và suy yếu. Hồi cuối nối đến núi Tùng, địa danh gắn với tưởng niệm Bà Triệu, mà không khẳng định mọi chi tiết kết cục.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1596,
+          "description": "Hình tượng áo vàng và voi trên phông núi quy ước"
+        },
+        {
+          "start": 1596,
+          "end": 1632,
+          "description": "Cắt ngang đàn voi xa, không cảnh cưỡi cụ thể có chứng cứ"
+        },
+        {
+          "start": 1632,
+          "end": 1668,
+          "description": "Cận áo vải và khuôn mặt nghĩa binh"
+        },
+        {
+          "start": 1668,
+          "end": 1704,
+          "description": "Bà Triệu nhắc người lính nhớ gia đình"
+        },
+        {
+          "start": 1704,
+          "end": 1740,
+          "description": "Chuyển mờ theo tấm khăn"
+        }
+      ]
+    },
+    {
+      "id": "P05-S09",
+      "act": 3,
+      "start": 1740,
+      "end": 2460,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T08",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T08",
+        "Chuyển từ cảnh cuối của T08 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T08",
+      "lines": []
+    },
+    {
+      "id": "P05-S10",
+      "start": 2460,
+      "end": 2640,
+      "setting": "BC12",
+      "camera": "medium",
+      "label": "uncertain",
+      "light": "Ánh sớm lạnh chuyển vàng ấm",
+      "beats": [
+        "Núi Tùng ước lệ trên nền xa",
+        "Chiếc giỏ tựa bên vách, người nghĩa binh trở về",
+        "Cận vải vàng tưởng niệm, không vật thật",
+        "Dòng chữ 248 và ghi chú khác biệt dị bản",
+        "Vị trí di tích được nêu bằng chữ, không giả dựng đền"
+      ],
+      "audio_direction": "Gió đồng, sáo chủ đề được chơi rất nhỏ",
+      "lines": [
+        {
+          "start": 2475,
+          "end": 2500,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc nổi dậy thất bại. Bà Triệu mất năm hai trăm bốn mươi tám. Các tài liệu về sự kiện còn khác nhau ở các mốc trong năm, và những lời nói cuối cùng thường thuộc lớp truyền thống. Bộ phim không tái dựng cái chết của bà, không dùng một dị bản để xóa bỏ các dị bản còn lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2504,
+          "end": 2527,
+          "speaker": "NV024",
+          "text": "Tôi đã từng đan chiếc giỏ trên núi Nưa. Khi trở về, người ta hỏi tôi Bà Triệu là người thế nào. Tôi không muốn kể rằng tôi biết mọi điều về bà. Tôi chỉ có thể kể về người đứng lên trong thời chúng tôi sống, về lý do có những người đã tìm tới núi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2531,
+          "end": 2557,
+          "speaker": "Ngọc Linh",
+          "text": "Người nghĩa binh và lời kể của anh là hư cấu nghệ thuật. Ở Thanh Hóa ngày nay, các không gian tưởng niệm Bà Triệu tiếp tục lưu giữ truyền thống của cộng đồng. Ta có thể trân trọng những lời ca và hình tượng dân gian ấy mà vẫn phân biệt chúng với chứng cứ của một cuộc chiến vào năm 248.",
+          "label": "narration"
+        },
+        {
+          "start": 2561,
+          "end": 2582,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc nổi dậy không thành lập một nhà nước độc lập lâu dài. Tuy vậy, sự tồn tại của câu chuyện cho thấy những khát vọng tự chủ, và vai trò của phụ nữ trong các phong trào chống sự lệ thuộc, vẫn được nhiều thế hệ Việt Nam ghi nhớ.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2496,
+          "description": "Núi Tùng ước lệ trên nền xa"
+        },
+        {
+          "start": 2496,
+          "end": 2532,
+          "description": "Chiếc giỏ tựa bên vách, người nghĩa binh trở về"
+        },
+        {
+          "start": 2532,
+          "end": 2568,
+          "description": "Cận vải vàng tưởng niệm, không vật thật"
+        },
+        {
+          "start": 2568,
+          "end": 2604,
+          "description": "Dòng chữ 248 và ghi chú khác biệt dị bản"
+        },
+        {
+          "start": 2604,
+          "end": 2640,
+          "description": "Vị trí di tích được nêu bằng chữ, không giả dựng đền"
+        }
+      ]
+    },
+    {
+      "id": "P05-S11",
+      "start": 2640,
+      "end": 2700,
+      "setting": "BC11",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng núi, mở sang màu trời xanh",
+      "beats": [
+        "Rặng núi tĩnh lặng",
+        "Chữ 248 tan dần, mốc 542",
+        "Hình bóng đường chân trời, nhường sang tập P06"
+      ],
+      "audio_direction": "Tiếng sáo chuyển chủ đề, ngắt nhạc ở cuối",
+      "lines": [
+        {
+          "start": 2648,
+          "end": 2673,
+          "speaker": "Ngọc Linh",
+          "text": "Năm hai trăm bốn mươi tám thuộc thế kỷ thứ ba. Phải gần ba thế kỷ nữa, cuộc khởi nghĩa do Lý Bí lãnh đạo mới đưa câu chuyện tự chủ sang một bước khác. Năm năm trăm bốn mươi hai mở đầu chặng ấy. Hẹn gặp lại quý vị trong câu chuyện Lý Nam Đế và nhà nước Vạn Xuân.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2660,
+          "description": "Rặng núi tĩnh lặng"
+        },
+        {
+          "start": 2660,
+          "end": 2680,
+          "description": "Chữ 248 tan dần, mốc 542"
+        },
+        {
+          "start": 2680,
+          "end": 2700,
+          "description": "Hình bóng đường chân trời, nhường sang tập P06"
+        }
+      ]
+    }
+  ]
+}
