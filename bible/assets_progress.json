@@ -8199,7 +8199,11 @@
    23645
   ],
   "cost_usd": 0.3128,
-  "file": "engine/assets/settings/BC10.py"
+  "file": "engine/assets/settings/BC10.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC09": {
   "kind": "settings",
@@ -9236,7 +9240,11 @@
    25870
   ],
   "cost_usd": 0.3408,
-  "file": "engine/assets/settings/BC42.py"
+  "file": "engine/assets/settings/BC42.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC43": {
   "kind": "settings",
@@ -9264,7 +9272,11 @@
    26337
   ],
   "cost_usd": 0.3454,
-  "file": "engine/assets/settings/BC43.py"
+  "file": "engine/assets/settings/BC43.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC44": {
   "kind": "settings",
@@ -9321,7 +9333,11 @@
    23693
   ],
   "cost_usd": 0.3151,
-  "file": "engine/assets/settings/BC45.py"
+  "file": "engine/assets/settings/BC45.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC46": {
   "kind": "settings",
@@ -9353,7 +9369,11 @@
    25087
   ],
   "cost_usd": 0.3313,
-  "file": "engine/assets/settings/BC46.py"
+  "file": "engine/assets/settings/BC46.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC47": {
   "kind": "settings",
@@ -9383,7 +9403,11 @@
    25293
   ],
   "cost_usd": 0.3325,
-  "file": "engine/assets/settings/BC47.py"
+  "file": "engine/assets/settings/BC47.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC48": {
   "kind": "settings",
@@ -9409,7 +9433,11 @@
    25544
   ],
   "cost_usd": 0.3387,
-  "file": "engine/assets/settings/BC48.py"
+  "file": "engine/assets/settings/BC48.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC49": {
   "kind": "settings",
@@ -9436,7 +9464,11 @@
    24622
   ],
   "cost_usd": 0.3238,
-  "file": "engine/assets/settings/BC49.py"
+  "file": "engine/assets/settings/BC49.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC50": {
   "kind": "settings",
@@ -9463,7 +9495,11 @@
    24466
   ],
   "cost_usd": 0.3239,
-  "file": "engine/assets/settings/BC50.py"
+  "file": "engine/assets/settings/BC50.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC51": {
   "kind": "settings",
@@ -9492,7 +9528,11 @@
    24355
   ],
   "cost_usd": 0.3234,
-  "file": "engine/assets/settings/BC51.py"
+  "file": "engine/assets/settings/BC51.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC52": {
   "kind": "settings",
