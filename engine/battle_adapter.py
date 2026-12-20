@@ -26,6 +26,9 @@ CLI:
     python -m engine.battle_adapter T21 T21-S02 --start-ms 0 --end-ms 8000 --out out/battle_tests/x.mp4
     python -m engine.battle_adapter --dry-run-all
 """
+# Tăng tay khi đổi cách dựng; tools/film_build.py dùng giá trị này trong băm checkpoint đoạn.
+RENDERER_VERSION = "battle-2"
+
 import argparse
 import copy
 import functools
@@ -44,6 +47,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NARRATOR = "Ngọc Linh"
 GENERIC_SOLDIER = "Quân lính"
 MIN_GAP = 2.25          # seconds a V3 beat must last before the next cut
+MAP_NOTE = "Sơ đồ ước lệ, không theo tỉ lệ"          # same wording as engine/assets/maps/MAP_P13.py
+STAKE_MAP_LABEL = "Ký hiệu bãi cọc (ước lệ)"
+REACH_GAP = {"general": 3.4, "spear": 3.0}   # m between armed extras in a row (> weapon reach + body)
+REPEAT_WINDOW = 60.0   # s: the same (shot kind, subject) is not used twice inside this window, dialogue closes aside
 CIVIL_KIT = "K28"       # dân Việt, văn quan
 PRESET_FALLBACK = {"palace": "city", "temple": "village", "tomb": "plain"}
 
@@ -551,29 +558,41 @@ def build_layout(ana, base, preset):
         spacing = 2.3
         for i, nv in enumerate(ana["cast"]):
             x = x_set + (i - (n - 1) / 2) * spacing
-            face = 1 if (x <= x_set and n > 1) or n == 1 else -1
+            face = (1 if x <= x_set else -1) if n > 1 else (1 if n % 2 == 0 else -1)
             kit = _data("characters").get(nv, {}).get("kit") or kit_a
             z = z_set + (0.35 if i % 2 else 0.0)
             groups.append(dict(id=f"cast_{nv}", team="A", kit=kit, unit=nv, count=1, rows=1,
                                area=[_r(x), _r(x), _r(z), _r(z)], facing=face, jitter=0))
-        side = 1 if n % 2 == 0 else -1
-        edge = x_set + side * (max(n, 1) * spacing / 2 + 1.4)
+        # Armed extras face OUTWARD (away from the cast) and keep more than their weapon's reach apart:
+        # the rigs hold glaives and spears level and forward (reach measured on the idle sprites:
+        # glaive 2.6 m, spear 2.2 m), so a blade can never point at or cross anyone's head.
+        side = 1 if n % 2 == 0 else -1     # generals stand on this side of the cast, soldiers on the other
+        half = max(n, 1) * spacing / 2
+        near_two = None
         if ana["generals"]:
+            e0 = x_set + side * (half + 1.4)
             groups.append(dict(id="cast_tuong", team="A", kit=kit_a, unit="general", count=ana["generals"], rows=1,
-                               area=[_r(edge), _r(edge + side * 2.4), _r(z_set + 0.5), _r(z_set + 0.9)],
-                               facing=-side, jitter=0.1))
-            edge += side * 3.4
+                               area=[_r(e0), _r(e0 + side * REACH_GAP["general"] * ana["generals"]),
+                                     _r(z_set + 0.5), _r(z_set + 0.9)], facing=side, jitter=0.0))
+            near_two = e0 + side * REACH_GAP["general"] * 0.5
+        far = half + 1.6
         if ana["soldiers"]:
+            e1 = x_set - side * far
             groups.append(dict(id="cast_linh", team="A", kit=kit_a, unit="spear", count=ana["soldiers"], rows=1,
-                               area=[_r(edge), _r(edge + side * 2.2), _r(z_set + 0.6), _r(z_set + 1.0)],
-                               facing=-side, jitter=0.1))
+                               area=[_r(e1), _r(e1 - side * REACH_GAP["spear"] * ana["soldiers"]),
+                                     _r(z_set + 0.6), _r(z_set + 1.0)], facing=-side, jitter=0.0))
+            if near_two is None:
+                near_two = e1 - side * REACH_GAP["spear"] * 0.5
+            far += REACH_GAP["spear"] * ana["soldiers"] + 2.6     # clear of the last spear point
         if n == 0:
-            spots["set"] = (_r(edge + side * 1.1), z_set)
+            spots["set"] = (_r(x_set + side * 1.1), z_set)
+        elif n == 1 and near_two is not None:     # "two-shot" = the performer and the nearest extra
+            spots["two"] = (_r((x_set + near_two) / 2), z_set)
         if ana["civilians"]:
-            x = x_set - side * (max(n, 1) * spacing / 2 + 5.5)
+            x = x_set - side * (far + 1.0)
             groups.append(dict(id="cast_dan", team="A", kit=CIVIL_KIT, unit="civilian", count=ana["civilians"],
-                               rows=1, area=[_r(x - 3.5), _r(x), _r(z_set + 2.2), _r(z_set + 3.2)], facing=1,
-                               jitter=0.4))
+                               rows=1, area=[_r(x), _r(x - side * 3.5), _r(z_set + 2.2), _r(z_set + 3.2)],
+                               facing=side, jitter=0.4))
         if ana["boat_near"] and water and water[1] < 300:
             zb = water[0] + 2.0
             kit = _data("characters").get(ana["cast"][0], {}).get("kit", CIVIL_KIT) if ana["cast"] else CIVIL_KIT
@@ -775,7 +794,9 @@ class _Planner:
 
     def ref_for(self, kind):
         sx, sz = self.layout["spots"]["set"]
-        if kind in ("two", "detail_set", "estab_set"):
+        if kind == "two":
+            return self.layout["spots"].get("two", (sx, sz))
+        if kind in ("detail_set", "estab_set"):
             return sx, sz
         if kind == "high_set":
             return sx, sz + 6.0
@@ -797,22 +818,21 @@ class _Planner:
             return _beat(t, "wide", zoom=1.15, height=9.0, anchor=0.66, pan=[-3 * d, 3 * d],
                          cu={"s": 0.095, "eye": 0.55, "eye_h": 1.6, "push": 0.05}), self.ref_for(kind)
         if kind == "high_set":
-            return _beat(t, "high", zoom=1.6, height=12.0, anchor=0.6, pan=[-2 * d, 2 * d]), self.ref_for(kind)
+            return _beat(t, "high", zoom=2.4, height=9.5, anchor=0.64, pan=[-1.5 * d, 1.5 * d]), self.ref_for(kind)
         if kind == "two":           # full two-shot at eye level
             return _beat(t, "medium", zoom=3.0, height=2.1, anchor=0.74, pan=[-0.45 * d, 0.45 * d],
                          cu={"s": 0.25, "eye": 0.38, "eye_h": 1.5, "push": 0.04, "drift": 0.35 * d}), self.ref_for(kind)
-        if kind == "detail_set":    # hands / tools: chest-down detail of a worker (extras first, else a performer)
-            workers = [g for g in ("cast_linh", "cast_dan") if g in self.groups]
-            subj = subject or (self.rot("detailpick", workers) if workers else (self.cast[0] if self.cast else None))
+        if kind == "detail_set":    # a worker's hands: medium close-up of an unarmed extra (head always in frame)
+            subj = subject or ("cast_dan" if "cast_dan" in self.groups else None)
             if subj:
                 return _beat(t, "close", group=subj, index=0, zoom=6.0, height=1.65, anchor=0.78, pan=[0.4, 0.4],
-                             cu={"s": 0.68, "eye": 0.28, "eye_h": 1.5, "push": 0.06, "side": 0.09}), None
-            return _beat(t, "close", zoom=4.2, height=1.6, anchor=0.8, pan=[1.2 * d, 0.6 * d]), self.ref_for(kind)
+                             cu={"s": 0.5, "eye": 0.37, "eye_h": 1.5, "push": 0.05, "side": 0.1}), None
+            return self.shot("high_set", t)
         if kind == "close":         # medium close-up on the speaker, looking into the frame
             off = 0.55 * face
             return _beat(t, "close", group=subject, index=index, zoom=6.0, height=1.65, anchor=0.78,
                          pan=[off, off + 0.15 * d],
-                         cu={"s": 0.62, "eye": 0.37, "eye_h": 1.5, "push": 0.05, "side": 0.11 * face}), None
+                         cu={"s": 0.52, "eye": 0.36, "eye_h": 1.5, "push": 0.05, "side": 0.11 * face}), None
         if kind == "react":         # listener, a little wider
             off = 0.45 * face
             return _beat(t, "close", group=subject, index=index, zoom=4.7, height=1.7, anchor=0.77,
@@ -870,7 +890,7 @@ class _Planner:
                     if gid in self.groups:
                         return "close", gid, 0
                 if mentions(bt, "giỏ", "bàn tay", "tay", "đồ", "bát", "chén", "vật", "món"):
-                    return "detail_set", None, 0
+                    return ("detail_set" if "cast_dan" in self.groups else "high_set"), None, 0
                 if self.cast:
                     return "close", self.rot("castpick", self.cast), 0
             if "cast_dan" in self.groups and mentions(bt, "dân", "làng", "trẻ", "chợ"):
@@ -992,11 +1012,19 @@ class _Planner:
             beats[0] = (0.0,) + beats[0][1:]
         out, cam = [], []
         prev = None
+        used = {}
         alt = {"two": "estab_set", "close": "react", "flag": "flag_medium", "group_medium": "group_low",
                "boat_close": "vista_medium", "vista_medium": "wide", "wide": "high", "high": "wide",
                "estab_set": "two", "army_wide": "group_high", "group_high": "army_wide", "detail_set": "react",
                "react": "close", "group_close": "group_low", "group_low": "group_medium"}
-        for t, pr, kind, subj, idx in beats:
+        maps = [(m["t0"], m["t1"]) for m in self.script.get("maps", [])]
+
+        def hidden(a, b):       # a beat mostly under a map insert does not count as "used"
+            cover = sum(max(0.0, min(b, m1) - max(a, m0)) for m0, m1 in maps)
+            return b > a and cover >= 0.7 * (b - a)
+
+        for i, (t, pr, kind, subj, idx) in enumerate(beats):
+            t_next = beats[i + 1][0] if i + 1 < len(beats) else dur
             if prev == (kind, subj) and kind in alt:
                 kind = alt[kind]
                 if kind in ("two", "estab_set", "wide", "high", "vista_medium"):
@@ -1006,13 +1034,83 @@ class _Planner:
                     idx = 0
                     if subj is None:
                         kind = "estab_set" if ana["staged"] else "wide"
+            if pr < 3 and t - used.get((kind, subj or self.peek_ref(kind)), -1e9) < REPEAT_WINDOW:
+                kind, subj, idx = self.variant(kind, subj, idx, t, used)
             prev = (kind, subj)
+            if not hidden(t, t_next):
+                used[(kind, subj or self.peek_ref(kind))] = t
             face = self.face_of(subj) if subj else 1
             b, ref = self.shot(kind, t, subj, face, idx)
             b["_kind"] = kind
             out.append(b)
             cam.append((t, ref))
         return out, cam
+
+    STAGED_TAIL = ["react:cast", "group_close:extra", "group_low:extra", "close:cast", "high_set", "two"]
+    LAND_TAIL = ["vista_medium", "high", "wide", "reveal", "flag:flags", "flag_medium:flags", "boat_close:amb",
+                 "group_medium:army", "group_high:army"]
+    VARIANTS = {
+        "estab_set": ["high_set", "group_close:extra", "two"],
+        "two": ["group_close:extra", "react:cast", "high_set", "estab_set"],
+        "high_set": ["estab_set", "group_close:extra", "two"],
+        "detail_set": ["high_set", "group_close:extra", "two"],
+        "close": ["react:same", "two"],
+        "react": ["close:same", "two"],
+        "group_close": ["group_low:same", "two"],
+        "group_low": ["group_medium:same", "group_high:same"],
+        "wide": ["vista_medium", "high", "reveal"],
+        "high": ["wide", "vista_medium", "reveal"],
+        "reveal": ["vista_medium", "high", "wide"],
+        "vista_medium": ["high", "wide", "reveal"],
+        "flag": ["flag_medium:same", "vista_medium"],
+        "flag_medium": ["flag:same", "vista_medium"],
+        "army_wide": ["group_high:same", "boat_close:same"],
+        "group_high": ["army_wide:same", "group_medium:same"],
+        "group_medium": ["group_low:same", "group_high:same"],
+        "boat_close": ["group_medium:same", "army_wide:same"],
+    }
+
+    def peek_ref(self, kind):
+        """Where a subject-less shot of this kind would look next (without advancing the rotation)."""
+        if kind in ("two", "detail_set", "estab_set", "high_set"):
+            return ("set",)
+        if kind in ("wide", "reveal", "high", "vista_medium"):
+            i = self.n.get("vista", 0)
+            return ("vista", round(self.vistas[i % len(self.vistas)], 1)) if self.vistas else ("vista",)
+        return None
+
+    def variant(self, kind, subj, idx, t, used):
+        """A different framing when the same (kind, subject) was used less than REPEAT_WINDOW s ago."""
+        fresh = lambda k, g: t - used.get((k, g), -1e9) >= REPEAT_WINDOW
+        extras = [g for g in ("cast_tuong", "cast_linh", "cast_dan") if g in self.groups]
+        staged = self.ana["staged"]
+        chain = list(self.VARIANTS.get(kind, []))
+        if staged and kind in ("estab_set", "two", "high_set", "detail_set", "close", "react", "group_close"):
+            chain += self.STAGED_TAIL
+        elif not self.combat:
+            chain += self.LAND_TAIL
+        for v in chain:
+            k2, _, who = v.partition(":")
+            if k2 in ("estab_set", "high_set", "two") and not staged:
+                continue
+            if who == "same":
+                pool = [subj] if subj else []
+            elif who == "extra":
+                pool = extras
+            elif who == "cast":
+                pool = self.cast
+            elif who == "flags":
+                pool = self.flags
+            elif who == "amb":
+                pool = [x["id"] for x in self.amb]
+            elif who == "army":
+                pool = [x["id"] for x in self.army[:3]]
+            else:
+                pool = [None]
+            for s2 in pool:
+                if fresh(k2, s2 if s2 else self.peek_ref(k2)):
+                    return k2, s2, (idx if who in ("same", "flags") else 0)
+        return kind, subj, idx
 
 
 def _camera_track(cam, duration, layout):
@@ -1076,11 +1174,16 @@ def _maps(ana, base):
         labels = []
         for lb in src.get("labels", []):
             low = lb["text"].lower()
-            if "cọc" in low and not stakes:
+            if "cọc" in low:
+                if not stakes:
+                    continue
+                # stake positions are not reconstructed: the symbol is a convention, say so on the map
+                labels.append(dict(lb, text=STAKE_MAP_LABEL, size=0.034, t0=min(lb.get("t0", 0), 1.5)))
                 continue
             if lb.get("color") and not teams:
                 continue        # side labels belong to routes: only with arrows the beat asks for
             labels.append(dict(lb, size=0.042, t0=min(lb.get("t0", 0), 1.0)))
+        labels.append({"text": MAP_NOTE, "at": [0.5, 0.955], "size": 0.03, "t0": 0.0, "color": "#4a3a24"})
         span = t1 - t0
         arrows = []
         for a in src.get("arrows", []):
@@ -1090,8 +1193,7 @@ def _maps(ana, base):
         m["labels"] = labels
         m["arrows"] = arrows
         title = display_tokens(sh["beat_text"], ana["whitelist"])
-        if title:
-            m["title"] = " · ".join(title)
+        m["title"] = " · ".join(title) if title else (src.get("title") or MAP_NOTE)
         m["marks"] = [dict(mk, t0=min(mk.get("t0", 0), 1.0)) for mk in src.get("marks", [])
                       if mk.get("type") != "stakes" or stakes]
         m["t0"], m["t1"] = round(t0, 2), round(t1, 2)
@@ -1181,6 +1283,8 @@ def build_engine_script(battle_id, scene_plan, literary_scene):
     if smoke:
         script["smoke_sky"] = [[0, smoke]]
 
+    maps = _maps(ana, base)             # scene-relative here: the planner reads them
+    script["maps"] = maps
     beats, cam = _Planner(ana, layout, script).plan()
     kinds = [b.pop("_kind") for b in beats]
     if offset:
@@ -1191,7 +1295,6 @@ def build_engine_script(battle_id, scene_plan, literary_scene):
         cam = [(0.0, None)] + [(t + offset, r) for t, r in cam]
     script["camera"] = _camera_track(cam, offset + dur, layout)
     script["cinematic"] = {"version": 3, "lighting": lighting, "beats": beats}
-    maps = _maps(ana, base)
     if ana["map_ok"] and not maps:
         warnings.append("kịch bản cần bản đồ nhưng trận gốc không có 'maps'")
     for m in maps:
@@ -1266,6 +1369,7 @@ def validate_script(script):
 
 # --------------------------------------------------------------------------- render
 HI_RASTER = 512     # px per metre for staged close-ups (engine V3 caps sprites at 64)
+HEADROOM = 0.07     # close shots: fraction of H kept above the tallest point of the subject's head
 
 
 def _director_class():
@@ -1298,12 +1402,17 @@ def _director_class():
             spx = cu["s"] * H * (1 + cu.get("push", 0.0) * f)
             cam.travel = 0.0
             eye_h = cu.get("eye_h", 1.5)
+            eye = cu.get("eye", 0.38)
             if u is not None and u.kind != "flag" and not u.boat and self._height:
                 hgt = self._height(u)
                 eye_h += max(-0.3, min(2.6, 1.2 * (hgt - 2.1)))
                 spx /= 1 + max(0.0, hgt - 2.4) * 0.25     # riders / elephants: keep a little more of the body
+                # headroom: the top of the head (hat, helmet) stays >= HEADROOM x H below the frame edge
+                above = max(0.3, hgt - eye_h)
+                if eye > HEADROOM + 0.05:
+                    spx = min(spx, (eye - HEADROOM) * H / above)
             zoom = spx * (tz + D0) / (0.74 * H)
-            anchor = cu.get("eye", 0.38) + eye_h * spx / H
+            anchor = eye + eye_h * spx / H
             x = self.x + cu.get("side", 0.0) * W / spx + cu.get("drift", 0.0) * (f - 0.5)
             cam.set(x, tz, zoom, 0, t, cam_h=eye_h, anchor=anchor)
             return b

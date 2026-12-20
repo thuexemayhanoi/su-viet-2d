@@ -127,13 +127,21 @@ Scenes with either label never show invented tactics as fact: no stakes, no fire
    | depicted combat | "Minh họa ước lệ" |
    | symbolic level 2 | "Minh họa tượng trưng" |
 
+   **No tag on `historical` scenes, on purpose.** A `historical` staged scene (for example T21-S07, Ngô Quyền with his generals as the Toàn thư tells it) shows a recorded event. Its source is spoken in the narration and kept in the screenplay, so the frame carries no tag. The tag is kept for content the viewer must not take as record:
+   - the three screenplay labels that require on-screen disclosure;
+   - the adapter's own depictions: stake layouts and combat choreography ("Minh họa ước lệ"), and symbolic clashes ("Minh họa tượng trưng").
+
+   Map inserts carry their own note instead (point 6).
+
 5. **No narration is burned in.** `subs`, `captions` and `shouts` are always empty; narration goes to the separate SRT.
    - The only text drawn on screen is a short card (top left, DejaVu Serif) for graphic beats (`Chữ …`, `Tên …`). A card holds only the place and person names from the battle's pronunciation list and character assets, plus years, at most 4 items. Cards are hidden while a map is up.
    - Map titles and labels are the other on-screen text.
 6. **Maps** come only from beats that *start* with `Bản đồ`, `Lược đồ`, `Sơ đồ` or `Trên bản đồ`. A map seen inside the world, such as "Ngô Quyền beside a map", is not an insert.
    - The map uses the base battle's `maps` land, rivers and mountains.
    - Arrows are kept only for the sides the beat names, and only when the beat asks for arrows or movement and the label allows it.
-   - Stake marks are drawn only when the beat names `cọc`.
+   - Stake marks are drawn only when the beat names `cọc`, labelled "Ký hiệu bãi cọc (ước lệ)".
+   - Every map has a title: the cities and years the beat names, otherwise the base map's title (T21: "Trận Bạch Đằng năm 938").
+   - Every map has the bottom note **"Sơ đồ ước lệ, không theo tỉ lệ"**, the same wording as `engine/assets/maps/MAP_P13.py`.
 7. **Commander close-ups in combat** only when the beat names the commander or a general. The T21 S09 limits ask for wide framing and no close-ups of wounded people.
 
 ## Camera
@@ -147,6 +155,7 @@ The director shots are turned into V3 beats by `_Planner`.
   - a reaction shot on long lines;
   - a two-shot after each line.
 - **Spacing:** beats are at least 2.25 s apart; the higher-priority candidate wins. Two identical framings in a row are swapped for an alternate.
+- **No repeats within 60 s:** the same shot kind on the same subject is not used twice within 60 s (`REPEAT_WINDOW`). The planner takes the next variant instead (another kind, another subject, a high angle on the set). Speaker close-ups timed to a dialogue line are exempt, so shot/reverse-shot still works.
 - **Combat rotation:** wide shots alternate `army_wide` / `group_high`; medium and close shots cycle through:
   - `boat_close`;
   - `group_low` on foot troops;
@@ -161,6 +170,16 @@ The director shots are turned into V3 beats by `_Planner`.
   - `wide` / `high`;
   - `reveal` on dissolve shots.
 - **Staged-scene shots:** `estab_set`, `high_set`, `two`, `close`, `react`, `detail_set`, `group_close`, `flag`.
+- **Map inserts:** a beat mostly hidden under a map insert does not count as used, so the framing is still available after the map.
+- **Detail shots** ("cận tay …") need an unarmed extra (villagers) as subject, framed as a medium close-up. With only armed extras the beat becomes a high angle on the set; a close on a spearman would put his shaft across the frame.
+- **Staging of extras:**
+  - generals stand on one side of the cast and soldiers on the other, each group facing outward (away from the cast);
+  - within a row, extras are `REACH_GAP` apart: generals 3.4 m, spearmen 3.0 m;
+  - villagers stand beyond the last spear point;
+  - a single performer faces the generals' side;
+  - in the two-shot, a single performer is framed with the nearest extra.
+
+  The rigs hold spears and glaives level and forward. Measured on the idle sprites, a glaive reaches 2.6 m in front of the body and a spear 2.2 m. With these rules no blade points at, or crosses, anyone's head or neck, whatever the camera angle.
 
 **Eye-level close shots:** the standard V3 dolly stays 20 m from the subject with zoom ≤ 7, so it cannot frame closer than a medium-full shot. Beats that carry `cu` are re-framed after `ActionTrack.update`. `cu` holds:
 
@@ -172,6 +191,7 @@ The director shots are turned into V3 beats by `_Planner`.
 The framing adapts to the subject:
 
 - The eye height adapts to the measured sprite height, so riders, elephants and tall character assets keep their head in frame.
+- **Headroom guard:** the scale is capped so the highest point of the subject's sprite (hat, helmet, rider's head) stays at least 7 % of H below the top edge (`HEADROOM`), with the eyes near the upper third. A shot that cannot hold the whole head at the requested size becomes a looser medium close-up; it never crops the face.
 - People seen closer than 64 px/m are rastered at up to 512 px/m, instead of the V3 cap of 64, so faces stay sharp.
 - Small boats seen close are rastered at up to 256 px/m.
 
@@ -187,6 +207,17 @@ The framing adapts to the subject:
   - a cool "moonlight" screen lift keeps the frame's average brightness at or above 0.18 on a phone. Maps are never lifted.
 
 Engine modules were **not** edited. Every hook is a subclass inside the adapter: `AdapterTrack(ActionTrack)` and `AdapterDirector(Director)`. The raster cap for boats is raised by temporarily wrapping `lighting_v3.clamp`, only for the cap argument and only during that one draw call.
+
+## Pilot QA fixes (renderer `battle-2`)
+
+Lead QA ran `tools/film_build.py render PILOT_P13 --segments X3_P13-S05__T21-S07`. That segment is T21-S07, 0–60 s of the scene. The fixes:
+
+- **Close shots:** the headroom guard; detail shots only on unarmed extras, otherwise a high angle on the set; no identical shot within 60 s.
+- **Blades:** extras face outward with spacing based on weapon reach, so no blade points at or crosses the commander.
+- **Map:** title, "Ký hiệu bãi cọc (ước lệ)" and "Sơ đồ ước lệ, không theo tỉ lệ".
+- **Tag policy:** documented under point 4 of the policy.
+
+`RENDERER_VERSION` is bumped to `battle-2` so segment checkpoints are re-rendered.
 
 ## Performance (measured)
 
@@ -241,4 +272,4 @@ Warnings (scenes still build, using a fallback):
 - **Maps reuse the base battle's geography.** Only 3 of the 559 scenes currently start with a map beat.
 - **Some settings have no preset** (palace, temple, tomb); a fallback is used, and the place card and label carry the meaning. A setting that differs from the base battle drops water, stakes and props, and is capped at level 2.
 - **Night landscapes with no people** stay quiet and dark even with watch fires. On the T55-S01 camp at night the honest score is about 6/10.
-- **Same subjects in staged scenes:** dialogue extras come from a small set of rigs (general, spear, civilian). Two spearmen idling face to face cross their spears.
+- **Same subjects in staged scenes:** dialogue extras come from a small set of rigs (general, spear, civilian). The rigs have no upright-spear pose (`engine/rig.py` draws spears level), so extras face outward instead. In a two-shot, the generals may therefore be seen from behind.

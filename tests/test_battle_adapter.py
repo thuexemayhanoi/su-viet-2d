@@ -105,6 +105,64 @@ class BuildScriptTests(unittest.TestCase):
         self.assertEqual(s["adapter"]["label_tag"], A.DEPICT_TAG)
 
 
+class StagingTests(unittest.TestCase):
+    """Pilot QA fixes (battle-2): framing, blades near the commander, repeats, map notes."""
+
+    def _all(self):
+        for sid in _t21_scenes():
+            plan, lit = A.scene_pair("T21", sid)
+            yield sid, A.build_engine_script("T21", plan, lit)
+
+    def test_armed_extras_face_away_from_cast(self):
+        for sid, s in self._all():
+            g = {x["id"]: x for x in s["groups"]}
+            cast = [x for k, x in g.items() if k.startswith("cast_NV")]
+            for eid in ("cast_tuong", "cast_linh"):
+                if eid not in g or not cast:
+                    continue
+                with self.subTest(sid=sid, group=eid):
+                    e = g[eid]
+                    cx = sum(c["area"][0] for c in cast) / len(cast)
+                    outward = 1 if (e["area"][0] + e["area"][1]) / 2 > cx else -1
+                    self.assertEqual(e["facing"], outward)
+                    self.assertGreaterEqual(abs(e["area"][1] - e["area"][0]) / max(1, e["count"]), 2.2)
+
+    def test_no_identical_visible_shot_within_window(self):
+        for sid, s in self._all():
+            ad = s["adapter"]
+            if any(c["speaker"] not in ("", A.NARRATOR) for c in ad["cues"]):
+                continue            # dialogue: shot / reverse-shot closes may repeat
+            beats = s["cinematic"]["beats"]
+            maps = [(m["t0"], m["t1"]) for m in s["maps"]]
+            last = {}
+            for i, (b, k) in enumerate(zip(beats, ad["shot_kinds"])):
+                t1 = beats[i + 1]["t"] if i + 1 < len(beats) else s["duration"]
+                cover = sum(max(0, min(t1, m1) - max(b["t"], m0)) for m0, m1 in maps)
+                if k == "warmup" or cover >= 0.7 * (t1 - b["t"]):
+                    continue
+                ref = next((round(c[1][0], 1) for c in s["camera"] if abs(c[0] - b["t"]) < 1e-3), None)
+                key = (k, b.get("group") or ref)       # a subject-less shot is identical only at the same place
+                with self.subTest(sid=sid, t=b["t"], shot=key):
+                    if key in last:
+                        self.assertGreaterEqual(b["t"] - last[key], A.REPEAT_WINDOW)
+                last[key] = b["t"]
+
+    def test_maps_carry_title_and_scale_note(self):
+        for sid, s in self._all():
+            for m in s["maps"]:
+                with self.subTest(sid=sid):
+                    self.assertTrue(m.get("title"))
+                    self.assertIn(A.MAP_NOTE, [lb["text"] for lb in m["labels"]])
+
+    def test_close_shots_keep_headroom(self):
+        for sid, s in self._all():
+            for b in s["cinematic"]["beats"]:
+                cu = b.get("cu")
+                if cu and cu["s"] >= 0.4:
+                    with self.subTest(sid=sid, t=b["t"]):
+                        self.assertGreaterEqual(cu["eye"], 0.3)     # eyes near the upper third, guard does the rest
+
+
 class LabelPolicyTests(unittest.TestCase):
     def _variant(self, label):
         sid = next(s for s in _t21_scenes())
