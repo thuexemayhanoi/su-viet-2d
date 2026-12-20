@@ -1,0 +1,988 @@
+{
+  "id": "P45",
+  "title": "Lam Sơn X – Xương Giang và Bình Ngô đại cáo",
+  "minutes": 60,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC54",
+    "BC61",
+    "BC62",
+    "BC65",
+    "K20",
+    "K22",
+    "NV128",
+    "NV136",
+    "NV137",
+    "NV140",
+    "NV142",
+    "NV143",
+    "NV145",
+    "NV149",
+    "NV154",
+    "NV156",
+    "NV157",
+    "NV158"
+  ],
+  "sources": [
+    "S64",
+    "S71",
+    "S95",
+    "S96"
+  ],
+  "context": "Cuối 1427, trở lại mạch sau Chi Lăng: Cần Trạm–Phố Cát và Xương Giang. Thành Xương Giang đã bị hạ trước đó. Đông Quan đi đến hòa nghị, lực lượng nhà Minh rút khỏi Đại Việt; năm 1428 Lê Lợi lên ngôi.",
+  "outcome": "Khép 10 phim Lam Sơn bằng kết quả lịch sử, Hội thề Đông Quan, ý nghĩa Bình Ngô đại cáo và việc phục hồi nền tự chủ, không gộp hòa nghị 1427 với lên ngôi 1428.",
+  "historical_limits": "S64/S71/S95/S96: đánh dấu quay lại thời điểm trước kết quả nhìn trước Lê Hoa P44. Cần Trạm–Phố Cát khác Mã Yên, trận Xương Giang khác việc hạ thành. Không tái dựng diễn biến chiến đấu, đường đi, thời điểm tấn công, vũ khí, cách bắt, tự sát hay số thương vong. Hội thề ghi tháng 11 âm lịch 1427, tháng 12 dương lịch theo S95; không mô phỏng nghi lễ hoặc lời nói không xác chứng. Bình Ngô đại cáo là văn bản năm 1428, khác Bình Ngô sách; chỉ diễn giải và trích ngắn nếu cần, không sao bản dịch. Hai anh em gốm hư cấu trở lại, không đại diện mọi gia đình.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Ninh Kiều, Tốt Động, Chúc Động, Đông Quan, Bồ Đề, Xương Giang, Chi Lăng, Mã Yên, Lê Hoa, Cần Trạm, Phố Cát, Vương Thông, Liễu Thăng, Thôi Tụ, Nguyễn Trãi; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Kiểm riêng niên biểu T72/T73 và việc nối nhìn trước Lê Hoa; Lý Khánh chỉ ghi mất, không mô tả hành vi. BC65 variant Cần Trạm/Phố Cát chỉ ước lệ.",
+    "S95/S96 đã bổ sung trong registry; kiểm mốc hội thề/việc rút quân theo lịch, dùng nguyên tác/bản dịch có quyền khi thu giọng. Chưa có cast A/B, variant đời sống hậu chiến.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S64/S71/S95/S96; mốc chiến sự 1427, hội thề, Đại cáo và lên ngôi 1428."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Khép motif bát sứt và hạt giống; niềm vui nhưng vẫn ghi nhớ tổn thất và tái thiết."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh; giải nghĩa văn bản, không tự nhận bản dịch là lời nguyên gốc."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai anh em dân sự hư cấu; giữ nhận dạng và đồ vật từ P36/P38."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn/cận thẻ thời gian, đồ vật, chân dung; không mô phỏng trận."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T72/T73 một lần, hội thề/Đại cáo khác năm; kết 10 phim Lam Sơn."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Chưa có variant hậu chiến, rig, binder và bản quyền bản đọc dài."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "60 phút = 32 phút riêng + 28 phút ref; cần đo giọng, nhịp và xem thực."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Đồng bằng ước lệ, dấu quay lại mạch phía đông rõ",
+      "audio_direction": "Gió, âm nước xa, chủ đề Lam Sơn chậm",
+      "beats": [
+        "Thẻ quay lại sau Chi Lăng",
+        "Bảng nhìn trước Lê Hoa của tập trước gập lại",
+        "Chữ năm 1427",
+        "Tên Cần Trạm và Phố Cát",
+        "Tên Xương Giang",
+        "Tựa tập cuối Lam Sơn"
+      ],
+      "id": "P45-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Thẻ quay lại sau Chi Lăng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Bảng nhìn trước Lê Hoa của tập trước gập lại"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ năm 1427"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Tên Cần Trạm và Phố Cát"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Tên Xương Giang"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tựa tập cuối Lam Sơn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Tập trước đã kể Chi Lăng và Mã Yên, rồi nhìn trước kết quả ở nhánh Lê Hoa. Bây giờ chúng ta quay lại chặng phía đông sau Chi Lăng. Cần Trạm, Phố Cát và Xương Giang là những tên đất thuộc mạch diễn biến tiếp theo của năm một nghìn bốn trăm hai mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 85,
+          "speaker": "Ngọc Linh",
+          "text": "Xin nhớ rằng thành Xương Giang đã bị hạ trước đó, trong chương về Đông Quan. Trận Xương Giang ở tập này thuộc chặng khác. Chúng ta sẽ đi từ các mốc ấy đến hòa nghị, rồi tới năm một nghìn bốn trăm hai mươi tám và Bình Ngô đại cáo.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 131,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh mời các bạn theo dõi chương kết của cuộc khởi nghĩa Lam Sơn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC65",
+      "camera": "close",
+      "label": "historical",
+      "light": "Bảng niên biểu và từng thẻ tên riêng; nền giấy không sơ đồ",
+      "audio_direction": "Giấy lật, đàn dây trầm nhẹ",
+      "beats": [
+        "Thẻ Chi Lăng đã qua",
+        "Tên Cần Trạm",
+        "Tên Phố Cát",
+        "Thẻ Lương Minh, Lý Khánh",
+        "Chữ mốc cuối 1427",
+        "Ghi cảnh quan minh họa"
+      ],
+      "id": "P45-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Thẻ Chi Lăng đã qua"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Tên Cần Trạm"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Phố Cát"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Thẻ Lương Minh, Lý Khánh"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chữ mốc cuối 1427"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Ghi cảnh quan minh họa"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 205,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Chi Lăng, sử liệu ghi thêm những sự kiện ở Cần Trạm và Phố Cát. Hai tên đất này không thay thế cho Mã Yên, và cần được giữ ở đúng vị trí trong niên biểu. Lương Minh và Lý Khánh thuộc mạch nhân vật của chặng này.",
+          "label": "narration"
+        },
+        {
+          "start": 245,
+          "end": 267,
+          "speaker": "Ngọc Linh",
+          "text": "Việc kể rõ mốc là cần thiết hơn việc lặp lại hình giao tranh. Sử sách mô tả những tổn thất nghiêm trọng của lực lượng viện binh; phim chỉ trình bày kết quả chung và các tên liên quan, không dùng những con số chưa đối chứng hay hình ảnh gây ám ảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 305,
+          "end": 313,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng Cần Trạm–Phố Cát sẽ giúp nối kết câu chuyện Chi Lăng với trận Xương Giang ở phần sau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC54",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hiên nhà ấm, bát sứt và giá gỗ giữ nhận dạng từ P36/P38; nhãn hư cấu",
+      "audio_direction": "Tiếng gốm, chim, bút; ngừng nhạc lúc thoại",
+      "beats": [
+        "Em đặt bát sứt lên bàn",
+        "Anh nhìn vết nứt quen thuộc",
+        "Em đưa thẻ tên một số hạt cây",
+        "Anh chừa phần bàn mẹ dùng",
+        "Cận bàn tay đặt bát",
+        "Hai vai hỏi đáp"
+      ],
+      "id": "P45-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Em đặt bát sứt lên bàn"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Anh nhìn vết nứt quen thuộc"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Em đưa thẻ tên một số hạt cây"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Anh chừa phần bàn mẹ dùng"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Cận bàn tay đặt bát"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Hai vai hỏi đáp"
+        }
+      ],
+      "lines": [
+        {
+          "start": 363,
+          "end": 384,
+          "speaker": "Ngọc Linh",
+          "text": "Trong tuyến truyện hư cấu, hai anh em làm gốm từ những ngày đầu Lam Sơn lại xuất hiện. Nhiều năm trôi qua. Chiếc bát sứt họ giữ vẫn nằm trên giá, nay không còn dùng để ăn. Người em đem nó ra vì muốn dọn lại khoảng hiên trước mùa mới.",
+          "label": "narration"
+        },
+        {
+          "start": 395,
+          "end": 403,
+          "speaker": "Quân lính",
+          "text": "Anh còn nhớ ngày em định bỏ cái bát này không? Lúc ấy em chỉ nghĩ nó không bán được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 425,
+          "end": 433,
+          "speaker": "Quân lính",
+          "text": "Nhớ chứ. Sau đó em giữ hạt giống trong nó. Từ lần mái dột đến giờ, nó vẫn ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455,
+          "end": 463,
+          "speaker": "Quân lính",
+          "text": "Em muốn sửa lại cái kệ cho mẹ. Tấm gỗ cũ còn chắc, nhưng chỗ bên kia phải thay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 485,
+          "end": 496,
+          "speaker": "Quân lính",
+          "text": "Mình làm từng việc. Cái bát giữ lại, không phải vì nó quý hơn những món khác, mà vì nó nhắc mình về những ngày đã qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 515,
+          "end": 525,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người thu gọn bàn. Cảnh nối motif dân sự từ hai tập trước và không xác nhận một gia đình lịch sử cụ thể.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nền đồng ước lệ, thẻ địa danh không tọa độ",
+      "audio_direction": "Gió, nhạc dây thấp, nghỉ trước phần chuyển",
+      "beats": [
+        "Chữ Cần Trạm–Phố Cát",
+        "Mốc năm 1427",
+        "Thẻ kết quả các cuộc giao tranh",
+        "Thẻ tên Thôi Tụ và Hoàng Phúc chưa kể kết",
+        "Nhãn không phục dựng chi tiết",
+        "Chuyển T72"
+      ],
+      "id": "P45-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Chữ Cần Trạm–Phố Cát"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Mốc năm 1427"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Thẻ kết quả các cuộc giao tranh"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Thẻ tên Thôi Tụ và Hoàng Phúc chưa kể kết"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Nhãn không phục dựng chi tiết"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển T72"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 564,
+          "speaker": "Ngọc Linh",
+          "text": "Những diễn biến nối tiếp Chi Lăng làm thay đổi tình thế của lực lượng viện binh nhà Minh. Cần Trạm và Phố Cát xuất hiện ở chặng ấy. Câu chuyện sẽ tiếp tục đến Xương Giang, với những nhân vật như Thôi Tụ và Hoàng Phúc.",
+          "label": "narration"
+        },
+        {
+          "start": 605,
+          "end": 621,
+          "speaker": "Ngọc Linh",
+          "text": "Phần phim tiếp theo giữ trình tự theo niên biểu. Hình đồng bằng không khẳng định một vị trí diễn ra sự kiện; tên đất và kết quả dựa trên nguồn sử, với những giới hạn còn cần đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 665,
+          "end": 673,
+          "speaker": "Ngọc Linh",
+          "text": "Mời các bạn theo dõi đoạn Cần Trạm và Phố Cát trước khi bước đến trận Xương Giang.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T72",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T72",
+      "id": "P45-S05",
+      "start": 720,
+      "end": 1200,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 880,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T72"
+        },
+        {
+          "start": 880,
+          "end": 1040,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1040,
+          "end": 1200,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC62",
+      "camera": "close",
+      "label": "historical",
+      "light": "Thẻ thành Xương Giang đã hạ đặt trên nền giấy khác cảnh đồng BC65",
+      "audio_direction": "Tiếng giấy, âm nước, đàn dây",
+      "beats": [
+        "Hai ô thành Xương Giang và trận Xương Giang",
+        "Thẻ thành đã hạ trước đó",
+        "Chữ chặng sau cuối 1427",
+        "Tên Thôi Tụ/Hoàng Phúc",
+        "Đọc lại năm",
+        "Chuyển bối cảnh ngoài thành ước lệ"
+      ],
+      "id": "P45-S06",
+      "start": 1200,
+      "end": 1380,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1230,
+          "description": "Hai ô thành Xương Giang và trận Xương Giang"
+        },
+        {
+          "start": 1230,
+          "end": 1260,
+          "description": "Thẻ thành đã hạ trước đó"
+        },
+        {
+          "start": 1260,
+          "end": 1290,
+          "description": "Chữ chặng sau cuối 1427"
+        },
+        {
+          "start": 1290,
+          "end": 1320,
+          "description": "Tên Thôi Tụ/Hoàng Phúc"
+        },
+        {
+          "start": 1320,
+          "end": 1350,
+          "description": "Đọc lại năm"
+        },
+        {
+          "start": 1350,
+          "end": 1380,
+          "description": "Chuyển bối cảnh ngoài thành ước lệ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1205,
+          "end": 1228,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhìn hai ô trên màn hình: một ô là việc thành Xương Giang đã bị hạ, chúng ta đã gặp ở chương trước; ô còn lại là trận Xương Giang ở chặng cuối của chiến dịch. Cùng một địa danh có thể gắn với hai sự kiện khác nhau, do đó phải giữ riêng trong niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 1265,
+          "end": 1284,
+          "speaker": "Ngọc Linh",
+          "text": "Thôi Tụ và Hoàng Phúc xuất hiện trong các diễn biến cuối của viện binh. Trận Xương Giang góp phần quyết định kết quả chung. Chúng ta chỉ chuyển sang phần sự kiện này một lần, không kể lại việc hạ thành như một chiến thắng mới.",
+          "label": "narration"
+        },
+        {
+          "start": 1325,
+          "end": 1333,
+          "speaker": "Ngọc Linh",
+          "text": "Sau phần Xương Giang, câu chuyện sẽ trở về Đông Quan và quá trình đi tới hòa nghị.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Đồng trống ước lệ, thẻ chặng cuối rõ; không địa hình chiến thuật",
+      "audio_direction": "Gió thấp, nhạc dây giảm trước chuyển",
+      "beats": [
+        "Toàn đồng ước lệ",
+        "Chữ trận Xương Giang",
+        "Thẻ kết cuối 1427",
+        "Thẻ nhân vật Thôi Tụ Hoàng Phúc",
+        "Nhãn khác hạ thành",
+        "Tựa phần trận"
+      ],
+      "id": "P45-S07",
+      "start": 1380,
+      "end": 1560,
+      "beat_timeline": [
+        {
+          "start": 1380,
+          "end": 1410,
+          "description": "Toàn đồng ước lệ"
+        },
+        {
+          "start": 1410,
+          "end": 1440,
+          "description": "Chữ trận Xương Giang"
+        },
+        {
+          "start": 1440,
+          "end": 1470,
+          "description": "Thẻ kết cuối 1427"
+        },
+        {
+          "start": 1470,
+          "end": 1500,
+          "description": "Thẻ nhân vật Thôi Tụ Hoàng Phúc"
+        },
+        {
+          "start": 1500,
+          "end": 1530,
+          "description": "Nhãn khác hạ thành"
+        },
+        {
+          "start": 1530,
+          "end": 1560,
+          "description": "Tựa phần trận"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1385,
+          "end": 1409,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chặng này, lực lượng viện binh nhà Minh không còn có thể làm thay đổi tình thế như mong đợi. Trận Xương Giang là một dấu mốc quan trọng dẫn đến kết quả cuối cuộc chiến. Các nguồn cần được đọc cùng nhau để phân biệt những điều đã xác định với các chi tiết còn khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1445,
+          "end": 1464,
+          "speaker": "Ngọc Linh",
+          "text": "Phần dưới đây kể sự kiện và hậu quả ở mức khái quát. Tập phim không lấy cảnh tiêu diệt hoặc bắt giữ làm điểm nhấn thị giác. Điều cần ghi nhớ là ý nghĩa của kết quả đối với Đông Quan và việc kết thúc chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 1505,
+          "end": 1510,
+          "speaker": "Ngọc Linh",
+          "text": "Mời các bạn theo dõi phần Xương Giang.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC65",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T73",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T73",
+      "id": "P45-S08",
+      "start": 1560,
+      "end": 2760,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1960,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T73"
+        },
+        {
+          "start": 1960,
+          "end": 2360,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2360,
+          "end": 2760,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC61",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy sáng, thẻ Hội thề Đông Quan và niên lịch tách rõ",
+      "audio_direction": "Giấy lật, nhạc dây chậm và trang trọng",
+      "beats": [
+        "Thẻ kết quả viện binh",
+        "Chữ Đông Quan đi đến hòa nghị",
+        "Tên Lê Lợi/Vương Thông",
+        "Hai dạng ghi tháng 11 âm lịch/tháng 12 dương lịch 1427",
+        "Chữ cam kết rút quân",
+        "Chuyển thời bình"
+      ],
+      "id": "P45-S09",
+      "start": 2760,
+      "end": 2940,
+      "beat_timeline": [
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Thẻ kết quả viện binh"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Chữ Đông Quan đi đến hòa nghị"
+        },
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Tên Lê Lợi/Vương Thông"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Hai dạng ghi tháng 11 âm lịch/tháng 12 dương lịch 1427"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Chữ cam kết rút quân"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Chuyển thời bình"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2765,
+          "end": 2789,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những kết quả cuối năm một nghìn bốn trăm hai mươi bảy, Đông Quan đi tới hòa nghị. Hội thề Đông Quan là mốc nổi bật trong quá trình ấy. Tư liệu giới thiệu của Bảo tàng Lịch sử quốc gia ghi tháng mười một âm lịch năm Đinh Mùi, tương ứng tháng mười hai theo cách ghi dương lịch.",
+          "label": "narration"
+        },
+        {
+          "start": 2825,
+          "end": 2851,
+          "speaker": "Ngọc Linh",
+          "text": "Hội thề gắn với cam kết rút quân của phía nhà Minh. Thay vì kết thúc bằng một cảnh bạo lực, mạch phim chuyển tới những việc liên quan đến chấm dứt xung đột và điều kiện để cuộc sống trở lại. Quá trình rút quân và những diễn biến sau hội thề cần được phân biệt với chính ngày diễn ra hội thề.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2891,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi tám sẽ xuất hiện ở phần kế tiếp.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC61",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy, tiêu đề Bình Ngô đại cáo, chữ Hán chỉ hiển thị khi đối chiếu được; không bản dịch dài",
+      "audio_direction": "Đàn bầu mộc, nhạc thấp dưới giọng, tiếng giấy nhẹ",
+      "beats": [
+        "Thẻ Nguyễn Trãi",
+        "Tiêu đề Bình Ngô đại cáo 1428",
+        "Thẻ thể cáo bằng chữ Hán",
+        "Chữ nền tự chủ và nhân nghĩa",
+        "Thẻ khác Bình Ngô sách",
+        "Hòa hình niên biểu"
+      ],
+      "id": "P45-S10",
+      "start": 2940,
+      "end": 3120,
+      "beat_timeline": [
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Thẻ Nguyễn Trãi"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Tiêu đề Bình Ngô đại cáo 1428"
+        },
+        {
+          "start": 3000,
+          "end": 3030,
+          "description": "Thẻ thể cáo bằng chữ Hán"
+        },
+        {
+          "start": 3030,
+          "end": 3060,
+          "description": "Chữ nền tự chủ và nhân nghĩa"
+        },
+        {
+          "start": 3060,
+          "end": 3090,
+          "description": "Thẻ khác Bình Ngô sách"
+        },
+        {
+          "start": 3090,
+          "end": 3120,
+          "description": "Hòa hình niên biểu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2945,
+          "end": 2969,
+          "speaker": "Ngọc Linh",
+          "text": "Bình Ngô đại cáo, do Nguyễn Trãi soạn vào năm một nghìn bốn trăm hai mươi tám thay lời Lê Lợi, là một văn kiện nổi tiếng của lịch sử và văn học Việt Nam. Bản cáo khẳng định nền tự chủ của Đại Việt, trình bày cuộc đấu tranh vừa trải qua và công bố một thời kỳ mới.",
+          "label": "narration"
+        },
+        {
+          "start": 3005,
+          "end": 3024,
+          "speaker": "Ngọc Linh",
+          "text": "Nhân nghĩa là chủ đề quan trọng khi tìm hiểu tác phẩm. Nó đặt vấn đề đời sống của người dân, lẽ phải và mục đích của việc chấm dứt chiến tranh. Cách diễn giải hôm nay không thay thế nguyên tác hay một bản dịch cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 3065,
+          "end": 3077,
+          "speaker": "Ngọc Linh",
+          "text": "Đừng nhầm văn kiện này với Bình Ngô sách, đã được nhắc ở phần đầu Lam Sơn. Hai tên gọi thuộc những hoàn cảnh và loại văn bản khác nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC54",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng qua mái hiên, giữ bát sứt, giỏ và bàn gỗ; nét vui nhỏ, không phóng đại",
+      "audio_direction": "Chim, đất, tiếng gốm và gỗ; ngừng nhạc dưới thoại",
+      "beats": [
+        "Em mang tấm vải đã khô",
+        "Anh đặt bát về góc cũ",
+        "Hai người kéo ghế mẹ ra hiên",
+        "Em nhìn khoảng đất có mầm cây ước lệ",
+        "Anh đưa tay phủi đất trên bàn",
+        "Cận bát và mầm xanh"
+      ],
+      "id": "P45-S11",
+      "start": 3120,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3120,
+          "end": 3150,
+          "description": "Em mang tấm vải đã khô"
+        },
+        {
+          "start": 3150,
+          "end": 3180,
+          "description": "Anh đặt bát về góc cũ"
+        },
+        {
+          "start": 3180,
+          "end": 3210,
+          "description": "Hai người kéo ghế mẹ ra hiên"
+        },
+        {
+          "start": 3210,
+          "end": 3240,
+          "description": "Em nhìn khoảng đất có mầm cây ước lệ"
+        },
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Anh đưa tay phủi đất trên bàn"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "Cận bát và mầm xanh"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3122,
+          "end": 3144,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp hư cấu, người em kéo chiếc ghế ra nơi có nắng. Những hạt đã giữ từ trước được gợi bằng mấy mầm cây trên khoảng đất nhỏ. Cả hai nhìn lại căn nhà với nhiều việc còn phải làm. Họ không biết bao lâu mới sửa xong mái và làm lại đủ đồ.",
+          "label": "narration"
+        },
+        {
+          "start": 3155,
+          "end": 3164,
+          "speaker": "Quân lính",
+          "text": "Anh ơi, em muốn làm một cái bát mới cho mẹ. Không cần đẹp nhất, chỉ cần mẹ dùng được lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3185,
+          "end": 3193,
+          "speaker": "Quân lính",
+          "text": "Ừ. Mình cũng sửa lại cái kệ, và sang hỏi nhà bên có cần phụ một tay không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3215,
+          "end": 3224,
+          "speaker": "Quân lính",
+          "text": "Em cứ nghĩ khi nghe tin yên ổn, mọi thứ sẽ trở về như trước. Nhưng có những thứ khác rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3245,
+          "end": 3256,
+          "speaker": "Quân lính",
+          "text": "Ngày mai là một ngày mới, không phải ngày cũ quay lại. Việc mình làm được thì cứ làm. Những người đã mất thì vẫn nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3275,
+          "end": 3288,
+          "speaker": "Ngọc Linh",
+          "text": "Người em đặt chiếc bát lên giá và ngồi cạnh anh. Phần nhạc vào sau câu cuối; không dùng lễ hội giả định để khẳng định mọi nơi ngay lập tức phục hồi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC61",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Thẻ năm 1428 sáng, chân dung Lê Lợi có nhãn; không dựng lễ đăng quang giả",
+      "audio_direction": "Chủ đề Lam Sơn mở rộng, nhạc dây vừa; âm gió",
+      "beats": [
+        "Niên biểu 1416, 1418, 1427, 1428",
+        "Thẻ Lê Lợi lên ngôi",
+        "Chữ triều Hậu Lê",
+        "Thẻ văn kiện Bình Ngô đại cáo",
+        "Chữ thời kỳ mới",
+        "Toàn cảnh thành ước lệ"
+      ],
+      "id": "P45-S12",
+      "start": 3300,
+      "end": 3480,
+      "beat_timeline": [
+        {
+          "start": 3300,
+          "end": 3330,
+          "description": "Niên biểu 1416, 1418, 1427, 1428"
+        },
+        {
+          "start": 3330,
+          "end": 3360,
+          "description": "Thẻ Lê Lợi lên ngôi"
+        },
+        {
+          "start": 3360,
+          "end": 3390,
+          "description": "Chữ triều Hậu Lê"
+        },
+        {
+          "start": 3390,
+          "end": 3420,
+          "description": "Thẻ văn kiện Bình Ngô đại cáo"
+        },
+        {
+          "start": 3420,
+          "end": 3450,
+          "description": "Chữ thời kỳ mới"
+        },
+        {
+          "start": 3450,
+          "end": 3480,
+          "description": "Toàn cảnh thành ước lệ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3305,
+          "end": 3326,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi, mở đầu triều Hậu Lê. Chương Lam Sơn kết thúc ở mốc khôi phục nền tự chủ, nhưng lịch sử của việc xây dựng lại xã hội, tổ chức chính quyền và đời sống sau chiến tranh còn rất dài.",
+          "label": "narration"
+        },
+        {
+          "start": 3365,
+          "end": 3383,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại từ hội thề Lũng Nhai và khởi nghĩa năm một nghìn bốn trăm mười tám, những năm gian nan, chặng Nghệ An rồi những sự kiện cuối ở phía Bắc, chúng ta thấy một hành trình kéo dài qua nhiều bước ngoặt.",
+          "label": "narration"
+        },
+        {
+          "start": 3425,
+          "end": 3443,
+          "speaker": "Ngọc Linh",
+          "text": "Các tập đã chia hành trình thành nhiều chương để giữ tên đất, tên người và thời gian. Không phải mọi câu chuyện đã được xác minh đến từng chi tiết; phần cần nghiên cứu vẫn được ghi riêng để tiếp tục hoàn thiện.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh nắng hiên nhạt, thẻ kết và nhãn hư cấu rõ",
+      "audio_direction": "Chủ đề Lam Sơn kết trên đàn bầu, tiếng chim; hạ nhạc cuối",
+      "beats": [
+        "Thẻ khép 10 phim Lam Sơn",
+        "Cận bát sứt nhãn hư cấu",
+        "Mốc 1428",
+        "Chữ kết phần lịch sử",
+        "Fade qua nền giấy"
+      ],
+      "id": "P45-S13",
+      "start": 3480,
+      "end": 3600,
+      "beat_timeline": [
+        {
+          "start": 3480,
+          "end": 3504,
+          "description": "Thẻ khép 10 phim Lam Sơn"
+        },
+        {
+          "start": 3504,
+          "end": 3528,
+          "description": "Cận bát sứt nhãn hư cấu"
+        },
+        {
+          "start": 3528,
+          "end": 3552,
+          "description": "Mốc 1428"
+        },
+        {
+          "start": 3552,
+          "end": 3576,
+          "description": "Chữ kết phần lịch sử"
+        },
+        {
+          "start": 3576,
+          "end": 3600,
+          "description": "Fade qua nền giấy"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3485,
+          "end": 3507,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin khép lại mười chương của khởi nghĩa Lam Sơn. Mong người xem ghi nhớ những mốc lịch sử, đồng thời trân trọng giá trị của hòa bình và công việc xây dựng cuộc sống sau chiến tranh. Câu chuyện tiếp theo sẽ chuyển sang một thời đại khác, với niên biểu mới.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai anh em làm gốm nối P36/P38; giữ bát sứt, quan hệ, variant tuổi và bối cảnh trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

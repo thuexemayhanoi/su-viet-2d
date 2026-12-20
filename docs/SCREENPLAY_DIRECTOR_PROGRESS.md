@@ -1,13 +1,13 @@
 # Checkpoint phụ • chỉ đạo phim, 20/12/2026
 Gốc cố định: screenplay-production @ f98ae799c4512a3fa7c87834afa09efc3bf57709 (P01–P15).
-Tổng Thống yêu cầu hoàn thiện đồng thời kịch bản, đạo diễn, phân cảnh, camera, ánh sáng, diễn xuất/chuyển động, lời thoại và MC Ngọc Linh, nhạc và SFX. Chủ dự án duyệt merge main **chỉ sau khi đủ 50 phim và QA đạt**; chưa render hàng loạt. Nhánh này bổ sung kế hoạch đạo diễn và cổng QA. Lô 04–08 bổ sung P16–P40 chưa có trên nhánh gốc; không sửa bản văn học P01–P15 hoặc T01–T81 của phiên khác.
+Tổng Thống yêu cầu hoàn thiện đồng thời kịch bản, đạo diễn, phân cảnh, camera, ánh sáng, diễn xuất/chuyển động, lời thoại và MC Ngọc Linh, nhạc và SFX. Chủ dự án duyệt merge main **chỉ sau khi đủ 50 phim và QA đạt**; chưa render hàng loạt. Nhánh này bổ sung kế hoạch đạo diễn và cổng QA. Lô 04–09 bổ sung P16–P45 chưa có trên nhánh gốc; không sửa bản văn học P01–P15 hoặc T01–T81 của phiên khác.
 
 ## Đã triển khai
 - 81/81 bản kế hoạch trận, 881 phút; 559 cảnh; 2.036 nhịp, 5.242 đề xuất cú máy và 1.383 cue lời.
-- 40/50 bản kế hoạch phim, 1.955/2.500 phút; 461 mục cảnh (397 cảnh riêng + 64 battle_ref), 2.226 nhịp, 7.016 đề xuất cú máy, 1.663 cue lời riêng. Các trận tham chiếu không sao lại lời/camera hoặc cộng thêm thời lượng.
+- 45/50 bản kế hoạch phim, 2.230/2.500 phút; 524 mục cảnh (451 cảnh riêng + 73 battle_ref), 2.547 nhịp, 7.942 đề xuất cú máy, 1.855 cue lời riêng. Các trận tham chiếu không sao lại lời/camera hoặc cộng thêm thời lượng.
 - Mỗi cảnh giữ bối cảnh, nhãn sử liệu, ánh sáng và âm thanh gốc. Nhịp gốc có hướng camera, thời điểm cắt, đề xuất khung hình, hành động và ứng viên nhân vật nói; giữ nguyên nội dung, diễn xuất và động tác có điều kiện theo cue. Hồ sơ dùng lại 4 bộ profile để tránh lặp. Cue thoại có mã vid nhất quán, nguồn Ngọc Linh cần xác minh, khoảng không thoại được tính theo timeline.
-- Mỗi tài liệu có SHA-256 của JSON nguồn (canonical), khóa QA và bảng kế hoạch riêng. Không sửa data, Bible, engine hay 96 bản kịch bản của phiên viết; lô 04–08 cập nhật 25 hàng master_matrix.csv; lô 08 thêm nguồn S94 (không đổi các nguồn cũ).
-- MASTER_DIRECTOR_MATRIX gồm 131 hàng; kế hoạch cho 121 ID đã có văn bản, 10 phim chưa viết ở mốc này. 67 trận + 4 phim DIRECTION_DRAFT, 14 trận + 36 phim BLOCKED_SOURCE_REVIEW. 0 hồ sơ có nghiệm thu độc lập hoặc sẵn sàng sản xuất.
+- Mỗi tài liệu có SHA-256 của JSON nguồn (canonical), khóa QA và bảng kế hoạch riêng. Không sửa data, Bible, engine hay 96 bản kịch bản của phiên viết; lô 04–09 cập nhật 30 hàng master_matrix.csv; lô 08–09 thêm nguồn S94–S96 (không đổi các nguồn cũ).
+- MASTER_DIRECTOR_MATRIX gồm 131 hàng; kế hoạch cho 126 ID đã có văn bản, 5 phim chưa viết ở mốc này. 67 trận + 4 phim DIRECTION_DRAFT, 14 trận + 41 phim BLOCKED_SOURCE_REVIEW. 0 hồ sơ có nghiệm thu độc lập hoặc sẵn sàng sản xuất.
 
 ## Kết quả kiểm thử thật
 Trên snapshot JSON tải từ GitHub (không dựng video):
@@ -17,11 +17,11 @@ python tools/screenplay_director.py --check
 python -m unittest discover -s tests -p test_screenplay_director.py -v
 python tools/screenplay_director.py --merge-gate
 ```
-Chạy cả 121 kế hoạch, xác minh phạm vi/không lặp trận, bảo toàn cue, mốc và ID; 9/9 unit test PASS.
-Merge gate trả exit 2 theo thiết kế do thiếu 10 kịch bản và 131 bài review độc lập. Không chạy full engine unittest/adapter, không TTS, không nghe giọng, không dựng khung hay phim, không đo âm thanh file cuối. Không đưa các điểm QA sơ bộ thành điểm nghiệm thu.
+Chạy cả 126 kế hoạch, xác minh phạm vi/không lặp trận, bảo toàn cue, mốc và ID; 9/9 unit test PASS.
+Merge gate trả exit 2 theo thiết kế do thiếu 5 kịch bản và 131 bài review độc lập. Không chạy full engine unittest/adapter, không TTS, không nghe giọng, không dựng khung hay phim, không đo âm thanh file cuối. Không đưa các điểm QA sơ bộ thành điểm nghiệm thu.
  
 ## Bàn giao
-1. Phiên viết tiếp P41–P50 theo Bible, mỗi 5 phim cập nhật master_matrix.csv, docs/SCREENPLAY_PROGRESS.md và push.
+1. Phiên viết tiếp P46–P50 theo Bible, mỗi 5 phim cập nhật master_matrix.csv, docs/SCREENPLAY_PROGRESS.md và push.
 2. Khi hợp nhất phụ trợ vào nhánh screenplay-production (khuyến nghị chờ phiên đang viết bàn giao), chạy lại validator và công cụ đạo diễn ở mỗi lô để cập nhật MASTER_DIRECTOR_MATRIX, SUMMARY và SHA. Bổ sung báo cáo số lượng theo lô. JSON kế hoạch được tạo tất định theo bản văn học, không phải bản dựng đạo diễn đã duyệt.
 3. Sửa toàn bộ sai lệch nguồn/kit/timeline và các đoạn thiếu diễn xuất; duyệt riêng từng cảnh, góc máy, ánh sáng, hành động, nhạc/SFX. Các đề xuất shot là nhịp biên tập, chưa có tọa độ máy/rig; không xem hướng cắt tự động là chất lượng đã đạt. Không thêm lời/lịch sử giả chỉ để lấp phút.
 4. Đọc screenplay/director/README.md; lưu chứng cứ đánh giá độc lập trong REVIEW_LEDGER. Đánh giá kèm hash phiên bản nguồn/kế hoạch. Chỉ merge main khi validator và merge gate đều PASS, đủ 131 ID (81 trận, 50 phim), không còn blocker. Merge cho phép tích hợp văn bản/kế hoạch; chưa cho phép sản xuất hàng loạt.
@@ -51,3 +51,8 @@ Merge gate trả exit 2 theo thiết kế do thiếu 10 kịch bản và 131 bà
 - 5 bản nháp/230 phút; 58 mục cảnh (50 cảnh riêng + 8 ref), 300 nhịp, 892 đề xuất cú máy và 178 cue lời riêng mới. Tổng 12.258 đề xuất cú máy và 3.046 cue lời trận + phim. Không sửa bản trận.
 - Hàm check() của validator gốc kiểm 121 JSON với đường dẫn asset đối chiếu cây GitHub lô 04; director --check và 9/9 unit test PASS. Gate exit 2 còn thiếu 10 kịch bản và duyệt độc lập.
 - Blocker: cue lời riêng mới 30,0% timeline cảnh riêng (ước lượng), cần biên tập diễn xuất, binder A/B, rig đạo cụ, variant dân sự BC53/54/55/51/58 và Tây Đô năm 1425, K21/K22, mốc Nguyễn Trãi, Lê Lai 1418/1427, địa danh Đa Căng/Trà Lân và dạng tên Lê/Lý/Lưu/Bùi. S94 ghi giả thuyết về Nguyễn Trãi, không xác quyết. Kế hoạch chưa render hoặc nghiệm thu thẩm mỹ; chưa TTS/merge main. Tiếp P41–P45.
+
+## Checkpoint lô 09 • P41–P45 • 21/12/2026
+- 5 bản nháp/275 phút; 63 mục (54 cảnh riêng + 9 ref), 321 nhịp, 926 đề xuất cú máy và 192 cue lời riêng mới. Tổng 13.184 đề xuất cú máy và 3.238 cue lời trận + phim. Không sửa bản trận.
+- Check() validator gốc kiểm 126 JSON với danh sách đường dẫn asset GitHub lô 04; director --check và 9/9 unit test PASS. Gate exit 2 còn thiếu 5 phim và 131 review độc lập.
+- Blocker: cue lời riêng mới chỉ 28,2% timeline cảnh riêng (ước lượng), cần biên tập thoại, diễn xuất/nhịp hình, cast A/B, rig, adapter và variant BC59–65. P43 phân biệt thành Xương Giang/T73, P44 T70 là đoạn bổ sung, nhánh Lê Hoa nhìn trước; P45 rewind mạch phía đông, giữ mốc Hội thề 1427 và Đại cáo 1428 (S95/S96). Chưa nghiệm thu lịch sử/nghệ thuật, chưa render/TTS/merge main. Tiếp P46–P50.
