@@ -1,0 +1,439 @@
+{
+  "id": "T55",
+  "asset_ids": [
+    "BC52",
+    "K19",
+    "K20",
+    "NV125",
+    "NV132",
+    "NV133",
+    "NV134"
+  ],
+  "sources": [
+    "S62",
+    "S63"
+  ],
+  "context": "Khoảng 1413, phong trào Trùng Quang suy yếu; trận Sái Già (công trình khác ghi Thái Đà) gắn với Đặng Dung, Nguyễn Súy và Trương Phụ.",
+  "outcome": "Đặng Dung gây khó khăn cho quân Minh nhưng không giành được thắng lợi quyết định; quân Hậu Trần chịu thất bại.",
+  "historical_limits": "Dị biệt Sái Già/Thái Đà và mốc bắt giữ 1413; không xác nhận chi tiết từ giai thoại hay lời trăn trối. Không dựng hành động tấn công trại chi tiết.",
+  "pronunciation": "Đặng Dung; Nguyễn Súy (có bản Nguyễn Xúy); Sái Già; Trùng Quang.",
+  "issues": [
+    "BC52 kiểm địa danh; Nguyễn Súy thiếu NV riêng, dùng tên MC không tạo ID."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S62 chính sử và S63 nghiên cứu, dị biệt địa danh"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Bi kịch sau Bô Cô và sự kiên trì"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC rõ nguyên nhân thất bại"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại triều và người lính"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Khung nước và rừng, không chi tiết bạo lực"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không nhầm cha con"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Cần xác nhận BC52 và NV Nguyễn Súy"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline sơ bộ"
+    }
+  },
+  "minutes": 12,
+  "title": "Đặng Dung đánh úp trại Trương Phụ",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P35",
+  "engine_id": "T55",
+  "engine_file": "battles/T55_dang_dung_danh_up_trai_truong_phu.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV133",
+    "tuong_B_NV125"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T55-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC52",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương dày trên sông miền Trung",
+      "beats": [
+        "Mặt nước bên dải núi",
+        "Chữ 1413",
+        "Hồi tưởng Bô Cô và tên Đặng Tất",
+        "Chữ Trùng Quang"
+      ],
+      "audio_direction": "Gió, dây trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Sau bi kịch năm một nghìn bốn trăm linh chín, Đặng Dung không đi theo con đường cũ của Giản Định. Ông và Nguyễn Cảnh Dị theo phò Trần Quý Khoáng, tức Trùng Quang Đế. Cuộc chống Minh tiếp diễn nhiều năm trong điều kiện ngày càng khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm một nghìn bốn trăm mười ba, Toàn thư nhắc một trận giao tranh với Trương Phụ tại Sái Già. Một nghiên cứu dẫn bản sử gọi địa danh là Thái Đà.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Mặt nước bên dải núi"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ 1413"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hồi tưởng Bô Cô và tên Đặng Tất"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ Trùng Quang"
+        }
+      ]
+    },
+    {
+      "id": "T55-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC52",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh đèn ấm yếu",
+      "beats": [
+        "Trùng Quang và Đặng Dung bên bàn đơn sơ",
+        "Cảnh Dị đặt chén xuống",
+        "Ánh mắt hai người",
+        "Bên ngoài gió"
+      ],
+      "audio_direction": "Tiếng gió, mộc âm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 146,
+          "speaker": "NV132",
+          "text": "Cha khanh đã theo nhà Trần, rồi gặp một kết cục oan trái. Nay khanh còn ở đây, trẫm không thể coi là chuyện đương nhiên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "speaker": "NV133",
+          "text": "Thần theo việc chống sự cai trị của người Minh. Điều ấy còn chưa xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 161,
+          "end": 170,
+          "speaker": "NV134",
+          "text": "Người đã mất không thể trở lại. Phần việc của chúng ta cũng không thể chỉ là nói về họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 174,
+          "end": 181,
+          "speaker": "NV132",
+          "text": "Phải nhớ mục đích ấy, đừng để vết rạn cũ lại chia lòng người.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trùng Quang và Đặng Dung bên bàn đơn sơ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cảnh Dị đặt chén xuống"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Ánh mắt hai người"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Bên ngoài gió"
+        }
+      ]
+    },
+    {
+      "id": "T55-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC52",
+      "camera": "close",
+      "label": "historical",
+      "light": "Mây thấp, cận nước và vải",
+      "beats": [
+        "Tên Nguyễn Súy",
+        "Đặng Dung ở hình biểu trưng",
+        "Cờ Minh phía nền khác",
+        "Hình sông mờ"
+      ],
+      "audio_direction": "Tiếng nước và trống ngắn",
+      "lines": [
+        {
+          "start": 255,
+          "end": 275,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Đặng Dung đã gây bất lợi đáng kể cho quân Minh trong trận đối đầu với Trương Phụ. Nhưng các lực lượng Hậu Trần không đủ sức biến kết quả trước mắt thành chiến thắng cuối cùng. Sử nhắc Nguyễn Súy trong cùng cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 305,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời phán xét về sự hợp sức của các tướng xuất phát từ góc nhìn sử thần. Ta không thể biết chắc mọi động cơ riêng của người đã sống cách nay nhiều thế kỷ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Nguyễn Súy"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Đặng Dung ở hình biểu trưng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cờ Minh phía nền khác"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hình sông mờ"
+        }
+      ]
+    },
+    {
+      "id": "T55-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC52",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh mờ, không mô tả thời điểm",
+      "beats": [
+        "Các lá cờ xa trong sương",
+        "Nước gợn dữ",
+        "Khuôn hình cắt sang bờ vắng",
+        "Khói mỏng tan"
+      ],
+      "audio_direction": "Nhịp trống ngắn, gió",
+      "lines": [
+        {
+          "start": 375,
+          "end": 386,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc giao tranh kết thúc với sự thất bại của Đặng Dung. Sử nhắc ông còn phải sống trong điều kiện ẩn náu sau trận.",
+          "label": "narration"
+        },
+        {
+          "start": 390,
+          "end": 393,
+          "speaker": "Quân lính",
+          "text": "Giữ nhau, anh em!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397,
+          "end": 413,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi nhất thời trong một đoạn giao chiến không thay đổi tương quan lâu dài nếu lực lượng không duy trì được sức kháng cự. Phong trào Hậu Trần đang đi tới những tháng ngày khốn khó nhất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Các lá cờ xa trong sương"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Nước gợn dữ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Khuôn hình cắt sang bờ vắng"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Khói mỏng tan"
+        }
+      ]
+    },
+    {
+      "id": "T55-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC52",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh tản ấm trên áo bẩn",
+      "beats": [
+        "Đặng Dung đỡ chiếc chén vỡ",
+        "Quân sĩ nhìn ông",
+        "Dải rừng mờ phía ngoài",
+        "Tấm khăn được gấp"
+      ],
+      "audio_direction": "Tiếng gốm, gió",
+      "lines": [
+        {
+          "start": 495,
+          "end": 505,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, người nhà tôi không biết còn chờ ở đâu. Tôi sợ đến lúc có tin thì họ đã đi mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 509,
+          "end": 520,
+          "speaker": "NV133",
+          "text": "Ta cũng đã từng nhận tin dữ về người nhà. Không có cách nào chỉ nói một câu mà làm nỗi đau ấy nhẹ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 524,
+          "end": 528,
+          "speaker": "Quân lính",
+          "text": "Tôi còn nên hy vọng chăng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 532,
+          "end": 541,
+          "speaker": "NV133",
+          "text": "Chừng nào còn có thể sống và giúp người khác sống, chừng ấy chưa nên bỏ hết hy vọng.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Đặng Dung đỡ chiếc chén vỡ"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Quân sĩ nhìn ông"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Dải rừng mờ phía ngoài"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Tấm khăn được gấp"
+        }
+      ]
+    },
+    {
+      "id": "T55-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC52",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều mờ giữa núi",
+      "beats": [
+        "Chữ Cảm hoài và Đặng Dung",
+        "Mặt nước tối như mực",
+        "Tên Trùng Quang và mốc 1414",
+        "Màn hình hạ chậm"
+      ],
+      "audio_direction": "Dây đơn, khoảng lặng",
+      "lines": [
+        {
+          "start": 615,
+          "end": 634,
+          "speaker": "Ngọc Linh",
+          "text": "Đặng Dung còn được nhớ tới bởi bài thơ Cảm hoài, một tác phẩm thể hiện nỗi lo trước thời thế. Các nhà nghiên cứu bàn về thời điểm ông viết bài thơ; không nên gắn chắc từng câu với một khoảnh khắc của trận này.",
+          "label": "narration"
+        },
+        {
+          "start": 649,
+          "end": 667,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lịch sử, cuộc chống Minh của Trùng Quang đi tới thất bại. Nhưng việc hiểu cuộc đấu tranh ấy giúp ta nhận ra vì sao phong trào chống ngoại xâm tiếp tục xuất hiện sau đó, trong một hình thức khác.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Chữ Cảm hoài và Đặng Dung"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Mặt nước tối như mực"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Tên Trùng Quang và mốc 1414"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Màn hình hạ chậm"
+        }
+      ]
+    }
+  ]
+}

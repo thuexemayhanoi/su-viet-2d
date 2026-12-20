@@ -49,11 +49,11 @@ T47,battles,Vạn Kiếp 1287,8,4,329,BC41 K15 K16 NV092 NV112,S49 S57 S56,DRAFT
 T48,battles,Du kích quanh Thăng Long,8,4,319,BC36 K15 K16 NV092,S57 S56,DRAFT_REVIEW,"Preset ambush_field là minh họa, không khẳng định một trận duy nhất.",screenplay/battles/T48.json,96,8.5,8,8,8,8,8,7,7.5
 T49,battles,Nhử địch cửa sông 1288,5,3,225,BC22 K15 K16 NV092 NV114,S58 S57,DRAFT_REVIEW,Trùng sự kiện T50 nếu xem như trận độc lập; giữ ID như chuyển đoạn.,screenplay/battles/T49.json,60,8.5,8,8,8,8,8,7,7.5
 T50,battles,Bạch Đằng 1288,24,12,1022,BC22 K15 K16 NV090 NV091 NV092 NV101 NV102 NV114 NV117 NV118,S58 S57 S59,DRAFT_REVIEW,"Tên NV118 trong thư viện dạng Tích Lệ Cơ, Toàn thư ghi Tích Lệ Cơ Ngọc; giữ ID. Cần đối chiếu Nguyên sử và báo cáo khảo cổ gốc; không áp đặt vị trí cọc.",screenplay/battles/T50.json,120,8.5,8.5,8.5,8,8.5,8,7,7.5
-T51,battles,Phục kích Nội Bàng 1288,10,0,0,BC40 K15 K16 NV098 NV101 NV112,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T52,battles,Thành Đa Bang,16,0,0,BC48 K18 K20 NV123 NV125 NV126,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T53,battles,Hàm Tử 1407,10,0,0,BC42 K18 K20 NV123,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T54,battles,Bô Cô,16,0,0,BC50 K19 K20 NV126 NV127 NV129 NV130,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T55,battles,Đặng Dung đánh úp trại Trương Phụ,12,0,0,BC52 K19 K20 NV125 NV133,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
+T51,battles,Phục kích Nội Bàng 1288,10,5,398,BC40 K15 K16 NV098 NV101 NV112,S57 S58,REVISION_REQUIRED,"Thiếu đối chứng tên hai người chỉ huy tại Nội Bàng, chưa dựng họ giao chiến ở đây.",screenplay/battles/T51.json,120,7.5,8,8,8,8,8,6.5,7.5
+T52,battles,Thành Đa Bang,16,8,650,BC48 K18 K20 NV122 NV123 NV124 NV125 NV126,S60 S61 S62,DRAFT_REVIEW,"Bible ghi 1406, cần chú thích âm lịch; Nguyễn Tông Đỗ và Hồ Xạ không có ID xác nhận, chỉ gọi trong MC.",screenplay/battles/T52.json,120,8.5,8,8,8,8,8,7,7.5
+T53,battles,Hàm Tử 1407,10,5,416,BC42 K18 K20 NV123 NV125,S60 S62,DRAFT_REVIEW,"Thiếu mã xác nhận Hồ Đỗ, Đỗ Mãn, Nguyễn Công Chửng; chỉ nêu tên MC, không giả ID.",screenplay/battles/T53.json,120,9,8,8,8,8,8,7,7.5
+T54,battles,Bô Cô,16,8,627,BC50 K19 K20 NV126 NV127 NV129 NV130 NV131,S62 S63,DRAFT_REVIEW,Cần bản đồ bến cổ và đối chiếu lịch dương; dùng BC50 theo Bible.,screenplay/battles/T54.json,120,9,8.5,8,8.5,8,8,7,7.5
+T55,battles,Đặng Dung đánh úp trại Trương Phụ,12,6,470,BC52 K19 K20 NV125 NV132 NV133 NV134,S62 S63,DRAFT_REVIEW,"BC52 kiểm địa danh; Nguyễn Súy thiếu NV riêng, dùng tên MC không tạo ID.",screenplay/battles/T55.json,120,8.5,8.5,8,8,8,8,7,7.5
 T56,battles,Hậu Trần thất bại,8,0,0,BC51 K19 K20 NV125 NV132,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T57,battles,Phục kích đầu tiên của Lam Sơn,8,0,0,BC54 K20 K21 NV136,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T58,battles,Lê Lai phá vòng vây,10,0,0,BC55 K20 K21 NV138,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,

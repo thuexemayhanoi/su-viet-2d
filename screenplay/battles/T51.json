@@ -1,0 +1,378 @@
+{
+  "id": "T51",
+  "asset_ids": [
+    "BC40",
+    "K15",
+    "K16",
+    "NV098",
+    "NV101",
+    "NV112"
+  ],
+  "sources": [
+    "S57",
+    "S58"
+  ],
+  "context": "Chặng quân Nguyên rút khỏi Đại Việt năm 1288, Nội Bàng được bài tổng hợp Bảo tàng Lịch sử quốc gia liệt kê trong các vùng giao chiến.",
+  "outcome": "Quân Nguyên thất bại và phải rút về nước; kết thúc kháng chiến lần ba.",
+  "historical_limits": "Chưa có nguồn đủ chắc về Nguyễn Khoái trực tiếp chỉ huy tại Nội Bàng (Toàn thư ghi tại Bạch Đằng); Phạm Ngũ Lão tham gia kháng chiến, chưa xác nhận vai trò chính xác tại cảnh này.",
+  "pronunciation": "Nội Bàng; Phạm Ngũ Lão; Nguyễn Khoái; Thoát Hoan.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "Thiếu đối chứng tên hai người chỉ huy tại Nội Bàng, chưa dựng họ giao chiến ở đây."
+  ],
+  "qa": {
+    "history": {
+      "score": 7.5,
+      "evidence": "Địa danh và kết cục chung có S57, phân vai chưa đủ"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Khép ba cuộc kháng chiến"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Tách thủy bộ, không lẫn 1285"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Dân binh vô danh"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Ải và làng xa"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không giả vị trí tướng"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Giữ tham chiếu nhưng chưa sản xuất"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline dự kiến"
+    }
+  },
+  "minutes": 10,
+  "title": "Phục kích Nội Bàng 1288",
+  "narrator": "Ngọc Linh",
+  "film": "P32",
+  "engine_id": "T51",
+  "engine_file": "battles/T51_phuc_kich_noi_bang_1288.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV098",
+    "tuong_A_NV101",
+    "tuong_B_NV112"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T51-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây trắng trên dải núi",
+      "beats": [
+        "Núi và thung lũng",
+        "Tiêu đề Nội Bàng, 1288",
+        "Hồi tưởng xa về Vạn Kiếp",
+        "Trở lại đường chân trời"
+      ],
+      "audio_direction": "Gió đồi, trống thưa",
+      "lines": [
+        {
+          "start": 15,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Thất bại của đạo thủy quân tại Bạch Đằng không phải toàn bộ câu chuyện kết thúc cuộc xâm lược. Các lực lượng trên bộ của quân Nguyên cũng phải rời Đại Việt. Tài liệu tổng hợp về cuộc chiến nhắc Nội Bàng trong số những vùng có giao chiến khi quân Nguyên rút đi.",
+          "label": "narration"
+        },
+        {
+          "start": 53,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Nội Bàng đã hiện diện trong câu chuyện năm một nghìn hai trăm tám mươi lăm, nhưng ở đây chúng ta đang nói đến cuộc chiến lần thứ ba.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Núi và thung lũng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Tiêu đề Nội Bàng, 1288"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hồi tưởng xa về Vạn Kiếp"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Trở lại đường chân trời"
+        }
+      ]
+    },
+    {
+      "id": "T51-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC40",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng hắt từ vách đá",
+      "beats": [
+        "Hai dân binh gặp nhau ở chỗ nghỉ",
+        "Một người mở bọc cơm",
+        "Chia phần nhỏ",
+        "Nhìn về làng phía xa"
+      ],
+      "audio_direction": "Tiếng lá và vải",
+      "lines": [
+        {
+          "start": 135,
+          "end": 139,
+          "speaker": "Quân lính",
+          "text": "Anh là người ở miền này à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 143,
+          "end": 152,
+          "speaker": "Quân lính",
+          "text": "Phải. Khi còn nhỏ tôi theo cha lên dốc, chưa bao giờ nghĩ nơi ấy lại có chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "speaker": "Quân lính",
+          "text": "Tôi ở xa hơn. Có tin yên là sẽ quay về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 166,
+          "end": 176,
+          "speaker": "Quân lính",
+          "text": "Nếu được về thì anh gửi lời cho nhà rằng người ở đây cũng chỉ mong cấy được một vụ lúa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 180,
+          "end": 188,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại tái dựng của người vô danh, không khẳng định một toán quân có thật.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Hai dân binh gặp nhau ở chỗ nghỉ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một người mở bọc cơm"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Chia phần nhỏ"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Nhìn về làng phía xa"
+        }
+      ]
+    },
+    {
+      "id": "T51-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC40",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh tản, nền mờ bảng tên",
+      "beats": [
+        "Tên Phạm Ngũ Lão",
+        "Tên Nguyễn Khoái đặt cạnh Bạch Đằng",
+        "Tên Thoát Hoan và dòng chữ cuộc chiến lần ba",
+        "Mờ hình đồi"
+      ],
+      "audio_direction": "Âm dây nhẹ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 275,
+          "speaker": "Ngọc Linh",
+          "text": "Phạm Ngũ Lão và Nguyễn Khoái là những tên tuổi gắn với nhà Trần trong cuộc kháng chiến. Tuy nhiên, phải phân biệt vai trò được ghi cụ thể ở từng trận với danh sách tướng của toàn chiến dịch. Toàn thư nhắc Nguyễn Khoái ở Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 306,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Nội Bàng, chưa đủ căn cứ để xác định hai người trực tiếp cùng chỉ huy như cách danh mục phim dự kiến. Kể đúng điều biết được tốt hơn kể đầy đủ điều chưa biết.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Phạm Ngũ Lão"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Nguyễn Khoái đặt cạnh Bạch Đằng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Tên Thoát Hoan và dòng chữ cuộc chiến lần ba"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mờ hình đồi"
+        }
+      ]
+    },
+    {
+      "id": "T51-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC40",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Bóng mây và ánh xiên",
+      "beats": [
+        "Dải cờ xa và chuyển động mờ",
+        "Khung núi tĩnh",
+        "Không gian vắng sau giao tranh",
+        "Một bó lúa tượng trưng"
+      ],
+      "audio_direction": "Trống ngắn rồi tiếng gió",
+      "lines": [
+        {
+          "start": 375,
+          "end": 395,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Nguyên gặp chống cự trong quá trình rút khỏi Đại Việt. Kết cục của chiến dịch là sự thất bại của mục đích xâm lược. Thoát Hoan thoát về phía nhà Nguyên nhưng không thể biến Đại Việt thành vùng thuộc quyền cai trị của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 399,
+          "end": 401,
+          "speaker": "Quân lính",
+          "text": "Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 405,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Đến đây, những trang sử về ba lần kháng chiến của nhà Trần có thể khép lại với nền độc lập được giữ vững.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Dải cờ xa và chuyển động mờ"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Khung núi tĩnh"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Không gian vắng sau giao tranh"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Một bó lúa tượng trưng"
+        }
+      ]
+    },
+    {
+      "id": "T51-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng ấm sang ánh mùa mới",
+      "beats": [
+        "Làng ngoài thung lũng",
+        "Người đi giữa ruộng",
+        "Màn hình ghi 1258, 1285, 1288",
+        "Hòa cảnh thành đá thế kỷ XV"
+      ],
+      "audio_direction": "Nhạc bình hòa, ngừng giữa hai thời đại",
+      "lines": [
+        {
+          "start": 495,
+          "end": 521,
+          "speaker": "Ngọc Linh",
+          "text": "Ba lần thử thách diễn ra trong thế kỷ mười ba. Thắng lợi của nhà Trần là một phần quan trọng của lịch sử đất nước. Nhưng các triều đại đều biến đổi theo thời gian. Hơn một thế kỷ sau, khi nhà Hồ thay nhà Trần, một cuộc xâm lược khác từ phương Bắc sẽ đặt nền tự chủ trước tình thế hiểm nghèo.",
+          "label": "narration"
+        },
+        {
+          "start": 536,
+          "end": 544,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một câu chuyện mới, không phải sự tiếp diễn trực tiếp của trận Nội Bàng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Làng ngoài thung lũng"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Người đi giữa ruộng"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Màn hình ghi 1258, 1285, 1288"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa cảnh thành đá thế kỷ XV"
+        }
+      ]
+    }
+  ]
+}

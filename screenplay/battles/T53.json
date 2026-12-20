@@ -1,0 +1,372 @@
+{
+  "id": "T53",
+  "asset_ids": [
+    "BC42",
+    "K18",
+    "K20",
+    "NV123",
+    "NV125"
+  ],
+  "sources": [
+    "S60",
+    "S62"
+  ],
+  "context": "Tháng 3 âm lịch năm 1407, Hồ Nguyên Trừng, Hồ Đỗ, Đỗ Mãn tham gia tiến công ở Hàm Tử sau Đa Bang.",
+  "outcome": "Quân nhà Hồ thất bại, thế chống giữ ngày càng suy yếu; cuộc xâm lược dẫn tới nhà Hồ sụp đổ.",
+  "historical_limits": "Không trùng T41 Hàm Tử 1285 hoặc Hàm Tử 1409 của Hậu Trần; không bỏ vai trò Hồ Đỗ, Đỗ Mãn dù thiếu asset riêng.",
+  "pronunciation": "Hàm Tử; Hồ Đỗ; Đỗ Mãn; Hồ Nguyên Trừng.",
+  "issues": [
+    "Thiếu mã xác nhận Hồ Đỗ, Đỗ Mãn, Nguyễn Công Chửng; chỉ nêu tên MC, không giả ID."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S62 ghi mục 1407 với danh sách tướng"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Thất bại sau hy vọng phản công"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu đúng các Hàm Tử khác nhau"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Tái dựng việc dân mất gia đình"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Không gian sông, bao lương"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Tách 1285/1407/1409"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Thiếu NV phụ, preset chưa nối"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước tính"
+    }
+  },
+  "minutes": 10,
+  "title": "Hàm Tử 1407",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P33",
+  "engine_id": "T53",
+  "engine_file": "battles/T53_ham_tu_1407.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV123"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T53-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mặt sông lạnh trong mây",
+      "beats": [
+        "Bãi sông Hàm Tử",
+        "Chữ 1407, nhà Hồ",
+        "Hòa mờ Đa Bang",
+        "Trở lại bến"
+      ],
+      "audio_direction": "Nước, nhạc trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Hàm Tử đã từng được nhắc trong lịch sử chống Nguyên của nhà Trần. Hơn một thế kỷ sau, năm một nghìn bốn trăm linh bảy, nơi ấy lại liên quan đến cuộc chiến chống Minh. Bấy giờ nhà Hồ đã chịu thất bại lớn ở Đa Bang.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Hồ Nguyên Trừng cùng Hồ Đỗ, Đỗ Mãn tìm cách chống lại quân Minh ở Hàm Tử. Cuộc chiến vẫn chưa kết thúc, và những người mất quê nhà còn tìm đến lực lượng kháng cự.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Bãi sông Hàm Tử"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ 1407, nhà Hồ"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hòa mờ Đa Bang"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Trở lại bến"
+        }
+      ]
+    },
+    {
+      "id": "T53-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC42",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh dội nước lên mặt người",
+      "beats": [
+        "Một người đặt túi gạo xuống bến",
+        "Hồ Nguyên Trừng lắng nghe",
+        "Chiếc nón ướt đặt bên",
+        "Khung nhìn ngang"
+      ],
+      "audio_direction": "Tiếng nước, giấy và vải",
+      "lines": [
+        {
+          "start": 135,
+          "end": 143,
+          "speaker": "Quân lính",
+          "text": "Tâu tướng quốc, tôi không biết gia đình đã đi về đâu. Căn nhà chỉ còn trống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147,
+          "end": 150,
+          "speaker": "NV123",
+          "text": "Ngươi đã tìm tin chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 154,
+          "end": 164,
+          "speaker": "Quân lính",
+          "text": "Tìm rồi nhưng chẳng ai nói chắc được. Tôi muốn góp sức, chứ cứ chờ thì không biết chờ đến bao giờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168,
+          "end": 178,
+          "speaker": "NV123",
+          "text": "Ta không thể hứa điều chưa biết. Nhưng việc của nhà nước phải là giữ cho người dân còn đường trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 190,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại hư cấu, dựa trên bối cảnh dân chịu cảnh mất mát mà sử ghi.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Một người đặt túi gạo xuống bến"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Hồ Nguyên Trừng lắng nghe"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Chiếc nón ướt đặt bên"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Khung nhìn ngang"
+        }
+      ]
+    },
+    {
+      "id": "T53-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC42",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lạnh trên mặt nước",
+      "beats": [
+        "Các tên Hồ Đỗ, Đỗ Mãn, Hồ Nguyên Trừng",
+        "Cờ và vải áo thời Hồ quy ước",
+        "Thuyền và bờ sông tượng trưng",
+        "Mưa nhẹ"
+      ],
+      "audio_direction": "Gió, nhịp trống tăng",
+      "lines": [
+        {
+          "start": 255,
+          "end": 275,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép việc quân nhà Hồ tập hợp ở Hàm Tử, có cả lực lượng trên sông và trên bờ. Những nhân vật được ghi tên không chỉ có Hồ Nguyên Trừng. Đây là cuộc cố gắng chống trả sau khi thế phòng thủ đã lung lay.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Không thể lấy số người được sử ghi hoặc số người trong ảnh phục dựng làm con số đã kiểm chứng độc lập. Và không nên lấy kết quả của một trận ở cùng địa danh trong quá khứ để dự đoán trận này.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Các tên Hồ Đỗ, Đỗ Mãn, Hồ Nguyên Trừng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cờ và vải áo thời Hồ quy ước"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Thuyền và bờ sông tượng trưng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mưa nhẹ"
+        }
+      ]
+    },
+    {
+      "id": "T53-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC42",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời chì, khói mờ hậu cảnh",
+      "beats": [
+        "Cờ chuyển động trên sông",
+        "Màn mưa nhỏ",
+        "Cận bùn và thuyền ở khoảng xa",
+        "Hình ảnh trống sau giao chiến"
+      ],
+      "audio_direction": "Trống ngắn, mưa, âm tắt",
+      "lines": [
+        {
+          "start": 375,
+          "end": 388,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc giao tranh kết thúc bất lợi cho quân nhà Hồ. Lực lượng chống cự bị tổn thất và tình hình chính trị, quân sự ngày càng nguy cấp.",
+          "label": "narration"
+        },
+        {
+          "start": 392,
+          "end": 394,
+          "speaker": "Quân lính",
+          "text": "Giữ nhau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 398,
+          "end": 417,
+          "speaker": "Ngọc Linh",
+          "text": "Những người cố gắng bảo vệ đất nước trong trận này không thể thay đổi kết cục chung. Lịch sử sau đó chứng kiến triều Hồ sụp đổ. Nhưng sự sụp đổ của một triều đại không đồng nghĩa ý chí chống ngoại xâm biến mất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ chuyển động trên sông"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Màn mưa nhỏ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cận bùn và thuyền ở khoảng xa"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hình ảnh trống sau giao chiến"
+        }
+      ]
+    },
+    {
+      "id": "T53-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều xám chuyển xanh",
+      "beats": [
+        "Bến sông yên tĩnh",
+        "Chữ nhà Minh đặt quyền cai trị",
+        "Hình ảnh xa vùng Nghệ An",
+        "Tên Giản Định"
+      ],
+      "audio_direction": "Nhạc dây buồn, một nốt mở",
+      "lines": [
+        {
+          "start": 495,
+          "end": 513,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm linh bảy đưa Đại Việt vào thời kỳ bị nhà Minh cai trị. Nhưng ngay trong năm ấy, những lực lượng chống Minh mới đã nổi dậy, trong đó có phong trào dưới danh nghĩa khôi phục nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 528,
+          "end": 543,
+          "speaker": "Ngọc Linh",
+          "text": "Người đứng đầu một chặng đầu là Trần Ngỗi, tức Giản Định Đế. Và một trong những tướng quan trọng của ông là Đặng Tất. Họ sẽ đưa chúng ta đến Bô Cô năm sau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Bến sông yên tĩnh"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chữ nhà Minh đặt quyền cai trị"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Hình ảnh xa vùng Nghệ An"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Tên Giản Định"
+        }
+      ]
+    }
+  ]
+}

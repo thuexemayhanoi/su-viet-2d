@@ -1,0 +1,579 @@
+{
+  "id": "T52",
+  "asset_ids": [
+    "BC48",
+    "K18",
+    "K20",
+    "NV122",
+    "NV123",
+    "NV124",
+    "NV125",
+    "NV126"
+  ],
+  "sources": [
+    "S60",
+    "S61",
+    "S62"
+  ],
+  "context": "Nhà Hồ đổi quốc hiệu Đại Ngu năm 1400. Quân Minh tiến công năm 1406; thành Đa Bang thất thủ tháng 12 âm lịch Bính Tuất, thuộc đầu 1407 theo dương lịch.",
+  "outcome": "Thành Đa Bang thất thủ, phòng tuyến nhà Hồ bị phá vỡ; chiến tranh tiếp diễn trong năm 1407.",
+  "historical_limits": "Không coi niên đại 1406 theo lịch âm là lỗi tuyệt đối. Toàn thư và tường thuật phía Minh có khác biệt chi tiết; không xác nhận hướng tấn công hay mẫu vũ khí. Hồ Nguyên Trừng là nhân vật chủ chốt của nhà Hồ nhưng chưa xác định ở ngay thành trong cảnh thất thủ.",
+  "pronunciation": "Đa Bang; Hồ Nguyên Trừng; Đại Ngu; Mộc Thạnh; Trương Phụ.",
+  "issues": [
+    "Bible ghi 1406, cần chú thích âm lịch; Nguyễn Tông Đỗ và Hồ Xạ không có ID xác nhận, chỉ gọi trong MC."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S61 chính sử, S60 tổng hợp, S62 năm sau"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Chính trị, lòng dân, thất thủ"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC làm rõ quốc hiệu và lịch"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Tái dựng nỗi lo của nhà Hồ"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thành đất/đá và sông"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không đặt Trừng trực tiếp ở thành"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Kit Hồ/Minh cần đối chứng, không sửa engine"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline đủ 16 phút"
+    }
+  },
+  "minutes": 16,
+  "title": "Thành Đa Bang",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P33",
+  "engine_id": "T52",
+  "engine_file": "battles/T52_thanh_da_bang.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV123",
+    "tuong_B_NV125",
+    "tuong_B_NV126"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T52-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC48",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng mùa đông, sương",
+      "beats": [
+        "Thành và đồng bãi sông",
+        "Chữ Đại Ngu 1400",
+        "Mây đổi qua các mùa",
+        "Tên Đa Bang"
+      ],
+      "audio_direction": "Trống thấp, gió",
+      "lines": [
+        {
+          "start": 15,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm, Hồ Quý Ly thay nhà Trần, lập triều Hồ và đặt quốc hiệu Đại Ngu. Những thay đổi về chính trị, kinh tế và quân sự diễn ra trong thời gian ngắn. Nhưng sự chuyển ngôi cũng để lại những bất ổn.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm linh sáu, nhà Minh đưa quân xâm lược. Thành Đa Bang thuộc hệ thống phòng bị miền bắc, trở thành một trong những địa danh quan trọng của cuộc chiến chống Minh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Thành và đồng bãi sông"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Đại Ngu 1400"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Mây đổi qua các mùa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Tên Đa Bang"
+        }
+      ]
+    },
+    {
+      "id": "T52-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC48",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh đèn mềm, nền tối nội thất biểu trưng",
+      "beats": [
+        "Hồ Quý Ly xem sổ",
+        "Hồ Nguyên Trừng đặt bản tâu xuống",
+        "Khoảng trống giữa hai người",
+        "Cận bàn tay bên nghiên"
+      ],
+      "audio_direction": "Giấy, mộc âm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "NV122",
+          "text": "Ta đã dành bao công sức sửa việc nước. Giờ phải giữ lấy cơ nghiệp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 156,
+          "speaker": "NV123",
+          "text": "Những công việc lớn cần thời gian, thưa phụ hoàng. Người dân chưa kịp hiểu hết điều triều đình mong muốn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 160,
+          "end": 164,
+          "speaker": "NV122",
+          "text": "Vậy còn việc chống ngoại xâm?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168,
+          "end": 178,
+          "speaker": "NV123",
+          "text": "Trọng trách ấy không thể chỉ đặt lên vách thành. Còn ở việc người bên trong có cùng một lòng hay không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 190,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại tái dựng bối cảnh lo lắng về lòng dân, không trích nguyên văn sử.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Hồ Quý Ly xem sổ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Hồ Nguyên Trừng đặt bản tâu xuống"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Khoảng trống giữa hai người"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận bàn tay bên nghiên"
+        }
+      ]
+    },
+    {
+      "id": "T52-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC48",
+      "camera": "close",
+      "label": "historical",
+      "light": "Sáng lạnh trên mặt thành",
+      "beats": [
+        "Bề mặt thành minh họa",
+        "Vết bụi trên áo binh",
+        "Tên Hồ Xạ, Nguyễn Tông Đỗ bằng chữ",
+        "Cờ hai triều ở nền tách biệt"
+      ],
+      "audio_direction": "Gió, tiếng bước chân",
+      "lines": [
+        {
+          "start": 255,
+          "end": 274,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Hồ có những nỗ lực đáng kể về phòng thủ. Thành Đa Bang, trong chú thích bản dịch Toàn thư, được liên hệ với vùng Ba Vì ngày nay. Sử ghi các tướng và quân sĩ được giao phòng giữ ở nhiều địa bàn.",
+          "label": "narration"
+        },
+        {
+          "start": 289,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Hồ Nguyên Trừng giữ trọng trách trong triều, nhưng ghi chép không cho phép đặt ông ở mọi vị trí của trận đánh. Hình ảnh thành ở đây là phục dựng minh họa, chưa có đủ chứng cứ về từng kiến trúc.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Bề mặt thành minh họa"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Vết bụi trên áo binh"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Tên Hồ Xạ, Nguyễn Tông Đỗ bằng chữ"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cờ hai triều ở nền tách biệt"
+        }
+      ]
+    },
+    {
+      "id": "T52-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC48",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh xám, lớp áo mờ",
+      "beats": [
+        "Quân sĩ áp tay vào mặt tường lạnh",
+        "Một người nhìn mái nhà xa",
+        "Đội quân Hồ nghỉ cạnh thành",
+        "Cận mắt người lính"
+      ],
+      "audio_direction": "Gió lạnh, tiếng bước chân",
+      "lines": [
+        {
+          "start": 375,
+          "end": 383,
+          "speaker": "Quân lính",
+          "text": "Đêm trước mẹ tôi đem cho một miếng vải lót áo. Bảo lạnh thì nhớ mặc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 387,
+          "end": 393,
+          "speaker": "Quân lính",
+          "text": "Tôi mang từ nhà cái túi nhỏ, trong túi có chút gạo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397,
+          "end": 401,
+          "speaker": "Quân lính",
+          "text": "Anh nghĩ thành có giữ được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 405,
+          "end": 412,
+          "speaker": "Quân lính",
+          "text": "Ta làm việc được giao. Còn chuyện ấy, không ai ở đây dám biết trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 416,
+          "end": 427,
+          "speaker": "Ngọc Linh",
+          "text": "Không có tên người lính nào trong cảnh ghi lại từ sử. Đây là cách hình dung đời sống quân ngũ giữa thời biến động.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Quân sĩ áp tay vào mặt tường lạnh"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Một người nhìn mái nhà xa"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Đội quân Hồ nghỉ cạnh thành"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cận mắt người lính"
+        }
+      ]
+    },
+    {
+      "id": "T52-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC48",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây nặng phủ toàn cảnh",
+      "beats": [
+        "Cờ nhà Hồ và nhà Minh ở hai lớp không gian",
+        "Khói bụi khái quát giao chiến",
+        "Bề mặt thành mờ",
+        "Cờ nhà Hồ khuất dần"
+      ],
+      "audio_direction": "Trống và gió, ngắt đột ngột",
+      "lines": [
+        {
+          "start": 495,
+          "end": 513,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Minh do Trương Phụ, Mộc Thạnh giữ vai trò chỉ huy lớn. Cuộc giao tranh tại Đa Bang diễn ra dữ dội và cuối cùng thành thất thủ. Toàn thư mô tả sự đổ vỡ của lực lượng phòng thủ sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 528,
+          "end": 548,
+          "speaker": "Ngọc Linh",
+          "text": "Những tài liệu từ hai phía có thể khác biệt về chi tiết trận đánh. Ta không biến những mô tả ấy thành một hoạt cảnh xác quyết từng động tác. Kết quả là điểm rõ ràng: phòng tuyến quan trọng của nhà Hồ bị phá vỡ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Cờ nhà Hồ và nhà Minh ở hai lớp không gian"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Khói bụi khái quát giao chiến"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Bề mặt thành mờ"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Cờ nhà Hồ khuất dần"
+        }
+      ]
+    },
+    {
+      "id": "T52-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC48",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh nhạt trên tay áo",
+      "beats": [
+        "Người lính giữ chiếc túi vải",
+        "Nhìn người khác tựa vào nhau",
+        "Khoảng trống thành phía sau",
+        "Chuyển sang buổi sáng im"
+      ],
+      "audio_direction": "Tiếng thở, gió trầm",
+      "lines": [
+        {
+          "start": 615,
+          "end": 621,
+          "speaker": "Quân lính",
+          "text": "Túi gạo còn đấy mà tôi cứ tưởng đã đánh rơi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 625,
+          "end": 630,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy. Có khi ngày tới còn cần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 634,
+          "end": 639,
+          "speaker": "Quân lính",
+          "text": "Chúng ta đã cố hết sức rồi chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 643,
+          "end": 650,
+          "speaker": "Quân lính",
+          "text": "Chỉ biết còn việc phải làm; giữ cho nhau được sống đến ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 654,
+          "end": 669,
+          "speaker": "Ngọc Linh",
+          "text": "Thất thủ không có nghĩa những người chống cự đã không hy sinh công sức. Nhìn lịch sử cần phân biệt nỗ lực con người và kết quả chính trị, quân sự cuối cùng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Người lính giữ chiếc túi vải"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Nhìn người khác tựa vào nhau"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Khoảng trống thành phía sau"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển sang buổi sáng im"
+        }
+      ]
+    },
+    {
+      "id": "T52-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC48",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Lạnh, ánh ngày yếu",
+      "beats": [
+        "Chữ Bính Tuất và tháng 12 âm lịch",
+        "Chữ đầu 1407 dương lịch",
+        "Khung thành cách điệu",
+        "Hòa cảnh sông"
+      ],
+      "audio_direction": "Một âm mộc, nhạc dây",
+      "lines": [
+        {
+          "start": 735,
+          "end": 751,
+          "speaker": "Ngọc Linh",
+          "text": "Danh mục phim ghi Đa Bang năm một nghìn bốn trăm linh sáu. Chính sử xếp sự kiện vào tháng chạp năm Bính Tuất. Khi quy đổi sang dương lịch, thời điểm ấy nằm trong đầu năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 766,
+          "end": 782,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là lý do các tài liệu có thể ghi hai năm liền nhau mà không nói về hai trận khác nhau. Thời lịch cũ cần được hiểu đúng trước khi kết luận một mốc thời gian sai lệch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Chữ Bính Tuất và tháng 12 âm lịch"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chữ đầu 1407 dương lịch"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Khung thành cách điệu"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Hòa cảnh sông"
+        }
+      ]
+    },
+    {
+      "id": "T52-S08",
+      "start": 840,
+      "end": 960,
+      "setting": "BC48",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bầu trời chuyển sáng trên mặt nước",
+      "beats": [
+        "Thành lùi khỏi khuôn hình",
+        "Sông và bãi bồi chiếm diện tích lớn",
+        "Chữ Hàm Tử 1407",
+        "Nhịp hình mở"
+      ],
+      "audio_direction": "Sông, dây trầm nối cảnh",
+      "lines": [
+        {
+          "start": 855,
+          "end": 876,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Đa Bang, nhà Hồ không chấm dứt chống cự ngay. Cuộc chiến tiếp tục qua các vùng sông và đồng bằng. Hàm Tử, địa danh từng gắn với chiến thắng nhà Trần năm một nghìn hai trăm tám mươi lăm, nay lại xuất hiện trong một hoàn cảnh khác.",
+          "label": "narration"
+        },
+        {
+          "start": 891,
+          "end": 905,
+          "speaker": "Ngọc Linh",
+          "text": "Không phải cứ trở lại nơi từng thắng trận là lịch sử lặp lại. Tình thế của nhà Hồ đầy khó khăn, và câu chuyện Hàm Tử sẽ cho thấy điều đó.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Thành lùi khỏi khuôn hình"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Sông và bãi bồi chiếm diện tích lớn"
+        },
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Chữ Hàm Tử 1407"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Nhịp hình mở"
+        }
+      ]
+    }
+  ]
+}

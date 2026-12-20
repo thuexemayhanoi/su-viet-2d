@@ -1,0 +1,571 @@
+{
+  "id": "T54",
+  "asset_ids": [
+    "BC50",
+    "K19",
+    "K20",
+    "NV126",
+    "NV127",
+    "NV129",
+    "NV130",
+    "NV131"
+  ],
+  "sources": [
+    "S62",
+    "S63"
+  ],
+  "context": "Hậu Trần do Giản Định Đế Trần Ngỗi đứng đầu; Đặng Tất tập hợp lực lượng chống Minh. Thắng lợi Bô Cô tháng 12 năm Mậu Tý 1408 âm lịch.",
+  "outcome": "Đặng Tất đánh bại quân Minh tại Bô Cô, Mộc Thạnh thoát; bất đồng sau chiến thắng và việc Giản Định giết Đặng Tất, Nguyễn Cảnh Chân năm 1409 làm suy yếu phong trào.",
+  "historical_limits": "Sử thần có cách đánh giá khác nhau về bất đồng sau trận; không phóng tác biện pháp quân sự, không dùng quân số ghi trong sử như số đã kiểm chứng.",
+  "pronunciation": "Bô Cô, cũng viết Bồ Cô; Đặng Tất; Trần Ngỗi; Nguyễn Cảnh Chân; Mộc Thạnh.",
+  "issues": [
+    "Cần bản đồ bến cổ và đối chiếu lịch dương; dùng BC50 theo Bible."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "Toàn thư ghi kết quả, hai bình luận sử thần; S63 nghiên cứu"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Thắng trận và rạn nứt chính trị"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích ý kiến bất đồng"
+    },
+    "dialogue": {
+      "score": 8.5,
+      "evidence": "Đối thoại phù hợp lựa chọn công–thận trọng"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Bến nước và triều nghị"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không đồng nhất Giản Định với Trùng Quang"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chưa adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "8 cảnh 16 phút dự kiến"
+    }
+  },
+  "minutes": 16,
+  "title": "Bô Cô",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P34",
+  "engine_id": "T54",
+  "engine_file": "battles/T54_bo_co.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV129",
+    "tuong_A_NV130",
+    "tuong_B_NV126",
+    "tuong_B_NV127"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T54-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC50",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng xám trên bến sông",
+      "beats": [
+        "Bến Bô Cô tượng trưng",
+        "Chữ 1408",
+        "Cảnh dân trở về mái nhà",
+        "Cờ Hậu Trần hiện"
+      ],
+      "audio_direction": "Nước, gió, dây mộc",
+      "lines": [
+        {
+          "start": 15,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Minh đặt quyền cai trị sau khi nhà Hồ thất bại. Những cuộc nổi dậy chống lại sự cai trị ấy xuất hiện, một trong số đó do Trần Ngỗi đứng đầu, lấy danh nghĩa nối lại nhà Trần. Ông được biết đến là Giản Định Đế.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những người giúp ông có Đặng Tất và Nguyễn Cảnh Chân. Năm một nghìn bốn trăm linh tám, lực lượng ấy giành một thắng lợi lớn ở Bô Cô.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Bến Bô Cô tượng trưng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ 1408"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cảnh dân trở về mái nhà"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Hậu Trần hiện"
+        }
+      ]
+    },
+    {
+      "id": "T54-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC50",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sông hắt dưới mui",
+      "beats": [
+        "Đặng Tất nhận lời thăm hỏi của Giản Định",
+        "Cảnh quân sĩ các lộ tập hợp tượng trưng",
+        "Hai người nhìn bến",
+        "Gương mặt trầm"
+      ],
+      "audio_direction": "Trống một phách, nước",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "NV129",
+          "text": "Quốc công, người từ các nơi đã đến. Có lẽ họ còn nhớ nhà Trần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 155,
+          "speaker": "NV130",
+          "text": "Họ cũng nhớ mái nhà của chính họ, thưa bệ hạ. Người ta mong thoát kiếp bị sai khiến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 165,
+          "speaker": "NV129",
+          "text": "Ta muốn chứng tỏ rằng cơ nghiệp xưa còn có thể dựng lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 169,
+          "end": 175,
+          "speaker": "NV130",
+          "text": "Muốn thế phải giữ được lòng tin của người đã đến theo mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 179,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại tái dựng đặt trong một phong trào khôi phục quyền tự chủ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Đặng Tất nhận lời thăm hỏi của Giản Định"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cảnh quân sĩ các lộ tập hợp tượng trưng"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hai người nhìn bến"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Gương mặt trầm"
+        }
+      ]
+    },
+    {
+      "id": "T54-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC50",
+      "camera": "close",
+      "label": "historical",
+      "light": "Gió mạnh, ánh đục",
+      "beats": [
+        "Cờ các lộ biểu trưng",
+        "Tên Đặng Tất",
+        "Mộc Thạnh, Lữ Nghị xuất hiện trên nền riêng",
+        "Cận mặt nước"
+      ],
+      "audio_direction": "Trống thưa tăng, gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép Đặng Tất tập hợp lực lượng từ nhiều lộ, được những người có chí hưởng ứng. Nhà Minh cử Mộc Thạnh đem quân đến đối đầu. Sử ghi cuộc giao tranh ở Bô Cô và vai trò Giản Định trong trận.",
+          "label": "narration"
+        },
+        {
+          "start": 288,
+          "end": 303,
+          "speaker": "Ngọc Linh",
+          "text": "Những nguồn cổ có thể ghi các con số rất lớn. Khi chưa đối chiếu chúng với nguồn khác, không nên kể các con số ấy như một phép đếm đã được xác nhận.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cờ các lộ biểu trưng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Đặng Tất"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Mộc Thạnh, Lữ Nghị xuất hiện trên nền riêng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cận mặt nước"
+        }
+      ]
+    },
+    {
+      "id": "T54-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC50",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây nặng, phản quang xám",
+      "beats": [
+        "Hai lực lượng trên vùng bãi và sông ở xa",
+        "Khói và bụi trong toàn cảnh",
+        "Cờ Hậu Trần rõ dần",
+        "Bến nước lắng xuống"
+      ],
+      "audio_direction": "Trống, tiếng hô, nước",
+      "lines": [
+        {
+          "start": 375,
+          "end": 390,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Hậu Trần giành thắng lợi tại Bô Cô. Tướng Minh Lữ Nghị tử trận và Mộc Thạnh thoát được. Kết quả ấy làm cho phong trào chống Minh có cơ hội phát triển mạnh hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 394,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Giữ vững non sông!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 401,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng điều xảy ra sau chiến thắng lại trở thành một trong những bi kịch của phong trào. Không phải vì đã thắng mà mọi người tự nhiên đồng ý với nhau về việc tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Hai lực lượng trên vùng bãi và sông ở xa"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Khói và bụi trong toàn cảnh"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cờ Hậu Trần rõ dần"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Bến nước lắng xuống"
+        }
+      ]
+    },
+    {
+      "id": "T54-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC50",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh cuối chiều chia hai gương mặt",
+      "beats": [
+        "Giản Định đứng cạnh bàn",
+        "Đặng Tất ngồi đối diện",
+        "Nguyễn Cảnh Chân im lặng",
+        "Một chén nước chưa chạm"
+      ],
+      "audio_direction": "Âm mộc ngắt, tiếng gió",
+      "lines": [
+        {
+          "start": 495,
+          "end": 502,
+          "speaker": "NV129",
+          "text": "Tin thắng đã đi xa. Trẫm muốn việc lớn phải thành từ cơ hội này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 506,
+          "end": 518,
+          "speaker": "NV130",
+          "text": "Thần hiểu lòng bệ hạ. Nhưng quân sĩ đã mệt và việc lương thực còn khó. Muốn giữ được thành quả phải cân nhắc cả ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 522,
+          "end": 526,
+          "speaker": "NV129",
+          "text": "Quốc công lo rằng trẫm nóng vội?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 530,
+          "end": 538,
+          "speaker": "NV131",
+          "text": "Điều đáng lo là ta không còn nghe nhau khi cùng theo đuổi một mục đích.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 542,
+          "end": 550,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại tái dựng từ sự bất đồng sử ghi, không phải biên bản triều nghị.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Giản Định đứng cạnh bàn"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Đặng Tất ngồi đối diện"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Nguyễn Cảnh Chân im lặng"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Một chén nước chưa chạm"
+        }
+      ]
+    },
+    {
+      "id": "T54-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC50",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh đèn trung tính",
+      "beats": [
+        "Hai trang sử biểu trưng đặt cạnh",
+        "Tên Phan Phu Tiên và Ngô Sĩ Liên",
+        "Chữ bất đồng và đánh giá",
+        "Cảnh quân sĩ nghỉ"
+      ],
+      "audio_direction": "Nhạc nhẹ, không dựng lời nguyên văn",
+      "lines": [
+        {
+          "start": 615,
+          "end": 634,
+          "speaker": "Ngọc Linh",
+          "text": "Phan Phu Tiên phê phán quyết định của Đặng Tất sau chiến thắng. Ngô Sĩ Liên, khi bình luận, lại nêu khả năng Đặng Tất có những lo lắng thực tế về lực lượng và lương thực. Hai nhận xét không hoàn toàn giống nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 649,
+          "end": 663,
+          "speaker": "Ngọc Linh",
+          "text": "Đọc lịch sử, ta nên nhìn cả hai để hiểu vấn đề không đơn giản. Không thể quả quyết cách nào chắc chắn thắng nếu một lựa chọn khác đã không xảy ra.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Hai trang sử biểu trưng đặt cạnh"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Tên Phan Phu Tiên và Ngô Sĩ Liên"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Chữ bất đồng và đánh giá"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Cảnh quân sĩ nghỉ"
+        }
+      ]
+    },
+    {
+      "id": "T54-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC50",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh nến tối dần",
+      "beats": [
+        "Ghế trống trên nền trung tính",
+        "Tên hai người Đặng Tất, Nguyễn Cảnh Chân",
+        "Mốc tháng 2 năm 1409",
+        "Bến sông phủ sương"
+      ],
+      "audio_direction": "Dây thấp, không hiệu ứng bạo lực",
+      "lines": [
+        {
+          "start": 735,
+          "end": 750,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu năm sau, Giản Định nghe lời gièm pha và giết Đặng Tất, Nguyễn Cảnh Chân. Hai người đã góp công lớn cho phong trào. Biến cố ấy làm nội bộ Hậu Trần thêm rạn nứt.",
+          "label": "narration"
+        },
+        {
+          "start": 765,
+          "end": 783,
+          "speaker": "Ngọc Linh",
+          "text": "Con của Đặng Tất là Đặng Dung, con Nguyễn Cảnh Chân là Nguyễn Cảnh Dị, về sau theo phò Trần Quý Khoáng, tức Trùng Quang Đế. Một lực lượng vừa có thắng lợi nay phải đối mặt với sự chia rẽ nghiêm trọng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Ghế trống trên nền trung tính"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Tên hai người Đặng Tất, Nguyễn Cảnh Chân"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Mốc tháng 2 năm 1409"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Bến sông phủ sương"
+        }
+      ]
+    },
+    {
+      "id": "T54-S08",
+      "start": 840,
+      "end": 960,
+      "setting": "BC50",
+      "camera": "wide",
+      "label": "dramatization",
+      "light": "Chiều chuyển đêm nhẹ",
+      "beats": [
+        "Quân sĩ ngồi ở bến",
+        "Nhặt một mảnh áo còn sót",
+        "Nhìn nước trôi",
+        "Hòa tối sang tên Đặng Dung"
+      ],
+      "audio_direction": "Sóng nhỏ, nhạc buồn",
+      "lines": [
+        {
+          "start": 855,
+          "end": 861,
+          "speaker": "Quân lính",
+          "text": "Hôm thắng trận, chúng tôi nghĩ tất cả đã gần xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 865,
+          "end": 869,
+          "speaker": "Quân lính",
+          "text": "Đến giờ vẫn chưa có ngày về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 873,
+          "end": 899,
+          "speaker": "Ngọc Linh",
+          "text": "Người lính trong cảnh là hư cấu, nhưng câu chuyện của Bô Cô nhắc đến một sự thật của lịch sử: thắng lợi quân sự không tự nó giải quyết được mâu thuẫn chính trị. Phong trào Hậu Trần tiếp tục trong hoàn cảnh khắc nghiệt. Đặng Dung, người con của vị tướng thắng trận Bô Cô, sẽ là nhân vật chính tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Quân sĩ ngồi ở bến"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Nhặt một mảnh áo còn sót"
+        },
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Nhìn nước trôi"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Hòa tối sang tên Đặng Dung"
+        }
+      ]
+    }
+  ]
+}

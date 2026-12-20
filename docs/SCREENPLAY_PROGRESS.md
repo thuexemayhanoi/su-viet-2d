@@ -53,3 +53,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 10 • T46–T50
 
 31 cảnh/61 phút mới; tổng 50/81 bản nháp văn học, 378 cảnh, 521 phút, 26.782 đơn vị từ. 42 DRAFT_REVIEW, 8 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 30 NOT_WRITTEN. 58 nguồn. T46 Khánh Dư thất lợi rồi thắng đoàn lương; không khẳng định Văn Hổ chết. T47 hồi cố Vạn Kiếp cuối 1287. T48 là montage chiến tranh nhân dân, không đặt tên một trận cụ thể khi thiếu sử liệu. T49 là đoạn mở T50. T50 12 cảnh/24 phút, đối chiếu Toàn thư mục Trùng Hưng 4 với bài tổng hợp S57 và nghiên cứu bãi cọc Cao Quỳ S59; phân biệt NV118 với dạng tên Tích Lệ Cơ Ngọc, không gán mọi bãi cọc vào một sơ đồ đã chứng minh. Chưa QA độc lập, chưa đo thời lượng đọc, không TEXT_QA_PASS. 0/50 phim dài. Kế tiếp T51–T55, khóa render/TTS/merge.
+
+## Lô 11 • T51–T55
+
+32 cảnh/64 phút mới; tổng 55/81 bản nháp, 410 cảnh, 585 phút, 29.343 đơn vị từ. 46 DRAFT_REVIEW, 9 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 25 NOT_WRITTEN. 62 nguồn. T51 chặn tích hợp vì thiếu đối chứng gán Phạm Ngũ Lão và Nguyễn Khoái cùng chỉ huy Nội Bàng 1288; phân biệt ghi chép Nguyễn Khoái ở Bạch Đằng. T52 ghi tháng 12 Bính Tuất thuộc 1407 dương lịch, giữ niên đại gốc trong Bible; T53 tách Hàm Tử 1407 khỏi 1285 và 1409. T54 ghi chính sử về bất đồng Giản Định–Đặng Tất và hai cách bình luận sử thần, biến cố 1409. T55 ghi dạng địa danh Sái Già/Thái Đà và thiếu ID Nguyễn Súy, không tạo ID. Validator qua, không TEXT_QA_PASS; 0/50 phim dài. Tiếp theo T56–T60, từ Hậu Trần sang Lam Sơn. Không render/TTS/merge.
