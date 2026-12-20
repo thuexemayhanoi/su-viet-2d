@@ -1873,7 +1873,7 @@
   "kind": "animals",
   "ten": "Ngựa chiến phương Bắc",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
@@ -1965,7 +1965,7 @@
   "kind": "animals",
   "ten": "Cá sấu đầm lầy",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
@@ -4292,7 +4292,7 @@
   "kind": "characters",
   "ten": "Triệu Túc",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -5655,7 +5655,7 @@
   "kind": "characters",
   "ten": "Hoàng tử Chiêu Văn",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -5851,7 +5851,7 @@
   "kind": "characters",
   "ten": "Vương An Thạch",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -5880,7 +5880,7 @@
   "kind": "characters",
   "ten": "Lê Phụ Trần",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -5909,7 +5909,7 @@
   "kind": "characters",
   "ten": "Tống Thần Tông",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -5938,7 +5938,7 @@
   "kind": "characters",
   "ten": "Trần Bình Trọng",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -6143,7 +6143,7 @@
   "kind": "characters",
   "ten": "Đỗ Hành",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6173,7 +6173,7 @@
   "kind": "characters",
   "ten": "Dã Tượng",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6203,7 +6203,7 @@
   "kind": "characters",
   "ten": "Trần Ích Tắc",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -6357,7 +6357,7 @@
   "kind": "characters",
   "ten": "Trần Kiện",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -8177,7 +8177,7 @@
   "kind": "settings",
   "ten": "Rừng núi Cấm Khê",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9213,7 +9213,7 @@
   "kind": "settings",
   "ten": "Bến Hàm Tử",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9242,7 +9242,7 @@
   "kind": "settings",
   "ten": "Bến Chương Dương",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9300,7 +9300,7 @@
   "kind": "settings",
   "ten": "Vân Đồn (vịnh đảo đá)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9327,7 +9327,7 @@
   "kind": "settings",
   "ten": "Chiêu Lăng",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9359,7 +9359,7 @@
   "kind": "settings",
   "ten": "Sông Hóa Giang",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9389,7 +9389,7 @@
   "kind": "settings",
   "ten": "Thành Đa Bang",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 7,
    "Cây cối, thiên nhiên": 7,
@@ -9415,7 +9415,7 @@
   "kind": "settings",
   "ten": "Thành Tây Đô",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 7,
    "Cây cối, thiên nhiên": 6,
@@ -9442,7 +9442,7 @@
   "kind": "settings",
   "ten": "Bô Cô (Nam Định)",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 7,
@@ -9469,7 +9469,7 @@
   "kind": "settings",
   "ten": "Nghệ An – Hóa Châu",
   "ok": true,
-  "nguong": 5,
+  "nguong": 6,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
