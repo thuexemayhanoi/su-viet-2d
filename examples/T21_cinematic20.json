@@ -1,0 +1,678 @@
+{
+  "id": "T21_cinematic20",
+  "film": "P13",
+  "title": "Bạch Đằng 938 – thử camera và ánh sáng",
+  "setting": "BC22",
+  "preset": "river_estuary",
+  "time_of_day": "dawn",
+  "duration": 20,
+  "seed": 938,
+  "width": 420,
+  "water": [
+    6,
+    40
+  ],
+  "cam_h": 25,
+  "stake_safe_teams": [
+    "A"
+  ],
+  "stakes": {
+    "x": [
+      150,
+      255
+    ],
+    "z": [
+      10,
+      36
+    ],
+    "count": 150,
+    "top": -0.35
+  },
+  "tide": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      6.923,
+      1.0
+    ],
+    [
+      10.385,
+      0.12
+    ],
+    [
+      19.231,
+      0.1
+    ]
+  ],
+  "camera": [
+    [
+      0.0,
+      [
+        90,
+        25,
+        0.55
+      ]
+    ],
+    [
+      3.077,
+      [
+        95,
+        25,
+        0.55
+      ]
+    ],
+    [
+      5.0,
+      [
+        150,
+        22,
+        0.75
+      ]
+    ],
+    [
+      6.923,
+      [
+        175,
+        24,
+        0.58
+      ]
+    ],
+    [
+      8.846,
+      [
+        200,
+        24,
+        0.5
+      ]
+    ],
+    [
+      10.385,
+      [
+        212,
+        15,
+        1.05
+      ]
+    ],
+    [
+      11.923,
+      [
+        200,
+        12,
+        1.75
+      ]
+    ],
+    [
+      13.462,
+      [
+        222,
+        19,
+        1.0
+      ]
+    ],
+    [
+      15.769,
+      [
+        205,
+        26,
+        0.5
+      ]
+    ],
+    [
+      19.231,
+      [
+        210,
+        27,
+        0.47
+      ]
+    ],
+    [
+      20.0,
+      [
+        211,
+        27,
+        0.46
+      ]
+    ]
+  ],
+  "shake": [
+    [
+      0.0,
+      0
+    ],
+    [
+      9.231,
+      0
+    ],
+    [
+      10.0,
+      0.7
+    ],
+    [
+      11.154,
+      0
+    ]
+  ],
+  "smoke_sky": [
+    [
+      0.0,
+      0
+    ],
+    [
+      10.385,
+      0
+    ],
+    [
+      14.615,
+      0.5
+    ],
+    [
+      19.231,
+      0.6
+    ]
+  ],
+  "fade": [
+    [
+      0.0,
+      1
+    ],
+    [
+      0.308,
+      0
+    ],
+    [
+      19.462,
+      0
+    ],
+    [
+      20.0,
+      1
+    ]
+  ],
+  "groups": [
+    {
+      "id": "nh_tower",
+      "team": "B",
+      "kit": "K11",
+      "unit": "boat_tower",
+      "count": 8,
+      "rows": 3,
+      "area": [
+        40,
+        140,
+        14,
+        34
+      ],
+      "facing": 1,
+      "jitter": 3
+    },
+    {
+      "id": "nh_light",
+      "team": "B",
+      "kit": "K11",
+      "unit": "boat_light",
+      "count": 8,
+      "rows": 4,
+      "area": [
+        20,
+        150,
+        9,
+        37
+      ],
+      "facing": 1,
+      "jitter": 3
+    },
+    {
+      "id": "nh_chu",
+      "team": "B",
+      "kit": "K11",
+      "unit": "boat_tower",
+      "count": 1,
+      "area": [
+        110,
+        110,
+        24,
+        24
+      ],
+      "facing": 1,
+      "jitter": 0
+    },
+    {
+      "id": "viet_moi",
+      "team": "A",
+      "kit": "K10",
+      "unit": "boat_light",
+      "count": 5,
+      "rows": 2,
+      "area": [
+        160,
+        200,
+        16,
+        30
+      ],
+      "facing": -1,
+      "jitter": 2
+    },
+    {
+      "id": "viet_chu",
+      "team": "A",
+      "kit": "K10",
+      "unit": "boat_light",
+      "count": 10,
+      "rows": 3,
+      "area": [
+        345,
+        405,
+        12,
+        34
+      ],
+      "facing": -1,
+      "jitter": 2,
+      "appear": 7.692
+    },
+    {
+      "id": "viet_cung",
+      "team": "A",
+      "kit": "K10",
+      "unit": "archer",
+      "count": 150,
+      "rows": 3,
+      "area": [
+        140,
+        270,
+        41.5,
+        45
+      ],
+      "facing": -1,
+      "appear": 8.462
+    },
+    {
+      "id": "viet_giao",
+      "team": "A",
+      "kit": "K10",
+      "unit": "spear",
+      "count": 90,
+      "rows": 2,
+      "area": [
+        150,
+        250,
+        1,
+        4
+      ],
+      "facing": 1,
+      "appear": 8.462
+    },
+    {
+      "id": "viet_co",
+      "team": "A",
+      "kit": "K10",
+      "unit": "flag",
+      "count": 5,
+      "rows": 1,
+      "area": [
+        160,
+        240,
+        4.5,
+        5
+      ],
+      "facing": 1,
+      "appear": 8.462
+    },
+    {
+      "id": "ngo_quyen",
+      "team": "A",
+      "kit": "K10",
+      "unit": "general",
+      "count": 1,
+      "area": [
+        205,
+        205,
+        2.5,
+        2.5
+      ],
+      "facing": 1,
+      "appear": 8.462
+    },
+    {
+      "id": "tuong_A_NV054",
+      "team": "A",
+      "kit": "K10",
+      "unit": "NV054",
+      "count": 1,
+      "rows": 1,
+      "area": [
+        273,
+        275,
+        42.25,
+        44.25
+      ],
+      "facing": -1
+    }
+  ],
+  "props": [],
+  "events": [
+    {
+      "t": 3.077,
+      "type": "order",
+      "group": [
+        "nh_tower",
+        "nh_light",
+        "nh_chu"
+      ],
+      "to": [
+        205,
+        23
+      ],
+      "run": true,
+      "speed": 4.9399999999999995
+    },
+    {
+      "t": 3.077,
+      "type": "order",
+      "group": "viet_moi",
+      "to": [
+        140,
+        23
+      ],
+      "run": true,
+      "speed": 2.5999999999999996
+    },
+    {
+      "t": 4.231,
+      "type": "order",
+      "group": "viet_moi",
+      "to": [
+        372,
+        23
+      ],
+      "run": true,
+      "speed": 8.32
+    },
+    {
+      "t": 8.462,
+      "type": "order",
+      "group": [
+        "viet_giao",
+        "viet_co",
+        "ngo_quyen"
+      ],
+      "order": "hold",
+      "to": [
+        200,
+        2.5
+      ]
+    },
+    {
+      "t": 8.462,
+      "type": "order",
+      "group": [
+        "viet_cung",
+        "tuong_A_NV054"
+      ],
+      "order": "hold",
+      "shoot": false,
+      "keep": false
+    },
+    {
+      "t": 9.231,
+      "type": "order",
+      "group": "viet_chu",
+      "to": [
+        285,
+        23
+      ],
+      "run": true,
+      "speed": 4.16
+    },
+    {
+      "t": 9.615,
+      "type": "volley",
+      "group": "viet_cung",
+      "target": "nh_tower",
+      "n": 45,
+      "fire": true,
+      "hit": 1.0
+    },
+    {
+      "t": 9.615,
+      "type": "volley",
+      "group": "tuong_A_NV054",
+      "target": "nh_tower",
+      "n": 45,
+      "fire": true,
+      "hit": 1.0
+    },
+    {
+      "t": 10.0,
+      "type": "order",
+      "group": [
+        "nh_tower",
+        "nh_light"
+      ],
+      "order": "flee",
+      "dir": -1,
+      "speed": 3.1199999999999997
+    },
+    {
+      "t": 10.577,
+      "type": "volley",
+      "group": "viet_cung",
+      "target": "nh_light",
+      "n": 45,
+      "fire": true
+    },
+    {
+      "t": 10.577,
+      "type": "volley",
+      "group": "tuong_A_NV054",
+      "target": "nh_light",
+      "n": 45,
+      "fire": true
+    },
+    {
+      "t": 11.154,
+      "type": "ignite",
+      "group": "nh_tower",
+      "p": 0.6
+    },
+    {
+      "t": 11.538,
+      "type": "volley",
+      "group": "viet_chu",
+      "target": "nh_tower",
+      "n": 60,
+      "fire": true
+    },
+    {
+      "t": 11.923,
+      "type": "ignite",
+      "group": "nh_chu",
+      "p": 1.0
+    },
+    {
+      "t": 12.308,
+      "type": "volley",
+      "group": "viet_cung",
+      "target": "nh_chu",
+      "n": 40,
+      "fire": true
+    },
+    {
+      "t": 12.308,
+      "type": "volley",
+      "group": "tuong_A_NV054",
+      "target": "nh_chu",
+      "n": 40,
+      "fire": true
+    },
+    {
+      "t": 13.462,
+      "type": "kill",
+      "group": "nh_chu",
+      "frac": 1.0
+    },
+    {
+      "t": 13.846,
+      "type": "kill",
+      "group": "nh_tower",
+      "frac": 0.5
+    },
+    {
+      "t": 14.615,
+      "type": "ignite",
+      "group": "nh_light",
+      "p": 0.5
+    },
+    {
+      "t": 15.385,
+      "type": "kill",
+      "group": "nh_light",
+      "frac": 0.6
+    }
+  ],
+  "maps": [],
+  "captions": [
+    {
+      "t": 0.3,
+      "dur": 4.0,
+      "text": "SỬ VIỆT 2D • BẠCH ĐẰNG 938"
+    }
+  ],
+  "subs": [
+    {
+      "t": 1.9,
+      "dur": 5.8,
+      "text": "Năm 938, Ngô Quyền đánh bại quân Nam Hán trên sông Bạch Đằng.",
+      "vid": "N00"
+    },
+    {
+      "t": 7.7,
+      "dur": 5.6,
+      "text": "Chiến thắng ấy mở ra thời kỳ độc lập lâu dài của dân tộc Việt Nam."
+    }
+  ],
+  "titles": [
+    {
+      "t": 16.7,
+      "dur": 3.0,
+      "text": "BẠCH ĐẰNG 938",
+      "sub": "Sử Việt 2D • Mô phỏng minh họa"
+    }
+  ],
+  "shouts": [],
+  "narrator": "Ngọc Linh",
+  "cinematic": {
+    "lighting": {
+      "strength": 1.05,
+      "vignette": 0.17,
+      "water_glints": true,
+      "shadows": true
+    },
+    "shots": [
+      {
+        "name": "Toàn cảnh cửa sông",
+        "start": 0,
+        "end": 4.2,
+        "from": [
+          94,
+          24,
+          0.62,
+          17,
+          0.62
+        ],
+        "to": [
+          116,
+          23,
+          0.74,
+          17,
+          0.62
+        ],
+        "shake": 0.18
+      },
+      {
+        "name": "Trung cảnh thuyền chiến",
+        "start": 4.2,
+        "end": 8.4,
+        "from": [
+          168,
+          24,
+          1.38,
+          12,
+          0.64
+        ],
+        "to": [
+          192,
+          23,
+          1.48,
+          12,
+          0.64
+        ],
+        "foreground": false,
+        "shake": 0.35
+      },
+      {
+        "name": "Cận cảnh thủy chiến",
+        "start": 8.4,
+        "end": 12.6,
+        "from": [
+          202,
+          21,
+          2.05,
+          8,
+          0.61
+        ],
+        "to": [
+          218,
+          21,
+          2.25,
+          8,
+          0.61
+        ],
+        "foreground": false,
+        "shake": 0.55
+      },
+      {
+        "name": "Chi tiết chiến thuyền và ánh lửa",
+        "start": 12.6,
+        "end": 16.6,
+        "from": [
+          212,
+          17,
+          2.42,
+          7,
+          0.62
+        ],
+        "to": [
+          202,
+          17,
+          2.12,
+          8,
+          0.62
+        ],
+        "foreground": false,
+        "shake": 0.75
+      },
+      {
+        "name": "Toàn cảnh kết",
+        "start": 16.6,
+        "end": 20,
+        "from": [
+          210,
+          24,
+          0.75,
+          17,
+          0.62
+        ],
+        "to": [
+          205,
+          25,
+          0.63,
+          17,
+          0.62
+        ],
+        "shake": 0.1
+      }
+    ]
+  }
+}

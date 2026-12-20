@@ -11,6 +11,7 @@ import cairo
 from .core import Camera, keyframes, clamp, smooth, hex2rgb
 from .background import Background
 from .setting_bg import SettingBackground
+from .cinematic import ShotTrack, CinematicLight
 from .world import World
 from .sprites import SpriteCache
 from . import hud
@@ -34,9 +35,12 @@ class Director:
         self.bg = Background(preset, script.get("time_of_day", "morning"), script.get("width", 400), script.get("seed", 1),
                              water=script.get("water"))
         # có engine/assets/settings/<BC>.py thì vẽ trời, núi xa, cảnh giữa và tiền cảnh bằng tài sản; không có thì như cũ
-        self.bg = SettingBackground(self.bg, script.get("setting", ""), script.get("time_of_day", "morning"))
+        self.bg = SettingBackground(self.bg, script.get("setting", ""), script.get("time_of_day", "morning"), align_horizon=bool(script.get("cinematic")))
         self.world = World(script, self.bg, script.get("seed", 1))
         self.cam = Camera(W, H, script.get("cam_h", 12.0))
+        cinema = script.get("cinematic") or {}
+        self.shots = ShotTrack(cinema["shots"], script["duration"]) if cinema.get("shots") else None
+        self.light = CinematicLight(cinema.get("lighting", {}), script.get("time_of_day", "morning")) if cinema.get("lighting") else None
         self.sprites = SpriteCache(self.kits)
         self.events = sorted(script.get("events", []), key=lambda e: e["t"])
         self.ev_i = 0
@@ -59,7 +63,11 @@ class Director:
                     g = w.groups[gid]
                     self.log["events"].append([round(self.t, 3), "order", o["type"], g.kind, g.team, round(g.cx, 1)])
             elif k == "volley":
-                w.volley(e["group"], e["target"], e.get("n", 40), e.get("fire", False), e.get("hit", 1.0))
+                gids = e["group"] if isinstance(e["group"], list) else [e["group"]]
+                for i, gid in enumerate(gids):
+                    n = e.get("n", 40) // len(gids) + (i < e.get("n", 40) % len(gids))
+                    if n > 0:
+                        w.volley(gid, e["target"], n, e.get("fire", False), e.get("hit", 1.0))
             elif k == "ignite":
                 for u in w.groups[e["group"]].units:
                     if w.rng.random() < e.get("p", 1.0):
@@ -119,16 +127,26 @@ class Director:
         tide = keyframes(s.get("tide", [[0, 1.0]]), t)
         self.world.tide = tide
         self.world.step(dt)
-        self._log_frame(t, dt)
-        cam = keyframes(s["camera"], t)
         shake = keyframes(s.get("shake", [[0, 0]]), t, ease=False)
-        self.cam.set(cam[0], cam[1], cam[2], shake, t)
+        shot = {}
+        if self.shots:
+            pose, shot = self.shots.at(t)
+            self.cam.set(*pose[:3], shake * shot.get("shake", 1.0), t, cam_h=pose[3], anchor=pose[4])
+        else:
+            cam = keyframes(s["camera"], t)
+            self.cam.set(cam[0], cam[1], cam[2], shake, t)
+        self._log_frame(t, dt)
         smoke = keyframes(s.get("smoke_sky", [[0, 0]]), t)
         self.bg.draw_sky(ctx, self.cam, t, smoke)
         self.bg.draw_ground(ctx, self.cam, t, tide)
+        if self.light:
+            self.light.background(ctx, self.cam, self.bg, tide, t)
         self.bg.draw_decor(ctx, self.cam, t, -100, 1000)
         self._draw_world(ctx, t)
-        self.bg.draw_near(ctx, self.cam, t)
+        if shot.get("foreground", True):
+            self.bg.draw_near(ctx, self.cam, t)
+        if self.light:
+            self.light.finish(ctx, self.cam, self.world, t, smoke)
         # bản đồ, chữ
         for m in s.get("maps", []):
             a = hud._alpha(t, m["t0"], m["t1"] - m["t0"], 0.6)
@@ -189,6 +207,8 @@ class Director:
         flip = u.face < 0
         anim = u.anim if not u.boat else "row"
         surf, ox, oy = self.sprites.get(u.kind, u.kit, anim, u.ph, s, flip, fog)
+        if self.light:
+            self.light.ground_shadow(ctx, cam, u, wl)
         if u.boat and (u.tilt or u.sink):
             ctx.save()
             if u.sink > 0 and self.bg.water_band(self.world.tide):
@@ -198,12 +218,18 @@ class Director:
                 ctx.clip()
             ctx.translate(sx, sy)
             ctx.rotate(math.radians(u.tilt * (1 if not flip else -1)))
-            ctx.set_source_surface(surf, -ox, -oy)
-            ctx.paint()
+            if self.light:
+                self.light.sprite(ctx, surf, -ox, -oy, u.burn)
+            else:
+                ctx.set_source_surface(surf, -ox, -oy)
+                ctx.paint()
             ctx.restore()
         else:
-            ctx.set_source_surface(surf, sx - ox, sy - oy)
-            ctx.paint()
+            if self.light:
+                self.light.sprite(ctx, surf, sx - ox, sy - oy, u.burn)
+            else:
+                ctx.set_source_surface(surf, sx - ox, sy - oy)
+                ctx.paint()
         if u.boat:   # gợn nước quanh thân thuyền
             wy = cam.project(u.x, wl, u.z)[1]
             ctx.set_source_rgba(0.9, 0.95, 1, 0.35)
