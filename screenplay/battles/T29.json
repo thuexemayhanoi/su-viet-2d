@@ -1,0 +1,270 @@
+{
+  "id": "T29",
+  "asset_ids": [
+    "BC40",
+    "K13",
+    "K14",
+    "NV078",
+    "NV082",
+    "NV083"
+  ],
+  "sources": [
+    "S37",
+    "S38",
+    "S39"
+  ],
+  "context": "Trong chiến dịch nhà Tống xâm lược Đại Việt cuối 1076–đầu 1077, các lực lượng vùng biên giới do Thân Cảnh Phúc và các thủ lĩnh địa phương giữ vai trò cản bước quân Tống. Quyết Lý và Giáp Khẩu được nhắc tới trong nghiên cứu.",
+  "outcome": "Quân Tống tiến sâu hơn nhưng sự kháng cự tại vùng biên vẫn tiếp diễn, không coi kết quả mất một chỗ đứng là toàn bộ thất bại.",
+  "historical_limits": "Mốc cuối 1076/đầu 1077 dùng theo toàn chiến dịch, không xác quyết ngày riêng tại Quyết Lý. BC40 trong thư viện là Ải Nội Bàng – Lạng Sơn, không phải Quyết Lý; ở đây giữ chỉ như tham chiếu Bible cho khung núi ước lệ, chặn tích hợp cho tới khi có mã và ảnh phục dựng đúng. Không tả đường hành quân, điểm bố trí hay kế hoạch tác chiến.",
+  "pronunciation": "Thân Cảnh Phúc; Quyết Lý; Giáp Khẩu; Quách Quỳ; Triệu Tiết; cuối năm một nghìn không trăm bảy mươi sáu, đầu năm một nghìn không trăm bảy mươi bảy.",
+  "issues": [
+    "BLOCK: Bible gán BC40 (Ải Nội Bàng – Lạng Sơn) cho Quyết Lý. Không tạo ID hoặc sửa Bible, cần xử lý tham chiếu.",
+    "Nguồn ngày tháng không nhất quán khi đổi âm lịch/dương lịch; mở rộng khoảng năm."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S37/S38 ghi vai trò Thân Cảnh Phúc, S39 cho bối cảnh đầu 1077; chưa xác định ngày riêng."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Làm rõ vai trò vùng biên, xung đột và sự kiên trì."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích không đồng nhất một thất thế với thất bại toàn cuộc."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời về gia đình và cộng đồng miền núi, không gán lời lịch sử."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi nhiều lớp, cận vật dụng, chuyển cảnh vùng trung du."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K14/K13, Thân Cảnh Phúc và Quách Quỳ đúng giai đoạn."
+    },
+    "integration": {
+      "score": 5.5,
+      "evidence": "BC40 định danh Ải Nội Bàng thay vì Quyết Lý; chặn tích hợp địa danh."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, cue hợp lệ."
+    }
+  },
+  "minutes": 8,
+  "title": "Ải Quyết Lý",
+  "narrator": "Ngọc Linh",
+  "status": "REVISION_REQUIRED",
+  "film": "P18",
+  "engine_id": "T29",
+  "engine_file": "battles/T29_ai_quyet_ly.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV078",
+    "tuong_B_NV082"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T29-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương rải theo lớp núi, màu cỏ lạnh",
+      "beats": [
+        "Phong cảnh miền biên giới ước lệ",
+        "Chữ cuối 1076–đầu 1077",
+        "Tên Quyết Lý, Giáp Khẩu",
+        "Hình làng miền núi tượng trưng phía xa"
+      ],
+      "audio_direction": "Gió, chim, nhạc trầm",
+      "lines": [
+        {
+          "start": 5,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm một nghìn không trăm bảy mươi sáu và đầu năm một nghìn không trăm bảy mươi bảy, cuộc chiến chuyển vào lãnh thổ Đại Việt. Ở vùng biên giới phía Bắc, nhiều cộng đồng địa phương tham gia bảo vệ đất nước. Thân Cảnh Phúc là một danh tướng được nhắc tới trong các nghiên cứu về giai đoạn này. Tên ông gắn với vùng Quyết Lý và Giáp Khẩu trong những ghi chép về cuộc kháng chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T29-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC40",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng nghiêng, màu áo nổi trên nền xanh",
+      "beats": [
+        "Thân Cảnh Phúc nghe người lính nhắc bản làng",
+        "Một người cầm đồ sinh hoạt",
+        "Máy giữ góc nhìn ngang tầm",
+        "Khung rộng để thấy núi xa"
+      ],
+      "audio_direction": "Tiếng lá, gió",
+      "lines": [
+        {
+          "start": 95,
+          "end": 106,
+          "speaker": "Quân lính",
+          "text": "Ở bản tôi, mỗi nhà đều biết nhà bên cạnh đang nuôi bao nhiêu người. Có việc khó thì mọi người sang giúp nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111,
+          "end": 119,
+          "speaker": "NV078",
+          "text": "Điều đó rất đáng quý. Những ngày bất an, người ta càng cần biết ai đang thiếu thốn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 124,
+          "end": 130,
+          "speaker": "Quân lính",
+          "text": "Thần chỉ mong những người còn ở nhà được bình yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 135,
+          "end": 141,
+          "speaker": "NV078",
+          "text": "Ta hiểu. Việc chung không thể tách rời việc của mỗi gia đình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T29-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC40",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh sáng lạnh, các lớp núi rõ",
+      "beats": [
+        "Tên các tướng Quách Quỳ, Triệu Tiết trong thẻ chữ",
+        "Tên Thân Cảnh Phúc ở thẻ khác",
+        "Hình cờ riêng biệt không chiến thuật",
+        "Phong cảnh chuyển dần sang trung du"
+      ],
+      "audio_direction": "Nhạc dây nhỏ",
+      "lines": [
+        {
+          "start": 185,
+          "end": 220,
+          "speaker": "Ngọc Linh",
+          "text": "Quách Quỳ và Triệu Tiết giữ vai trò chỉ huy trong cuộc xâm lược của nhà Tống. Những nghiên cứu về giai đoạn này ghi các lực lượng do Thân Cảnh Phúc và thủ lĩnh địa phương phụ trách đã tham gia kháng cự ở vùng biên. Những cộng đồng ở miền núi có vai trò đáng kể trong cuộc đấu tranh chung. Không nên coi toàn bộ lịch sử giữ nước chỉ diễn ra ở kinh thành hoặc các nơi được nhiều người biết tên.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T29-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây chuyển qua núi, đường chân trời nhạt",
+      "beats": [
+        "Cờ hai phía trong hình tách nhau",
+        "Chữ quân Tống tiếp tục tiến sâu",
+        "Phong cảnh làng đổi trạng thái tĩnh",
+        "Cờ Đại Việt còn xuất hiện trong khung cuối"
+      ],
+      "audio_direction": "Trống thấp, tiếng gió trở lại",
+      "lines": [
+        {
+          "start": 275,
+          "end": 305,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Tống tiếp tục tiến sâu vào Đại Việt. Nhưng các lực lượng ở vùng biên không vì vậy mà không còn ý nghĩa. Việc kháng cự vẫn diễn ra trong điều kiện mới. Cần hiểu khác biệt giữa việc không giữ được một chỗ đứng và việc toàn bộ cuộc chiến đã thất bại. Đối với người chỉ huy và người dân địa phương, những tháng ngày thử thách vẫn còn tiếp tục.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T29-S05",
+      "start": 360,
+      "end": 420,
+      "setting": "BC40",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng trên mặt, sương làm dịu nền",
+      "beats": [
+        "Người lính nhìn lại đồ vật mang từ bản",
+        "Thân Cảnh Phúc đứng cạnh",
+        "Cận tay người lính cất đồ"
+      ],
+      "audio_direction": "Tiếng vải, sáo nhỏ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 371,
+          "speaker": "Quân lính",
+          "text": "Khi trở về tôi muốn sửa lại mái nhà trước mùa mưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 376,
+          "end": 381,
+          "speaker": "NV078",
+          "text": "Ở nhà anh có người chờ việc ấy đúng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 386,
+          "end": 388,
+          "speaker": "Quân lính",
+          "text": "Vâng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 393,
+          "end": 400,
+          "speaker": "NV078",
+          "text": "Mong rồi sẽ đến ngày mọi người lại được lo những việc của nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T29-S06",
+      "start": 420,
+      "end": 480,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng nhạt, núi chuyển thành vùng sông",
+      "beats": [
+        "Tên Thân Cảnh Phúc, vùng biên",
+        "Mốc đầu 1077",
+        "Chuyển tới chữ Đông Kênh và Như Nguyệt"
+      ],
+      "audio_direction": "Nhạc mở, tiếng nước vào cuối",
+      "lines": [
+        {
+          "start": 425,
+          "end": 453,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến diễn ra trên nhiều vùng khác nhau. Cùng lúc với những thử thách ở miền núi, lực lượng nhà Lý có nhiệm vụ bảo vệ vùng biển và sông. Tên Lý Kế Nguyên gắn với Đông Kênh. Việc kể các phần này theo một mạch giúp ta hiểu chiến thắng Như Nguyệt là kết quả của công sức từ nhiều vùng và nhiều lực lượng.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "T30",
+  "asset_ids": [
+    "BC27",
+    "K13",
+    "K14",
+    "NV075",
+    "NV084"
+  ],
+  "sources": [
+    "S38",
+    "S39",
+    "S40"
+  ],
+  "context": "Năm 1077, trong cuộc xâm lược Đại Việt, thủy quân nhà Tống do Dương Tùng Tiên chỉ huy không thể hỗ trợ lực lượng chính như dự kiến; Lý Kế Nguyên phụ trách lực lượng thủy quân Đại Việt ở vùng Đông Kênh.",
+  "outcome": "Thủy quân nhà Tống bị ngăn không thể thực hiện nhiệm vụ hỗ trợ. Đây là một yếu tố trong thắng lợi chung của cuộc kháng chiến, không đồng nhất với toàn trận Như Nguyệt.",
+  "historical_limits": "Không dựng tọa độ, thứ tự tác chiến, đường tiến quân, vị trí lực lượng hay cách sử dụng thuyền. Địa danh Đông Kênh gắn vùng biển Đông Bắc; BC27 trong thư viện là Khâm Châu – bến biển, không phải Đông Kênh; giữ tham chiếu gốc như cảnh ước lệ, không tích hợp khi chưa duyệt. NV084 là Dương Tùng Tiên, không diễn nội tâm hoặc lời không có căn cứ.",
+  "pronunciation": "Lý Kế Nguyên; Dương Tùng Tiên; Đông Kênh; Vân Đồn; Như Nguyệt; năm một nghìn không trăm bảy mươi bảy.",
+  "issues": [
+    "Đã xác minh NV084 Dương Tùng Tiên, K13; không cần tạo ID.",
+    "BLOCK: Bible gán BC27 (Khâm Châu – bến biển) cho Đông Kênh; cần mã bối cảnh phù hợp, không tự thay bằng địa điểm khác."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S38 ghi Lý Kế Nguyên và Đông Kênh, S40 ghi Dương Tùng Tiên; S39 xác nhận bối cảnh 1077."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Vai trò vùng biển trong chiến dịch và đời sống ven biển, nối Như Nguyệt."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích ý nghĩa phối hợp trong toàn cuộc, không lặp T29."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Người lính quen nước và Lý Kế Nguyên đối thoại về nghề và gia đình."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Góc biển rộng, cận gương mặt, chuyển nhẹ giữa thủy chiến và vùng sông."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Lý Kế Nguyên K14, không dùng lại nhân vật Khâm Châu."
+    },
+    "integration": {
+      "score": 5.5,
+      "evidence": "NV075 và NV084 tồn tại; BC27 mang tên Khâm Châu, chưa thể tích hợp Đông Kênh theo dữ liệu hiện tại."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, cue hợp lệ."
+    }
+  },
+  "minutes": 8,
+  "title": "Đông Kênh",
+  "narrator": "Ngọc Linh",
+  "status": "REVISION_REQUIRED",
+  "film": "P18",
+  "engine_id": "T30",
+  "engine_file": "battles/T30_dong_kenh.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV075"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T30-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC27",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng sương biển, đảo xa mờ",
+      "beats": [
+        "Phong cảnh vùng biển Đông Bắc với lớp nước và núi",
+        "Chữ Đông Kênh 1077",
+        "Tên Lý Kế Nguyên",
+        "Khung nước ổn định, không tuyến di chuyển"
+      ],
+      "audio_direction": "Sóng nhỏ, chim biển, sáo nhẹ",
+      "lines": [
+        {
+          "start": 5,
+          "end": 39,
+          "speaker": "Ngọc Linh",
+          "text": "Khi lực lượng nhà Tống tiến vào Đại Việt, vùng sông biển phía Đông Bắc cũng trở thành một phần quan trọng của cuộc kháng chiến. Đông Kênh là địa danh gắn với những nghiên cứu về vai trò thủy quân thời Lý. Tướng Lý Kế Nguyên được nhắc tới trong nhiệm vụ ngăn lực lượng thủy quân nhà Tống. Nếu chỉ nhìn vào những sự kiện trên đất liền, ta sẽ không hiểu đầy đủ công việc của những người ở vùng biển.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T30-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC27",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh phản nước trên áo, mặt người sáng",
+      "beats": [
+        "Người lính ngồi cạnh đồ dùng sinh hoạt trên thuyền",
+        "Lý Kế Nguyên hỏi chuyện quê",
+        "Người lính kể, trông ra nước",
+        "Máy giữ nhịp chậm"
+      ],
+      "audio_direction": "Tiếng gỗ thuyền, sóng, gió",
+      "lines": [
+        {
+          "start": 95,
+          "end": 105,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi sống gần biển. Những ngày yên trời, cha tôi thường gọi mọi người dậy từ khi trời còn mát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 110,
+          "end": 115,
+          "speaker": "NV075",
+          "text": "Anh đã theo cha làm việc từ nhỏ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 120,
+          "end": 127,
+          "speaker": "Quân lính",
+          "text": "Vâng. Mỗi khi nhớ nhà, tôi nhớ nhất tiếng người gọi nhau khi thuyền về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 132,
+          "end": 140,
+          "speaker": "NV075",
+          "text": "Ở vùng nước này, rất nhiều người cũng mong giữ được những ngày bình thường như vậy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T30-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC27",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh sáng xám xanh, biển rộng, núi xa dịu",
+      "beats": [
+        "Tên Dương Tùng Tiên thuộc thẻ nhà Tống",
+        "Tên Lý Kế Nguyên thuộc thẻ nhà Lý",
+        "Hình mặt biển riêng, không đặt vị trí tàu",
+        "Chuyển sang mặt nước tĩnh"
+      ],
+      "audio_direction": "Nhạc dây, gió biển",
+      "lines": [
+        {
+          "start": 185,
+          "end": 218,
+          "speaker": "Ngọc Linh",
+          "text": "Tài liệu về chiến dịch nhắc đến Dương Tùng Tiên, người chỉ huy lực lượng thủy quân nhà Tống. Việc phối hợp của lực lượng này với cuộc tiến quân trên đất liền có vai trò quan trọng trong kế hoạch của triều Tống. Nhưng nhiệm vụ hỗ trợ ấy không đạt được. Những ghi chép về Đông Kênh giải thích một phần khó khăn của cuộc xâm lược và cho thấy vai trò của lực lượng thủy quân Đại Việt.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T30-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC27",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh mây chuyển, biển trầm rồi dịu",
+      "beats": [
+        "Mặt biển trong hai khung cờ tượng trưng",
+        "Tiếng hoạt động xa rồi giảm",
+        "Hình biển vắng, chữ thủy quân Tống không thực hiện được nhiệm vụ",
+        "Cắt sang cảnh nước ven bờ"
+      ],
+      "audio_direction": "Sóng, nhạc trầm thấp rồi khoảng lặng",
+      "lines": [
+        {
+          "start": 275,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Sự chống cự ở vùng Đông Kênh góp phần làm cho thủy quân nhà Tống không hỗ trợ được lực lượng đang đối đầu với quân dân Đại Việt trên đất liền. Đó là kết quả cần ghi nhận. Các nguồn tóm tắt không phải căn cứ để tái hiện chính xác từng chiếc thuyền và từng hành động xảy ra tại biển. Tác phẩm chỉ minh họa vai trò của vùng biển trong kết quả chung của cuộc kháng chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T30-S05",
+      "start": 360,
+      "end": 420,
+      "setting": "BC27",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm trên gương mặt, nền nước mềm",
+      "beats": [
+        "Người lính cất vật dụng vào chỗ khô",
+        "Lý Kế Nguyên đưa bát nước",
+        "Máy giữ khuôn mặt người lính khi nhớ quê"
+      ],
+      "audio_direction": "Tiếng nước và gió",
+      "lines": [
+        {
+          "start": 365,
+          "end": 373,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, khi được trở về, tôi chỉ mong nghe cha gọi đi kéo thuyền lần nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 378,
+          "end": 386,
+          "speaker": "NV075",
+          "text": "Ta mong những người ven biển được tiếp tục công việc của họ trong yên bình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 391,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Vâng. Điều ấy có lẽ là tin vui lớn nhất ở quê tôi.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T30-S06",
+      "start": 420,
+      "end": 480,
+      "setting": "BC27",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều sáng nhẹ, biển chuyển thành dòng sông",
+      "beats": [
+        "Tên Đông Kênh 1077",
+        "Dòng chữ Như Nguyệt xuất hiện",
+        "Hòa tan từ sóng biển sang nước sông"
+      ],
+      "audio_direction": "Nhạc nối, tiếng nước đổi sắc",
+      "lines": [
+        {
+          "start": 425,
+          "end": 455,
+          "speaker": "Ngọc Linh",
+          "text": "Khi các nguồn tường thuật về Như Nguyệt, vai trò của Đông Kênh giúp giải thích vì sao những sự kiện trên sông và biển gắn với nhau. Công sức của những lực lượng giữ vùng biên, vùng ven biển và vùng trung du cùng tạo nên sức kháng cự của Đại Việt. Phần tiếp theo sẽ tập trung vào những diễn biến trên sông Như Nguyệt năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

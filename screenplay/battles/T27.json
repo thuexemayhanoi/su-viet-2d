@@ -1,0 +1,294 @@
+{
+  "id": "T27",
+  "asset_ids": [
+    "BC29",
+    "K13",
+    "K14",
+    "NV071",
+    "NV081"
+  ],
+  "sources": [
+    "S35",
+    "S36"
+  ],
+  "context": "Trong chiến dịch 1075–1076, lực lượng nhà Tống do Trương Thủ Tiết chỉ huy được cử tới ứng cứu Ung Châu. Nhiều nguồn Việt ghi thất bại tại Côn Lôn quan.",
+  "outcome": "Trương Thủ Tiết tử trận, lực lượng ứng cứu không thay đổi được tình thế Ung Châu. Kết quả tại Ung Châu thuộc T28.",
+  "historical_limits": "Không tái dựng vị trí, thời điểm, đường đi, trình tự phục kích hay cách tử trận. Cần phân biệt tên địa danh Côn Lôn quan ở khu vực Ung Châu với Côn Lôn thường gặp trong những ngữ cảnh khác. Hình núi chỉ là mỹ thuật ước lệ.",
+  "pronunciation": "Côn Lôn quan; Trương Thủ Tiết; Lý Thường Kiệt; Ung Châu; năm một nghìn không trăm bảy mươi sáu.",
+  "issues": [
+    "Nguồn phía Tống và khảo cứu địa hình chưa được đối chiếu.",
+    "Chưa có adapter để tách kết quả chiến dịch và trận."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S35/S36 xác nhận viện quân, kết quả và tên Trương Thủ Tiết; cần chính sử thêm."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Mạch ứng cứu Ung Châu và ý nghĩa kết quả, kết bằng tình hình thành."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích địa danh, khác biệt giữa giao tranh và toàn chiến dịch."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại về chiến tranh kéo dài, trách nhiệm và đời sống."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Góc núi rộng, cận người, dùng khoảng trống thể hiện kết quả."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "NV071/NV081 và màu hai thời, tiếp nối T26/T28."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng, chưa có adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây, cue hợp lệ; cần duyệt nhịp hình."
+    }
+  },
+  "minutes": 10,
+  "title": "Côn Lôn quan",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P17",
+  "engine_id": "T27",
+  "engine_file": "battles/T27_con_lon_quan.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV071",
+    "tuong_B_NV081"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T27-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC29",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương vùng núi, màu đá và cây trung tính",
+      "beats": [
+        "Một khung núi tượng trưng Côn Lôn quan",
+        "Chữ năm 1076",
+        "Tên Ung Châu hiện ở một thẻ riêng",
+        "Đường chân trời không có sơ đồ quân sự"
+      ],
+      "audio_direction": "Gió vùng núi, nhạc thấp",
+      "lines": [
+        {
+          "start": 5,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Khi cuộc chiến tiếp diễn tại vùng Ung Châu, triều Tống điều thêm lực lượng để ứng cứu. Một trong những địa danh được sử Việt nhắc đến là Côn Lôn quan. Tên gọi này nằm trong câu chuyện về Ung Châu ở thời nhà Lý. Cần phân biệt nó với những địa danh trùng tên ở các thời kỳ khác. Phần phim này kể biến cố liên quan tới viện quân nhà Tống và ý nghĩa của kết quả ấy đối với tình hình tại Ung Châu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T27-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC29",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng mờ, sắc cờ rõ",
+      "beats": [
+        "Tên Trương Thủ Tiết và chức quan theo nguồn",
+        "Cờ nhà Tống ở lớp hình riêng biệt",
+        "Tên Lý Thường Kiệt cạnh cờ Đại Việt",
+        "Chuyển về núi nhìn xa"
+      ],
+      "audio_direction": "Nhạc dây, gió",
+      "lines": [
+        {
+          "start": 95,
+          "end": 128,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Việt Nam sử lược và những bài tổng hợp về cuộc kháng chiến thời Lý, lực lượng ứng cứu có Trương Thủ Tiết chỉ huy. Kết quả tại Côn Lôn quan làm việc ứng cứu Ung Châu thất bại. Tuy nhiên, ghi chép tóm tắt không đủ để khẳng định mọi diễn biến xảy ra ở một địa điểm cụ thể theo sơ đồ chính xác. Tên nhân vật và kết quả cần được phân biệt với hình ảnh phục dựng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T27-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC29",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng phản từ đá, nền mờ nhẹ",
+      "beats": [
+        "Một người lính xoa vai, áo sờn",
+        "Lý Thường Kiệt dừng hỏi thăm",
+        "Người lính nhận bát nước",
+        "Máy giữ khoảng lặng"
+      ],
+      "audio_direction": "Gió, tiếng bát, không nhạc dưới lời",
+      "lines": [
+        {
+          "start": 185,
+          "end": 193,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, khi còn ở quê thần chưa từng nghĩ có lúc phải xa nhà lâu đến thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198,
+          "end": 203,
+          "speaker": "NV071",
+          "text": "Người ở nhà cũng đang chờ đợi từng tin tức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 208,
+          "end": 215,
+          "speaker": "Quân lính",
+          "text": "Thần chỉ mong người thân đừng nghe tin không đúng mà thêm phần lo lắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 220,
+          "end": 227,
+          "speaker": "NV071",
+          "text": "Ta mong cuộc chiến không kéo dài hơn mức mà tình thế bắt buộc.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T27-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC29",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây chuyển xám, cờ màu ở khung riêng",
+      "beats": [
+        "Phong cảnh núi không hoạt cảnh bố trí",
+        "Hai khung màu biểu trưng lực lượng",
+        "Hòa tan sang khung vắng, chữ viện binh thất bại",
+        "Không dựng cảnh tử trận"
+      ],
+      "audio_direction": "Gió, nhạc căng nhẹ rồi lắng",
+      "lines": [
+        {
+          "start": 275,
+          "end": 310,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả giao tranh bất lợi cho lực lượng ứng cứu của nhà Tống; Trương Thủ Tiết tử trận. Điều quan trọng với câu chuyện là lực lượng của ông không giải quyết được tình hình tại Ung Châu. Sử sách không phải một cuốn phim đã quay sẵn. Khi những chi tiết về địa điểm, số người và trình tự còn chưa rõ, việc kể một kết quả có căn cứ đáng tin hơn việc trình bày mọi hình ảnh như chắc chắn đã xảy ra.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T27-S05",
+      "start": 360,
+      "end": 450,
+      "setting": "BC29",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng nhạt, nét mặt nổi rõ",
+      "beats": [
+        "Quân lính ngồi nghỉ trong cảnh tượng trưng",
+        "Một người nhận phần nước",
+        "Lý Thường Kiệt hỏi người mệt",
+        "Cắt ra phong cảnh rộng"
+      ],
+      "audio_direction": "Tiếng gió và áo",
+      "lines": [
+        {
+          "start": 365,
+          "end": 371,
+          "speaker": "Quân lính",
+          "text": "Tôi đã không còn nhớ mình vắng nhà bao nhiêu ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 376,
+          "end": 382,
+          "speaker": "NV071",
+          "text": "Người đếm ngày ở nhà có khi còn nhớ rõ hơn anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 387,
+          "end": 394,
+          "speaker": "Quân lính",
+          "text": "Vậy mong một ngày thần lại nghe tiếng gọi đi ăn cơm như trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 399,
+          "end": 407,
+          "speaker": "NV071",
+          "text": "Điều anh mong cũng là điều rất nhiều người ở hai bên cuộc chiến đang mong.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T27-S06",
+      "start": 450,
+      "end": 540,
+      "setting": "BC29",
+      "camera": "high",
+      "label": "historical",
+      "light": "Nắng xuyên mây, sắc núi dịu",
+      "beats": [
+        "Chữ Ung Châu trở lại",
+        "Thẻ kết quả Côn Lôn quan",
+        "Tên Tô Giám, chưa dựng nhân vật trong chiến sự",
+        "Chuyển nhẹ sang hình thành phía xa"
+      ],
+      "audio_direction": "Nhạc chuyển, gió hạ",
+      "lines": [
+        {
+          "start": 455,
+          "end": 486,
+          "speaker": "Ngọc Linh",
+          "text": "Viện quân không thể giúp Ung Châu giải quyết tình thế. Điều ấy có vai trò quan trọng trong diễn biến chung của chiến dịch, nhưng không có nghĩa những gì xảy ra tại Ung Châu sau đó là hệ quả duy nhất của Côn Lôn quan. Vẫn còn việc cố thủ của chính quyền địa phương, thời gian chiến sự kéo dài và những hậu quả nặng nề đối với dân cư sống trong thành.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T27-S07",
+      "start": 540,
+      "end": 600,
+      "setting": "BC29",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều trầm, núi xa hòa vào nền",
+      "beats": [
+        "Tên Côn Lôn quan và Ung Châu xuất hiện riêng",
+        "Chuyển thành chủ đề 1076",
+        "Cắt sang một căn nhà trống tượng trưng"
+      ],
+      "audio_direction": "Nhạc nối nhẹ",
+      "lines": [
+        {
+          "start": 545,
+          "end": 570,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến tiếp tục gắn với một thành lớn và một viên quan nhà Tống tên Tô Giám. Các nguồn kể rằng Ung Châu chịu một thời kỳ vây hãm kéo dài. Phần tiếp theo sẽ chú ý không chỉ đến kết quả quân sự, mà còn tới cái giá mà những người sống trong và quanh thành đã phải trả.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "T26",
+  "asset_ids": [
+    "BC28",
+    "K13",
+    "K14",
+    "NV071"
+  ],
+  "sources": [
+    "S35",
+    "S36"
+  ],
+  "context": "Liêm Châu thuộc chuỗi sự kiện Khâm–Liêm–Ung trong chiến dịch 1075–1076 giữa Đại Việt và nhà Tống.",
+  "outcome": "Liêm Châu bị quân Đại Việt chiếm; cuộc chiến tiếp diễn ở Ung Châu. Không kể như một cuộc chiến độc lập hay coi dân thường là đối phương.",
+  "historical_limits": "Chưa có nguồn đủ chi tiết để tái hiện kho, cấu trúc thành, hành động hay vị trí lực lượng. Không sáng tác thông tin quân số hoặc lời tuyên bố. Hình cảnh quan chỉ là ước lệ.",
+  "pronunciation": "Liêm Châu; Khâm Châu; Ung Châu; Lý Thường Kiệt; năm một nghìn không trăm bảy mươi lăm.",
+  "issues": [
+    "Nguồn chủ yếu tổng hợp chiến dịch; cần chính sử hai phía.",
+    "Không dùng preset hỏa hoạn mặc định để tái hiện chi tiết chưa kiểm chứng."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S35/S36 ghi Liêm Châu thuộc chiến dịch 1075, kết quả; thiếu đối chiếu độc lập tại địa phương."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Lặp chủ đề đời dân từ Khâm nhưng chuyển sang hệ quả thời chiến và Ung Châu."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích vị trí trong chiến dịch và không gộp kết quả toàn cuộc."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời hỏi về việc làm ăn và trách nhiệm, không thuật nói có thật."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Chuyển từ phố ven thành sang vật dụng sinh hoạt, rồi chữ lịch sử."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "K14/K13 và Lý Thường Kiệt nối T25."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã tồn tại, cần loại diễn biến mặc định chưa xác minh."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây; cần duyệt nhịp hình và thoại."
+    }
+  },
+  "minutes": 8,
+  "title": "Liêm Châu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P16",
+  "engine_id": "T26",
+  "engine_file": "battles/T26_liem_chau.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV071"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T26-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC28",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu trời sáng, không khí ven biển dịu",
+      "beats": [
+        "Thành Liêm Châu hình tượng và nước xa",
+        "Khung chữ 1075",
+        "Sinh hoạt quanh thành trước chiến tranh",
+        "Chuyển từ màu ban ngày sang xám trầm"
+      ],
+      "audio_direction": "Tiếng nước và chợ xa, nhạc mở thấp",
+      "lines": [
+        {
+          "start": 5,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cùng chiến dịch năm một nghìn không trăm bảy mươi lăm, sử sách ghi lực lượng Đại Việt chiếm Liêm Châu, cùng với Khâm Châu. Hai địa danh được kể nối nhau vì liên quan đến một cuộc xung đột lớn hơn. Liêm Châu không chỉ là một cái tên trong những bản tường thuật quân sự. Đây còn là một vùng đất có người dân sinh sống, với những công việc và mối liên hệ riêng bị đảo lộn khi chiến tranh xảy ra.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T26-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC28",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng mềm, sắc đất và áo tự nhiên",
+      "beats": [
+        "Một người lính nhìn dụng cụ đan lát bên sân",
+        "Lý Thường Kiệt tới gần",
+        "Người lính nhắc nhớ nhà",
+        "Hai người lặng nhìn cảnh vật"
+      ],
+      "audio_direction": "Tiếng bước chân trên đất, gió",
+      "lines": [
+        {
+          "start": 95,
+          "end": 102,
+          "speaker": "Quân lính",
+          "text": "Ở nhà thần, những vật giống thế này vẫn được mang ra chợ mỗi ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 107,
+          "end": 114,
+          "speaker": "NV071",
+          "text": "Những người ở đây cũng đã làm ra chúng bằng sức lao động của họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 119,
+          "end": 129,
+          "speaker": "Quân lính",
+          "text": "Thần từng nghĩ vùng đất bên kia biên giới rất khác, nhưng có những việc xem ra ở đâu cũng giống nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 134,
+          "end": 142,
+          "speaker": "NV071",
+          "text": "Những điều bình thường trong cuộc sống thì ở đâu người ta cũng cần gìn giữ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T26-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC28",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh sáng ban ngày, nền thành giảm tương phản",
+      "beats": [
+        "Dòng chữ tên Khâm và Liêm xuất hiện lần lượt",
+        "Hình hai thành tách biệt, không vẽ lộ trình",
+        "Tên triều Lý và Tống",
+        "Chuyển sang cảnh yên sau biến động"
+      ],
+      "audio_direction": "Nhạc dây, âm nền gió",
+      "lines": [
+        {
+          "start": 185,
+          "end": 220,
+          "speaker": "Ngọc Linh",
+          "text": "Triều đình nhà Lý cho rằng nguy cơ chiến tranh từ phía Tống đang đến gần. Lý Thường Kiệt giữ vai trò quan trọng trong quyết định chủ động tiến công. Những sự kiện tại Khâm và Liêm cần được đặt vào hoàn cảnh chính trị ấy. Tuy nhiên, các nguồn tóm tắt không cho phép ta khẳng định từng khu nhà, từng vật dụng hoặc mỗi diễn biến trong thành. Vì vậy phần lịch sử được kể bằng các mốc và kết quả đã có căn cứ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T26-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC28",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu xám lạnh, sau đó sáng trung tính",
+      "beats": [
+        "Thành ước lệ, cờ thay đổi trong chuyển hòa tan",
+        "Không hình hỏa hoạn hay thương tích",
+        "Một góc vật dụng sinh hoạt còn lại",
+        "Chữ Liêm Châu bị chiếm"
+      ],
+      "audio_direction": "Nhạc trầm, tiếng gió rõ rồi khoảng lặng",
+      "lines": [
+        {
+          "start": 275,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Liêm Châu bị lực lượng Đại Việt chiếm trong giai đoạn đầu của cuộc chiến. Chiến sự khiến nhiều người chịu mất mát. Hậu quả ấy là một phần của lịch sử, cần được nhắc đến dù câu chuyện chủ yếu kể từ phía Đại Việt. Không thể đem đồng nhất chính quyền nhà Tống và những người dân bình thường, cũng không thể lấy một chiến thắng quân sự để thay cho việc hiểu toàn bộ hệ quả của chiến tranh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T26-S05",
+      "start": 360,
+      "end": 420,
+      "setting": "BC28",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng nhạt lên gương mặt, nền thành xa",
+      "beats": [
+        "Người lính đặt một vật dụng gọn lại",
+        "Lý Thường Kiệt nhìn sân rồi gọi người ấy",
+        "Cận bàn tay rời đồ vật"
+      ],
+      "audio_direction": "Tiếng vải, nhạc hạ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 371,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, tôi sẽ nhớ cảnh những vật bị bỏ lại ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 376,
+          "end": 385,
+          "speaker": "NV071",
+          "text": "Ta mong khi chiến tranh kết thúc, người dân ở mọi nơi có thể trở lại công việc thường ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 390,
+          "end": 395,
+          "speaker": "Quân lính",
+          "text": "Vâng, cả những người đang chờ thần ở nhà nữa.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T26-S06",
+      "start": 420,
+      "end": 480,
+      "setting": "BC28",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều trung tính, chữ rõ trên nền trời",
+      "beats": [
+        "Tên Liêm Châu trở thành mốc đã qua",
+        "Chữ Côn Lôn quan và Ung Châu",
+        "Nền núi xa xuất hiện khi kết nhạc"
+      ],
+      "audio_direction": "Sáo trầm và tiếng gió",
+      "lines": [
+        {
+          "start": 425,
+          "end": 452,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Khâm và Liêm, Ung Châu trở thành địa danh trọng tâm được các nguồn nhắc đến ở chặng kế tiếp. Đây là một thành lớn của nhà Tống trong vùng. Câu chuyện tiếp theo sẽ kể những biến cố trong chiến dịch năm một nghìn không trăm bảy mươi sáu và phân biệt kết quả trước Ung Châu với cuộc chiến còn kéo dài sau đó.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

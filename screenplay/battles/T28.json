@@ -1,0 +1,417 @@
+{
+  "id": "T28",
+  "asset_ids": [
+    "BC30",
+    "K13",
+    "K14",
+    "NV071",
+    "NV072",
+    "NV080"
+  ],
+  "sources": [
+    "S35",
+    "S36"
+  ],
+  "context": "Năm 1076, chiến dịch của nhà Lý đi tới Ung Châu. Viên quan nhà Tống Tô Giám giữ thành trong thời kỳ bị vây kéo dài. Sau khi viện quân thất bại, Ung Châu cuối cùng bị chiếm.",
+  "outcome": "Ung Châu thất thủ, Tô Giám chết; chiến sự gây tổn thất nặng nề cho dân cư. Đại Việt trở về, chiến tranh với nhà Tống chưa kết thúc.",
+  "historical_limits": "Không mô tả chi tiết vây hãm, công phá, số người chết, thủ đoạn sát hại hoặc phương thức tử vong. Không tô hồng tổn thất dân thường hay quy kết dân cư là kẻ thù. Nguồn về thời lượng vây hãm và quân số có sự khác nhau; không xác quyết số ngày. Không tưởng tượng suy nghĩ hoặc lời cuối Tô Giám.",
+  "pronunciation": "Ung Châu; Tô Giám (có bản chép Tô Dam); Lý Thường Kiệt; Tông Đản (Tôn Đản); năm một nghìn không trăm bảy mươi sáu.",
+  "issues": [
+    "BC30 và công trình thành chỉ ước lệ; cần khảo cứu thêm tư liệu Tống.",
+    "Không dùng các pha mặc định miêu tả chi tiết công phá/thiệt hại.",
+    "Thiếu dữ liệu nhân vật dân thường đúng bối cảnh, không xin tạo ID mới."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S35/S36 ghi vây hãm, Tô Giám mất, thất thủ và tổn thất; cần đối chiếu chính sử hai phía."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ thành đông người tới hệ quả chiến tranh, phân biệt thắng lợi và cái giá của chiến tranh."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Trình bày bối cảnh, vị trí Tông Đản, tác động đối với dân và hệ quả."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Người lính và Lý Thường Kiệt nhắc đời sống dân; không gán lời lịch sử."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thành rộng, vật dụng và cửa phố, nhịp lặng kết quả, tránh hình ghê rợn."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "NV071/NV072/NV080; nối T27 và cuộc xâm lược Tống sau đó."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã hợp lệ, cần adapter và thay pha mặc định."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "960 giây, cue kiểm đúng; cần duyệt nhịp hình."
+    }
+  },
+  "minutes": 16,
+  "title": "Vây Ung Châu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P17",
+  "engine_id": "T28",
+  "engine_file": "battles/T28_vay_ung_chau.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV071",
+    "tuong_B_NV080"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T28-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng thành dịu, lớp núi và tường ước lệ",
+      "beats": [
+        "Khung thành Ung Châu nhìn rộng",
+        "Nhà cửa và đường phố chỉ gợi hình",
+        "Mốc 1076",
+        "Một cánh cửa mở vào sân sinh hoạt"
+      ],
+      "audio_direction": "Tiếng chợ xa, nhạc trầm nhẹ",
+      "lines": [
+        {
+          "start": 5,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Ung Châu là một thành quan trọng ở vùng biên phía Nam của nhà Tống thời ấy. Đầu năm một nghìn không trăm bảy mươi sáu, thành gắn liền với chặng cuối của cuộc tiến công do nhà Lý phát động. Nếu Khâm và Liêm là những địa danh xuất hiện trước đó, Ung Châu được ghi nhớ vì cuộc vây hãm kéo dài và những hậu quả rất lớn. Đây là phần cần được kể một cách cẩn trọng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC30",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh sáng qua mây, tường thành không quá tối",
+      "beats": [
+        "Tên Tô Giám, chú giải Tô Dam trong bản chép",
+        "Cờ nhà Tống và thành ở lớp xa",
+        "Chữ Tông Đản, Lý Thường Kiệt",
+        "Cắt sang quang cảnh sinh hoạt"
+      ],
+      "audio_direction": "Tiếng gió, nhạc dây",
+      "lines": [
+        {
+          "start": 95,
+          "end": 128,
+          "speaker": "Ngọc Linh",
+          "text": "Tô Giám, có bản chép tên là Tô Dam, là viên quan nhà Tống gắn với việc giữ thành. Phía Đại Việt có Lý Thường Kiệt và Tông Đản trong chiến dịch. Nhiều tài liệu nhắc tới việc thành cố thủ trong một thời gian dài. Không nên dùng những câu chuyện truyền lại về cá nhân để khẳng định mọi suy nghĩ hoặc lời nói của họ. Nhân vật lịch sử phải được nhìn qua phần chứng cứ có thể xác định.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S03",
+      "start": 180,
+      "end": 270,
+      "setting": "BC30",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh ấm nhẹ trên vật sinh hoạt, nền dịu",
+      "beats": [
+        "Quân lính ngồi cạnh bát nước, ngoài khung tiếng gió",
+        "Tông Đản nhận câu hỏi của người lính",
+        "Cận bàn tay giữ áo",
+        "Sau câu đáp chuyển ra khung rộng"
+      ],
+      "audio_direction": "Tiếng nước, vải, khoảng lặng",
+      "lines": [
+        {
+          "start": 185,
+          "end": 194,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, những ngày qua chúng tôi nhìn thấy rất nhiều người phải rời công việc thường ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199,
+          "end": 207,
+          "speaker": "NV072",
+          "text": "Khi một vùng đất gặp chiến sự, việc tưởng như nhỏ nhất cũng trở nên khó khăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 212,
+          "end": 219,
+          "speaker": "Quân lính",
+          "text": "Ngay ở nhà mình, mất một vụ mùa đã là điều rất đáng lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224,
+          "end": 232,
+          "speaker": "NV072",
+          "text": "Điều anh nói nhắc chúng ta rằng chiến tranh không chỉ liên quan tới những người cầm quân.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T28-S04",
+      "start": 270,
+      "end": 360,
+      "setting": "BC30",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời xám, mặt thành ở tầng xa",
+      "beats": [
+        "Thành nhìn cao, không sơ đồ vây hãm",
+        "Các lớp thời gian qua thay đổi màu trời tượng trưng",
+        "Hình phố vắng",
+        "Chữ thời gian kéo dài, không số ngày khẳng định"
+      ],
+      "audio_direction": "Nhạc dây thấp, tiếng gió",
+      "lines": [
+        {
+          "start": 275,
+          "end": 309,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sử Việt, Ung Châu cố thủ trong một khoảng thời gian dài, khác với những địa danh đã bị chiếm trước đó. Tuy nhiên số ngày, lực lượng và diễn biến chi tiết cần đối chiếu thêm sử liệu hai bên. Khi một thành còn bị chiến sự đe dọa, rất nhiều lĩnh vực của cuộc sống bị ảnh hưởng: nguồn lương thực, sức khỏe người dân, việc chăm sóc người già và trẻ nhỏ. Đó là những hệ quả không thể bỏ qua.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S05",
+      "start": 360,
+      "end": 450,
+      "setting": "BC30",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng trong mây, tách hai gương mặt",
+      "beats": [
+        "Lý Thường Kiệt và Tông Đản nhìn khung thành xa",
+        "Người lính mang nước tới",
+        "Họ nhìn vật dụng trong trại, không bàn phương thức đánh thành",
+        "Chuyển khung tĩnh"
+      ],
+      "audio_direction": "Tiếng bước chân và gió",
+      "lines": [
+        {
+          "start": 365,
+          "end": 372,
+          "speaker": "NV072",
+          "text": "Thời gian kéo dài, những người xa nhà đã quen với việc đếm ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 377,
+          "end": 384,
+          "speaker": "NV071",
+          "text": "Còn người ở trong vùng chiến sự cũng đếm ngày, mong cuộc sống trở lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 398,
+          "speaker": "Quân lính",
+          "text": "Tôi nhớ việc cha tôi sửa hàng rào trước sân. Trước kia thấy đó chỉ là một việc nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403,
+          "end": 411,
+          "speaker": "NV071",
+          "text": "Khi không còn được làm một việc bình thường, người ta mới hiểu nó quý đến thế nào.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T28-S06",
+      "start": 450,
+      "end": 540,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng chuyển trầm, hình không tái hiện bạo lực",
+      "beats": [
+        "Cảnh thành vắng và hai sắc cờ tách khung",
+        "Chữ Ung Châu thất thủ",
+        "Biểu tượng Tô Giám và niên đại 1076",
+        "Hòa tan sang khoảng sân trống"
+      ],
+      "audio_direction": "Nhạc trầm giảm, gió",
+      "lines": [
+        {
+          "start": 455,
+          "end": 486,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời kỳ vây hãm kéo dài, Ung Châu thất thủ. Sử sách ghi Tô Giám chết và cuộc chiến đã gây ra tổn thất nghiêm trọng cho cư dân. Điều đó không cần được diễn lại bằng hình ảnh gây sốc. Việc thuật lại chiến thắng của một lực lượng không phủ nhận cái giá mà người khác phải trả. Nếu muốn hiểu lịch sử đầy đủ hơn, chúng ta cần nhìn thấy cả hai phần ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S07",
+      "start": 540,
+      "end": 630,
+      "setting": "BC30",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng xám mềm trên dụng cụ sinh hoạt",
+      "beats": [
+        "Một bát vỡ và bàn làm việc vắng, đạo cụ ước lệ",
+        "Hình cánh cửa khép",
+        "Khung giữ im lặng sau lời",
+        "Chuyển từ đồ vật sang tên thành"
+      ],
+      "audio_direction": "Gió, tiếng gỗ nhẹ, không âm thương tích",
+      "lines": [
+        {
+          "start": 545,
+          "end": 576,
+          "speaker": "Ngọc Linh",
+          "text": "Những bản chép về Ung Châu cho thấy hậu quả rất lớn, nhưng các số liệu được ghi không thể mặc nhiên xem là số kiểm đếm chính xác. Chúng ta không cần dựa vào những con số lớn để hiểu rằng người dân chịu nhiều đau khổ. Khi nhìn lại chiến tranh cách hàng thế kỷ, sự thận trọng với số liệu cũng là sự tôn trọng con người đã sống trong thời đại ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S08",
+      "start": 630,
+      "end": 720,
+      "setting": "BC30",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ấm nhạt, nền thành giảm sáng",
+      "beats": [
+        "Một người lính ngồi nhìn chiếc áo sờn",
+        "Tông Đản dừng cạnh",
+        "Lý Thường Kiệt nghe người kể chuyện về nhà",
+        "Cận bát nước sau câu cuối"
+      ],
+      "audio_direction": "Tiếng vải, nước",
+      "lines": [
+        {
+          "start": 635,
+          "end": 648,
+          "speaker": "Quân lính",
+          "text": "Khi mới rời nhà thần nghĩ rằng chỉ cần thắng là mọi việc sẽ xong. Nhưng nhìn nơi này, lại thấy người ta còn nhiều việc phải lo sau chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 653,
+          "end": 660,
+          "speaker": "NV072",
+          "text": "Anh đã hiểu một điều không phải lúc nào người ta cũng nhắc đến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 665,
+          "end": 673,
+          "speaker": "NV071",
+          "text": "Ta mong đất nước được yên, và mọi nơi có thể trở lại công việc thường ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 678,
+          "end": 682,
+          "speaker": "Quân lính",
+          "text": "Vâng, thần cũng mong như vậy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T28-S09",
+      "start": 720,
+      "end": 810,
+      "setting": "BC30",
+      "camera": "high",
+      "label": "historical",
+      "light": "Nắng sau mây, cảnh quan thành xa sáng vừa",
+      "beats": [
+        "Tên Khâm, Liêm, Ung lần lượt xuất hiện",
+        "Chữ kết thúc giai đoạn tiến công",
+        "Hai chính quyền bằng chữ, không bản đồ tuyến",
+        "Chuyển sang màu thời kỳ mới"
+      ],
+      "audio_direction": "Nhạc dây nhẹ chuyển trầm",
+      "lines": [
+        {
+          "start": 725,
+          "end": 758,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những biến cố ở Khâm, Liêm và Ung, giai đoạn tiến công của nhà Lý trên vùng đất do nhà Tống quản lý kết thúc. Lực lượng Đại Việt trở về. Nhưng chiến tranh chưa chấm dứt. Triều Tống tiếp tục huy động lực lượng cho cuộc xâm lược Đại Việt, vì vậy các địa danh vừa kể là phần mở đầu của một cuộc kháng chiến sẽ còn kéo dài đến năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S10",
+      "start": 810,
+      "end": 900,
+      "setting": "BC30",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng trung tính, chữ nổi rõ",
+      "beats": [
+        "Dòng năm 1076 chuyển sang 1077",
+        "Biểu tượng nhà Lý và nhà Tống",
+        "Hình nhà cửa ước lệ sau chiến tranh",
+        "Một khoảng lặng nhạc"
+      ],
+      "audio_direction": "Sáo nhẹ và gió",
+      "lines": [
+        {
+          "start": 815,
+          "end": 849,
+          "speaker": "Ngọc Linh",
+          "text": "Diễn biến này cho thấy những quyết định chính trị giữa hai triều đình có thể làm thay đổi cuộc sống của rất nhiều cộng đồng ven biên giới. Việc nhà Lý chủ động tiến công cần được hiểu trong hoàn cảnh nhà Tống chuẩn bị chiến tranh. Tuy nhiên, việc giải thích lý do không có nghĩa là bỏ qua hậu quả. Tác phẩm giữ nguyên sự phân biệt ấy khi chuyển sang giai đoạn Đại Việt chống lại đội quân xâm lược.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T28-S11",
+      "start": 900,
+      "end": 960,
+      "setting": "BC30",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều nhạt, hình thành xa dần",
+      "beats": [
+        "Dòng chữ Ung Châu 1076",
+        "Chuyển sang vùng núi Đại Việt",
+        "Tên Thân Cảnh Phúc và Lý Thường Kiệt mở phần sau"
+      ],
+      "audio_direction": "Nhạc nối, gió hạ",
+      "lines": [
+        {
+          "start": 905,
+          "end": 931,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm một nghìn không trăm bảy mươi sáu, cuộc chiến chuyển sang giai đoạn mới, với lực lượng nhà Tống tiến vào Đại Việt. Những người giữ vùng biên giới, trong đó có Thân Cảnh Phúc, giữ vai trò quan trọng. Phần tiếp theo sẽ kể về chặng thử thách đầu tiên trước khi cuộc đối đầu chính diễn ra ở Như Nguyệt.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}
