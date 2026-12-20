@@ -242,6 +242,109 @@ class SceneTests(unittest.TestCase):
                         and [x.id for x in a.subjects] == [x.id for x in b.subjects])
                 self.assertFalse(same, f"{sid}: {a.id} → {b.id} gần trùng khung")
 
+    def test_dialogue_shots_capped_and_speaker_on_screen(self):
+        """chuỗi thoại: không shot nào giữ quá ~6,5 s; lúc một người đang nói, người đó có trong khung."""
+        for sid in ("P13-S02", "P13-S07", "P13-S09"):
+            sp, ls = self.scene(sid)
+            r = film_scene.SceneRenderer(self.plan, sp, ls, 640, 360, 12)
+            for s in r.shots:
+                if s.force:
+                    self.assertLessEqual(s.dur, r.MAX_DIALOGUE_SHOT + 0.05, f"{sid} {s.id} {s.dur:.1f}s")
+            for c in r.cues:
+                if c.speaker not in r.actors or c.t1 - c.t0 < 1.0:
+                    continue
+                t = (c.t0 + c.t1) / 2
+                s = r.shot_at(t)
+                if not s.force:
+                    continue
+                shown = [a.id for a in s.subjects if a.id not in s.hide] + ([s.subject.id] if s.subject else [])
+                self.assertIn(c.speaker, shown, f"{sid} {c.id}: người nói không có trong khung {s.id}")
+
+    def test_close_backdrop_matches_stage(self):
+        """nền mờ của cận phải là đúng vùng sân khấu (không phóng thêm 4× thành sọc ngang)."""
+        sp, ls = self.scene("P13-S02")
+        W, H = 320, 180
+        r = film_scene.SceneRenderer(self.plan, sp, ls, W, H, 12)
+        cam = r.stage.clamp_cam(W * 0.45, H * 0.55, 1.5)
+        a = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        r._dof_backdrop(cairo.Context(a), None, 300.0, cam)
+        b = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        r.stage.draw_layers(cairo.Context(b), cam, 300.0, r.stage.layers, 1.0)
+        da, db = bytes(a.get_data()), bytes(b.get_data())
+        diff = sum(abs(x - y) for x, y in zip(da[::7], db[::7])) / len(da[::7])
+        self.assertLess(diff, 20.0)        # lỗi cũ (phóng 4×) cho ≈31
+
+    def test_map_animation_follows_narration(self):
+        if not (ROOT / "engine" / "assets" / "maps" / "MAP_P13.py").exists():
+            self.skipTest("chưa có MAP_P13")
+        from engine import film_map
+        sp, ls = self.scene("P13-S04")
+        pieces = {"P13-S04-V02": {"start_ms": 763000, "end_ms": 786440, "pieces": [
+            {"text": "Toàn thư chép kế của Ngô Quyền: sai người đem cọc lớn, vạt nhọn, đầu bịt sắt, đóng ngầm trước cửa biển.",
+             "start_ms": 763000, "end_ms": 768830},
+            {"text": "Đợi triều lên, cho thuyền nhẹ ra khiêu chiến rồi giả thua, nhử thuyền giặc theo vào trong hàng cọc.",
+             "start_ms": 769130, "end_ms": 774180},
+            {"text": "Khi triều rút, cọc nhô lên, thuyền lớn mắc lại, khó bề thoát ra.", "start_ms": 774480, "end_ms": 778270},
+        ]}}
+        r = film_scene.SceneRenderer(self.plan, sp, ls, RES[0], RES[1], 12, cue_timing=pieces)
+        maps = [s for s in r.shots if s.mode == "map"]
+        self.assertEqual([s.map_role for s in maps], ["first", "mid", "last"])
+        rm = maps[0].map_anim
+        self.assertIsNotNone(rm)
+        T = rm.T
+        self.assertTrue(769.0 <= T["tide_in"] <= 769.6, T["tide_in"])
+        self.assertTrue(774.3 <= T["tide_out"] <= 775.0, T["tide_out"])
+        self.assertTrue(763.0 <= T["stake0"] < T["stake1"] <= 769.0)
+        # cọc hiện dần từng hàng; triều lên → chìm; triều rút → mũi tên lật ra biển, thuyền mắc lại
+        self.assertEqual(rm.stake_k(0, 0, 7, 762.0), 0.0)
+        self.assertGreater(rm.stake_k(0, 0, 7, T["stake1"] + 1.0), 0.99)
+        self.assertGreater(rm.water(T["tide_in"] + 2.5), 0.9)
+        self.assertEqual(rm.tide_dir(T["tide_in"] + 1.0)[0], 1)
+        self.assertEqual(rm.tide_dir(T["tide_out"] + 1.0)[0], -1)
+        self.assertLess(rm.water(T["stuck"] + 1.0), 0.05)
+        self.assertEqual(len(rm.enemy(T["stuck"] + 2.0)), 3)
+        self.assertTrue(all(b[4] for b in rm.enemy(T["stuck"] + 2.0)))
+        # máy: rộng → đẩy vào khu cọc → rộng
+        self.assertLess(r._map_cam(maps[0], 0.0)[0], 1.05)
+        self.assertGreater(r._map_cam(maps[1], 0.5)[0], 1.6)
+        self.assertLess(r._map_cam(maps[2], 1.0)[0], 1.05)
+        # khung hình đổi theo thời gian trong shot giữa (không phải ảnh tĩnh)
+        f1 = bytes(r.frame(maps[1].t0 + 0.5).get_data())
+        f2 = bytes(r.frame(maps[1].t0 + 3.0).get_data())
+        self.assertGreater(sum(1 for x, y in zip(f1[::11], f2[::11]) if x != y), len(f1[::11]) * 0.05)
+        # spec gốc của tài sản không bị đổi sau khi vẽ
+        self.assertTrue(maps[0].map[0].SPECS["cua_song"]["title"])
+        # không có mốc trong lời dẫn → tỉ lệ dự phòng, vẫn tăng dần
+        tt = film_map.keyword_times([("Lời dẫn không có từ khóa.", 10.0, 20.0)], 10.0, 20.0)
+        vals = [tt[k] for k, _, _ in film_map.KEYS]
+        self.assertEqual(vals, sorted(vals))
+
+    def test_cue_pieces_close_mouth_between(self):
+        c = Cue("c", "NV057", 10.0, 16.0, "Một hai ba. Bốn năm sáu.",
+                pieces=[("Một hai ba.", 10.0, 12.0), ("Bốn năm sáu.", 14.0, 16.0)])
+        self.assertEqual({c.mouth(12.3 + i * 0.1) for i in range(15)}, {"X"})
+        self.assertTrue({c.mouth(14.0 + i * 0.05) for i in range(36)} - {"X"})
+
+    def test_draw_option_only_when_asset_accepts(self):
+        from engine.film_cast import SpriteBank, Actor
+        bank = SpriteBank(LightProfile("trưa"))
+        bank.warn = []
+        a = Actor("NV054")
+
+        class Mod:
+            @staticmethod
+            def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+                pass
+        a2 = Actor("NV054")
+        a2.mod = Mod
+        self.assertEqual(bank.accepted(a2, {"armed": False}), {"armed": False})
+        got = bank.accepted(a, {"armed": False})
+        import inspect
+        if "armed" not in inspect.signature(a.mod.draw).parameters:
+            self.assertEqual(got, {})
+            self.assertTrue(any("armed" in w for w in bank.warn))
+
+
     @unittest.skipUnless(HAS_FFMPEG, "cần ffmpeg/ffprobe")
     def test_mp4_subrange(self):
         sp, ls = self.scene("P13-S02")

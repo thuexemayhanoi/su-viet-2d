@@ -172,7 +172,7 @@ def _bow_back(ctx, sh, hip):
 
 
 # ---------------------------------------------------------------- toàn thân
-def _full(ctx, kit, anim, ph, expr, mouth):
+def _full(ctx, kit, anim, ph, expr, mouth, armed=True):
     p = pose(anim, ph, "slash")
     if anim == "idle":
         p["armB"] = (18, 12)
@@ -205,7 +205,8 @@ def _full(ctx, kit, anim, ph, expr, mouth):
         return h, a[0] + a[1]
 
     _cape(ctx, sh, hip, ph, run)
-    _bow_back(ctx, sh, hip)
+    if armed:
+        _bow_back(ctx, sh, hip)
     arm(p["armF"], shade(armor, 0.7))
     leg(p["legB"], shade(pants, 0.8))
     n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
@@ -234,7 +235,8 @@ def _full(ctx, kit, anim, ph, expr, mouth):
         expr = "shout" if 0.35 < ph < 0.6 else "angry"
     _head(ctx, head[0] + 0.5, head[1] - 1.0, 1.0, skin, kit, expr, mouth, closed)
     hB, aB = arm(p["armB"], armor)
-    _weapon(ctx, "saber", hB, aB, kit, 0, ph)
+    if armed:
+        _weapon(ctx, "saber", hB, aB, kit, 0, ph)
     _circle(ctx, sh[0] + 1, sh[1] + 2, 5.5, armor, lw=1.2)
     _circle(ctx, sh[0] + 2, sh[1] + 1, 1.6, trim, outline=False)
     ctx.restore()
@@ -288,13 +290,14 @@ def _bust(ctx, kit, ph, expr, mouth):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
     """view="full": toàn thân, gốc ở điểm chạm đất, quay phải, 100 đơn vị = 1,8 m.
-       view="bust": nửa người, gốc giữa ngực, đầu cao ~60 đơn vị."""
+       view="bust": nửa người, gốc giữa ngực, đầu cao ~60 đơn vị.
+       armed=False: không vẽ kiếm và cung sau lưng (cảnh trong nhà, đời thường)."""
     ph = ph % 1.0
     ctx.save()
     if view == "bust":
         _bust(ctx, kit, ph, expr, mouth)
     else:
-        _full(ctx, kit, anim, ph, expr, mouth)
+        _full(ctx, kit, anim, ph, expr, mouth, armed)
     ctx.restore()

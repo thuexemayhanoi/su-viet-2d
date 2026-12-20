@@ -902,7 +902,9 @@ def renderer_call(task, out, stills=None):
     if stills is not None:
         kw["stills"] = list(stills)
     if task["timing_source"] == "voice" and task["cue_timing"]:
-        kw["cue_timing"] = {c["vid"]: {"start_ms": c["start_ms"], "end_ms": c["end_ms"]} for c in task["cue_timing"]}
+        kw["cue_timing"] = {c["vid"]: ({"start_ms": c["start_ms"], "end_ms": c["end_ms"], "pieces": c["pieces"]}
+                                       if c.get("pieces") else {"start_ms": c["start_ms"], "end_ms": c["end_ms"]})
+                            for c in task["cue_timing"]}
     return (jcached(os.path.join(ROOT, task["film_plan_file"])), ds, task["lscene"], out), kw
 
 

@@ -11,6 +11,7 @@
 - Kho sprite có khóa (id, view, anim, pha, biểu cảm, miệng, bậc raster, lật, ánh sáng); ánh sáng
   (màu môi trường, khóa/bóng theo phía, viền sáng) nướng một lần vào sprite.
 """
+import inspect
 import math
 import zlib
 import re
@@ -121,10 +122,15 @@ def sentiment(text):
 
 # ---------------------------------------------------------------- diễn viên
 class Cue:
-    def __init__(self, cid, speaker, t0, t1, text):
+    def __init__(self, cid, speaker, t0, t1, text, pieces=None):
         self.id, self.speaker, self.t0, self.t1, self.text = cid, speaker, t0, t1, text or ""
         self.fiction = False
-        self.track = mouth_track(self.text, t0, t1)
+        # pieces: [(câu, t0, t1)] — mốc từng đoạn TTS thật (voice_manifest); miệng khép giữa các đoạn
+        self.pieces = [(str(x), float(a), float(b)) for x, a, b in (pieces or []) if b > a]
+        if self.pieces:
+            self.track = [m for (x, a, b) in self.pieces for m in mouth_track(x, a, b)]
+        else:
+            self.track = mouth_track(self.text, t0, t1)
         self.expr = sentiment(self.text)
         # nhịp gật: sau dấu câu
         self.beats = [b for (a, b, m) in self.track if m == "X" and b - a > 0.12]
@@ -186,6 +192,22 @@ class Actor:
             if mod is not None:
                 self.mod = mod
 
+    @property
+    def armed_asset(self):
+        """tài sản có vẽ vũ khí (gọi _weapon) — để cảnh nội thất/đời thường xin bản cất vũ khí."""
+        mod = self.mod
+        if mod is None:
+            return False
+        hit = getattr(self, "_armed", None)
+        if hit is None or hit[0] != id(mod):
+            try:
+                src = inspect.getsource(mod)
+            except (OSError, TypeError):
+                src = ""
+            hit = (id(mod), "_weapon(" in src)
+            self._armed = hit
+        return hit[1]
+
     def cue_at(self, t):
         for c in self.cues:
             if c.t0 - 0.2 <= t <= c.t1 + 0.4:
@@ -206,14 +228,33 @@ class SpriteBank:
         self.bbox = {}
         self.errors = set()
         self.warn = None
+        self._noopt = set()
+
+    def accepted(self, actor, opts):
+        """phần của opts (vd {"armed": False}) mà hàm draw của tài sản nhận; thiếu thì cảnh báo một lần."""
+        if not opts or actor.mod is None:
+            return {}
+        try:
+            ps = inspect.signature(actor.mod.draw).parameters
+        except (TypeError, ValueError):
+            return {}
+        if any(p.kind == p.VAR_KEYWORD for p in ps.values()):
+            return dict(opts)
+        out = {k: v for k, v in opts.items() if k in ps}
+        for k in opts:
+            if k not in ps and (actor.id, k) not in self._noopt:
+                self._noopt.add((actor.id, k))
+                if self.warn is not None:
+                    self.warn.append(f"tài sản nhân vật {actor.id} chưa có tham số draw(..., {k}=…) — vẽ mặc định")
+        return out
 
     # -- vẽ thô (đơn vị tài sản)
-    def _draw_raw(self, ctx, actor, view, anim, ph, expr, mouth):
+    def _draw_raw(self, ctx, actor, view, anim, ph, expr, mouth, opts=None):
         mod = actor.mod
         if mod is not None and (actor.id, view) not in self.errors:
             try:
                 ctx.save()
-                mod.draw(ctx, actor.kit, anim, ph, view=view, expr=expr, mouth=mouth)
+                mod.draw(ctx, actor.kit, anim, ph, view=view, expr=expr, mouth=mouth, **(opts or {}))
                 ctx.restore()
                 return
             except TypeError:
@@ -251,11 +292,14 @@ class SpriteBank:
             self.bbox[key] = (x - pad, y - pad, x + w + pad, y + h + pad)
         return self.bbox[key]
 
-    def get(self, actor, view, anim, ph, expr, mouth, k_screen, flip):
-        """Trả (surface, ox, oy, k_raster): ox,oy = gốc tài sản trong sprite (px)."""
+    def get(self, actor, view, anim, ph, expr, mouth, k_screen, flip, opts=None):
+        """Trả (surface, ox, oy, k_raster): ox,oy = gốc tài sản trong sprite (px).
+        opts: tham số thêm cho draw của tài sản (vd armed=False trong nhà), chỉ gửi khi tài sản nhận."""
         q = math.ceil(math.log2(max(k_screen, 0.05)) * 4) / 4.0
         k = 2.0 ** q
-        key = (actor.id, id(actor.mod), view, anim, round(ph, 3), expr, mouth, q, flip, self.light.key_id())
+        opts = self.accepted(actor, opts)
+        key = (actor.id, id(actor.mod), view, anim, round(ph, 3), expr, mouth, q, flip, self.light.key_id(),
+               tuple(sorted(opts.items())))
         hit = self.cache.get(key)
         if hit is not None:
             self.cache.move_to_end(key)
@@ -270,7 +314,7 @@ class SpriteBank:
             c.translate(w, 0); c.scale(-1, 1)
         c.translate(2 - x0 * k, 2 - y0 * k)
         c.scale(k, k)
-        self._draw_raw(c, actor, view, anim, ph, expr, mouth)
+        self._draw_raw(c, actor, view, anim, ph, expr, mouth, opts)
         surf.flush()
         _bake_light(surf, self.light, view)
         ox = (w - (2 - x0 * k)) if flip else (2 - x0 * k)

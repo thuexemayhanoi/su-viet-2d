@@ -24,6 +24,7 @@ Chữ trên khung chỉ có: thẻ tựa phim, thẻ tên nhân vật, chú thí
 và thoại đi file SRT riêng. Không máu me.
 """
 import argparse
+import copy
 import json
 import math
 import zlib
@@ -41,12 +42,13 @@ from . import hud
 from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur
 from .film_cast import Actor, Cue, SpriteBank
 from .film_props import props_for, draw_prop
+from . import film_map
 
 NV_RE = re.compile(r"^NV\d{3}$")
 YEAR_RE = re.compile(r"(?<!\d)(\d{1,4})(?!\d)")
 
 # Tăng tay mỗi khi đổi cách dựng hình (bộ ráp phim dùng trong mã băm checkpoint từng đoạn).
-RENDERER_VERSION = "film_scene-2026.12.20-3"
+RENDERER_VERSION = "film_scene-2026.12.20-5"
 
 # Biến thể bối cảnh theo cảnh (chỉ đạo sản xuất; kịch bản có trường "setting_variant" thì trường đó thắng).
 # Tham số chuyển thẳng vào draw(...) của tài sản BC — xem docs/production/ASSETS_P13.md mục 3.
@@ -157,6 +159,22 @@ def timeline(ctx, W, H, years, tt, a):
     ctx.restore()
 
 
+def _pieces(raw):
+    """mốc từng đoạn TTS trong cue_timing: [{"text", "start_ms", "end_ms"}] hoặc start_s/end_s → [(câu, t0, t1)]."""
+    out = []
+    for p in raw or []:
+        try:
+            if "start_ms" in p:
+                a, b = p["start_ms"] / 1000.0, p["end_ms"] / 1000.0
+            else:
+                a, b = float(p["start_s"]), float(p["end_s"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if b > a:
+            out.append((p.get("text", ""), a, b))
+    return out or None
+
+
 class Shot:
     def __init__(self, d, beat, bi, si):
         self.id = d.get("id", f"shot{bi}-{si}")
@@ -190,6 +208,11 @@ class Shot:
         self.stage_key = None
         self.gfx = None          # (module, kwargs, t0, t1) trục năm của tài sản GFX_TL
         self.timeline = None     # (t_bắt_đầu_nhịp, [năm…]) cho trục năm
+        self.force = None        # (vai, NV, cỡ) khi chuỗi thoại được cắt lại theo mốc lời: spk/spk2/react/two
+        self.pair = []           # hai người của khung đôi trong chuỗi thoại
+        self.sub = 0             # thứ tự mảnh trong shot gốc của kịch bản đạo diễn (0 = mảnh đầu)
+        self.map_role = "only"   # vị trí shot trong nhịp sơ đồ: first / mid / last / only
+        self.map_anim = None     # film_map.RiverMap khi sơ đồ có khu cọc + lòng sông
 
     @property
     def dur(self):
@@ -513,15 +536,17 @@ class SceneRenderer:
             spk = c.get("speaker") or ""
             t0, t1 = c.get("start_ms", 0) / 1000.0, c.get("end_ms", 0) / 1000.0
             ov = cue_timing.get(c.get("vid"))
+            pieces = None
             if ov is not None:
                 if isinstance(ov, dict):
                     if "start_ms" in ov:
                         t0, t1 = ov["start_ms"] / 1000.0, ov["end_ms"] / 1000.0
                     else:
                         t0, t1 = float(ov.get("start_s", t0)), float(ov.get("end_s", t1))
+                    pieces = _pieces(ov.get("pieces"))
                 else:
                     t0, t1 = float(ov[0]), float(ov[1])
-            cue = Cue(c.get("vid"), spk, t0, t1, c.get("text", ""))
+            cue = Cue(c.get("vid"), spk, t0, t1, c.get("text", ""), pieces=pieces)
             lab = (c.get("label") or "").lower()
             if not lab:
                 # tìm nhãn ở dòng văn học trùng giờ bắt đầu và người nói
@@ -631,7 +656,9 @@ class SceneRenderer:
                 shots[i].t1 = shots[i + 1].t0
         shots[0].t0 = min(shots[0].t0, self.scene_t0)
         shots[-1].t1 = max(shots[-1].t1, self.scene_t1)
+        shots = self._recut_dialogue(shots)
         self.shots = shots
+        self._map_anims = {}
         bkeys = self._beat_keys()
         for s in shots:
             s.stage_key = bkeys[s.bi] if 0 <= s.bi < len(bkeys) else self.main_key
@@ -675,6 +702,141 @@ class SceneRenderer:
             txt = place + (f" · {yrs[0]}" if len(yrs) == 1 else "")
             self.place_captions.append((cap_t, 5.0, txt))
         self.place_caption = self.place_captions[0] if self.place_captions else None
+
+    # ------------------------------------------------ cắt lại chuỗi thoại theo mốc lời
+    MAX_DIALOGUE_SHOT = 6.5
+    MIN_DIALOGUE_SHOT = 1.8
+
+    def _is_dialogue(self, s):
+        if s.fp == "graphic" or s.camera == "high":
+            return False
+        if any(c in self.actors for c in s.cands):
+            return True
+        return any(c.speaker in self.actors and c.t1 > s.t0 + 0.3 and c.t0 < s.t1 - 0.3 for c in self.cues)
+
+    def _recut_dialogue(self, shots):
+        """thoại: không giữ một khung quá ~6,5 s. Chuỗi shot thoại liền nhau trong cùng nhịp được cắt lại
+        theo mốc lời thật (cue_timing): khung người nói khi người đó nói, người nghe phản ứng / khung đôi
+        lúc lặng, lời dài thì xen khung đôi (vẫn thấy người nói)."""
+        out, i = [], 0
+        while i < len(shots):
+            if not self._is_dialogue(shots[i]):
+                out.append(shots[i])
+                i += 1
+                continue
+            j = i
+            while j + 1 < len(shots) and shots[j + 1].bi == shots[i].bi and self._is_dialogue(shots[j + 1]):
+                j += 1
+            run = shots[i:j + 1]
+            if max(x.dur for x in run) <= self.MAX_DIALOGUE_SHOT + 0.3:
+                out.extend(run)
+            else:
+                out.extend(self._recut_run(run))
+            i = j + 1
+        return out
+
+    def _recut_run(self, run):
+        T0, T1 = run[0].t0, run[-1].t1
+        MIN, MAX = self.MIN_DIALOGUE_SHOT, self.MAX_DIALOGUE_SHOT
+        cues = sorted((c for c in self.cues if c.speaker in self.actors and c.t1 > T0 + 0.2 and c.t0 < T1 - 0.2),
+                      key=lambda c: c.t0)
+        marks = sorted([(c.t0 - 0.3, 1) for c in cues] + [(c.t1 + 0.5, 0) for c in cues])
+        pts = []
+        for k, (p, kind) in enumerate(marks):
+            # lời sau bắt đầu ngay sau khi lời trước dứt → chỉ cắt một lần, ngay trước người nói mới
+            if kind == 0 and any(kd == 1 and 0 <= q - p < MIN for q, kd in marks[k + 1:k + 3]):
+                continue
+            pts.append(p)
+        cuts = [T0]
+        for p in pts:
+            if p - cuts[-1] >= MIN and T1 - p >= MIN:
+                cuts.append(p)
+        cuts.append(T1)
+        spans = []
+        for a, b in zip(cuts, cuts[1:]):
+            n = max(1, int(math.ceil((b - a) / MAX - 1e-6)))
+            spans += [(a + (b - a) * q / n, a + (b - a) * (q + 1) / n) for q in range(n)]
+        visible = {a.id for a in self.visible_actors(T0, run[0].bi)}
+        parts = []
+        for x in run:
+            for c in x.cands:
+                if c in visible and c not in parts:
+                    parts.append(c)
+        for c in cues:
+            if c.speaker in visible and c.speaker not in parts:
+                parts.append(c.speaker)
+        lines = {p: sum(1 for c in cues if c.speaker == p) for p in parts}
+
+        def partner(x):
+            others = sorted((p for p in parts if p != x), key=lambda p: -lines.get(p, 0))
+            if others:
+                return others[0]
+            rest = [a for a in self.visible_actors(T0, run[0].bi) if a.id != x]
+            return rest[0].id if rest else None
+
+        out, prev, last, sizes, ntwo = [], [], None, {}, 0
+        base_of = lambda o: "close" if o.camera == "close" else "medium"
+
+        def single(aid, orig, role):
+            """khung đơn: cỡ luân phiên theo người (lần đầu theo shot gốc, lần sau đổi cỡ)."""
+            b = base_of(orig)
+            alt = "medium" if b == "close" else "close"
+            last_size = sizes.get(aid)
+            size = b if last_size is None else (alt if last_size == b else b)
+            sizes[aid] = size
+            return (role, aid, size)
+
+        for k, (a, b) in enumerate(spans):
+            ov = {}
+            for c in cues:
+                o = min(b, c.t1) - max(a, c.t0)
+                if o > 0:
+                    ov[c.speaker] = ov.get(c.speaker, 0.0) + o
+            spk = max(ov, key=ov.get) if ov else None
+            if spk is not None and ov[spk] < min(1.0, 0.3 * (b - a)):
+                spk = None
+            orig = next((x for x in run if x.t0 <= (a + b) / 2 < x.t1), run[-1])
+            p1 = prev[-1] if prev else None
+            p2 = prev[-2] if len(prev) > 1 else None
+            nxt = next((c.speaker for c in cues if c.t0 >= b - 0.35), None)
+            if spk is not None:
+                mate = partner(spk)
+                if p1 and p1[1] == spk and p1[0] != "two":
+                    # cùng người tiếp tục trong khung đơn → khung đôi (vẫn thấy người nói) hoặc đổi cỡ
+                    fr = ("two", spk, "two") if mate else single(spk, orig, "spk")
+                elif (mate and p1 and p2 and p1[0] != "two" and p2[0] != "two" and b - a >= 3.0
+                      and sum(1 for q in prev[-3:] if q[0] == "two") == 0 and len(prev) % 3 == 2):
+                    fr = ("two", spk, "two")          # thỉnh thoảng nhắc lại không gian hai người
+                else:
+                    fr = single(spk, orig, "spk")
+                last = spk
+            else:
+                mate = partner(last) if last else None
+                if last is None:
+                    fr = ("two", nxt, "two")          # mở chuỗi bằng khung đôi
+                elif mate is not None and not (p1 and p1[0] == "react"):
+                    fr = single(mate, orig, "react")  # lặng sau lời: mặt người nghe
+                else:
+                    fr = ("two", last, "two")
+            if p1 is not None and fr == p1:
+                fr = ("two", fr[1], "two") if fr[0] != "two" else single(fr[1] or last, orig, "spk")
+            role, aid, size = fr
+            ns = copy.copy(orig)
+            ns.t0, ns.t1 = a, b
+            ns.sub = 0 if abs(a - orig.t0) < 1e-6 else 1
+            ns.id = orig.id if ns.sub == 0 and abs(b - orig.t1) < 1e-6 else f"{orig.id}.{k + 1:02d}"
+            ns.cut_in = orig.cut_in if ns.sub == 0 else "cut"
+            ns.subjects, ns.hide, ns.subject = [], set(), None
+            ns.force = fr
+            mate = partner(aid) if aid else None
+            ns.pair = [x for x in (aid, mate) if x]
+            if size == "two":
+                ns.move = "lock_or_reframe"
+                ns.variant = ntwo
+                ntwo += 1
+            out.append(ns)
+            prev.append(fr)
+        return out
 
     _TL_STOP = {"Hai", "Trận", "Tên", "Năm", "Chữ", "Cận", "Ngày"}
 
@@ -722,6 +884,12 @@ class SceneRenderer:
     def _plan(self, s, idx):
         self._plan_inner(s, idx)
         prev = self._prev_shot if idx > 0 else None
+        # hai cận liền nhau cùng một người → cắt nhảy: shot sau đổi thành khung đơn trung cảnh
+        if (prev is not None and s.mode == "close" and prev.mode == "close" and s.subject is not None
+                and prev.subject is s.subject):
+            a = s.subject
+            self._frame_group(s, [a], 2.5)
+            s.subject = None
         # tránh cắt nhảy: hai shot liền nhau cùng người, cùng cỡ khung → đổi khung đơn ↔ khung đôi
         if (prev is not None and s.mode == "stage" and prev.mode == "stage" and s.subjects
                 and prev.subjects and not s.follow and s.cam0 and prev.cam0
@@ -729,7 +897,12 @@ class SceneRenderer:
                 and abs(s.cam0[2] / prev.cam0[2] - 1) < 0.25):
             cast = self.visible_actors(s.t0, s.bi)
             s.hide = set()
-            if len(s.subjects) == 1 and len(cast) > 1:
+            if s.force and len(s.subjects) == 1:
+                # chuỗi thoại đã chia vai: giữ người trong khung, chỉ đổi cỡ (trung → cận)
+                s.mode, s.subject, s.subjects = "close", s.subjects[0], []
+            elif s.force:
+                self._frame_group(s, list(s.subjects), 1.6 if s.cam0[2] > 1.85 else 2.3)
+            elif len(s.subjects) == 1 and len(cast) > 1:
                 self._frame_group(s, cast, 2.0)
             elif len(s.subjects) >= 2:
                 spk = self._active_of([a.id for a in s.subjects], s) or s.subjects[0]
@@ -774,22 +947,77 @@ class SceneRenderer:
             pick = max(presets, key=score)
         return mod, pick
 
+    def _map_anim(self, s, mod, preset):
+        """kịch bản động của sơ đồ (film_map.RiverMap) cho nhịp chứa shot s, khớp lời dẫn trong nhịp."""
+        key = (s.bi, preset)
+        if key in self._map_anims:
+            return self._map_anims[key]
+        spec = (getattr(mod, "SPECS", {}) or {}).get(preset) if preset else None
+        rm = None
+        if isinstance(spec, dict) and spec.get("zones") and spec.get("channel"):
+            same = [x for x in self.shots if x.bi == s.bi]
+            bt0 = min(x.t0 for x in same)
+            bt1 = max(x.t1 for x in same)
+            narr = [c for c in self.cues if c.speaker not in self.actors and c.t1 > bt0 and c.t0 < bt1]
+            if narr:
+                c = max(narr, key=lambda c: min(c.t1, bt1) - max(c.t0, bt0))
+                pieces, t0, t1 = (c.pieces or [(c.text, c.t0, c.t1)]), c.t0, c.t1
+            else:
+                pieces, t0, t1 = [], bt0 + 1.5, max(bt0 + 4.0, bt1 - 4.0)
+            times = film_map.keyword_times(pieces, t0, t1)
+            try:
+                rm = film_map.RiverMap(spec, times)
+            except (KeyError, IndexError, TypeError, ValueError) as e:
+                self.warn.append(f"sơ đồ {preset}: không dựng được diễn tiến ({e}) — vẽ tĩnh")
+                rm = None
+        self._map_anims[key] = rm
+        return rm
+
+    def _map_cam(self, s, u):
+        """(z, fx, fy) máy quay trên sơ đồ: rộng → đẩy vào khu cọc → rộng (khi có diễn tiến)."""
+        rm = s.map_anim
+        if rm is None:
+            z0, fx, fy = ((1.0, 0.5, 0.5), (1.22, 0.47, 0.53), (1.15, 0.55, 0.57))[s.variant % 3]
+            z = z0 * (1.0 + 0.05 * _ease(u))
+            fx += s.drift * 0.015 * u
+        else:
+            zx, zy = rm.zone
+            fxm, fym = (zx + rm.mouth[0]) / 2, (zy + rm.mouth[1]) / 2
+            e = _ease(u)
+            if s.map_role == "first":
+                z, fx, fy = lerp(1.0, 1.22, e), lerp(0.5, lerp(0.5, zx, 0.4), e), lerp(0.5, lerp(0.5, zy, 0.4), e)
+            elif s.map_role == "mid":
+                # đẩy vào đến khi thuyền mắc cọc, rồi lùi chậm cho thấy lại cửa sông khi lời dẫn chú giải
+                tp = clamp((rm.T["stuck1"] + 0.8 - s.t0) / s.dur, 0.4, 0.85)
+                if u <= tp:
+                    z = lerp(1.72, 1.95, _ease(u / tp))
+                else:
+                    z = lerp(1.95, 1.50, _ease((u - tp) / (1 - tp)))
+                fx, fy = fxm + 0.01 * s.drift * (1 - 2 * e), fym
+            elif s.map_role == "last":
+                e2 = _ease(clamp(u / 0.55, 0, 1))
+                z = lerp(1.35, 1.0, e2) * (1.0 + 0.02 * clamp((u - 0.55) / 0.45, 0, 1))
+                fx, fy = lerp(fxm, 0.5, e2), lerp(fym, 0.5, e2)
+            else:
+                z, fx, fy = lerp(1.0, 1.08, e), lerp(0.5, 0.52, e), lerp(0.5, 0.52, e)
+        half = 0.5 / z
+        return z, clamp(fx, half, 1 - half), clamp(fy, half, 1 - half)
+
     def draw_map(self, ctx, s, t):
-        """bản đồ/sơ đồ ước lệ trọn khung, máy đẩy chậm; mỗi shot trong nhịp nhìn một vùng khác."""
+        """sơ đồ ước lệ trọn khung. Có diễn tiến (khu cọc + lòng sông): cọc, con nước, thuyền chạy theo
+        lời dẫn; tựa ở shot đầu/cuối nhịp, chú thích "ước lệ" ở mọi shot (vẽ theo khung, không bị cắt)."""
         W, H = self.W, self.H
         mod, preset, t_beat = s.map
+        rm = s.map_anim
         u = (t - s.t0) / s.dur
-        z0, fx, fy = ((1.0, 0.5, 0.5), (1.22, 0.47, 0.53), (1.15, 0.55, 0.57))[s.variant % 3]
-        z = z0 * (1.0 + 0.05 * _ease(u))
-        half = 0.5 / z
-        fx = clamp(fx + s.drift * 0.015 * u, half, 1 - half)
-        fy = clamp(fy, half, 1 - half)
+        z, fx, fy = self._map_cam(s, u)
         ctx.save()
         ctx.set_source_rgb(0.80, 0.70, 0.50); ctx.paint()
         ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-fx * W, -fy * H)
         try:
-            kw = {"preset": preset} if preset else {}
-            mod.draw(ctx, W, H, max(0.0, t - t_beat), a=1.0, **kw)
+            film_map.draw_base(mod, ctx, W, H, max(0.0, t - t_beat), preset, strip_zones=rm is not None)
+            if rm is not None:
+                film_map.draw_overlay(ctx, W, H, t, rm)
         except Exception as e:  # noqa: BLE001 — tài sản bản đồ do tác nhân khác viết
             msg = f"tài sản bản đồ lỗi khi vẽ ({e}) — shot {s.id} dùng cảnh rộng"
             if msg not in self.warn:
@@ -805,6 +1033,18 @@ class SceneRenderer:
         g.add_color_stop_rgba(0, 0, 0, 0, 0.0)
         g.add_color_stop_rgba(1, 0.05, 0.03, 0.01, 0.35)
         ctx.set_source(g); ctx.paint()
+        spec = (getattr(mod, "SPECS", {}) or {}).get(preset) or {}
+        title_rect = None
+        if s.map_role in ("first", "last", "only"):
+            tw = film_map.label(ctx, W, H, spec.get("title", ""), W / 2, H * 0.105, 0.052,
+                                smooth(clamp((t - s.t0 - 0.1) / 0.5, 0, 1)))
+            title_rect = (W / 2 - tw / 2 - H * 0.02, H * 0.04, W / 2 + tw / 2 + H * 0.02, H * 0.125)
+        if rm is not None:
+            film_map.screen_labels(ctx, W, H, t, rm,
+                                   lambda mx, my: ((mx - fx) * W * z + W / 2, (my - fy) * H * z + H / 2),
+                                   t_beat, title_rect)
+        # chú thích "ước lệ" giữ liên tục qua các shot của nhịp (chỉ hiện dần ở đầu nhịp)
+        film_map.caption_strip(ctx, W, H, spec.get("note", ""), smooth(clamp((t - t_beat - 0.2) / 0.5, 0, 1)))
 
     def _half_w(self, o):
         x0, _, x1, _ = self.bank.extents(o, "full")
@@ -864,7 +1104,7 @@ class SceneRenderer:
             and props and not speaking
         # thẻ tên khi nhịp là "Tên …"/"Màn tên …"
         named = self._mentions(s.beat_text, list(self.actors.keys()))
-        if re.search(r"(^|\s)(màn\s+)?tên\b", text) and named and s.si == 0:
+        if re.search(r"(^|\s)(màn\s+)?tên\b", text) and named and s.si == 0 and s.sub == 0:
             a = self.actors[named[0]]
             s.title = (s.t0 + 0.8, min(6.5, s.dur - 1.0), a.name + (f" · {a.role}" if a.role else ""))
         yrs = _years(s.beat_text)
@@ -879,6 +1119,9 @@ class SceneRenderer:
             m = self._map_for(s)
             if m is not None:
                 s.mode, s.map, s.variant = "map", (m[0], m[1], beat_t0), s.si % 3
+                nb = len((s.beat or {}).get("shots") or []) or 1
+                s.map_role = "only" if nb == 1 else ("first" if s.si == 0 else ("last" if s.si >= nb - 1 else "mid"))
+                s.map_anim = self._map_anim(s, m[0], m[1])
                 return
 
         if s.fp == "graphic":
@@ -887,6 +1130,23 @@ class SceneRenderer:
             s.cam0, s.cam1 = c, (c[0] - s.drift * (0.0 if s.move == "lock" else 0.015 * W), c[1], 1.06 if s.move != "lock" else 1.04)
             if cast and s.si > 0 and not s.gfx and not s.timeline:
                 self._frame_group(s, cast, 1.4)
+            return
+        if s.force:
+            role, aid, size = s.force
+            a = self.actors.get(aid) if aid else None
+            if size == "close" and a is not None:
+                s.mode, s.subject = "close", a
+                return
+            if size == "two" or a is None:
+                grp = [self.actors[x] for x in s.pair if x in self.actors and x in cast_ids]
+                if len(grp) < 2:
+                    grp = cast
+                if grp:
+                    self._frame_group(s, grp, 2.2 if s.variant % 2 == 0 else 1.7)
+                else:
+                    self._frame_poi(s, idx, z=1.6)
+                return
+            self._frame_group(s, [a], 2.5)
             return
         if s.camera == "close":
             if cands:
@@ -1188,6 +1448,12 @@ class SceneRenderer:
         return "idle", 0.0, expr, mouth, lean, breath, facing
 
     # ------------------------------------------------ vẽ
+    def _draw_opts(self, a):
+        """trong nhà / cảnh đời thường: xin tài sản bản cất vũ khí (draw(..., armed=False)) nếu tài sản có vũ khí."""
+        if self.stage.interior and a.armed_asset:
+            return {"armed": False}
+        return None
+
     def draw_actor_full(self, ctx, a, cam, t, others, glance=True, look_far=False):
         st = self.stage
         x, y, h = self._actor_stage(a)
@@ -1197,7 +1463,7 @@ class SceneRenderer:
         if sx < -0.6 * self.W or sx > 1.6 * self.W:
             return
         anim, ph, expr, mouth, lean, breath, facing = self.perf(a, t, others, glance, look_far)
-        spr, ox, oy, kr = self.bank.get(a, "full", anim, ph, expr, mouth, k, facing < 0)
+        spr, ox, oy, kr = self.bank.get(a, "full", anim, ph, expr, mouth, k, facing < 0, self._draw_opts(a))
         dk = k / kr
         # bóng tiếp đất
         L = self.light
@@ -1267,15 +1533,16 @@ class SceneRenderer:
     def _dof_backdrop(self, ctx, s, t, cam):
         """nền mờ (độ sâu trường ảnh nông) cho cận: dựng 1/3 rồi phóng lên."""
         W, H = self.W, self.H
-        sc = 0.25
+        sc = 1.0 / 3.0
         w, h = int(W * sc) + 1, int(H * sc) + 1
         if self._dof is None or self._dof.get_width() != w:
             self._dof = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
         c = cairo.Context(self._dof)
-        c.scale(sc, sc)
+        c.set_operator(cairo.OPERATOR_CLEAR); c.paint(); c.set_operator(cairo.OPERATOR_OVER)
+        # draw_layers đã tự quy đổi điểm ảnh của mặt nhỏ qua out_scale (không scale ngữ cảnh lần nữa)
         self.stage.draw_layers(c, cam, t, [n for n in ("sky", "far", "mid", "near") if n in self.stage.layers], sc)
         self._dof.flush()
-        _box_blur(self._dof, 2)
+        _box_blur(self._dof, 1)
         ctx.save()
         ctx.scale(1 / sc, 1 / sc)
         ctx.set_source_surface(self._dof, 0, 0)
@@ -1292,14 +1559,15 @@ class SceneRenderer:
         x, y, h = self._actor_stage(a)
         u = (t - s.t0) / s.dur
         push = 1.0 + (0.06 * _ease(u) if s.move in ("lock_or_slow_push", "lock_or_slow_reframe") else 0.015 * u)
-        bcam = self.stage.clamp_cam(x + a.facing * 0.10 * W, y - h * 0.80, 1.9 * push)
+        # nền cận: máy rộng hơn (≤1,55×) để lau/sông/trời còn nhận ra được, chỉ mờ nhẹ
+        bcam = self.stage.clamp_cam(x + a.facing * 0.10 * W, y - h * 0.80, 1.55 * push)
         self._dof_backdrop(ctx, s, t, bcam)
         others = [o for o in self.visible_actors(t, s.bi) if o is not a]
         anim, ph, expr, mouth, lean, breath, _ = self.perf(a, t, others)
         facing = a.facing            # cận: giữ hướng nhìn cố định suốt shot (không lật giữa chừng)
         x0, y0, x1, y1 = self.bank.extents(a, "bust")
         k = max(0.0055 * H, 0.92 * H / max(1.0, (y1 - y0))) * push
-        spr, ox, oy, kr = self.bank.get(a, "bust", "idle", 0.0, expr, mouth, k, facing < 0)
+        spr, ox, oy, kr = self.bank.get(a, "bust", "idle", 0.0, expr, mouth, k, facing < 0, self._draw_opts(a))
         dk = k / kr
         sx = W * (0.40 if facing > 0 else 0.60) + (W * 0.010 * math.sin(t * 0.23 + a.phase * 5))
         sy = max(0.10 * H - y0 * k, 1.02 * H - y1 * k) + H * 0.006 * math.sin(t * 0.31 + a.phase * 3)
@@ -1319,7 +1587,7 @@ class SceneRenderer:
         st = self.stage
         bx = W * (0.5 + 0.2 * s.drift)
         by = st.water[0] if st.water else H * 0.6
-        bcam = st.clamp_cam(bx, by, 2.2)
+        bcam = st.clamp_cam(bx, by, 1.7)
         self._dof_backdrop(ctx, s, t, bcam)
         ctx.set_source_rgba(0.02, 0.02, 0.04, 0.12); ctx.paint()
         if s.prop not in ("water", "stakes", "reeds"):
