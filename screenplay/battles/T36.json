@@ -1,0 +1,266 @@
+{
+  "id": "T36",
+  "asset_ids": [
+    "BC36",
+    "K15",
+    "NV090",
+    "NV091",
+    "NV092",
+    "NV093",
+    "NV094",
+    "NV095"
+  ],
+  "sources": [
+    "S49",
+    "S50",
+    "S51"
+  ],
+  "context": "Năm 1284, trước nguy cơ xâm lược nhà Nguyên, nhà Trần duyệt binh lớn tại Đông Bộ Đầu; Quốc công Tiết chế Trần Quốc Tuấn điều các lực lượng vương hầu.",
+  "outcome": "Cuộc chuẩn bị quân sự được củng cố. Không phải trận giao chiến độc lập; dẫn đến cuộc kháng chiến 1285.",
+  "historical_limits": "Không khẳng định quân số hoặc đọc Hịch tướng sĩ đúng tại buổi duyệt khi nguồn còn tranh luận. Không đồng nhất bến 1284 với phố hiện đại. Đây là chuyển đoạn chiến dịch, không thêm trận thứ 82.",
+  "pronunciation": "Đông Bộ Đầu; Quốc công Tiết chế; Hưng Đạo Vương; Trần Nhân Tông; một nghìn hai trăm tám mươi bốn.",
+  "issues": [
+    "Engine preset giao chiến không phù hợp duyệt binh; chuyển loại nội dung văn học, không chạy.",
+    "Chưa adapter thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S49 mục 1284 và S50/S51 xác nhận duyệt binh; không dùng quân số."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Xung đột giữa phô diễn và kỷ luật thật, có đoạn kết chuyển chiến tranh."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt buổi duyệt với trận Đông Bộ Đầu 1258."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời Trần Quốc Tuấn hỏi học trò về ý nghĩa quy củ."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cổng bến, cận dây buộc áo, những hàng người không biểu diễn tác chiến."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Đúng Nhân Tông/Thánh Tông, K15."
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Preset chiến đấu không phù hợp cuộc duyệt."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "360 giây, cue ước tính."
+    }
+  },
+  "minutes": 6,
+  "title": "Duyệt binh Đông Bộ Đầu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P23",
+  "engine_id": "T36",
+  "engine_file": "battles/T36_duyet_binh_dong_bo_dau.json",
+  "engine_baseline_seconds": 72,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV092"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T36-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng ban ngày trên thành và bến sông, mây mỏng",
+      "beats": [
+        "Toàn cảnh bến Đông Bộ Đầu cách điệu",
+        "Thẻ 1284, duyệt binh",
+        "Hàng người tham dự ở khoảng xa, không quy mô xác định",
+        "Hình vua Trần Nhân Tông và Trần Quốc Tuấn, không dựng lễ nghi chính xác"
+      ],
+      "audio_direction": "Trống đều, tiếng bước chân xa, không nhạc dồn dập",
+      "lines": [
+        {
+          "start": 15,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mươi sáu năm sau chiến thắng Đông Bộ Đầu, bến sông của kinh thành lại gắn với một sự kiện quan trọng. Năm một nghìn hai trăm tám mươi bốn, nhà Trần tổ chức cuộc duyệt binh lớn tại đây. Triều Nguyên của Hốt Tất Liệt đang gây sức ép ngày càng mạnh với Đại Việt. Hưng Đạo Vương Trần Quốc Tuấn được giao trọng trách thống lĩnh các lực lượng.",
+          "label": "narration"
+        },
+        {
+          "start": 59,
+          "end": 75,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi duyệt binh không phải một trận đánh. Nó là một phần trong quá trình chuẩn bị, cùng với những cuộc hội họp và quyết định chính trị đã diễn ra trước khi cuộc xâm lược bùng nổ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn cảnh bến Đông Bộ Đầu cách điệu"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ 1284, duyệt binh"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hàng người tham dự ở khoảng xa, không quy mô xác định"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình vua Trần Nhân Tông và Trần Quốc Tuấn, không dựng lễ nghi chính xác"
+        }
+      ]
+    },
+    {
+      "id": "T36-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng xuyên mái, rõ chi tiết áo và bậc gỗ",
+      "beats": [
+        "Trần Nhân Tông hỏi Trần Quốc Tuấn",
+        "Một lính trẻ chỉnh vạt áo khi nghe",
+        "Tướng dừng trước người lính",
+        "Máy giữ nhóm nhỏ, hàng người xa chỉ là nền"
+      ],
+      "audio_direction": "Tiếng vải, bước chân, không trống khi thoại",
+      "lines": [
+        {
+          "start": 135,
+          "end": 144,
+          "speaker": "NV091",
+          "text": "Quân đã tập hợp đông, nhưng điều ta muốn biết không phải chỉ là số người đứng trong sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148,
+          "end": 161,
+          "speaker": "NV092",
+          "text": "Thưa bệ hạ, người mới và người cũ đều phải hiểu trách nhiệm của mình. Một người có sức mà không biết giữ kỷ luật cũng làm người khác vất vả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 165,
+          "end": 171,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, tôi mới tới, còn nhiều việc chưa biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 175,
+          "end": 184,
+          "speaker": "NV092",
+          "text": "Vậy hãy học điều nhỏ trước. Có việc chưa rõ thì hỏi, có người cần giúp thì đừng bỏ mặc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 188,
+          "end": 196,
+          "speaker": "NV091",
+          "text": "Ta mong sự chuẩn bị lần này giúp đất nước vượt qua những ngày khó sắp tới.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trần Nhân Tông hỏi Trần Quốc Tuấn"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Một lính trẻ chỉnh vạt áo khi nghe"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Tướng dừng trước người lính"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Máy giữ nhóm nhỏ, hàng người xa chỉ là nền"
+        }
+      ]
+    },
+    {
+      "id": "T36-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng ấm trên cờ, mặt sông xanh xa",
+      "beats": [
+        "Cận tên Quốc công Tiết chế",
+        "Hình bến đã từng ghi dấu năm 1258",
+        "Tên các vương hầu, không gán vị trí",
+        "Hòa tan sang núi biên giới, chữ 1285"
+      ],
+      "audio_direction": "Nhạc chủ đề nhà Trần lên chậm, gió",
+      "lines": [
+        {
+          "start": 255,
+          "end": 286,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh Trần Quốc Tuấn còn có các vương hầu và tướng lĩnh nhà Trần, cùng những người tham gia từ nhiều địa phương. Sử ghi việc tập hợp quân của các vương hầu ở Đông Bộ Đầu và chuẩn bị cho cuộc kháng chiến. Hịch tướng sĩ được lưu truyền như một văn bản khích lệ tinh thần trách nhiệm; chưa đủ căn cứ để khẳng định một buổi đọc cụ thể tại chính cuộc duyệt này.",
+          "label": "narration"
+        },
+        {
+          "start": 301,
+          "end": 312,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những chuẩn bị ấy, thử thách đã thực sự đến. Năm một nghìn hai trăm tám mươi lăm, quân Nguyên tiến vào Đại Việt.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cận tên Quốc công Tiết chế"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hình bến đã từng ghi dấu năm 1258"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Tên các vương hầu, không gán vị trí"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hòa tan sang núi biên giới, chữ 1285"
+        }
+      ]
+    }
+  ]
+}

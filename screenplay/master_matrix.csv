@@ -34,11 +34,11 @@ T32,battles,Quyết chiến Như Nguyệt,14,7,698,BC31 BC32 BC33 K13 K14 NV071 
 T33,battles,Giảng hòa,4,3,241,BC31 BC32 K13 K14 NV071 NV082 NV083,S36 S40 S41,DRAFT_REVIEW,Cần đối chiếu chính sử về các vấn đề lãnh thổ hậu chiến. | Cần adapter hội thoại; chỉ là hậu cảnh văn học.,screenplay/battles/T33.json,48,8.5,8,8,8,8,8,7,7.5
 T34,battles,Bình Lệ Nguyên,14,7,701,BC34 K15 K16 NV087 NV088 NV089 NV108 NV109,S44 S45 S46 S47,REVISION_REQUIRED,"BLOCK: kiểm và tắt chữ 元 của K16, cũng như họa tiết Sát Thát chưa xác nhận ở 1258; không sửa asset gốc. | Engine không có lớp thoại; khung Bình Lệ Nguyên không được đổi thành thắng lợi.",screenplay/battles/T34.json,120,8.5,8.5,8,8,8,8,5.5,7.5
 T35,battles,Đông Bộ Đầu,12,6,610,BC36 K15 K16 NV087 NV088 NV089 NV090 NV108 NV109,S44 S45 S46 S47 S48,REVISION_REQUIRED,"BLOCK: xử lý chi tiết niên đại cờ K16 và K15, cần adapter cảnh đời sống. | Cần chính sử trực tiếp về phương thức định công, không gán ngày trong thoại.",screenplay/battles/T35.json,120,8.5,8.5,8,8,8,8,5.5,7.5
-T36,battles,Duyệt binh Đông Bộ Đầu,6,0,0,BC36 K15 K16 NV092,,NOT_WRITTEN,Engine stub retained; full text pending,,72,,,,,,,,
-T37,battles,Ải Nội Bàng,12,0,0,BC40 K15 K16 NV092 NV112,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T38,battles,Rút lui Vạn Kiếp,8,0,0,BC41 K15 K16 NV092,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T39,battles,Thiên Mạc,10,0,0,BC37 K15 K16 NV096,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T40,battles,Thăng Long vườn không,5,0,0,BC36 K15 K16 NV091 NV112,,NOT_WRITTEN,Engine stub retained; full text pending,,60,,,,,,,,
+T36,battles,Duyệt binh Đông Bộ Đầu,6,3,311,BC36 K15 NV090 NV091 NV092 NV093 NV094 NV095,S49 S50 S51,DRAFT_REVIEW,"Engine preset giao chiến không phù hợp duyệt binh; chuyển loại nội dung văn học, không chạy. | Chưa adapter thoại.",screenplay/battles/T36.json,72,9,8,8,8,8,8,6.5,7.5
+T37,battles,Ải Nội Bàng,12,6,560,BC40 K15 K16 NV092 NV112,S49 S52 S53,DRAFT_REVIEW,Chưa adapter thoại và sửa kết cục mẫu. | Cần khảo cứu địa lý lịch sử riêng.,screenplay/battles/T37.json,120,9,8,8,8,8,8,7,7.5
+T38,battles,Rút lui Vạn Kiếp,8,4,421,BC41 K15 K16 K17 NV090 NV091 NV092 NV112 NV114,S49 S52 S53,DRAFT_REVIEW,Preset và cue engine phải giữ kết quả bất lợi; chưa adapter.,screenplay/battles/T38.json,96,9,8,8,8,8,8,7,7.5
+T39,battles,Thiên Mạc,10,5,545,BC37 K15 K16 NV091 NV096,S49 S52 S54,DRAFT_REVIEW,Cần khảo cứu địa danh lịch sử; không tự tạo ID. | Preset giao chiến phải tránh dựng cảnh bạo lực; chưa adapter.,screenplay/battles/T39.json,120,9,8.5,8,7.5,8,8,7,7.5
+T40,battles,Thăng Long vườn không,5,3,295,BC36 K15 K16 NV090 NV091 NV092 NV112,S45 S49 S52,DRAFT_REVIEW,"T40 không phải giao chiến độc lập; cần cảnh dân sinh, chưa có adapter. | Giữ label hồi cố trong phim P25.",screenplay/battles/T40.json,60,8.5,8,8,8,8,8,6.5,7.5
 T41,battles,Hàm Tử,14,0,0,BC42 K15 K16 NV094 NV095,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 T42,battles,Chương Dương,14,0,0,BC43 K15 K16 NV093 NV098,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 T43,battles,Giải phóng Thăng Long,10,0,0,BC36 K15 K16 NV093,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,

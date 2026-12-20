@@ -1,0 +1,446 @@
+{
+  "id": "T37",
+  "asset_ids": [
+    "BC40",
+    "K15",
+    "K16",
+    "NV092",
+    "NV112"
+  ],
+  "sources": [
+    "S49",
+    "S52",
+    "S53"
+  ],
+  "context": "Đầu 1285 quân Nguyên do Thoát Hoan chỉ huy tiến vào Đại Việt. Nội Bàng là một địa danh trong giai đoạn đầu; lực lượng Trần Quốc Tuấn gặp bất lợi và lui về Vạn Kiếp.",
+  "outcome": "Đại Việt không giữ được vùng Nội Bàng trong giai đoạn này, kháng chiến tiếp tục ở Vạn Kiếp.",
+  "historical_limits": "Không mô tả giờ, đường tiến, điểm bố trí, cánh quân và kỹ thuật cụ thể. Không đồng nhất với cuộc kháng chiến 1288. BC40 là tham chiếu núi ước lệ, không chứng nhận tọa độ.",
+  "pronunciation": "Ải Nội Bàng; Thoát Hoan; Trần Quốc Tuấn; Vạn Kiếp; một nghìn hai trăm tám mươi lăm.",
+  "issues": [
+    "Chưa adapter thoại và sửa kết cục mẫu.",
+    "Cần khảo cứu địa lý lịch sử riêng."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S52 trực tiếp ghi Nội Bàng và lui về Vạn Kiếp; S53 hỗ trợ."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Người lính phải lựa chọn giữ kỷ vật hay giúp bạn, phản ánh thử thách rút khỏi vùng biên."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu hai thời điểm 1285/1288 khác nhau."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Trao nhiệm vụ chăm sóc thay cho khẩu hiệu lặp."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Núi nhiều tầng, cận dây áo, cờ và cảnh chuyển Vạn Kiếp."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Hưng Đạo Vương và Thoát Hoan đúng giai đoạn."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng, chưa adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "720 giây, đọc ước tính."
+    }
+  },
+  "minutes": 12,
+  "title": "Ải Nội Bàng",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P24",
+  "engine_id": "T37",
+  "engine_file": "battles/T37_ai_noi_bang.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV092",
+    "tuong_B_NV112"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T37-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương vùng núi, sắc trời lạnh",
+      "beats": [
+        "Núi vùng biên giới ước lệ",
+        "Thẻ Nội Bàng 1285",
+        "Cờ nhà Trần và nhà Nguyên ở hai hình riêng",
+        "Hòa tan tới hình Trần Quốc Tuấn"
+      ],
+      "audio_direction": "Gió núi, nhạc trầm, tiếng trống thưa",
+      "lines": [
+        {
+          "start": 15,
+          "end": 43,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu năm một nghìn hai trăm tám mươi lăm, nhà Nguyên mở cuộc xâm lược Đại Việt lần thứ hai từ khi nhà Trần thành lập. Thoát Hoan, con Hốt Tất Liệt, chỉ huy một lực lượng quan trọng trong cuộc tiến quân. Vùng biên giới trở thành nơi chịu thử thách đầu tiên. Nội Bàng là một địa danh được nhắc trong những nghiên cứu về cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 58,
+          "end": 73,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến này khác với năm một nghìn hai trăm năm mươi tám. Đại Việt đang ở thời Trần Nhân Tông; Trần Quốc Tuấn giữ vai trò chỉ huy lớn trong toàn cuộc.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Núi vùng biên giới ước lệ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ Nội Bàng 1285"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Cờ nhà Trần và nhà Nguyên ở hai hình riêng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hòa tan tới hình Trần Quốc Tuấn"
+        }
+      ]
+    },
+    {
+      "id": "T37-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC40",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng lạnh lên vạt áo, mặt người rõ",
+      "beats": [
+        "Một lính trẻ buộc lại túi nhỏ",
+        "Bạn lính ngồi khó khăn vì mệt",
+        "Trần Quốc Tuấn tới hỏi thăm",
+        "Người lính bỏ túi xuống, giúp bạn đứng"
+      ],
+      "audio_direction": "Tiếng vải, gió, lời rõ",
+      "lines": [
+        {
+          "start": 135,
+          "end": 144,
+          "speaker": "Quân lính",
+          "text": "Trong túi có mấy hạt giống cha tôi gửi. Ông bảo khi trở về thì đem gieo lại ở vườn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148,
+          "end": 155,
+          "speaker": "NV092",
+          "text": "Anh giữ được thì giữ, nhưng điều nào cần làm trước hãy làm trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 167,
+          "speaker": "Quân lính",
+          "text": "Người bạn tôi đang rất mệt. Tôi sợ nếu cầm nhiều đồ sẽ không đỡ được anh ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 171,
+          "end": 182,
+          "speaker": "NV092",
+          "text": "Vậy để bớt đồ không cần thiết. Hạt giống còn có thể tìm lại, người bạn của anh thì không ai thay thế được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "speaker": "Quân lính",
+          "text": "Vâng. Tôi sẽ giúp anh ấy nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Một lính trẻ buộc lại túi nhỏ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Bạn lính ngồi khó khăn vì mệt"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Trần Quốc Tuấn tới hỏi thăm"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Người lính bỏ túi xuống, giúp bạn đứng"
+        }
+      ]
+    },
+    {
+      "id": "T37-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC40",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây xám, núi tách lớp rõ",
+      "beats": [
+        "Hai sắc cờ đại diện, không thể hiện các hướng tiến",
+        "Chữ Nội Bàng, tình thế bất lợi",
+        "Khung núi vắng sau âm thanh xa",
+        "Tên Vạn Kiếp hiện như chặng kế tiếp"
+      ],
+      "audio_direction": "Trống thấp, gió nổi rồi giảm",
+      "lines": [
+        {
+          "start": 255,
+          "end": 277,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các tài liệu về cuộc chiến, lực lượng của Trần Quốc Tuấn không thể giữ được Nội Bàng trước sức ép của quân Nguyên. Ông lui về Vạn Kiếp. Việc phải rời một vùng đất trong những ngày đầu của cuộc kháng chiến không đồng nghĩa cuộc đấu tranh đã bị đập tan.",
+          "label": "narration"
+        },
+        {
+          "start": 292,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Sử nhà Trần còn ghi nhiều biến động sau đó. Các lực lượng Đại Việt đã phải đối diện với tình hình rất khó, trước khi có thể xoay chuyển chiến cuộc trong những tháng tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Hai sắc cờ đại diện, không thể hiện các hướng tiến"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chữ Nội Bàng, tình thế bất lợi"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Khung núi vắng sau âm thanh xa"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Tên Vạn Kiếp hiện như chặng kế tiếp"
+        }
+      ]
+    },
+    {
+      "id": "T37-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC40",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng trung tính, sương nền mềm",
+      "beats": [
+        "Người lính nhặt lại túi đựng hạt",
+        "Trần Quốc Tuấn hỏi về bạn lính",
+        "Người ấy đáp ngắn",
+        "Cận hai bàn tay giữ nhau"
+      ],
+      "audio_direction": "Tiếng bước, vải chạm, nhạc nhỏ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 383,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, bạn tôi đã đỡ mệt. Còn túi này, tôi tưởng đã đánh mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 387,
+          "end": 395,
+          "speaker": "NV092",
+          "text": "Anh tìm lại được thì tốt. Nhưng nhớ điều anh vừa làm quan trọng hơn thứ đồ ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 399,
+          "end": 408,
+          "speaker": "Quân lính",
+          "text": "Nếu lúc này tôi chỉ lo giữ đồ của mình, có lẽ anh ấy vẫn phải ngồi đó một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 412,
+          "end": 422,
+          "speaker": "NV092",
+          "text": "Người cùng gánh việc nước phải biết nương tựa nhau. Đừng để người yếu hơn nghĩ rằng mình đã bị bỏ quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 426,
+          "end": 429,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ nhớ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Người lính nhặt lại túi đựng hạt"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Trần Quốc Tuấn hỏi về bạn lính"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Người ấy đáp ngắn"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cận hai bàn tay giữ nhau"
+        }
+      ]
+    },
+    {
+      "id": "T37-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC40",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Mặt trời bị mây che, lá cờ rõ",
+      "beats": [
+        "Chữ 1285 trên nền núi",
+        "Hình Trần Quốc Tuấn và Thoát Hoan trong hai khung, không đối thoại tưởng tượng",
+        "Dòng thời gian chuẩn bị 1284 rồi 1285",
+        "Hòa tan đến cảnh sông"
+      ],
+      "audio_direction": "Dây trầm và gió",
+      "lines": [
+        {
+          "start": 495,
+          "end": 520,
+          "speaker": "Ngọc Linh",
+          "text": "Từ cuộc duyệt binh năm một nghìn hai trăm tám mươi bốn đến biến cố Nội Bàng, triều Trần đã bước từ chuẩn bị sang thử thách thật sự. Việc nhà Nguyên tiến sâu vào Đại Việt làm chiến cuộc trở nên ngặt nghèo. Trong hoàn cảnh ấy, khả năng bảo toàn sức kháng cự có ý nghĩa rất lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 535,
+          "end": 552,
+          "speaker": "Ngọc Linh",
+          "text": "Địa danh Nội Bàng còn xuất hiện trong những câu chuyện về cuộc chiến năm một nghìn hai trăm tám mươi tám. Không nên trộn lẫn hai niên đại, dù các nhân vật và vùng đất có những mối liên hệ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Chữ 1285 trên nền núi"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Hình Trần Quốc Tuấn và Thoát Hoan trong hai khung, không đối thoại tưởng tượng"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Dòng thời gian chuẩn bị 1284 rồi 1285"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa tan đến cảnh sông"
+        }
+      ]
+    },
+    {
+      "id": "T37-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều nhạt trên núi, cảnh sông chuyển vào cuối",
+      "beats": [
+        "Núi xa lui về nền",
+        "Tên Vạn Kiếp, sông Lục Đầu",
+        "Khung lính nhỏ và cờ không phô trương",
+        "Dòng năm 1285 giữ nguyên"
+      ],
+      "audio_direction": "Nhạc nối với tiếng nước",
+      "lines": [
+        {
+          "start": 615,
+          "end": 637,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến sau Nội Bàng tiếp tục gắn với Vạn Kiếp. Trần Quốc Tuấn còn phải đối diện với những lựa chọn khó hơn. Thử thách của Đại Việt không chỉ là một vùng đất, mà là việc giữ được khả năng tiếp tục cuộc chiến trong khi lực lượng nhà Nguyên tiến sâu.",
+          "label": "narration"
+        },
+        {
+          "start": 652,
+          "end": 672,
+          "speaker": "Ngọc Linh",
+          "text": "Những người vừa xuất hiện trong cảnh tái dựng không phải các nhân chứng có tên trong sử. Câu chuyện của họ giúp ta hiểu rằng mọi quyết định lớn đều ảnh hưởng trực tiếp tới những người phải thực hiện và chịu hậu quả của quyết định ấy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Núi xa lui về nền"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Tên Vạn Kiếp, sông Lục Đầu"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Khung lính nhỏ và cờ không phô trương"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Dòng năm 1285 giữ nguyên"
+        }
+      ]
+    }
+  ]
+}

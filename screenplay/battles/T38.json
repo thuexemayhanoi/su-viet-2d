@@ -1,0 +1,323 @@
+{
+  "id": "T38",
+  "asset_ids": [
+    "BC41",
+    "K15",
+    "K16",
+    "K17",
+    "NV090",
+    "NV091",
+    "NV092",
+    "NV112",
+    "NV114"
+  ],
+  "sources": [
+    "S49",
+    "S52",
+    "S53"
+  ],
+  "context": "Năm 1285 Vạn Kiếp là một vùng tập trung lực lượng nhà Trần. Quân Nguyên tiếp tục tiến công; Toàn thư ghi Ô Mã Nhi đánh Vạn Kiếp và Phả Lại, quân Trần gặp bất lợi.",
+  "outcome": "Trần Quốc Tuấn tiếp tục lui quân bảo toàn lực lượng. Cuộc kháng chiến chưa kết thúc; quân Nguyên áp sát kinh thành.",
+  "historical_limits": "Không kể sơ đồ bố trí hoặc trình tự quân sự chính xác. Không gán Thoát Hoan trực tiếp làm mọi việc khi S49 ghi Ô Mã Nhi. Không đặt thất bại Vạn Kiếp như kết cục toàn chiến dịch.",
+  "pronunciation": "Vạn Kiếp; Phả Lại; Ô Mã Nhi; Thoát Hoan; Trần Quốc Tuấn.",
+  "issues": [
+    "Preset và cue engine phải giữ kết quả bất lợi; chưa adapter."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S49/S52 ghi Vạn Kiếp–Phả Lại, Ô Mã Nhi và việc lui quân."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Câu hỏi về ý nghĩa giữ người nối Nội Bàng."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt tổng chỉ huy và tướng được ghi ở cuộc giao tranh."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời vua và Trần Quốc Tuấn đối chiếu trách nhiệm."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sông Lục Đầu, cận giấy tên, cảnh chuyển thành."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "NV091/NV092/NV114, không nhầm chiến dịch 1287."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chưa adapter và cần đối chiếu pha engine."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, chưa duyệt đọc."
+    }
+  },
+  "minutes": 8,
+  "title": "Rút lui Vạn Kiếp",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P24",
+  "engine_id": "T38",
+  "engine_file": "battles/T38_rut_lui_van_kiep.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV092"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T38-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương sông, núi xa mờ, cờ không lẫn nền",
+      "beats": [
+        "Toàn cảnh sông Lục Đầu ước lệ",
+        "Chữ Vạn Kiếp 1285",
+        "Tên Hưng Đạo Vương và Ô Mã Nhi",
+        "Hình cờ hai phía riêng"
+      ],
+      "audio_direction": "Nước, trống thấp, gió",
+      "lines": [
+        {
+          "start": 15,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Nội Bàng, Vạn Kiếp trở thành một địa danh trọng yếu trong những tháng đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Đây là vùng gắn với nhiều sông ngòi và lịch sử của Trần Quốc Tuấn. Đại Việt đã tập hợp lực lượng ở khu vực này, nhưng quân Nguyên tiếp tục gây sức ép.",
+          "label": "narration"
+        },
+        {
+          "start": 55,
+          "end": 76,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư ghi Ô Mã Nhi đánh vào Vạn Kiếp và núi Phả Lại, khiến lực lượng nhà Trần chịu thất thế. Cần phân biệt nhân vật trực tiếp được nhắc ở cuộc giao tranh này với Thoát Hoan, người chỉ huy lớn của phía Nguyên.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn cảnh sông Lục Đầu ước lệ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Vạn Kiếp 1285"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Tên Hưng Đạo Vương và Ô Mã Nhi"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình cờ hai phía riêng"
+        }
+      ]
+    },
+    {
+      "id": "T38-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC41",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng xuyên mây, mặt người rõ, nền sông mềm",
+      "beats": [
+        "Trần Nhân Tông nghe Trần Quốc Tuấn báo tình hình",
+        "Người lính đặt giấy ghi những việc còn dang dở",
+        "Vua nhìn tướng, chậm rãi đứng lên",
+        "Cận giấy được gấp"
+      ],
+      "audio_direction": "Tiếng giấy, nước, lặng khi thoại",
+      "lines": [
+        {
+          "start": 135,
+          "end": 145,
+          "speaker": "NV091",
+          "text": "Những vùng vừa mất đều có người dân sinh sống. Nếu quân Nguyên tiến sâu, việc triều đình phải lo sẽ càng nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 162,
+          "speaker": "NV092",
+          "text": "Thưa bệ hạ, nay điều quan trọng là cuộc kháng chiến còn người tiếp tục. Không thể đổi hết sức lực còn lại để giữ một nơi bằng mọi giá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 166,
+          "end": 172,
+          "speaker": "NV091",
+          "text": "Ta không muốn lòng người nghĩ rằng triều đình từ bỏ họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 176,
+          "end": 182,
+          "speaker": "NV092",
+          "text": "Vậy phải để họ biết chúng ta vẫn còn gánh trách nhiệm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 186,
+          "end": 195,
+          "speaker": "Quân lính",
+          "text": "Thưa bệ hạ, nhiều người đã quen đi cùng nhau. Xin cho chúng thần biết ai cần được chăm nom.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199,
+          "end": 202,
+          "speaker": "NV091",
+          "text": "Việc ấy không được quên.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trần Nhân Tông nghe Trần Quốc Tuấn báo tình hình"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Người lính đặt giấy ghi những việc còn dang dở"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Vua nhìn tướng, chậm rãi đứng lên"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận giấy được gấp"
+        }
+      ]
+    },
+    {
+      "id": "T38-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC41",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh trời lạnh, viền nhân vật nhẹ",
+      "beats": [
+        "Cận cờ nhà Trần, không chữ tạo thêm",
+        "Hình sông vắng hơn",
+        "Dòng chữ Vạn Kiếp: chưa giữ được",
+        "Chuyển sang thẻ Thăng Long"
+      ],
+      "audio_direction": "Nhạc trầm rút, nước",
+      "lines": [
+        {
+          "start": 255,
+          "end": 274,
+          "speaker": "Ngọc Linh",
+          "text": "Tại Vạn Kiếp, quân nhà Trần vẫn gặp bất lợi. Trần Quốc Tuấn tiếp tục lựa chọn bảo toàn lực lượng. Những hành động ấy phải được hiểu trong toàn bộ chiến cuộc, khi triều đình còn đối diện các lực lượng Nguyên ở nhiều vùng.",
+          "label": "narration"
+        },
+        {
+          "start": 289,
+          "end": 310,
+          "speaker": "Ngọc Linh",
+          "text": "Không thể từ thắng lợi cuối cùng của năm ấy mà kể mọi cuộc giao tranh đều là chiến thắng của Đại Việt. Có những chặng mất mát và thất thế. Chính khả năng vượt qua những chặng khó đó mới giúp nhà Trần tìm được cơ hội phản công sau này.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cận cờ nhà Trần, không chữ tạo thêm"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hình sông vắng hơn"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Dòng chữ Vạn Kiếp: chưa giữ được"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Chuyển sang thẻ Thăng Long"
+        }
+      ]
+    },
+    {
+      "id": "T38-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng nhạt qua mây, sông chuyển thành hình mái nhà",
+      "beats": [
+        "Vạn Kiếp lùi vào sương",
+        "Dòng thời gian vẫn năm 1285",
+        "Biểu tượng kinh thành và dân cư",
+        "Tiêu đề Thiên Mạc và Thăng Long"
+      ],
+      "audio_direction": "Nhạc thấp, tiếng gió và nước",
+      "lines": [
+        {
+          "start": 375,
+          "end": 400,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Vạn Kiếp, quân Nguyên tiếp tục tiến về vùng kinh thành. Nhà Trần phải xử lý cùng lúc việc giữ lực lượng, bảo vệ triều đình và giảm tổn thất cho dân. Những sự kiện sau đó gắn với các tên tuổi nổi tiếng, trong đó có Bảo Nghĩa Vương Trần Bình Trọng, người đã không khuất phục trước quân Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 415,
+          "end": 435,
+          "speaker": "Ngọc Linh",
+          "text": "Các phần tiếp theo sẽ kể cuộc đối đầu ở Thiên Mạc và việc rời kinh thành trong cùng giai đoạn năm một nghìn hai trăm tám mươi lăm. Đó là những câu chuyện có liên hệ chặt chẽ, chưa phải đoạn kết thắng lợi của chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Vạn Kiếp lùi vào sương"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Dòng thời gian vẫn năm 1285"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Biểu tượng kinh thành và dân cư"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Tiêu đề Thiên Mạc và Thăng Long"
+        }
+      ]
+    }
+  ]
+}

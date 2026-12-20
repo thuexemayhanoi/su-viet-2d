@@ -1,0 +1,384 @@
+{
+  "id": "T39",
+  "asset_ids": [
+    "BC37",
+    "K15",
+    "K16",
+    "NV091",
+    "NV096"
+  ],
+  "sources": [
+    "S49",
+    "S52",
+    "S54"
+  ],
+  "context": "Năm 1285, Bảo Nghĩa Vương Trần Bình Trọng giao chiến với quân Nguyên ở bãi Đà Mạc/Thiên Mạc, bị bắt và không chịu khuất phục. Toàn thư ghi lời từ chối được lưu truyền.",
+  "outcome": "Trần Bình Trọng qua đời. Sự kiện trở thành biểu tượng lòng trung nghĩa giữa thời điểm Đại Việt gặp khó khăn.",
+  "historical_limits": "Không dựng cảnh bị bắt, hành vi sát hại, câu hỏi của người bắt, nội tâm hoặc lời cuối tưởng tượng. Lời từ chối chỉ nhắc gián tiếp dưới nhãn sử chép, không coi là băng ghi lời nguyên văn. Địa danh Đà Mạc/Thiên Mạc cần chú thích; không gán huyết thống đang tranh luận. T40 hồi cố việc rời kinh thành, không khẳng định T39 xảy ra trước mọi diễn biến Thăng Long.",
+  "pronunciation": "Trần Bình Trọng; Bảo Nghĩa Vương; Thiên Mạc; Đà Mạc; một nghìn hai trăm tám mươi lăm.",
+  "issues": [
+    "Cần khảo cứu địa danh lịch sử; không tự tạo ID.",
+    "Preset giao chiến phải tránh dựng cảnh bạo lực; chưa adapter."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S49 mục 1285 ghi Đà Mạc, không khuất phục và chết; S54 nhắc Thiên Mạc."
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Mô-típ tên người trong sổ chuyển từ một cá nhân tới ký ức chung."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Phân biệt ghi chép và truyền khẩu, không tô mô tả bạo lực."
+    },
+    "dialogue": {
+      "score": 7.5,
+      "evidence": "Hai cảnh đối thoại với lính; cần làm rõ giọng riêng Trần Bình Trọng."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cận thẻ tên, sông trống, không hình ghê rợn."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không nối sai huyết thống, báo rõ hồi cố T40."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "ID đúng, cần nội dung phi bạo lực và adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây, chưa duyệt đọc."
+    }
+  },
+  "minutes": 10,
+  "title": "Thiên Mạc",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P25",
+  "engine_id": "T39",
+  "engine_file": "battles/T39_thien_mac.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV096"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T39-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC37",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương ven sông, lau và mặt nước rõ",
+      "beats": [
+        "Bến Thiên Mạc ước lệ, sóng nhẹ",
+        "Thẻ Đà Mạc – Thiên Mạc",
+        "Năm 1285 và tên Bảo Nghĩa Vương",
+        "Cận cờ nhà Trần, không bản đồ"
+      ],
+      "audio_direction": "Tiếng nước, sáo trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 47,
+          "speaker": "Ngọc Linh",
+          "text": "Trong giai đoạn khó khăn đầu năm một nghìn hai trăm tám mươi lăm, một địa danh ven sông đi vào sử sách cùng tên Bảo Nghĩa Vương Trần Bình Trọng. Đại Việt sử ký toàn thư gọi nơi giao chiến là bãi Đà Mạc, còn nhiều tài liệu sau này nhắc tên Thiên Mạc. Đó là một phần của cuộc kháng chiến nhà Trần trong khi quân Nguyên tiến sâu và triều đình phải đối diện nhiều thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 62,
+          "end": 81,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Bình Trọng được nhớ tới không chỉ vì đã tham gia cuộc chiến, mà còn vì lời từ chối khuất phục được sử Việt ghi lại. Câu chuyện của ông là một câu chuyện về lòng trung nghĩa trong hoàn cảnh vô cùng ngặt nghèo.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Bến Thiên Mạc ước lệ, sóng nhẹ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ Đà Mạc – Thiên Mạc"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Năm 1285 và tên Bảo Nghĩa Vương"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cận cờ nhà Trần, không bản đồ"
+        }
+      ]
+    },
+    {
+      "id": "T39-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC37",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng mềm trên mặt người, nước ở nền",
+      "beats": [
+        "Người lính đặt thẻ tên bằng gỗ tượng trưng",
+        "Trần Bình Trọng hỏi việc người ấy viết tên",
+        "Người lính chỉ khoảng giấy trống",
+        "Cận thẻ đặt xuống"
+      ],
+      "audio_direction": "Tiếng gỗ, gió và sóng",
+      "lines": [
+        {
+          "start": 135,
+          "end": 143,
+          "speaker": "Quân lính",
+          "text": "Thưa vương, tôi vốn không biết viết nhiều chữ. Tôi chỉ học viết tên mình và tên quê.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147,
+          "end": 159,
+          "speaker": "NV096",
+          "text": "Vậy là anh đã giữ được hai điều quan trọng. Khi người khác hỏi anh là ai, anh có thể cho họ biết mình từ đâu tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 163,
+          "end": 170,
+          "speaker": "Quân lính",
+          "text": "Những ngày này tôi sợ người ở quê không biết mình còn ở đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 174,
+          "end": 184,
+          "speaker": "NV096",
+          "text": "Đừng vì nỗi lo ấy mà quên những người đang cùng gánh việc với anh. Hãy chăm nom nhau khi còn có thể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 188,
+          "end": 193,
+          "speaker": "Quân lính",
+          "text": "Tôi mong sau này vẫn được giữ thẻ tên này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197,
+          "end": 202,
+          "speaker": "NV096",
+          "text": "Ta mong mọi người có ngày được trở về.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Người lính đặt thẻ tên bằng gỗ tượng trưng"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Trần Bình Trọng hỏi việc người ấy viết tên"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Người lính chỉ khoảng giấy trống"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cận thẻ đặt xuống"
+        }
+      ]
+    },
+    {
+      "id": "T39-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC37",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời xám, sông tĩnh ở xa",
+      "beats": [
+        "Cờ Đại Việt và Nguyên trong hai khung riêng",
+        "Tiếng giao tranh ở xa, không cảnh bắt giữ",
+        "Chữ Trần Bình Trọng bị bắt theo sử",
+        "Hòa tan sang bến vắng"
+      ],
+      "audio_direction": "Nhạc thấp rồi lặng, tiếng nước",
+      "lines": [
+        {
+          "start": 255,
+          "end": 275,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cuộc giao tranh ở bãi Đà Mạc, lực lượng Trần Bình Trọng chịu bất lợi. Sử chép ông bị quân Nguyên bắt. Tư liệu còn ghi rằng ông nhất quyết không chấp nhận đổi sự khuất phục lấy danh vị ở phương Bắc. Sau đó ông bị giết.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 313,
+          "speaker": "Ngọc Linh",
+          "text": "Lời ấy được hậu thế lưu truyền với những cách diễn đạt khác nhau: có bản chép làm ma nước Nam, có câu quen thuộc dùng chữ quỷ. Điều cốt lõi là sự từ chối đánh đổi lòng trung nghĩa. Tác phẩm nhắc lại phần sử đã ghi, không tái dựng những gì không thể xác minh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cờ Đại Việt và Nguyên trong hai khung riêng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tiếng giao tranh ở xa, không cảnh bắt giữ"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chữ Trần Bình Trọng bị bắt theo sử"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hòa tan sang bến vắng"
+        }
+      ]
+    },
+    {
+      "id": "T39-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC37",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng nhạt trên thẻ gỗ, nền bờ sông mờ",
+      "beats": [
+        "Thẻ tên tượng trưng đặt trên mặt gỗ trống",
+        "Một người lính nhặt lên và nhìn",
+        "Cận bàn tay gấp giấy",
+        "Thẻ chữ Hư cấu nghệ thuật giữ khi thoại"
+      ],
+      "audio_direction": "Một nốt sáo ngắn, nước, im lặng",
+      "lines": [
+        {
+          "start": 375,
+          "end": 389,
+          "speaker": "Quân lính",
+          "text": "Hôm trước tôi còn nói với vương rằng tôi chỉ biết viết vài chữ. Giờ tôi đã hiểu vì sao một người không muốn người khác quyết định thay mình là ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 393,
+          "end": 409,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ giữ tên quê và nhớ những người đã cùng đi. Nếu có ngày kể lại chuyện ở đây, tôi sẽ kể cả những điều chưa biết, không thêm vào điều mình không tận mắt chứng kiến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 413,
+          "end": 426,
+          "speaker": "Ngọc Linh",
+          "text": "Những người lính trong cảnh này là nhân vật hư cấu đại diện. Không có tư liệu xác nhận một vật kỷ niệm hay cuộc đối thoại như vừa thấy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thẻ tên tượng trưng đặt trên mặt gỗ trống"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Một người lính nhặt lên và nhìn"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cận bàn tay gấp giấy"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Thẻ chữ Hư cấu nghệ thuật giữ khi thoại"
+        }
+      ]
+    },
+    {
+      "id": "T39-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC37",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn nhẹ, nước phản trời xám vàng",
+      "beats": [
+        "Tên Trần Bình Trọng trên bến nước",
+        "Biểu tượng cờ nhà Trần trầm",
+        "Dòng năm 1285",
+        "Hòa tan sang phố thành vắng với nhãn hồi cố"
+      ],
+      "audio_direction": "Sáo trầm, tiếng nước chuyển thành gió phố",
+      "lines": [
+        {
+          "start": 495,
+          "end": 522,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Bình Trọng qua đời khi cuộc kháng chiến còn ở giai đoạn đầy khó khăn, chưa được chứng kiến thắng lợi sau cùng. Hậu thế tưởng nhớ ông như một biểu tượng của lòng trung nghĩa. Sự hy sinh ấy không phải một chiến thắng quân sự tại Thiên Mạc; ý nghĩa của nó nằm ở việc không chịu khuất phục trong hoàn cảnh bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 537,
+          "end": 556,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu vì sao những ngày ấy lại gian nan đến thế, phần tiếp theo sẽ trở lại câu chuyện kinh thành Thăng Long trong cùng giai đoạn của cuộc chiến. Nhà Trần từng phải rời kinh đô trước khi có thể lấy lại nó.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Tên Trần Bình Trọng trên bến nước"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Biểu tượng cờ nhà Trần trầm"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Dòng năm 1285"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa tan sang phố thành vắng với nhãn hồi cố"
+        }
+      ]
+    }
+  ]
+}
