@@ -316,7 +316,9 @@ def run_item(cl, system, kind, iid, row, kit, args):
         return text
 
     improving = getattr(args, "improve", False) and os.path.exists(path)
-    old_code = open(path, encoding="utf-8").read() if os.path.exists(path) else None   # bản cũ, để trả lại nếu dựng mới hỏng
+    old_code = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+    _pr = json.load(open(PROGRESS, encoding="utf-8")).get(iid, {}) if os.path.exists(PROGRESS) else {}
+    director_note = _pr.get("opus_duyet", {}).get("loi", "") if _pr.get("opus_duyet", {}).get("ket_luan") == "loi" else ""   # bản cũ, để trả lại nếu dựng mới hỏng
     best = [None, -1]                     # (code, tổng điểm) của bản chạy được có điểm cao nhất
 
     def note(c, sc):
@@ -351,7 +353,11 @@ def run_item(cl, system, kind, iid, row, kit, args):
                             "Lần này CHỈ chấm điểm, KHÔNG viết code. ")}]))
                     note(code, sc)
                 break
-            content = [{"type": "text", "text": review_prompt(kind, code, err, ms)}]
+            rv = review_prompt(kind, code, err, ms)
+            if improving and rnd == 0 and director_note:
+                rv = ("Đạo diễn (Opus) đã duyệt ảnh bản hiện tại và ghi lỗi phải sửa: " + director_note +
+                      "\nKhi viết lại, sửa đúng các lỗi này trước tiên.\n\n" + rv)
+            content = [{"type": "text", "text": rv}]
             if not err:
                 content.insert(0, {"type": "image", "source": {"type": "base64", "media_type": "image/png",
                                                                 "data": base64.b64encode(open(png, "rb").read()).decode()}})
