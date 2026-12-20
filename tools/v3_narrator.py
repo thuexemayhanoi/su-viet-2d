@@ -12,6 +12,7 @@ from importlib.metadata import version
 from pathlib import Path
 
 os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["HF_HUB_DISABLE_TELEMETRY"] = "1"
 
 
 def digest(path):
@@ -20,7 +21,10 @@ def digest(path):
 
 def main():
     import numpy as np
+    import onnxruntime as ort
     import soundfile as sf
+
+    ort.disable_telemetry_events()
     from vieneu.v3turbo import V3TurboVieNeuTTS
 
     lines = json.loads(Path(sys.argv[2]).read_text())

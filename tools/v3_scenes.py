@@ -37,7 +37,9 @@ def sample(n, tod, gid, angle, label):
     if n == 6:
         beat.update(zoom=2.6)
     if n == 4:
-        beat.update(zoom=1.52, height=12)
+        beat.update(zoom=2.48, height=10, anchor=0.66)
+    if n == 79:
+        beat.update(zoom=4.3, height=4, anchor=0.64)
     return {
         "id": f"QA_{s['setting']}",
         "setting": s["setting"],

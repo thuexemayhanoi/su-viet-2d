@@ -126,7 +126,13 @@ class Director:
         names = {"arrow": "arrow", "bullet": "shot", "flash": "cannon", "splash": "splash", "burst": "impact"}
         for e in w.effects:
             k = names.get(e["k"])
-            if k and t - dt < e["t0"] <= t:
+            # Orders are dispatched before world.step, so projectiles can have
+            # a birth time exactly one dt before the first frame that sees them.
+            if k and getattr(self, "v3", False):
+                if e.get("_logged") or e["t0"] > t:
+                    continue
+                e["_logged"] = True
+            if k and (self.v3 or t - dt < e["t0"] <= t):
                 self.log["events"].append([round(e["t0"], 3), k, round(e.get("x", e.get("x0", 0)), 1), round(e.get("z", e.get("z0", 0)), 1)])
 
     # ------------------------------------------------------------ vẽ
@@ -152,6 +158,8 @@ class Director:
             cam = keyframes(s["camera"], t)
             self.cam.set(cam[0], cam[1], cam[2], shake, t)
         self._log_frame(t, dt)
+        if ctx is None:  # Deterministic audio replay without painting pixels.
+            return
         smoke = keyframes(s.get("smoke_sky", [[0, 0]]), t)
         if self.v3:
             self.light.begin(ctx,self.cam,t,self.world,smoke)

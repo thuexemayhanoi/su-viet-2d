@@ -280,6 +280,7 @@ class Landscape(CinematicLight):
             if self.bg.sid in ("BC08", "BC10"):
                 self.layer(c, cam, 3, plane, H * 0.19, 2.15, 0.72)
                 self.layer(c, cam, 4, plane, H * 0.13, 4.05, 0.88)
+                self.grove(c, cam, t, plane)
             if not band:
                 for i, (x, k, u) in enumerate(self.waves):
                     z = k * 55
@@ -321,6 +322,58 @@ class Landscape(CinematicLight):
             self.water(c, cam, t, band)
         if not self.estuary and not (band and band[1] >= 300):
             self.bg.draw_decor(c, cam, t, -10, 44)
+
+    def grove(self, c, cam, t, plane):
+        """Shade the road with staggered tree lines, leaving the action lane clear."""
+        _, haze, _, dark, _ = self.pal
+        H, W = cam.H, cam.W
+        for i, (x, u, r) in enumerate(self.waves[:95]):
+            z = 35 + u * 20
+            X = ((x * 1.3 - cam.x * cam.scale(z) / W) % 1.3 - 0.15) * W
+            Y = max(plane, cam.ground_y(z))
+            # Keep tree height fixed as it moves across the screen during tracking.
+            if not hasattr(self, "grove_origin"):
+                self.grove_origin = cam.x
+            depth = abs((x * 1.3 - self.grove_origin * cam.scale(z) / W) % 1.3 - 0.65)
+            k = clamp((depth - 0.19) * 4, 0.12, 1)
+            h = H * (0.09 + 0.32 * r) * k
+            if h < 3:
+                continue
+            ink = mix(dark, haze, 0.09 + 0.22 * u)
+            line(
+                c,
+                X,
+                Y,
+                X - self.side * h * 0.44,
+                Y + h * 0.072,
+                h * 0.062,
+                (*dark, 0.26),
+            )
+            line(c, X, Y, X, Y - h * 0.85, max(1, h * 0.04), (*ink, 1))
+            for j in (3, 2, 1, 0):
+                top = Y - h * (1 - j * 0.135)
+                dx = h * 0.022 * math.sin(t * 1.8 + i)
+                width = h * (0.11 + 0.028 * j)
+                for d in (-1, 1):
+                    c.move_to(X + dx, top)
+                    for n in range(1, 6):
+                        c.line_to(X + width * d * n / 5, top + h * (n * 0.063 + 0.057))
+                        c.line_to(X + width * d * (n - 0.86) / 5, top + h * n * 0.063)
+                    c.line_to(X, top + h * 0.35)
+                    c.close_path()
+                    c.set_source_rgba(
+                        *mix(ink, haze, 0.13 if d == self.side else 0), 0.92
+                    )
+                    c.fill()
+        wash(
+            c,
+            plane - H * 0.05,
+            plane + H * 0.1,
+            W,
+            (0, (*haze, 0)),
+            (0.5, (*haze, 0.2)),
+            (1, (*haze, 0)),
+        )
 
     def water(self, c, cam, t, band):
         W, H = cam.W, cam.H

@@ -1,10 +1,10 @@
+import itertools
 import json
 import unittest
 from pathlib import Path
 
 from engine.director_v3 import DollyCamera, plan
 from engine.render import Director
-import itertools
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -114,3 +114,25 @@ class Direction(unittest.TestCase):
         np.testing.assert_array_equal(pixels[:, :, 3], alpha)
         self.assertTrue((pixels[:, :, :3] <= alpha[:, :, None]).all())
         self.assertGreater(pixels[24, 8, 2], pixels[24, 55, 2])
+
+    def test_audio_replay_no_duplicates(self):
+        d = Director(self.script, 320, 180, 24)
+        for _ in range(480):
+            d.frame(None, 1 / 24)
+        events = d.log["events"]
+        self.assertEqual(
+            sum(e[1] == "arrow" for e in events),
+            sum(e["n"] for e in self.script["events"] if e["type"] == "volley"),
+        )
+        self.assertEqual(len(d.log["camera_v3"]), 480)
+
+    def test_missing_narration_is_blocked(self):
+        import tempfile
+
+        from engine.audio_v3 import validate_cues
+
+        with (
+            tempfile.TemporaryDirectory() as folder,
+            self.assertRaisesRegex(ValueError, "BLOCKED_VOICE"),
+        ):
+            validate_cues(self.script, folder)

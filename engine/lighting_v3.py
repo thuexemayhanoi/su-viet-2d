@@ -321,8 +321,21 @@ class LightingV3(Landscape):
                     (0.91, 0.95, 1, 0.85 * (1 - f)),
                 )
         elif k == "flash":
-            glow(c, x, y, 5 * s, (1, 0.69, 0.24), 1 - f)
-            glow(c, x, y, 2 * s, (1, 0.99, 0.8), 1 - f)
+            glow(c, x, y, 2.25 * s, (1, 0.54, 0.11), 0.9 * (1 - f))
+            for i in range(9):
+                theta = 2.3 * i + p
+                length = (1.6 + math.sin(i)) * s
+                xx, yy = length * math.cos(theta), length * math.sin(theta) * 0.52
+                line(
+                    c,
+                    x + xx * f,
+                    y + yy * f,
+                    x + xx * (f + 0.18),
+                    y + yy * (f + 0.18),
+                    max(1, s * 0.05),
+                    (1, 0.83, 0.37, 1 - f),
+                )
+            glow(c, x, y, 0.65 * s, (1, 0.99, 0.8), 1 - f)
         else:
             if k == "flame":
                 r = s * e["r"]
@@ -337,9 +350,13 @@ class LightingV3(Landscape):
                 y -= 1.65 * r
             for j in range(4):
                 dx = s * (age * 1.1 + 0.76 * math.sin(p + j * 13))
-                dy = s * (age * 2.3 + 0.55 * math.cos(p + j * 6.8))
+                dy = s * (
+                    age * (1.05 if k == "smoke" else 2.3) + 0.55 * math.cos(p + j * 6.8)
+                )
                 r = s * (0.7 + 2.1 * f) * e.get("r", 1)
                 color = (0.14, 0.115, 0.13) if k == "flame" else (0.54, 0.48, 0.4)
+                if k == "smoke":
+                    color = (0.25, 0.27, 0.29) if j % 2 else (0.87, 0.83, 0.75)
                 glow(
                     c,
                     x + dx,

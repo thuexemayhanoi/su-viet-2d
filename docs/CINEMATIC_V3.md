@@ -26,3 +26,10 @@ V2 đo riêng trên 9e9e0d8 mất 109,17 s cho 480 frame, CPU 142,80 s, RSS đ�
 17 test đạt, gồm khởi tạo 81 Director cũ, lập góc tự động cho 81 kịch bản, khung hình 6 BC, bóng viền alpha và thời điểm bén lửa. Chưa chạy phim sản xuất. Xem tools/v3_scenes.py để tái tạo 6 bài thử lấy từ T01/04/06/46/78/79. Đây là cảnh rút gọn thay quân số, lệnh và giờ trong ngày để kiểm tra hình.
 
 Đã chạy engine.audio voice trên bản sao với tools/v3_narrator.py, VieNeu 3.9.0 CPU ONNX int8, tokenizers 0.22.2. Preset Ngọc Linh có trong danh sách gốc. Hai WAV khớp SHA-256 của bản đã nghe. Báo cáo tự sinh chỉ được ghi PENDING_LISTEN, xem QA nghe riêng. Chặng tiếp theo là đo video đã giải mã, giọng sau phối, kiểm tra bản 480p và chốt điểm.
+
+## 05 • Sửa sau khi xem lại MP4
+
+- Bản đầu thiếu tiếng tên vì thời điểm phóng trùng biên bước mô phỏng. Ghi từng hiệu ứng V3 một lần ngay khi thấy. Chạy lại 480 bước, đối chiếu khớp toàn bộ frames và camera_v3 với bản hình đã dựng, sau đó phối lại. Có 320 sự kiện tên, 45 sự kiện nước và 13 lệnh. Giảm nền gió, tăng trống theo nhịp chèo, thay âm bọt nước bằng tiếng va và nước vỡ.
+- Thu bớt nền trống BC08 và vệt chớp BC71, dựng lại sáu cảnh. Đã giải mã đủ 480 khung của từng bản T21 và 360 khung của cuộn kiểm tra. Bản 480p thêm giới hạn 20 giây để loại phần dư 10 ms khi đóng gói.
+- Thêm kiểm tra nguồn WAV cho bản phối thử T21 V3. Lượt thử biến thể đọc bị hệ thống duyệt tự động từ chối do thư viện định gửi dữ liệu đo sử dụng đến Microsoft. Dừng lượt này, không đổi MC. Hai WAV đã kiểm tra trước đó được giữ nguyên. Đã bổ sung lệnh tắt telemetry khi khởi chạy, chưa chạy lại sinh giọng để kiểm chứng thay đổi này.
+- Dùng tools/v3_measure.py với psutil để đo lại trên Linux. Chi tiết điểm, giới hạn và cách tái lập nằm ở checkpoint QA cuối. Khóa sản xuất vẫn giữ.
