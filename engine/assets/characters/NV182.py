@@ -13,9 +13,9 @@ CHAR_COL = hex2rgb("#2C3E50")
 IRON = (0.80, 0.80, 0.83)
 HAIR = (0.08, 0.06, 0.05)
 TASSEL_RED = (0.78, 0.12, 0.10)
-LIGHT = (1.0, 0.96, 0.85)   # ánh sáng trên-trái
+LIGHT = (1.0, 0.96, 0.85)
 LW = [1.2]
-FULL_K = 1.35
+FULL_K = 1.6
 GOLD = [(1.0, 0.92, 0.23)]
 
 EXPR = {
@@ -27,7 +27,6 @@ EXPR = {
     "smile":      dict(by=-4.0, bt=0.0, ey=0.5, c=1.2, of=1.0, smile=True),
     "fear":       dict(by=-5.4, bt=-0.6, ey=1.5, c=-0.5, of=0.8),
 }
-# viseme: (rộng, cao) của lỗ miệng; tăng để đọc được ở cỡ nhỏ
 VISEME = {
     "X": (3.0, 0.0), "A": (4.0, 5.0), "E": (4.4, 2.8), "I": (4.8, 1.1),
     "O": (3.0, 4.2), "U": (2.2, 2.2), "F": (4.0, 1.4), "M": (2.8, 0.0),
@@ -57,7 +56,7 @@ def _stroke(ctx, pts, w, rgb, close=False):
 
 
 def _shadow(ctx, rx, sc=1.0):
-    """bóng đổ dưới chân ngựa: trải rộng dọc vó, lệch phải theo nguồn sáng trên-trái."""
+    """bóng đổ dưới chân ngựa, lệch phải theo nguồn sáng trên-trái."""
     ctx.save(); ctx.translate(6 * sc, 1); ctx.scale(rx * 1.15, 9 * sc); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
     _c(ctx, (0.05, 0.04, 0.03), 0.18); ctx.fill()
     ctx.save(); ctx.translate(4 * sc, 0.5); ctx.scale(rx * 0.8, 5 * sc); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
@@ -66,7 +65,7 @@ def _shadow(ctx, rx, sc=1.0):
 
 def _pose(anim, ph):
     s = math.sin(TAU * ph)
-    p = dict(lean=0.0, bob=0.0, armN=(60, 25), armS=(100, 70), rot=0.0)
+    p = dict(lean=0.0, bob=0.0, armN=(60, 25), armS=(100, 70), rot=0.0, fall=0.0)
     if anim == "idle":
         p["bob"] = 1.0 * s
         p["armS"] = (100, 70 + 4 * s)
@@ -88,11 +87,14 @@ def _pose(anim, ph):
         p["lean"] = 8 + (8 if 0.4 < ph < 0.7 else 0)
         p["bob"] = 2.0 * abs(s)
     elif anim == "die":
-        p["rot"] = -95 * min(1.0, ph * 1.3)
-        p["armN"] = (70, 30); p["armS"] = (90, 50)
+        k = min(1.0, ph * 1.3)
+        p["fall"] = k * k * (3 - 2 * k)
+        p["rot"] = -95 * p["fall"]
+        p["armN"] = (70 + 40 * k, 30); p["armS"] = (90 + 60 * k, 50)
     elif anim == "dead":
+        p["fall"] = 1.0
         p["rot"] = -95
-        p["armN"] = (120, 30); p["armS"] = (90, 50)
+        p["armN"] = (120, 30); p["armS"] = (150, 50)
     return p
 
 
@@ -111,7 +113,6 @@ def _sword(ctx, hand, ang, trim):
     d = (math.sin(a), math.cos(a))
     n = (-d[1], d[0])
     tip = (hand[0] + d[0] * 50, hand[1] + d[1] * 50)
-    # chuôi nằm ngang qua cổ tay, nối trực tiếp với nắm tay
     guard = (hand[0] - d[0] * 2, hand[1] - d[1] * 2)
     _seg(ctx, (hand[0] - d[0] * 7, hand[1] - d[1] * 7), (hand[0] + d[0] * 1, hand[1] + d[1] * 1), 3.0, (0.20, 0.12, 0.08))
     _seg(ctx, (guard[0] + n[0] * 6, guard[1] + n[1] * 6), (guard[0] - n[0] * 6, guard[1] - n[1] * 6), 2.5, trim)
@@ -225,14 +226,15 @@ def _horse(ctx, anim, ph):
     dark = shade(coat, 0.7)
     hi = mix(coat, LIGHT, 0.22)
     sc = (0.05, 0.04, 0.03)
-    belly = -54 - bob   # đáy bụng ngựa: chân phải bắt đầu từ đây để liền thân
+
+    belly = -54 - bob
 
     def legs(xs, col):
         for x, off, lift in xs:
             a = amp * math.sin(TAU * (ph + off))
-            top = (x, belly + 6)                         # chân ăn sâu vào thân
-            k = _pt(top, a * 0.6, 22)                    # khớp gối
-            f = _pt(k, -a * 0.8 + 6 - lift, 24)          # cổ chân
+            top = (x, belly + 6)
+            k = _pt(top, a * 0.6, 22)
+            f = _pt(k, -a * 0.8 + 6 - lift, 24)
             _seg(ctx, top, k, 10, col); _seg(ctx, k, f, 7.5, col)
             _seg(ctx, (f[0] - 2, f[1] + 1), (f[0] + 5, f[1] + 1), 3.5, sc, outline=False)
     legs(((-46, 0.5, 0), (36, 0.0, 0)), dark)
@@ -275,31 +277,21 @@ def _rider_body(ctx, anim, ph, pose, expr, mouth, cloth, armor, trim, skin):
     if anim not in ("dead", "die"):
         _sword(ctx, hS, aS, trim)
     _torso(ctx, hip, sh, n, u, cloth, armor, trim, skin)
-    # cổ nối đầu với vai
     neck_a = (sh[0] + u[0] * 6, sh[1] + u[1] * 6)
     _seg(ctx, neck_a, (H[0] - u[0] * 2, H[1] - u[1] * 2), 6.5, shade(skin, 0.85))
     armN = pose["armN"]
     hN, _ = _arm(ctx, sh, armN[0], armN[1], cloth, skin)
-    bridle = (84.0, -120.0 - pose["bob"])
-    mid = ((hN[0] + bridle[0]) / 2, (hN[1] + bridle[1]) / 2 + 2.0)
-    _stroke(ctx, [hN, mid, bridle], 1.0, (0.10, 0.08, 0.06))
+    if anim not in ("dead", "die"):
+        bridle = (84.0, -120.0 - pose["bob"])
+        mid = ((hN[0] + bridle[0]) / 2, (hN[1] + bridle[1]) / 2 + 2.0)
+        _stroke(ctx, [hN, mid, bridle], 1.0, (0.10, 0.08, 0.06))
     ctx.save(); ctx.translate(H[0], H[1])
     _head(ctx, expr, mouth, skin, FULL_K)
-    _head_top_full(ctx)
-    ctx.restore()
-    return H
-
-
-def _head_top_full(ctx):
     ctx.save(); ctx.scale(FULL_K, FULL_K); LW[0] = 1.2 / FULL_K
     _cap(ctx, GOLD[0], TASSEL_RED)
     LW[0] = 1.2
     ctx.restore()
-
-
-def _rider_full(ctx, anim, ph, pose, expr, mouth, cloth, armor, trim, skin, gold):
-    GOLD[0] = gold
-    _rider_body(ctx, anim, ph, pose, expr, mouth, cloth, armor, trim, skin)
+    ctx.restore()
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
@@ -316,19 +308,27 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     if view == "bust":
         _draw_bust(ctx, expr, mouth, cloth, armor, trim, skin, gold)
     else:
+        GOLD[0] = gold
         pose = _pose(anim, ph)
-        if pose["rot"]:
-            ctx.translate(-2, -104); ctx.rotate(math.radians(pose["rot"])); ctx.translate(2, 104)
-        _shadow(ctx, 110, 1.0)
+        f = pose["fall"]
+        _shadow(ctx, 110, 1.0 + 0.15 * f)      # bóng luôn nằm trên mặt đất
+        ctx.save()
+        if f:                                   # ngựa khuỵu hai chân trước quanh vó sau
+            ctx.translate(-46, 0); ctx.rotate(math.radians(9 * f)); ctx.translate(46, 0)
         _horse(ctx, "idle" if anim in ("die", "dead") else anim, ph)
-        _rider_full(ctx, anim, ph, pose, expr, mouth, cloth, armor, trim, skin, gold)
+        ctx.restore()
+        ctx.save()
+        if f:                                   # người văng ngửa ra sau, nằm trên đất
+            ctx.translate(-48 * f, 90 * f)
+            ctx.translate(-2, -104); ctx.rotate(math.radians(pose["rot"])); ctx.translate(2, 104)
+        _rider_body(ctx, anim, ph, pose, expr, mouth, cloth, armor, trim, skin)
+        ctx.restore()
     ctx.restore()
 
 
 def _draw_bust(ctx, expr, mouth, cloth, armor, trim, skin, gold):
     """Cận cảnh: gốc giữa ngực, đầu tâm (0,-40), đầu cao ~57 đơn vị (k=3.6)."""
     K = 3.6
-    # vai bo tròn và cổ
     _poly(ctx, [(-58, 70), (-62, 14), (-48, -2), (-22, -10), (22, -10), (48, -2), (62, 14), (58, 70)], cloth)
     _poly(ctx, [(20, 70), (20, 4), (40, -12), (60, 6), (58, 70)], shade(cloth, 0.7), outline=False)
     _poly(ctx, [(-40, 70), (-40, 6), (0, -2), (40, 6), (40, 70)], armor, lw=2.0)
@@ -340,7 +340,6 @@ def _draw_bust(ctx, expr, mouth, cloth, armor, trim, skin, gold):
     _poly(ctx, [(20, 20), (32, 20), (32, 32), (20, 32)], trim, lw=1.2)
     _circle(ctx, -46, 0, 12, armor, lw=2.0)
     _circle(ctx, 46, 0, 12, armor, lw=2.0)
-    # cổ đổ bóng dưới cằm
     _poly(ctx, [(-13, -26), (13, -26), (15, -10), (-15, -10)], skin, lw=1.6)
     _poly(ctx, [(9, -26), (13, -26), (15, -10), (5, -10)], shade(skin, 0.8), outline=False)
     _poly(ctx, [(-13, -16), (13, -16), (15, -10), (-15, -10)], shade(skin, 0.88), outline=False)
