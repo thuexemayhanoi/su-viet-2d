@@ -17,21 +17,21 @@
     "production_ready": 0
   },
   "films": {
-    "planned_ids": 20,
+    "planned_ids": 25,
     "total_ids": 50,
-    "planned_minutes": 955,
+    "planned_minutes": 1205,
     "total_minutes": 2500,
     "director_status": {
       "DIRECTION_DRAFT": 4,
-      "BLOCKED_SOURCE_REVIEW": 16,
-      "WAITING_SCREENPLAY": 30
+      "BLOCKED_SOURCE_REVIEW": 21,
+      "WAITING_SCREENPLAY": 25
     },
-    "scenes": 243,
-    "direct_scenes": 210,
-    "battle_refs": 33,
-    "beats": 1104,
-    "shots": 3286,
-    "voice_cues": 1012,
+    "scenes": 297,
+    "direct_scenes": 257,
+    "battle_refs": 40,
+    "beats": 1386,
+    "shots": 4308,
+    "voice_cues": 1173,
     "production_ready": 0
   },
   "note": "Draft direction proposals, not rendered; film battle references are not additional minutes. Structural checks are not historical or artistic QA."
