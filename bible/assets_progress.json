@@ -28,7 +28,11 @@
   ],
   "cost_usd": 0.9275,
   "file": "engine/assets/characters/NV001.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV005": {
   "kind": "characters",
@@ -59,7 +63,11 @@
   ],
   "cost_usd": 0.8762,
   "file": "engine/assets/characters/NV005.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV013": {
   "kind": "characters",
@@ -92,7 +100,11 @@
    12352
   ],
   "cost_usd": 0.4752,
-  "file": "engine/assets/characters/NV013.py"
+  "file": "engine/assets/characters/NV013.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV008": {
   "kind": "characters",
@@ -122,7 +134,11 @@
   ],
   "cost_usd": 0.9364,
   "file": "engine/assets/characters/NV008.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV021": {
   "kind": "characters",
@@ -153,7 +169,11 @@
   ],
   "cost_usd": 0.9415,
   "file": "engine/assets/characters/NV021.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV009": {
   "kind": "characters",
@@ -183,12 +203,16 @@
   ],
   "cost_usd": 0.9544,
   "file": "engine/assets/characters/NV009.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV029": {
   "kind": "characters",
   "ten": "Triệu Quang Phục",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -204,7 +228,8 @@
    "Cung sau lưng quá lớn ở cả hai góc nhìn: thò ra ngoài khung và đè lên nhân vật bên cạnh. Ống tên và dây đeo rối mắt.",
    "Vệt chém hình quạt quá đặc và quá to, che mất tay. Chỉ có một tư thế chém, thân không xoay theo đòn.",
    "Ánh sáng viền (rim light) yếu. Bóng dưới chân không co giãn theo độ nhún khi chạy.",
-   "Thời gian vẽ 45 ms, quá sát giới hạn 50 ms: quá nhiều gradient và path vảy lá."
+   "Thời gian vẽ 45 ms, quá sát giới hạn 50 ms: quá nhiều gradient và path vảy lá.",
+   "Opus duyệt ảnh: Bust vỡ hình: hàng bust lớn chồng lên hàng bust nhỏ bên dưới và lên hình toàn thân phía trên, các bộ phận đè nhau rối."
   ],
   "model": "claude-opus-5-5",
   "effort": "high",
@@ -214,7 +239,11 @@
   ],
   "cost_usd": 0.8198,
   "file": "engine/assets/characters/NV029.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: hàng bust lớn chồng lên hàng bust nhỏ bên dưới và lên hình toàn thân phía trên, các bộ phận đè nhau rối."
+  }
  },
  "NV036": {
   "kind": "characters",
@@ -244,7 +273,11 @@
   ],
   "cost_usd": 0.8057,
   "file": "engine/assets/characters/NV036.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV033": {
   "kind": "characters",
@@ -274,7 +307,11 @@
    35032
   ],
   "cost_usd": 0.9258,
-  "file": "engine/assets/characters/NV033.py"
+  "file": "engine/assets/characters/NV033.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV025": {
   "kind": "characters",
@@ -304,7 +341,11 @@
   ],
   "cost_usd": 0.8559,
   "file": "engine/assets/characters/NV025.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV023": {
   "kind": "characters",
@@ -334,7 +375,11 @@
   ],
   "cost_usd": 0.9292,
   "file": "engine/assets/characters/NV023.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV044": {
   "kind": "characters",
@@ -364,7 +409,11 @@
    24219
   ],
   "cost_usd": 0.7536,
-  "file": "engine/assets/characters/NV044.py"
+  "file": "engine/assets/characters/NV044.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV054": {
   "kind": "characters",
@@ -394,7 +443,11 @@
    34435
   ],
   "cost_usd": 0.7936,
-  "file": "engine/assets/characters/NV054.py"
+  "file": "engine/assets/characters/NV054.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV053": {
   "kind": "characters",
@@ -424,7 +477,11 @@
   ],
   "cost_usd": 0.8547,
   "file": "engine/assets/characters/NV053.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV048": {
   "kind": "characters",
@@ -454,7 +511,11 @@
   ],
   "cost_usd": 0.8768,
   "file": "engine/assets/characters/NV048.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV037": {
   "kind": "characters",
@@ -484,7 +545,11 @@
    28255
   ],
   "cost_usd": 0.803,
-  "file": "engine/assets/characters/NV037.py"
+  "file": "engine/assets/characters/NV037.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV071": {
   "kind": "characters",
@@ -512,7 +577,11 @@
   ],
   "cost_usd": 0.8298,
   "file": "engine/assets/characters/NV071.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV056": {
   "kind": "characters",
@@ -543,7 +612,11 @@
   ],
   "cost_usd": 0.8601,
   "file": "engine/assets/characters/NV056.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV059": {
   "kind": "characters",
@@ -573,7 +646,11 @@
   ],
   "cost_usd": 0.8796,
   "file": "engine/assets/characters/NV059.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV066": {
   "kind": "characters",
@@ -603,7 +680,11 @@
   ],
   "cost_usd": 0.9141,
   "file": "engine/assets/characters/NV066.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV060": {
   "kind": "characters",
@@ -634,7 +715,11 @@
   ],
   "cost_usd": 0.925,
   "file": "engine/assets/characters/NV060.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV083": {
   "kind": "characters",
@@ -662,7 +747,11 @@
   ],
   "cost_usd": 0.8432,
   "file": "engine/assets/characters/NV083.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV082": {
   "kind": "characters",
@@ -693,7 +782,11 @@
   ],
   "cost_usd": 0.8746,
   "file": "engine/assets/characters/NV082.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV087": {
   "kind": "characters",
@@ -722,7 +815,11 @@
    39267
   ],
   "cost_usd": 0.9075,
-  "file": "engine/assets/characters/NV087.py"
+  "file": "engine/assets/characters/NV087.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV090": {
   "kind": "characters",
@@ -753,7 +850,11 @@
    25400
   ],
   "cost_usd": 0.6152,
-  "file": "engine/assets/characters/NV090.py"
+  "file": "engine/assets/characters/NV090.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV088": {
   "kind": "characters",
@@ -783,13 +884,17 @@
   ],
   "cost_usd": 0.9692,
   "file": "engine/assets/characters/NV088.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV111": {
   "kind": "characters",
   "ten": "Hốt Tất Liệt",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -803,7 +908,8 @@
    "Ánh sáng chưa nhất quán: gradient ở từng mảnh khiến mảng sáng/tối không cùng hướng. Thân béo thiếu mảng sáng rõ ở bên phía nguồn sáng.",
    "Chuyển động: cú ngã 'die' xoay quanh một điểm cố định nên trông như khúc gỗ đổ, đầu và tay không trễ nhịp. 'walk' gần như chỉ lắc vạt áo, bụng không nảy theo bước.",
    "Ở chế độ bust, tay trước và nắm tay vượt ra ngoài khung ngai, lấn sang ô bên cạnh. Bóng của người lên lưng ngai không có.",
-   "Tai vẽ bằng hai vòng ellipse viền tóc trông như cái vòng, không giống tai."
+   "Tai vẽ bằng hai vòng ellipse viền tóc trông như cái vòng, không giống tai.",
+   "Opus duyệt ảnh: Ngai/khung bust quá lớn, tràn ô và chồng lên nhau; tay áo vỡ hình che mặt; khung toàn thân bị cắt"
   ],
   "model": "claude-opus-5-5",
   "effort": "high",
@@ -812,7 +918,11 @@
    35994
   ],
   "cost_usd": 0.8286,
-  "file": "engine/assets/characters/NV111.py"
+  "file": "engine/assets/characters/NV111.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Ngai/khung bust quá lớn, tràn ô và chồng lên nhau; tay áo vỡ hình che mặt; khung toàn thân bị cắt"
+  }
  },
  "NV093": {
   "kind": "characters",
@@ -844,7 +954,11 @@
   ],
   "cost_usd": 0.8198,
   "file": "engine/assets/characters/NV093.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV091": {
   "kind": "characters",
@@ -875,7 +989,11 @@
   ],
   "cost_usd": 0.8081,
   "file": "engine/assets/characters/NV091.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV108": {
   "kind": "characters",
@@ -905,7 +1023,11 @@
    26881
   ],
   "cost_usd": 0.7025,
-  "file": "engine/assets/characters/NV108.py"
+  "file": "engine/assets/characters/NV108.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV092": {
   "kind": "characters",
@@ -935,7 +1057,11 @@
   ],
   "cost_usd": 0.868,
   "file": "engine/assets/characters/NV092.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV122": {
   "kind": "characters",
@@ -965,12 +1091,16 @@
   ],
   "cost_usd": 0.7817,
   "file": "engine/assets/characters/NV122.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV113": {
   "kind": "characters",
   "ten": "Toa Đô (Sogetu)",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -986,7 +1116,8 @@
    "Thời gian vẽ 47 ms, sát giới hạn 50 ms. Nguyên nhân chính là vảy giáp lamellar vẽ từng ô kèm viền riêng.",
    "Bàn tay toàn thân chỉ là một chấm tròn, không có ánh sáng.",
    "Bust thiếu bóng cằm đổ xuống cổ áo.",
-   "Mặt tối của áo choàng chưa đủ đậm so với hướng sáng trên-phải."
+   "Mặt tối của áo choàng chưa đủ đậm so với hướng sáng trên-phải.",
+   "Opus duyệt ảnh: Bust quá khổ, chồng lấn và bị cắt mép; tay/vật thể lệch khỏi thân ở một số biểu cảm"
   ],
   "model": "claude-opus-5-5",
   "effort": "high",
@@ -996,7 +1127,11 @@
   ],
   "cost_usd": 0.8476,
   "file": "engine/assets/characters/NV113.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust quá khổ, chồng lấn và bị cắt mép; tay/vật thể lệch khỏi thân ở một số biểu cảm"
+  }
  },
  "NV114": {
   "kind": "characters",
@@ -1026,7 +1161,11 @@
   ],
   "cost_usd": 0.9114,
   "file": "engine/assets/characters/NV114.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV123": {
   "kind": "characters",
@@ -1056,7 +1195,11 @@
   ],
   "cost_usd": 0.9256,
   "file": "engine/assets/characters/NV123.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV112": {
   "kind": "characters",
@@ -1079,7 +1222,11 @@
   ],
   "cost_usd": 0.5232,
   "file": "engine/assets/characters/NV112.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV125": {
   "kind": "characters",
@@ -1102,7 +1249,11 @@
    29223
   ],
   "cost_usd": 0.6993,
-  "file": "engine/assets/characters/NV125.py"
+  "file": "engine/assets/characters/NV125.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV130": {
   "kind": "characters",
@@ -1129,7 +1280,11 @@
    40438
   ],
   "cost_usd": 0.9275,
-  "file": "engine/assets/characters/NV130.py"
+  "file": "engine/assets/characters/NV130.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV132": {
   "kind": "characters",
@@ -1160,7 +1315,11 @@
   ],
   "cost_usd": 0.9157,
   "file": "engine/assets/characters/NV132.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV126": {
   "kind": "characters",
@@ -1189,7 +1348,11 @@
   ],
   "cost_usd": 0.9346,
   "file": "engine/assets/characters/NV126.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV129": {
   "kind": "characters",
@@ -1219,7 +1382,11 @@
   ],
   "cost_usd": 1.2015,
   "file": "engine/assets/characters/NV129.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV133": {
   "kind": "characters",
@@ -1249,7 +1416,11 @@
   ],
   "cost_usd": 0.8355,
   "file": "engine/assets/characters/NV133.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV138": {
   "kind": "characters",
@@ -1281,7 +1452,11 @@
   ],
   "cost_usd": 0.8429,
   "file": "engine/assets/characters/NV138.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV136": {
   "kind": "characters",
@@ -1304,7 +1479,11 @@
   ],
   "cost_usd": 0.4212,
   "file": "engine/assets/characters/NV136.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV154": {
   "kind": "characters",
@@ -1334,7 +1513,11 @@
   ],
   "cost_usd": 0.9074,
   "file": "engine/assets/characters/NV154.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV137": {
   "kind": "characters",
@@ -1364,7 +1547,11 @@
   ],
   "cost_usd": 0.9052,
   "file": "engine/assets/characters/NV137.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV164": {
   "kind": "characters",
@@ -1393,7 +1580,11 @@
   ],
   "cost_usd": 0.6938,
   "file": "engine/assets/characters/NV164.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV163": {
   "kind": "characters",
@@ -1423,7 +1614,11 @@
   ],
   "cost_usd": 0.8322,
   "file": "engine/assets/characters/NV163.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV166": {
   "kind": "characters",
@@ -1454,7 +1649,11 @@
   ],
   "cost_usd": 0.8461,
   "file": "engine/assets/characters/NV166.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV178": {
   "kind": "characters",
@@ -1483,7 +1682,11 @@
   ],
   "cost_usd": 0.8806,
   "file": "engine/assets/characters/NV178.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV155": {
   "kind": "characters",
@@ -1513,7 +1716,11 @@
   ],
   "cost_usd": 0.9364,
   "file": "engine/assets/characters/NV155.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV05": {
   "kind": "animals",
@@ -1540,7 +1747,11 @@
    21567
   ],
   "cost_usd": 0.3362,
-  "file": "engine/assets/animals/CV05.py"
+  "file": "engine/assets/animals/CV05.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV01": {
   "kind": "animals",
@@ -1568,7 +1779,11 @@
    21339
   ],
   "cost_usd": 0.014,
-  "file": "engine/assets/animals/CV01.py"
+  "file": "engine/assets/animals/CV01.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV02": {
   "kind": "animals",
@@ -1595,12 +1810,16 @@
   ],
   "cost_usd": 0.0323,
   "file": "engine/assets/animals/CV02.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV03": {
   "kind": "animals",
   "ten": "Voi trắng Bà Triệu",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
@@ -1611,7 +1830,8 @@
    "Tán mái che quá sát đầu người cưỡi, bành và tán chưa có cột đỡ, nhìn như hai khối dán chồng lên nhau.",
    "Chuyển động tấn công chủ yếu là nghiêng đầu; thân và người cưỡi không phản ứng theo nhịp chạy, dáng hơi cứng.",
    "Khối vòi và ngà đổ bóng tốt nhưng vùng tai và đầu còn phẳng, thiếu vệt sáng để đọc khối ở cỡ nhỏ.",
-   "Chưa có nhân vật Bà Triệu rõ ràng (kiểu tóc, mũ, kiếm); người cưỡi mặc định là lính chung chung."
+   "Chưa có nhân vật Bà Triệu rõ ràng (kiểu tóc, mũ, kiếm); người cưỡi mặc định là lính chung chung.",
+   "Opus duyệt ảnh: Chân dạng ống trụ rời rạc, không nối liền thân; vòi tách khỏi đầu, cấu trúc voi vỡ hình."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -1621,7 +1841,11 @@
   ],
   "cost_usd": 0.0329,
   "file": "engine/assets/animals/CV03.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Chân dạng ống trụ rời rạc, không nối liền thân; vòi tách khỏi đầu, cấu trúc voi vỡ hình."
+  }
  },
  "CV04": {
   "kind": "animals",
@@ -1648,12 +1872,16 @@
   ],
   "cost_usd": 0.0327,
   "file": "engine/assets/animals/CV04.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV06": {
   "kind": "animals",
   "ten": "Ngựa chiến phương Bắc",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
@@ -1666,7 +1894,8 @@
    "Đuôi bị cắt ở mép trái khung hình; neo đuôi chưa đúng vị trí mông.",
    "Chân sau xoạc quá xa khi phi, đầu-cổ không gật theo sải nên dáng phi thiếu lực.",
    "Thân gần như một ellipse đồng màu; bóng đổ của bụng và lưng chưa đủ mềm, thiếu rim light.",
-   "Chưa có người cưỡi trong bản thử nên khó đánh giá tỷ lệ yên và trang phục."
+   "Chưa có người cưỡi trong bản thử nên khó đánh giá tỷ lệ yên và trang phục.",
+   "Opus duyệt ảnh: Chân là các khúc ống gãy khúc lệch khớp, đầu và cổ như mảnh ghép rời; thân bị cắt sát mép trái ô, ngựa vỡ hình."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -1676,7 +1905,11 @@
   ],
   "cost_usd": 0.0264,
   "file": "engine/assets/animals/CV06.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Chân là các khúc ống gãy khúc lệch khớp, đầu và cổ như mảnh ghép rời; thân bị cắt sát mép trái ô, ngựa vỡ hình."
+  }
  },
  "CV07": {
   "kind": "animals",
@@ -1706,7 +1939,11 @@
    19807
   ],
   "cost_usd": 0.3146,
-  "file": "engine/assets/animals/CV07.py"
+  "file": "engine/assets/animals/CV07.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV08": {
   "kind": "animals",
@@ -1733,12 +1970,16 @@
    20279
   ],
   "cost_usd": 0.3233,
-  "file": "engine/assets/animals/CV08.py"
+  "file": "engine/assets/animals/CV08.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV10": {
   "kind": "animals",
   "ten": "Cá sấu đầm lầy",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 6,
@@ -1749,7 +1990,8 @@
    "Chân là hai thanh que dày đều, bàn chân dẹt và không có khớp gối, hình thể kém thuyết phục ở cỡ nhỏ.",
    "Chuyển động đi/chạy thiếu nhịp nhún thân; sóng thân và chân không lệch pha rõ, nhìn như trượt.",
    "Thân thiếu dải tối ở bụng nên khối chưa tròn; bóng đổ chỉ là ellipse phẳng.",
-   "Thiếu hẳn chi tiết trang phục/hình thể đặc trưng ở cổ và sống lưng để đọc đúng 'cá sấu đầm lầy'."
+   "Thiếu hẳn chi tiết trang phục/hình thể đặc trưng ở cổ và sống lưng để đọc đúng 'cá sấu đầm lầy'.",
+   "Opus duyệt ảnh: Các con cá sấu chồng lên nhau, đầu con sau đè lên đuôi con trước; thân bị cắt ở mép trái khung, hình vỡ, khó đọc từng con"
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -1759,7 +2001,11 @@
   ],
   "cost_usd": 0.0297,
   "file": "engine/assets/animals/CV10.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Các con cá sấu chồng lên nhau, đầu con sau đè lên đuôi con trước; thân bị cắt ở mép trái khung, hình vỡ, khó đọc từng con"
+  }
  },
  "CV09": {
   "kind": "animals",
@@ -1778,7 +2024,8 @@
    "Dây dắt mũi mảnh như que, không có độ võng.",
    "Chân là ống thẳng một cỡ, đùi không to hơn cẳng.",
    "Mảng tối chỉ nằm ở bụng, chưa có bóng dưới cằm hay trên cổ; tai không cử động nên chuyển động còn cứng.",
-   "Có bug nhỏ: điều kiện `not near is None` luôn đúng và có dòng set_source_rgba thừa."
+   "Có bug nhỏ: điều kiện `not near is None` luôn đúng và có dòng set_source_rgba thừa.",
+   "Opus duyệt ảnh: Không đọc ra trâu: sừng chồng lên mắt thành mảng lộn xộn, có vật như vòi/que dài thò ra từ mặt, thân và chân méo; trông như con vật lạ."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -1787,7 +2034,11 @@
    17704
   ],
   "cost_usd": 0.2297,
-  "file": "engine/assets/animals/CV09.py"
+  "file": "engine/assets/animals/CV09.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Không đọc ra trâu: sừng chồng lên mắt thành mảng lộn xộn, có vật như vòi/que dài thò ra từ mặt, thân và chân méo; trông như con vật lạ."
+  }
  },
  "CV13": {
   "kind": "animals",
@@ -1817,12 +2068,16 @@
   ],
   "cost_usd": 0.0263,
   "file": "engine/assets/animals/CV13.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV12": {
   "kind": "animals",
   "ten": "Quạ chiến trường",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Hình thể, trang phục": 7,
    "Chuyển động cơ thể": 6,
@@ -1833,7 +2088,8 @@
    "Cánh chỉ là một tấm lông dài đều, thiếu phân tầng lông bay và lông phủ nên đọc như lưỡi dao.",
    "Các khung hình idle/walk/attack gần như giống nhau; độ vỗ cánh và nhịp chân quá nhỏ để đọc chuyển động ở cỡ nhỏ.",
    "Rim light trên-trái quá yếu, không đều; một số mảng bụng và lông đuôi bị chiếu sáng từ phía sai.",
-   "Bóng đổ tiếp xúc chưa đủ đậm ở chỗ móng chạm đất, nên quạ hơi lơ lửng."
+   "Bóng đổ tiếp xúc chưa đủ đậm ở chỗ móng chạm đất, nên quạ hơi lơ lửng.",
+   "Opus duyệt ảnh: Quạ quá nhỏ so với khung, ô gần như trống, chi tiết và động tác không đọc được"
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -1843,7 +2099,11 @@
   ],
   "cost_usd": 0.0291,
   "file": "engine/assets/animals/CV12.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Quạ quá nhỏ so với khung, ô gần như trống, chi tiết và động tác không đọc được"
+  }
  },
  "CV11": {
   "kind": "animals",
@@ -1876,12 +2136,16 @@
    19021
   ],
   "cost_usd": 0.2448,
-  "file": "engine/assets/animals/CV11.py"
+  "file": "engine/assets/animals/CV11.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV14": {
   "kind": "animals",
   "ten": "Rùa vàng",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Hình thể, trang phục": 8,
    "Chuyển động cơ thể": 7,
@@ -1892,7 +2156,8 @@
    "Đường bọt (foam) kết thúc đột ngột ở ±240, cùng lỗi với mặt nước.",
    "Hoa văn lục giác trên mai có tâm ở ±36 nên một số ô vẽ tràn ra ngoài đường viền mai.",
    "Chuyển động đi bộ/chạy quá cứng: thân không nghiêng nhịp nhàng theo bước, nên cảm giác lướt nước thiếu trọng lượng.",
-   "Bóng đổ dưới rùa chỉ là hai ellipse đồng tâm, chưa tách khỏi mặt nước khi rùa nhấc mình."
+   "Bóng đổ dưới rùa chỉ là hai ellipse đồng tâm, chưa tách khỏi mặt nước khi rùa nhấc mình.",
+   "Opus duyệt ảnh: Rùa bên trái bị cắt mép khung; bóng tròn tách rời trôi lơ lửng dưới nước; chân bơi lệch, không gắn vào thân"
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -1902,7 +2167,11 @@
   ],
   "cost_usd": 0.0308,
   "file": "engine/assets/animals/CV14.py",
-  "nguong": 7
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Rùa bên trái bị cắt mép khung; bóng tròn tách rời trôi lơ lửng dưới nước; chân bơi lệch, không gắn vào thân"
+  }
  },
  "V01": {
   "kind": "props",
@@ -1928,7 +2197,11 @@
   ],
   "cost_usd": 0.0231,
   "file": "engine/assets/props/V01.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V02": {
   "kind": "props",
@@ -1953,7 +2226,11 @@
   ],
   "cost_usd": 0.024,
   "file": "engine/assets/props/V02.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V05": {
   "kind": "props",
@@ -1978,7 +2255,11 @@
   ],
   "cost_usd": 0.0254,
   "file": "engine/assets/props/V05.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V03": {
   "kind": "props",
@@ -2004,7 +2285,11 @@
   ],
   "cost_usd": 0.027,
   "file": "engine/assets/props/V03.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V04": {
   "kind": "props",
@@ -2031,7 +2316,11 @@
    24827
   ],
   "cost_usd": 0.0151,
-  "file": "engine/assets/props/V04.py"
+  "file": "engine/assets/props/V04.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V10": {
   "kind": "props",
@@ -2057,7 +2346,11 @@
   ],
   "cost_usd": 0.0245,
   "file": "engine/assets/props/V10.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V09": {
   "kind": "props",
@@ -2084,7 +2377,11 @@
   ],
   "cost_usd": 0.0241,
   "file": "engine/assets/props/V09.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V08": {
   "kind": "props",
@@ -2110,7 +2407,11 @@
   ],
   "cost_usd": 0.0252,
   "file": "engine/assets/props/V08.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V07": {
   "kind": "props",
@@ -2137,7 +2438,11 @@
   ],
   "cost_usd": 0.0231,
   "file": "engine/assets/props/V07.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V06": {
   "kind": "props",
@@ -2164,7 +2469,11 @@
   ],
   "cost_usd": 0.0197,
   "file": "engine/assets/props/V06.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V15": {
   "kind": "props",
@@ -2190,7 +2499,11 @@
   ],
   "cost_usd": 0.021,
   "file": "engine/assets/props/V15.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V11": {
   "kind": "props",
@@ -2215,7 +2528,11 @@
   ],
   "cost_usd": 0.0253,
   "file": "engine/assets/props/V11.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V12": {
   "kind": "props",
@@ -2238,7 +2555,11 @@
   ],
   "cost_usd": 0.016,
   "file": "engine/assets/props/V12.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V14": {
   "kind": "props",
@@ -2264,7 +2585,11 @@
   ],
   "cost_usd": 0.0253,
   "file": "engine/assets/props/V14.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V13": {
   "kind": "props",
@@ -2293,7 +2618,11 @@
    17144
   ],
   "cost_usd": 0.2855,
-  "file": "engine/assets/props/V13.py"
+  "file": "engine/assets/props/V13.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V18": {
   "kind": "props",
@@ -2320,7 +2649,11 @@
   ],
   "cost_usd": 0.0216,
   "file": "engine/assets/props/V18.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V20": {
   "kind": "props",
@@ -2346,7 +2679,11 @@
   ],
   "cost_usd": 0.0243,
   "file": "engine/assets/props/V20.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V19": {
   "kind": "props",
@@ -2371,7 +2708,11 @@
   ],
   "cost_usd": 0.0248,
   "file": "engine/assets/props/V19.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V16": {
   "kind": "props",
@@ -2396,12 +2737,16 @@
   ],
   "cost_usd": 0.0198,
   "file": "engine/assets/props/V16.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V17": {
   "kind": "props",
   "ten": "Rìu đồng",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Nội thất, đạo cụ": 6,
    "Ánh sáng, bóng đổ": 6
@@ -2414,7 +2759,8 @@
    "Ánh sáng chưa rõ: vùng tối chỉ là viền mỏng 2 px do clip, không có terminator (ranh giới sáng-tối) và không có rim light trên mép sáng, nên khối lưỡi phẳng.",
    "Bóng đổ trên đất quá giống bản sao hình dạng, chưa có độ mềm và chưa tách lớp bóng tiếp xúc tại chỗ cầm tay.",
    "Cán gỗ thiếu thớ gỗ và điểm sáng trên thân, nên nhìn như thanh phẳng; dây buộc đỏ đều nhau, thiếu cảm giác quấn thật.",
-   "Tia lửa và quầng lửa khi bổ đều mờ, chưa tạo đọc được nhịp va chạm ở cỡ khung hình nhỏ."
+   "Tia lửa và quầng lửa khi bổ đều mờ, chưa tạo đọc được nhịp va chạm ở cỡ khung hình nhỏ.",
+   "Opus duyệt ảnh: Đầu rìu thành khối tròn lổn nhổn có lỗ, giống chùy đá hoặc cục pho mát. Không có lưỡi rìu đồng nên sai loại."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -2424,7 +2770,11 @@
   ],
   "cost_usd": 0.0175,
   "file": "engine/assets/props/V17.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Đầu rìu thành khối tròn lổn nhổn có lỗ, giống chùy đá hoặc cục pho mát. Không có lưỡi rìu đồng nên sai loại."
+  }
  },
  "V23": {
   "kind": "props",
@@ -2448,7 +2798,11 @@
   ],
   "cost_usd": 0.0249,
   "file": "engine/assets/props/V23.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V21": {
   "kind": "props",
@@ -2474,7 +2828,11 @@
   ],
   "cost_usd": 0.0264,
   "file": "engine/assets/props/V21.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V22": {
   "kind": "props",
@@ -2500,7 +2858,11 @@
   ],
   "cost_usd": 0.0258,
   "file": "engine/assets/props/V22.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V24": {
   "kind": "props",
@@ -2526,12 +2888,16 @@
    36480
   ],
   "cost_usd": 0.0203,
-  "file": "engine/assets/props/V24.py"
+  "file": "engine/assets/props/V24.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V25": {
   "kind": "props",
   "ten": "Cọc gỗ bịt sắt",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Nội thất, đạo cụ": 6,
    "Ánh sáng, bóng đổ": 6
@@ -2543,7 +2909,8 @@
    "Không có phản chiếu của cọc trong nước, nên cọc có cảm giác lơ lửng trên mặt nước.",
    "Lá cờ phẳng, chỉ có một mảng tối đơn giản; thiếu dải sáng trên cùng và sự tối dần về phía dưới theo nguồn sáng.",
    "Mũi bịt sắt và đai sắt chưa có đinh tán và điểm sáng; cạnh gãy của cọc đổ chưa có thớ gỗ tách sợi.",
-   "Các gợn nước và vệt sáng lấp lánh nằm lộn xộn, chưa tạo nhịp chuyển động ổn định quanh chân cọc."
+   "Các gợn nước và vệt sáng lấp lánh nằm lộn xộn, chưa tạo nhịp chuyển động ổn định quanh chân cọc.",
+   "Opus duyệt ảnh: Cờ trên cọc có chữ Latin (\"Trần\"), cần thay bằng hoa văn hoặc chữ Hán/Nôm"
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -2553,7 +2920,11 @@
   ],
   "cost_usd": 0.0218,
   "file": "engine/assets/props/V25.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Cờ trên cọc có chữ Latin (\"Trần\"), cần thay bằng hoa văn hoặc chữ Hán/Nôm"
+  }
  },
  "V27": {
   "kind": "props",
@@ -2580,7 +2951,11 @@
   ],
   "cost_usd": 0.0256,
   "file": "engine/assets/props/V27.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V28": {
   "kind": "props",
@@ -2608,7 +2983,11 @@
    18766
   ],
   "cost_usd": 0.0122,
-  "file": "engine/assets/props/V28.py"
+  "file": "engine/assets/props/V28.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V30": {
   "kind": "props",
@@ -2633,7 +3012,11 @@
   ],
   "cost_usd": 0.0212,
   "file": "engine/assets/props/V30.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V26": {
   "kind": "props",
@@ -2659,7 +3042,11 @@
   ],
   "cost_usd": 0.0285,
   "file": "engine/assets/props/V26.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V29": {
   "kind": "props",
@@ -2686,7 +3073,11 @@
    40069
   ],
   "cost_usd": 0.0223,
-  "file": "engine/assets/props/V29.py"
+  "file": "engine/assets/props/V29.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V32": {
   "kind": "props",
@@ -2711,7 +3102,11 @@
   ],
   "cost_usd": 0.0255,
   "file": "engine/assets/props/V32.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V31": {
   "kind": "props",
@@ -2737,7 +3132,11 @@
   ],
   "cost_usd": 0.0284,
   "file": "engine/assets/props/V31.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V35": {
   "kind": "props",
@@ -2762,7 +3161,11 @@
   ],
   "cost_usd": 0.03,
   "file": "engine/assets/props/V35.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V33": {
   "kind": "props",
@@ -2787,7 +3190,11 @@
    36391
   ],
   "cost_usd": 0.0201,
-  "file": "engine/assets/props/V33.py"
+  "file": "engine/assets/props/V33.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V34": {
   "kind": "props",
@@ -2812,7 +3219,11 @@
   ],
   "cost_usd": 0.03,
   "file": "engine/assets/props/V34.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V36": {
   "kind": "props",
@@ -2838,7 +3249,11 @@
    16829
   ],
   "cost_usd": 0.2822,
-  "file": "engine/assets/props/V36.py"
+  "file": "engine/assets/props/V36.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V37": {
   "kind": "props",
@@ -2863,7 +3278,11 @@
   ],
   "cost_usd": 0.0233,
   "file": "engine/assets/props/V37.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V39": {
   "kind": "props",
@@ -2888,7 +3307,11 @@
   ],
   "cost_usd": 0.0216,
   "file": "engine/assets/props/V39.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V38": {
   "kind": "props",
@@ -2913,7 +3336,11 @@
   ],
   "cost_usd": 0.018,
   "file": "engine/assets/props/V38.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V40": {
   "kind": "props",
@@ -2939,7 +3366,11 @@
   ],
   "cost_usd": 0.0283,
   "file": "engine/assets/props/V40.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V43": {
   "kind": "props",
@@ -2969,7 +3400,11 @@
    16582
   ],
   "cost_usd": 0.2786,
-  "file": "engine/assets/props/V43.py"
+  "file": "engine/assets/props/V43.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V41": {
   "kind": "props",
@@ -2993,7 +3428,11 @@
   ],
   "cost_usd": 0.0265,
   "file": "engine/assets/props/V41.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V45": {
   "kind": "props",
@@ -3018,7 +3457,11 @@
   ],
   "cost_usd": 0.0285,
   "file": "engine/assets/props/V45.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V44": {
   "kind": "props",
@@ -3044,7 +3487,11 @@
    17097
   ],
   "cost_usd": 0.0112,
-  "file": "engine/assets/props/V44.py"
+  "file": "engine/assets/props/V44.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "V42": {
   "kind": "props",
@@ -3070,7 +3517,11 @@
   ],
   "cost_usd": 0.0304,
   "file": "engine/assets/props/V42.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV18": {
   "kind": "props",
@@ -3096,7 +3547,11 @@
   ],
   "cost_usd": 0.0291,
   "file": "engine/assets/props/CV18.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV15": {
   "kind": "props",
@@ -3121,7 +3576,11 @@
   ],
   "cost_usd": 0.0281,
   "file": "engine/assets/props/CV15.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV19": {
   "kind": "props",
@@ -3146,7 +3605,11 @@
   ],
   "cost_usd": 0.0318,
   "file": "engine/assets/props/CV19.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV16": {
   "kind": "props",
@@ -3171,7 +3634,11 @@
    22157
   ],
   "cost_usd": 0.2898,
-  "file": "engine/assets/props/CV16.py"
+  "file": "engine/assets/props/CV16.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV17": {
   "kind": "props",
@@ -3196,7 +3663,11 @@
    25062
   ],
   "cost_usd": 0.0165,
-  "file": "engine/assets/props/CV17.py"
+  "file": "engine/assets/props/CV17.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV21": {
   "kind": "props",
@@ -3222,7 +3693,11 @@
    36701
   ],
   "cost_usd": 0.0206,
-  "file": "engine/assets/props/CV21.py"
+  "file": "engine/assets/props/CV21.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV22": {
   "kind": "props",
@@ -3248,7 +3723,11 @@
   ],
   "cost_usd": 0.0274,
   "file": "engine/assets/props/CV22.py",
-  "nguong": 7
+  "nguong": 7,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "CV20": {
   "kind": "props",
@@ -3275,7 +3754,11 @@
    42519
   ],
   "cost_usd": 0.0238,
-  "file": "engine/assets/props/CV20.py"
+  "file": "engine/assets/props/CV20.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV002": {
   "kind": "characters",
@@ -3296,7 +3779,8 @@
    "Lông vũ cắm trên đầu quá cao và nhọn, ở cận cảnh trông như một cái sừng.",
    "Khi chết (die/dead) bóng đổ biến mất nên nhân vật như lơ lửng.",
    "Tư thế idle cứng: tay giữ nỏ cố định, không nhịp thở ở thân và vai.",
-   "Khẩu hình O/U có viền môi quá dày, dễ lẫn với nhau ở cỡ nhỏ."
+   "Khẩu hình O/U có viền môi quá dày, dễ lẫn với nhau ở cỡ nhỏ.",
+   "Opus duyệt ảnh: Bust vỡ hình: đầu và thân quá to, các ô bust chồng lấn nhau, tràn khung. Một số mặt có mảng mắt/miệng lệch, khó đọc."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -3305,13 +3789,17 @@
    22105
   ],
   "cost_usd": 0.3505,
-  "file": "engine/assets/characters/NV002.py"
+  "file": "engine/assets/characters/NV002.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: đầu và thân quá to, các ô bust chồng lấn nhau, tràn khung. Một số mặt có mảng mắt/miệng lệch, khó đọc."
+  }
  },
  "NV006": {
   "kind": "characters",
   "ten": "Rùa vàng Kim Quy",
-  "ok": true,
-  "nguong": 7,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -3323,7 +3811,8 @@
   "issues": [
    "Thời gian vẽ 83 ms vượt giới hạn 50 ms. Nguyên nhân chính là lưới lục giác trên mai được sinh quá rộng (±8×±6 ô) và bị dựng lại ở lần vẽ đầu. Cách sửa: tính lưới theo kích thước mai, lọc cạnh chặt hơn và dựng sẵn khi import cho hai cỡ mai đang dùng.",
    "Mai đổ bóng bằng cách tô cả hình chữ nhật rồi mới cắt clip. Cách sửa: tô lại đúng đường elip của mai.",
-   "Các hạng mục điểm đã đạt mục tiêu nên giữ nguyên thiết kế, chỉ tối ưu tốc độ."
+   "Các hạng mục điểm đã đạt mục tiêu nên giữ nguyên thiết kế, chỉ tối ưu tốc độ.",
+   "Opus duyệt ảnh: Vỡ hình: đầu rùa mọc thẳng trên lưng như con vịt, thiếu chân và mai rõ, không đọc ra là rùa. Toàn thân nằm chồng lên nhau, tư thế ngã bị lộn ngược rối."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -3332,7 +3821,11 @@
    18295
   ],
   "cost_usd": 0.2851,
-  "file": "engine/assets/characters/NV006.py"
+  "file": "engine/assets/characters/NV006.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Vỡ hình: đầu rùa mọc thẳng trên lưng như con vịt, thiếu chân và mai rõ, không đọc ra là rùa. Toàn thân nằm chồng lên nhau, tư thế ngã bị lộn ngược rối."
+  }
  },
  "NV004": {
   "kind": "characters",
@@ -3362,7 +3855,11 @@
   ],
   "cost_usd": 0.0283,
   "file": "engine/assets/characters/NV004.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV003": {
   "kind": "characters",
@@ -3392,7 +3889,11 @@
    19719
   ],
   "cost_usd": 0.3199,
-  "file": "engine/assets/characters/NV003.py"
+  "file": "engine/assets/characters/NV003.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV007": {
   "kind": "characters",
@@ -3422,7 +3923,11 @@
    21719
   ],
   "cost_usd": 0.2858,
-  "file": "engine/assets/characters/NV007.py"
+  "file": "engine/assets/characters/NV007.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV010": {
   "kind": "characters",
@@ -3453,7 +3958,11 @@
    22642
   ],
   "cost_usd": 0.2887,
-  "file": "engine/assets/characters/NV010.py"
+  "file": "engine/assets/characters/NV010.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV012": {
   "kind": "characters",
@@ -3483,13 +3992,17 @@
   ],
   "cost_usd": 0.0306,
   "file": "engine/assets/characters/NV012.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV015": {
   "kind": "characters",
   "ten": "Đoàn Chí",
-  "ok": true,
-  "nguong": 7,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -3506,7 +4019,8 @@
    "Toàn thân: tư thế 'die' và 'dead' xoay quanh gốc chân nên thân đổ lấn sang ô bên cạnh. Cần xoay quanh hông và hạ thấp để thân nằm sát đất.",
    "Toàn thân: khi nằm, bóng đổ vẫn lệch phải như lúc đứng, chưa co lại theo tư thế. Đầu và tay chưa có bóng riêng trên mặt đất.",
    "Toàn thân: khuôn mặt ở khung nhỏ chỉ còn vài chấm, nên cần nhấn lông mày và râu dê đậm hơn. Mũ Hán và viền đỏ đã đọc được.",
-   "Chuyển động: pha 'attack' thiếu lực chuẩn bị (anticipation) và thân chưa xoắn khi chém. Áo choàng chỉ phất nhẹ, chưa có độ trễ so với chuyển động thân."
+   "Chuyển động: pha 'attack' thiếu lực chuẩn bị (anticipation) và thân chưa xoắn khi chém. Áo choàng chỉ phất nhẹ, chưa có độ trễ so với chuyển động thân.",
+   "Opus duyệt ảnh: Bust mặt gần như trống, không có mắt/lông mày rõ, không đọc được biểu cảm; áo choàng đỏ xòe quá to tràn sang các ô bên cạnh"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -3515,7 +4029,11 @@
    1810
   ],
   "cost_usd": 0.0423,
-  "file": "engine/assets/characters/NV015.py"
+  "file": "engine/assets/characters/NV015.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust mặt gần như trống, không có mắt/lông mày rõ, không đọc được biểu cảm; áo choàng đỏ xòe quá to tràn sang các ô bên cạnh"
+  }
  },
  "NV014": {
   "kind": "characters",
@@ -3548,7 +4066,11 @@
    21595
   ],
   "cost_usd": 0.285,
-  "file": "engine/assets/characters/NV014.py"
+  "file": "engine/assets/characters/NV014.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV011": {
   "kind": "characters",
@@ -3579,7 +4101,11 @@
   ],
   "cost_usd": 0.0305,
   "file": "engine/assets/characters/NV011.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV020": {
   "kind": "characters",
@@ -3607,7 +4133,11 @@
    22806
   ],
   "cost_usd": 0.3003,
-  "file": "engine/assets/characters/NV020.py"
+  "file": "engine/assets/characters/NV020.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV016": {
   "kind": "characters",
@@ -3638,7 +4168,11 @@
   ],
   "cost_usd": 0.0318,
   "file": "engine/assets/characters/NV016.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV018": {
   "kind": "characters",
@@ -3669,7 +4203,11 @@
   ],
   "cost_usd": 0.0317,
   "file": "engine/assets/characters/NV018.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV017": {
   "kind": "characters",
@@ -3698,7 +4236,11 @@
    20895
   ],
   "cost_usd": 0.2784,
-  "file": "engine/assets/characters/NV017.py"
+  "file": "engine/assets/characters/NV017.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV019": {
   "kind": "characters",
@@ -3727,7 +4269,11 @@
    24025
   ],
   "cost_usd": 0.3131,
-  "file": "engine/assets/characters/NV019.py"
+  "file": "engine/assets/characters/NV019.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV024": {
   "kind": "characters",
@@ -3758,13 +4304,17 @@
   ],
   "cost_usd": 0.0286,
   "file": "engine/assets/characters/NV024.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV028": {
   "kind": "characters",
   "ten": "Triệu Túc",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -3779,7 +4329,8 @@
    "Bust: thân là hình thang cứng, không có vai và cổ áo nên thiếu hình khối và thiếu trang phục đặc trưng.",
    "Full: đai #7B241C không chuyển động theo nhịp chạy nên người cưỡi trông cứng.",
    "Full: ngựa phẳng, thiếu bờm, dây yếm và mảng sáng ở ngực; mặt tối chưa đổ khối rõ về phía phải.",
-   "Full: mặt người cưỡi quá nhỏ, chỉ có tín hiệu ria bạc và nón."
+   "Full: mặt người cưỡi quá nhỏ, chỉ có tín hiệu ria bạc và nón.",
+   "Opus duyệt ảnh: Bust lệch bộ phận: nón tam giác lớn tách rời và lơ lửng trên đầu, không có thân/cổ nối với đầu. Đầu trọc tròn trông như quả bóng đặt trên vai."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -3788,7 +4339,11 @@
    20568
   ],
   "cost_usd": 0.2665,
-  "file": "engine/assets/characters/NV028.py"
+  "file": "engine/assets/characters/NV028.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust lệch bộ phận: nón tam giác lớn tách rời và lơ lửng trên đầu, không có thân/cổ nối với đầu. Đầu trọc tròn trông như quả bóng đặt trên vai."
+  }
  },
  "NV027": {
   "kind": "characters",
@@ -3811,7 +4366,8 @@
    "Mũ chóp lệch, méo, chưa có khối sáng/tối rõ.",
    "Râu phủ kín như mặt nạ, miệng và khẩu hình khó đọc.",
    "Thiếu tai và bóng đổ của râu xuống giáp, khối đầu hơi phẳng.",
-   "Vai giáp là hình cầu phẳng, thiếu điểm sáng."
+   "Vai giáp là hình cầu phẳng, thiếu điểm sáng.",
+   "Opus duyệt ảnh: Bust vỡ hình: thân áo đỏ quá to so với đầu, phần vai và áo choàng tràn sang các ô bên cạnh, các ô dính liền nhau. Mũ nón chóp nhạt màu, mặt khó đọc."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -3820,7 +4376,11 @@
    22632
   ],
   "cost_usd": 0.2961,
-  "file": "engine/assets/characters/NV027.py"
+  "file": "engine/assets/characters/NV027.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: thân áo đỏ quá to so với đầu, phần vai và áo choàng tràn sang các ô bên cạnh, các ô dính liền nhau. Mũ nón chóp nhạt màu, mặt khó đọc."
+  }
  },
  "NV026": {
   "kind": "characters",
@@ -3853,7 +4413,11 @@
   ],
   "cost_usd": 0.032,
   "file": "engine/assets/characters/NV026.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV022": {
   "kind": "characters",
@@ -3883,7 +4447,11 @@
   ],
   "cost_usd": 0.0372,
   "file": "engine/assets/characters/NV022.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV032": {
   "kind": "characters",
@@ -3913,7 +4481,11 @@
    21893
   ],
   "cost_usd": 0.2855,
-  "file": "engine/assets/characters/NV032.py"
+  "file": "engine/assets/characters/NV032.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV035": {
   "kind": "characters",
@@ -3942,13 +4514,17 @@
    21871
   ],
   "cost_usd": 0.2904,
-  "file": "engine/assets/characters/NV035.py"
+  "file": "engine/assets/characters/NV035.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV030": {
   "kind": "characters",
   "ten": "Lý Thiên Bảo",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -3962,7 +4538,8 @@
    "Mắt và mũi quá nhỏ, mặt nghiêng thiếu nét riêng; má và hàm chưa có đổ khối.",
    "Bust: thân hình hộp chữ nhật, vai là hai hình tròn trơn, cổ hẹp nên thiếu dáng người và chiều sâu.",
    "Full: kỵ sĩ gần như không phản ứng theo nhịp ngựa; khung chết nằm đè lên chân ngựa, bóng đổ dưới thân không dài ra theo thân người.",
-   "Thiếu ánh sáng viền (rim light) ở mép trái đầu và vai để tách nhân vật khỏi nền."
+   "Thiếu ánh sáng viền (rim light) ở mép trái đầu và vai để tách nhân vật khỏi nền.",
+   "Opus duyệt ảnh: Bust sai cấu trúc: đầu nhỏ đặt trên khối thân như bệ/thùng gỗ, vai là các quả cầu tròn. Các ô dính liền nhau thành một dải, không đọc được thành nhân vật."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -3971,7 +4548,11 @@
    20083
   ],
   "cost_usd": 0.2581,
-  "file": "engine/assets/characters/NV030.py"
+  "file": "engine/assets/characters/NV030.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust sai cấu trúc: đầu nhỏ đặt trên khối thân như bệ/thùng gỗ, vai là các quả cầu tròn. Các ô dính liền nhau thành một dải, không đọc được thành nhân vật."
+  }
  },
  "NV031": {
   "kind": "characters",
@@ -4002,7 +4583,11 @@
    22994
   ],
   "cost_usd": 0.2988,
-  "file": "engine/assets/characters/NV031.py"
+  "file": "engine/assets/characters/NV031.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV034": {
   "kind": "characters",
@@ -4032,7 +4617,11 @@
    21557
   ],
   "cost_usd": 0.2831,
-  "file": "engine/assets/characters/NV034.py"
+  "file": "engine/assets/characters/NV034.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV041": {
   "kind": "characters",
@@ -4061,13 +4650,17 @@
    21069
   ],
   "cost_usd": 0.2765,
-  "file": "engine/assets/characters/NV041.py"
+  "file": "engine/assets/characters/NV041.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV038": {
   "kind": "characters",
   "ten": "Phùng Hải",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -4081,7 +4674,8 @@
    "Đầu quá nhỏ so với thân, cổ gần như không thấy, khuôn mặt khó đọc ở cỡ nhỏ.",
    "Mặt thiếu đặc điểm riêng của một thủ lĩnh vạm vỡ (ria, bóng cằm, gò má).",
    "Miệng nằm sát rìa mặt nên khẩu hình khó đọc; đầu không nghiêng theo cảm xúc.",
-   "Ánh sáng chưa đủ: tay không có vệt sáng bên trái, cổ không có bóng cằm đổ xuống."
+   "Ánh sáng chưa đủ: tay không có vệt sáng bên trái, cổ không có bóng cằm đổ xuống.",
+   "Opus duyệt ảnh: Bust vỡ hình: thân là các khối và cuộn tròn lệch chỗ, tay áo trông như ống lăn, không đọc được là người"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -4090,7 +4684,11 @@
    18201
   ],
   "cost_usd": 0.2374,
-  "file": "engine/assets/characters/NV038.py"
+  "file": "engine/assets/characters/NV038.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: thân là các khối và cuộn tròn lệch chỗ, tay áo trông như ống lăn, không đọc được là người"
+  }
  },
  "NV039": {
   "kind": "characters",
@@ -4119,7 +4717,11 @@
    22913
   ],
   "cost_usd": 0.294,
-  "file": "engine/assets/characters/NV039.py"
+  "file": "engine/assets/characters/NV039.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV042": {
   "kind": "characters",
@@ -4149,7 +4751,11 @@
    22794
   ],
   "cost_usd": 0.2958,
-  "file": "engine/assets/characters/NV042.py"
+  "file": "engine/assets/characters/NV042.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV040": {
   "kind": "characters",
@@ -4179,7 +4785,11 @@
    20688
   ],
   "cost_usd": 0.2668,
-  "file": "engine/assets/characters/NV040.py"
+  "file": "engine/assets/characters/NV040.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV047": {
   "kind": "characters",
@@ -4209,7 +4819,11 @@
   ],
   "cost_usd": 0.029,
   "file": "engine/assets/characters/NV047.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV046": {
   "kind": "characters",
@@ -4243,7 +4857,11 @@
    23958
   ],
   "cost_usd": 0.3115,
-  "file": "engine/assets/characters/NV046.py"
+  "file": "engine/assets/characters/NV046.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV049": {
   "kind": "characters",
@@ -4275,7 +4893,11 @@
    11461
   ],
   "cost_usd": 0.1606,
-  "file": "engine/assets/characters/NV049.py"
+  "file": "engine/assets/characters/NV049.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV043": {
   "kind": "characters",
@@ -4304,7 +4926,11 @@
    23126
   ],
   "cost_usd": 0.3029,
-  "file": "engine/assets/characters/NV043.py"
+  "file": "engine/assets/characters/NV043.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV045": {
   "kind": "characters",
@@ -4335,7 +4961,11 @@
    22009
   ],
   "cost_usd": 0.2881,
-  "file": "engine/assets/characters/NV045.py"
+  "file": "engine/assets/characters/NV045.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV055": {
   "kind": "characters",
@@ -4365,7 +4995,11 @@
    22036
   ],
   "cost_usd": 0.2836,
-  "file": "engine/assets/characters/NV055.py"
+  "file": "engine/assets/characters/NV055.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV057": {
   "kind": "characters",
@@ -4395,7 +5029,11 @@
    21514
   ],
   "cost_usd": 0.2839,
-  "file": "engine/assets/characters/NV057.py"
+  "file": "engine/assets/characters/NV057.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV051": {
   "kind": "characters",
@@ -4424,7 +5062,11 @@
    22842
   ],
   "cost_usd": 0.2955,
-  "file": "engine/assets/characters/NV051.py"
+  "file": "engine/assets/characters/NV051.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV050": {
   "kind": "characters",
@@ -4454,7 +5096,11 @@
    23162
   ],
   "cost_usd": 0.3035,
-  "file": "engine/assets/characters/NV050.py"
+  "file": "engine/assets/characters/NV050.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV052": {
   "kind": "characters",
@@ -4485,7 +5131,11 @@
    1789
   ],
   "cost_usd": 0.0436,
-  "file": "engine/assets/characters/NV052.py"
+  "file": "engine/assets/characters/NV052.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV064": {
   "kind": "characters",
@@ -4514,7 +5164,11 @@
    20620
   ],
   "cost_usd": 0.2638,
-  "file": "engine/assets/characters/NV064.py"
+  "file": "engine/assets/characters/NV064.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV062": {
   "kind": "characters",
@@ -4545,13 +5199,17 @@
   ],
   "cost_usd": 0.0303,
   "file": "engine/assets/characters/NV062.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV061": {
   "kind": "characters",
   "ten": "Đinh Tiên Hoàng (Đinh Bộ Lĩnh)",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -4565,7 +5223,8 @@
    "Toàn thân: đầu quá nhỏ nên mắt, mày, miệng không đọc được ở cỡ nhỏ.",
    "Khẩu hình A/E/I/O/U/F quá nhỏ, ở cỡ nhỏ chỉ còn là chấm nên khó phân biệt.",
    "Cận cảnh: mặt chiếm ít diện tích so với thân; thân phẳng, thiếu ánh sáng viền bên trái.",
-   "Toàn thân: tay gần trống, chưa thể hiện tay cầm kiếm hai bên."
+   "Toàn thân: tay gần trống, chưa thể hiện tay cầm kiếm hai bên.",
+   "Opus duyệt ảnh: Bust vỡ tỉ lệ: thân là khối hộp đỏ khổng lồ như bức tường gạch, đầu nhỏ xíu đặt trên, không đọc ra người; khuôn mặt quá nhỏ ở cỡ cận cảnh"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -4574,7 +5233,11 @@
    22128
   ],
   "cost_usd": 0.2914,
-  "file": "engine/assets/characters/NV061.py"
+  "file": "engine/assets/characters/NV061.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ tỉ lệ: thân là khối hộp đỏ khổng lồ như bức tường gạch, đầu nhỏ xíu đặt trên, không đọc ra người; khuôn mặt quá nhỏ ở cỡ cận cảnh"
+  }
  },
  "NV058": {
   "kind": "characters",
@@ -4604,7 +5267,11 @@
    23420
   ],
   "cost_usd": 0.3075,
-  "file": "engine/assets/characters/NV058.py"
+  "file": "engine/assets/characters/NV058.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV063": {
   "kind": "characters",
@@ -4636,7 +5303,11 @@
    11606
   ],
   "cost_usd": 0.1625,
-  "file": "engine/assets/characters/NV063.py"
+  "file": "engine/assets/characters/NV063.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV065": {
   "kind": "characters",
@@ -4664,7 +5335,11 @@
    21986
   ],
   "cost_usd": 0.2879,
-  "file": "engine/assets/characters/NV065.py"
+  "file": "engine/assets/characters/NV065.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV068": {
   "kind": "characters",
@@ -4685,7 +5360,8 @@
    "Toàn thân: đầu quá bé nên mặt khó đọc ở cỡ nhỏ. Không có cổ nên đầu như dán lên thân.",
    "Cận cảnh thiếu cổ rõ ràng và cổ áo. Thân không có đường vai dốc nên cứng.",
    "Ánh sáng: mũ không có khối đổ bóng và không có mảng sáng. Chỉ có bóng chữ nhật ở thân.",
-   "Khung die: khiên và thân người chồng lên nhau nên hình rối."
+   "Khung die: khiên và thân người chồng lên nhau nên hình rối.",
+   "Opus duyệt ảnh: Ở bust, tấm khiên lớn che kín toàn bộ thân, chỉ còn đầu ló ra; trang phục gần như không đọc được và khiên dính liền với thân như một khối hộp."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -4694,7 +5370,11 @@
    22034
   ],
   "cost_usd": 0.2851,
-  "file": "engine/assets/characters/NV068.py"
+  "file": "engine/assets/characters/NV068.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Ở bust, tấm khiên lớn che kín toàn bộ thân, chỉ còn đầu ló ra; trang phục gần như không đọc được và khiên dính liền với thân như một khối hộp."
+  }
  },
  "NV070": {
   "kind": "characters",
@@ -4723,7 +5403,11 @@
    21989
   ],
   "cost_usd": 0.2855,
-  "file": "engine/assets/characters/NV070.py"
+  "file": "engine/assets/characters/NV070.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV069": {
   "kind": "characters",
@@ -4754,7 +5438,11 @@
    1363
   ],
   "cost_usd": 0.0328,
-  "file": "engine/assets/characters/NV069.py"
+  "file": "engine/assets/characters/NV069.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV067": {
   "kind": "characters",
@@ -4784,7 +5472,11 @@
    11813
   ],
   "cost_usd": 0.1619,
-  "file": "engine/assets/characters/NV067.py"
+  "file": "engine/assets/characters/NV067.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV075": {
   "kind": "characters",
@@ -4816,7 +5508,11 @@
   ],
   "cost_usd": 0.0302,
   "file": "engine/assets/characters/NV075.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV074": {
   "kind": "characters",
@@ -4846,7 +5542,11 @@
    1242
   ],
   "cost_usd": 0.0378,
-  "file": "engine/assets/characters/NV074.py"
+  "file": "engine/assets/characters/NV074.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV073": {
   "kind": "characters",
@@ -4875,7 +5575,11 @@
    20003
   ],
   "cost_usd": 0.2451,
-  "file": "engine/assets/characters/NV073.py"
+  "file": "engine/assets/characters/NV073.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV072": {
   "kind": "characters",
@@ -4906,7 +5610,11 @@
    1372
   ],
   "cost_usd": 0.0395,
-  "file": "engine/assets/characters/NV072.py"
+  "file": "engine/assets/characters/NV072.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV076": {
   "kind": "characters",
@@ -4937,7 +5645,11 @@
    9682
   ],
   "cost_usd": 0.1159,
-  "file": "engine/assets/characters/NV076.py"
+  "file": "engine/assets/characters/NV076.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV078": {
   "kind": "characters",
@@ -4967,7 +5679,11 @@
   ],
   "cost_usd": 0.0189,
   "file": "engine/assets/characters/NV078.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV077": {
   "kind": "characters",
@@ -4985,7 +5701,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV077.py"
+  "file": "engine/assets/characters/NV077.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV081": {
   "kind": "characters",
@@ -5015,7 +5735,11 @@
   ],
   "cost_usd": 0.0311,
   "file": "engine/assets/characters/NV081.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV079": {
   "kind": "characters",
@@ -5033,7 +5757,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV079.py"
+  "file": "engine/assets/characters/NV079.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV080": {
   "kind": "characters",
@@ -5063,7 +5791,11 @@
   ],
   "cost_usd": 0.0353,
   "file": "engine/assets/characters/NV080.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV094": {
   "kind": "characters",
@@ -5072,7 +5804,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ tỉ lệ: thân áo phình to tràn khung, đầu nhỏ dính sát mép trên, đai chéo kéo dài lệch ra ngoài thân, mặt quá nhỏ so với thân"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5081,12 +5814,16 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV094.py"
+  "file": "engine/assets/characters/NV094.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ tỉ lệ: thân áo phình to tràn khung, đầu nhỏ dính sát mép trên, đai chéo kéo dài lệch ra ngoài thân, mặt quá nhỏ so với thân"
+  }
  },
  "NV084": {
   "kind": "characters",
   "ten": "Dương Tùng Tiên",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -5100,7 +5837,8 @@
    "Cận cảnh (bust) có cánh tay quá dày, chỉ toàn ống tròn màu giáp; vai và tay rộng khiến các nhân vật chồng lên nhau.",
    "Tai, mũi và râu quá nhỏ so với đầu nên khuôn mặt khó nhận ra ở cỡ nhỏ.",
    "Tay áo dùng màu giáp làm hình thể nặng nề, thiếu phân biệt áo và giáp ở khuỷu tay.",
-   "Khẩu hình ở cỡ nhỏ được nhìn thấy nhưng viền môi và răng chưa đủ tương phản để đọc rõ viseme."
+   "Khẩu hình ở cỡ nhỏ được nhìn thấy nhưng viền môi và răng chưa đủ tương phản để đọc rõ viseme.",
+   "Opus duyệt ảnh: Mặt bust lệch bộ phận: mảng tròn xám đè lên mắt và má, mất cân đối. Miệng có vệt đỏ trông như máu. Khuôn mặt khó đọc."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -5110,7 +5848,11 @@
   ],
   "cost_usd": 0.0305,
   "file": "engine/assets/characters/NV084.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Mặt bust lệch bộ phận: mảng tròn xám đè lên mắt và má, mất cân đối. Miệng có vệt đỏ trông như máu. Khuôn mặt khó đọc."
+  }
  },
  "NV085": {
   "kind": "characters",
@@ -5128,7 +5870,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV085.py"
+  "file": "engine/assets/characters/NV085.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV089": {
   "kind": "characters",
@@ -5146,7 +5892,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV089.py"
+  "file": "engine/assets/characters/NV089.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV086": {
   "kind": "characters",
@@ -5164,7 +5914,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV086.py"
+  "file": "engine/assets/characters/NV086.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV096": {
   "kind": "characters",
@@ -5182,7 +5936,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV096.py"
+  "file": "engine/assets/characters/NV096.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV099": {
   "kind": "characters",
@@ -5191,7 +5949,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust lệch bộ phận: đầu nhỏ đặt lệch trên một khối áo khổng lồ, mắt và tai lệch sang một bên, một mắt thành chấm xám, mặt méo khó đọc; hàng bust nhỏ bị cắt ở mép dưới"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5200,7 +5959,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV099.py"
+  "file": "engine/assets/characters/NV099.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust lệch bộ phận: đầu nhỏ đặt lệch trên một khối áo khổng lồ, mắt và tai lệch sang một bên, một mắt thành chấm xám, mặt méo khó đọc; hàng bust nhỏ bị cắt ở mép dưới"
+  }
  },
  "NV098": {
   "kind": "characters",
@@ -5209,7 +5972,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ hình: nón quá lớn che nửa mặt, chỉ còn mắt lệch và má, khuôn mặt không đọc được; thân giáp và vai tròn chồng lấn, tràn khỏi khung, các bust dính vào nhau"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5218,7 +5982,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV098.py"
+  "file": "engine/assets/characters/NV098.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: nón quá lớn che nửa mặt, chỉ còn mắt lệch và má, khuôn mặt không đọc được; thân giáp và vai tròn chồng lấn, tràn khỏi khung, các bust dính vào nhau"
+  }
  },
  "NV095": {
   "kind": "characters",
@@ -5227,7 +5995,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.01 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ hình: đầu tròn không cổ đặt thẳng lên khối thân hộp vuông, mặt dị dạng; nhóm kỵ binh chồng chéo rối, cờ tràn ra ngoài khung trên"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5236,7 +6005,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV095.py"
+  "file": "engine/assets/characters/NV095.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: đầu tròn không cổ đặt thẳng lên khối thân hộp vuông, mặt dị dạng; nhóm kỵ binh chồng chéo rối, cờ tràn ra ngoài khung trên"
+  }
  },
  "NV097": {
   "kind": "characters",
@@ -5268,7 +6041,11 @@
   ],
   "cost_usd": 0.034,
   "file": "engine/assets/characters/NV097.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV103": {
   "kind": "characters",
@@ -5300,7 +6077,11 @@
   ],
   "cost_usd": 0.027,
   "file": "engine/assets/characters/NV103.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV102": {
   "kind": "characters",
@@ -5318,7 +6099,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV102.py"
+  "file": "engine/assets/characters/NV102.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV100": {
   "kind": "characters",
@@ -5336,7 +6121,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV100.py"
+  "file": "engine/assets/characters/NV100.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV104": {
   "kind": "characters",
@@ -5354,12 +6143,16 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV104.py"
+  "file": "engine/assets/characters/NV104.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV101": {
   "kind": "characters",
   "ten": "Nguyễn Khoái",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -5374,7 +6167,8 @@
    "Khẩu hình chỉ phân biệt nguyên âm mở; phụ âm X/F còn sơ sài, chưa có môi trên/dưới rõ.",
    "Ngựa cứng: chân mảnh, cổ và đầu rời nhau, bờm trống; nhịp thân chưa phối hợp với người cưỡi khi chạy.",
    "Ánh sáng chưa nhất quán: thiếu viền sáng (rim light) trên đầu và lưng ngựa, bóng đổ dưới chân ngựa còn nhạt.",
-   "Vũ khí cố định 'glaive' cho mọi trạng thái, không đổi theo động tác chém; cánh tay chưa có khuỷu gập tự nhiên khi chạy."
+   "Vũ khí cố định 'glaive' cho mọi trạng thái, không đổi theo động tác chém; cánh tay chưa có khuỷu gập tự nhiên khi chạy.",
+   "Opus duyệt ảnh: Bust vỡ hình: mặt bị nón và cổ che gần hết, chỉ thấy một mảng nhỏ, không có nét mặt đọc được; thân là các mảng màu rời rạc, không thành hình nhân vật; hàng dưới bị cắt"
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -5384,7 +6178,11 @@
   ],
   "cost_usd": 0.0333,
   "file": "engine/assets/characters/NV101.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: mặt bị nón và cổ che gần hết, chỉ thấy một mảng nhỏ, không có nét mặt đọc được; thân là các mảng màu rời rạc, không thành hình nhân vật; hàng dưới bị cắt"
+  }
  },
  "NV109": {
   "kind": "characters",
@@ -5393,7 +6191,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ hình: khối thân trước ngực che gần hết người, mũ/tóc rối, mặt nhỏ khó đọc; tư thế ngã lệch bộ phận"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5402,7 +6201,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV109.py"
+  "file": "engine/assets/characters/NV109.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: khối thân trước ngực che gần hết người, mũ/tóc rối, mặt nhỏ khó đọc; tư thế ngã lệch bộ phận"
+  }
  },
  "NV107": {
   "kind": "characters",
@@ -5420,7 +6223,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV107.py"
+  "file": "engine/assets/characters/NV107.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV106": {
   "kind": "characters",
@@ -5438,7 +6245,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV106.py"
+  "file": "engine/assets/characters/NV106.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV105": {
   "kind": "characters",
@@ -5456,12 +6267,16 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV105.py"
+  "file": "engine/assets/characters/NV105.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV110": {
   "kind": "characters",
   "ten": "Sứ giả Mông Cổ",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -5480,7 +6295,8 @@
    "Tóc gần như không có: chỉ một vệt đen sau gáy, thiếu đường tóc dưới mũ lông.",
    "Hiệu năng: khung hình vẽ 60 ms, vượt giới hạn 50 ms; gradient, clip và nhiều vòng lông được tạo lại mỗi lần vẽ.",
    "Khẩu hình: 'U' quá nhỏ (0.09R) và 'F' chỉ là hình chữ nhật răng, khó đọc; 'E' và 'A' có cùng cỡ mở nên ít khác biệt.",
-   "Dáng toàn thân khi 'attack' chỉ là khoa tay, thiếu nhịp thân; tay trói dây chỉ là một đoạn thẳng, không thể hiện lực kéo."
+   "Dáng toàn thân khi 'attack' chỉ là khoa tay, thiếu nhịp thân; tay trói dây chỉ là một đoạn thẳng, không thể hiện lực kéo.",
+   "Opus duyệt ảnh: Bust bị phóng quá khổ, tràn và cắt khung, các ô chồng lên nhau; mặt bị che, biểu cảm không đọc được"
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -5490,7 +6306,11 @@
   ],
   "cost_usd": 0.0331,
   "file": "engine/assets/characters/NV110.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust bị phóng quá khổ, tràn và cắt khung, các ô chồng lên nhau; mặt bị che, biểu cảm không đọc được"
+  }
  },
  "NV117": {
   "kind": "characters",
@@ -5508,7 +6328,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV117.py"
+  "file": "engine/assets/characters/NV117.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV115": {
   "kind": "characters",
@@ -5526,7 +6350,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV115.py"
+  "file": "engine/assets/characters/NV115.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV118": {
   "kind": "characters",
@@ -5557,7 +6385,11 @@
   ],
   "cost_usd": 0.0327,
   "file": "engine/assets/characters/NV118.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV119": {
   "kind": "characters",
@@ -5575,7 +6407,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV119.py"
+  "file": "engine/assets/characters/NV119.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV116": {
   "kind": "characters",
@@ -5593,7 +6429,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV116.py"
+  "file": "engine/assets/characters/NV116.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV127": {
   "kind": "characters",
@@ -5602,7 +6442,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Ô không phải nhân vật Lữ Nghị: hiển thị một đội hình lính giáo và kỵ binh lặp lại, tràn kín khung, che lẫn nhau; không có bust và biểu cảm của nhân vật riêng, sai loại tài sản."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5611,7 +6452,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV127.py"
+  "file": "engine/assets/characters/NV127.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Ô không phải nhân vật Lữ Nghị: hiển thị một đội hình lính giáo và kỵ binh lặp lại, tràn kín khung, che lẫn nhau; không có bust và biểu cảm của nhân vật riêng, sai loại tài sản."
+  }
  },
  "NV121": {
   "kind": "characters",
@@ -5643,7 +6488,11 @@
    22326
   ],
   "cost_usd": 0.0144,
-  "file": "engine/assets/characters/NV121.py"
+  "file": "engine/assets/characters/NV121.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV120": {
   "kind": "characters",
@@ -5661,7 +6510,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV120.py"
+  "file": "engine/assets/characters/NV120.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV128": {
   "kind": "characters",
@@ -5679,12 +6532,16 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV128.py"
+  "file": "engine/assets/characters/NV128.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV124": {
   "kind": "characters",
   "ten": "Hồ Hán Thương",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -5700,7 +6557,8 @@
    "Ánh sáng chỉ có gradient; thiếu ánh sáng viền (rim) và vùng tối đổ khối rõ ở mặt phải của mũ và thân.",
    "Chân ngựa mảnh và cứng, đầu ngựa thiếu lỗ mũi và khớp gối, nên chuyển động đi bộ trông như trượt.",
    "Khẩu hình O, U và X chưa có môi trên rõ, nên ở cỡ nhỏ khó phân biệt m/b/p với u/o.",
-   "Biểu cảm 'sad' và 'fear' chỉ khác nhau ở lông mày, cần thêm má hóp hoặc nếp nhăn trán để đọc được."
+   "Biểu cảm 'sad' và 'fear' chỉ khác nhau ở lông mày, cần thêm má hóp hoặc nếp nhăn trán để đọc được.",
+   "Opus duyệt ảnh: Toàn thân: con ngựa vẽ đè lên nhân vật; người đứng dưới bụng ngựa chứ không ngồi trên lưng ngựa, nên bị che gần hết và vỡ bố cục. Khung ngựa bị cắt ở mép trái."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -5710,7 +6568,11 @@
   ],
   "cost_usd": 0.0347,
   "file": "engine/assets/characters/NV124.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Toàn thân: con ngựa vẽ đè lên nhân vật; người đứng dưới bụng ngựa chứ không ngồi trên lưng ngựa, nên bị che gần hết và vỡ bố cục. Khung ngựa bị cắt ở mép trái."
+  }
  },
  "NV131": {
   "kind": "characters",
@@ -5728,7 +6590,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV131.py"
+  "file": "engine/assets/characters/NV131.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV134": {
   "kind": "characters",
@@ -5737,7 +6603,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ hình: đầu tròn tách rời, không có cổ, đặt trên khối giáp chữ nhật; tay chỉ là hai hình tròn hai bên, thân không ra dáng người. Toàn thân trên ngựa quá nhỏ, ngựa chồng lấn nhau."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5746,7 +6613,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV134.py"
+  "file": "engine/assets/characters/NV134.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: đầu tròn tách rời, không có cổ, đặt trên khối giáp chữ nhật; tay chỉ là hai hình tròn hai bên, thân không ra dáng người. Toàn thân trên ngựa quá nhỏ, ngựa chồng lấn nhau."
+  }
  },
  "NV139": {
   "kind": "characters",
@@ -5764,7 +6635,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV139.py"
+  "file": "engine/assets/characters/NV139.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV140": {
   "kind": "characters",
@@ -5794,7 +6669,11 @@
   ],
   "cost_usd": 0.0323,
   "file": "engine/assets/characters/NV140.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV135": {
   "kind": "characters",
@@ -5803,7 +6682,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.04 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust lệch bộ phận: đầu nhỏ đặt trên khối áo rất cao, tay vươn ngang như ống, thân áo tràn khỏi khung. Hàng bust nhỏ dính chồng lên hàng bust lớn. Cảnh ngã có vệt mờ lạ."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5812,7 +6692,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV135.py"
+  "file": "engine/assets/characters/NV135.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust lệch bộ phận: đầu nhỏ đặt trên khối áo rất cao, tay vươn ngang như ống, thân áo tràn khỏi khung. Hàng bust nhỏ dính chồng lên hàng bust lớn. Cảnh ngã có vệt mờ lạ."
+  }
  },
  "NV142": {
   "kind": "characters",
@@ -5830,7 +6714,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV142.py"
+  "file": "engine/assets/characters/NV142.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV145": {
   "kind": "characters",
@@ -5848,7 +6736,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV145.py"
+  "file": "engine/assets/characters/NV145.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV141": {
   "kind": "characters",
@@ -5866,7 +6758,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV141.py"
+  "file": "engine/assets/characters/NV141.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV143": {
   "kind": "characters",
@@ -5884,7 +6780,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV143.py"
+  "file": "engine/assets/characters/NV143.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV144": {
   "kind": "characters",
@@ -5902,7 +6802,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV144.py"
+  "file": "engine/assets/characters/NV144.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV150": {
   "kind": "characters",
@@ -5933,7 +6837,11 @@
   ],
   "cost_usd": 0.0276,
   "file": "engine/assets/characters/NV150.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV149": {
   "kind": "characters",
@@ -5942,7 +6850,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ hình: thân áo quá to che kín khung, mặt trơn không có nét mặt, mắt và râu lệch xuống giữa ngực áo"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -5951,7 +6860,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV149.py"
+  "file": "engine/assets/characters/NV149.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: thân áo quá to che kín khung, mặt trơn không có nét mặt, mắt và râu lệch xuống giữa ngực áo"
+  }
  },
  "NV147": {
   "kind": "characters",
@@ -5969,7 +6882,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV147.py"
+  "file": "engine/assets/characters/NV147.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV146": {
   "kind": "characters",
@@ -5987,7 +6904,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV146.py"
+  "file": "engine/assets/characters/NV146.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV148": {
   "kind": "characters",
@@ -6005,7 +6926,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV148.py"
+  "file": "engine/assets/characters/NV148.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV156": {
   "kind": "characters",
@@ -6014,7 +6939,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Động tác ngã ngựa vỡ hình: ngựa lật ngược lệch khỏi nhóm, chân thò dưới mặt đất, bộ phận chồng chéo khó đọc"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6023,7 +6949,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV156.py"
+  "file": "engine/assets/characters/NV156.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Động tác ngã ngựa vỡ hình: ngựa lật ngược lệch khỏi nhóm, chân thò dưới mặt đất, bộ phận chồng chéo khó đọc"
+  }
  },
  "NV153": {
   "kind": "characters",
@@ -6055,7 +6985,11 @@
   ],
   "cost_usd": 0.0308,
   "file": "engine/assets/characters/NV153.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV152": {
   "kind": "characters",
@@ -6073,7 +7007,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV152.py"
+  "file": "engine/assets/characters/NV152.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV157": {
   "kind": "characters",
@@ -6091,7 +7029,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV157.py"
+  "file": "engine/assets/characters/NV157.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV151": {
   "kind": "characters",
@@ -6100,7 +7042,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Cờ có chữ Latin 'Lê' – vi phạm quy tắc không chữ Latin trên cờ/trang phục"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6109,7 +7052,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV151.py"
+  "file": "engine/assets/characters/NV151.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Cờ có chữ Latin 'Lê' – vi phạm quy tắc không chữ Latin trên cờ/trang phục"
+  }
  },
  "NV161": {
   "kind": "characters",
@@ -6127,7 +7074,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV161.py"
+  "file": "engine/assets/characters/NV161.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV159": {
   "kind": "characters",
@@ -6145,12 +7096,16 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV159.py"
+  "file": "engine/assets/characters/NV159.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV162": {
   "kind": "characters",
   "ten": "Trần Trí",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6166,7 +7121,8 @@
    "Khẩu hình: các viseme mở nhỏ (U, F, O) gần như cùng một hình ở cỡ toàn thân; miệng thiếu độ tương phản và chưa đủ dấu hiệu môi.",
    "Biểu cảm 'smile' và 'sad' chỉ thay đổi rất ít ở cỡ nhỏ; lông mày 'fear' và 'determined' gần giống nhau.",
    "Bóng đổ dưới chân ngựa và người vẫn còn ổn, nhưng bóng của mũ lên mặt ở toàn thân chưa đủ mạnh so với nguồn sáng trên trái.",
-   "Râu cằm vẽ thành khối đen tách rời, chưa nối với hàm; khuôn mặt bust có cổ hơi lệch."
+   "Râu cằm vẽ thành khối đen tách rời, chưa nối với hàm; khuôn mặt bust có cổ hơi lệch.",
+   "Opus duyệt ảnh: Động tác ngã ngựa vỡ hình: ngựa lộn ngược, chân tay rối. Bust có vai tròn xám quá to che mặt, các bust chồng lấn nhau."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -6176,12 +7132,16 @@
   ],
   "cost_usd": 0.0298,
   "file": "engine/assets/characters/NV162.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Động tác ngã ngựa vỡ hình: ngựa lộn ngược, chân tay rối. Bust có vai tròn xám quá to che mặt, các bust chồng lấn nhau."
+  }
  },
  "NV160": {
   "kind": "characters",
   "ten": "Mã Kỳ",
-  "ok": true,
+  "ok": false,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -6197,7 +7157,8 @@
    "Miệng mặc định 'X' là đường cong khép mảnh, gần như không thấy; khẩu hình tiếng Việt chỉ đọc được khi phóng to.",
    "Viền đỏ nhận diện MAU chỉ đi qua trang trí, nên bộ giáp và áo choàng đỏ hòa với nền cờ và đám đông, khó phân biệt nhân vật.",
    "Bóng dưới chân dùng rx*0.22 lệch phải đúng hướng nguồn sáng, nhưng bóng không khớp với đế ngựa trong khung hình đông người.",
-   "Nhánh _shield nhận 'none' và vẫn gọi hàm, tuy không gây lỗi nhưng làm code rối và dễ sai khi thay kit."
+   "Nhánh _shield nhận 'none' và vẫn gọi hàm, tuy không gây lỗi nhưng làm code rối và dễ sai khi thay kit.",
+   "Opus duyệt ảnh: Bust vỡ hình: thân là khối áo choàng đỏ hình thang khổng lồ, vai là hai khớp tròn rời; các bust chồng lấn lên nhau và tràn khỏi ô."
   ],
   "model": "claude-haiku-5-5",
   "effort": "high",
@@ -6207,7 +7168,11 @@
   ],
   "cost_usd": 0.0296,
   "file": "engine/assets/characters/NV160.py",
-  "nguong": 6
+  "nguong": null,
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ hình: thân là khối áo choàng đỏ hình thang khổng lồ, vai là hai khớp tròn rời; các bust chồng lấn lên nhau và tràn khỏi ô."
+  }
  },
  "NV158": {
   "kind": "characters",
@@ -6216,7 +7181,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Bust vỡ tỷ lệ: đầu nhỏ đặt trên khối giáp đỏ rất to, hình hộp, không có vai hay cánh tay; dải bust dưới bị cắt mất phần thân."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6225,7 +7191,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV158.py"
+  "file": "engine/assets/characters/NV158.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Bust vỡ tỷ lệ: đầu nhỏ đặt trên khối giáp đỏ rất to, hình hộp, không có vai hay cánh tay; dải bust dưới bị cắt mất phần thân."
+  }
  },
  "NV169": {
   "kind": "characters",
@@ -6243,7 +7213,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV169.py"
+  "file": "engine/assets/characters/NV169.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV167": {
   "kind": "characters",
@@ -6261,7 +7235,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV167.py"
+  "file": "engine/assets/characters/NV167.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV170": {
   "kind": "characters",
@@ -6279,7 +7257,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV170.py"
+  "file": "engine/assets/characters/NV170.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV165": {
   "kind": "characters",
@@ -6309,7 +7291,11 @@
   ],
   "cost_usd": 0.0348,
   "file": "engine/assets/characters/NV165.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV168": {
   "kind": "characters",
@@ -6327,7 +7313,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV168.py"
+  "file": "engine/assets/characters/NV168.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV173": {
   "kind": "characters",
@@ -6345,7 +7335,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV173.py"
+  "file": "engine/assets/characters/NV173.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV174": {
   "kind": "characters",
@@ -6375,7 +7369,11 @@
   ],
   "cost_usd": 0.0307,
   "file": "engine/assets/characters/NV174.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV172": {
   "kind": "characters",
@@ -6405,7 +7403,11 @@
   ],
   "cost_usd": 0.0341,
   "file": "engine/assets/characters/NV172.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV171": {
   "kind": "characters",
@@ -6423,7 +7425,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV171.py"
+  "file": "engine/assets/characters/NV171.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV175": {
   "kind": "characters",
@@ -6453,7 +7459,11 @@
   ],
   "cost_usd": 0.0393,
   "file": "engine/assets/characters/NV175.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV181": {
   "kind": "characters",
@@ -6471,7 +7481,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV181.py"
+  "file": "engine/assets/characters/NV181.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV176": {
   "kind": "characters",
@@ -6489,7 +7503,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV176.py"
+  "file": "engine/assets/characters/NV176.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV180": {
   "kind": "characters",
@@ -6507,7 +7525,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV180.py"
+  "file": "engine/assets/characters/NV180.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV177": {
   "kind": "characters",
@@ -6525,7 +7547,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV177.py"
+  "file": "engine/assets/characters/NV177.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV179": {
   "kind": "characters",
@@ -6543,7 +7569,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV179.py"
+  "file": "engine/assets/characters/NV179.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV183": {
   "kind": "characters",
@@ -6561,7 +7591,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV183.py"
+  "file": "engine/assets/characters/NV183.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV186": {
   "kind": "characters",
@@ -6592,7 +7626,11 @@
   ],
   "cost_usd": 0.0272,
   "file": "engine/assets/characters/NV186.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV185": {
   "kind": "characters",
@@ -6622,7 +7660,11 @@
   ],
   "cost_usd": 0.0314,
   "file": "engine/assets/characters/NV185.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV184": {
   "kind": "characters",
@@ -6640,7 +7682,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV184.py"
+  "file": "engine/assets/characters/NV184.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV182": {
   "kind": "characters",
@@ -6658,7 +7704,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV182.py"
+  "file": "engine/assets/characters/NV182.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "NV187": {
   "kind": "characters",
@@ -6667,7 +7717,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Cờ trên lưng có chữ Latin (\"Nguyễn\"); cần thay bằng chữ Hán hoặc bỏ chữ"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -6676,7 +7727,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/characters/NV187.py"
+  "file": "engine/assets/characters/NV187.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Cờ trên lưng có chữ Latin (\"Nguyễn\"); cần thay bằng chữ Hán hoặc bỏ chữ"
+  }
  },
  "BC02": {
   "kind": "settings",
@@ -6707,7 +7762,11 @@
   ],
   "cost_usd": 0.0256,
   "file": "engine/assets/settings/BC02.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC01": {
   "kind": "settings",
@@ -6735,7 +7794,11 @@
    23958
   ],
   "cost_usd": 0.3777,
-  "file": "engine/assets/settings/BC01.py"
+  "file": "engine/assets/settings/BC01.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC05": {
   "kind": "settings",
@@ -6762,7 +7825,11 @@
    25293
   ],
   "cost_usd": 0.3988,
-  "file": "engine/assets/settings/BC05.py"
+  "file": "engine/assets/settings/BC05.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC03": {
   "kind": "settings",
@@ -6791,7 +7858,11 @@
   ],
   "cost_usd": 0.0362,
   "file": "engine/assets/settings/BC03.py",
-  "nguong": 6
+  "nguong": 6,
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC04": {
   "kind": "settings",
@@ -6817,7 +7888,11 @@
    24977
   ],
   "cost_usd": 0.3919,
-  "file": "engine/assets/settings/BC04.py"
+  "file": "engine/assets/settings/BC04.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC07": {
   "kind": "settings",
@@ -6844,7 +7919,11 @@
    26176
   ],
   "cost_usd": 0.3437,
-  "file": "engine/assets/settings/BC07.py"
+  "file": "engine/assets/settings/BC07.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC06": {
   "kind": "settings",
@@ -6871,7 +7950,11 @@
    25337
   ],
   "cost_usd": 0.3336,
-  "file": "engine/assets/settings/BC06.py"
+  "file": "engine/assets/settings/BC06.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC08": {
   "kind": "settings",
@@ -6899,7 +7982,11 @@
    25448
   ],
   "cost_usd": 0.3331,
-  "file": "engine/assets/settings/BC08.py"
+  "file": "engine/assets/settings/BC08.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC10": {
   "kind": "settings",
@@ -6925,7 +8012,11 @@
    22742
   ],
   "cost_usd": 0.3018,
-  "file": "engine/assets/settings/BC10.py"
+  "file": "engine/assets/settings/BC10.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC09": {
   "kind": "settings",
@@ -6951,7 +8042,11 @@
    23735
   ],
   "cost_usd": 0.3151,
-  "file": "engine/assets/settings/BC09.py"
+  "file": "engine/assets/settings/BC09.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC11": {
   "kind": "settings",
@@ -6977,7 +8072,11 @@
    24885
   ],
   "cost_usd": 0.3295,
-  "file": "engine/assets/settings/BC11.py"
+  "file": "engine/assets/settings/BC11.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC12": {
   "kind": "settings",
@@ -7004,7 +8103,11 @@
    22483
   ],
   "cost_usd": 0.2993,
-  "file": "engine/assets/settings/BC12.py"
+  "file": "engine/assets/settings/BC12.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC13": {
   "kind": "settings",
@@ -7031,7 +8134,11 @@
    24843
   ],
   "cost_usd": 0.3293,
-  "file": "engine/assets/settings/BC13.py"
+  "file": "engine/assets/settings/BC13.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC14": {
   "kind": "settings",
@@ -7056,7 +8163,11 @@
    26700
   ],
   "cost_usd": 0.353,
-  "file": "engine/assets/settings/BC14.py"
+  "file": "engine/assets/settings/BC14.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC15": {
   "kind": "settings",
@@ -7084,7 +8195,11 @@
    23958
   ],
   "cost_usd": 0.3182,
-  "file": "engine/assets/settings/BC15.py"
+  "file": "engine/assets/settings/BC15.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC17": {
   "kind": "settings",
@@ -7112,7 +8227,11 @@
    24479
   ],
   "cost_usd": 0.3212,
-  "file": "engine/assets/settings/BC17.py"
+  "file": "engine/assets/settings/BC17.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC16": {
   "kind": "settings",
@@ -7139,7 +8258,11 @@
    23223
   ],
   "cost_usd": 0.3075,
-  "file": "engine/assets/settings/BC16.py"
+  "file": "engine/assets/settings/BC16.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC18": {
   "kind": "settings",
@@ -7166,7 +8289,11 @@
    24616
   ],
   "cost_usd": 0.327,
-  "file": "engine/assets/settings/BC18.py"
+  "file": "engine/assets/settings/BC18.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC19": {
   "kind": "settings",
@@ -7192,7 +8319,11 @@
    25627
   ],
   "cost_usd": 0.3417,
-  "file": "engine/assets/settings/BC19.py"
+  "file": "engine/assets/settings/BC19.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC20": {
   "kind": "settings",
@@ -7219,7 +8350,11 @@
    25285
   ],
   "cost_usd": 0.3347,
-  "file": "engine/assets/settings/BC20.py"
+  "file": "engine/assets/settings/BC20.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC21": {
   "kind": "settings",
@@ -7246,7 +8381,11 @@
    23251
   ],
   "cost_usd": 0.305,
-  "file": "engine/assets/settings/BC21.py"
+  "file": "engine/assets/settings/BC21.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC22": {
   "kind": "settings",
@@ -7275,7 +8414,11 @@
    24526
   ],
   "cost_usd": 0.3228,
-  "file": "engine/assets/settings/BC22.py"
+  "file": "engine/assets/settings/BC22.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC23": {
   "kind": "settings",
@@ -7304,7 +8447,11 @@
    24708
   ],
   "cost_usd": 0.3285,
-  "file": "engine/assets/settings/BC23.py"
+  "file": "engine/assets/settings/BC23.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC24": {
   "kind": "settings",
@@ -7332,7 +8479,11 @@
    26471
   ],
   "cost_usd": 0.3446,
-  "file": "engine/assets/settings/BC24.py"
+  "file": "engine/assets/settings/BC24.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC25": {
   "kind": "settings",
@@ -7360,7 +8511,11 @@
    23196
   ],
   "cost_usd": 0.3057,
-  "file": "engine/assets/settings/BC25.py"
+  "file": "engine/assets/settings/BC25.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC26": {
   "kind": "settings",
@@ -7388,7 +8543,11 @@
    15098
   ],
   "cost_usd": 0.2055,
-  "file": "engine/assets/settings/BC26.py"
+  "file": "engine/assets/settings/BC26.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC27": {
   "kind": "settings",
@@ -7414,7 +8573,11 @@
    26652
   ],
   "cost_usd": 0.3547,
-  "file": "engine/assets/settings/BC27.py"
+  "file": "engine/assets/settings/BC27.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC28": {
   "kind": "settings",
@@ -7443,7 +8606,11 @@
    24734
   ],
   "cost_usd": 0.3271,
-  "file": "engine/assets/settings/BC28.py"
+  "file": "engine/assets/settings/BC28.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC29": {
   "kind": "settings",
@@ -7469,7 +8636,11 @@
    24057
   ],
   "cost_usd": 0.2985,
-  "file": "engine/assets/settings/BC29.py"
+  "file": "engine/assets/settings/BC29.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC31": {
   "kind": "settings",
@@ -7496,7 +8667,11 @@
    26983
   ],
   "cost_usd": 0.3492,
-  "file": "engine/assets/settings/BC31.py"
+  "file": "engine/assets/settings/BC31.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC30": {
   "kind": "settings",
@@ -7522,7 +8697,11 @@
    24473
   ],
   "cost_usd": 0.3272,
-  "file": "engine/assets/settings/BC30.py"
+  "file": "engine/assets/settings/BC30.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC32": {
   "kind": "settings",
@@ -7551,13 +8730,17 @@
    16071
   ],
   "cost_usd": 0.2146,
-  "file": "engine/assets/settings/BC32.py"
+  "file": "engine/assets/settings/BC32.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC33": {
   "kind": "settings",
   "ten": "Đền Trương Hống – Trương Hát (đêm)",
-  "ok": true,
-  "nguong": 6,
+  "ok": false,
+  "nguong": null,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -7570,7 +8753,8 @@
    "Ba quầng sáng cửa trộn thành một vệt cam mờ, làm mất khối của tường và cột.",
    "Nội thất nghèo: bàn thờ và nến quá nhỏ, tượng thần là khối đen. Thiếu bát hương, lễ vật và màn đỏ, thiếu cờ lễ.",
    "Cây thông nhỏ, rải đều, ít bóng. Núi xa gần như không thấy, nền sân trống và dải sân gần thiếu chi tiết.",
-   "Còn một dòng mã chết trong _interior (biểu thức `... if False else None`), cần xóa."
+   "Còn một dòng mã chết trong _interior (biểu thức `... if False else None`), cần xóa.",
+   "Opus duyệt ảnh: Món ghi là cảnh đêm nhưng bản ban ngày có trời xanh, mặt trời sáng, sai giờ trong ngày; đền nhìn phẳng, khói và đèn lồng che chính giữa, chiều sâu yếu."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -7579,7 +8763,11 @@
    24053
   ],
   "cost_usd": 0.3179,
-  "file": "engine/assets/settings/BC33.py"
+  "file": "engine/assets/settings/BC33.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Món ghi là cảnh đêm nhưng bản ban ngày có trời xanh, mặt trời sáng, sai giờ trong ngày; đền nhìn phẳng, khói và đèn lồng che chính giữa, chiều sâu yếu."
+  }
  },
  "BC34": {
   "kind": "settings",
@@ -7605,7 +8793,11 @@
    24482
   ],
   "cost_usd": 0.3253,
-  "file": "engine/assets/settings/BC34.py"
+  "file": "engine/assets/settings/BC34.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC35": {
   "kind": "settings",
@@ -7633,7 +8825,11 @@
    24489
   ],
   "cost_usd": 0.3159,
-  "file": "engine/assets/settings/BC35.py"
+  "file": "engine/assets/settings/BC35.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC36": {
   "kind": "settings",
@@ -7662,7 +8858,11 @@
    1189
   ],
   "cost_usd": 0.0399,
-  "file": "engine/assets/settings/BC36.py"
+  "file": "engine/assets/settings/BC36.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC37": {
   "kind": "settings",
@@ -7691,7 +8891,11 @@
    46299
   ],
   "cost_usd": 0.026,
-  "file": "engine/assets/settings/BC37.py"
+  "file": "engine/assets/settings/BC37.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC38": {
   "kind": "settings",
@@ -7721,7 +8925,11 @@
    23980
   ],
   "cost_usd": 0.3181,
-  "file": "engine/assets/settings/BC38.py"
+  "file": "engine/assets/settings/BC38.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC39": {
   "kind": "settings",
@@ -7748,7 +8956,11 @@
    25276
   ],
   "cost_usd": 0.3368,
-  "file": "engine/assets/settings/BC39.py"
+  "file": "engine/assets/settings/BC39.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC40": {
   "kind": "settings",
@@ -7776,7 +8988,11 @@
    24383
   ],
   "cost_usd": 0.2977,
-  "file": "engine/assets/settings/BC40.py"
+  "file": "engine/assets/settings/BC40.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC41": {
   "kind": "settings",
@@ -7806,7 +9022,11 @@
    10308
   ],
   "cost_usd": 0.1298,
-  "file": "engine/assets/settings/BC41.py"
+  "file": "engine/assets/settings/BC41.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC42": {
   "kind": "settings",
@@ -7824,7 +9044,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC42.py"
+  "file": "engine/assets/settings/BC42.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC43": {
   "kind": "settings",
@@ -7842,7 +9066,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC43.py"
+  "file": "engine/assets/settings/BC43.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC44": {
   "kind": "settings",
@@ -7851,7 +9079,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Các tán cây lơ lửng giữa trời, không có thân, vỡ bố cục lớp gần"
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -7860,7 +9089,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC44.py"
+  "file": "engine/assets/settings/BC44.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Các tán cây lơ lửng giữa trời, không có thân, vỡ bố cục lớp gần"
+  }
  },
  "BC45": {
   "kind": "settings",
@@ -7878,7 +9111,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC45.py"
+  "file": "engine/assets/settings/BC45.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC46": {
   "kind": "settings",
@@ -7896,7 +9133,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC46.py"
+  "file": "engine/assets/settings/BC46.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC47": {
   "kind": "settings",
@@ -7914,7 +9155,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC47.py"
+  "file": "engine/assets/settings/BC47.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC48": {
   "kind": "settings",
@@ -7932,7 +9177,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC48.py"
+  "file": "engine/assets/settings/BC48.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC49": {
   "kind": "settings",
@@ -7950,7 +9199,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC49.py"
+  "file": "engine/assets/settings/BC49.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC50": {
   "kind": "settings",
@@ -7968,7 +9221,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC50.py"
+  "file": "engine/assets/settings/BC50.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC51": {
   "kind": "settings",
@@ -7986,7 +9243,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC51.py"
+  "file": "engine/assets/settings/BC51.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC52": {
   "kind": "settings",
@@ -8004,7 +9265,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC52.py"
+  "file": "engine/assets/settings/BC52.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC53": {
   "kind": "settings",
@@ -8022,7 +9287,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC53.py"
+  "file": "engine/assets/settings/BC53.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC54": {
   "kind": "settings",
@@ -8040,7 +9309,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC54.py"
+  "file": "engine/assets/settings/BC54.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC55": {
   "kind": "settings",
@@ -8058,7 +9331,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC55.py"
+  "file": "engine/assets/settings/BC55.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC56": {
   "kind": "settings",
@@ -8076,7 +9353,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC56.py"
+  "file": "engine/assets/settings/BC56.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC57": {
   "kind": "settings",
@@ -8094,7 +9375,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC57.py"
+  "file": "engine/assets/settings/BC57.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC58": {
   "kind": "settings",
@@ -8112,7 +9397,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC58.py"
+  "file": "engine/assets/settings/BC58.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC59": {
   "kind": "settings",
@@ -8130,7 +9419,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC59.py"
+  "file": "engine/assets/settings/BC59.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC60": {
   "kind": "settings",
@@ -8148,7 +9441,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC60.py"
+  "file": "engine/assets/settings/BC60.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC61": {
   "kind": "settings",
@@ -8166,7 +9463,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC61.py"
+  "file": "engine/assets/settings/BC61.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC62": {
   "kind": "settings",
@@ -8184,7 +9485,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC62.py"
+  "file": "engine/assets/settings/BC62.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC63": {
   "kind": "settings",
@@ -8193,7 +9498,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Cờ đỏ in chữ Latin 'Trần'. Hai khối vách tối phẳng đè hai bên, bố cục rối, núi Mã Yên khó đọc."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -8202,7 +9508,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC63.py"
+  "file": "engine/assets/settings/BC63.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Cờ đỏ in chữ Latin 'Trần'. Hai khối vách tối phẳng đè hai bên, bố cục rối, núi Mã Yên khó đọc."
+  }
  },
  "BC64": {
   "kind": "settings",
@@ -8220,7 +9530,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC64.py"
+  "file": "engine/assets/settings/BC64.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC65": {
   "kind": "settings",
@@ -8249,7 +9563,11 @@
    53291
   ],
   "cost_usd": 0.0297,
-  "file": "engine/assets/settings/BC65.py"
+  "file": "engine/assets/settings/BC65.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC66": {
   "kind": "settings",
@@ -8267,7 +9585,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC66.py"
+  "file": "engine/assets/settings/BC66.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC67": {
   "kind": "settings",
@@ -8285,7 +9607,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC67.py"
+  "file": "engine/assets/settings/BC67.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC68": {
   "kind": "settings",
@@ -8303,7 +9629,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC68.py"
+  "file": "engine/assets/settings/BC68.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC69": {
   "kind": "settings",
@@ -8312,7 +9642,8 @@
   "nguong": null,
   "scores": {},
   "issues": [
-   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00"
+   "dừng giữa chừng: đã tiêu 108.08 USD, chạm ngân sách 108.00",
+   "Opus duyệt ảnh: Khối tam giác màu be lớn (lều/kim tự tháp?) đứng giữa tiền cảnh, che khoảng giữa dưới dành cho nhân vật, đọc không ra vật gì; đèo không có dấu hiệu quân sự/đường đèo."
   ],
   "model": "claude-sonnet-5-5",
   "effort": "high",
@@ -8321,7 +9652,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC69.py"
+  "file": "engine/assets/settings/BC69.py",
+  "opus_duyet": {
+   "ket_luan": "loi",
+   "loi": "Khối tam giác màu be lớn (lều/kim tự tháp?) đứng giữa tiền cảnh, che khoảng giữa dưới dành cho nhân vật, đọc không ra vật gì; đèo không có dấu hiệu quân sự/đường đèo."
+  }
  },
  "BC71": {
   "kind": "settings",
@@ -8339,7 +9674,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC71.py"
+  "file": "engine/assets/settings/BC71.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC70": {
   "kind": "settings",
@@ -8357,7 +9696,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC70.py"
+  "file": "engine/assets/settings/BC70.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC72": {
   "kind": "settings",
@@ -8375,7 +9718,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC72.py"
+  "file": "engine/assets/settings/BC72.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC74": {
   "kind": "settings",
@@ -8393,7 +9740,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC74.py"
+  "file": "engine/assets/settings/BC74.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC73": {
   "kind": "settings",
@@ -8411,7 +9762,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC73.py"
+  "file": "engine/assets/settings/BC73.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC75": {
   "kind": "settings",
@@ -8429,7 +9784,11 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC75.py"
+  "file": "engine/assets/settings/BC75.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  },
  "BC76": {
   "kind": "settings",
@@ -8447,6 +9806,10 @@
    0
   ],
   "cost_usd": 0.0,
-  "file": "engine/assets/settings/BC76.py"
+  "file": "engine/assets/settings/BC76.py",
+  "opus_duyet": {
+   "ket_luan": "ok",
+   "loi": ""
+  }
  }
 }
