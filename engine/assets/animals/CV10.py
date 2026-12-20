@@ -10,7 +10,6 @@ from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
 TAU = math.tau
 META = {"id": "CV10", "ten": "Cá sấu đầm lầy", "height_m": 0.9}
 
-SCALE = 0.72
 BODY = (0.30, 0.36, 0.22)
 LIGHT = mix(BODY, (0.85, 0.88, 0.55), 0.35)
 BELLY = mix(BODY, (0.80, 0.74, 0.50), 0.40)
@@ -44,6 +43,7 @@ def _prof(x):
 
 
 def _wave(x, ph, amp):
+    """Sóng bơi: biên độ tăng về phía đuôi, pha truyền từ đuôi lên đầu."""
     k = min(1.0, max(0.0, -x / 140.0))
     return amp * (0.2 + 0.8 * k) * math.sin(TAU * ph - 0.025 * x)
 
@@ -79,12 +79,12 @@ def _body_pts(ph, amp):
 
 
 def _tail_pts(ph, tamp):
-    """Đuôi thuôn đều, ngắn hơn bản cũ (80 đơn vị)."""
-    n = 10
+    """Đuôi thuôn đều: bề rộng giảm tuyến tính về mút, sóng tăng dần về phía mút."""
+    n = 11
     cs = []
     for i in range(n):
         t = i / (n - 1)
-        x = -128 - 80 * t
+        x = -128 - 100 * t
         y = YC + tamp * (t ** 1.2) * math.sin(TAU * ph - 2.4 * t)
         cs.append((x, y))
     L, R = [], []
@@ -108,28 +108,27 @@ def _head_pts(hd):
 
 
 def _leg(ctx, hip, ang, foot_ang, col):
-    """Chân ngắn gập ra sau kiểu bơi chèo: khối hông nối thân, đùi, cẳng, bàn chân có màng và vuốt."""
-    k = _pt(hip, ang, 16)
-    f = _pt(k, foot_ang, 14)
-    _circle(ctx, hip[0], hip[1], 8.5, col, lw=1.6)       # khối hông/vai nối vào thân
-    _seg(ctx, hip, k, 11, col)
-    _seg(ctx, k, f, 7.5, col)
-    _circle(ctx, k[0], k[1], 5.2, col, lw=1.4)           # đầu gối
-    _circle(ctx, hip[0], hip[1], 6.5, col, outline=False)  # che đường viền chỗ nối
+    """Đùi, cẳng có đầu gối; bàn chân có màng (fan ba ngón) và vuốt. Trả về điểm bàn chân."""
+    k = _pt(hip, ang, 24)
+    f = _pt(k, foot_ang, 20)
+    _seg(ctx, hip, k, 15, col)
+    _seg(ctx, k, f, 10, col)
+    _circle(ctx, k[0], k[1], 7.5, col, lw=1.6)           # đầu gối
     dark = shade(col, 0.6)
     fx, fy = f
-    toes = [_pt(f, foot_ang + da, 11) for da in (-40, 0, 40)]
-    _poly(ctx, [(fx - 2, fy - 3), toes[0], toes[1], toes[2], (fx + 2, fy + 3)], col, lw=1.3)
+    toes = [_pt(f, foot_ang + da, 15) for da in (-38, 0, 38)]
+    # màng bàn chân: nối các đầu ngón với gốc
+    _poly(ctx, [(fx - 3, fy - 4), toes[0], (toes[1][0], toes[1][1]), toes[2], (fx + 3, fy + 4)], col, lw=1.4)
     for t in toes:
-        _seg(ctx, (fx, fy), t, 1.8, dark, outline=False)
-        c = _pt(t, foot_ang, 2.5)
-        _circle(ctx, c[0], c[1], 1.1, (0.92, 0.9, 0.8), outline=False)
+        _seg(ctx, (fx, fy), t, 2.2, dark, outline=False)
+        c = _pt(t, foot_ang, 3)
+        _circle(ctx, c[0], c[1], 1.3, (0.92, 0.9, 0.8), outline=False)   # vuốt
     return f
 
 
 def _params(anim, ph):
-    base = {"idle": (1.2, 3.0, 6.0), "walk": (6.0, 8.0, 18.0), "run": (12.0, 14.0, 28.0),
-            "attack": (7.0, 10.0, 24.0), "die": (3.0, 6.0, 8.0), "dead": (0.5, 2.0, 0.0)}
+    base = {"idle": (1.2, 3.0, 6.0), "walk": (6.0, 8.0, 22.0), "run": (12.0, 14.0, 36.0),
+            "attack": (7.0, 10.0, 30.0), "die": (3.0, 6.0, 10.0), "dead": (0.5, 2.0, 0.0)}
     amp, tamp, legs = base.get(anim, base["walk"])
     P = dict(amp=amp, tamp=tamp, legs=legs, lunge=0.0, dy=0.0, rot=0.0,
              open=0.0, splash=0.0, closed_eye=False, bob=0.0)
@@ -142,13 +141,13 @@ def _params(anim, ph):
     elif anim == "attack":
         P["splash"] = 1.0
         if ph < 0.4:
-            P["lunge"] = 22.0 * ph / 0.4
+            P["lunge"] = 30.0 * ph / 0.4
             P["open"] = 36.0 * ph / 0.4
         elif ph < 0.5:
-            P["lunge"] = 22.0
+            P["lunge"] = 30.0
             P["open"] = 36.0 * (1 - (ph - 0.4) / 0.1)
         else:
-            P["lunge"] = 22.0 * max(0.0, 1 - (ph - 0.5) / 0.4)
+            P["lunge"] = 30.0 * max(0.0, 1 - (ph - 0.5) / 0.4)
     elif anim == "die":
         P["rot"] = 0.45 * min(1.0, ph * 1.3)
         P["dy"] = 6.0 * ph
@@ -163,11 +162,12 @@ def _params(anim, ph):
 
 
 def _shadow(ctx, lunge):
+    """Bóng đổ lệch về phải (nguồn trên-trái): lõi đậm + quầng nhạt."""
     for sc, a, dx in ((1.0, 0.14, 26), (0.72, 0.22, 18)):
         ctx.save()
-        ctx.translate(dx + lunge * 0.2 - 15, -8)
+        ctx.translate(dx + lunge * 0.2, -8)
         ctx.scale(1.0, 0.075)
-        ctx.arc(0, 0, 160 * sc, 0, TAU)
+        ctx.arc(0, 0, 170 * sc, 0, TAU)
         ctx.restore()
         ctx.set_source_rgba(0.05, 0.07, 0.04, a)
         ctx.fill()
@@ -177,7 +177,7 @@ def _contact(ctx, x, y):
     ctx.save()
     ctx.translate(x + 3, y + 2)
     ctx.scale(1.0, 0.3)
-    ctx.arc(0, 0, 8, 0, TAU)
+    ctx.arc(0, 0, 9, 0, TAU)
     ctx.restore()
     ctx.set_source_rgba(0.05, 0.07, 0.04, 0.30)
     ctx.fill()
@@ -212,6 +212,7 @@ def _head(ctx, hd, open_deg, closed_eye):
 
 
 def _splash(ctx, ph, lunge):
+    """Bọt nước sát mặt nước, vẽ TRƯỚC thân để không chồng lên lưng."""
     for i in range(6):
         t = (ph + i / 6.0) % 1.0
         x = -90 + i * 38 + lunge * 0.5
@@ -219,28 +220,13 @@ def _splash(ctx, ph, lunge):
         _circle(ctx, x, y, 2.2, (0.86, 0.92, 0.88), lw=0.8)
 
 
-# (x hông, góc đùi, góc cẳng): chân gập ra sau sát thân
-LEGS = ((38, -62, -32), (-78, -70, -38))
-
-
-def _legs_draw(ctx, ph, amp, legs, near):
-    for i, (hx, a0, f0) in enumerate(LEGS):
-        off = (0.0 if i == 0 else math.pi) + (0.0 if near else math.pi)
-        _, bh = _prof(hx)
-        hip = (hx, YC + _wave(hx, ph, amp) + bh * 0.35)
-        a = legs * 0.7 * math.sin(TAU * ph + off)
-        f = _leg(ctx, hip, a0 + a, f0 + a * 1.2, BODY if near else shade(BODY, 0.7))
-        if near and f[1] > WATER_Y - 4:
-            _contact(ctx, f[0], WATER_Y)
-
-
 def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
-    """gốc ở điểm chạm đất, quay mặt sang phải. anim: idle|walk|run|attack|die|dead; ph: 0..1."""
+    """gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
+    anim: idle | walk | run | attack | die | dead ; ph: pha 0..1. rider: hàm vẽ người cưỡi hoặc None."""
     ph = ph % 1.0
     P = _params(anim, ph)
     amp, tamp, legs = P["amp"], P["tamp"], P["legs"]
     ctx.save()
-    ctx.scale(SCALE, SCALE)
 
     ctx.translate(P["lunge"], 0)
     _shadow(ctx, P["lunge"])
@@ -255,18 +241,26 @@ def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
 
     hd = _wave(78, ph, amp) * HEAD_WAVE + 2.0 * math.sin(TAU * ph + 0.6) * (1.0 if anim in ("run", "attack") else 0.3)
 
-    _legs_draw(ctx, ph, amp, legs, False)
+    # chân xa: đối pha, tối hơn, sau thân; bước lệch pha với sóng thân
+    for hx, a0, f0, off in ((40, 35, 60, math.pi), (-80, -40, -70, 0.0)):
+        _, bh = _prof(hx)
+        hip = (hx, YC + _wave(hx, ph, amp) + bh * 0.5)
+        a = legs * math.sin(TAU * ph + off)
+        _leg(ctx, hip, a0 + a, f0 + a * 0.9, shade(BODY, 0.7))
 
+    # đuôi
     L, R = _tail_pts(ph, tamp)
     _grad_poly(ctx, L + R[::-1], [(0, LIGHT), (0.6, BODY), (1, DARK)], YC - 14, YC + 14)
-    for i in (3, 6, 8):
+    for i in (3, 6, 9):
         _seg(ctx, L[i], R[i], 2.0, DARK, outline=False)
 
+    # gai sống lưng
     for x in (-118, -96, -74, -52, -30, -8, 14, 36, 56):
         th, _ = _prof(x)
         base = YC + _wave(x, ph, amp) - th
         _poly(ctx, [(x - 3.5, base + 2), (x + 3.5, base + 2), (x, base - 7)], DARK, lw=1.2)
 
+    # thân: gradient sáng trên -> bụng tối; dải sáng mép trên; dải tối bụng tạo khối
     top, bot, mid = _body_pts(ph, amp)
     _grad_poly(ctx, top + bot[::-1], [(0, LIGHT), (0.35, BODY), (0.8, DARK), (1, DEEP)], YC - 26, YC + 26)
     hi = [(x, y + 4.5) for x, y in top]
@@ -280,6 +274,7 @@ def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
         _circle(ctx, x + off, YC + o - th * 0.35, 2.0, DARK, outline=False)
         _circle(ctx, x + off, YC + o + bh * 0.25, 1.6, shade(BODY, 0.5), outline=False)
 
+    # cổ: dải nối thân và đầu
     tx, tyt = top[-1]
     bx, byb = bot[-1]
     neck = [(tx, tyt), (tx + 8, tyt - 1 + hd * 0.5), (70, -44 + hd), (70, -14 + hd), (bx + 8, byb + hd * 0.5), (bx, byb)]
@@ -287,7 +282,14 @@ def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
 
     _head(ctx, hd, P["open"], P["closed_eye"])
 
-    _legs_draw(ctx, ph, amp, legs, True)
+    # chân gần: sáng, trước thân
+    for hx, a0, f0, off in ((40, 35, 60, 0.0), (-80, -40, -70, math.pi)):
+        _, bh = _prof(hx)
+        hip = (hx, YC + _wave(hx, ph, amp) + bh * 0.5)
+        a = legs * math.sin(TAU * ph + off)
+        f = _leg(ctx, hip, a0 + a, f0 + a * 1.1, BODY)
+        if f[1] > WATER_Y - 4:
+            _contact(ctx, f[0], WATER_Y)
 
     if rider is not None:
         th, _ = _prof(-8)
@@ -297,6 +299,7 @@ def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
         rider(ctx)
         ctx.restore()
 
+    # phần chìm: phủ màu nước
     ctx.save()
     ctx.rectangle(-260, WATER_Y, 520, 40)
     ctx.clip()
@@ -309,6 +312,7 @@ def draw(ctx, kit=None, anim="walk", ph=0.0, rider=None):
     ctx.fill()
     ctx.restore()
 
+    # mặt nước: vạch mảnh và gợn
     shift = 4.0 * math.sin(TAU * ph)
     _seg(ctx, (-150, WATER_Y), (-140, WATER_Y), 0.8, (0.70, 0.78, 0.70), outline=False)
     _seg(ctx, (150, WATER_Y), (190, WATER_Y), 0.8, (0.70, 0.78, 0.70), outline=False)
