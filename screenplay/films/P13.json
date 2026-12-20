@@ -29,7 +29,8 @@
     "T21 có demo 52 giây nhưng văn học 22 phút; cần adapter, không thay thế. P13 38 phút cảnh bổ sung, cần kiểm nhịp và kiến trúc Cổ Loa. BC22/K10/K11 chỉ là ước lệ; không dùng lại tài sản sai niên đại.",
     "Sửa 20/12/2026 (pilot): trận kể theo Toàn thư (S14) bằng sơ đồ ước lệ và thuyền mắc cọc khung rộng (T21-S05/S07/S09, P13-S04); bỏ ý 'không tái dựng phương án'. Vẫn không phục dựng vị trí/số lượng cọc, quân số, thương vong. P13-S01/S04/S06 bớt lời MC giải thích kỹ thuật.",
     "Còn lại: năm lời MC tự nhận 'hư cấu' (S02, S03, S07, S08, S09) có thể thay bằng thẻ chữ trên màn khi duyệt nhịp; chưa có review độc lập nên giữ DRAFT_REVIEW.",
-    "PROD 20/12/2026: viết lại 29 cue (thoại hư cấu cụ thể, đời thường; thay 5 câu đính chính lặp bằng lời dẫn theo Toàn thư: Kiều Công Tiễn cầu viện, nhận định của Ngô Quyền, Hải Môn, lập Dương hậu, lời bàn Ngô Sĩ Liên). Giữ mốc thời gian, nhãn và ID. Cần duyệt độc lập."
+    "PROD 20/12/2026: viết lại 29 cue (thoại hư cấu cụ thể, đời thường; thay 5 câu đính chính lặp bằng lời dẫn theo Toàn thư: Kiều Công Tiễn cầu viện, nhận định của Ngô Quyền, Hải Môn, lập Dương hậu, lời bàn Ngô Sĩ Liên). Giữ mốc thời gian, nhãn và ID. Cần duyệt độc lập.",
+    "PROD 20/12/2026 (pilot): S02 thoại quá thưa (7 câu/240 s, khoảng lặng 6–8 s giữa câu khi đọc bằng VieNeu). Viết lại 254–328 thành 12 câu đối đáp hư cấu, giữ nội dung cũ; lời dẫn bản đồ S04 bắt đầu 763 s, bổ sung kế đóng cọc và nhử địch theo Toàn thư. 351–480 s của S02 vẫn chưa có lời: cần bổ sung ở lượt làm dày kịch bản toàn bộ."
   ],
   "status": "DRAFT_REVIEW",
   "qa": {
@@ -165,45 +166,87 @@
       "audio_direction": "Gió, tiếng vải, âm nhạc ngừng khi đối thoại",
       "lines": [
         {
-          "start": 255,
-          "end": 263,
+          "start": 254.0,
+          "end": 259.5,
           "speaker": "NV058",
-          "text": "Cụ ơi, mấy đêm nay trên rừng người ta chặt cây lớn suốt. Cụ có biết để làm gì không?",
+          "text": "Cụ ơi, cho cháu nghỉ chân một lát. Từ sáng đến giờ cháu chưa được ngụm nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 267,
-          "end": 274,
+          "start": 260.0,
+          "end": 263.5,
+          "speaker": "NV057",
+          "text": "Ngồi xuống đây. Nước trong ống tre ấy, cứ uống đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264.0,
+          "end": 270.0,
+          "speaker": "NV058",
+          "text": "Mấy đêm nay trên rừng người ta chặt cây lớn suốt. Cụ có biết để làm gì không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 270.5,
+          "end": 276.0,
           "speaker": "NV057",
           "text": "Không ai nói ra đâu. Nhưng tôi thấy thuyền chở cọc xuôi về phía cửa biển.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 278,
-          "end": 288,
+          "start": 276.5,
+          "end": 280.0,
+          "speaker": "NV058",
+          "text": "Cọc ư? Cháu tưởng người ta lấy gỗ đóng thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280.5,
+          "end": 284.0,
+          "speaker": "NV057",
+          "text": "Đóng thuyền thì ai lại vót nhọn cả đầu cây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 284.5,
+          "end": 291.5,
           "speaker": "NV058",
           "text": "Cháu vừa ở trên kia xuống. Người ta bảo quân Nam Hán sắp vượt biển sang, đi bằng thuyền lớn, đông lắm.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 292,
-          "end": 306,
+          "start": 292.0,
+          "end": 303.0,
           "speaker": "NV057",
           "text": "Thuyền lớn mà không thuộc con nước thì cũng như người mù đi đêm. Sông này lên xuống thất thường, nước rút nhanh như rút tay khỏi giỏ. Ai sống ở đây đều biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 310,
-          "end": 318,
+          "start": 303.5,
+          "end": 307.0,
           "speaker": "NV058",
           "text": "Cụ nói như thể cụ biết tướng ta định làm gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 322,
-          "end": 332,
+          "start": 307.5,
+          "end": 316.5,
           "speaker": "NV057",
           "text": "Tôi chỉ biết sông. Việc của các ông tướng, để các ông ấy lo. Cháu ăn bát cơm rồi lên đường cho kịp con nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317.0,
+          "end": 321.5,
+          "speaker": "NV058",
+          "text": "Mẹ cháu gói cho nắm cơm trong khăn này. Cụ ăn cùng cháu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322.0,
+          "end": 327.5,
+          "speaker": "NV057",
+          "text": "Thôi, cháu giữ lấy. Đường còn xa, mà nước sắp lên rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
@@ -369,10 +412,10 @@
           "label": "narration"
         },
         {
-          "start": 771,
+          "start": 763,
           "end": 799,
           "speaker": "Ngọc Linh",
-          "text": "Đại Việt sử ký toàn thư chép khá rõ kế sách của Ngô Quyền: đóng cọc lớn đầu bịt sắt ở cửa biển, nhử thuyền địch vào lúc triều lên và đánh khi triều rút. Phim kể theo trình tự ấy. Nhưng sử không ghi số lượng hay vị trí từng hàng cọc, nên bản đồ trên màn chỉ là sơ đồ ước lệ, không có tọa độ thật.",
+          "text": "Toàn thư chép kế của Ngô Quyền: sai người đem cọc lớn, vạt nhọn, đầu bịt sắt, đóng ngầm trước cửa biển. Đợi triều lên, cho thuyền nhẹ ra khiêu chiến rồi giả thua, nhử thuyền giặc theo vào trong hàng cọc. Khi triều rút, cọc nhô lên, thuyền lớn mắc lại, khó bề thoát ra. Phim kể theo trình tự ấy. Nhưng sử không ghi số lượng hay vị trí từng hàng cọc, nên bản đồ trên màn chỉ là sơ đồ ước lệ, không có tọa độ thật.",
           "label": "narration"
         },
         {
