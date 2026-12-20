@@ -1,0 +1,574 @@
+{
+  "id": "P49",
+  "title": "Hà Hồi – Ngọc Hồi",
+  "minutes": 60,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC69",
+    "BC70",
+    "BC71",
+    "K23",
+    "K25",
+    "K26",
+    "NV164",
+    "NV177",
+    "NV178",
+    "NV180"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S80",
+    "S81"
+  ],
+  "context": "Tết Kỷ Dậu 1789: Gián Khẩu, Hà Hồi, Ngọc Hồi thuộc mạch chiến dịch Quang Trung; nối P48 sau các sự kiện cuối 1788.",
+  "outcome": "Kết quả tại Hà Hồi và Ngọc Hồi; Đống Đa cùng chặng Tết Kỷ Dậu được dành cho P50, không kể thành một chiến dịch khác.",
+  "historical_limits": "S77/S78/S80/S81; không lấy lời thoại văn học làm khẩu cung, không triển khai đội hình, thời điểm tấn công, công cụ, tuyến hoặc trình tự. Gia đình hư cấu P48 trở lại; không gán phản ứng cho mọi cư dân. Không khẳng định danh tính từng vai chỉ bằng Bible.",
+  "pronunciation": "Đọc năm bằng chữ; Tây Sơn, Quy Nhơn, Rạch Gầm, Xoài Mút, Bắc Hà, Tam Điệp, Biện Sơn, Núi Bân, Kỷ Dậu, Hà Hồi, Ngọc Hồi, Đống Đa, Khương Thượng, Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ, Nguyễn Ánh, Ngô Thì Nhậm, Tôn Sĩ Nghị; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "BC69 cần variant Gián Khẩu riêng, BC70/BC71 cần địa hình minh họa và cảnh dân sự.",
+    "Cần QA nhịp lời của T79 vốn có cue dài/nhanh; chưa có ghi âm.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S77/S78/S80/S81; kết quả tổng quát, không thêm số lượng."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Cha con mở tờ lịch năm mới, giữ niềm mong đợi bình thường."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh, tránh nhạc che lời."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Vai A/B P48, lịch và vải giữ nhận dạng."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Thẻ sự kiện, cảnh nhà dân, không mô phỏng sai lịch sử."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T77 T78 T79 đúng một lần; cùng chặng với Đống Đa."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần biến thể bối cảnh, diễn viên và đo cue."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "60 = 20+40 phút, chưa đo giọng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Đồng quê và thẻ Tết Kỷ Dậu, không bản đồ chiến thuật",
+      "audio_direction": "Gió, nhạc chủ đề Quang Trung",
+      "beats": [
+        "Thẻ 1788",
+        "Thẻ năm 1789",
+        "Tên Gián Khẩu",
+        "Tên Hà Hồi",
+        "Tên Ngọc Hồi",
+        "Tựa tập"
+      ],
+      "id": "P49-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Thẻ 1788"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Thẻ năm 1789"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Tên Gián Khẩu"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Tên Hà Hồi"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Tên Ngọc Hồi"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Tựa tập"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 23,
+          "speaker": "Ngọc Linh",
+          "text": "Bước sang Tết Kỷ Dậu năm một nghìn bảy trăm tám mươi chín, câu chuyện đi đến một chặng quyết định. Những tên đất Gián Khẩu, Hà Hồi, Ngọc Hồi thường xuất hiện trong các tài liệu kể về chiến dịch của Quang Trung.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 143,
+          "speaker": "Ngọc Linh",
+          "text": "Tập trước đã dừng ở lễ lên ngôi tại Núi Bân. Tập này theo ba sự kiện qua lời dẫn, tranh minh họa và kết quả lịch sử. Đống Đa sẽ được kể riêng trong tập cuối, nhưng vẫn thuộc cùng chặng biến động ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Căn nhà P48, ánh xuân dịu, lịch bọc vải",
+      "audio_direction": "Chổi tre, giấy, guốc, nhạc dừng lúc thoại",
+      "beats": [
+        "Cha tháo vải gói lịch",
+        "Con đặt tờ mới",
+        "Cha lau mép bàn",
+        "Con thử viết Kỷ Dậu",
+        "Hai người ngắm chữ",
+        "Cận tờ lịch"
+      ],
+      "id": "P49-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Cha tháo vải gói lịch"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Con đặt tờ mới"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Cha lau mép bàn"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Con thử viết Kỷ Dậu"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Hai người ngắm chữ"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Cận tờ lịch"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 259,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện hư cấu, đứa con mang tờ lịch mới ra. Cha vừa lau xong chiếc bàn. Cả hai đặt lại tờ giấy cuộn trong vải mà họ đã giữ từ năm trước.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 298,
+          "speaker": "Quân lính",
+          "text": "Cha nhìn này, con viết được tên năm mới rồi.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 341,
+          "end": 347,
+          "speaker": "Quân lính",
+          "text": "Để mép giấy rộng một chút, con còn muốn ghi thêm nhiều chuyện kia mà.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 389,
+          "end": 396,
+          "speaker": "Quân lính",
+          "text": "Con sẽ ghi chuyện nhà mình trước. Chuyện ngoài làng, khi nào biết rõ mới ghi.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 437,
+          "end": 444,
+          "speaker": "Ngọc Linh",
+          "text": "Cha mỉm cười đặt bút sang một bên. Cánh cửa vẫn mở, đón ánh sáng ngoài hiên.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T77",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T77",
+      "id": "P49-S03",
+      "start": 480,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 640,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T77"
+        },
+        {
+          "start": 640,
+          "end": 800,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 800,
+          "end": 960,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC70",
+      "camera": "close",
+      "label": "historical",
+      "light": "Giấy tách hai tên đất, thẻ cùng năm",
+      "audio_direction": "Giấy, một nhịp đàn thấp",
+      "beats": [
+        "Thẻ Gián Khẩu",
+        "Chữ sự kiện đã qua",
+        "Tên Hà Hồi",
+        "Tên phía Thanh",
+        "Chữ Tết Kỷ Dậu",
+        "Chuyển T78"
+      ],
+      "id": "P49-S04",
+      "start": 960,
+      "end": 1200,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1000,
+          "description": "Thẻ Gián Khẩu"
+        },
+        {
+          "start": 1000,
+          "end": 1040,
+          "description": "Chữ sự kiện đã qua"
+        },
+        {
+          "start": 1040,
+          "end": 1080,
+          "description": "Tên Hà Hồi"
+        },
+        {
+          "start": 1080,
+          "end": 1120,
+          "description": "Tên phía Thanh"
+        },
+        {
+          "start": 1120,
+          "end": 1160,
+          "description": "Chữ Tết Kỷ Dậu"
+        },
+        {
+          "start": 1160,
+          "end": 1200,
+          "description": "Chuyển T78"
+        }
+      ],
+      "lines": [
+        {
+          "start": 965,
+          "end": 982,
+          "speaker": "Ngọc Linh",
+          "text": "Cần giữ rõ Gián Khẩu và Hà Hồi là hai mục trong cùng chiến dịch, không kể lặp thành hai năm khác nhau. Các tên đất được giữ theo cách gọi trong tài liệu đã dùng để xây dựng niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 1085,
+          "end": 1098,
+          "speaker": "Ngọc Linh",
+          "text": "Hà Hồi là một sự kiện gắn với kết quả đầu hàng của lực lượng giữ đồn. Không phải mọi chi tiết kể lại đều có thể chuyển sang hình ảnh xác thực.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC70",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T78",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T78",
+      "id": "P49-S05",
+      "start": 1200,
+      "end": 1800,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1400,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T78"
+        },
+        {
+          "start": 1400,
+          "end": 1600,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1600,
+          "end": 1800,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC71",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trường nhìn rộng đồng quê ước lệ, chữ không mô tả diễn tiến",
+      "audio_direction": "Gió, trầm dây, không hiệu ứng giao chiến",
+      "beats": [
+        "Tên Hà Hồi",
+        "Thẻ kết quả",
+        "Tên Ngọc Hồi",
+        "Chân dung Quang Trung có nhãn",
+        "Thẻ Hứa Thế Hanh",
+        "Chuyển T79"
+      ],
+      "id": "P49-S06",
+      "start": 1800,
+      "end": 2040,
+      "beat_timeline": [
+        {
+          "start": 1800,
+          "end": 1840,
+          "description": "Tên Hà Hồi"
+        },
+        {
+          "start": 1840,
+          "end": 1880,
+          "description": "Thẻ kết quả"
+        },
+        {
+          "start": 1880,
+          "end": 1920,
+          "description": "Tên Ngọc Hồi"
+        },
+        {
+          "start": 1920,
+          "end": 1960,
+          "description": "Chân dung Quang Trung có nhãn"
+        },
+        {
+          "start": 1960,
+          "end": 2000,
+          "description": "Thẻ Hứa Thế Hanh"
+        },
+        {
+          "start": 2000,
+          "end": 2040,
+          "description": "Chuyển T79"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1805,
+          "end": 1826,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Hồi là một trọng điểm trong các ghi chép về thắng lợi của Tây Sơn. Tên Hứa Thế Hanh gắn với phía nhà Thanh trong sự kiện. Bộ phim sử dụng nhân vật và kết quả ở mức tài liệu cho phép, không tưởng tượng lời nói hay động tác của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 1925,
+          "end": 1935,
+          "speaker": "Ngọc Linh",
+          "text": "Mời các bạn theo dõi chương Ngọc Hồi. Sau chương này, chúng ta sẽ trở lại với câu chuyện gia đình trong những ngày Tết.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC71",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T79",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T79",
+      "id": "P49-S07",
+      "start": 2040,
+      "end": 3360,
+      "beat_timeline": [
+        {
+          "start": 2040,
+          "end": 2480,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T79"
+        },
+        {
+          "start": 2480,
+          "end": 2920,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2920,
+          "end": 3360,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC71",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Căn nhà vô danh, ánh trời sáng; cùng lịch và bút",
+      "audio_direction": "Tiếng giấy, sân nhà, nhạc lắng",
+      "beats": [
+        "Con nghe tiếng ngoài hiên",
+        "Cha gói tờ cũ",
+        "Con đánh dấu năm mới",
+        "Cha đặt tay cạnh tờ giấy",
+        "Cả hai nhìn ra cửa",
+        "Chữ Đống Đa ở thẻ chuyển riêng"
+      ],
+      "id": "P49-S08",
+      "start": 3360,
+      "end": 3600,
+      "beat_timeline": [
+        {
+          "start": 3360,
+          "end": 3400,
+          "description": "Con nghe tiếng ngoài hiên"
+        },
+        {
+          "start": 3400,
+          "end": 3440,
+          "description": "Cha gói tờ cũ"
+        },
+        {
+          "start": 3440,
+          "end": 3480,
+          "description": "Con đánh dấu năm mới"
+        },
+        {
+          "start": 3480,
+          "end": 3520,
+          "description": "Cha đặt tay cạnh tờ giấy"
+        },
+        {
+          "start": 3520,
+          "end": 3560,
+          "description": "Cả hai nhìn ra cửa"
+        },
+        {
+          "start": 3560,
+          "end": 3600,
+          "description": "Chữ Đống Đa ở thẻ chuyển riêng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3365,
+          "end": 3381,
+          "speaker": "Ngọc Linh",
+          "text": "Người con nghe tin vui từ những người qua đường. Em chạy về nhà, nhưng chưa vội viết thêm vào lịch. Cha nghe em kể rồi bảo để một chỗ trống, chờ khi hiểu rõ chuyện gì đã xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 3413,
+          "end": 3418,
+          "speaker": "Quân lính",
+          "text": "Con nghe họ nhắc Ngọc Hồi, còn có tên Đống Đa nữa.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3461,
+          "end": 3466,
+          "speaker": "Quân lính",
+          "text": "Con ghi hai tên riêng. Đừng vội viết chúng thành một chuyện.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 3509,
+          "end": 3514,
+          "speaker": "Quân lính",
+          "text": "Vậy để con giữ tờ lịch cho tập chuyện ngày mai.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3557,
+          "end": 3571,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi tại Ngọc Hồi và sự kiện Đống Đa cùng gắn với Tết Kỷ Dậu. Chương cuối sẽ đưa hai câu chuyện về đúng mạch lịch sử chung và khép lại bộ phim.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Cha con P48; giữ lịch Kỷ Dậu và tờ vải trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng. Mỗi câu thoại đã gắn cast_role phân biệt hai vai, không phải rig/giọng đã bind; vai cha con dùng cùng ID P48–P50.",
+  "fictional_roles": {
+    "BAC_HA_CON": {
+      "name": "Con",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    },
+    "BAC_HA_CHA": {
+      "name": "Cha",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    }
+  }
+}

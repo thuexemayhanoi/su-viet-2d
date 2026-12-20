@@ -98,7 +98,8 @@ def intervals(scene):
     assert t == scene["end"]*1000
     return result
 
-def voice_cues(scene, known):
+def voice_cues(scene, known, fictional_roles=None):
+    fictional_roles = fictional_roles or {}
     result = []
     last = scene["start"] * 1000
     for i, line in enumerate(scene["lines"], 1):
@@ -110,6 +111,11 @@ def voice_cues(scene, known):
         assert (speaker == MC and line["label"] == "narration") or (
             speaker != MC and line["label"] == "hư cấu nghệ thuật"
             and (speaker == "Quân lính" or speaker in known)), (scene["id"],speaker)
+        role = line.get("cast_role")
+        if role is not None:
+            assert speaker == "Quân lính" and role in fictional_roles, (scene["id"], role)
+        elif speaker == "Quân lính" and fictional_roles:
+            raise AssertionError((scene["id"], "missing fictional cast_role"))
         count = len(line["text"].split())
         speed = count*1000/(b-a)
         assert speed <= 3.25, (scene["id"],speed)
@@ -124,6 +130,8 @@ def voice_cues(scene, known):
             "voice": "Ngọc Linh/VieNeu-TTS v3 Turbo offline (verify provenance)" if speaker == MC
                      else "cast_voice_pending"
         })
+        if role is not None:
+            result[-1]["cast_role"] = role
     return result
 
 def overlap(cues, a, b):
@@ -161,7 +169,7 @@ def make_scene(scene, script, battle_plans):
                     audio_bridge="Dùng timeline trận một lần; không đè trùng MC, nhạc, SFX.",
                     review_status="BLOCKED_REFERENCED_BATTLE" if plan["review_status"]=="BLOCKED_SOURCE_REVIEW" else "REFERENCE_REVIEW")
         return base
-    cues=voice_cues(scene,set(script["asset_ids"]))
+    cues=voice_cues(scene,set(script["asset_ids"]),script.get("fictional_roles"))
     plans=[]
     for n,(a,b,description) in enumerate(intervals(scene),1):
         intent=beat_intent(description)
@@ -196,7 +204,7 @@ def make_scene(scene, script, battle_plans):
                 "id":f"{sid}-B{n:02d}-C{j:02d}","start_ms":x,"end_ms":y,
                 "camera":cam,"move":move if j==1 else "lock_or_reframe",
                 "framing_profile":intent,
-                "visible_dialogue_candidates":[c["speaker"] for c in dialogue],
+                "visible_dialogue_candidates":[c.get("cast_role",c["speaker"]) for c in dialogue],
                 "performance_profile":acting,
                 "voice_cues":[c["vid"] for c in active],
                 "cut_in":"dissolve_candidate" if j==1 and contains(fold(description),("hoa tan","hoa hinh","chuyen mo")) else "cut",
@@ -256,10 +264,12 @@ def make_plan(script, kind, item, sources, assets, battle_plans):
             "mix_measurement":"NOT_RUN",
             "production_ready":False
         },
-        "scenes":scenes
+        "scenes":scenes,
+        **({"fictional_roles":script["fictional_roles"]} if "fictional_roles" in script else {})
     }
 
 def validate_plan(plan, script):
+    assert plan.get("fictional_roles")==script.get("fictional_roles")
     assert plan["source_sha256"]==digest(script)
     assert plan["duration_ms"]==script["minutes"]*60*1000
     assert plan["narrator"]==MC and plan["asset_ids"]==script["asset_ids"]
@@ -281,6 +291,7 @@ def validate_plan(plan, script):
             assert cue["vid"] not in voice_ids;voice_ids.add(cue["vid"])
             assert (cue["speaker"],cue["text"],cue["label"],cue["start_ms"],cue["end_ms"]) == (
                 line["speaker"],line["text"],line["label"],line["start"]*1000,line["end"]*1000)
+            assert cue.get("cast_role")==line.get("cast_role")
         assert [b["source_beat"] for b in scene["beats"]]==original["beats"]
         bpos=scene["start_ms"]
         for beat in scene["beats"]:

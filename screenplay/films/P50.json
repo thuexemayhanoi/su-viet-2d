@@ -1,0 +1,963 @@
+{
+  "id": "P50",
+  "title": "Đống Đa – Thăng Long mùa xuân",
+  "minutes": 60,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC71",
+    "BC72",
+    "BC73",
+    "K23",
+    "K25",
+    "K26",
+    "K28",
+    "NV164",
+    "NV166",
+    "NV172",
+    "NV177",
+    "NV178",
+    "NV179"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S80",
+    "S82",
+    "S83",
+    "S84"
+  ],
+  "context": "Tết Kỷ Dậu 1789: Đống Đa–Khương Thượng cùng chặng với Ngọc Hồi đã kể trong P49. Kết thúc bộ 50 phim ở năm 1789.",
+  "outcome": "Thắng lợi của Tây Sơn, quân Thanh rút lui và Thăng Long được giải phóng; mở góc nhìn hậu chiến và đời sống. Dừng năm 1789.",
+  "historical_limits": "S77/S78/S80/S82/S83/S84. Danh tính Đô đốc Long chưa thống nhất; không mặc định Đặng Tiến Đông hay Đặng Văn Long. T81 là hậu quả tháo lui, không trận độc lập; tuyệt đối không chạy preset phá cầu hay mô tả đường, thời gian, vị trí, diễn tiến hoặc số tổn thất. Không dàn dựng cái chết của Sầm Nghi Đống. Truyền thuyết cành đào chỉ nhắc có điều kiện, không xác nhận. Gia đình P48–P49 là hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Tây Sơn, Quy Nhơn, Rạch Gầm, Xoài Mút, Bắc Hà, Tam Điệp, Biện Sơn, Núi Bân, Kỷ Dậu, Hà Hồi, Ngọc Hồi, Đống Đa, Khương Thượng, Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ, Nguyễn Ánh, Ngô Thì Nhậm, Tôn Sĩ Nghị; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần hội thảo sử liệu về danh tính Đô đốc Long, đối chiếu S82/S83; không bind chân dung cụ thể khi chưa duyệt.",
+    "BC72/73 cần variant địa danh và hậu quả phi giao chiến; ngăn tự chạy preset theo Bible T81.",
+    "Chưa có binder gia đình, asset trước/sau và QA tập cuối.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S77/S78/S80 S82–S84; lưu tranh luận danh tính."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Khép tờ lịch của cha con, đề cao trở về đời sống và học lịch sử."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh, nhạc chủ đề kết không che thoại."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Cha con nối P48–P49, không nhân vật thật nói giả."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn thành ước lệ, cận lịch, chữ kết quả, thẻ hậu chiến."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T80/T81 một lần; cùng chặng 1789 với P49; dừng 1789."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Không dựng sập cầu; thiếu variant, binder và QA."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "60 = 34+26 phút; cần nghe thật và thử dựng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC72",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Đồng quê, thanh niên biểu cùng 1789",
+      "audio_direction": "Gió, chủ đề Quang Trung tiết chế",
+      "beats": [
+        "Thẻ P49 Ngọc Hồi",
+        "Thẻ cùng chặng Tết Kỷ Dậu",
+        "Tên Khương Thượng",
+        "Tên Đống Đa",
+        "Thẻ Thăng Long",
+        "Tựa cuối"
+      ],
+      "id": "P50-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Thẻ P49 Ngọc Hồi"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ cùng chặng Tết Kỷ Dậu"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Tên Khương Thượng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Tên Đống Đa"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Thẻ Thăng Long"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tựa cuối"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 24,
+          "speaker": "Ngọc Linh",
+          "text": "Tập trước đã kể Gián Khẩu, Hà Hồi và Ngọc Hồi. Chúng ta vẫn đang ở Tết Kỷ Dậu năm một nghìn bảy trăm tám mươi chín. Chương cuối dành cho Đống Đa, kết quả chung tại Thăng Long và những điều còn lại sau chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 104,
+          "speaker": "Ngọc Linh",
+          "text": "Điểm nhìn lần này trở lại với người cha và đứa con hư cấu đã ghi hai tên đất trên tờ lịch.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC72",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hiên nhà P48, lịch năm mới, ánh xuân",
+      "audio_direction": "Tiếng giấy, chim, bút, không nhạc thoại",
+      "beats": [
+        "Cha kéo ghế",
+        "Con đặt lịch",
+        "Con chỉ hai tên đất",
+        "Cha nhắc dòng năm",
+        "Con lấy bút",
+        "Cận dấu hỏi"
+      ],
+      "id": "P50-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cha kéo ghế"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Con đặt lịch"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Con chỉ hai tên đất"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cha nhắc dòng năm"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Con lấy bút"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cận dấu hỏi"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 194,
+          "speaker": "Ngọc Linh",
+          "text": "Đứa con mở tờ lịch cho cha xem. Trên giấy có hai tên đất, bên cạnh là một ô còn trống.",
+          "label": "narration"
+        },
+        {
+          "start": 221,
+          "end": 227,
+          "speaker": "Quân lính",
+          "text": "Cha ơi, Ngọc Hồi và Đống Đa cùng thuộc năm này phải không?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 257,
+          "end": 265,
+          "speaker": "Quân lính",
+          "text": "Ừ, con ghi riêng tên mỗi nơi rồi đặt cùng một năm. Chuyện mình chưa biết thì để trống.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 293,
+          "end": 300,
+          "speaker": "Quân lính",
+          "text": "Con còn muốn biết những người trong câu chuyện là ai. Cha sẽ kể tiếp chứ?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 329,
+          "end": 334,
+          "speaker": "Ngọc Linh",
+          "text": "Cha kéo ghế sát bàn để hai người cùng nhìn tờ giấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC72",
+      "camera": "close",
+      "label": "historical",
+      "light": "Chữ Đô đốc Long không gán ảnh thật",
+      "audio_direction": "Giấy, đàn dây trầm",
+      "beats": [
+        "Tên Đô đốc Long",
+        "Tên Đặng Tiến Đông trên thẻ nghiên cứu",
+        "Tên Đặng Văn Long trên thẻ nghiên cứu",
+        "Chữ còn tranh luận",
+        "Tên Đống Đa",
+        "Chuyển phần sự kiện"
+      ],
+      "id": "P50-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Tên Đô đốc Long"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Tên Đặng Tiến Đông trên thẻ nghiên cứu"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Tên Đặng Văn Long trên thẻ nghiên cứu"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Chữ còn tranh luận"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Tên Đống Đa"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chuyển phần sự kiện"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 384,
+          "speaker": "Ngọc Linh",
+          "text": "Trong nhiều bản kể, tên Đô đốc Long gắn với sự kiện Đống Đa. Tuy nhiên, việc xác định danh tính cụ thể vẫn còn ý kiến khác nhau. Có công trình nghiên cứu Đặng Tiến Đông và những nhận định khác liên quan Đặng Văn Long.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 469,
+          "speaker": "Ngọc Linh",
+          "text": "Do đó bộ phim không biến một giả thuyết thành chân dung đã được xác minh. Giữ tên Đô đốc Long trong phần lời dẫn và đánh dấu chỗ cần tiếp tục nghiên cứu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC72",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T80",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T80",
+      "id": "P50-S04",
+      "start": 540,
+      "end": 1380,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 820,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T80"
+        },
+        {
+          "start": 820,
+          "end": 1100,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1100,
+          "end": 1380,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC72",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Địa danh minh họa trung tính, thẻ kết quả",
+      "audio_direction": "Gió, nhạc giảm, không hiệu ứng tử vong",
+      "beats": [
+        "Tên Khương Thượng–Đống Đa",
+        "Chữ thắng lợi Tây Sơn",
+        "Thẻ Sầm Nghi Đống",
+        "Chữ quân Thanh thất bại",
+        "Nhắc Ngọc Hồi",
+        "Hòa sang sông"
+      ],
+      "id": "P50-S05",
+      "start": 1380,
+      "end": 1560,
+      "beat_timeline": [
+        {
+          "start": 1380,
+          "end": 1410,
+          "description": "Tên Khương Thượng–Đống Đa"
+        },
+        {
+          "start": 1410,
+          "end": 1440,
+          "description": "Chữ thắng lợi Tây Sơn"
+        },
+        {
+          "start": 1440,
+          "end": 1470,
+          "description": "Thẻ Sầm Nghi Đống"
+        },
+        {
+          "start": 1470,
+          "end": 1500,
+          "description": "Chữ quân Thanh thất bại"
+        },
+        {
+          "start": 1500,
+          "end": 1530,
+          "description": "Nhắc Ngọc Hồi"
+        },
+        {
+          "start": 1530,
+          "end": 1560,
+          "description": "Hòa sang sông"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1385,
+          "end": 1400,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả Đống Đa góp phần vào thắng lợi chung của Tây Sơn trong Tết Kỷ Dậu. Sầm Nghi Đống chết trong chặng biến động này. Không cần dựng cảnh chết để hiểu kết quả lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1475,
+          "end": 1488,
+          "speaker": "Ngọc Linh",
+          "text": "Đống Đa và Ngọc Hồi được nhớ cùng nhau trong nhiều tài liệu tổng hợp. Phim không kể một sự kiện hai lần như hai chiến thắng thuộc các thời kỳ khác nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC73",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sông Hồng ước lệ, bờ không đám đông",
+      "audio_direction": "Nước, gió, nhạc nền thấp",
+      "beats": [
+        "Toàn sông",
+        "Tên Thăng Long",
+        "Tên Tôn Sĩ Nghị",
+        "Chữ quân Thanh tháo lui",
+        "Chữ hậu quả chiến tranh",
+        "Chuyển phần hậu quả"
+      ],
+      "id": "P50-S06",
+      "start": 1560,
+      "end": 1740,
+      "beat_timeline": [
+        {
+          "start": 1560,
+          "end": 1590,
+          "description": "Toàn sông"
+        },
+        {
+          "start": 1590,
+          "end": 1620,
+          "description": "Tên Thăng Long"
+        },
+        {
+          "start": 1620,
+          "end": 1650,
+          "description": "Tên Tôn Sĩ Nghị"
+        },
+        {
+          "start": 1650,
+          "end": 1680,
+          "description": "Chữ quân Thanh tháo lui"
+        },
+        {
+          "start": 1680,
+          "end": 1710,
+          "description": "Chữ hậu quả chiến tranh"
+        },
+        {
+          "start": 1710,
+          "end": 1740,
+          "description": "Chuyển phần hậu quả"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1565,
+          "end": 1586,
+          "speaker": "Ngọc Linh",
+          "text": "Thất bại đã làm lực lượng nhà Thanh rút lui. Các tài liệu kể lại những biến cố và tổn thất trong quá trình ấy bằng những chi tiết khác nhau. Phần sau chỉ trình bày kết quả và hậu quả ở mức khái quát, không dựng lại cảnh gây thương vong.",
+          "label": "narration"
+        },
+        {
+          "start": 1655,
+          "end": 1661,
+          "speaker": "Ngọc Linh",
+          "text": "Đây không phải một trận đánh độc lập tách khỏi Ngọc Hồi và Đống Đa.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC73",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T81",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T81",
+      "id": "P50-S07",
+      "start": 1740,
+      "end": 2460,
+      "beat_timeline": [
+        {
+          "start": 1740,
+          "end": 1980,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T81"
+        },
+        {
+          "start": 1980,
+          "end": 2220,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2220,
+          "end": 2460,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC73",
+      "camera": "close",
+      "label": "historical",
+      "light": "Bảng mốc Thăng Long 1789, nền giấy sáng",
+      "audio_direction": "Âm gió, một tiết sáo dịu",
+      "beats": [
+        "Thẻ Thăng Long",
+        "Chữ giải phóng",
+        "Chân dung Quang Trung có nhãn",
+        "Chữ năm 1789",
+        "Phong cảnh thành ước lệ",
+        "Hòa cảnh dân sự"
+      ],
+      "id": "P50-S08",
+      "start": 2460,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2490,
+          "description": "Thẻ Thăng Long"
+        },
+        {
+          "start": 2490,
+          "end": 2520,
+          "description": "Chữ giải phóng"
+        },
+        {
+          "start": 2520,
+          "end": 2550,
+          "description": "Chân dung Quang Trung có nhãn"
+        },
+        {
+          "start": 2550,
+          "end": 2580,
+          "description": "Chữ năm 1789"
+        },
+        {
+          "start": 2580,
+          "end": 2610,
+          "description": "Phong cảnh thành ước lệ"
+        },
+        {
+          "start": 2610,
+          "end": 2640,
+          "description": "Hòa cảnh dân sự"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2465,
+          "end": 2483,
+          "speaker": "Ngọc Linh",
+          "text": "Thăng Long được giải phóng sau thắng lợi của Quang Trung. Tết Kỷ Dậu trở thành một mốc lớn trong lịch sử. Tuy vậy, một thắng lợi không tự động giải quyết mọi vấn đề của đời sống và quan hệ giữa các triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 2555,
+          "end": 2562,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện giờ chuyển từ kết quả chiến tranh về câu hỏi xây dựng hòa bình.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC72",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Mái hiên sáng mới, lịch vẫn cùng giấy",
+      "audio_direction": "Chổi, chim, tiếng bát gỗ, nhạc ngắt",
+      "beats": [
+        "Con mang ghế ra hiên",
+        "Cha mở cửa",
+        "Con lau tờ lịch",
+        "Cha đặt cuộn vải bên bàn",
+        "Con viết dòng mới",
+        "Cận bàn tay"
+      ],
+      "id": "P50-S09",
+      "start": 2640,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Con mang ghế ra hiên"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Cha mở cửa"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Con lau tờ lịch"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Cha đặt cuộn vải bên bàn"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Con viết dòng mới"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Cận bàn tay"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2645,
+          "end": 2656,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp truyện hư cấu, người cha đưa chiếc ghế ra hiên. Đứa trẻ muốn viết một dòng mới lên lịch nhưng chưa biết nên chọn chuyện gì.",
+          "label": "narration"
+        },
+        {
+          "start": 2681,
+          "end": 2686,
+          "speaker": "Quân lính",
+          "text": "Cha, hôm nay con ghi điều gì?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 2717,
+          "end": 2725,
+          "speaker": "Quân lính",
+          "text": "Con ghi điều chính con làm được. Sáng nay con đã giúp cha dọn lại cửa và bàn.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 2753,
+          "end": 2759,
+          "speaker": "Quân lính",
+          "text": "Thế con ghi ngày mở cửa. Mai con muốn học thêm một chữ.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 2789,
+          "end": 2797,
+          "speaker": "Ngọc Linh",
+          "text": "Cha đặt bút xuống trước mặt con. Hai người cùng trở về với công việc nhỏ của mình.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC73",
+      "camera": "close",
+      "label": "historical",
+      "light": "Thẻ Ngô Thì Nhậm, nền giấy không tái dựng văn bản giả",
+      "audio_direction": "Tiếng giấy, đàn bầu thấp",
+      "beats": [
+        "Chữ sau thắng lợi",
+        "Thẻ Ngô Thì Nhậm",
+        "Chữ bang giao",
+        "Hai thẻ Tây Sơn và Thanh",
+        "Mốc 1789",
+        "Hình bút giấy"
+      ],
+      "id": "P50-S10",
+      "start": 2820,
+      "end": 3000,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Chữ sau thắng lợi"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Thẻ Ngô Thì Nhậm"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Chữ bang giao"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Hai thẻ Tây Sơn và Thanh"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Mốc 1789"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Hình bút giấy"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2841,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thắng lợi năm một nghìn bảy trăm tám mươi chín, việc bang giao với nhà Thanh là một phần quan trọng của chặng hậu chiến. Ngô Thì Nhậm là một trong những nhân vật gắn với công việc này.",
+          "label": "narration"
+        },
+        {
+          "start": 2915,
+          "end": 2928,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim dừng trong năm ấy. Những bước phát triển về sau thuộc các đề tài khác; không đưa vào như thể chúng đã xảy ra ngay trong Tết Kỷ Dậu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC72",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hình di tích ước lệ, nhãn truyền thuyết riêng",
+      "audio_direction": "Gió xuân, sáo, một quãng lặng",
+      "beats": [
+        "Thẻ ký ức Đống Đa",
+        "Chữ di tích",
+        "Hình mùa xuân",
+        "Nhãn truyền thuyết và lễ hội",
+        "Thẻ 1789",
+        "Hòa lịch nhà dân"
+      ],
+      "id": "P50-S11",
+      "start": 3000,
+      "end": 3180,
+      "beat_timeline": [
+        {
+          "start": 3000,
+          "end": 3030,
+          "description": "Thẻ ký ức Đống Đa"
+        },
+        {
+          "start": 3030,
+          "end": 3060,
+          "description": "Chữ di tích"
+        },
+        {
+          "start": 3060,
+          "end": 3090,
+          "description": "Hình mùa xuân"
+        },
+        {
+          "start": 3090,
+          "end": 3120,
+          "description": "Nhãn truyền thuyết và lễ hội"
+        },
+        {
+          "start": 3120,
+          "end": 3150,
+          "description": "Thẻ 1789"
+        },
+        {
+          "start": 3150,
+          "end": 3180,
+          "description": "Hòa lịch nhà dân"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3005,
+          "end": 3023,
+          "speaker": "Ngọc Linh",
+          "text": "Những tên đất của cuộc chiến đã đi vào ký ức văn hóa. Những chuyện lưu truyền quanh mùa xuân và cành đào có thể được nhắc như truyền thống kể chuyện; không phải mọi chi tiết đều có nguồn xác nhận chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 3095,
+          "end": 3103,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cần giữ là mốc chính và khả năng phân biệt sử liệu, ký ức và hư cấu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC72",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hiên nhà sáng ấm, cùng tờ lịch; không nhảy thời kỳ",
+      "audio_direction": "Giấy gấp, gió, nhạc chủ đề nhẹ",
+      "beats": [
+        "Con đọc chữ đã viết",
+        "Cha kiểm từng dòng",
+        "Con giữ ô trống",
+        "Cha trao tờ vải",
+        "Con gói lịch",
+        "Hai người đóng buổi học"
+      ],
+      "id": "P50-S12",
+      "start": 3180,
+      "end": 3360,
+      "beat_timeline": [
+        {
+          "start": 3180,
+          "end": 3210,
+          "description": "Con đọc chữ đã viết"
+        },
+        {
+          "start": 3210,
+          "end": 3240,
+          "description": "Cha kiểm từng dòng"
+        },
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Con giữ ô trống"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "Cha trao tờ vải"
+        },
+        {
+          "start": 3300,
+          "end": 3330,
+          "description": "Con gói lịch"
+        },
+        {
+          "start": 3330,
+          "end": 3360,
+          "description": "Hai người đóng buổi học"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3185,
+          "end": 3196,
+          "speaker": "Ngọc Linh",
+          "text": "Đứa trẻ đọc lại những tên đất trên giấy. Cha đặt mảnh vải cũ cạnh tờ lịch, để con gói nó khi buổi học kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 3230,
+          "end": 3235,
+          "speaker": "Quân lính",
+          "text": "Con vẫn còn một ô trống. Con để đấy được không cha?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3275,
+          "end": 3280,
+          "speaker": "Quân lính",
+          "text": "Được. Người học không cần giả vờ đã biết hết mọi chuyện.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 3320,
+          "end": 3327,
+          "speaker": "Ngọc Linh",
+          "text": "Đứa con gấp tờ lịch lại thật cẩn thận, để dành cho lần đọc tiếp theo.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC73",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hình sông và tờ lịch, niên biểu tổng kết dừng 1789",
+      "audio_direction": "Chủ đề nhạc kết, nước nhẹ, tắt mềm",
+      "beats": [
+        "Thẻ các thời kỳ đã kể",
+        "Những tên đất ở các tập trước dạng dòng thời gian",
+        "Thẻ Tây Sơn",
+        "Mốc 1789",
+        "Tờ lịch hư cấu",
+        "Hết bộ phim"
+      ],
+      "id": "P50-S13",
+      "start": 3360,
+      "end": 3600,
+      "beat_timeline": [
+        {
+          "start": 3360,
+          "end": 3400,
+          "description": "Thẻ các thời kỳ đã kể"
+        },
+        {
+          "start": 3400,
+          "end": 3440,
+          "description": "Những tên đất ở các tập trước dạng dòng thời gian"
+        },
+        {
+          "start": 3440,
+          "end": 3480,
+          "description": "Thẻ Tây Sơn"
+        },
+        {
+          "start": 3480,
+          "end": 3520,
+          "description": "Mốc 1789"
+        },
+        {
+          "start": 3520,
+          "end": 3560,
+          "description": "Tờ lịch hư cấu"
+        },
+        {
+          "start": 3560,
+          "end": 3600,
+          "description": "Hết bộ phim"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3365,
+          "end": 3387,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những chặng đầu xa xưa đến mùa xuân Kỷ Dậu, bộ phim đã lựa chọn nhiều sự kiện, nhiều nhân vật và những câu chuyện nhỏ để gợi mở lịch sử. Các tập không phải toàn bộ lịch sử Việt Nam, và các mục sự kiện không phải tất cả đều là trận giao chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 3485,
+          "end": 3506,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chương cuối, chúng ta biết thêm một thắng lợi lớn, nhưng cũng gặp những câu hỏi còn cần nghiên cứu. Xin giữ sự tò mò đó khi đọc sách và nghe những câu chuyện khác. Ngọc Linh xin khép lại bộ phim ở năm một nghìn bảy trăm tám mươi chín.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Cha con P48–P49; giữ tờ lịch, chữ và đạo cụ trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng. Mỗi câu thoại đã gắn cast_role phân biệt hai vai, không phải rig/giọng đã bind; vai cha con dùng cùng ID P48–P50.",
+  "fictional_roles": {
+    "BAC_HA_CON": {
+      "name": "Con",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    },
+    "BAC_HA_CHA": {
+      "name": "Cha",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    }
+  }
+}

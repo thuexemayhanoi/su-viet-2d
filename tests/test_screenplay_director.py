@@ -37,6 +37,21 @@ class TestDirector(unittest.TestCase):
         s={"id":"X","start":0,"end":10,"lines":[
             {"start":1,"end":7,"speaker":"NV999","text":"Lời thoại","label":"hư cấu nghệ thuật"}]}
         with self.assertRaises(AssertionError):sd.voice_cues(s,set())
+    def test_fictional_role_is_preserved_and_unknown_or_missing_rejected(self):
+        line={"start":1,"end":7,"speaker":"Quân lính","text":"Lời thoại","label":"hư cấu nghệ thuật","cast_role":"CHILD"}
+        scene={"id":"X","start":0,"end":10,"lines":[line]}
+        roles={"CHILD":{"name":"Con","binding":"PENDING"},"PARENT":{"name":"Cha","binding":"PENDING"}}
+        self.assertEqual(sd.voice_cues(scene,set(),roles)[0]["cast_role"],"CHILD")
+        line["cast_role"]="UNKNOWN"
+        with self.assertRaises(AssertionError):sd.voice_cues(scene,set(),roles)
+        del line["cast_role"]
+        with self.assertRaises(AssertionError):sd.voice_cues(scene,set(),roles)
+    def test_full_inventory(self):
+        from tools.screenplay_inventory import inventory
+        rows=inventory(ROOT)
+        self.assertEqual(len(rows),131)
+        self.assertEqual(sum(r["minutes"] for r in rows if r["kind"]=="films"),2500)
+        self.assertTrue(all(r["review_record"] in {"MISSING","PRESENT"} for r in rows))
     @unittest.skipUnless((ROOT/"screenplay"/"director"/"SUMMARY.json").exists(),"requires committed director snapshot")
     def test_snapshot_rebuild(self):
         summary=sd.build(ROOT,ROOT/"screenplay"/"director",check=True)
