@@ -1,0 +1,391 @@
+{
+  "id": "T78",
+  "asset_ids": [
+    "BC70",
+    "K23",
+    "K25",
+    "K26",
+    "NV164"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S80"
+  ],
+  "context": "Hà Hồi là một trong các đồn tiền tiêu quân Thanh bị khuất phục trong chiến dịch Tết Kỷ Dậu 1789.",
+  "outcome": "Quân giữ đồn đầu hàng, Tây Sơn tiếp tục chặng tiến công.",
+  "historical_limits": "Hoàng Lê nhất thống chí là tác phẩm lịch sử chương hồi; không tái dựng cụ thể cách bao vây, thời điểm, tín hiệu, số quân, tiếng hô đối phương; cảnh đầu hàng minh họa.",
+  "pronunciation": "Hà Hồi; Kỷ Dậu; Ngọc Hồi.",
+  "issues": [
+    "Đồn BC70 cần duyệt mỹ thuật; không phỏng dựng chính xác loa/hình vây khi chưa đối chứng."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S77 và S80 ghi Hà Hồi đầu hàng"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Căng thẳng và kết quả không kéo dài"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC giọng trang nghiêm"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại chủ đề đầu hàng"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Ánh tối, tĩnh lặng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Trước Ngọc Hồi"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset night_siege phải chỉnh theo nội dung"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "5 cảnh 10 phút"
+    }
+  },
+  "minutes": 10,
+  "title": "Hà Hồi",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P49",
+  "engine_id": "T78",
+  "engine_file": "battles/T78_ha_hoi.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV164"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T78-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC70",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu xanh xám, ánh rất dịu",
+      "beats": [
+        "Đồn Hà Hồi minh họa từ xa",
+        "Cờ Thanh ở nền",
+        "Làng vắng",
+        "Chữ Tết Kỷ Dậu"
+      ],
+      "audio_direction": "Gió lạnh, âm dây thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Hà Hồi là một trong các địa danh gắn với cuộc phản công năm một nghìn bảy trăm tám mươi chín. Sau những thắng lợi ở các đồn tiền tiêu khác, quân Tây Sơn tiếp tục làm thay đổi tình thế quanh Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 65,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí kể về Hà Hồi và việc tin đồn đã mất đến phía Ngọc Hồi. Tác phẩm có giá trị lịch sử và văn học, nhưng không phải biên bản ghi lại nguyên vẹn mọi lời nói.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Đồn Hà Hồi minh họa từ xa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Cờ Thanh ở nền"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Làng vắng"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ Tết Kỷ Dậu"
+        }
+      ]
+    },
+    {
+      "id": "T78-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC70",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh tán mờ trên người",
+      "beats": [
+        "Quang Trung trao đổi với một quân sĩ trước khung đồn tượng trưng",
+        "Cận bàn tay kéo áo",
+        "Bát nước",
+        "Giữ khoảng cách người và hậu cảnh"
+      ],
+      "audio_direction": "Gió, tiếng bước chân",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "Quân lính",
+          "text": "Tâu bệ hạ, trời lạnh. Người trong các làng càng mong chiến tranh sớm qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 152,
+          "speaker": "NV164",
+          "text": "Không ai nên quen coi chuyện binh đao là việc bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 156,
+          "end": 161,
+          "speaker": "Quân lính",
+          "text": "Nếu người giữ đồn chịu hàng thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 165,
+          "end": 175,
+          "speaker": "NV164",
+          "text": "Phải giữ mục đích lớn là chấm dứt việc xâm lược. Đừng để việc không cần thiết lại làm dân thêm khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 179,
+          "end": 185,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại tái dựng, không phải mệnh lệnh lịch sử nguyên văn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Quang Trung trao đổi với một quân sĩ trước khung đồn tượng trưng"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cận bàn tay kéo áo"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Bát nước"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Giữ khoảng cách người và hậu cảnh"
+        }
+      ]
+    },
+    {
+      "id": "T78-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC70",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lạnh trên gỗ",
+      "beats": [
+        "Cổng đồn ở khung xa",
+        "Cờ Thanh mờ dần",
+        "Bàn tay hạ một vật dụng tượng trưng",
+        "Không cận tâm lý người đối phương"
+      ],
+      "audio_direction": "Âm gỗ, trống nhỏ rồi im",
+      "lines": [
+        {
+          "start": 255,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn kể quân giữ Hà Hồi phải đầu hàng. Đây là một kết quả quan trọng của chặng phản công, không cần biến nó thành một chuỗi giao chiến giả định khi sử liệu không đủ để xác định mọi chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 277,
+          "end": 280,
+          "speaker": "Quân lính",
+          "text": "Giữ vững kỷ luật!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 284,
+          "end": 299,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi có thể đến theo nhiều cách. Trong trường hợp này, việc khép lại sự chống giữ của đồn Hà Hồi có ý nghĩa đối với cuộc chiến ở vùng Ngọc Hồi sau đó.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cổng đồn ở khung xa"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cờ Thanh mờ dần"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Bàn tay hạ một vật dụng tượng trưng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Không cận tâm lý người đối phương"
+        }
+      ]
+    },
+    {
+      "id": "T78-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC70",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh rọi nhẹ qua mây",
+      "beats": [
+        "Người lính thả lỏng tay áo",
+        "Một quân sĩ đặt chén nước cạnh",
+        "Cận khuôn mặt mệt",
+        "Hình làng mờ"
+      ],
+      "audio_direction": "Nước, gió nhỏ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 382,
+          "speaker": "Quân lính",
+          "text": "Vừa nghe trống đã thấy lòng căng. Giờ yên một lúc mới biết mình mệt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 386,
+          "end": 390,
+          "speaker": "Quân lính",
+          "text": "Uống nước đi, còn việc phải làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 394,
+          "end": 404,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi hay bảo Tết đầu năm chớ gây chuyện buồn. Cả năm nay tôi chỉ mong không còn ai phải bỏ nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 408,
+          "end": 419,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời ấy là hư cấu của người lính vô danh. Ta không có lời kể trực tiếp của những người bình thường tại đây.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Người lính thả lỏng tay áo"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Một quân sĩ đặt chén nước cạnh"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cận khuôn mặt mệt"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hình làng mờ"
+        }
+      ]
+    },
+    {
+      "id": "T78-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC70",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng dần, sương mờ",
+      "beats": [
+        "Đồn Hà Hồi lùi về nền",
+        "Chữ Ngọc Hồi xuất hiện",
+        "Thành Thăng Long ở khung xa",
+        "Nhịp kéo rộng"
+      ],
+      "audio_direction": "Nhạc dây tăng nhẹ",
+      "lines": [
+        {
+          "start": 495,
+          "end": 510,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Hà Hồi, Ngọc Hồi là một địa danh giữ vai trò then chốt trong chiến dịch. Tại Ngọc Hồi, lực lượng do Quang Trung trực tiếp chỉ huy giành một thắng lợi lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 525,
+          "end": 543,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cùng thời gian, phía Khương Thượng, Đống Đa cũng diễn ra một cuộc giao tranh khác. Những sự kiện ấy phối hợp trong kết quả chung, chứ không phải các trận nối nhau theo đúng thứ tự mà bộ phim kể.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Đồn Hà Hồi lùi về nền"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Chữ Ngọc Hồi xuất hiện"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Thành Thăng Long ở khung xa"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Nhịp kéo rộng"
+        }
+      ]
+    }
+  ]
+}

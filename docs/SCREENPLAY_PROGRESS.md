@@ -73,3 +73,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 15 • T71–T75
 
 33 cảnh/66 phút mới; tổng 75/81 bản nháp, 523 cảnh, 811 phút, 38.336 đơn vị từ; 63 DRAFT_REVIEW, 12 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 5 NOT_WRITTEN; 75 nguồn. T71 kể song song Lê Hoa, giữ dị dạng Lê Khả/Trịnh Khả và thiếu NV. T72 phân biệt Cần Trạm, Phố Cát và Mã Yên. T73 20 phút, tách trận ngoài thành Xương Giang, hòa nghị và sự thành lập nhà Lê 1428. T74 phân biệt phủ thành Quy Nhơn ở Châu Thành với Đồ Bàn, đặt chuyện chiếc cũi thành giai thoại, không dùng K27 cho quan quân 1773. T75 20 phút, ghi Nguyễn Huệ năm 1785 trước khi là Quang Trung, thêm nguồn di tích và bối cảnh chống Xiêm. Validator qua; chưa TEXT_QA_PASS, 0/50 phim dài. Tiếp T76–T80 rồi T81; không render/TTS/merge.
+
+## Lô 16 • T76–T80
+
+30 cảnh/58 phút mới; tổng 80/81 bản nháp, 553 cảnh, 869 phút, 40.656 đơn vị từ; 67 DRAFT_REVIEW, 13 REVISION_REQUIRED, 1 NOT_WRITTEN; 82 nguồn. T76 là đoạn lui Tam Điệp; validator phát hiện thiếu góc cận, đã sửa thành 3 cảnh tổng 4 phút, chạy lại đạt cấu trúc. T77 giữ Gián Khẩu trong nhóm tiền tiêu, chưa xác định thành phần quân cụ thể; T78 Hà Hồi đầu hàng. T79 Ngọc Hồi hoàn thành bản văn học 22 phút, 11 cảnh, giữ demo engine 51 giây nguyên trạng. T80 ghi tranh luận Đô đốc Long/Đặng Tiến Đông theo nghiên cứu GS Phan Huy Lê và các nhận định khác, chặn tích hợp chưa xác định. Không TEXT_QA_PASS, 0/50 phim dài. T81 là bản còn lại; sau đó cần checkpoint 81 và chuyển phim dài theo Bible, giữ QA chưa đạt. Không render/TTS/merge.

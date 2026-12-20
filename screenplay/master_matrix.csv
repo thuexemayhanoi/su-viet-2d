@@ -74,11 +74,11 @@ T72,battles,Cần Trạm – Phố Cát,8,4,311,BC65 K20 K22 NV128 NV140 NV149 N
 T73,battles,Xương Giang,20,10,800,BC65 K20 K22 NV128 NV136 NV137 NV140 NV142 NV143 NV145 NV154 NV158,S64 S71,DRAFT_REVIEW,Cần đối chiếu thư từ Nguyễn Trãi và bản Bình Ngô đại cáo trước viết phim đầy đủ; không trích dài.,screenplay/battles/T73.json,120,9,8.5,8.5,8,8,8,7,7.5
 T74,battles,Chiếm thành Quy Nhơn,10,5,414,BC66 K23 NV163 NV164 NV165,S72 S73 S74,DRAFT_REVIEW,"Kiểm BC66 tránh nhầm Đồ Bàn với phủ thành Châu Thành; không có kit riêng quan quân chúa Nguyễn giai đoạn 1773, không thay bằng K27 quân Nguyễn Ánh.",screenplay/battles/T74.json,120,8.5,8,8,8,8,8,7,7.5
 T75,battles,Rạch Gầm – Xoài Mút,20,10,820,BC67 K23 K24 K27 NV164 NV185 NV186,S73 S75 S76,DRAFT_REVIEW,"Kiểm K27 đúng hệ quân Nguyễn Ánh 1784–1785; NV185/NV186 đối phương chỉ dùng bảng tên không lời. Cần đối chiếu sử liệu Tây Sơn, Xiêm.",screenplay/battles/T75.json,120,8.5,8.5,8.5,8,8.5,8,7,7.5
-T76,battles,Rút về Tam Điệp,4,0,0,BC69 K23 K25 NV166 NV170 NV178,,NOT_WRITTEN,Engine stub retained; full text pending,,48,,,,,,,,
-T77,battles,Gián Khẩu,8,0,0,BC69 K23 K25 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T78,battles,Hà Hồi,10,0,0,BC70 K23 K25 NV164,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T79,battles,Ngọc Hồi,22,0,0,BC71 K23 K25 K26 NV164 NV180,S26 S27 S28,TECH_DEMO_REVIEWED,"Demo audited, not full script; see docs/SCREENPLAY_DEMO_REVIEW.md",docs/SCREENPLAY_DEMO_REVIEW.md,51,,,,,,,,
-T80,battles,Khương Thượng – Đống Đa,14,0,0,BC72 K23 K25 NV172 NV179,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
+T76,battles,Rút về Tam Điệp,4,3,226,BC69 K23 K25 K26 NV166 NV170 NV178,S77 S78 S79,DRAFT_REVIEW,BC69 dùng chung Gián Khẩu nhưng cảnh Tam Điệp cần phân biệt; không lấy preset march làm trận chiến.,screenplay/battles/T76.json,48,9,8,8,8,8,8,7,7.5
+T77,battles,Gián Khẩu,8,4,292,BC69 K23 K25 K26 NV164 NV177,S77 S78 S80,DRAFT_REVIEW,"BC69 là Tam Điệp trong thư viện, cần kiểm hình Gián Khẩu riêng; không thay mã gốc.",screenplay/battles/T77.json,96,8.5,8,8,8,8,8,7,7.5
+T78,battles,Hà Hồi,10,5,381,BC70 K23 K25 K26 NV164,S77 S78 S80,DRAFT_REVIEW,Đồn BC70 cần duyệt mỹ thuật; không phỏng dựng chính xác loa/hình vây khi chưa đối chứng.,screenplay/battles/T78.json,120,8.5,8,8,8,8,8,7,7.5
+T79,battles,Ngọc Hồi,22,11,870,BC71 K23 K25 K26 NV164 NV178 NV180,S77 S78 S80 S81,DRAFT_REVIEW,"T79 demo có cue MC quá nhanh và lời hô thiếu nhãn; bản văn học khắc phục ở cấp dữ liệu, chưa đọc thử. BC71, kit K23/K25/K26 cần đối chứng mỹ thuật.",screenplay/battles/T79.json,51,8.5,8.5,8.5,8,8.5,8,7,7.5
+T80,battles,Khương Thượng – Đống Đa,14,7,551,BC72 K23 K25 K26 NV164 NV172 NV179,S77 S78 S80 S82 S83,REVISION_REQUIRED,"NV172 Đô đốc Long, chưa giải tranh luận đồng nhất Đặng Tiến Đông/Đặng Văn Long; không đổi ID và không tạo ID mới. Cần chuyên gia duyệt.",screenplay/battles/T80.json,120,8.5,8,8.5,8,8,8,6.5,7.5
 T81,battles,Cầu phao sông Hồng,12,0,0,BC73 K23 K25 NV164 NV178,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
 P01,films,Nỏ thần Cổ Loa,45,0,0,,,NOT_WRITTEN,,,,,,,,,,,
 P02,films,Hai Bà Trưng I – Thù nhà nợ nước,45,0,0,,,NOT_WRITTEN,,,,,,,,,,,

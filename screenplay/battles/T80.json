@@ -1,0 +1,490 @@
+{
+  "id": "T80",
+  "asset_ids": [
+    "BC72",
+    "K23",
+    "K25",
+    "K26",
+    "NV164",
+    "NV172",
+    "NV179"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S80",
+    "S82",
+    "S83"
+  ],
+  "context": "Khương Thượng–Đống Đa trong chiến dịch chống Thanh Tết Kỷ Dậu 1789; nhân vật được gọi Đô đốc Long trong một số nguồn, có tranh luận về lai lịch và vai trò Đặng Tiến Đông.",
+  "outcome": "Tây Sơn giành thắng lợi tại Khương Thượng–Đống Đa, Sầm Nghi Đống chết; phối hợp với Ngọc Hồi dẫn tới Thăng Long được giải phóng.",
+  "historical_limits": "Không đồng nhất Đô đốc Long và Đặng Tiến Đông như sự thật đã thống nhất; không dựng hành vi tự sát, lời trăn trối hay tâm lý, không mô phỏng đột kích chi tiết. T80 diễn ra song song T79.",
+  "pronunciation": "Khương Thượng; Đống Đa; Đô đốc Long; Đặng Tiến Đông; Sầm Nghi Đống.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "NV172 Đô đốc Long, chưa giải tranh luận đồng nhất Đặng Tiến Đông/Đặng Văn Long; không đổi ID và không tạo ID mới. Cần chuyên gia duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S77, S80 và nghiên cứu GS Phan Huy Lê; vấn đề danh tính còn khác nhận định"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Thắng lợi song song, ký ức Hà Nội"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC phân biệt luận điểm sử học"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lời nhân vật tái dựng tiết chế"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồn, làng và không gian tưởng niệm"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không ghép với Ngọc Hồi thành tuyến đơn"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Cần xác nhận NV172"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline 14 phút"
+    }
+  },
+  "minutes": 14,
+  "title": "Khương Thượng – Đống Đa",
+  "narrator": "Ngọc Linh",
+  "film": "P50",
+  "engine_id": "T80",
+  "engine_file": "battles/T80_khuong_thuong_dong_da.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV172",
+    "tuong_B_NV179"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T80-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC72",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương xuân, sáng xanh",
+      "beats": [
+        "Làng Khương Thượng minh họa",
+        "Tên Đống Đa",
+        "Chữ Tết Kỷ Dậu",
+        "Hình Ngọc Hồi đặt khung song song"
+      ],
+      "audio_direction": "Gió, âm tre trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 34,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng chặng chiến dịch đầu xuân Kỷ Dậu, một lực lượng Tây Sơn giành thắng lợi ở Khương Thượng, Đống Đa. Đây là một trong những địa danh nổi tiếng gắn với cuộc giải phóng Thăng Long năm một nghìn bảy trăm tám mươi chín.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Trận Ngọc Hồi do Quang Trung trực tiếp chỉ huy. Còn ở Khương Thượng, câu hỏi về người tướng trực tiếp giữ vai trò chỉ huy đã được nhiều nhà nghiên cứu quan tâm.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Làng Khương Thượng minh họa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Tên Đống Đa"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ Tết Kỷ Dậu"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình Ngọc Hồi đặt khung song song"
+        }
+      ]
+    },
+    {
+      "id": "T80-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC72",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh tản trên bảng tên",
+      "beats": [
+        "Chữ Đô đốc Long",
+        "Chữ Đặng Tiến Đông ở khung riêng",
+        "Cận tài liệu minh họa không giả bản gốc",
+        "Hình tướng Tây Sơn không định danh khuôn mặt"
+      ],
+      "audio_direction": "Dây nhẹ, tiếng giấy",
+      "lines": [
+        {
+          "start": 135,
+          "end": 160,
+          "speaker": "Ngọc Linh",
+          "text": "Một số tài liệu gọi người chỉ huy là Đô đốc Long. Giáo sư Phan Huy Lê đã nghiên cứu tư liệu đời Tây Sơn và nêu nhận định về vai trò của Đô đốc Đặng Tiến Đông. Các công trình và bài viết khác còn bàn về lai lịch, tên gọi và việc có nên đồng nhất các nhân vật ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 175,
+          "end": 184,
+          "speaker": "Ngọc Linh",
+          "text": "Ta sẽ không tự giải quyết một tranh luận sử học chỉ bằng cách chọn tên quen thuộc nhất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Chữ Đô đốc Long"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Chữ Đặng Tiến Đông ở khung riêng"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cận tài liệu minh họa không giả bản gốc"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Hình tướng Tây Sơn không định danh khuôn mặt"
+        }
+      ]
+    },
+    {
+      "id": "T80-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC72",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh mây trên người lính",
+      "beats": [
+        "Hai quân sĩ Tây Sơn ngồi dưới mái tượng trưng",
+        "Một người cầm khăn ngày Tết",
+        "Nhìn mái nhà xa",
+        "Cận tay giữ bát"
+      ],
+      "audio_direction": "Gió, tiếng bát",
+      "lines": [
+        {
+          "start": 255,
+          "end": 262,
+          "speaker": "Quân lính",
+          "text": "Tôi nghe các làng bên này có người không dám mở cửa đón năm mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 266,
+          "end": 272,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi ở xa, chắc cũng đang có người chờ tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 282,
+          "speaker": "Quân lính",
+          "text": "Ta phải nghĩ đến người ở trong những mái nhà ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 286,
+          "end": 294,
+          "speaker": "Quân lính",
+          "text": "Phải. Thắng trận mà dân vẫn không dám sống yên thì chuyện chưa thực sự xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 298,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người lính là nhân vật hư cấu, không dùng lời họ làm bằng chứng về cuộc giao tranh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Hai quân sĩ Tây Sơn ngồi dưới mái tượng trưng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Một người cầm khăn ngày Tết"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Nhìn mái nhà xa"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cận tay giữ bát"
+        }
+      ]
+    },
+    {
+      "id": "T80-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC72",
+      "camera": "high",
+      "label": "historical",
+      "light": "Sương mờ, bụi xa",
+      "beats": [
+        "Cờ Tây Sơn và Thanh ở hai nền",
+        "Đồn xa mờ",
+        "Chuyển động giao tranh tượng trưng",
+        "Hòa sang cờ Tây Sơn"
+      ],
+      "audio_direction": "Trống ngắn, gió, tiếng hô",
+      "lines": [
+        {
+          "start": 375,
+          "end": 387,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc giao tranh ở Khương Thượng kết thúc với thắng lợi Tây Sơn. Sầm Nghi Đống, người tướng quân Thanh được nhắc trong các nguồn, đã chết.",
+          "label": "narration"
+        },
+        {
+          "start": 391,
+          "end": 394,
+          "speaker": "Quân lính",
+          "text": "Vì non sông!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 398,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng là sự sụp đổ của một cứ điểm trong hệ thống quân Thanh, trong cùng chặng với Ngọc Hồi. Không cần dựng lại cái chết hoặc tự viết lời của một người khi nguồn không cho phép xác nhận.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ Tây Sơn và Thanh ở hai nền"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Đồn xa mờ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chuyển động giao tranh tượng trưng"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hòa sang cờ Tây Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T80-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC72",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh dịu, nền cây",
+      "beats": [
+        "Chữ Ngọc Hồi, Đống Đa",
+        "Tên Tôn Sĩ Nghị ở nền riêng",
+        "Khung thành Thăng Long tượng trưng",
+        "Hình người dân trên ngõ xa"
+      ],
+      "audio_direction": "Dây mở, tiếng gió",
+      "lines": [
+        {
+          "start": 495,
+          "end": 516,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thắng lợi Ngọc Hồi và Đống Đa phối hợp trong kết quả lớn của chiến dịch. Lực lượng Thanh không còn giữ được thế chiếm đóng Thăng Long. Toàn bộ cuộc chiến diễn ra trong một bối cảnh chính trị biến động, chứ không chỉ gồm riêng hai trận.",
+          "label": "narration"
+        },
+        {
+          "start": 531,
+          "end": 543,
+          "speaker": "Ngọc Linh",
+          "text": "Kể các địa danh theo từng phần giúp nhớ lịch sử, nhưng cần luôn giữ quan hệ giữa chúng và kết quả chung của cuộc kháng chiến.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Chữ Ngọc Hồi, Đống Đa"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Tên Tôn Sĩ Nghị ở nền riêng"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Khung thành Thăng Long tượng trưng"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hình người dân trên ngõ xa"
+        }
+      ]
+    },
+    {
+      "id": "T80-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC72",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh ấm trên bề mặt đá",
+      "beats": [
+        "Hình gò Đống Đa tưởng niệm ngày nay tượng trưng",
+        "Chữ ký ức hằng năm",
+        "Cảnh hoa và người dân từ xa",
+        "Không giả hiện vật nguyên bản"
+      ],
+      "audio_direction": "Sáo trang nghiêm",
+      "lines": [
+        {
+          "start": 615,
+          "end": 639,
+          "speaker": "Ngọc Linh",
+          "text": "Đống Đa ngày nay không chỉ là cái tên của một trận đánh. Việc tưởng niệm chiến thắng được lưu giữ trong sinh hoạt văn hóa Hà Nội. Những nơi tưởng niệm có thể hình thành sau sự kiện, vì thế không nên lấy từng công trình hiện nay làm bằng chứng về vị trí cụ thể trong trận.",
+          "label": "narration"
+        },
+        {
+          "start": 654,
+          "end": 664,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa của ký ức ấy là nhắc người đời sau về một cuộc kháng chiến bảo vệ nền độc lập.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Hình gò Đống Đa tưởng niệm ngày nay tượng trưng"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Chữ ký ức hằng năm"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cảnh hoa và người dân từ xa"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Không giả hiện vật nguyên bản"
+        }
+      ]
+    },
+    {
+      "id": "T80-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC72",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng ấm, khuôn hình mở",
+      "beats": [
+        "Làng và thành xa",
+        "Chữ Thăng Long",
+        "Sông Hồng xuất hiện",
+        "Cảnh chờ chuyển"
+      ],
+      "audio_direction": "Nhạc dây, âm nước tới dần",
+      "lines": [
+        {
+          "start": 735,
+          "end": 749,
+          "speaker": "Ngọc Linh",
+          "text": "Sau các thắng lợi ở Ngọc Hồi và Khương Thượng, tình thế quân Thanh ở Thăng Long sụp đổ. Tôn Sĩ Nghị rời bỏ kinh thành, Lê Chiêu Thống cũng phải rời đi.",
+          "label": "narration"
+        },
+        {
+          "start": 764,
+          "end": 787,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí còn kể về sự hỗn loạn ở cầu phao trên sông Hồng. Đó không nên được biến thành một trận chiến độc lập nếu không có đủ sử liệu. Chúng ta sẽ dùng phần cuối để tìm hiểu kết cục của chiến dịch và ý nghĩa của việc lập lại hòa bình.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Làng và thành xa"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chữ Thăng Long"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Sông Hồng xuất hiện"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Cảnh chờ chuyển"
+        }
+      ]
+    }
+  ]
+}

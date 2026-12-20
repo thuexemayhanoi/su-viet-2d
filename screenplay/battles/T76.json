@@ -1,0 +1,259 @@
+{
+  "id": "T76",
+  "asset_ids": [
+    "BC69",
+    "K23",
+    "K25",
+    "K26",
+    "NV166",
+    "NV170",
+    "NV178"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S79"
+  ],
+  "context": "Cuối 1788, quân Thanh can thiệp tại Bắc Hà theo việc cầu viện của Lê Chiêu Thống. Ngô Thì Nhậm đề xuất rút về Tam Điệp–Biện Sơn, Ngô Văn Sở chấp nhận.",
+  "outcome": "Bảo toàn lực lượng Tây Sơn ở Bắc Hà, chuẩn bị phối hợp Nguyễn Huệ từ Phú Xuân.",
+  "historical_limits": "Đây là chuyển đoạn rút quân, không phải trận đánh; không vẽ tuyến rút cụ thể. Hoàng Lê nhất thống chí là tác phẩm lịch sử chương hồi, không dùng lời thoại như biên bản.",
+  "pronunciation": "Tam Điệp; Biện Sơn; Ngô Văn Sở; Ngô Thì Nhậm; Tôn Sĩ Nghị.",
+  "issues": [
+    "BC69 dùng chung Gián Khẩu nhưng cảnh Tam Điệp cần phân biệt; không lấy preset march làm trận chiến."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S77 và S79 ghi cuộc rút và vai trò Nhậm"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Quyết định chính trị–quân sự"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC nêu bối cảnh mà không nhồi con số"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại tái dựng tranh luận"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đèo và ánh lạnh"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nguyễn Huệ chưa lên ngôi lúc quyết định rút"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Chuyển đoạn chưa adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "3 cảnh 4 phút"
+    }
+  },
+  "minutes": 4,
+  "title": "Rút về Tam Điệp",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P48",
+  "engine_id": "T76",
+  "engine_file": "battles/T76_rut_ve_tam_diep.json",
+  "engine_baseline_seconds": 48,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV170",
+    "tuong_A_NV166",
+    "tuong_B_NV178"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T76-S01",
+      "start": 0,
+      "end": 90,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương lạnh trên vùng núi",
+      "beats": [
+        "Chữ Bắc Hà 1788",
+        "Cờ Thanh ở nền riêng Thăng Long tượng trưng",
+        "Núi Tam Điệp",
+        "Cờ Tây Sơn"
+      ],
+      "audio_direction": "Gió, dây thấp",
+      "lines": [
+        {
+          "start": 13,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống cầu viện nhà Thanh trong cuộc tranh chấp quyền lực tại Bắc Hà. Quân Thanh tiến sang và Thăng Long đổi chủ. Lực lượng Tây Sơn ở miền Bắc đứng trước tình thế khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Thì Nhậm đề xuất một quyết định quan trọng: tạm rút về Tam Điệp, giữ lại lực lượng để chờ phối hợp với Nguyễn Huệ. Ngô Văn Sở chấp nhận chủ trương ấy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 22,
+          "description": "Chữ Bắc Hà 1788"
+        },
+        {
+          "start": 22,
+          "end": 45,
+          "description": "Cờ Thanh ở nền riêng Thăng Long tượng trưng"
+        },
+        {
+          "start": 45,
+          "end": 68,
+          "description": "Núi Tam Điệp"
+        },
+        {
+          "start": 68,
+          "end": 90,
+          "description": "Cờ Tây Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T76-S02",
+      "start": 90,
+      "end": 180,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ngày yếu trên áo",
+      "beats": [
+        "Ngô Văn Sở và Ngô Thì Nhậm trong cảnh nghỉ tượng trưng",
+        "Một quân sĩ nhìn cờ",
+        "Hai người nói cạnh chén nước",
+        "Hình núi xa"
+      ],
+      "audio_direction": "Gió, tiếng bước chân",
+      "lines": [
+        {
+          "start": 102,
+          "end": 108,
+          "speaker": "NV170",
+          "text": "Người ở kinh thành có thể nghĩ quân ta bỏ họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 112,
+          "end": 123,
+          "speaker": "NV166",
+          "text": "Việc tạm rời một nơi không có nghĩa từ bỏ nơi ấy. Nếu còn giữ được lực lượng, còn có thể làm việc lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 127,
+          "end": 132,
+          "speaker": "NV170",
+          "text": "Ta nhận trách nhiệm về quyết định này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 144,
+          "speaker": "NV166",
+          "text": "Điều quan trọng là tin phải đến được Phú Xuân, để việc chung có người định đoạt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148,
+          "end": 159,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối thoại là hư cấu. Trong lịch sử, lựa chọn Tam Điệp–Biện Sơn góp phần chuẩn bị cuộc phản công đầu năm sau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 90,
+          "end": 112,
+          "description": "Ngô Văn Sở và Ngô Thì Nhậm trong cảnh nghỉ tượng trưng"
+        },
+        {
+          "start": 112,
+          "end": 135,
+          "description": "Một quân sĩ nhìn cờ"
+        },
+        {
+          "start": 135,
+          "end": 158,
+          "description": "Hai người nói cạnh chén nước"
+        },
+        {
+          "start": 158,
+          "end": 180,
+          "description": "Hình núi xa"
+        }
+      ]
+    },
+    {
+      "id": "T76-S03",
+      "start": 180,
+      "end": 240,
+      "setting": "BC69",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lạnh trên thư",
+      "beats": [
+        "Chữ Tam Điệp – Biện Sơn",
+        "Trang thư tượng trưng",
+        "Mốc 1789"
+      ],
+      "audio_direction": "Gió, sáo thấp",
+      "lines": [
+        {
+          "start": 188,
+          "end": 206,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí kể việc báo tin về Phú Xuân, còn các tư liệu về Ngô Thì Nhậm ghi nhận chủ trương tạm lui. Giữ được lực lượng là một bước chuẩn bị, không phải kết cục của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 217,
+          "end": 226,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời gian ấy, Nguyễn Huệ lên ngôi Quang Trung và mở cuộc phản công đầu Tết Kỷ Dậu.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 200,
+          "description": "Chữ Tam Điệp – Biện Sơn"
+        },
+        {
+          "start": 200,
+          "end": 220,
+          "description": "Trang thư tượng trưng"
+        },
+        {
+          "start": 220,
+          "end": 240,
+          "description": "Mốc 1789"
+        }
+      ]
+    }
+  ]
+}

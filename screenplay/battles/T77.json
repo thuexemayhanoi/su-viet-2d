@@ -1,0 +1,324 @@
+{
+  "id": "T77",
+  "asset_ids": [
+    "BC69",
+    "K23",
+    "K25",
+    "K26",
+    "NV164",
+    "NV177"
+  ],
+  "sources": [
+    "S77",
+    "S78",
+    "S80"
+  ],
+  "context": "Sau khi Nguyễn Huệ lên ngôi Quang Trung cuối 1788, chiến dịch phản công đầu Tết Kỷ Dậu 1789 mở với các đồn tiền tiêu, trong đó Gián Khẩu.",
+  "outcome": "Quân Tây Sơn giành thắng lợi ở chặng Gián Khẩu, tiếp tục tiến công giải phóng Thăng Long.",
+  "historical_limits": "Nguồn có khác biệt cách gọi quân Lê/đồn tiền tiêu thuộc hệ thống Thanh; không xác quyết thành phần quân cụ thể hay giờ, tuyến vượt sông. Thoại vua tái dựng.",
+  "pronunciation": "Gián Khẩu; Kỷ Dậu; Quang Trung; Lê Chiêu Thống.",
+  "issues": [
+    "BC69 là Tam Điệp trong thư viện, cần kiểm hình Gián Khẩu riêng; không thay mã gốc."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S78 và S80 ghi Gián Khẩu, nguồn khác khác thành phần"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Không khí Tết và bước mở"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC làm rõ thay danh xưng"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại ngày Tết tái dựng"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sông và vùng bờ"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Quang Trung đúng thời điểm"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "BC69 cần kiểm"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "4 cảnh"
+    }
+  },
+  "minutes": 8,
+  "title": "Gián Khẩu",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P49",
+  "engine_id": "T77",
+  "engine_file": "battles/T77_gian_khau.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV164"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T77-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng mùa đông, sương mỏng",
+      "beats": [
+        "Chữ 1788–1789",
+        "Núi Tam Điệp hồi cố",
+        "Hòa bến sông Gián Khẩu minh họa",
+        "Cờ Tây Sơn"
+      ],
+      "audio_direction": "Gió, trống nhẹ",
+      "lines": [
+        {
+          "start": 15,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhận tin quân Thanh tiến vào Bắc Hà, Nguyễn Huệ lên ngôi hoàng đế cuối năm một nghìn bảy trăm tám mươi tám, lấy niên hiệu Quang Trung. Trong chặng đầu Tết Kỷ Dậu, quân Tây Sơn mở cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Gián Khẩu là một trong những đồn tiền tiêu được các tài liệu tổng hợp nhắc đến trong chặng mở đầu. Ta sẽ kể về kết quả này, không coi đó là toàn bộ chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Chữ 1788–1789"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Núi Tam Điệp hồi cố"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hòa bến sông Gián Khẩu minh họa"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Tây Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T77-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh đèn mềm, gió lạnh ngoài trời",
+      "beats": [
+        "Quân sĩ nhìn bọc cơm ngày Tết",
+        "Quang Trung dừng cạnh",
+        "Cận chiếc khăn",
+        "Đường chân trời mờ"
+      ],
+      "audio_direction": "Tiếng vải, mộc âm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 146,
+          "speaker": "Quân lính",
+          "text": "Tâu bệ hạ, nhà tôi năm nào đến Tết cũng có nồi bánh. Năm nay không biết vợ con có đón Tết được không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 150,
+          "end": 158,
+          "speaker": "NV164",
+          "text": "Nhiều nhà cũng vậy. Ngày đầu năm người ta mong bình an, không phải tin chiến trận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 162,
+          "end": 167,
+          "speaker": "Quân lính",
+          "text": "Thần mong việc chóng xong để được về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 171,
+          "end": 175,
+          "speaker": "NV164",
+          "text": "Việc ta làm hướng đến ngày đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 179,
+          "end": 185,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại tưởng tượng gợi không khí Tết giữa chiến tranh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Quân sĩ nhìn bọc cơm ngày Tết"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Quang Trung dừng cạnh"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cận chiếc khăn"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Đường chân trời mờ"
+        }
+      ]
+    },
+    {
+      "id": "T77-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC69",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh mây trên nước",
+      "beats": [
+        "Tên Gián Khẩu",
+        "Cờ hai bên ở nền tách biệt",
+        "Hình mặt sông và bờ mờ",
+        "Chữ thắng lợi chặng đầu"
+      ],
+      "audio_direction": "Trống ngắn, nước",
+      "lines": [
+        {
+          "start": 255,
+          "end": 270,
+          "speaker": "Ngọc Linh",
+          "text": "Các bài tổng hợp lịch sử nhắc Gián Khẩu trong những vị trí tiền tiêu bị đánh bại khi Tây Sơn phản công. Hoàng Lê nhất thống chí cũng kể về chặng tiến quân đầu năm.",
+          "label": "narration"
+        },
+        {
+          "start": 274,
+          "end": 276,
+          "speaker": "Quân lính",
+          "text": "Tây Sơn!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280,
+          "end": 296,
+          "speaker": "Ngọc Linh",
+          "text": "Việc xác định lực lượng tại từng đồn và cách gọi của các nguồn cần đối chiếu kỹ hơn. Ta không lấy cảnh đông người ở một bến sông rồi đặt thành một đội hình được sử xác nhận.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Tên Gián Khẩu"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cờ hai bên ở nền tách biệt"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hình mặt sông và bờ mờ"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Chữ thắng lợi chặng đầu"
+        }
+      ]
+    },
+    {
+      "id": "T77-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều lạnh, nền mở",
+      "beats": [
+        "Mặt sông trở lại yên",
+        "Chữ Thanh Quyết, Nhật Tảo, Hà Hồi",
+        "Hình vùng đồn trại tượng trưng",
+        "Hòa tối nhẹ"
+      ],
+      "audio_direction": "Dây chuyển, gió",
+      "lines": [
+        {
+          "start": 375,
+          "end": 391,
+          "speaker": "Ngọc Linh",
+          "text": "Gián Khẩu thuộc chặng đầu của những thắng lợi liên tiếp trước khi quân Tây Sơn đến khu vực Ngọc Hồi và Thăng Long. Những đồn khác cũng được nhắc tên trong các tài liệu về chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 406,
+          "end": 420,
+          "speaker": "Ngọc Linh",
+          "text": "Hà Hồi sẽ là một sự kiện đáng chú ý khác vào dịp Tết Kỷ Dậu. Tại đây, các ghi chép nói tới việc một lực lượng giữ đồn phải đầu hàng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Mặt sông trở lại yên"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Chữ Thanh Quyết, Nhật Tảo, Hà Hồi"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hình vùng đồn trại tượng trưng"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hòa tối nhẹ"
+        }
+      ]
+    }
+  ]
+}
