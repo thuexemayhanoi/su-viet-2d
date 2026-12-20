@@ -52,20 +52,16 @@ def _ridge_y(x, base, amps, per):
 
 
 def _cast(ctx, x, y, h, w, P):
-    """Bóng đổ dài trên mặt đất theo hướng nắng: hình bình hành dẹt, alpha rõ."""
+    """Bóng đổ dài trên mặt đất theo hướng nắng."""
     if P["shadow"] <= 0.0:
         return
-    dx = P["side"] * max(h, 20) * P["shade_k"] * 0.35
+    side = P["side"] if P["side"] else 1
+    dx = side * max(h, 20) * P["shade_k"] * 0.5
     hw = max(w, 8.0) / 2.0
-    pts = [(x - hw, y), (x + hw, y), (x + hw + dx, y + 5), (x - hw + dx, y + 5)]
-    _poly(ctx, pts, (0.08, 0.05, 0.03), outline=False)
-    ctx.set_source_rgba(0.08, 0.05, 0.03, 0.0)  # giữ trạng thái; alpha đã dùng qua lớp dưới
-    # lớp mờ thứ hai để bóng đậm ở gốc
-    ctx.save()
-    ctx.set_source_rgba(0.05, 0.03, 0.02, 0.28 * P["shadow"])
-    ctx.move_to(*pts[0]); ctx.line_to(*pts[1]); ctx.line_to(*pts[2]); ctx.line_to(*pts[3]); ctx.close_path()
-    ctx.fill()
-    ctx.restore()
+    ctx.set_source_rgba(0.05, 0.03, 0.02, 0.42 * P["shadow"])
+    ctx.move_to(x - hw, y); ctx.line_to(x + hw, y)
+    ctx.line_to(x + hw * 0.8 + dx, y + 8); ctx.line_to(x - hw * 0.8 + dx, y + 8)
+    ctx.close_path(); ctx.fill()
 
 
 def _tile(off, per, fx, W, pad=60):
@@ -89,27 +85,22 @@ def _sky(ctx, W, H, t, P):
     ctx.fill()
     sx, sy = P["sun"][0] * W, P["sun"][1] * H
     if P["moon"]:
-        for i in range(40):
+        for i in range(24):
             px = ((i * 0.618034) % 1.0) * W
             py = ((i * 0.381966) % 1.0) * H * 0.42
             _circle(ctx, px, py, 1.2 + (i % 3) * 0.4, (0.95, 0.95, 0.85), outline=False)
-    glow = cairo.RadialGradient(sx, sy, 4, sx, sy, 220)
+    glow = cairo.RadialGradient(sx, sy, 4, sx, sy, 180)
     glow.add_color_stop_rgba(0, P["sun_c"][0], P["sun_c"][1], P["sun_c"][2], 0.85)
     glow.add_color_stop_rgba(1, P["sun_c"][0], P["sun_c"][1], P["sun_c"][2], 0.0)
-    ctx.arc(sx, sy, 220, 0, TAU)
+    ctx.rectangle(sx - 180, sy - 180, 360, 360)
     ctx.set_source(glow)
     ctx.fill()
     _circle(ctx, sx, sy, 24, P["sun_c"], outline=False)
-    # chùm sáng tỏa xuống từ mặt trời (không dùng cho đêm)
     if not P["moon"]:
-        ctx.save()
-        ctx.set_source_rgba(P["sun_c"][0], P["sun_c"][1], P["sun_c"][2], 0.07)
-        for k in range(3):
-            xa = sx + (k - 1) * 40
-            ctx.move_to(sx - 14, sy); ctx.line_to(sx + 14, sy)
-            ctx.line_to(xa + 260, H * 0.80); ctx.line_to(xa - 220, H * 0.80)
-            ctx.close_path(); ctx.fill()
-        ctx.restore()
+        ctx.set_source_rgba(P["sun_c"][0], P["sun_c"][1], P["sun_c"][2], 0.09)
+        ctx.move_to(sx - 14, sy); ctx.line_to(sx + 14, sy)
+        ctx.line_to(sx + 300, H * 0.8); ctx.line_to(sx - 200, H * 0.8)
+        ctx.close_path(); ctx.fill()
     cloud = mix(P["bot"], (1, 1, 1), 0.7)
     cshade = mix(P["bot"], (0.5, 0.45, 0.5), 0.25)
     for i, (bx, by, s) in enumerate(CLOUDS):
@@ -133,72 +124,98 @@ def _far(ctx, W, H, off, P):
         lit = mix(col, P["sun_c"], 0.30)
         pts = [(-20, H)]
         sx = -20.0
-        while sx <= W + 20:
+        while sx <= W + 40:
             pts.append((sx, _ridge_y(sx + off, base_y, amps, PER_FAR)))
-            sx += 14.0
-        pts.append((W + 20, H))
+            sx += 40.0
+        pts.append((W + 40, H))
         _poly(ctx, pts, col, outline=False)
-        # mặt núi hướng nắng: dải sáng phía trên đỉnh
-        top = [(x, y - 6) for x, y in pts[1:-1]]
         ctx.set_source_rgba(lit[0], lit[1], lit[2], 0.35)
         ctx.move_to(*pts[1])
         for x, y in pts[1:-1]:
             ctx.line_to(x, y + 3)
-        ctx.line_to(*pts[-2]); ctx.close_path(); ctx.fill()
+        for x, y in reversed(pts[1:-1]):
+            ctx.line_to(x, y - 1)
+        ctx.close_path(); ctx.fill()
         base_y += H * 0.035
 
 
 # ------------------------------------------------------------ mid
-def _tree(ctx, x, y, s, P, leaf):
-    """Cây đa: thân cong, tán cụm có viền nâu, mặt sáng hướng nắng."""
+def _tree(ctx, x, y, s, P, leaf, v=0):
+    """Cây đa: thân bạnh gốc, tán cụm có viền, mặt sáng hướng nắng, mặt tối đổ khối."""
     trunk = _tone((0.34, 0.24, 0.14), P)
     _cast(ctx, x, y + 2, 120 * s, 70 * s, P)
-    _seg(ctx, (x, y), (x + 2 * s, y - 40 * s), 12 * s, trunk)
-    _seg(ctx, (x + 2 * s, y - 40 * s), (x + 10 * s, y - 70 * s), 8 * s, trunk)
+    _poly(ctx, [(x - 11 * s, y), (x + 11 * s, y), (x + 5 * s, y - 20 * s), (x - 5 * s, y - 20 * s)], trunk, lw=1.8)
+    _seg(ctx, (x, y - 16 * s), (x + 2 * s, y - 44 * s), 10 * s, trunk)
+    _seg(ctx, (x + 2 * s, y - 44 * s), (x + 10 * s, y - 70 * s), 7 * s, trunk)
     dark = _tone(mix(leaf, (0.05, 0.12, 0.05), 0.45), P)
     mid_c = _tone(leaf, P)
     light = _tone(mix(leaf, (1, 1, 0.8), 0.25), P)
-    lightdx = -P["side"] * 7 * s
-    blobs = ((-26, -84, 38), (22, -92, 42), (0, -122, 34), (-8, -66, 30), (34, -70, 26))
+    sd = P["side"] if P["side"] else 1
+    lightdx = -sd * 7 * s
+    if v % 2:
+        blobs = ((-30, -80, 34), (18, -96, 40), (-4, -126, 30), (-6, -64, 28), (36, -72, 28))
+    else:
+        blobs = ((-26, -84, 38), (22, -92, 42), (0, -122, 34), (-8, -66, 30), (34, -70, 26))
     for dx, dy, r in blobs:
         _circle(ctx, x + dx * s, y + dy * s, r * s, dark, outline=True, lw=2.0)
-    for dx, dy, r in blobs:
+    for dx, dy, r in blobs[:4]:
         _circle(ctx, x + dx * s + lightdx, y + dy * s - 6 * s, r * s * 0.72, mid_c, outline=False)
-    for dx, dy, r in blobs[:3]:
-        _circle(ctx, x + dx * s + lightdx, y + dy * s - 10 * s, r * s * 0.34, light, outline=False)
+    for dx, dy, r in blobs[:2]:
+        _circle(ctx, x + dx * s + lightdx * 1.3, y + dy * s - 12 * s, r * s * 0.34, light, outline=False)
+    # bóng cây phản chiếu xuống nước
+    ctx.set_source_rgba(0.04, 0.10, 0.06, 0.20 * P["shadow"])
+    ctx.save(); ctx.translate(x, y + 20 * s); ctx.scale(1.0, 0.25)
+    ctx.arc(0, 0, 50 * s, 0, TAU); ctx.restore(); ctx.fill()
 
 
 def _dinh(ctx, x, y, s, P):
-    """Đình làng: cột gỗ đỏ, nền tường vàng đất, hai tầng mái ngói cong đầu đao."""
+    """Đình làng: bậc thềm, cột gỗ đỏ, tường đất, hai tầng mái ngói đầu đao cong."""
     wall = _tone((0.62, 0.46, 0.30), P)
     roof = _tone((0.30, 0.22, 0.16), P)
     roof_lit = _tone((0.42, 0.32, 0.22), P)
     pillar = _tone((0.55, 0.20, 0.14), P)
+    gold = _tone(GOLD, P)
     _cast(ctx, x, y + 2, 130 * s, 170 * s, P)
-    # nền và bậc thềm
-    _poly(ctx, [(x - 66 * s, y), (x + 66 * s, y), (x + 74 * s, y + 6 * s), (x - 74 * s, y + 6 * s)],
-          _tone((0.55, 0.52, 0.46), P), lw=1.5)
-    # tường lùi và cột
+    # phản chiếu đình trên mặt nước
+    ctx.set_source_rgba(roof[0], roof[1], roof[2], 0.28)
+    ctx.rectangle(x - 70 * s, y + 20 * s, 140 * s, 46 * s); ctx.fill()
+    ctx.set_source_rgba(pillar[0], pillar[1], pillar[2], 0.25)
+    ctx.rectangle(x - 50 * s, y + 20 * s, 100 * s, 22 * s); ctx.fill()
+    stone = _tone((0.55, 0.52, 0.46), P)
+    _poly(ctx, [(x - 82 * s, y + 10 * s), (x + 82 * s, y + 10 * s), (x + 82 * s, y + 18 * s), (x - 82 * s, y + 18 * s)], shade(stone, 0.85), lw=1.5)
+    _poly(ctx, [(x - 70 * s, y), (x + 70 * s, y), (x + 76 * s, y + 10 * s), (x - 76 * s, y + 10 * s)], stone, lw=1.5)
     _poly(ctx, [(x - 56 * s, y), (x + 56 * s, y), (x + 56 * s, y - 72 * s), (x - 56 * s, y - 72 * s)], wall, lw=2)
-    _poly(ctx, [(x - 56 * s, y - 72 * s), (x + 56 * s, y - 72 * s), (x + 56 * s, y - 68 * s), (x - 56 * s, y - 68 * s)],
-          _tone((0.42, 0.30, 0.18), P), lw=1)
-    for cx in (-50, 50):
+    sd = P["side"] if P["side"] else 1
+    if sd > 0:
+        _poly(ctx, [(x + 20 * s, y), (x + 56 * s, y), (x + 56 * s, y - 72 * s), (x + 20 * s, y - 72 * s)], shade(wall, 0.82), outline=False)
+    else:
+        _poly(ctx, [(x - 56 * s, y), (x - 20 * s, y), (x - 20 * s, y - 72 * s), (x - 56 * s, y - 72 * s)], shade(wall, 0.82), outline=False)
+    for cx in (-50, -17, 17, 50):
         _poly(ctx, [(x + cx * s - 5 * s, y), (x + cx * s + 5 * s, y), (x + cx * s + 4 * s, y - 70 * s),
                     (x + cx * s - 4 * s, y - 70 * s)], pillar, lw=1.5)
-    # mái tầng dưới: đầu đao cong
-    _poly(ctx, [(x - 88 * s, y - 62 * s), (x + 88 * s, y - 62 * s), (x + 78 * s, y - 76 * s),
-                (x + 46 * s, y - 100 * s), (x - 46 * s, y - 100 * s), (x - 78 * s, y - 76 * s)], roof, lw=2.2)
-    _seg(ctx, (x - 80 * s, y - 66 * s), (x + 80 * s, y - 66 * s), 2.5 * s, _tone(GOLD, P), outline=False)
-    # mái tầng trên
+    # ô cửa chấn song hai bên
+    for wx in (-34, 34):
+        _poly(ctx, [(x + wx * s - 9 * s, y - 22 * s), (x + wx * s + 9 * s, y - 22 * s),
+                    (x + wx * s + 9 * s, y - 46 * s), (x + wx * s - 9 * s, y - 46 * s)], _tone((0.30, 0.18, 0.10), P), lw=1.0)
+        for k in (-4, 0, 4):
+            _seg(ctx, (x + wx * s + k * s, y - 24 * s), (x + wx * s + k * s, y - 44 * s), 1, pillar, outline=False)
+    _poly(ctx, [(x - 100 * s, y - 80 * s), (x - 90 * s, y - 62 * s), (x + 90 * s, y - 62 * s), (x + 100 * s, y - 80 * s),
+                (x + 78 * s, y - 72 * s), (x + 46 * s, y - 100 * s), (x - 46 * s, y - 100 * s), (x - 78 * s, y - 72 * s)], roof, lw=2.2)
+    for k in range(-4, 5):
+        _seg(ctx, (x + k * 18 * s, y - 64 * s), (x + k * 12 * s, y - 98 * s), 1, shade(roof, 0.7), outline=False)
+    _seg(ctx, (x - 84 * s, y - 66 * s), (x + 84 * s, y - 66 * s), 2.5 * s, gold, outline=False)
     _poly(ctx, [(x - 62 * s, y - 96 * s), (x + 62 * s, y - 96 * s), (x + 50 * s, y - 108 * s),
                 (x + 18 * s, y - 130 * s), (x - 18 * s, y - 130 * s), (x - 50 * s, y - 108 * s)], roof_lit, lw=2.0)
-    _seg(ctx, (x, y - 130 * s), (x, y - 146 * s), 3 * s, _tone(GOLD, P), outline=False)
-    _circle(ctx, x, y - 148 * s, 3 * s, _tone(GOLD, P), outline=False)
-    # cửa, hai đèn lồng đỏ
+    _poly(ctx, [(x - 70 * s, y - 108 * s), (x - 62 * s, y - 96 * s), (x - 50 * s, y - 108 * s)], roof_lit, lw=1.4)
+    _poly(ctx, [(x + 70 * s, y - 108 * s), (x + 62 * s, y - 96 * s), (x + 50 * s, y - 108 * s)], roof_lit, lw=1.4)
+    _seg(ctx, (x - 18 * s, y - 130 * s), (x + 18 * s, y - 130 * s), 3 * s, gold, outline=False)
+    _seg(ctx, (x, y - 130 * s), (x, y - 148 * s), 3 * s, gold, outline=False)
+    _circle(ctx, x, y - 150 * s, 3.5 * s, gold, outline=False)
     _poly(ctx, [(x - 14 * s, y), (x + 14 * s, y), (x + 14 * s, y - 38 * s), (x - 14 * s, y - 38 * s)],
           _tone((0.25, 0.14, 0.08), P), lw=1.2)
-    for lx in (-40, 40):
-        _circle(ctx, x + lx * s, y - 50 * s, 5 * s, _tone(RED, P), lw=1.2)
+    for lx in (-34, 34):
+        _seg(ctx, (x + lx * s, y - 68 * s), (x + lx * s, y - 56 * s), 1, OUT, outline=False)
+        _circle(ctx, x + lx * s, y - 52 * s, 5 * s, _tone(RED, P), lw=1.2)
 
 
 def _boat(ctx, x, y, t, P):
@@ -212,25 +229,23 @@ def _boat(ctx, x, y, t, P):
     _poly(ctx, [(x - L / 2 + 40, y - 22), (x + L / 2 - 40, y - 22), (x + L / 2 - 60, y - 14), (x - L / 2 + 60, y - 14)],
           _tone((0.52, 0.36, 0.22), P), outline=False)
     _seg(ctx, (x - L / 2 + 6, y - 30), (x + L / 2 - 2, y - 30), 3, _tone(GOLD, P), outline=False)
-    # đầu rồng
     _poly(ctx, [(x + L / 2 + 4, y - 40), (x + L / 2 + 30, y - 76), (x + L / 2 + 40, y - 64), (x + L / 2 + 18, y - 34)],
           _tone(RED, P), lw=1.6)
     _circle(ctx, x + L / 2 + 30, y - 70, 2.4, OUT, outline=False)
     _seg(ctx, (x + L / 2 + 36, y - 74), (x + L / 2 + 50, y - 90), 3, _tone(GOLD, P), outline=False)
-    # cờ Trần
     mx = x - L * 0.12
     _seg(ctx, (mx, y - 30), (mx, y - 190), 3.5, _tone((0.35, 0.22, 0.12), P))
     w = math.sin(TAU * (t * 0.6)) * 5
     _poly(ctx, [(mx, y - 186), (mx - 70, y - 180 + w), (mx - 66, y - 146 + w), (mx, y - 150)], _tone(RED, P), lw=1.4)
     _seg(ctx, (mx - 4, y - 168), (mx - 62, y - 165 + w), 2.5, _tone(GOLD, P), outline=False)
-    # người chèo và mái chèo
+    skin, hat, red, oar = _tone(SKIN, P), _tone(HAT, P), _tone(RED, P), _tone((0.50, 0.36, 0.20), P)
     for i in range(9):
         px = x - L / 2 + 70 + i * (L - 130) / 8
         ph = math.sin(TAU * (t * 1.1 + i * 0.07))
-        _seg(ctx, (px, y - 30), (px + 36 + 16 * ph, y + 14 + 4 * ph), 2.6, _tone((0.50, 0.36, 0.20), P))
-        _poly(ctx, [(px - 6, y - 36), (px + 6, y - 36), (px + 5, y - 50), (px - 5, y - 50)], _tone(RED, P), lw=1.2)
-        _circle(ctx, px, y - 56, 5, _tone(SKIN, P), lw=1.2)
-        _poly(ctx, [(px - 8, y - 58), (px + 8, y - 58), (px + 3, y - 64), (px - 3, y - 64)], _tone(HAT, P), lw=1.2)
+        _seg(ctx, (px, y - 30), (px + 36 + 16 * ph, y + 14 + 4 * ph), 2.6, oar)
+        _poly(ctx, [(px - 6, y - 36), (px + 6, y - 36), (px + 5, y - 52), (px - 5, y - 52)], red, lw=1.2)
+        _circle(ctx, px, y - 58, 5, skin, lw=1.2)
+        _poly(ctx, [(px - 8, y - 60), (px + 8, y - 60), (px + 3, y - 67), (px - 3, y - 67)], hat, lw=1.2)
 
 
 def _mid(ctx, W, H, t, off, P):
@@ -242,59 +257,64 @@ def _mid(ctx, W, H, t, off, P):
     ctx.set_source(wg)
     ctx.fill()
     leaf = (0.20, 0.42, 0.22)
-    for fx, s in ((0.05, 1.0), (0.31, 0.8), (0.52, 1.1), (0.80, 0.9)):
+    for v, (fx, s) in enumerate(((0.05, 1.0), (0.31, 0.8), (0.52, 1.1), (0.80, 0.9))):
         for sx in _tile(off, PER_MID, fx * PER_MID, W):
-            _tree(ctx, sx, yw + 6, s * 1.25, P, leaf)
-    for sx in _tile(off, PER_MID, 0.66 * PER_MID, W):
-        _dinh(ctx, sx, yw + 18, 0.9, P)
-    # lấp lánh mặt nước dưới mặt trời
+            _tree(ctx, sx, yw + 6, s * 1.25, P, leaf, v)
+    for sx in _tile(off, PER_MID, 0.66 * PER_MID, W, pad=120):
+        _dinh(ctx, sx, yw + 18, 1.15, P)
     if not P["moon"]:
         sunx = P["sun"][0] * W
-        for i in range(14):
+        for i in range(10):
             gx = sunx + ((i * 47) % 120) - 60
-            gy = yw + 30 + i * (H * 0.34 / 14)
+            gy = yw + 30 + i * (H * 0.34 / 10)
             _seg(ctx, (gx, gy), (gx + 18 - (i % 3) * 4, gy), 1.6, _tone(P["sun_c"], P), outline=False)
-    for i in range(26):
+    for i in range(12):
         fx = ((i * 137.5) % PER_MID)
-        wy = yw + 18 + (i * 29) % (H * 0.34)
+        wy = yw + 18 + (i * 61) % (H * 0.34)
         for sx in _tile(off + t * 10.0, PER_MID, fx, W):
             _seg(ctx, (sx, wy), (sx + 26, wy), 1.2, _tone((0.78, 0.88, 0.88), P), outline=False)
-    bx = ((W * 0.42 + t * 14.0 - off) % (W + 600)) - 300
-    _boat(ctx, bx, H * 0.66, t, P)
+    # thuyền đi giữa sông, tránh bụi tre ở mép trái
+    bx = ((W * 0.50 + t * 14.0 - off) % (W + 800)) - 300
+    ctx.save()
+    ctx.translate(bx, H * 0.68)
+    ctx.scale(1.25, 1.25)
+    _boat(ctx, 0, 0, t, P)
+    ctx.restore()
 
 
 # ------------------------------------------------------------ near
 def _bamboo(ctx, x, y, s, P):
-    """Cụm tre: nhiều thân có đốt, lá tỏa có viền."""
     green = _tone((0.36, 0.54, 0.26), P)
     dark = _tone((0.24, 0.38, 0.18), P)
     _cast(ctx, x, y + 2, 170 * s, 50 * s, P)
     for i in range(6):
         bx = x + (i - 2.5) * 11 * s
         top = (bx + (i - 2.5) * 5 * s, y - (180 - i * 10) * s)
-        _seg(ctx, (bx, y), top, 6 * s, green)
-        for j in range(4):
-            ty = y - (60 + j * 30 + i * 6) * s
+        _seg(ctx, (bx, y), top, 6 * s, green if i % 2 else dark)
+        for j in range(3):
+            ty = y - (70 + j * 38 + i * 6) * s
             side = 1 if (i + j) % 2 == 0 else -1
             _poly(ctx, [(bx, ty), (bx + side * 34 * s, ty - 12 * s), (bx + side * 30 * s, ty - 5 * s)],
                   dark if j % 2 else green, lw=1.0)
 
 
 def _pier(ctx, x, y, P):
-    """Bến gỗ: sàn ngang có viền, cọc chắc, bao hàng, dây neo thuyền."""
+    """Bến gỗ: sàn ván, cột cọc, thùng gỗ, cọc buộc thuyền."""
     wood = _tone((0.48, 0.34, 0.20), P)
     post = _tone((0.30, 0.20, 0.12), P)
-    _cast(ctx, x + 110, y + 44, 30, 250, P)
+    _cast(ctx, x + 110, y + 50, 30, 250, P)
     for px in (0, 70, 140, 210):
-        _seg(ctx, (x + px, y), (x + px - 4, y + 60), 8, post)
-    _poly(ctx, [(x - 10, y - 8), (x + 232, y - 8), (x + 232, y + 4), (x - 10, y + 4)], wood, lw=2)
+        _seg(ctx, (x + px, y), (x + px - 4, y + 64), 9, post)
+    _poly(ctx, [(x - 10, y - 8), (x + 232, y - 8), (x + 232, y + 6), (x - 10, y + 6)], wood, lw=2)
+    _seg(ctx, (x - 10, y - 6), (x + 232, y - 6), 2, mix(wood, (1, 1, 0.8), 0.3), outline=False)
     for k in range(9):
-        _seg(ctx, (x - 10 + k * 28, y - 8), (x - 10 + k * 28, y + 4), 1, _tone((0.25, 0.16, 0.10), P), outline=False)
-    # bao gạo / hàng hóa
-    for k, bx in enumerate((30, 62, 170)):
+        _seg(ctx, (x - 10 + k * 28, y - 8), (x - 10 + k * 28, y + 6), 1, _tone((0.25, 0.16, 0.10), P), outline=False)
+    for bx in (30, 62, 170):
+        _cast(ctx, x + bx, y - 8, 22, 28, P)
         _poly(ctx, [(x + bx - 14, y - 8), (x + bx + 14, y - 8), (x + bx + 12, y - 30), (x + bx - 12, y - 30)],
               _tone((0.78, 0.70, 0.50), P), lw=1.5)
         _seg(ctx, (x + bx - 8, y - 22), (x + bx + 8, y - 22), 1.2, _tone((0.45, 0.38, 0.25), P), outline=False)
+    _poly(ctx, [(x + 100, y - 8), (x + 130, y - 8), (x + 128, y - 24), (x + 102, y - 24)], _tone((0.35, 0.22, 0.12), P), lw=1.5)
     _seg(ctx, (x + 230, y - 6), (x + 232, y - 60), 3.5, post)
     _seg(ctx, (x + 232, y - 60), (x + 286, y - 40), 1.8, _tone((0.45, 0.35, 0.20), P))
 
@@ -305,22 +325,23 @@ def _near(ctx, W, H, off, P):
     earth = _tone((0.46, 0.36, 0.24), P)
     pts = [(-20, H)]
     sx = -20.0
-    while sx <= W + 20:
+    while sx <= W + 40:
         pts.append((sx, _ridge_y(sx + off, gy, [(5, 2), (3, 7)], PER_NEAR)))
-        sx += 12.0
-    pts.append((W + 20, H))
+        sx += 36.0
+    pts.append((W + 40, H))
     _poly(ctx, pts, earth, lw=2.2)
     _poly(ctx, [(-20, gy + 8), (W + 20, gy + 8), (W + 20, gy + 20), (-20, gy + 20)], grass, outline=False)
     for sx in _tile(off, PER_NEAR, 0.03 * PER_NEAR, W, pad=120):
         _bamboo(ctx, sx, gy + 12, 1.1, P)
-    for sx in _tile(off, PER_NEAR, 0.68 * PER_NEAR, W, pad=120):
-        _pier(ctx, sx, gy - 4, P)
-    for i in range(18):
-        fx = (i * 53.0) % PER_NEAR
+    for sx in _tile(off, PER_NEAR, 0.60 * PER_NEAR, W, pad=300):
+        ctx.save(); ctx.translate(sx, gy - 4); ctx.scale(1.3, 1.3)
+        _pier(ctx, 0, 0, P)
+        ctx.restore()
+    for i in range(9):
+        fx = (i * 101.0) % PER_NEAR
         fy = H * (0.91 + 0.08 * ((i * 0.377) % 1.0))
         for sx in _tile(off, PER_NEAR, fx, W):
             _circle(ctx, sx, fy, 3 + (i % 3), _tone((0.52, 0.48, 0.42), P), lw=1.2)
-            _seg(ctx, (sx - 4, fy), (sx - 7, fy - 6), 1.6, _tone((0.28, 0.46, 0.22), P), outline=False)
 
 
 # ------------------------------------------------------------ API
