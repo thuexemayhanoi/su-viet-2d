@@ -1,34 +1,52 @@
 # -*- coding: utf-8 -*-
-"""Rìu đồng Đông Sơn (rìu xéo) - vũ khí cận chiến kiểu cắt giấy 2D bằng cairo.
-Gốc (0,0) = chỗ cầm tay; cán hướng sang phải; 100 đơn vị = 1,8 m.
-Ánh sáng: nguồn chính từ phía trên bên trái; bóng đổ luôn lệch xuống phải
-trong không gian thế giới (không xoay theo cây rìu)."""
+"""Rìu đồng Đông Sơn (rìu xéo lưỡi xoè) - vũ khí cận chiến kiểu cắt giấy 2D bằng cairo.
+Gốc (0,0) = chỗ cầm tay; cán nằm ngang hướng sang phải, lưỡi đồng treo xuống (+y) ở đầu cán,
+mép cắt quay về phía +y (hướng vung). 100 đơn vị = 1,8 m.
+Ánh sáng: nguồn chính từ phía trên bên trái; bóng đổ luôn lệch xuống phải trong không gian thế giới."""
 import math
 from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE
 
 META = {"id": "V17", "ten": "Rìu đồng", "length_m": 0.86, "kind": "weapon"}
 
 BRONZE = (0.72, 0.52, 0.24)
-BRONZE_MID = (0.80, 0.60, 0.30)
-BRONZE_HI = (0.96, 0.85, 0.58)
-BRONZE_RIM = (1.0, 0.95, 0.80)
-PATINA = (0.34, 0.56, 0.46)
+BRONZE_MID = (0.80, 0.58, 0.28)
+BRONZE_HI = (0.95, 0.80, 0.48)
+BRONZE_RIM = (1.0, 0.93, 0.72)
+PATINA = (0.30, 0.55, 0.45)
 WOOD = (0.42, 0.28, 0.16)
 WOOD_HI = (0.60, 0.44, 0.28)
 SHADOW = (0.05, 0.03, 0.02)
 EDGE_RGB = (0.99, 0.94, 0.76)
 
-# Hình học cục bộ (cán nằm ngang, lưỡi ở đầu cán)
-HANDLE_RECT = [(0.0, -2.8), (42.0, -2.8), (42.0, 2.8), (0.0, 2.8)]
-SOCKET = [(36, -7.5), (50, -7.5), (50, 7.5), (36, 7.5)]
-# Lưỡi rìu xéo: thân hẹp sát ống tra, loe dần, mép cắt cong ra phía trước
-BLADE = [(44, -6), (52, -12), (63, -16), (73, -15), (79, -8), (82, 1),
-         (79, 10), (72, 16), (61, 15), (51, 9), (44, 5)]
-BLADE_BROKEN = [(44, -6), (52, -12), (63, -16), (73, -15), (77, -8), (74, -3),
-                (78, 1), (73, 5), (76, 10), (72, 16), (61, 15), (51, 9), (44, 5)]
-EDGE = [(79, -8), (82, 1), (79, 10)]
-FLAME_POS = [(60, -21), (72, -17), (84, -4), (82, 9), (70, 20), (58, 15)]
-CONTACT = (84.0, 0.0)          # điểm lưỡi chạm đích
+HANDLE_RECT = [(0.0, -3.4), (60.0, -3.4), (60.0, 3.4), (0.0, 3.4)]
+SOCKET = [(38, -7), (54, -7), (54, 8), (38, 8)]
+
+
+def _edge(broken=False):
+    """Điểm mép cắt cong lưỡi liềm từ mũi (phải) về gót (trái)."""
+    pts = []
+    n = 12
+    for i in range(n + 1):
+        t = i / n
+        x = 68 - 44 * t
+        y = 24 + 17 * math.sin(math.pi * t) ** 0.8 - 4.5 * t
+        if broken and 6 <= i <= 9:
+            y -= 5 + (3 if i % 2 else 0)
+        pts.append((x, y))
+    return pts
+
+
+def _blade(broken=False):
+    top = [(41, 8), (51, 8), (57, 11), (66, 18)]
+    edge = _edge(broken)
+    heel = [(22, 20), (29, 13), (39, 10)]
+    return top + edge + heel
+
+
+BLADE = _blade(False)
+BLADE_BROKEN = _blade(True)
+CONTACT = (46.0, 40.0)
+FLAME_POS = [(30, 22), (38, 36), (50, 40), (62, 32), (64, 18), (46, 14)]
 
 
 def _path(ctx, pts):
@@ -54,52 +72,59 @@ def _polyline(ctx, pts, rgb, lw, a=1.0):
 
 
 def _rot(anim, ph):
-    """Góc xoay quanh chỗ cầm tay (độ). Âm = lưỡi giơ lên trên."""
+    """Góc xoay quanh chỗ cầm tay (độ). Âm = đầu rìu giơ lên."""
     if anim in ("attack", "chop", "slash"):
-        if ph < 0.4:                       # giơ lên, rồi bổ xuống nhanh
+        if ph < 0.4:
             t = ph / 0.4
             return -90 + 115 * t * t
-        t = (ph - 0.4) / 0.6               # thu về tư thế chờ
+        t = (ph - 0.4) / 0.6
         return 25 - 115 * (0.5 - 0.5 * math.cos(math.pi * t))
     if anim in ("walk", "run"):
         return -20 + 8 * math.sin(math.tau * ph)
-    return -12 + 5 * math.sin(math.tau * ph)  # idle
+    return -12 + 5 * math.sin(math.tau * ph)
 
 
-def _world_shadow(ctx, pts, ang, dx=6.0, dy=7.0, a=0.26):
-    """Bóng đổ trên mặt đất: hình học xoay theo ang, offset theo hệ thế giới.
-    Ba lớp chồng nhau cho mép mềm, lớp trong đậm hơn (bóng lõi)."""
+def _world_shadow(ctx, pts, ang, dx=5.0, dy=6.0, a=0.30):
+    """Bóng đổ phẳng, lệch xuống phải trong hệ thế giới, hai lớp chồng khít (lõi + quầng)."""
     c, s = math.cos(ang), math.sin(ang)
     rp = [(x * c - y * s, x * s + y * c) for x, y in pts]
-    for k, aa in ((1.0, a * 0.35), (0.8, a * 0.45), (0.55, a * 0.6)):
+    for k, aa in ((1.0, a * 0.45), (0.8, a * 0.55)):
         ctx.new_path()
-        ox, oy = dx * k, dy * k
-        ctx.move_to(rp[0][0] + ox, rp[0][1] + oy)
+        ctx.move_to(rp[0][0] + dx * k, rp[0][1] + dy * k)
         for x, y in rp[1:]:
-            ctx.line_to(x + ox, y + oy)
+            ctx.line_to(x + dx * k, y + dy * k)
         ctx.close_path()
         _set(ctx, SHADOW, aa)
         ctx.fill()
 
 
-def _lit_poly(ctx, pts, dark, mid, hi, lw=2.0, s=2.0):
-    """Mảng phẳng 3 tông, nguồn sáng trên-trái: vùng tối (đáy) -> giữa -> sáng.
-    Ranh giới sáng/tối là terminator rõ, không chồng bóng mờ."""
+def _lit_poly(ctx, pts, dark, mid, hi, lw=2.0, s=2.0, hs=1.0):
+    """Nền tông giữa; dải tối dưới-phải (terminator rõ); dải sáng mảnh trên-trái."""
     _path(ctx, pts)
-    _set(ctx, dark)
+    _set(ctx, mid)
     ctx.fill()
     ctx.save()
     _path(ctx, pts)
     ctx.clip()
-    _path(ctx, [(x - s, y - 1.4 * s) for x, y in pts])
-    _set(ctx, mid)
+    ctx.set_fill_rule(1)
+    # dải tối = poly - poly dịch lên trái
+    ctx.rectangle(-300, -300, 700, 700)
+    _path(ctx, [(x - s, y - 1.2 * s) for x, y in pts])
+    _set(ctx, dark)
     ctx.fill()
-    _path(ctx, [(x - 2.4 * s, y - 2.8 * s) for x, y in pts])
+    # dải sáng = poly - poly dịch xuống phải
+    ctx.rectangle(-300, -300, 700, 700)
+    _path(ctx, [(x + 1.6 * s * hs, y + 1.8 * s * hs) for x, y in pts])
+    ctx.new_path()
+    _path(ctx, pts)
+    _path(ctx, [(x + 1.6 * s * hs, y + 1.8 * s * hs) for x, y in pts])
     _set(ctx, hi)
     ctx.fill()
+    ctx.set_fill_rule(0)
     ctx.restore()
     _path(ctx, pts)
     ctx.set_line_width(lw)
+    ctx.set_line_join(1)
     _set(ctx, OUTLINE)
     ctx.stroke()
 
@@ -111,9 +136,8 @@ def _glow(ctx, x, y, r, rgb, a):
 
 
 def _burning(ctx, ph):
-    """Quầng lửa quanh lưỡi, nhấp nháy theo ph."""
-    cx, cy = 66, 0
-    for k, (r, a) in enumerate(((36, 0.10), (27, 0.16), (19, 0.24))):
+    cx, cy = 46, 24
+    for k, (r, a) in enumerate(((38, 0.10), (29, 0.16), (21, 0.24))):
         _glow(ctx, cx, cy, r + 2 * math.sin(math.tau * ph + k), (1.0, 0.5, 0.1), a)
     for i, (x, y) in enumerate(FLAME_POS):
         f = 0.8 + 0.2 * math.sin(math.tau * ph * 3 + i * 1.7)
@@ -122,58 +146,59 @@ def _burning(ctx, ph):
 
 
 def _sparks(ctx, ph):
-    """Tia lửa khi lưỡi chạm đích (pha 0.38-0.5 của động tác bổ)."""
     t = (ph - 0.38) / 0.12
     if not 0 <= t <= 1:
         return
     fade = 1.0 - t * 0.6
-    _glow(ctx, CONTACT[0], CONTACT[1], 8 * (1 - 0.5 * t), (1.0, 0.95, 0.7), 0.6 * fade)
-    _glow(ctx, CONTACT[0], CONTACT[1], 4.5 * (1 - 0.5 * t), (1.0, 0.92, 0.55), 0.9 * fade)
+    cx, cy = CONTACT
+    _glow(ctx, cx, cy, 8 * (1 - 0.5 * t), (1.0, 0.95, 0.7), 0.6 * fade)
+    _glow(ctx, cx, cy, 4.5 * (1 - 0.5 * t), (1.0, 0.92, 0.55), 0.9 * fade)
     for i in range(5):
-        a = math.radians(-70 + i * 35)
+        a = math.radians(-20 + i * 40)
         r0 = 9 + 14 * t
         r1 = r0 + 10
-        x0, y0 = CONTACT[0] + r0 * math.cos(a), r0 * math.sin(a)
-        x1, y1 = CONTACT[0] + r1 * math.cos(a), r1 * math.sin(a)
-        ctx.move_to(x0, y0)
-        ctx.line_to(x1, y1)
+        ctx.move_to(cx + r0 * math.cos(a), cy + r0 * math.sin(a))
+        ctx.line_to(cx + r1 * math.cos(a), cy + r1 * math.sin(a))
         ctx.set_line_width(1.8)
         _set(ctx, (1.0, 0.85, 0.4), fade)
         ctx.stroke()
 
 
 def _crack(ctx, dark):
-    """Vết gãy: zigzag từ mép lưỡi vào trong, kèm mảnh vỡ nhỏ."""
-    pts = [(77, -2), (71, -1), (72, 3), (66, 5)]
-    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
-        _seg(ctx, (x0, y0), (x1, y1), 1.2, dark, outline=False)
-    _seg(ctx, (72, 3), (74, 8), 1.0, dark, outline=False)
+    pts = [(48, 32), (45, 28), (48, 24), (45, 19)]
+    _polyline(ctx, pts, dark, 1.4)
+    _seg(ctx, (48, 24), (53, 23), 1.1, dark, outline=False)
 
 
 def _patina(ctx, pts):
-    """Gỉ xanh chỉ ở vài mảng mỏng, bám mép tối phía dưới lưỡi (không rời rạc)."""
+    """Gỉ xanh bám phần tối phía dưới và gần cổ lưỡi."""
     ctx.save()
     _path(ctx, pts)
     ctx.clip()
-    for (x, y, rx, ry) in ((60, 10, 6.0, 2.2), (71, 8, 4.0, 1.8), (50, 6, 3.0, 1.4)):
+    for (x, y, rx, ry) in ((52, 37, 10.0, 3.6), (34, 29, 6.0, 2.6), (62, 29, 5.0, 3.0), (46, 14, 7.0, 2.4)):
         ctx.save()
         ctx.translate(x, y)
         ctx.scale(rx, ry)
         ctx.arc(0, 0, 1.0, 0, math.tau)
         ctx.restore()
-        _set(ctx, PATINA, 0.4)
+        _set(ctx, PATINA, 0.55)
         ctx.fill()
     ctx.restore()
 
 
-def _motif(ctx, dot):
-    """Hoa văn Đông Sơn: hai dải chấm tròn và hai chữ V đối xứng, đọc được ở cỡ nhỏ."""
-    for x, y in ((56, -8), (63, -9), (69, -7), (58, 0), (65, 1), (71, -1)):
-        _circle(ctx, x, y, 1.7, dot, outline=False)
-    for ya in (-13, 11):
-        s = 1 if ya < 0 else -1
-        _seg(ctx, (52, ya), (58, ya + 3.5 * s), 1.6, dot, outline=False)
-        _seg(ctx, (58, ya + 3.5 * s), (64, ya), 1.6, dot, outline=False)
+def _engraving(ctx, blade, dark):
+    """Hoa văn khắc: zigzag ở cổ lưỡi, hai đường song song mép cắt, sống giữa."""
+    ctx.save()
+    _path(ctx, blade)
+    ctx.clip()
+    zz = [(40 + i * 3.8, 12.5 + (2.8 if i % 2 else 0)) for i in range(8)]
+    _polyline(ctx, zz, dark, 1.3, 0.95)
+    edge = [p for p in blade[4:-3]]
+    for k in (0.15, 0.28):
+        pts = [(46 + (x - 46) * (1 - k), 16 + (y - 16) * (1 - k)) for x, y in edge]
+        _polyline(ctx, pts, dark, 1.2, 0.8)
+    _polyline(ctx, [(46, 17), (46.5, 30)], shade(BRONZE, 0.45), 1.4, 0.85)
+    ctx.restore()
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
@@ -187,58 +212,59 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
 
     ctx.save()
 
-    # 1. bóng đổ trên mặt đất (hệ thế giới) + bóng tiếp xúc nhẹ dưới cán
-    _world_shadow(ctx, HANDLE_RECT, ang, a=0.24)
-    _world_shadow(ctx, SOCKET, ang, a=0.26)
-    _world_shadow(ctx, blade, ang, a=0.34)
+    # 1. bóng đổ thế giới
+    _world_shadow(ctx, HANDLE_RECT, ang, a=0.26)
+    _world_shadow(ctx, blade, ang, a=0.36)
+    _world_shadow(ctx, SOCKET, ang, a=0.28)
 
     ctx.rotate(ang)
 
-    # 2. cán gỗ: ba tông, ánh sáng trên, bóng dưới, thớ gỗ và điểm sáng
-    _lit_poly(ctx, HANDLE_RECT, shade(WOOD, 0.55), WOOD, WOOD_HI, lw=1.6, s=1.0)
-    _seg(ctx, (3, -1.8), (40, -1.8), 0.8, mix(WOOD_HI, (1, 1, 1), 0.35), outline=False)
-    _seg(ctx, (3, 1.9), (40, 1.9), 0.9, shade(WOOD, 0.45), outline=False)
-    for x in (12, 27):
-        _seg(ctx, (x, -0.6), (x + 6, -0.6), 0.6, shade(WOOD, 0.7), outline=False)
+    # 2. cán gỗ
+    _lit_poly(ctx, HANDLE_RECT, shade(WOOD, 0.55), WOOD, WOOD_HI, lw=1.8, s=1.2, hs=0.7)
+    for x in (9, 27, 34):
+        _seg(ctx, (x, -0.8), (x + 6, -0.8), 0.7, shade(WOOD, 0.7), outline=False)
 
-    # 3. dây buộc quấn cán (nghiêng, có bóng bên phải) + tua rua đuôi cán
-    for x in (17, 21, 25):
-        _seg(ctx, (x, -3.4), (x + 2.2, 3.4), 2.2, cord, outline=False)
-        _seg(ctx, (x + 1.8, -3.4), (x + 3.4, 3.4), 0.9, shade(cord, 0.55), outline=False)
-    _seg(ctx, (2, 0), (-1, 9), 2.4, cord)
-    _circle(ctx, -1, 10, 2.0, trim, lw=1.2)
+    # 3. dây quấn cán + tua rua
+    for x in (12, 16.5, 21):
+        _seg(ctx, (x, -3.9), (x + 2.4, 3.9), 2.4, cord, outline=False)
+        _seg(ctx, (x + 1.9, -3.9), (x + 3.6, 3.9), 1.0, shade(cord, 0.55), outline=False)
+    _seg(ctx, (1, 0), (-3, 7), 2.2, cord)
+    _seg(ctx, (1, 0), (-6, 5), 2.0, shade(cord, 0.8))
+    _circle(ctx, -3.5, 8.5, 2.1, trim, lw=1.2)
 
-    # 4. ống tra cán: ba tông đồng, đai gờ và đinh tán
-    _lit_poly(ctx, SOCKET, shade(BRONZE, 0.5), shade(BRONZE, 0.8), BRONZE_MID, lw=1.8, s=1.4)
-    _seg(ctx, (50, -6.5), (50, 6.5), 1.6, shade(BRONZE, 0.4), outline=False)
-    _circle(ctx, 43, 0, 1.2, shade(BRONZE, 0.35), outline=False)
-
-    # 5. lưỡi đồng: ba tông rõ, terminator và rim light trên mép sáng
-    dark = shade(BRONZE, 0.5)
-    _lit_poly(ctx, blade, dark, BRONZE, BRONZE_HI, lw=2.2, s=2.6)
-    _polyline(ctx, blade[:4], BRONZE_RIM, 1.4, 0.85)
-    _seg(ctx, (44.5, -5), (44.5, 4), 2.2, shade(BRONZE, 0.35), outline=False)
-
-    # 6. gờ đúc chạy song song mép cắt (tách khối lưỡi)
-    _polyline(ctx, [(52, 4), (62, 8), (72, 9)], shade(BRONZE, 0.4), 1.2, 0.8)
-
-    # 7. gỉ xanh bám mép, hoa văn Đông Sơn
-    ctx.save()
-    _path(ctx, blade)
-    ctx.clip()
-    ctx.restore()
+    # 4. lưỡi đồng
+    dark = shade(BRONZE, 0.48)
+    _lit_poly(ctx, blade, dark, BRONZE_MID, BRONZE_HI, lw=2.4, s=2.6, hs=0.8)
+    _engraving(ctx, blade, shade(BRONZE, 0.36))
     _patina(ctx, blade)
-    _motif(ctx, shade(BRONZE, 0.3))
-
-    # 8. vết gãy (trạng thái broken)
     if broken:
         _crack(ctx, shade(BRONZE, 0.25))
 
-    # 9. mép cắt sáng (vát mỏng)
-    _seg(ctx, EDGE[0], EDGE[1], 1.7, EDGE_RGB, outline=False)
-    _seg(ctx, EDGE[1], EDGE[2], 1.7, EDGE_RGB, outline=False)
+    # 5. mép cắt vát sáng: cắt trong lưỡi để không thò ra ngoài nét viền
+    ctx.save()
+    _path(ctx, blade)
+    ctx.clip()
+    edge = [(x - (x - 46) * 0.03, y - 1.3) for x, y in blade[4:-3]]
+    _polyline(ctx, edge, EDGE_RGB, 1.6, 0.95)
+    _polyline(ctx, [blade[-1], blade[-2], blade[-3]], BRONZE_RIM, 1.4, 0.8)
+    ctx.restore()
+    _path(ctx, blade)
+    ctx.set_line_width(2.4)
+    ctx.set_line_join(1)
+    _set(ctx, OUTLINE)
+    ctx.stroke()
 
-    # 10. hiệu ứng trạng thái
+    # 6. ống tra cán bằng đồng, có đai gờ và đinh tán
+    _lit_poly(ctx, SOCKET, shade(BRONZE, 0.45), shade(BRONZE, 0.85), BRONZE_HI, lw=2.0, s=1.5, hs=0.8)
+    _seg(ctx, (54, -6.5), (54, 7.5), 1.6, shade(BRONZE, 0.4), outline=False)
+    _seg(ctx, (38.5, 5), (53.5, 5), 1.2, shade(BRONZE, 0.4), outline=False)
+    _circle(ctx, 42, -1.5, 1.3, shade(BRONZE, 0.3), outline=False)
+    _circle(ctx, 41.6, -1.9, 0.5, BRONZE_RIM, outline=False)
+
+    # 7. mũi cán nhô qua ống tra
+    _poly(ctx, [(54, -2.8), (61, -2.8), (61, 2.8), (54, 2.8)], shade(WOOD, 0.85), lw=1.4)
+
+    # 8. hiệu ứng
     if burning:
         _burning(ctx, ph)
     if anim in ("attack", "chop", "slash"):

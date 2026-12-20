@@ -82,7 +82,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     prog = json.load(open(cb.PROGRESS, encoding="utf-8"))
-    sheets = make_sheets(prog)
+    sheets = make_sheets({k: v for k, v in prog.items() if "opus_duyet" not in v})   # chỉ món chưa duyệt
     todo = [s for s in sheets if any("opus_duyet" not in prog[i] for i in s[1])]
     print(f"{len(sheets)} tấm ghép, cần duyệt {len(todo)}")
     if a.dry_run:

@@ -35,14 +35,13 @@ def _ground_shadow(ctx, w, a=0.35):
 
 
 def _shade_clip(ctx, pts, x0, x1, a=0.45):
-    """nắng từ trước-trên (phải): nửa sau tối, mép trước sáng viền."""
-    ctx.save(); _path(ctx, pts); ctx.clip()
+    """nắng từ trước-trên (phải): nửa sau tối, mép trước sáng viền. Tô trực tiếp, không clip."""
     g = cairo.LinearGradient(x0, 0, x1, 0)
     g.add_color_stop_rgba(0, *SHADOW_C, a)
     g.add_color_stop_rgba(0.5, *SHADOW_C, 0.0)
     g.add_color_stop_rgba(0.85, *LIGHT, 0.0)
     g.add_color_stop_rgba(1, *LIGHT, 0.45)
-    ctx.set_source(g); ctx.paint(); ctx.restore()
+    _path(ctx, pts); ctx.set_source(g); ctx.fill()
 
 
 def _limb(ctx, p, q, w, col):
@@ -123,15 +122,14 @@ def _face(ctx, x, y, skin, expr="neutral", mouth="X", blink=False, look=0.0):
     ctx.arc(0, 0, 9.5, 0, TAU); _col(ctx, skin); ctx.fill_preserve()
     ctx.set_line_width(1.6); _col(ctx, OUTLINE); ctx.stroke()
     _poly(ctx, [(2, 5), (9, 4), (8.5, 9), (4, 10.5)], skin, lw=1.2)
-    # đổ khối tròn bằng gradient tỏa tròn: sáng phía trước, tối phía sau gáy
-    ctx.save(); ctx.arc(0, 0, 9.5, 0, TAU); ctx.rectangle(2, 4, 7, 7); ctx.clip()
+    # đổ khối: gradient tỏa tròn, sáng trước, tối phía gáy
     g = cairo.RadialGradient(5, -2, 2, 2, 0, 13)
     g.add_color_stop_rgba(0, *SHADOW_C, 0.0); g.add_color_stop_rgba(0.55, *SHADOW_C, 0.05)
     g.add_color_stop_rgba(1, *SHADOW_C, 0.5)
-    ctx.set_source(g); ctx.paint()
+    ctx.arc(0, 0, 9.4, 0, TAU); ctx.set_source(g); ctx.fill()
+    ctx.save(); ctx.arc(0, 0, 9.4, 0, TAU); ctx.clip()
     _col(ctx, SHADOW_C, 0.28); ctx.rectangle(-11, -11, 22, 5); ctx.fill()     # bóng vành mũ
     ctx.restore()
-    # tai nhỏ, đặc, nằm sau má: không còn nhìn như con mắt
     ctx.save(); ctx.translate(-3.6, 1.8); ctx.scale(1.3, 1.9); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
     _col(ctx, shade(skin, 0.78)); ctx.fill_preserve(); ctx.set_line_width(0.8); _col(ctx, OUTLINE); ctx.stroke()
     _seg(ctx, (-3.4, 1.0), (-3.2, 2.6), 0.5, shade(skin, 0.55), outline=False)
@@ -212,7 +210,7 @@ def _sword(ctx, hand, ang, swing=0.0):
     a = math.radians(ang)
     d = (math.sin(a), math.cos(a)); nrm = (-d[1], d[0])
     tip = (hand[0] + d[0] * 40, hand[1] + d[1] * 40)
-    if swing > 0:       # vệt chém mảnh hình lưỡi liềm, không che tay
+    if swing > 0:       # vệt chém mảnh hình lưỡi liềm
         ctx.new_path()
         ctx.arc(hand[0], hand[1], 42, math.pi / 2 - a - 0.05, math.pi / 2 - a + 0.7)
         ctx.arc_negative(hand[0], hand[1], 30, math.pi / 2 - a + 0.7, math.pi / 2 - a - 0.05)
@@ -228,7 +226,7 @@ def _sword(ctx, hand, ang, swing=0.0):
 def _full(ctx, kit, anim, ph, expr, mouth):
     skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
     p = pose(anim, ph, "slash")
-    if anim == "attack":        # xoay hông theo đòn chém
+    if anim == "attack":
         k = math.sin(math.pi * min(1.0, ph / 0.6))
         p["legF"] = (22 + 8 * k, 10 + 6 * k); p["legB"] = (-18 - 6 * k, 6)
         p["bob"] = -2 * k
@@ -286,13 +284,14 @@ def _full(ctx, kit, anim, ph, expr, mouth):
 
 def _bust(ctx, kit, ph, expr, mouth):
     skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
-    S = 3.0
+    S = 2.0
     br = math.sin(TAU * ph) * 0.6
     tilt = {"shout": 4, "angry": 3, "sad": -4, "fear": -5, "determined": 2}.get(expr, 0)
     ctx.save(); ctx.scale(S, S)
+    # khung cắt cố định: bust không bao giờ tràn ra ngoài ô của nó
+    ctx.rectangle(-26, -66, 52, 66 + 21); ctx.clip()
     sx, sy = tilt * 0.25, -10 - br * 0.4
     _bow_back(ctx, (sx - 9, sy + 9), 0.6, -0.25)
-    # thân thuôn có vai tròn, eo thắt
     ctx.move_to(sx - 13, 22)
     ctx.curve_to(sx - 14, sy + 14, sx - 17, sy + 4, sx - 12, sy + 0.5)
     ctx.curve_to(sx - 8, sy - 2, sx + 8, sy - 2, sx + 12, sy + 0.5)
@@ -305,17 +304,15 @@ def _bust(ctx, kit, ph, expr, mouth):
     g = cairo.LinearGradient(sx - 16, 0, sx + 16, 0)
     g.add_color_stop_rgba(0, *SHADOW_C, 0.5); g.add_color_stop_rgba(0.5, *SHADOW_C, 0.0)
     g.add_color_stop_rgba(0.85, *LIGHT, 0.0); g.add_color_stop_rgba(1, *LIGHT, 0.4)
-    ctx.set_source(g); ctx.paint()
+    ctx.set_source(g); ctx.rectangle(sx - 18, sy - 3, 36, 30); ctx.fill()
     ctx.restore()
     _seg(ctx, (sx - 11, sy + 2), (sx + 9, 18), 1.8, (0.42, 0.28, 0.13))
     ctx.append_path(body); ctx.set_line_width(1.3); _col(ctx, OUTLINE); ctx.stroke()
-    # cánh tay gần: bàn tay đặt lên chuôi kiếm bên hông
     _limb(ctx, (sx + 12, sy + 3), (sx + 14, sy + 13), 5.0, GREEN)
-    _limb(ctx, (sx + 14, sy + 13), (sx + 8, 17), 4.0, skin)
-    _seg(ctx, (sx + 3, 20), (sx + 15, 13), 2.2, (0.35, 0.18, 0.08))
-    _seg(ctx, (sx + 4, 21), (sx + 7, 16), 1.5, GOLD)
-    _circle(ctx, sx + 8, 17, 2.4, skin, lw=0.8)
-    # cổ
+    _limb(ctx, (sx + 14, sy + 13), (sx + 8, 16), 4.0, skin)
+    _seg(ctx, (sx + 3, 19), (sx + 15, 12), 2.2, (0.35, 0.18, 0.08))
+    _seg(ctx, (sx + 4, 20), (sx + 7, 15), 1.5, GOLD)
+    _circle(ctx, sx + 8, 16, 2.4, skin, lw=0.8)
     neck = [(sx - 3, sy + 1), (sx + 4, sy + 1), (sx + 4.5, sy - 9), (sx - 2.5, sy - 9)]
     _poly(ctx, neck, skin, lw=0.7)
     _shade_clip(ctx, neck, sx - 3, sx + 5, 0.6)
@@ -325,7 +322,7 @@ def _bust(ctx, kit, ph, expr, mouth):
     ctx.close_path(); _col(ctx, shade(GREEN, 1.15)); ctx.fill_preserve()
     ctx.set_line_width(0.6); _col(ctx, OUTLINE); ctx.stroke()
     look = {"fear": -0.4, "sad": -0.2}.get(expr, 0.2)
-    ctx.save(); ctx.translate(sx + 1, sy - 17); ctx.scale(1.2, 1.2); ctx.rotate(math.radians(tilt * 0.6))
+    ctx.save(); ctx.translate(sx + 1, sy - 15); ctx.scale(1.1, 1.1); ctx.rotate(math.radians(tilt * 0.6))
     _face(ctx, 0, 0, skin, expr, mouth, 0.90 < ph < 0.95, look)
     ctx.restore()
     ctx.restore()
@@ -333,7 +330,7 @@ def _bust(ctx, kit, ph, expr, mouth):
 
 def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân, gốc ở điểm chạm đất, quay phải, 100 đơn vị = 1,8 m.
-       view="bust": nửa người, gốc giữa ngực, đầu cao ~60 đơn vị."""
+       view="bust": nửa người, gốc giữa ngực, nằm gọn trong khung ~104x174 đơn vị."""
     kit = kit or {}
     ph = ph % 1.0
     ctx.save()

@@ -95,10 +95,6 @@ def _head(ctx, cx, cy, R, kit, expr="neutral", mouth="X", ph=0.0, tilt=0.0):
     _circle(ctx, -5.5, 3.6, .8, (.8, .65, .2), outline=False)
     _seg(ctx, (.6, 1.2), (2.4, 4.6), .5, shade(skin, .5), outline=False)
     _poly(ctx, [(7.2, -3), (10.4, 2.4), (11.6, 3.2), (9.4, 4.2), (8, 3.6)], skin, lw=1.0)
-    _seg(ctx, (8.6, -1.5), (10.2, 2), .55, mix(skin, RIM, .5), outline=False)
-    if expr in ("smile", "shout", "angry") or mh > 2.5:
-        ctx.move_to(8.4, 4.4); ctx.curve_to(7.0, 6.0, 7.2, 7.5, 7.6, 8.5 + jaw * .4)
-        ctx.set_line_width(.6); _c(ctx, shade(skin, .5)); ctx.stroke()
     for ex, s in ((5.0, 1.0), (-.4, .8)):
         ey = -2.3
         if op <= .05:
@@ -110,21 +106,15 @@ def _head(ctx, cx, cy, R, kit, expr="neutral", mouth="X", ph=0.0, tilt=0.0):
             _circle(ctx, ex + .6 * s, ey + .1, pr, (.12, .07, .04), outline=False)
             _circle(ctx, ex + .95 * s, ey - .4, .35 * s, (1, 1, 1), outline=False)
             _seg(ctx, (ex - 2.3 * s, ey - h * .8), (ex + 2.3 * s, ey - h * .65), .9, OUTLINE, outline=False)
-            if expr == "smile":
-                _seg(ctx, (ex - 1.8 * s, ey + h + .4), (ex + 1.8 * s, ey + h + .2), .45, shade(skin, .5), outline=False)
         yi, yo = ey - 3.0 + bi * .7, ey - 3.2 + bo * .7
         xi, xo = (ex - 2.6, ex + 2.7) if s == 1 else (ex + 2.2 * s, ex - 2.4 * s)
         _poly(ctx, [(xi, yi + .2), (xo, yo), (xo, yo - 1.3), (xi, yi - 2.0)], HAIR, outline=False)
-    if expr in ("angry", "shout", "determined"):
-        _seg(ctx, (2.4, -6.2), (2.8, -4.2), .55, shade(skin, .5), outline=False)
     mx, my = 5.6, 7.2 + jaw * .35
     c = cu * 1.1
     if mh < .3:
         lw = 1.3 if mouth == "M" else .9
         ctx.move_to(mx - mw / 2, my - c); ctx.curve_to(mx - .6, my + .5 - c * .2, mx + .6, my + .5 - c * .2, mx + mw / 2, my - c * .8)
         ctx.set_line_width(lw); _c(ctx, shade(LIP, .55)); ctx.stroke()
-        if mouth == "M":
-            _seg(ctx, (mx - 1.2, my + 1.3), (mx + 1.2, my + 1.3), .7, shade(skin, .6), outline=False)
     else:
         ctx.move_to(mx - mw / 2, my - c)
         ctx.curve_to(mx - mw / 4, my - mh * .5, mx + mw / 4, my - mh * .5, mx + mw / 2, my - c * .8)
@@ -138,22 +128,12 @@ def _head(ctx, cx, cy, R, kit, expr="neutral", mouth="X", ph=0.0, tilt=0.0):
             _ell(ctx, mx, my + mh * .45, mw * .32, mh * .24, (.78, .34, .32), outline=False)
         ctx.restore()
         ctx.set_line_width(.9); _c(ctx, OUTLINE); ctx.stroke()
-        ctx.move_to(mx - mw / 2, my - c)
-        ctx.curve_to(mx - mw / 4, my - mh * .5, mx + mw / 4, my - mh * .5, mx + mw / 2, my - c * .8)
-        ctx.set_line_width(.8); _c(ctx, LIP); ctx.stroke()
-        ctx.move_to(mx - mw / 3, my + mh * .62); ctx.line_to(mx + mw / 3, my + mh * .62)
-        ctx.set_line_width(.6); _c(ctx, shade(LIP, .8)); ctx.stroke()
     _poly(ctx, [(4.0, 4.9), (7.6, 4.5), (9.6, 6.0), (9.4, 9.4 + jaw * .6), (8.4, 6.8), (6.6, 5.8), (4.6, 6.2),
                 (2.8, 9.0 + jaw * .6), (2.8, 5.8)], HAIR, outline=False)
     _poly(ctx, [(4.4, 10.2 + jaw), (7.4, 9.8 + jaw), (6.5, 14 + jaw), (5.2, 14.4 + jaw)], HAIR, outline=False)
     _poly(ctx, [(-8, -8.5), (9, -8.5), (3, -21), (-1.5, -21)], metal, lw=1.2)
     _poly(ctx, [(-8, -8.5), (-1, -8.5), (.5, -21), (-1.5, -21)], shade(metal, .68), outline=False)
     _seg(ctx, (6, -10), (2.6, -19.5), .9, mix(metal, RIM, .45), outline=False)
-    ctx.set_line_width(.5); _c(ctx, shade(metal, .55))
-    for i in range(4):
-        y = -11 - i * 2.6
-        ctx.move_to(-7 + i * 1.6, y); ctx.line_to(8 - i * 1.6, y)
-    ctx.stroke()
     _seg(ctx, (.8, -21), (.8, -24.5), 1.0, IRON)
     sw = math.sin(TAU * ph) * 1.4
     _poly(ctx, [(.8, -24.5), (-1.5 + sw, -23), (-3.8 + sw, -18), (-.8, -21.5)], SIG, lw=.8)
@@ -178,13 +158,11 @@ def _saber(ctx, hand, ang):
 def _bowcase(ctx, hip):
     x, y = hip[0] - 12, hip[1] - 4
     _poly(ctx, [(x, y), (x - 8, y + 6), (x - 18, y + 30), (x - 6, y + 32), (x + 3, y + 8)], (.42, .26, .14), lw=1.5)
-    _seg(ctx, (x - 3, y + 2), (x - 14, y + 26), 1, (.8, .62, .2), outline=False)
     ctx.move_to(x - 2, y + 2); ctx.curve_to(x - 14, y - 8, x - 20, y + 10, x - 14, y + 26)
     ctx.set_line_width(3.4); _c(ctx, OUTLINE); ctx.stroke_preserve(); ctx.set_line_width(2); _c(ctx, (.5, .33, .16)); ctx.stroke()
 
 
 def _lamellar(ctx, x0, y0, rows, cols, w, h, armor):
-    """vảy giáp: tô theo cột (1 lần fill/cột), viền và ánh sáng vẽ gộp -> nhanh."""
     for cc in range(cols):
         lit = cc / max(1, cols - 1)
         _c(ctx, mix(shade(armor, .7), mix(armor, IRON, .4), lit))
@@ -195,11 +173,6 @@ def _lamellar(ctx, x0, y0, rows, cols, w, h, armor):
         for cc in range(cols):
             ctx.rectangle(x0 + cc * w + (r % 2) * w * .35, y0 + r * h, w * .85, h * .9)
     ctx.set_line_width(.5); _c(ctx, OUTLINE); ctx.stroke()
-    for r in range(rows):
-        for cc in range(cols):
-            x = x0 + cc * w + (r % 2) * w * .35 + w * .7; y = y0 + r * h
-            ctx.move_to(x, y + 1); ctx.line_to(x, y + h * .6)
-    _c(ctx, mix(armor, RIM, .3)); ctx.stroke()
 
 
 def _full(ctx, kit, anim, ph, expr, mouth):
@@ -262,7 +235,6 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     _circle(ctx, 4, -1, 2.2, (.82, .65, .22), lw=.8)
     _poly(ctx, [(-14, 1), (-1, 1), (-3, 20), (-16, 18)], shade(armor, .72), lw=1.4)
     _poly(ctx, [(1, 1), (14, 1), (16, 18), (3, 20)], armor, lw=1.4)
-    _seg(ctx, (-15, 17), (-3, 19), 1.4, shade(trim, .7), outline=False)
     _seg(ctx, (3, 19), (15, 17), 1.4, trim, outline=False)
     ctx.restore()
     leg(p["legF"], shade(cloth, .7))
@@ -275,12 +247,12 @@ def _full(ctx, kit, anim, ph, expr, mouth):
 
 
 def _bust_arm(ctx, s, e, h, cloth, armor, trim, skin, fist):
-    _limb(ctx, s, e, 17, cloth)
-    _limb(ctx, e, h, 14, shade(armor, .9))
+    _limb(ctx, s, e, 15, cloth)
+    _limb(ctx, e, h, 12, shade(armor, .9))
     d = (h[0] - e[0], h[1] - e[1]); L = math.hypot(*d) or 1; d = (d[0] / L, d[1] / L)
     b = (h[0] - d[0] * 9, h[1] - d[1] * 9)
-    _seg(ctx, (b[0] - d[1] * 8, b[1] + d[0] * 8), (b[0] + d[1] * 8, b[1] - d[0] * 8), 3, trim)
-    _hand(ctx, h[0], h[1], 8.5, skin, fist, lw=1.5)
+    _seg(ctx, (b[0] - d[1] * 7, b[1] + d[0] * 7), (b[0] + d[1] * 7, b[1] - d[0] * 7), 3, trim)
+    _hand(ctx, h[0], h[1], 8, skin, fist, lw=1.5)
 
 
 def _bust(ctx, kit, ph, expr, mouth):
@@ -290,41 +262,40 @@ def _bust(ctx, kit, ph, expr, mouth):
     skin = mix(hex2rgb(kit.get("mau_da", "#C9A27A")), (.55, .33, .18), .28)
     br = 1.2 * math.sin(TAU * ph)
     lean = {"shout": 5, "angry": 3, "fear": -5, "sad": -2}.get(expr, 0)
-    ctx.save(); ctx.translate(0, br * .5)
-    _ell(ctx, -10, 82, 80, 7, (0, 0, 0), outline=False, a=.22)
-    _poly(ctx, [(-72, 80), (-62, -16), (-30, -40), (40, -40), (66, -12), (72, 80)], shade(SIG, .82), lw=2.5)
-    _poly(ctx, [(-72, 80), (-62, -16), (-40, -34), (-46, 80)], shade(SIG, .55), outline=False)
+    ctx.save(); ctx.scale(.72, .72); ctx.translate(0, br * .5)
+    _ell(ctx, -10, 82, 76, 7, (0, 0, 0), outline=False, a=.22)
+    _poly(ctx, [(-68, 80), (-58, -16), (-30, -40), (40, -40), (62, -12), (68, 80)], shade(SIG, .82), lw=2.5)
+    _poly(ctx, [(-68, 80), (-58, -16), (-40, -34), (-46, 80)], shade(SIG, .55), outline=False)
     _poly(ctx, [(-50, 80), (-46, -24), (-20, -36), (26, -36), (50, -22), (54, 80)], cloth, lw=2.5)
     _poly(ctx, [(-36, 80), (-34, -14), (36, -14), (40, 80)], armor, lw=2)
     _lamellar(ctx, -34, -12, 8, 7, 10.2, 11, armor)
     ctx.set_source_rgba(.04, .02, .02, .3)
     ctx.move_to(-50, 80); ctx.line_to(-46, -24); ctx.line_to(-20, -36); ctx.line_to(-8, -36); ctx.line_to(-14, 80)
     ctx.close_path(); ctx.fill()
-    _seg(ctx, (51, -20), (54, 78), 2, mix(cloth, RIM, .4), outline=False)
     _poly(ctx, [(-22, -36), (-8, -14), (8, -14), (24, -36), (12, -38), (0, -22), (-10, -38)], trim, lw=1.5)
-    _ell(ctx, 2, -30, 18, 6, (0, 0, 0), outline=False, a=.25)          # bóng cằm đổ cổ áo
+    _ell(ctx, 2, -30, 18, 6, (0, 0, 0), outline=False, a=.25)
     _circle(ctx, 4, 22, 11, (.72, .55, .25), lw=1.8)
     _circle(ctx, 7, 19, 4, (.95, .85, .55), outline=False)
-    _poly(ctx, [(-66, -10), (-44, -32), (-28, -24), (-36, 4), (-60, 10)], shade(mix(armor, IRON, .3), .72), lw=2)
-    _poly(ctx, [(64, -8), (46, -30), (30, -24), (38, 6), (62, 12)], mix(armor, IRON, .3), lw=2)
-    _seg(ctx, (47, -28), (63, -9), 1.5, RIM, outline=False)
-    _seg(ctx, (38, 5), (62, 11), 2.5, trim, outline=False)
-    _head(ctx, 2 + lean, -64 + br * .3 + (3 if expr == "sad" else 0), 24.0, kit, expr, mouth, ph)
     k = math.sin(TAU * ph * 2)
-    if expr == "shout":        # giơ nắm đấm ra lệnh
-        _bust_arm(ctx, (48, -14), (70, 18), (66, -26 + 4 * k), cloth, armor, trim, skin, True)
-    elif expr == "angry":      # nắm đấm nện trước ngực
-        _bust_arm(ctx, (48, -14), (66, 34), (34, 12 + 3 * k), cloth, armor, trim, skin, True)
-    elif expr == "fear":       # bàn tay xòe che chắn
-        _bust_arm(ctx, (46, -12), (60, 30), (44, -20 + 2 * k), cloth, armor, trim, skin, False)
-    elif expr == "sad":        # tay ôm ngực
-        _bust_arm(ctx, (46, -12), (52, 40), (16, 34), cloth, armor, trim, skin, False)
+    S = (46, -14)
+    if expr == "shout":
+        _bust_arm(ctx, S, (62, 14), (58, -26 + 4 * k), cloth, armor, trim, skin, True)
+    elif expr == "angry":
+        _bust_arm(ctx, S, (58, 32), (32, 14 + 3 * k), cloth, armor, trim, skin, True)
+    elif expr == "fear":
+        _bust_arm(ctx, S, (56, 24), (46, -8 + 2 * k), cloth, armor, trim, skin, False)
+    elif expr == "sad":
+        _bust_arm(ctx, S, (50, 38), (16, 32), cloth, armor, trim, skin, False)
+    _poly(ctx, [(-62, -10), (-44, -32), (-28, -24), (-36, 4), (-56, 10)], shade(mix(armor, IRON, .3), .72), lw=2)
+    _poly(ctx, [(60, -8), (44, -30), (30, -24), (38, 6), (58, 12)], mix(armor, IRON, .3), lw=2)
+    _seg(ctx, (45, -28), (59, -9), 1.5, RIM, outline=False)
+    _seg(ctx, (38, 5), (58, 11), 2.5, trim, outline=False)
+    _head(ctx, 2 + lean, -64 + br * .3 + (3 if expr == "sad" else 0), 24.0, kit, expr, mouth, ph)
     ctx.restore()
 
 
 def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
-    """view="full": toàn thân, gốc ở điểm chạm đất, quay phải, 100 = 1,8 m.
-       view="bust": nửa người, gốc giữa ngực, đầu cao ~60 đơn vị."""
+    """view="full": toàn thân, gốc ở điểm chạm đất; view="bust": nửa người, gốc giữa ngực."""
     kit = kit or {}
     ph = ph % 1.0
     ctx.save(); ctx.set_line_join(1)
