@@ -992,8 +992,8 @@
  "NV108": {
   "kind": "characters",
   "ten": "Ngột Lương Hợp Thai",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 7,
@@ -1812,8 +1812,8 @@
  "CV03": {
   "kind": "animals",
   "ten": "Voi trắng Bà Triệu",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Hình thể, trang phục": 5,
    "Chuyển động cơ thể": 6,
@@ -1904,8 +1904,8 @@
  "CV07": {
   "kind": "animals",
   "ten": "Ngựa Mông Cổ",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Hình thể, trang phục": 6,
    "Chuyển động cơ thể": 5,
@@ -2893,8 +2893,8 @@
  "V25": {
   "kind": "props",
   "ten": "Cọc gỗ bịt sắt",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 6,
   "scores": {
    "Nội thất, đạo cụ": 6,
    "Ánh sáng, bóng đổ": 6
@@ -3369,7 +3369,7 @@
   "kind": "props",
   "ten": "Loa truyền",
   "ok": true,
-  "nguong": 6,
+  "nguong": 7,
   "scores": {
    "Nội thất, đạo cụ": 7,
    "Ánh sáng, bóng đổ": 7
@@ -3790,8 +3790,8 @@
  "NV006": {
   "kind": "characters",
   "ten": "Rùa vàng Kim Quy",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -3862,8 +3862,8 @@
  "NV003": {
   "kind": "characters",
   "ten": "Mỵ Châu",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -4344,8 +4344,8 @@
  "NV027": {
   "kind": "characters",
   "ten": "Phạm Tu",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -4819,8 +4819,8 @@
  "NV046": {
   "kind": "characters",
   "ten": "Khúc Thừa Mỹ",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -5029,8 +5029,8 @@
  "NV051": {
   "kind": "characters",
   "ten": "Lý Tiến",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -5334,8 +5334,8 @@
  "NV068": {
   "kind": "characters",
   "ten": "Lưu Trừng",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 5,
@@ -5979,8 +5979,8 @@
  "NV098": {
   "kind": "characters",
   "ten": "Phạm Ngũ Lão",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -6599,8 +6599,8 @@
  "NV124": {
   "kind": "characters",
   "ten": "Hồ Hán Thương",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -6922,8 +6922,8 @@
  "NV149": {
   "kind": "characters",
   "ten": "Lưu Nhân Chú",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Khuôn mặt nhân vật": 6,
    "Hình thể, trang phục": 6,
@@ -7138,8 +7138,8 @@
  "NV151": {
   "kind": "characters",
   "ten": "Đinh Liệt",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 7,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 7,
@@ -7826,8 +7826,8 @@
  "NV187": {
   "kind": "characters",
   "ten": "Nguyễn Ánh",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 6,
   "scores": {
    "Khuôn mặt nhân vật": 7,
    "Hình thể, trang phục": 6,
@@ -8860,8 +8860,8 @@
  "BC33": {
   "kind": "settings",
   "ten": "Đền Trương Hống – Trương Hát (đêm)",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9194,8 +9194,8 @@
  "BC44": {
   "kind": "settings",
   "ten": "Tây Kết",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Kiến trúc phim trường": 6,
    "Cây cối, thiên nhiên": 6,
@@ -9620,8 +9620,8 @@
  "BC63": {
   "kind": "settings",
   "ten": "Ải Chi Lăng – núi Mã Yên",
-  "ok": false,
-  "nguong": null,
+  "ok": true,
+  "nguong": 5,
   "scores": {
    "Kiến trúc phim trường": 5,
    "Cây cối, thiên nhiên": 5,
