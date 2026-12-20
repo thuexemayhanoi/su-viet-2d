@@ -1,0 +1,336 @@
+{
+  "id": "T07",
+  "asset_ids": [
+    "BC12",
+    "CV01",
+    "K03",
+    "K05",
+    "NV021",
+    "NV022",
+    "NV024"
+  ],
+  "sources": [
+    "S05",
+    "S10"
+  ],
+  "context": "Năm 248 tại Cửu Chân, Bà Triệu và Triệu Quốc Đạt lãnh đạo phong trào chống nhà Ngô. Nguồn xác nhận thắng lợi ban đầu, không đồng nhất về cái chết của Quốc Đạt.",
+  "outcome": "Các lực lượng nổi dậy giành thắng lợi ở nhiều nơi, khiến chính quyền Đông Ngô phải tổ chức phản công, dẫn tới T08.",
+  "historical_limits": "Không xác quyết trận riêng, quân số, voi cụ thể hay lời hiệu triệu nguyên văn. Nguồn S05 nói Triệu Quốc Đạt tử trận, S10 nói lâm bệnh; không dựng nguyên nhân mất.",
+  "pronunciation": "Triệu Thị Trinh; Triệu Quốc Đạt; Cửu Chân; Đông Ngô; năm hai trăm bốn mươi tám.",
+  "issues": [
+    "Hai bài tổng hợp khác nhau về cái chết Triệu Quốc Đạt; giữ trung tính cho P05.",
+    "Cảnh đời sống và đối thoại chưa có adapter."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Hai nguồn cơ quan văn hóa cùng xác nhận Cửu Chân 248, khác về Quốc Đạt được nêu."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ nhịp sinh hoạt, tập hợp đến trách nhiệm khi quyền lực thay đổi."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Gọi đúng Đông Ngô, năm 248 và không tuyệt đối hóa hình tượng voi."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Quốc Đạt và Bà Triệu trao đổi về dân, nghĩa binh có tiếng nói."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Sườn núi rộng, cận vải, voi biểu tượng, khép vào ánh lửa."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Giữ cờ và nhân vật P05, dẫn đến phản công Lục Dận."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "BC12 và mã khớp, hội thoại chưa có engine."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, chưa đọc thử."
+    }
+  },
+  "minutes": 8,
+  "title": "Đánh chiếm Cửu Chân",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P05",
+  "engine_id": "T07",
+  "engine_file": "battles/T07_danh_chiem_cuu_chan.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV021",
+    "tuong_A_NV022"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T07-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng ấm trên sườn núi",
+      "beats": [
+        "Người mang nông cụ trong hình làng tượng trưng",
+        "Chữ Cửu Chân, 248",
+        "Nhịp hình chuyển từ ruộng sang núi"
+      ],
+      "audio_direction": "Tiếng cuốc, chim xa, đàn dây",
+      "lines": [
+        {
+          "start": 5,
+          "end": 28,
+          "speaker": "Ngọc Linh",
+          "text": "Năm hai trăm bốn mươi tám, Cửu Chân là một địa bàn của cuộc nổi dậy chống sự cai trị của nhà Ngô. Người đời nhớ đến Triệu Thị Trinh, tức Bà Triệu, cùng anh là Triệu Quốc Đạt. Những vùng quê ấy đã trở thành nơi lưu giữ nhiều câu chuyện về cuộc khởi nghĩa.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T07-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC12",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng xiên qua vai áo",
+      "beats": [
+        "Quốc Đạt nghe nghĩa binh trình bày",
+        "Bà Triệu bước vào khung",
+        "Hai anh em hướng mắt xuống làng"
+      ],
+      "audio_direction": "Gió núi, nhạc dịu",
+      "lines": [
+        {
+          "start": 65,
+          "end": 76,
+          "speaker": "NV024",
+          "text": "Những nhà ở phía dưới nhờ chúng tôi nói thay điều họ lo lắng. Nhiều người chỉ muốn được sống yên trên ruộng mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 81,
+          "end": 86,
+          "speaker": "NV021",
+          "text": "Vậy hãy nghe họ trước khi nói chuyện lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 91,
+          "end": 100,
+          "speaker": "NV022",
+          "text": "Em nói phải. Việc chúng ta chọn làm sẽ ảnh hưởng đến rất nhiều người, không riêng anh em mình.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T07-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC12",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Sáng mềm trên bàn tay nhuốm đất",
+      "beats": [
+        "Nghĩa binh trao một mảnh vải",
+        "Bà Triệu vỗ nhẹ vai người mệt",
+        "Cận gương mặt cô rồi chuyển ra trời"
+      ],
+      "audio_direction": "Trống tay từng nhịp",
+      "lines": [
+        {
+          "start": 125,
+          "end": 130,
+          "speaker": "NV024",
+          "text": "Tôi chưa từng đứng giữa nhiều người như hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 135,
+          "end": 144,
+          "speaker": "NV021",
+          "text": "Ngươi không cần làm ra vẻ mình không sợ. Cứ nhớ điều muốn bảo vệ và giữ lòng thành thực.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 153,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi muốn quê nhà được yên!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158,
+          "end": 163,
+          "speaker": "NV021",
+          "text": "Điều ấy đáng để chúng ta cùng đứng lên.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T07-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC12",
+      "camera": "low",
+      "label": "tradition",
+      "light": "Viền vàng trên hình voi, nền cây sâu",
+      "beats": [
+        "Hình voi cách điệu đi qua, chữ hình tượng dân gian",
+        "Lá cờ phất chậm",
+        "Bà Triệu đứng trong khung tượng trưng, không xác định một đội voi lịch sử"
+      ],
+      "audio_direction": "Trống ấm, tiếng voi xa, hạ nền",
+      "lines": [
+        {
+          "start": 185,
+          "end": 209,
+          "speaker": "Ngọc Linh",
+          "text": "Hình tượng Bà Triệu trên lưng voi được gìn giữ qua nhiều thế hệ. Ở đây, voi và màu áo là cách thể hiện nghệ thuật của bộ phim. Hình tượng ấy giúp ta nhận ra nhân vật, còn số lượng hoặc sự hiện diện của từng con trong một trận không có căn cứ để khẳng định.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T07-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng rõ, màu xa dịu",
+      "beats": [
+        "Các thành ấp biểu tượng thay đổi màu",
+        "Người làng bước ra từ hai phía",
+        "Cắt từ màn rộng về cờ nghĩa quân"
+      ],
+      "audio_direction": "Trống tăng rồi dừng",
+      "lines": [
+        {
+          "start": 245,
+          "end": 270,
+          "speaker": "Ngọc Linh",
+          "text": "Các tư liệu tổng hợp ghi những thắng lợi ban đầu của phong trào tại Cửu Chân. Sức hưởng ứng làm cuộc khởi nghĩa trở thành thử thách lớn đối với bộ máy cai trị. Do chưa có ghi chép chi tiết của từng cuộc đụng độ, cảnh này dùng hình ảnh khái quát để thể hiện sự thay đổi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T07-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC12",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh phản sáng trên mái nhà",
+      "beats": [
+        "Nghĩa binh trở về gặp dân",
+        "Bà Triệu nghe họ trình bày",
+        "Máy giữ nét mặt người dân bớt lo"
+      ],
+      "audio_direction": "Nhạc vui nhẹ, tiếng người xa",
+      "lines": [
+        {
+          "start": 305,
+          "end": 310,
+          "speaker": "NV024",
+          "text": "Mọi người đã lại dám bước ra đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 315,
+          "end": 326,
+          "speaker": "NV021",
+          "text": "Niềm vui của họ nhắc chúng ta còn nhiều việc phải làm. Ai mệt hãy nghỉ, ai còn sức hãy giúp sửa chỗ ở bị hư.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 331,
+          "end": 334,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi xin cùng làm!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 339,
+          "end": 345,
+          "speaker": "NV021",
+          "text": "Thắng lợi chỉ đáng quý khi cuộc sống người dân tốt hơn.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T07-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC12",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Ánh chiều thấp, bóng ghế trống",
+      "beats": [
+        "Một chỗ ngồi trống tượng trưng Quốc Đạt",
+        "Nghĩa binh đặt vải lên ghế",
+        "Bà Triệu lắng lại, không diễn chết"
+      ],
+      "audio_direction": "Nhạc trầm, gió",
+      "lines": [
+        {
+          "start": 365,
+          "end": 386,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn kể khác nhau về việc Triệu Quốc Đạt mất. Chúng ta chỉ có thể nói rằng Bà Triệu tiếp tục lãnh đạo phong trào. Không có căn cứ chắc để dựng cách ông qua đời. Khoảng trống trong khung là lời tưởng nhớ một người đồng hành đã không còn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T07-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC12",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều tàn nhưng đường chân trời còn sáng",
+      "beats": [
+        "Cờ nghĩa quân trên nền núi",
+        "Chuyển sang hình mây đậm tượng trưng sức ép Ngô",
+        "Tiêu đề kết, vệt ánh sáng hẹp"
+      ],
+      "audio_direction": "Nhạc chuyển giọng, trống xa",
+      "lines": [
+        {
+          "start": 425,
+          "end": 444,
+          "speaker": "Ngọc Linh",
+          "text": "Phong trào lớn lên khiến nhà Ngô phải điều người có chức quyền đến đàn áp. Lục Dận là nhân vật được các nguồn nhắc đến trong cuộc phản công ấy. Cuộc khởi nghĩa tại Cửu Chân sắp bước qua một giai đoạn rất khác.",
+          "label": "narration"
+        },
+        {
+          "start": 449,
+          "end": 457,
+          "speaker": "NV021",
+          "text": "Chúng ta hãy nhớ những lời mình đã nói với người dân khi ngày mai đến.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    }
+  ]
+}

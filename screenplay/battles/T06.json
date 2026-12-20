@@ -1,0 +1,372 @@
+{
+  "id": "T06",
+  "asset_ids": [
+    "BC10",
+    "K03",
+    "K04",
+    "NV008",
+    "NV009",
+    "NV013"
+  ],
+  "sources": [
+    "S03",
+    "S04",
+    "S08",
+    "S09"
+  ],
+  "context": "Sau Lãng Bạc, kháng chiến tiếp tục ở Cấm Khê trong giai đoạn 42–43. Sử liệu chép thất bại của Hai Bà, nhưng khác nhau khi kể những giờ phút cuối.",
+  "outcome": "Quyền tự chủ dưới Trưng Vương chấm dứt năm 43; sự tưởng niệm Hai Bà trở thành ký ức lâu dài.",
+  "historical_limits": "Không xác quyết Cấm Khê ở vị trí hiện đại cụ thể. S09 chép hai bà mất năm 43, S04 kể kết cục tại Hát Môn; không diễn hành động tự hại hay coi dị bản là chứng cứ duy nhất.",
+  "pronunciation": "Cấm Khê; Hát Môn; Trưng Vương; Trưng Trắc; Trưng Nhị; năm bốn mươi ba.",
+  "issues": [
+    "Cần đánh dấu dị bản kết cục ngay trong phim và thống nhất địa danh với P04.",
+    "Khung engine mặc định cho phe Hán rút; cần sửa sau duyệt, không dùng để dựng phim."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S08/S09 và S04 cùng xác nhận thất bại 42–43; địa danh và chi tiết kết cục giữ thận trọng."
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Khoảnh khắc trời sáng ở cuối đối chiếu bầu nước, nhịp gió từ Lãng Bạc; bi kịch nhìn từ cộng đồng."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Tách sự kiện, dị bản và tưởng niệm; không lãng mạn hóa cái chết."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Hai chị em nói về an nguy dân và quyền tự chủ, không bịa lời cuối thực."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Lớp rừng, bàn tay, bóng mờ và cảnh kết có chủ ý."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối bầu nước và cờ từ T05, giữ NV008/009."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Mã đúng nhưng kết quả mặc định và cảnh thoại chưa tương thích."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "10 cảnh 600 giây; chưa có đọc thử."
+    }
+  },
+  "minutes": 10,
+  "title": "Cấm Khê",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P04",
+  "engine_id": "T06",
+  "engine_file": "battles/T06_cam_khe.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV008",
+    "tuong_A_NV009",
+    "tuong_B_NV013"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T06-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC10",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng âm u, tầng lá có sương",
+      "beats": [
+        "Mở cảnh rừng sau cuộc thua ở Lãng Bạc",
+        "Cờ Trưng thấp trong khung rộng",
+        "Chữ Cấm Khê, giai đoạn 42–43"
+      ],
+      "audio_direction": "Tiếng nước nhỏ và gió, trống đã xa",
+      "lines": [
+        {
+          "start": 5,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thất bại tại Lãng Bạc, lực lượng Trưng Vương bước vào một giai đoạn kháng chiến khó khăn. Toàn thư ghi việc tiếp tục chống lại sức ép của Đông Hán ở Cấm Khê. Tư liệu hiện có không cho phép xác định chính xác toàn bộ địa hình, vì vậy rừng trong cảnh chỉ là ước lệ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T06-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC10",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh trời giữa hai tán lá",
+      "beats": [
+        "Bầu nước gợi lại cảnh Lãng Bạc",
+        "Trưng Nhị nhận lấy mảnh vải đã ướt",
+        "Chị em ngồi gần nhóm người im lặng"
+      ],
+      "audio_direction": "Tiếng giọt nước, nền dây mảnh",
+      "lines": [
+        {
+          "start": 65,
+          "end": 74,
+          "speaker": "NV009",
+          "text": "Em nhớ buổi ấy khi cờ được dựng lên ở Mê Linh, mọi người nói cười suốt cả ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 79,
+          "end": 88,
+          "speaker": "NV008",
+          "text": "Chị cũng nhớ. Khi ấy ta đã thấy cuộc sống tự do có thể đem lại niềm vui thế nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 99,
+          "speaker": "NV009",
+          "text": "Những người đã tin ta bây giờ đều đang mỏi mệt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 104,
+          "end": 107,
+          "speaker": "NV008",
+          "text": "Ta sẽ lắng nghe họ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T06-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC10",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh phản ấm nhỏ trên nền rừng tối",
+      "beats": [
+        "Nhóm người vá áo nghỉ ngơi",
+        "Người cầm cờ khẽ lên tiếng",
+        "Trưng Trắc nhận mảnh vải, động tác chậm"
+      ],
+      "audio_direction": "Tiếng vải, nhạc ngừng dưới lời",
+      "lines": [
+        {
+          "start": 125,
+          "end": 131,
+          "speaker": "Quân lính",
+          "text": "Thưa Vương, nhiều người đang lo cho thân nhân ở nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 145,
+          "speaker": "NV008",
+          "text": "Ta hiểu. Hãy nói với mọi người rằng sự sợ hãi và nhớ nhà không làm họ kém can đảm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 150,
+          "end": 158,
+          "speaker": "NV009",
+          "text": "Chị em ta luôn mang theo ký ức về quê hương. Chúng ta hãy giúp nhau giữ sức.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T06-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC10",
+      "camera": "high",
+      "label": "historical",
+      "light": "Khói sương bạc, đường nét xa nhòe",
+      "beats": [
+        "Tượng trưng sức ép đối phương bằng màu K04 ở lớp xa",
+        "Lớp cây che hình giao tranh",
+        "Tắt tiếng trống, trở về cảnh người nghỉ"
+      ],
+      "audio_direction": "Nhịp trống từng hồi, tiếng lá",
+      "lines": [
+        {
+          "start": 185,
+          "end": 210,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến kéo dài sang năm bốn mươi ba. Tương quan lực lượng trở nên bất lợi cho chính quyền vừa mới dựng nên. Cảnh phim không lấy suy đoán làm trận đồ. Những bóng người xa và chuyển động của cờ thể hiện sức ép ngày càng nặng nề, không xác định địa điểm hoặc giờ giao chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T06-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC10",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Vùng sáng nhỏ trên mặt chị em",
+      "beats": [
+        "Trưng Nhị nhìn mảnh vải",
+        "Trưng Trắc khẽ gỡ đất trên mép áo",
+        "Một khoảng im dài khi cả hai nghe gió"
+      ],
+      "audio_direction": "Không nhạc trong hai nhịp thoại",
+      "lines": [
+        {
+          "start": 245,
+          "end": 253,
+          "speaker": "NV009",
+          "text": "Nếu ngày mai có người hỏi chúng ta đã làm được gì, chị sẽ trả lời ra sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 258,
+          "end": 271,
+          "speaker": "NV008",
+          "text": "Ta sẽ nhớ rằng có một thời mọi người đã dám tự quyết định việc của mình. Điều ấy là của họ, của tất cả những người đã góp sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 281,
+          "speaker": "NV009",
+          "text": "Em muốn họ còn nhớ quãng thời gian đó.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T06-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC10",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây thấp, lá rừng dần tối",
+      "beats": [
+        "Cờ hai phía thoáng qua trong khung xa",
+        "Máy rời xa xung đột về những mái nhà tưởng tượng",
+        "Dòng chữ năm 43, giảm nhịp"
+      ],
+      "audio_direction": "Trống đứt đoạn rồi im",
+      "lines": [
+        {
+          "start": 305,
+          "end": 327,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm bốn mươi ba, cuộc kháng chiến của Hai Bà Trưng thất bại. Chính quyền Đông Hán trở lại. Sự kiện lịch sử ấy khác với những cảnh cụ thể được kể trong truyền thuyết. Chúng ta không biết mọi lời nói và quyết định của Hai Bà trong thời điểm cuối cùng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T06-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC10",
+      "camera": "medium",
+      "label": "uncertain",
+      "light": "Ánh trắng mờ, xóa dần phông",
+      "beats": [
+        "Hai cột chữ ngắn phân biệt Toàn thư và câu chuyện Hát Môn",
+        "Hình nước cách điệu, không có hành vi tự hại",
+        "Vùng hình tan dần sang đèn tưởng niệm"
+      ],
+      "audio_direction": "Sóng nước ước lệ, im lặng",
+      "lines": [
+        {
+          "start": 365,
+          "end": 386,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép Hai Bà đã mất trong năm ấy. Trong ký ức dân gian và nhiều bài kể, đoạn kết gắn với dòng Hát. Những cách kể không hoàn toàn đồng nhất. Vì vậy chúng ta dừng ở lòng thương tiếc, không diễn lại điều chưa thể xác định.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T06-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC10",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh đèn ấm, mặt người không còn trong khung",
+      "beats": [
+        "Mảnh cờ được người dân gấp đặt cạnh bình nước",
+        "Một bàn tay đặt thêm cành lá",
+        "Gió lay sợi vải, không hiện cảnh chết"
+      ],
+      "audio_direction": "Tiếng vải, nhạc rất nhẹ",
+      "lines": [
+        {
+          "start": 425,
+          "end": 449,
+          "speaker": "Ngọc Linh",
+          "text": "Sự mất mát của những người đã tham gia cuộc khởi nghĩa không thể chỉ đo bằng một chiến thắng hay thất bại. Nhiều cộng đồng đã góp sức và sau đó phải tiếp tục sống trong hoàn cảnh đổi khác. Trong cảnh tưởng niệm này, lá cờ được gấp lại như một dấu hiệu của ký ức.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T06-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC10",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Sáng từ từ trở lại, nền màu trung tính",
+      "beats": [
+        "Dòng năm 40 và 43 đặt hai đầu màn",
+        "Hình tượng hai chị em hiện trong khung tưởng niệm",
+        "Chuyển sang hình người dân qua các thế hệ"
+      ],
+      "audio_direction": "Sáo trầm chuyển sáng",
+      "lines": [
+        {
+          "start": 485,
+          "end": 511,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc khởi nghĩa đã lập nên một chính quyền tự chủ trong thời gian ngắn ngủi. Vai trò của Trưng Trắc và Trưng Nhị trở thành bằng chứng lịch sử về khả năng lãnh đạo của phụ nữ. Việc người đời lập đền thờ và gìn giữ truyền thống tưởng niệm cho thấy câu chuyện ấy không kết thúc khi quyền lực lại đổi chủ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T06-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC10",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời hửng trên rừng, ánh dần cao",
+      "beats": [
+        "Máy giữ đường chân trời",
+        "Các chữ Mê Linh, Lãng Bạc, Cấm Khê nối bằng khoảng trống",
+        "Tiêu đề kết rồi chuyển cánh đồng Cửu Chân tượng trưng"
+      ],
+      "audio_direction": "Nhạc kết không kèn chiến thắng",
+      "lines": [
+        {
+          "start": 545,
+          "end": 568,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi năm bốn mươi và thất bại năm bốn mươi ba cùng thuộc về lịch sử. Qua những thế kỷ sau đó, khát vọng tự chủ lại được tiếp nối. Năm hai trăm bốn mươi tám, ở Cửu Chân, một người phụ nữ khác sẽ trở thành gương mặt của cuộc nổi dậy chống nhà Ngô.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "T10",
+  "asset_ids": [
+    "BC14",
+    "K06",
+    "NV025",
+    "NV027"
+  ],
+  "sources": [
+    "S07",
+    "S12",
+    "S13"
+  ],
+  "context": "Năm 543, trước khi Vạn Xuân ra đời, Phạm Tu được Lý Bí cử chống Lâm Ấp tại Cửu Đức sau xung đột ở Nhật Nam. Bible ghi nhầm đối phương thành Lương.",
+  "outcome": "Theo Toàn thư và Việt Nam sử lược, lực lượng Phạm Tu thắng ở Cửu Đức. Sự kiện diễn ra trước quốc hiệu Vạn Xuân năm 544.",
+  "historical_limits": "Giữ T10 nhưng tên và đối phương cần sửa trong Excel sau xác minh. BC14 vốn gắn cửa sông Tô Lịch; chỉ dùng nền trung tính ước lệ, chưa xác nhận phù hợp Cửu Đức. Không dùng K07 của nhà Lương cho Lâm Ấp; phía Lâm Ấp chưa xác định kit tương thích. Không khẳng định trang phục, quân số, kế đánh hay lời nói lịch sử.",
+  "pronunciation": "Phạm Tu; Lý Bí; Lâm Ấp; Nhật Nam; Cửu Đức; năm năm trăm bốn mươi ba.",
+  "issues": [
+    "Bắt buộc chỉnh Excel T10 từ đối phương Lương thành Lâm Ấp, kết quả trước quốc hiệu Vạn Xuân; giữ ID và thời lượng.",
+    "Chưa có kit và bối cảnh Cửu Đức đã kiểm, BC14 chỉ lớp trung tính. Không dùng K07 hoặc dựng trận."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S12/S13 đều chép Phạm Tu đánh Lâm Ấp tại Cửu Đức 543; S07 xác nhận độc lập bài tổng hợp."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Thử thách miền nam ngay sau thành công Long Biên, gắn trách nhiệm bảo vệ dân."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích khác biệt đối phương, không nhầm quốc hiệu hay khẳng định vị trí hiện đại."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Lý Bí, Phạm Tu trao đổi lo lắng dân, có lời quân lính hư cấu."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồ họa địa danh, bóng đám đông, cận người nghỉ và kết."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối T09 và năm 544; không gán nhầm K07 cho Lâm Ấp."
+    },
+    "integration": {
+      "score": 5,
+      "evidence": "Sai tên, đối phương và bối cảnh Bible, thiếu kit phù hợp; chặn tích hợp."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "600 giây có mô tả và cue, chưa đọc."
+    }
+  },
+  "minutes": 10,
+  "title": "Phạm Tu đánh quân Lương",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P06",
+  "engine_id": "T10",
+  "engine_file": "battles/T10_pham_tu_danh_quan_luong.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV027"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T10-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng trung tính, nền trơn không nhận diện Tô Lịch",
+      "beats": [
+        "Đồ họa chữ Nhật Nam và Cửu Đức",
+        "Chuyển từ hình Long Biên trong T09 sang nền mới",
+        "Chữ năm 543"
+      ],
+      "audio_direction": "Nhạc chuyển, tiếng gió nhẹ",
+      "lines": [
+        {
+          "start": 5,
+          "end": 30,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi ba, sau bước thắng lợi ở Long Biên, chính quyền của Lý Bí phải đối mặt với một cuộc xung đột khác. Theo Đại Việt sử ký toàn thư và Việt Nam sử lược, đối phương ở đây là Lâm Ấp. Sự kiện xảy ra tại miền phía nam, trước khi có quốc hiệu Vạn Xuân.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T10-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm trên mặt, phần nền làm mờ",
+      "beats": [
+        "Phạm Tu nghe Lý Bí",
+        "Hai người nhìn bản đồ chỉ có tên vùng",
+        "Máy đi từ bản đồ sang gương mặt"
+      ],
+      "audio_direction": "Nhạc nhỏ, giấy vải chạm bàn",
+      "lines": [
+        {
+          "start": 65,
+          "end": 75,
+          "speaker": "NV025",
+          "text": "Ở phía nam lại có tin khiến người dân bất an. Họ mới hy vọng những ngày tháng cũ sẽ đổi khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 80,
+          "end": 90,
+          "speaker": "NV027",
+          "text": "Tôi đã nghe tin ấy. Điều cần nhớ là nơi đó cũng có những gia đình đang đợi tin yên ổn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 95,
+          "end": 99,
+          "speaker": "NV025",
+          "text": "Ta giao việc này cho ông.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T10-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh viền sáng trên mặt người",
+      "beats": [
+        "Phạm Tu nhìn nhóm người mới gặp",
+        "Người lính đặt vật dụng cá nhân xuống",
+        "Máy dừng trên đôi tay"
+      ],
+      "audio_direction": "Tiếng chân, nhạc mộc",
+      "lines": [
+        {
+          "start": 125,
+          "end": 131,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi chưa từng tới nơi mà mọi người đang nhắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 147,
+          "speaker": "NV027",
+          "text": "Khi đến một nơi lạ, hãy đối xử tử tế với những người ở đó. Chúng ta đi vì sự yên ổn của họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 152,
+          "end": 155,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi sẽ ghi nhớ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T10-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC14",
+      "camera": "high",
+      "label": "historical",
+      "light": "Màu trung tính, không hiện công sự hiện đại",
+      "beats": [
+        "Bản đồ khái quát tên vùng, không vẽ hướng quân",
+        "Hai mảng màu không gán uniform Lâm Ấp",
+        "Chữ minh họa"
+      ],
+      "audio_direction": "Nhịp trống chậm",
+      "lines": [
+        {
+          "start": 185,
+          "end": 210,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt kể rằng vua Lâm Ấp gây sức ép tại Nhật Nam. Lý Bí cho Phạm Tu đối phó và sử chép cuộc giao tranh ở Cửu Đức. Chúng ta chưa đủ căn cứ để vẽ chính xác nơi diễn ra từng hoạt động, vì vậy đoạn phim dùng các dấu hiệu khái quát thay cho bản đồ chiến trận.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T10-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng nhẹ, lớp tối dưới mái tượng trưng",
+      "beats": [
+        "Người dân lo lắng hiện trong bóng",
+        "Phạm Tu lắng nghe, không dựng câu chuyện thật",
+        "Qua một khoảng im, người cầm cờ gật đầu"
+      ],
+      "audio_direction": "Gió, tiếng người mờ",
+      "lines": [
+        {
+          "start": 245,
+          "end": 252,
+          "speaker": "Quân lính",
+          "text": "Tôi nghĩ các nhà ở đây đều đang lo giống chúng tôi ngày trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 257,
+          "end": 268,
+          "speaker": "NV027",
+          "text": "Phải. Người ở vùng nào cũng cần được bình an. Chớ đem nỗi giận với một cuộc xung đột đặt lên bất cứ người dân nào.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T10-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Mây dày, vệt sáng trên khung biểu tượng",
+      "beats": [
+        "Mảng cờ tượng trưng lực lượng Lý Bí",
+        "Bóng chuyển động ở xa không mô tả chi tiết chiến đấu",
+        "Cắt sang tiếng trống dừng"
+      ],
+      "audio_direction": "Trống và tiếng gió tăng rồi lắng",
+      "lines": [
+        {
+          "start": 305,
+          "end": 326,
+          "speaker": "Ngọc Linh",
+          "text": "Hai bộ sử ghi thắng lợi của lực lượng Phạm Tu ở Cửu Đức. Tư liệu đã kiểm không cho đủ chi tiết về quân phục, số quân hoặc từng hành động trong cuộc giao tranh. Cảnh này giữ khoảng cách, kể sự chuyển biến qua âm nhạc và ánh sáng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T10-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh phản vàng nhẹ trên mảnh vải",
+      "beats": [
+        "Quân lính nghỉ, người giữ cờ thở chậm",
+        "Phạm Tu nghe báo đã yên hơn",
+        "Họ quay về phía người dân"
+      ],
+      "audio_direction": "Tiếng vải, nền dây nhẹ",
+      "lines": [
+        {
+          "start": 365,
+          "end": 370,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, mọi người mong sớm được biết tin tốt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 375,
+          "end": 386,
+          "speaker": "NV027",
+          "text": "Hãy nói rằng chúng ta vẫn cần chăm lo cho nơi này. Đừng để sự vui mừng khiến ai quên những người đang chịu khó khăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 391,
+          "end": 396,
+          "speaker": "Quân lính",
+          "text": "Vâng, chúng tôi sẽ làm điều còn cần làm.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T10-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Trời sáng, không dựng thành không đúng thời",
+      "beats": [
+        "Dòng kết quả nguồn sử hiện cạnh năm 543",
+        "Hình Phạm Tu phía sáng",
+        "Đồ họa chuyển dần về Long Biên"
+      ],
+      "audio_direction": "Nhạc trầm chuyển sáng",
+      "lines": [
+        {
+          "start": 425,
+          "end": 446,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ở Cửu Đức thuộc tiến trình củng cố quyền tự chủ do Lý Bí lãnh đạo. Năm ấy chưa có tên nước Vạn Xuân. Việc giữ đúng mốc giúp tránh nhầm cuộc xung đột phía nam với những đợt phản công của nhà Lương trong cùng thời kỳ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T10-S09",
+      "start": 480,
+      "end": 540,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh đèn ấm trên gương mặt",
+      "beats": [
+        "Lý Bí và Phạm Tu gặp nhau tượng trưng",
+        "Bàn tay đặt bản đồ xuống",
+        "Máy giữ khoảnh khắc nhịp thở yên"
+      ],
+      "audio_direction": "Tiếng gỗ, nhạc tắt một nhịp",
+      "lines": [
+        {
+          "start": 485,
+          "end": 494,
+          "speaker": "NV025",
+          "text": "Việc lớn hiện giờ là sắp xếp những điều đã giành được, để sự yên ổn có thể kéo dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 499,
+          "end": 507,
+          "speaker": "NV027",
+          "text": "Người dân cần biết ai chịu trách nhiệm với họ, cả khi không còn tiếng trống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 512,
+          "end": 519,
+          "speaker": "NV025",
+          "text": "Ta cũng mong xây dựng một chính quyền có thể đáp lại niềm tin ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T10-S10",
+      "start": 540,
+      "end": 600,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh bình minh trên nền trung tính",
+      "beats": [
+        "Chữ 543 chuyển sang 544",
+        "Hình cờ K06 không gán màu thật",
+        "Tiêu đề kết và hình chính quyền mới tượng trưng"
+      ],
+      "audio_direction": "Nhạc kết ấm, một tiếng trống",
+      "lines": [
+        {
+          "start": 545,
+          "end": 568,
+          "speaker": "Ngọc Linh",
+          "text": "Năm sau, năm năm trăm bốn mươi bốn, Lý Bí xưng đế, lấy quốc hiệu Vạn Xuân. Cuộc thắng lợi ở Cửu Đức là một phần của tiến trình ấy. Trong chương sau, Vạn Xuân sẽ phải đối diện với cuộc phản công của nhà Lương, một thử thách khác với xung đột vừa kể.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}

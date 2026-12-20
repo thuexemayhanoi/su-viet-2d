@@ -1,0 +1,318 @@
+{
+  "id": "T09",
+  "asset_ids": [
+    "BC13",
+    "K06",
+    "K07",
+    "NV025",
+    "NV026",
+    "NV027",
+    "NV028",
+    "NV032"
+  ],
+  "sources": [
+    "S06",
+    "S07",
+    "S12",
+    "S13"
+  ],
+  "context": "Khởi nghĩa Lý Bí khởi đầu khoảng 541–542 chống nhà Lương, được các hào trưởng hưởng ứng. Tiêu Tư rời Giao Châu, Lý Bí chiếm Long Biên.",
+  "outcome": "Chính quyền nhà Lương mất châu thành; Lý Bí củng cố lực lượng và tiến tới quốc hiệu Vạn Xuân năm 544.",
+  "historical_limits": "S12 ghi khởi sự năm 541, S06 nhấn năm 542. Không dựng cuộc công thành lớn hay cảnh Tiêu Tư tử trận khi nguồn ghi ông rời đi; không gắn Long Biên cổ với tọa độ quận hiện đại.",
+  "pronunciation": "Lý Bí, còn gọi Lý Bôn; Tiêu Tư; Tinh Thiều; Triệu Túc; Phạm Tu; Long Biên; năm năm trăm bốn mươi hai.",
+  "issues": [
+    "Khung engine dùng giao chiến và kill tướng mặc định, cần đổi thành cảnh chuyển quyền; không sản xuất.",
+    "Đối chiếu địa danh Long Biên cổ trước khi dựng."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S12/S13 xác nhận diễn biến cốt lõi, S06/S07 cho cách ghi 541–542, không khẳng định đánh trực tiếp."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Cửa thành mở sau quyết định của hào trưởng, từ phản kháng tới xây dựng."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích khoảng năm, tên Lý Bí và thời điểm quốc hiệu."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Tinh Thiều, Triệu Túc và Lý Bí bàn việc dân thay cho lời lịch sử bịa."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Nhịp họp nhỏ, thành rộng, sân trống, kết mở."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Kit Tiền Lý, Phạm Tu nối T10 và Vạn Xuân 544."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Đối thoại cần adapter, lệnh mặc định không dùng."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "480 giây, kiểm cue chưa đo đọc."
+    }
+  },
+  "minutes": 8,
+  "title": "Đánh Long Biên",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P06",
+  "engine_id": "T09",
+  "engine_file": "battles/T09_danh_long_bien.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV025",
+    "tuong_B_NV032"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T09-S01",
+      "start": 0,
+      "end": 60,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh sáng dịu trên thành",
+      "beats": [
+        "Toàn cảnh Long Biên ước lệ, không dùng bản đồ hiện đại",
+        "Người dân làm việc trước thành",
+        "Chữ 541–542, Giao Châu"
+      ],
+      "audio_direction": "Nhịp sáo nhỏ, tiếng chợ",
+      "lines": [
+        {
+          "start": 5,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Vào khoảng năm năm trăm bốn mươi mốt đến năm trăm bốn mươi hai, Lý Bí lãnh đạo cuộc nổi dậy chống chính quyền nhà Lương. Một số tài liệu gọi ông là Lý Bôn. Đây là giai đoạn quyền cai trị của nhà Lương ở Giao Châu bị thách thức mạnh mẽ bởi các lực lượng địa phương.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T09-S02",
+      "start": 60,
+      "end": 120,
+      "setting": "BC13",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh cửa mềm, bờ vai tách nền",
+      "beats": [
+        "Lý Bí nghe Tinh Thiều kể chuyện làm quan",
+        "Triệu Túc ngồi lại",
+        "Cận những bàn tay đặt đồ xuống"
+      ],
+      "audio_direction": "Tiếng gỗ chạm, lời rõ",
+      "lines": [
+        {
+          "start": 65,
+          "end": 75,
+          "speaker": "NV026",
+          "text": "Khi người ta chỉ xét xuất thân mà không xét điều một người có thể làm, nhiều tài năng bị bỏ phí.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "speaker": "NV025",
+          "text": "Việc cai trị nếu không nghe người ở địa phương, khó mà hiểu dân đang cần gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 99,
+          "speaker": "NV028",
+          "text": "Vậy hãy để người có điều muốn nói được nói trước.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T09-S03",
+      "start": 120,
+      "end": 180,
+      "setting": "BC13",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng nghiêng trên mặt",
+      "beats": [
+        "Triệu Túc đưa tay ra",
+        "Lý Bí nhận, Phạm Tu nhìn hai người",
+        "Sau đối thoại cắt sang cờ K06"
+      ],
+      "audio_direction": "Nhạc trầm ấm",
+      "lines": [
+        {
+          "start": 125,
+          "end": 135,
+          "speaker": "NV028",
+          "text": "Tôi sẵn lòng góp sức, nếu việc chúng ta làm đem lại lợi ích cho những người đang chờ ngoài kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 140,
+          "end": 147,
+          "speaker": "NV025",
+          "text": "Ta cần những người cùng giữ trách nhiệm, không chỉ cùng đọc một lời thề.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 152,
+          "end": 158,
+          "speaker": "NV027",
+          "text": "Hãy nhìn xem dân chúng đang mong điều gì ở chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T09-S04",
+      "start": 180,
+      "end": 240,
+      "setting": "BC13",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ngày sáng, phong cảnh xa nhạt",
+      "beats": [
+        "Hình các cộng đồng địa phương nối nhau",
+        "Tượng trưng sự hưởng ứng bằng màu cờ, không biểu thị quân số",
+        "Lược hình Long Biên"
+      ],
+      "audio_direction": "Trống thưa, tiếng dây",
+      "lines": [
+        {
+          "start": 185,
+          "end": 211,
+          "speaker": "Ngọc Linh",
+          "text": "Cả Toàn thư và Việt Nam sử lược đều kể việc Lý Bí nhận được sự hỗ trợ của các lực lượng tại nhiều địa phương. Sự liên kết ấy làm chính quyền nhà Lương mất chỗ đứng. Đoạn phim sử dụng những nhóm người xuất hiện theo lớp để gợi ý quá trình tập hợp, không phải mô tả biên chế cụ thể.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T09-S05",
+      "start": 240,
+      "end": 300,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng xuyên mây, cổng thành tối",
+      "beats": [
+        "Cờ nhà Lương lùi vào nền xa",
+        "Cổng thành đổi biểu tượng, không tả vụ giết tướng",
+        "Người dân nhìn ra sân vắng"
+      ],
+      "audio_direction": "Trống giảm, tiếng cổng gỗ tượng trưng",
+      "lines": [
+        {
+          "start": 245,
+          "end": 268,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sử Việt, Tiêu Tư không chống nổi tình hình và đã rời Giao Châu. Lý Bí chiếm châu thành Long Biên. Không có căn cứ để kể chi tiết một cuộc công thành đúng như khung mô phỏng mặc định. Vì thế hình ảnh cổng mở ở đây chỉ biểu thị sự chuyển giao quyền lực.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T09-S06",
+      "start": 300,
+      "end": 360,
+      "setting": "BC13",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng trên sân, mái nhà phía sau",
+      "beats": [
+        "Tinh Thiều đi qua khoảng sân",
+        "Phạm Tu quan sát người dân",
+        "Lý Bí dừng trước chính điện ước lệ"
+      ],
+      "audio_direction": "Tiếng sân, nhạc nền nhẹ",
+      "lines": [
+        {
+          "start": 305,
+          "end": 312,
+          "speaker": "NV026",
+          "text": "Điều khó hơn là sắp xếp lại cuộc sống sau khi quyền cũ mất đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317,
+          "end": 325,
+          "speaker": "NV025",
+          "text": "Nếu chúng ta muốn giữ được lòng người, trước hết phải hiểu những bất an đang còn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 336,
+          "speaker": "NV027",
+          "text": "Có tin từ nhiều vùng, người dân đang chờ việc này ổn định.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ]
+    },
+    {
+      "id": "T09-S07",
+      "start": 360,
+      "end": 420,
+      "setting": "BC13",
+      "camera": "close",
+      "label": "historical",
+      "light": "Màu trong, ánh sáng tách mặt đất",
+      "beats": [
+        "Dòng 542 hiện rồi bóng 544 ở khoảng xa",
+        "Cờ đứng yên bên khuôn mặt",
+        "Chuyển từ hình thành sang vùng đồng bằng"
+      ],
+      "audio_direction": "Sáo nhẹ, tiếng bước chân",
+      "lines": [
+        {
+          "start": 365,
+          "end": 388,
+          "speaker": "Ngọc Linh",
+          "text": "Sự thay đổi tại Long Biên là một thắng lợi quan trọng, nhưng quốc hiệu Vạn Xuân chưa được đặt ngay ở thời điểm này. Đến năm năm trăm bốn mươi bốn, Lý Bí mới xưng đế và lập quốc hiệu ấy. Giữ thứ tự sự kiện giúp ta hiểu tiến trình hình thành chính quyền mới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "id": "T09-S08",
+      "start": 420,
+      "end": 480,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều rõ, đường chân trời rộng",
+      "beats": [
+        "Người dân lại làm việc",
+        "Máy hướng về vùng phía nam một cách tượng trưng, không vẽ lộ trình",
+        "Tiêu đề kết, Phạm Tu ở khung nhỏ"
+      ],
+      "audio_direction": "Nhạc đổi sắc, trống thấp",
+      "lines": [
+        {
+          "start": 425,
+          "end": 450,
+          "speaker": "Ngọc Linh",
+          "text": "Khởi nghĩa chống nhà Lương tạo nền tảng cho nhà nước Vạn Xuân. Tuy nhiên trước khi quốc hiệu ấy ra đời, miền phía nam cũng xuất hiện một thử thách. Năm năm trăm bốn mươi ba, Phạm Tu được Lý Bí giao nhiệm vụ đối phó với lực lượng Lâm Ấp. Câu chuyện tiếp theo kể sự kiện đó.",
+          "label": "narration"
+        }
+      ]
+    }
+  ]
+}
