@@ -12,7 +12,7 @@ META = {"id": "BC63", "ten": "Ải Chi Lăng – núi Mã Yên",
         "preset": "mountain_pass", "phim": "P44", "gio_thoi_tiet": "Sương",
         "parallax": "vách núi, lầy"}
 
-KIT = {"mau_co": "#B71C1C", "mau_vien": "#FFC107", "chu": "Trần"}
+KIT = {"mau_co": "#B71C1C", "mau_vien": "#FFC107", "chu": "陳"}
 
 PX_PER_M = 14.0
 PAR = {"far": 0.05, "mid": 0.25, "near": 1.0}
