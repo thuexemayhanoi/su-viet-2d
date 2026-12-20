@@ -1,0 +1,318 @@
+{
+  "id": "T70",
+  "asset_ids": [
+    "BC63",
+    "K20",
+    "K22",
+    "NV140",
+    "NV149",
+    "NV155",
+    "NV156"
+  ],
+  "sources": [
+    "S64",
+    "S70"
+  ],
+  "context": "Núi Mã Yên là địa danh gắn với kết quả trận Chi Lăng năm 1427; T70 là đoạn đào sâu, tưởng niệm và nối sang Cần Trạm, không phải trận độc lập.",
+  "outcome": "Liên hệ Liễu Thăng tử trận tại Mã Yên với thắng lợi Chi Lăng; Lương Minh còn xuất hiện ở chặng sau tại Cần Trạm.",
+  "historical_limits": "Bible gán Lương Minh vào Mã Yên; Toàn thư chú giải 1525 xác định trận kế tiếp ở Cần Trạm. Không dựng Lương Minh chết cùng Liễu Thăng. Liễu Thăng thạch là truyền tích, không sự thật vật lý.",
+  "pronunciation": "Mã Yên; núi Yên Ngựa; Liễu Thăng; Lương Minh; Cần Trạm.",
+  "status": "REVISION_REQUIRED",
+  "issues": [
+    "Trùng sự kiện T69; gộp Lương Minh sai chặng; giữ ID và phút nhưng đổi chức năng văn học, chặn tích hợp."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 chú giải 1524–1525 và S70 phân biệt địa danh, truyền tích"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Đoạn suy ngẫm nối tiếp"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "Phân biệt sử và truyền tích"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại quân sĩ về nhớ việc"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đá và núi"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không dựng hai trận độc lập"
+    },
+    "integration": {
+      "score": 6,
+      "evidence": "Preset sai chức năng, cần quyết định"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Timeline 8 phút"
+    }
+  },
+  "minutes": 8,
+  "title": "Núi Mã Yên",
+  "narrator": "Ngọc Linh",
+  "film": "P44",
+  "engine_id": "T70",
+  "engine_file": "battles/T70_nui_ma_yen.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV140",
+    "tuong_B_NV155",
+    "tuong_B_NV156"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T70-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC63",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng nhạt trên núi đá",
+      "beats": [
+        "Núi dạng yên ngựa nhìn xa",
+        "Chữ Mã Yên thuộc Chi Lăng",
+        "Không có sơ đồ trận",
+        "Hình cỏ và đá"
+      ],
+      "audio_direction": "Gió núi, chim",
+      "lines": [
+        {
+          "start": 15,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Mã Yên thường được gọi là núi Yên Ngựa, tên gắn với hình dạng của một ngọn núi trong vùng Chi Lăng. Toàn thư liên hệ nơi đây với cái chết của Liễu Thăng trong trận năm một nghìn bốn trăm hai mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 48,
+          "end": 63,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta vừa kể thắng lợi Chi Lăng. Phần này không kể thêm một thắng lợi độc lập, mà giải thích một địa danh thường xuất hiện trong ký ức về chính trận ấy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Núi dạng yên ngựa nhìn xa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ Mã Yên thuộc Chi Lăng"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Không có sơ đồ trận"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình cỏ và đá"
+        }
+      ]
+    },
+    {
+      "id": "T70-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC63",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh tản trên đá",
+      "beats": [
+        "Bề mặt đá tượng trưng",
+        "Chữ truyền tích Liễu Thăng thạch",
+        "Cảnh núi và tán cây",
+        "Không hóa đá trong cảnh lịch sử"
+      ],
+      "audio_direction": "Gió, một âm tre",
+      "lines": [
+        {
+          "start": 135,
+          "end": 149,
+          "speaker": "Ngọc Linh",
+          "text": "Ở vùng Chi Lăng có truyền tích kể về tảng đá gắn với Liễu Thăng. Một bài nghiên cứu văn hóa tín ngưỡng nhắc đến cách người dân kể câu chuyện ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 164,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền tích giúp hiểu một sự kiện được ghi nhớ qua các thế hệ như thế nào. Ta không coi việc hóa đá là sự thật lịch sử. Và ta không cần kể lại hình ảnh bạo lực để người xem hiểu ý nghĩa thất bại của lực lượng viện binh nhà Minh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Bề mặt đá tượng trưng"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Chữ truyền tích Liễu Thăng thạch"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cảnh núi và tán cây"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Không hóa đá trong cảnh lịch sử"
+        }
+      ]
+    },
+    {
+      "id": "T70-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC63",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng chiều trên người lính",
+      "beats": [
+        "Lê Sát đứng cạnh Lưu Nhân Chú",
+        "Một quân sĩ nhìn núi",
+        "Cờ nghỉ trong gió",
+        "Mặt người bình tĩnh"
+      ],
+      "audio_direction": "Âm gió, nhạc nhẹ",
+      "lines": [
+        {
+          "start": 255,
+          "end": 261,
+          "speaker": "Quân lính",
+          "text": "Sau này người ta sẽ nhớ cái núi ấy bằng tên gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 265,
+          "end": 274,
+          "speaker": "NV149",
+          "text": "Người ở đây có cách gọi của họ từ lâu. Chuyện ngày hôm nay rồi cũng sẽ được kể lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 278,
+          "end": 288,
+          "speaker": "NV140",
+          "text": "Điều đáng nhớ là vì sao chúng ta phải chiến đấu, chứ không phải chỉ nhớ chuyện người khác đã chết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 292,
+          "end": 299,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn con mình được đi qua vùng núi mà không phải sợ chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 303,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại là hư cấu nghệ thuật.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Lê Sát đứng cạnh Lưu Nhân Chú"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Một quân sĩ nhìn núi"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cờ nghỉ trong gió"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mặt người bình tĩnh"
+        }
+      ]
+    },
+    {
+      "id": "T70-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC63",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều, thung lũng mở",
+      "beats": [
+        "Mã Yên lùi xa",
+        "Chữ Chi Lăng, Cần Trạm ở hai thẻ",
+        "Hình đội hình Minh chỉ ở nền xa",
+        "Hòa sang địa danh Lê Hoa"
+      ],
+      "audio_direction": "Dây trầm chuyển",
+      "lines": [
+        {
+          "start": 375,
+          "end": 395,
+          "speaker": "Ngọc Linh",
+          "text": "Sau cái chết của Liễu Thăng tại Mã Yên, lực lượng viện binh còn tiếp tục đối đầu với Lam Sơn. Lương Minh được sử nhắc trong trận sau, mà chú giải đặt vào vùng Cần Trạm. Ta không đặt ông vào cùng kết cục tại núi Mã Yên.",
+          "label": "narration"
+        },
+        {
+          "start": 410,
+          "end": 423,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi trở lại cuộc đối đầu với lực lượng viện binh phía đông, cần nhìn sang mặt trận Lê Hoa, liên quan đến lực lượng do Mộc Thạnh chỉ huy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Mã Yên lùi xa"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Chữ Chi Lăng, Cần Trạm ở hai thẻ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hình đội hình Minh chỉ ở nền xa"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hòa sang địa danh Lê Hoa"
+        }
+      ]
+    }
+  ]
+}

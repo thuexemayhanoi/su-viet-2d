@@ -1,0 +1,639 @@
+{
+  "id": "T69",
+  "asset_ids": [
+    "BC63",
+    "K20",
+    "K22",
+    "NV136",
+    "NV140",
+    "NV149",
+    "NV150",
+    "NV155",
+    "NV156"
+  ],
+  "sources": [
+    "S64",
+    "S70"
+  ],
+  "context": "Chiến dịch 1427 đối phó viện binh nhà Minh, Liễu Thăng và Mộc Thạnh chỉ huy các lực lượng riêng. Chi Lăng là thắng lợi mở đầu quan trọng của chặng Chi Lăng–Xương Giang.",
+  "outcome": "Quân Lam Sơn thắng tại Chi Lăng, Liễu Thăng tử trận ở núi Mã Yên; lực lượng còn lại tiếp tục bị đánh bại trong các trận sau.",
+  "historical_limits": "Mã Yên thuộc trận Chi Lăng, T70 chỉ bổ sung ký ức và hậu quả; không lặp kết quả như trận độc lập. Không dựng đường vào hoặc thế phục kích chi tiết. Toàn thư có dạng Lê Lựu/Trần Lựu, Lê Nhân Chú/Lưu Nhân Chú.",
+  "pronunciation": "Chi Lăng; Mã Yên; Liễu Thăng; Lưu Nhân Chú; Trần Lựu.",
+  "issues": [
+    "Giữ NV150 theo Bible, ghi dị dạng tên; tách T69/T70/T72."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 và S70 xác nhận Chi Lăng–Mã Yên; tên có dị bản"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Viện quân, sức dân biên cương, kết quả"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "MC phân biệt chiến dịch và trận"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại các tướng không gán lời địch"
+    },
+    "camera": {
+      "score": 8.5,
+      "evidence": "Núi, thung lũng, dấu tích"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Ranh giới T70/T72"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Preset không đủ chuyển đoạn"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "18 phút ước tính"
+    }
+  },
+  "minutes": 18,
+  "title": "Chi Lăng 1427",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P44",
+  "engine_id": "T69",
+  "engine_file": "battles/T69_chi_lang_1427.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV150",
+    "tuong_A_NV140",
+    "tuong_B_NV155"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T69-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC63",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây vắt ngang núi đá",
+      "beats": [
+        "Thung lũng Chi Lăng",
+        "Chữ 1427",
+        "Hình Đông Quan trong hồi cố",
+        "Chữ hai lực lượng viện binh"
+      ],
+      "audio_direction": "Gió, âm tre trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi bảy, Đông Quan còn bị vây ép. Nhà Minh cử các lực lượng viện binh sang, trong đó Liễu Thăng và Mộc Thạnh giữ hai trọng trách khác nhau. Lam Sơn phải đối diện với thử thách lớn trước khi chiến tranh có thể kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 52,
+          "end": 68,
+          "speaker": "Ngọc Linh",
+          "text": "Chi Lăng thuộc vùng Lạng Sơn ngày nay, trở thành địa danh đầu tiên trong tên gọi chiến dịch Chi Lăng–Xương Giang. Đây không phải toàn bộ chiến dịch, mà là một bước ngoặt đặc biệt quan trọng.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Thung lũng Chi Lăng"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ 1427"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Hình Đông Quan trong hồi cố"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ hai lực lượng viện binh"
+        }
+      ]
+    },
+    {
+      "id": "T69-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC63",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Sáng xám trên núi và cây",
+      "beats": [
+        "Tên Liễu Thăng, Lương Minh, Thôi Tụ",
+        "Cờ Minh quy ước",
+        "Hình các nhân vật riêng biệt, không gán hội thoại",
+        "Mặt núi rộng"
+      ],
+      "audio_direction": "Dây sẫm, gió",
+      "lines": [
+        {
+          "start": 135,
+          "end": 150,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Liễu Thăng chỉ huy một lực lượng viện binh lớn, cùng các tướng như Lương Minh, Thôi Tụ và quan lại Lý Khánh, Hoàng Phúc. Mộc Thạnh chỉ huy lực lượng khác.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 185,
+          "speaker": "Ngọc Linh",
+          "text": "Mục tiêu của cuộc viện binh là cứu tình thế đang bất lợi cho quân Minh. Sự xuất hiện của họ có thể thay đổi cục diện. Nhưng Lam Sơn đến năm ấy đã không còn là lực lượng nhỏ của buổi đầu núi rừng Thanh Hóa.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Tên Liễu Thăng, Lương Minh, Thôi Tụ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cờ Minh quy ước"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hình các nhân vật riêng biệt, không gán hội thoại"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Mặt núi rộng"
+        }
+      ]
+    },
+    {
+      "id": "T69-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC63",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh xuyên mây trên mặt người",
+      "beats": [
+        "Lưu Nhân Chú và Lê Sát ngồi cạnh người quân sĩ",
+        "Chén nước từ dân bản",
+        "Cận tay đặt gùi",
+        "Mặt núi ở nền"
+      ],
+      "audio_direction": "Tiếng gùi tre, nước",
+      "lines": [
+        {
+          "start": 255,
+          "end": 265,
+          "speaker": "Quân lính",
+          "text": "Tôi là người ở vùng núi này. Mấy hôm nghe tin có quân từ phương Bắc, các gia đình lo lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269,
+          "end": 275,
+          "speaker": "NV149",
+          "text": "Anh có tin những người nhà đã tìm được chỗ yên chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 279,
+          "end": 284,
+          "speaker": "Quân lính",
+          "text": "Chưa biết hết. Tôi muốn ở lại giúp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 288,
+          "end": 296,
+          "speaker": "NV140",
+          "text": "Ta nhớ tình ấy. Nhưng đừng vì giúp quân mà khiến gia đình không còn ai chăm nom.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 300,
+          "end": 305,
+          "speaker": "Ngọc Linh",
+          "text": "Thoại hư cấu, gợi vai trò người dân địa phương.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Lưu Nhân Chú và Lê Sát ngồi cạnh người quân sĩ"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chén nước từ dân bản"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cận tay đặt gùi"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mặt núi ở nền"
+        }
+      ]
+    },
+    {
+      "id": "T69-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC63",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh tản, núi xanh xám",
+      "beats": [
+        "Tên Trần Lựu và dạng Lê Lựu trong nguồn",
+        "Tên Lưu Nhân Chú, Lê Sát",
+        "Cờ Lam Sơn",
+        "Bóng núi phủ thung lũng"
+      ],
+      "audio_direction": "Nhạc mộc, bước chân xa",
+      "lines": [
+        {
+          "start": 375,
+          "end": 388,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chặng chiến dịch này, Toàn thư nhắc Lê Sát, Lê Nhân Chú và những tướng khác, cùng người được chép là Lê Lựu, thường được nhắc dưới tên Trần Lựu.",
+          "label": "narration"
+        },
+        {
+          "start": 403,
+          "end": 424,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phim, ta giữ các mã đã có của Trần Lựu và Lưu Nhân Chú nhưng lưu dạng tên khác trong tư liệu. Sự cẩn thận ấy giúp các thế hệ người xem nhận ra rằng bản dịch và cách gọi hiện đại không phải lúc nào cũng trùng từng chữ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Tên Trần Lựu và dạng Lê Lựu trong nguồn"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Tên Lưu Nhân Chú, Lê Sát"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cờ Lam Sơn"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Bóng núi phủ thung lũng"
+        }
+      ]
+    },
+    {
+      "id": "T69-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC63",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng dịu qua mây",
+      "beats": [
+        "Trần Lựu trao đổi với Lê Sát trong khung nghỉ tượng trưng",
+        "Một quân sĩ đặt tay lên gùi",
+        "Hai tướng nhìn vùng núi",
+        "Cận áo bạc"
+      ],
+      "audio_direction": "Gió, nhạc rất nhẹ",
+      "lines": [
+        {
+          "start": 495,
+          "end": 504,
+          "speaker": "NV150",
+          "text": "Người địa phương đã chịu nhiều lo lắng. Họ muốn biết cuộc viện binh này sẽ kéo dài tới đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 508,
+          "end": 513,
+          "speaker": "NV140",
+          "text": "Không ai có thể hứa chắc trước kết quả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 517,
+          "end": 523,
+          "speaker": "NV150",
+          "text": "Vậy phải nói thật, đừng để người dân tưởng đã an toàn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 527,
+          "end": 535,
+          "speaker": "NV140",
+          "text": "Phải. Điều họ mong là được sống trên đất mình, không phải chỉ nghe tin tướng nào thắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 539,
+          "end": 545,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cảnh tưởng tượng, không diễn lại mệnh lệnh lịch sử.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Trần Lựu trao đổi với Lê Sát trong khung nghỉ tượng trưng"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Một quân sĩ đặt tay lên gùi"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Hai tướng nhìn vùng núi"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Cận áo bạc"
+        }
+      ]
+    },
+    {
+      "id": "T69-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC63",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây thấp, sương tạo chiều sâu",
+      "beats": [
+        "Núi và thung lũng, cờ hai phía ở xa",
+        "Khói mờ mang tính biểu trưng",
+        "Cận cỏ bị gió lay",
+        "Chuyển sang nền tĩnh"
+      ],
+      "audio_direction": "Trống ngắn, tiếng gió mạnh",
+      "lines": [
+        {
+          "start": 615,
+          "end": 632,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chặng Chi Lăng, quân Lam Sơn giành thắng lợi trước lực lượng do Liễu Thăng chỉ huy. Sử ghi ông tử trận ở núi Mã Yên. Sự kiện ấy làm thay đổi tình thế của đạo quân viện binh.",
+          "label": "narration"
+        },
+        {
+          "start": 636,
+          "end": 638,
+          "speaker": "Quân lính",
+          "text": "Lam Sơn!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 642,
+          "end": 659,
+          "speaker": "Ngọc Linh",
+          "text": "Những tên tuổi của các tướng có thể được ghi, nhưng không có đủ căn cứ về mọi hành động cá nhân trong trận. Ta không dựng cuộc chiến như bản ghi có thể xác định từng bước của từng người.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Núi và thung lũng, cờ hai phía ở xa"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Khói mờ mang tính biểu trưng"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cận cỏ bị gió lay"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển sang nền tĩnh"
+        }
+      ]
+    },
+    {
+      "id": "T69-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC63",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh mờ trên mặt đá",
+      "beats": [
+        "Núi Mã Yên nhìn minh họa",
+        "Tên Liễu Thăng và dòng chữ tử trận",
+        "Không dựng thi thể",
+        "Tên Lương Minh ở cảnh tiếp dẫn"
+      ],
+      "audio_direction": "Dây trầm, không hiệu ứng sát thương",
+      "lines": [
+        {
+          "start": 735,
+          "end": 755,
+          "speaker": "Ngọc Linh",
+          "text": "Chi Lăng và Mã Yên được nhắc liền nhau vì cái chết của Liễu Thăng thuộc cuộc giao tranh tại Chi Lăng. Đó không phải hai trận thắng độc lập. Những người còn lại của lực lượng viện binh tiếp tục xuất hiện trong các cuộc giao chiến sau.",
+          "label": "narration"
+        },
+        {
+          "start": 770,
+          "end": 785,
+          "speaker": "Ngọc Linh",
+          "text": "Lương Minh, Lý Khánh, Thôi Tụ và Hoàng Phúc là những tên cần phân biệt để hiểu diễn biến tiếp theo. Sau Chi Lăng, kết cục của cả chiến dịch vẫn chưa hoàn thành.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Núi Mã Yên nhìn minh họa"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Tên Liễu Thăng và dòng chữ tử trận"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Không dựng thi thể"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Tên Lương Minh ở cảnh tiếp dẫn"
+        }
+      ]
+    },
+    {
+      "id": "T69-S08",
+      "start": 840,
+      "end": 960,
+      "setting": "BC63",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều nhẹ",
+      "beats": [
+        "Lưu Nhân Chú nói với quân sĩ",
+        "Một người giữ chén nước",
+        "Lê Sát nhìn mây",
+        "Góc máy ngang, giữ người không bị che"
+      ],
+      "audio_direction": "Tiếng gió, vỗ áo",
+      "lines": [
+        {
+          "start": 855,
+          "end": 861,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, tin này dân bản nghe sẽ vui lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 865,
+          "end": 870,
+          "speaker": "NV149",
+          "text": "Họ vui vì hy vọng chiến tranh gần kết thúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 874,
+          "end": 884,
+          "speaker": "NV140",
+          "text": "Nhưng còn những người chưa về nhà, còn các thành giữ quân Minh. Không nên sớm coi mọi chuyện đã xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 888,
+          "end": 893,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ nói với họ là việc còn tiếp tục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 897,
+          "end": 906,
+          "speaker": "Ngọc Linh",
+          "text": "Đối thoại hư cấu, nhấn mạnh chiến thắng của một trận chưa phải toàn bộ kết cục chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Lưu Nhân Chú nói với quân sĩ"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Một người giữ chén nước"
+        },
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Lê Sát nhìn mây"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Góc máy ngang, giữ người không bị che"
+        }
+      ]
+    },
+    {
+      "id": "T69-S09",
+      "start": 960,
+      "end": 1080,
+      "setting": "BC63",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều xanh, vùng núi im",
+      "beats": [
+        "Chi Lăng trong toàn cảnh",
+        "Mã Yên ở một thẻ riêng",
+        "Hình di tích tưởng niệm hiện đại tượng trưng",
+        "Không giả làm cảnh năm 1427"
+      ],
+      "audio_direction": "Sáo buồn, khoảng lặng",
+      "lines": [
+        {
+          "start": 975,
+          "end": 994,
+          "speaker": "Ngọc Linh",
+          "text": "Ngày nay, vùng Chi Lăng còn nhiều dấu tích và không gian tưởng niệm liên quan đến cuộc khởi nghĩa Lam Sơn. Có truyền kể gắn với núi Mã Yên và những tảng đá. Nhưng truyền kể không phải chứng cứ cho từng sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1009,
+          "end": 1023,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ dành một phần ngắn riêng để tìm hiểu núi Mã Yên và ý nghĩa của ký ức ấy, trước khi theo dõi các trận tiếp sau của chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 990,
+          "description": "Chi Lăng trong toàn cảnh"
+        },
+        {
+          "start": 990,
+          "end": 1020,
+          "description": "Mã Yên ở một thẻ riêng"
+        },
+        {
+          "start": 1020,
+          "end": 1050,
+          "description": "Hình di tích tưởng niệm hiện đại tượng trưng"
+        },
+        {
+          "start": 1050,
+          "end": 1080,
+          "description": "Không giả làm cảnh năm 1427"
+        }
+      ]
+    }
+  ]
+}

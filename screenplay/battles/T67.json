@@ -1,0 +1,317 @@
+{
+  "id": "T67",
+  "asset_ids": [
+    "BC61",
+    "K20",
+    "K22",
+    "NV136",
+    "NV137",
+    "NV154"
+  ],
+  "sources": [
+    "S64",
+    "S67"
+  ],
+  "context": "Vây Đông Quan 1427, sau thắng Tốt Động–Chúc Động cuối 1426. Lam Sơn gây sức ép, thương lượng và đối phó việc nhà Minh cử viện quân.",
+  "outcome": "Đông Quan bị vây ép, quân Minh chưa ra hàng ngay; chiến cuộc chuyển sang việc đánh viện và kết thúc bằng hòa nghị.",
+  "historical_limits": "Không tuyên bố Đông Quan thất thủ qua công thành trong T67; hội thề và rút quân sau Xương Giang là sự kiện sau đó. Thoại Nguyễn Trãi không phải trích thư nguyên văn.",
+  "pronunciation": "Đông Quan; Vương Thông; Nguyễn Trãi; Bình Định Vương.",
+  "issues": [
+    "Preset siege không được mặc định kết quả hạ thành."
+  ],
+  "qa": {
+    "history": {
+      "score": 9,
+      "evidence": "S64 ghi vây và quan điểm tránh đánh thành kéo dài"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Thế giằng co và lựa chọn hòa"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu mục tiêu chính trị"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại trí thức và lãnh tụ"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Thành, chợ, thư tín"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không kết trước T73"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Cần sửa preset kết cục"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "Ước tính"
+    }
+  },
+  "minutes": 8,
+  "title": "Vây Đông Quan",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P43",
+  "engine_id": "T67",
+  "engine_file": "battles/T67_vay_dong_quan.json",
+  "engine_baseline_seconds": 96,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV136",
+    "tuong_B_NV154"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T67-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC61",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương trên thành, sáng lạnh",
+      "beats": [
+        "Thành Đông Quan minh họa",
+        "Ngoại thành Cờ Lam Sơn",
+        "Chợ nhỏ tách biệt khỏi thành",
+        "Chữ 1427"
+      ],
+      "audio_direction": "Gió, nhạc dây",
+      "lines": [
+        {
+          "start": 15,
+          "end": 28,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Tốt Động, Chúc Động, Vương Thông còn giữ Đông Quan. Trong năm một nghìn bốn trăm hai mươi bảy, áp lực của Lam Sơn tiếp tục lớn lên.",
+          "label": "narration"
+        },
+        {
+          "start": 43,
+          "end": 64,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc vây quanh một trung tâm cai trị không chỉ là sự đối đầu quân sự. Trong thành có lực lượng nhà Minh; ngoài thành là vùng cư dân và lực lượng Lam Sơn đang phát triển. Kết thúc chiến tranh cũng đòi hỏi giải quyết quan hệ giữa hai bên.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Thành Đông Quan minh họa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Ngoại thành Cờ Lam Sơn"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chợ nhỏ tách biệt khỏi thành"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ 1427"
+        }
+      ]
+    },
+    {
+      "id": "T67-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC61",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ấm trên nghiên mực",
+      "beats": [
+        "Nguyễn Trãi sửa tờ giấy",
+        "Lê Lợi ngồi đối diện",
+        "Chén nước nguội",
+        "Cửa sổ nhìn xa thành"
+      ],
+      "audio_direction": "Giấy, bút, âm trầm",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "NV137",
+          "text": "Chúa công, viết một bức thư cũng phải biết việc mình mong đạt được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 151,
+          "speaker": "NV136",
+          "text": "Ông muốn nói tới việc họ rời khỏi đất nước?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 155,
+          "end": 166,
+          "speaker": "NV137",
+          "text": "Phải. Không nên để chiến tranh kéo dài chỉ nhằm làm lòng ta hả giận. Điều cần là quyền tự chủ và đời sống yên bình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 170,
+          "end": 177,
+          "speaker": "NV136",
+          "text": "Ta muốn ngày ấy đến, nhưng còn phải bảo đảm nó thật sự đến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 181,
+          "end": 187,
+          "speaker": "Ngọc Linh",
+          "text": "Thoại hư cấu, không trích nguyên văn Quân trung từ mệnh tập.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Nguyễn Trãi sửa tờ giấy"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Lê Lợi ngồi đối diện"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Chén nước nguội"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cửa sổ nhìn xa thành"
+        }
+      ]
+    },
+    {
+      "id": "T67-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC61",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh lạnh trên vật liệu thành",
+      "beats": [
+        "Bề mặt tường tượng trưng",
+        "Chữ Vương Thông",
+        "Cờ Minh trong thành xa",
+        "Cờ Lam Sơn ngoài thành"
+      ],
+      "audio_direction": "Trống thưa",
+      "lines": [
+        {
+          "start": 255,
+          "end": 278,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn sử ghi các cuộc giao tranh và thương lượng trong thời gian Đông Quan còn bị vây. Lê Lợi không coi công thành kéo dài là lựa chọn duy nhất. Điều ông cần là kết thúc được sự hiện diện của quân Minh trên đất nước, trong hoàn cảnh nhà Minh đang chuẩn bị viện lực.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 305,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời trao đổi cụ thể trong thư từ phải được trích xuất và đối chiếu riêng. Cảnh đối thoại trong phim chỉ là diễn ý nghệ thuật.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Bề mặt tường tượng trưng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chữ Vương Thông"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cờ Minh trong thành xa"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cờ Lam Sơn ngoài thành"
+        }
+      ]
+    },
+    {
+      "id": "T67-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC61",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều xám, ánh về phương bắc",
+      "beats": [
+        "Thành vẫn đóng",
+        "Chữ Xương Giang và Đông Quan riêng",
+        "Hòa cảnh vùng Bắc Giang",
+        "Nhịp dài"
+      ],
+      "audio_direction": "Dây căng nhẹ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 391,
+          "speaker": "Ngọc Linh",
+          "text": "Khi Đông Quan còn cố thủ, một thành khác giữ vị trí quan trọng trong hệ thống cai trị của nhà Minh là Xương Giang. Lam Sơn đã gây sức ép tại đó trong một thời gian dài.",
+          "label": "narration"
+        },
+        {
+          "start": 406,
+          "end": 425,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm một nghìn bốn trăm hai mươi bảy, việc hạ thành Xương Giang tạo ra thay đổi lớn trước khi các đạo viện binh tới. Chúng ta sẽ tìm hiểu cuộc hạ thành này trước khi kể trận Xương Giang diễn ra sau đó.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thành vẫn đóng"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Chữ Xương Giang và Đông Quan riêng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hòa cảnh vùng Bắc Giang"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Nhịp dài"
+        }
+      ]
+    }
+  ]
+}

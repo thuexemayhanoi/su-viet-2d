@@ -64,11 +64,11 @@ T62,battles,Khả Lưu – Bồ Ải,14,7,542,BC57 K20 K21 K22 NV136 NV141 NV145
 T63,battles,Vây Tây Đô,8,4,307,BC49 K20 K22 NV136 NV140 NV147 NV149,S64,DRAFT_REVIEW,Cần giữ kết quả vây chứ không dùng preset chiếm thành; các dạng tên cần duyệt.,screenplay/battles/T63.json,96,9,8,8,8,8,8,7,7.5
 T64,battles,Tân Bình – Thuận Hóa,10,5,386,BC58 K20 K22 NV136 NV141 NV142 NV145,S64,DRAFT_REVIEW,"Lê Nỗ, Lê Bôi, Nhậm Năng chưa có NV xác nhận; dùng MC.",screenplay/battles/T64.json,120,9,8,8,8,8,8,7,7.5
 T65,battles,Ninh Kiều,10,5,399,BC59 K20 K22 NV143 NV144 NV147 NV159 NV162,S64,REVISION_REQUIRED,"Gán chỉ huy Bible khác S64; giữ NV144/NV143 ở tham chiếu nhưng không đặt trực tiếp tại trận, chưa dựng pha gốc.",screenplay/battles/T65.json,120,8,8,8,8,8,8,6,7.5
-T66,battles,Tốt Động – Chúc Động,22,0,0,BC60 K20 K22 NV143 NV144 NV154,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T67,battles,Vây Đông Quan,8,0,0,BC61 K20 K22 NV136 NV154,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
-T68,battles,Hạ thành Xương Giang,12,0,0,BC62 K20 K22 NV140 NV142,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T69,battles,Chi Lăng 1427,18,0,0,BC63 K20 K22 NV140 NV150 NV155,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,
-T70,battles,Núi Mã Yên,8,0,0,BC63 K20 K22 NV140 NV155 NV156,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
+T66,battles,Tốt Động – Chúc Động,22,11,870,BC60 K20 K22 NV136 NV137 NV143 NV144 NV147 NV154,S64 S67,DRAFT_REVIEW,"Cần thêm đối chứng Minh sử và các dạng tên, xác định âm/dương lịch; không dùng ảnh đội hình như chứng cứ.",screenplay/battles/T66.json,120,8.5,8.5,8,8,8.5,8,7,7.5
+T67,battles,Vây Đông Quan,8,4,324,BC61 K20 K22 NV136 NV137 NV154,S64 S67,DRAFT_REVIEW,Preset siege không được mặc định kết quả hạ thành.,screenplay/battles/T67.json,96,9,8,8,8,8,8,7,7.5
+T68,battles,Hạ thành Xương Giang,12,6,471,BC62 K20 K22 NV136 NV140 NV142,S64 S68 S69,DRAFT_REVIEW,"Cần giải bất nhất Lê Triện trong S64; tướng Kim Dận/Lý Nhậm chưa có NV, nêu MC.",screenplay/battles/T68.json,120,8.5,8,8,8,8,8,7,7.5
+T69,battles,Chi Lăng 1427,18,9,709,BC63 K20 K22 NV136 NV140 NV149 NV150 NV155 NV156,S64 S70,DRAFT_REVIEW,"Giữ NV150 theo Bible, ghi dị dạng tên; tách T69/T70/T72.",screenplay/battles/T69.json,120,8.5,8.5,8,8,8.5,8,7,7.5
+T70,battles,Núi Mã Yên,8,4,318,BC63 K20 K22 NV140 NV149 NV155 NV156,S64 S70,REVISION_REQUIRED,"Trùng sự kiện T69; gộp Lương Minh sai chặng; giữ ID và phút nhưng đổi chức năng văn học, chặn tích hợp.",screenplay/battles/T70.json,96,8.5,8,8.5,8,8,8,6,7.5
 T71,battles,Lê Hoa,8,0,0,BC64 K20 K22 NV126 NV148,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T72,battles,Cần Trạm – Phố Cát,8,0,0,BC65 K20 K22 NV140 NV158,,NOT_WRITTEN,Engine stub retained; full text pending,,96,,,,,,,,
 T73,battles,Xương Giang,20,0,0,BC65 K20 K22 NV128 NV136 NV140 NV158,,NOT_WRITTEN,Engine stub retained; full text pending,,120,,,,,,,,

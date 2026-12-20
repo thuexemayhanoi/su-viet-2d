@@ -1,0 +1,454 @@
+{
+  "id": "T68",
+  "asset_ids": [
+    "BC62",
+    "K20",
+    "K22",
+    "NV136",
+    "NV140",
+    "NV142"
+  ],
+  "sources": [
+    "S64",
+    "S68",
+    "S69"
+  ],
+  "context": "Thành Xương Giang bị nghĩa quân hạ tháng 9 âm lịch 1427 trước khi viện binh Liễu Thăng đến. Trần Nguyên Hãn và Lê Sát thuộc nhóm tướng được ghi.",
+  "outcome": "Thành không còn thuộc quyền quân Minh; tạo thế bất lợi cho viện binh về sau.",
+  "historical_limits": "Tách hẳn khỏi trận ngoài thành T73. S64 còn ghi Lê Triện trong danh sách nhưng có vấn đề niên đại mất năm 1427, không khẳng định trực tiếp ở cảnh hạ thành. Không mô phỏng từng phương tiện công thành, không gán chi tiết khảo cổ thành đúng sơ đồ trận.",
+  "pronunciation": "Xương Giang; Trần Nguyên Hãn; Lê Sát; Kim Dận; Lý Nhậm.",
+  "issues": [
+    "Cần giải bất nhất Lê Triện trong S64; tướng Kim Dận/Lý Nhậm chưa có NV, nêu MC."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S64 chính sử, S68 khảo cổ, S69 danh nhân; dị biệt tướng"
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Thành, dân cư và ý nghĩa viện binh"
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Tách hai sự kiện Xương Giang"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Thoại khái quát, không bịa nhân chứng"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Gốm, tường và cảnh quan"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không tái dùng T73"
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "Cần kiểm kiến trúc BC62"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "6 cảnh 12 phút"
+    }
+  },
+  "minutes": 12,
+  "title": "Hạ thành Xương Giang",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P43",
+  "engine_id": "T68",
+  "engine_file": "battles/T68_ha_thanh_xuong_giang.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV142",
+    "tuong_A_NV140"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "T68-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC62",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng lạnh trên thành",
+      "beats": [
+        "Toàn cảnh thành minh họa",
+        "Dân cư ngoại vi",
+        "Chữ Xương Giang tháng 9 âm lịch 1427",
+        "Cờ Lam Sơn"
+      ],
+      "audio_direction": "Gió, âm gỗ",
+      "lines": [
+        {
+          "start": 15,
+          "end": 32,
+          "speaker": "Ngọc Linh",
+          "text": "Xương Giang là một thành quân Minh sử dụng tại vùng Bắc Giang ngày nay. Năm một nghìn bốn trăm hai mươi bảy, trước khi quân viện binh của Liễu Thăng đến, thành này đã bị nghĩa quân Lam Sơn hạ.",
+          "label": "narration"
+        },
+        {
+          "start": 47,
+          "end": 61,
+          "speaker": "Ngọc Linh",
+          "text": "Sự kiện ấy cần phân biệt với trận Xương Giang diễn ra sau đó ở vùng đồng ruộng ngoài thành. Cùng một tên gọi, nhưng là hai phần khác nhau của chiến dịch.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn cảnh thành minh họa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Dân cư ngoại vi"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ Xương Giang tháng 9 âm lịch 1427"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Lam Sơn"
+        }
+      ]
+    },
+    {
+      "id": "T68-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC62",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh mây, nắng thấp",
+      "beats": [
+        "Trần Nguyên Hãn đứng nhìn thành xa",
+        "Lê Sát nghe người quân sĩ",
+        "Một chiếc thúng đặt bên đường",
+        "Khung tường mờ"
+      ],
+      "audio_direction": "Gió và nhịp bước",
+      "lines": [
+        {
+          "start": 135,
+          "end": 142,
+          "speaker": "Quân lính",
+          "text": "Thưa các tướng quân, người ở làng ngoài thành đã chờ việc này lâu lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 146,
+          "end": 153,
+          "speaker": "NV142",
+          "text": "Chờ đợi mà vẫn phải làm ăn nuôi nhà, họ đã chịu nhiều khó nhọc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 157,
+          "end": 165,
+          "speaker": "NV140",
+          "text": "Chúng ta cũng không được nghĩ là thành tự nhiên sẽ mất chỉ vì đã vây lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 169,
+          "end": 176,
+          "speaker": "NV142",
+          "text": "Phải nhớ việc cuối cùng là đưa vùng này trở lại với người dân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 180,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại tái dựng, không phải cuộc họp được sử ghi nguyên văn.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trần Nguyên Hãn đứng nhìn thành xa"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Lê Sát nghe người quân sĩ"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Một chiếc thúng đặt bên đường"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Khung tường mờ"
+        }
+      ]
+    },
+    {
+      "id": "T68-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC62",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh sáng trên mặt gạch",
+      "beats": [
+        "Dấu vật liệu kiến trúc minh họa",
+        "Mảnh gốm tượng trưng",
+        "Chữ nghiên cứu khảo cổ 2012",
+        "Hình tường không khẳng định nguyên dạng"
+      ],
+      "audio_direction": "Âm mộc trên gốm",
+      "lines": [
+        {
+          "start": 255,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Các cuộc khai quật khảo cổ tại di tích thành Xương Giang đã tìm được dấu tích kiến trúc, vật liệu, đồ gốm và nhiều hiện vật khác. Những tư liệu ấy giúp nghiên cứu về nơi diễn ra sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Một mảnh gốm là dấu tích đời sống hoặc hoạt động của con người trong thời gian dài. Nó không cho phép xác quyết mọi đạo quân đã đứng ở đâu. Bản phục dựng cần dựa trên công trình nghiên cứu và ghi rõ phần minh họa.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Dấu vật liệu kiến trúc minh họa"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Mảnh gốm tượng trưng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chữ nghiên cứu khảo cổ 2012"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hình tường không khẳng định nguyên dạng"
+        }
+      ]
+    },
+    {
+      "id": "T68-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC62",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây phủ, khói xa",
+      "beats": [
+        "Cờ ở hai nền",
+        "Mờ cuộc giao tranh quanh thành",
+        "Cửa thành và không gian tĩnh",
+        "Cờ Lam Sơn hiện rõ"
+      ],
+      "audio_direction": "Trống ngắn, âm lắng",
+      "lines": [
+        {
+          "start": 375,
+          "end": 392,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi các tướng Trần Hãn, Lê Sát cùng những người khác trong việc hạ thành Xương Giang. Quân Minh đã cố thủ trong nhiều tháng. Cuối cùng thành bị hạ trước khi viện binh mới có thể tới giúp.",
+          "label": "narration"
+        },
+        {
+          "start": 396,
+          "end": 399,
+          "speaker": "Quân lính",
+          "text": "Vì non sông!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403,
+          "end": 418,
+          "speaker": "Ngọc Linh",
+          "text": "Không nên lấy một cảnh tượng công thành tưởng tượng làm lịch sử cụ thể. Kết quả – thành Xương Giang không còn thuộc quyền quân Minh – là sự thay đổi quan trọng nhất.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cờ ở hai nền"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Mờ cuộc giao tranh quanh thành"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Cửa thành và không gian tĩnh"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cờ Lam Sơn hiện rõ"
+        }
+      ]
+    },
+    {
+      "id": "T68-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC62",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều dịu",
+      "beats": [
+        "Trần Nguyên Hãn nói với quân sĩ",
+        "Một cánh cửa dân cư mở",
+        "Người gánh nước trở lại",
+        "Cận mặt người"
+      ],
+      "audio_direction": "Gỗ, nước, tiếng chân",
+      "lines": [
+        {
+          "start": 495,
+          "end": 504,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, sau khi thành mất, người ở ngoài làng đã hỏi có được về làm nhà không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 508,
+          "end": 517,
+          "speaker": "NV142",
+          "text": "Phải xem vùng nào đã bình an. Đừng bảo tất cả đã yên khi chiến tranh còn chưa chấm dứt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 521,
+          "end": 526,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi đã chờ một ngày như thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 530,
+          "end": 537,
+          "speaker": "NV140",
+          "text": "Việc giữ cho họ yên còn dài. Đừng chỉ tính bằng ngày chiến thắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 541,
+          "end": 546,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh tái dựng hướng tới hậu quả dân sinh.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Trần Nguyên Hãn nói với quân sĩ"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Một cánh cửa dân cư mở"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Người gánh nước trở lại"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Cận mặt người"
+        }
+      ]
+    },
+    {
+      "id": "T68-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC62",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh cuối ngày",
+      "beats": [
+        "Thành ở xa",
+        "Chữ Chi Lăng và Xương Giang trên thẻ riêng",
+        "Cảnh núi đá xuất hiện",
+        "Hòa tối"
+      ],
+      "audio_direction": "Dây thấp, mở câu mới",
+      "lines": [
+        {
+          "start": 615,
+          "end": 636,
+          "speaker": "Ngọc Linh",
+          "text": "Khi thành Xương Giang đã hạ, quân Lam Sơn vẫn phải đối diện với những lực lượng cứu viện lớn của nhà Minh. Việc một thành không còn ở trong tay quân Minh có ý nghĩa đối với toàn bộ chiến dịch, nhưng chưa tự nó kết thúc mọi cuộc giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 651,
+          "end": 666,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Chi Lăng, vùng núi phía bắc, lực lượng Liễu Thăng sẽ gặp thất bại. Ta chuyển sang câu chuyện ấy và nhớ rằng trận cuối tại Xương Giang vẫn còn ở phía trước.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Thành ở xa"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Chữ Chi Lăng và Xương Giang trên thẻ riêng"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cảnh núi đá xuất hiện"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Hòa tối"
+        }
+      ]
+    }
+  ]
+}

@@ -65,3 +65,7 @@ Trước khi xét TEXT_QA_PASS, cần duyệt lần hai để bớt lời MC ki�
 ## Lô 13 • T61–T65
 
 26 cảnh/52 phút mới; tổng 65/81 bản nháp, 456 cảnh, 677 phút, 32.992 đơn vị từ; 54 DRAFT_REVIEW, 11 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 15 NOT_WRITTEN; 65 nguồn. T61–62 dựa S64/S66, tách Trà Lân/Trà Long và hai trận Khả Lưu–Bồ Ải, ghi chặng chuyển 1424–1425 và thiếu ID Cầm Bành. T63 vây Tây Đô không coi đã hạ thành. T64 bổ sung Lê Nỗ (MC, chưa có mã), Lê Ngân hỗ trợ, không đồng nhất vùng quy thuận với mọi thành đầu hàng. T65 chặn tích hợp do chỉ huy Bible khác danh sách S64 (Lê Triện, Lê Khả, Lê Bí), không gán Đinh Lễ và Nguyễn Xí trực tiếp. Validator qua, không TEXT_QA_PASS. 0/50 phim dài. Tiếp T66–T70. Không render/TTS/merge.
+
+## Lô 14 • T66–T70
+
+34 cảnh/68 phút mới; tổng 70/81 bản nháp, 490 cảnh, 745 phút, 35.684 đơn vị từ; 58 DRAFT_REVIEW, 12 REVISION_REQUIRED, 1 TECH_DEMO_REVIEWED, 10 NOT_WRITTEN; 69 nguồn. T66 22 phút, ghi biệt danh/dạng tên tướng và Lê Lợi nhận tin không có mặt trực tiếp; T67 vây Đông Quan không hạ thành ngay. T68 tách hạ thành Xương Giang với trận ngoài thành, thêm khảo cổ và ghi vấn đề niên đại Lê Triện trong danh sách S64. T69 phân biệt Chi Lăng với toàn chiến dịch. T70 chặn tích hợp: Mã Yên thuộc Chi Lăng, Lương Minh là chặng Cần Trạm theo chú giải chính sử; đá Liễu Thăng là truyền tích. Validator qua, không TEXT_QA_PASS. 0/50 phim dài. Tiếp T71–T75. Không render/TTS/merge.
