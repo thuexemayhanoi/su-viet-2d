@@ -1,0 +1,822 @@
+{
+  "id": "P07",
+  "asset_ids": [
+    "BC13",
+    "BC14",
+    "BC15",
+    "BC16",
+    "K06",
+    "K07",
+    "K28",
+    "NV025",
+    "NV026",
+    "NV027",
+    "NV029",
+    "NV030",
+    "NV031",
+    "NV033",
+    "NV034",
+    "NV035"
+  ],
+  "sources": [
+    "S06",
+    "S12",
+    "S13",
+    "S25",
+    "S89",
+    "S90"
+  ],
+  "context": "Nhà Lương phản công Vạn Xuân từ 545; thất bại ở Tô Lịch, Gia Ninh và Điển Triệt đưa Lý Nam Đế vào chặng cuối. Triệu Quang Phục tiếp tục kháng chiến ở Dạ Trạch, khôi phục tự chủ khoảng 550.",
+  "outcome": "Triệu Việt Vương nối tiếp chính quyền tự chủ, nhà Lương không giữ được quyền lực tại Long Biên. Về sau xung đột nội bộ dẫn tới Lý Phật Tử, không gộp khác niên đại vào T14.",
+  "historical_limits": "Điển Triệt và Khuất Lão chưa xác định tọa độ. Sử Hán/Lương và sử Việt khác chi tiết cái chết Lý Nam Đế năm 548; không chọn diễn biến cụ thể. Dạ Trạch từ khoảng 547, dị bản OCR của Toàn thư đã ghi. Chử Đồng Tử và móng rồng là truyền thuyết. Dương Sàn tại T14 không phải Dương Phiêu; thiếu mã riêng. Không mô phỏng cuộc đánh đêm hay chỉ dẫn chiến thuật.",
+  "pronunciation": "Tô Lịch; Gia Ninh; Điển Triệt; Khuất Lão (Khuất Lạo); Dạ Trạch; Triệu Quang Phục; Triệu Việt Vương; Trần Bá Tiên; Dương Phiêu; Dương Sàn; Hầu Cảnh; Chử Đồng Tử; Lý Phật Tử.",
+  "issues": [
+    "T14 thiếu NV Dương Sàn; T13 cần nhãn truyền thuyết, Bible ghi thời gian khác. Cảnh Gia Ninh chưa có BC riêng, chỉ minh họa chữ. Cần đối chiếu địa điểm và bản đọc OCR; chưa tích hợp engine."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S89/S90 và chính sử Việt, giữ dị bản chết và địa danh"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Trọng trách từ Lý Bí đến Triệu Quang Phục, kết bằng quyền tự chủ"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC phân lớp chính sử và truyền tích"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Trao trọng trách và đối thoại người lính có động cơ"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Motif dòng nước đi từ sông, hồ tới đầm"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Không nhầm Dương Sàn với Dương Phiêu, chuyển tiếp P06"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Thiếu ID tướng và BC Gia Ninh, bốn trận chưa duyệt"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "60 phút theo Bible; đọc thử chưa làm"
+    }
+  },
+  "minutes": 60,
+  "title": "Dạ Trạch Vương – Đầm lầy nghìn mũi tên",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P07-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh lạnh, sông ánh bạc",
+      "beats": [
+        "Cận dòng nước liên kết P06",
+        "Chữ năm 545, Lương phản công",
+        "Tên Dương Phiêu, Trần Bá Tiên trên nền giáp K07 ước lệ",
+        "Lý Nam Đế nghe tin tại nơi minh họa",
+        "Dolly chậm về khoảng trời xám"
+      ],
+      "audio_direction": "Gió sông, chủ đề Vạn Xuân trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 41,
+          "speaker": "Ngọc Linh",
+          "text": "Nước Vạn Xuân mới được thành lập năm năm trăm bốn mươi bốn. Năm sau, nhà Lương đưa lực lượng trở lại Giao Châu. Những tướng được ghi trong các nguồn gồm Dương Phiêu và Trần Bá Tiên. Trần Bá Tiên về sau sẽ trở thành người lập nhà Trần ở Trung Quốc, nhưng thời điểm này ông vẫn đang phục vụ nhà Lương.",
+          "label": "narration"
+        },
+        {
+          "start": 45,
+          "end": 55,
+          "speaker": "NV025",
+          "text": "Một năm trước, chúng ta gọi tên Vạn Xuân. Ta từng mong công việc dựng nước sẽ có thêm nhiều năm để làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 59,
+          "end": 70,
+          "speaker": "NV029",
+          "text": "Thưa bệ hạ, những người đã theo từ Chu Diên vẫn còn nhớ buổi đầu. Họ muốn biết ta sẽ còn làm được những việc nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 74,
+          "end": 83,
+          "speaker": "NV027",
+          "text": "Điều kiện đã khác. Có những người vừa trở về chăm ruộng lại phải đối mặt với một cuộc chiến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 87,
+          "end": 97,
+          "speaker": "NV025",
+          "text": "Chúng ta đã gọi nước mình là Vạn Xuân. Điều ấy không cho ta quyền hứa rằng sẽ chẳng còn một mùa đông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 101,
+          "end": 113,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu vừa rồi là sáng tác. Chặng lịch sử tiếp theo được ghi lại qua các thất bại ở đồng bằng, trong đó có vùng Tô Lịch.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Cận dòng nước liên kết P06"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Chữ năm 545, Lương phản công"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Tên Dương Phiêu, Trần Bá Tiên trên nền giáp K07 ước lệ"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Lý Nam Đế nghe tin tại nơi minh họa"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Dolly chậm về khoảng trời xám"
+        }
+      ]
+    },
+    {
+      "id": "P07-S02",
+      "act": 1,
+      "start": 180,
+      "end": 780,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "beats": [
+        "Chuyển vào cảnh đầu của T11",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T11",
+        "Chuyển từ cảnh cuối của T11 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T11",
+      "lines": []
+    },
+    {
+      "id": "P07-S03",
+      "start": 780,
+      "end": 960,
+      "setting": "BC14",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Trời mưa, viền ánh lạnh",
+      "beats": [
+        "Chữ Gia Ninh và năm 546, nền hình không xác định thành",
+        "Cận áo ướt, cuộn vải",
+        "Triệu Quang Phục nghe người báo tin",
+        "Lý Nam Đế dừng nhìn mặt nước",
+        "Cắt từ chữ Gia Ninh tới Điển Triệt, không sơ đồ chiến thuật"
+      ],
+      "audio_direction": "Mưa, âm vải, tiếng đàn trầm thưa",
+      "lines": [
+        {
+          "start": 795,
+          "end": 819,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những biến cố ở vùng Tô Lịch, Gia Ninh là một chặng quan trọng trước Điển Triệt. Lương thư ghi Gia Ninh thất thủ trong năm năm trăm bốn mươi sáu. Vì nguồn không cung cấp bản đồ đủ để dựng lại chính xác vị trí và kiến trúc, phim chỉ đưa tên địa danh và mốc năm.",
+          "label": "narration"
+        },
+        {
+          "start": 823,
+          "end": 836,
+          "speaker": "NV029",
+          "text": "Thưa bệ hạ, mỗi khi đổi nơi, chúng ta lại phải nghe nhiều tin khác nhau. Có người nói đã không còn gì, có người vẫn mong tiếp tục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 840,
+          "end": 851,
+          "speaker": "NV025",
+          "text": "Ta cũng chỉ biết từng phần. Con nghe tin từ người đã trực tiếp nhìn thấy; hãy phân biệt những điều còn là lời đồn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 855,
+          "end": 866,
+          "speaker": "NV029",
+          "text": "Con nhớ khi Tinh Thiều nói những tờ báo phải giữ cả việc chưa làm được. Ta không còn những buổi ngồi viết như trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 870,
+          "end": 878,
+          "speaker": "NV025",
+          "text": "Nhưng vẫn cần điều ấy. Dù khung cảnh đổi khác, ta phải biết cái gì là thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 882,
+          "end": 896,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là hai nhân vật trong cảnh hư cấu giữa những biến cố được sử ghi. Điển Triệt trở thành một địa danh gắn với thất bại tiếp theo của Lý Nam Đế.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 780,
+          "end": 816,
+          "description": "Chữ Gia Ninh và năm 546, nền hình không xác định thành"
+        },
+        {
+          "start": 816,
+          "end": 852,
+          "description": "Cận áo ướt, cuộn vải"
+        },
+        {
+          "start": 852,
+          "end": 888,
+          "description": "Triệu Quang Phục nghe người báo tin"
+        },
+        {
+          "start": 888,
+          "end": 924,
+          "description": "Lý Nam Đế dừng nhìn mặt nước"
+        },
+        {
+          "start": 924,
+          "end": 960,
+          "description": "Cắt từ chữ Gia Ninh tới Điển Triệt, không sơ đồ chiến thuật"
+        }
+      ]
+    },
+    {
+      "id": "P07-S04",
+      "act": 1,
+      "start": 960,
+      "end": 1440,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T12",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T12",
+        "Chuyển từ cảnh cuối của T12 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T12",
+      "lines": []
+    },
+    {
+      "id": "P07-S05",
+      "start": 1440,
+      "end": 1620,
+      "setting": "BC16",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh cửa hang xanh, nắng ấm hẹp",
+      "beats": [
+        "Khuất Lão ước lệ, không vị trí xác định",
+        "Lý Nam Đế ngồi nghỉ, Triệu Quang Phục đối diện",
+        "Cận cuộn sổ vải đã sờn",
+        "Bàn tay Lý Bí trao vật biểu trưng, không khẳng định vật lịch sử",
+        "Chuyển ánh sáng ra vùng đầm"
+      ],
+      "audio_direction": "Tiếng gió qua cửa hang, im nhạc ở câu trao trách nhiệm",
+      "lines": [
+        {
+          "start": 1455,
+          "end": 1474,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những thất bại, Lý Nam Đế lui về Khuất Lão. Sử Việt kể ông trao việc tiếp tục kháng chiến cho Triệu Quang Phục. Việc trao trọng trách là cốt lõi của đoạn này, còn hình ảnh cuộn sổ và lời dặn là sáng tác.",
+          "label": "narration"
+        },
+        {
+          "start": 1478,
+          "end": 1487,
+          "speaker": "NV025",
+          "text": "Quang Phục, điều ta muốn con nhớ không phải là ta đã đứng ở đâu vào ngày khai nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1491,
+          "end": 1499,
+          "speaker": "NV029",
+          "text": "Thưa bệ hạ, con từng nghe người nói nước còn là những người đứng cùng chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1503,
+          "end": 1515,
+          "speaker": "NV025",
+          "text": "Ừ. Khi ta không thể có mặt, công việc ấy không nhất thiết phải mất đi. Con sẽ phải tự quyết định nhiều điều ta chưa từng gặp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1519,
+          "end": 1530,
+          "speaker": "NV029",
+          "text": "Con không dám nói sẽ luôn quyết định đúng. Con sẽ nghe người có kinh nghiệm và không coi những người còn sống là con số.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1534,
+          "end": 1541,
+          "speaker": "NV025",
+          "text": "Thế là đủ để con bắt đầu. Việc sau này con phải tự làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1545,
+          "end": 1560,
+          "speaker": "Ngọc Linh",
+          "text": "Không lời nào ở trên được ghi lại như một di chúc chính xác. Triệu Quang Phục, người đã tham gia khởi nghĩa Vạn Xuân, trở thành nhân vật trung tâm trong phần tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1476,
+          "description": "Khuất Lão ước lệ, không vị trí xác định"
+        },
+        {
+          "start": 1476,
+          "end": 1512,
+          "description": "Lý Nam Đế ngồi nghỉ, Triệu Quang Phục đối diện"
+        },
+        {
+          "start": 1512,
+          "end": 1548,
+          "description": "Cận cuộn sổ vải đã sờn"
+        },
+        {
+          "start": 1548,
+          "end": 1584,
+          "description": "Bàn tay Lý Bí trao vật biểu trưng, không khẳng định vật lịch sử"
+        },
+        {
+          "start": 1584,
+          "end": 1620,
+          "description": "Chuyển ánh sáng ra vùng đầm"
+        }
+      ]
+    },
+    {
+      "id": "P07-S06",
+      "start": 1620,
+      "end": 1800,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương đầm xám bạc, cỏ mềm",
+      "beats": [
+        "Sông đổi sang đầm và lau sậy",
+        "Chữ khoảng 547 và Dạ Trạch",
+        "Thuyền độc mộc tĩnh mang tính minh họa",
+        "Cận người chèo nhìn mặt nước, không hoạt động đánh đêm",
+        "Triệu Quang Phục và nghĩa binh trao đổi"
+      ],
+      "audio_direction": "Vỗ nước, gió lau, tiếng chim",
+      "lines": [
+        {
+          "start": 1635,
+          "end": 1667,
+          "speaker": "Ngọc Linh",
+          "text": "Dạ Trạch là địa danh gắn với sự kháng cự của Triệu Quang Phục. Sử Việt đặt chặng này từ khoảng năm năm trăm bốn mươi bảy, trước khi Lý Nam Đế mất. Một vùng đầm nước có điều kiện sinh sống khác vùng đồng bằng và thành thị. Trong phim, mặt nước, lau sậy và thuyền là biểu tượng của không gian ấy; không trình bày vị trí, lối đi hoặc cách tổ chức các cuộc đánh cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 1671,
+          "end": 1681,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, nơi này khác hẳn con đường đất tôi quen. Mỗi ngày nhìn nước, tôi vẫn nghĩ tới ruộng nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1685,
+          "end": 1699,
+          "speaker": "NV029",
+          "text": "Ta cũng nhớ những người ở nhà. Chúng ta đã mất nhiều điều từng coi như chắc chắn. Nhưng có thể tiếp tục nếu còn người sẵn lòng cùng gánh công việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1703,
+          "end": 1710,
+          "speaker": "Quân lính",
+          "text": "Tôi chưa từng nghĩ có ngày mình sẽ phải sống xa làng lâu đến thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1714,
+          "end": 1721,
+          "speaker": "NV029",
+          "text": "Anh hãy nói khi có việc cần. Người mệt không phải người kém trung thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1725,
+          "end": 1741,
+          "speaker": "Ngọc Linh",
+          "text": "Thoại là hư cấu. T13 tiếp theo mô tả bối cảnh kháng chiến lâu dài ở đầm và sự dai dẳng của mục tiêu tự chủ, thay vì diễn lại chi tiết tác chiến không thể kiểm chứng.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1620,
+          "end": 1656,
+          "description": "Sông đổi sang đầm và lau sậy"
+        },
+        {
+          "start": 1656,
+          "end": 1692,
+          "description": "Chữ khoảng 547 và Dạ Trạch"
+        },
+        {
+          "start": 1692,
+          "end": 1728,
+          "description": "Thuyền độc mộc tĩnh mang tính minh họa"
+        },
+        {
+          "start": 1728,
+          "end": 1764,
+          "description": "Cận người chèo nhìn mặt nước, không hoạt động đánh đêm"
+        },
+        {
+          "start": 1764,
+          "end": 1800,
+          "description": "Triệu Quang Phục và nghĩa binh trao đổi"
+        }
+      ]
+    },
+    {
+      "id": "P07-S07",
+      "act": 2,
+      "start": 1800,
+      "end": 2520,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T13",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T13",
+        "Chuyển từ cảnh cuối của T13 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T13",
+      "lines": []
+    },
+    {
+      "id": "P07-S08",
+      "start": 2520,
+      "end": 2700,
+      "setting": "BC15",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Ánh sáng lặng, sương tan đục",
+      "beats": [
+        "Khung nước không có bóng người",
+        "Tên Lý Nam Đế và năm 548",
+        "Triệu Quang Phục nghe tin, nhìn cuộn sổ",
+        "Nghĩa binh ngồi cạnh, im lặng",
+        "Chuyển trang sử Việt và Lương thư, không hình cái chết"
+      ],
+      "audio_direction": "Một hồi sáo ngắn, sau đó chỉ gió",
+      "lines": [
+        {
+          "start": 2535,
+          "end": 2558,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi tám, Lý Nam Đế mất. Những nguồn khác nhau kể chi tiết cuối đời ông không giống nhau; Lương thư có cách ghi khác với lời kể trong sử Việt. Chúng ta chỉ giữ mốc chung, không tái hiện cái chết như một đoạn được xác định từng hành động.",
+          "label": "narration"
+        },
+        {
+          "start": 2562,
+          "end": 2572,
+          "speaker": "NV029",
+          "text": "Ta đã mang theo lời nhắc về nước Vạn Xuân từ buổi ở Khuất Lão. Hôm nay những việc ấy nặng hơn trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2576,
+          "end": 2586,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, những người từng nghe Lý Nam Đế xưng vương có lẽ sẽ hỏi bây giờ ai là người tiếp tục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2590,
+          "end": 2599,
+          "speaker": "NV029",
+          "text": "Ta không thể thay ông trong những năm tháng đã qua. Ta chỉ có thể gánh việc còn lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2603,
+          "end": 2609,
+          "speaker": "Quân lính",
+          "text": "Vậy tôi muốn tiếp tục cùng những người còn có mặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2613,
+          "end": 2621,
+          "speaker": "NV029",
+          "text": "Đừng để chúng ta chỉ nhớ tên một người lớn mà quên người nhà đã cùng chịu đựng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2625,
+          "end": 2640,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại này là sáng tác. Sự chuyển giao vai trò lãnh đạo sang Triệu Quang Phục là bước quan trọng: nền tự chủ không thể chỉ dựa vào sự tồn tại của người sáng lập.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 2520,
+          "end": 2556,
+          "description": "Khung nước không có bóng người"
+        },
+        {
+          "start": 2556,
+          "end": 2592,
+          "description": "Tên Lý Nam Đế và năm 548"
+        },
+        {
+          "start": 2592,
+          "end": 2628,
+          "description": "Triệu Quang Phục nghe tin, nhìn cuộn sổ"
+        },
+        {
+          "start": 2628,
+          "end": 2664,
+          "description": "Nghĩa binh ngồi cạnh, im lặng"
+        },
+        {
+          "start": 2664,
+          "end": 2700,
+          "description": "Chuyển trang sử Việt và Lương thư, không hình cái chết"
+        }
+      ]
+    },
+    {
+      "id": "P07-S09",
+      "start": 2700,
+      "end": 2880,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bầu trời nhạt chuyển sáng, phản nước vàng",
+      "beats": [
+        "Mặt đầm rộng, dòng chữ biến loạn Hầu Cảnh",
+        "Sơ đồ thời gian 548–550 không mũi tên",
+        "Triệu Quang Phục bước tới bờ tượng trưng",
+        "Phụ đề Trần Bá Tiên rời Giao Châu",
+        "Chuyển T14 Long Biên"
+      ],
+      "audio_direction": "Gió đầm, nhạc chủ đề mở dần",
+      "lines": [
+        {
+          "start": 2715,
+          "end": 2736,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những năm cuối thập niên năm trăm bốn mươi, nhà Lương phải đối diện biến loạn Hầu Cảnh, một cuộc khủng hoảng lớn ở trung tâm quyền lực. Trần Bá Tiên trở về phương bắc. Tình thế đó tạo ra một bước ngoặt trong cuộc kháng chiến của Triệu Quang Phục.",
+          "label": "narration"
+        },
+        {
+          "start": 2740,
+          "end": 2761,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt kể tới một viên tướng tên Dương Sàn trong chặng Long Biên về sau. Đó không phải tên Dương Phiêu trong những năm phản công ban đầu; thư viện nhân vật hiện chưa có mã riêng cho Dương Sàn, vì vậy không dùng gương mặt người khác thay thế.",
+          "label": "narration"
+        },
+        {
+          "start": 2765,
+          "end": 2778,
+          "speaker": "NV029",
+          "text": "Đã có nhiều thay đổi từ buổi ta bắt đầu ở vùng nước này. Chúng ta chưa biết hết những biến cố bên ngoài, nhưng có một điều vẫn giữ nguyên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2782,
+          "end": 2788,
+          "speaker": "Quân lính",
+          "text": "Ông nói điều ta muốn khi đi theo Lý Nam Đế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2792,
+          "end": 2799,
+          "speaker": "NV029",
+          "text": "Phải. Người ở đây có quyền muốn tự cai quản vùng đất của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2803,
+          "end": 2815,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trò chuyện là hư cấu. Mốc tiếp theo trong chính sử là việc Triệu Quang Phục khôi phục quyền cai trị khoảng năm năm trăm năm mươi.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2700,
+          "end": 2736,
+          "description": "Mặt đầm rộng, dòng chữ biến loạn Hầu Cảnh"
+        },
+        {
+          "start": 2736,
+          "end": 2772,
+          "description": "Sơ đồ thời gian 548–550 không mũi tên"
+        },
+        {
+          "start": 2772,
+          "end": 2808,
+          "description": "Triệu Quang Phục bước tới bờ tượng trưng"
+        },
+        {
+          "start": 2808,
+          "end": 2844,
+          "description": "Phụ đề Trần Bá Tiên rời Giao Châu"
+        },
+        {
+          "start": 2844,
+          "end": 2880,
+          "description": "Chuyển T14 Long Biên"
+        }
+      ]
+    },
+    {
+      "id": "P07-S10",
+      "act": 3,
+      "start": 2880,
+      "end": 3360,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T14",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T14",
+        "Chuyển từ cảnh cuối của T14 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T14",
+      "lines": []
+    },
+    {
+      "id": "P07-S11",
+      "start": 3360,
+      "end": 3540,
+      "setting": "BC13",
+      "camera": "medium",
+      "label": "tradition",
+      "light": "Nắng vàng vừa, lớp ký ức mềm",
+      "beats": [
+        "Long Biên tượng trưng với người dân đi lại",
+        "Triệu Việt Vương trước sổ ghi việc",
+        "Hình Chử Đồng Tử và vật móng rồng trong lớp ánh sáng khác",
+        "Dòng chú truyền thuyết",
+        "Cắt về tay người dân đặt bát"
+      ],
+      "audio_direction": "Nhạc nghi lễ giản dị, chuông nhỏ tách lớp truyền thuyết",
+      "lines": [
+        {
+          "start": 3375,
+          "end": 3395,
+          "speaker": "Ngọc Linh",
+          "text": "Triệu Quang Phục xưng Triệu Việt Vương. Trong lịch sử và truyền thuyết, có một câu chuyện về Chử Đồng Tử hiển linh, trao vật thiêng gắn với chiến thắng. Đó là lớp ký ức văn hóa, không phải bằng chứng một vật thần đã quyết định kết quả.",
+          "label": "narration"
+        },
+        {
+          "start": 3399,
+          "end": 3412,
+          "speaker": "Quân lính",
+          "text": "Người trong làng tôi kể rằng nơi đầm nước còn có câu chuyện về một vị thần đến giúp. Mỗi người kể một khác, nghe rất nhiều lần mà vẫn nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3416,
+          "end": 3434,
+          "speaker": "NV029",
+          "text": "Vậy hãy giữ những câu chuyện ấy như người làng từng kể. Nhưng việc đang ở trước mắt vẫn cần người làm. Ruộng phải được chăm, người về nhà phải tìm được chỗ sống, những việc chưa xong phải được nói ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3438,
+          "end": 3450,
+          "speaker": "Quân lính",
+          "text": "Tôi nghĩ khi kể về những năm ở đầm tôi sẽ nhớ cả lúc nhìn thấy ánh trăng trên nước chứ không chỉ những ngày khó khăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3454,
+          "end": 3475,
+          "speaker": "Ngọc Linh",
+          "text": "Lời nói của Triệu Việt Vương trong cảnh này là hư cấu. Không đánh đồng việc khôi phục chính quyền với ổn định lâu dài. Những tranh chấp giữa các lực lượng tự chủ sẽ xuất hiện trong thời gian sau, gắn với Lý Phật Tử và hậu vận Vạn Xuân.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3360,
+          "end": 3396,
+          "description": "Long Biên tượng trưng với người dân đi lại"
+        },
+        {
+          "start": 3396,
+          "end": 3432,
+          "description": "Triệu Việt Vương trước sổ ghi việc"
+        },
+        {
+          "start": 3432,
+          "end": 3468,
+          "description": "Hình Chử Đồng Tử và vật móng rồng trong lớp ánh sáng khác"
+        },
+        {
+          "start": 3468,
+          "end": 3504,
+          "description": "Dòng chú truyền thuyết"
+        },
+        {
+          "start": 3504,
+          "end": 3540,
+          "description": "Cắt về tay người dân đặt bát"
+        }
+      ]
+    },
+    {
+      "id": "P07-S12",
+      "start": 3540,
+      "end": 3600,
+      "setting": "BC15",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trăng nhạt hòa sáng dần",
+      "beats": [
+        "Đầm lau tĩnh, chữ Vạn Xuân và Triệu Việt Vương",
+        "Mốc thế kỷ VII chuyển sang thế kỷ VIII",
+        "Tắt hình trên mặt nước"
+      ],
+      "audio_direction": "Tiếng lau, chủ đề sáo cuối",
+      "lines": [
+        {
+          "start": 3547,
+          "end": 3576,
+          "speaker": "Ngọc Linh",
+          "text": "Từ cuộc khởi nghĩa Lý Bí đến sức bền của Triệu Quang Phục, câu chuyện Vạn Xuân đã cho thấy quyền tự chủ có thể được khôi phục sau thất bại. Nhưng về sau, những biến động nội bộ cùng sự bành trướng của nhà Tùy lại đưa vùng đất vào thời Bắc thuộc. Tập tiếp theo đến thế kỷ thứ tám, với Mai Hắc Đế và Bố Cái Đại Vương.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 3540,
+          "end": 3560,
+          "description": "Đầm lau tĩnh, chữ Vạn Xuân và Triệu Việt Vương"
+        },
+        {
+          "start": 3560,
+          "end": 3580,
+          "description": "Mốc thế kỷ VII chuyển sang thế kỷ VIII"
+        },
+        {
+          "start": 3580,
+          "end": 3600,
+          "description": "Tắt hình trên mặt nước"
+        }
+      ]
+    }
+  ]
+}

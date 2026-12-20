@@ -1,0 +1,948 @@
+{
+  "id": "P10",
+  "asset_ids": [
+    "BC18",
+    "BC19",
+    "BC20",
+    "K10",
+    "K11",
+    "K28",
+    "K29",
+    "NV048",
+    "NV049",
+    "NV050",
+    "NV051",
+    "NV052",
+    "NV054"
+  ],
+  "sources": [
+    "S14",
+    "S21",
+    "S22",
+    "S23",
+    "S92",
+    "S93"
+  ],
+  "context": "Sau khi Nam Hán chiếm Đại La, Dương Đình Nghệ (từng theo họ Khúc) tập hợp lực lượng ở Ái Châu; năm 931 khôi phục quyền tự chủ và xưng Tiết độ sứ. Năm 937 Kiều Công Tiễn giết ông, đoạt quyền.",
+  "outcome": "Chính quyền tự chủ được khôi phục năm 931 nhưng lâm khủng hoảng năm 937. Ngô Quyền, con rể và tướng của Dương Đình Nghệ, tiếp tục câu chuyện ở P11.",
+  "historical_limits": "Ba nghìn nghĩa tử/con nuôi là con số trong Toàn thư, không phải kiểm kê độc lập hay số sprite. Tên Trình Bảo/Trần Bảo khác giữa bản nguồn và Bible, giữ NV052, không dùng tên duy nhất chắc chắn. Đinh Công Trứ và Ngô Quyền có vai trò theo nguồn tổng hợp; không xác định có mặt ở từng cảnh/trận. Không dựng hành động giết người hoặc giả nội tâm Kiều Công Tiễn. Không xác nhận cờ K10 chữ Ngô dùng dưới Dương.",
+  "pronunciation": "Dương Đình Nghệ (cũng gặp Dương Diên Nghệ); Ái Châu; Đinh Công Trứ; Ngô Quyền; Lý Tiến; Trình Bảo (Trần Bảo); Đại La; Tiết độ sứ; Kiều Công Tiễn; năm chín trăm ba mươi mốt, chín trăm ba mươi bảy.",
+  "issues": [
+    "T18 dạng tên Trình/Trần Bảo, cờ K10 chữ Ngô chưa hợp thời Dương Đình Nghệ. Thiếu cảnh gia cư và triều chính, dùng BC19/18/20 ước lệ. Cần kiểm niên đại sự tham gia của Đinh Công Trứ, không ghi chứng thực hiện diện từng cảnh."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Toàn thư trang 129, nguồn nghiên cứu và dị bản"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Khôi phục quyền và khủng hoảng, Ngô Quyền nối tiếp"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giải thích nghĩa tử, tự chủ, dị danh"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Dương và Ngô có tiếng nói riêng, lời hư cấu"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Motif áo, sổ và cửa thành, biến cố bằng khoảng trống"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối họ Khúc và Ngô Quyền, không nhầm tên"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Cờ và tên ID cần xử lý, chưa adapter"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "40 phút ước lượng, chưa đọc thử"
+    }
+  },
+  "minutes": 40,
+  "title": "Dương Đình Nghệ – Ba nghìn giả tử",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P10-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC19",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh Ái Châu, màu đất và nắng",
+      "beats": [
+        "Cận thửa ruộng ước lệ, người làm việc",
+        "Tên Dương Đình Nghệ và Ái Châu",
+        "Sân tập minh họa không đội hình hoặc thao tác chiến",
+        "Người đến trao đổi bên chiếu",
+        "Dương Đình Nghệ nhận tin về Đại La"
+      ],
+      "audio_direction": "Tiếng bước chân đất, sáo và trống mộc thưa",
+      "lines": [
+        {
+          "start": 15,
+          "end": 38,
+          "speaker": "Ngọc Linh",
+          "text": "Khi quyền cai quản của họ Khúc sụp đổ trước cuộc tiến công của Nam Hán, không phải mọi lực lượng trước đó đều biến mất. Dương Đình Nghệ, người từng gắn với họ Khúc, tập hợp lực lượng ở Ái Châu, vùng Thanh Hóa ngày nay. Trong nguồn sử còn gặp cách gọi Dương Diên Nghệ.",
+          "label": "narration"
+        },
+        {
+          "start": 42,
+          "end": 67,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi ông có ba nghìn con nuôi. Con số ấy là ghi chép của sử, không phải danh sách kiểm kê còn giữ nguyên. Cách gọi nghĩa tử, giả tử hay con nuôi trong bối cảnh lực lượng thân thuộc có ý nghĩa khác hoàn toàn với một gia đình có từng ấy con theo cách hiểu thông thường.",
+          "label": "narration"
+        },
+        {
+          "start": 71,
+          "end": 87,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, nhà tôi từng theo người ở vùng này từ trước. Cha tôi nói phải nhớ những việc đã thay đổi từ thời họ Khúc. Tôi đã nghe nhiều nhưng chưa bao giờ vào Đại La.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 91,
+          "end": 107,
+          "speaker": "NV048",
+          "text": "Vậy anh nhớ cả tên người đã cho nhà anh ruộng để làm và người từng giúp gia đình anh khi cần. Những việc ấy giải thích vì sao ta không muốn mất quyền tự cai quản.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111,
+          "end": 121,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trò chuyện là hư cấu, đặt con người bình thường bên cạnh một hình tượng có tên trong chính sử.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Cận thửa ruộng ước lệ, người làm việc"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Tên Dương Đình Nghệ và Ái Châu"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Sân tập minh họa không đội hình hoặc thao tác chiến"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Người đến trao đổi bên chiếu"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Dương Đình Nghệ nhận tin về Đại La"
+        }
+      ]
+    },
+    {
+      "id": "P10-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh nắng qua phên gỗ, tông ấm",
+      "beats": [
+        "Dương Đình Nghệ gặp Ngô Quyền trong sân",
+        "Cận chiếc áo làm việc cũ, không giáp nghi lễ",
+        "Ngô Quyền nghe hai người nghĩa tử trao đổi",
+        "Dương hỏi về trách nhiệm với người ở nhà",
+        "Chuyển sang bát nước đặt bên chiếu"
+      ],
+      "audio_direction": "Gió phên, tiếng nước, nhạc ngừng lúc hỏi",
+      "lines": [
+        {
+          "start": 195,
+          "end": 215,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền là người thuộc thế hệ tiếp theo, về sau trở thành con rể của Dương Đình Nghệ. Các nguồn không cho phép khẳng định thời điểm và từng lời trong lần họ gặp nhau. Phim dùng một cuộc đối thoại hư cấu để nói về trách nhiệm.",
+          "label": "narration"
+        },
+        {
+          "start": 219,
+          "end": 228,
+          "speaker": "NV048",
+          "text": "Người ở đây gọi con là người có thể gánh việc lớn. Con nghĩ việc lớn là việc gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232,
+          "end": 246,
+          "speaker": "NV054",
+          "text": "Con nghĩ có những việc không thể giải quyết bởi một người. Người được giao đứng đầu phải để người khác nói điều họ biết, kể cả khi không giống ý mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 250,
+          "end": 260,
+          "speaker": "NV048",
+          "text": "Nói như vậy dễ, nhưng lúc có nhiều việc và ít thời gian, người ta thường chỉ muốn nghe điều thuận tai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264,
+          "end": 275,
+          "speaker": "NV054",
+          "text": "Vậy con cần người có thể nhắc mình. Con không muốn khi người khác sợ nói thật thì con lại tưởng mọi việc đều ổn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 279,
+          "end": 289,
+          "speaker": "NV048",
+          "text": "Những người đi việc chung vẫn có gia đình. Đừng đem lòng trung của họ cân bằng số ngày họ ở xa nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 308,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là lời thoại sáng tác, không phải lời dạy được truyền lại từ Dương Đình Nghệ. Quan hệ gia đình và vai trò lịch sử giữa hai người là phần được nguồn hỗ trợ.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Dương Đình Nghệ gặp Ngô Quyền trong sân"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Cận chiếc áo làm việc cũ, không giáp nghi lễ"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Ngô Quyền nghe hai người nghĩa tử trao đổi"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Dương hỏi về trách nhiệm với người ở nhà"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Chuyển sang bát nước đặt bên chiếu"
+        }
+      ]
+    },
+    {
+      "id": "P10-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC19",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Mây qua, ánh đèn ấm trong sân",
+      "beats": [
+        "Đinh Công Trứ ngồi cùng các nhân vật trên nền ước lệ",
+        "Dương nhìn cuộn ghi việc, không sơ đồ quân",
+        "Ngô Quyền nghe báo cáo từ người lính",
+        "Người lính tả nhu cầu nhà mình",
+        "Cận sợi dây buộc áo, nghỉ lời"
+      ],
+      "audio_direction": "Âm giấy, vài tiếng chim, trống rất xa",
+      "lines": [
+        {
+          "start": 375,
+          "end": 396,
+          "speaker": "Ngọc Linh",
+          "text": "Đinh Công Trứ được nhắc trong truyền thống sử học về những người gắn với Dương Đình Nghệ và thời chuyển tiếp sang Ngô Quyền. Các dữ kiện chưa đủ để xác định ông có mặt trong một buổi gặp cụ thể ở Ái Châu. Cảnh này là minh họa nghệ thuật.",
+          "label": "narration"
+        },
+        {
+          "start": 400,
+          "end": 412,
+          "speaker": "NV050",
+          "text": "Người gửi tin từ các làng hỏi khi nào họ có thể tự giải quyết việc của mình. Không phải ai cũng hỏi về việc đứng đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 416,
+          "end": 426,
+          "speaker": "NV054",
+          "text": "Có một người nói với tôi rằng nhà anh ấy đã đổi người thu thuế mà việc cũ vẫn tồn tại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 430,
+          "end": 445,
+          "speaker": "NV048",
+          "text": "Vậy càng cần nhớ sự nghiệp của họ Khúc không chỉ là quyền ở thành lớn. Người ở nơi xa thành cũng phải biết chính quyền thuộc về ai và ai chịu trách nhiệm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 449,
+          "end": 460,
+          "speaker": "Quân lính",
+          "text": "Thưa các ông, chúng tôi chỉ mong khi có chuyện ở làng, lời chúng tôi nói không biến mất giữa những người cầm quyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 464,
+          "end": 470,
+          "speaker": "NV050",
+          "text": "Chúng ta có thể ghi lời ấy lại như điều cần nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 474,
+          "end": 487,
+          "speaker": "Ngọc Linh",
+          "text": "Các nhân vật trao đổi bằng ngôn ngữ diễn giải cho khán giả ngày nay. Không xem văn bản hư cấu này như lời hiệu triệu hoặc mệnh lệnh lịch sử.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Đinh Công Trứ ngồi cùng các nhân vật trên nền ước lệ"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Dương nhìn cuộn ghi việc, không sơ đồ quân"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Ngô Quyền nghe báo cáo từ người lính"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Người lính tả nhu cầu nhà mình"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Cận sợi dây buộc áo, nghỉ lời"
+        }
+      ]
+    },
+    {
+      "id": "P10-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC18",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời xám trên cửa thành ước lệ",
+      "beats": [
+        "Tên Nam Hán và Đại La",
+        "Chữ Lý Tiến, thứ sử theo nguồn",
+        "Hình kit K11 quy ước, không vị trí cụ thể",
+        "Chuyển về người dân chờ ở thành",
+        "Mốc 931 xuất hiện, nối T18"
+      ],
+      "audio_direction": "Tiếng đường phố thưa, nốt trống thấp",
+      "lines": [
+        {
+          "start": 555,
+          "end": 593,
+          "speaker": "Ngọc Linh",
+          "text": "Chính quyền Nam Hán tiếp quản Đại La sau biến cố Khúc Thừa Mỹ. Lý Tiến là tên một viên quan được sử nhắc gắn với việc cai trị. Sử Việt kể Dương Đình Nghệ khôi phục quyền lực tại Đại La năm chín trăm ba mươi mốt. Nguồn Toàn thư còn ghi viên tướng tới cứu lực lượng Nam Hán bằng dạng tên Trần Bảo, trong khi danh mục phim dùng Trình Bảo. Đây là vấn đề đối chiếu tên, không phải hai nhân vật riêng mà bộ phim được tự tạo thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 597,
+          "end": 617,
+          "speaker": "Ngọc Linh",
+          "text": "Người dân Đại La từng sống qua thời họ Khúc và rồi một chính quyền khác. Nhà Nam Hán muốn kiểm soát vùng này, trong khi lực lượng Dương Đình Nghệ tìm cách khôi phục quyền tự cai quản. Kết quả năm 931 là bước ngoặt chính trị.",
+          "label": "narration"
+        },
+        {
+          "start": 621,
+          "end": 635,
+          "speaker": "NV054",
+          "text": "Thưa ông, điều người ta trông đợi đã được chuyển từ nhiều lời phàn nàn thành một câu hỏi lớn. Liệu ta có thể giữ được việc họ Khúc đã làm không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 639,
+          "end": 648,
+          "speaker": "NV048",
+          "text": "Ta không biết chắc sẽ giữ được bao lâu. Nhưng chúng ta không quên lý do đã bắt đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 652,
+          "end": 658,
+          "speaker": "Ngọc Linh",
+          "text": "Thoại hư cấu; phần trận T18 giữ diễn biến chung theo chính sử.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Tên Nam Hán và Đại La"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Chữ Lý Tiến, thứ sử theo nguồn"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Hình kit K11 quy ước, không vị trí cụ thể"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Chuyển về người dân chờ ở thành"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Mốc 931 xuất hiện, nối T18"
+        }
+      ]
+    },
+    {
+      "id": "P10-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1320,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T18",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T18",
+        "Chuyển từ cảnh cuối của T18 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T18",
+      "lines": []
+    },
+    {
+      "id": "P10-S06",
+      "start": 1320,
+      "end": 1500,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng xuyên qua thành, màu lam ấm",
+      "beats": [
+        "Mặt thành ước lệ ngày đổi quyền",
+        "Chữ năm 931, Dương Đình Nghệ – Tiết độ sứ",
+        "Dân trở lại sân, không lễ cụ thể",
+        "Dương ngồi bên sổ ghi việc",
+        "Ngô Quyền lắng nghe người trình chuyện"
+      ],
+      "audio_direction": "Gió, sáo chủ đề họ Khúc nối lại",
+      "lines": [
+        {
+          "start": 1335,
+          "end": 1358,
+          "speaker": "Ngọc Linh",
+          "text": "Năm 931, Dương Đình Nghệ làm chủ Đại La. Lý Tiến rời đi, và nỗ lực của Nam Hán nhằm khôi phục quyền cai quản không thành công. Toàn thư chép Dương Đình Nghệ tự xưng Tiết độ sứ. Tên chức này nối với giai đoạn tự chủ của họ Khúc, thay vì một quốc hiệu mới.",
+          "label": "narration"
+        },
+        {
+          "start": 1362,
+          "end": 1378,
+          "speaker": "NV048",
+          "text": "Chúng ta lại có thể nhận việc dân ở đây. Ta muốn từ hôm nay người ta không chỉ hỏi thành thuộc về ai, mà còn hỏi được việc của họ có nơi nào giải quyết hay không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1382,
+          "end": 1394,
+          "speaker": "NV054",
+          "text": "Những người tới hôm qua mang chuyện về ruộng, nhà và những người bị gọi đi việc. Con muốn nghe cả người từng không ủng hộ mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1398,
+          "end": 1404,
+          "speaker": "NV048",
+          "text": "Được. Việc cai trị không chỉ dành cho người giúp ta đứng đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1408,
+          "end": 1416,
+          "speaker": "NV050",
+          "text": "Người đến từ Ái Châu cũng muốn nghe tin rõ ràng. Họ sẽ về và kể lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1420,
+          "end": 1433,
+          "speaker": "Ngọc Linh",
+          "text": "Đối thoại là hư cấu. Điều chắc chắn hơn là sự khôi phục quyền tự chủ năm 931, một sự tiếp nối có ý nghĩa lớn sau thời họ Khúc.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1320,
+          "end": 1356,
+          "description": "Mặt thành ước lệ ngày đổi quyền"
+        },
+        {
+          "start": 1356,
+          "end": 1392,
+          "description": "Chữ năm 931, Dương Đình Nghệ – Tiết độ sứ"
+        },
+        {
+          "start": 1392,
+          "end": 1428,
+          "description": "Dân trở lại sân, không lễ cụ thể"
+        },
+        {
+          "start": 1428,
+          "end": 1464,
+          "description": "Dương ngồi bên sổ ghi việc"
+        },
+        {
+          "start": 1464,
+          "end": 1500,
+          "description": "Ngô Quyền lắng nghe người trình chuyện"
+        }
+      ]
+    },
+    {
+      "id": "P10-S07",
+      "start": 1500,
+      "end": 1680,
+      "setting": "BC20",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng dịu, lớp thành và đồng tách",
+      "beats": [
+        "Ngô Quyền trên nền BC20 ước lệ",
+        "Đinh Công Trứ bàn việc dân, không bản đồ",
+        "Cận người dân sửa mái",
+        "Dương Đình Nghệ hiện trong màn hồi tưởng",
+        "Cắt từ sổ mở sang chiếc áo gấp"
+      ],
+      "audio_direction": "Gió đồng, sáo, tiếng tre",
+      "lines": [
+        {
+          "start": 1515,
+          "end": 1536,
+          "speaker": "Ngọc Linh",
+          "text": "Những năm sau năm 931, Dương Đình Nghệ giữ quyền tự chủ. Ngô Quyền và các nhân vật thuộc lực lượng của ông có vai trò trong những chặng tiếp nối. Không có bản kê đủ từng chức việc, từng ngày ở Đại La và Ái Châu để tái hiện chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 1540,
+          "end": 1555,
+          "speaker": "NV054",
+          "text": "Có người hỏi tôi vì sao phải nhớ việc của họ Khúc khi người đứng đầu đã khác. Tôi nói họ từng làm công việc tự cai quản ở đây trở nên có thực.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1559,
+          "end": 1571,
+          "speaker": "NV050",
+          "text": "Người dân có khi không biết tất cả tên người đã giữ chức trước kia. Họ sẽ nhớ có lúc việc của mình được giải quyết khác đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1575,
+          "end": 1585,
+          "speaker": "NV054",
+          "text": "Chúng ta phải cố để có những điều cụ thể họ có thể kể, thay vì chỉ một danh hiệu trên thẻ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1589,
+          "end": 1601,
+          "speaker": "NV050",
+          "text": "Và nếu không làm được một việc, hãy nói vì sao. Người nói thật điều chưa xong có ích hơn người báo cáo đã xong mọi việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1605,
+          "end": 1623,
+          "speaker": "Ngọc Linh",
+          "text": "Phần đối thoại lấy cảm hứng từ tính tiếp nối của thời tự chủ, không phải trao đổi còn tồn tại trong tư liệu. Chính quyền của Dương Đình Nghệ vẫn phải đối diện những mâu thuẫn bên trong lực lượng cầm quyền.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1500,
+          "end": 1536,
+          "description": "Ngô Quyền trên nền BC20 ước lệ"
+        },
+        {
+          "start": 1536,
+          "end": 1572,
+          "description": "Đinh Công Trứ bàn việc dân, không bản đồ"
+        },
+        {
+          "start": 1572,
+          "end": 1608,
+          "description": "Cận người dân sửa mái"
+        },
+        {
+          "start": 1608,
+          "end": 1644,
+          "description": "Dương Đình Nghệ hiện trong màn hồi tưởng"
+        },
+        {
+          "start": 1644,
+          "end": 1680,
+          "description": "Cắt từ sổ mở sang chiếc áo gấp"
+        }
+      ]
+    },
+    {
+      "id": "P10-S08",
+      "start": 1680,
+      "end": 1860,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Trời chuyển tối nhẹ, ánh bàn ấm",
+      "beats": [
+        "Một tờ việc chưa ghi hết cạnh bát nước",
+        "Dương Đình Nghệ xuất hiện ở một buổi làm việc hư cấu",
+        "Người lính trình chuyện về gia đình",
+        "Dương lắng nghe, không dự báo cái chết",
+        "Cận ngọn đèn cháy đều"
+      ],
+      "audio_direction": "Tiếng bút, tiếng bát, nhạc thưa",
+      "lines": [
+        {
+          "start": 1695,
+          "end": 1703,
+          "speaker": "NV048",
+          "text": "Anh đi từ làng tới đây đã lâu, hôm nay muốn nói về việc gì trước?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1707,
+          "end": 1720,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, tôi từng là người theo ở Ái Châu. Bây giờ em tôi muốn về làm ruộng. Nó sợ người ta nghĩ nó không muốn làm việc chung nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1724,
+          "end": 1738,
+          "speaker": "NV048",
+          "text": "Người phải nuôi gia đình không phải người quên việc chung. Hãy để nó nói rõ. Ta muốn người ở đây hiểu mỗi người có thể góp sức bằng những cách khác nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1742,
+          "end": 1751,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ chuyển lời, nhưng chỉ mong khi trở lại vẫn có người chịu nghe những chuyện như vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1755,
+          "end": 1764,
+          "speaker": "NV048",
+          "text": "Đó là việc của người cai quản, không phải một đặc ân chỉ dành cho vài người được quý trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1768,
+          "end": 1794,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh diễn ra trong một thời điểm hư cấu, không được đặt như buổi cuối cùng của Dương Đình Nghệ. Không có tư liệu cho phép ta biết lời cuối hoặc lịch trình những ngày trước biến cố 937. Tấm sổ và chiếc bát nhắc tới chủ đề của thời họ Khúc: một chính quyền cần có liên hệ với người mình cai quản.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1716,
+          "description": "Một tờ việc chưa ghi hết cạnh bát nước"
+        },
+        {
+          "start": 1716,
+          "end": 1752,
+          "description": "Dương Đình Nghệ xuất hiện ở một buổi làm việc hư cấu"
+        },
+        {
+          "start": 1752,
+          "end": 1788,
+          "description": "Người lính trình chuyện về gia đình"
+        },
+        {
+          "start": 1788,
+          "end": 1824,
+          "description": "Dương lắng nghe, không dự báo cái chết"
+        },
+        {
+          "start": 1824,
+          "end": 1860,
+          "description": "Cận ngọn đèn cháy đều"
+        }
+      ]
+    },
+    {
+      "id": "P10-S09",
+      "start": 1860,
+      "end": 2040,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương xám, khoảng trống ở giữa sân",
+      "beats": [
+        "Màn chữ năm 937",
+        "Cửa thành tĩnh, ghế trống, không mô tả vụ giết",
+        "Tên Kiều Công Tiễn và đổi quyền",
+        "Cận cuộn sổ đóng lại",
+        "Khung sân vắng, người dân đứng ở xa"
+      ],
+      "audio_direction": "Một đoạn im lặng, sau đó gió nền",
+      "lines": [
+        {
+          "start": 1875,
+          "end": 1902,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi bảy, Dương Đình Nghệ bị nha tướng Kiều Công Tiễn giết, người này đoạt quyền ở Đại La. Đó là biến cố đã được ghi lại trong sử Việt. Bộ phim không dựng cảnh gây hại, không đặt lời nói hay nội tâm cho người thực hiện hành động, và không suy diễn việc xảy ra vào một giờ cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 1906,
+          "end": 1931,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng đối với câu chuyện tự chủ là quyền lực vừa được khôi phục sáu năm trước nay rơi vào khủng hoảng từ bên trong. Một cuộc tranh chấp giữa các nhân vật cầm quyền có thể làm suy yếu khả năng giữ độc lập của cả vùng, đặc biệt trong khi Nam Hán vẫn tồn tại ở phía bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 1935,
+          "end": 1948,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ thấy nơi tôi từng đến hỏi việc nay không còn người cũ. Người trong làng hỏi chúng tôi phải nghe ai, nhưng tin đến mỗi nơi một khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1952,
+          "end": 1970,
+          "speaker": "Ngọc Linh",
+          "text": "Người lính nói trong cảnh là nhân vật tập thể hư cấu, không phải lời chứng của người sống năm 937. Cảnh này chuyển trọng tâm sang hệ quả chính trị và tâm trạng của cộng đồng, không tái hiện vụ việc.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1860,
+          "end": 1896,
+          "description": "Màn chữ năm 937"
+        },
+        {
+          "start": 1896,
+          "end": 1932,
+          "description": "Cửa thành tĩnh, ghế trống, không mô tả vụ giết"
+        },
+        {
+          "start": 1932,
+          "end": 1968,
+          "description": "Tên Kiều Công Tiễn và đổi quyền"
+        },
+        {
+          "start": 1968,
+          "end": 2004,
+          "description": "Cận cuộn sổ đóng lại"
+        },
+        {
+          "start": 2004,
+          "end": 2040,
+          "description": "Khung sân vắng, người dân đứng ở xa"
+        }
+      ]
+    },
+    {
+      "id": "P10-S10",
+      "start": 2040,
+      "end": 2220,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Mưa nhẹ, ánh cửa sổ lạnh",
+      "beats": [
+        "Nền Ái Châu ước lệ, Ngô Quyền nghe tin",
+        "Người báo tin dừng trước cửa",
+        "Ngô Quyền đặt bát xuống và ngồi lặng",
+        "Đinh Công Trứ trao đổi trong cảnh biểu tượng, không xác định có mặt",
+        "Cắt qua dòng nước, giữ khoảng trống"
+      ],
+      "audio_direction": "Tiếng mưa, thở nhẹ, nhạc chỉ một nốt",
+      "lines": [
+        {
+          "start": 2055,
+          "end": 2077,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền là con rể và một tướng của Dương Đình Nghệ. Khi biến cố xảy ra, sự nghiệp tự chủ bước vào một tình thế đầy bất định. Sử liệu cho phép kể sự kiện và kết quả về sau, nhưng không cho biết một cuộc nghe tin diễn ra thế nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2081,
+          "end": 2090,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, tin từ Đại La đã tới. Dương công không còn. Người ta nói quyền ở thành đã đổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2094,
+          "end": 2103,
+          "speaker": "NV054",
+          "text": "Anh hãy ngồi xuống. Tôi cần nghe điều nào đã được xác nhận và điều nào chỉ là lời truyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2107,
+          "end": 2117,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ biết việc đã được nói ở nhiều nơi. Tôi không biết tất cả những gì đang xảy ra trong thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2121,
+          "end": 2129,
+          "speaker": "NV054",
+          "text": "Vậy đừng nói thêm điều anh không biết. Có người nhà đang cần nghe tin thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2133,
+          "end": 2146,
+          "speaker": "NV050",
+          "text": "Ở những lúc như thế, lời đồn đi rất nhanh. Điều cần biết trước hết là chuyện gì đã xảy ra với chính quyền và với những người còn ở đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2150,
+          "end": 2169,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn bộ lời đối thoại là nghệ thuật tái dựng. Đinh Công Trứ không được xác nhận có mặt trong cảnh nghe tin này. Tập sau sẽ tiếp tục với biến cố liên quan Ngô Quyền, không giải quyết trước kết quả của năm 938.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2040,
+          "end": 2076,
+          "description": "Nền Ái Châu ước lệ, Ngô Quyền nghe tin"
+        },
+        {
+          "start": 2076,
+          "end": 2112,
+          "description": "Người báo tin dừng trước cửa"
+        },
+        {
+          "start": 2112,
+          "end": 2148,
+          "description": "Ngô Quyền đặt bát xuống và ngồi lặng"
+        },
+        {
+          "start": 2148,
+          "end": 2184,
+          "description": "Đinh Công Trứ trao đổi trong cảnh biểu tượng, không xác định có mặt"
+        },
+        {
+          "start": 2184,
+          "end": 2220,
+          "description": "Cắt qua dòng nước, giữ khoảng trống"
+        }
+      ]
+    },
+    {
+      "id": "P10-S11",
+      "start": 2220,
+      "end": 2400,
+      "setting": "BC20",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh trời từ xám sang lam; nước xa",
+      "beats": [
+        "Dòng thời gian 905, 907, 917, 931, 937",
+        "Hình họ Khúc rồi Dương Đình Nghệ lần lượt, không tồn tại cùng lúc",
+        "Cận tên Ngô Quyền xuất hiện mới",
+        "Chuyển từ đất sang mặt sông rộng",
+        "Màn chữ P11 mở"
+      ],
+      "audio_direction": "Chủ đề tự chủ trên sáo, trống trầm rồi tắt",
+      "lines": [
+        {
+          "start": 2235,
+          "end": 2273,
+          "speaker": "Ngọc Linh",
+          "text": "Tính từ thời Khúc Thừa Dụ, giai đoạn đầu thế kỷ thứ mười cho thấy quyền tự chủ liên tục được gây dựng, sửa đổi, đánh mất và phục hồi. Khúc Hạo để lại dấu ấn cải cách; Khúc Thừa Mỹ bị Nam Hán bắt; Dương Đình Nghệ khôi phục quyền cai quản năm 931 rồi bị giết năm 937. Những mốc ấy không chỉ là một danh sách tên và năm. Chúng giải thích vì sao biến cố Bạch Đằng năm 938 không xuất hiện đột ngột, tách khỏi các thế hệ trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2288,
+          "end": 2323,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền sẽ phải đối diện khủng hoảng của chính quyền tự chủ và sự can dự của Nam Hán. Trong tập tiếp theo, chúng ta sẽ xem nguồn sử mô tả quá trình này ra sao, phân biệt điều chắc chắn với các tái dựng nghệ thuật. Sông Bạch Đằng sẽ trở thành một địa danh trọng yếu. Nhưng trước khi đến dòng sông ấy, hãy nhớ rằng những công việc dựng quyền tự chủ đã được rất nhiều người tiếp nối suốt nhiều thập niên.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2220,
+          "end": 2256,
+          "description": "Dòng thời gian 905, 907, 917, 931, 937"
+        },
+        {
+          "start": 2256,
+          "end": 2292,
+          "description": "Hình họ Khúc rồi Dương Đình Nghệ lần lượt, không tồn tại cùng lúc"
+        },
+        {
+          "start": 2292,
+          "end": 2328,
+          "description": "Cận tên Ngô Quyền xuất hiện mới"
+        },
+        {
+          "start": 2328,
+          "end": 2364,
+          "description": "Chuyển từ đất sang mặt sông rộng"
+        },
+        {
+          "start": 2364,
+          "end": 2400,
+          "description": "Màn chữ P11 mở"
+        }
+      ]
+    }
+  ]
+}

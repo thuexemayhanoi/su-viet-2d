@@ -1,0 +1,1074 @@
+{
+  "id": "P06",
+  "asset_ids": [
+    "BC13",
+    "BC14",
+    "K06",
+    "K07",
+    "K28",
+    "NV025",
+    "NV026",
+    "NV027",
+    "NV028",
+    "NV029",
+    "NV032"
+  ],
+  "sources": [
+    "S06",
+    "S07",
+    "S12",
+    "S13",
+    "S89"
+  ],
+  "context": "Nhà Lương cai trị Giao Châu. Lý Bí cùng các hào kiệt khởi nghĩa khoảng 541–542, đánh đuổi Tiêu Tư; năm 543 Phạm Tu thắng Lâm Ấp ở Cửu Đức; năm 544 Lý Bí xưng đế, quốc hiệu Vạn Xuân.",
+  "outcome": "Vạn Xuân được thành lập, có tổ chức triều đình mới. Cuộc phản công năm 545 mở sang P07.",
+  "historical_limits": "Không quyết định quê Lý Bí giữa các giả thuyết; Lương thư và Toàn thư xác nhận đối phương Cửu Đức là Lâm Ấp, không phải Lương như T10 Bible. Không xác định cung điện, nơi định đô hay kiến trúc chùa Khai Quốc hiện tồn là nguyên trạng 544. Các câu nói, cuộc họp và hình ảnh triều đình là tái dựng.",
+  "pronunciation": "Lý Bí (Lý Bôn); Tiêu Tư; Tinh Thiều; Phạm Tu; Triệu Túc; Triệu Quang Phục; Chu Diên; Lâm Ấp; Cửu Đức; Vạn Xuân; Khai Quốc; năm năm trăm bốn mươi bốn.",
+  "issues": [
+    "T10 sai đối phương và địa điểm trong Bible. Thiếu kit Lâm Ấp phù hợp và cảnh Cửu Đức, không sửa asset; chặn tích hợp. Địa điểm quê/đô cần tham vấn. Chưa có adapter cảnh hành chính."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Đối chiếu hai chính sử, giới hạn địa điểm"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Tinh Thiều và Lý Bí từ bị hạn chế chức vụ tới tự quyết"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giải thích chính quyền và đối phương T10"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại về việc nước riêng từng vai"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Giấy, thẻ, sân và sông đối chiếu"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Chuyển thời kỳ từ Đông Ngô qua Lương"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Bible T10 sai đối phương"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "50 phút phân đoạn và thoại ước lượng"
+    }
+  },
+  "minutes": 50,
+  "title": "Lý Nam Đế – Nước Vạn Xuân",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P06-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng lạnh, bóng mái dài",
+      "beats": [
+        "Hình thành Long Biên ước lệ, không xác định tường cổ",
+        "Chữ đầu thế kỷ VI và Giao Châu",
+        "Thẻ công văn đặt cạnh phần thuế nộp",
+        "Dolly qua những người chờ bên công sở",
+        "Lý Bí xuất hiện ở cửa, không áo đế vương"
+      ],
+      "audio_direction": "Tiếng chợ, nhịp gõ gỗ, sáo trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 42,
+          "speaker": "Ngọc Linh",
+          "text": "Ba thế kỷ sau Bà Triệu, những triều đại ở phương bắc tiếp tục thay đổi. Đến đầu thế kỷ thứ sáu, Giao Châu thuộc nhà Lương. Các chức quan và trách nhiệm cai trị do nhà Lương quyết định. Theo sử Việt, Lý Bí từng làm quan rồi trở về quê, bất bình với chính quyền đương thời. Tên ông cũng được đọc là Lý Bôn.",
+          "label": "narration"
+        },
+        {
+          "start": 46,
+          "end": 62,
+          "speaker": "NV025",
+          "text": "Tôi đã thấy người mang giấy đi từ nơi này tới nơi khác mà vẫn không biết ai có thể trả lời cho họ. Một chức nhỏ không cho tôi quyền quyết định những việc họ cần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 66,
+          "end": 77,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, nhà tôi đã gửi tên người làm việc, vẫn bị gọi tới lần nữa. Tôi giữ tờ ghi chép, nhưng không ai muốn nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 81,
+          "end": 93,
+          "speaker": "NV025",
+          "text": "Cho tôi xem lại. Nếu cả những việc rõ ràng cũng không làm được, chúng ta phải tự hỏi cơ cấu nào khiến việc ấy cứ lặp lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 97,
+          "end": 113,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh nói chuyện là hư cấu, không phải hồ sơ một người dân có thật. Nó dẫn tới vấn đề lớn hơn: ai có quyền quản trị một địa phương, và quyền ấy phục vụ những người nào?",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Hình thành Long Biên ước lệ, không xác định tường cổ"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Chữ đầu thế kỷ VI và Giao Châu"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Thẻ công văn đặt cạnh phần thuế nộp"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Dolly qua những người chờ bên công sở"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Lý Bí xuất hiện ở cửa, không áo đế vương"
+        }
+      ]
+    },
+    {
+      "id": "P06-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC13",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh cửa sổ hắt lên thẻ gỗ",
+      "beats": [
+        "Tinh Thiều đặt cuộn văn tự xuống",
+        "Khung nghiêng đôi tay đọc lại tên",
+        "Lý Bí lắng nghe, giữ khoảng lặng",
+        "Tinh Thiều đứng nhìn sân công sở",
+        "Hai người bước ra ánh sáng"
+      ],
+      "audio_direction": "Một đoạn độc tấu dây, âm giấy",
+      "lines": [
+        {
+          "start": 195,
+          "end": 212,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư kể Tinh Thiều là người có tài văn học, từng tìm đường làm quan dưới nhà Lương, nhưng không được trọng dụng tương xứng. Ông theo Lý Bí và về sau tham gia công việc chính quyền Vạn Xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 216,
+          "end": 235,
+          "speaker": "NV026",
+          "text": "Tôi đã dành nhiều năm học để hiểu vì sao một tờ văn thư phải rõ từng chữ. Nhưng khi người ta xem xuất thân là điều quyết định trước mọi chữ đã viết, tôi biết mình không có quyền làm việc theo tài mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 239,
+          "end": 250,
+          "speaker": "NV025",
+          "text": "Vậy ông muốn trở về vì không được giao một chức vị, hay vì không muốn dùng chữ nghĩa vào những việc như thế nữa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 254,
+          "end": 264,
+          "speaker": "NV026",
+          "text": "Tôi từng mong được làm việc có ích, không chỉ có danh. Nếu trở về, tôi vẫn có thể dùng điều đã học.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268,
+          "end": 279,
+          "speaker": "NV025",
+          "text": "Chúng ta sẽ cần người hiểu việc ghi chép, việc sắp đặt quan chức, việc phân xử. Không thể chỉ có những người biết cầm cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 283,
+          "end": 289,
+          "speaker": "NV026",
+          "text": "Và người đứng đầu phải chịu nghe người viết điều không thuận tai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 296,
+          "speaker": "NV025",
+          "text": "Tôi nhớ lời ông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 300,
+          "end": 310,
+          "speaker": "Ngọc Linh",
+          "text": "Lời trao đổi do biên kịch viết, cho thấy một cuộc khởi nghĩa muốn bền lâu còn cần người tổ chức việc dân.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Tinh Thiều đặt cuộn văn tự xuống"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Khung nghiêng đôi tay đọc lại tên"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Lý Bí lắng nghe, giữ khoảng lặng"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Tinh Thiều đứng nhìn sân công sở"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Hai người bước ra ánh sáng"
+        }
+      ]
+    },
+    {
+      "id": "P06-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sương sông mỏng, nắng ấm trên bờ",
+      "beats": [
+        "Triệu Túc đến cùng Triệu Quang Phục",
+        "Phạm Tu ngồi bên tấm chiếu",
+        "Từng người nói, không mô tả bố trí quân",
+        "Cận bàn tay chuyền bát nước",
+        "Dòng nước lặng nối vào cảnh mới"
+      ],
+      "audio_direction": "Tiếng nước, chân trên đất, không nhạc khi bàn việc",
+      "lines": [
+        {
+          "start": 375,
+          "end": 393,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt ghi những hào kiệt như Triệu Túc, Tinh Thiều, Phạm Tu theo Lý Bí. Triệu Quang Phục, con Triệu Túc, về sau giữ vị trí quan trọng trong cuộc kháng chiến. Buổi gặp trong phim chỉ là hình ảnh tái dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 397,
+          "end": 410,
+          "speaker": "NV028",
+          "text": "Người ở Chu Diên có việc họ lo, người ở vùng khác cũng vậy. Chúng ta gặp nhau vì có một mối chung nhưng không phải mọi làng đều giống nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 414,
+          "end": 427,
+          "speaker": "NV027",
+          "text": "Lực lượng đông hay ít chưa phải điều duy nhất. Nếu người góp sức không biết chính quyền mới sẽ giúp họ thế nào, họ có thể mất niềm tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 431,
+          "end": 442,
+          "speaker": "NV029",
+          "text": "Con muốn biết lần đầu gặp nhau, chúng ta sẽ hứa điều gì với người đã trao việc nhà cho người thân để đến đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 446,
+          "end": 459,
+          "speaker": "NV025",
+          "text": "Ta không hứa cuộc chiến sẽ dễ dàng. Ta hứa cùng gây dựng một quyền cai trị không phải xin người ở rất xa quyết định từng việc ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 463,
+          "end": 472,
+          "speaker": "NV026",
+          "text": "Vậy việc ấy cần được nói bằng ngôn ngữ người dân hiểu. Phải nói rõ quyền và trách nhiệm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 476,
+          "end": 486,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu nói không phải tuyên ngôn còn lại từ thế kỷ sáu. Chúng giúp mở nút câu chuyện trước biến cố 541–542.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Triệu Túc đến cùng Triệu Quang Phục"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Phạm Tu ngồi bên tấm chiếu"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Từng người nói, không mô tả bố trí quân"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Cận bàn tay chuyền bát nước"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Dòng nước lặng nối vào cảnh mới"
+        }
+      ]
+    },
+    {
+      "id": "P06-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC13",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời chuyển từ xám sang sáng",
+      "beats": [
+        "Hình Tống/Đường cũ không dùng, chỉ Long Biên đúng kit K06/K07",
+        "Cận thẻ mốc 541–542",
+        "Hình dân tụ họp trừu tượng, số sprite không đại diện quân số",
+        "Tên Tiêu Tư trên nền chữ",
+        "Chuyển qua cửa thành và tiêu đề T09"
+      ],
+      "audio_direction": "Trống mộc vừa phải, gió xa",
+      "lines": [
+        {
+          "start": 555,
+          "end": 583,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt ghi cuộc khởi nghĩa vào khoảng năm năm trăm bốn mươi mốt đến năm năm trăm bốn mươi hai. Tiêu Tư, thứ sử Giao Châu của nhà Lương, rời khỏi vùng cai trị. Lương thư, viết từ phía triều đình, cũng ghi Lý Bí nổi dậy chống Tiêu Tư. Hai cách kể có những điểm khác nhau, nhưng đều xác nhận sự thay đổi quyền lực.",
+          "label": "narration"
+        },
+        {
+          "start": 587,
+          "end": 605,
+          "speaker": "Ngọc Linh",
+          "text": "Long Biên là trung tâm quan trọng trong câu chuyện. Từ tên một thành cổ, chúng ta không tự đặt công trình đúng vào một phường hiện đại hoặc vẽ lại tường thành khi không có chứng cứ khảo cổ đủ rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 609,
+          "end": 618,
+          "speaker": "NV027",
+          "text": "Tin từ các nơi đã đến. Những người hôm trước còn đứng ngoài cửa, giờ hỏi ai sẽ nghe họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 622,
+          "end": 635,
+          "speaker": "NV025",
+          "text": "Chúng ta phải có người ở lại làm công việc ấy. Không thể để một dấu mốc được ghi trong sử mà việc sống của họ không khác gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 639,
+          "end": 648,
+          "speaker": "NV026",
+          "text": "Tôi sẽ ghi những câu hỏi họ đem tới, không bịa thêm những câu trả lời chưa thống nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 652,
+          "end": 655,
+          "speaker": "Quân lính",
+          "text": "Giữ nghĩa, giữ quê hương!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 659,
+          "end": 668,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng hô là lời viết cho phim. Từ đây, chúng ta chuyển tới diễn biến khởi nghĩa trong T09.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Hình Tống/Đường cũ không dùng, chỉ Long Biên đúng kit K06/K07"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Cận thẻ mốc 541–542"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Hình dân tụ họp trừu tượng, số sprite không đại diện quân số"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Tên Tiêu Tư trên nền chữ"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Chuyển qua cửa thành và tiêu đề T09"
+        }
+      ]
+    },
+    {
+      "id": "P06-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1200,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "beats": [
+        "Chuyển vào cảnh đầu của T09",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T09",
+        "Chuyển từ cảnh cuối của T09 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T09",
+      "lines": []
+    },
+    {
+      "id": "P06-S06",
+      "start": 1200,
+      "end": 1380,
+      "setting": "BC13",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng đầu ngày, ánh phản đất",
+      "beats": [
+        "Cửa được mở, người đi qua",
+        "Lý Bí đặt tay trên cuộn sổ",
+        "Tinh Thiều nói việc tiếp nhận công việc dân",
+        "Triệu Túc nhìn nhóm người xếp hàng",
+        "Cận trang giấy chưa ghi hết"
+      ],
+      "audio_direction": "Tiếng nói đời thường, đàn gảy nhẹ",
+      "lines": [
+        {
+          "start": 1215,
+          "end": 1233,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi Tiêu Tư rời đi, Lý Bí không chỉ đối diện một danh nghĩa mới. Ông phải xử lý công việc mà bộ máy cai trị cũ để lại, đồng thời đứng trước khả năng nhà Lương tổ chức phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 1237,
+          "end": 1253,
+          "speaker": "NV026",
+          "text": "Tôi muốn giữ những ghi chép còn có ích cho việc dân. Không phải mọi thứ do chính quyền cũ đặt ra đều có cùng vấn đề. Nhưng người dân phải biết giờ ai chịu trách nhiệm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1257,
+          "end": 1268,
+          "speaker": "NV028",
+          "text": "Những người ở xa Long Biên cần nghe tin rõ ràng. Họ không chỉ nghe lời đồn rằng đã có người mới đứng đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1272,
+          "end": 1287,
+          "speaker": "NV025",
+          "text": "Việc thuộc một vùng mà người ở đó có thể nói cho đúng, hãy nghe họ trước. Ta cần một quyền cai trị có sự liên hệ với làng xóm, không chỉ một nơi đóng dấu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1291,
+          "end": 1301,
+          "speaker": "NV029",
+          "text": "Nếu con nhận việc, con sẽ quay lại nói những điều mình chưa làm được, không nói rằng mọi nơi đều đã nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1305,
+          "end": 1323,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại là một cách hình dung công việc chuyển tiếp. Chúng ta có bằng chứng về việc Lý Bí xây dựng một chính quyền và đặt quan chức năm 544, nhưng không có toàn bộ sổ sách hoặc quy trình của từng làng.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1236,
+          "description": "Cửa được mở, người đi qua"
+        },
+        {
+          "start": 1236,
+          "end": 1272,
+          "description": "Lý Bí đặt tay trên cuộn sổ"
+        },
+        {
+          "start": 1272,
+          "end": 1308,
+          "description": "Tinh Thiều nói việc tiếp nhận công việc dân"
+        },
+        {
+          "start": 1308,
+          "end": 1344,
+          "description": "Triệu Túc nhìn nhóm người xếp hàng"
+        },
+        {
+          "start": 1344,
+          "end": 1380,
+          "description": "Cận trang giấy chưa ghi hết"
+        }
+      ]
+    },
+    {
+      "id": "P06-S07",
+      "start": 1380,
+      "end": 1560,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sông rộng, nền ánh sáng trung tính",
+      "beats": [
+        "Phụ đề Nhật Nam và Cửu Đức, hình sông không xác nhận vị trí",
+        "Màn chữ Lâm Ấp không phải Lương",
+        "Phạm Tu nhận tin trên nền ước lệ",
+        "Chuyển sang trang Lương thư có tên Phạm Tu",
+        "Đưa vào T10, giữ BC14 làm nền tượng trưng"
+      ],
+      "audio_direction": "Gió sông, hai tiếng trống chậm",
+      "lines": [
+        {
+          "start": 1395,
+          "end": 1428,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi ba, chính quyền của Lý Bí còn phải đối diện với một cuộc xung đột từ phía nam. Lực lượng Lâm Ấp tiến vào vùng Đức Châu; Lý Bí cử Phạm Tu chống lại và giành thắng lợi tại Cửu Đức. Chi tiết này được xác nhận trong cả sử Việt và Lương thư. Vì vậy không thể gọi T10 là trận đánh quân Lương ở Hợp Phố dù bản danh mục cũ dùng tên như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 1432,
+          "end": 1443,
+          "speaker": "NV025",
+          "text": "Việc ở phía nam cần được xử lý trước khi có thể nói tới yên ổn lâu dài. Phạm Tu, khanh nhận việc này thay ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1447,
+          "end": 1457,
+          "speaker": "NV027",
+          "text": "Tôi hiểu trách nhiệm. Tôi muốn khi trở về có thể nói rõ điều đã làm được và điều chưa làm được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1461,
+          "end": 1472,
+          "speaker": "NV026",
+          "text": "Ta sẽ ghi tên đúng địa danh, đúng đối phương. Những người đọc về sau không nên lấy một cuộc chiến thay cho cuộc chiến khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1476,
+          "end": 1494,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trao đổi trên là hư cấu. Phim sẽ không dùng cờ, giáp nhà Lương để minh họa Lâm Ấp. Nền sông là quy ước do dự án còn thiếu tài sản riêng cho Cửu Đức, không khẳng định hình thái thực tế.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1380,
+          "end": 1416,
+          "description": "Phụ đề Nhật Nam và Cửu Đức, hình sông không xác nhận vị trí"
+        },
+        {
+          "start": 1416,
+          "end": 1452,
+          "description": "Màn chữ Lâm Ấp không phải Lương"
+        },
+        {
+          "start": 1452,
+          "end": 1488,
+          "description": "Phạm Tu nhận tin trên nền ước lệ"
+        },
+        {
+          "start": 1488,
+          "end": 1524,
+          "description": "Chuyển sang trang Lương thư có tên Phạm Tu"
+        },
+        {
+          "start": 1524,
+          "end": 1560,
+          "description": "Đưa vào T10, giữ BC14 làm nền tượng trưng"
+        }
+      ]
+    },
+    {
+      "id": "P06-S08",
+      "act": 2,
+      "start": 1560,
+      "end": 2160,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T10",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T10",
+        "Chuyển từ cảnh cuối của T10 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T10",
+      "lines": []
+    },
+    {
+      "id": "P06-S09",
+      "start": 2160,
+      "end": 2340,
+      "setting": "BC13",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh bình minh vàng nhạt",
+      "beats": [
+        "Chữ năm 544, quốc hiệu Vạn Xuân",
+        "Sân nghi lễ trung tính, không đền cung cụ thể",
+        "Lý Bí xuất hiện trong phục trang quy ước",
+        "Tinh Thiều cùng Phạm Tu hiện ở hai phía không xác nhận nghi lễ",
+        "Khung rộng đưa tên Lý Nam Đế lên màn hình"
+      ],
+      "audio_direction": "Âm trống nghi lễ tiết chế, sáo mở rộng",
+      "lines": [
+        {
+          "start": 2175,
+          "end": 2200,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi bốn, Lý Bí xưng đế, sử Việt gọi là Lý Nam Đế. Quốc hiệu Vạn Xuân thể hiện một khát vọng tồn tại lâu dài và một quyền lực tự quyết. Lương thư cũng ghi việc Lý Bí xưng hiệu và đặt các quan, dù cách gọi từ phía triều Lương mang thái độ phủ nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 2204,
+          "end": 2215,
+          "speaker": "NV026",
+          "text": "Việc hôm nay không chỉ có một cái tên mới. Những văn bản sắp ra phải giúp mọi nơi hiểu về chính quyền mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2219,
+          "end": 2231,
+          "speaker": "NV027",
+          "text": "Tôi nghĩ tới người đã từ quê đi theo, có người chưa từng thấy cảnh này. Họ có quyền biết điều gì đã thay đổi cho đời mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2235,
+          "end": 2247,
+          "speaker": "NV025",
+          "text": "Ta sẽ không nói rằng chỉ nhờ một lễ mà đất nước đã vững. Nhưng một cái tên có thể nói rõ điều chúng ta muốn bảo vệ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2251,
+          "end": 2261,
+          "speaker": "NV028",
+          "text": "Vạn Xuân. Mong rằng những mùa xuân về sau không phải hoàn toàn lệ thuộc vào ý chí người ở nơi khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2265,
+          "end": 2275,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời nói là sáng tác. Không khẳng định cách xưng hô hay hình dạng nghi lễ lên ngôi năm 544.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2160,
+          "end": 2196,
+          "description": "Chữ năm 544, quốc hiệu Vạn Xuân"
+        },
+        {
+          "start": 2196,
+          "end": 2232,
+          "description": "Sân nghi lễ trung tính, không đền cung cụ thể"
+        },
+        {
+          "start": 2232,
+          "end": 2268,
+          "description": "Lý Bí xuất hiện trong phục trang quy ước"
+        },
+        {
+          "start": 2268,
+          "end": 2304,
+          "description": "Tinh Thiều cùng Phạm Tu hiện ở hai phía không xác nhận nghi lễ"
+        },
+        {
+          "start": 2304,
+          "end": 2340,
+          "description": "Khung rộng đưa tên Lý Nam Đế lên màn hình"
+        }
+      ]
+    },
+    {
+      "id": "P06-S10",
+      "start": 2340,
+      "end": 2520,
+      "setting": "BC13",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng nội thất ấm, mờ hậu cảnh",
+      "beats": [
+        "Tinh Thiều đọc danh việc trên cuộn văn tự",
+        "Lý Nam Đế hỏi Triệu Túc",
+        "Phạm Tu chỉnh trang phục, không dàn trận",
+        "Cận ba đồ vật tượng trưng văn, dân, việc bảo vệ",
+        "Tinh Thiều thu lại tờ còn dở"
+      ],
+      "audio_direction": "Bút trên giấy, tiếng gỗ, không nhạc lúc đối thoại",
+      "lines": [
+        {
+          "start": 2355,
+          "end": 2377,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt nhắc tới vai trò văn, võ của những người đã giúp Lý Bí dựng nước. Không có bộ máy hoàn chỉnh được ghi từng chức quan theo mẫu ngày nay. Trên hình, những đồ vật tượng trưng cho ba công việc: ghi chép, quản lý cộng đồng và giữ quyền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 2381,
+          "end": 2389,
+          "speaker": "NV025",
+          "text": "Tinh Thiều, nếu người ở xa mang lời không thuận đến, khanh hãy để ta biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2393,
+          "end": 2405,
+          "speaker": "NV026",
+          "text": "Thưa bệ hạ, một tờ báo chỉ ghi việc tốt sẽ khiến người quyết định không nhìn thấy việc xấu. Tôi sẽ để lại phần chưa giải quyết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2409,
+          "end": 2422,
+          "speaker": "NV028",
+          "text": "Người đứng ở giữa chính quyền và làng xóm có thể nghe được nhiều điều hơn người ngồi trong điện. Xin đừng coi tiếng phàn nàn là sự bất trung.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2426,
+          "end": 2437,
+          "speaker": "NV027",
+          "text": "Tôi còn một điều muốn nói: việc bảo vệ nước mới không thể bỏ qua những người phải làm ruộng để nuôi người đi việc công.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2441,
+          "end": 2452,
+          "speaker": "NV025",
+          "text": "Được. Việc lập nước sẽ không hoàn tất hôm nay. Ta muốn ngày mai các khanh lại đem tới những công việc cần làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2456,
+          "end": 2465,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn hội thoại hư cấu nhấn mạnh khác biệt giữa việc giành chính quyền và việc quản trị chính quyền.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2340,
+          "end": 2376,
+          "description": "Tinh Thiều đọc danh việc trên cuộn văn tự"
+        },
+        {
+          "start": 2376,
+          "end": 2412,
+          "description": "Lý Nam Đế hỏi Triệu Túc"
+        },
+        {
+          "start": 2412,
+          "end": 2448,
+          "description": "Phạm Tu chỉnh trang phục, không dàn trận"
+        },
+        {
+          "start": 2448,
+          "end": 2484,
+          "description": "Cận ba đồ vật tượng trưng văn, dân, việc bảo vệ"
+        },
+        {
+          "start": 2484,
+          "end": 2520,
+          "description": "Tinh Thiều thu lại tờ còn dở"
+        }
+      ]
+    },
+    {
+      "id": "P06-S11",
+      "start": 2520,
+      "end": 2700,
+      "setting": "BC14",
+      "camera": "medium",
+      "label": "uncertain",
+      "light": "Sáng yên, mặt nước phản vàng",
+      "beats": [
+        "Mặt sông và hình bóng kiến trúc Phật giáo không chi tiết",
+        "Chữ Khai Quốc theo nguồn sử Việt",
+        "Lý Nam Đế nhìn dòng nước, không dựng nơi chính xác",
+        "Triệu Quang Phục cầm tấm chiếu",
+        "Cận ánh sáng trên mặt nước"
+      ],
+      "audio_direction": "Tiếng nước và chuông xa ước lệ",
+      "lines": [
+        {
+          "start": 2535,
+          "end": 2561,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép và truyền thống về thời Vạn Xuân thường gắn với chùa Khai Quốc. Nhưng kiến trúc, địa điểm và quá trình thay đổi qua các thời kỳ không thể được dựng lại tùy tiện bằng những ngôi chùa ta thấy ngày nay. Cảnh này đưa vào ý nghĩa của một biểu tượng mở nước, không xác nhận từng chi tiết công trình.",
+          "label": "narration"
+        },
+        {
+          "start": 2565,
+          "end": 2573,
+          "speaker": "NV029",
+          "text": "Thưa bệ hạ, khi nhìn tên Vạn Xuân, người ta sẽ nhớ tới điều gì trước hết?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2577,
+          "end": 2593,
+          "speaker": "NV025",
+          "text": "Có lẽ mỗi người sẽ nhớ một điều. Người từng bị gọi đi việc phu có thể nhớ khác người cầm bút. Người không có quyền quyết định việc mình làm có thể nhớ khác người đứng trong điện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2597,
+          "end": 2606,
+          "speaker": "NV029",
+          "text": "Vậy chúng ta có trách nhiệm làm cho cái tên ấy không chỉ xuất hiện trên một tờ giấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2610,
+          "end": 2620,
+          "speaker": "NV025",
+          "text": "Đúng. Con sẽ có nhiều việc phải làm, và người đến sau sẽ tiếp tục những việc chúng ta chưa biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2624,
+          "end": 2642,
+          "speaker": "Ngọc Linh",
+          "text": "Không có ghi chép chứng minh lời trao đổi này. Lý Nam Đế và Triệu Quang Phục là hai nhân vật nối hai chặng của lịch sử Vạn Xuân; tập này dùng cuộc đối thoại để chuẩn bị cho câu chuyện tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2520,
+          "end": 2556,
+          "description": "Mặt sông và hình bóng kiến trúc Phật giáo không chi tiết"
+        },
+        {
+          "start": 2556,
+          "end": 2592,
+          "description": "Chữ Khai Quốc theo nguồn sử Việt"
+        },
+        {
+          "start": 2592,
+          "end": 2628,
+          "description": "Lý Nam Đế nhìn dòng nước, không dựng nơi chính xác"
+        },
+        {
+          "start": 2628,
+          "end": 2664,
+          "description": "Triệu Quang Phục cầm tấm chiếu"
+        },
+        {
+          "start": 2664,
+          "end": 2700,
+          "description": "Cận ánh sáng trên mặt nước"
+        }
+      ]
+    },
+    {
+      "id": "P06-S12",
+      "start": 2700,
+      "end": 2880,
+      "setting": "BC13",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Chiều xuống, mây xám sau thành",
+      "beats": [
+        "Phụ đề Lương chuẩn bị phản công năm 545",
+        "Hình khu vực phía bắc khái quát không hướng tiến",
+        "Tinh Thiều đặt sổ chưa xong cạnh Lý Bí",
+        "Triệu Quang Phục nghe tin tổng quát",
+        "Cắt từ đèn trong phòng ra trời tối"
+      ],
+      "audio_direction": "Gió, âm trống nhỏ, nhạc Vạn Xuân đổi tông",
+      "lines": [
+        {
+          "start": 2715,
+          "end": 2743,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Lương không chấp nhận sự tồn tại của một chính quyền độc lập ở Giao Châu. Năm năm trăm bốn mươi lăm, một cuộc phản công lớn được tổ chức. Những vị tướng của nhà Lương trong chặng ấy gồm Dương Phiêu và Trần Bá Tiên. Biến cố này không làm cho ý nghĩa của năm 544 biến mất, nhưng đặt nền tự chủ trước thách thức nghiêm trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 2747,
+          "end": 2756,
+          "speaker": "NV026",
+          "text": "Thưa bệ hạ, ta còn nhiều tờ việc chưa xử lý. Người của làng vẫn cần câu trả lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2760,
+          "end": 2770,
+          "speaker": "NV025",
+          "text": "Cứ giữ những tờ ấy. Chúng ta không thể bỏ quên việc nước chỉ vì nghe tin sẽ có chiến tranh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2774,
+          "end": 2785,
+          "speaker": "NV029",
+          "text": "Con sẽ theo bệ hạ. Nếu chuyện khó khăn hơn điều ta mong, xin cho con biết việc nào người muốn con gìn giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2789,
+          "end": 2799,
+          "speaker": "NV025",
+          "text": "Con hãy nhớ nước không chỉ nằm trong tên người làm vua. Nước còn là những người đã đứng cùng chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2803,
+          "end": 2817,
+          "speaker": "Ngọc Linh",
+          "text": "Câu nói trên là hư cấu, không phải lời dặn lịch sử. Cảnh khép lại trước cuộc phản công, để tập sau kể sự thử thách mà Vạn Xuân phải trải qua.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2700,
+          "end": 2736,
+          "description": "Phụ đề Lương chuẩn bị phản công năm 545"
+        },
+        {
+          "start": 2736,
+          "end": 2772,
+          "description": "Hình khu vực phía bắc khái quát không hướng tiến"
+        },
+        {
+          "start": 2772,
+          "end": 2808,
+          "description": "Tinh Thiều đặt sổ chưa xong cạnh Lý Bí"
+        },
+        {
+          "start": 2808,
+          "end": 2844,
+          "description": "Triệu Quang Phục nghe tin tổng quát"
+        },
+        {
+          "start": 2844,
+          "end": 2880,
+          "description": "Cắt từ đèn trong phòng ra trời tối"
+        }
+      ]
+    },
+    {
+      "id": "P06-S13",
+      "start": 2880,
+      "end": 3000,
+      "setting": "BC14",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn tan vào sáng xám",
+      "beats": [
+        "Tên Vạn Xuân trên nền sông",
+        "Mốc 542, 543, 544, 545 hiện nối tiếp",
+        "Cận bàn tay đóng sổ, chuyển tới mặt nước",
+        "Màn chữ P07: Dạ Trạch Vương"
+      ],
+      "audio_direction": "Nhạc chủ đề thấp dần, nước ở cuối",
+      "lines": [
+        {
+          "start": 2895,
+          "end": 2924,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa năm năm trăm bốn mươi hai và năm năm trăm bốn mươi bốn, một cuộc nổi dậy đã chuyển thành việc dựng nước. Đó là một bước quan trọng trong lịch sử tự chủ, không chỉ là một lần thay đổi người có quyền cai trị. Sự kiện Phạm Tu chống Lâm Ấp cũng nhắc ta rằng những khó khăn của Vạn Xuân không đến từ một phía duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2939,
+          "end": 2968,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng nhà nước vừa thành lập sẽ phải đối diện một cuộc phản công. Lý Nam Đế thất thế, và một người từng có mặt bên cạnh ông sẽ tiếp tục trọng trách. Đó là Triệu Quang Phục. Trong tập tới, chúng ta sẽ tìm hiểu những năm tháng từ Tô Lịch đến Điển Triệt và Dạ Trạch, qua sự kiện được ghi trong sử và các truyền thuyết còn lưu lại.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Tên Vạn Xuân trên nền sông"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Mốc 542, 543, 544, 545 hiện nối tiếp"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Cận bàn tay đóng sổ, chuyển tới mặt nước"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Màn chữ P07: Dạ Trạch Vương"
+        }
+      ]
+    }
+  ]
+}

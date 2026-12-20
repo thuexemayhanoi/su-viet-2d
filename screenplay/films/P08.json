@@ -1,0 +1,1000 @@
+{
+  "id": "P08",
+  "asset_ids": [
+    "BC17",
+    "BC18",
+    "K08",
+    "K09",
+    "K28",
+    "K29",
+    "NV036",
+    "NV037",
+    "NV038",
+    "NV039",
+    "NV040",
+    "NV041",
+    "NV042",
+    "NV043"
+  ],
+  "sources": [
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+  ],
+  "context": "Thế kỷ VIII, dưới nhà Đường, phong trào do Mai Thúc Loan lãnh đạo ở Hoan Châu gắn với Vạn An; đến nửa sau thế kỷ, phong trào Phùng Hưng và Phùng Hải làm chủ Tống Bình một thời gian. Toàn thư và chú giải ghi khác nhau về niên đại, phạm vi và quân số.",
+  "outcome": "Khởi nghĩa Mai Hắc Đế bị đàn áp; Phùng Hưng quản lý Tống Bình một thời gian, sau Phùng An quy phục chính quyền Đường. Hai phong trào là dấu mốc của khát vọng tự chủ, không đồng nhất thành một cuộc chiến.",
+  "historical_limits": "Không đặt chuyện gánh vải cho Dương Quý Phi là sự kiện thật (sai niên đại). Chưa quyết năm khởi đầu Mai 713/722 và mốc kết thúc 722/723. Không xác quyết quân số được nguồn cổ phóng đại/khảo xét, vị trí Đường Lâm cổ hoặc thời gian nắm quyền Phùng Hưng. Chú giải Toàn thư dẫn Đường thư ghi vai trò Đỗ Anh Hàn; không biến truyện thần tích thành nguồn chắc chắn.",
+  "pronunciation": "Mai Thúc Loan; Mai Hắc Đế; Hoan Châu; Vạn An; Dương Tư Húc; Khai Nguyên; Phùng Hưng; Phùng Hải; Đỗ Anh Hàn; Cao Chính Bình; Phùng An; Tống Bình; Bố Cái Đại Vương; Đường Lâm; Trinh Nguyên.",
+  "issues": [
+    "Bible yêu cầu cảnh phu gánh vải cho Dương Quý Phi không hợp niên đại; thay bằng biểu tượng phu dịch và thuyết minh dị bản, giữ nguyên Bible nguồn. BC17/18 chưa có BC làng Đường Lâm; dùng nền ước lệ, không khẳng định. Các mốc và quân số cần tư vấn sử học."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S16–20, ghi chú Đường thư và Khâm định phê bình số liệu"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Hai nửa thế kỷ nối qua lao dịch và người dân"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giải thích niên đại, không chắp huyền thoại"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Phu và anh em họ Phùng có điểm nhìn khác"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Chuyển vải, giỏ, cửa thành qua hai thời kỳ"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Tách nhân vật, mốc xa nhau, không gặp nhau giả"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Bible có lỗi giai thoại, thiếu bối cảnh Đường Lâm"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "50 phút ước tính, chưa đọc thử"
+    }
+  },
+  "minutes": 50,
+  "title": "Mai Hắc Đế và Bố Cái Đại Vương",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P08-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC17",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương sông Lam ước lệ, nắng xám",
+      "beats": [
+        "Hình Hoan Châu qua núi, đồng và sông",
+        "Chữ thế kỷ VIII, An Nam đô hộ phủ",
+        "Bàn tay kéo dây buộc gánh vật dụng trung tính",
+        "Người phu NV043 ngồi nghỉ, không hàng vải cụ thể",
+        "Cận vai áo tưa, mắt nhìn đường về"
+      ],
+      "audio_direction": "Gió đồng, nhịp gánh chậm, sáo trầm",
+      "lines": [
+        {
+          "start": 15,
+          "end": 43,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời Vạn Xuân, nhà Tùy rồi nhà Đường đặt lại quyền cai trị. Sang thế kỷ thứ tám, Giao Châu nằm trong hệ thống đô hộ của nhà Đường. Những gánh nặng về sưu dịch và việc phải phục vụ chính quyền xuất hiện nhiều trong các lời kể về đời sống cư dân. Phong trào của Mai Thúc Loan gắn với Hoan Châu, vùng đất ven sông Lam.",
+          "label": "narration"
+        },
+        {
+          "start": 47,
+          "end": 63,
+          "speaker": "NV043",
+          "text": "Tôi mang đồ đi từ lúc nhà còn chưa sáng. Người nhà hỏi bao giờ về, tôi chỉ bảo sẽ cố. Không ai thấy được những việc nhà đã bỏ dở trên một danh sách phu dịch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 67,
+          "end": 82,
+          "speaker": "Ngọc Linh",
+          "text": "Người phu là nhân vật hư cấu. Hình ảnh gánh nặng được dùng để diễn tả bối cảnh xã hội chứ không khẳng định một chuyến gánh vải cụ thể là nguyên nhân cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 86,
+          "end": 102,
+          "speaker": "NV043",
+          "text": "Đôi lúc tôi muốn hỏi người viết tên mình trên tấm thẻ rằng họ có nhớ nhà ở đâu không. Có lẽ tên trên đó chỉ là một dấu, nhưng với mẹ tôi, đó là người bà đang chờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 106,
+          "end": 116,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời như vậy không có trong chính sử; chúng giúp nhìn lịch sử từ những người ít được viết thành truyện riêng.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Hình Hoan Châu qua núi, đồng và sông"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Chữ thế kỷ VIII, An Nam đô hộ phủ"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Bàn tay kéo dây buộc gánh vật dụng trung tính"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Người phu NV043 ngồi nghỉ, không hàng vải cụ thể"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Cận vai áo tưa, mắt nhìn đường về"
+        }
+      ]
+    },
+    {
+      "id": "P08-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC17",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng ấm ngang mặt đất",
+      "beats": [
+        "Mai Thúc Loan gặp người phu bên khoảng đất",
+        "Cận gánh được đặt xuống, nước trong bát",
+        "Hai người nghe thêm lời của dân",
+        "Dolly ra sông phía xa",
+        "Tấm thẻ lao dịch mờ chuyển qua nhân vật chính"
+      ],
+      "audio_direction": "Nước rót, tiếng lá, không nhạc lúc lời phu",
+      "lines": [
+        {
+          "start": 195,
+          "end": 206,
+          "speaker": "NV036",
+          "text": "Anh nghỉ một lát. Tôi vừa nghe người làng bên nói họ đã đi làm một việc khác nhiều ngày. Anh ở vùng nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 210,
+          "end": 225,
+          "speaker": "NV043",
+          "text": "Ở xa hơn đoạn sông ấy. Tôi không biết bao giờ được trở về. Có người trong toán đi cùng không còn đủ sức, nhưng chúng tôi vẫn phải tiếp tục việc đã giao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229,
+          "end": 241,
+          "speaker": "NV036",
+          "text": "Khi người ta chỉ hỏi còn bao nhiêu người làm được việc mà không hỏi vì sao họ kiệt sức, điều ấy sẽ không thể kéo dài mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 245,
+          "end": 255,
+          "speaker": "NV043",
+          "text": "Ông định nói với những người đang cai quản sao? Tôi từng nghĩ chỉ cần một người nói giỏi là họ sẽ nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 259,
+          "end": 268,
+          "speaker": "NV036",
+          "text": "Tôi muốn nghe người ở các nơi trước. Một làng không thể biết hết đời sống của làng khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 272,
+          "end": 279,
+          "speaker": "NV043",
+          "text": "Vậy tôi sẽ kể những việc mình biết, không nói thay người chưa gặp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 283,
+          "end": 307,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là một cuộc trò chuyện do biên kịch sáng tác. Truyền thống gắn Mai Thúc Loan với cảnh khổ của dân, nhưng không có bản ghi buổi gặp cụ thể. Câu chuyện lịch sử cần dựa trên những biến cố có nguồn hỗ trợ chứ không biến lời đối thoại thành lời nói đã được xác nhận.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Mai Thúc Loan gặp người phu bên khoảng đất"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Cận gánh được đặt xuống, nước trong bát"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Hai người nghe thêm lời của dân"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Dolly ra sông phía xa"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Tấm thẻ lao dịch mờ chuyển qua nhân vật chính"
+        }
+      ]
+    },
+    {
+      "id": "P08-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC17",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Ánh vàng nhạt trên trang sử",
+      "beats": [
+        "Cận dòng niên hiệu Khai Nguyên và năm 722",
+        "Hai mốc 713 và 722 hiện tách biệt",
+        "Hình gánh vải mờ như minh họa giai thoại, không Dương Quý Phi",
+        "Cận chú thích nhà nghiên cứu",
+        "Mai Thúc Loan hiện ở lớp ký ức chứ không ghép cảnh cung Đường"
+      ],
+      "audio_direction": "Âm giấy, một khoảng không lời",
+      "lines": [
+        {
+          "start": 375,
+          "end": 403,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tra về Mai Thúc Loan, chúng ta gặp nhiều cách ghi thời gian. Có nghiên cứu đặt cuộc nổi dậy trong khoảng bảy trăm mười ba đến bảy trăm hai mươi hai, còn chính sử thường nhắc biến cố năm Khai Nguyên thứ mười, tức năm bảy trăm hai mươi hai. Không nên bỏ qua vấn đề này chỉ để có một mốc mở đầu đẹp cho phim.",
+          "label": "narration"
+        },
+        {
+          "start": 418,
+          "end": 441,
+          "speaker": "Ngọc Linh",
+          "text": "Chuyện phu gánh vải cho Dương Quý Phi rất phổ biến, nhưng các bài nghiên cứu do Bảo tàng Lịch sử quốc gia giới thiệu lưu ý niên đại Dương Quý Phi không phù hợp với phong trào Mai Thúc Loan. Bởi vậy, bộ phim không biến giai thoại ấy thành nguyên nhân trực tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 456,
+          "end": 484,
+          "speaker": "Ngọc Linh",
+          "text": "Việc có những hình ảnh sinh động trong truyền thuyết không có nghĩa là ta phải vứt bỏ chúng. Ta có thể xem đó là cách hậu thế diễn tả sự bóc lột mà họ gắn với quyền lực nhà Đường, đồng thời giữ nguyên giới hạn của tư liệu. Lịch sử không nhất thiết mất đi sức hấp dẫn khi một chi tiết nổi tiếng được kiểm chứng lại.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Cận dòng niên hiệu Khai Nguyên và năm 722"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Hai mốc 713 và 722 hiện tách biệt"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Hình gánh vải mờ như minh họa giai thoại, không Dương Quý Phi"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Cận chú thích nhà nghiên cứu"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Mai Thúc Loan hiện ở lớp ký ức chứ không ghép cảnh cung Đường"
+        }
+      ]
+    },
+    {
+      "id": "P08-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC17",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời quang trên sông, ánh vàng đất",
+      "beats": [
+        "Hình trung tâm Vạn An ước lệ, không xác nhận tường",
+        "Chữ Hoan Châu và Mai Hắc Đế",
+        "Cờ K08 quy ước, các gia đình hội tụ",
+        "Mai Thúc Loan và người phu đứng ở sân dân",
+        "Chuyển vào khung T15"
+      ],
+      "audio_direction": "Trống mộc, gió, tiếng dân xa",
+      "lines": [
+        {
+          "start": 555,
+          "end": 579,
+          "speaker": "Ngọc Linh",
+          "text": "Vạn An là tên gắn với trung tâm của phong trào do Mai Thúc Loan lãnh đạo. Ông được gọi là Mai Hắc Đế. Nguồn cổ có những cách lý giải danh hiệu; ta không dựa vào biệt hiệu để khẳng định một chân dung chính xác, hay gắn hình dáng một bức tượng đời sau vào người thật.",
+          "label": "narration"
+        },
+        {
+          "start": 583,
+          "end": 593,
+          "speaker": "NV043",
+          "text": "Người từ các làng khác về nhiều hơn. Có người hỏi khi gọi tên Hắc Đế chúng ta muốn nói điều gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 597,
+          "end": 613,
+          "speaker": "NV036",
+          "text": "Tôi muốn họ hiểu việc chung không chỉ là một người được gọi bằng một danh xưng. Nếu dân không còn được nghe và không còn được nói, chúng ta phải tự hỏi việc ấy thay đổi được gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 617,
+          "end": 627,
+          "speaker": "NV043",
+          "text": "Tôi sẽ nói rằng tôi đã thấy những người ở khác làng cùng ngồi xuống, trước khi thấy họ đứng dưới lá cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 631,
+          "end": 634,
+          "speaker": "Quân lính",
+          "text": "Giữ làng, giữ đất!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 638,
+          "end": 658,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thoại và tiếng hô là hư cấu. Vạn An, Hoan Châu, tên Mai Hắc Đế và việc nhà Đường đối phó phong trào là cốt lõi lịch sử. Các trang sử không đủ để ta khôi phục thành Vạn An và đội quân đúng từng chi tiết.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Hình trung tâm Vạn An ước lệ, không xác nhận tường"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Chữ Hoan Châu và Mai Hắc Đế"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Cờ K08 quy ước, các gia đình hội tụ"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Mai Thúc Loan và người phu đứng ở sân dân"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Chuyển vào khung T15"
+        }
+      ]
+    },
+    {
+      "id": "P08-S05",
+      "act": 2,
+      "start": 720,
+      "end": 1320,
+      "setting": "BC17",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T15",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T15",
+        "Chuyển từ cảnh cuối của T15 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T15",
+      "lines": []
+    },
+    {
+      "id": "P08-S06",
+      "start": 1320,
+      "end": 1500,
+      "setting": "BC17",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh chiều xám, cỏ tối sau thành",
+      "beats": [
+        "Cửa thành vắng tượng trưng, không mô tả bạo lực",
+        "Chữ Dương Tư Húc và kết cục phong trào",
+        "Trang sử với phần chú giải quân số, không hiển thị số gây hiểu sai",
+        "Cận người phu gấp dây gánh",
+        "Bóng sông kéo dài qua buổi chiều"
+      ],
+      "audio_direction": "Gió, âm gỗ, nhạc trầm chậm",
+      "lines": [
+        {
+          "start": 1335,
+          "end": 1367,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Đường cử người đối phó cuộc nổi dậy, trong đó có Dương Tư Húc. Phong trào Mai Thúc Loan thất bại. Trong Toàn thư và chú giải, chúng ta thấy những con số rất lớn do nguồn cổ truyền lại, đồng thời có lời khảo xét nghi ngờ chúng. Đó là lý do bộ phim không dựng quân số bằng cách đếm hình người trên màn hình và không biến số trong nguồn thành một phép đo đáng tin.",
+          "label": "narration"
+        },
+        {
+          "start": 1371,
+          "end": 1384,
+          "speaker": "NV043",
+          "text": "Tôi từng mong sẽ có lúc tháo dây gánh này và không còn phải nhìn nó nữa. Hôm nay tôi cầm lên, thấy vẫn là một sợi dây cũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1388,
+          "end": 1403,
+          "speaker": "NV043",
+          "text": "Nhưng tôi nhớ người làng bên đã ngồi xuống nói với tôi những điều họ từng không dám nói. Nếu sau này con tôi hỏi vì sao tôi đi, tôi sẽ kể chuyện ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1407,
+          "end": 1426,
+          "speaker": "Ngọc Linh",
+          "text": "Nhân vật người phu chỉ là một hình tượng hư cấu; không xác định một người sống sót nào. Kết quả thất bại của Mai Hắc Đế không xóa đi ý nghĩa lịch sử của phong trào. Từ đây phim chuyển sang nhiều thập niên sau.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1320,
+          "end": 1356,
+          "description": "Cửa thành vắng tượng trưng, không mô tả bạo lực"
+        },
+        {
+          "start": 1356,
+          "end": 1392,
+          "description": "Chữ Dương Tư Húc và kết cục phong trào"
+        },
+        {
+          "start": 1392,
+          "end": 1428,
+          "description": "Trang sử với phần chú giải quân số, không hiển thị số gây hiểu sai"
+        },
+        {
+          "start": 1428,
+          "end": 1464,
+          "description": "Cận người phu gấp dây gánh"
+        },
+        {
+          "start": 1464,
+          "end": 1500,
+          "description": "Bóng sông kéo dài qua buổi chiều"
+        }
+      ]
+    },
+    {
+      "id": "P08-S07",
+      "start": 1500,
+      "end": 1680,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng mới, ánh sáng trung tính",
+      "beats": [
+        "Dòng thời gian từ đầu sang cuối thế kỷ VIII",
+        "Tống Bình qua hình thành ước lệ",
+        "Chữ Đường Lâm kèm chú chưa xác định dứt khoát",
+        "Bóng người làng và sân đất",
+        "Anh em Phùng Hưng xuất hiện, không gặp nhân vật thời Mai"
+      ],
+      "audio_direction": "Tiếng giếng nước xa ước lệ, nhạc đổi chủ đề",
+      "lines": [
+        {
+          "start": 1515,
+          "end": 1548,
+          "speaker": "Ngọc Linh",
+          "text": "Những người mà ta vừa gặp thuộc đầu thế kỷ thứ tám. Nhiều thập niên sau, một phong trào khác xuất hiện, gắn với Phùng Hưng và Phùng Hải. Trong sử liệu và truyền thống địa phương, Đường Lâm là địa danh quan trọng; việc xác định Đường Lâm cổ qua các văn bản vẫn cần được thận trọng. Không nên khẳng định mọi nơi gắn với ký ức của hai anh em là địa điểm diễn ra từng sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1552,
+          "end": 1563,
+          "speaker": "NV037",
+          "text": "Người từ vùng khác lại tới. Họ nghe rằng ở đây có người có thể nói thay những việc họ không được phép nói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1567,
+          "end": 1577,
+          "speaker": "NV038",
+          "text": "Anh có thể nghe hết được không? Có người đem theo chuyện thuế, có người chỉ hỏi làm sao để yên ổn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1581,
+          "end": 1590,
+          "speaker": "NV037",
+          "text": "Nghe nhiều người không có nghĩa là biết đủ. Ta sẽ hỏi điều gì họ trực tiếp gặp phải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1594,
+          "end": 1603,
+          "speaker": "NV038",
+          "text": "Em muốn họ biết sẽ không ai bị xem thường chỉ vì sống ở một làng không có tiếng tăm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1607,
+          "end": 1622,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn hội thoại là hư cấu. Phùng Hưng và Phùng Hải là hai nhân vật của phong trào cuối thế kỷ VIII, tuyệt đối không gộp họ vào cuộc khởi nghĩa Mai Hắc Đế.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1500,
+          "end": 1536,
+          "description": "Dòng thời gian từ đầu sang cuối thế kỷ VIII"
+        },
+        {
+          "start": 1536,
+          "end": 1572,
+          "description": "Tống Bình qua hình thành ước lệ"
+        },
+        {
+          "start": 1572,
+          "end": 1608,
+          "description": "Chữ Đường Lâm kèm chú chưa xác định dứt khoát"
+        },
+        {
+          "start": 1608,
+          "end": 1644,
+          "description": "Bóng người làng và sân đất"
+        },
+        {
+          "start": 1644,
+          "end": 1680,
+          "description": "Anh em Phùng Hưng xuất hiện, không gặp nhân vật thời Mai"
+        }
+      ]
+    },
+    {
+      "id": "P08-S08",
+      "start": 1680,
+      "end": 1860,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng qua cửa, đất nâu ấm",
+      "beats": [
+        "Đỗ Anh Hàn ngồi trước hai anh em",
+        "Cận cuộn vải ghi việc thuế tượng trưng",
+        "Phùng Hải nêu câu hỏi bất đồng",
+        "Phùng Hưng nghe hết, đặt vải sang một bên",
+        "Cửa mở ra khoảng thành Tống Bình xa"
+      ],
+      "audio_direction": "Âm giấy, tiếng gió, nhạc thưa dưới lời",
+      "lines": [
+        {
+          "start": 1695,
+          "end": 1716,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư gắn phong trào Phùng Hưng với Phùng Hải và Đỗ Anh Hàn, ghi việc chống lại bộ máy cai trị, trong đó có Cao Chính Bình. Phần chú giải dẫn Đường thư còn nhấn mạnh Đỗ Anh Hàn. Hai nguồn không cho một bức tranh giống hệt nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1720,
+          "end": 1733,
+          "speaker": "NV040",
+          "text": "Người đã đồng lòng cần biết việc sau đó là gì. Nếu chỉ thay người đứng đầu mà không thay cách đối xử với người dưới, họ sẽ lại thất vọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1737,
+          "end": 1746,
+          "speaker": "NV038",
+          "text": "Em hỏi anh, nếu những người ở phía trước ngăn cản, chúng ta có còn nghe người ngoài thành không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1750,
+          "end": 1760,
+          "speaker": "NV037",
+          "text": "Ta phải nghe. Có những nơi người ta không muốn đứng về một bên vì họ có gia đình cần bảo vệ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1764,
+          "end": 1782,
+          "speaker": "NV040",
+          "text": "Ta có thể nói cho họ hiểu vì sao thuế và việc bắt đi phục dịch khiến sự bất mãn tăng lên. Nhưng câu nói nào cũng phải biết giới hạn: không ai được hứa rằng mọi việc sẽ lập tức tốt đẹp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1786,
+          "end": 1800,
+          "speaker": "Ngọc Linh",
+          "text": "Thoại do biên kịch viết, không phải lời Đỗ Anh Hàn được sử ghi. Cảnh chuẩn bị dẫn sang cuộc vây Tống Bình, không minh họa đường tiến hoặc bố trí quân.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1716,
+          "description": "Đỗ Anh Hàn ngồi trước hai anh em"
+        },
+        {
+          "start": 1716,
+          "end": 1752,
+          "description": "Cận cuộn vải ghi việc thuế tượng trưng"
+        },
+        {
+          "start": 1752,
+          "end": 1788,
+          "description": "Phùng Hải nêu câu hỏi bất đồng"
+        },
+        {
+          "start": 1788,
+          "end": 1824,
+          "description": "Phùng Hưng nghe hết, đặt vải sang một bên"
+        },
+        {
+          "start": 1824,
+          "end": 1860,
+          "description": "Cửa mở ra khoảng thành Tống Bình xa"
+        }
+      ]
+    },
+    {
+      "id": "P08-S09",
+      "act": 3,
+      "start": 1860,
+      "end": 2340,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T16",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T16",
+        "Chuyển từ cảnh cuối của T16 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T16",
+      "lines": []
+    },
+    {
+      "id": "P08-S10",
+      "start": 2340,
+      "end": 2520,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng chiều sáng hơn, bóng cửa dịu",
+      "beats": [
+        "Chữ năm 791 theo Toàn thư",
+        "Tên Cao Chính Bình tan khỏi khung, không mô tả nội tâm hoặc cái chết",
+        "Phùng Hưng nhìn sân thành tượng trưng",
+        "Phùng Hải mở cửa tiếp người",
+        "Người dân trở lại với các vật dụng thường ngày"
+      ],
+      "audio_direction": "Âm chợ, gió, nhạc dừng nhường hơi thở",
+      "lines": [
+        {
+          "start": 2355,
+          "end": 2384,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư đặt cuộc vây phủ trong năm bảy trăm chín mươi mốt. Cao Chính Bình mất trong thời kỳ đó. Những chi tiết về tình trạng của ông đến từ cách kể của sử liệu, không thể chuyển thành một cảnh tưởng tượng chính xác về ông. Phùng Hưng nắm quyền ở Tống Bình trong một thời gian. Nguồn về độ dài giai đoạn này không hoàn toàn thống nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2388,
+          "end": 2399,
+          "speaker": "NV038",
+          "text": "Người ta đang chờ anh ở ngoài. Hôm qua họ hỏi về việc cai trị, hôm nay họ đem theo chuyện của từng nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2403,
+          "end": 2413,
+          "speaker": "NV037",
+          "text": "Đó mới là điều ta phải nghe. Ta không muốn chỉ trả lời họ bằng tên người đứng đầu đã thay đổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2417,
+          "end": 2427,
+          "speaker": "NV040",
+          "text": "Mỗi lời hứa sẽ còn được nhớ khi chúng ta không có mặt. Phải giữ những công việc người ta đang cần trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2431,
+          "end": 2442,
+          "speaker": "NV037",
+          "text": "Hãy nói rằng ta sẽ lắng nghe cả người chưa đứng dưới cờ. Họ là dân của vùng này, không phải người ngoài câu chuyện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2446,
+          "end": 2460,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn bộ cuộc trao đổi là sáng tác. Việc Phùng Hưng quản lý Tống Bình được ghi trong sử; không có căn cứ tái hiện chính xác từng chính sách ông thực hiện.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2340,
+          "end": 2376,
+          "description": "Chữ năm 791 theo Toàn thư"
+        },
+        {
+          "start": 2376,
+          "end": 2412,
+          "description": "Tên Cao Chính Bình tan khỏi khung, không mô tả nội tâm hoặc cái chết"
+        },
+        {
+          "start": 2412,
+          "end": 2448,
+          "description": "Phùng Hưng nhìn sân thành tượng trưng"
+        },
+        {
+          "start": 2448,
+          "end": 2484,
+          "description": "Phùng Hải mở cửa tiếp người"
+        },
+        {
+          "start": 2484,
+          "end": 2520,
+          "description": "Người dân trở lại với các vật dụng thường ngày"
+        }
+      ]
+    },
+    {
+      "id": "P08-S11",
+      "start": 2520,
+      "end": 2700,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh chiều tàn, viền nhân vật ấm",
+      "beats": [
+        "Phùng An đứng ngoài cửa, cạnh tấm vải phủ sổ",
+        "Sân thành lặng và những người chờ",
+        "Chữ sau khi Phùng Hưng mất",
+        "Khung chuyển mốc Phùng An và nhà Đường",
+        "Kết tại sự tiếp nối bộ máy cai trị"
+      ],
+      "audio_direction": "Tiếng giấy, chủ đề đàn buồn, ngắt nhạc khi MC",
+      "lines": [
+        {
+          "start": 2535,
+          "end": 2556,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi Phùng Hưng mất, sử Việt ghi việc con ông là Phùng An lên nắm quyền. Tình hình cuối cùng thay đổi khi Phùng An quy phục nhà Đường. Không có bản ghi đầy đủ về lời cha dặn con hoặc tâm tư từng người trong thời gian ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2560,
+          "end": 2574,
+          "speaker": "NV039",
+          "text": "Tôi bước vào nơi trước đây cha từng nhận người đến trình việc. Hôm nay người ta cũng mang những câu hỏi như vậy, nhưng tôi không nghe được giọng của cha nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2578,
+          "end": 2592,
+          "speaker": "NV038",
+          "text": "Anh ta đã để lại một việc không dễ gánh. Con phải nhớ người đến đây có gia đình ở ngoài kia; họ sẽ sống với hệ quả của việc ta làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2596,
+          "end": 2602,
+          "speaker": "NV039",
+          "text": "Tôi không thể nói rằng mình biết hết những điều cha đã nghĩ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2606,
+          "end": 2613,
+          "speaker": "NV038",
+          "text": "Không ai có thể nói thay người đã mất. Hãy nghe người còn sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2617,
+          "end": 2637,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cảnh hư cấu về một nhân vật lịch sử và quan hệ gia đình, không phải ghi chép thật. Kết cục chính trị có thể được xác nhận ở mức khái quát: nền cai trị của nhà Đường được khôi phục sau chặng nắm quyền ngắn ngủi.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2520,
+          "end": 2556,
+          "description": "Phùng An đứng ngoài cửa, cạnh tấm vải phủ sổ"
+        },
+        {
+          "start": 2556,
+          "end": 2592,
+          "description": "Sân thành lặng và những người chờ"
+        },
+        {
+          "start": 2592,
+          "end": 2628,
+          "description": "Chữ sau khi Phùng Hưng mất"
+        },
+        {
+          "start": 2628,
+          "end": 2664,
+          "description": "Khung chuyển mốc Phùng An và nhà Đường"
+        },
+        {
+          "start": 2664,
+          "end": 2700,
+          "description": "Kết tại sự tiếp nối bộ máy cai trị"
+        }
+      ]
+    },
+    {
+      "id": "P08-S12",
+      "start": 2700,
+      "end": 2880,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "tradition",
+      "light": "Ánh vàng của ký ức, lớp ảnh mềm",
+      "beats": [
+        "Đền thờ cách điệu không giả danh địa điểm thật",
+        "Chữ Bố Cái Đại Vương",
+        "Hình Phùng Hưng trong lớp minh họa dân gian",
+        "Chữ Mai Hắc Đế ở lớp hồi tưởng riêng",
+        "Con người thắp đèn tượng trưng, không kiến trúc hiện đại cụ thể"
+      ],
+      "audio_direction": "Trống nghi lễ chậm, sáo hai chủ đề nối nhau",
+      "lines": [
+        {
+          "start": 2715,
+          "end": 2738,
+          "speaker": "Ngọc Linh",
+          "text": "Bố Cái Đại Vương là danh hiệu gắn với việc tưởng nhớ Phùng Hưng. Hậu thế ở nhiều nơi kể về ông bằng chuyện sức mạnh, sự hào hiệp và vai trò trong cuộc nổi dậy. Những chuyện ấy phản ánh lòng tôn kính, nhưng không phải tất cả đều được chính sử kiểm chứng.",
+          "label": "narration"
+        },
+        {
+          "start": 2753,
+          "end": 2787,
+          "speaker": "Ngọc Linh",
+          "text": "Mai Hắc Đế và Bố Cái Đại Vương được đặt cạnh nhau trong tập này vì cả hai cùng thuộc thế kỷ thứ tám và gắn với phong trào chống quyền cai trị nhà Đường. Họ không sống cùng một thời điểm và không cùng lãnh đạo một cuộc khởi nghĩa. Điểm gặp nhau là vấn đề mà các cộng đồng đối diện: quyền quyết định việc mình làm, gánh nặng do chính quyền đặt xuống và nhu cầu tự tổ chức đời sống.",
+          "label": "narration"
+        },
+        {
+          "start": 2802,
+          "end": 2824,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo tồn ký ức không có nghĩa là làm cho mọi nhân vật trở thành giống hệt nhau. Một người gắn với Hoan Châu, một người với truyền thống Đường Lâm và Tống Bình. Đặt đúng tên, đúng thời gian và đúng mức chứng cứ sẽ khiến cả hai câu chuyện rõ nét hơn.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2700,
+          "end": 2736,
+          "description": "Đền thờ cách điệu không giả danh địa điểm thật"
+        },
+        {
+          "start": 2736,
+          "end": 2772,
+          "description": "Chữ Bố Cái Đại Vương"
+        },
+        {
+          "start": 2772,
+          "end": 2808,
+          "description": "Hình Phùng Hưng trong lớp minh họa dân gian"
+        },
+        {
+          "start": 2808,
+          "end": 2844,
+          "description": "Chữ Mai Hắc Đế ở lớp hồi tưởng riêng"
+        },
+        {
+          "start": 2844,
+          "end": 2880,
+          "description": "Con người thắp đèn tượng trưng, không kiến trúc hiện đại cụ thể"
+        }
+      ]
+    },
+    {
+      "id": "P08-S13",
+      "start": 2880,
+      "end": 3000,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh qua sương, màu lam nhạt",
+      "beats": [
+        "Hai mốc thế kỷ VIII tắt dần",
+        "Chữ cuối thế kỷ IX và đầu X",
+        "Tống Bình – Đại La cùng ghi chú tên thành qua thời gian",
+        "Một cuộn sổ trống mở cho P09"
+      ],
+      "audio_direction": "Sáo kết, chuông nhỏ, nghỉ âm",
+      "lines": [
+        {
+          "start": 2895,
+          "end": 2922,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Đường tồn tại thêm hơn một thế kỷ sau phong trào của Phùng Hưng. Khi quyền lực trung ương dần suy yếu ở cuối thế kỷ thứ chín, khả năng của các cộng đồng tại Giao Châu trong việc tự quyết định lại thay đổi. Vấn đề không còn chỉ là nổi dậy trong một vùng, rồi phải đối mặt với phản công của đế chế.",
+          "label": "narration"
+        },
+        {
+          "start": 2937,
+          "end": 2967,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu thế kỷ thứ mười, họ Khúc đã tận dụng một thời điểm đặc biệt để thiết lập quyền cai quản của người bản xứ, với danh nghĩa Tiết độ sứ. Từ đây câu chuyện bước qua một giai đoạn mới, trong đó ý nghĩa của việc tự chủ được thể hiện qua cả công việc hành chính, ruộng đất và thuế khóa. Tập tiếp theo là Họ Khúc dựng quyền tự chủ.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Hai mốc thế kỷ VIII tắt dần"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Chữ cuối thế kỷ IX và đầu X"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Tống Bình – Đại La cùng ghi chú tên thành qua thời gian"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Một cuộn sổ trống mở cho P09"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,910 @@
+{
+  "id": "P09",
+  "asset_ids": [
+    "BC18",
+    "BC19",
+    "K10",
+    "K11",
+    "K28",
+    "NV044",
+    "NV045",
+    "NV046",
+    "NV047",
+    "NV048"
+  ],
+  "sources": [
+    "S21",
+    "S22",
+    "S23",
+    "S91",
+    "S92"
+  ],
+  "context": "Cuối Đường, Khúc Thừa Dụ nắm quyền tại Tống Bình/Đại La khoảng 905, được công nhận chức Tiết độ sứ. Khúc Hạo kế nghiệp 907, cải cách quản trị; Khúc Thừa Mỹ kế nghiệp 917, đối mặt Nam Hán.",
+  "outcome": "Nam Hán đánh và bắt Khúc Thừa Mỹ (mốc 930 theo Bible, có nguồn ghi 923). Họ Khúc kết thúc giai đoạn cai quản, đặt nền cho Dương Đình Nghệ phục hồi tự chủ.",
+  "historical_limits": "Không đồng nhất tự chủ dưới chức Tiết độ sứ với tuyên bố một đế quốc độc lập theo quốc hiệu mới. Mốc 923/930 và tên tướng Nam Hán có dị bản; không xác quyết Lý Khắc Chính là cách gọi duy nhất. Không giả văn bản thuế, biểu mẫu, lời khuyên thực, hay hình dạng chính xác thành. Không dùng K10 cờ chữ Ngô để khẳng định cờ họ Khúc.",
+  "pronunciation": "Khúc Thừa Dụ; Khúc Hạo; Khúc Thừa Mỹ; Hồng Châu; Tống Bình; Đại La; Tiết độ sứ; Hậu Lương; Nam Hán; Lưu Cung; Lý Khắc Chính; Ái Châu; giáp, xã.",
+  "issues": [
+    "Mốc T17 còn tranh luận, giữ Bible 930 và ghi dị bản. K10 cờ chữ Ngô không hợp họ Khúc; chỉ dùng kit như tham chiếu, tránh cờ sai. Thiếu bối cảnh Hồng Châu và cảnh cơ quan hành chính."
+  ],
+  "status": "REVISION_REQUIRED",
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "Nguồn cải cách S91, mốc 923/930 rõ"
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Ba thế hệ với motif sổ hộ tịch"
+    },
+    "mc": {
+      "score": 8.5,
+      "evidence": "MC giải thích chức danh và cải cách"
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Cha con khác mục tiêu và trách nhiệm"
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Giấy, bàn, sân, thành và cảnh ruộng"
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Nối P08/P10, không dùng quốc hiệu mới"
+    },
+    "integration": {
+      "score": 6.5,
+      "evidence": "Kit cờ, tên tướng và niên đại cần xử lý"
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "35 phút; chưa kiểm nhịp độc lập"
+    }
+  },
+  "minutes": 35,
+  "title": "Họ Khúc dựng quyền tự chủ",
+  "narrator": "Ngọc Linh",
+  "visual_convention": "Màu áo, cờ và binh chủng dùng các kit đã chỉ định làm quy ước mỹ thuật; không phải phục dựng chứng minh tại chỗ, không quy đổi sprite thành quân số.",
+  "timing_note": "Nhịp hình là phân bổ dựng sơ bộ, cue đọc chỉ là ước tính trên văn bản; không có âm thanh hay phim đã sản xuất.",
+  "scenes": [
+    {
+      "id": "P09-S01",
+      "start": 0,
+      "end": 180,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mù sớm trên thành ước lệ",
+      "beats": [
+        "Dòng thời gian cuối Đường, 905",
+        "Tống Bình/Đại La và một công sở ước lệ",
+        "Cận tấm thẻ chức danh Tiết độ sứ",
+        "Dòng người đưa việc vào thành",
+        "Khúc Thừa Dụ xuất hiện bằng áo thường"
+      ],
+      "audio_direction": "Chợ, nốt đàn gỗ, nhạc mới giản dị",
+      "lines": [
+        {
+          "start": 15,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Sau nhiều thế kỷ Bắc thuộc, cuối thời Đường xuất hiện một cơ hội rất khác. Triều đình Đường suy yếu, các thế lực khu vực phát triển, và quyền quản lý ở những vùng xa trung tâm thay đổi. Khoảng năm chín trăm linh năm, Khúc Thừa Dụ, một hào trưởng gắn với Hồng Châu, nắm quyền cai quản Tống Bình.",
+          "label": "narration"
+        },
+        {
+          "start": 44,
+          "end": 72,
+          "speaker": "Ngọc Linh",
+          "text": "Ông sử dụng chức danh Tiết độ sứ, vốn là chức quan trong hệ thống hành chính và quân sự của nhà Đường. Việc nắm chức đó giúp một người đứng đầu bản xứ có thể tự điều hành công việc tại Giao Châu. Không có nghĩa là ngay hôm ấy ông đã công bố một quốc hiệu mới hoặc một thể chế giống nhà nước hiện đại.",
+          "label": "narration"
+        },
+        {
+          "start": 76,
+          "end": 89,
+          "speaker": "NV044",
+          "text": "Người ta hỏi người đứng đầu mới có thể làm những việc gì. Ta muốn họ không phải đi tìm một nơi ở rất xa để nghe một câu trả lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 93,
+          "end": 101,
+          "speaker": "NV045",
+          "text": "Thưa cha, nếu họ mang những việc từ làng lên, ai có trách nhiệm ghi và trả lời?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 105,
+          "end": 114,
+          "speaker": "NV044",
+          "text": "Việc ấy con hãy nghĩ cùng ta. Thay một tên người trên công văn mới chỉ là bắt đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 118,
+          "end": 127,
+          "speaker": "Ngọc Linh",
+          "text": "Lời đối đáp hư cấu. Vị thế thực tế của họ Khúc là bước mở cho quyền tự chủ.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 36,
+          "description": "Dòng thời gian cuối Đường, 905"
+        },
+        {
+          "start": 36,
+          "end": 72,
+          "description": "Tống Bình/Đại La và một công sở ước lệ"
+        },
+        {
+          "start": 72,
+          "end": 108,
+          "description": "Cận tấm thẻ chức danh Tiết độ sứ"
+        },
+        {
+          "start": 108,
+          "end": 144,
+          "description": "Dòng người đưa việc vào thành"
+        },
+        {
+          "start": 144,
+          "end": 180,
+          "description": "Khúc Thừa Dụ xuất hiện bằng áo thường"
+        }
+      ]
+    },
+    {
+      "id": "P09-S02",
+      "start": 180,
+      "end": 360,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Nắng ngang bàn, tông giấy ngà",
+      "beats": [
+        "Khúc Thừa Dụ trải cuộn giấy trống",
+        "Khúc Hạo phân loại các việc dân bằng nhãn hiện đại ngoài màn",
+        "Người lính đứng chờ lâu, đặt chiếc bát",
+        "Khúc Hạo ghi mục chưa giải quyết",
+        "Cận mặt cha nhìn con"
+      ],
+      "audio_direction": "Âm giấy, gỗ, tiếng bát đặt",
+      "lines": [
+        {
+          "start": 195,
+          "end": 208,
+          "speaker": "NV045",
+          "text": "Cha, hôm nay con nghe ba người cùng hỏi về một phần ruộng. Mỗi người đem một mẩu ghi khác nhau, chẳng ai biết tên mình được lưu ở đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 212,
+          "end": 221,
+          "speaker": "NV044",
+          "text": "Nếu con trả lời một người mà hai người kia không nghe, ngày mai cả ba sẽ lại đến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 225,
+          "end": 237,
+          "speaker": "NV045",
+          "text": "Vậy phải ghi nhận điều họ thực sự đang hỏi, rồi tìm người biết việc làng. Con muốn mỗi lần họ tới không phải kể lại từ đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 241,
+          "end": 253,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, tôi chỉ biết nhà tôi ở đâu và đã làm những việc nào. Tôi không biết phải tìm ai khi giấy của mình bị thất lạc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 257,
+          "end": 268,
+          "speaker": "NV044",
+          "text": "Ông cứ nói điều mình biết. Để người viết nghe và ghi đúng, trước hết không bắt ông phải biết chức danh của từng người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 272,
+          "end": 294,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là cảnh đời sống hư cấu, không phải biên bản của họ Khúc. Nó giúp người xem hiểu vì sao việc ghi tên, xác định trách nhiệm và giảm tầng nấc xử lý có thể quan trọng trong một giai đoạn chuyển từ quyền cai trị của đế chế sang quyền tự quản.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 216,
+          "description": "Khúc Thừa Dụ trải cuộn giấy trống"
+        },
+        {
+          "start": 216,
+          "end": 252,
+          "description": "Khúc Hạo phân loại các việc dân bằng nhãn hiện đại ngoài màn"
+        },
+        {
+          "start": 252,
+          "end": 288,
+          "description": "Người lính đứng chờ lâu, đặt chiếc bát"
+        },
+        {
+          "start": 288,
+          "end": 324,
+          "description": "Khúc Hạo ghi mục chưa giải quyết"
+        },
+        {
+          "start": 324,
+          "end": 360,
+          "description": "Cận mặt cha nhìn con"
+        }
+      ]
+    },
+    {
+      "id": "P09-S03",
+      "start": 360,
+      "end": 540,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng ban ngày, bóng thành mềm",
+      "beats": [
+        "Chữ 906 và 907 hiện liên tiếp",
+        "Màn hình khái quát nhà Đường suy rồi Hậu Lương",
+        "Tiết độ sứ được ghi trên thẻ biểu tượng",
+        "Khúc Hạo cùng Khúc Thừa Dụ nghe việc dân",
+        "Kết mở cửa hành chính"
+      ],
+      "audio_direction": "Sáo, tiếng người, âm trống nhẹ",
+      "lines": [
+        {
+          "start": 375,
+          "end": 403,
+          "speaker": "Ngọc Linh",
+          "text": "Việc nhà Đường công nhận chức Tiết độ sứ của Khúc Thừa Dụ vào khoảng năm chín trăm linh sáu có ý nghĩa chính trị. Một chức danh của chính quyền cũ nay gắn với quyền cai quản của người bản xứ. Năm chín trăm linh bảy, nhà Đường sụp đổ. Hậu Lương, một trong các thế lực của thời Ngũ Đại, tiếp tục thừa nhận Khúc Hạo.",
+          "label": "narration"
+        },
+        {
+          "start": 407,
+          "end": 428,
+          "speaker": "Ngọc Linh",
+          "text": "Tình hình không giống một bản đồ với một nước lớn thống nhất ở phía bắc. Có nhiều chính quyền cạnh tranh nhau. Điều đó đem tới cơ hội, nhưng cũng có nghĩa rằng quyền tự chủ còn bị đe dọa khi một thế lực khác muốn mở rộng phạm vi.",
+          "label": "narration"
+        },
+        {
+          "start": 432,
+          "end": 442,
+          "speaker": "NV045",
+          "text": "Cha, điều mà một triều đình thừa nhận hôm nay có thể bị một triều đình khác phản đối ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 446,
+          "end": 459,
+          "speaker": "NV044",
+          "text": "Vì thế ta không thể chỉ dựa vào tên chức trên một tờ giấy. Việc trong vùng phải do người hiểu và chịu trách nhiệm với vùng này xử lý.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 463,
+          "end": 474,
+          "speaker": "Ngọc Linh",
+          "text": "Phần đối thoại diễn giải vấn đề chính trị, không phải lời lịch sử. Cần phân biệt danh nghĩa với quyền lực thực tế.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 396,
+          "description": "Chữ 906 và 907 hiện liên tiếp"
+        },
+        {
+          "start": 396,
+          "end": 432,
+          "description": "Màn hình khái quát nhà Đường suy rồi Hậu Lương"
+        },
+        {
+          "start": 432,
+          "end": 468,
+          "description": "Tiết độ sứ được ghi trên thẻ biểu tượng"
+        },
+        {
+          "start": 468,
+          "end": 504,
+          "description": "Khúc Hạo cùng Khúc Thừa Dụ nghe việc dân"
+        },
+        {
+          "start": 504,
+          "end": 540,
+          "description": "Kết mở cửa hành chính"
+        }
+      ]
+    },
+    {
+      "id": "P09-S04",
+      "start": 540,
+      "end": 720,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Chiều ấm chuyển dịu",
+      "beats": [
+        "Khúc Thừa Dụ ngồi cạnh cuộn sổ",
+        "Khúc Hạo lắng nghe, không dựng cái chết",
+        "Phụ đề năm 907",
+        "Cận bàn viết, mực còn dang dở",
+        "Sau hòa cảnh, Khúc Hạo đứng một mình trước sân"
+      ],
+      "audio_direction": "Chủ đề cha con tiết chế, nghỉ nhạc cuối",
+      "lines": [
+        {
+          "start": 555,
+          "end": 575,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm linh bảy, Khúc Thừa Dụ mất. Khúc Hạo kế nghiệp cha, tiếp tục nắm quyền Tiết độ sứ. Toàn bộ những lời cha dặn con, nếu có, không còn được ghi đủ. Trong phim, cuộn sổ là hình tượng của công việc còn tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 579,
+          "end": 590,
+          "speaker": "NV044",
+          "text": "Con đã nghe rất nhiều lời của những người đến đây. Có lời con đồng ý, có lời con chưa biết giải quyết, phải không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 594,
+          "end": 605,
+          "speaker": "NV045",
+          "text": "Vâng, con thấy điều khó là làm sao một công việc của người ở làng không biến mất khi qua nhiều người khác nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 609,
+          "end": 618,
+          "speaker": "NV044",
+          "text": "Vậy hãy làm cho trách nhiệm ấy rõ hơn. Con không nhất thiết làm giống từng việc ta đã làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 622,
+          "end": 633,
+          "speaker": "NV045",
+          "text": "Con muốn khi người dân nói cha đã thay đổi việc lớn, họ cũng có thể kể được một việc nhỏ có ích cho họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 637,
+          "end": 655,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn lời dặn là hư cấu, không phải di chúc. Khúc Hạo được nhớ trong lịch sử không chỉ vì kế nhiệm mà vì cuộc cải cách hành chính, một nội dung được nhiều tài liệu nghiên cứu về thời họ Khúc nhấn mạnh.",
+          "label": "narration"
+        }
+      ],
+      "act": 1,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 576,
+          "description": "Khúc Thừa Dụ ngồi cạnh cuộn sổ"
+        },
+        {
+          "start": 576,
+          "end": 612,
+          "description": "Khúc Hạo lắng nghe, không dựng cái chết"
+        },
+        {
+          "start": 612,
+          "end": 648,
+          "description": "Phụ đề năm 907"
+        },
+        {
+          "start": 648,
+          "end": 684,
+          "description": "Cận bàn viết, mực còn dang dở"
+        },
+        {
+          "start": 684,
+          "end": 720,
+          "description": "Sau hòa cảnh, Khúc Hạo đứng một mình trước sân"
+        }
+      ]
+    },
+    {
+      "id": "P09-S05",
+      "start": 720,
+      "end": 900,
+      "setting": "BC18",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ánh sáng rõ trên bàn, phông đơn",
+      "beats": [
+        "Chữ lộ, phủ, châu, giáp, xã hiện từng lớp",
+        "Hình các ô hành chính khái quát không đường ranh giả",
+        "Khúc Hạo quan sát người ghi sổ",
+        "Cận danh sách tên minh họa sans số liệu",
+        "Cắt ra dân làng trên sân đất"
+      ],
+      "audio_direction": "Âm bút và giấy, nhạc rất nhẹ",
+      "lines": [
+        {
+          "start": 735,
+          "end": 763,
+          "speaker": "Ngọc Linh",
+          "text": "Khúc Hạo tổ chức lại bộ máy hành chính, thường được mô tả qua các cấp lộ, phủ, châu, giáp và xã. Việc đặt những cấp quản lý ở cơ sở như giáp, xã được xem là bước quan trọng để chính quyền gắn với cộng đồng địa phương. Màn hình chỉ trình bày tên cấp, không vẽ ranh giới hiện đại hay giả một biểu mẫu gốc.",
+          "label": "narration"
+        },
+        {
+          "start": 767,
+          "end": 780,
+          "speaker": "NV045",
+          "text": "Nếu người từ một nơi tới hỏi việc, ta cần biết người phụ trách nơi ấy là ai. Không thể để trách nhiệm dừng ở câu không thuộc phần tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 784,
+          "end": 791,
+          "speaker": "Quân lính",
+          "text": "Nếu có một việc mà làng không giải quyết được, chúng tôi đem đi đâu?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 795,
+          "end": 806,
+          "speaker": "NV045",
+          "text": "Hãy hỏi người được giao trách nhiệm trước. Người ấy phải biết khi nào mình có thể quyết và khi nào cần báo lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 810,
+          "end": 833,
+          "speaker": "Ngọc Linh",
+          "text": "Câu nói là cách giải thích hư cấu. Trong nghiên cứu, tổ chức hành chính được xem cùng với sửa đổi điền tô, phú dịch và việc ghi chép dân cư. Đó là những thay đổi có liên quan đến cách người dân gặp chính quyền hằng ngày, chứ không chỉ những danh hiệu ở trên cao.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 756,
+          "description": "Chữ lộ, phủ, châu, giáp, xã hiện từng lớp"
+        },
+        {
+          "start": 756,
+          "end": 792,
+          "description": "Hình các ô hành chính khái quát không đường ranh giả"
+        },
+        {
+          "start": 792,
+          "end": 828,
+          "description": "Khúc Hạo quan sát người ghi sổ"
+        },
+        {
+          "start": 828,
+          "end": 864,
+          "description": "Cận danh sách tên minh họa sans số liệu"
+        },
+        {
+          "start": 864,
+          "end": 900,
+          "description": "Cắt ra dân làng trên sân đất"
+        }
+      ]
+    },
+    {
+      "id": "P09-S06",
+      "start": 900,
+      "end": 1080,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng ấm trên mái đất, sắc xanh",
+      "beats": [
+        "Nền Ái Châu dùng hình ruộng trung tính không đặt cuộc họp thật",
+        "Một người dân trình chuyện thuế",
+        "Khúc Hạo gặp Khúc Thừa Mỹ trên phông minh họa",
+        "Cận thẻ dân cư, bát gạo",
+        "Người dân ra về với câu hỏi được ghi"
+      ],
+      "audio_direction": "Gió lúa, tiếng thúng, tiếng giấy",
+      "lines": [
+        {
+          "start": 915,
+          "end": 940,
+          "speaker": "Ngọc Linh",
+          "text": "Các bài nghiên cứu về họ Khúc nhắc chính sách sửa việc tô thuế và sưu dịch, cũng như việc lập sổ hộ khẩu. Ý tưởng cai trị khoan hòa, giản dị, để dân yên ổn thường được dùng để khái quát cải cách. Không còn bảng thuế đầy đủ để bộ phim khẳng định một mức thu cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 944,
+          "end": 956,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, nhà tôi có một người làm việc ngoài làng. Khi tên bị gọi ở cả hai nơi, người già ở nhà phải chạy đi hỏi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 960,
+          "end": 975,
+          "speaker": "NV045",
+          "text": "Ta muốn người ghi sổ bắt đầu bằng tên người thật và nơi họ ở, không chỉ một số dấu. Việc nào thuộc cùng một nhà thì phải đối chiếu để tránh bắt họ nói mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 979,
+          "end": 986,
+          "speaker": "NV046",
+          "text": "Thưa cha, nếu một người giữ sổ lại ghi điều không đúng thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 990,
+          "end": 1001,
+          "speaker": "NV045",
+          "text": "Cần có cách kiểm tra và người biết thực tế. Không được tin một tờ giấy chỉ vì nó được đặt trên bàn người có quyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1005,
+          "end": 1017,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là ví dụ hư cấu để giải thích giá trị của cải cách, không phải quy trình giải quyết thuế được ghi lại từ thế kỷ X.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 936,
+          "description": "Nền Ái Châu dùng hình ruộng trung tính không đặt cuộc họp thật"
+        },
+        {
+          "start": 936,
+          "end": 972,
+          "description": "Một người dân trình chuyện thuế"
+        },
+        {
+          "start": 972,
+          "end": 1008,
+          "description": "Khúc Hạo gặp Khúc Thừa Mỹ trên phông minh họa"
+        },
+        {
+          "start": 1008,
+          "end": 1044,
+          "description": "Cận thẻ dân cư, bát gạo"
+        },
+        {
+          "start": 1044,
+          "end": 1080,
+          "description": "Người dân ra về với câu hỏi được ghi"
+        }
+      ]
+    },
+    {
+      "id": "P09-S07",
+      "start": 1080,
+      "end": 1260,
+      "setting": "BC18",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh vàng chiều đối lập xanh lạnh",
+      "beats": [
+        "Tên Khúc Thừa Mỹ và Quảng Châu",
+        "Màn địa lý khái quát phía bắc, không vẽ lộ trình",
+        "Khúc Hạo nhìn con trước chuyến sứ tượng trưng",
+        "Cận văn thư không ghi lời giả",
+        "Chuyển mốc 917"
+      ],
+      "audio_direction": "Âm giấy, sáo trầm đổi dần",
+      "lines": [
+        {
+          "start": 1095,
+          "end": 1121,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng lúc cải cách trong vùng cai quản, chính quyền họ Khúc còn phải ứng xử với các thế lực ở phía bắc. Việt Nam sử lược nhắc việc Khúc Hạo cử con là Khúc Thừa Mỹ sang Quảng Châu, nơi quyền lực của một chính quyền mới đang hình thành. Sau đó, Khúc Thừa Mỹ tiếp tục nhận danh nghĩa từ nhà Hậu Lương.",
+          "label": "narration"
+        },
+        {
+          "start": 1125,
+          "end": 1136,
+          "speaker": "NV046",
+          "text": "Con thấy người ta có nhiều cách gọi một chức danh. Khi họ hỏi ta dựa vào ai, con phải trả lời thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1140,
+          "end": 1155,
+          "speaker": "NV045",
+          "text": "Con nhớ điều quan trọng là ai thực sự quyết định việc trong vùng ta cai quản. Một danh nghĩa bên ngoài có ý nghĩa, nhưng không thể sống thay mọi người ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1159,
+          "end": 1164,
+          "speaker": "NV046",
+          "text": "Nếu có người không chấp nhận điều ấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1168,
+          "end": 1179,
+          "speaker": "NV045",
+          "text": "Thì con cần biết thế của mình đã thay đổi ra sao. Đừng nghĩ việc họ công nhận hôm nay là sẽ giữ mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1183,
+          "end": 1196,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời căn dặn chỉ là hư cấu, không phải chỉ thị ngoại giao còn giữ lại. Năm chín trăm mười bảy, Khúc Hạo mất, Khúc Thừa Mỹ kế nhiệm.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1116,
+          "description": "Tên Khúc Thừa Mỹ và Quảng Châu"
+        },
+        {
+          "start": 1116,
+          "end": 1152,
+          "description": "Màn địa lý khái quát phía bắc, không vẽ lộ trình"
+        },
+        {
+          "start": 1152,
+          "end": 1188,
+          "description": "Khúc Hạo nhìn con trước chuyến sứ tượng trưng"
+        },
+        {
+          "start": 1188,
+          "end": 1224,
+          "description": "Cận văn thư không ghi lời giả"
+        },
+        {
+          "start": 1224,
+          "end": 1260,
+          "description": "Chuyển mốc 917"
+        }
+      ]
+    },
+    {
+      "id": "P09-S08",
+      "start": 1260,
+      "end": 1440,
+      "setting": "BC18",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh chiều lạnh, một đèn ấm",
+      "beats": [
+        "Khúc Thừa Mỹ đứng trước sổ cha để lại",
+        "Tin về Nam Hán hiển thị chữ ngoài khung",
+        "Cận hai thẻ Hậu Lương, Nam Hán",
+        "Người dân mang việc thường ngày tới",
+        "Khúc Thừa Mỹ nhìn sổ không đóng"
+      ],
+      "audio_direction": "Nhạc căng nhẹ, giấy, không tiếng vũ khí",
+      "lines": [
+        {
+          "start": 1275,
+          "end": 1300,
+          "speaker": "Ngọc Linh",
+          "text": "Khúc Thừa Mỹ đứng trước một tình thế khu vực khó khăn hơn. Nam Hán hình thành ở vùng Hoa Nam, trong khi ông tiếp tục nhận chức từ Hậu Lương. Nhiều nguồn xem quan hệ đó là một yếu tố dẫn tới xung đột. Không thể khẳng định toàn bộ quyết định chính trị chỉ do một lý do.",
+          "label": "narration"
+        },
+        {
+          "start": 1304,
+          "end": 1315,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, chúng tôi đã quen đến đây để hỏi việc làng. Có tin nhiều người lo rằng lại sẽ có một chính quyền mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1319,
+          "end": 1330,
+          "speaker": "NV046",
+          "text": "Tôi không thể nói trước mọi điều ngoài kia. Những việc đã được ghi trong sổ vẫn phải được giải quyết khi còn có thể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1334,
+          "end": 1344,
+          "speaker": "Quân lính",
+          "text": "Nếu người đang giải quyết việc của chúng tôi hôm nay mai không còn ở đó, ai biết những gì họ đã làm?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1348,
+          "end": 1356,
+          "speaker": "NV046",
+          "text": "Hãy giữ ghi chép. Để người đến sau không bắt đầu lại như chưa từng nghe ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1360,
+          "end": 1376,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn thoại hư cấu. Ở hồi cuối, phim giữ mốc năm 930 của Series Bible cho cuộc đánh của Nam Hán, đồng thời ghi rõ một số sử sách và tổng hợp đặt cuộc biến vào năm 923.",
+          "label": "narration"
+        }
+      ],
+      "act": 2,
+      "beat_timeline": [
+        {
+          "start": 1260,
+          "end": 1296,
+          "description": "Khúc Thừa Mỹ đứng trước sổ cha để lại"
+        },
+        {
+          "start": 1296,
+          "end": 1332,
+          "description": "Tin về Nam Hán hiển thị chữ ngoài khung"
+        },
+        {
+          "start": 1332,
+          "end": 1368,
+          "description": "Cận hai thẻ Hậu Lương, Nam Hán"
+        },
+        {
+          "start": 1368,
+          "end": 1404,
+          "description": "Người dân mang việc thường ngày tới"
+        },
+        {
+          "start": 1404,
+          "end": 1440,
+          "description": "Khúc Thừa Mỹ nhìn sổ không đóng"
+        }
+      ]
+    },
+    {
+      "id": "P09-S09",
+      "act": 3,
+      "start": 1440,
+      "end": 1800,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "uncertain",
+      "beats": [
+        "Chuyển vào cảnh đầu của T17",
+        "Sử dụng nguyên timeline và toàn bộ lời thoại từ bản văn học T17",
+        "Chuyển từ cảnh cuối của T17 sang phim, không cộng lặp phút"
+      ],
+      "light": "Theo bản văn học trận, continuity với cảnh kề",
+      "audio_direction": "Theo từng cue trong bản trận, không lặp giọng hoặc nhạc",
+      "battle_ref": "T17",
+      "lines": []
+    },
+    {
+      "id": "P09-S10",
+      "start": 1800,
+      "end": 1980,
+      "setting": "BC18",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng xám, cửa thành chìm trong bóng",
+      "beats": [
+        "Thành Đại La ước lệ sau khi đổi quyền",
+        "Chữ hai mốc 923 và 930 không xếp như hai trận",
+        "Khúc Thừa Mỹ hiện chân dung tượng trưng rồi tắt",
+        "Cận sổ công việc dân, không bắt giữ minh họa",
+        "Chữ quyền cai quản họ Khúc chấm dứt"
+      ],
+      "audio_direction": "Gió, nhạc cha con trở lại bằng nốt trầm",
+      "lines": [
+        {
+          "start": 1815,
+          "end": 1843,
+          "speaker": "Ngọc Linh",
+          "text": "Nam Hán đánh chiếm Đại La và bắt được Khúc Thừa Mỹ. Hai mốc 923 và 930 tồn tại trong các công trình và tài liệu khác nhau. Việt Nam sử lược ghi năm 923; nghiên cứu đối chiếu các nguồn khác có cơ sở lựa chọn 930, cũng là mốc giữ trong Series Bible. Chúng ta không tách hai mốc ấy thành hai lần bắt một người.",
+          "label": "narration"
+        },
+        {
+          "start": 1858,
+          "end": 1878,
+          "speaker": "Ngọc Linh",
+          "text": "Tên viên tướng của Nam Hán cũng được chép khác nhau. Thư viện sử dụng tên Lý Khắc Chính, nhưng vẫn phải giữ chú thích về các dạng tên khác trong nguồn. Một nhân vật vẽ trên màn hình không giải quyết được tranh luận văn bản.",
+          "label": "narration"
+        },
+        {
+          "start": 1893,
+          "end": 1923,
+          "speaker": "Ngọc Linh",
+          "text": "Quyền cai quản họ Khúc chấm dứt, nhưng các cải cách và kinh nghiệm tự quản là dấu mốc quan trọng. Từ việc giành quyền tới việc tổ chức chính quyền, họ Khúc đã đưa câu chuyện tự chủ sang một giai đoạn mới. Sự nghiệp đó không biến mất chỉ vì người cuối cùng bị bắt. Ở Ái Châu, một người từng là tướng của họ Khúc chuẩn bị tiếp tục việc khôi phục.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1800,
+          "end": 1836,
+          "description": "Thành Đại La ước lệ sau khi đổi quyền"
+        },
+        {
+          "start": 1836,
+          "end": 1872,
+          "description": "Chữ hai mốc 923 và 930 không xếp như hai trận"
+        },
+        {
+          "start": 1872,
+          "end": 1908,
+          "description": "Khúc Thừa Mỹ hiện chân dung tượng trưng rồi tắt"
+        },
+        {
+          "start": 1908,
+          "end": 1944,
+          "description": "Cận sổ công việc dân, không bắt giữ minh họa"
+        },
+        {
+          "start": 1944,
+          "end": 1980,
+          "description": "Chữ quyền cai quản họ Khúc chấm dứt"
+        }
+      ]
+    },
+    {
+      "id": "P09-S11",
+      "start": 1980,
+      "end": 2100,
+      "setting": "BC19",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Bình minh trên nền đất, tông lam",
+      "beats": [
+        "Ái Châu minh họa khái quát",
+        "Tên Dương Đình Nghệ",
+        "Nhóm người trên sân, không đúng số lượng",
+        "Cuộn sổ khép nối sang P10"
+      ],
+      "audio_direction": "Trống mộc chậm, chủ đề Dương mới",
+      "lines": [
+        {
+          "start": 1995,
+          "end": 2020,
+          "speaker": "Ngọc Linh",
+          "text": "Dương Đình Nghệ từng gắn với lực lượng của họ Khúc. Sử Việt kể ông tập hợp những người thân thuộc và nghĩa tử ở Ái Châu. Trong tập tiếp theo, chúng ta sẽ tìm hiểu cách quyền tự chủ được khôi phục năm chín trăm ba mươi mốt, rồi bị đe dọa bởi một biến cố nội bộ sáu năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2035,
+          "end": 2063,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu nhìn riêng từng cuộc chiến, ta có thể quên những năm tháng quản lý rất quan trọng ở giữa. Từ Khúc Thừa Dụ, Khúc Hạo, Khúc Thừa Mỹ đến Dương Đình Nghệ, có một sự tiếp nối về quyền tự cai quản. Mỗi nhân vật giữ một phần của câu chuyện, đồng thời phải chịu hệ quả của những biến đổi chính trị bên ngoài và bên trong.",
+          "label": "narration"
+        }
+      ],
+      "act": 3,
+      "beat_timeline": [
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "Ái Châu minh họa khái quát"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "Tên Dương Đình Nghệ"
+        },
+        {
+          "start": 2040,
+          "end": 2070,
+          "description": "Nhóm người trên sân, không đúng số lượng"
+        },
+        {
+          "start": 2070,
+          "end": 2100,
+          "description": "Cuộn sổ khép nối sang P10"
+        }
+      ]
+    }
+  ]
+}
