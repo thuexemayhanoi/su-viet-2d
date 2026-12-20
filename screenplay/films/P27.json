@@ -1,0 +1,755 @@
+{
+  "id": "P27",
+  "title": "Nguyên Mông lần 2 – Chương Dương",
+  "minutes": 50,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC36",
+    "BC43",
+    "K15",
+    "K16",
+    "NV090",
+    "NV091",
+    "NV093",
+    "NV095",
+    "NV098"
+  ],
+  "sources": [
+    "S45",
+    "S49",
+    "S56"
+  ],
+  "context": "Phản công 1285 tiếp tục từ Hàm Tử sang Chương Dương và vùng kinh thành. Quang Khải và các lực lượng tham gia trong ghi chép; khôi phục Thăng Long gắn với thơ Tụng giá hoàn kinh sư.",
+  "outcome": "Quyền kiểm soát Thăng Long trở lại nhà Trần. Cuộc kháng chiến còn các chặng kết thúc được kể trong P28; không đảo thời gian hoặc gộp tất cả thắng lợi.",
+  "historical_limits": "Tích Phạm Ngũ Lão đan sọt là truyền tụng, không khẳng định chi tiết thương tích hay lời đối đáp; không gán ông chỉ huy trực tiếp Chương Dương. S49 nêu nhiều người tham gia; phim chỉ mô tả ý nghĩa chung, không tái hiện hành vi tấn công, thời điểm hay vị trí quân. T43 là câu chuyện lấy lại kinh thành; hai vua về kinh là mốc sau các diễn biến khác, dùng hậu cảnh nhìn trước, có thẻ niên biểu. Paraphrase thơ Quang Khải, không tự tạo bản cổ.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Nhật Duật, Triệu Trung, Hàm Tử, Chương Dương, Tây Kết, Trần Khánh Dư, Vân Đồn, Trương Văn Hổ, Vạn Kiếp; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "BC43 preset đêm/lửa có nguy cơ thành khẳng định sai; cần variant bến trung tính, shot tư liệu không hỏa công. Không sửa asset ở lô này.",
+    "T43 chứa hậu cảnh về kinh muộn hơn một số sự kiện Tây Kết; phải ghi rõ lớp nhìn trước, P28 trở lại niên biểu, kiểm continuity trước render.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S49/S45/S56, phân biệt nguồn và giai thoại, thứ tự cảnh nhìn trước có nhãn."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Motif tre đan và khung cửa trở lại việc dựng đời sống, không mô phỏng tích thành sự thật."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh dẫn ngắn, giải thích ý nghĩa thơ thay đọc bản chưa duyệt."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai vai hư cấu nhắc việc sửa nhà, không đồng nhất với Ngũ Lão."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Từ cận chất liệu đến toàn kinh thành và bảng thơ; giữ cảnh tĩnh."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T42/T43 một lần, ghi trước/sau T43 và P28."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Kiểm preset bến, rig tre, nhân vật dân sự và timing"
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "50 phút = 24 phút tham chiếu và 26 phút riêng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng nhẹ trên mái thành ước lệ, bảng năm rõ hơn cảnh",
+      "audio_direction": "Gió, tiếng tre cọ, sáo nhẹ",
+      "beats": [
+        "Mở bằng phố và mái nhà minh họa",
+        "Niên biểu 1285 từ Hàm Tử sang Chương Dương",
+        "Cận tấm tre đan",
+        "Tựa Chương Dương và Thăng Long",
+        "Chân dung Quang Khải nền riêng",
+        "Dừng ở một chiếc sọt trống"
+      ],
+      "id": "P27-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Mở bằng phố và mái nhà minh họa"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Niên biểu 1285 từ Hàm Tử sang Chương Dương"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Cận tấm tre đan"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Tựa Chương Dương và Thăng Long"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Chân dung Quang Khải nền riêng"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Dừng ở một chiếc sọt trống"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi tại Hàm Tử mở ra một chặng mới trong câu chuyện của năm một nghìn hai trăm tám mươi lăm. Lần này, điểm nhìn trở về vùng kinh thành Thăng Long. Nơi ấy đã trải qua nhiều đổi thay từ đầu cuộc chiến, và việc lấy lại kinh thành có ý nghĩa đặc biệt đối với Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 103,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép về Chương Dương thường được nhớ cùng với Trần Quang Khải. Trong văn học, bài thơ gắn với việc trở về kinh thành còn giúp người đời sau hiểu thắng lợi không phải dấu chấm cuối cùng của công việc giữ nước.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 184,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi theo dõi mạch phản công, chúng ta dừng ở một chất liệu rất bình thường: tre. Hình ảnh chiếc sọt gợi một câu chuyện quen thuộc về một người thời Trần, rồi sẽ trở lại trong lớp đời sống hư cấu của chương này.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "tradition",
+      "light": "Ánh sáng mộc trên tre, chân dung tĩnh không tạo động tác gây thương tích",
+      "audio_direction": "Âm nan tre, tiếng gió; không nhạc kịch tính",
+      "beats": [
+        "Cận sọt tre chưa hoàn thành, nhãn truyền tụng",
+        "Chân dung minh họa Phạm Ngũ Lão",
+        "Chữ đan sọt và câu chuyện được kể lại",
+        "Bảng nguồn phân biệt tiểu sử và trận Chương Dương",
+        "Thẻ tên Phạm Ngũ Lão không ghi vai trực tiếp",
+        "Hòa hình chiếc sọt sang lớp hư cấu"
+      ],
+      "id": "P27-S02",
+      "start": 240,
+      "end": 420,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Cận sọt tre chưa hoàn thành, nhãn truyền tụng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chân dung minh họa Phạm Ngũ Lão"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chữ đan sọt và câu chuyện được kể lại"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Bảng nguồn phân biệt tiểu sử và trận Chương Dương"
+        },
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thẻ tên Phạm Ngũ Lão không ghi vai trực tiếp"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Hòa hình chiếc sọt sang lớp hư cấu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 267,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều người biết Phạm Ngũ Lão qua tích truyện người đan sọt chăm chú. Hình ảnh ấy đã thành một cách kể phổ biến về tài năng và sự quan tâm đến việc nước. Nhưng những chi tiết trong tích truyện cần được phân biệt với các mốc có chứng cứ trong chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 305,
+          "end": 326,
+          "speaker": "Ngọc Linh",
+          "text": "Phạm Ngũ Lão là một nhân vật quan trọng trong lịch sử thời Trần. Điều đó không tự động chứng minh ông trực tiếp chỉ huy tại Chương Dương. Bộ phim giới thiệu ông trong chủ đề rộng của thời đại, rồi chuyển sang những tên có trong ghi chép về trận này.",
+          "label": "narration"
+        },
+        {
+          "start": 365,
+          "end": 383,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc sọt trên màn hình là đạo cụ tượng trưng. Không có lời nói hay tình tiết cụ thể của nhân vật được tái hiện như sự thật. Khi câu chuyện đời thường bắt đầu, người đan sọt sẽ là một vai hư cấu khác.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh qua hiên, vật liệu tre vàng sáng; nhân vật đủ thấy tay",
+      "audio_direction": "Tre sột soạt, tiếng phố, nền nhạc dừng lúc nói",
+      "beats": [
+        "Một người thợ vô danh nhặt nan, người thứ hai đỡ khung sọt",
+        "Cận mối nối chưa chắc",
+        "Người A đặt lại nan tre, B kiểm phần vành",
+        "Trung hai vai trao đổi giữ trục mắt",
+        "Cận phần quai đã đan xong",
+        "Toàn hiên, sọt đặt cạnh đồ dùng"
+      ],
+      "id": "P27-S03",
+      "start": 420,
+      "end": 600,
+      "beat_timeline": [
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Một người thợ vô danh nhặt nan, người thứ hai đỡ khung sọt"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cận mối nối chưa chắc"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Người A đặt lại nan tre, B kiểm phần vành"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Trung hai vai trao đổi giữ trục mắt"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Cận phần quai đã đan xong"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Toàn hiên, sọt đặt cạnh đồ dùng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 425,
+          "end": 444,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người thợ trong lớp kể tưởng tượng đang đan một chiếc sọt. Một người đỡ đáy; người kia sửa vành cho tròn. Họ nói về ngày có thể trở lại làm việc bình thường, không nói thay bất kỳ người nào có tên trong sử.",
+          "label": "narration"
+        },
+        {
+          "start": 461,
+          "end": 470,
+          "speaker": "Quân lính",
+          "text": "Cái quai cần rộng hơn một chút. Nếu làm chật thế này, khi mang đồ về người ta cầm đau tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 497,
+          "end": 508,
+          "speaker": "Quân lính",
+          "text": "Thế ta sửa phần vành trước. Cái sọt này còn dùng được lâu. Tôi muốn lúc đem tới chỗ người ta cần, nó không dễ bung ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 533,
+          "end": 540,
+          "speaker": "Quân lính",
+          "text": "Chậm một chút mà làm chắc thì tốt hơn. Đừng vội vì muốn xong trong hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 569,
+          "end": 583,
+          "speaker": "Ngọc Linh",
+          "text": "Họ thử nhấc chiếc sọt, đặt lại, sửa chỗ còn lệch. Cử chỉ ấy sẽ trở lại ở phần kết, khi câu chuyện lịch sử chuyển từ thắng lợi sang việc khôi phục cuộc sống.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC43",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bến sông ước lệ không dùng preset cháy; nền đồ họa ngà rõ",
+      "audio_direction": "Nước, gió; nhạc dây tiết chế",
+      "beats": [
+        "Chữ Chương Dương hiện trên nền sông không vị trí cụ thể",
+        "Chân dung Quang Khải tách riêng",
+        "Danh sách Quốc Toản và các tên khác theo nguồn, không tạo đội hình",
+        "Dòng chữ lực lượng nhà Trần và dân binh",
+        "Nhắc Hàm Tử trên niên biểu",
+        "Chuyển tựa T42"
+      ],
+      "id": "P27-S04",
+      "start": 600,
+      "end": 780,
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Chữ Chương Dương hiện trên nền sông không vị trí cụ thể"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Chân dung Quang Khải tách riêng"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Danh sách Quốc Toản và các tên khác theo nguồn, không tạo đội hình"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Dòng chữ lực lượng nhà Trần và dân binh"
+        },
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Nhắc Hàm Tử trên niên biểu"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chuyển tựa T42"
+        }
+      ],
+      "lines": [
+        {
+          "start": 605,
+          "end": 623,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ghi chép về Chương Dương và kinh thành, Toàn thư nhắc Trần Quang Khải, Quốc Toản và những người khác, cùng các lực lượng dân binh. Đây là sự tham gia của nhiều người, không phải công lao duy nhất của một nhân vật.",
+          "label": "narration"
+        },
+        {
+          "start": 665,
+          "end": 684,
+          "speaker": "Ngọc Linh",
+          "text": "Chương Dương nằm trong mạch phản công sau Hàm Tử. Tên địa danh và kết quả được lưu lại qua các tài liệu, nhưng hình dáng của bến sông hoặc từng phương diện giao tranh không thể được suy ra chỉ từ một tên đất thời nay.",
+          "label": "narration"
+        },
+        {
+          "start": 725,
+          "end": 740,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim sẽ kể phần Chương Dương ở mức lịch sử chung. Sau đó, câu chuyện hướng tới việc lấy lại kinh thành, một bước ngoặt trong cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC43",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T42",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T42",
+      "id": "P27-S05",
+      "start": 780,
+      "end": 1620,
+      "beat_timeline": [
+        {
+          "start": 780,
+          "end": 1060,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T42"
+        },
+        {
+          "start": 1060,
+          "end": 1340,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1340,
+          "end": 1620,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Phông mái thành sáng trung tính; không dựng thời khắc trở về thật",
+      "audio_direction": "Âm phố xa, nước, một nốt chủ đề",
+      "beats": [
+        "Niên biểu Chương Dương – khôi phục kinh thành",
+        "Cảnh Thăng Long ước lệ, không chiến đấu từng phố",
+        "Tên Trần Nhân Tông và Trần Thánh Tông tách thẻ",
+        "Hình trang sử với chú thích về mốc trở về sau đó",
+        "Thẻ nhìn trước thời gian, cuối chặng phản công",
+        "Chuyển bước sang T43"
+      ],
+      "id": "P27-S06",
+      "start": 1620,
+      "end": 1800,
+      "beat_timeline": [
+        {
+          "start": 1620,
+          "end": 1650,
+          "description": "Niên biểu Chương Dương – khôi phục kinh thành"
+        },
+        {
+          "start": 1650,
+          "end": 1680,
+          "description": "Cảnh Thăng Long ước lệ, không chiến đấu từng phố"
+        },
+        {
+          "start": 1680,
+          "end": 1710,
+          "description": "Tên Trần Nhân Tông và Trần Thánh Tông tách thẻ"
+        },
+        {
+          "start": 1710,
+          "end": 1740,
+          "description": "Hình trang sử với chú thích về mốc trở về sau đó"
+        },
+        {
+          "start": 1740,
+          "end": 1770,
+          "description": "Thẻ nhìn trước thời gian, cuối chặng phản công"
+        },
+        {
+          "start": 1770,
+          "end": 1800,
+          "description": "Chuyển bước sang T43"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1625,
+          "end": 1648,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Chương Dương gắn liền với sự thay đổi tình hình ở Thăng Long. Các ghi nhận về việc lấy lại kinh thành và việc hai vua trở về thuộc mạch phản công năm ấy. Tuy nhiên chúng ta cần phân biệt kết quả khôi phục kinh thành với các mốc lịch sử diễn ra sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1685,
+          "end": 1704,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo có một đoạn nhìn trước đến thời gian trở về kinh thành. Hãy lưu ý rằng cuộc kháng chiến còn những diễn biến được kể trong chương Tây Kết. Không phải tất cả các sự kiện xảy ra theo thứ tự của từng tập phim.",
+          "label": "narration"
+        },
+        {
+          "start": 1745,
+          "end": 1759,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt rõ niên biểu giúp người xem theo dõi cả Chương Dương, Thăng Long và Tây Kết mà không biến câu chuyện đời sống sau thắng lợi thành một ngày lịch sử chính xác.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T43",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T43",
+      "id": "P27-S07",
+      "start": 1800,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 1800,
+          "end": 2000,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T43"
+        },
+        {
+          "start": 2000,
+          "end": 2200,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2200,
+          "end": 2400,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "historical",
+      "light": "Trang giấy ngà, chữ chính rõ và ít; chân dung ở vùng không che chữ",
+      "audio_direction": "Tiếng lật giấy, nhạc dây ít nốt; ngưng nền ở nhịp thơ",
+      "beats": [
+        "Thẻ kết thúc nhìn trước, đang bàn ý nghĩa hậu chiến",
+        "Chữ Tụng giá hoàn kinh sư",
+        "Hai tên Chương Dương và Hàm Tử trong đồ họa văn học",
+        "Cận ý diễn giải thái bình còn cần nỗ lực",
+        "Hình mái nhà và dòng nước phản chiếu",
+        "Hạ trang giấy, giữ một khoảng lặng"
+      ],
+      "id": "P27-S08",
+      "start": 2400,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2440,
+          "description": "Thẻ kết thúc nhìn trước, đang bàn ý nghĩa hậu chiến"
+        },
+        {
+          "start": 2440,
+          "end": 2480,
+          "description": "Chữ Tụng giá hoàn kinh sư"
+        },
+        {
+          "start": 2480,
+          "end": 2520,
+          "description": "Hai tên Chương Dương và Hàm Tử trong đồ họa văn học"
+        },
+        {
+          "start": 2520,
+          "end": 2560,
+          "description": "Cận ý diễn giải thái bình còn cần nỗ lực"
+        },
+        {
+          "start": 2560,
+          "end": 2600,
+          "description": "Hình mái nhà và dòng nước phản chiếu"
+        },
+        {
+          "start": 2600,
+          "end": 2640,
+          "description": "Hạ trang giấy, giữ một khoảng lặng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2422,
+          "speaker": "Ngọc Linh",
+          "text": "Một bài thơ của Trần Quang Khải được lưu lại trong mạch kể về việc trở về kinh thành: Tụng giá hoàn kinh sư. Hai địa danh Chương Dương và Hàm Tử nằm trong ký ức về những thắng lợi của năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2485,
+          "end": 2509,
+          "speaker": "Ngọc Linh",
+          "text": "Điều thú vị là ý nghĩa bài thơ không dừng ở việc nhớ chiến công. Phần sau hướng tới thời thái bình, khi con người còn cần tiếp tục nỗ lực để gìn giữ đất nước. Một bản diễn giải hiện đại có thể giúp người mới học hiểu ý, nhưng không thể thay thế một bản văn đáng tin cậy.",
+          "label": "narration"
+        },
+        {
+          "start": 2565,
+          "end": 2584,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện chiếc sọt lúc đầu vì thế trở nên gần với lời thơ hơn. Những công việc giản dị như sửa một đồ dùng, làm một mái nhà hoặc giúp một gia đình trở lại sinh hoạt là phần của cuộc sống cần được khôi phục.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng ấm qua mái, giữ chiếc sọt đúng kiểu vành cảnh đầu",
+      "audio_direction": "Tre, bàn gỗ, tiếng nói rõ; không nhạc lấp thoại",
+      "beats": [
+        "Hai thợ nhìn lại chiếc sọt đã sửa",
+        "Người thứ nhất thử nâng, người kia giữ đáy trước khi thả",
+        "Cắt cận quai và tay không xuyên",
+        "Đổi trung theo người nói",
+        "Đặt khăn vào sọt, không gán hiện vật thật",
+        "Toàn hiên, cửa mở nhìn ánh sáng"
+      ],
+      "id": "P27-S09",
+      "start": 2640,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Hai thợ nhìn lại chiếc sọt đã sửa"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Người thứ nhất thử nâng, người kia giữ đáy trước khi thả"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Cắt cận quai và tay không xuyên"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Đổi trung theo người nói"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Đặt khăn vào sọt, không gán hiện vật thật"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Toàn hiên, cửa mở nhìn ánh sáng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2645,
+          "end": 2661,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cảnh hư cấu nhìn về những ngày yên hơn, hai người đem chiếc sọt đã làm xong đặt cạnh cửa. Người lớn tuổi thử phần quai lần cuối. Người trẻ lấy một mảnh vải lót đáy cho sạch.",
+          "label": "narration"
+        },
+        {
+          "start": 2690,
+          "end": 2699,
+          "speaker": "Quân lính",
+          "text": "Lần trước tôi chỉ nghĩ làm cho xong. Hôm nay thử lại mới thấy nếu quai yếu thì người dùng cũng khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2735,
+          "end": 2746,
+          "speaker": "Quân lính",
+          "text": "Việc làm cho chắc là cả một phần công việc. Khi bình yên trở lại, còn nhiều thứ như vậy phải sửa. Mình làm được gì thì làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2780,
+          "end": 2796,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc sọt trong lớp kể ấy không phải hiện vật tìm được từ Thăng Long thời Trần. Nó chỉ cho người xem một hình ảnh cụ thể của việc tiếp tục làm việc sau một khoảng thời gian gián đoạn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC43",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sông sáng nhẹ, không tái hiện lửa; chữ cuối ngay vùng an toàn",
+      "audio_direction": "Nước, giai điệu chủ đề chuyển Tây Kết",
+      "beats": [
+        "Toàn bến sông ước lệ",
+        "Hai tên Hàm Tử và Chương Dương thu về niên biểu",
+        "Thẻ nhắc phần hậu cảnh Thăng Long nhìn trước",
+        "Nhãn trở lại niên biểu 1285 ở P28",
+        "Tựa Tây Kết",
+        "Chữ lùi dần, nước còn vang"
+      ],
+      "id": "P27-S10",
+      "start": 2820,
+      "end": 3000,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Toàn bến sông ước lệ"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Hai tên Hàm Tử và Chương Dương thu về niên biểu"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Thẻ nhắc phần hậu cảnh Thăng Long nhìn trước"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Nhãn trở lại niên biểu 1285 ở P28"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Tựa Tây Kết"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Chữ lùi dần, nước còn vang"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2840,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta vừa nhìn lại chặng phản công Chương Dương và ý nghĩa của việc lấy lại Thăng Long. Một bài thơ còn giúp nối chiến thắng với công việc phải làm trong thời thái bình.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2909,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến năm một nghìn hai trăm tám mươi lăm chưa kết thúc chỉ bằng một hình ảnh trở về kinh thành. Chương sau sẽ trở lại niên biểu để kể Tây Kết và kết quả chung của cuộc kháng chiến lần thứ hai. Đó là cách ta hiểu trọn vẹn hơn những sự kiện vừa được giới thiệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2945,
+          "end": 2955,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh hẹn các bạn ở Tây Kết, nơi những mốc còn lại của năm ấy sẽ dẫn tới đoạn kết của cuộc chiến.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai thợ đan sọt A/B hư cấu; không phải Phạm Ngũ Lão. Speaker Quân lính chỉ là fallback của schema cho các lượt thoại; không quyết định thân phận, diện mạo hay giọng. Cần bind ID diễn viên, triển khai giọng phân biệt A/B, và QA nhân vật/đạo cụ."
+}
