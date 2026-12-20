@@ -1,0 +1,450 @@
+{
+  "id": "T31",
+  "asset_ids": [
+    "BC31",
+    "K13",
+    "K14",
+    "NV071",
+    "NV076",
+    "NV077",
+    "NV082",
+    "NV083"
+  ],
+  "sources": [
+    "S39",
+    "S40",
+    "S41",
+    "S42"
+  ],
+  "context": "Năm 1077 quân Tống tới Như Nguyệt; thủy quân không thực hiện được việc phối hợp. Lý Thường Kiệt giữ phòng tuyến. Các đợt giao tranh qua sông không đem lại thắng lợi mong muốn cho Quách Quỳ.",
+  "outcome": "Phòng tuyến vẫn đứng vững sau những đợt giao tranh của quân Tống. Dẫn sang cuộc phản công và hòa giải ở T32–T33.",
+  "historical_limits": "Không xác quyết số lượt vượt sông, số quân, sơ đồ, thời điểm trong ngày hay cách đánh. Bài thơ thần được dành cho T32 với nhãn truyền thuyết. Hình cờ theo K13/K14 chỉ là quy ước.",
+  "pronunciation": "Như Nguyệt; sông Cầu; Quách Quỳ; Triệu Tiết; Lý Thường Kiệt; một nghìn không trăm bảy mươi bảy.",
+  "issues": [
+    "Chưa đối chiếu nguyên văn sử Tống cho từng đợt giao tranh.",
+    "Chưa có adapter lời thoại/cutscene; engine chỉ là demo."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S39/S40/S41 cùng xác nhận chiến tuyến và các đợt vượt sông bất thành; chưa đối chiếu chính sử trực tiếp."
+    },
+    "story": {
+      "score": 8,
+      "evidence": "Từ môi trường sông Cầu, công việc bảo hộ dân tới thử thách giữ phòng tuyến và cái giá của việc chờ."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích vai trò sông, vùng trung châu, không gộp thắng lợi 1077 vào T31."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Vật kỷ niệm của lính nối hai cảnh và khép lại bằng việc giữ tên."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh sông rộng, phản chiếu, cận sổ tên và chuyển mạch tĩnh."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "T31 nối T30 Đông Kênh, T32 còn phản công, đúng NV071/076/077."
+    },
+    "integration": {
+      "score": 7,
+      "evidence": "ID tồn tại, cần ráp thoại và đổi pha engine nếu mâu thuẫn."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "720 giây; cue tính theo văn bản, cần duyệt nhịp hình."
+    }
+  },
+  "minutes": 12,
+  "title": "Tống vượt sông Như Nguyệt",
+  "narrator": "Ngọc Linh",
+  "status": "DRAFT_REVIEW",
+  "film": "P19",
+  "engine_id": "T31",
+  "engine_file": "battles/T31_tong_vuot_song_nhu_nguyet.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "tuong_A_NV071",
+    "tuong_B_NV082"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T31-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương nhẹ trên nước, nền làng sáng hơn sông",
+      "beats": [
+        "Mặt sông mở khung rồi hạ dần xuống bờ",
+        "Lớp nhà cửa trung châu ở xa",
+        "Thẻ năm 1077, hai tên Lý và Tống",
+        "Cận bóng cờ đại diện K14 trong gió"
+      ],
+      "audio_direction": "Nước, chim, dây trầm; nhịp chậm ở cuối",
+      "lines": [
+        {
+          "start": 15,
+          "end": 49,
+          "speaker": "Ngọc Linh",
+          "text": "Như Nguyệt là tên một đoạn sông Cầu trong lịch sử kháng chiến thời Lý. Từ đây, những làng mạc và đồng ruộng ở vùng trung châu trở thành nơi cần được bảo vệ. Sau cuộc chiến ở Khâm, Liêm và Ung, nhà Tống đem quân sang Đại Việt. Quách Quỳ chỉ huy lực lượng chính, nhưng sự hỗ trợ từ biển không diễn ra như dự kiến. Tình thế trên sông Cầu do đó có ý nghĩa rất lớn đối với cả cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 64,
+          "end": 78,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía Đại Việt, vai trò của Lý Thường Kiệt không chỉ là giữ một vùng đất. Nhiều cộng đồng trông đợi cuộc kháng chiến bảo vệ được đời sống của họ.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Mặt sông mở khung rồi hạ dần xuống bờ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Lớp nhà cửa trung châu ở xa"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Thẻ năm 1077, hai tên Lý và Tống"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cận bóng cờ đại diện K14 trong gió"
+        }
+      ]
+    },
+    {
+      "id": "T31-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm trên mái hiên, mặt nhân vật đọc rõ",
+      "beats": [
+        "Người lính mở cuộn vải nhỏ",
+        "Lý Thường Kiệt hỏi về vật ấy",
+        "Người lính chỉ những nét thêu trên vải",
+        "Tướng nhìn ra sông, giữ một nhịp không lời"
+      ],
+      "audio_direction": "Tiếng vải, nước, không nhạc trong đối thoại",
+      "lines": [
+        {
+          "start": 135,
+          "end": 145,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, mẹ tôi khâu mấy đường này vào áo. Bà bảo nếu khuy áo hỏng thì cứ lấy vải ấy mà vá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 155,
+          "speaker": "NV071",
+          "text": "Giữ lấy, đừng để mất. Người gửi nó chắc đang mong anh về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 169,
+          "speaker": "Quân lính",
+          "text": "Bà còn nhờ tôi nhớ tên những người cùng xóm. Có tin về ai thì báo lại cho nhà bên ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 173,
+          "end": 186,
+          "speaker": "NV071",
+          "text": "Đó cũng là việc đáng làm. Người ở hậu phương không biết ngoài này đang xảy ra những gì. Có một tin thật về người thân quý hơn những lời đồn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190,
+          "end": 195,
+          "speaker": "Quân lính",
+          "text": "Vâng. Tôi đã nhờ người chép lại những cái tên.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Người lính mở cuộn vải nhỏ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Lý Thường Kiệt hỏi về vật ấy"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Người lính chỉ những nét thêu trên vải"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Tướng nhìn ra sông, giữ một nhịp không lời"
+        }
+      ]
+    },
+    {
+      "id": "T31-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC31",
+      "camera": "high",
+      "label": "historical",
+      "light": "Ngày nhiều mây, tách sắc nước và cờ",
+      "beats": [
+        "Góc cao dòng sông, không dựng tuyến quân",
+        "Hình hai sắc cờ K13 K14 bằng hai khung riêng",
+        "Âm xung đột xa, đổi thẻ lần giao tranh",
+        "Mặt nước sau đó giữ tĩnh"
+      ],
+      "audio_direction": "Trống thấp, gió, nhạc giảm khi MC nói",
+      "lines": [
+        {
+          "start": 255,
+          "end": 281,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn nghiên cứu ghi nhận quân Tống đã nhiều lần cố vượt qua Như Nguyệt, trong khi lực lượng Đại Việt chống trả. Không phải mọi giai đoạn giao tranh đều bình lặng; phòng tuyến có lúc gặp thử thách nghiêm trọng. Nhưng những đợt tiến công ấy không giúp Quách Quỳ đạt được kết quả quyết định mà cuộc xâm lược cần đến.",
+          "label": "narration"
+        },
+        {
+          "start": 296,
+          "end": 312,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng nhớ ở chặng này là khả năng giữ vững sức kháng cự qua nhiều đợt giao tranh. Thắng lợi cuối cùng chưa đến; phía sau chiến tuyến vẫn là cả một đất nước đang chờ đợi.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Góc cao dòng sông, không dựng tuyến quân"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Hình hai sắc cờ K13 K14 bằng hai khung riêng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Âm xung đột xa, đổi thẻ lần giao tranh"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Mặt nước sau đó giữ tĩnh"
+        }
+      ]
+    },
+    {
+      "id": "T31-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC31",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng dịu, bóng nước chuyển trên áo",
+      "beats": [
+        "Một người lính cùng bạn kiểm cuộn vải",
+        "Cận danh sách tên tượng trưng, không chữ giả làm bản cổ",
+        "Lý Thường Kiệt tới hỏi người mệt",
+        "Họ xếp lại bát nước, nhìn ra ngoài"
+      ],
+      "audio_direction": "Tiếng bát gỗ, tiếng bước nhỏ, một nốt đàn",
+      "lines": [
+        {
+          "start": 375,
+          "end": 385,
+          "speaker": "Quân lính",
+          "text": "Ông bạn tôi hôm qua vẫn còn hỏi bao giờ được gửi tin về. Hôm nay anh ấy mệt, chưa nói được nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 399,
+          "speaker": "NV071",
+          "text": "Vậy anh nhớ hỏi xem người ấy cần gì. Nếu có tin gửi về thì ghi đúng, đừng để người nhà hiểu lầm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403,
+          "end": 413,
+          "speaker": "Quân lính",
+          "text": "Tôi đã ghi tên anh ấy vào đây. Không phải danh sách công trạng gì đâu, chỉ để không bỏ sót một người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 417,
+          "end": 425,
+          "speaker": "NV071",
+          "text": "Những cái tên ấy cũng có người chờ ở quê. Hãy để người cần nghỉ được nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 429,
+          "end": 434,
+          "speaker": "Quân lính",
+          "text": "Vâng. Tôi sẽ đem bát nước này cho anh ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Một người lính cùng bạn kiểm cuộn vải"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cận danh sách tên tượng trưng, không chữ giả làm bản cổ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Lý Thường Kiệt tới hỏi người mệt"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Họ xếp lại bát nước, nhìn ra ngoài"
+        }
+      ]
+    },
+    {
+      "id": "T31-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC31",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Trời dịu sau mây, nền sông bạc",
+      "beats": [
+        "Hai nhân vật Hoằng Chân và Chiêu Văn ở hình riêng",
+        "Bến nước tượng trưng, không sơ đồ thuyền",
+        "Chữ Lý Kế Nguyên và Đông Kênh thoáng trở lại",
+        "Giữ dòng sông làm trục nối"
+      ],
+      "audio_direction": "Nước ở nền, trống thưa",
+      "lines": [
+        {
+          "start": 495,
+          "end": 520,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép về cuộc kháng chiến còn nhắc đến hai người thuộc hoàng tộc là Hoằng Chân và Chiêu Văn. Họ gắn với lực lượng thủy quân Đại Việt. Từ các cộng đồng vùng biên đến những người phụ trách vùng sông biển, công sức của nhiều lực lượng đã giúp cuộc kháng chiến duy trì được thế đứng.",
+          "label": "narration"
+        },
+        {
+          "start": 535,
+          "end": 554,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Kênh và Như Nguyệt vì thế không phải hai câu chuyện hoàn toàn tách rời. Sự thất bại của lực lượng hỗ trợ nhà Tống ở vùng biển là một phần của hoàn cảnh khiến cuộc chiến trên sông Cầu trở nên kéo dài.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Hai nhân vật Hoằng Chân và Chiêu Văn ở hình riêng"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Bến nước tượng trưng, không sơ đồ thuyền"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Chữ Lý Kế Nguyên và Đông Kênh thoáng trở lại"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Giữ dòng sông làm trục nối"
+        }
+      ]
+    },
+    {
+      "id": "T31-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC31",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều trầm, nước phản ánh trời nhạt",
+      "beats": [
+        "Gió làm cỏ lay nhẹ",
+        "Cờ Đại Việt còn hiện ở khung xa",
+        "Cận danh sách gấp lại của vai hư cấu",
+        "Chuyển đen ngắn, tiêu đề Quyết chiến Như Nguyệt"
+      ],
+      "audio_direction": "Dây và sáo, tiếng nước liền mạch",
+      "lines": [
+        {
+          "start": 615,
+          "end": 640,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những thử thách đầu tiên trên sông, cuộc chiến vẫn chưa kết thúc. Lực lượng nhà Tống không thể buộc triều Lý khuất phục, song quân dân Đại Việt vẫn còn phải đối diện một đối thủ lớn. Khi những đợt giao tranh không đem lại kết quả quyết định cho phía tiến công, tình thế dần chuyển biến.",
+          "label": "narration"
+        },
+        {
+          "start": 655,
+          "end": 679,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng tiếp theo sẽ đi tới bước ngoặt của chiến cuộc. Hãy nhớ những người đang hiện diện ở đây, từ vị chỉ huy cho tới người lính vô danh vẫn giữ danh sách gửi tin về làng. Mục đích sau cùng của việc giữ đất chính là để những người ở nhà có ngày sống trong bình yên.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Gió làm cỏ lay nhẹ"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Cờ Đại Việt còn hiện ở khung xa"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cận danh sách gấp lại của vai hư cấu"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển đen ngắn, tiêu đề Quyết chiến Như Nguyệt"
+        }
+      ]
+    }
+  ],
+  "timing_note": "Beat timeline là phân bổ nhịp hình sơ bộ, bao gồm các đoạn không lời; cue chỉ ước tính đọc văn bản, chưa phải kết quả đọc hay render."
+}

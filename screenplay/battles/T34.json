@@ -1,0 +1,526 @@
+{
+  "id": "T34",
+  "asset_ids": [
+    "BC34",
+    "K15",
+    "K16",
+    "NV087",
+    "NV088",
+    "NV089",
+    "NV108",
+    "NV109"
+  ],
+  "sources": [
+    "S44",
+    "S45",
+    "S46",
+    "S47"
+  ],
+  "context": "Cuối 1257–đầu 1258, lực lượng Mông Cổ của Ngột Lương Hợp Thai tiến vào Đại Việt sau yêu cầu khuất phục. Trần Thái Tông trực tiếp chỉ huy tại Bình Lệ Nguyên; Lê Tần khuyên bảo toàn lực lượng.",
+  "outcome": "Quân Trần gặp bất lợi và rời trận địa, cuộc kháng chiến tiếp diễn. Sau đó Thăng Long bị chiếm trong một thời gian ngắn.",
+  "historical_limits": "Năm 1258 triều Nguyên chưa được lập (1271); gọi quân Mông Cổ, không gọi triều Nguyên lúc này. NV089 mang tên Lê Phụ Trần trong Bible nhưng thoại năm 1258 trước phong thưởng gọi Lê Tần. Không xác quyết quân số, thao tác hoặc địa điểm cụ thể của giao tranh. K16 có chữ Nguyên và K15 có quy ước Sát Thát: không hiển thị chi tiết ấy cho 1258.",
+  "pronunciation": "Bình Lệ Nguyên; Trần Thái Tông; Lê Tần; Ngột Lương Hợp Thai; một nghìn hai trăm năm mươi tám.",
+  "issues": [
+    "BLOCK: kiểm và tắt chữ 元 của K16, cũng như họa tiết Sát Thát chưa xác nhận ở 1258; không sửa asset gốc.",
+    "Engine không có lớp thoại; khung Bình Lệ Nguyên không được đổi thành thắng lợi."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S44/S46/S47 xác nhận Bình Lệ Nguyên và vai trò Lê Tần; S45 xác nhận hậu quả, chưa đối chiếu Nguyên sử trực tiếp."
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Quyết định giữ người thay vì cố thắng, cụ thể hóa bằng cuộc bàn bạc Lê Tần–nhà vua."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Giải thích 1258 Mông Cổ, 1271 nhà Nguyên, không gán danh hiệu sớm."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Có lựa chọn căng thẳng và hậu quả, nhãn sáng tác."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Đồng rộng, cận vải, mắt người, chuyển từ hình cờ đến sông."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Lê Tần trước phong, Trần Thái Tông còn vua."
+    },
+    "integration": {
+      "score": 5.5,
+      "evidence": "K16/15 có chi tiết cần khóa theo niên đại, adapter chưa có."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "840 giây, cue tính trên chữ."
+    }
+  },
+  "minutes": 14,
+  "title": "Bình Lệ Nguyên",
+  "narrator": "Ngọc Linh",
+  "status": "REVISION_REQUIRED",
+  "film": "P21",
+  "engine_id": "T34",
+  "engine_file": "battles/T34_binh_le_nguyen.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_chinh",
+    "dich_giao",
+    "dich_tuong",
+    "viet_xung",
+    "viet_giao",
+    "viet_cung",
+    "viet_tuong",
+    "viet_voi",
+    "tuong_A_NV087",
+    "tuong_B_NV108"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T34-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC34",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bình minh mờ trên đồng bằng, núi xa",
+      "beats": [
+        "Cánh đồng Bình Lệ Nguyên ước lệ",
+        "Chữ cuối 1257–đầu 1258",
+        "Tên Trần Thái Tông, Ngột Lương Hợp Thai",
+        "Sắc áo hai phía minh họa, không chữ Nguyên"
+      ],
+      "audio_direction": "Gió đồng, trống thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 42,
+          "speaker": "Ngọc Linh",
+          "text": "Ở thế kỷ thứ mười ba, đế quốc Mông Cổ mở rộng quyền lực trên một phạm vi rộng lớn của châu Á. Đại Việt thời Trần trở thành một trong những vùng đất bị đặt trước yêu cầu khuất phục. Triều đình Trần Thái Tông không chấp nhận. Cuối năm một nghìn hai trăm năm mươi bảy và đầu năm sau, cuộc chiến xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 57,
+          "end": 79,
+          "speaker": "Ngọc Linh",
+          "text": "Lúc này triều Nguyên chưa được thành lập, vì vậy chúng ta gọi lực lượng xâm lược là quân Mông Cổ. Một trong những cuộc đụng độ đầu tiên ở Đại Việt gắn với địa danh Bình Lệ Nguyên. Vị vua đang trị vì là Trần Thái Tông trực tiếp tham gia chỉ huy.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Cánh đồng Bình Lệ Nguyên ước lệ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Chữ cuối 1257–đầu 1258"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Tên Trần Thái Tông, Ngột Lương Hợp Thai"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Sắc áo hai phía minh họa, không chữ Nguyên"
+        }
+      ]
+    },
+    {
+      "id": "T34-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC34",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng bên vai, nền trời dịu",
+      "beats": [
+        "Trần Thái Tông gặp Lê Tần, người lính đứng cạnh",
+        "Tướng chỉ chiếc áo đã bụi mà không bàn bản đồ",
+        "Nhà vua dừng lại nghe",
+        "Cắt sang nhóm lính đang nghỉ"
+      ],
+      "audio_direction": "Tiếng vải, gió, không nhạc dưới lời",
+      "lines": [
+        {
+          "start": 135,
+          "end": 148,
+          "speaker": "NV087",
+          "text": "Lần này triều đình không thể chỉ trao việc cho người khác rồi ngồi đợi tin. Những người đang ở đây cần biết rằng ta cũng có trách nhiệm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 152,
+          "end": 162,
+          "speaker": "NV089",
+          "text": "Thưa bệ hạ, trách nhiệm ấy còn lớn hơn một cuộc giao tranh. Người còn sống thì việc nước mới còn người gánh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 166,
+          "end": 173,
+          "speaker": "NV087",
+          "text": "Ta hiểu. Nhưng nếu thế cuộc không như mong đợi, nhiều người sẽ thấy lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 177,
+          "end": 185,
+          "speaker": "NV089",
+          "text": "Vậy khi cần quyết định khó, xin bệ hạ đừng lấy lòng nôn nóng làm thước đo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 189,
+          "end": 194,
+          "speaker": "Quân lính",
+          "text": "Chúng thần chỉ mong cùng giữ được đất nước.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trần Thái Tông gặp Lê Tần, người lính đứng cạnh"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tướng chỉ chiếc áo đã bụi mà không bàn bản đồ"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Nhà vua dừng lại nghe"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cắt sang nhóm lính đang nghỉ"
+        }
+      ]
+    },
+    {
+      "id": "T34-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC34",
+      "camera": "high",
+      "label": "historical",
+      "light": "Mây xám, bề mặt đồng bằng và núi phân rõ",
+      "beats": [
+        "Góc cao cảnh đồng ước lệ, không sơ đồ lực lượng",
+        "Tên Ngột Lương Hợp Thai, A Truật bằng thẻ chữ",
+        "Màu hai phía tách khung",
+        "Âm giao tranh xa chuyển sang khoảng lặng"
+      ],
+      "audio_direction": "Trống thấp, tiếng gió mạnh, không âm chấn thương",
+      "lines": [
+        {
+          "start": 255,
+          "end": 278,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Mông Cổ do Ngột Lương Hợp Thai chỉ huy có kinh nghiệm quân sự đáng kể từ những cuộc chiến trước đó. Trong cuộc giao tranh ở Bình Lệ Nguyên, quân Trần gặp sức ép lớn. Sử liệu và nghiên cứu về thời Trần ghi nhận người trực tiếp đi cùng nhà vua là Lê Tần.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 312,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả của cuộc đụng độ này không phải là một thắng lợi ngay lập tức của Đại Việt. Trong những ngày đầu cuộc kháng chiến, lực lượng nhà Trần phải đối diện với thực tế khó khăn và lựa chọn cách tiếp tục cuộc chiến.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Góc cao cảnh đồng ước lệ, không sơ đồ lực lượng"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Tên Ngột Lương Hợp Thai, A Truật bằng thẻ chữ"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Màu hai phía tách khung"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Âm giao tranh xa chuyển sang khoảng lặng"
+        }
+      ]
+    },
+    {
+      "id": "T34-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC34",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng lạnh, mặt vua và Lê Tần rõ",
+      "beats": [
+        "Nhà vua nhìn người lính mệt rồi quay về Lê Tần",
+        "Tướng cúi đầu nói thẳng",
+        "Giữ cận mặt khi vua nghe",
+        "Cắt sang cờ chưa buông"
+      ],
+      "audio_direction": "Tiếng gió, nhạc dừng hẳn trong lời",
+      "lines": [
+        {
+          "start": 375,
+          "end": 383,
+          "speaker": "NV087",
+          "text": "Nếu ta không còn giữ được nơi này, những người tin vào triều đình sẽ nghĩ sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 387,
+          "end": 399,
+          "speaker": "NV089",
+          "text": "Thưa bệ hạ, giữ một danh tiếng trước mắt mà để mất những người còn có thể bảo vệ đất nước thì không thể gọi là giữ nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403,
+          "end": 407,
+          "speaker": "NV087",
+          "text": "Ngươi dám nói thẳng điều khó nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 411,
+          "end": 422,
+          "speaker": "NV089",
+          "text": "Thần chỉ xin Người cân nhắc điều còn có thể cứu vãn. Cuộc chiến không thể kết thúc chỉ vì hôm nay bất lợi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 426,
+          "end": 434,
+          "speaker": "NV087",
+          "text": "Ta sẽ nhớ điều ngươi nói. Hãy lo cho những người đang cần được giúp đỡ.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Nhà vua nhìn người lính mệt rồi quay về Lê Tần"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Tướng cúi đầu nói thẳng"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Giữ cận mặt khi vua nghe"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cắt sang cờ chưa buông"
+        }
+      ]
+    },
+    {
+      "id": "T34-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC34",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh trời nhạt, sắc áo không phô trương",
+      "beats": [
+        "Đồng rộng dần vắng, cờ Đại Việt còn hiện",
+        "Tên Bình Lệ Nguyên và kết quả bất lợi",
+        "Chữ bảo toàn lực lượng",
+        "Hòa tan sang hình tượng sông và thành"
+      ],
+      "audio_direction": "Nhạc dây trầm, gió rồi tiếng nước",
+      "lines": [
+        {
+          "start": 495,
+          "end": 523,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Tần đã khuyên Trần Thái Tông bảo toàn lực lượng khi tình thế bất lợi. Nhà vua chấp nhận rời trận địa. Đây là một sự kiện cho thấy trong chiến tranh, quyết định chịu mất một chỗ đứng có thể là lựa chọn rất khó nhưng cần thiết. Không phải cứ giành thắng lợi ngay từ cuộc gặp đầu tiên mới có thể giữ được độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 538,
+          "end": 551,
+          "speaker": "Ngọc Linh",
+          "text": "Sức kháng cự của nhà Trần vẫn tiếp tục. Cuộc chiến sẽ chuyển qua những vùng khác, và kinh thành Thăng Long cũng đứng trước nguy cơ bị chiếm.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Đồng rộng dần vắng, cờ Đại Việt còn hiện"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Tên Bình Lệ Nguyên và kết quả bất lợi"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Chữ bảo toàn lực lượng"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hòa tan sang hình tượng sông và thành"
+        }
+      ]
+    },
+    {
+      "id": "T34-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC34",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều trên bát nước, hậu cảnh nhạt",
+      "beats": [
+        "Lê Tần giúp người lính ngồi xuống",
+        "Người lính nhận nước và hỏi về quê",
+        "Nhà vua đứng cạnh lắng nghe",
+        "Máy lùi, khung đồng rộng"
+      ],
+      "audio_direction": "Gió, bát nước, một nốt đàn nhẹ",
+      "lines": [
+        {
+          "start": 615,
+          "end": 624,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, nếu người ở nhà nghe tin chúng ta không giữ được nơi này, họ sẽ rất lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 628,
+          "end": 636,
+          "speaker": "NV089",
+          "text": "Anh đừng nói rằng mọi việc đã qua. Điều cần nói là cuộc kháng chiến chưa kết thúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 640,
+          "end": 650,
+          "speaker": "NV087",
+          "text": "Ta biết việc giữ lòng người không thể chỉ bằng lời. Những người đã chịu khó khăn phải được chăm lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 654,
+          "end": 661,
+          "speaker": "Quân lính",
+          "text": "Thần còn có thể góp sức, nhưng xin hỏi những người mệt thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 665,
+          "end": 673,
+          "speaker": "NV089",
+          "text": "Để họ nghỉ trước đã. Không ai bị buộc phải chứng minh sức mình trong giờ phút ấy.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Lê Tần giúp người lính ngồi xuống"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Người lính nhận nước và hỏi về quê"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Nhà vua đứng cạnh lắng nghe"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Máy lùi, khung đồng rộng"
+        }
+      ]
+    },
+    {
+      "id": "T34-S07",
+      "start": 720,
+      "end": 840,
+      "setting": "BC34",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hoàng hôn nhạt, vùng đồng chuyển nền thành",
+      "beats": [
+        "Tên Trần Thái Tông và Lê Tần",
+        "Chữ thất thế nhưng kháng chiến còn tiếp tục",
+        "Hình thành Thăng Long ước lệ, dân sinh thay đổi",
+        "Tiêu đề Đông Bộ Đầu"
+      ],
+      "audio_direction": "Nhạc nối chậm, gió sang nước",
+      "lines": [
+        {
+          "start": 735,
+          "end": 761,
+          "speaker": "Ngọc Linh",
+          "text": "Trận Bình Lệ Nguyên là một bài học về sự khác biệt giữa kết quả của một cuộc giao tranh và kết quả của một cuộc kháng chiến. Sau những ngày gặp bất lợi, nhà Trần chưa từ bỏ việc giữ nền độc lập. Lê Tần về sau được nhớ đến với tên Lê Phụ Trần, gắn với công lao trong cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 776,
+          "end": 794,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi về tới thắng lợi Đông Bộ Đầu, Đại Việt còn trải qua việc kinh thành bị quân Mông Cổ chiếm. Chặng tiếp theo kể sự đảo chiều của cuộc chiến và ý nghĩa của việc khôi phục lại Thăng Long.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Tên Trần Thái Tông và Lê Tần"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chữ thất thế nhưng kháng chiến còn tiếp tục"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Hình thành Thăng Long ước lệ, dân sinh thay đổi"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Tiêu đề Đông Bộ Đầu"
+        }
+      ]
+    }
+  ],
+  "timing_note": "Beat timeline là phân bổ nhịp hình sơ bộ, bao gồm các đoạn không lời; cue chỉ ước tính đọc văn bản, chưa phải kết quả đọc hay render."
+}

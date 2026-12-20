@@ -38,6 +38,13 @@ def check(script,kind,item,sources):
         assert scene["setting"] in DATA["settings"] and scene["setting"] in known,ident
         assert len(scene["beats"])>=3 and all(isinstance(b,str) and b.strip() for b in scene["beats"]),ident
         assert scene["audio_direction"].strip() and scene["light"].strip(),ident
+        if "beat_timeline" in scene:
+            u=scene["start"]
+            assert [b["description"] for b in scene["beat_timeline"]]==scene["beats"],ident
+            for b in scene["beat_timeline"]:
+                assert b["start"]==u and b["end"]>u,(ident,scene["id"],b)
+                u=b["end"]
+            assert u==scene["end"],(ident,scene["id"])
         if "battle_ref" in scene:
             ref=scene["battle_ref"]; assert kind=="films" and ref in DATA["battles"] and DATA["battles"][ref]["phim"]==ident,ident
             path=SP/"battles"/(ref+".json"); assert path.exists(),(ident,ref)

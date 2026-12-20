@@ -1,0 +1,448 @@
+{
+  "id": "T35",
+  "asset_ids": [
+    "BC36",
+    "K15",
+    "K16",
+    "NV087",
+    "NV088",
+    "NV089",
+    "NV090",
+    "NV108",
+    "NV109"
+  ],
+  "sources": [
+    "S44",
+    "S45",
+    "S46",
+    "S47",
+    "S48"
+  ],
+  "context": "Sau bất lợi ở Bình Lệ Nguyên, quân Mông Cổ chiếm Thăng Long trong thời gian ngắn. Trần Thái Tông và thái tử Trần Hoảng lãnh đạo cuộc phản công, Đông Bộ Đầu gắn với việc lấy lại kinh thành.",
+  "outcome": "Quân Mông Cổ rời Đại Việt, cuộc kháng chiến lần thứ nhất thắng lợi. Lê Tần được ghi nhận công lao; thái tử Hoảng sau đó kế vị.",
+  "historical_limits": "Không dựng vị trí bến chính xác; nghiên cứu văn bia Hòe Nhai là căn cứ địa danh Đông Bộ Đầu, không đồng nhất chùa ngày nay với kiến trúc 1258. Gọi thái tử Hoảng trước khi lên ngôi, Lê Tần trước phong. Không chi tiết thao tác chiến trận. K16 chữ 元 và K15 Sát Thát không hiển thị tại 1258.",
+  "pronunciation": "Đông Bộ Đầu; Thăng Long; Trần Hoảng; Trần Thánh Tông; Lê Tần, Lê Phụ Trần; một nghìn hai trăm năm mươi tám.",
+  "issues": [
+    "BLOCK: xử lý chi tiết niên đại cờ K16 và K15, cần adapter cảnh đời sống.",
+    "Cần chính sử trực tiếp về phương thức định công, không gán ngày trong thoại."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.5,
+      "evidence": "S45/S46 và S48 xác nhận Đông Bộ Đầu, tái chiếm kinh thành; S47 về Lê Tần."
+    },
+    "story": {
+      "score": 8.5,
+      "evidence": "Mở kinh thành vắng, mệnh đề giữ người T34 được trả lời khi dân trở lại."
+    },
+    "mc": {
+      "score": 8,
+      "evidence": "Nêu vị trí bến có tranh luận và chuyển ngôi đúng mốc."
+    },
+    "dialogue": {
+      "score": 8,
+      "evidence": "Đối thoại cha con và người lính về việc trở lại, không giả lời thật."
+    },
+    "camera": {
+      "score": 8,
+      "evidence": "Cảnh thành thay đổi dân sinh, cận cửa gỗ, toàn cảnh bến."
+    },
+    "continuity": {
+      "score": 8,
+      "evidence": "Giữ danh xưng thái tử Hoảng, Lê Tần, Mông Cổ."
+    },
+    "integration": {
+      "score": 5.5,
+      "evidence": "Chi tiết cờ và họa tiết lệch niên đại; chưa adapter."
+    },
+    "timing": {
+      "score": 7.5,
+      "evidence": "720 giây khớp Bible, chưa duyệt đọc."
+    }
+  },
+  "minutes": 12,
+  "title": "Đông Bộ Đầu",
+  "narrator": "Ngọc Linh",
+  "status": "REVISION_REQUIRED",
+  "film": "P22",
+  "engine_id": "T35",
+  "engine_file": "battles/T35_dong_bo_dau.json",
+  "engine_baseline_seconds": 120,
+  "engine_group_refs": [
+    "dich_thuyen",
+    "dich_nhe",
+    "viet_thuyen",
+    "viet_bo",
+    "tuong_A_NV087"
+  ],
+  "visual_convention": "Màu áo, cờ và binh chủng theo kit đã chọn, chỉ là quy ước mỹ thuật. Không dùng quân số sprite làm sử liệu.",
+  "scenes": [
+    {
+      "id": "T35-S01",
+      "start": 0,
+      "end": 120,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng lạnh trên thành vắng, không khói dày",
+      "beats": [
+        "Khung phố Thăng Long ước lệ",
+        "Thềm và dụng cụ bỏ lại, không thương tích",
+        "Chữ đầu 1258",
+        "Cờ Mông Cổ biểu trưng không chữ triều Nguyên"
+      ],
+      "audio_direction": "Tiếng gió và gỗ, nhạc thấp",
+      "lines": [
+        {
+          "start": 15,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những cuộc giao tranh đầu tiên, quân Mông Cổ chiếm được Thăng Long trong một thời gian ngắn. Nhưng việc chiếm kinh thành không có nghĩa họ đã khuất phục triều đình và toàn bộ Đại Việt. Sức kháng cự của nhà Trần còn được duy trì, cùng với việc người dân rời vùng chiến sự để tìm nơi an toàn.",
+          "label": "narration"
+        },
+        {
+          "start": 55,
+          "end": 76,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngày ấy là thử thách lớn đối với triều đình. Một kinh thành vừa được xây dựng qua nhiều thế hệ không chỉ là nơi ở của vua quan. Đó cũng là nơi rất nhiều gia đình đã dành cả đời làm ăn, học hành và chăm lo cho nhau.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Khung phố Thăng Long ước lệ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thềm và dụng cụ bỏ lại, không thương tích"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ đầu 1258"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Cờ Mông Cổ biểu trưng không chữ triều Nguyên"
+        }
+      ]
+    },
+    {
+      "id": "T35-S02",
+      "start": 120,
+      "end": 240,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng mềm trên hai gương mặt, thành phía xa",
+      "beats": [
+        "Trần Thái Tông cùng thái tử Hoảng nói chuyện",
+        "Thái tử nhìn hình mái nhà tượng trưng",
+        "Nhà vua nghe rồi nhìn người lính",
+        "Cắt sang cửa thành"
+      ],
+      "audio_direction": "Tiếng gió, nhạc rút khi nói",
+      "lines": [
+        {
+          "start": 135,
+          "end": 143,
+          "speaker": "NV090",
+          "text": "Thưa phụ hoàng, người dân rời kinh thành hẳn còn rất nhiều việc chưa thể mang theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147,
+          "end": 158,
+          "speaker": "NV087",
+          "text": "Ta cũng nghĩ tới điều ấy. Những mái nhà ấy là công sức của cả đời người, không thể coi chúng chỉ là những bức tường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 162,
+          "end": 169,
+          "speaker": "NV090",
+          "text": "Vậy khi có thể trở về, việc đầu tiên không chỉ là mở cửa cung.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 173,
+          "end": 182,
+          "speaker": "NV087",
+          "text": "Đúng. Trước hết phải để người ở kinh thành biết họ có thể sống lại những ngày bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 186,
+          "end": 192,
+          "speaker": "NV089",
+          "text": "Thưa bệ hạ, công việc ấy sẽ cần rất nhiều người góp sức.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Trần Thái Tông cùng thái tử Hoảng nói chuyện"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Thái tử nhìn hình mái nhà tượng trưng"
+        },
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Nhà vua nghe rồi nhìn người lính"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Cắt sang cửa thành"
+        }
+      ]
+    },
+    {
+      "id": "T35-S03",
+      "start": 240,
+      "end": 360,
+      "setting": "BC36",
+      "camera": "high",
+      "label": "historical",
+      "light": "Trời xám chuyển sáng, sông ở lớp xa",
+      "beats": [
+        "Phong cảnh bến sông kiểu ước lệ",
+        "Chữ Đông Bộ Đầu trên nền nước",
+        "Cờ hai phía riêng, không dựng sơ đồ",
+        "Hình thành chuyển từ vắng tới có người"
+      ],
+      "audio_direction": "Trống thấp, sóng, nhạc dần giải tỏa",
+      "lines": [
+        {
+          "start": 255,
+          "end": 291,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi chép về năm một nghìn hai trăm năm mươi tám kể việc Trần Thái Tông cùng thái tử Hoảng lãnh đạo cuộc phản công. Đông Bộ Đầu là địa danh gắn với chiến thắng và quá trình lấy lại Thăng Long. Những tài liệu nghiên cứu về văn bia Hòe Nhai góp phần làm rõ đây từng là một bến sông của kinh thành. Tuy nhiên, không thể lấy trực tiếp hình chùa hoặc phố ngày nay làm cảnh Thăng Long của thế kỷ thứ mười ba.",
+          "label": "narration"
+        },
+        {
+          "start": 306,
+          "end": 317,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả của cuộc kháng chiến là quân Mông Cổ phải rời Đại Việt. Tình thế từng bất lợi cho nhà Trần đã được đảo ngược.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Phong cảnh bến sông kiểu ước lệ"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Chữ Đông Bộ Đầu trên nền nước"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cờ hai phía riêng, không dựng sơ đồ"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hình thành chuyển từ vắng tới có người"
+        }
+      ]
+    },
+    {
+      "id": "T35-S04",
+      "start": 360,
+      "end": 480,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh sáng ấm trở lại trên cửa, gương mặt rõ",
+      "beats": [
+        "Người lính đặt đồ dùng tượng trưng cạnh cửa",
+        "Lê Tần hỏi thăm người lính",
+        "Thái tử Hoảng nhìn sân",
+        "Họ dừng nghe tiếng người sinh hoạt xa"
+      ],
+      "audio_direction": "Tiếng cửa, gió nhẹ, không nhạc trong câu hỏi",
+      "lines": [
+        {
+          "start": 375,
+          "end": 382,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, nhà tôi có người vẫn chưa biết khi nào được trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 386,
+          "end": 395,
+          "speaker": "NV089",
+          "text": "Khi gặp người nhà, hãy cho họ biết rõ tình hình. Đừng để lời đồn làm họ thêm lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 399,
+          "end": 408,
+          "speaker": "NV090",
+          "text": "Nhìn những mái nhà này, ta hiểu hơn lời phụ hoàng nói. Dựng lại cuộc sống cũng là việc khó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 412,
+          "end": 418,
+          "speaker": "Quân lính",
+          "text": "Chúng thần mong rồi sẽ được thấy chợ lại đông như trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 422,
+          "end": 430,
+          "speaker": "NV089",
+          "text": "Hãy mong những ngày ấy, và nhớ cả những người không còn được nhìn thấy chúng.",
+          "label": "hư cấu nghệ thuật"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Người lính đặt đồ dùng tượng trưng cạnh cửa"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Lê Tần hỏi thăm người lính"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Thái tử Hoảng nhìn sân"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Họ dừng nghe tiếng người sinh hoạt xa"
+        }
+      ]
+    },
+    {
+      "id": "T35-S05",
+      "start": 480,
+      "end": 600,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Nắng dịu trên sân thành, chữ rõ",
+      "beats": [
+        "Tên Lê Tần đổi thành Lê Phụ Trần trong thẻ giải thích",
+        "Trần Hoảng và tên Trần Thánh Tông xuất hiện theo niên đại",
+        "Cờ nhà Trần không họa tiết chưa xác minh",
+        "Hình dân sinh trở lại"
+      ],
+      "audio_direction": "Sáo ấm, nhạc chủ đề nhà Trần",
+      "lines": [
+        {
+          "start": 495,
+          "end": 523,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng, triều đình ghi nhận công lao của những người đã tham gia cuộc kháng chiến. Lê Tần được ban tên Lê Phụ Trần, một danh xưng gắn với sự giúp sức cho nhà Trần. Trong năm ấy, thái tử Hoảng kế vị, tức Trần Thánh Tông. Quyền lực của đế quốc Mông Cổ vẫn còn là một vấn đề lớn mà Đại Việt phải ứng xử.",
+          "label": "narration"
+        },
+        {
+          "start": 538,
+          "end": 556,
+          "speaker": "Ngọc Linh",
+          "text": "Việc giành lại kinh thành đã tạo cơ hội để triều đình và người dân khôi phục cuộc sống. Thắng lợi năm một nghìn hai trăm năm mươi tám không thể tách rời những quyết định khó trước đó tại Bình Lệ Nguyên.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Tên Lê Tần đổi thành Lê Phụ Trần trong thẻ giải thích"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Trần Hoảng và tên Trần Thánh Tông xuất hiện theo niên đại"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Cờ nhà Trần không họa tiết chưa xác minh"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Hình dân sinh trở lại"
+        }
+      ]
+    },
+    {
+      "id": "T35-S06",
+      "start": 600,
+      "end": 720,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chiều ấm trên bến, nước phản ánh mềm",
+      "beats": [
+        "Thăng Long ước lệ, hoạt cảnh làm việc",
+        "Mốc 1258 chuyển chậm tới thế kỷ XIII",
+        "Chữ 1271 nhà Nguyên thành lập",
+        "Chuyển sang tên Trần Quốc Tuấn, không dùng hình hiện đại"
+      ],
+      "audio_direction": "Nhạc nối, tiếng nước",
+      "lines": [
+        {
+          "start": 615,
+          "end": 637,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến đầu tiên thời Trần kết thúc với thắng lợi. Nhưng các cuộc xung đột sau đó chưa thể chấm dứt. Năm một nghìn hai trăm bảy mươi mốt, Hốt Tất Liệt lập triều Nguyên. Những thập niên tiếp theo Đại Việt phải chuẩn bị đối diện những thử thách lớn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 652,
+          "end": 671,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện sẽ bước sang thời Trần Nhân Tông, với Trần Quốc Tuấn, người được biết đến rộng rãi dưới danh hiệu Hưng Đạo Đại Vương. Những bài học từ Bình Lệ Nguyên và Đông Bộ Đầu vẫn có ý nghĩa trong phần tiếp theo.",
+          "label": "narration"
+        }
+      ],
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Thăng Long ước lệ, hoạt cảnh làm việc"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Mốc 1258 chuyển chậm tới thế kỷ XIII"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Chữ 1271 nhà Nguyên thành lập"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển sang tên Trần Quốc Tuấn, không dùng hình hiện đại"
+        }
+      ]
+    }
+  ],
+  "timing_note": "Beat timeline là phân bổ nhịp hình sơ bộ, bao gồm các đoạn không lời; cue chỉ ước tính đọc văn bản, chưa phải kết quả đọc hay render."
+}
