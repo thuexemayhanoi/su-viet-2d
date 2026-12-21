@@ -58,6 +58,38 @@ def matrix_order():
     return [i for i in ids if i and i.startswith("P")]
 
 
+def plan_sig(fid):
+    """chữ ký kế hoạch dựng (đoạn + bộ dựng + lời): đổi thì phim phải dựng lại."""
+    import hashlib
+    try:
+        p = json.load(open(os.path.join(ROOT, "out", "films", fid, "plan.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    key = json.dumps([p.get("segments"), p.get("cues")], ensure_ascii=False, sort_keys=True)
+    return hashlib.sha256(key.encode("utf-8")).hexdigest()[:24]
+
+
+def rerouted(fid):
+    try:
+        p = json.load(open(os.path.join(ROOT, "out", "films", fid, "plan.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return any(s.get("battle_id") and s.get("renderer") == "film_scene" for s in p.get("segments", []))
+
+
+def up_to_date(fid, st):
+    """đã QA đạt với đúng kế hoạch hiện hành. Phim xong trước khi có chữ ký: coi là cũ nếu có cảnh trận
+    chuyển sang film_scene (sửa 21/12: cảnh nội thất/phong cảnh không quân)."""
+    if not qa_done(fid):
+        return False
+    subprocess.run([sys.executable, os.path.join("tools", "film_build.py"), "plan", fid], cwd=ROOT,
+                   capture_output=True, text=True)
+    done = st["films"].get(fid, {}).get("done_sig")
+    if done:
+        return done == plan_sig(fid)
+    return not rerouted(fid)
+
+
 def qa_done(fid):
     p = os.path.join(ROOT, "out", "films", fid, "qa.json")
     try:
@@ -108,7 +140,8 @@ def build(fid, jobs, st, no_asr=False):
         srt = os.path.join("out", "films", fid, f"{fid}.srt")
         rep = os.path.join("out", "films", fid, "qa", "asr_sync.json")
         run([VENV_PY, os.path.join("tools", "asr_sync_check.py"), mp4, srt, "--out", rep], fid, "asr_listen", st)
-    rec.update({"status": "auto_pass_pending_review", "finished": now(), "failed_step": None})
+    rec.update({"status": "auto_pass_pending_review", "finished": now(), "failed_step": None,
+                "done_sig": plan_sig(fid)})
     save_state(st)
     return True
 
@@ -137,8 +170,8 @@ def main():
         films = order[a:b]
     log(f"lô bắt đầu: {' '.join(films)} (jobs={args.jobs})")
     for fid in films:
-        if qa_done(fid):
-            log(f"{fid} = đã QA tự động đạt, bỏ qua")
+        if up_to_date(fid, st):
+            log(f"{fid} = đã QA tự động đạt với kế hoạch hiện hành, bỏ qua")
             st["films"].setdefault(fid, {})["status"] = st["films"][fid].get("status") or "auto_pass_pending_review"
             save_state(st)
             continue

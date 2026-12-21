@@ -218,6 +218,14 @@ def settings_preset(setting_id):
     return (s.get(setting_id) or {}).get("preset", "") if isinstance(s, dict) else ""
 
 
+def settings_info(setting_id):
+    p = os.path.join(ROOT, "data", "settings.json")
+    if not os.path.exists(p):
+        return {}
+    s = jcached(p)
+    return (s.get(setting_id) or {}) if isinstance(s, dict) else {}
+
+
 def scene_by_id(doc, sid):
     for s in doc.get("scenes", []):
         if s.get("id") == sid:
@@ -250,6 +258,27 @@ def scene_cues(dscene, lscene):
                         "start_ms": int(round(L["start"] * 1000)),
                         "end_ms": int(round(L["end"] * 1000))})
     return [c for c in out if c["text"]]
+
+
+INTERIOR_PRESETS = ("palace", "temple", "tomb")
+
+
+def battle_route(bid, bs, bls, setting):
+    """bộ dựng cho một cảnh trận. Engine trận chỉ dựng ngoài trời và quân đội; cảnh nội thất (cung, phủ, đền,
+    lăng) hoặc phong cảnh không quân, không cờ (mức giao chiến 0, không có người diễn) thì dựng bằng film_scene
+    như cảnh phim — đúng bối cảnh, ánh sáng và cận cảnh theo kịch bản (P11/T19: engine trận dựng phủ Đại La
+    thành bãi cỏ, người chỉ vài chấm)."""
+    info = settings_info(setting)
+    if info.get("loai") == "Nội cảnh" or info.get("preset") in INTERIOR_PRESETS:
+        return "film_scene", "nội thất"
+    try:
+        from engine import battle_adapter as BA
+        a = BA.analyse_scene(bid, bs, bls or {})
+    except Exception:  # noqa: BLE001 — phân tích lỗi thì giữ engine trận như cũ
+        return "battle", "mặc định"
+    if a["level"] == 0 and not a["staged"]:
+        return "film_scene", "phong cảnh không quân"
+    return "battle", f"mức {a['level']}, {'có người diễn' if a['staged'] else 'phong cảnh có quân/cờ'}"
 
 
 def _seg_entry(seg_id, renderer, scene_id, t0, plan_start, plan_end, *, battle_id=None, parent=None,
@@ -308,9 +337,12 @@ def build_plan(fid):
                 if int(bs["start_ms"]) != bt:
                     raise BuildError(f"{bid}/{bs['id']}: hở/chồng cảnh trận", EXIT_PLAN)
                 bls = next((s for s in BL["scenes"] if s["id"] == bs["id"]), None)
-                seg = _seg_entry(f"{ds['id']}__{bs['id']}", "battle", bs["id"], t + bt, bs["start_ms"], bs["end_ms"],
-                                 battle_id=bid, parent=ds["id"], setting=bs.get("setting") or ds.get("setting", ""),
+                bset = bs.get("setting") or ds.get("setting", "")
+                rname, why = battle_route(bid, bs, bls, bset)
+                seg = _seg_entry(f"{ds['id']}__{bs['id']}", rname, bs["id"], t + bt, bs["start_ms"], bs["end_ms"],
+                                 battle_id=bid, parent=ds["id"], setting=bset,
                                  lit_file=rel(blit), dir_file=rel(bdir))
+                seg["route"] = why
                 segs.append(seg)
                 _add_cues(cues, seg, scene_cues(bs, bls))
                 bt = int(bs["end_ms"])
