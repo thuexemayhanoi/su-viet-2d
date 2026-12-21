@@ -1123,9 +1123,10 @@ def _mix_seg_entry(args):
 
 
 def srt_from_manifest(vman):
+    from vi_numerals import subs_numerals    # niên đại bằng chữ → chữ số (chỉ phụ đề; lời đọc giữ nguyên)
     timed = []
     for vid, c in vman["cues"].items():
-        timed.append({"pieces": [{"text": p["text"], "start": c["start_s"] + p["offset_s"],
+        timed.append({"pieces": [{"text": subs_numerals(p["text"]), "start": c["start_s"] + p["offset_s"],
                                   "end": c["start_s"] + p["offset_s"] + p["dur_s"]} for p in c["pieces"]]})
     return FS.build_srt(timed)
 
