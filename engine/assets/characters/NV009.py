@@ -190,6 +190,10 @@ def _head(ctx, x, y, k, kit, expr, mouth):
     red = hex2rgb(kit.get("mau_vien", "#E53935"))
     lwo = (1.8 if k < 1.5 else 2.6) / k
     lwf = lwo * 0.55
+    # mi, mày: nét có trần theo cỡ mặt, mày nâng ở đầu nhỏ — ở toàn thân (k≈0,95) nét cũ dày gần bằng
+    # cả con mắt, mi và mày dính thành dải đen như đeo kính (21/12, rà sau P05)
+    lfe = min(lwf, 0.62)
+    rb = -0.5 if k < 1.5 else 0.0
     bi, bo, op, _ = EXPR.get(expr, EXPR["neutral"])
     ctx.save(); ctx.translate(x, y); ctx.scale(k, k)
     _circle(ctx, -0.8, -1.8, 10.4, HAIR, lw=lwo)
@@ -215,9 +219,10 @@ def _head(ctx, x, y, k, kit, expr, mouth):
     for ex, s, inner_right in ((3.2, 1.0, True), (7.8, 0.72, False)):
         xi = ex + (1.4 if inner_right else -1.0) * s
         xo = ex - (1.6 if inner_right else -1.4) * s
-        ctx.move_to(xo, -3.3 + bo); ctx.curve_to(ex, -4.4 + (bo + bi) / 2, ex, -4.2 + (bo + bi) / 2, xi, -3.4 + bi)
-        ctx.set_source_rgb(*HAIR); ctx.set_line_width(lwf * 1.8 * s); ctx.stroke()
-        _eye(ctx, ex, -0.6, s, op, inner_right, lwf, expr)
+        ctx.move_to(xo, -3.3 + bo + rb); ctx.curve_to(ex, -4.4 + (bo + bi) / 2 + rb, ex, -4.2 + (bo + bi) / 2 + rb,
+                                                    xi, -3.4 + bi + rb)
+        ctx.set_source_rgb(*HAIR); ctx.set_line_width(lfe * 1.8 * s); ctx.stroke()
+        _eye(ctx, ex, -0.6, s, op, inner_right, lfe, expr)
     ctx.move_to(9.3, -0.6); ctx.line_to(10.6, 2.6); ctx.line_to(9.3, 3.2)
     ctx.set_source_rgb(*shade(skin, 0.6)); ctx.set_line_width(lwf); ctx.stroke()
     ctx.arc(4.0, 3.2, 1.8, 0, TAU); ctx.set_source_rgba(0.95, 0.45, 0.4, 0.28); ctx.fill()

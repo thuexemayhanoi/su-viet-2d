@@ -228,8 +228,10 @@ def _head(ctx, hc, skin, expr_key, mouth):
     _ell(ctx, hx + 6.6, hy + 2.8, 1.2, 2.6, _shade(skin, 0.82), lw=0, outline=False)
     _circ(ctx, hx + 4.2, hy + 5.6, 0.8, _shade(skin, 0.5), outline=False)
     _mouth(ctx, hx + 2.0, hy + 9.0, mouth, expr_key)
-    _poly(ctx, [(hx - 14.5, hy - 1.5), (hx + 14.0, hy - 2.5), (hx + 11.0, hy - 7.5), (hx + 3.0, hy - 9.5),
-                (hx - 6.0, hy - 8.5), (hx - 13.0, hy - 5.0)], HAIR, lw=1.2)
+    # tóc mái: mép dưới trên mày (mép cũ ở ngang mắt che cả mắt lẫn mày thành một dải đen, 21/12)
+    _poly(ctx, [(hx - 14.8, hy - 3.0), (hx - 12.0, hy - 8.8), (hx - 4.0, hy - 9.6), (hx + 6.0, hy - 9.8),
+                (hx + 13.2, hy - 9.0), (hx + 12.4, hy - 11.2), (hx - 12.4, hy - 11.2), (hx - 15.4, hy - 6.0)],
+          HAIR, lw=1.2)
 
 
 def _arm(ctx, sh, ang, cloth, skin, trim, sleeve_w, fist=False):

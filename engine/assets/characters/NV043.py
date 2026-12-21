@@ -80,6 +80,9 @@ def _head(ctx, cx, cy, k, kit, expr, mouth):
     cloth, trim, skin, straw, _ = _cols(kit)
     ctx.save(); ctx.translate(cx, cy); ctx.scale(k, k)
     lw = lambda v: v / k
+    # nét mắt, mày, ria: có trần theo cỡ mặt — ở toàn thân (k≈0,4) nét giữ cỡ điểm ảnh thành dày gấp 2,5
+    # so với mặt, mi + mày + ria dính thành dải đen (21/12, rà sau P05)
+    lf = lambda v: min(v / k, v * 1.6)
     _disc(ctx, 0, 0, 26, shade(skin, 0.80), lw(2.0))
     _disc(ctx, -2.5, -2.5, 23.5, skin, outline=False)
     ctx.arc(0, 0, 23.5, math.radians(-40), math.radians(60))
@@ -93,24 +96,24 @@ def _head(ctx, cx, cy, k, kit, expr, mouth):
     eh = EYE_H.get(expr, 3.6)
     bl, br = BROW.get(expr, (0.0, 0.0))
     for ex in (6.5, 15.0):
-        _ell(ctx, ex, -3, 4.2, eh / 2 + 1.3, (0.97, 0.95, 0.90), lw=lw(1.0))
+        _ell(ctx, ex, -3, 4.2, eh / 2 + 1.3, (0.97, 0.95, 0.90), lw=lf(1.0))
         _ell(ctx, ex + 0.9, -2.6, 2.5, eh / 2 + 0.4, DARK, outline=False)
         _disc(ctx, ex + 1.8, -3 - eh / 2 + 0.5, 1.0, (1, 1, 1), outline=False)
-        _seg(ctx, (ex - 3.5, -3 - eh / 2 - 1.0), (ex + 4.4, -3 - eh / 2 - 0.6), lw(1.1), DARK, outline=False)
-        _seg(ctx, (ex - 2.5, -3 + eh / 2 + 1.6), (ex + 2.5, -3 + eh / 2 + 1.6), lw(0.8), shade(skin, 0.6), outline=False)
+        _seg(ctx, (ex - 3.5, -3 - eh / 2 - 1.0), (ex + 4.4, -3 - eh / 2 - 0.6), lf(1.1), DARK, outline=False)
+        _seg(ctx, (ex - 2.5, -3 + eh / 2 + 1.6), (ex + 2.5, -3 + eh / 2 + 1.6), lf(0.8), shade(skin, 0.6), outline=False)
     # lông mày: hai nét tách rời, rõ độ dốc
-    _seg(ctx, (2.0, -10.5 + bl), (10.0, -10.5 + (bl + br) / 2), lw(3.0), DARK, outline=False)
-    _seg(ctx, (11.5, -10.5 + (bl + br) / 2), (19.5, -10.5 + br), lw(3.0), DARK, outline=False)
+    _seg(ctx, (2.0, -10.5 + bl), (10.0, -10.5 + (bl + br) / 2), lf(3.0), DARK, outline=False)
+    _seg(ctx, (11.5, -10.5 + (bl + br) / 2), (19.5, -10.5 + br), lf(3.0), DARK, outline=False)
     ctx.move_to(19, -3); ctx.line_to(23.5, 6); ctx.line_to(18.5, 7.5)     # mũi
-    ctx.set_line_width(lw(1.6)); _c(ctx, shade(skin, 0.58)); ctx.stroke()
+    ctx.set_line_width(lf(1.6)); _c(ctx, shade(skin, 0.58)); ctx.stroke()
     if expr in ("angry", "determined", "shout", "fear"):
         for yy in (-17, -15):
-            _seg(ctx, (2, yy), (12, yy + 0.4), lw(0.9), shade(skin, 0.65), outline=False)
+            _seg(ctx, (2, yy), (12, yy + 0.4), lf(0.9), shade(skin, 0.65), outline=False)
     # ria thưa trên môi + chòm râu cằm
-    _seg(ctx, (8.5, 7.2), (15.5, 7.8), lw(1.3), DARK, outline=False)
-    _seg(ctx, (16.5, 7.8), (21.5, 9.5), lw(1.1), DARK, outline=False)
+    _seg(ctx, (8.5, 7.2), (15.5, 7.8), lf(1.3), DARK, outline=False)
+    _seg(ctx, (16.5, 7.8), (21.5, 9.5), lf(1.1), DARK, outline=False)
     _poly(ctx, [(10, 19.5), (16, 19.5), (13, 27)], DARK, outline=False)
-    _mouth(ctx, MOUTH_CX, MOUTH_CY, mouth, expr, lw)
+    _mouth(ctx, MOUTH_CX, MOUTH_CY, mouth, expr, lf)
     _poly(ctx, [(-15, -24), (15, -24), (0, -46)], straw, lw=lw(1.6))
     _poly(ctx, [(0, -46), (15, -24), (6, -24)], shade(straw, 0.8), outline=False)   # mặt tối nón
     _seg(ctx, (-9, -36), (9, -36), lw(1.2), shade(straw, 0.8), outline=False)

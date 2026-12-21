@@ -128,9 +128,9 @@ def _face(ctx, cx, cy, R, expr, mouth, skin):
 
     lid = {"angry": 0.35, "determined": 0.30, "smile": 0.25, "sad": 0.10}.get(expr, 0.0)
     er = {"fear": 0.15, "shout": 0.13}.get(expr, 0.12)
-    # tai
-    _circle(ctx, *P(-0.12, 0.05), 0.2 * R, skin)
-    _circle(ctx, *P(-0.10, 0.05), 0.09 * R, shade(skin, 0.8), outline=False)
+    # tai: sau đầu (vòng tai cũ ở -0,12 ôm mắt xa, trông như kính một mắt — 21/12, như QC01)
+    _circle(ctx, *P(-0.66, 0.04), 0.17 * R, skin)
+    _circle(ctx, *P(-0.64, 0.04), 0.07 * R, shade(skin, 0.8), outline=False)
     # mắt (gần và xa)
     for ex, sc in ((0.2, 1.0), (-0.2, 0.8)):
         ec = P(ex, -0.1)

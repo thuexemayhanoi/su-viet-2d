@@ -66,7 +66,7 @@ def _face(ctx, skin, expr, mouth):
     _circle(ctx, 0, 0, 9.5, skin, lw=1.6)
     _ell(ctx, -2.5, -3.5, 4.0, 3.0, sk_lit)
     _ell(ctx, 6.0, 4.5, 3.2, 2.2, sk_dark)
-    _ell(ctx, -1.6, 0.6, 2.0, 2.6, sk_dark, lw=1.0)           # tai
+    _ell(ctx, -5.4, 0.4, 1.8, 2.4, sk_dark, lw=1.0)           # tai: sau má (giữa mặt trông như con mắt thứ hai, 21/12)
     _poly(ctx, [(-9.2, -2.0), (-14.0, -6.0), (-18.5, -4.0), (-17.2, 1.5), (-10.0, -0.5)], HAIR, lw=1.2)
     _seg(ctx, (-15.0, -4.4), (-17.5, -1.0), 0.8, (0.32, 0.28, 0.25), outline=False)
     _poly(ctx, [(-9.8, -4.5), (-9.5, -8.6), (-5.0, -11.6), (4.0, -11.8),

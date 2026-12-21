@@ -111,8 +111,9 @@ def _mouth(ctx, mx, my, r, mouth, ex):
 # ---------------------------------------------------------------- khuôn mặt + mũ
 def _face(ctx, hx, hy, r, skin, cap, trim, ex, mouth, ol):
     _circle(ctx, hx, hy, r, skin, lw=ol)
-    _circle(ctx, hx - 0.18 * r, hy + 0.06 * r, 0.26 * r, shade(skin, 0.84), lw=ol * 0.7)
-    _circle(ctx, hx - 0.18 * r, hy + 0.04 * r, 0.12 * r, shade(skin, 0.7), outline=False)
+    # tai: sau má (vòng tai cũ giữa mặt cỡ con mắt trông như kính một mắt, 21/12)
+    _circle(ctx, hx - 0.62 * r, hy + 0.06 * r, 0.20 * r, shade(skin, 0.84), lw=ol * 0.7)
+    _circle(ctx, hx - 0.61 * r, hy + 0.05 * r, 0.09 * r, shade(skin, 0.7), outline=False)
     _shadow(ctx, [(hx + 0.55 * r, hy - 0.45 * r), (hx + 1.0 * r, hy), (hx + 0.9 * r, hy + 0.9 * r),
                   (hx + 0.2 * r, hy + 0.9 * r)], 0.22)
     _rim(ctx, (hx - 0.80 * r, hy - 0.40 * r), (hx - 0.55 * r, hy - 0.70 * r), max(0.8, 0.06 * r), 0.7)

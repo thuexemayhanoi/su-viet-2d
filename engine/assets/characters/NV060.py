@@ -173,12 +173,17 @@ def _head(ctx, kit, expr="neutral", mouth="X", ph=0.0, lw=0.6):
     ctx.move_to(-6.5, -6.2); ctx.curve_to(-2, -9.6, 4, -9.8, 8.0, -7.2); ctx.stroke()
     _circle(ctx, 3.0, -9.3, 0.8, RED, lw=0.3)
     din, dup = BROW.get(expr, (0, 0))
-    ctx.set_line_width(lw * 1.9); ctx.set_line_cap(1); _c(ctx, HAIR)
+    # mi, mày: nét có trần theo cỡ mặt, mày nâng ở toàn thân (lw 1,1) — nét cũ làm mi và mày dính thành
+    # dải đen như đeo kính (21/12, rà sau P05)
+    lf = min(lw, 0.6)
+    if lw > 0.8:
+        dup -= 0.5
+    ctx.set_line_width(lf * 1.9); ctx.set_line_cap(1); _c(ctx, HAIR)
     # lông mày: nét gần thẳng, đầu trong hạ khi giận, nâng khi buồn
     ctx.move_to(3.2, -3.8 + dup + din); ctx.line_to(5.2, -4.5 + dup); ctx.line_to(7.0, -4.1 + dup - din * 0.2); ctx.stroke()
     ctx.move_to(-1.8, -4.0 + dup - din * 0.2); ctx.line_to(-0.2, -4.4 + dup); ctx.line_to(1.2, -3.8 + dup + din); ctx.stroke()
-    _eye(ctx, 4.9, -0.6, 1.0, expr, lw)
-    _eye(ctx, -0.1, -0.7, 0.78, expr, lw)
+    _eye(ctx, 4.9, -0.6, 1.0, expr, lf)
+    _eye(ctx, -0.1, -0.7, 0.78, expr, lf)
     ctx.set_line_width(lw * 1.2); _c(ctx, shade(skin, 0.55))
     ctx.move_to(7.6, -0.6); ctx.curve_to(9.0, 1.5, 9.8, 2.8, 8.0, 3.5); ctx.stroke()
     ctx.set_line_width(lw * 0.8); _c(ctx, shade(skin, 0.62))

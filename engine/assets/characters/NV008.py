@@ -94,7 +94,7 @@ def _eye(ctx, x, y, w, op, expr, near):
     ctx.restore()
     ctx.move_to(x - w, y); ctx.curve_to(x - w * 0.5, y + top, x + w * 0.5, y + top, x + w, y - 0.3)
     ctx.line_to(x + w + 0.8, y - 1.0)
-    ctx.set_line_width(1.15); _c(ctx, HAIR); ctx.stroke()
+    ctx.set_line_width(0.9); _c(ctx, HAIR); ctx.stroke()      # mi mảnh hơn (21/12: mi + mày dính ở toàn thân)
     ctx.move_to(x - w * 0.6, y + bot * 0.8); ctx.curve_to(x, y + bot * 1.05, x + w * 0.5, y + bot, x + w * 0.9, y + 0.2)
     ctx.set_line_width(0.45); _c(ctx, HAIR, 0.7); ctx.stroke()
 
@@ -174,10 +174,10 @@ def _head(ctx, cx, cy, s, skin, kit, expr="neutral", mouth="X", ph=0.0, blink=Tr
     t, rz = _BROW.get(expr, (0, 0))
     for ex, w, d, near in ((1.3, 2.5, 1, True), (6.6, 1.8, -1, False)):
         _eye(ctx, ex, -0.6, w, op, expr, near)
-        by = -3.6 + rz - (0.6 if expr == "fear" else 0)
+        by = -3.95 + rz - (0.6 if expr == "fear" else 0)
         ctx.move_to(ex - d * w * 1.1, by + 0.1)
         ctx.curve_to(ex - d * w * 0.3, by - 0.9, ex + d * w * 0.3, by - 0.6 + t * 0.5, ex + d * w * 1.05, by + t * 0.6)
-        ctx.set_line_width(1.35 if near else 1.1); _c(ctx, HAIR); ctx.stroke()
+        ctx.set_line_width(1.05 if near else 0.85); _c(ctx, HAIR); ctx.stroke()
     if expr in ("angry", "shout", "determined"):
         ctx.move_to(4.3, -3.5); ctx.line_to(4.0, -2.2); ctx.set_line_width(0.5); _c(ctx, shade(skin, 0.55)); ctx.stroke()
     ctx.move_to(7.6, -1.2); ctx.curve_to(8.6, 1.2, 10.1, 2.6, 8.3, 3.4)
