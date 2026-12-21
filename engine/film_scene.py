@@ -217,19 +217,30 @@ def propword_tag(film_plan, dscene, lscene):
     if not film_props.PROPWORD_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
         return None
     texts = [b.get("source_beat", "") or "" for b in dscene.get("beats") or []]
-    if all(film_props.props_for_substr(x) == film_props.props_for(x) for x in texts):
-        return None
-    try:
-        new = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
-        saved, props_for = props_for, film_props.props_for_substr
-        try:
-            old = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
-        finally:
-            props_for = saved
-    except Exception:
+    d2 = bool(film_props.PROPWORD2_VERSION) and any(film_props.props_for_v1(x) != film_props.props_for(x) for x in texts)
+    d1 = any(film_props.props_for_substr(x) != film_props.props_for_v1(x) for x in texts)
+    if not d1 and not d2:
         return None
     sig = lambda r: [(s.mode, getattr(s, "prop", None)) for s in r.shots]  # noqa: E731
-    return film_props.PROPWORD_VERSION if sig(new) != sig(old) else None
+
+    def build(fn):
+        global props_for
+        saved, props_for = props_for, fn
+        try:
+            return sig(SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, []))
+        finally:
+            props_for = saved
+
+    try:
+        v1 = build(film_props.props_for_v1)
+        # propword-2 (quả cam, đồ đan tre, "chiếu" = tấm chiếu): chỉ cảnh có khung chèn đổi so với propword-1
+        if d2 and build(film_props.props_for) != v1:
+            return film_props.PROPWORD2_VERSION
+        if d1 and build(film_props.props_for_substr) != v1:
+            return film_props.PROPWORD_VERSION
+    except Exception:
+        return None
+    return None
 
 
 MILCLONE_VERSION = "milclone-1"
@@ -308,6 +319,27 @@ def camvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     for sh in r.shots:
         if getattr(sh, "camvar", False) and sh.t1 > lo and sh.t0 < hi:
             return CAMVAR_VERSION
+    return None
+
+
+LIFECAM_VERSION = "lifecam-1"
+
+
+def lifecam_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """LIFECAM_VERSION khi đoạn [t0, t1] có shot lời dẫn đổi theo lifecam-1: máy lia theo người đi lại, khung
+    người đứng sinh hoạt, hoặc người sinh hoạt bị mép khung cắt nay không vẽ trong shot (21/12, báo cáo
+    P42 BC60, P17 Ung Châu: cùng một bố cục lặp ~15 phút, người đi lại cắt nửa ở mép khung)."""
+    if not LIFECAM_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    for sh in r.shots:
+        if getattr(sh, "lifecam", False) and sh.t1 > lo and sh.t0 < hi:
+            return LIFECAM_VERSION
     return None
 
 
@@ -584,7 +616,7 @@ def timeline(ctx, W, H, years, tt, a):
     ctx.arc(bx0 + r, by0 + r, r, math.pi, 1.5 * math.pi); ctx.arc(bx1 - r, by0 + r, r, 1.5 * math.pi, 0)
     ctx.arc(bx1 - r, by1 - r, r, 0, 0.5 * math.pi); ctx.arc(bx0 + r, by1 - r, r, 0.5 * math.pi, math.pi)
     ctx.close_path()
-    ctx.set_source_rgba(0.03, 0.03, 0.05, 0.50 * a); ctx.fill()
+    ctx.set_source_rgba(0.03, 0.03, 0.05, 0.74 * a); ctx.fill()   # 0,50 → 0,74: lá tre, quầng mặt trời không xuyên qua (P23-S05)
     grow = smooth(clamp(tt / 1.0, 0.0, 1.0))
     ctx.move_to(x0 - W * 0.02, y); ctx.line_to(x0 - W * 0.02 + (x1 - x0 + W * 0.04) * grow, y)
     ctx.set_line_width(max(2.0, 0.006 * H)); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
@@ -1309,7 +1341,91 @@ class SceneRenderer:
     def _life_at(self, a, t):
         """vị trí người đi lại ở thời điểm t (đi vòng ra ngoài mép khung rồi vào lại)."""
         if getattr(a, "life", None) == "walk":
-            a.x = (a.x0 + a.vx * (t - self.scene_t0)) % 1.3 - 0.15
+            a.x = self._walk_x(a, t)
+
+    def _walk_x(self, a, t):
+        if getattr(a, "life", None) != "walk":
+            return a.x
+        return (a.x0 + a.vx * (t - self.scene_t0)) % 1.3 - 0.15
+
+    def _life_edges(self, shots):
+        """lifecam-1: người sinh hoạt (đứng/đi lại) bị mép trái/phải khung cắt ở bất kỳ lúc nào trong shot thì
+        không vẽ trong shot đó — trước đây người đi ngang tiền cảnh cắt nửa thân nhiều giây (P42 ~1000 s)."""
+        W = self.W
+        m = 0.01 * W
+        for s in shots:
+            if s.mode != "stage" or s.follow:
+                continue
+            self._use(s.stage_key or self.main_key)
+            for a in self.life:
+                if a is getattr(s, "walk", None) or a.id in s.hide:
+                    continue
+                hw0 = self._half_w(a)
+                n = max(2, int(s.dur / 0.5))
+                for k in range(n + 1):
+                    t = s.t0 + s.dur * k / n
+                    cx, _, z = self.cam_at(s, t)
+                    sx = W / 2 + (self._walk_x(a, t) * W - cx) * z
+                    hw = hw0 * z
+                    inside = sx - hw >= m and sx + hw <= W - m
+                    outside = sx + hw <= -m or sx - hw >= W + m
+                    if not (inside or outside):
+                        s.hide.add(a.id)
+                        s.lifecam = True
+                        break
+            # hai người sinh hoạt chồng gần trùng nhau (người đi đuổi kịp người kia): bỏ người ở xa hơn
+            vis = [a for a in self.life if a.id not in s.hide]
+            for i, a in enumerate(vis):
+                for b in vis[i + 1:]:
+                    if a.id in s.hide or b.id in s.hide:
+                        continue
+                    n = max(2, int(s.dur / 0.5))
+                    for k in range(n + 1):
+                        t = s.t0 + s.dur * k / n
+                        cx, _, z = self.cam_at(s, t)
+                        if abs(self._walk_x(a, t) - self._walk_x(b, t)) * W * z < 0.6 * (self._half_w(a) + self._half_w(b)) * z:
+                            far = a if a.depth > b.depth else b
+                            if far is getattr(s, "walk", None):
+                                far = b if far is a else a
+                            s.hide.add(far.id)
+                            s.lifecam = True
+                            break
+        self._use(self.main_key)
+
+    def _frame_life(self, s, kind):
+        """lifecam-1: khung người sinh hoạt trong cảnh lời dẫn — 'walk': máy lia theo một người đi trên bờ/đường
+        (người ở 1/3 khung, chừa khoảng phía trước); 'stand': trung–toàn một người đứng gác/đứng làm việc."""
+        W, H = self.W, self.H
+        if self.stage.interior:
+            return False
+        lo, hi = s.t0 - 0.3, s.t1 + 0.3
+        if kind == "walk":
+            ws = [a for a in self.life if getattr(a, "life", None) == "walk"]
+            for a in ws[(s.si + len(self.shots_planned)) % max(1, len(ws)):] + ws:
+                u0 = (a.x0 + a.vx * (lo - self.scene_t0)) % 1.3
+                u1 = u0 + a.vx * (hi - lo)
+                if not (0.0 <= u1 < 1.3) or min(u0, u1) - 0.15 < 0.14 or max(u0, u1) - 0.15 > 0.86:
+                    continue
+                _, _, top, body = self._body(a)
+                z = clamp(self._cut_z(body, self.CUT_FULL), 1.25, 2.3)
+                cy = top - self.HEADROOM * body + H / (2 * z)
+                x0 = self._walk_x(a, s.t0) * W
+                s.mode, s.walk, s.comp, s.lifecam = "stage", a, "walk", True
+                s.cam0 = s.cam1 = (x0, cy, z)
+                return True
+            return False
+        st = [a for a in self.life if getattr(a, "life", None) == "stand"]
+        if not st:
+            return False
+        a = st[(s.si + len(self.shots_planned)) % len(st)]
+        ax, _, top, body = self._body(a)
+        z = clamp(self._cut_z(body, self.CUT_FULL if (len(self.shots_planned) // 3) % 2 else self.CUT_MEDIUM), 1.3, 2.6)
+        cy = top - self.HEADROOM * body + H / (2 * z)
+        # người ở 1/3 khung, khoảng nhìn về phía mặt
+        cx = ax + a.facing * 0.16 * W / z
+        s.mode, s.comp, s.lifecam = "stage", "stand", True
+        s.cam0, s.cam1 = (cx - s.drift * 0.02 * W / z, cy, z), (cx + s.drift * 0.02 * W / z, cy, z * 1.04)
+        return True
 
     def _prepare_actors(self):
         """nhân vật có tài sản toàn thân đang cưỡi ngựa/voi trong cảnh không cưỡi → đứng bằng hình người
@@ -1355,10 +1471,13 @@ class SceneRenderer:
             s.stage_key = bkeys[s.bi] if 0 <= s.bi < len(bkeys) else self.main_key
         self._mark_timelines(shots)
         self._single_n = {}
+        self.shots_planned = []
         for i, s in enumerate(shots):
             self._use(s.stage_key)
             self._plan(s, i)
         self._use(self.main_key)
+        if LIFECAM_VERSION and self.life:
+            self._life_edges(shots)
         # thẻ tựa / chú thích địa danh (đầu cảnh và mỗi lần đổi bối cảnh giữa cảnh)
         self.title_card = None
         if self.scene_t0 < 1.0 and self.film.get("title"):
@@ -2207,6 +2326,17 @@ class SceneRenderer:
         """khung phong cảnh không người: thuyền dân / chân trời / cò / mặt đất, bố cục 1/3."""
         W, H, st, amb = self.W, self.H, self.stage, self.ambient
         text = s.beat_text.lower()
+        if LIFECAM_VERSION and self.life and not self.scene_cast:
+            # lifecam-1: chuỗi lời dẫn dài xen khung người sinh hoạt (lia theo người đi, người đứng gác/làm việc)
+            # để không lặp một bố cục phong cảnh suốt nhiều phút (báo cáo P42 BC60, P17 Ung Châu)
+            n = len(self.shots_planned)
+            if n % 3 == 1 and (self._frame_life(s, "walk") or self._frame_life(s, "stand")):
+                self.shots_planned.append(s)
+                return
+            if n % 6 == 4 and self._frame_life(s, "stand"):
+                self.shots_planned.append(s)
+                return
+            self.shots_planned.append(s)
         comps = []
         if amb.boats:
             comps.append("boat")
@@ -2286,6 +2416,12 @@ class SceneRenderer:
             e = 0.5 * u
         if getattr(s, "camvar", False):
             e = _ease(u) if s.move != "lock" else 0.4 * u     # "lock" ở cảnh không người: trôi rất chậm
+        wa = getattr(s, "walk", None)
+        if wa is not None:
+            # lia theo người đi lại: người ở 1/3 khung, chừa khoảng phía trước theo hướng đi
+            z = s.cam0[2] * (1 + 0.025 * u)
+            lead = (1 if wa.vx > 0 else -1) * 0.15 * W / z
+            return self.stage.clamp_cam(self._walk_x(wa, t) * W + lead, s.cam0[1], z)
         if s.follow and self.ambient.boats:
             b = s.anchor[0] if s.anchor else self.ambient.boats[0]
             bx, by = self.ambient.boat_pos(b, t)

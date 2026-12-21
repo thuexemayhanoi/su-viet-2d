@@ -19,7 +19,8 @@ from .film_stage import load_asset
 TAU = math.tau
 
 # từ khóa trong nhịp kịch bản → đạo cụ
-KEYWORDS = [
+# bản propword-1 (đóng băng): film_scene.propword_tag so với bản này để biết cảnh nào đổi khung chèn ở propword-2
+KEYWORDS_V1 = [
     (("bát nước", "bát", "chén"), "bowl"),
     (("khăn", "vải", "tay nải"), "cloth"),
     (("mái chèo", "chèo"), "oar"),
@@ -35,6 +36,31 @@ KEYWORDS = [
     (("chum", "vò rượu", "vò nước", "hũ", "ấm trà", "ấm nước", "đồ gốm", "bình gốm", "gốm"), "pottery"),
     (("ngọn nến", "chân nến", "cây nến", "nến"), "candle"),
     (("sổ", "văn tự", "văn thư", "chiếu", "sách", "thư", "dòng chữ", "chữ"), "scroll"),
+    (("cọc",), "stakes"),
+    (("mặt nước", "giọt nước", "sóng", "nước"), "water"),
+]
+
+# propword-2 (21/12, báo cáo P23): "quả cam" có đạo cụ riêng; "nan/nong/nia" là đồ đan tre; "chiếu" một mình là
+# tấm chiếu, chỉ "chiếu chỉ/chiếu thư/tờ chiếu/ban chiếu…" mới là văn bản
+KEYWORDS = [
+    (("quả cam", "trái cam", "quả quýt", "quả bưởi", "trái cây", "hoa quả"), "fruit"),
+    (("đầu nan", "nan tre", "nan đan", "nan", "nong", "nia", "mẹt", "đan lát"), "weave"),
+    (("bát nước", "bát", "chén"), "bowl"),
+    (("khăn", "vải", "tay nải"), "cloth"),
+    (("mái chèo", "chèo"), "oar"),
+    (("lau", "sậy", "cỏ"), "reeds"),
+    (("giỏ", "rổ"), "basket"),
+    (("đèn",), "lamp"),
+    (("lưới",), "net"),
+    (("hốt", "thẻ quan", "thẻ"), "tablet"),
+    (("cờ",), "flag"),
+    (("án thư", "cái sập", "sập gỗ", "trên sập", "bàn gỗ", "bàn thấp", "ghế gỗ"), "furniture"),
+    (("bao lương", "bao gạo", "bao thóc", "lương thực", "bao tải"), "sack"),
+    (("bia đá", "tấm bia", "văn bia", "dựng bia"), "stele"),
+    (("chum", "vò rượu", "vò nước", "hũ", "ấm trà", "ấm nước", "đồ gốm", "bình gốm", "gốm"), "pottery"),
+    (("ngọn nến", "chân nến", "cây nến", "nến"), "candle"),
+    (("sổ", "văn tự", "văn thư", "chiếu chỉ", "chiếu thư", "tờ chiếu", "ban chiếu", "đọc chiếu", "xuống chiếu",
+      "sách", "thư", "dòng chữ", "chữ"), "scroll"),
     (("cọc",), "stakes"),
     (("mặt nước", "giọt nước", "sóng", "nước"), "water"),
 ]
@@ -138,32 +164,54 @@ def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text):
 # So khớp nguyên từ (21/12, báo cáo P21-S02: "thước gỗ" khớp "thư" → khung chèn cuốn sổ giữa sân; tương tự
 # "bình thường", "khó khăn", "cửa sổ", "đất nước"). Đặt None để quay về so khớp chuỗi con cũ.
 PROPWORD_VERSION = "propword-1"
-_KW_RES = [(re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?!\w)"),
-            name) for words, name in KEYWORDS]
+PROPWORD2_VERSION = "propword-2"
+
+
+def _kw_res(table):
+    return [(re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?!\w)"),
+             name) for words, name in table]
+
+
+_KW_RES = _kw_res(KEYWORDS)
+_KW_RES_V1 = _kw_res(KEYWORDS_V1)
 # cụm chứa từ khóa nhưng không chỉ đồ vật: bỏ trước khi so khớp
-_NOT_PROP = re.compile(r"cửa sổ|khó khăn|đất nước|nước (?:ta|nhà|ngoài|láng giềng|lớn|nhỏ|nam|việt|đại|tống|nguyên|minh|thanh|"
-                       r"xiêm|chiêm|lào|hán|ngô|đường|lương|sở|tần|triệu|mông)(?!\w)")
+_NOT_PROP_V1 = re.compile(r"cửa sổ|khó khăn|đất nước|nước (?:ta|nhà|ngoài|láng giềng|lớn|nhỏ|nam|việt|đại|tống|nguyên|minh|thanh|"
+                          r"xiêm|chiêm|lào|hán|ngô|đường|lương|sở|tần|triệu|mông)(?!\w)")
+# nhịp mở đầu bằng "Thẻ/Nhãn/Bảng/Dòng chữ …" là chữ trên màn hình (gói OST), không phải đạo cụ thẻ bài/văn tự
+# (báo cáo P42-S06 "Thẻ Tốt Động–Chúc Động" → khung chèn thẻ treo)
+_NOT_PROP = re.compile(_NOT_PROP_V1.pattern + r"|nan giải|^\s*(?:thẻ|nhãn|bảng chữ|bảng|dòng chữ|chữ)(?!\w)")
 
 
 def props_for_substr(text):
     """so khớp chuỗi con (trước propword-1); film_scene.propword_tag dùng để biết cảnh nào đổi khung chèn."""
     s = (text or "").lower()
     out = []
-    for words, name in KEYWORDS:
+    for words, name in KEYWORDS_V1:
         if any(w in s for w in words) and name not in out:
             out.append(name)
     return out
 
 
-def props_for(text):
-    if not PROPWORD_VERSION:
-        return props_for_substr(text)
-    s = _NOT_PROP.sub(" ", unicodedata.normalize("NFC", (text or "").lower()))
+def _props_words(text, table, notprop):
+    s = notprop.sub(" ", unicodedata.normalize("NFC", (text or "").lower()))
     out = []
-    for rx, name in _KW_RES:
+    for rx, name in table:
         if rx.search(s) and name not in out:
             out.append(name)
     return out
+
+
+def props_for_v1(text):
+    """so khớp nguyên từ bản propword-1 (đóng băng)."""
+    return _props_words(text, _KW_RES_V1, _NOT_PROP_V1)
+
+
+def props_for(text):
+    if not PROPWORD_VERSION:
+        return props_for_substr(text)
+    if not PROPWORD2_VERSION:
+        return props_for_v1(text)
+    return _props_words(text, _KW_RES, _NOT_PROP)
 
 
 def _ell(ctx, x, y, rx, ry):
@@ -186,7 +234,8 @@ def draw_prop(ctx, name, W, H, t, light, cx=None, cy=None, scale=1.0, stage=None
         name = {"lamp": "bowl", "net": "cloth", "tablet": "scroll"}[name]
     u = H / 720.0 * scale
     fn = {"bowl": _bowl, "cloth": _cloth, "oar": _oar, "reeds": _reeds, "basket": _basket,
-          "flag": _flag, "scroll": _scroll, "stakes": _stakes, "water": _water}.get(name, _water)
+          "flag": _flag, "scroll": _scroll, "stakes": _stakes, "water": _water,
+          "fruit": _fruit, "weave": _weave}.get(name, _water)
     ctx.save()
     fn(ctx, W, H, t, light, cx, cy, u)
     ctx.restore()
@@ -367,6 +416,118 @@ def _basket(ctx, W, H, t, L, cx, cy, u):
         fy = cy - h * 0.43 - 6 * u * math.sin(t * 0.8 + i)
         _ell(ctx, fx, fy, 38 * u, 10 * u)
         ctx.set_source_rgb(*mix((0.72, 0.76, 0.80), L.key, 0.2)); ctx.fill_preserve(); _stroke(ctx, 2 * u)
+
+
+def _lit(base, L, k=0.35):
+    return mix(base, L.key, k), mix(base, (0.05, 0.03, 0.05), 0.45)
+
+
+def _fruit(ctx, W, H, t, L, cx, cy, u):
+    """quả cam chín đặt trên mảnh vải chàm gấp (truyền thuyết Trần Quốc Toản): vỏ sần, cuống, một lá."""
+    # vải nền: tấm chàm phẳng, hai nếp gấp
+    cloth = (0.20, 0.24, 0.40)
+    pts = [(cx - 330 * u, cy + 120 * u), (cx + 300 * u, cy + 135 * u), (cx + 250 * u, cy - 40 * u), (cx - 270 * u, cy - 55 * u)]
+    _shadow(ctx, cx, cy + 130 * u, 360 * u, 30 * u, 0.35)
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.close_path()
+    a, b = _lit(cloth, L, 0.25)
+    g = cairo.LinearGradient(0, cy - 60 * u, 0, cy + 140 * u)
+    g.add_color_stop_rgb(0, *a); g.add_color_stop_rgb(1, *b)
+    ctx.set_source(g); ctx.fill_preserve(); _stroke(ctx, 3 * u)
+    for k in (-0.35, 0.30):
+        ctx.move_to(cx + k * 600 * u - 30 * u, cy - 45 * u); ctx.curve_to(cx + k * 600 * u - 10 * u, cy + 20 * u,
+                                                                           cx + k * 600 * u + 5 * u, cy + 70 * u,
+                                                                           cx + k * 600 * u + 20 * u, cy + 125 * u)
+        ctx.set_line_width(4 * u); ctx.set_source_rgba(0.06, 0.07, 0.14, 0.55); ctx.stroke()
+    # quả cam
+    r = 112 * u
+    ox, oy = cx + 10 * u, cy + 40 * u - r
+    _shadow(ctx, ox + L.side * -40 * u, cy + 52 * u, r * 1.15, 22 * u, 0.55)
+    orange = (0.93, 0.52, 0.10)
+    ctx.arc(ox, oy, r, 0, TAU)
+    g = cairo.RadialGradient(ox - L.side * 0.38 * r, oy - 0.40 * r, 0.1 * r, ox, oy, r * 1.05)
+    g.add_color_stop_rgb(0, *mix(orange, (1.0, 0.92, 0.65), 0.55))
+    g.add_color_stop_rgb(0.55, *mix(orange, L.key, 0.15))
+    g.add_color_stop_rgb(1, *mix(orange, (0.30, 0.08, 0.02), 0.45))
+    ctx.set_source(g); ctx.fill_preserve(); _stroke(ctx, 3.5 * u)
+    # vỏ sần: chấm nhỏ cố định
+    rnd = random.Random(23)
+    ctx.save(); ctx.arc(ox, oy, r * 0.96, 0, TAU); ctx.clip()
+    for _ in range(70):
+        ang, rr = rnd.uniform(0, TAU), r * math.sqrt(rnd.random()) * 0.92
+        _ell(ctx, ox + math.cos(ang) * rr, oy + math.sin(ang) * rr * 0.95, 2.6 * u, 2.2 * u)
+        ctx.set_source_rgba(0.55, 0.25, 0.04, 0.35); ctx.fill()
+    ctx.restore()
+    # cuống + lá (lá lay rất nhẹ)
+    sx, sy = ox + 6 * u, oy - r + 4 * u
+    ctx.move_to(sx, sy); ctx.curve_to(sx + 2 * u, sy - 14 * u, sx + 8 * u, sy - 22 * u, sx + 14 * u, sy - 26 * u)
+    ctx.set_line_width(7 * u); ctx.set_source_rgb(0.30, 0.22, 0.10); ctx.stroke()
+    sway = 0.06 * math.sin(t * 0.9)
+    ctx.save(); ctx.translate(sx + 12 * u, sy - 24 * u); ctx.rotate(-0.35 + sway)
+    ctx.move_to(0, 0); ctx.curve_to(40 * u, -36 * u, 105 * u, -30 * u, 135 * u, -4 * u)
+    ctx.curve_to(100 * u, 20 * u, 40 * u, 22 * u, 0, 0); ctx.close_path()
+    ctx.set_source_rgb(*mix((0.18, 0.45, 0.16), L.key, 0.2)); ctx.fill_preserve(); _stroke(ctx, 3 * u)
+    ctx.move_to(6 * u, 0); ctx.curve_to(50 * u, -8 * u, 95 * u, -10 * u, 128 * u, -4 * u)
+    ctx.set_line_width(2 * u); ctx.set_source_rgba(0.75, 0.85, 0.55, 0.7); ctx.stroke()
+    ctx.restore()
+
+
+def _weave(ctx, W, H, t, L, cx, cy, u):
+    """nia tre đan đặt trên tấm chiếu cói; một đầu nan gãy gập vểnh lên ở mép (cảnh sửa đồ đan)."""
+    # chiếu cói: sọc ngang, mép viền
+    mat = (0.80, 0.68, 0.42)
+    x0, x1, y0, y1 = cx - 520 * u, cx + 520 * u, cy - 20 * u, cy + 220 * u
+    ctx.move_to(x0 + 70 * u, y0); ctx.line_to(x1 - 70 * u, y0); ctx.line_to(x1, y1); ctx.line_to(x0, y1); ctx.close_path()
+    a, b = _lit(mat, L, 0.25)
+    g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgb(0, *b); g.add_color_stop_rgb(1, *a)
+    ctx.set_source(g); ctx.fill_preserve(); _stroke(ctx, 3 * u)
+    ctx.save(); ctx.move_to(x0 + 70 * u, y0); ctx.line_to(x1 - 70 * u, y0); ctx.line_to(x1, y1); ctx.line_to(x0, y1)
+    ctx.close_path(); ctx.clip()
+    for i in range(1, 16):
+        yy = y0 + (y1 - y0) * (i / 16.0) ** 1.15
+        ctx.move_to(x0, yy); ctx.line_to(x1, yy)
+    ctx.set_line_width(2 * u); ctx.set_source_rgba(0.45, 0.33, 0.16, 0.45); ctx.stroke()
+    for xx in (x0 + 0.18 * (x1 - x0), x1 - 0.18 * (x1 - x0)):
+        ctx.move_to(xx - 20 * u, y0); ctx.line_to(xx, y1)
+        ctx.set_line_width(9 * u); ctx.set_source_rgba(0.55, 0.18, 0.12, 0.55); ctx.stroke()
+    ctx.restore()
+    # nia: hình elip phối cảnh, nan đan chéo
+    rx, ry = 300 * u, 105 * u
+    nx, ny = cx - 10 * u, cy + 70 * u
+    _shadow(ctx, nx + L.side * -25 * u, ny + 30 * u, rx * 1.1, 34 * u, 0.4)
+    bam = (0.70, 0.55, 0.30)
+    _ell(ctx, nx, ny, rx, ry)
+    a, b = _lit(bam, L, 0.3)
+    g = cairo.LinearGradient(nx - rx, 0, nx + rx, 0)
+    g.add_color_stop_rgb(0, *(a if L.side < 0 else b)); g.add_color_stop_rgb(1, *(b if L.side < 0 else a))
+    ctx.set_source(g); ctx.fill()
+    ctx.save(); _ell(ctx, nx, ny, rx * 0.97, ry * 0.95); ctx.clip()
+    for i in range(-30, 31):
+        d = i * 22 * u
+        ctx.move_to(nx + d - 120 * u, ny - ry); ctx.line_to(nx + d + 120 * u, ny + ry)
+        ctx.set_line_width(9 * u); ctx.set_source_rgba(*mix(bam, (1, 0.95, 0.8), 0.25), 0.55 if i % 2 else 0.25)
+        ctx.stroke()
+        ctx.move_to(nx + d + 120 * u, ny - ry); ctx.line_to(nx + d - 120 * u, ny + ry)
+        ctx.set_line_width(2 * u); ctx.set_source_rgba(0.32, 0.22, 0.10, 0.45); ctx.stroke()
+    ctx.restore()
+    # vành nia (cạp tre)
+    _ell(ctx, nx, ny, rx, ry); ctx.set_line_width(16 * u); ctx.set_source_rgb(*mix(bam, (0.25, 0.15, 0.05), 0.35))
+    ctx.stroke_preserve(); _stroke(ctx, 3 * u)
+    # đầu nan gãy gập vểnh lên ở mép phải trước
+    ex, ey = nx + rx * 0.62, ny + ry * 0.78
+    lift = 4 * u * math.sin(t * 0.7)
+    ctx.move_to(ex, ey); ctx.curve_to(ex + 30 * u, ey - 30 * u, ex + 55 * u, ey - 70 * u - lift, ex + 95 * u, ey - 92 * u - lift)
+    ctx.set_line_width(13 * u); ctx.set_source_rgb(*mix(bam, (1, 0.95, 0.8), 0.2)); ctx.stroke_preserve()
+    ctx.set_line_width(13 * u + 5 * u); ctx.set_source_rgba(*OUTLINE, 0.9)
+    ctx.stroke()
+    ctx.move_to(ex, ey); ctx.curve_to(ex + 30 * u, ey - 30 * u, ex + 55 * u, ey - 70 * u - lift, ex + 95 * u, ey - 92 * u - lift)
+    ctx.set_line_width(11 * u); ctx.set_source_rgb(*mix(bam, (1, 0.95, 0.8), 0.2)); ctx.stroke()
+    # đầu gãy tưa
+    for k in (-1, 0, 1):
+        ctx.move_to(ex + 95 * u, ey - 92 * u - lift); ctx.line_to(ex + 108 * u + k * 6 * u, ey - 100 * u - lift + k * 8 * u)
+    ctx.set_line_width(2.5 * u); ctx.set_source_rgba(*OUTLINE, 0.9); ctx.stroke()
 
 
 def _flag(ctx, W, H, t, L, cx, cy, u):

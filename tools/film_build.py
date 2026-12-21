@@ -935,6 +935,9 @@ def task_hash(task, rver, names=None):
     mclone = milclone_version(task)
     if mclone:          # hai lính vô danh cùng quân phục nói: người thứ hai đeo cung, áo sẫm hơn
         obj["milclone"] = mclone
+    lcam = lifecam_version(task)
+    if lcam:            # cảnh lời dẫn: khung người sinh hoạt (lia theo người đi, người đứng), bỏ người bị mép cắt/chồng nhau
+        obj["lifecam"] = lcam
     rface = rigface_version(task)
     if rface:           # vai nói thoại vẽ bằng hình người chung (lính/dân): đầu nay có mặt, chỉ cảnh trận đó dựng lại
         obj["rigface"] = rface
@@ -1094,6 +1097,17 @@ def camvar_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.camvar_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def lifecam_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "lifecam_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.lifecam_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def ostdup_version(task):
