@@ -45,7 +45,7 @@ Sau mỗi lần áp: sinh lại `screenplay_director.py`, `screenplay_matrix.py`
 Chia 5 máy (21/12/2026, theo yêu cầu tăng tốc của chủ dự án): phiên chính dựng P01–P10; 4 phiên cloud riêng dựng P11–P20, P21–P30, P31–P40, P41–P50, mỗi phiên gửi phim cho chủ dự án và báo phiên chính. Mã phiên: chính `session_015g9T627gwBPsPLCZ3D6rS4` (P01–P10); `session_015g9T5xsNsh6cjtnYnoQYDp` (P11–P20); `session_015g9T5xoo5vq8dGnoseLvqW` (P21–P30); `session_015g9T61sJWFUbZQe33YJiPU` (P31–P40); `session_015g9T5xy1y2KKLiXySbAwQx` (P41–P50). Các phiên máy dựng không sửa engine/tài sản/kịch bản và không push lên nhánh chung. Thu giọng dùng `--no-asr` (P01: 73 câu kiểm từng câu, 0 lần phải thu lại, mà tốn ~2/3 thời gian giọng); thông số giọng không đổi; mỗi phim vẫn được nghe lại cả phim bằng `tools/asr_sync_check.py`.
 
 ```bash
-setsid nohup nice -n 5 python3 tools/film_batch.py --from P01 --to P10 --jobs 3 --no-asr > out/films/batch_stdout.log 2>&1 < /dev/null &
+setsid nohup nice -n 5 python3 tools/film_batch.py --from P01 --to P10 --jobs 3 --no-asr --overlap > out/films/batch_stdout.log 2>&1 < /dev/null &
 python3 tools/film_batch.py --status          # phim nào xong / lỗi ở bước nào
 tail -f out/films/batch.log
 ```
