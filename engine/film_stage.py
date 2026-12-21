@@ -75,12 +75,13 @@ def load_asset(kind, iid):
 class LightProfile:
     """Đọc chữ ánh sáng của cảnh (tiếng Việt) thành tham số dựng."""
 
-    VERSION = 2
+    VERSION = 3
 
     def __init__(self, text="", setting=None, v=None):
         s = (text or "").lower()
         setting = setting or {}
         v = self.VERSION if v is None else v
+        self.v = v
         weather = (setting.get("gio_thoi_tiet") or "").lower()
         self.text = text or ""
 
@@ -92,6 +93,9 @@ class LightProfile:
         elif has("bình minh", "rạng", "sớm", "hừng"):
             tod = "dawn"
         elif has("hoàng hôn", "chiều", "xế", "tà dương"):
+            tod = "dusk"
+        elif v >= 3 and has("cuối ngày", "chạng vạng", "ngả bóng", "nắng tắt", "sẩm"):
+            # 21/12, báo cáo P41-S12: "Ánh ấm cuối ngày" bị dựng thành ánh sáng buổi sáng
             tod = "dusk"
         elif has("trưa", "nắng gắt"):
             tod = "noon"
@@ -155,6 +159,13 @@ class LightProfile:
         return (self.tod, self.side, round(self.overcast, 2), self.sunny, self.cool, round(self.rim, 2))
 
 
+def day_exterior(light, interior):
+    """ngoại cảnh ban ngày trời quang/ít mây (LightProfile v3): Grade thêm bóng mây trôi và tương phản theo hướng
+    nắng (21/12, báo cáo P41: ánh sáng ban ngày phẳng đều, ít chiều sâu)."""
+    return (getattr(light, "v", 0) >= 3 and not interior and light.tod in ("morning", "noon")
+            and light.overcast < 0.5 and not light.rain)
+
+
 # ---------------------------------------------------------------- sân khấu
 class Stage:
     MARGIN = 0.16
@@ -183,8 +194,7 @@ class Stage:
         meta = getattr(self.mod, "META", {}) if self.mod else {}
         self.layers = [l for l in meta.get("layers", ["sky", "far", "mid", "near"])
                        if l in self.DEPTH] or ["sky", "far", "mid", "near"]
-        self.interior = (self.kind == "Nội cảnh" or self.preset in ("palace", "temple", "tomb")
-                         or str(self.opts.get("variant", "")).startswith("noi"))
+        self.interior = self.interior_of(self.sid, self.opts)
         self.watery = self.kind in ("Sông", "Biển", "Đầm lầy", "Đồng lầy") or "river" in self.preset or "sea" in self.preset
         self._static = {}
         self._anim = {}
@@ -204,6 +214,12 @@ class Stage:
             finally:
                 light.tod = tod
             self.water_fallback = self.water is not None
+
+    @staticmethod
+    def interior_of(sid, opts=None):
+        info = load_data("settings").get(sid or "", {})
+        return (info.get("loai", "") == "Nội cảnh" or info.get("preset", "") in ("palace", "temple", "tomb")
+                or str((opts or {}).get("variant", "")).startswith("noi"))
 
     # ------------------------------------------------ vẽ lớp
     def _draw_layer(self, ctx, name, t):
@@ -491,8 +507,12 @@ class Grade:
     """Lớp chỉnh màu dựng sẵn: khóa ấm phía nguồn sáng, lạnh phía tối, sương chân trời, vignette.
     Tia nắng (nếu có) là bề mặt riêng, cường độ dao động chậm theo t."""
 
+    CLOUD_PERIOD = 75.0          # giây để một bóng mây trôi qua hết khung
+
     def __init__(self, W, H, light, horizon=0.5, interior=False):
         self.W, self.H, self.L = W, H, light
+        self.horizon = horizon
+        self.day = day_exterior(light, interior)
         self.surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
         c = cairo.Context(self.surf)
         L = light
@@ -535,6 +555,7 @@ class Grade:
         self.tone = self._tone(interior)
         self.rays = self._rays() if L.rays else None
         self.glow = self._practical() if L.practical else None
+        self.clouds = self._cloud_shadows() if self.day else None
 
     def _tone(self, interior):
         """lớp hòa trộn OVERLAY (xám 0,5 = không đổi): ấm/lạnh theo chữ ánh sáng, sáng hơn phía nguồn
@@ -550,18 +571,25 @@ class Grade:
         # phía nguồn sáng sáng hơn, phía kia tối và lạnh hơn
         x_l = 0 if L.side < 0 else w
         g = cairo.LinearGradient(x_l, 0, w - x_l, 0)
-        hi = mix(tint, mix(L.key, (1, 1, 1), 0.3), 0.18)
-        lo = mix(tint, (0.36, 0.40, 0.50), 0.55)
+        day = getattr(self, "day", False)
+        hi = mix(tint, mix(L.key, (1, 1, 1), 0.3), 0.28 if day else 0.18)
+        lo = mix(tint, (0.36, 0.40, 0.50), 0.62 if day else 0.55)
         k = 0.85 if interior else (0.55 + 0.35 * (1 - L.overcast))
         g.add_color_stop_rgba(0, *hi, 0.9 * k)
         g.add_color_stop_rgba(0.5, *tint, 0.0)
         g.add_color_stop_rgba(1, *lo, 0.75 * k)
         c.set_source(g); c.paint()
         # đáy khung tối nhẹ (đất), đỉnh giữ nguyên
-        g = cairo.LinearGradient(0, h * 0.55, 0, h)
+        g = cairo.LinearGradient(0, h * (0.5 if day else 0.55), 0, h)
         g.add_color_stop_rgba(0, 0.5, 0.5, 0.5, 0.0)
-        g.add_color_stop_rgba(1, 0.36, 0.35, 0.38, 0.8)
+        g.add_color_stop_rgba(1, *((0.33, 0.32, 0.36, 0.95) if day else (0.36, 0.35, 0.38, 0.8)))
         c.set_source(g); c.paint()
+        if day:
+            # ngoại cảnh ngày: đỉnh trời đậm hơn chân trời (chiều sâu khí quyển) thay vì một mảng sáng đều
+            g = cairo.LinearGradient(0, 0, 0, h * self.horizon * 0.8)
+            g.add_color_stop_rgba(0, 0.42, 0.44, 0.50, 0.75)
+            g.add_color_stop_rgba(1, 0.5, 0.5, 0.5, 0.0)
+            c.set_source(g); c.paint()
         s.flush()
         big = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
         bc = cairo.Context(big)
@@ -569,6 +597,40 @@ class Grade:
         bc.set_source_surface(s, 0, 0); bc.get_source().set_filter(cairo.FILTER_BILINEAR); bc.paint()
         big.flush()
         return big
+
+    def _cloud_shadows(self):
+        """bóng mây trên mặt đất (dưới chân trời), vẽ một lần trên bề mặt rộng gấp đôi khung, lặp tuần hoàn theo
+        chiều ngang để trôi chậm theo t. Bóng gần (thấp trong khung) to hơn bóng xa (phối cảnh)."""
+        W0, H0, L = self.W, self.H, self.L
+        q = 0.25
+        W, H = int(W0 * q) + 1, int(H0 * q) + 1
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 2 * W, H)
+        c = cairo.Context(s)
+        rng = random.Random(11)
+        a = 0.30 if L.sunny else 0.24
+        col = (0.04, 0.07, 0.15)
+        hz = self.horizon * H
+        for i in range(4):
+            depth = (i + 0.5 + rng.uniform(-0.3, 0.3)) / 4.0          # 0 xa … 1 gần
+            cy = hz + (H - hz) * (0.12 + 0.95 * depth)
+            rx = W * (0.22 + 0.30 * depth) * rng.uniform(0.85, 1.15)
+            ry = (H - hz) * (0.07 + 0.16 * depth)
+            cx = W * (i / 4.0 + rng.uniform(0.0, 0.15))
+            for dx in (0, W):        # vẽ hai lần cách một khung: bề mặt tuần hoàn khi trôi
+                c.save()
+                c.translate(cx + dx, cy); c.scale(rx, ry)
+                g = cairo.RadialGradient(0, 0, 0, 0, 0, 1)
+                g.add_color_stop_rgba(0, *col, a)
+                g.add_color_stop_rgba(0.6, *col, a * 0.7)
+                g.add_color_stop_rgba(1, *col, 0.0)
+                c.arc(0, 0, 1, 0, 2 * math.pi); c.set_source(g); c.fill()
+                c.restore()
+        # không phủ lên trời: xóa phần trên chân trời
+        c.set_operator(cairo.OPERATOR_CLEAR)
+        c.rectangle(0, 0, 2 * W, hz); c.fill()
+        s.flush()
+        _box_blur(s, 2)
+        return s, q
 
     def _rays(self):
         W0, H0, L = self.W, self.H, self.L
@@ -612,7 +674,19 @@ class Grade:
         s.flush()
         return s
 
-    def apply(self, ctx, t, strength=1.0):
+    def apply(self, ctx, t, strength=1.0, clouds=True):
+        if self.clouds is not None and clouds:
+            surf, q = self.clouds
+            w = surf.get_width() / 2.0
+            off = (t / self.CLOUD_PERIOD) % 1.0 * w
+            ctx.save()
+            ctx.scale(1 / q, 1 / q)
+            ctx.set_source_surface(surf, off - w, 0)
+            ctx.get_source().set_filter(cairo.FILTER_BILINEAR)
+            ctx.rectangle(0, 0, w, surf.get_height())
+            ctx.clip()
+            ctx.paint_with_alpha(strength)
+            ctx.restore()
         if self.tone is not None:
             ctx.save()
             ctx.set_operator(cairo.OPERATOR_OVERLAY)

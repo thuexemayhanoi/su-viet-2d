@@ -923,7 +923,20 @@ def task_hash(task, rver, names=None):
     tall = tallcast_version(task)
     if tall:            # khung cận cạnh người cưỡi ngựa/voi giữ đầu người cưỡi: chỉ cảnh trận có shot đó dựng lại
         obj["tall"] = tall
+    day = day_version(task)
+    if day:             # ngoại cảnh ban ngày có bóng mây trôi, 'cuối ngày' đọc thành chiều: chỉ các cảnh đó dựng lại
+        obj["day"] = day
     return hobj(obj, 24)
+
+
+def day_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "day_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.day_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def tallcast_version(task):

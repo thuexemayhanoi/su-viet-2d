@@ -78,6 +78,44 @@ class LightTests(unittest.TestCase):
         self.assertFalse(LightProfile("Nắng sớm").practical)
 
 
+class DayLightTests(unittest.TestCase):
+    def test_late_day_reads_as_dusk(self):
+        # báo cáo P41-S12: "Ánh ấm cuối ngày" dựng thành buổi sáng
+        self.assertEqual(LightProfile("Ánh ấm cuối ngày").tod, "dusk")
+        self.assertEqual(LightProfile("Ánh ấm cuối ngày", v=2).tod, "morning")
+
+    def test_cloud_shadows_only_on_day_exteriors(self):
+        from engine.film_stage import Grade, day_exterior
+        day = LightProfile("Sáng trên đồng ruộng")
+        self.assertTrue(day_exterior(day, False))
+        self.assertFalse(day_exterior(day, True))
+        self.assertFalse(day_exterior(LightProfile("Đêm trăng"), False))
+        self.assertFalse(day_exterior(LightProfile("Sáng, mưa xám"), False))
+        self.assertFalse(day_exterior(LightProfile("Sáng trên đồng ruộng", v=2), False))
+        self.assertIsNotNone(Grade(320, 180, day, interior=False).clouds)
+        self.assertIsNone(Grade(320, 180, day, interior=True).clouds)
+
+    def test_cloud_shadows_drift_and_stay_below_horizon(self):
+        import cairo
+        import numpy as np
+        from engine.film_stage import Grade
+        g = Grade(320, 180, LightProfile("Nắng sáng trên đồng"), horizon=0.5, interior=False)
+        g.tone = g.rays = g.glow = None
+
+        def frame(t):
+            s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 320, 180)
+            c = cairo.Context(s); c.set_source_rgb(0.8, 0.8, 0.8); c.paint()
+            g.surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, 320, 180)     # bỏ vignette, chỉ đo bóng mây
+            g.apply(c, t)
+            s.flush()
+            return np.frombuffer(s.get_data(), np.uint8).reshape(180, s.get_stride() // 4, 4)[:, :320, 1]
+
+        a, b = frame(0.0), frame(20.0)
+        self.assertEqual(int(a[:85].min()), int(a[:85].max()), "bóng mây phủ lên trời")
+        self.assertLess(int(a[90:].min()), int(a[:85].min()) - 10, "không thấy bóng mây trên mặt đất")
+        self.assertGreater(float(np.abs(a.astype(int) - b.astype(int)).mean()), 0.3, "bóng mây không trôi")
+
+
 class SceneTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

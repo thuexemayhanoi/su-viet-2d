@@ -39,7 +39,7 @@ import cairo
 
 from .core import clamp, smooth, lerp, mix
 from . import hud
-from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur
+from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur, day_exterior
 from .film_cast import Actor, Cue, SpriteBank
 from .film_props import props_for, draw_prop
 from . import film_map
@@ -257,6 +257,31 @@ def light_tag(lscene, dscene, sid):
     if (a.tod, round(a.amb_a, 4), a.practical) != (b.tod, round(b.amb_a, 4), b.practical):
         return f"{LIGHT_VERSION}:{b.tod}"
     return None
+
+
+DAY_VERSION = "day-1"
+
+
+def day_tag(film_plan, dscene, lscene):
+    """DAY_VERSION khi cảnh có bối cảnh ngoại cảnh ban ngày (Grade thêm bóng mây trôi, tương phản theo hướng nắng)
+    hoặc khi LightProfile v3 đọc giờ khác v2 ('cuối ngày' → chiều). film_build cộng vào băm, chỉ các cảnh đó dựng lại."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    keys = {r.main_key} | set(r._beat_keys()) | {s.stage_key for s in r.shots if s.stage_key}
+    tags = set()
+    for key in keys:
+        sid, opts = key[0], dict(key[1])
+        info = {} if key in r._borrowed else load_data("settings").get(sid, {})
+        l3, l2 = LightProfile(r.light_text, info), LightProfile(r.light_text, info, v=2)
+        if l3.tod != l2.tod:
+            tags.add(f"tod={l3.tod}")
+        if day_exterior(l3, key in r._borrowed or Stage.interior_of(sid, opts)):
+            tags.add("day")
+    return f"{DAY_VERSION}:{','.join(sorted(tags))}" if tags else None
 
 
 CARD_VERSION = "card-1"
@@ -2458,7 +2483,7 @@ class SceneRenderer:
             cam = self.cam_at(s, t)
             self.draw_stage(ctx, s, t, cam)
             self.ambient.draw_front(ctx, cam, t)
-        self.grade.apply(ctx, t, 1.0)
+        self.grade.apply(ctx, t, 1.0, clouds=s.mode != "insert")
 
     def _draw_text(self, ctx, s, t):
         W, H = self.W, self.H
