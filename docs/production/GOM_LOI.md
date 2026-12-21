@@ -30,4 +30,28 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 22 | P27 ~1259 s, ~1379 s | Thuyền cắt mép phải; ngựa/người cắt mép dưới | Lề khung | máy 3 |
 | 23 | P44 BC63 | Khung ải núi trống không người lúc cắt cảnh; khung lính đi một mình lặp | lifecam-2 (đã làm) giúp; kiểm lại | máy 5 |
 
-Đã làm sẵn trên nhánh cục bộ `dev-life` (chưa phát hành): #1 (paper-1), #2 (bank1), #3/#4 (lifecam-2), #6 (NV100 + rig.ear cho NV030/NV094/NV102), #12 (NV074). Ước tính ~334 đoạn dựng lại trên 5 máy.
+| 24 | P10 S05__T18-S05 ~990 s | Chữ "南漢" trên cờ quân Nam Hán lật gương khi người cầm cờ quay trái (lỗi chung mọi kit có chữ trên cờ) | Lật lại chữ quanh tâm lá cờ khi hình lật ngang | phiên chính |
+| 25 | P10 ~300 s | NV048 Dương Đình Nghệ cận, nét mặt sợ: mắt tròn viền đậm như kính | Giới hạn độ mở mắt, mí mảnh | phiên chính |
+
+Đã làm sẵn trên nhánh cục bộ `dev-life` (chưa phát hành, 139 kiểm thử đạt):
+
+| Bản sửa | Lỗi | Ghi chú |
+|---|---|---|
+| paper-1 | #1 | DC05 dạng "tờ giấy" |
+| bank1 | #2 | một người dân đứng ở bờ sông |
+| lifecam-2 | #3, #4, #23 | khung lời dẫn ở bối cảnh đất liền có người đời sống |
+| NV100, NV030, NV094, NV102 (rig.ear) | #6 | mắt hạnh nhân, tai mới |
+| NV074 | #12 | mày mảnh |
+| temple1 + BC33 rev 2 | #14 | người lễ ở sân đền; đèn lồng giấy; khói hương mềm |
+| baskethand-1 | #15 | bàn tay kiểm nút buộc quai giỏ |
+| NV098 rev 3, NV101 rev 3 | #16, #17 | tóc/dây sau tai; khung cận theo mắt thật |
+| closevar-1 | #19, P17 | khung cận lặp cùng người: xen cận chặt/cận rộng |
+| NV093 rev 2 | #20 | mi, mày mảnh |
+| lampdir-1 | #21 | ánh đuốc đêm chiếu một phía người |
+| flagtext-1 | #24 | chữ trên cờ không lật gương |
+| NV048 rev 2 | #25 | mắt mở to vẫn hạnh nhân |
+| deep_rev | (#6, #16, #17) | bản sửa mặt nhân vật tới cả cảnh dùng nhân vật theo dàn diễn đã phân giải |
+
+Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
+
+Ước tính dựng lại sau gói gom: ~650–700 / 1060 đoạn (máy 1: 138, máy 2: 116, máy 3: 117, máy 4: 135, máy 5: 142 trước khi thêm flagtext-1); phần lớn do closevar-1 (~295 đoạn) và lifecam-2 (~269 đoạn).
