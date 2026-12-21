@@ -27,7 +27,7 @@ CLI:
     python -m engine.battle_adapter --dry-run-all
 """
 # Tăng tay khi đổi cách dựng; tools/film_build.py dùng giá trị này trong băm checkpoint đoạn.
-RENDERER_VERSION = "battle-3"
+RENDERER_VERSION = "battle-4"
 
 import argparse
 import copy
@@ -537,20 +537,36 @@ def build_layout(ana, base, preset):
             groups.append(g)
             if g["area"][2] < 10:
                 near_busy.append((g["area"][0], g["area"][1]))
-    # quiet life: a few dugouts on the water or walkers on land
-    if level <= 1 and not any(g["unit"].startswith("boat_") or g["count"] > 3 for g in groups):
-        if water and water[1] - water[0] > 6:
-            zc = water[0] + min(10.0, (water[1] - water[0]) * 0.35)
-            groups.append(dict(id="amb_ghe", team="A", kit=CIVIL_KIT, unit="boat_dugout", count=2, rows=1,
-                               area=[_r(width * 0.18), _r(width * 0.62), _r(zc), _r(zc + 9)], facing=1, jitter=4))
-        else:
-            groups.append(dict(id="amb_dan", team="A", kit=CIVIL_KIT, unit="civilian", count=4, rows=1,
-                               area=[_r(width * 0.3), _r(width * 0.62), 18, 24], facing=1, jitter=3))
+    quiet = level <= 1 and not any(g["unit"].startswith("boat_") or g["count"] > 3 for g in groups)
     prefer = width * 0.55
     xs = [(g["area"][0] + g["area"][1]) / 2 for g in groups if g["team"] == "A" and not g["id"].startswith("amb")]
     if xs:
         prefer = sum(xs) / len(xs)
     x_set = _pick_set_x(width, near_busy, prefer)
+    # quiet life: a few dugouts on the water or walkers on land
+    if quiet:
+        boats = bool(water and water[1] - water[0] > 6)
+        if ana["staged"]:       # background life behind a staged set: spread thin, as before
+            if boats:
+                zc = water[0] + min(10.0, (water[1] - water[0]) * 0.35)
+                area = [_r(width * 0.18), _r(width * 0.62), _r(zc), _r(zc + 9)]
+            else:
+                area = [_r(width * 0.3), _r(width * 0.62), 18, 24]
+        else:                   # landscape: one readable cluster beside the set, so a wide shot has a subject
+            x0 = min(max(x_set + 5.0, 4.0), width - 30.0)
+            if boats:
+                zc = water[0] + min(4.0, (water[1] - water[0]) * 0.25)
+                area = [_r(x0), _r(x0 + 26.0), _r(zc), _r(zc + 4)]
+            else:
+                area = [_r(x0), _r(x0 + 14.0), 5.0, 8.5]
+        if boats:
+            groups.append(dict(id="amb_ghe", team="A", kit=CIVIL_KIT, unit="boat_dugout",
+                               count=2 if ana["staged"] else 3, rows=1, area=area, facing=1,
+                               jitter=4 if ana["staged"] else 1.5))
+        else:
+            groups.append(dict(id="amb_dan", team="A", kit=CIVIL_KIT, unit="civilian",
+                               count=4 if ana["staged"] else 5, rows=1, area=area, facing=1,
+                               jitter=3 if ana["staged"] else 1.2))
     z_set = 2.2
     spots["set"] = (x_set, z_set)
     if ana["staged"]:
@@ -779,9 +795,21 @@ class _Planner:
         self.amb = [g for g in layout["groups"] if g["id"].startswith(("amb_", "set_"))]
         self.combat = ana["level"] >= 3
         w = layout["width"]
-        xs = [layout["spots"]["set"][0]] if ana["staged"] else []
-        xs += [_group_center(g)[0] for g in self.army[:3]] + [w * 0.32, w * 0.5, w * 0.68]
-        self.vistas = xs
+        if ana["staged"] or self.combat:
+            xs = [layout["spots"]["set"][0]] if ana["staged"] else []
+            xs += [_group_center(g)[0] for g in self.army[:3]] + [w * 0.32, w * 0.5, w * 0.68]
+            self.vistas = [(x, 22.0, None) for x in xs]
+        else:
+            # landscape narration: look at something (life, troops, flags); one open vista for breath
+            vs = []
+            for g in self.amb + self.army[:3]:
+                x, z = _group_center(g)
+                vs.append((x, max(6.0, min(21.0, z + 2.0)), g["id"]))
+            for f in self.flags[:2]:
+                x, z = _group_center(self.groups[f])
+                vs.append((x, max(6.0, z + 3.0), None))
+            vs.append((w * 0.5, 22.0, None))
+            self.vistas = vs
         self.n = {}
         self.dir = 1
 
@@ -802,20 +830,37 @@ class _Planner:
             return sx, sz
         if kind == "high_set":
             return sx, sz + 6.0
-        return self.rot("vista", self.vistas), 22.0
+        v = self.rot("vista", self.vistas)
+        self._vgid = v[2] if v else None
+        return (v[0], v[1]) if v else None
+
+    def _follow(self, near):
+        """walkers drift: a shot aimed at an ambient group follows its middle member."""
+        g = getattr(self, "_vgid", None)
+        if near and g and g.startswith("amb_") and g in self.groups:
+            return g, self.groups[g]["count"] // 2
+        return None, None
 
     def shot(self, kind, t, subject=None, face=1, index=0):
         """(beat, ref) for a named shot kind."""
         d = self.flip()
-        if kind == "wide":
-            return _beat(t, "wide", zoom=0.82, pan=[-5 * d, 5 * d]), self.ref_for(kind)
-        if kind == "reveal":
-            return _beat(t, "reveal", zoom=0.9, pan=[-4 * d, 4 * d]), self.ref_for(kind)
+        if kind in ("wide", "reveal"):
+            ref = self.ref_for(kind)
+            near = bool(ref) and ref[1] < 22.0 and not self.ana["staged"] and not self.combat
+            # a vista aimed at people/flags frames them at a readable size; the open vista stays wide
+            zoom = (2.2 if kind == "wide" else 2.4) if near else (0.82 if kind == "wide" else 0.9)
+            g, gi = self._follow(near)
+            return _beat(t, kind, zoom=zoom, pan=[(-3 if near else -5) * d, (3 if near else 5) * d],
+                         group=g, index=gi), ref
         if kind == "high":
             return _beat(t, "high", pan=[-3 * d, 3 * d]), self.ref_for(kind)
         if kind == "vista_medium":
-            x, _ = self.ref_for(kind)
-            return _beat(t, "medium", zoom=1.45, height=8.5, anchor=0.6, pan=[-2.5 * d, 2.5 * d]), (x, 16.0)
+            x, z = self.ref_for(kind)
+            if z < 22.0 and not self.ana["staged"] and not self.combat:     # aimed at people/flags
+                g, gi = self._follow(True)
+                return _beat(t, "medium", zoom=2.6, height=4.5, anchor=0.62, pan=[-1.5 * d, 1.5 * d],
+                             group=g, index=gi), (x, z)
+            return _beat(t, "medium", zoom=1.45, height=8.5, anchor=0.6, pan=[-2.5 * d, 2.5 * d]), (x, min(z, 16.0))
         if kind == "estab_set":     # eye-level wide on the set, people small against the river
             return _beat(t, "wide", zoom=1.15, height=9.0, anchor=0.66, pan=[-3 * d, 3 * d],
                          cu={"s": 0.095, "eye": 0.55, "eye_h": 1.6, "push": 0.05}), self.ref_for(kind)
@@ -1078,7 +1123,7 @@ class _Planner:
             return ("set",)
         if kind in ("wide", "reveal", "high", "vista_medium"):
             i = self.n.get("vista", 0)
-            return ("vista", round(self.vistas[i % len(self.vistas)], 1)) if self.vistas else ("vista",)
+            return ("vista", round(self.vistas[i % len(self.vistas)][0], 1)) if self.vistas else ("vista",)
         return None
 
     def variant(self, kind, subj, idx, t, used):
