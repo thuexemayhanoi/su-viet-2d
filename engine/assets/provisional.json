@@ -141,5 +141,375 @@
     "BC23": {
       "noi_that": "nội thất nhà gỗ ước lệ nhìn ra sân và lũy; kwarg den=True|False|None (None: tự bật lúc dusk/night)"
     }
+  },
+  "DC09": {
+    "kind": "props",
+    "ten": "Đồ nội thất gỗ: án thư, sập, bàn, ghế, chiếu",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form an_thu|sap|ban|ghe|chieu|chieu_cuon; muc dan|kha|quy (độ sang: gỗ mộc → sơn then → sơn son, viền vàng); thoi_ky co|trung|muon (chân thẳng → chân quỳ → chân cong dạ cá); do_tren None|giay|tra|nen (đồ bày trên mặt, giấy để trắng); chieu=True trải chiếu trên sập; state broken = gãy chân, nghiêng / chiếu rách",
+    "phim": {
+      "P01": [
+        "P01-S11",
+        "T01-S02"
+      ],
+      "P02": [
+        "P02-S05"
+      ],
+      "P04": [
+        "P04-S01",
+        "P04-S04"
+      ],
+      "P05": [
+        "T07-S03",
+        "T07-S07"
+      ],
+      "P09": [
+        "P09-S04",
+        "P09-S05",
+        "P09-S06"
+      ],
+      "P10": [
+        "P10-S09"
+      ],
+      "P11": [
+        "P11-S01",
+        "P11-S04",
+        "P11-S09"
+      ],
+      "P14": [
+        "P14-S02",
+        "T22-S06"
+      ],
+      "P17": [
+        "P17-S10"
+      ],
+      "P21": [
+        "P21-S01",
+        "P21-S02"
+      ],
+      "P28": [
+        "P28-S02",
+        "P28-S11"
+      ],
+      "P29": [
+        "P29-S02",
+        "P29-S07"
+      ],
+      "P30": [
+        "P30-S02",
+        "P30-S08"
+      ],
+      "P31": [
+        "P31-S10"
+      ],
+      "P33": [
+        "P33-S02",
+        "P33-S06"
+      ],
+      "P34": [
+        "P34-S02",
+        "P34-S04",
+        "P34-S08",
+        "P34-S10",
+        "T54-S07"
+      ],
+      "P37": [
+        "P37-S02"
+      ],
+      "P38": [
+        "P38-S02",
+        "P38-S04",
+        "P38-S10"
+      ],
+      "P39": [
+        "P39-S05"
+      ],
+      "P41": [
+        "P41-S02",
+        "P41-S04"
+      ],
+      "P42": [
+        "P42-S02",
+        "P42-S05",
+        "P42-S09",
+        "P42-S11"
+      ],
+      "P43": [
+        "P43-S11"
+      ],
+      "P45": [
+        "P45-S11"
+      ],
+      "P48": [
+        "P48-S04"
+      ],
+      "P49": [
+        "P49-S02"
+      ],
+      "P50": [
+        "P50-S02",
+        "P50-S09",
+        "T81-S04"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_props.py (DC_MAP) mới gắn DC01–DC08; cần thêm từ khóa → DC09–DC13"
+  },
+  "DC10": {
+    "kind": "props",
+    "ten": "Bao lương thực (bao, mo, đống gạo thóc)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form bao|mo|nam|dong; vat_lieu coi|gai|vai; hat gao|thoc; n số bao cho form dong; state broken = bao rách vãi hạt; walk/run lắc khi khiêng, attack nén khi quăng",
+    "phim": {
+      "P02": [
+        "P02-S02",
+        "P02-S09",
+        "P02-S12"
+      ],
+      "P03": [
+        "P03-S02"
+      ],
+      "P17": [
+        "T28-S04"
+      ],
+      "P27": [
+        "T43-S02"
+      ],
+      "P28": [
+        "T45-S07"
+      ],
+      "P29": [
+        "T46-S01",
+        "T46-S04",
+        "T46-S05"
+      ],
+      "P30": [
+        "T48-S01"
+      ],
+      "P34": [
+        "T54-S05",
+        "T54-S06"
+      ],
+      "P38": [
+        "P38-S07"
+      ],
+      "P39": [
+        "T60-S02",
+        "T61-S02",
+        "T62-S02",
+        "T62-S03"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_props.py (DC_MAP) mới gắn DC01–DC08; cần thêm từ khóa → DC09–DC13"
+  },
+  "DC11": {
+    "kind": "props",
+    "ten": "Bia đá (để trơn, không chữ)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "dang tron|nhon|vuong; de khoi|rua|dat (bệ khối, bệ rùa ước lệ, cắm đất); mau xanh|xam|nau; cu=True rêu phong sứt mẻ; hoa_van=True viền khắc kép + mây/mặt trời trán bia, KHÔNG khắc chữ; state broken = gãy ngang nằm cạnh",
+    "phim": {
+      "P01": [
+        "T01-S06"
+      ],
+      "P22": [
+        "P22-S04",
+        "T35-S03"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_props.py (DC_MAP) mới gắn DC01–DC08; cần thêm từ khóa → DC09–DC13"
+  },
+  "DC12": {
+    "kind": "props",
+    "ten": "Đồ gốm: chum, vò, hũ, bình, ấm",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form chum|vo|hu|binh|am|nhom (nhóm 3 món); men dat|sanh|nau|ngoc|lam (đất nung, sành, men nâu, men ngọc, hoa lam); nap None|True|False; state broken = vỡ thủng, mảnh vỡ",
+    "phim": {
+      "P02": [
+        "P02-S01"
+      ],
+      "P27": [
+        "T43-S02"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_props.py (DC_MAP) mới gắn DC01–DC08; cần thêm từ khóa → DC09–DC13"
+  },
+  "DC13": {
+    "kind": "props",
+    "ten": "Nến / đèn nến",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "form nen|chan_nen|doi|cum; vat_lieu dong|go|gom (chân nến); mau_nen nga|do; glow=False tắt quầng; lửa chập chờn theo ph; state broken = nến tắt khói, state burning = lửa lớn",
+    "phim": {
+      "P28": [
+        "T44-S06"
+      ],
+      "P34": [
+        "T54-S07"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_props.py (DC_MAP) mới gắn DC01–DC08; cần thêm từ khóa → DC09–DC13"
+  },
+  "P46_CHI": {
+    "kind": "characters",
+    "ten": "Chị thợ may (P46, vai hư cấu)",
+    "needs_excel_id": true,
+    "fictional": true,
+    "licence": "code trong repo (bộ vẽ chung engine/assets/characters/_dan_thuong.py)",
+    "speaker": "Quân lính",
+    "cast_role": "P46_CHI",
+    "gioi": "nu",
+    "thoi_ky": "thế kỷ XVIII, Đàng Trong",
+    "giong_de_xuat": "Kim Thanh (nữ) theo tools/film_cast.py CAST_TABLE; binding/voice trong kịch bản vẫn PENDING, không dùng giọng MC",
+    "dung": "draw(ctx, kit, anim, ph, view='full'|'bust', expr, mouth, cam='mac_dinh'|None|vật, gio=None|bool, non=False); nữ ~30, búi tóc khăn vấn nâu, áo dài năm thân chàm, quần đen, chân trần; cầm mấy mảnh vải (cam='vai')",
+    "phim": {
+      "P46": [
+        "P46-S02",
+        "P46-S04",
+        "P46-S07",
+        "P46-S09"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_scene.py chỉ dựng Actor cho người nói mã NV###; lời có cast_role đang gắn speaker 'Quân lính' nên cần engine ánh xạ cast_role → engine/assets/characters/<cast_role>.py"
+  },
+  "P46_EM": {
+    "kind": "characters",
+    "ten": "Em thợ may (P46, vai hư cấu)",
+    "needs_excel_id": true,
+    "fictional": true,
+    "licence": "code trong repo (bộ vẽ chung engine/assets/characters/_dan_thuong.py)",
+    "speaker": "Quân lính",
+    "cast_role": "P46_EM",
+    "gioi": "nam",
+    "thoi_ky": "thế kỷ XVIII, Đàng Trong",
+    "giong_de_xuat": "Thái Sơn (nam) theo tools/film_cast.py CAST_TABLE; binding/voice trong kịch bản vẫn PENDING, không dùng giọng MC",
+    "dung": "draw(ctx, kit, anim, ph, view='full'|'bust', expr, mouth, cam='mac_dinh'|None|vật, gio=None|bool, non=False); thiếu niên ~16, khăn buộc trán chàm, áo cánh nâu đất, quần ngà; cầm túi tiền vải (cam='tui'); gioi='nu' cho bản nữ nếu chốt vai nữ",
+    "phim": {
+      "P46": [
+        "P46-S02",
+        "P46-S04",
+        "P46-S07",
+        "P46-S09"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_scene.py chỉ dựng Actor cho người nói mã NV###; lời có cast_role đang gắn speaker 'Quân lính' nên cần engine ánh xạ cast_role → engine/assets/characters/<cast_role>.py"
+  },
+  "P47_ME": {
+    "kind": "characters",
+    "ten": "Mẹ ở bến (P47, vai hư cấu)",
+    "needs_excel_id": true,
+    "fictional": true,
+    "licence": "code trong repo (bộ vẽ chung engine/assets/characters/_dan_thuong.py)",
+    "speaker": "Quân lính",
+    "cast_role": "P47_ME",
+    "gioi": "nu",
+    "thoi_ky": "thế kỷ XVIII, bến sông Gia Định",
+    "giong_de_xuat": "Thùy Dung (nữ) theo tools/film_cast.py CAST_TABLE; binding/voice trong kịch bản vẫn PENDING, không dùng giọng MC",
+    "dung": "draw(ctx, kit, anim, ph, view='full'|'bust', expr, mouth, cam='mac_dinh'|None|vật, gio=None|bool, non=False); nữ trung niên, khăn vấn nâu, áo dài nâu sẫm; cầm bó nan tre vá giỏ (cam='nan'), xách giỏ (gio=True), non=True đội nón lá",
+    "phim": {
+      "P47": [
+        "P47-S02",
+        "P47-S04",
+        "P47-S08",
+        "P47-S10"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_scene.py chỉ dựng Actor cho người nói mã NV###; lời có cast_role đang gắn speaker 'Quân lính' nên cần engine ánh xạ cast_role → engine/assets/characters/<cast_role>.py"
+  },
+  "P47_CON": {
+    "kind": "characters",
+    "ten": "Con ở bến (P47, vai hư cấu)",
+    "needs_excel_id": true,
+    "fictional": true,
+    "licence": "code trong repo (bộ vẽ chung engine/assets/characters/_dan_thuong.py)",
+    "speaker": "Quân lính",
+    "cast_role": "P47_CON",
+    "gioi": "nam",
+    "thoi_ky": "thế kỷ XVIII, bến sông Gia Định",
+    "giong_de_xuat": "Adam (nam) theo tools/film_cast.py CAST_TABLE; binding/voice trong kịch bản vẫn PENDING, không dùng giọng MC",
+    "dung": "draw(ctx, kit, anim, ph, view='full'|'bust', expr, mouth, cam='mac_dinh'|None|vật, gio=None|bool, non=False); bé trai ~11, đầu cạo để chỏm, áo cánh nâu nhạt, quần lửng; cầm gói hàng bọc lá (cam='goi')",
+    "phim": {
+      "P47": [
+        "P47-S02",
+        "P47-S04",
+        "P47-S08",
+        "P47-S10"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_scene.py chỉ dựng Actor cho người nói mã NV###; lời có cast_role đang gắn speaker 'Quân lính' nên cần engine ánh xạ cast_role → engine/assets/characters/<cast_role>.py"
+  },
+  "BAC_HA_CHA": {
+    "kind": "characters",
+    "ten": "Cha – nhà dân Bắc Hà (P48–P50, vai hư cấu)",
+    "needs_excel_id": true,
+    "fictional": true,
+    "licence": "code trong repo (bộ vẽ chung engine/assets/characters/_dan_thuong.py)",
+    "speaker": "Quân lính",
+    "cast_role": "BAC_HA_CHA",
+    "gioi": "nam",
+    "thoi_ky": "1788–1789, Bắc Hà",
+    "giong_de_xuat": "Đức Trí (nam) theo tools/film_cast.py CAST_TABLE; binding/voice trong kịch bản vẫn PENDING, không dùng giọng MC",
+    "dung": "draw(ctx, kit, anim, ph, view='full'|'bust', expr, mouth, cam='mac_dinh'|None|vật, gio=None|bool, non=False); cha ~50, khăn vấn đen, ria + râu cằm, áo giao lĩnh nâu, thắt lưng, dép cói; cầm tờ lịch giấy để trắng (cam='giay')",
+    "phim": {
+      "P48": [
+        "P48-S02",
+        "P48-S04",
+        "P48-S09",
+        "P48-S11"
+      ],
+      "P49": [
+        "P49-S02",
+        "P49-S08"
+      ],
+      "P50": [
+        "P50-S02",
+        "P50-S09",
+        "P50-S12"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_scene.py chỉ dựng Actor cho người nói mã NV###; lời có cast_role đang gắn speaker 'Quân lính' nên cần engine ánh xạ cast_role → engine/assets/characters/<cast_role>.py"
+  },
+  "BAC_HA_CON": {
+    "kind": "characters",
+    "ten": "Con – nhà dân Bắc Hà (P48–P50, vai hư cấu)",
+    "needs_excel_id": true,
+    "fictional": true,
+    "licence": "code trong repo (bộ vẽ chung engine/assets/characters/_dan_thuong.py)",
+    "speaker": "Quân lính",
+    "cast_role": "BAC_HA_CON",
+    "gioi": "nam",
+    "thoi_ky": "1788–1789, Bắc Hà",
+    "giong_de_xuat": "Quốc Tuấn (nam) theo tools/film_cast.py CAST_TABLE; binding/voice trong kịch bản vẫn PENDING, không dùng giọng MC",
+    "dung": "draw(ctx, kit, anim, ph, view='full'|'bust', expr, mouth, cam='mac_dinh'|None|vật, gio=None|bool, non=False); bé trai ~12, đầu cạo để chỏm, áo cánh chàm, quần ngà; cầm bút lông (cam='but')",
+    "phim": {
+      "P48": [
+        "P48-S02",
+        "P48-S04",
+        "P48-S09",
+        "P48-S11"
+      ],
+      "P49": [
+        "P49-S02",
+        "P49-S08"
+      ],
+      "P50": [
+        "P50-S02",
+        "P50-S09",
+        "P50-S12"
+      ]
+    },
+    "ghi_chu_engine": "engine/film_scene.py chỉ dựng Actor cho người nói mã NV###; lời có cast_role đang gắn speaker 'Quân lính' nên cần engine ánh xạ cast_role → engine/assets/characters/<cast_role>.py"
+  },
+  "_dan_thuong": {
+    "kind": "helper",
+    "ten": "Bộ vẽ chung dân thường (không phải tài sản)",
+    "dung": "engine/assets/characters/_dan_thuong.py: draw_role(ctx, CFG, ...); dùng cho 6 vai hư cấu và NV107 (bô lão Diên Hồng, đã vẽ lại)"
+  },
+  "_ky_tuong": {
+    "kind": "helper",
+    "ten": "Bộ vẽ chung tướng cưỡi ngựa (không phải tài sản)",
+    "dung": "engine/assets/characters/_ky_tuong.py: draw_mounted(ctx, CFG, ...); NV146 Lê Thạch và NV147 Lý Triện đã vẽ lại trên bộ này"
   }
 }

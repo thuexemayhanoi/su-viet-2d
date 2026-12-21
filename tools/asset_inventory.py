@@ -127,14 +127,14 @@ VISUAL_LEX = [
     (W("thẻ") + "|" + W("tấm thẻ"), "GFX_CARD", "graphic", "thẻ chữ trên màn hình (thẻ tên, thẻ sử liệu)"),
     (W("đèn") + "|" + W("đèn dầu") + "|" + W("ngọn đèn"), "DC07", "prop_new", ""),
     (W("đuốc") + "|" + W("bó đuốc"), "?duoc:đuốc", "prop_new", ""),
-    (W("nến"), "?nen:nến", "prop_new", ""),
+    (W("nến"), "DC13", "prop_new", ""),
     (W("lọng") + "|" + W("tán lọng"), "?long:lọng", "prop_new", ""),
     (W("lưới") + "|" + W("kéo vó") + "|" + W("cất vó"), "DC08", "prop_new", ""),
-    (W("bia") + "|" + W("bia đá") + "|" + W("văn bia"), "?bia:bia đá", "prop_new", ""),
-    (W("chum") + "|" + W("chiếc vò") + "|" + W("vò rượu") + "|" + W("vò nước") + "|" + W("hũ") + "|" + W("ấm trà") + "|" + W("ấm nước") + "|" + W("ấm đất"), "?gom:đồ gốm (chum, vò, ấm)", "prop_new", ""),
-    (W("án thư") + "|" + W("sập") + r"(?! xuống| đổ)" + "|" + W("trên bàn") + "|" + W("mặt bàn") + "|" + W("bàn viết") + "|" + W("bàn thờ") + "|" + W("chiếc bàn") + "|" + W("bàn gỗ") + "|" + W("ghế"), "?noi_that:đồ nội thất (án thư, sập)", "prop_new", ""),
-    (W("chiếu cói") + "|" + W("manh chiếu"), "?chieu:chiếu cói", "prop_new", ""),
-    (W("lương thực") + "|" + W("bao gạo") + "|" + W("thóc"), "?luong:bao lương thực", "prop_new", ""),
+    (W("bia") + "|" + W("bia đá") + "|" + W("văn bia"), "DC11", "prop_new", ""),
+    (W("chum") + "|" + W("chiếc vò") + "|" + W("vò rượu") + "|" + W("vò nước") + "|" + W("hũ") + "|" + W("ấm trà") + "|" + W("ấm nước") + "|" + W("ấm đất"), "DC12", "prop_new", ""),
+    (W("án thư") + "|" + W("sập") + r"(?! xuống| đổ)" + "|" + W("trên bàn") + "|" + W("mặt bàn") + "|" + W("bàn viết") + "|" + W("bàn thờ") + "|" + W("chiếc bàn") + "|" + W("bàn gỗ") + "|" + W("ghế"), "DC09", "prop_new", ""),
+    (W("chiếu cói") + "|" + W("manh chiếu"), "DC09", "prop_new", "form='chieu'"),
+    (W("lương thực") + "|" + W("bao gạo") + "|" + W("thóc"), "DC10", "prop_new", ""),
     # bản đồ / đồ họa
     (W("bản đồ") + "|" + W("sơ đồ"), "MAP", "map", ""),
     (W("dòng thời gian") + "|" + W("trục năm") + "|" + W("mốc năm") + "|" + W("trục thời gian"), "GFX_TIMELINE", "graphic", ""),
@@ -684,8 +684,22 @@ def evaluate(bible, needs, meta, do_render=True, png=False):
                       "partial": "gần đúng bằng engine/audio.py; nên thêm synth riêng",
                       "no": "thiếu: viết synth mới (CPU) hoặc mẫu CC0 có ghi nguồn"}[n.sound_cap]
         elif typ == "fictional_role":
-            exists, check_ok = "no", "n/a"
-            action = "chờ chốt nhân vật và giọng vai (binding PENDING); không dùng giọng MC"
+            pv = bible.prov.get(iid)
+            path = os.path.join(ROOT, "engine", "assets", "characters", f"{iid}.py")
+            if pv and os.path.exists(path):
+                exists = "yes (mã tạm, hình)"
+                if do_render:
+                    if iid not in rendered:
+                        pp = os.path.join(PREV_DIR, f"{iid}.png") if png else None
+                        rendered[iid] = smoke(bible, "characters", iid, pp)
+                    rok, ms, err = rendered[iid]
+                    check_ok = "yes" if rok and (ms or 0) <= 50 else "no"
+                    detail = f"dựng thử {ms:.0f} ms/lần vẽ" if rok else f"dựng thử LỖI: {err}"
+                action = ("hình vai đã có (mã tạm = cast_role); engine cần gắn cast_role → Actor; "
+                          "giọng vai vẫn chờ chốt (binding PENDING), không dùng giọng MC")
+            else:
+                exists, check_ok = "no", "n/a"
+                action = "chờ chốt nhân vật và giọng vai (binding PENDING); không dùng giọng MC"
         notes = sorted(n.notes)
         period_note = " | ".join(dict.fromkeys(period + [x for x in notes if x]))
         rows.append({
