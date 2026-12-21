@@ -34,6 +34,10 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 
 | 24 | P10 S05__T18-S05 ~990 s | Chữ "南漢" trên cờ quân Nam Hán lật gương khi người cầm cờ quay trái (lỗi chung mọi kit có chữ trên cờ) | Lật lại chữ quanh tâm lá cờ khi hình lật ngang | phiên chính |
 | 25 | P10 ~300 s | NV048 Dương Đình Nghệ cận, nét mặt sợ: mắt tròn viền đậm như kính | Giới hạn độ mở mắt, mí mảnh | phiên chính |
+| 26 | P20 (lời dẫn cảnh sông) | ~12/43 khung chỉ có thuyền xa, gần cùng bố cục | bank1 thêm người trên bến; cân nhắc xoay vòng khung sông | máy 2 |
+| 27 | P20 ~50:00 | Khung chèn chồng tấm ván trơ | Như baskethand: tay/động tác cho khung chèn đồ gỗ | máy 2 |
+| 28 | P34 ~1120 s, ~1140 s | Cận tướng Lã Nghị (nón chóp, giáp xanh): mày + mắt dính dải đen như kính | Sửa mắt/mày tài sản | máy 4 |
+| 29 | P28-S02 ~180 s | Phòng trong nhà trống người dù nhãn "Cảnh tái dựng · lời thoại hư cấu" | Kiểm khung nội cảnh lời dẫn | máy 3 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
