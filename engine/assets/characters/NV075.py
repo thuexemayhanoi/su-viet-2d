@@ -4,6 +4,13 @@ Quân phục K14 (áo đỏ, viền vàng, mũ đồng). Ánh sáng chính từ 
 import math
 from engine.rig import pose, _seg, _poly, _circle, _pt, _weapon, OUTLINE, hex2rgb, shade, mix
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV075", "ten": "Lý Kế Nguyên", "height": 1.0}
 
 TAU = math.tau
@@ -234,7 +241,7 @@ def _draw_full(ctx, kit, anim, ph, expr, vis, cloth, trim, skin):
               (0.15, 0.10, 0.07), lw=1)
 
     hB, aB = _arm_hand(ctx, sh, p["armB"], shade(cloth, 0.8), skin)
-    _weapon(ctx, "spear", hB, aB, kit, 0.0, ph)
+    _weapon_if(ctx, "spear", hB, aB, kit, 0.0, ph)
     leg(p["legB"], shade(pants, 0.8))
     _poly(ctx, [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
                 (sh[0] + 9 * n[0], sh[1] + 9 * n[1]), (sh[0] - 9 * n[0], sh[1] - 9 * n[1])], cloth)
@@ -266,7 +273,7 @@ def _draw_full(ctx, kit, anim, ph, expr, vis, cloth, trim, skin):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ Lý Kế Nguyên.
     view="full": toàn thân, gốc chạm đất, quay mặt phải, 100 đơn vị = 1,8 m.
     anim: idle | walk | run | attack | die | dead ; ph: pha 0..1.
@@ -285,3 +292,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _draw_full(ctx, kit, anim, ph % 1.0, expr, vis, cloth, trim, skin)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

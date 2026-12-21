@@ -5,6 +5,13 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, _helmet, _weapon,
                         hex2rgb, shade, mix, OUTLINE, pose)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV101", "ten": "Nguyễn Khoái", "height": 1.0}
 
 TAU = math.tau
@@ -178,7 +185,7 @@ def _figure(ctx, kit, p, expr, mouth, armed=True, seated=False, beard=False):
     _seg(ctx, (hip[0] - 14, hip[1] + 38), (hip[0] - 36, hip[1] + 30), 2, trim, outline=False)
     eB, hB, aB = arm(p["armB"], shade(cloth, 0.74))
     if armed:
-        _weapon(ctx, "glaive", hB, aB, kit)
+        _weapon_if(ctx, "glaive", hB, aB, kit)
     leg(p["legB"], shade(pants, 0.80))
     n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
     torso = [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
@@ -323,7 +330,7 @@ def _draw_bust(ctx, kit, ph, expr, mouth):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     kit = {**_KIT_DEFAULT, **(kit or {})}
     if expr not in _EXPRS:
         expr = "neutral"
@@ -350,3 +357,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         _figure(ctx, kit, p, expr, mouth, armed=True, seated=True, beard=True)
         ctx.restore()
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

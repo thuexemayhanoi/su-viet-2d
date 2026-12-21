@@ -7,6 +7,13 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, pose, _helmet, _weapon)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV095", "ten": "Trần Quốc Toản", "height": 0.9}
 
 TAU = math.tau
@@ -227,7 +234,7 @@ def _rider(ctx, kit, anim, ph, expr, mouth):
 
     hB, aB = _arm(ctx, sh, p["armB"], shade(cloth, 0.8), skin)
     if anim == "attack":
-        _weapon(ctx, "spear", hB, aB, kit, 0, ph)
+        _weapon_if(ctx, "spear", hB, aB, kit, 0, ph)
     knee = (hip[0] + 20, hip[1] + 2)
     _seg(ctx, hip, knee, 10, shade(pants, 0.85))
     _seg(ctx, knee, (knee[0] + 4, knee[1] + 20), 8, shade(pants, 0.8))
@@ -244,7 +251,7 @@ def _rider(ctx, kit, anim, ph, expr, mouth):
     _face(ctx, head[0], head[1], 9.5, kit, expr, mouth)
     _helmet(ctx, kit.get("mu", "conical_bronze"), head[0], head[1] - 6, kit)
     hF, aF = _arm(ctx, sh, p["armF"], cloth, skin)
-    _weapon(ctx, "spear", hF, aF, kit, p["flash"], ph)
+    _weapon_if(ctx, "spear", hF, aF, kit, p["flash"], ph)
     kf = (hip[0] + 24, hip[1] + 20)
     _seg(ctx, hip, kf, 10, pants)
     _seg(ctx, kf, (kf[0] - 2, kf[1] + 16), 8, pants)
@@ -296,7 +303,7 @@ def _bust(ctx, kit, expr, mouth, ph):
 
 
 # ---------------------------------------------------------------- vẽ chính
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     if view == "bust":
         _bust(ctx, kit, expr, mouth, ph)
         return
@@ -316,3 +323,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     _rider(ctx, kit, ranim, ph, expr, mouth)
     ctx.restore()
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

@@ -8,6 +8,8 @@ import math
 from engine.rig import (draw_human, pose, _seg, _poly, _circle, _pt,
                         hex2rgb, shade, mix, OUTLINE)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV067", "ten": "Tôn Toàn Hưng", "height": 1.0, "mau": "#212F3D"}
 
 TAU = math.tau
@@ -218,7 +220,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
                0.28)
     ctx.restore()
 
-    draw_human(ctx, kit, "general", anim, ph, 1.0, cape=False, beard=False)
+    draw_human(ctx, kit, ("general" if _ARMED[0] else "civilian"), anim, ph, 1.0, cape=False, beard=False)
 
     ctx.save()
     if p["rot"]:
@@ -293,7 +295,7 @@ def _bust(ctx, kit, expr, mouth):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ Tôn Toàn Hưng.
     view="full": toàn thân, gốc chạm đất. anim: idle|walk|run|attack|die|dead.
     view="bust": cận cảnh nửa người, gốc giữa ngực, đầu cao ~60 đơn vị.
@@ -307,3 +309,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _full(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

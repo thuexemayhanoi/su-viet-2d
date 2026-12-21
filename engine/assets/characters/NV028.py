@@ -5,6 +5,8 @@ Nguồn sáng: phía trên bên trái. Mặt tối đổ về phải. Dải đai
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, draw_human
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV028", "ten": "Triệu Túc", "height": 1.0}
 
 TAU = math.tau
@@ -232,7 +234,7 @@ def _bust(ctx, kit, expr, mouth):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view=full: toàn thân cưỡi ngựa (100 = 1,8 m). view=bust: cận cảnh nửa người."""
     kit = kit or {}
     ctx.save()
@@ -244,7 +246,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
     if anim in ("die", "dead"):
         _shadow(ctx, 8, 3, 80, 7, 0.25)
-        draw_human(ctx, kit, "spear", anim, ph, 1.0)
+        draw_human(ctx, kit, ("spear" if _ARMED[0] else "civilian"), anim, ph, 1.0)
         p = pose(anim, ph, "thrust")
         hip, sh, head = _geom(p, False)
         ctx.translate(-10, 0)
@@ -260,10 +262,19 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     bob = _horse(ctx, kit, run, ph)
     ratk = "attack" if anim == "attack" else "idle"
     ctx.translate(-4, -70 - bob)
-    draw_human(ctx, kit, "spear", ratk, ph, 1.0, seated=True)
+    draw_human(ctx, kit, ("spear" if _ARMED[0] else "civilian"), ratk, ph, 1.0, seated=True)
     p = pose(ratk, ph, "thrust")
     hip, sh, head = _geom(p, True)
     _sash(ctx, sh, hip, kit)
     ctx.translate(head[0], head[1])
     _head(ctx, skin, trim, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

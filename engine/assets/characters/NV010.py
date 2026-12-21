@@ -7,6 +7,13 @@ Chỉ dùng math, cairo và các hàm tiện ích của engine.rig (không đọ
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, _weapon
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV010", "ten": "Thi Sách", "height": 1.0}
 
 TAU = math.tau
@@ -163,7 +170,7 @@ def _full(ctx, kit, anim, ph, expr, mouth, cloth, armor, trim, skin):
         return h, a[0] + a[1]
 
     hB, aB = arm(p["armB"], shade(cloth, 0.8))
-    _weapon(ctx, "saber", hB, aB, kit, p["flash"], ph)      # kiếm ở tay sau
+    _weapon_if(ctx, "saber", hB, aB, kit, p["flash"], ph)      # kiếm ở tay sau
     leg(p["legB"], shade(pants, 0.85))
     n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
     torso = [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
@@ -210,7 +217,7 @@ def _bust(ctx, kit, expr, mouth, cloth, armor, trim, skin):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     if expr not in EXPRS:
         expr = "neutral"
     if mouth not in MOUTHS:
@@ -228,3 +235,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
             anim = "idle"
         _full(ctx, kit, anim, ph, expr, mouth, cloth, armor, trim, skin)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

@@ -8,6 +8,13 @@ import cairo
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, pose, _weapon, _helmet)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV098", "ten": "Phạm Ngũ Lão", "height": 1.0}
 
 TAU = math.tau
@@ -234,7 +241,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     _headgear(ctx, kit, hd[0], hd[1], 10.5)
     hF, aF = arm(p["armF"], cloth)
     if not dead:
-        _weapon(ctx, "spear", hF, aF, kit, p["flash"], ph)
+        _weapon_if(ctx, "spear", hF, aF, kit, p["flash"], ph)
     ctx.restore()
 
 
@@ -270,7 +277,7 @@ def _bust(ctx, kit, ph, expr, mouth):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân. anim: idle | walk | run | attack | die | dead.
     view="bust": cận cảnh. expr: neutral | angry | determined | sad | shout | smile | fear.
     mouth: X (m,b,p) | A (a,ă,â) | E (e,ê) | I (i,y) | O (o,ô,ơ) | U (u,ư) | F (ph,v)."""
@@ -283,3 +290,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
             _full(ctx, kit, anim, ph, expr, mouth)
     finally:
         ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

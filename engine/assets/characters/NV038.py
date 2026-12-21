@@ -7,6 +7,13 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade,
                         OUTLINE, pose, _weapon)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV038", "ten": "Phùng Hải", "height": 1.0}
 
 TAU = math.tau
@@ -160,7 +167,7 @@ def _bust_body(ctx, cloth, armor, trim, skin, expr, mouth, ph):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     kit = kit or {}
     bust = view == "bust"
     if expr not in CORNER:
@@ -228,7 +235,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
 
     leg(p["legB"], shade(pants, 0.85))
     hB, aB = arm(p["armB"], shade(cloth, 0.72), 9)
-    _weapon(ctx, "spear", hB, aB, kit, p["flash"], ph)
+    _weapon_if(ctx, "spear", hB, aB, kit, p["flash"], ph)
 
     torso = [P(hip, -12), P(hip, 12), P(mid, 15), P(sh, 16), P(sh, -15)]
     _poly(ctx, torso, cloth, lw=2.2)
@@ -250,3 +257,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
 
     arm(p["armF"], cloth, 8.5)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

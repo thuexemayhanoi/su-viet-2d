@@ -8,6 +8,8 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
                         draw_human, draw_horse, pose)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 TAU = math.tau
 META = {"id": "NV069", "ten": "Trần Khâm Tộ", "height": 1.0}
 
@@ -229,7 +231,7 @@ def _bust_body(ctx, kit):
     _seg(ctx, (66, -20), (44, -32), 4, trim)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     v = (mouth or "X").upper()
     if v not in VISEMES:
         v = "X"
@@ -247,7 +249,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         # ngã ngựa: thân do rig vẽ đổ; đầu neo vào cùng hệ xoay (translate -10, rotate, cổ y -92)
         p = pose(anim, ph)
         _shadow(ctx, cx=-10.0, rx=70.0)
-        draw_human(ctx, kit, "spear", anim, ph, 1.0, cape=True, beard=True)
+        draw_human(ctx, kit, ("spear" if _ARMED[0] else "civilian"), anim, ph, 1.0, cape=True, beard=True)
         ctx.translate(-10, 0)
         ctx.rotate(math.radians(p["rot"]))
         ctx.translate(0, -92)
@@ -268,3 +270,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         ctx.scale(K_FULL, K_FULL)
         _head(ctx, kit, expr, v)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

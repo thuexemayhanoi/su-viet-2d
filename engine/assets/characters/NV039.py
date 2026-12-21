@@ -4,6 +4,8 @@ Nguồn sáng chính từ trên-trái (buổi sáng). Khuôn mặt: mắt, lông
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, draw_human, draw_horse
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV039", "ten": "Phùng An", "height": 0.85}
 
 TAU = math.tau
@@ -251,7 +253,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
         _shadow(ctx, 0, 0, 80, 9)
         ctx.save()
         ctx.scale(META["height"], META["height"])
-        draw_human(ctx, kit, "sword_shield", anim, ph, 1.0)
+        draw_human(ctx, kit, ("sword_shield" if _ARMED[0] else "civilian"), anim, ph, 1.0)
         p = pose(anim, ph, "slash")
         hip = (0, -50 - p["bob"])
         sh = _pt(hip, 180 + p["lean"], 30)
@@ -309,7 +311,7 @@ def _bust(ctx, kit, expr, mouth, ph):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân, gốc ở điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
     view="bust": cận cảnh nửa người, gốc ở giữa ngực, đầu cao khoảng 60 đơn vị.
     expr: neutral | angry | determined | sad | shout | smile | fear
@@ -323,3 +325,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         _bust(ctx, kit, expr, mouth, ph)
     else:
         _full(ctx, kit, anim, ph, expr, mouth)
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

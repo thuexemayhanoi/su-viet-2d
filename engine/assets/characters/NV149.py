@@ -7,6 +7,13 @@ view="bust": cận cảnh nửa người, gốc giữa ngực (vẽ ở tỉ l�
 import math
 from engine.rig import pose, _weapon, _helmet, _pt, hex2rgb, shade, mix, OUTLINE
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV149", "ten": "Lưu Nhân Chú", "height": 1.0, "bust_room": 100}
 
 TAU = math.tau
@@ -228,7 +235,7 @@ def _rider(ctx, kit, anim, ph, expr, mouth, ol):
         _limb(ctx, hip, k, 9, col, ol); _limb(ctx, k, f, 8, col, ol)
     eB = _pt(sh, p["armB"][0], 15); hB = _pt(eB, p["armB"][0] + p["armB"][1], 15)
     _limb(ctx, sh, eB, 7, shade(cloth, 0.8), ol); _limb(ctx, eB, hB, 6, shade(cloth, 0.8), ol)
-    _weapon(ctx, "saber", hB, p["armB"][0] + p["armB"][1], kit, 0, ph)
+    _weapon_if(ctx, "saber", hB, p["armB"][0] + p["armB"][1], kit, 0, ph)
     _torso(ctx, hip, sh, 11, 9, kit, ol)
     _circle(ctx, head[0], head[1], R, skin, ol)
     hx, hy = head[0], head[1] - HELMET_LIFT * R
@@ -317,7 +324,7 @@ def _bust(ctx, kit, expr, mouth, ph):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ NV149. Xem mô tả trong docstring đầu module."""
     if expr not in EXPR:
         expr = "neutral"
@@ -340,3 +347,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _rider(ctx, kit, "attack" if anim == "attack" else run_anim, ph, expr, mouth, ol)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

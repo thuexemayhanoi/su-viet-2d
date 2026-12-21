@@ -6,6 +6,13 @@ import cairo
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, pose, _weapon)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 TAU = math.tau
 META = {"id": "NV143", "ten": "Nguyễn Xí", "height": 1.0}
 
@@ -231,7 +238,7 @@ def _rider(ctx, kit, anim, ph, expr, mouth, bob):
     _seg(ctx, hip, kn, 11, pants); _seg(ctx, kn, ft, 10, pants)
     _seg(ctx, (ft[0] - 3, ft[1] + 4), (ft[0] + 8, ft[1] + 4), 4, (0.30, 0.22, 0.12), outline=False)
     hB, aB = arm(p["armB"], shade(cloth, 0.8))
-    _weapon(ctx, "glaive", hB, aB, kit, 0, ph)  # đao theo tay vung
+    _weapon_if(ctx, "glaive", hB, aB, kit, 0, ph)  # đao theo tay vung
     torso = [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
              (sh[0] + 10 * n[0], sh[1] + 10 * n[1]), (sh[0] - 10 * n[0], sh[1] - 10 * n[1])]
     _poly(ctx, torso, cloth)
@@ -266,7 +273,7 @@ def _bust(ctx, kit, ph, expr, mouth):
     _head(ctx, kit, 0, -54 - bob, 30, skin, expr, mouth)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân trên ngựa, gốc ở điểm chạm đất, quay mặt sang phải.
        view="bust": cận cảnh nửa người, gốc ở giữa ngực."""
     if expr not in EXPR:
@@ -288,3 +295,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     _horse(ctx, kit, hanim, ph, bob)
     _rider(ctx, kit, anim, ph, expr, mouth, bob)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

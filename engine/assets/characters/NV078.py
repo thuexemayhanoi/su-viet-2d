@@ -9,6 +9,13 @@ Hệ tọa độ bust: gốc ở giữa ngực, đầu cao khoảng 60 đơn v�
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, _weapon
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV078", "ten": "Thân Cảnh Phúc", "height": 1.0}
 
 TAU = math.tau
@@ -202,7 +209,7 @@ def _draw_full(ctx, kit, anim, ph, expr, mouth):
         return h, a[0] + a[1]
 
     hB, aB = arm(p["armB"], shade(ROBE, 0.72))
-    _weapon(ctx, "saber", hB, aB, kit, 0.0, ph)
+    _weapon_if(ctx, "saber", hB, aB, kit, 0.0, ph)
     leg(p["legB"], shade(PANTS, 0.8))
     torso = _robe_torso_full(hip, sh, lean)
     _poly(ctx, torso, ROBE)
@@ -257,7 +264,7 @@ def _draw_bust(ctx, kit, ph, expr, mouth):
     _head(ctx, head[0], head[1], R, expr, mouth, skin)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ NV078.
 
     view="full": toàn thân, gốc tại điểm chạm đất, quay mặt sang phải.
@@ -277,3 +284,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _draw_full(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

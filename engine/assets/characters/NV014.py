@@ -7,6 +7,13 @@ Nguồn sáng: trên bên trái. Chỉ dùng math và engine.rig. Không đọc 
 import math
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, _weapon
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV014", "ten": "Lưu Long", "height": 1.0}
 
 TAU = math.tau
@@ -227,7 +234,7 @@ def _draw_full(ctx, kit, anim, ph, expr, mouth, C):
 
     eB, hB, aB = _arm(ctx, sh, p["armB"], shade(cloth, 0.7), C["skin"])
     _circle(ctx, hB[0], hB[1], 3.2, C["skin"], lw=1)
-    _weapon(ctx, "halberd", hB, aB, kit, 0.0, ph)
+    _weapon_if(ctx, "halberd", hB, aB, kit, 0.0, ph)
     leg(p["legB"], shade(pants, 0.7))
 
     n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
@@ -294,7 +301,7 @@ def _draw_bust(ctx, kit, expr, mouth, C):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ Lưu Long. Xem mô tả ở đầu module."""
     if expr not in BROW:
         expr = "neutral"
@@ -307,3 +314,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _draw_full(ctx, kit, anim, ph, expr, mouth, C)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

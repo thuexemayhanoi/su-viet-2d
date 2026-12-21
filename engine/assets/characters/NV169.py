@@ -7,6 +7,8 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, draw_human, pose)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV169", "ten": "Võ Văn Dũng", "height": 1.0}
 
 TAU = math.tau
@@ -197,7 +199,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     ctx.fill()
     _poly(ctx, [(-78, 0), (78, 0), (78, 7), (-78, 7)], WOOD, lw=1.5)
     _seg(ctx, (-78, 2.5), (78, 2.5), 1.0, (0.55, 0.40, 0.25), outline=False)
-    draw_human(ctx, kit, "spear", anim, ph, 1.0, beard=False)
+    draw_human(ctx, kit, ("spear" if _ARMED[0] else "civilian"), anim, ph, 1.0, beard=False)
     bob = p["bob"]
     hip = (0, -28) if p["sit"] else (0, -50 - bob)
     lean = p["lean"]
@@ -297,7 +299,7 @@ def _bust(ctx, kit, expr, mouth, ph):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     k2 = dict(DEFAULT_KIT)
     if kit:
         k2.update(kit)
@@ -312,3 +314,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _full(ctx, k2, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

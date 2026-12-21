@@ -9,6 +9,13 @@ import math
 from engine.rig import (pose, _seg, _poly, _circle, _pt, _helmet, _weapon,
                         hex2rgb, shade, mix)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV141", "ten": "Lê Ngân", "height": 1.0}
 
 TAU = math.tau
@@ -223,7 +230,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
                     (hip[0] - 36, hip[1] + 34), (hip[0] - 30, hip[1] + 10)], shade(HOUSE, 0.85), lw=1.5)
         _seg(ctx, (hip[0] - 36, hip[1] + 33), (hip[0] - 14, hip[1] + 39), 1.8, trim, outline=False)
     hB, aB = arm(p["armB"])
-    _weapon(ctx, "spear", hB, aB, kit, p["flash"], ph)
+    _weapon_if(ctx, "spear", hB, aB, kit, p["flash"], ph)
     leg(p["legB"])
     n = (math.cos(math.radians(lean)), math.sin(math.radians(lean)))
     torso = [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
@@ -278,7 +285,7 @@ def _bust(ctx, kit, ph, expr, mouth, anim):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ Lê Ngân. kit: dict quân phục K22; anim: idle|walk|run|attack|die|dead;
     view: full|bust; expr: neutral|angry|determined|sad|shout|smile|fear;
     mouth: X|A|E|I|O|U|F (khẩu hình tiếng Việt)."""
@@ -296,3 +303,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
             anim = "idle"
         _full(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

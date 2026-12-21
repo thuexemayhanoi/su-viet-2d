@@ -6,6 +6,13 @@ import math
 import cairo
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV093", "ten": "Trần Quang Khải", "height": 1.0}
 TAU = math.tau
 ROBE = hex2rgb("#943126")
@@ -220,7 +227,7 @@ def _draw_full(ctx, kit, anim, ph, expr, mouth):
     hB, aB = arm(p["armB"], shade(ROBE, 0.68))
     if anim == "attack":
         from engine.rig import _weapon
-        _weapon(ctx, "sword", hB, aB, kit, 0, ph)
+        _weapon_if(ctx, "sword", hB, aB, kit, 0, ph)
     kB = leg(p["legB"], shade(pants, 0.8))
     kF = _pt(hip, p["legF"][0], 25)
     sway = (3 if anim == "walk" else 6 if anim == "run" else 1) * math.sin(TAU * ph + 1.2)
@@ -307,7 +314,7 @@ def _draw_bust(ctx, kit, ph, expr, mouth):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân, gốc ở điểm chạm đất, quay phải, 100 = 1,8 m.
        view="bust": nửa người, gốc giữa ngực, đầu cao ~60 đơn vị."""
     kit = kit or {}
@@ -319,3 +326,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _draw_full(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

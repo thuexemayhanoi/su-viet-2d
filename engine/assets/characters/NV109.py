@@ -5,6 +5,13 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
                         pose, _weapon)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV109", "ten": "A Truật", "height": 1.0}
 TAU = math.tau
 HAIR = (0.07, 0.05, 0.04)
@@ -227,7 +234,7 @@ def _full(ctx, K, anim, ph, expr, mouth):
     _fur_hat(ctx, hx, hy, 9.5)
     hF, aF = arm(p["armF"], cloth)
     if not lying:
-        _weapon(ctx, "bow", hF, aF, K)
+        _weapon_if(ctx, "bow", hF, aF, K)
     ctx.restore()
     if lying:
         # cung rơi bên cạnh người, nằm trên đất
@@ -268,7 +275,7 @@ def _bust(ctx, K, ph, expr, mouth):
     _fur_hat(ctx, hx, hy, R)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view=full: toàn thân, gốc chạm đất, 100 đơn vị = 1,8 m.
     view=bust: cận cảnh, gốc giữa ngực, đầu cao ~64 đơn vị."""
     K = kit or {}
@@ -276,3 +283,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         _bust(ctx, K, ph, expr, mouth)
     else:
         _full(ctx, K, anim, ph, expr, mouth)
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

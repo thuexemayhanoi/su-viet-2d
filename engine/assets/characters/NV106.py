@@ -4,6 +4,13 @@
 import math
 from engine.rig import _seg, _poly, _pt, _weapon, pose, hex2rgb, shade, mix, OUTLINE
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV106", "ten": "Triệu Trung", "height": 1.0}
 
 TAU = math.tau
@@ -271,7 +278,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     head = _pt(sh, 180 + lean, 13)
     eB, hB, aB = _arm(ctx, sh, p["armB"], ROBE, skin, 9)
     if not dead:
-        _weapon(ctx, "sword", hB, aB, kit, 0, ph)
+        _weapon_if(ctx, "sword", hB, aB, kit, 0, ph)
     if mounted:
         knee = (hip[0] + 22, hip[1] + 20)
         _leg(ctx, hip, knee, (knee[0] + 2, knee[1] + 22), shade(ROBE, 0.5))
@@ -311,7 +318,7 @@ def _bust(ctx, kit, expr, mouth):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân, cưỡi ngựa; view="bust": cận cảnh.
     expr: neutral|angry|determined|sad|shout|smile|fear; mouth: X|A|E|I|O|U|F."""
     ctx.save()
@@ -320,3 +327,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _full(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

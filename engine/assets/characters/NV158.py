@@ -6,6 +6,13 @@ import engine.rig as _rig
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
                         pose, _weapon, _shield, draw_horse)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV158", "ten": "Thôi Tụ", "height": 1.0,
         "mau": "#78281F", "phe": "Minh", "vu_khi": "Kiếm"}
 
@@ -297,7 +304,7 @@ def _rider_figure(ctx, kit, p, hip, seated, expr, mouth, ph):
               (0.15, 0.10, 0.07), lw=1)
 
     hB, aB = _limb(ctx, sh, p["armB"], shade(cloth, 0.8))
-    _weapon(ctx, "saber", hB, aB, kit, 0.0, ph)
+    _weapon_if(ctx, "saber", hB, aB, kit, 0.0, ph)
     leg(p["legB"], shade(pants, 0.85))
     torso = [(hip[0] - 11 * n[0], hip[1] - 11 * n[1]), (hip[0] + 11 * n[0], hip[1] + 11 * n[1]),
              (sh[0] + 9 * n[0], sh[1] + 9 * n[1]), (sh[0] - 9 * n[0], sh[1] - 9 * n[1])]
@@ -354,7 +361,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
 
 
 # ---------------------------------------------------------------- điểm vào
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân; view="bust": cận cảnh, gốc giữa ngực."""
     if expr not in EXPR:
         expr = "neutral"
@@ -369,3 +376,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
             _full(ctx, kit, anim, ph, expr, mouth)
     finally:
         ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

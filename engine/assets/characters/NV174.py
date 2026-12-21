@@ -5,6 +5,13 @@ import math
 import cairo
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, _weapon, pose, OUTLINE
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV174", "ten": "Đô đốc Tuyết", "height": 1.0}
 
 TAU = math.tau
@@ -230,7 +237,7 @@ def _full(ctx, C, anim, ph, expr, vis):
     _ell(ctx, hip[0] + 14, 2, 22, 5, (0.05, 0.03, 0.02), 0.18)
     leg(p["legB"], shade(TROUSER, 0.8))
     hB, aB = arm(p["armB"], shade(C["ao"], 0.8))
-    _weapon(ctx, "glaive", hB, aB, kit, p["flash"], ph)
+    _weapon_if(ctx, "glaive", hB, aB, kit, p["flash"], ph)
 
     _poly(ctx, [(hip[0] - 13, hip[1] - 2), (hip[0] + 13, hip[1] - 2),
                 (hip[0] + 16, hip[1] + 18), (hip[0] - 16, hip[1] + 18)], C["robe"], lw=1.5)
@@ -279,7 +286,7 @@ def _bust(ctx, C, expr, vis):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     kit = kit or {}
     C = _palette(kit)
     ph = ph % 1.0
@@ -298,3 +305,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         ctx.set_source_rgba(0.05, 0.03, 0.02, 0.22)
         ctx.fill()
     _full(ctx, C, anim, ph, expr, vis)
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

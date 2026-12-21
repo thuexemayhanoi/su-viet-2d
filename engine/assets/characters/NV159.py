@@ -10,6 +10,8 @@ import math
 from engine.rig import (_seg, _poly, _circle, hex2rgb, shade, mix,
                         pose, draw_human, draw_horse, _helmet)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 TAU = math.tau
 META = {"id": "NV159", "ten": "Phương Chính", "height": 1.0,
         "mau": "#943126", "phe": "Minh", "thoi_ky": "năm 1424"}
@@ -205,7 +207,7 @@ def _full(ctx, kit, anim, ph, expr, vis):
     if anim in ("die", "dead"):
         _shadow(ctx, 55)
         p = pose(anim, ph, "slash")
-        draw_human(ctx, kit, "sword_shield", anim, ph, 1.0, beard=True)
+        draw_human(ctx, kit, ("sword_shield" if _ARMED[0] else "civilian"), anim, ph, 1.0, beard=True)
         hip = (0, -50 - p["bob"])
         hx, hy = _head_local(hip, p["lean"])
         ctx.save()
@@ -268,7 +270,7 @@ def _bust(ctx, kit, expr, vis):
     _helmet(ctx, kit.get("mu", "pointed_iron"), 0, -22, kit)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """Vẽ Phương Chính. view: 'full' hoặc 'bust'; expr: neutral/smile/sad/angry/fear/determined/shout;
     mouth: một trong X, A, E, I, O, U, F, T, S, K."""
     ph = ph % 1.0
@@ -278,3 +280,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     else:
         _full(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

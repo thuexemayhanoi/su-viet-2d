@@ -8,6 +8,8 @@ import math
 import cairo
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, draw_human, pose
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV004", "ten": "Trọng Thủy", "height": 1.0}
 
 ROBE = "#4A6FA5"
@@ -248,7 +250,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     ctx.restore()
     _fill(ctx, (0, 0, 0), 0.28)
     ctx.fill()
-    draw_human(ctx, kit, "sword_shield", a, ph, 1.0)
+    draw_human(ctx, kit, ("sword_shield" if _ARMED[0] else "civilian"), a, ph, 1.0)
     p = pose(a, ph, "slash")
     ctx.save()
     if p["rot"]:
@@ -267,7 +269,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     ctx.restore()
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân, gốc ở điểm chạm đất, 100 đơn vị = 1,8 m.
     view="bust": cận cảnh nửa người, gốc giữa ngực, đầu cao khoảng 60 đơn vị.
     expr: neutral | angry | determined | sad | shout | smile | fear.
@@ -282,3 +284,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         ctx.restore()
     else:
         _full(ctx, kit, anim, ph, expr, mouth)
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

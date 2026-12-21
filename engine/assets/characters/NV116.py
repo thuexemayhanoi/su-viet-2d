@@ -6,6 +6,8 @@ import engine.rig as rig
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, draw_horse, draw_human)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV116", "ten": "Lý Quán", "height": 1.0}
 
 TAU = math.tau
@@ -207,7 +209,7 @@ def _full(ctx, kit, anim, ph):
         _horse_only(ctx, kit, "idle", 0.0)
         ctx.restore()
         ctx.save(); ctx.translate(60 + 20 * t, -26 * (1 - t) * (1 - t) - 70 * (1 - t) * (1 - t) * 0)
-        draw_human(ctx, kit, "archer", anim, ph if anim == "die" else 1.0, 1.0, cape=True, beard=True)
+        draw_human(ctx, kit, ("archer" if _ARMED[0] else "civilian"), anim, ph if anim == "die" else 1.0, 1.0, cape=True, beard=True)
         ctx.restore()
     else:
         run = horse_anim in ("run", "attack")
@@ -223,7 +225,7 @@ def _full(ctx, kit, anim, ph):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân, gốc tại điểm chạm đất, quay mặt sang phải, 100 đơn vị = 1,8 m.
        view="bust": cận cảnh nửa người, gốc giữa ngực, đầu cao khoảng 60 đơn vị.
        anim: idle | walk | run | attack | die | dead ; ph: 0..1.
@@ -236,3 +238,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         ctx.restore()
     else:
         _full(ctx, kit, anim, ph)
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

@@ -215,7 +215,7 @@ class Actor:
                 src = inspect.getsource(mod)
             except (OSError, TypeError):
                 src = ""
-            hit = (id(mod), "_weapon(" in src)
+            hit = (id(mod), "_weapon(" in src or "_ARMED" in src)     # _ARMED: tài sản vẽ qua rig.draw_human
             self._armed = hit
         return hit[1]
 

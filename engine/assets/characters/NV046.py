@@ -6,6 +6,13 @@ import math
 from engine.rig import (pose, _seg, _poly, _circle, _pt, _weapon,
                         _shield, hex2rgb, shade, mix, OUTLINE)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
+
+
+def _weapon_if(*args, **kw):
+    if _ARMED[0]:
+        return _weapon(*args, **kw)
+
 META = {"id": "NV046", "ten": "Khúc Thừa Mỹ", "height": 1.0}
 
 TAU = math.tau
@@ -258,7 +265,7 @@ def _rider(ctx, kit, anim, ph, expr, mouth, cape=True):
 
     eB, hB, aB = arm(p["armB"])
     draw_arm(eB, hB, shade(robe, 0.7))
-    _weapon(ctx, "saber", hB, aB, kit, 0.0, ph)
+    _weapon_if(ctx, "saber", hB, aB, kit, 0.0, ph)
 
     _seg(ctx, hip, (22, 0), 10, shade(pants, 0.75))
     _seg(ctx, (22, 0), (28, 24), 9, shade(pants, 0.75))
@@ -291,7 +298,7 @@ def _rider(ctx, kit, anim, ph, expr, mouth, cape=True):
 
 
 # ---------------------------------------------------------------- API
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân cưỡi ngựa; view="bust": cận cảnh nửa người.
     anim: idle | walk | run | attack | die | dead. expr: neutral | angry | determined |
     sad | shout | smile | fear. mouth: X | A | E | I | O | U | F."""
@@ -323,3 +330,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         ctx.translate(-4, -100 - _bob(anim, ph))
         _rider(ctx, kit, anim, ph, expr, mouth)
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

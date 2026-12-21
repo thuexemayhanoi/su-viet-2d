@@ -6,6 +6,8 @@ import engine.rig as _rig
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, draw_human, draw_horse, pose)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV134", "ten": "Nguyễn Cảnh Dị", "height": 1.0}
 
 TAU = math.tau
@@ -232,7 +234,7 @@ def _horse_only(ctx, kit, anim, ph):
         _rig.draw_human = orig
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view='full': toàn thân cưỡi ngựa (gốc = chạm đất, nhìn phải).
     view='bust': cận cảnh nửa người (gốc = giữa ngực)."""
     kit = kit or {}
@@ -245,7 +247,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         return
     if anim in ("die", "dead"):
         _shadow(ctx, -10, 60)
-        draw_human(ctx, kit, "general", anim, ph, 1.0, cape=True, beard=True)
+        draw_human(ctx, kit, ("general" if _ARMED[0] else "civilian"), anim, ph, 1.0, cape=True, beard=True)
         rot = pose(anim, ph, "slash")["rot"]
         ctx.save()
         ctx.translate(-10, 0)
@@ -265,7 +267,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         ctx.save()
         ctx.translate(-4, -70 - bob)
         ctx.scale(S, S)
-        draw_human(ctx, kit, "general", r_anim, ph, 1.0, cape=True, beard=False, seated=True)
+        draw_human(ctx, kit, ("general" if _ARMED[0] else "civilian"), r_anim, ph, 1.0, cape=True, beard=False, seated=True)
         lean = math.radians(pose(r_anim, ph, "slash")["lean"])
         hx = -42 * math.sin(lean)
         hy = -28 - 42 * math.cos(lean)
@@ -274,3 +276,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
         _general_cap(ctx, 0, 0, kit)
         ctx.restore()
     ctx.restore()
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True

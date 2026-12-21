@@ -7,6 +7,8 @@ import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
                         draw_human, draw_horse, pose, _helmet)
 
+_ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
+
 META = {"id": "NV150", "ten": "Trần Lựu", "height": 1.0}
 
 TAU = math.tau
@@ -265,7 +267,7 @@ def _head_local(anim, ph):
     return _pt(sh, 180 + lean, 12)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def _draw_impl(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     """view="full": toàn thân cưỡi ngựa, gốc ở chân ngựa, quay mặt sang phải.
     view="bust": cận cảnh nửa người, gốc ở giữa ngực, đầu cao khoảng 60 đơn vị."""
     if view == "bust":
@@ -275,7 +277,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
     ctx.save()
     if anim in ("die", "dead"):
         _shadow(ctx, 60)
-        draw_human(ctx, kit, "general", anim, ph, 1.0, beard=True)
+        draw_human(ctx, kit, ("general" if _ARMED[0] else "civilian"), anim, ph, 1.0, beard=True)
         ctx.restore()
         return
 
@@ -297,3 +299,12 @@ def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
 
 
 META_NOTE = "NV150 Trần Lựu: tướng Lam Sơn giả thua dụ địch vào Chi Lăng."
+
+
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", armed=True):
+    """như _draw_impl; armed=False: cất vũ khí (cảnh trong nhà, đời thường)."""
+    _ARMED[0] = bool(armed)
+    try:
+        return _draw_impl(ctx, kit, anim, ph, view, expr, mouth)
+    finally:
+        _ARMED[0] = True
