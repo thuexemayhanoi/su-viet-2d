@@ -433,6 +433,18 @@ def letter_tag(film_plan, dscene, lscene):
     return None
 
 
+def banner_tag(film_plan, dscene, lscene):
+    """kit_patch.BANNER_VERSION khi cảnh có người mặc kit được vá theo phim (cờ K10 trơn ở P09/P10)."""
+    from .kit_patch import FILM_KIT_PATCH, BANNER_VERSION
+    if not BANNER_VERSION or (film_plan or {}).get("film_id") not in FILM_KIT_PATCH or not dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    return BANNER_VERSION if r.kit_patched else None
+
+
 MOON_VERSION = "moon-1"
 
 
@@ -1254,7 +1266,19 @@ class SceneRenderer:
                 else:
                     a.x, a.facing = (0.80 - 0.12 * j, -1)
         self._build_life()
+        self._patch_kits()
         self._prepare_actors()
+
+    def _patch_kits(self):
+        """vá trang phục theo phim (engine/kit_patch.py: cờ K10 trơn ở P09/P10); ghi lại để film_build băm."""
+        from .kit_patch import patch_for
+        self.kit_patched = False
+        fid = self.film.get("film_id")
+        for a in list(self.actors.values()) + self.troop + self.life:
+            p = patch_for(fid, a.kit_id)
+            if p:
+                a.kit.update(p)
+                self.kit_patched = True
 
     # ------------------------------------------------ đời sống nền (cảnh chỉ có lời dẫn)
     LIFE_WALK = 0.011        # tốc độ người đi lại, phần bề ngang khung mỗi giây

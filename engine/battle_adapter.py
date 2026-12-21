@@ -1447,6 +1447,10 @@ def build_engine_script(battle_id, scene_plan, literary_scene):
         "subs": [],
         "shouts": [],
     }
+    film = _data("battles").get(battle_id, {}).get("phim")
+    from .kit_patch import FILM_KIT_PATCH, BANNER_VERSION
+    if BANNER_VERSION and film in FILM_KIT_PATCH:
+        script["film"] = film           # Director vá kit theo phim (cờ K10 trơn ở P09/P10)
     if layout["water"] is not None:
         script["water"] = layout["water"]
     script["tide"] = tide or [[0, (base.get("tide") or [[0, 1.0]])[0][1]]]
@@ -2241,6 +2245,16 @@ RIGFACE_VERSION = "rigface-1"
 
 
 @functools.lru_cache(maxsize=None)
+def banner_tag(battle_id, scene_id=None):
+    """BANNER_VERSION khi trận thuộc phim có bản vá kit (cờ K10 trơn ở P09/P10) và đội A/B dùng kit được vá."""
+    from .kit_patch import FILM_KIT_PATCH, BANNER_VERSION
+    film = _data("battles").get(battle_id, {}).get("phim")
+    if not BANNER_VERSION or film not in FILM_KIT_PATCH:
+        return None
+    blob = json.dumps(literary_doc(battle_id), ensure_ascii=False) + json.dumps(director_doc(battle_id), ensure_ascii=False)
+    return BANNER_VERSION if any(k in blob for k in FILM_KIT_PATCH[film]) else None
+
+
 def rigface_tag(battle_id, scene_id):
     """RIGFACE_VERSION nếu cảnh có vai nói thoại vẽ bằng hình người chung (lính/dân, hoặc nhân vật chưa có
     tài sản): đầu hình chung nay có tai, mũi, mắt, mày, miệng (rig._rig_face), chỉ các cảnh đó dựng lại."""

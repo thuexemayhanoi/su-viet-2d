@@ -953,6 +953,9 @@ def task_hash(task, rver, names=None):
     letter = letter_version(task)
     if letter:          # giấy tờ ngoài trời trên chiếu, bức thư gấp: chỉ cảnh có khung chèn đó dựng lại
         obj["letter"] = letter
+    banner = banner_version(task)
+    if banner:          # cờ K10 trơn ở P09/P10 (chữ 吳 chỉ đúng từ Ngô Quyền): chỉ đoạn có người mặc K10 dựng lại
+        obj["banner"] = banner
     moon = moon_version(task)
     if moon:            # đêm ngoài trời không đèn nâng phơi sáng: chỉ các cảnh đó dựng lại
         obj["moon"] = moon
@@ -1030,6 +1033,20 @@ def letter_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.letter_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def banner_version(task):
+    seg = task["seg"]
+    if seg["renderer"] == "battle" and seg.get("battle_id"):
+        ba = importlib.import_module("engine.battle_adapter")
+        return ba.banner_tag(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "banner_tag") else None
+    if seg["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "banner_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.banner_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def moon_version(task):

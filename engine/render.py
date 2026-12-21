@@ -29,7 +29,8 @@ class Director:
     def __init__(self, script, W, H, fps):
         self.s = script
         self.W, self.H, self.fps = W, H, fps
-        self.kits = load_data("kits")
+        from .kit_patch import patch_kits
+        self.kits = patch_kits(load_data("kits"), script.get("film"))
         settings = load_data("settings")
         bc = settings.get(script.get("setting", ""), {})
         preset = script.get("preset") or bc.get("preset") or "plain"
