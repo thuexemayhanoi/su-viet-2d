@@ -326,9 +326,13 @@ def camvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
 
 
 LIFECAM_VERSION = "lifecam-1"
+# lifecam-2: bối cảnh đất liền không thuyền/cò (cổng thành, trại, ruộng): 3/4 khung lời dẫn là người sinh hoạt thay
+# vì 2/6 (21/12, báo cáo P43 BC62 cổng thành trống nhiều khung, P42 BC60 ruộng lặp bố cục)
+LIFECAM2_VERSION = "lifecam-2"
 
 
 def lifecam_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    global LIFECAM2_VERSION
     """LIFECAM_VERSION khi đoạn [t0, t1] có shot lời dẫn đổi theo lifecam-1: máy lia theo người đi lại, khung
     người đứng sinh hoạt, hoặc người sinh hoạt bị mép khung cắt nay không vẽ trong shot (21/12, báo cáo
     P42 BC60, P17 Ung Châu: cùng một bố cục lặp ~15 phút, người đi lại cắt nửa ở mép khung)."""
@@ -340,10 +344,34 @@ def lifecam_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
         return None
     lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
     hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    tag = None
     for sh in r.shots:
         if getattr(sh, "lifecam", False) and sh.t1 > lo and sh.t0 < hi:
-            return LIFECAM_VERSION
-    return None
+            tag = LIFECAM_VERSION
+            break
+    if LIFECAM2_VERSION and r.life and not r.ambient.boats and not r.ambient.egrets:
+        keep = LIFECAM2_VERSION
+        try:
+            LIFECAM2_VERSION = None
+            r1 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        except Exception:
+            r1 = None
+        finally:
+            LIFECAM2_VERSION = keep
+        if r1 is None or _shot_sig(r, lo, hi) != _shot_sig(r1, lo, hi):
+            tag = (tag + "+" if tag else "") + LIFECAM2_VERSION
+    return tag
+
+
+def _shot_sig(r, lo, hi):
+    out = []
+    for sh in r.shots:
+        if sh.t1 > lo and sh.t0 < hi:
+            w = getattr(sh, "walk", None)
+            cam = tuple(round(v, 2) for c in (sh.cam0, sh.cam1) if c for v in c)
+            out.append((round(sh.t0, 3), sh.mode, sh.comp, cam,
+                        getattr(sh.subject, "id", None), getattr(w, "id", None) if w else None))
+    return out
 
 
 LIGHT_VERSION = "light-2"
@@ -2381,13 +2409,20 @@ class SceneRenderer:
             # lifecam-1: chuỗi lời dẫn dài xen khung người sinh hoạt (lia theo người đi, người đứng gác/làm việc)
             # để không lặp một bố cục phong cảnh suốt nhiều phút (báo cáo P42 BC60, P17 Ung Châu)
             n = len(self.shots_planned)
-            if n % 3 == 1 and (self._frame_life(s, "walk") or self._frame_life(s, "stand")):
+            if LIFECAM2_VERSION and not amb.boats and not amb.egrets:
+                if n % 4 != 0 and (self._frame_life(s, "walk" if n % 4 == 2 else "stand")
+                                   or self._frame_life(s, "stand")):
+                    self.shots_planned.append(s)
+                    return
                 self.shots_planned.append(s)
-                return
-            if n % 6 == 4 and self._frame_life(s, "stand"):
+            else:
+                if n % 3 == 1 and (self._frame_life(s, "walk") or self._frame_life(s, "stand")):
+                    self.shots_planned.append(s)
+                    return
+                if n % 6 == 4 and self._frame_life(s, "stand"):
+                    self.shots_planned.append(s)
+                    return
                 self.shots_planned.append(s)
-                return
-            self.shots_planned.append(s)
         comps = []
         if amb.boats:
             comps.append("boat")
