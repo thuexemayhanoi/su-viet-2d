@@ -245,6 +245,20 @@ def camvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+LIGHT_VERSION = "light-2"
+
+
+def light_tag(lscene, dscene, sid):
+    """LIGHT_VERSION khi cách đọc chữ ánh sáng mới (LightProfile v2: 'sáng dịu', 'sắp sáng'…; đêm ở cung điện bớt
+    tối) đổi giờ hoặc độ tối của cảnh so với v1. film_build cộng vào băm, chỉ các cảnh đó dựng lại."""
+    info = load_data("settings").get(sid or "", {})
+    text = ((lscene or {}).get("light") or (dscene or {}).get("source_light") or "")
+    a, b = LightProfile(text, info, v=1), LightProfile(text, info, v=2)
+    if (a.tod, round(a.amb_a, 4), a.practical) != (b.tod, round(b.amb_a, 4), b.practical):
+        return f"{LIGHT_VERSION}:{b.tod}"
+    return None
+
+
 CARD_VERSION = "card-1"
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
 

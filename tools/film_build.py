@@ -902,6 +902,9 @@ def task_hash(task, rver, names=None):
     noboat = noboat_version(task)
     if noboat:          # trận gốc có thuyền nhưng bối cảnh cảnh không có nước: chỉ các cảnh đó dựng lại
         obj["noboat"] = noboat
+    light = light_version(task)
+    if light:           # chữ ánh sáng đọc lại (sáng dịu, sắp sáng; đêm cung điện bớt tối): chỉ các cảnh đó dựng lại
+        obj["light"] = light
     camvar = camvar_version(task)
     if camvar:          # khung rộng không người có chuyển động máy mới: chỉ các đoạn có shot đó dựng lại
         obj["camvar"] = camvar
@@ -925,6 +928,15 @@ def noboat_version(task):
     if not hasattr(ba, "noboat_tag"):
         return None
     return ba.noboat_tag(seg["battle_id"], seg["scene_id"])
+
+
+def light_version(task):
+    if task["seg"]["renderer"] != "film_scene":
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "light_tag"):
+        return None
+    return fs.light_tag(task.get("lscene"), task.get("dscene"), task["seg"].get("setting"))
 
 
 def camvar_version(task):

@@ -75,9 +75,12 @@ def load_asset(kind, iid):
 class LightProfile:
     """Đọc chữ ánh sáng của cảnh (tiếng Việt) thành tham số dựng."""
 
-    def __init__(self, text="", setting=None):
+    VERSION = 2
+
+    def __init__(self, text="", setting=None, v=None):
         s = (text or "").lower()
         setting = setting or {}
+        v = self.VERSION if v is None else v
         weather = (setting.get("gio_thoi_tiet") or "").lower()
         self.text = text or ""
 
@@ -92,6 +95,12 @@ class LightProfile:
             tod = "dusk"
         elif has("trưa", "nắng gắt"):
             tod = "noon"
+        elif v >= 2 and has("sắp sáng", "rạng sáng", "tảng sáng", "trời hửng"):
+            tod = "dawn"
+        elif v >= 2 and has("sáng dịu", "trời sáng", "buổi sáng", "ban ngày", "nắng", "ánh ngày", "sáng rõ",
+                            "trời trong", "sáng trong"):
+            # 21/12, báo cáo P11: "Sáng dịu trên sân thành" ở bối cảnh mặc định đêm (BC20) bị dựng thành đêm tối
+            tod = "morning"
         elif "đêm" in weather:
             tod = "night"
         elif "chiều" in weather:
@@ -127,6 +136,11 @@ class LightProfile:
             amb = mix(amb, (0.62, 0.66, 0.70), self.overcast)
         self.amb = amb
         self.amb_a = {"dawn": 0.16, "morning": 0.07, "noon": 0.04, "dusk": 0.16, "night": 0.38}[tod] + 0.06 * self.overcast
+        if v >= 2 and tod == "night" and setting.get("preset") in ("palace", "temple", "tomb"):
+            # sân/điện về đêm có đèn lồng, đuốc: bớt lớp tối phủ khung (báo cáo P11/P12: L≈52–65, khó xem)
+            self.amb_a *= 0.62
+            self.practical = True
+            self.lifted = True
         self.key_a = (0.20 if self.sunny else 0.12) * (1.0 - 0.6 * self.overcast)
         self.shadow_a = 0.20 + (0.06 if self.sunny else 0.0) - 0.08 * self.overcast
         self.rim_a = self.rim * (1.0 - 0.55 * self.overcast) * (0.6 if tod == "night" else 1.0)
@@ -507,14 +521,15 @@ class Grade:
         # trời u: phủ xám nhẹ giảm bão hòa
         if L.overcast > 0:
             c.rectangle(0, 0, W, H); c.set_source_rgba(0.55, 0.58, 0.62, 0.10 * L.overcast); c.fill()
-        if L.tod == "night":
+        lifted = getattr(L, "lifted", False)     # đêm ở sân/điện có đèn: không hạ thêm, vignette nhẹ hơn
+        if L.tod == "night" and not lifted:
             # bối cảnh đã tự vẽ bảng màu đêm: chỉ hạ thêm nhẹ, giữ tương phản lửa/trăng
             c.rectangle(0, 0, W, H); c.set_source_rgba(0.02, 0.05, 0.14, 0.12); c.fill()
         # vignette
         r = math.hypot(W, H) / 2
         g = cairo.RadialGradient(W / 2, H * 0.48, r * 0.45, W / 2, H * 0.5, r * 1.05)
         g.add_color_stop_rgba(0, 0, 0, 0, 0)
-        g.add_color_stop_rgba(1, 0.02, 0.01, 0.03, 0.42 if L.tod != "night" else 0.50)
+        g.add_color_stop_rgba(1, 0.02, 0.01, 0.03, 0.42 if L.tod != "night" else (0.38 if lifted else 0.50))
         c.rectangle(0, 0, W, H); c.set_source(g); c.fill()
         self.surf.flush()
         self.tone = self._tone(interior)
