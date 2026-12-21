@@ -151,7 +151,7 @@ def head(ctx, kit, expr="neutral", mouth="X", ph=0.0, blink=True):
     # ria mép mảnh, cong theo khóe miệng
     _poly(ctx, [(4.4, 7.4 - corner * 0.8), (8.0, 5.4), (11.8, 5.3), (11.6, 6.2), (8.4, 6.4), (5.0, 8.4 - corner * 0.8)], HAIR, lw=0.5)
     for ex, rx, far in ((5.8, 2.4, False), (10.1, 1.35, True)):
-        ry = 1.7 * eo
+        ry = min(1.7 * eo, rx * 0.82)       # mắt mở to vẫn là hạnh nhân, không tròn như gọng kính
         _ell(ctx, ex, -0.8, rx, max(0.15, ry))
         _rgba(ctx, (0.97, 0.95, 0.89)); ctx.fill_preserve(); ctx.set_line_width(0.6); _rgba(ctx, OUTLINE); ctx.stroke()
         if eo > 0.2:
@@ -159,7 +159,7 @@ def head(ctx, kit, expr="neutral", mouth="X", ph=0.0, blink=True):
             _circle(ctx, ex + rx * 0.35, -0.8, pr, (0.08, 0.05, 0.03), outline=False)
             _circle(ctx, ex + rx * 0.5, -1.2, 0.38, (1, 1, 1), outline=False)
         ctx.move_to(ex - rx, -1.0); ctx.curve_to(ex - rx * 0.3, -0.8 - ry * 1.3, ex + rx * 0.4, -0.8 - ry * 1.3, ex + rx, -0.9)
-        ctx.set_line_width(1.2); _rgba(ctx, OUTLINE); ctx.stroke()
+        ctx.set_line_width(0.9); _rgba(ctx, OUTLINE); ctx.stroke()
         if expr == "smile":
             ctx.arc(ex, 0.8, rx, 3.6, 5.8); ctx.set_line_width(0.6); _rgba(ctx, shade(skin, 0.55)); ctx.stroke()
     # lông mày rậm, biên độ lớn

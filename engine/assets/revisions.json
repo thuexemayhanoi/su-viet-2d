@@ -1,5 +1,5 @@
 {
-  "_deep": ["NV030", "NV074", "NV093", "NV094", "NV098", "NV100", "NV101", "NV102"],
+  "_deep": ["NV030", "NV048", "NV074", "NV093", "NV094", "NV098", "NV100", "NV101", "NV102"],
   "_ghi_chu_deep": "Mã trong _deep còn khớp qua dàn diễn đã phân giải (nhóm cast_ trong cảnh trận, nhân vật gọi theo tên trong lời dẫn): film_build.deep_revisions. Gói gom 21/12: mặt 8 nhân vật.",
   "_ghi_chu": "Tăng số khi sửa hình một tài sản đã dựng: film_build chỉ dựng lại các đoạn có mã đó (tools/film_build.py:asset_revisions). Không cần đổi RENDERER_VERSION.",
   "BC21": 2,
@@ -15,6 +15,7 @@
   "BC65": 2,
   "BC47": 2,
   "NV149": 2,
+  "NV048": 2,
   "_ghi_chu_nv": "Nhân vật được gọi theo tên trong lời dẫn (không có mã trong kịch bản đạo diễn) → ghi thêm mã cảnh film_scene có tên đó: NV149 Lưu Nhân Chú ở P41-S03, P44-S02 (cận cổ dài, sửa 21/12).",
   "P41-S03": 2,
   "P44-S02": 2,
