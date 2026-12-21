@@ -124,7 +124,9 @@ def _face(ctx, cx, cy, R, skin, expr, mouth):
     ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); _c(ctx, shd, 0.55); ctx.fill()
     ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
     ctx.restore()
-    _circle(ctx, cx - 0.14 * R, cy + 0.02 * R, 0.24 * R, shade(skin, 0.88), lw=1.2)
+    # tai sau má (21/12, báo cáo P32 T51-S03: tai ở -0,14R sát mắt trông như kính một mắt) → dời ra sau, nhỏ lại
+    _circle(ctx, cx - 0.56 * R, cy + 0.08 * R, 0.17 * R, shade(skin, 0.88), lw=1.0)
+    _circle(ctx, cx - 0.54 * R, cy + 0.08 * R, 0.07 * R, shade(skin, 0.70), outline=False)
     _seg(ctx, (cx - 0.10 * R, cy - 0.52 * R), (cx - 0.24 * R, cy + 0.20 * R),
          max(2.0, 0.22 * R), HAIR, outline=False)
     # tóc: phần sau đầu và mái mỏng, chân tóc cao để lộ mày

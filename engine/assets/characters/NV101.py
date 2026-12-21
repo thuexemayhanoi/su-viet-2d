@@ -106,15 +106,18 @@ def _face(ctx, cx, cy, R, skin, expr, mouth, beard):
         _ell(ctx, e, rx * R, ry * R, (0.97, 0.95, 0.91))
         _circle(ctx, e[0] + 0.025 * R, e[1] + 0.01 * R, ir * R, _DARK, outline=False)
         _circle(ctx, e[0] + 0.05 * R, e[1] - 0.03 * R, 0.03 * R, (1, 1, 1), outline=False)
-        _seg(ctx, P(ex - rx, ey - ry * 0.2), P(ex + rx, ey - ry * 0.2), lw * 1.1, _DARK, outline=False)
+        # mi/mày có trần theo cỡ đầu, mày nâng (21/12, báo cáo P32 T51-S03: mi + mày dính thành dải đen)
+        lid_w = max(0.8, min(lw * 1.1, 0.07 * R))
+        brow_w = max(1.0, min(lw * 1.9, 0.11 * R))
+        _seg(ctx, P(ex - rx, ey - ry * 0.2), P(ex + rx, ey - ry * 0.2), lid_w, _DARK, outline=False)
         if expr in ("angry", "determined"):
-            _seg(ctx, P(ex - rx, ey - 0.02), P(ex + rx, ey - 0.12), lw * 1.2, _DARK, outline=False)
+            _seg(ctx, P(ex - rx, ey - 0.02), P(ex + rx, ey - 0.12), lid_w, _DARK, outline=False)
         elif expr == "sad":
-            _seg(ctx, P(ex - rx, ey - 0.08), P(ex + rx, ey + 0.02), lw, _DARK, outline=False)
+            _seg(ctx, P(ex - rx, ey - 0.08), P(ex + rx, ey + 0.02), lid_w, _DARK, outline=False)
         elif expr == "smile":
-            _seg(ctx, P(ex - rx, ey + 0.06), P(ex + rx, ey - 0.04), lw * 0.9, _DARK, outline=False)
+            _seg(ctx, P(ex - rx, ey + 0.06), P(ex + rx, ey - 0.04), lid_w, _DARK, outline=False)
         outer, inner = _BROW[expr]
-        _seg(ctx, P(ex - 0.18, outer), P(ex + 0.16, inner), lw * 1.9, _HAIR, outline=False)
+        _seg(ctx, P(ex - 0.15, outer - 0.07), P(ex + 0.12, inner - 0.07), brow_w, _HAIR, outline=False)
     _mouth(ctx, cx, cy, R, mouth, expr)
 
 
