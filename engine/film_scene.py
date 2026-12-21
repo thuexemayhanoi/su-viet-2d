@@ -42,6 +42,7 @@ from . import hud
 from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur, day_exterior, moon_lift
 from .film_cast import Actor, Cue, SpriteBank
 from .film_props import props_for, draw_prop, is_letter
+from . import film_props
 from . import film_map
 from . import film_rules as rules
 
@@ -207,6 +208,43 @@ def mapfloor_tag(film_plan, dscene, lscene):
                 and rules.accepts(s.map[0].draw, "progress"):
             return MAPFLOOR_VERSION
     return None
+
+
+def propword_tag(film_plan, dscene, lscene):
+    """film_props.PROPWORD_VERSION khi so khớp nguyên từ đổi khung chèn đạo cụ của cảnh (shot đổi chế độ hoặc đạo
+    cụ) so với so khớp chuỗi con cũ. film_build cộng vào băm, chỉ các cảnh đó dựng lại (21/12, báo cáo P21-S02)."""
+    global props_for
+    if not film_props.PROPWORD_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    texts = [b.get("source_beat", "") or "" for b in dscene.get("beats") or []]
+    if all(film_props.props_for_substr(x) == film_props.props_for(x) for x in texts):
+        return None
+    try:
+        new = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+        saved, props_for = props_for, film_props.props_for_substr
+        try:
+            old = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+        finally:
+            props_for = saved
+    except Exception:
+        return None
+    sig = lambda r: [(s.mode, getattr(s, "prop", None)) for s in r.shots]  # noqa: E731
+    return film_props.PROPWORD_VERSION if sig(new) != sig(old) else None
+
+
+MILCLONE_VERSION = "milclone-1"
+
+
+def milclone_tag(film_plan, dscene, lscene):
+    """MILCLONE_VERSION khi cảnh có từ hai lính vô danh cùng quân phục nói (nay người thứ hai đeo cung, áo sẫm hơn).
+    film_build cộng vào băm, chỉ các cảnh đó dựng lại (21/12, báo cáo P21-S07)."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    return MILCLONE_VERSION if getattr(r, "milclone", False) else None
 
 
 OSTDUP_VERSION = "ostdup-1"
@@ -1077,6 +1115,19 @@ class SceneRenderer:
             if not any(look.values()) and males == 2 and not military:
                 # hai người đàn ông vô danh cùng khung: người thứ hai quấn khăn đầu để phân biệt
                 a.look["khan"] = True
+            if military and MILCLONE_VERSION and not any(look.values()) and males >= 2:
+                # hai lính vô danh cùng quân phục đứng cạnh nhau trông như nhân bản (21/12, báo cáo P21-S07):
+                # người thứ hai đeo cung, áo sẫm hơn; người thứ ba áo sáng hơn, có ria (variant 4)
+                k = (males - 2) % 2
+                if k == 0:
+                    a.unit = "archer"
+                    a.base_opts = {"unit": "archer", "variant": var}
+                tone = 0.80 if k == 0 else 1.15
+                for key in ("mau_ao", "mau_giap"):
+                    if isinstance(a.kit.get(key), str) and a.kit[key].startswith("#") and len(a.kit[key]) == 7:
+                        rgb = [int(a.kit[key][i:i + 2], 16) for i in (1, 3, 5)]
+                        a.kit[key] = "#" + "".join(f"{max(0, min(255, int(v * tone))):02X}" for v in rgb)
+                self.milclone = True
             if look.get("child"):
                 a.height = 0.80
             if not military:

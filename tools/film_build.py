@@ -929,6 +929,12 @@ def task_hash(task, rver, names=None):
     tarmy = tallarmy_version(task)
     if tarmy:           # voi/kỵ binh/tướng ngựa trong khung cận, vừa, thấp giữ đầu: chỉ cảnh trận đó dựng lại
         obj["tallarmy"] = tarmy
+    pword = propword_version(task)
+    if pword:           # đạo cụ khung chèn so khớp nguyên từ ("thước" không còn là "thư"): chỉ cảnh đổi khung chèn
+        obj["propword"] = pword
+    mclone = milclone_version(task)
+    if mclone:          # hai lính vô danh cùng quân phục nói: người thứ hai đeo cung, áo sẫm hơn
+        obj["milclone"] = mclone
     mfloor = mapfloor_version(task)
     if mfloor:          # sơ đồ hợp đồng mới: nền + tên vùng có ngay từ đầu, chỉ cảnh có sơ đồ đó dựng lại
         obj["mapfloor"] = mfloor
@@ -975,6 +981,26 @@ def qcear_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.qcear_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def propword_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "propword_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.propword_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def milclone_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "milclone_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.milclone_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def mapfloor_version(task):

@@ -7,6 +7,7 @@ lần gọi); chỉ khi thiếu tài sản mới vẽ thủ tục bằng cairo n
 """
 import math
 import re
+import unicodedata
 import random
 
 import cairo
@@ -134,11 +135,33 @@ def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text):
     return True
 
 
-def props_for(text):
+# So khớp nguyên từ (21/12, báo cáo P21-S02: "thước gỗ" khớp "thư" → khung chèn cuốn sổ giữa sân; tương tự
+# "bình thường", "khó khăn", "cửa sổ", "đất nước"). Đặt None để quay về so khớp chuỗi con cũ.
+PROPWORD_VERSION = "propword-1"
+_KW_RES = [(re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?!\w)"),
+            name) for words, name in KEYWORDS]
+# cụm chứa từ khóa nhưng không chỉ đồ vật: bỏ trước khi so khớp
+_NOT_PROP = re.compile(r"cửa sổ|khó khăn|đất nước|nước (?:ta|nhà|ngoài|láng giềng|lớn|nhỏ|nam|việt|đại|tống|nguyên|minh|thanh|"
+                       r"xiêm|chiêm|lào|hán|ngô|đường|lương|sở|tần|triệu|mông)(?!\w)")
+
+
+def props_for_substr(text):
+    """so khớp chuỗi con (trước propword-1); film_scene.propword_tag dùng để biết cảnh nào đổi khung chèn."""
     s = (text or "").lower()
     out = []
     for words, name in KEYWORDS:
         if any(w in s for w in words) and name not in out:
+            out.append(name)
+    return out
+
+
+def props_for(text):
+    if not PROPWORD_VERSION:
+        return props_for_substr(text)
+    s = _NOT_PROP.sub(" ", unicodedata.normalize("NFC", (text or "").lower()))
+    out = []
+    for rx, name in _KW_RES:
+        if rx.search(s) and name not in out:
             out.append(name)
     return out
 

@@ -397,8 +397,28 @@ def _fortress(ctx, E, cx):
     _c(ctx, OUTLINE)
     ctx.stroke()
     if T["night"]:
-        for lx in (cx - aw * 0.6, cx + aw * 0.6):
-            _circ(ctx, lx, gy - ah * 0.5, 0.05 * H, (1.0, 0.7, 0.3))
+        # đèn lồng treo hai bên cổng (21/12, báo cáo P43 T68-S06: hai đĩa vàng đặc to như hai mặt trăng thấp)
+        for lx in (cx - aw * 1.28, cx + aw * 1.28):
+            ly, lr = gy - ah * 1.05, 0.016 * H
+            g = cairo.RadialGradient(lx, ly, 0, lx, ly, lr * 4.5)
+            g.add_color_stop_rgba(0, 1.0, 0.72, 0.32, 0.30)
+            g.add_color_stop_rgba(1, 1.0, 0.72, 0.32, 0.0)
+            ctx.set_source(g)
+            ctx.arc(lx, ly, lr * 4.5, 0, math.tau)
+            ctx.fill()
+            _c(ctx, OUTLINE)
+            ctx.set_line_width(1.2)
+            ctx.move_to(lx, ly - lr * 2.6); ctx.line_to(lx, ly - lr * 1.3); ctx.stroke()
+            ctx.save(); ctx.translate(lx, ly); ctx.scale(1.0, 1.35)
+            ctx.arc(0, 0, lr, 0, math.tau); ctx.restore()
+            _c(ctx, (0.86, 0.26, 0.12)); ctx.fill_preserve()
+            _c(ctx, OUTLINE); ctx.set_line_width(1.2); ctx.stroke()
+            ctx.save(); ctx.translate(lx, ly); ctx.scale(0.55, 1.15)
+            ctx.arc(0, 0, lr * 0.8, 0, math.tau); ctx.restore()
+            _c(ctx, (1.0, 0.82, 0.45), 0.85); ctx.fill()
+            for yy in (-1.35, 1.35):
+                _rect(ctx, lx - lr * 0.55, ly + yy * lr - 0.003 * H, lr * 1.1, 0.006 * H, (0.25, 0.16, 0.08),
+                      outline=False)
     # mái hai tầng
     dark_roof = _lit(E, (0.30, 0.22, 0.18))
     _roof(ctx, E, cx, ty, ty - 0.05 * H, 0.30 * W, dark_roof)
