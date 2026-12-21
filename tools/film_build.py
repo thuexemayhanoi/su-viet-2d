@@ -869,7 +869,7 @@ def seg_task(plan, seg, vman):
 def seg_paths(fid, seg_id):
     d = film_dir(fid, "seg")
     return {"mp4": os.path.join(d, f"{seg_id}.mp4"), "done": os.path.join(d, f"{seg_id}.done.json"),
-            "events": os.path.join(d, f"{seg_id}.events.json"), "tmpdir": os.path.join(d, ".tmp", seg_id),
+            "events": os.path.join(d, f"{seg_id}.events.json"), "tmpdir": os.path.join(d, ".tmp", f"{seg_id}.{os.getpid()}"),
             "log": os.path.join(d, f"{seg_id}.log")}
 
 
