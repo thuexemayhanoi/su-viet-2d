@@ -78,6 +78,25 @@ MILITARY_WORDS = ("lính", "quân", "trại", "canh gác", "gác", "giáp", "gi�
 # màu áo luân phiên cho vai quần chúng hư cấu (đồ dân K28 đổi màu để hai người khác nhau)
 EXTRA_COLORS = ("#795548", "#4E5B6E", "#6B5A3E", "#5D6D4E", "#5B4A6B", "#8D6E63", "#3E4A52")
 
+# Cảnh chỉ có lời dẫn MC: thêm vài người sinh hoạt ở hậu cảnh (đi lại, đứng gác) để khung không là phong cảnh
+# trống suốt cả cảnh (21/12: 247 cảnh ≈ 805 phút). Không thêm ở nội cảnh và bối cảnh phía bên kia/nước ngoài.
+LIFE_VERSION = "life-1"
+LIFE_FOREIGN = {"BC07", "BC27", "BC28", "BC30", "BC32", "BC35", "BC52", "BC74", "BC75", "BC76"}
+LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pass"}
+
+
+def wants_life(lscene, dscene, cue_timing=None):
+    """True khi cảnh chỉ có lời dẫn (không vai nói, không quần chúng nói, không ứng viên khung thoại).
+    film_build dùng cùng hàm này để chỉ dựng lại đúng các đoạn đó khi LIFE_VERSION đổi."""
+    for ln in (lscene or {}).get("lines") or []:
+        if (ln.get("speaker") or NARRATOR) != NARRATOR:
+            return False
+    for b in (dscene or {}).get("beats") or []:
+        for sh in b.get("shots") or []:
+            if sh.get("visible_dialogue_candidates"):
+                return False
+    return True
+
 
 def _ease(u):
     u = clamp(u, 0.0, 1.0)
@@ -494,6 +513,7 @@ class SceneRenderer:
         self.bank.warn = self.warn
         self.char_h = 0.34 * H
         self._build_cues(cue_timing)
+        self._cue_timing = cue_timing
         label = (self.ls.get("label") or scene_plan.get("label") or "").lower()
         self.fiction_scene = label == "dramatization"
         self.fiction_windows = [(c.t0, c.t1) for c in self.cues if c.fiction]
@@ -782,7 +802,65 @@ class SceneRenderer:
                     a.x, a.facing = (0.42, 1) if j == 0 else (0.60, -1)
                 else:
                     a.x, a.facing = (0.80 - 0.12 * j, -1)
+        self._build_life()
         self._prepare_actors()
+
+    # ------------------------------------------------ đời sống nền (cảnh chỉ có lời dẫn)
+    LIFE_WALK = 0.011        # tốc độ người đi lại, phần bề ngang khung mỗi giây
+
+    def _build_life(self):
+        """vài người sinh hoạt ở hậu cảnh khi cảnh chỉ có lời dẫn: lính gác (thành, trại, đồn, ải) hoặc dân
+        (làng, đồng, sông, rừng…); 1 người đứng, 2 người đi ngang chậm. Không vẽ ở nội cảnh, bối cảnh
+        phía bên kia/nước ngoài, hay khi cảnh đã có người nói/tốp lính."""
+        self.life = []
+        st = self.stage
+        if self.scene_cast or self.troop or st.interior or self.domestic or self.scene_sid in LIFE_FOREIGN \
+                or st.watery:
+            # sông/biển: nền sân khấu là mặt nước → không đặt người đi bộ (đời sống nước đã có ở Ambient)
+            return
+        if not wants_life(self.ls, self.sp):
+            return
+        guards = st.preset in LIFE_GUARDS
+        kit = self._army_kit() if guards else "K28"
+        used = [a.x for ids in self.beat_cast.values() for a in (self.actors[i] for i in ids)]
+        spots = [0.14, 0.86, 0.30, 0.70]
+        stand_x = next((x for x in spots if all(abs(x - u) >= 0.12 for u in used)), None)
+        plan = []
+        if stand_x is not None:
+            plan.append(("stand", stand_x))
+        plan += [("walk", 0.0), ("walk", 0.5)]
+        rnd = random.Random(self.seed * 31 + 7)
+        for i, (mode, x) in enumerate(plan):
+            a = Actor(f"LIFE{i}", kit_id=kit, group=True, order=200 + i, unit="spear" if guards else "civilian",
+                      warnings=self.warn, asset_id="QC01", name="")
+            if guards:
+                # lính đứng gác mang cung, lính tuần mang khiên (giáo của rig cầm ngang, chĩa vào người bên cạnh)
+                unit = "archer" if mode == "stand" else "sword_shield"
+                a.unit = unit
+                a.base_opts = {"unit": unit, "variant": (i + self.seed) % 6}
+            else:
+                var = (0, 1, 4, 2, 3)[(i + self.seed) % 5]
+                a.base_opts = {"unit": "civilian", "variant": var}
+                col = EXTRA_COLORS[(i * 2 + self.seed) % len(EXTRA_COLORS)]
+                a.kit["mau_ao"] = a.kit["mau_giap"] = col
+            a.cues = []
+            a.life = mode
+            if mode == "stand":
+                a.depth = 1.6
+                a.x = x
+                a.facing = 1 if x < 0.5 else -1
+            else:
+                a.depth = 2.2 + 0.4 * (i % 2)
+                a.vx = self.LIFE_WALK * (1 if (i + self.seed) % 2 else -1) * (0.85 + 0.3 * rnd.random())
+                a.x0 = (x + 0.37 * rnd.random()) % 1.0
+                a.x = a.x0
+                a.facing = 1 if a.vx > 0 else -1
+            self.life.append(a)
+
+    def _life_at(self, a, t):
+        """vị trí người đi lại ở thời điểm t (đi vòng ra ngoài mép khung rồi vào lại)."""
+        if getattr(a, "life", None) == "walk":
+            a.x = (a.x0 + a.vx * (t - self.scene_t0)) % 1.3 - 0.15
 
     def _prepare_actors(self):
         """nhân vật có tài sản toàn thân đang cưỡi ngựa/voi trong cảnh không cưỡi → đứng bằng hình người
@@ -1731,6 +1809,9 @@ class SceneRenderer:
     # ------------------------------------------------ diễn xuất từng khung
     def perf(self, a, t, others, glance=True, look_far=False):
         """(anim, ph, expr, mouth, lean_deg, breath, facing)"""
+        if getattr(a, "life", None) == "walk":
+            ph = round(((t * 0.9 + a.phase) % 1.0) * 16) / 16 % 1.0
+            return "walk", ph, "neutral", "X", 0.0, 1.0, (1 if a.vx > 0 else -1)
         cue = a.cue_at(t)
         mouth = cue.mouth(t) if cue else "X"
         expr = "neutral"
@@ -1836,14 +1917,17 @@ class SceneRenderer:
                     self._haze(ctx, cam, Stage.DEPTH["mid"], 0.22)
         if with_actors:
             # người bị "cheat" ra ngoài khung vẫn tính cho hướng nhìn/nghe, chỉ không vẽ
-            allacts = sorted(self.visible_actors(t, s.bi) + self.troop, key=lambda a: -a.depth)
+            life = [] if (self.stage.interior or not self.life) else self.life
+            for a in life:
+                self._life_at(a, t)
+            allacts = sorted(self.visible_actors(t, s.bi) + self.troop + life, key=lambda a: -a.depth)
             ids = {a.id for a in allacts}
             talk = any(c.speaker in ids and c.t1 > s.t0 and c.t0 < s.t1 for c in self.cues)
             solo = s.subjects[0] if len(s.subjects) == 1 else None
             for a in allacts:
                 if a.id in s.hide:
                     continue
-                if solo is not None and a in self.troop and abs(a.x - solo.x) * self.W < \
+                if solo is not None and (a in self.troop or a in life) and abs(a.x - solo.x) * self.W < \
                         0.9 * (self._half_w(a) + self._half_w(solo)):
                     continue
                 self.draw_actor_full(ctx, a, cam, t, [o for o in allacts if o is not a],

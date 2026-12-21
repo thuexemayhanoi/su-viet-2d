@@ -884,7 +884,19 @@ def task_hash(task, rver, names=None):
     revs = asset_revisions(t)
     if revs:            # chỉ đoạn dùng tài sản đã sửa mới đổi băm (dựng lại đúng chỗ, không cả phim)
         obj["asset_rev"] = revs
+    life = life_version(task)
+    if life:            # đời sống nền chỉ ở cảnh toàn lời dẫn: đổi LIFE_VERSION chỉ dựng lại các đoạn đó
+        obj["life"] = life
     return hobj(obj, 24)
+
+
+def life_version(task):
+    if task["seg"]["renderer"] != "film_scene":
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "wants_life") or not fs.wants_life(task.get("lscene"), task.get("dscene")):
+        return None
+    return fs.LIFE_VERSION
 
 
 ASSET_REV_FILE = os.path.join(ROOT, "engine", "assets", "revisions.json")
