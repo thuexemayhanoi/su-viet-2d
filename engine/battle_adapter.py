@@ -1516,6 +1516,7 @@ def validate_script(script):
 # --------------------------------------------------------------------------- render
 HI_RASTER = 512     # px per metre for staged close-ups (engine V3 caps sprites at 64)
 FIG_H = 1.7         # standing figure height (m) for FIGMIN
+TALL_FLOOR = 0.15   # close/react beside a taller performer: widest framing (fraction of H per metre)
 HEADROOM = 0.07     # close shots: fraction of H kept above the tallest point of the subject's head
 
 
@@ -1568,6 +1569,24 @@ def _director_class():
                 above = max(0.3, hgt - eye_h)
                 if eye > HEADROOM + 0.05:
                     spx = min(spx, (eye - HEADROOM) * H / above)
+            if u is not None and self._height and eye > HEADROOM + 0.05 and cu["s"] >= 0.2:
+                # another performer beside the subject (a rider, an elephant) stands taller and nearer: on a tight
+                # close/react his horse fills the foreground with his head cut off.  Widen just enough to keep
+                # that head in frame (eye-level geometry: depth ratio k scales the taller unit), never wider than
+                # TALL_FLOOR x H per metre; past that the side offset moves him out of the frame instead.
+                x_est = self.x + cu.get("side", 0.0) * W / max(1.0, spx)
+                for g in world.groups.values():
+                    if not g.id.startswith("cast_"):
+                        continue
+                    for v in g.units:
+                        if v is u or not v.visible or v.boat:
+                            continue
+                        k = (tz + D0) / max(1.0, v.z + D0)
+                        if abs(v.x - x_est) * spx * k > 0.5 * W + 0.4 * spx * k:
+                            continue
+                        top = (self._height(v) - eye_h) * k
+                        if top > 0.4:
+                            spx = max(min(spx, (eye - HEADROOM) * H / top), TALL_FLOOR * H)
             elif u is None and self._height and eye > HEADROOM + 0.05:
                 # shot without a subject (two-shot, set): the tallest performer in view (a rider) keeps his head
                 half = 0.5 * W / max(1.0, spx)
@@ -2118,6 +2137,49 @@ def figmin_tag(battle_id, scene_id):
         return None
     beats = (script.get("cinematic") or {}).get("beats") or []
     return FIGMIN_VERSION if any(b.get("minfig") for b in beats) else None
+
+
+TALLCAST_VERSION = "tallcast-1"
+
+
+@functools.lru_cache(maxsize=None)
+def _tall_cast_ids():
+    """nhân vật vẽ kèm ngựa/voi (người cưỡi cao hơn người đứng)."""
+    import glob as _glob
+    import re as _re
+    out = set()
+    for f in _glob.glob(os.path.join(ROOT, "engine", "assets", "characters", "NV*.py")):
+        try:
+            src = open(f, encoding="utf-8").read()
+        except OSError:
+            continue
+        if _re.search(r"_horse\(|_elephant\(|def _voi|elephant", src):
+            out.add(os.path.basename(f)[:-3])
+    return frozenset(out)
+
+
+@functools.lru_cache(maxsize=None)
+def tallcast_tag(battle_id, scene_id):
+    """TALLCAST_VERSION nếu cảnh có khung cận/phản ứng trên một nhân vật đứng cạnh người cưỡi ngựa/voi
+    (khung giữ đầu người cưỡi trong hình: chỉ dựng lại các đoạn đó)."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    cast = {g["id"]: g for g in script.get("groups", []) if g["id"].startswith("cast_")}
+    tall = {g for g in cast if g[5:] in _tall_cast_ids()}
+    if not tall or sum(g.get("count", 0) for g in cast.values()) < 2:
+        return None
+    for b in (script.get("cinematic") or {}).get("beats") or []:
+        cu = b.get("cu")
+        if cu and cu.get("s", 0) >= 0.2 and b.get("group") in cast and b.get("group") not in tall:
+            return TALLCAST_VERSION
+    return None
 
 
 # --------------------------------------------------------------------------- chữ trên màn hình (OST)

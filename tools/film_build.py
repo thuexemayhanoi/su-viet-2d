@@ -920,7 +920,20 @@ def task_hash(task, rver, names=None):
     figmin = figmin_version(task)
     if figmin:          # khung rộng/cao trên bãi thưa phóng cho người đủ lớn: chỉ cảnh trận có shot đó dựng lại
         obj["figmin"] = figmin
+    tall = tallcast_version(task)
+    if tall:            # khung cận cạnh người cưỡi ngựa/voi giữ đầu người cưỡi: chỉ cảnh trận có shot đó dựng lại
+        obj["tall"] = tall
     return hobj(obj, 24)
+
+
+def tallcast_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "tallcast_tag"):
+        return None
+    return ba.tallcast_tag(seg["battle_id"], seg["scene_id"])
 
 
 def figmin_version(task):
