@@ -67,6 +67,9 @@ Sửa ngày 21/12 sau khi máy 2 chấm P11 FAIL:
 4. `679230e` lệnh `fresh` và tự dựng lại phim cũ trong lô.
 5. `4030f3d` mây một khối ở 10 bối cảnh khác (BC01 BC12 BC23 BC30 BC36 BC37 BC54 BC59 BC64 BC65); sprite NV chừa chỗ người cưỡi ngựa/voi (hết cụt đầu tướng trên ngựa); khung đôi không chủ thể giữ đầu người cao nhất trong khung.
 6. `797afb3` đời sống nền: 247 cảnh chỉ có lời dẫn MC (~805 phút) trước là phong cảnh trống. Nay có 1 người đứng + 2 người đi ngang chậm (lính gác ở thành/trại/đồn/ải, dân thường ở làng/đồng/rừng). Bỏ qua nội cảnh, bối cảnh nước ngoài (`LIFE_FOREIGN`), sông/biển và cảnh đã có người nói. Băm đoạn có thêm `LIFE_VERSION` (`engine/film_scene.py`), nên đổi số đó chỉ dựng lại các đoạn cảnh toàn lời dẫn.
+7. `31030d0` NV149 Lưu Nhân Chú: khung cận cổ ngắn, vai tròn có giáp vai, trọn chóp nón. Tài sản có nón cao khai `META["bust_room"]`. `revisions.json`: NV149, P41-S03, P44-S02.
+8. `b7e743c` nhịp "Thẻ <tên nhân vật>" hiện thẻ tên ở shot đầu của nhịp, giữ cách gọi khác sau "/" (vd. "Lý Triện / Lê Triện"). Băm có `CARD_VERSION`: 27 cảnh, 87 phút, P32–P50.
+9. Cảnh đêm T19-S07 (P11) dựng lại 21/12 không còn tối (độ sáng trung bình 115–118/255); mục này đóng.
 
 Thử nghiệm sửa engine làm trong worktree riêng `/home/user/dev-wt` (nhánh cục bộ `dev-life`), rồi cherry-pick sang nhánh sản xuất khi đã xong, để không đổi tệp dưới lô đang chạy.
 
@@ -77,6 +80,6 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 ## Việc tiếp theo, theo thứ tự
 
 1. Theo dõi lô P01→P50; xem và chấm từng phim xong, gửi chủ dự án, cập nhật MANIFEST.
-2. Cải thiện còn mở (không chặn lô): cảnh đêm (chờ máy 2 gửi mốc đoạn quá tối); hai biến thể khung đôi còn giống nhau; tên "Hoằng" đọc gần "Hoàng". Phụ đề số năm đã đổi sang chữ số (`tools/vi_numerals.py`).
+2. Cải thiện còn mở (không chặn lô): hai biến thể khung đôi còn giống nhau; tên "Hoằng" đọc gần "Hoàng". Phụ đề số năm đã đổi sang chữ số (`tools/vi_numerals.py`).
 3. 11 trận còn chặn vì dữ liệu Excel (xem trên): cần chủ dự án quyết; lô vẫn dựng theo kịch bản hiện có.
 4. Sau 50/50: gói SEO (SRT, JPG thumbnail, JSON metadata) cho từng phim; hỏi nơi lưu.
