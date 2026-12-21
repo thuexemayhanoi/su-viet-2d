@@ -148,6 +148,10 @@ def _face(ctx, cx, cy, R, skin, red, gold, expr="neutral", mouth="X", blink=Fals
     ctx.move_to(cx + 0.86 * R, cy - 0.02 * R); ctx.line_to(cx + 1.05 * R, cy + 0.28 * R); ctx.line_to(cx + 0.84 * R, cy + 0.34 * R)
     ctx.set_line_width(lw); ctx.set_source_rgb(*shade(skin, 0.45)); ctx.stroke()
     open_k = {"fear": 1.35, "angry": 0.75, "determined": 0.82, "sad": 0.85, "shout": 1.0}.get(expr, 1.0)
+    # nét mi và mày theo tỉ lệ đầu, mày cao hơn: nét cũ (≥1 px, ×1,4–1,5) làm mi và mày dính nhau thành
+    # một dải đen như đeo kính ở mọi cỡ (21/12, P05)
+    lid_w = 0.09 * R
+    brow_w = 0.10 * R
     for i, (ex, s) in enumerate(((cx + 0.14 * R, 0.82), (cx + 0.6 * R, 1.0))):
         ey = cy + 0.02 * R
         ew, eh = 0.19 * R * s, 0.14 * R * open_k
@@ -162,15 +166,15 @@ def _face(ctx, cx, cy, R, skin, red, gold, expr="neutral", mouth="X", blink=Fals
             _circle(ctx, ex + look, ey, ir, (0.12, 0.07, 0.04), outline=False)
             _circle(ctx, ex + look + ir * 0.35, ey - ir * 0.4, ir * 0.32, WHITE, outline=False)
             ctx.move_to(ex - ew, ey); ctx.curve_to(ex - ew / 2, ey - eh * 1.4, ex + ew / 2, ey - eh * 1.4, ex + ew * 1.15, ey - eh * 0.2)
-            ctx.set_line_width(lw * 1.4); ctx.set_source_rgb(*OUTLINE); ctx.stroke()
+            ctx.set_line_width(lid_w); ctx.set_source_rgb(*OUTLINE); ctx.stroke()
         inner = 0.0 if dead else {"angry": 0.14, "determined": 0.09, "shout": 0.1, "sad": -0.12,
                                    "fear": -0.13, "smile": -0.04}.get(expr, 0.0) * R
-        by = cy - 0.27 * R - (0.06 * R if expr == "fear" else 0)
+        by = cy - 0.33 * R - (0.06 * R if expr == "fear" else 0)
         if i == 1:
             o, n_ = (ex + 0.22 * R, by + 0.02 * R), (ex - 0.14 * R, by + inner)
         else:
             o, n_ = (ex - 0.2 * R, by + 0.03 * R), (ex + 0.13 * R, by + inner)
-        _seg(ctx, o, n_, lw * 1.5, HAIR, outline=False)
+        _seg(ctx, o, n_, brow_w, HAIR, outline=False)
     _mouth(ctx, cx + 0.56 * R, cy + 0.58 * R, R, "X" if dead else mouth, expr, lw)
     ctx.move_to(cx - 1.0 * R, cy + 0.35 * R)
     ctx.curve_to(cx - 1.05 * R, cy - 0.9 * R, cx - 0.1 * R, cy - 1.35 * R, cx + 0.6 * R, cy - 0.98 * R)
