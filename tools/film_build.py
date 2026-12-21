@@ -893,7 +893,20 @@ def task_hash(task, rver, names=None):
     march = march_version(task)
     if march:           # đạo quân hành tiến theo lời dẫn: chỉ 28 cảnh trận đó dựng lại
         obj["march"] = march
+    crowd = crowd_version(task)
+    if crowd:           # đám đông theo nhịp hình: chỉ các cảnh trận được thêm người dựng lại
+        obj["crowd"] = crowd
     return hobj(obj, 24)
+
+
+def crowd_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "crowd_tag"):
+        return None
+    return ba.crowd_tag(seg["battle_id"], seg["scene_id"])
 
 
 def march_version(task):

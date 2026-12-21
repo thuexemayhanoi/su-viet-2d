@@ -280,6 +280,11 @@ SOLDIERS = ("người lính", "quân sĩ", "lính", "người vót", "đồng đ
 EXTRAS = ("một người", "nhóm người", "người bị mệt", "người trẻ", "mấy người", "vài người")
 MILITARY = ("quân", "lính", "tướng", "trận", "binh", "doanh", "trại", "giáp")
 CIVILIANS = ("người dân", "dân", "làng", "trẻ", "chợ", "người mang", "người thân", "dân làng")
+# Nhịp hình nói tới đám đông/nhiều nhóm người: cảnh không giao tranh cần đông người hơn một cụm 5 người
+CROWD_VERSION = "crowd-1"
+CROWD = ("nhóm người", "vòng người", "hàng người", "đoàn người", "đám đông", "đám người", "dòng người", "những người",
+         "nhiều người", "các hàng", "người tập hợp", "dân chúng", "người dân", "dân làng", "gánh hàng", "chợ",
+         "dân đứng", "dân bước", "người chờ")
 
 
 # --------------------------------------------------------------------------- analysis
@@ -468,7 +473,8 @@ def analyse_scene(battle_id, plan, lit):
     narration = " / ".join(c["text"] for c in cues if c["speaker"] == NARRATOR).lower()
     march = (not army and level == 1 and not staged and label in ("historical", "dramatization")
              and mentions(narration, *MARCH_NARRATION))
-    return dict(march=march,
+    crowd = level < 3 and mentions(act_text, *CROWD)
+    return dict(march=march, crowd=crowd,
         battle_id=battle_id, scene_id=plan.get("id") or lit.get("id"), start_ms=s0, end_ms=s1,
         duration=dur, label=label, setting=plan.get("setting") or lit.get("setting"), visual=visual,
         act_text=act_text, light=light, audio=audio, limits=limits, cues=cues, shots=shots, cast=cast,
@@ -573,6 +579,14 @@ def build_layout(ana, base, preset):
             groups.append(dict(id="amb_ghe", team="A", kit=CIVIL_KIT, unit="boat_dugout",
                                count=2 if ana["staged"] else 3, rows=1, area=area, facing=1,
                                jitter=4 if ana["staged"] else 1.5))
+        elif ana.get("crowd") and not ana["staged"]:
+            # đám đông: ba cụm ở ba lớp sâu, để khung rộng có người ở tiền, trung và hậu cảnh
+            x0 = min(max(x_set + 5.0, 26.0), width - 40.0)
+            for j, (dx0, dx1, z0, z1, n) in enumerate(((0, 14, 5.0, 8.5, 6), (-24, -10, 9.0, 13.0, 5),
+                                                       (18, 34, 14.0, 19.0, 5))):
+                groups.append(dict(id=f"amb_dan{j or ''}", team="A", kit=CIVIL_KIT, unit="civilian", count=n,
+                                   rows=1 if j else 2, area=[_r(x0 + dx0), _r(x0 + dx1), z0, z1],
+                                   facing=1 if j % 2 == 0 else -1, jitter=1.4))
         else:
             groups.append(dict(id="amb_dan", team="A", kit=CIVIL_KIT, unit="civilian",
                                count=4 if ana["staged"] else 5, rows=1, area=area, facing=1,
@@ -621,6 +635,14 @@ def build_layout(ana, base, preset):
             groups.append(dict(id="cast_dan", team="A", kit=CIVIL_KIT, unit="civilian", count=ana["civilians"],
                                rows=1, area=[_r(x), _r(x - side * 3.5), _r(z_set + 2.2), _r(z_set + 3.2)],
                                facing=side, jitter=0.4))
+        if ana.get("crowd"):
+            # vòng người phía sau vai diễn và một cụm xa: cảnh tập hợp không còn trống
+            groups.append(dict(id="crowd_sau", team="A", kit=CIVIL_KIT, unit="civilian", count=7, rows=2,
+                               area=[_r(x_set - 7.0), _r(x_set + 7.0), _r(z_set + 4.5), _r(z_set + 6.5)],
+                               facing=-1 if side > 0 else 1, jitter=0.6))
+            groups.append(dict(id="crowd_xa", team="A", kit=CIVIL_KIT, unit="civilian", count=6, rows=1,
+                               area=[_r(x_set + side * 10.0), _r(x_set + side * 22.0), _r(z_set + 9.0),
+                                     _r(z_set + 13.0)], facing=-side, jitter=1.2))
         if ana["boat_near"] and water and water[1] < 300:
             zb = water[0] + 2.0
             kit = _data("characters").get(ana["cast"][0], {}).get("kit", CIVIL_KIT) if ana["cast"] else CIVIL_KIT
@@ -1976,3 +1998,21 @@ def march_tag(battle_id, scene_id):
         return MARCH_VERSION if analyse_scene(battle_id, sc, lit).get("march") else None
     except Exception:
         return None
+
+
+@functools.lru_cache(maxsize=None)
+def crowd_tag(battle_id, scene_id):
+    """CROWD_VERSION nếu luật đám đông thật sự thêm người vào cảnh (để chỉ dựng lại các đoạn đó)."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        if not analyse_scene(battle_id, sc, lit).get("crowd"):
+            return None
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    ids = [g.get("id", "") for g in script.get("groups", [])]
+    return CROWD_VERSION if any(i.startswith("crowd_") or i == "amb_dan1" for i in ids) else None
