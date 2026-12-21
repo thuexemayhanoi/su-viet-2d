@@ -3,7 +3,7 @@
 Cắt giấy 2D bằng cairo. Gốc full: chạm đất, mặt quay sang phải. Bust: gốc giữa ngực."""
 import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
-                        pose, draw_human, draw_horse)
+                        pose, draw_human, draw_horse, show_text_upright)
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → vẽ không cầm vũ khí
 
@@ -251,7 +251,7 @@ def _bust(ctx, kit, expr, mouth):
     for i, ch in enumerate("殺韃"):
         ext = ctx.text_extents(ch)
         ctx.move_to(49 - ext.width / 2, 11 + i * 24)
-        ctx.set_source_rgba(0.35, 0.05, 0.03, 1.0); ctx.show_text(ch)
+        ctx.set_source_rgba(0.35, 0.05, 0.03, 1.0); show_text_upright(ctx, ch)
     _ell(ctx, 0, -38, 32, 8, (0.05, 0.02, 0.02), 0.35)
     ctx.save()
     ctx.translate(0, -70)

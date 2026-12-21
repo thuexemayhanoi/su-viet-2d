@@ -2321,6 +2321,47 @@ def flagtext_tag(battle_id, scene_id):
     return None
 
 
+def textflip_tag(battle_id, scene_id):
+    """rig.TEXTFLIP_VERSION khi cảnh trận có tài sản tự vẽ chữ (cờ tướng NV095/NV096…, cờ thuyền CV15/CV16) — chữ từng
+    lật gương khi hình quay trái (21/12, #44 P27 T42): chỉ các đoạn đó dựng lại."""
+    from .rig import TEXTFLIP_VERSION, TEXT_ASSETS
+    if not TEXTFLIP_VERSION:
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    from .kit_patch import patch_kits
+    from .sprites import SpriteCache, _types
+    kits = patch_kits(_data("kits"), script.get("film"))
+    for g in script.get("groups", []):
+        unit = str(g.get("unit") or "")
+        if g.get("count", 0) <= 0:
+            continue
+        if unit in TEXT_ASSETS:
+            return TEXTFLIP_VERSION
+        if not unit.startswith("boat_"):
+            continue
+        kit = kits.get(g.get("kit")) or {}
+        if not kit.get("chu_tren_co"):
+            continue
+        # cùng cách SpriteCache._asset_for chọn tài sản thuyền theo phe
+        text = " ".join(str(v) for v in kit.values()).lower()
+        best, bs = None, -1
+        for iid, phe in _types().get(SpriteCache.body_of(unit), []):
+            sc_ = sum(1 for tok in phe.replace(";", ",").split(",") if tok.strip() and tok.strip() in text)
+            if sc_ > bs:
+                best, bs = iid, sc_
+        if best in TEXT_ASSETS:
+            return TEXTFLIP_VERSION
+    return None
+
+
 def closevar_tag(battle_id, scene_id):
     """CLOSEVAR_VERSION khi cảnh trận có khung cận lặp lại cùng một người (nay đổi xen cận chặt/cận rộng)."""
     global CLOSEVAR_VERSION

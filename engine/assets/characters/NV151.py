@@ -2,7 +2,7 @@
 """NV151 - Đinh Liệt, Tướng Lam Sơn (1427-1428). Cưỡi ngựa, cầm giáo.
 Cutout 2D bằng cairo. Nguồn sáng: mặt trời buổi sáng, từ trên-trái."""
 import math
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 META = {"id": "NV151", "ten": "Đinh Liệt", "height": 1.0}
 
@@ -293,7 +293,7 @@ def _banner(ctx, kit, base, ph):
         ctx.set_font_size(20)
         ext = ctx.text_extents(txt)
         ctx.move_to(top[0] - 32 - ext.width / 2, top[1] + 29)
-        _c(ctx, hex2rgb(kit["mau_vien"])); ctx.show_text(txt)
+        _c(ctx, hex2rgb(kit["mau_vien"])); show_text_upright(ctx, txt)
 
 
 def _rider(ctx, kit, p, ph, expr, mouth):

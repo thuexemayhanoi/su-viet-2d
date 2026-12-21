@@ -3,7 +3,7 @@
 Vẽ kiểu cắt giấy (cutout) bằng cairo. Gốc: view="full" là điểm chạm đất,
 view="bust" là giữa ngực. Nguồn sáng chính ở phía trên-trái, mặt tối đổ về phải."""
 import math
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, show_text_upright
 
 META = {"id": "NV187", "ten": "Nguyễn Ánh", "height": 1.0}
 TAU = math.tau
@@ -246,7 +246,7 @@ def _full(ctx, P, anim, ph, expr, mouth):
             ext = ctx.text_extents(P["text"])
         ctx.move_to(top[0] - 15 - ext.width / 2, top[1] + 15 + w)
         ctx.set_source_rgb(*WHITE)
-        ctx.show_text(P["text"])
+        show_text_upright(ctx, P["text"])
 
     hB, aB = arm(p["armB"], _sh(P["cloth"], 0.7))
     _sword(ctx, hB, aB)

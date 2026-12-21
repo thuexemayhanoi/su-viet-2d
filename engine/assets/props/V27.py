@@ -7,7 +7,7 @@ Chỉ dùng math, random.Random(seed) cố định, cairo và các hàm tiện �
 import math
 import random
 import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 META = {"id": "V27", "ten": "Lũy đất", "length_m": 9.0, "kind": "prop"}
 
@@ -236,7 +236,7 @@ def _banner(ctx, kit, ph):
         ext = ctx.text_extents(txt)
         ctx.move_to(fx + 37 - ext.width / 2, top_y + 26 + w)
         _c(ctx, trim)
-        ctx.show_text(txt)
+        show_text_upright(ctx, txt)
 
 
 def _basket_and_shovel(ctx, anim, ph):

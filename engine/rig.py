@@ -10,6 +10,30 @@ from .core import hex2rgb, shade, mix
 TAU = math.tau
 OUTLINE = (0.10, 0.07, 0.05)
 FLAGTEXT_VERSION = "flagtext-1"     # chữ trên cờ không lật gương khi hình lật ngang (21/12, P10 "南漢")
+
+TEXTFLIP_VERSION = "textflip-1"     # chữ trên cờ/biển do tài sản tự vẽ không lật gương khi hình lật ngang (21/12, #44 P27 NV095)
+TEXT_ASSETS = frozenset("NV095 NV096 NV097 NV100 NV106 NV151 NV187 CV15 CV16 CV22 V25 V27 V29 V35".split())
+
+
+def mirrored(ctx):
+    """True khi ma trận hiện tại lật ngang (định thức âm): hình người/thuyền quay trái."""
+    m = ctx.get_matrix()
+    return m.xx * m.yy - m.xy * m.yx < 0
+
+
+def show_text_upright(ctx, txt):
+    """ctx.show_text tại điểm hiện tại; khi hình đang lật ngang thì lật chữ lại quanh tâm chữ để không thành ảnh gương
+    (chữ vẫn chiếm đúng ô cũ)."""
+    if not TEXTFLIP_VERSION or not mirrored(ctx):
+        ctx.show_text(txt)
+        return
+    x, y = ctx.get_current_point()
+    ext = ctx.text_extents(txt)
+    cx = x + ext.x_bearing + ext.width / 2
+    ctx.save()
+    ctx.translate(cx, 0); ctx.scale(-1, 1); ctx.translate(-cx, 0)
+    ctx.move_to(x, y); ctx.show_text(txt)
+    ctx.restore()
 # cung: trước vẽ cung tròn bán kính 30 có TÂM ở bàn tay → thân cung cách tay ~0,5 m, cung lơ lửng trước người
 # (21/12 #40, P21-S07, P25). Nay giữa thân cung nằm trong bàn tay, dây cung phía người bắn.
 BOWGRIP_VERSION = "bowgrip-1"

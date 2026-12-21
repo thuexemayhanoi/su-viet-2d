@@ -2,7 +2,7 @@
 """NV100 - Dã Tượng: tướng luyện voi nhà Trần (1288), vạm vỡ, đi cạnh voi.
 Vẽ bằng cairo theo phong cách cắt giấy 2D. Chỉ dùng math và engine.rig."""
 import math
-from engine.rig import ear, _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, _helmet
+from engine.rig import ear, _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose, _helmet, show_text_upright
 
 META = {"id": "NV100", "ten": "Dã Tượng", "height": 1.0}
 
@@ -284,7 +284,7 @@ def _full(ctx, kit, anim, ph, expr, mouth):
     ext_ = ctx.text_extents("殺韃")
     ctx.move_to(-ext_.width / 2, 1.5)
     _c(ctx, (0.45, 0.08, 0.05))
-    ctx.show_text("殺韃")
+    show_text_upright(ctx, "殺韃")
     ctx.restore()
     _circle(ctx, hF[0], hF[1], 3.6, skin, lw=1.2)
 

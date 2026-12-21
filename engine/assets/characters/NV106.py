@@ -2,7 +2,7 @@
 """NV106 Triệu Trung: gia tướng người Tống lưu vong (1285), mặc áo Tống xanh #1A5276,
 đội mũ Hán, đeo kiếm, cưỡi ngựa. Cắt giấy 2D bằng cairo, nguồn sáng trên-trái."""
 import math
-from engine.rig import _seg, _poly, _pt, _weapon, pose, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _pt, _weapon, pose, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
 
@@ -178,7 +178,7 @@ def _armband(ctx, e, h, trim):
     ctx.set_font_size(7)
     ext = ctx.text_extents("殺韃")
     ctx.move_to(m[0] - ext.width / 2, m[1] + 2.5)
-    _c(ctx, (0.1, 0.05, 0.03)); ctx.show_text("殺韃")
+    _c(ctx, (0.1, 0.05, 0.03)); show_text_upright(ctx, "殺韃")
 
 
 def _torso(ctx, hip, lean, armor, trim, sh_scale=1.0):

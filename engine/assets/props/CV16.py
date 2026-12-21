@@ -5,7 +5,7 @@ Nguồn sáng cố định: phía trên bên trái -> bóng đổ lệch về ph
 Chỉ dùng math + cairo + engine.rig (không đọc file, không mạng, không random toàn cục)."""
 import math
 import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, draw_human
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, draw_human, show_text_upright
 
 META = {"id": "CV16", "ten": "Thuyền độc mộc", "length_m": 4.7, "kind": "vehicle"}
 
@@ -289,7 +289,7 @@ def _flag(ctx, kit, ph):
         ext = ctx.text_extents(txt)
         ctx.move_to(top[0] - 26 - ext.width / 2, top[1] + 24)
         _c(ctx, (1, 0.92, 0.55))
-        ctx.show_text(txt)
+        show_text_upright(ctx, txt)
 
 
 # ---------------------------------------------------------------- người chèo & mái chèo

@@ -5,7 +5,7 @@ Gốc tọa độ = điểm đường nước giữa thân thuyền. Thuyền qu
 Đơn vị: 100 = 1,8 m. Ánh sáng: mặt trời phía trên-trái, bóng đổ về phải-dưới.
 Chỉ dùng cairo, math và các hàm tiện ích của engine.rig."""
 import math
-from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE, draw_human
+from engine.rig import _seg, _poly, _circle, hex2rgb, shade, mix, OUTLINE, draw_human, show_text_upright
 
 META = {"id": "CV15", "ten": "Thuyền nhẹ Việt", "length_m": 9.7, "kind": "vehicle"}
 
@@ -287,7 +287,7 @@ def _mast_flag(ctx, kit, ph):
         cy = top_y + fh / 2 + w * 0.3
         ctx.move_to(cx - ext.width / 2 - ext.x_bearing, cy - ext.height / 2 - ext.y_bearing)
         _c(ctx, (1.0, 0.92, 0.55))
-        ctx.show_text(han)
+        show_text_upright(ctx, han)
     _poly(ctx, [(200, -72), (226, -68 + 2 * math.sin(TAU * ph)), (200, -62)], flag_rgb, lw=1)
 
 

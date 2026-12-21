@@ -5,7 +5,8 @@ Kiểu cắt giấy 2D bằng cairo. Chỉ dùng math và engine.rig. Không đ�
 Nguồn sáng: trên-trái (cố định cho mọi bóng đổ và mảng sáng/tối)."""
 import math
 from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
-                        OUTLINE, pose, _helmet, _weapon)
+                        OUTLINE, pose, _helmet, _weapon, show_text_upright,
+                        mirrored, TEXTFLIP_VERSION)
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
 
@@ -171,12 +172,15 @@ def _banner(ctx, kit, ph):
     ctx.move_to(top[0] - 6, top[1] + 4); ctx.line_to(top[0] - 42, top[1] + 4); ctx.stroke()
     ctx.select_font_face("Noto Serif CJK SC", 0, 1)
     ctx.set_font_size(13)
+    # chữ dọc đọc từ phải sang: cột đầu sát cán cờ; khi hình lật ngang (quay trái) cán cờ nằm bên trái nên đổi chỗ hai
+    # cột để cột "破強敵" vẫn nằm bên phải
+    flip = bool(TEXTFLIP_VERSION) and mirrored(ctx)
     for col, chars in enumerate(("破強敵", "報皇恩")):
-        cx = top[0] - 14 - col * 17
+        cx = top[0] - 14 - ((1 - col) if flip else col) * 17
         for i, ch in enumerate(chars):
             ext = ctx.text_extents(ch)
             ctx.move_to(cx - ext.width / 2, top[1] + 18 + i * 14)
-            _c(ctx, GOLD); ctx.show_text(ch)
+            _c(ctx, GOLD); show_text_upright(ctx, ch)
 
 
 # ---------------------------------------------------------------- ngựa

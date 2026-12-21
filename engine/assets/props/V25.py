@@ -4,7 +4,7 @@ Kiểu cắt giấy 2D bằng cairo. Gốc tọa độ = điểm cọc chạm m�
 Đơn vị: 100 = 1,8 m. Hướng y của cairo đi xuống. Một nguồn sáng chính từ trên-trái."""
 import math
 import random
-from engine.rig import _poly, _seg, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _poly, _seg, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 META = {"id": "V25", "ten": "Cọc gỗ bịt sắt", "length_m": 2.4, "kind": "prop"}
 
@@ -186,7 +186,7 @@ def _pennant(ctx, q, flag, trim, txt, ph):
         ext = ctx.text_extents(txt)
         ctx.move_to(x0 - 26 - ext.width / 2, y0 + 14 + w * 0.3)
         ctx.set_source_rgba(trim[0] * 0.6 + 0.4, trim[1] * 0.6 + 0.35, trim[2] * 0.6 + 0.2, 1)
-        ctx.show_text(txt)
+        show_text_upright(ctx, txt)
 
 
 def _flames(ctx, tip, ph, k):

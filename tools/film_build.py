@@ -980,6 +980,9 @@ def task_hash(task, rver, names=None):
     inlift = inlift_version(task)
     if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
         obj["inlift"] = inlift
+    tflip = textflip_version(task)
+    if tflip:           # chữ cờ/biển tài sản tự vẽ không lật gương khi quay trái: chỉ cảnh có các tài sản đó dựng lại
+        obj["textflip"] = tflip
     bgrip = bowgrip_version(task)
     if bgrip:           # cung cầm trong tay (không còn lơ lửng trước người): chỉ cảnh có lính cầm cung dựng lại
         obj["bowgrip"] = bgrip
@@ -1137,6 +1140,20 @@ def bowgrip_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.bowgrip_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def textflip_version(task):
+    seg = task["seg"]
+    if seg["renderer"] == "battle" and seg.get("battle_id"):
+        ba = importlib.import_module("engine.battle_adapter")
+        return ba.textflip_tag(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "textflip_tag") else None
+    if seg["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "textflip_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.textflip_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def castcut_version(task):

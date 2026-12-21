@@ -3,7 +3,7 @@
 Cutout 2D bằng cairo. Toàn thân: gốc ở điểm chạm đất; cận cảnh: gốc ở giữa ngực."""
 import math
 import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, pose, OUTLINE
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, pose, OUTLINE, show_text_upright
 
 META = {"id": "NV097", "ten": "Trần Khánh Dư", "height": 1.0}
 
@@ -326,7 +326,7 @@ def _bust(ctx, kit, expr, mouth):
     for i, ch in enumerate(("殺", "韃")):
         ext = ctx.text_extents(ch)
         ctx.move_to(cxs - ext.width / 2 - ext.x_bearing, 20 + i * 22)
-        ctx.show_text(ch)
+        show_text_upright(ctx, ch)
     _hair(ctx, 0, cy, r)
     _face(ctx, 0, cy, r, kit, expr, mouth)
     _hat(ctx, 0, cy, r)

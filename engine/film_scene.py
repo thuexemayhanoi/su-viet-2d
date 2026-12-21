@@ -531,6 +531,15 @@ def flagtext_tag(film_plan, dscene, lscene):
     return None
 
 
+def textflip_tag(film_plan, dscene, lscene):
+    """rig.TEXTFLIP_VERSION khi cảnh phim có diễn viên là tài sản tự vẽ chữ trên cờ/biển (NV095, NV096…): chữ từng lật
+    gương khi nhân vật quay trái (21/12, #44)."""
+    from .rig import TEXTFLIP_VERSION, TEXT_ASSETS
+    if not TEXTFLIP_VERSION:
+        return None
+    return TEXTFLIP_VERSION if cast_asset_ids(film_plan, dscene, lscene) & TEXT_ASSETS else None
+
+
 def bank_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """LIFE_BANK_VERSION khi trong đoạn [t0, t1] người sinh hoạt đổi chỗ đứng (bờ sông) hoặc bị bỏ vì khung cắt
     đầu/chân (bank2). So sánh dàn người sinh hoạt và tập người ẩn từng shot khi bật/tắt phiên bản."""

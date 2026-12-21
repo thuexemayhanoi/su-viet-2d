@@ -5,7 +5,7 @@ Phương tiện kéo bằng càng và dây. Gốc (0,0) = điểm chạm đất 
 Nguồn sáng: trên-trái. Mặt tối ở phải/dưới, bóng đổ hắt về phải."""
 import math
 import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 META = {"id": "CV22", "ten": "Xe chở súng", "length_m": 2.6, "kind": "vehicle"}
 
@@ -254,7 +254,7 @@ def draw(ctx, kit, anim="idle", ph=0.0, state="normal"):
         ext = ctx.text_extents(txt)
         ctx.move_to(-78 - ext.width / 2, -153 + wave * 0.5)
         _rgba(ctx, (1.0, 0.92, 0.55))
-        ctx.show_text(txt)
+        show_text_upright(ctx, txt)
 
     if burning:
         for i in range(7):

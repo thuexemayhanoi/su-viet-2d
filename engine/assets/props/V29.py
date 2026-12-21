@@ -3,7 +3,7 @@
 Vẽ bằng cairo theo kiểu cắt giấy. Gốc tọa độ = điểm chạm đất giữa xe, hướng sang phải.
 100 đơn vị = 1,8 m. Không chữ Latin trên trang phục (chỉ có thể có chữ trên cờ theo kit)."""
 import math
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 META = {"id": "V29", "ten": "Máy bắn đá", "length_m": 4.2, "kind": "vehicle"}
 
@@ -162,7 +162,7 @@ def _flag(ctx, kit, ph, top):
         ext = ctx.text_extents(txt)
         ctx.move_to(x0 - 31 - ext.width / 2, y0 + 22)
         _rgba(ctx, hex2rgb(kit.get("mau_vien", "#FFC107")), 1.0)
-        ctx.show_text(txt)
+        show_text_upright(ctx, txt)
 
 
 def _smoke(ctx, ph):

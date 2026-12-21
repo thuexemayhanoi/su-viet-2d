@@ -7,7 +7,7 @@ bóng đổ trên nước và boong lệch sang phải-dưới. Không dùng fil
 đều là hàm băm xác định theo chỉ số."""
 import math
 import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
+from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, show_text_upright
 
 META = {"id": "V35", "ten": "Hỏa thuyền", "length_m": 10.8, "kind": "prop"}
 
@@ -257,7 +257,7 @@ def _draw_mast(ctx, kit):
     ext = ctx.text_extents(txt)
     ctx.move_to(top[0] - 29 - ext.width / 2, top[1] + 27)
     _rgba(ctx, (1, 0.95, 0.7))
-    ctx.show_text(txt)
+    show_text_upright(ctx, txt)
 
 
 # ---------------------------------------------------------------- lửa và khói
