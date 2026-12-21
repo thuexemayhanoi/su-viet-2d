@@ -17,12 +17,14 @@ import json
 import os
 import subprocess
 import sys
+import threading
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "out", "films", "batch_state.json")
 LOG = os.path.join(ROOT, "out", "films", "batch.log")
 VENV_PY = os.path.expanduser("~/.vieneu-tts/venv/bin/python")
+LOCK = threading.RLock()       # QA/nghe lại của phim trước chạy song song với giọng phim sau
 
 
 def now():
@@ -32,9 +34,10 @@ def now():
 def log(msg):
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
     line = f"[{now()}] {msg}"
-    print(line, flush=True)
-    with open(LOG, "a", encoding="utf-8") as f:
-        f.write(line + "\n")
+    with LOCK:
+        print(line, flush=True)
+        with open(LOG, "a", encoding="utf-8") as f:
+            f.write(line + "\n")
 
 
 def load_state():
@@ -45,10 +48,12 @@ def load_state():
 
 
 def save_state(st):
-    os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    tmp = STATE + ".tmp"
-    json.dump(st, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    os.replace(tmp, STATE)
+    with LOCK:
+        os.makedirs(os.path.dirname(STATE), exist_ok=True)
+        tmp = STATE + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(st, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, STATE)
 
 
 def matrix_order():
@@ -127,8 +132,9 @@ def run(cmd, fid, step, st):
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     dt_s = round(time.time() - t0, 1)
     tail = (r.stdout + "\n" + r.stderr).strip().splitlines()[-12:]
-    rec = st["films"].setdefault(fid, {})
-    rec.setdefault("steps", {})[step] = {"rc": r.returncode, "seconds": dt_s, "at": now(), "tail": tail[-4:]}
+    with LOCK:
+        rec = st["films"].setdefault(fid, {})
+        rec.setdefault("steps", {})[step] = {"rc": r.returncode, "seconds": dt_s, "at": now(), "tail": tail[-4:]}
     save_state(st)
     if r.returncode != 0:
         log(f"{fid} ✗ {step} (mã {r.returncode}, {dt_s}s)\n    " + "\n    ".join(tail))
@@ -137,32 +143,53 @@ def run(cmd, fid, step, st):
     return r.returncode
 
 
-def build(fid, jobs, st, no_asr=False):
+def build(fid, jobs, st, no_asr=False, overlap=False):
+    """plan → voice → render → mix rồi QA + nghe lại. overlap=True: QA + nghe lại chạy trong luồng nền và
+    hàm trả về ngay sau mix (phim sau bắt đầu thu giọng trong lúc phim này được kiểm); trả về luồng đó."""
     py = sys.executable
     fb = os.path.join("tools", "film_build.py")
-    rec = st["films"].setdefault(fid, {})
-    rec.update({"status": "running", "started": rec.get("started") or now()})
+    with LOCK:
+        rec = st["films"].setdefault(fid, {})
+        rec.update({"status": "running", "started": rec.get("started") or now()})
     save_state(st)
     steps = [
         ("plan", [py, fb, "plan", fid]),
         ("voice", [py, fb, "voice", fid] + (["--no-asr"] if no_asr else [])),
         ("render", [py, fb, "render", fid, "--jobs", str(jobs)]),
         ("mix", [py, fb, "mix", fid, "--jobs", str(jobs)]),
-        ("qa", [py, fb, "qa", fid, "--phone-video"]),
     ]
     for step, cmd in steps:
         rc = run(cmd, fid, step, st)
         if rc != 0:
-            rec.update({"status": "blocked" if rc == 4 else "failed", "failed_step": step, "at": now()})
+            with LOCK:
+                rec.update({"status": "blocked" if rc == 4 else "failed", "failed_step": step, "at": now()})
             save_state(st)
-            return False
+            return None
+    if overlap:
+        th = threading.Thread(target=finish, args=(fid, st), name=f"qa-{fid}", daemon=False)
+        th.start()
+        return th
+    return finish(fid, st)
+
+
+def finish(fid, st):
+    """QA tự động + nghe lại cả phim bằng ASR, rồi ghi trạng thái."""
+    py = sys.executable
+    fb = os.path.join("tools", "film_build.py")
+    rec = st["films"].setdefault(fid, {})
+    if run([py, fb, "qa", fid, "--phone-video"], fid, "qa", st) != 0:
+        with LOCK:
+            rec.update({"status": "failed", "failed_step": "qa", "at": now()})
+        save_state(st)
+        return False
     if os.path.exists(VENV_PY):
         mp4 = os.path.join("out", "films", fid, f"{fid}.mp4")
         srt = os.path.join("out", "films", fid, f"{fid}.srt")
         rep = os.path.join("out", "films", fid, "qa", "asr_sync.json")
         run([VENV_PY, os.path.join("tools", "asr_sync_check.py"), mp4, srt, "--out", rep], fid, "asr_listen", st)
-    rec.update({"status": "auto_pass_pending_review", "finished": now(), "failed_step": None,
-                "done_sig": plan_sig(fid)})
+    with LOCK:
+        rec.update({"status": "auto_pass_pending_review", "finished": now(), "failed_step": None,
+                    "done_sig": plan_sig(fid)})
     save_state(st)
     return True
 
@@ -173,6 +200,8 @@ def main():
     ap.add_argument("--from", dest="frm")
     ap.add_argument("--to")
     ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--overlap", action="store_true",
+                    help="QA + nghe lại ASR của phim vừa phối chạy song song với giọng của phim sau (~13 phút/phim)")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--no-asr", action="store_true",
                     help="thu giọng không kiểm từng câu bằng nhận dạng (P01: 73 câu, 0 lần thu lại); "
@@ -189,14 +218,22 @@ def main():
         a = order.index(args.frm) if args.frm else 0
         b = order.index(args.to) + 1 if args.to else len(order)
         films = order[a:b]
-    log(f"lô bắt đầu: {' '.join(films)} (jobs={args.jobs})")
+    log(f"lô bắt đầu: {' '.join(films)} (jobs={args.jobs}{', overlap' if args.overlap else ''})")
+    pending = []
     for fid in films:
         if up_to_date(fid, st):
             log(f"{fid} = đã QA tự động đạt với kế hoạch hiện hành, bỏ qua")
             st["films"].setdefault(fid, {})["status"] = st["films"][fid].get("status") or "auto_pass_pending_review"
             save_state(st)
             continue
-        build(fid, args.jobs, st, no_asr=args.no_asr)
+        res = build(fid, args.jobs, st, no_asr=args.no_asr, overlap=args.overlap)
+        if isinstance(res, threading.Thread):
+            # chờ QA phim trước xong rồi mới thả luồng mới (tối đa một phim đang kiểm song song)
+            for th in pending:
+                th.join()
+            pending = [res]
+    for th in pending:
+        th.join()
     log("lô kết thúc")
     return 0
 
