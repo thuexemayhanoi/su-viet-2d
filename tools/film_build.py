@@ -980,6 +980,12 @@ def task_hash(task, rver, names=None):
     inlift = inlift_version(task)
     if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
         obj["inlift"] = inlift
+    ccut = castcut_version(task)
+    if ccut:            # toàn cảnh trống người ở cảnh có vai diễn → dời máy cho người vào khung: chỉ đoạn đó dựng lại
+        obj["castcut"] = ccut
+    tlf = tlfirst_version(task)
+    if tlf:             # niên biểu cảnh khác (preset đầu) → trục năm theo chữ nhịp: chỉ đoạn có nhịp đó dựng lại
+        obj["tlfirst"] = tlf
     mount = mount_version(task)
     if mount:           # người cưỡi ngựa thu về cỡ thật / sinh vật không vẽ thế người: chỉ cảnh đó dựng lại
         obj["mount"] = mount
@@ -1118,6 +1124,28 @@ def inlift_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.inlift_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def castcut_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "castcut_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.castcut_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def tlfirst_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "tlfirst_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.tlfirst_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def mount_version(task):

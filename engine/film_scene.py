@@ -606,6 +606,32 @@ def inlift_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return f"{INLIFT_VERSION}:{max(vals)}" if vals else None
 
 
+def castcut_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """CASTCUT_VERSION khi một shot trong đoạn được dời máy cho người vào khung (toàn cảnh trống người)."""
+    if not CASTCUT_VERSION or not dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    r = _tag_renderer(film_plan, dscene, lscene)
+    if r is None:
+        return None
+    return CASTCUT_VERSION if any(getattr(sh, "castcut", False) and sh.t1 > lo and sh.t0 < hi
+                                  for sh in r.shots) else None
+
+
+def tlfirst_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """TLFIRST_VERSION khi một shot trong đoạn trước dùng preset đầu của GFX_TL (nay trục năm theo chữ nhịp)."""
+    if not TLFIRST_VERSION or not dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    r = _tag_renderer(film_plan, dscene, lscene)
+    if r is None:
+        return None
+    return TLFIRST_VERSION if any(getattr(sh, "tl_first", False) and sh.t1 > lo and sh.t0 < hi
+                                  for sh in r.shots) else None
+
+
 def mount_tag(film_plan, dscene, lscene):
     """MOUNT_VERSION khi cảnh có người cưỡi ngựa được thu nhỏ, hoặc có sinh vật (rùa Kim Quy) trước bị vẽ thế bằng
     người đứng."""
@@ -710,6 +736,11 @@ INLIFT_MAX = 0.72
 # không người ở cảnh sông/biển, lúc giữa shot không thấy người sinh hoạt nào và thuyền lớn có người chèo nằm
 # ngoài khung → máy bám thuyền đó (thuyền được đặt vào khung ở giữa shot), xen cỡ trung/toàn
 BOATCAM_VERSION = "boatcam-1"
+# nhịp niên biểu ở cảnh mà tài sản GFX_TL chưa có preset: không lấy preset đầu (niên biểu cảnh khác)
+TLFIRST_VERSION = "tlfirst-1"
+# khung sân khấu không chủ thể (lời dẫn, toàn cảnh) mà giữa shot không thấy ai trong cảnh có vai diễn: dời máy ngang
+# cho người gần nhất vào 1/3 khung (21/12 #42, P43-S08 ~105 s toàn cảnh cổng thành trống người)
+CASTCUT_VERSION = "castcut-1"
 
 CARDSUBJ_VERSION = "cardsubj-1"     # thẻ tên gọi đúng người trong khung (P34-S05)
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
@@ -1761,6 +1792,102 @@ class SceneRenderer:
             s.boatcut = True
         self._use(self.main_key)
 
+    def _cast_cut(self, shots):
+        """castcut-1: khung sân khấu không chủ thể ở cảnh ngoài trời trên cạn mà suốt shot không thấy trọn người nào
+        (vai diễn, người sinh hoạt — người sinh hoạt chạm mép khung bị ẩn cả shot) → dời máy ngang để trọn đường đi
+        của một người (ưu tiên vai diễn, rồi người gần tâm khung) nằm trong khung suốt shot, gần 1/3 khung; bỏ ẩn
+        người đó và kiểm lại mép cho người sinh hoạt khác. Giữ cỡ khung và độ lia; giữ khung mở cảnh (lập cảnh),
+        sông/biển (boatcam), nội cảnh (21/12 #42, P43-S08 ~105 s toàn cảnh cổng thành trống người)."""
+        W, H = self.W, self.H
+        for i, s in enumerate(shots):
+            if i == 0 or (s.mode != "stage" or s.subjects or s.follow or getattr(s, "walk", None) is not None
+                          or s.timeline or s.gfx or not s.cam0 or not s.cam1 or getattr(s, "boatcut", False)):
+                continue
+            self._use(s.stage_key or self.main_key)
+            st = self.stage
+            if st.interior or st.watery:
+                continue
+            n = max(2, int(s.dur / 0.5))
+            ts = [s.t0 + s.dur * k / n for k in range(n + 1)]
+
+            def path(a, dx=0.0):
+                out = []
+                for t in ts:
+                    cx, _, z = self.cam_at(s, t)
+                    out.append((W / 2 + (self._walk_x(a, t) * W - (cx + dx)) * z, self._half_w(a) * z))
+                return out
+
+            def inside(a, dx=0.0, lo=0.01, hi=0.99):
+                return all(sx - hw >= lo * W and sx + hw <= hi * W for sx, hw in path(a, dx))
+
+            cast = [a for a in self.visible_actors(s.t0, s.bi) if a.id not in s.hide]
+            life = list(self.life)
+            shown = [a for a in cast if inside(a)] + [a for a in life if a.id not in s.hide and inside(a)]
+            if shown or not (cast or life):
+                continue
+            tm = (s.t0 + s.t1) / 2
+            zm = self.cam_at(s, tm)[2]
+
+            def sx_mid(a):
+                return W / 2 + (self._walk_x(a, tm) * W - self.cam_at(s, tm)[0]) * zm
+
+            best, keep = None, (s.cam0, s.cam1, set(s.hide))
+            for a in sorted(cast, key=lambda u: abs(sx_mid(u) - W / 2)) + \
+                    sorted(life, key=lambda u: abs(sx_mid(u) - W / 2)):
+                p = path(a)
+                lo = max(0.10 * W - (sx - hw) for sx, hw in p)      # dời màn hình tối thiểu (d ≥ lo)
+                hi = min(0.90 * W - (sx + hw) for sx, hw in p)      # dời màn hình tối đa (d ≤ hi)
+                if lo > hi:
+                    continue
+                mid = (min(sx for sx, _ in p) + max(sx for sx, _ in p)) / 2
+                tgt = 0.32 * W if mid < W / 2 else 0.68 * W
+                d = clamp(tgt - mid, lo, hi)
+                dx = -d / zm                                        # sx = W/2 + (x − cx)·z → cx giảm d/z
+                c0 = st.clamp_cam(s.cam0[0] + dx, s.cam0[1], s.cam0[2])
+                c1 = st.clamp_cam(s.cam1[0] + dx, s.cam1[1], s.cam1[2])
+                old = (s.cam0, s.cam1)
+                s.cam0, s.cam1 = c0, c1
+                if inside(a, 0.0, 0.06, 0.94) and not self._feet_wet(s, a, tm):
+                    best = a
+                    break
+                s.cam0, s.cam1 = old                                # mép sân khấu không cho dời đủ
+            if best is None:
+                continue
+            s.hide.discard(best.id)
+            s.castcut = True
+            if self.life:
+                self._life_edges([s])                               # người sinh hoạt khác có thể chạm mép mới
+            if best.id in s.hide:                                   # mép trên/dưới cắt người được chọn: trả lại
+                s.cam0, s.cam1, s.hide = keep[0], keep[1], keep[2]
+                s.castcut = False
+        self._use(self.main_key)
+
+    def _feet_wet(self, s, a, t):
+        """chân người đặt trên dải nước vẽ trong bối cảnh (hào, suối) dù bối cảnh không khai là cảnh nước: lấy mẫu
+        nền đã vẽ (sky…near) ngay dưới chân ở máy của shot; nền xanh lam (b − r > 24, b ≥ g) → ướt. Chỉ dùng để
+        không dời máy lộ người đứng trên nước (castcut)."""
+        import numpy as np
+        W, H = self.W, self.H
+        st = self.stage
+        cam = self.cam_at(s, t)
+        x, y, h = self._actor_stage(a)
+        sx, sy, z = st.project(cam, self._walk_x(a, t) * W, y, 1.0)
+        hw = max(4.0, 0.35 * self._half_w(a) * z)
+        y0 = int(clamp(sy - 0.012 * h * z, 0, H - 3))
+        x0, x1 = int(clamp(sx - hw, 0, W - 2)), int(clamp(sx + hw, 1, W - 1))
+        if x1 - x0 < 2:
+            return False
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        ctx = cairo.Context(surf)
+        for n in ("sky", "far", "mid", "near"):
+            if n in st.layers:
+                st.draw_layers(ctx, cam, t, [n])
+        surf.flush()
+        px = np.frombuffer(surf.get_data(), dtype=np.uint8).reshape(H, surf.get_stride())[:, :W * 4]
+        px = px.reshape(H, W, 4)[y0:y0 + 3, x0:x1].astype(np.float32)      # BGRA
+        b, g, r = float(px[..., 0].mean()), float(px[..., 1].mean()), float(px[..., 2].mean())
+        return b - r > 24 and b >= g
+
     def _frame_life(self, s, kind):
         """lifecam-1: khung người sinh hoạt trong cảnh lời dẫn — 'walk': máy lia theo một người đi trên bờ/đường
         (người ở 1/3 khung, chừa khoảng phía trước); 'stand': trung–toàn một người đứng gác/đứng làm việc."""
@@ -1854,6 +1981,8 @@ class SceneRenderer:
             self._life_edges(shots)
         if BOATCAM_VERSION:
             self._boat_cut(shots)
+        if CASTCUT_VERSION:
+            self._cast_cut(shots)
         # thẻ tựa / chú thích địa danh (đầu cảnh và mỗi lần đổi bối cảnh giữa cảnh)
         self.title_card = None
         if self.scene_t0 < 1.0 and self.film.get("title"):
@@ -2074,6 +2203,18 @@ class SceneRenderer:
                     s.tl_wanted = True
                 continue
             preset, how = (win_preset, "scene_windows") if win_preset else rules.pick_preset(mod, sid, text)
+            if how == "first" and TLFIRST_VERSION:
+                # không có preset cho cảnh này: preset đầu là niên biểu của cảnh khác (P43 S07/S08/S10 phủ ba lần
+                # bảng "Văn thư và thương lượng" của S03 lên cảnh cổng, 21/12 #42) → trục năm/chú thích năm theo
+                # chính chữ nhịp, như khi thiếu tài sản
+                msg = (f"GFX_TL_{fid} chưa có preset cho {sid} — nhịp dùng trục năm/chú thích năm theo chữ nhịp, "
+                       f"không lấy niên biểu cảnh khác")
+                if msg not in self.warn:
+                    self.warn.append(msg)
+                for s in on:
+                    s.tl_wanted = True
+                    s.tl_first = True
+                continue
             kw = {"preset": preset} if preset else {}
             prog = rules.accepts(mod.draw, "progress")
             if how == "first":

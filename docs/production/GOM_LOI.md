@@ -51,7 +51,7 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 40 | P25 cảnh bờ hoàng hôn; P21 ~1980 s | Cung lơ lửng giữa hai lính | Chưa sửa (ghi nhận) | máy 3 |
 | 41 | P25 cảnh lau sậy (T39 bến Thiên Mạc) và 77 đoạn trận khác | Ngựa + người cưỡi to ~1,5 lần lính đứng cạnh | mount-2: 23 tài sản tướng cưỡi ngựa vẽ theo cỡ riêng, đầu người cưỡi 150–200 đơn vị (người đứng 100) → cao 1,5–1,9 lần lính. Đo từng tài sản một lần (mặt nạ mở 9×9 bỏ cán giáo/cột cờ, lấy mảng người + ngựa), thu sao cho đỉnh đầu người cưỡi ở 140 đơn vị (~1,3 người đứng), hệ số 0,66–1,0, gốc chân giữ nguyên; áp cho cảnh trận (sprites) và cảnh thường có cưỡi (film_scene). Thử hệ số chung 0,72 (mount-1) làm NV096 thấp ngang lính → bỏ | máy 3 |
 | 43 | P01-S03 (Kim Quy) | Rùa vàng Kim Quy bị vẽ thế bằng người đứng trong khung toàn thân: luật "tài sản toàn thân đang cưỡi, cảnh không cưỡi" coi thân rùa rộng là ngựa | NV006 rev 2: META "creature" — sinh vật không bao giờ bị vẽ thế bằng người, không thu cỡ | máy 1 (tự phát hiện) |
-| 42 | P43 | Bảng niên biểu 1427 phủ mờ trên cảnh cổng hai lần; một khung toàn cảnh thành trống người | Chưa sửa (ghi nhận) | máy 5 |
+| 42 | P43 (và P07–P10, các phim khác: 28 đoạn niên biểu, 154 đoạn khung trống) | Bảng niên biểu 1427 phủ mờ trên cảnh cổng hai lần; một khung toàn cảnh thành trống người | tlfirst-1: GFX_TL_P43 chỉ có preset S03, các cảnh S07/S08/S10 lấy "preset đầu" nên cùng bảng "Văn thư và thương lượng · cuối 1426 → 1427" phủ ba lần → cảnh không có preset dùng trục năm/chú thích năm theo chính chữ nhịp (như khi thiếu tài sản), không lấy niên biểu cảnh khác. castcut-1: khung sân khấu không chủ thể ngoài trời trên cạn mà suốt shot không thấy trọn người nào (người sinh hoạt chạm mép bị ẩn cả shot) → dời máy ngang cho trọn đường đi của một người (ưu tiên vai diễn) nằm trong khung gần 1/3; không chọn người có chân trên dải nước vẽ trong bối cảnh (hào, suối: lấy mẫu màu nền dưới chân); giữ khung mở cảnh, sông/biển, nội cảnh | máy 5 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
@@ -81,6 +81,8 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | inlift-1 | #38 | nâng sáng nội cảnh tối theo đo độ sáng nền |
 | boatcam-1 | #39 | khung lời dẫn sông trống người → bám thuyền có người chèo, xen cảnh lập |
 | mount-2 | #41, #43 | tướng cưỡi ngựa thu về ~1,3 người đứng theo từng tài sản; rùa Kim Quy không bị vẽ thế người (78 đoạn) |
+| tlfirst-1 | #42 | nhịp niên biểu ở cảnh chưa có preset: trục năm/chú thích năm theo chữ nhịp, không phủ niên biểu cảnh khác (28 đoạn) |
+| castcut-1 | #42 | toàn cảnh trống người ở cảnh có người: dời máy cho trọn một người vào khung, tránh người đứng trên nước (154 đoạn) |
 
 Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
 
