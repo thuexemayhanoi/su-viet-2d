@@ -122,25 +122,27 @@ def _face(ctx, kit, expr, mouth):
     ctx.translate(LIGHT[0] * -1.2, LIGHT[1] * -1.2)
     _poly(ctx, HEAD_PTS, skin, outline=False)
     ctx.restore()
-    _circle(ctx, -8.6, 0.5, 2.1, skin_dark, lw=1.2)
+    _circle(ctx, -8.8, 0.9, 1.9, skin_dark, lw=0.7)
     _seg(ctx, (-5.5, -6.2), (-1.0, -8.2), 1.4, mix(skin, (1, 1, 1), 0.35), outline=False)
     # bóng nón đổ xuống trán
     _seg(ctx, (-8.0, -7.0), (7.0, -7.4), 1.6, shade(skin, 0.6), outline=False)
 
     yb = -4.6 + e["lift"]
     b = e["brow"] * 0.6
-    for xc in (-3.6, 2.4):
-        _seg(ctx, (xc - 3.0, yb - b), (xc + 2.8, yb + b), 2.2, BEARD, outline=False)
+    # 21/12 (báo cáo P31-S05): hai mắt tròn viền đậm sát nhau trông như đeo kính, hai mày dính thành một vệt.
+    # Nay mắt hạnh nhân dẹt hơn, viền mảnh, hai mắt cách xa hơn; hai mày ngắn tách rời.
+    for xc in (-4.2, 2.8):
+        _seg(ctx, (xc - 2.3, yb - b), (xc + 2.1, yb + b), 2.0, BEARD, outline=False)
 
-    for xc in (-3.6, 2.4):
+    for xc in (-4.2, 2.8):
         if expr == "fear":
-            _circle(ctx, xc, -1.6, 2.7, SCLERA, lw=0.8)
-            _circle(ctx, xc + 0.5, -1.5, 1.2, EYE_DARK, outline=False)
+            _ell(ctx, xc, -1.6, 2.2, 2.0, SCLERA, True, 0.5)
+            _circle(ctx, xc + 0.5, -1.5, 1.1, EYE_DARK, outline=False)
         else:
-            h = 2.2 * e["eye"]
-            _ell(ctx, xc, -1.6, 2.5, h, SCLERA, True, 0.8)
-            _ell(ctx, xc + 0.7, -1.6, 1.3, min(h, 1.4), EYE_DARK)
-            _circle(ctx, xc + 1.1, -2.1 * e["eye"], 0.4, (1, 1, 1), outline=False)
+            h = 1.55 * e["eye"]
+            _ell(ctx, xc, -1.5, 2.2, h, SCLERA, True, 0.5)
+            _ell(ctx, xc + 0.6, -1.5, 1.05, min(h, 1.15), EYE_DARK)
+            _circle(ctx, xc + 0.95, -1.9, 0.32, (1, 1, 1), outline=False)
         if expr in ("sad", "angry", "determined"):
             _seg(ctx, (xc - 2.6, -3.5 + b * 0.5), (xc + 2.6, -3.5 - b * 0.5), 1.2, OUTLINE, outline=False)
 
