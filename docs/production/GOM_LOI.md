@@ -1,5 +1,7 @@
 # Lỗi nhỏ gom lại trong thời gian khóa mã (từ a1e7f60)
 
+**Đã phát hành 21/12 ~18:45 UTC (f6cce7e, CHECKPOINT mục 36).**
+
 Các lỗi dưới đây không chặn lô (không sai sử, không máu me, phim không hỏng). Sửa gộp thành một gói sau khi 5 máy xong dải và lượt dựng lại cuối dải; rồi chỉ dựng lại các đoạn bị ảnh hưởng.
 
 Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phải dựng lại sau gói gom: P17 (camera 7,5), P19 (camera 7 / sáng 7), P26 (camera 7), P27 (camera 7), P43 (camera 7,5 / sáng 7,5).
@@ -33,7 +35,7 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 24 | P10 S05__T18-S05 ~990 s | Chữ "南漢" trên cờ quân Nam Hán lật gương khi người cầm cờ quay trái (lỗi chung mọi kit có chữ trên cờ) | Lật lại chữ quanh tâm lá cờ khi hình lật ngang | phiên chính |
 | 25 | P10 ~300 s | NV048 Dương Đình Nghệ cận, nét mặt sợ: mắt tròn viền đậm như kính | Giới hạn độ mở mắt, mí mảnh | phiên chính |
 
-Đã làm sẵn trên nhánh cục bộ `dev-life` (chưa phát hành, 139 kiểm thử đạt):
+Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
 | Bản sửa | Lỗi | Ghi chú |
 |---|---|---|
