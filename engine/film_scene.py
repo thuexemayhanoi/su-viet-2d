@@ -284,7 +284,7 @@ def day_tag(film_plan, dscene, lscene):
     return f"{DAY_VERSION}:{','.join(sorted(tags))}" if tags else None
 
 
-QCEAR_VERSION = "qcear-1"
+QCEAR_VERSION = "qcear-2"   # 2: mày lính QC01 mảnh hơn, cao hơn (21/12 chiều)
 
 
 def qcear_tag(film_plan, dscene, lscene):

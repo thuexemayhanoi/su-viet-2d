@@ -97,7 +97,8 @@ def _face(ctx, cx, cy, R, expr, mouth, skin, var, lw=1.0):
                   skin, outline=False)
             _seg(ctx, (ec[0] - r, bot), (ec[0] + r, bot), 1.4 * lw, OUTLINE, outline=False)
         else:
-            _seg(ctx, (ec[0] - r, ec[1] - r * 0.9), (ec[0] + r, ec[1] - r * 0.9), 1.2 * lw, OUTLINE, outline=False)
+            _seg(ctx, (ec[0] - r, ec[1] - r * 0.9), (ec[0] + r, ec[1] - r * 0.9), min(1.2 * lw, 0.055 * R), OUTLINE,
+                 outline=False)
         if expr == "sad":
             _seg(ctx, (ec[0] - r * 0.6, ec[1] + r * 1.4), (ec[0] + r * 0.6, ec[1] + r * 1.2), 0.8 * lw,
                  shade(skin, 0.7), outline=False)
@@ -109,9 +110,12 @@ def _face(ctx, cx, cy, R, expr, mouth, skin, var, lw=1.0):
         "smile": ((-0.12, -0.32), (0.12, -0.36)),
         "determined": ((-0.12, -0.30), (0.12, -0.27)),
     }.get(expr, ((-0.12, -0.31), (0.12, -0.31)))
+    # mày: nét có trần theo cỡ đầu và nâng 0,05 R — ở toàn thân (R 9,5) mày cũ dày ~0,2 R chạm mi thành dải
+    # đen như đeo kính (21/12, báo cáo máy 3 P25, máy 5 P41)
     for ex in (0.22, -0.16):
         a, b = brow
-        _seg(ctx, P(ex + a[0], a[1]), P(ex + b[0], b[1]), 3.0 * bw * lw, HAIR, outline=False)
+        _seg(ctx, P(ex + a[0], a[1] - 0.05), P(ex + b[0], b[1] - 0.05), min(3.0 * bw * lw, 0.11 * R * bw), HAIR,
+             outline=False)
     if wr:                                               # nếp nhăn tuổi trung niên
         _seg(ctx, P(0.06, -0.52), P(0.30, -0.54), 0.8 * lw, shade(skin, 0.72), outline=False)
         _seg(ctx, P(0.10, 0.18), P(0.16, 0.36), 0.8 * lw, shade(skin, 0.75), outline=False)

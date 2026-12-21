@@ -143,6 +143,11 @@ def run(cmd, fid, step, st):
     return r.returncode
 
 
+def _stale_mix(st, fid):
+    tail = ((st["films"].get(fid, {}).get("steps") or {}).get("mix") or {}).get("tail") or []
+    return any("chưa dựng/đã cũ" in ln for ln in tail)
+
+
 def build(fid, jobs, st, no_asr=False, overlap=False):
     """plan → voice → render → mix rồi QA + nghe lại. overlap=True: QA + nghe lại chạy trong luồng nền và
     hàm trả về ngay sau mix (phim sau bắt đầu thu giọng trong lúc phim này được kiểm); trả về luồng đó."""
@@ -160,6 +165,15 @@ def build(fid, jobs, st, no_asr=False, overlap=False):
     ]
     for step, cmd in steps:
         rc = run(cmd, fid, step, st)
+        # gói sửa engine kéo về giữa lúc dựng: vài đoạn đã dựng bằng mã cũ → mix từ chối. Dựng lại đúng các
+        # đoạn cũ (khóa băm tự chọn) rồi trộn lại, tối đa 2 lần, thay vì bỏ phim tới vòng chạy lại (21/12, máy 2)
+        tries = 0
+        while step == "mix" and rc != 0 and tries < 2 and _stale_mix(st, fid):
+            tries += 1
+            log(f"{fid} ↻ mix gặp đoạn cũ (mã đổi giữa lúc dựng) — dựng lại đoạn cũ, lần {tries}")
+            if run(steps[2][1], fid, "render", st) != 0:
+                break
+            rc = run(cmd, fid, step, st)
         if rc != 0:
             with LOCK:
                 rec.update({"status": "blocked" if rc == 4 else "failed", "failed_step": step, "at": now()})
