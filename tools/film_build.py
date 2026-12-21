@@ -908,6 +908,8 @@ def life_version(task):
     if task["seg"]["renderer"] != "film_scene":
         return None
     fs = importlib.import_module("engine.film_scene")
+    if hasattr(fs, "life_tag"):
+        return fs.life_tag(task.get("lscene"), task.get("dscene"), task["seg"].get("setting"))
     if not hasattr(fs, "wants_life") or not fs.wants_life(task.get("lscene"), task.get("dscene")):
         return None
     return fs.LIFE_VERSION

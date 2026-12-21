@@ -83,6 +83,36 @@ EXTRA_COLORS = ("#795548", "#4E5B6E", "#6B5A3E", "#5D6D4E", "#5B4A6B", "#8D6E63"
 LIFE_VERSION = "life-1"
 LIFE_FOREIGN = {"BC07", "BC27", "BC28", "BC30", "BC32", "BC35", "BC52", "BC74", "BC75", "BC76"}
 LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pass"}
+LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
+LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
+
+
+def _setting_info(sid):
+    return load_data("settings").get(sid or "", {})
+
+
+def setting_watery(sid):
+    info = _setting_info(sid)
+    pr = info.get("preset", "")
+    return info.get("loai", "") in ("Sông", "Biển", "Đầm lầy", "Đồng lầy") or "river" in pr or "sea" in pr
+
+
+def setting_palace(sid):
+    return _setting_info(sid).get("preset", "") == "palace"
+
+
+def life_tag(lscene, dscene, sid):
+    """nhãn phiên bản đời sống nền của một đoạn (film_build cộng vào băm): None khi cảnh có người nói.
+    Sông/biển và cung điện có nhãn riêng nên sửa đời sống ở đó chỉ dựng lại các đoạn đó."""
+    if not wants_life(lscene, dscene):
+        return None
+    tag = LIFE_VERSION
+    if sid not in LIFE_FOREIGN:
+        if setting_watery(sid):
+            tag += "+" + LIFE_WATER
+        elif setting_palace(sid):
+            tag += "+" + LIFE_PALACE
+    return tag
 
 
 def wants_life(lscene, dscene, cue_timing=None):
@@ -229,12 +259,13 @@ def timeline(ctx, W, H, years, tt, a):
     ctx.arc(bx1 - r, by1 - r, r, 0, 0.5 * math.pi); ctx.arc(bx0 + r, by1 - r, r, 0.5 * math.pi, math.pi)
     ctx.close_path()
     ctx.set_source_rgba(0.03, 0.03, 0.05, 0.50 * a); ctx.fill()
-    grow = smooth(clamp(tt / 1.6, 0.0, 1.0))
+    grow = smooth(clamp(tt / 1.0, 0.0, 1.0))
     ctx.move_to(x0 - W * 0.02, y); ctx.line_to(x0 - W * 0.02 + (x1 - x0 + W * 0.04) * grow, y)
     ctx.set_line_width(max(2.0, 0.006 * H)); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
     ctx.set_source_rgba(0.95, 0.80, 0.45, 0.95 * a); ctx.stroke()
     for i, (v, x) in enumerate(zip(ys, pos)):
-        k = smooth(clamp((tt - 0.5 - 0.55 * i) / 0.45, 0.0, 1.0))
+        # mốc đầu hiện cùng khung (không còn khung trống ~0,5 s đầu nhịp — P31-S03 @480,5 s)
+        k = smooth(clamp((tt - 0.05 - 0.45 * i) / 0.35, 0.0, 1.0))
         if k <= 0:
             continue
         ctx.arc(x, y, 0.013 * H * (0.6 + 0.4 * k), 0, math.tau)
@@ -861,11 +892,32 @@ class SceneRenderer:
         phía bên kia/nước ngoài, hay khi cảnh đã có người nói/tốp lính."""
         self.life = []
         st = self.stage
-        if self.scene_cast or self.troop or st.interior or self.domestic or self.scene_sid in LIFE_FOREIGN \
-                or st.watery:
-            # sông/biển: nền sân khấu là mặt nước → không đặt người đi bộ (đời sống nước đã có ở Ambient)
+        if self.scene_cast or self.troop or self.scene_sid in LIFE_FOREIGN:
             return
         if not wants_life(self.ls, self.sp):
+            return
+        if st.watery and not st.interior:
+            # sông/biển: nền sân khấu là mặt nước → không đặt người đi bộ; thêm một thuyền lớn có người chèo
+            # chạy chậm giữa dòng (thuyền Ambient ở xa quá nhỏ, khung trông như sông vắng)
+            if st.water:
+                y0, y1 = st.water
+                rnd = random.Random(self.seed * 13 + 5)
+                self.ambient.boats.append(dict(
+                    y=y0 + 0.58 * (y1 - y0), s=1.30, x0=rnd.uniform(0.0, 0.8) * self.W,
+                    v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
+            return
+        if st.preset == "palace" and not self.stage_choice.get("borrowed"):
+            # cung điện toàn lời dẫn: hai lính gác đứng hai bên điện (không đi lại trong điện)
+            kit = self._army_kit()
+            for i, x in enumerate((0.11, 0.89)):
+                a = Actor(f"LIFE{i}", kit_id=kit, group=True, order=200 + i, unit="archer",
+                          warnings=self.warn, asset_id="QC01", name="")
+                a.base_opts = {"unit": "archer", "variant": (i + self.seed) % 6}
+                a.cues, a.life, a.depth, a.x = [], "stand", 1.6, x
+                a.facing = 1 if x < 0.5 else -1
+                self.life.append(a)
+            return
+        if st.interior or self.domestic:
             return
         guards = st.preset in LIFE_GUARDS
         kit = self._army_kit() if guards else "K28"
@@ -1968,7 +2020,7 @@ class SceneRenderer:
                     self._haze(ctx, cam, Stage.DEPTH["mid"], 0.22)
         if with_actors:
             # người bị "cheat" ra ngoài khung vẫn tính cho hướng nhìn/nghe, chỉ không vẽ
-            life = [] if (self.stage.interior or not self.life) else self.life
+            life = self.life if (self.life and (not self.stage.interior or self.stage.preset == "palace")) else []
             for a in life:
                 self._life_at(a, t)
             allacts = sorted(self.visible_actors(t, s.bi) + self.troop + life, key=lambda a: -a.depth)

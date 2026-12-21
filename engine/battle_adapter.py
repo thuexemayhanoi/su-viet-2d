@@ -808,7 +808,15 @@ class _Planner:
             for f in self.flags[:2]:
                 x, z = _group_center(self.groups[f])
                 vs.append((x, max(6.0, z + 3.0), None))
-            vs.append((w * 0.5, 22.0, None))
+            if vs:
+                # khung "thở" nhắm giữa các cụm (thấy cả cờ lẫn người), không còn toàn cảnh trống (báo cáo P11)
+                sx = layout["spots"]["set"][0]
+                cx = sum(v[0] for v in vs) / len(vs)
+                if min(abs(cx - v[0]) for v in vs) < 6.0:      # một cụm duy nhất: lùi về phía bối cảnh chính
+                    cx = (cx + sx) / 2 if abs(cx - sx) >= 12.0 else cx - 12.0
+                vs.append((cx, 14.0, None))
+            else:
+                vs.append((w * 0.5, 22.0, None))
             self.vistas = vs
         self.n = {}
         self.dir = 1
@@ -848,7 +856,7 @@ class _Planner:
             ref = self.ref_for(kind)
             near = bool(ref) and ref[1] < 22.0 and not self.ana["staged"] and not self.combat
             # a vista aimed at people/flags frames them at a readable size; the open vista stays wide
-            zoom = (2.2 if kind == "wide" else 2.4) if near else (0.82 if kind == "wide" else 0.9)
+            zoom = (2.6 if kind == "wide" else 2.8) if near else (0.82 if kind == "wide" else 0.9)
             g, gi = self._follow(near)
             return _beat(t, kind, zoom=zoom, pan=[(-3 if near else -5) * d, (3 if near else 5) * d],
                          group=g, index=gi), ref

@@ -39,6 +39,69 @@ FAR = [(_R.random(), 0.20 + 0.12 * _R.random(), 0.06 + 0.04 * _R.random()) for _
 HOUSES = [(_R.random(), 0.9 + 0.3 * _R.random()) for _ in range(5)]
 TREES = [(_R.random(), 1.0 + 0.4 * _R.random()) for _ in range(5)]
 BOATS = [(_R.random(), 0.15 + 0.7 * _R.random()) for _ in range(3)]
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
+META = {"id": "BC01", "ten": "Thành Cổ Loa (vòng xoắn)", "layers": ["sky", "far", "mid", "near"]}
+
+PXM = 8.0
+PARALLAX = {"sky": 0.01, "far": 0.05, "mid": 0.25, "near": 1.0}
+OUTLINE = (0.10, 0.07, 0.05)
+TAU = math.tau
+EARTH = (0.60, 0.47, 0.32)
+STONE = (0.55, 0.52, 0.47)
+WOOD = (0.40, 0.27, 0.15)
+TILE = (0.26, 0.23, 0.22)
+GRASS = (0.44, 0.58, 0.26)
+LEAF = (0.24, 0.45, 0.22)
+BRONZE = (0.55, 0.42, 0.20)
+CLAY = (0.66, 0.42, 0.26)
+
+TOD = {
+    "dawn":    dict(top=(0.42, 0.40, 0.62), bot=(0.98, 0.72, 0.55), sun=(1.0, 0.70, 0.45),
+                    sx=0.10, sy=0.50, k=1.6, amb=0.78, tint=(1.0, 0.6, 0.4), night=False),
+    "morning": dict(top=(0.42, 0.70, 0.92), bot=(0.86, 0.94, 0.98), sun=(1.0, 0.96, 0.82),
+                    sx=0.18, sy=0.20, k=0.9, amb=1.0, tint=(1.0, 1.0, 1.0), night=False),
+    "noon":    dict(top=(0.33, 0.60, 0.90), bot=(0.80, 0.91, 1.0), sun=(1.0, 1.0, 0.95),
+                    sx=0.50, sy=0.04, k=0.12, amb=1.08, tint=(1.0, 1.0, 1.0), night=False),
+    "dusk":    dict(top=(0.28, 0.24, 0.48), bot=(0.95, 0.48, 0.28), sun=(1.0, 0.52, 0.22),
+                    sx=0.88, sy=0.46, k=-1.8, amb=0.72, tint=(1.0, 0.5, 0.3), night=False),
+    "night":   dict(top=(0.03, 0.04, 0.10), bot=(0.10, 0.13, 0.24), sun=(0.80, 0.86, 1.0),
+                    sx=0.76, sy=0.14, k=-0.4, amb=0.36, tint=(0.4, 0.5, 0.9), night=True),
+}
+
+WALLS = [(0.575, 0.12, 0.28), (0.625, 0.15, 0.55), (0.670, 0.17, 0.80)]
+_STARS = [(random.Random(42).random(), random.Random(43).random()) for _ in range(0)]
+
+
 CLOUDS = [(_R.random(), 0.12 + 0.2 * _R.random(), 0.10 + 0.05 * _R.random(), 0.02 + 0.01 * _R.random())
           for _ in range(4)]
 BAMBOO = [(_R.random(), 0.42 + 0.3 * _R.random(), _R.randint(4, 6)) for _ in range(6)]
@@ -110,10 +173,8 @@ def _sky(ctx, W, H, t, P):
     for fx, fy, rw, rh in CLOUDS:
         x = (fx * W + t * 10) % W
         y = fy * H
-        # mây cắt giấy: khối đáy tối có viền, lớp trên sáng
-        _poly(ctx, [(x - rw * W, y + rh * H * 0.4), (x - rw * W * 0.4, y - rh * H * 0.6),
-                    (x + rw * W * 0.4, y - rh * H * 0.6), (x + rw * W, y + rh * H * 0.4)], shade_c, lw=1.6)
-        _circle(ctx, x - 0.1 * rw * W, y - 0.1 * rh * H, rh * H * 0.9, cc, lw=1.6)
+        # mây một khối (trước 21/12: dải thang xám + đĩa tròn trắng giữa → đọc như mặt trời/đĩa bay, P31)
+        _cumulus(ctx, x, y + rh * H * 0.4, 1.4 * rw * W, cc, shade_c, a=0.92, outline=OUTLINE, lw=0.8)
 
 
 # ---------------------------------------------------------------- núi karst xa
