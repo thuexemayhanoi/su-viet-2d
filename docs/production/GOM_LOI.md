@@ -48,6 +48,9 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 37 | P32 khối phụ đề 296 @1503,75 s | Phụ đề sớm 4,07 s so với tiếng (nghe lại ASR) | Không phải lỗi: đo silencedetect trên voice_qa.wav, tiếng bắt đầu 1503,79 s (phụ đề 1503,75 s). Whisper gộp "Cờ ở" của khối 297 vào 296 nên đặt mốc sai 4,07 s. Không sửa SRT | máy 4 |
 | 38 | P12-S09/S10, P14 (L47–57) | Nội cảnh cung/nhà đêm tối, bố cục cung lặp | inlift-1: đo độ sáng nền nội cảnh sau chỉnh màu (một lần mỗi bối cảnh); dưới chuẩn (ngày 92, đêm 74) thì phủ OVERLAY xám v≤0,72 (vùng tối ×2v, vùng sáng không cháy). P12-S09 48→~70, cung P14 55–65→77–96. Bố cục cung lặp: chưa sửa | máy 2 |
 | 39 | P13 (~8/53 khung), P20, P22, P23 | Khung lời dẫn sông trống người, chèn cảnh tĩnh | boatcam-1: shot sân khấu không người ở cảnh sông/biển, giữa shot không thấy người sinh hoạt và thuyền lớn ngoài khung → luân phiên: máy bám thuyền lớn có người chèo (cỡ trung), giữ một khung cảnh sông lập, máy bám thuyền nhỏ (gần hơn). Thuyền được đặt vào khung ở giữa shot | máy 2, 3 |
+| 40 | P25 cảnh bờ hoàng hôn; P21 ~1980 s | Cung lơ lửng giữa hai lính | Chưa sửa (ghi nhận) | máy 3 |
+| 41 | P25 cảnh lau sậy | Ngựa + người cưỡi to ~1,5 lần lính đứng cạnh | Chưa sửa (ghi nhận) | máy 3 |
+| 42 | P43 | Bảng niên biểu 1427 phủ mờ trên cảnh cổng hai lần; một khung toàn cảnh thành trống người | Chưa sửa (ghi nhận) | máy 5 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
