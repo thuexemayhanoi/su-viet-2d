@@ -279,7 +279,9 @@ class SceneTests(unittest.TestCase):
             self.skipTest("chưa có MAP_P13")
         from engine import film_map
         sp, ls = self.scene("P13-S04")
-        pieces = {"P13-S04-V02": {"start_ms": 763000, "end_ms": 786440, "pieces": [
+        # mã cue của câu dẫn 763 s (số thứ tự đổi khi cảnh được làm dày thêm câu phía trước)
+        vid = next(c["vid"] for c in sp["voice_cues"] if c["start_ms"] == 763000)
+        pieces = {vid: {"start_ms": 763000, "end_ms": 786440, "pieces": [
             {"text": "Toàn thư chép kế của Ngô Quyền: sai người đem cọc lớn, vạt nhọn, đầu bịt sắt, đóng ngầm trước cửa biển.",
              "start_ms": 763000, "end_ms": 768830},
             {"text": "Đợi triều lên, cho thuyền nhẹ ra khiêu chiến rồi giả thua, nhử thuyền giặc theo vào trong hàng cọc.",
