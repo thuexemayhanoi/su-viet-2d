@@ -6,7 +6,8 @@ CỐ Ý KHÔNG CÓ CHỮ: không vẽ chữ Hán/Nôm hay ký tự giả; chỉ 
 Chưa có mã trong Excel: chủ dự án cấp mã chính thức rồi đổi tên file. Vẽ hoàn toàn bằng code.
 Gốc tọa độ = tâm đáy chạm mặt bàn. Đơn vị: 100 = 1,8 m (sổ ~25 cm ≈ 14 đơn vị). Nguồn sáng trên-trái.
 form: "so" (sổ đóng, khâu chỉ gáy) | "so_mo" (sổ mở hai trang trắng) | "cuon" (cuộn giấy trục gỗ, mở một phần)
-      | "thu" (bức thư: tờ giấy dó gấp ba nằm phẳng, nếp gấp rõ, mép phải hơi vểnh; không chữ).
+      | "thu" (bức thư: tờ giấy dó gấp ba nằm phẳng, nếp gấp rõ, mép phải hơi vểnh; không chữ)
+      | "to" (một tờ/mảnh giấy dó mỏng nằm phẳng, góc hơi quăn; ink=True: vài vệt mực mờ nhòe, không thành nét chữ).
 state: normal | broken (mép rách, ố) | burning (mép cháy sém, lửa nhỏ ở góc — không dùng nếu không có trong kịch bản).
 anim: idle (trang khẽ lay), walk/run (nhấc lên), attack (đặt xuống).
 """
@@ -239,7 +240,46 @@ def _thu(ctx, anim, ph, state):
         _burn(ctx, xt0 + 0.8, yt + 0.5, ph)
 
 
-def draw(ctx, kit=None, anim="idle", ph=0.0, state="normal", form="so"):
+def _to(ctx, anim, ph, state, ink=False):
+    """một tờ giấy dó mỏng nằm phẳng, nhìn 3/4 từ trên (21/12, báo cáo P26-S01-B06: 'một mảnh giấy có chữ' từng vẽ
+    thành cuốn sổ bìa nâu dày). Không vẽ chữ: khi ink, chỉ vài dải mực nhòe mờ theo cột, như nhìn ngoài tiêu cự."""
+    _shadow(ctx, 7.6)
+    yb, yt = -0.25, -5.6
+    xb0, xb1 = -6.6, 5.8            # cạnh gần
+    xt0, xt1 = -5.0, 4.4            # cạnh xa (phối cảnh)
+    curl = 0.55 + (0.10 * math.sin(TAU * ph) if anim == "idle" else 0.0)
+    sheet = [(xb0, yb), (xb1 - 1.3, yb), (xb1, yb - 1.1 - curl * 0.4), (xt1, yt), (xt0, yt)]
+    _fs(ctx, sheet, PAPER, lw=0.16)
+    _shade(ctx, sheet, xt0, xb1)
+    # góc phải gần quăn lên: mặt sau giấy hơi tối hơn
+    _fs(ctx, [(xb1 - 1.3, yb), (xb1, yb - 1.1 - curl * 0.4), (xb1 - 0.85, yb - 0.45 - curl * 0.8)], PAPER_D, lw=0.12)
+    # thớ giấy dó: vài sợi mảnh sáng
+    for k, u in enumerate((0.22, 0.47, 0.71)):
+        ax, ay = xt0 + (xt1 - xt0) * u, yt + 0.3
+        ctx.move_to(ax, ay); ctx.line_to(xb0 + (xb1 - 1.3 - xb0) * (u + 0.03 * (k - 1)), yb - 0.3)
+        ctx.set_line_width(0.06); ctx.set_source_rgba(1, 1, 1, 0.35); ctx.stroke()
+    if ink:
+        n = 6
+        for i in range(n):
+            u = (i + 0.7) / (n + 0.6)
+            ax, ay = xt1 + (xt0 - xt1) * u, yt + 0.7      # cột viết từ phải sang trái
+            bx, by = xb1 - 1.3 + (xb0 - xb1 + 1.3) * u, yb - 0.9
+            L = 0.35 + 0.5 * ((i * 37) % 5) / 4            # cột dài ngắn khác nhau
+            g = cairo.LinearGradient(ax, ay, bx, by)
+            g.add_color_stop_rgba(0, 0.12, 0.09, 0.07, 0.0)
+            g.add_color_stop_rgba(0.08, 0.12, 0.09, 0.07, 0.30)
+            g.add_color_stop_rgba(L, 0.12, 0.09, 0.07, 0.26)
+            g.add_color_stop_rgba(min(1.0, L + 0.08), 0.12, 0.09, 0.07, 0.0)
+            ctx.move_to(ax, ay); ctx.line_to(bx, by)
+            ctx.set_line_width(0.42); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.set_source(g); ctx.stroke()
+    if state == "broken":
+        _fs(ctx, [(xt0, yt), (xt0 + 1.4, yt), (xt0 + 0.4, yt + 1.0)], PAPER_D, lw=0.2)
+    if state == "burning":
+        _burn(ctx, xt0 + 0.8, yt + 0.5, ph)
+
+
+def draw(ctx, kit=None, anim="idle", ph=0.0, state="normal", form="so", ink=False):
     ph = ph % 1.0
     ctx.save()
     if anim in ("walk", "run"):
@@ -247,5 +287,8 @@ def draw(ctx, kit=None, anim="idle", ph=0.0, state="normal", form="so"):
         ctx.rotate(math.radians(-4.0 * math.sin(TAU * ph)))
     elif anim == "attack":
         ctx.translate(0, -1.6 * max(0.0, 1.0 - ph * 2.0))
-    {"so_mo": _so_mo, "cuon": _cuon, "thu": _thu}.get(form, _so)(ctx, anim, ph, state)
+    if form == "to":
+        _to(ctx, anim, ph, state, ink=ink)
+    else:
+        {"so_mo": _so_mo, "cuon": _cuon, "thu": _thu}.get(form, _so)(ctx, anim, ph, state)
     ctx.restore()

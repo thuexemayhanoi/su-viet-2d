@@ -41,7 +41,7 @@ from .core import clamp, smooth, lerp, mix
 from . import hud
 from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur, day_exterior, moon_lift
 from .film_cast import Actor, Cue, SpriteBank
-from .film_props import props_for, draw_prop, is_letter
+from .film_props import props_for, draw_prop, is_letter, is_paper, PAPER_VERSION
 from . import film_props
 from . import film_map
 from . import film_rules as rules
@@ -443,6 +443,24 @@ def banner_tag(film_plan, dscene, lscene):
     except Exception:
         return None
     return BANNER_VERSION if r.kit_patched else None
+
+
+def paper_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """PAPER_VERSION khi đoạn [t0, t1] có khung chèn giấy tờ mà nhịp nói về một tờ/mảnh giấy rời (DC05 dạng 'to',
+    trước đây vẽ thành cuốn sổ bìa nâu; 21/12, báo cáo P26-S01-B06). film_build cộng vào băm."""
+    if not PAPER_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    for s in r.shots:
+        if s.mode == "insert" and s.prop == "scroll" and s.t1 > lo and s.t0 < hi \
+                and is_paper(s.beat_text) and not is_letter(s.beat_text):
+            return PAPER_VERSION
+    return None
 
 
 MOON_VERSION = "moon-1"

@@ -82,6 +82,26 @@ def is_letter(text):
     return bool(_LETTER_RE.search(s))
 
 
+# một tờ/mảnh giấy rời (không phải sổ, sách, cuộn, thư): DC05 dạng "to" (21/12, báo cáo P26-S01-B06)
+PAPER_VERSION = "paper-1"
+_PAPER_RE = re.compile(r"(?<!\w)(?:mảnh|tờ|tấm|mẩu|lá) giấy(?!\w)|(?<!\w)giấy (?:nháp|dó|bản)(?!\w)")
+_NOT_PAPER_RE = re.compile(r"(?<!\w)(?:sổ|sách|cuộn|binh thư|văn thư|thư tịch|chiếu thư)(?!\w)")
+
+
+def is_paper(text):
+    if not PAPER_VERSION:
+        return False
+    s = unicodedata.normalize("NFC", (text or "").lower())
+    return bool(_PAPER_RE.search(s)) and not _NOT_PAPER_RE.search(s.replace("cửa sổ", " "))
+
+
+def paper_ink(text):
+    s = unicodedata.normalize("NFC", (text or "").lower())
+    if re.search(r"không (?:có |còn )?(?:chữ|ghi|viết)|để trắng|giấy trắng|khoảng trống", s):
+        return False
+    return bool(re.search(r"(?<!\w)(?:chữ|viết|ghi|tên|nét|mực|bút)(?!\w)", s))
+
+
 def _dc_kwargs(name, text):
     s = (text or "").lower()
     if name == "cloth":
@@ -89,6 +109,8 @@ def _dc_kwargs(name, text):
     if name == "scroll":
         if is_letter(s):
             return {"form": "thu"}
+        if is_paper(s):
+            return {"form": "to", "ink": paper_ink(s)}
         return {"form": "cuon" if "cuộn" in s else ("so_mo" if any(w in s for w in ("văn tự", "mở", "trắng")) else "so")}
     if name == "tablet":
         return {"form": "the" if "thẻ" in s and "hốt" not in s else "hot"}
