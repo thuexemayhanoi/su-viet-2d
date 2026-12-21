@@ -5,7 +5,7 @@ view="bust": cận cảnh nửa người, gốc ở giữa ngực.
 Ánh sáng: nguồn chính phía trên-trái; mọi mảng tối nằm bên phải-dưới."""
 import math
 import cairo
-from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix,
+from engine.rig import (ear, _seg, _poly, _circle, _pt, hex2rgb, shade, mix,
                         OUTLINE, pose, _weapon, _helmet)
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
@@ -62,8 +62,9 @@ def _hat(ctx, cx, cy, R, kit):
     Rr = (cx + 1.18 * R, by - 0.04 * R)
     ap = (cx - 0.05 * R, by - 1.0 * R)
     # quai nón bên má trái (sau tai)
-    _seg(ctx, (cx - 0.95 * R, by + 0.12 * R), (cx - 0.35 * R, cy + 0.92 * R),
-         max(1.0, 0.08 * R), (0.55, 0.12, 0.10), outline=False)
+    # 21/12 (P32 T51-S03 lần 2): quai chạy chéo qua má trông như che mắt → men theo quai hàm phía sau tai
+    _seg(ctx, (cx - 0.86 * R, by + 0.12 * R), (cx - 0.66 * R, cy + 0.74 * R),
+         max(1.0, 0.07 * R), (0.55, 0.12, 0.10), outline=False)
     _poly(ctx, [L, Rr, ap], col, lw=max(1.4, 0.12 * R))
     _poly(ctx, [(cx + 0.05 * R, by - 0.02 * R), Rr, ap], shade(col, 0.68), outline=False)
     _seg(ctx, (cx - 0.9 * R, by - 0.05 * R), (cx - 0.12 * R, by - 0.82 * R),
@@ -125,10 +126,10 @@ def _face(ctx, cx, cy, R, skin, expr, mouth):
     ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
     ctx.restore()
     # tai sau má (21/12, báo cáo P32 T51-S03: tai ở -0,14R sát mắt trông như kính một mắt) → dời ra sau, nhỏ lại
-    _circle(ctx, cx - 0.56 * R, cy + 0.08 * R, 0.17 * R, shade(skin, 0.88), lw=1.0)
-    _circle(ctx, cx - 0.54 * R, cy + 0.08 * R, 0.07 * R, shade(skin, 0.70), outline=False)
-    _seg(ctx, (cx - 0.10 * R, cy - 0.52 * R), (cx - 0.24 * R, cy + 0.20 * R),
-         max(2.0, 0.22 * R), HAIR, outline=False)
+    ear(ctx, cx - 0.56 * R, cy + 0.12 * R, 0.18 * R, skin)
+    # tóc mai sát tai (bản cũ ở -0,10R…-0,24R: dải đen giữa má, trông như che mắt)
+    _seg(ctx, (cx - 0.36 * R, cy - 0.52 * R), (cx - 0.42 * R, cy - 0.02 * R),
+         max(1.4, 0.13 * R), HAIR, outline=False)
     # tóc: phần sau đầu và mái mỏng, chân tóc cao để lộ mày
     ctx.new_path(); ctx.arc(cx, cy, R * 1.02, math.pi * 0.85, math.pi * 1.62)
     ctx.line_to(cx + 0.20 * R, cy - 0.66 * R)

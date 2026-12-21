@@ -412,6 +412,10 @@ class SpriteBank:
     def bust_eye(self, actor):
         """tầm mắt của khung cận (view bust, gốc giữa ngực): cổ = hàng hẹp nhất trong [-58, -10], mắt ≈ cổ − 22."""
         key = ("eye", actor.id, id(actor.mod), actor.look_key())
+        meta_eye = (getattr(actor.mod, "META", {}) or {}).get("bust_eye") if actor.mod is not None else None
+        if key not in self.bbox and meta_eye is not None:
+            # tài sản tự khai tầm mắt khung cận khi dò cổ sai (21/12, P32: NV101 đầu to vẽ thấp, quai nón làm cổ rộng)
+            self.bbox[key] = float(meta_eye)
         if key not in self.bbox:
             rows = self._mask(actor, "bust", -70, -58, 70, -10)
             counts = [sum(r) for r in rows]

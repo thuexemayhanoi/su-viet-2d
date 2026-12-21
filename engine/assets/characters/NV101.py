@@ -12,7 +12,8 @@ def _weapon_if(*args, **kw):
     if _ARMED[0]:
         return _weapon(*args, **kw)
 
-META = {"id": "NV101", "ten": "Nguyễn Khoái", "height": 1.0}
+# bust_eye: tầm mắt khung cận (đầu bán kính 34 tâm y=-14 → mắt ≈ -16); dò cổ tự động bị quai nón làm sai (P32 T51-S03)
+META = {"id": "NV101", "ten": "Nguyễn Khoái", "height": 1.0, "bust_eye": -16.0}
 
 TAU = math.tau
 _MOUTH_SET = ("X", "A", "E", "I", "O", "U", "F")
@@ -82,7 +83,7 @@ def _face(ctx, cx, cy, R, skin, expr, mouth, beard):
     _ell(ctx, P(-0.42, 0.10), 0.20 * R, 0.55 * R, shade(skin, 0.80))
     _ell(ctx, P(0.22, 0.22), 0.24 * R, 0.16 * R, shade(skin, 1.08))
     _ell(ctx, P(-0.34, -0.02), 0.13 * R, 0.09 * R, shade(skin, 0.92))
-    _ell(ctx, P(0.62, 0.02), 0.13 * R, 0.20 * R, shade(skin, 0.86), outline=True, lw=1)
+    _ell(ctx, P(0.62, 0.02), 0.13 * R, 0.20 * R, shade(skin, 0.90))   # má xa: bỏ viền (cạnh mắt trông như kính)
     _seg(ctx, P(0.42, -0.10), P(0.66, 0.20), R * 0.14, shade(skin, 0.80), outline=False)
     _seg(ctx, P(0.40, -0.04), P(0.58, 0.20), max(1.0, R * 0.09), shade(skin, 0.62), outline=False)
     _seg(ctx, P(0.52, 0.12), P(0.40, 0.34), R * 0.08, shade(skin, 0.62), outline=False)

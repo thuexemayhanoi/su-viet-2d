@@ -4,7 +4,7 @@
 Nguồn sáng: nắng chếch trên-phải; bóng đổ về sau-trái."""
 import math
 import cairo
-from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose
+from engine.rig import ear, _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE, pose
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
 
@@ -90,7 +90,7 @@ MOUTHS = {"X": (4.8, 0, 0, 0), "A": (4.6, 4.6, 1, 0), "E": (6.2, 2.2, 2, 0), "I"
 
 def _face(ctx, skin, expr, mouth, ph, lw=1.5):
     _poly(ctx, [(-9, -4), (-3, -10), (-10, 4), (-8, 8)], HAIR, lw=lw)
-    _circle(ctx, -3.5, 1.5, 2.6, shade(skin, 0.85), lw=lw * 0.7)
+    ear(ctx, -4.2, 2.2, 2.4, skin)   # 21/12 (P27): vòng tròn viền đen cạnh mắt trông như kính
     ctx.save(); ctx.scale(0.95, 1.08); ctx.arc(0, 0, 10, 0, TAU); ctx.restore()
     head = ctx.copy_path()
     _c(ctx, skin); ctx.fill_preserve()
@@ -111,14 +111,15 @@ def _face(ctx, skin, expr, mouth, ph, lw=1.5):
         ctx.save(); ctx.translate(ex, -1.0); ctx.scale(2.1 * sc, 1.5 * op * sc)
         ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
         _c(ctx, (0.97, 0.95, 0.90)); ctx.fill_preserve()
-        ctx.set_line_width(lw * 0.6); _c(ctx, OUTLINE); ctx.stroke()
+        ctx.set_line_width(lw * 0.42); _c(ctx, OUTLINE); ctx.stroke()
         if op > 0.3:
             pr = 1.25 * sc * min(1.0, op) * (0.75 if expr == "fear" else 1.0)
             _circle(ctx, ex + 0.6 * sc, -1.0, pr, (0.06, 0.04, 0.03), outline=False)
             _circle(ctx, ex + 1.0 * sc, -1.6, 0.38 * sc, (1, 1, 1), outline=False)
         _seg(ctx, (ex - 2.1 * sc, -1.0 - 1.2 * op * sc), (ex + 2.1 * sc, -1.3 - 1.2 * op * sc),
-             0.9, OUTLINE, outline=False)
-        _seg(ctx, (inner, -5.0 + bi), (outer, -5.3 + bo), 1.9 * sc + 0.3, HAIR, outline=False)
+             0.6, OUTLINE, outline=False)
+        # 21/12 (P27 T43): mi + mày dày dính thành dải đen như kính → mày mảnh, cao hơn mi
+        _seg(ctx, (inner, -5.4 + bi), (outer, -5.7 + bo), 1.25 * sc + 0.15, HAIR, outline=False)
     if expr in ("angry", "shout", "determined"):
         _seg(ctx, (3.4, -4.8), (3.7, -2.8), 0.6, shade(skin, 0.5), outline=False)
     elif expr in ("sad", "fear"):
