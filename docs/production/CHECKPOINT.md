@@ -1,6 +1,6 @@
 # Checkpoint sản xuất — nối tiếp phiên sau
 
-Cập nhật: 21/12/2026. Nhánh: `claude/exciting-faraday-oofhm1`.
+Cập nhật: 21/12/2026 (chiều). Nhánh: `claude/exciting-faraday-oofhm1`.
 
 ## Trạng thái chung
 
@@ -8,7 +8,7 @@ Cập nhật: 21/12/2026. Nhánh: `claude/exciting-faraday-oofhm1`.
 |---|---|
 | MP4 đạt trong 50 phim | **0/50**. Chưa dựng hàng loạt. |
 | Pilot P13 (2–3 phút, không tính vào 50) | Bản nháp 2,79 phút đã ráp: QA tự động đạt (−14,3 LUFS, đỉnh −2,9 dBTP, 37 khối SRT, giải mã sạch). Điểm người xem chưa đạt: ánh sáng cảnh hội thoại X1 khoảng 7–7,5/10. Đang chờ bản `film_scene` tổng quát có chỉnh ánh sáng để dựng lại X1. |
-| Cổng giọng Ngọc Linh | **PENDING_LISTEN**: chờ chủ dự án nghe mẫu 29 s (hoặc pilot) và chấm 4 mục (xem `VOICE_GATE.md`). |
+| Cổng giọng Ngọc Linh | **PASS** 21/12/2026 theo chấp thuận của chủ dự án ("tương đối ổn… cứ dùng vậy được"); không có điểm số. Xem `VOICE_GATE.md`. |
 | Độ phủ lời thoại | Cả series khoảng 21%. Ngưỡng: phim 55%, trận 45% (`DENSIFY_SPEC.md`). Đã đạt: P13 (một phần), T11–T15. P10 đạt 54%. Phần còn lại làm dày qua Claude API. |
 | Matrix ↔ kịch bản | Khớp 50 phim / 2.500 phút (`MATRIX_DIFF.md`). |
 | Trận còn chặn | T10, T14, T24, T29, T30, T34, T35, T59, T65, T80, T81 (cần quyết định Excel/tài sản; `SCREENPLAY_FIXES.md`). |
@@ -16,9 +16,10 @@ Cập nhật: 21/12/2026. Nhánh: `claude/exciting-faraday-oofhm1`.
 
 ## Lưu trữ thành phẩm
 
-- Google Drive, thư mục "Su_Viet_2D_ThanhPham (riêng tư)" (id `1sXb-VBeM65y1TRtnFMZKu37oSmLq3ImC`).
-- Kết nối Drive chỉ nhận file tối đa khoảng 7 MB. MP4 720p chỉ lên được bản xem trước 360p, hoặc phải dùng nơi lưu khác (Dropbox nhận 150 MB/file; phim 45–60 phút cần chia phần). Chờ chủ dự án chọn.
-- Đã lưu: `PILOT_P13_BachDang938_nhap_360p_xemtruoc.mp4` (4.285.181 byte), `PILOT_P13_BachDang938_nhap_2026-12-21.srt`.
+- Chủ dự án (21/12/2026): **không lưu phim vào Google Drive.** Bản pilot 360p đã lỡ tải lên được chuyển vào thùng rác (khôi phục được trong 30 ngày).
+- Mỗi phim xong và qua QA thì gửi thẳng cho chủ dự án trong cuộc trò chuyện (MP4 + SRT). Container bị thu hồi thì mất `out/`, nên việc gửi này là bản giao chính.
+- Sau khi đủ 50 phim: làm gói SEO cho từng phim gồm SRT (phụ đề đồng bộ lời), JPG (thumbnail), JSON (tiêu đề, mô tả, từ khóa, hashtag, metadata SEO). Nơi lưu gói này hỏi lại chủ dự án khi tới bước đó.
+- Trên Drive (thư mục "Su_Viet_2D_ThanhPham (riêng tư)") còn: mẫu giọng `MAU_NGOC_LINH_P13_29s.mp3` và `PILOT_P13_BachDang938_nhap_2026-12-21.srt`.
 
 ## Dựng lại môi trường (container mới)
 
@@ -60,5 +61,5 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 1. Gộp kết quả các tác nhân: `film_scene` tổng quát + ánh sáng; bản đồ MAP_P/MAP_T và trục thời gian GFX_TL; đạo cụ, vai hư cấu, sửa 5 tài sản lỗi; âm thanh còn thiếu.
 2. Dựng lại X1 của pilot, xem lại; đạt ≥8 thì ghi `film_build.py review`.
 3. Làm dày kịch bản P01–P50, T01–T81 tới ngưỡng phủ lời.
-4. Chủ dự án chấm giọng ≥8/10 → `VOICE_GATE.md` đổi sang PASS.
-5. Dựng P01→P50 theo Matrix, mỗi lô 1–3 phim, cập nhật `MANIFEST.csv` và file này sau mỗi lô.
+4. Dựng P01→P50 theo Matrix, mỗi lô 1–3 phim, cập nhật `MANIFEST.csv` và file này sau mỗi lô.
+5. Sau 50/50: gói SEO (SRT, JPG thumbnail, JSON metadata) cho từng phim.

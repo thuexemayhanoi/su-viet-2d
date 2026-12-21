@@ -29,4 +29,10 @@ Ghi chú phát âm: qua 7 lần sinh thử (seed 1–3, temperature 0.5/0.65/0.8
 
 ## Trạng thái cổng
 
-**PENDING_LISTEN** — đã gửi chủ dự án nghe 20/12/2026. Theo docs/MC_VOICE_GUIDE.md: chưa có điểm nghe ≥ 8/10 thì không mở dựng hàng loạt; pilot P13 vẫn được dựng để kiểm luồng.
+**PASS** — chủ dự án duyệt dùng giọng ngày 21/12/2026, sau khi nghe pilot P13 (bản nháp 2,79 phút). Nguyên văn: "giọng MC tương đối ổn nếu tốt hơn chút càng tốt ko cứ dùng vậy được".
+
+- Chủ dự án không cho điểm số theo 4 tiêu chí. Cổng mở theo chấp thuận rõ ràng của chủ dự án (MC_VOICE_GUIDE: "chỉ thay chính sách MC khi chủ dự án chấp thuận rõ ràng"), không phải điểm máy và không phải điểm do Claude tự chấm.
+- Thông số khóa cho cả series: như mục "Nguồn giọng" ở trên (v3 Turbo fp32, preset Ngọc Linh, seed 7, nhiệt 0,5). Đổi thông số thì phải gửi mẫu nghe lại.
+- Việc nên làm thêm khi có thời gian ("tốt hơn chút càng tốt"): thử chỉnh phát âm tên riêng (Lưu Hoằng Tháo, Ngô Quyền) bằng lexicon, gửi chủ dự án nghe so sánh trước khi đổi.
+
+Lịch sử: 20/12/2026 PENDING_LISTEN (đã gửi mẫu 29 s); 21/12/2026 PASS theo chấp thuận của chủ dự án.
