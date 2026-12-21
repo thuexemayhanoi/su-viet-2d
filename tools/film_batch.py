@@ -84,7 +84,7 @@ def run(cmd, fid, step, st):
     return r.returncode
 
 
-def build(fid, jobs, st):
+def build(fid, jobs, st, no_asr=False):
     py = sys.executable
     fb = os.path.join("tools", "film_build.py")
     rec = st["films"].setdefault(fid, {})
@@ -92,7 +92,7 @@ def build(fid, jobs, st):
     save_state(st)
     steps = [
         ("plan", [py, fb, "plan", fid]),
-        ("voice", [py, fb, "voice", fid]),
+        ("voice", [py, fb, "voice", fid] + (["--no-asr"] if no_asr else [])),
         ("render", [py, fb, "render", fid, "--jobs", str(jobs)]),
         ("mix", [py, fb, "mix", fid, "--jobs", str(jobs)]),
         ("qa", [py, fb, "qa", fid, "--phone-video"]),
@@ -120,6 +120,9 @@ def main():
     ap.add_argument("--to")
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--status", action="store_true")
+    ap.add_argument("--no-asr", action="store_true",
+                    help="thu giọng không kiểm từng câu bằng nhận dạng (P01: 73 câu, 0 lần thu lại); "
+                         "vẫn nghe lại cả phim bằng tools/asr_sync_check.py sau khi phối")
     args = ap.parse_args()
     st = load_state()
     if args.status:
@@ -139,7 +142,7 @@ def main():
             st["films"].setdefault(fid, {})["status"] = st["films"][fid].get("status") or "auto_pass_pending_review"
             save_state(st)
             continue
-        build(fid, args.jobs, st)
+        build(fid, args.jobs, st, no_asr=args.no_asr)
     log("lô kết thúc")
     return 0
 
