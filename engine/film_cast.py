@@ -157,12 +157,15 @@ class Cue:
 
 
 class Actor:
-    def __init__(self, nid, kit_id=None, group=False, warnings=None, order=0, unit="civilian"):
+    def __init__(self, nid, kit_id=None, group=False, warnings=None, order=0, unit="civilian",
+                 asset_id=None, name=None):
+        """asset_id: tài sản vẽ khác mã vai (vai hư cấu dùng QC01); name: tên hiển thị của vai hư cấu."""
         chars = load_data("characters")
         kits = load_data("kits")
         info = chars.get(nid, {})
         self.id = nid
-        self.name = info.get("ten", nid)
+        self.asset_id = asset_id or nid
+        self.name = name or info.get("ten", nid)
         self.role = info.get("vai_tro", "")
         self.kit_id = kit_id or info.get("kit") or "K28"
         self.kit = dict(kits.get(self.kit_id) or kits.get("K28") or {})
@@ -176,21 +179,29 @@ class Actor:
         self.phase = (zlib.crc32(str(nid).encode("utf-8")) % 997) / 997.0
         self.mod = None
         self.missing = False
-        if not group:
-            self.mod, err = load_asset("characters", nid)
+        # vai hư cấu / quần chúng: tham số draw cố định (vd unit, variant của QC01) và dáng (nữ, già, trẻ)
+        self.base_opts = {}
+        self.look = {}
+        # tài sản toàn thân là người cưỡi ngựa/voi mà cảnh không cưỡi → vẽ người đứng theo kit (giữ bản cận)
+        self.standin = False
+        if not group or asset_id:
+            self.mod, err = load_asset("characters", self.asset_id)
             if err == "missing":
                 self.missing = True
                 if warnings is not None:
-                    warnings.append(f"thiếu tài sản nhân vật {nid} ({self.name}); dùng hình người trung tính")
+                    warnings.append(f"thiếu tài sản nhân vật {self.asset_id} ({self.name}); dùng hình người trung tính")
             elif err and warnings is not None:
-                warnings.append(f"nhân vật {nid}: {err}")
+                warnings.append(f"nhân vật {self.asset_id}: {err}")
         self.height = float(getattr(self.mod, "META", {}).get("height", 1.0) or 1.0) if self.mod else 1.0
 
     def refresh(self):
-        if not self.group:
-            mod, err = load_asset("characters", self.id)
+        if self.mod is not None:
+            mod, err = load_asset("characters", self.asset_id)
             if mod is not None:
                 self.mod = mod
+
+    def look_key(self):
+        return (tuple(sorted(self.base_opts.items())), tuple(sorted(self.look.items())), self.standin)
 
     @property
     def armed_asset(self):
@@ -248,8 +259,22 @@ class SpriteBank:
                     self.warn.append(f"tài sản nhân vật {actor.id} chưa có tham số draw(..., {k}=…) — vẽ mặc định")
         return out
 
+    def opts_for(self, actor, opts=None):
+        """tham số draw thực gửi cho tài sản: tham số cố định của vai + tham số của lần gọi, chỉ phần tài sản nhận."""
+        merged = dict(actor.base_opts)
+        merged.update(opts or {})
+        return self.accepted(actor, merged)
+
     # -- vẽ thô (đơn vị tài sản)
     def _draw_raw(self, ctx, actor, view, anim, ph, expr, mouth, opts=None):
+        if view == "full" and actor.standin:
+            _fallback_figure(ctx, actor, view, anim, ph, expr, mouth)
+            return
+        self._draw_asset(ctx, actor, view, anim, ph, expr, mouth, opts)
+        if actor.look:
+            _draw_look(ctx, actor, view, anim, ph)
+
+    def _draw_asset(self, ctx, actor, view, anim, ph, expr, mouth, opts=None):
         mod = actor.mod
         if mod is not None and (actor.id, view) not in self.errors:
             try:
@@ -280,11 +305,11 @@ class SpriteBank:
             self.warn.append(f"nhân vật {actor.id} view={view} lỗi khi vẽ ({e}); dùng hình trung tính")
 
     def extents(self, actor, view):
-        key = (actor.id, view, id(actor.mod))
+        key = (actor.id, view, id(actor.mod), actor.look_key())
         if key not in self.bbox:
             rec = cairo.RecordingSurface(cairo.CONTENT_COLOR_ALPHA, None)
             c = cairo.Context(rec)
-            self._draw_raw(c, actor, view, "idle", 0.0, "shout", "A")
+            self._draw_raw(c, actor, view, "idle", 0.0, "shout", "A", self.opts_for(actor))
             x, y, w, h = rec.ink_extents()
             if w <= 0 or h <= 0:
                 x, y, w, h = (-40, -110, 80, 112) if view == "full" else (-45, -75, 90, 110)
@@ -297,9 +322,9 @@ class SpriteBank:
         opts: tham số thêm cho draw của tài sản (vd armed=False trong nhà), chỉ gửi khi tài sản nhận."""
         q = math.ceil(math.log2(max(k_screen, 0.05)) * 4) / 4.0
         k = 2.0 ** q
-        opts = self.accepted(actor, opts)
+        opts = self.opts_for(actor, opts)
         key = (actor.id, id(actor.mod), view, anim, round(ph, 3), expr, mouth, q, flip, self.light.key_id(),
-               tuple(sorted(opts.items())))
+               tuple(sorted(opts.items())), actor.look_key())
         hit = self.cache.get(key)
         if hit is not None:
             self.cache.move_to_end(key)
@@ -325,6 +350,186 @@ class SpriteBank:
             _, old = self.cache.popitem(last=False)
             self.bytes -= old[0].get_stride() * old[0].get_height()
         return val
+
+
+    # -- đo dáng (đơn vị tài sản), lưu theo tài sản + dáng
+    def _mask(self, actor, view, x0, y0, x1, y1, raw=False):
+        w, h = int(x1 - x0), int(y1 - y0)
+        s = cairo.ImageSurface(cairo.FORMAT_A8, w, h)
+        c = cairo.Context(s)
+        c.translate(-x0, -y0)
+        if raw:
+            self._draw_asset(c, actor, view, "idle", 0.0, "neutral", "X", self.opts_for(actor))
+        else:
+            self._draw_raw(c, actor, view, "idle", 0.0, "neutral", "X", self.opts_for(actor))
+        s.flush()
+        stride = s.get_stride()
+        data = bytes(s.get_data())
+        return [[data[r * stride + i] > 128 for i in range(w)] for r in range(h)]
+
+    @staticmethod
+    def _runs(row):
+        best = cur = 0
+        for v in row:
+            cur = cur + 1 if v else 0
+            if cur > best:
+                best = cur
+        return best
+
+    def is_mounted(self, actor):
+        """toàn thân của tài sản là người cưỡi ngựa/voi (khối thân rộng > 80 đơn vị ở tầm 50–105 trên đất)."""
+        if actor.mod is None:
+            return False
+        key = ("mounted", actor.id, id(actor.mod))
+        if key not in self.bbox:
+            rows = self._mask(actor, "full", -200, -105, 200, -50, raw=True)
+            self.bbox[key] = sum(1 for r in rows if self._runs(r) > 80) >= 10
+        return self.bbox[key]
+
+    def head_top(self, actor):
+        """đỉnh đầu (kể cả mũ) trong toàn thân, đơn vị tài sản (âm, gốc ở chân): dò cột giữa, bỏ cán
+        giáo/cờ mảnh; kẹp trong [-160, -80]."""
+        key = ("head", actor.id, id(actor.mod), actor.look_key())
+        if key not in self.bbox:
+            y0 = -220
+            rows = self._mask(actor, "full", -22, y0, 22, -40)
+            top = None
+            run = 0
+            for i, r in enumerate(rows):
+                if self._runs(r) >= 9:
+                    run += 1
+                    if run >= 6:
+                        top = y0 + i - 5
+                        break
+                else:
+                    run = 0
+            ext = self.extents(actor, "full")[1]
+            if top is None:
+                top = ext
+            self.bbox[key] = clamp(max(top, ext), -160.0, -80.0)
+        return self.bbox[key]
+
+    def bust_eye(self, actor):
+        """tầm mắt của khung cận (view bust, gốc giữa ngực): cổ = hàng hẹp nhất trong [-58, -10], mắt ≈ cổ − 22."""
+        key = ("eye", actor.id, id(actor.mod), actor.look_key())
+        if key not in self.bbox:
+            rows = self._mask(actor, "bust", -70, -58, 70, -10)
+            counts = [sum(r) for r in rows]
+            if counts and max(counts) > 0:
+                i = min(range(len(counts)), key=lambda j: (counts[j] if counts[j] > 0 else 999, j))
+                eye = -58 + i - 22
+            else:
+                eye = -66
+            self.bbox[key] = clamp(eye, -82.0, -40.0)
+        return self.bbox[key]
+
+
+def _draw_look(ctx, actor, view, anim, ph):
+    """dáng vai hư cấu vẽ chồng lên QC01: nữ (khăn vấn, tóc dài sau gáy, váy), già (tóc bạc), khăn quấn
+    đầu (người đàn ông thứ hai)."""
+    from . import rig
+    lk = actor.look
+    if view == "bust":
+        hx, hy, R = 0.0, -66.0, 22.0
+    else:
+        a = anim if anim in ("idle", "walk", "run") else "idle"
+        unit = actor.base_opts.get("unit", "spear")
+        p = rig.pose(a, ph % 1.0, rig.UNIT_TYPES.get(unit, rig.UNIT_TYPES["spear"])[2])
+        hip = (0, -50 - p["bob"])
+        sh = rig._pt(hip, 180 + p["lean"], 30)
+        hx, hy = rig._pt(sh, 180 + p["lean"], 12)
+        R = 9.5
+    elder = lk.get("elder")
+    hair = (0.70, 0.69, 0.66) if elder else (0.07, 0.05, 0.05)
+    ink = (0.10, 0.07, 0.05)
+    lw = max(0.6, R * 0.06)
+    ctx.save()
+    if lk.get("female"):
+        # tóc dài buông sau gáy: vẽ phía sau hình đã có (DEST_OVER)
+        ctx.save()
+        ctx.set_operator(cairo.OPERATOR_DEST_OVER)
+        ctx.move_to(hx - 0.95 * R, hy - 0.35 * R)
+        ctx.curve_to(hx - 1.25 * R, hy + 0.6 * R, hx - 1.15 * R, hy + 1.6 * R, hx - 0.95 * R, hy + 2.3 * R)
+        ctx.line_to(hx - 0.30 * R, hy + 2.1 * R)
+        ctx.curve_to(hx - 0.45 * R, hy + 1.2 * R, hx - 0.35 * R, hy + 0.4 * R, hx - 0.2 * R, hy - 0.4 * R)
+        ctx.close_path()
+        ctx.set_source_rgb(*hair)
+        ctx.fill()
+        ctx.restore()
+        # khăn vấn quanh đỉnh đầu
+        scarf = (0.32, 0.27, 0.22) if elder else (0.16, 0.10, 0.09)
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(hx - 0.05 * R, hy - 0.42 * R)
+        ctx.scale(1.12 * R, 0.62 * R)
+        ctx.arc(0, 0, 1, math.pi * 1.02, math.pi * 1.98)
+        ctx.restore()
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.set_line_width(0.46 * R)
+        ctx.set_source_rgb(*ink)
+        ctx.stroke_preserve()
+        ctx.set_line_width(0.36 * R)
+        ctx.set_source_rgb(*scarf)
+        ctx.stroke()
+        # đường quấn khăn
+        ctx.move_to(hx - 0.85 * R, hy - 0.55 * R)
+        ctx.curve_to(hx - 0.3 * R, hy - 1.05 * R, hx + 0.4 * R, hy - 1.0 * R, hx + 0.9 * R, hy - 0.62 * R)
+        ctx.set_line_width(max(0.5, 0.06 * R))
+        ctx.set_source_rgba(*mix(scarf, (1, 1, 1), 0.25), 0.8)
+        ctx.stroke()
+        if view == "full":
+            # váy dài
+            skirt = (0.15, 0.12, 0.12)
+            ctx.move_to(-9.5, -50)
+            ctx.line_to(9.5, -50)
+            ctx.line_to(13.5, -3.5)
+            ctx.line_to(-13.5, -3.5)
+            ctx.close_path()
+            ctx.set_source_rgb(*skirt)
+            ctx.fill_preserve()
+            ctx.set_line_width(1.2)
+            ctx.set_source_rgb(*ink)
+            ctx.stroke()
+            ctx.move_to(-11.5, -24)
+            ctx.line_to(11.5, -24)
+            ctx.set_line_width(0.8)
+            ctx.set_source_rgba(0.35, 0.28, 0.24, 0.8)
+            ctx.stroke()
+    elif lk.get("khan"):
+        # khăn quấn đầu (đàn ông thường dân): dải chàm quanh đỉnh đầu, chừa búi tóc
+        scarf = (0.17, 0.20, 0.30)
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(hx - 0.02 * R, hy - 0.50 * R)
+        ctx.scale(1.08 * R, 0.55 * R)
+        ctx.arc(0, 0, 1, math.pi * 1.05, math.pi * 1.95)
+        ctx.restore()
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.set_line_width(0.40 * R)
+        ctx.set_source_rgb(*ink)
+        ctx.stroke_preserve()
+        ctx.set_line_width(0.30 * R)
+        ctx.set_source_rgb(*scarf)
+        ctx.stroke()
+        ctx.move_to(hx - 0.8 * R, hy - 0.62 * R)
+        ctx.curve_to(hx - 0.3 * R, hy - 1.0 * R, hx + 0.4 * R, hy - 0.98 * R, hx + 0.85 * R, hy - 0.66 * R)
+        ctx.set_line_width(max(0.5, 0.05 * R))
+        ctx.set_source_rgba(*mix(scarf, (1, 1, 1), 0.3), 0.8)
+        ctx.stroke()
+    elif elder:
+        # búi tóc bạc
+        ctx.arc(hx - 0.35 * R, hy - 1.08 * R, 0.38 * R, 0, math.tau)
+        ctx.set_source_rgb(*hair)
+        ctx.fill_preserve()
+        ctx.set_line_width(lw)
+        ctx.set_source_rgb(*ink)
+        ctx.stroke()
+        ctx.move_to(hx - 0.95 * R, hy - 0.1 * R)
+        ctx.curve_to(hx - 0.9 * R, hy - 0.75 * R, hx - 0.3 * R, hy - 1.0 * R, hx + 0.3 * R, hy - 0.9 * R)
+        ctx.set_line_width(0.22 * R)
+        ctx.set_source_rgb(*hair)
+        ctx.stroke()
+    ctx.restore()
 
 
 def _bake_light(surf, L, view):

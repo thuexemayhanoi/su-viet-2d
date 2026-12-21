@@ -526,11 +526,14 @@ def screen_labels(ctx, W, H, t, rm, project, t_beat, title_rect=None):
         label(ctx, W, H, text, tx, ty, size, a)
 
 
-def draw_base(mod, ctx, W, H, t, preset, strip_zones):
+def draw_base(mod, ctx, W, H, t, preset, strip_zones, progress=None):
     """nền bản đồ từ tài sản, bỏ tựa/chú thích (vẽ lại theo khung) và — khi hoạt họa — bỏ khu cọc,
-    đường dẫn và nhãn khu cọc (vẽ lại theo diễn tiến). Spec gốc được trả lại ngay sau khi vẽ."""
+    đường dẫn và nhãn khu cọc (vẽ lại theo diễn tiến). Spec gốc được trả lại ngay sau khi vẽ.
+    progress (0→1, chỉ gửi khi tài sản nhận): hiện dần nhãn/mũi tên/ký hiệu theo cửa sổ nhịp."""
     specs = getattr(mod, "SPECS", None)
     kw = {"preset": preset} if preset else {}
+    if progress is not None:
+        kw["progress"] = progress
     if not isinstance(specs, dict) or preset not in specs:
         mod.draw(ctx, W, H, t, a=1.0, **kw)
         return
