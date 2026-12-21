@@ -928,6 +928,19 @@ class _Planner:
         """(beat, ref) for a named shot kind."""
         b, ref = self._shot(kind, t, subject, face, index)
         k = kind
+        if CLOSEVAR_VERSION and k in ("close", "react") and b.get("cu") and subject:
+            # the same performer framed close again: alternate tighter (slow pull back, further aside) and looser
+            # (drifting) set-ups, so repeated close-ups never cut back to an identical frame (21/12, P33 T53, P17)
+            key = f"cv:{subject}:{index}"
+            i = self.n.get(key, 0)
+            self.n[key] = i + 1
+            cu = dict(b["cu"])
+            if i % 3 == 1:
+                cu.update(s=cu["s"] * 1.18, eye=cu["eye"] - 0.02, side=cu.get("side", 0.0) * 1.7, push=-0.04)
+            elif i % 3 == 2:
+                cu.update(s=cu["s"] * 0.80, eye=cu["eye"] + 0.03, side=cu.get("side", 0.0) * 0.4,
+                          push=0.02, drift=0.25 * self.dir)
+            b["cu"] = cu
         if k == "high_set":
             self._min(b, FIGMIN["set"])
         elif k in ("high", "wide", "reveal") and (not self.combat or self._sparse()):
@@ -2240,6 +2253,7 @@ def twospot_tag(battle_id, scene_id):
 
 RIGFACE_VERSION = "rigface-1"
 LAMPDIR_VERSION = "lampdir-1"
+CLOSEVAR_VERSION = "closevar-1"
 
 
 @functools.lru_cache(maxsize=None)
@@ -2269,6 +2283,29 @@ def lampdir_tag(battle_id, scene_id):
     except Exception:
         return None
     return LAMPDIR_VERSION if script.get("time_of_day") == "night" else None
+
+
+def closevar_tag(battle_id, scene_id):
+    """CLOSEVAR_VERSION khi cảnh trận có khung cận lặp lại cùng một người (nay đổi xen cận chặt/cận rộng)."""
+    global CLOSEVAR_VERSION
+    if not CLOSEVAR_VERSION:
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    ver = CLOSEVAR_VERSION
+    try:
+        a = build_engine_script(battle_id, sc, lit)
+        CLOSEVAR_VERSION = None
+        b = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    finally:
+        CLOSEVAR_VERSION = ver
+    key = lambda x: json.dumps(x.get("cinematic"), sort_keys=True, ensure_ascii=False, default=str)
+    return ver if key(a) != key(b) else None
 
 
 def rigface_tag(battle_id, scene_id):

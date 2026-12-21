@@ -965,6 +965,9 @@ def task_hash(task, rver, names=None):
     moon = moon_version(task)
     if moon:            # đêm ngoài trời không đèn nâng phơi sáng: chỉ các cảnh đó dựng lại
         obj["moon"] = moon
+    closevar = closevar_version(task)
+    if closevar:        # trận: khung cận lặp cùng một người đổi xen cận chặt/cận rộng; chỉ các cảnh đó dựng lại
+        obj["closevar"] = closevar
     lampdir = lampdir_version(task)
     if lampdir:         # trận đêm: ánh đuốc chiếu một phía người, không phủ cam đều thành tượng nâu
         obj["lampdir"] = lampdir
@@ -1056,6 +1059,14 @@ def banner_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.banner_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def closevar_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    return ba.closevar_tag(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "closevar_tag") else None
 
 
 def lampdir_version(task):
