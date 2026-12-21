@@ -130,6 +130,132 @@
       "P13-S11"
     ]
   },
+  "MAP_P18": {
+    "kind": "maps",
+    "ten": "Bảng tên P18: Như Nguyệt 1076–1077, vùng biên Quyết Lý/Giáp Khẩu (Minh họa ước lệ (bảng tên, không phải bản đồ))",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='mo_dau'|'vung_bien',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p18": [
+      "P18-S01",
+      "P18-S04"
+    ]
+  },
+  "MAP_P21": {
+    "kind": "maps",
+    "ten": "Sơ đồ khái quát P21: Mông Cổ – Đại Việt thế kỷ XIII (bờ biển phác, không ranh giới)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='khai_quat',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p21": [
+      "P21-S01"
+    ]
+  },
+  "MAP_P24": {
+    "kind": "maps",
+    "ten": "Bảng tên P24: Nội Bàng – Vạn Kiếp 1285 (Minh họa ước lệ (bảng tên, không phải bản đồ))",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='mo_dau',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p24": [
+      "P24-S01"
+    ]
+  },
+  "MAP_P28": {
+    "kind": "maps",
+    "ten": "Sơ đồ khái quát P28: chặng cuối 1285, vùng Đông Bắc, Vạn Kiếp (vị trí ước lệ)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='dong_bac',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p28": [
+      "P28-S08"
+    ]
+  },
+  "MAP_P30": {
+    "kind": "maps",
+    "ten": "Bảng niên biểu P30: tình thế 1288 (Minh họa ước lệ (bảng tên, không phải bản đồ))",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='nien_bieu_1288',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p30": [
+      "P30-S07"
+    ]
+  },
+  "MAP_P31": {
+    "kind": "maps",
+    "ten": "Bảng P31: Bạch Đằng 938/1288 và khảo cổ Cao Quỳ (Minh họa ước lệ (bảng tên, không phải bản đồ))",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='hai_moc'|'khao_co',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p31": [
+      "P31-S03",
+      "P31-S04"
+    ]
+  },
+  "MAP_P33": {
+    "kind": "maps",
+    "ten": "Bảng tên P33: Đa Bang 1406–1407, Hàm Tử 1285/1407/1409 (Minh họa ước lệ (bảng tên, không phải bản đồ))",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='da_bang'|'ham_tu',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p33": [
+      "P33-S04",
+      "P33-S07"
+    ]
+  },
+  "MAP_P34": {
+    "kind": "maps",
+    "ten": "Bảng tên P34: Bô Cô, tháng chạp Mậu Tý 1408 (Minh họa ước lệ (bảng tên, không phải bản đồ))",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='bo_co',a,progress) — progress 0→1 mở dần; spec(preset) cho hud.tactical_map; META['scene_presets'] nối cảnh→preset",
+    "p34": [
+      "P34-S05"
+    ]
+  },
+  "GFX_TL_P18": {
+    "kind": "graphics",
+    "ten": "Trục năm P18 (1075–1076, 1076–1077, 1077)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S01'|'S02'|'S10',a,progress) hoặc events=[(năm, nhãn)], highlight; META['scene_presets'] nối cảnh→preset",
+    "p18": [
+      "P18-S01",
+      "P18-S02",
+      "P18-S10"
+    ]
+  },
+  "GFX_TL_P24": {
+    "kind": "graphics",
+    "ten": "Trục năm P24 / trận T37–T38 (1284, 1285, 1288)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='T37_S05'|'T38_S04',a,progress) hoặc events=[(năm, nhãn)], highlight; META['scene_presets'] nối cảnh→preset",
+    "p24": [
+      "T37-S05",
+      "T38-S04"
+    ]
+  },
+  "GFX_TL_P26": {
+    "kind": "graphics",
+    "ten": "Trục năm P26 (1285: Hàm Tử – Chương Dương – Thăng Long)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S10',a,progress) hoặc events=[(năm, nhãn)], highlight; META['scene_presets'] nối cảnh→preset",
+    "p26": [
+      "P26-S10"
+    ]
+  },
+  "GFX_TL_P29": {
+    "kind": "graphics",
+    "ten": "Trục năm P29 (1285, 1287–1288, 1288)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S10',a,progress) hoặc events=[(năm, nhãn)], highlight; META['scene_presets'] nối cảnh→preset",
+    "p29": [
+      "P29-S10"
+    ]
+  },
   "_setting_variants": {
     "BC21": {
       "lau": "bờ bãi lau, không cọc, không bóng cọc; cho cảnh dân sinh P13-S02, P13-S07"
