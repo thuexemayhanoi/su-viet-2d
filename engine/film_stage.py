@@ -130,6 +130,12 @@ class LightProfile:
         self.key_a = (0.20 if self.sunny else 0.12) * (1.0 - 0.6 * self.overcast)
         self.shadow_a = 0.20 + (0.06 if self.sunny else 0.0) - 0.08 * self.overcast
         self.rim_a = self.rim * (1.0 - 0.55 * self.overcast) * (0.6 if tod == "night" else 1.0)
+        # ấm/lạnh của chữ ánh sáng (−1 lạnh … +1 ấm) cho lớp chỉnh màu toàn khung
+        warm = sum(1 for w in ("ấm", "vàng", "nắng", "đèn", "lửa", "nến", "bếp", "hoàng hôn", "chiều",
+                               "bình minh", "hồng", "son") if w in s)
+        cold = sum(1 for w in ("lạnh", "xanh", "xám", "đêm", "trăng", "mưa", "sương", "u ám", "tái") if w in s)
+        base = {"dawn": 0.35, "morning": 0.1, "noon": 0.0, "dusk": 0.55, "night": -0.6}[tod]
+        self.warmth = clamp(base + 0.35 * (warm - cold), -1.0, 1.0)
 
     def key_id(self):
         return (self.tod, self.side, round(self.overcast, 2), self.sunny, self.cool, round(self.rim, 2))
@@ -476,8 +482,12 @@ class Grade:
         c.rectangle(0, 0, W, H); c.set_source(g); c.fill()
         # sương chân trời
         hz = horizon * H
-        haze = (0.10 + 0.18 * L.overcast + (0.08 if L.mist else 0.0)) * (0.5 if interior else 1.0)
+        haze = (0.05 + 0.12 * L.overcast + (0.06 if L.mist else 0.0)) * (0.5 if interior else 1.0)
         hc = mix(L.key, (0.85, 0.88, 0.90), 0.6)
+        if L.tod == "night":
+            # đêm: sương chân trời tối và lạnh, mỏng (dải sáng xám làm cảnh đêm 'phẳng')
+            haze *= 0.4
+            hc = mix(L.key, (0.30, 0.36, 0.50), 0.6)
         g = cairo.LinearGradient(0, hz - H * 0.22, 0, hz + H * 0.16)
         g.add_color_stop_rgba(0, *hc, 0)
         g.add_color_stop_rgba(0.6, *hc, haze)
@@ -487,16 +497,52 @@ class Grade:
         if L.overcast > 0:
             c.rectangle(0, 0, W, H); c.set_source_rgba(0.55, 0.58, 0.62, 0.10 * L.overcast); c.fill()
         if L.tod == "night":
-            c.rectangle(0, 0, W, H); c.set_source_rgba(0.02, 0.05, 0.14, 0.22); c.fill()
+            # bối cảnh đã tự vẽ bảng màu đêm: chỉ hạ thêm nhẹ, giữ tương phản lửa/trăng
+            c.rectangle(0, 0, W, H); c.set_source_rgba(0.02, 0.05, 0.14, 0.12); c.fill()
         # vignette
         r = math.hypot(W, H) / 2
         g = cairo.RadialGradient(W / 2, H * 0.48, r * 0.45, W / 2, H * 0.5, r * 1.05)
         g.add_color_stop_rgba(0, 0, 0, 0, 0)
-        g.add_color_stop_rgba(1, 0.02, 0.01, 0.03, 0.42 if L.tod != "night" else 0.55)
+        g.add_color_stop_rgba(1, 0.02, 0.01, 0.03, 0.42 if L.tod != "night" else 0.50)
         c.rectangle(0, 0, W, H); c.set_source(g); c.fill()
         self.surf.flush()
+        self.tone = self._tone(interior)
         self.rays = self._rays() if L.rays else None
         self.glow = self._practical() if L.practical else None
+
+    def _tone(self, interior):
+        """lớp hòa trộn OVERLAY (xám 0,5 = không đổi): ấm/lạnh theo chữ ánh sáng, sáng hơn phía nguồn
+        sáng, tối dần về đáy khung (neo nhân vật xuống đất), tăng tương phản chống 'sương phẳng'."""
+        W, H, L = self.W, self.H, self.L
+        q = 0.125
+        w, h = int(W * q) + 2, int(H * q) + 2
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
+        c = cairo.Context(s)
+        wm = L.warmth
+        tint = (0.5 + 0.035 * wm, 0.5 + 0.004 * wm, 0.5 - 0.04 * wm)
+        c.set_source_rgb(*tint); c.paint()
+        # phía nguồn sáng sáng hơn, phía kia tối và lạnh hơn
+        x_l = 0 if L.side < 0 else w
+        g = cairo.LinearGradient(x_l, 0, w - x_l, 0)
+        hi = mix(tint, mix(L.key, (1, 1, 1), 0.3), 0.18)
+        lo = mix(tint, (0.36, 0.40, 0.50), 0.55)
+        k = 0.85 if interior else (0.55 + 0.35 * (1 - L.overcast))
+        g.add_color_stop_rgba(0, *hi, 0.9 * k)
+        g.add_color_stop_rgba(0.5, *tint, 0.0)
+        g.add_color_stop_rgba(1, *lo, 0.75 * k)
+        c.set_source(g); c.paint()
+        # đáy khung tối nhẹ (đất), đỉnh giữ nguyên
+        g = cairo.LinearGradient(0, h * 0.55, 0, h)
+        g.add_color_stop_rgba(0, 0.5, 0.5, 0.5, 0.0)
+        g.add_color_stop_rgba(1, 0.36, 0.35, 0.38, 0.8)
+        c.set_source(g); c.paint()
+        s.flush()
+        big = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        bc = cairo.Context(big)
+        bc.scale(W / (w - 2.0), H / (h - 2.0))
+        bc.set_source_surface(s, 0, 0); bc.get_source().set_filter(cairo.FILTER_BILINEAR); bc.paint()
+        big.flush()
+        return big
 
     def _rays(self):
         W0, H0, L = self.W, self.H, self.L
@@ -541,6 +587,12 @@ class Grade:
         return s
 
     def apply(self, ctx, t, strength=1.0):
+        if self.tone is not None:
+            ctx.save()
+            ctx.set_operator(cairo.OPERATOR_OVERLAY)
+            ctx.set_source_surface(self.tone, 0, 0)
+            ctx.paint_with_alpha(clamp(0.9 * strength, 0, 1))
+            ctx.restore()
         if self.rays is not None:
             ctx.save()
             ctx.set_operator(cairo.OPERATOR_SCREEN)
