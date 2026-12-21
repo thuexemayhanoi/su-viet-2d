@@ -1,12 +1,12 @@
 # Checkpoint sản xuất — nối tiếp phiên sau
 
-Cập nhật: 21/12/2026 (tối). Nhánh: `claude/exciting-faraday-oofhm1`.
+Cập nhật: 21/12/2026 04:45 UTC. Nhánh: `claude/exciting-faraday-oofhm1`.
 
 ## Trạng thái chung
 
 | Hạng mục | Trạng thái |
 |---|---|
-| MP4 đạt trong 50 phim | **0/50**. Lô P01→P50 đang chạy (`tools/film_batch.py`, bắt đầu 21/12 03:23), trạng thái ở `out/films/batch_state.json` và `out/films/batch.log`. |
+| MP4 đạt trong 50 phim | **0/50**. Lô đang chạy trên 5 máy (xem "Lệnh dựng lô"). P11 (máy 2) đã gửi một bản nhưng tự chấm FAIL (camera 6,5, ánh sáng 7): đã sửa, đang dựng lại. P01 (máy chính) đang dựng lại các đoạn trận theo battle-4. |
 | Pilot P13 (2–3 phút, không tính vào 50) | **PASS** bản v3 2,83 phút (film_scene-12, battle-3, film_audio/2): −14,2 LUFS, −2,8 dBTP, 38 khối SRT; nghe lại bằng ASR CER 0,23, lệch đầu khối trung vị 0,17 s. Điểm xem: camera 8, ánh sáng 8 (hội thoại 7,5, trận 8,5), giọng 8, tiếng 8. Đã gửi chủ dự án. |
 | Cổng giọng Ngọc Linh | **PASS** 21/12/2026 theo chấp thuận của chủ dự án ("tương đối ổn… cứ dùng vậy được"); không có điểm số. Xem `VOICE_GATE.md`. |
 | Độ phủ lời thoại | **131/131 kịch bản đạt ngưỡng** (phim 55%, trận 45%; `DENSIFY_SPEC.md`), làm dày qua Claude API. |
@@ -54,7 +54,17 @@ Mỗi phim: plan → voice (VieNeu-TTS + nhận dạng kiểm) → render (check
 
 Sau khi phim xong: xem khung đầu/giữa/cuối, điểm cắt, khung điện thoại (`out/films/<P>/qa/`), đọc `qa/asr_sync.json`, ghi điểm bằng `film_build.py review <P> --camera … --light … --voice … --audio …`, gửi MP4 + SRT cho chủ dự án, cập nhật `MANIFEST.csv` và file này.
 
-Đoạn nào đã có `out/films/<phim>/seg/<id>.done.json` với băm khớp (gồm `RENDERER_VERSION`) thì được giữ. Đổi cách dựng hoặc sửa tài sản thì tăng `RENDERER_VERSION` trong `engine/film_scene.py` hoặc `engine/battle_adapter.py` (băm không theo dõi file tài sản).
+Đoạn nào đã có `out/films/<phim>/seg/<id>.done.json` với băm khớp thì được giữ. Băm gồm `RENDERER_VERSION` của bộ dựng và, với tài sản ghi trong `engine/assets/revisions.json`, số bản sửa của tài sản đó.
+- Đổi cách dựng: tăng `RENDERER_VERSION` trong `engine/film_scene.py` hoặc `engine/battle_adapter.py` (mọi đoạn của bộ dựng đó dựng lại).
+- Sửa hình một tài sản: tăng số của mã đó trong `engine/assets/revisions.json` (chỉ đoạn có mã đó dựng lại). Không cần đổi `RENDERER_VERSION`.
+- `python3 tools/film_build.py fresh <P>` cho biết MP4 còn khớp mã hiện hành không; `film_batch.py` dùng lệnh này nên phim đã xong mà cũ sẽ tự dựng lại phần cũ rồi phối lại.
+- Sau mỗi lần push sửa engine/tài sản: báo 4 phiên máy dựng dừng lô, `git pull --ff-only`, chạy lại lô của mình.
+
+Sửa ngày 21/12 sau khi máy 2 chấm P11 FAIL:
+1. `161519c` cảnh trận nội thất (palace/temple/tomb, Nội cảnh) hoặc mức 0 không có quân/cờ chuyển sang film_scene (126/559 cảnh).
+2. `396dea3` BC21: mây vẽ thành các đĩa rời nên lúc hoàng hôn trông như nhiều mặt trời; nay một khối liền (`revisions.json` BC21=2; chỉ P11–P13 bị ảnh hưởng).
+3. `745d34a` battle-4: cảnh phong cảnh mức 0–1 có cụm dân/thuyền gọn cạnh cờ, khung rộng nhắm vào người (zoom 2,2–2,6, bám người đi), chỉ một khung toàn cảnh mở. Dry-run 559/559 cảnh đạt.
+4. `679230e` lệnh `fresh` và tự dựng lại phim cũ trong lô.
 
 ## Ước lượng máy
 
@@ -63,6 +73,6 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 ## Việc tiếp theo, theo thứ tự
 
 1. Theo dõi lô P01→P50; xem và chấm từng phim xong, gửi chủ dự án, cập nhật MANIFEST.
-2. Cải thiện còn mở (không chặn lô): ánh sáng cảnh hội thoại ban ngày; hai biến thể khung đôi còn giống nhau; phụ đề viết số bằng chữ ("năm chín trăm ba mươi tám") nên đổi sang chữ số; tên "Hoằng" đọc gần "Hoàng".
+2. Cải thiện còn mở (không chặn lô): cảnh đêm (chờ máy 2 gửi mốc đoạn quá tối); hai biến thể khung đôi còn giống nhau; tên "Hoằng" đọc gần "Hoàng". Phụ đề số năm đã đổi sang chữ số (`tools/vi_numerals.py`).
 3. 11 trận còn chặn vì dữ liệu Excel (xem trên): cần chủ dự án quyết; lô vẫn dựng theo kịch bản hiện có.
 4. Sau 50/50: gói SEO (SRT, JPG thumbnail, JSON metadata) cho từng phim; hỏi nơi lưu.
