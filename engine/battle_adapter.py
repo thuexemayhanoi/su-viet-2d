@@ -823,8 +823,8 @@ def _beat(t, angle, **kw):
 # Wide/high registers over a sparse field (a few flag bearers, a squad, a rider) used to frame people at
 # 5-10 % of the frame height: an empty green screen.  The track zooms in until a standing figure is at least
 # this fraction of H (FIGMIN_VERSION scopes the re-render to segments whose plan carries such a beat).
-FIGMIN_VERSION = "figmin-1"
-FIGMIN = {"set": 0.22, "vista": 0.17, "army": 0.15}
+FIGMIN_VERSION = "figmin-2"
+FIGMIN = {"set": 0.22, "vista": 0.2, "army": 0.15, "wide": 0.18, "near": 0.2}
 SPARSE_COUNT = 24
 
 
@@ -914,27 +914,38 @@ class _Planner:
         k = kind
         if k == "high_set":
             self._min(b, FIGMIN["set"])
-        elif k == "high" and (not self.combat or self._sparse()) and "group" not in b:
-            # zoom in on the people/flags nearest the vista point instead of the grass; a group already
-            # framed high within the repeat window is skipped (same place, same size = a repeated shot)
-            used = self.__dict__.setdefault("_high_used", {})
-            g = getattr(self, "_vgid", None)
-            cand = [g] if g in self.groups else []
-            if ref:
-                near = [x for x in self.groups.values() if x["count"] > 0 and x.get("area")
-                        and not x["id"].startswith(("cast_", "set_"))]
-                near.sort(key=lambda x: abs(0.5 * (x["area"][0] + x["area"][1]) - ref[0]))
-                cand += [x["id"] for x in near if x["id"] != g]
-            g = next((c for c in cand if self.groups[c]["count"] > 0 and t - used.get(c, -1e9) >= REPEAT_WINDOW), None)
+        elif k in ("high", "wide", "reveal") and (not self.combat or self._sparse()):
+            # a vista over a sparse field: aim at the people/flags (the vista group, else the group nearest
+            # the vista point) and zoom until they read; a group already framed in this register inside the
+            # repeat window is skipped (same place, same size = a repeated shot)
+            g0 = b.get("group")
+            g = g0 if (g0 and self._fresh(k, g0, t)) else self._vista_group(k, t, ref, exclude=g0)
             if g:
-                used[g] = t
-                b["group"], b["index"] = g, self.groups[g]["count"] // 2
-                self._min(b, FIGMIN["vista"])
+                if g != g0:
+                    b["group"], b["index"] = g, self.groups[g]["count"] // 2
+                self._min(b, FIGMIN["vista" if k == "high" else "wide"])
+            elif g0:            # the followed group was framed this way moments ago: look at the vista instead
+                b.pop("group", None)
+                b.pop("index", None)
+        elif k in ("vista_medium", "boat_close", "flag_medium") and not self.combat and b.get("group") in self.groups \
+                and not self.groups[b["group"]]["unit"].startswith("boat_"):
+            self._min(b, FIGMIN["near"])
         elif k in ("army_wide", "group_high") and self._sparse(subject):
             self._min(b, FIGMIN["army"])
-        elif k in ("wide", "reveal") and self.combat and self._sparse() and b.get("zoom", 1) < 1.5:
-            self._min(b, FIGMIN["army"])
         return b, ref
+
+    def _fresh(self, kind, g, t):
+        return t - getattr(self, "_used", {}).get((kind, g), -1e9) >= REPEAT_WINDOW
+
+    def _vista_group(self, kind, t, ref, exclude=None):
+        g = getattr(self, "_vgid", None)
+        cand = [g] if (g in self.groups and g != exclude) else []
+        if ref:
+            near = [x for x in self.groups.values() if x["count"] > 0 and x.get("area")
+                    and not x["id"].startswith(("cast_", "set_"))]
+            near.sort(key=lambda x: abs(0.5 * (x["area"][0] + x["area"][1]) - ref[0]))
+            cand += [x["id"] for x in near if x["id"] not in (g, exclude)]
+        return next((c for c in cand if self.groups[c]["count"] > 0 and self._fresh(kind, c, t)), None)
 
     def _shot(self, kind, t, subject=None, face=1, index=0):
         d = self.flip()
@@ -1164,6 +1175,7 @@ class _Planner:
             cover = sum(max(0.0, min(b, m1) - max(a, m0)) for m0, m1 in maps)
             return b > a and cover >= 0.7 * (b - a)
 
+        self._used = used
         for i, (t, pr, kind, subj, idx) in enumerate(beats):
             t_next = beats[i + 1][0] if i + 1 < len(beats) else dur
             if prev == (kind, subj) and kind in alt:
@@ -1182,6 +1194,8 @@ class _Planner:
                 used[(kind, subj or self.peek_ref(kind))] = t
             face = self.face_of(subj) if subj else 1
             b, ref = self.shot(kind, t, subj, face, idx)
+            if not subj and b.get("group") and not hidden(t, t_next):
+                used[(kind, b["group"])] = t        # a vista aimed at a group: that group is "used" too
             b["_kind"] = kind
             out.append(b)
             cam.append((t, ref))
@@ -1543,7 +1557,10 @@ def _director_class():
                     u = self.subject
                     tz = u.z if (u is not None and u.visible) else self.z
                     have = cam.scale(tz)
-                    need = mf * cam.H / FIG_H
+                    fh = FIG_H
+                    if u is not None and u.visible and self._height and u.kind != "flag" and not u.boat:
+                        fh = max(1.0, min(FIG_H, self._height(u)))      # the sprite's own drawn height
+                    need = mf * cam.H / fh
                     if have < need:
                         z2 = min(7.0, cam.zoom * need / have)
                         h = min(cam.cam_h, (cam.anchor - 0.105) * (cam.z + D0 + cam.travel) / (0.74 * z2))
