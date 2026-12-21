@@ -472,6 +472,196 @@
       "P50-S13"
     ]
   },
+  "MAP_P01": {
+    "kind": "maps",
+    "ten": "Họa đồ khái quát Âu Lạc – Nam Việt cho P01 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='au_lac_nam_viet',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P01-S05"
+    ]
+  },
+  "MAP_P02": {
+    "kind": "maps",
+    "ten": "Sơ đồ ước lệ sông Hát – Hát Môn cho P02 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='song_hat',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P02-S07"
+    ]
+  },
+  "MAP_P04": {
+    "kind": "maps",
+    "ten": "Sơ đồ khái quát Giao Châu 42–43 và địa danh tranh luận cho P04 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='hanh_chinh'|'dia_danh',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P04-S02",
+      "P04-S03"
+    ]
+  },
+  "MAP_P05": {
+    "kind": "maps",
+    "ten": "Sơ đồ khái quát Giao Châu năm 248 cho P05 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='giao_chau',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P05-S01"
+    ]
+  },
+  "MAP_P07": {
+    "kind": "maps",
+    "ten": "Bảng địa danh Gia Ninh – Điển Triệt và sơ đồ thời gian 548–550 cho P07 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='gia_ninh'|'dien_triet'|'548_550',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P07-S03",
+      "P07-S09"
+    ]
+  },
+  "MAP_P10": {
+    "kind": "maps",
+    "ten": "Sơ đồ khái quát Ái Châu – Đại La cho P10 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='ai_chau_dai_la',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P10-S01"
+    ],
+    "ghi_chu": "ASSET_GAP gắn P10-S03, P10-S07 do câu phủ định; chỉ gợi ý dùng ở P10-S01"
+  },
+  "MAP_P11": {
+    "kind": "maps",
+    "ten": "Sơ đồ khu vực Hoa Nam – Đại La cho P11 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='hoa_nam',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P11-S05"
+    ]
+  },
+  "MAP_P12": {
+    "kind": "maps",
+    "ten": "Bờ bãi Bạch Đằng ước lệ và sơ đồ khu vực 938 cho P12 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='bo_bai'|'khu_vuc',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P12-S04"
+    ]
+  },
+  "MAP_P15": {
+    "kind": "maps",
+    "ten": "Cửa sông 981, hai cách đọc Chi Lăng, khung núi – sông cho P15 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='bach_dang_981'|'hai_cach_doc'|'nui_song',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P15-S04",
+      "P15-S07",
+      "P15-S08"
+    ]
+  },
+  "MAP_P16": {
+    "kind": "maps",
+    "ten": "Sơ đồ địa danh Khâm – Liêm – Ung năm 1075 cho P16 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='kham_liem_ung'|'ung_chau',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P16-S04",
+      "P16-S10"
+    ]
+  },
+  "MAP_P17": {
+    "kind": "maps",
+    "ten": "Bảng tên Côn Lôn quan và khung chuyển tiếp Như Nguyệt cho P17 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='con_lon_quan'|'ung_cuu'|'chuyen_tiep',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P17-S02",
+      "P17-S11"
+    ]
+  },
+  "GFX_TL_P07": {
+    "kind": "graphics",
+    "ten": "Trục năm 544 – khoảng 550 cho P07/T13 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='T13_S12',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "T13-S12"
+    ]
+  },
+  "GFX_TL_P08": {
+    "kind": "graphics",
+    "ten": "Trục đầu – cuối thế kỷ VIII cho P08 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S07',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P08-S07"
+    ]
+  },
+  "GFX_TL_P09": {
+    "kind": "graphics",
+    "ten": "Trục năm cuối thời Đường – khoảng 905 cho P09 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S01',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P09-S01"
+    ]
+  },
+  "GFX_TL_P10": {
+    "kind": "graphics",
+    "ten": "Trục năm 905 – 937 cho P10 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S11',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P10-S11"
+    ]
+  },
+  "GFX_TL_P12": {
+    "kind": "graphics",
+    "ten": "Trục 937 – 938 cho P12 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S10',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P12-S10"
+    ]
+  },
+  "GFX_TL_P16": {
+    "kind": "graphics",
+    "ten": "Dòng thời gian trên giấy cho P16 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S01'|'S12',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P16-S01",
+      "P16-S12"
+    ]
+  },
+  "GFX_TL_P17": {
+    "kind": "graphics",
+    "ten": "Dòng thời gian trên giấy cho P17 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S01'|'S10'|'S11',a,progress); progress 0→1 hiện dần, t chuyển động nhẹ; META['scene_presets'], META['scene_windows'] cho cảnh",
+    "scenes": [
+      "P17-S01",
+      "P17-S10",
+      "P17-S11"
+    ]
+  },
   "_setting_variants": {
     "BC21": {
       "lau": "bờ bãi lau, không cọc, không bóng cọc; cho cảnh dân sinh P13-S02, P13-S07"
