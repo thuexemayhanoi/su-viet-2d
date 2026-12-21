@@ -65,8 +65,21 @@ def plan_sig(fid):
         p = json.load(open(os.path.join(ROOT, "out", "films", fid, "plan.json"), encoding="utf-8"))
     except (OSError, ValueError):
         return None
-    key = json.dumps([p.get("segments"), p.get("cues")], ensure_ascii=False, sort_keys=True)
+    parts = [p.get("segments"), p.get("cues")]
+    revs = asset_revs(p)
+    if revs:        # tài sản đã sửa (engine/assets/revisions.json): phim có mã đó dựng lại, phim khác giữ chữ ký cũ
+        parts.append(revs)
+    key = json.dumps(parts, ensure_ascii=False, sort_keys=True)
     return hashlib.sha256(key.encode("utf-8")).hexdigest()[:24]
+
+
+def asset_revs(plan):
+    try:
+        revs = json.load(open(os.path.join(ROOT, "engine", "assets", "revisions.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    blob = json.dumps(plan.get("segments"), ensure_ascii=False, sort_keys=True)
+    return {k: v for k, v in sorted(revs.items()) if not k.startswith("_") and f'"{k}"' in blob}
 
 
 def rerouted(fid):

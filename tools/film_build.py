@@ -880,7 +880,30 @@ def task_hash(task, rver, names=None):
     if task["seg"]["renderer"] == "battle" or (names is not None and "cue_timing" not in names):
         t.pop("cue_timing", None)
         t.pop("timing_source", None)
-    return hobj({"task": t, "renderer": rver, "v": VERSION}, 24)
+    obj = {"task": t, "renderer": rver, "v": VERSION}
+    revs = asset_revisions(t)
+    if revs:            # chỉ đoạn dùng tài sản đã sửa mới đổi băm (dựng lại đúng chỗ, không cả phim)
+        obj["asset_rev"] = revs
+    return hobj(obj, 24)
+
+
+ASSET_REV_FILE = os.path.join(ROOT, "engine", "assets", "revisions.json")
+_ASSET_REV = None
+
+
+def asset_revisions(task):
+    """{mã tài sản: bản sửa} cho các mã có trong revisions.json và xuất hiện trong tham số dựng."""
+    global _ASSET_REV
+    if _ASSET_REV is None:
+        try:
+            with open(ASSET_REV_FILE, encoding="utf-8") as f:
+                _ASSET_REV = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+        except FileNotFoundError:
+            _ASSET_REV = {}
+    if not _ASSET_REV:
+        return {}
+    blob = json.dumps(task, sort_keys=True, ensure_ascii=False, default=str)
+    return {k: v for k, v in sorted(_ASSET_REV.items()) if f'"{k}"' in blob}
 
 
 def ffprobe(p):

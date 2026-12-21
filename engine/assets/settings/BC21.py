@@ -194,11 +194,33 @@ def _draw_sky(ctx, Wd, t, pal):
     _circ(ctx, sx, sy, rr, pal["sun"], outline=True, lw=1.6)
     if pal["moon"]:
         _circ(ctx, sx + rr * 0.35, sy - rr * 0.15, rr * 0.85, _sh(pal["top"], 1.6), outline=False, a=0.6)
-    cc = _mix(pal["bot"], (1, 1, 1), 0.45)
+    # Mây: một khối liền (các bướu + đế dẹt, tô một lần). Trước đây mỗi bướu là một
+    # đĩa tròn riêng, cách nhau xa hơn bán kính, nên lúc hoàng hôn trông như nhiều mặt trời.
+    cc = _mix(_mix(pal["bot"], pal["top"], 0.30), (1, 1, 1), 0.40)
+    ctx.push_group()   # tô mây đặc trong nhóm rồi phủ một lần: chỗ chồng không đậm lên
     for c in CLOUDS:
-        cx = ((c["fx"] * Wd + t * 6.0 * c["s"]) % (Wd + 300)) - 150
-        for dx, dy, r in c["parts"]:
-            _circ(ctx, cx + dx * c["s"], c["y"] + dy * c["s"], r * c["s"], cc, outline=False, a=0.75)
+        s = c["s"]
+        cx = ((c["fx"] * Wd + t * 6.0 * s) % (Wd + 300)) - 150
+        parts = c["parts"]
+        xs = [dx for dx, _, _ in parts]
+        rbar = sum(r for _, _, r in parts) / len(parts)
+        base_y = c["y"] + (max(dy for _, dy, _ in parts) + rbar * 0.35) * s
+        x0, x1 = cx + (min(xs) - rbar * 0.9) * s, cx + (max(xs) + rbar * 0.9) * s
+        ctx.new_path()
+        for dx, dy, r in parts:
+            ctx.new_sub_path()
+            ctx.arc(cx + dx * s, c["y"] + (dy + r * 0.25) * s, r * 0.85 * s, 0, math.tau)
+        ctx.new_sub_path()
+        ctx.save()
+        ctx.translate((x0 + x1) / 2, base_y)
+        ctx.scale((x1 - x0) / 2, rbar * 0.42 * s)
+        ctx.arc(0, 0, 1, 0, math.tau)
+        ctx.restore()
+        ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+        _set(ctx, cc, 1.0)
+        ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(0.62)
 
 
 def _draw_far(ctx, Wd, off, t, pal):
