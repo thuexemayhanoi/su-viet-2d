@@ -82,6 +82,10 @@ def caption(ctx, W, H, text, a):
     ctx.restore()
 
 
+MAP_SAFE_K = 0.82       # tỉ lệ thu sơ đồ vào vùng an toàn trên phụ đề
+MAP_SAFE_TOP = 0.015    # lề trên (phần của H)
+
+
 def tactical_map(ctx, W, H, spec, t, a=1.0):
     """spec: rivers, land, labels, arrows, marks; tọa độ chuẩn hóa 0..1. t là giây kể từ lúc mở bản đồ."""
     ctx.save()
@@ -91,6 +95,12 @@ def tactical_map(ctx, W, H, spec, t, a=1.0):
     g.add_color_stop_rgb(0, 0.93, 0.86, 0.68)
     g.add_color_stop_rgb(1, 0.72, 0.60, 0.40)
     ctx.set_source(g); ctx.paint()
+    # vùng an toàn: phụ đề (SRT) nằm ở ~18% đáy khung, nên cả sơ đồ (kể cả chú thích "ước lệ" ở đáy)
+    # thu vào phần trên, giấy cũ vẫn phủ trọn khung.
+    ctx.save()
+    ctx.translate(W * (1 - MAP_SAFE_K) / 2, H * MAP_SAFE_TOP)
+    ctx.scale(MAP_SAFE_K, MAP_SAFE_K)
+    ctx.rectangle(0, 0, W, H); ctx.clip()      # đất/sông vẽ tràn mép không lộ ra lề giấy
     P = lambda p: (p[0] * W, p[1] * H)
     for poly in spec.get("land", []):
         ctx.move_to(*P(poly[0]))
@@ -179,6 +189,7 @@ def tactical_map(ctx, W, H, spec, t, a=1.0):
     # khung viền
     ctx.rectangle(H * 0.02, H * 0.02, W - H * 0.04, H - H * 0.04)
     ctx.set_source_rgb(0.35, 0.22, 0.10); ctx.set_line_width(H * 0.006); ctx.stroke()
+    ctx.restore()
     ctx.pop_group_to_source()
     ctx.paint_with_alpha(a)
     ctx.restore()

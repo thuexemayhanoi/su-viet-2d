@@ -51,7 +51,7 @@ NARRATOR = "Ngọc Linh"
 CROWD = "Quân lính"          # người nói quần chúng trong kịch bản (không có mã NV)
 
 # Tăng tay mỗi khi đổi cách dựng hình (bộ ráp phim dùng trong mã băm checkpoint từng đoạn).
-RENDERER_VERSION = "film_scene-2026.12.21-10"
+RENDERER_VERSION = "film_scene-2026.12.21-11"
 
 # Bối cảnh chọn theo luật chung (engine/film_rules.py: BC + chữ ánh sáng + chữ nhịp + tham số tài sản).
 # Bảng dưới chỉ là NGOẠI LỆ chỉ đạo sản xuất của phim mẫu P13 (giữ hình đã duyệt); kịch bản có trường
@@ -1265,8 +1265,14 @@ class SceneRenderer:
         else:
             z, fx, fy = self._map_cam(s, u)
             prog = self._progress(t, t_beat, t_end) if rules.accepts(mod.draw, "progress") else None
-        ctx.save()
         ctx.set_source_rgb(0.80, 0.70, 0.50); ctx.paint()
+        # vùng an toàn trên phụ đề: cả sơ đồ, tựa và chú thích "ước lệ" thu vào phần trên khung
+        # (phụ đề SRT chiếm ~18% đáy), giấy phủ trọn khung. Cùng tỉ lệ với hud.tactical_map của trận.
+        ctx.save()
+        ctx.translate(W * (1 - hud.MAP_SAFE_K) / 2, H * hud.MAP_SAFE_TOP)
+        ctx.scale(hud.MAP_SAFE_K, hud.MAP_SAFE_K)
+        ctx.rectangle(0, 0, W, H); ctx.clip()      # tài sản vẽ tràn mép không lộ ra lề giấy
+        ctx.save()
         ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-fx * W, -fy * H)
         try:
             if own:
@@ -1282,6 +1288,7 @@ class SceneRenderer:
             if msg not in self.warn:
                 self.warn.append(msg)
             ctx.restore()
+            ctx.restore()
             s.mode = "stage"
             s.cam0 = s.cam1 = (W / 2, H / 2, 1.04)
             self.draw_stage(ctx, s, t, self.cam_at(s, t))
@@ -1293,6 +1300,7 @@ class SceneRenderer:
         g.add_color_stop_rgba(1, 0.05, 0.03, 0.01, 0.35)
         ctx.set_source(g); ctx.paint()
         if own:
+            ctx.restore()
             return
         spec = (getattr(mod, "SPECS", {}) or {}).get(preset) or {}
         title_rect = None
@@ -1306,6 +1314,7 @@ class SceneRenderer:
                                    t_beat, title_rect)
         # chú thích "ước lệ" giữ liên tục qua các shot của nhịp (chỉ hiện dần ở đầu nhịp)
         film_map.caption_strip(ctx, W, H, spec.get("note", ""), smooth(clamp((t - t_beat - 0.2) / 0.5, 0, 1)))
+        ctx.restore()
 
     def _half_w(self, o):
         x0, _, x1, _ = self.bank.extents(o, "full")
@@ -1907,6 +1916,10 @@ class SceneRenderer:
         if ey > 0.48 * H:
             k *= 0.46 * H / (room * k)
             ey = 0.48 * H
+        # thân phải phủ kín đáy khung (pilot P13 v2: tượng bán thân ngắn lơ lửng, lộ mép dưới thân):
+        # chấp nhận cắt đỉnh mũ/nón hơn là để thân trôi giữa khung
+        if ey + (y1 - eye) * k < 1.04 * H:
+            k = (1.04 * H - ey) / max(20.0, y1 - eye)
         spr, ox, oy, kr = self.bank.get(a, "bust", "idle", 0.0, expr, mouth, k, facing < 0, self._draw_opts(a))
         dk = k / kr
         sx = W * (0.40 if facing > 0 else 0.60) + (W * 0.010 * math.sin(t * 0.23 + a.phase * 5))

@@ -27,7 +27,7 @@ CLI:
     python -m engine.battle_adapter --dry-run-all
 """
 # Tăng tay khi đổi cách dựng; tools/film_build.py dùng giá trị này trong băm checkpoint đoạn.
-RENDERER_VERSION = "battle-2"
+RENDERER_VERSION = "battle-3"
 
 import argparse
 import copy
