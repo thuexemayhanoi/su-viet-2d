@@ -84,6 +84,7 @@ LIFE_VERSION = "life-1"
 LIFE_FOREIGN = {"BC07", "BC27", "BC28", "BC30", "BC32", "BC35", "BC52", "BC74", "BC75", "BC76"}
 LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pass"}
 LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
+LIFE_SHORE = "shore1"    # sông/đầm không có dải nước ngang (bãi triều, nhìn từ trên): người đi lại trên bãi (21/12, P12)
 LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
 
 
@@ -95,6 +96,18 @@ def setting_watery(sid):
     info = _setting_info(sid)
     pr = info.get("preset", "")
     return info.get("loai", "") in ("Sông", "Biển", "Đầm lầy", "Đồng lầy") or "river" in pr or "sea" in pr
+
+
+_WATER_FOUND = {}
+
+
+def _water_found(sid):
+    """bối cảnh sông/biển có dải nước dò được (ban ngày) hay không (vd. BC21 bãi cọc triều rút: không)."""
+    if sid not in _WATER_FOUND:
+        light = LightProfile("", _setting_info(sid))
+        light.tod = "morning"
+        _WATER_FOUND[sid] = Stage(sid, 640, 360, light, [], 1, {}).water is not None
+    return _WATER_FOUND[sid]
 
 
 def setting_palace(sid):
@@ -109,7 +122,7 @@ def life_tag(lscene, dscene, sid):
     tag = LIFE_VERSION
     if sid not in LIFE_FOREIGN:
         if setting_watery(sid):
-            tag += "+" + LIFE_WATER
+            tag += "+" + (LIFE_WATER if _water_found(sid) else LIFE_SHORE)
         elif setting_palace(sid):
             tag += "+" + LIFE_PALACE
     return tag
@@ -165,6 +178,70 @@ def mapwin_tag(dscene):
         span = rules.window_span(mod, sid, t0, t1)
         if span and (span[0] < t0 - 0.5 or span[1] > t1 + 0.5):
             return MAPWIN_VERSION
+    return None
+
+
+OSTDUP_VERSION = "ostdup-1"
+
+
+def ostdup_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """OSTDUP_VERSION khi trong đoạn [t0, t1] có nhãn góc (địa danh/tên/năm) trùng thời gian với bảng chữ trên
+    màn hình: nay nhãn cũ mờ đi khi bảng hiện. film_build cộng vào băm, chỉ các đoạn đó dựng lại."""
+    if not dscene or not ost_entries(dscene):
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    caps = [(a, a + d, x) for a, d, x in r.place_captions]
+    caps += [(sh.title[0], sh.title[0] + sh.title[1], sh.title[2]) for sh in r.shots if sh.title]
+    caps += [(sh.caption[0], sh.caption[0] + sh.caption[1], sh.caption[2]) for sh in r.shots if sh.caption]
+    for a, b, txt in caps:
+        for o0, odur, _, lines in r.ost_windows:
+            x0, x1 = max(a, o0, lo), min(b, o0 + odur, hi)
+            if x1 > x0 and ost_dup(txt, lines):
+                return OSTDUP_VERSION
+    return None
+
+
+_DUP_STOP = {"năm", "thế", "kỷ", "thời", "nhà", "quân", "sông", "thành", "phủ", "vùng", "cảnh", "và", "của", "sau",
+             "trước", "theo", "truyền", "thuyết"}
+
+
+def _dup_tokens(text):
+    low = (text or "").lower()
+    nums = set(re.findall(r"\d{2,4}", low))
+    words = [w for w in re.findall(r"[^\W\d_]+", text or "") if w[:1].isupper() and w.lower() not in _DUP_STOP]
+    # tên riêng: cặp hai chữ hoa liền nhau (Đông Quan, Lê Lễ) để "Đông" một mình không đủ trùng
+    pairs = {(a.lower(), b.lower()) for a, b in zip(words, words[1:])}
+    return nums, pairs
+
+
+def ost_dup(caption, lines):
+    """nhãn góc cũ trùng nội dung bảng chữ: cùng số năm, hoặc cùng một tên riêng hai chữ."""
+    cn, cp = _dup_tokens(caption)
+    on, op = _dup_tokens(" · ".join(lines or []))
+    return bool(cn & on) or bool(cp & op)
+
+
+CAMVAR_VERSION = "camvar-1"
+
+
+def camvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """CAMVAR_VERSION khi đoạn [t0, t1] có shot rộng không người dùng chuyển động máy mới (lia/đẩy/lùi/nâng)."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    for sh in r.shots:
+        if getattr(sh, "camvar", False) and sh.t1 > lo and sh.t0 < hi:
+            return CAMVAR_VERSION
     return None
 
 
@@ -979,7 +1056,10 @@ class SceneRenderer:
                 self.ambient.boats.append(dict(
                     y=y0 + 0.58 * (y1 - y0), s=1.30, x0=rnd.uniform(0.0, 0.8) * self.W,
                     v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
-            return
+                return
+            if self.scene_sid in LIFE_FOREIGN or not LIFE_SHORE:
+                return
+            # không có dải nước ngang (bãi cọc triều rút, sông nhìn từ trên): người đi lại trên bãi như đất liền
         if st.preset == "palace" and not self.stage_choice.get("borrowed"):
             # cung điện toàn lời dẫn: hai lính gác đứng hai bên điện (không đi lại trong điện)
             kit = self._army_kit()
@@ -1686,6 +1766,10 @@ class SceneRenderer:
             s.cam0, s.cam1 = c, (c[0] - s.drift * (0.0 if s.move == "lock" else 0.015 * W), c[1], 1.06 if s.move != "lock" else 1.04)
             if cast and s.si > 0 and not s.gfx and not s.timeline:
                 self._frame_group(s, cast, 1.4)
+            elif not cast and not s.gfx and not s.timeline and CAMVAR_VERSION:
+                # nhịp chữ/bảng trên phong cảnh không người: máy trôi chậm thay vì khung đứng yên cả nhịp
+                s.cam1 = (c[0] - s.drift * 0.06 * W, c[1], 1.11)
+                s.camvar = True
             return
         if s.force:
             role, aid, size = s.force
@@ -1744,6 +1828,21 @@ class SceneRenderer:
             if s.fp == "space" or s.move == "slow_reframe":
                 s.cam0 = (W / 2 - s.drift * 0.10 * W, H / 2, 1.0)
                 s.cam1 = (W / 2 + s.drift * 0.10 * W, H / 2, 1.05)
+            elif not cast and CAMVAR_VERSION:
+                # khung rộng không người (cảnh lời dẫn): mỗi shot một kiểu chuyển động máy — lia ngang, đẩy vào,
+                # lùi ra, nâng máy — để chuỗi dài không lặp một khung gần như cố định (21/12, báo cáo P31 S04/S09,
+                # P41-S12: camera 7/10)
+                d = s.drift
+                k = (idx + self.seed) % 4
+                if k == 0:
+                    s.cam0, s.cam1 = (W / 2 - d * 0.12 * W, H / 2, 1.08), (W / 2 + d * 0.12 * W, H / 2, 1.08)
+                elif k == 1:
+                    s.cam0, s.cam1 = (W / 2 - d * 0.04 * W, H / 2, 1.0), (W / 2 + d * 0.16 * W, H * 0.48, 1.24)
+                elif k == 2:
+                    s.cam0, s.cam1 = (W / 2 - d * 0.15 * W, H * 0.47, 1.26), (W / 2, H / 2, 1.03)
+                else:
+                    s.cam0, s.cam1 = (W / 2 + d * 0.07 * W, H * 0.54, 1.12), (W / 2 - d * 0.07 * W, H * 0.46, 1.12)
+                s.camvar = True
             else:
                 cx = W / 2
                 if cast:
@@ -1960,6 +2059,21 @@ class SceneRenderer:
             zg = 1.7 if tight else 1.35
             s.cam0 = (cx, H * 0.60, zg)
             s.cam1 = (cx - s.drift * 0.03 * W, H * 0.61, zg * 1.05)
+        if CAMVAR_VERSION:
+            # cùng một kiểu khung lặp lại trong cảnh (thuyền, chân trời, cò, mặt đất): mỗi lần lặp đổi cỡ khung,
+            # lệch bên và kiểu chuyển động (lia / đẩy vào) — trước đây tọa độ giống hệt nhau mỗi lần (báo cáo P31)
+            uses = self.__dict__.setdefault("_poi_uses", {})
+            n = uses.get(c, 0)
+            uses[c] = n + 1
+            zf = (1.0, 1.22, 0.86)[n % 3]
+            sx = (0.0, 0.06, -0.06)[n % 3] * W
+            (x0, y0, z0), (x1, y1, z1) = s.cam0, s.cam1
+            z0 = clamp(z0 * zf, 1.12, 2.7)
+            if n % 2 == 0:      # lia ngang theo hướng trôi
+                s.cam0, s.cam1 = (x0 + sx, y0, z0), (x0 + sx + s.drift * 0.08 * W / z0, y1, z0 * 1.03)
+            else:               # đẩy vào chậm
+                s.cam0, s.cam1 = (x0 + sx, y0, z0), (x1 + sx, y1, clamp(z0 * 1.14, 1.12, 2.8))
+            s.camvar = True
 
     # ------------------------------------------------ camera theo thời gian
     def cam_at(self, s, t):
@@ -1968,6 +2082,8 @@ class SceneRenderer:
         e = _ease(u) if s.move != "lock" else 0.0
         if s.move in ("lock_or_reframe",) and not s.follow:
             e = 0.5 * u
+        if getattr(s, "camvar", False):
+            e = _ease(u) if s.move != "lock" else 0.4 * u     # "lock" ở cảnh không người: trôi rất chậm
         if s.follow and self.ambient.boats:
             b = s.anchor[0] if s.anchor else self.ambient.boats[0]
             bx, by = self.ambient.boat_pos(b, t)
@@ -2341,19 +2457,36 @@ class SceneRenderer:
         if self.title_card:
             t0, dur, txt, sub = self.title_card
             hud.title_card(ctx, W, H, txt, sub, alpha(t0, dur))
+        # fa (nhãn hư cấu) tính trước: bảng chữ trên màn hình cần biết để nhường nhãn hư cấu
+        fa = 1.0 if self.fiction_scene else 0.0
+        for (a0, a1) in self.fiction_windows:
+            if a0 - 0.4 <= t <= a1 + 0.4:
+                fa = max(fa, min(1.0, (t - a0 + 0.4) / 0.4, (a1 + 0.4 - t) / 0.4))
+        ost_now = []
+        if s.mode not in ("map", "close") and not s.timeline and not s.gfx:
+            for (o0, odur, kind, lines) in self.ost_windows:
+                if kind == "label" and fa > 0 and "hư cấu" in lines[0].lower():
+                    continue
+                oa = alpha(o0, odur, 0.5)
+                if oa > 0:
+                    ost_now.append((kind, lines, oa))
+        # bảng chữ đang hiện thay chỗ nhãn góc cũ (địa danh, tên, năm): nhãn cũ mờ đi, không chồng hai lớp
+        # cùng nội dung (21/12, báo cáo P41-S03 "Đinh Lễ / Lê Lễ" dưới bảng "Đinh Lễ · Lê Lễ", P11 "Năm 938")
+        def ck(txt):
+            return 1.0 - max([oa for _, lines, oa in ost_now if ost_dup(txt, lines)] or [0.0])
         place_on = False
         for (t0, dur, txt) in self.place_captions:
             a = alpha(t0, dur)
             if a > 0:
-                hud.caption(ctx, W, H, txt, a)
+                hud.caption(ctx, W, H, txt, a * ck(txt))
                 place_on = True
         if s.title and not place_on:
             t0, dur, txt = s.title
-            hud.caption(ctx, W, H, txt, alpha(t0, dur))
+            hud.caption(ctx, W, H, txt, alpha(t0, dur) * ck(txt))
         elif s.caption and not place_on and not (s.mode == "map" and len(s.map or ()) > 4 and s.map[4]):
             # bản đồ cửa sổ nhiều nhịp tự vẽ thẻ năm: không chồng thêm nhãn năm
             t0, dur, txt = s.caption
-            hud.caption(ctx, W, H, txt, alpha(t0, dur))
+            hud.caption(ctx, W, H, txt, alpha(t0, dur) * ck(txt))
         if s.gfx:
             mod, kw, g0, g1 = s.gfx[:4]
             if len(s.gfx) > 4 and s.gfx[4]:
@@ -2368,19 +2501,9 @@ class SceneRenderer:
             t_beat, yrs = s.timeline
             end = max(sh.t1 for sh in self.shots if sh.timeline == s.timeline)
             timeline(ctx, W, H, yrs, t - t_beat, alpha(t_beat + 0.3, end - t_beat - 0.3))
-        # nhãn hư cấu: cảnh tái dựng hoặc đang có lời thoại hư cấu
-        fa = 1.0 if self.fiction_scene else 0.0
-        for (a0, a1) in self.fiction_windows:
-            if a0 - 0.4 <= t <= a1 + 0.4:
-                fa = max(fa, min(1.0, (t - a0 + 0.4) / 0.4, (a1 + 0.4 - t) / 0.4))
         # chữ trên màn hình: không đè bản đồ/trục năm, tạm ẩn ở khung cận mặt; nhãn "hư cấu" nhường nhãn hư cấu góc phải
-        if s.mode not in ("map", "close") and not s.timeline and not s.gfx:
-            for (o0, odur, kind, lines) in self.ost_windows:
-                if kind == "label" and fa > 0 and "hư cấu" in lines[0].lower():
-                    continue
-                oa = alpha(o0, odur, 0.5)
-                if oa > 0:
-                    hud.ost_card(ctx, W, H, kind, lines, oa)
+        for kind, lines, oa in ost_now:
+            hud.ost_card(ctx, W, H, kind, lines, oa)
         if fa > 0:
             fiction_tag(ctx, W, H, FICTION_TEXT, fa)
 

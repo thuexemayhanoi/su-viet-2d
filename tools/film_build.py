@@ -902,6 +902,12 @@ def task_hash(task, rver, names=None):
     noboat = noboat_version(task)
     if noboat:          # trận gốc có thuyền nhưng bối cảnh cảnh không có nước: chỉ các cảnh đó dựng lại
         obj["noboat"] = noboat
+    camvar = camvar_version(task)
+    if camvar:          # khung rộng không người có chuyển động máy mới: chỉ các đoạn có shot đó dựng lại
+        obj["camvar"] = camvar
+    ostdup = ostdup_version(task)
+    if ostdup:          # nhãn góc cũ trùng lúc bảng chữ hiện: chỉ đoạn có chồng chữ dựng lại
+        obj["ostdup"] = ostdup
     mapwin = mapwin_version(task)
     if mapwin:          # bản đồ trải nhiều nhịp chạy liền mạch: chỉ cảnh có cửa sổ bản đồ như vậy dựng lại
         obj["mapwin"] = mapwin
@@ -919,6 +925,28 @@ def noboat_version(task):
     if not hasattr(ba, "noboat_tag"):
         return None
     return ba.noboat_tag(seg["battle_id"], seg["scene_id"])
+
+
+def camvar_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "camvar_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.camvar_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def ostdup_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "ostdup_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.ostdup_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def mapwin_version(task):
