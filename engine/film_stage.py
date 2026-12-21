@@ -101,8 +101,9 @@ class LightProfile:
             tod = "noon"
         elif v >= 2 and has("sắp sáng", "rạng sáng", "tảng sáng", "trời hửng"):
             tod = "dawn"
-        elif v >= 2 and has("sáng dịu", "trời sáng", "buổi sáng", "ban ngày", "nắng", "ánh ngày", "sáng rõ",
-                            "trời trong", "sáng trong"):
+        elif v >= 2 and (has("sáng dịu", "trời sáng", "buổi sáng", "ban ngày", "nắng", "ánh ngày", "sáng rõ",
+                             "trời trong", "sáng trong") or (v >= 3 and re.match(r"\s*sáng\b", s))):
+            # v3, báo cáo P06-S11: "Sáng yên, mặt nước phản vàng" ở bối cảnh mặc định đêm (BC14) dựng thành đêm
             # 21/12, báo cáo P11: "Sáng dịu trên sân thành" ở bối cảnh mặc định đêm (BC20) bị dựng thành đêm tối
             tod = "morning"
         elif "đêm" in weather:
@@ -157,6 +158,12 @@ class LightProfile:
 
     def key_id(self):
         return (self.tod, self.side, round(self.overcast, 2), self.sunny, self.cool, round(self.rim, 2))
+
+
+def moon_lift(light, interior):
+    """đêm ngoài trời không đèn (LightProfile v3): Grade bỏ lớp hạ tối, vignette nhẹ hơn và nâng phơi sáng."""
+    return (getattr(light, "v", 0) >= 3 and not interior and light.tod == "night"
+            and not getattr(light, "lifted", False))
 
 
 def day_exterior(light, interior):
@@ -508,6 +515,7 @@ class Grade:
     Tia nắng (nếu có) là bề mặt riêng, cường độ dao động chậm theo t."""
 
     CLOUD_PERIOD = 75.0          # giây để một bóng mây trôi qua hết khung
+    MOON_GAIN = (0.30, 0.31, 0.33)   # đêm ngoài trời: phơi sáng ×~1,45, hơi lạnh
 
     def __init__(self, W, H, light, horizon=0.5, interior=False):
         self.W, self.H, self.L = W, H, light
@@ -542,14 +550,18 @@ class Grade:
         if L.overcast > 0:
             c.rectangle(0, 0, W, H); c.set_source_rgba(0.55, 0.58, 0.62, 0.10 * L.overcast); c.fill()
         lifted = getattr(L, "lifted", False)     # đêm ở sân/điện có đèn: không hạ thêm, vignette nhẹ hơn
-        if L.tod == "night" and not lifted:
+        # v3: đêm ngoài trời không đèn tối hơn hẳn cảnh đêm của bộ dựng trận (độ sáng TB ~30 so với ~55/255, P06):
+        # bỏ lớp hạ tối, vignette nhẹ hơn, nâng phơi sáng ánh trăng ở apply()
+        self.moonlift = moon_lift(L, interior)
+        if L.tod == "night" and not lifted and not self.moonlift:
             # bối cảnh đã tự vẽ bảng màu đêm: chỉ hạ thêm nhẹ, giữ tương phản lửa/trăng
             c.rectangle(0, 0, W, H); c.set_source_rgba(0.02, 0.05, 0.14, 0.12); c.fill()
         # vignette
         r = math.hypot(W, H) / 2
         g = cairo.RadialGradient(W / 2, H * 0.48, r * 0.45, W / 2, H * 0.5, r * 1.05)
         g.add_color_stop_rgba(0, 0, 0, 0, 0)
-        g.add_color_stop_rgba(1, 0.02, 0.01, 0.03, 0.42 if L.tod != "night" else (0.38 if lifted else 0.50))
+        g.add_color_stop_rgba(1, 0.02, 0.01, 0.03,
+                              0.42 if L.tod != "night" else (0.38 if (lifted or self.moonlift) else 0.50))
         c.rectangle(0, 0, W, H); c.set_source(g); c.fill()
         self.surf.flush()
         self.tone = self._tone(interior)
@@ -706,3 +718,10 @@ class Grade:
             ctx.restore()
         ctx.set_source_surface(self.surf, 0, 0)
         ctx.paint_with_alpha(strength)
+        if getattr(self, "moonlift", False):
+            # phơi sáng thêm (color dodge xám = nhân ~1/(1−g)): đen giữ đen, trăng/nước/người sáng ra
+            ctx.save()
+            ctx.set_operator(cairo.OPERATOR_COLOR_DODGE)
+            ctx.set_source_rgb(*self.MOON_GAIN)
+            ctx.paint_with_alpha(strength)
+            ctx.restore()

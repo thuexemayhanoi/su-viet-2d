@@ -929,6 +929,9 @@ def task_hash(task, rver, names=None):
     tarmy = tallarmy_version(task)
     if tarmy:           # voi/kỵ binh/tướng ngựa trong khung cận, vừa, thấp giữ đầu: chỉ cảnh trận đó dựng lại
         obj["tallarmy"] = tarmy
+    moon = moon_version(task)
+    if moon:            # đêm ngoài trời không đèn nâng phơi sáng: chỉ các cảnh đó dựng lại
+        obj["moon"] = moon
     day = day_version(task)
     if day:             # ngoại cảnh ban ngày có bóng mây trôi, 'cuối ngày' đọc thành chiều: chỉ các cảnh đó dựng lại
         obj["day"] = day
@@ -953,6 +956,16 @@ def tallarmy_version(task):
     if not hasattr(ba, "tallarmy_tag"):
         return None
     return ba.tallarmy_tag(seg["battle_id"], seg["scene_id"])
+
+
+def moon_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "moon_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.moon_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def day_version(task):

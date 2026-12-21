@@ -116,6 +116,34 @@ class DayLightTests(unittest.TestCase):
         self.assertGreater(float(np.abs(a.astype(int) - b.astype(int)).mean()), 0.3, "bóng mây không trôi")
 
 
+class MoonLiftTests(unittest.TestCase):
+    def test_sentence_initial_sang_is_morning_even_on_night_setting(self):
+        night = {"gio_thoi_tiet": "Đêm, nước lên"}
+        self.assertEqual(LightProfile("Sáng yên, mặt nước phản vàng", night).tod, "morning")
+        self.assertEqual(LightProfile("Sáng yên, mặt nước phản vàng", night, v=2).tod, "night")
+        # "ánh sáng" (light) is not the morning word
+        self.assertEqual(LightProfile("Sông rộng, nền ánh sáng trung tính", night).tod, "night")
+
+    def test_moon_lift_brightens_night_exteriors_only(self):
+        import cairo
+        import numpy as np
+        from engine.film_stage import Grade, moon_lift
+        L = LightProfile("Đêm trăng trên sông")
+        self.assertTrue(moon_lift(L, False))
+        self.assertFalse(moon_lift(L, True))
+        self.assertFalse(moon_lift(LightProfile("Đêm trăng trên sông", v=2), False))
+
+        def mean(interior):
+            g = Grade(160, 90, LightProfile("Đêm trăng trên sông"), interior=interior)
+            s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 160, 90)
+            c = cairo.Context(s); c.set_source_rgb(0.15, 0.17, 0.25); c.paint()
+            g.apply(c, 0.0)
+            s.flush()
+            return float(np.frombuffer(s.get_data(), np.uint8).reshape(90, -1, 4)[:, :160, :3].mean())
+
+        self.assertGreater(mean(False), mean(True) * 1.2)
+
+
 class SceneTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
