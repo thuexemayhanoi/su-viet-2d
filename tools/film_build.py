@@ -1210,6 +1210,29 @@ def concat_video(fid, plan, out_mp4):
     return {"stream_copy": copy, "segments": len(paths), "duration": video_info(out_mp4)["duration"]}
 
 
+def cmd_fresh(fid):
+    """MP4 hiện có có còn đúng với mã dựng hiện hành không: mọi đoạn có checkpoint khớp băm hiện tại
+    (bộ dựng, tài sản, lời) và MP4 mới hơn mọi checkpoint. Trả (ok, [lý do])."""
+    mp4 = os.path.join(film_dir(fid), f"{fid}.mp4")
+    if not os.path.exists(mp4):
+        return False, ["chưa có MP4"]
+    plan = load_plan(fid, rebuild=False)
+    vman = load_vman(fid)
+    if vman is None or vman.get("plan_sha") != hobj(plan):
+        return False, ["voice_manifest không khớp plan"]
+    stale, newer = [], []
+    t_mp4 = os.path.getmtime(mp4)
+    for s in plan["segments"]:
+        P = seg_paths(fid, s["seg_id"])
+        if not _seg_done_ok(P, _expected_seg_hash(fid, plan, s, vman)):
+            stale.append(s["seg_id"])
+        elif os.path.getmtime(P["done"]) > t_mp4 + 1:
+            newer.append(s["seg_id"])
+    why = ([f"{len(stale)} đoạn cũ so với mã dựng hiện hành: {stale[:4]}"] if stale else []) + \
+          ([f"{len(newer)} đoạn dựng sau MP4: {newer[:4]}"] if newer else [])
+    return not why, why
+
+
 def cmd_mix(fid, *, jobs=1, allow_pending_gate=False, spec=None):
     import film_audio as FA
     plan = load_plan(fid, rebuild=False, spec=spec)
@@ -1674,6 +1697,8 @@ def main(argv=None):
     p.add_argument("--no-asr", action="store_true")
     p.add_argument("--force", action="store_true")
     sub.add_parser("status")
+    p = sub.add_parser("fresh", help="mã 0 nếu MP4 còn khớp mã dựng hiện hành (bộ dựng/tài sản/lời), 3 nếu phải dựng lại")
+    p.add_argument("film")
     a = ap.parse_args(argv)
     be_nice()
     try:
@@ -1703,6 +1728,10 @@ def main(argv=None):
             return 0 if (q is None or q["auto_ok"]) else EXIT_QA
         elif a.cmd == "status":
             cmd_status()
+        elif a.cmd == "fresh":
+            ok, why = cmd_fresh(a.film)
+            print(f"{a.film}: " + ("khớp mã dựng hiện hành" if ok else "; ".join(why)))
+            return 0 if ok else 3
     except BuildError as e:
         log(f"✗ {e}")
         return e.code

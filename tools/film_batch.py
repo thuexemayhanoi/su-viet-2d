@@ -98,9 +98,17 @@ def up_to_date(fid, st):
     subprocess.run([sys.executable, os.path.join("tools", "film_build.py"), "plan", fid], cwd=ROOT,
                    capture_output=True, text=True)
     done = st["films"].get(fid, {}).get("done_sig")
-    if done:
-        return done == plan_sig(fid)
-    return not rerouted(fid)
+    if done and done != plan_sig(fid):
+        return False
+    if not done and rerouted(fid):
+        return False
+    # bộ dựng/tài sản đã sửa sau khi phim xong (RENDERER_VERSION, engine/assets/revisions.json): dựng lại phần cũ
+    r = subprocess.run([sys.executable, os.path.join("tools", "film_build.py"), "fresh", fid], cwd=ROOT,
+                       capture_output=True, text=True)
+    if r.returncode:
+        log(f"{fid} cần dựng lại: {(r.stdout or r.stderr).strip()[-300:]}")
+        return False
+    return True
 
 
 def qa_done(fid):
