@@ -222,7 +222,7 @@ def parts_of(item_id):
 
 
 def item_of(cid):
-    return cid.rsplit("-", 1)[0].split("~")[0]
+    return cid.rsplit("-", 1)[0].split("_p")[0]
 
 
 def build_prompt(item_id, repair=None, part=None, part_no=None):
@@ -485,7 +485,7 @@ def cmd_submit(ids, budget_left, repair_map=None):
                       file=sys.stderr)
                 full = True
                 break
-            cid = f"{i}~{k}-{stamp}"
+            cid = f"{i}_p{k}-{stamp}"
             reqs.append(Request(custom_id=cid, params=params))
             reserve[cid] = round(w, 4)
             os.makedirs(os.path.join(OUT, "slots"), exist_ok=True)
