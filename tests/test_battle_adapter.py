@@ -216,6 +216,47 @@ class TextTests(unittest.TestCase):
         self.assertEqual([c[0] for c in r["camera_v3"]], [0.5])
 
 
+class TallArmyTests(unittest.TestCase):
+    def _script(self, bid, sid):
+        d = A.director_doc(bid)
+        sc = next(x for x in d["scenes"] if x["id"] == sid)
+        lit = next((x for x in A.literary_doc(bid)["scenes"] if x["id"] == sid), {})
+        return A.build_engine_script(bid, sc, lit)
+
+    def test_elephant_scene_flags_group_shots_and_tag(self):
+        # P04 T05-S08: war elephants behind a mounted general lost their heads on low/close shots
+        s = self._script("T05", "T05-S08")
+        beats = s["cinematic"]["beats"]
+        low = [b for b in beats if b.get("angle") == "low" and b.get("group")]
+        self.assertTrue(low and all(b.get("tallfit") for b in low))
+        self.assertEqual(A.tallarmy_tag("T05", "T05-S08"), A.TALLARMY_VERSION)
+
+    def test_fit_tall_zooms_out_only_when_a_head_is_cut(self):
+        from engine.core import Camera
+
+        class U:
+            def __init__(self, x, z, kind):
+                self.x, self.z, self.kind, self.visible, self.boat = x, z, kind, True, False
+
+        class G:
+            def __init__(self, gid, units):
+                self.id, self.units = gid, units
+
+        class W:
+            groups = {"voi": G("voi", [U(0.0, 12.0, "elephant")]), "linh": G("linh", [U(1.0, 10.0, "spear")])}
+
+        hgt = lambda u: 4.2 if u.kind == "elephant" else 1.7    # noqa: E731
+        cam = Camera(640, 360)
+        cam.set(0.0, 10.0, 1.0, cam_h=1.6, anchor=0.7)
+        self.assertEqual(A.fit_tall_zoom(cam, W, hgt), cam.zoom)  # whole elephant in view: no change
+        cam.set(0.0, 10.0, 10.0, cam_h=1.6, anchor=0.7)
+        z = A.fit_tall_zoom(cam, W, hgt)
+        self.assertLess(z, 10.0)
+        cam.set(0.0, 10.0, z, cam_h=1.6, anchor=0.7)
+        top = cam.project(0.0, 4.2, 12.0)[1]
+        self.assertAlmostEqual(top, A.HEADROOM * 360, delta=1.0)
+
+
 class DryRunTests(unittest.TestCase):
     def test_all_81_battles_build(self):
         rep = A.dry_run_all()

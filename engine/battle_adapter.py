@@ -932,7 +932,14 @@ class _Planner:
             self._min(b, FIGMIN["near"])
         elif k in ("army_wide", "group_high") and self._sparse(subject):
             self._min(b, FIGMIN["army"])
+        if not b.get("cu") and b.get("angle") in ("low", "medium") and b.get("group") and self._tall_present():
+            # riders/elephants in view keep their heads on low/medium shots of a group (P04 T05-S08)
+            b["tallfit"] = True
         return b, ref
+
+    def _tall_present(self):
+        return any(g.get("count", 0) > 0 and (g.get("unit") in TALL_UNITS or g.get("unit") in _tall_cast_ids())
+                   for g in self.groups.values())
 
     def _fresh(self, kind, g, t):
         return t - getattr(self, "_used", {}).get((kind, g), -1e9) >= REPEAT_WINDOW
@@ -1531,7 +1538,41 @@ def validate_script(script):
 HI_RASTER = 512     # px per metre for staged close-ups (engine V3 caps sprites at 64)
 FIG_H = 1.7         # standing figure height (m) for FIGMIN
 TALL_FLOOR = 0.15   # close/react beside a taller performer: widest framing (fraction of H per metre)
+TALL_MIN_S = 0.1    # close/medium beats from this framing up keep a taller neighbour's head (tallarmy-1; was 0.2)
+TALL_UNITS = frozenset({"elephant", "general_horse", "cav_archer"})
+TALLFIT_MIN = 0.6   # low/medium group shot: zoom out at most to this fraction to keep a rider's/elephant's head
+
+
+def _tall_group(g):
+    """cast group, or an army group of riders/elephants (P04 T05-S08: the war elephants behind a mounted
+    general lost their howdahs and heads to the top edge on his close-up)."""
+    if g.id.startswith("cast_"):
+        return True
+    v = g.units[0] if g.units else None
+    return v is not None and not v.boat and v.kind != "flag" and (v.kind in TALL_UNITS or v.kind in _tall_cast_ids())
 HEADROOM = 0.07     # close shots: fraction of H kept above the tallest point of the subject's head
+
+
+def fit_tall_zoom(cam, world, height):
+    """zoom at which the tallest rider/elephant in view keeps its top >= HEADROOM x H below the frame edge
+    (screen y minus the anchor row is linear in zoom); the current zoom if every head already fits."""
+    lim = HEADROOM * cam.H
+    worst = None
+    for g in world.groups.values():
+        if not _tall_group(g):
+            continue
+        for v in g.units:
+            if not v.visible or v.boat:
+                continue
+            sx, sy, s = cam.project(v.x, height(v), v.z)
+            if s <= 0 or abs(sx - 0.5 * cam.W) > 0.5 * cam.W + 1.2 * s:
+                continue
+            if sy < lim and (worst is None or sy < worst):
+                worst = sy
+    a = cam.H * cam.anchor
+    if worst is None or worst >= a:
+        return cam.zoom
+    return cam.zoom * (a - lim) / (a - worst)
 
 
 def _director_class():
@@ -1548,11 +1589,23 @@ def _director_class():
 
         _height = None
 
+        def _fit_tall(self, cam, world):
+            return fit_tall_zoom(cam, world, self._height)
+
         def update(self, cam, world, t, dt):
             b = super().update(cam, world, t, dt)
             cu = b.get("cu")
             if not cu:
                 mf = b.get("minfig")
+                if b.get("tallfit") and not mf and self._height:
+                    z_floor = TALLFIT_MIN * cam.zoom
+                    h0 = cam.cam_h
+                    for _ in range(2):
+                        z3 = max(z_floor, self._fit_tall(cam, world))
+                        if z3 >= cam.zoom - 1e-3:
+                            break
+                        h = min(h0, (cam.anchor - 0.105) * (cam.z + D0 + cam.travel) / (0.74 * z3))
+                        cam.set(cam.x, cam.z, z3, 0, t, cam_h=max(1.0, h), anchor=cam.anchor)
                 if mf:
                     u = self.subject
                     tz = u.z if (u is not None and u.visible) else self.z
@@ -1561,10 +1614,20 @@ def _director_class():
                     if u is not None and u.visible and self._height and u.kind != "flag" and not u.boat:
                         fh = max(1.0, min(FIG_H, self._height(u)))      # the sprite's own drawn height
                     need = mf * cam.H / fh
+                    z0, h0 = cam.zoom, cam.cam_h
                     if have < need:
                         z2 = min(7.0, cam.zoom * need / have)
                         h = min(cam.cam_h, (cam.anchor - 0.105) * (cam.z + D0 + cam.travel) / (0.74 * z2))
                         cam.set(cam.x, cam.z, z2, 0, t, cam_h=max(1.0, h), anchor=cam.anchor)
+                    if self._height:
+                        # riders/elephants in view keep their heads (P04 T05-S08), never below the figure floor
+                        z_floor = z0 * need / have
+                        for _ in range(2):
+                            z3 = max(z_floor, self._fit_tall(cam, world))
+                            if z3 >= cam.zoom - 1e-3:
+                                break
+                            h = min(h0, (cam.anchor - 0.105) * (cam.z + D0 + cam.travel) / (0.74 * z3))
+                            cam.set(cam.x, cam.z, z3, 0, t, cam_h=max(1.0, h), anchor=cam.anchor)
                 return b
             i = self._idx.get(id(b))
             if i is None:
@@ -1586,14 +1649,15 @@ def _director_class():
                 above = max(0.3, hgt - eye_h)
                 if eye > HEADROOM + 0.05:
                     spx = min(spx, (eye - HEADROOM) * H / above)
-            if u is not None and self._height and eye > HEADROOM + 0.05 and cu["s"] >= 0.2:
+            if u is not None and self._height and eye > HEADROOM + 0.05 and cu["s"] >= TALL_MIN_S:
                 # another performer beside the subject (a rider, an elephant) stands taller and nearer: on a tight
                 # close/react his horse fills the foreground with his head cut off.  Widen just enough to keep
                 # that head in frame (eye-level geometry: depth ratio k scales the taller unit), never wider than
                 # TALL_FLOOR x H per metre; past that the side offset moves him out of the frame instead.
                 x_est = self.x + cu.get("side", 0.0) * W / max(1.0, spx)
+                floor = min(spx, TALL_FLOOR * H)
                 for g in world.groups.values():
-                    if not g.id.startswith("cast_"):
+                    if not _tall_group(g):
                         continue
                     for v in g.units:
                         if v is u or not v.visible or v.boat:
@@ -1603,12 +1667,12 @@ def _director_class():
                             continue
                         top = (self._height(v) - eye_h) * k
                         if top > 0.4:
-                            spx = max(min(spx, (eye - HEADROOM) * H / top), TALL_FLOOR * H)
+                            spx = max(min(spx, (eye - HEADROOM) * H / top), floor)
             elif u is None and self._height and eye > HEADROOM + 0.05:
                 # shot without a subject (two-shot, set): the tallest performer in view (a rider) keeps his head
                 half = 0.5 * W / max(1.0, spx)
-                tall = [self._height(v) for g in world.groups.values() if g.id.startswith("cast_")
-                        for v in g.units if v.visible and abs(v.x - self.x) < half + 2.0]
+                tall = [self._height(v) for g in world.groups.values() if _tall_group(g)
+                        for v in g.units if v.visible and not v.boat and abs(v.x - self.x) < half + 2.0]
                 hgt = max(tall, default=0.0)
                 if hgt > eye_h + 0.3:
                     spx = min(spx, (eye - HEADROOM) * H / (hgt - eye_h))
@@ -2196,6 +2260,36 @@ def tallcast_tag(battle_id, scene_id):
         cu = b.get("cu")
         if cu and cu.get("s", 0) >= 0.2 and b.get("group") in cast and b.get("group") not in tall:
             return TALLCAST_VERSION
+    return None
+
+
+TALLARMY_VERSION = "tallarmy-1"
+
+
+@functools.lru_cache(maxsize=None)
+def tallarmy_tag(battle_id, scene_id):
+    """TALLARMY_VERSION nếu cảnh có voi/tướng ngựa/kỵ cung (hay nhân vật cưỡi) và một khung có thể nới để giữ
+    đầu họ (cận/vừa s ≥ 0,1, khung phóng theo cỡ người, khung thấp/vừa nhắm một nhóm), hoặc có khung cận
+    0,1 ≤ s < 0,2 cạnh nhân vật khác: chỉ dựng lại các đoạn đó (21/12, báo cáo P04 T05-S08)."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    groups = script.get("groups", [])
+    tall = any(g.get("count", 0) > 0 and (g.get("unit") in TALL_UNITS or g.get("unit") in _tall_cast_ids())
+               for g in groups)
+    cast_n = sum(g.get("count", 0) for g in groups if g["id"].startswith("cast_"))
+    for b in (script.get("cinematic") or {}).get("beats") or []:
+        s = (b.get("cu") or {}).get("s", 0)
+        if tall and (s >= TALL_MIN_S or b.get("minfig") or b.get("tallfit")):
+            return TALLARMY_VERSION
+        if cast_n >= 2 and TALL_MIN_S <= s < 0.2:
+            return TALLARMY_VERSION
     return None
 
 
