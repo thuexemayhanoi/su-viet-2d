@@ -884,6 +884,9 @@ def task_hash(task, rver, names=None):
     revs = asset_revisions(t)
     if revs:            # chỉ đoạn dùng tài sản đã sửa mới đổi băm (dựng lại đúng chỗ, không cả phim)
         obj["asset_rev"] = revs
+    deep = deep_revisions(task, revs)
+    if deep:            # nhân vật có trong dàn diễn đã phân giải (cảnh trận, tên gọi trong lời dẫn) mà mã không nằm trong tham số
+        obj["deep_rev"] = deep
     life = life_version(task)
     if life:            # đời sống nền chỉ ở cảnh toàn lời dẫn: đổi LIFE_VERSION chỉ dựng lại các đoạn đó
         obj["life"] = life
@@ -1299,6 +1302,34 @@ def asset_revisions(task):
         return {}
     blob = json.dumps(task, sort_keys=True, ensure_ascii=False, default=str)
     return {k: v for k, v in sorted(_ASSET_REV.items()) if f'"{k}"' in blob}
+
+
+def deep_revisions(task, plain=None):
+    """{mã: bản sửa} cho các mã trong '_deep' của revisions.json mà cảnh dùng qua dàn diễn đã phân giải: cảnh trận
+    (kịch bản engine: nhóm cast_NVxxx) và cảnh phim (diễn viên theo tên trong lời dẫn). Mã đã có trong tham số dựng
+    (asset_rev) không tính lại."""
+    try:
+        with open(ASSET_REV_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+    except FileNotFoundError:
+        return {}
+    deep = [k for k in data.get("_deep", []) if k in data and k not in (plain or {})]
+    if not deep:
+        return {}
+    seg = task["seg"]
+    ids = set()
+    try:
+        if seg["renderer"] == "battle" and seg.get("battle_id"):
+            ba = importlib.import_module("engine.battle_adapter")
+            ids = ba.cast_asset_ids(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "cast_asset_ids") else set()
+        elif seg["renderer"] == "film_scene" and task.get("film_plan_file"):
+            fs = importlib.import_module("engine.film_scene")
+            if hasattr(fs, "cast_asset_ids"):
+                plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+                ids = fs.cast_asset_ids(plan, task.get("dscene"), task.get("lscene"))
+    except Exception:
+        ids = set()
+    return {k: data[k] for k in sorted(deep) if k in ids}
 
 
 def ffprobe(p):

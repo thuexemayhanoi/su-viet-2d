@@ -2285,6 +2285,20 @@ def lampdir_tag(battle_id, scene_id):
     return LAMPDIR_VERSION if script.get("time_of_day") == "night" else None
 
 
+def cast_asset_ids(battle_id, scene_id):
+    """mã tài sản (NV/QC/…) mà kịch bản engine của cảnh trận dùng: film_build.deep_revisions."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return set()
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return set()
+    return set(re.findall(r'"([A-Z]{2}\d{2,3})"', json.dumps(script.get("groups", []), ensure_ascii=False)))
+
+
 def closevar_tag(battle_id, scene_id):
     """CLOSEVAR_VERSION khi cảnh trận có khung cận lặp lại cùng một người (nay đổi xen cận chặt/cận rộng)."""
     global CLOSEVAR_VERSION

@@ -501,6 +501,17 @@ def paper_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+def cast_asset_ids(film_plan, dscene, lscene):
+    """mã tài sản của các diễn viên cảnh phim đã phân giải (kể cả nhân vật gọi theo tên trong lời dẫn)."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return set()
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return set()
+    return {a.asset_id for a in r.actors.values() if not getattr(a, "missing", False)}
+
+
 def basket_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """film_props.BASKETHAND_VERSION khi đoạn [t0, t1] có khung chèn giỏ mà nhịp có việc tay (buộc, nối, trao…):
     bàn tay vào khung kiểm nút buộc, chữ 'buộc' vẽ nút buộc quai (21/12, báo cáo P19). film_build cộng vào băm."""
