@@ -18,10 +18,11 @@
   "context": "Âu Lạc thời Đông Sơn, Cổ Loa và sức ép từ Nam Việt; lớp chuyện lần đánh đầu theo truyền thuyết.",
   "outcome": "Theo truyện kể, Âu Lạc giữ được thành trong cuộc đụng độ đầu; mở đường cho việc cầu hòa trong T02. Không xác định được từng trận độc lập từ khảo cổ.",
   "historical_limits": "Chỉ chứng cứ thành và hiện vật có thể khẳng định theo khảo cổ. Không dựng khả năng thần kỳ của nỏ như công nghệ thật; không khẳng định niên đại tuyệt đối, số lần đánh hay số người chết.",
-  "pronunciation": "Âu Lạc; Cổ Loa; Cao Lỗ; Triệu Đà; thế kỷ thứ hai trước Công nguyên.",
+  "pronunciation": "Âu Lạc; Cổ Loa; Cao Lỗ; Triệu Đà; thế kỷ thứ hai trước Công nguyên.; Đại Việt sử ký toàn thư; Nam Việt",
   "issues": [
     "Đã đọc chú dẫn Nam Việt Chí trong bản sử số hóa; cần đối chiếu Sử ký về niên đại và xác định phạm vi truyền thuyết.",
-    "Khung engine 96 giây, cần biên tập lại sau duyệt. Cảnh thành và đối thoại chưa có bộ dựng dài."
+    "Khung engine 96 giây, cần biên tập lại sau duyệt. Cảnh thành và đối thoại chưa có bộ dựng dài.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01NBDoreRccDPZ7kxMkwMnZ4): thêm 36 câu, phủ 25% → 59%. Đã lấp đủ mười tám khe trong giới hạn số từ. Lời dẫn chỉ dựa trên khảo cổ thành đất, hiện vật đồng (S01, S02) và chú dẫn truyền bản về nỏ, cầu hòa (S11). Mọi câu dẫn trong cảnh tradition đều có chữ truyền thuyết hoặc tương truyền. Không thêm số liệu, niên đại, nhân vật hay địa danh mới, không tả thương vong. Thoại xoay quanh việc vá lũy, ruộng nhà, người thân, canh gác."
   ],
   "qa": {
     "history": {
@@ -96,17 +97,45 @@
       "lines": [
         {
           "start": 5,
-          "end": 24,
+          "end": 19.84,
           "speaker": "Ngọc Linh",
           "text": "Cổ Loa là một dấu mốc lớn của thời kỳ dựng nước. Từ những lớp đất và dấu tích vật chất, các nhà khảo cổ nhận ra sức tổ chức của cộng đồng cư dân xưa. Đằng sau một vòng thành là rất nhiều đôi tay.",
           "label": "narration"
         },
         {
+          "start": 22.16,
+          "end": 26.68,
+          "speaker": "Ngọc Linh",
+          "text": "Trên mặt lũy, từng thúng đất được chuyền tay nhau, vá lại chỗ lở.",
+          "label": "narration"
+        },
+        {
           "start": 29,
-          "end": 37,
+          "end": 34.48,
           "speaker": "NV007",
           "text": "Phần đất này mềm sau mưa. Để ta cùng mọi người sửa cho chắc trước khi về.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 36.4,
+          "end": 40.27,
+          "speaker": "Quân lính",
+          "text": "Dạ, để chúng tôi gánh thêm đất ở bãi bên kia sang.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 41.69,
+          "end": 45.24,
+          "speaker": "NV007",
+          "text": "Đắp kỹ từng lớp. Chỗ nào lún thì báo ta ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 46.67,
+          "end": 58.28,
+          "speaker": "Ngọc Linh",
+          "text": "Tường thành Cổ Loa mà ta thấy hôm nay là chứng cứ khảo cổ có thật: thành đắp bằng đất, cùng nhiều hiện vật để lại. Đó là phần lịch sử ta có thể đứng vững.",
+          "label": "narration"
         }
       ]
     },
@@ -127,24 +156,59 @@
       "lines": [
         {
           "start": 65,
-          "end": 73,
+          "end": 70.48,
           "speaker": "NV001",
           "text": "Cao Lỗ, trông thành cao thế này, dân ta có thể yên tâm làm ruộng được chăng?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 72.3,
+          "end": 76.18,
+          "speaker": "NV001",
+          "text": "Ta thấy ai cũng mệt, vai áo còn ướt đẫm mồ hôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 78,
-          "end": 88,
+          "end": 85.1,
           "speaker": "NV002",
           "text": "Tâu vua, thành dẫu cao cũng phải có người coi sóc. Xin cho người dân nghỉ một buổi sau lúc sửa xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 86.95,
+          "end": 91.15,
+          "speaker": "NV007",
+          "text": "Tâu vua, nhà nào cũng còn ruộng chờ cấy, mái chờ lợp lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 99,
+          "end": 96.87,
           "speaker": "NV001",
           "text": "Được. Chớ để người xây thành không còn sức dựng nhà mình.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.68,
+          "end": 102.23,
+          "speaker": "Quân lính",
+          "text": "Vua cho nghỉ rồi! Về nhà nấu nồi cơm nóng thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 103.54,
+          "end": 107.41,
+          "speaker": "NV002",
+          "text": "Sửa xong đoạn này đã. Đất chưa khô thì chưa được bỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 108.71,
+          "end": 118.39,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép tên những người đắp thành, nhưng công sức họ còn nằm trong từng lớp đất. Từ bờ lũy, câu chuyện đi vào nơi lửa lò đỏ rực.",
+          "label": "narration"
         }
       ]
     },
@@ -165,17 +229,45 @@
       "lines": [
         {
           "start": 125,
-          "end": 145,
+          "end": 140.16,
           "speaker": "Ngọc Linh",
           "text": "Hiện vật đồng và dấu tích sản xuất ở Cổ Loa cho thấy kỹ nghệ của cư dân Âu Lạc. Truyền thuyết lưu lại tên Cao Lỗ, gắn ông với chiếc nỏ bảo vệ kinh đô. Phim sẽ kể truyền thuyết ấy bằng hình ảnh tượng trưng.",
           "label": "narration"
         },
         {
+          "start": 142.82,
+          "end": 147.34,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, mẻ đồng này nguội rồi, ông xem thử có dùng được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 150,
-          "end": 157,
+          "end": 154.84,
           "speaker": "NV002",
           "text": "Đồ dùng có tốt, người dùng vẫn cần trách nhiệm. Hãy giữ lòng bình tĩnh.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 156.59,
+          "end": 160.46,
+          "speaker": "Quân lính",
+          "text": "Có thứ này trong tay, ai còn dám đến gần thành nữa!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 161.71,
+          "end": 167.2,
+          "speaker": "NV002",
+          "text": "Chớ nói vội. Giữ thành là nhờ người đứng cạnh nhau, không nhờ riêng món đồ nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168.45,
+          "end": 178.45,
+          "speaker": "Ngọc Linh",
+          "text": "Hai loại bằng chứng cần tách bạch: hiện vật đồng, dấu tích sản xuất thuộc về khảo cổ; còn chuyện chiếc nỏ có sức lạ là điều dân gian truyền lại.",
+          "label": "narration"
         }
       ]
     },
@@ -196,17 +288,52 @@
       "lines": [
         {
           "start": 185,
-          "end": 203,
+          "end": 199.19,
           "speaker": "Ngọc Linh",
           "text": "Chuyện dân gian kể rằng Triệu Đà từ Nam Việt nhiều lần gây sức ép lên Âu Lạc. Cuộc đối đầu đầu tiên trong phim thuộc lớp truyền thuyết ấy. Chúng ta không biết chắc ngày giờ, quân số hoặc từng bước diễn biến.",
           "label": "narration"
         },
         {
+          "start": 201.34,
+          "end": 205.85,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thuyết, cờ hai bên hiện xa, người trên lũy vội thu dọn.",
+          "label": "narration"
+        },
+        {
           "start": 208,
-          "end": 213,
+          "end": 210.9,
           "speaker": "Quân lính",
           "text": "Giữ vững lòng! Cùng nhau bảo vệ làng thành!",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 212.93,
+          "end": 215.83,
+          "speaker": "NV007",
+          "text": "Đóng cổng! Đàn bà, trẻ nhỏ vào trong trước!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217.37,
+          "end": 220.27,
+          "speaker": "Quân lính",
+          "text": "Thúng đất để lại đây, mai ta vá tiếp!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 221.8,
+          "end": 224.7,
+          "speaker": "NV002",
+          "text": "Ai về chỗ nấy. Đừng chen nhau ở cổng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 226.23,
+          "end": 238.17,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cổng khép lại, và phim chuyển sang lối tranh kể. Truyền thuyết không chép rõ cuộc đụng độ này diễn ra thế nào; khảo cổ cũng không thể chứng minh từng trận giao tranh riêng lẻ.",
+          "label": "narration"
         }
       ]
     },
@@ -227,24 +354,66 @@
       "lines": [
         {
           "start": 245,
-          "end": 250,
+          "end": 247.9,
           "speaker": "NV007",
           "text": "Tôi nghe tiếng trống ngoài xa, ai cũng lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 249.51,
+          "end": 253.39,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi còn ở trong làng, chẳng biết đã vào thành chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 263,
+          "end": 260.16,
           "speaker": "NV002",
           "text": "Lo là chuyện thường. Ta nhớ người ở trong thành đang chờ chúng ta trở về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 261.98,
+          "end": 266.18,
+          "speaker": "Quân lính",
+          "text": "Uống ngụm nước đi. Tay anh run quá, để tôi cầm cờ đỡ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 268,
-          "end": 274,
+          "end": 272.19,
           "speaker": "NV001",
           "text": "Chớ vì nỗi sợ mà bỏ mặc nhau. Bình tĩnh, giữ lấy nhau.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 274.16,
+          "end": 277.38,
+          "speaker": "NV007",
+          "text": "Tâu vua, mọi người đã về đủ chỗ trên lũy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 278.85,
+          "end": 282.72,
+          "speaker": "NV001",
+          "text": "Tốt. Đêm nay chia nhau mà thức, đừng để ai một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 284.19,
+          "end": 285.8,
+          "speaker": "Quân lính",
+          "text": "Tuân lệnh! Giữ lấy nhau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 287.27,
+          "end": 298.23,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn xưa không chép lại người giữ thành đã nghĩ gì. Nhưng nỗi lo cho người thân, và việc đứng cạnh nhau lúc khó khăn, là điều gần gũi ở bất cứ thời nào.",
+          "label": "narration"
         }
       ]
     },
@@ -265,9 +434,37 @@
       "lines": [
         {
           "start": 305,
-          "end": 326,
+          "end": 321.13,
           "speaker": "Ngọc Linh",
           "text": "Theo truyện kể, sức chống giữ của Âu Lạc khiến Nam Việt chưa đạt được mục đích. Nỏ thần trong ký ức dân gian là hình tượng của sức mạnh bảo vệ xứ sở. Khảo cổ giúp ta hiểu nền tảng vật chất, còn phép màu thuộc về truyện kể.",
+          "label": "narration"
+        },
+        {
+          "start": 323.7,
+          "end": 334.34,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, ta chỉ thấy vòng thành và những bóng cờ chuyển động ở xa. Truyền thuyết không tả cụ thể từng bước giao tranh, nên phim cũng giữ khoảng cách ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 336.41,
+          "end": 338.02,
+          "speaker": "Quân lính",
+          "text": "Giữ cổng! Đừng rời chỗ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 340.08,
+          "end": 342.99,
+          "speaker": "NV007",
+          "text": "Bờ phía đông đứng vững! Truyền lệnh dọc lũy!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.05,
+          "end": 357.63,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, khi tiếng trống lắng xuống, Âu Lạc vẫn giữ được thành. Chú dẫn trong Đại Việt sử ký toàn thư có nhắc truyền bản về nỏ và việc cầu hòa, nhưng không cho con số thương vong.",
           "label": "narration"
         }
       ]
@@ -289,24 +486,52 @@
       "lines": [
         {
           "start": 365,
-          "end": 378,
+          "end": 375.0,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuyết, sau khi không khuất phục được Âu Lạc bằng binh lực, Triệu Đà tìm cách hòa hiếu. Từ đây câu chuyện rẽ sang một lựa chọn khó khăn.",
           "label": "narration"
         },
         {
+          "start": 376.9,
+          "end": 381.1,
+          "speaker": "NV007",
+          "text": "Tâu vua, bên kia đã lui cờ, nghe nói họ muốn giảng hòa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 383,
-          "end": 389,
+          "end": 386.55,
           "speaker": "NV001",
           "text": "Nếu tránh được cuộc binh đao, dân ta sẽ bớt khổ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 388.98,
+          "end": 391.57,
+          "speaker": "Quân lính",
+          "text": "Về được nhà rồi! Mẹ ơi, con đây!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 394,
-          "end": 403,
+          "end": 400.45,
           "speaker": "NV002",
           "text": "Hòa hiếu là điều đáng quý. Xin vua đừng để sự yên ả làm ta quên công sức giữ thành.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403.97,
+          "end": 407.85,
+          "speaker": "NV001",
+          "text": "Ta sẽ nhớ lời khanh. Cổng thành vẫn phải có người canh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 410.87,
+          "end": 416.68,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thuyết, chính con đường cầu hòa này sẽ mở sang chương tiếp theo của Cổ Loa.",
+          "label": "narration"
         }
       ]
     },
@@ -327,17 +552,45 @@
       "lines": [
         {
           "start": 425,
-          "end": 445,
+          "end": 440.81,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng trong câu chuyện mới chỉ là một quãng yên bình. Điều đáng nhớ không nằm ở lời kể về sức mạnh vô hạn của một vật báu, mà ở khả năng chung sức bảo vệ cuộc sống. Nhưng ở Cổ Loa, một thử thách khác đang chờ.",
           "label": "narration"
         },
         {
+          "start": 443.47,
+          "end": 447.34,
+          "speaker": "Quân lính",
+          "text": "Cổng mở rồi! Về thôi, ruộng nhà bỏ mấy hôm nay rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 450,
-          "end": 458,
+          "end": 455.48,
           "speaker": "NV001",
           "text": "Hãy để tiếng chày trở lại trong làng. Chuyện hòa hiếu, chúng ta còn phải suy xét.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457.07,
+          "end": 460.94,
+          "speaker": "NV007",
+          "text": "Tâu vua, đêm nay vẫn để người canh trên lũy chứ ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 462.03,
+          "end": 464.94,
+          "speaker": "NV001",
+          "text": "Vẫn canh. Yên rồi cũng không được lơi tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 466.03,
+          "end": 478.61,
+          "speaker": "Ngọc Linh",
+          "text": "Đèn trong làng sáng dần, lũy đất chìm vào bóng chiều. Thành đất và hiện vật vẫn còn đó cho hậu thế; còn câu chuyện hòa hiếu, cùng những gì nó dẫn tới, sẽ được kể ở phần sau.",
+          "label": "narration"
         }
       ]
     }

@@ -23,10 +23,11 @@
   "context": "Sự kết thúc của Âu Lạc được kể qua truyền thuyết Mỵ Châu–Trọng Thủy; cảnh tình cảm mang nhãn truyện kể và hư cấu.",
   "outcome": "Âu Lạc không còn giữ được quyền tự chủ; câu chuyện bi thương lưu truyền như bài học về trách nhiệm với cộng đồng.",
   "historical_limits": "Không xác định được năm 179 TCN tuyệt đối từ hai nguồn này; không coi trộm nỏ, lông ngỗng, rùa thần, giếng ngọc là bằng chứng sự kiện. Không dựng cái chết bạo lực; không suy đoán tâm lý nhân vật đối phương như sự thật.",
-  "pronunciation": "Mỵ Châu; Trọng Thủy; An Dương Vương; Kim Quy; trước Công nguyên.",
+  "pronunciation": "Mỵ Châu; Trọng Thủy; An Dương Vương; Kim Quy; trước Công nguyên.; Cao Lỗ; Lạc tướng",
   "issues": [
     "Đã đọc chú dẫn Nam Việt Chí trong bản sử số hóa; cần đối chiếu Sử ký về niên đại và xác định phạm vi truyền thuyết.",
-    "Khung engine mặc định đối phương bỏ chạy, trái kết cục; không dùng để dựng trước khi sửa."
+    "Khung engine mặc định đối phương bỏ chạy, trái kết cục; không dùng để dựng trước khi sửa.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01NBDoreRccDPZ7kxMkwMnZ4): thêm 39 câu, phủ 25% → 60%. Đã lấp đủ mười chín khe trong giới hạn số từ. Thoại xoay quanh việc đời thường như bát nước, mưa, đắp lũy, đưa người già vào thành, gió biển. Mọi câu dẫn trong các cảnh tradition đều chứa chữ truyền thuyết hoặc tương truyền. Các câu dẫn không thêm năm, số liệu, nhân vật hay địa danh mới; không tả thương vong; không coi nỏ thần, rùa thần hay ngọc trai là bằng chứng. Cảnh khảo cổ nhấn mạnh giới hạn của nguồn."
   ],
   "qa": {
     "history": {
@@ -100,17 +101,45 @@
       "lines": [
         {
           "start": 5,
-          "end": 21,
+          "end": 17.58,
           "speaker": "Ngọc Linh",
           "text": "Truyện Mỵ Châu và Trọng Thủy kể về một cuộc kết duyên gắn với thỏa thuận hòa hiếu giữa hai phía. Ta hãy nhớ đây là truyền thuyết. Những lời đối thoại sau đây do người viết tái dựng.",
           "label": "narration"
         },
         {
+          "start": 19.69,
+          "end": 23.89,
+          "speaker": "NV002",
+          "text": "Tâu vua, cửa triều đã mở, người phương kia đang chờ ở sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 26,
-          "end": 34,
+          "end": 31.16,
           "speaker": "NV001",
           "text": "Ta muốn dân được sống yên. Nhưng chuyện hai nhà không thể tách khỏi việc nước.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 33.91,
+          "end": 40.04,
+          "speaker": "NV004",
+          "text": "Tâu bệ hạ, con xin ở lại Cổ Loa, học phong tục bên này cho hai nhà thêm gần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 42.29,
+          "end": 46.81,
+          "speaker": "NV003",
+          "text": "Ngoài sân gió đã dịu, chàng có muốn xem ruộng lúa quanh thành không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 49.06,
+          "end": 57.45,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, cuộc hôn nhân được xem như sợi dây nối hòa hiếu. Trong lúc ấy, Cao Lỗ vẫn lặng lẽ nhìn về phía cửa thành.",
+          "label": "narration"
         }
       ]
     },
@@ -131,24 +160,59 @@
       "lines": [
         {
           "start": 65,
-          "end": 74,
+          "end": 71.13,
           "speaker": "NV002",
           "text": "Tâu vua, có những việc gắn với sinh mạng người dân, không thể đem đặt vào riêng tình thân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 72.97,
+          "end": 77.16,
+          "speaker": "NV002",
+          "text": "Cửa thành, kho nỏ, lối canh, xin chỉ người trong quân được biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 79,
-          "end": 88,
+          "end": 85.13,
           "speaker": "NV003",
           "text": "Ta hiểu lời tướng quân. Nhưng nếu ai cũng nghi ngờ nhau, sự hòa hiếu liệu còn ý nghĩa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 86.97,
+          "end": 91.16,
+          "speaker": "NV002",
+          "text": "Thưa công chúa, hòa hiếu cần lòng tin, giữ thành cần cẩn trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 100,
+          "end": 97.84,
           "speaker": "NV001",
           "text": "Giữ chữ tín và giữ bổn phận đều khó. Ta cần cân nhắc cả hai.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 99.65,
+          "end": 103.84,
+          "speaker": "NV001",
+          "text": "Con mang bát nước ra đây. Đêm nay ta còn ngồi nghĩ lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 105.15,
+          "end": 109.99,
+          "speaker": "NV003",
+          "text": "Phụ vương uống cho ấm bụng. Ngoài kia mưa đầu mùa sắp xuống ruộng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111.3,
+          "end": 118.39,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh này đặt hai điều cạnh nhau: tình thân trong một gia đình và bổn phận giữ thành của cả cộng đồng.",
+          "label": "narration"
         }
       ]
     },
@@ -169,9 +233,30 @@
       "lines": [
         {
           "start": 125,
-          "end": 149,
+          "end": 143.71,
           "speaker": "Ngọc Linh",
           "text": "Trong lòng đất ở Cổ Loa có những dấu tích của một trung tâm lớn thời Đông Sơn. Chúng cho chúng ta biết cư dân từng xây dựng, sản xuất và bảo vệ nơi ở của mình. Chúng không kể được mọi lời nói trong cung vua, cũng không xác nhận câu chuyện chiếc nỏ bị đổi lẫy.",
+          "label": "narration"
+        },
+        {
+          "start": 146.23,
+          "end": 157.2,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, những nét vẽ tách từng lớp đất của tường thành. Các nhà khảo cổ đọc những lớp ấy để hiểu thành đã được đắp ra sao, và hiện vật nào nằm cùng.",
+          "label": "narration"
+        },
+        {
+          "start": 159.21,
+          "end": 163.73,
+          "speaker": "Quân lính",
+          "text": "Đất ướt thì nện chặt thêm, kẻo mưa xuống lại sạt mất một đoạn!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 165.75,
+          "end": 177.68,
+          "speaker": "Ngọc Linh",
+          "text": "Những dấu tích ấy là bằng chứng về công sức của cộng đồng đã dựng nên thành đất. Nhưng chúng không chứng minh từng cuộc giao tranh, và không cho biết thành đã mất vào ngày nào.",
           "label": "narration"
         }
       ]
@@ -193,17 +278,45 @@
       "lines": [
         {
           "start": 185,
-          "end": 201,
+          "end": 197.26,
           "speaker": "Ngọc Linh",
           "text": "Theo chuyện kể, sự bình yên không kéo dài. Nỏ thần bị mất phần linh thiêng và niềm tin giữa hai nhà tan vỡ. Vì những điều này thuộc truyền thuyết, ta chỉ thấy dấu hiệu tượng trưng.",
           "label": "narration"
         },
         {
+          "start": 199.53,
+          "end": 203.73,
+          "speaker": "NV004",
+          "text": "Ta phải đi xa một chuyến. Nàng giữ mình, đợi ngày ta về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 206,
-          "end": 213,
+          "end": 210.84,
           "speaker": "NV003",
           "text": "Đã hẹn ngày sum họp, sao khoảng sân bỗng trở nên vắng lặng đến thế?",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.19,
+          "end": 217.7,
+          "speaker": "NV003",
+          "text": "Bát nước bên cửa đã nguội, mà tiếng bước chân quen vẫn chưa thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219.55,
+          "end": 223.42,
+          "speaker": "NV003",
+          "text": "Mong sao chàng giữ lời, mong sao phụ vương được bình an.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 225.27,
+          "end": 237.85,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thuyết, cuộc chia tay ấy mở đầu cho chuỗi biến cố khiến niềm tin giữa hai nhà không còn. Phim chỉ để lại khoảng trống trên màn hình, không dựng lại việc đã xảy ra sau rèm.",
+          "label": "narration"
         }
       ]
     },
@@ -224,17 +337,45 @@
       "lines": [
         {
           "start": 245,
-          "end": 265,
+          "end": 260.81,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuyết, một cuộc đối đầu khác diễn ra và Cổ Loa không còn đứng vững. Không thể xác định chi tiết giao tranh chỉ dựa vào truyện kể. Trên phim, thành đất và những mái nhà giúp ta hình dung điều người dân có thể phải mất.",
           "label": "narration"
         },
         {
+          "start": 263.63,
+          "end": 267.18,
+          "speaker": "NV007",
+          "text": "Đóng cổng! Gọi dân trong xóm vào hết bên trong lũy!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 270,
-          "end": 275,
+          "end": 273.23,
           "speaker": "Quân lính",
           "text": "Đừng bỏ nhau! Đưa người yếu về nơi an toàn!",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275.22,
+          "end": 278.77,
+          "speaker": "Quân lính",
+          "text": "Bà ơi, bám vai cháu mà đi, cổng sắp khép rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280.26,
+          "end": 283.81,
+          "speaker": "NV007",
+          "text": "Trên lũy giữ trật tự! Không ai được bỏ chỗ đứng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 285.3,
+          "end": 298.21,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, Cổ Loa mất đi chỗ dựa mà người trong thành vẫn tin là vững chắc. Sử cũ có chép lại truyện nỏ và việc cầu hòa, nhưng không cho ta thấy rõ trận ấy diễn ra thế nào.",
+          "label": "narration"
         }
       ]
     },
@@ -255,24 +396,59 @@
       "lines": [
         {
           "start": 305,
-          "end": 312,
+          "end": 309.84,
           "speaker": "NV007",
           "text": "Tâu vua, dân đang hoang mang. Người già và trẻ nhỏ cần được chăm nom.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 311.32,
+          "end": 315.52,
+          "speaker": "Quân lính",
+          "text": "Tâu vua, phía xa cờ đã nghiêng, cổng ngoài không còn giữ được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 317,
-          "end": 326,
+          "end": 323.13,
           "speaker": "NV001",
           "text": "Ta đã nghĩ rằng thành đủ vững. Giờ điều phải lo là sinh mạng những người còn ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 324.81,
+          "end": 329.32,
+          "speaker": "NV001",
+          "text": "Lạc tướng, đưa người già trẻ nhỏ ra lối sau. Ta sẽ rời thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 331,
-          "end": 335,
+          "end": 333.26,
           "speaker": "NV003",
           "text": "Phụ vương, xin để con đi cùng.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.57,
+          "end": 339.44,
+          "speaker": "NV001",
+          "text": "Con theo sát ta. Giữ chặt áo, đừng ngoảnh lại phía cổng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341.25,
+          "end": 345.44,
+          "speaker": "NV007",
+          "text": "Tâu vua, chúng thần ở lại lo cho dân, xin vua bảo trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 347.25,
+          "end": 357.89,
+          "speaker": "Ngọc Linh",
+          "text": "Khi thành không còn giữ được, gánh nặng của người cầm quyền là lo cho những người ở lại. Bụi phủ mờ lối cổng, và câu chuyện dừng trên gương mặt Mỵ Châu.",
+          "label": "narration"
         }
       ]
     },
@@ -293,17 +469,45 @@
       "lines": [
         {
           "start": 365,
-          "end": 385,
+          "end": 380.16,
           "speaker": "Ngọc Linh",
           "text": "Truyện kể đưa vua và công chúa ra phía biển sau lúc mất thành. Những địa điểm và chi tiết được truyền tụng qua nhiều đời. Hình ảnh biển ở đây là đoạn kết tượng trưng. Nó không xác lập một hành trình đã được khảo chứng.",
           "label": "narration"
         },
         {
+          "start": 382.82,
+          "end": 387.34,
+          "speaker": "NV001",
+          "text": "Gió biển lạnh quá. Con khoác thêm áo, ta đi chậm lại một chút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 390,
-          "end": 395,
+          "end": 392.9,
           "speaker": "NV003",
           "text": "Con không biết điều gì đang chờ phía trước.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 395.14,
+          "end": 400.3,
+          "speaker": "NV001",
+          "text": "Ta cũng không biết. Chỉ biết đã để mất thành, mất chỗ cho dân nương tựa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 402.03,
+          "end": 406.55,
+          "speaker": "NV003",
+          "text": "Sóng to quá, phụ vương. Con nghe như có tiếng trống ở sau lưng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 408.29,
+          "end": 417.96,
+          "speaker": "Ngọc Linh",
+          "text": "Trong truyền thuyết, biển là nơi câu chuyện khép lại. Lũy đất tan vào sóng là cách phim nói về một vương quốc không còn giữ được quyền tự chủ.",
+          "label": "narration"
         }
       ]
     },
@@ -324,17 +528,45 @@
       "lines": [
         {
           "start": 425,
-          "end": 445,
+          "end": 440.16,
           "speaker": "Ngọc Linh",
           "text": "Kim Quy xuất hiện trong phiên bản dân gian để nói về trách nhiệm giữ nước. Truyện đi đến một kết cục bi thảm. Bộ phim không tái hiện bạo lực, cũng không biến hình tượng ấy thành một lời phán xét đối với mọi phụ nữ.",
           "label": "narration"
         },
         {
+          "start": 442.66,
+          "end": 447.5,
+          "speaker": "NV006",
+          "text": "Nhà vua, thành đã mất. Hãy nhìn lại vì sao lòng tin đặt nhầm chỗ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 450,
-          "end": 455,
+          "end": 453.23,
           "speaker": "NV001",
           "text": "Ta là người phải chịu trách nhiệm về việc nước.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455.79,
+          "end": 461.59,
+          "speaker": "NV003",
+          "text": "Phụ vương, con chỉ tin người mình thương. Con không ngờ lòng tin ấy lại nặng đến thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 463.65,
+          "end": 465.59,
+          "speaker": "NV001",
+          "text": "Gió đã lặng rồi, con ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 467.64,
+          "end": 477.64,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, câu chuyện kết thúc tại đây trong nỗi đau của cả hai cha con. Phim khép rèm, để lại tiếng sóng thay cho điều không cần phải nhìn thấy.",
+          "label": "narration"
         }
       ]
     },
@@ -355,9 +587,30 @@
       "lines": [
         {
           "start": 485,
-          "end": 507,
+          "end": 502.1,
           "speaker": "Ngọc Linh",
           "text": "Với sự kết thúc của Âu Lạc, dấu tích Cổ Loa vẫn nằm lại trong đất. Ký ức dân gian bảo tồn nhiều ý nghĩa mà khảo cổ có thể đối chiếu từng phần. Phải phân biệt điều các hiện vật chứng minh với cách người xưa kể lại những biến cố lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 504.86,
+          "end": 512.6,
+          "speaker": "Ngọc Linh",
+          "text": "Hiện vật Đông Sơn ở Cổ Loa là một loại bằng chứng khác hẳn chuyện nỏ thần hay chuyện Mỵ Châu và Trọng Thủy.",
+          "label": "narration"
+        },
+        {
+          "start": 514.86,
+          "end": 527.76,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay cả mốc năm mất thành cũng không thể xác định chắc chắn chỉ từ những nguồn mà phim sử dụng. Những chi tiết như lẫy nỏ hay rùa thần cũng không được coi là bằng chứng của sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 530.02,
+          "end": 537.44,
+          "speaker": "Ngọc Linh",
+          "text": "Cổng thành vắng người trên hình nhắc rằng, dù kể theo cách nào, Âu Lạc đã không còn giữ được quyền tự chủ.",
           "label": "narration"
         }
       ]
@@ -379,9 +632,30 @@
       "lines": [
         {
           "start": 545,
-          "end": 571,
+          "end": 565.65,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện về Cổ Loa nhắc chúng ta suy nghĩ về niềm tin, bổn phận và trách nhiệm của người cầm quyền. Qua truyền thuyết, một thời đại được nhớ bằng nỗi tiếc thương. Trong những thế kỷ tiếp theo, nhiều thế hệ sẽ tìm lại quyền tự chủ. Một cuộc khởi nghĩa do hai chị em lãnh đạo sẽ mở ra trang mới.",
+          "label": "narration"
+        },
+        {
+          "start": 568.09,
+          "end": 575.51,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, giọt nước và hạt ngọc trai là cách người xưa gửi lại nỗi tiếc thương cho một mối tình dang dở.",
+          "label": "narration"
+        },
+        {
+          "start": 577.44,
+          "end": 587.76,
+          "speaker": "Ngọc Linh",
+          "text": "Những hình ảnh ấy thuộc về truyền thuyết, không phải sử liệu. Điều còn lại chắc chắn hơn là lũy đất Cổ Loa, nơi khảo cổ có thể đọc từng lớp đất.",
+          "label": "narration"
+        },
+        {
+          "start": 589.7,
+          "end": 597.76,
+          "speaker": "Ngọc Linh",
+          "text": "Như truyền thuyết nhắc nhở, giữ nước bắt đầu từ trách nhiệm với cộng đồng. Hẹn gặp lại các bạn ở trang sử tiếp theo.",
           "label": "narration"
         }
       ]

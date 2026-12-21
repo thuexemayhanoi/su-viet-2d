@@ -57,7 +57,41 @@
         "T01-12210218": 0.2744,
         "T02-12210218": 0.2781
       },
-      "collected": {}
+      "collected": {
+        "T02-12210218": {
+          "item": "T02",
+          "type": "succeeded",
+          "cost": 0.1673,
+          "out_tokens": 15639,
+          "in_tokens": 5329,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.599
+        },
+        "T01-12210218": {
+          "item": "T01",
+          "type": "succeeded",
+          "cost": 0.1316,
+          "out_tokens": 12202,
+          "in_tokens": 4678,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.587
+        },
+        "P01-12210218": {
+          "item": "P01",
+          "type": "succeeded",
+          "cost": 0.461,
+          "out_tokens": 42141,
+          "in_tokens": 14844,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.641
+        }
+      }
     }
   ]
 }
