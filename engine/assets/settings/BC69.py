@@ -131,43 +131,56 @@ def _ridge_table(seed, octaves):
     return tab
 
 
-def _ridge_pts(seed, octaves, W, off, base_y, amp_px, saddle=0.0):
+def _ridge_pts(seed, octaves, W, off, base_y, amp_px, saddle=0.0, saddle_xs=()):
     tab = _ridge_table(seed, octaves)
     pts = []
     x = -2 * STEP
     while x <= W + 2 * STEP:
         h = tab[int((x + off) // STEP) % NS]
         y = base_y - amp_px * h
-        if saddle:
-            d = (x - W * 0.5) / (W * 0.14)
-            y += saddle * math.exp(-d * d)           # hạ đỉnh giữa: đèo Tam Điệp
+        for sx in saddle_xs:                          # yên ngựa đèo Tam Điệp, neo theo toạ độ thế giới
+            d = (x - sx) / (W * 0.13)
+            y += saddle * math.exp(-d * d)
         pts.append((x, y))
         x += STEP
     return pts
 
 
-def _fill_ridge(ctx, pts, base_y, lit, shd, light):
-    """Nền bóng tối + các đoạn sườn quay về nguồn sáng được tô sáng (gom thành polygon liền)."""
-    _fillpoly(ctx, pts + [(pts[-1][0], base_y), (pts[0][0], base_y)], shd)
-    lx, ly = light
-    cur = []
-    for i in range(len(pts) - 1):
-        p, q = pts[i], pts[i + 1]
-        dx, dy = q[0] - p[0], q[1] - p[1]
-        n = (-dy, dx)
-        if n[1] > 0:
-            n = (-n[0], -n[1])                        # pháp tuyến hướng lên trên
-        ln = math.hypot(n[0], n[1]) or 1.0
-        dot = (n[0] * lx + n[1] * (-ly)) / ln
-        if dot > 0.12:
-            if not cur:
-                cur = [p]
-            cur.append(q)
-        elif cur:
-            _fillpoly(ctx, cur + [(cur[-1][0], base_y), (cur[0][0], base_y)], lit)
-            cur = []
-    if len(cur) > 1:
-        _fillpoly(ctx, cur + [(cur[-1][0], base_y), (cur[0][0], base_y)], lit)
+def _fill_ridge(ctx, pts, base_y, lit, shd, light, prom=12.0):
+    """Khối núi cắt giấy: nền chuyển sắc theo độ cao + mặt khuất nắng của từng đỉnh là một mảng xiên
+    (không còn dải dọc thẳng đứng)."""
+    top = min(p[1] for p in pts)
+    g = cairo.LinearGradient(0, top, 0, base_y)
+    g.add_color_stop_rgb(0.0, *lit)
+    g.add_color_stop_rgb(1.0, *_mix(lit, shd, 0.45))
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.line_to(pts[-1][0], base_y); ctx.line_to(pts[0][0], base_y); ctx.close_path()
+    ctx.set_source(g); ctx.fill()
+    d = 1 if light[0] < 0 else -1                     # phía khuất nắng
+    ys = [p[1] for p in pts]
+    n = len(pts)
+    i = 6
+    while i < n - 6:
+        if ys[i] <= min(ys[i - 6:i + 7]):
+            j = i
+            while 0 < j + d < n - 1 and ys[j + d] >= ys[j] - 0.3:
+                j += d
+            if ys[j] - ys[i] > prom:
+                seg = pts[i:j + 1] if d > 0 else pts[j:i + 1][::-1]
+                foot = (pts[i][0] + d * (base_y - ys[i]) * 0.20, base_y)
+                _fillpoly(ctx, seg + [foot], shd, 0.78)
+            i = max(i + 7, j + 1) if d > 0 else i + 7
+        else:
+            i += 1
+    # viền sáng mảnh trên sống núi
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.set_source_rgba(*_mix(lit, (1, 1, 1), 0.35), 0.45)
+    ctx.set_line_width(1.2)
+    ctx.stroke()
 
 
 def _mist(ctx, W, y0, y1, col, a):
@@ -225,24 +238,30 @@ def _far(ctx, W, H, off, t, P):
 
 
 def _stele(ctx, x, base, h, P, lx):
-    """Bia đá ven đèo: thân đá có đỉnh tròn, mặt sáng/tối theo nguồn sáng, khắc chữ bằng vạch tối."""
-    w = h * 0.22
+    """Bia đá ven đèo: thân đá đỉnh vòm trên bệ, một mặt sáng phía nguồn sáng, viền khắc trơn (không chữ)."""
+    w = h * 0.24
     _cast_shadow(ctx, x, base, h, lx, P, w * 0.5)
-    stone, lit = P["stone"], _shade(P["stone"], 1.25)
-    body = [(x - w / 2, base), (x - w / 2, base - h * 0.82), (x, base - h)]
-    body = [(x - w / 2, base), (x - w / 2, base - h * 0.8), (x - w * 0.3, base - h * 0.95),
-            (x + w * 0.3, base - h * 0.95), (x + w / 2, base - h * 0.8), (x + w / 2, base)]
-    _fillpoly(ctx, body, _shade(stone, 0.7))
-    side = [(x + w * 0.05, base), (x + w * 0.05, base - h * 0.9), (x + w / 2, base - h * 0.8), (x + w / 2, base)]
-    lit_on_right = lx < 0
-    _fillpoly(ctx, side if lit_on_right else [(p[0] - w * 0.9 if p[0] >= x else p[0] + w * 0.9 if False else p[0], p[1]) for p in side],
-              lit, 0.9 if lit_on_right else 0.0)
-    for k in range(4):
-        yy = base - h * (0.2 + 0.14 * k)
-        _fillpoly(ctx, [(x - w * 0.3, yy), (x + w * 0.3, yy), (x + w * 0.3, yy + 2), (x - w * 0.3, yy + 2)],
-                  _shade(stone, 0.45), 0.8)
-    _fillpoly(ctx, [(x - w * 0.6, base), (x + w * 0.6, base), (x + w * 0.6, base + 4), (x - w * 0.6, base + 4)],
-              _shade(stone, 0.6), 0.9)
+    stone = P["stone"]
+    _fillpoly(ctx, [(x - w * 0.72, base + 4), (x + w * 0.72, base + 4), (x + w * 0.62, base - h * 0.08),
+                    (x - w * 0.62, base - h * 0.08)], _shade(stone, 0.62))          # bệ
+    top = base - h
+
+    def body_path():
+        ctx.move_to(x - w / 2, base - h * 0.08)
+        ctx.line_to(x - w / 2, top + w * 0.5)
+        ctx.arc(x, top + w * 0.5, w / 2, math.pi, 2 * math.pi)
+        ctx.line_to(x + w / 2, base - h * 0.08)
+        ctx.close_path()
+    body_path()
+    ctx.set_source_rgb(*_shade(stone, 0.82)); ctx.fill_preserve()
+    ctx.set_source_rgba(0.06, 0.05, 0.05, 0.8); ctx.set_line_width(1.4); ctx.stroke()
+    ctx.save(); body_path(); ctx.clip()
+    sgn = -1 if lx < 0 else 1                       # mặt quay về nguồn sáng
+    ctx.rectangle(x + (sgn * w / 2 if sgn > 0 else -w / 2) - (w * 0.28 if sgn > 0 else 0), top - 2, w * 0.28, h + 4)
+    ctx.set_source_rgba(*_shade(stone, 1.3), 0.75); ctx.fill()
+    ctx.restore()
+    ctx.rectangle(x - w * 0.32, top + w * 0.55, w * 0.64, h * 0.70)        # khung khắc trơn
+    ctx.set_source_rgba(*_shade(stone, 0.45), 0.85); ctx.set_line_width(1.2); ctx.stroke()
 
 
 def _post(ctx, x, base, h, P, lx):
@@ -261,47 +280,85 @@ def _post(ctx, x, base, h, P, lx):
 
 
 def _mid(ctx, W, H, off, t, P):
-    base = 0.72 * H
-    pts = _ridge_pts(7, ((620, 1.0), (260, 0.5), (110, 0.2)), W, off, 0.56 * H, 0.30 * H, saddle=0.16 * H)
+    base = 0.73 * H
+    sxs = _wrap_xs(W * 0.5, off, W, int(W * 0.4))
+    pts = _ridge_pts(7, ((620, 1.0), (260, 0.5), (110, 0.2)), W, off, 0.55 * H, 0.30 * H,
+                     saddle=0.17 * H, saddle_xs=sxs)
     _fill_ridge(ctx, pts, base, P["mid_lit"], P["mid_shd"], P["light"])
-
-    valley = [(x, 0.70 * H + 5 * math.sin(x * 0.01 + off * 0.002)) for x in range(-20, W + 21, 20)]
+    yc = lambda x: H * (0.755 + 0.010 * math.sin((x + off) * 0.005))
+    hw = lambda x: H * 0.024 * (0.80 + 0.20 * math.cos((x + off) * 0.0037))
+    # đường đèo: từ bến sông ngoằn ngoèo lên yên ngựa đèo
+    road_col = P["road"]
+    for sx in sxs:
+        k = min(range(len(pts)), key=lambda i: abs(pts[i][0] - sx))
+        top_y = pts[k][1] + 3
+        ry0 = yc(sx - 30) - hw(sx - 30)
+        zz = [(sx - 30, ry0), (sx + 46, ry0 - (ry0 - top_y) * 0.22), (sx - 52, ry0 - (ry0 - top_y) * 0.45),
+              (sx + 34, ry0 - (ry0 - top_y) * 0.68), (sx - 18, ry0 - (ry0 - top_y) * 0.86), (sx, top_y)]
+        ctx.move_to(*zz[0])
+        for i in range(1, len(zz)):
+            p, q = zz[i - 1], zz[i]
+            ctx.curve_to(p[0] + (q[0] - p[0]) * 0.7, p[1], q[0] - (q[0] - p[0]) * 0.3, q[1], q[0], q[1])
+        ctx.set_line_cap(1); ctx.set_line_join(1)
+        ctx.set_source_rgba(*_shade(road_col, 0.45), 0.8); ctx.set_line_width(6.5); ctx.stroke_preserve()
+        ctx.set_source_rgba(*road_col, 0.95); ctx.set_line_width(4.0); ctx.stroke()
+        # lũy gỗ chắn ngang yên đèo (phòng tuyến Tam Điệp)
+        for i in range(-7, 8):
+            px = sx + i * 7
+            kk = min(range(len(pts)), key=lambda j: abs(pts[j][0] - px))
+            py = pts[kk][1] + 4
+            _fillpoly(ctx, [(px - 1.6, py + 2), (px + 1.6, py + 2), (px + 1.2, py - 9), (px, py - 11.5), (px - 1.2, py - 9)],
+                      P["wood"], 0.95)
+        _fillpoly(ctx, [(sx - 52, top_y - 4), (sx + 52, top_y - 4), (sx + 52, top_y - 2.4), (sx - 52, top_y - 2.4)],
+                  _shade(P["wood"], 0.7), 0.9)
+    valley = [(x, 0.715 * H + 4 * math.sin(x * 0.01 + off * 0.002)) for x in range(-20, W + 21, 20)]
     _fillpoly(ctx, valley + [(W + 20, H + 10), (-20, H + 10)], P["valley"])
-    for wx in _seeded("plot", 13, 14, lambda r: (r.random() * TILE, 0.73 + r.random() * 0.1, 40 + r.random() * 70)):
+    for wx in _seeded("plot", 13, 12, lambda r: (r.random() * TILE, 0.80 + r.random() * 0.07, 40 + r.random() * 70)):
         for x in _wrap_xs(wx[0], off, W, 120):
+            if abs(x - W * 0.5) < W * 0.18:
+                continue
             _fillpoly(ctx, [(x - wx[2] / 2, H * wx[1]), (x + wx[2] / 2, H * wx[1] - 3),
                             (x + wx[2] * 0.4, H * wx[1] + 4), (x - wx[2] * 0.6, H * wx[1] + 6)],
                       _shade(P["valley"], 1.25), 0.6)
-
-    for wx, h in _seeded("ftree", 21, 30, lambda r: (r.random() * TILE, 26 + r.random() * 34)):
+    for wx, h in _seeded("ftree", 21, 22, lambda r: (r.random() * TILE, 22 + r.random() * 30)):
         for x in _wrap_xs(wx, off, W, 80):
-            y = 0.675 * H + 6 * math.sin(wx * 0.03)
-            _ellipse(ctx, x, y - h * 0.5, h * 0.35, h * 0.5, P["tree"], 0.9)
-
-    yc = lambda x: H * (0.74 + 0.012 * math.sin((x + off) * 0.005))
-    hw = lambda x: H * 0.016 * (0.75 + 0.25 * math.cos((x + off) * 0.0037))
+            y = 0.715 * H + 4 * math.sin(wx * 0.03)
+            _ellipse(ctx, x, y - h * 0.45, h * 0.33, h * 0.45, P["tree"], 0.9)
+            _ellipse(ctx, x - 3 * P["light"][0] * 2, y - h * 0.62, h * 0.16, h * 0.14, P["tree_hi"], 0.5)
+    # sông Gián Khẩu: dòng rộng có bờ
     xs = range(-20, W + 21, 16)
     top = [(x, yc(x) - hw(x)) for x in xs]
     bot = [(x, yc(x) + hw(x)) for x in reversed(list(xs))]
+    _fillpoly(ctx, [(p[0], p[1] - 2.5) for p in top] + [(p[0], p[1] + 3) for p in bot], _shade(P["valley"], 0.7), 0.9)
     _fillpoly(ctx, top + bot, P["river"])
+    _fillpoly(ctx, top + [(p[0], p[1] + hw(p[0]) * 0.55) for p in reversed(top)], _mix(P["river"], (1, 1, 1), 0.18), 0.5)
     lx, ly = P["light"]
     sxm = W * (0.5 + 0.36 * lx)
-    _ellipse(ctx, sxm, H * 0.745, 70, 6, P["sun"], 0.12 + 0.12 * P["star"])
-    for fx, fy, ln in _seeded("glint", 5, 40, lambda r: (r.random() * TILE, r.random(), 8 + r.random() * 14)):
+    _ellipse(ctx, sxm, yc(sxm), 70, 5, P["sun"], 0.12 + 0.12 * P["star"])
+    for fx, fy, ln in _seeded("glint", 5, 30, lambda r: (r.random() * TILE, r.random(), 8 + r.random() * 14)):
         for x in _wrap_xs(fx, off, W, 20):
             a = 0.25 + 0.25 * math.sin(t * 3 + fx)
             y = yc(x) + (fy - 0.5) * hw(x) * 1.4
             ctx.set_source_rgba(1, 1, 1, a * (0.5 + 0.5 * P["star"]))
             ctx.set_line_width(1.4)
             ctx.move_to(x, y); ctx.line_to(x + ln, y); ctx.stroke()
-
-    idx = min(len(pts) - 1, int((W * 0.5 + 2 * STEP) / STEP))
-    cx, cy = pts[idx]
-    road = [(cx - 5, cy), (cx + 5, cy), (cx + W * 0.11, 0.93 * H), (cx - W * 0.11, 0.93 * H)]
-    _fillpoly(ctx, road, P["road"])
-    _fillpoly(ctx, [(cx + 2, cy + 2), (cx + 5, cy + 2), (cx + W * 0.11, 0.93 * H), (cx + W * 0.07, 0.93 * H)],
-              _shade(P["road"], 0.6), 0.5)
-    _mist(ctx, W, 0.60 * H + 6 * math.sin(t * 0.4), 0.76 * H, P["haze"], 0.28)
+    # bến đò hai bờ + con đò chờ, nối đường đèo xuống sông
+    for sx in sxs:
+        bx = sx - 30
+        y0 = yc(bx) - hw(bx)
+        _fillpoly(ctx, [(bx - 14, y0 - 1), (bx + 12, y0 - 1), (bx + 10, y0 + 4), (bx - 12, y0 + 4)], P["wood"], 0.95)
+        y1 = yc(bx - 26) + hw(bx - 26)
+        _fillpoly(ctx, [(bx - 42, y1 - 3), (bx - 14, y1 - 3), (bx - 16, y1 + 2), (bx - 40, y1 + 2)], P["wood"], 0.95)
+        by = yc(bx + 30) + 1 + 1.2 * math.sin(t * 1.5)
+        ctx.move_to(bx + 14, by - 3); ctx.curve_to(bx + 22, by + 4, bx + 44, by + 4, bx + 52, by - 3)
+        ctx.line_to(bx + 46, by - 1); ctx.line_to(bx + 20, by - 1); ctx.close_path()
+        ctx.set_source_rgb(*_shade(P["wood"], 0.85)); ctx.fill()
+        _fillpoly(ctx, [(bx + 26, by - 2), (bx + 40, by - 2), (bx + 38, by - 7), (bx + 28, by - 7)],
+                  _shade(P["road"], 0.7), 0.9)
+        ctx.move_to(bx - 28, y1 + 2); ctx.curve_to(bx - 60, y1 + 30, bx - 140, H * 0.86, bx - 230, H * 0.93)
+        ctx.set_source_rgba(*_shade(road_col, 0.45), 0.7); ctx.set_line_width(8); ctx.stroke_preserve()
+        ctx.set_source_rgba(*road_col, 0.85); ctx.set_line_width(5); ctx.stroke()
+    _mist(ctx, W, 0.60 * H + 6 * math.sin(t * 0.4), 0.74 * H, P["haze"], 0.22)
 
 
 def _tree(ctx, x, base, h, P, lx):
