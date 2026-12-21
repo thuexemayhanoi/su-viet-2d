@@ -501,6 +501,25 @@ def paper_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+def basket_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """film_props.BASKETHAND_VERSION khi đoạn [t0, t1] có khung chèn giỏ mà nhịp có việc tay (buộc, nối, trao…):
+    bàn tay vào khung kiểm nút buộc, chữ 'buộc' vẽ nút buộc quai (21/12, báo cáo P19). film_build cộng vào băm."""
+    from .film_props import BASKETHAND_VERSION, basket_hand
+    if not BASKETHAND_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    for s in r.shots:
+        if s.mode == "insert" and s.prop == "basket" and s.t1 > lo and s.t0 < hi \
+                and (basket_hand(s.beat_text) or "buộc" in (s.beat_text or "").lower()):
+            return BASKETHAND_VERSION
+    return None
+
+
 MOON_VERSION = "moon-1"
 
 
@@ -2786,7 +2805,7 @@ class SceneRenderer:
             cy = H * 0.60
         if s.prop in ("water", "stakes", "reeds"):
             cy = H * 0.58
-        draw_prop(ctx, s.prop, W, H, t, self.light, cx=cx, cy=cy, scale=sc, stage=st, text=s.beat_text)
+        draw_prop(ctx, s.prop, W, H, t, self.light, cx=cx, cy=cy, scale=sc, stage=st, text=s.beat_text, u=u)
 
     def _insert_surface(self, ctx, drift, prop=None):
         """mặt phẳng đặt đạo cụ: sàn gỗ (nội cảnh), chiếu cói (giấy tờ ngoài trời), bờ đất ẩm (sông), đất nện."""

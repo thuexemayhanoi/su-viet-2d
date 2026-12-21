@@ -959,6 +959,9 @@ def task_hash(task, rver, names=None):
     paper = paper_version(task)
     if paper:           # tờ/mảnh giấy rời vẽ thành tờ giấy dó (không còn cuốn sổ): chỉ đoạn có khung chèn đó dựng lại
         obj["paper"] = paper
+    basket = basket_version(task)
+    if basket:          # khung chèn giỏ có việc tay: bàn tay kiểm nút buộc quai; chỉ đoạn có khung chèn đó dựng lại
+        obj["basket"] = basket
     moon = moon_version(task)
     if moon:            # đêm ngoài trời không đèn nâng phơi sáng: chỉ các cảnh đó dựng lại
         obj["moon"] = moon
@@ -1072,6 +1075,17 @@ def paper_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.paper_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def basket_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "basket_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.basket_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def moon_version(task):

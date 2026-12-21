@@ -119,6 +119,8 @@ def _dc_kwargs(name, text):
     if name == "net":
         return {"form": "phoi"}
     if name == "basket":
+        if BASKETHAND_VERSION:
+            return {"quai_moi": "quai mới" in s or bool(re.search(r"(?<!\w)(?:nối|buộc)(?!\w)", s))}
         return {"quai_moi": "quai mới" in s or "nối" in s}
     if name == "furniture":
         form = ("an_thu" if "án thư" in s else "sap" if "sập" in s else "ghe" if "ghế" in s else "ban")
@@ -138,6 +140,57 @@ def _dc_kwargs(name, text):
 
 _EXT = {}
 
+# khung chèn giỏ trơ (21/12, báo cáo P19 ~44:00 "Cận chiếc giỏ, dây buộc còn nguyên"): nhịp có việc tay
+# (buộc, nối, xách, trao, cầm…) thì một bàn tay vào khung kiểm nút buộc quai rồi rút ra; "buộc" vẽ nút buộc.
+BASKETHAND_VERSION = "baskethand-1"
+_HAND_RE = re.compile(r"(?<!\w)(?:buộc|nối|xách|trao|cầm|sửa|đặt|gánh|đưa|giữ)(?!\w)")
+
+
+def basket_hand(text):
+    return bool(BASKETHAND_VERSION) and bool(_HAND_RE.search(unicodedata.normalize("NFC", (text or "").lower())))
+
+
+def _hand(ctx, tx, ty, u, phase=0.0):
+    """bàn tay người dân (da nâu, tay áo vải nâu) vươn từ dưới phải tới điểm (tx, ty) ở đơn vị tài sản
+    (100 = 1,8 m), giữ và giật nhẹ, rồi rút ra; u là tiến độ khung chèn 0..1."""
+    def ease(x):
+        x = max(0.0, min(1.0, x))
+        return x * x * (3 - 2 * x)
+    reach = ease((u - 0.18) / 0.22) * (1 - ease((u - 0.70) / 0.20))
+    if reach <= 0.001:
+        return
+    tug = 0.7 * math.sin(max(0.0, u - 0.42) * 18.0) if 0.42 < u < 0.68 else 0.0
+    # cổ tay tới gần nút buộc, cẳng tay chạy ra mép phải dưới khung
+    wx, wy = tx + 4.2 + 30 * (1 - reach), ty + 3.0 + 26 * (1 - reach) + tug * 0.4
+    ex, ey = wx + 110, wy + 92          # cẳng tay chạy hẳn ra ngoài mép khung
+    skin, sleeve = (0.78, 0.56, 0.36), (0.40, 0.28, 0.20)
+    ang = math.atan2(ty - wy, tx - wx)
+    ctx.save()
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    # tay áo
+    ctx.move_to(ex, ey); ctx.line_to(wx + 2.2 * math.cos(ang + math.pi), wy + 2.2 * math.sin(ang + math.pi))
+    ctx.set_line_width(7.6); ctx.set_source_rgb(*OUTLINE); ctx.stroke_preserve()
+    ctx.set_line_width(6.8); ctx.set_source_rgb(*sleeve); ctx.stroke()
+    # mép cổ tay áo
+    ca, sa = math.cos(ang), math.sin(ang)
+    cx0, cy0 = wx - 2.6 * ca, wy - 2.6 * sa
+    ctx.move_to(cx0 - 3.4 * sa, cy0 + 3.4 * ca); ctx.line_to(cx0 + 3.4 * sa, cy0 - 3.4 * ca)
+    ctx.set_line_width(0.9); ctx.set_source_rgba(*OUTLINE, 0.8); ctx.stroke()
+    # bàn tay: lòng bàn tay + bốn ngón cong ôm dây + ngón cái
+    ctx.translate(wx, wy); ctx.rotate(ang); ctx.scale(1.35, 1.35)
+    ctx.save(); ctx.translate(2.4, 0); ctx.scale(2.9, 2.1); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
+    ctx.set_source_rgb(*skin); ctx.fill_preserve()
+    ctx.set_line_width(0.45); ctx.set_source_rgb(*OUTLINE); ctx.stroke()
+    for i, off in enumerate((-1.5, -0.5, 0.5, 1.5)):
+        ctx.move_to(4.6, off * 1.05)
+        ctx.curve_to(6.4, off * 1.1 - 0.4, 7.2, off * 0.9 + 0.6, 6.6, off * 0.7 + 1.4)
+        ctx.set_line_width(1.35); ctx.set_source_rgb(*OUTLINE); ctx.stroke_preserve()
+        ctx.set_line_width(0.95); ctx.set_source_rgb(*skin); ctx.stroke()
+    ctx.move_to(2.8, -1.8); ctx.curve_to(4.0, -3.4, 5.4, -3.2, 5.8, -2.4)
+    ctx.set_line_width(1.45); ctx.set_source_rgb(*OUTLINE); ctx.stroke_preserve()
+    ctx.set_line_width(1.0); ctx.set_source_rgb(*skin); ctx.stroke()
+    ctx.restore()
+
 
 def _dc_extents(mod, iid, kw):
     """khung mực (x0, y0, x1, y1) của đạo cụ ở đơn vị tài sản; đệm theo mtime của module."""
@@ -151,7 +204,7 @@ def _dc_extents(mod, iid, kw):
     return _EXT[key]
 
 
-def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text):
+def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text, u=None):
     """vẽ tài sản DC vừa khung cận: rộng ≤ 46% khung, cao ≤ 44% khung, đáy đặt ở cy + 10% H."""
     iid = DC_MAP.get(name)
     if not iid:
@@ -172,6 +225,8 @@ def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text):
     ctx.scale(k, k)
     ph = (t * 0.35) % 1.0
     mod.draw(ctx, None, "idle", ph, **kw)
+    if name == "basket" and u is not None and basket_hand(text):
+        _hand(ctx, 9.6, -25.2, u)
     # không khí của cảnh phủ nhẹ lên màu đạo cụ (cùng cách nướng sáng nhân vật)
     ctx.identity_matrix()
     ctx.set_operator(cairo.OPERATOR_ATOP)
@@ -244,11 +299,11 @@ def _stroke(ctx, lw, a=1.0):
     ctx.set_line_width(lw); ctx.set_source_rgba(*OUTLINE, a); ctx.stroke()
 
 
-def draw_prop(ctx, name, W, H, t, light, cx=None, cy=None, scale=1.0, stage=None, text=None):
+def draw_prop(ctx, name, W, H, t, light, cx=None, cy=None, scale=1.0, stage=None, text=None, u=None):
     cx = W * 0.5 if cx is None else cx
     cy = H * 0.6 if cy is None else cy
     try:
-        if _draw_dc(ctx, name, W, H, t, light, cx, cy, scale, text):
+        if _draw_dc(ctx, name, W, H, t, light, cx, cy, scale, text, u):
             return
     except Exception:  # noqa: BLE001 — tài sản do tác nhân khác viết; lỗi thì vẽ thủ tục
         pass
