@@ -8,6 +8,7 @@ bởi tools/claude_build_assets.py). Tệp này thêm mức chặn cho từng l�
     python tools/api_budget.py build -- --type characters --ids NV053,NV054
                                                           # gọi claude_build_assets.py qua đầu mối này
     python tools/api_budget.py densify-submit -- --pending   # gửi lô làm dày kịch bản (claude_densify.py)
+    python tools/api_budget.py ost-submit -- --all           # gửi lô chữ trên màn hình (claude_ost.py)
 
 Lệnh build tự đặt --budget = mốc + mức dừng − đệm một lượt gọi xấu nhất, và --workers 1
 để không có hai lượt gọi chạy song song vượt mức. Hết hạn mức thì từ chối gọi, thoát mã 3.
@@ -33,12 +34,15 @@ def turn():
 
 
 def reserved():
-    """tiền giữ chỗ của các lô làm dày đã gửi mà chưa thu kết quả (chưa vào sổ)."""
-    p = os.path.join(ROOT, "bible", "api_densify_state.json")
-    if not os.path.exists(p):
-        return 0.0
-    st = json.load(open(p, encoding="utf-8"))
-    return round(sum(v for b in st["batches"] for cid, v in b["reserve"].items() if cid not in b["collected"]), 4)
+    """tiền giữ chỗ của các lô (làm dày, chữ trên màn hình) đã gửi mà chưa thu kết quả (chưa vào sổ)."""
+    tot = 0.0
+    for name in ("api_densify_state.json", "api_ost_state.json"):
+        p = os.path.join(ROOT, "bible", name)
+        if not os.path.exists(p):
+            continue
+        st = json.load(open(p, encoding="utf-8"))
+        tot += sum(v for b in st["batches"] for cid, v in b["reserve"].items() if cid not in b["collected"])
+    return round(tot, 4)
 
 
 def status():
@@ -63,6 +67,8 @@ def main():
     b.add_argument("rest", nargs=argparse.REMAINDER)
     dz = sub.add_parser("densify-submit")
     dz.add_argument("rest", nargs=argparse.REMAINDER)
+    oz = sub.add_parser("ost-submit")
+    oz.add_argument("rest", nargs=argparse.REMAINDER)
     a = ap.parse_args()
 
     if a.cmd == "start":
@@ -75,6 +81,27 @@ def main():
         print(json.dumps(status(), ensure_ascii=False))
     elif a.cmd == "status":
         print(json.dumps(status(), ensure_ascii=False))
+    elif a.cmd == "ost-submit":
+        st = status()
+        rest = [x for x in a.rest if x != "--"]
+        if any(x.startswith("--budget") for x in rest):
+            sys.exit("Không tự đặt --budget-left: đầu mối này đặt thay")
+        left = round(st["baseline_usd"] + st["stop_usd"] - st["ledger_usd"] - st["reserved_pending"], 4)
+        if left <= 0.5:
+            print(json.dumps(st, ensure_ascii=False))
+            print("Hết hạn mức của lượt: không gọi API.", file=sys.stderr)
+            sys.exit(3)
+        # claude_ost tự trừ phần giữ chỗ của chính nó; cộng lại để không trừ hai lần
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("claude_ost", os.path.join(ROOT, "tools", "claude_ost.py"))
+        co = importlib.util.module_from_spec(spec); spec.loader.exec_module(co)
+        left = round(left + co.pending_reserve(), 4)
+        cmd = [sys.executable, os.path.join(ROOT, "tools", "claude_ost.py"), "submit", *rest,
+               "--budget-left", str(left), "--via-gate"]
+        print("gọi:", " ".join(cmd), file=sys.stderr)
+        rc = subprocess.call(cmd, cwd=ROOT)
+        print(json.dumps(status(), ensure_ascii=False))
+        sys.exit(rc)
     elif a.cmd == "densify-submit":
         st = status()
         rest = [x for x in a.rest if x != "--"]
