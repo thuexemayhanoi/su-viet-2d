@@ -242,11 +242,13 @@ class CastRuleTests(unittest.TestCase):
     def test_fictional_roles_from_cast_role(self):
         plan, sp, ls = _scene("P48", "P48-S02")
         r = film_scene.SceneRenderer(plan, sp, ls, RES[0], RES[1], 12)
-        roles = {a.id: a for a in r.actors.values() if a.asset_id == "QC01"}
+        roles = {a.id: a for a in r.actors.values() if a.role == "vai hư cấu"}
         self.assertIn("BAC_HA_CON", roles)
         self.assertIn("BAC_HA_CHA", roles)
-        self.assertLess(roles["BAC_HA_CON"].height, 1.0)
-        self.assertTrue(roles["BAC_HA_CHA"].look.get("elder"))
+        # vai có tài sản riêng engine/assets/characters/<cast_role>.py thì dựng bằng tài sản đó
+        self.assertEqual(roles["BAC_HA_CON"].asset_id, "BAC_HA_CON")
+        self.assertEqual(roles["BAC_HA_CHA"].asset_id, "BAC_HA_CHA")
+        self.assertLess(roles["BAC_HA_CON"].height, roles["BAC_HA_CHA"].height)
         spk = {c.speaker for c in r.cues}
         self.assertFalse({"Quân lính"} & spk, "lời 'Quân lính' phải gán cho vai cụ thể")
 
