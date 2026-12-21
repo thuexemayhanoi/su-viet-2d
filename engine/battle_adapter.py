@@ -560,6 +560,8 @@ def build_layout(ana, base, preset):
             x = x_set + (i - (n - 1) / 2) * spacing
             face = (1 if x <= x_set else -1) if n > 1 else (1 if n % 2 == 0 else -1)
             kit = _data("characters").get(nv, {}).get("kit") or kit_a
+            if kit not in _data("kits"):        # vai không mang trang phục quân (vd. Kim Quy, kit "-")
+                kit = CIVIL_KIT
             z = z_set + (0.35 if i % 2 else 0.0)
             groups.append(dict(id=f"cast_{nv}", team="A", kit=kit, unit=nv, count=1, rows=1,
                                area=[_r(x), _r(x), _r(z), _r(z)], facing=face, jitter=0))

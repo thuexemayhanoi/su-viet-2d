@@ -88,64 +88,64 @@
       "audio_direction": "Gió thổi cỏ, ba nốt sáo mộc, không nhạc lúc MC chuyển lớp kể",
       "lines": [
         {
-          "start": 3.7,
-          "end": 10.8,
+          "start": 3.75,
+          "end": 11,
           "speaker": "Ngọc Linh",
           "text": "Bình minh trên Cổ Loa. Sương còn nằm thấp trên những vòng thành đất, gió lướt qua cỏ, mọi thứ lặng yên.",
           "label": "narration"
         },
         {
           "start": 14,
-          "end": 34.32,
+          "end": 34.5,
           "speaker": "Ngọc Linh",
           "text": "Có những nơi lịch sử hiện ra trước mắt chúng ta không phải bằng một pho sách, mà bằng đất. Một bờ thành cao, những lớp đất chồng lên nhau, những mảnh vật dụng còn sót sau hàng thế kỷ. Ở Cổ Loa, những dấu tích ấy mở ra một câu chuyện về một trung tâm cư trú và quyền lực thời cổ.",
           "label": "narration"
         },
         {
-          "start": 36.32,
-          "end": 45.03,
+          "start": 36.5,
+          "end": 45.25,
           "speaker": "Ngọc Linh",
           "text": "Nhìn gần hơn, trên màn hình là những lớp gốm và mũi tên đồng được vẽ tượng trưng, không sao chép một hiện vật cụ thể nào.",
           "label": "narration"
         },
         {
-          "start": 46.52,
-          "end": 52.0,
+          "start": 46.75,
+          "end": 52.25,
           "speaker": "Ngọc Linh",
           "text": "Khảo cổ học đọc thành đất và hiện vật, nhưng không kể lại từng cuộc giao tranh.",
           "label": "narration"
         },
         {
           "start": 54,
-          "end": 72.39,
+          "end": 72.5,
           "speaker": "Ngọc Linh",
           "text": "Và cũng ở Cổ Loa, người ta kể về một vị vua, một chiếc nỏ kỳ lạ và một người con gái đứng giữa tình yêu với trách nhiệm. Câu chuyện ấy không phải toàn bộ điều khoa học có thể chứng minh. Nhưng nó thuộc về ký ức văn hóa đã sống qua nhiều thế hệ.",
           "label": "narration"
         },
         {
-          "start": 74.03,
-          "end": 78.54,
+          "start": 74.25,
+          "end": 78.75,
           "speaker": "Ngọc Linh",
           "text": "Cổ Loa gắn với thời cuối Đông Sơn, khi Âu Lạc dần hình thành.",
           "label": "narration"
         },
         {
-          "start": 79.68,
-          "end": 89.36,
+          "start": 79.75,
+          "end": 89.5,
           "speaker": "Ngọc Linh",
           "text": "Hình ảnh đất cổ đang hòa dần thành một tòa thành cách điệu thời Âu Lạc. Đó là cách vẽ để hình dung, không phải bản phục dựng chính xác.",
           "label": "narration"
         },
         {
           "start": 91,
-          "end": 102.61,
+          "end": 102.75,
           "speaker": "Ngọc Linh",
           "text": "Hôm nay, Ngọc Linh mời các bạn bước vào hai lớp của câu chuyện: một lớp là dấu tích lịch sử, một lớp là truyền thuyết. Chúng sẽ đi bên nhau, nhưng không thay thế nhau.",
           "label": "narration"
         },
         {
-          "start": 105.92,
-          "end": 116.89,
+          "start": 106,
+          "end": 117,
           "speaker": "Ngọc Linh",
           "text": "Mỗi khi phim chuyển sang lớp truyền thuyết, màn hình sẽ hiện nhãn rõ ràng. Còn lúc này, hãy cùng lùi về quá khứ, khi những người đắp đất đang ngày ngày dựng thành.",
           "label": "narration"
@@ -198,42 +198,42 @@
       "audio_direction": "Tiếng đất, giỏ tre, chim, nhạc mộc rất nhỏ",
       "lines": [
         {
-          "start": 122.67,
+          "start": 122.75,
           "end": 125.25,
           "speaker": "NV007",
           "text": "Đi chậm thôi, giỏ đầy thì đừng chạy!",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 126.92,
-          "end": 129.83,
+          "start": 127,
+          "end": 130,
           "speaker": "NV002",
           "text": "Ông xem, đoạn đắp hôm qua đã lún xuống.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 132,
-          "end": 138.13,
+          "end": 138.25,
           "speaker": "NV007",
           "text": "Đất ngày qua còn ẩm. Đêm mưa, sáng nhìn lại cứ ngỡ cả công việc hôm trước trôi mất.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 139.79,
-          "end": 143.34,
+          "start": 140,
+          "end": 143.5,
           "speaker": "NV007",
           "text": "Người làng than mệt, mà mùa cấy cũng sắp đến rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 145,
-          "end": 151.45,
+          "end": 151.5,
           "speaker": "NV002",
           "text": "Đắp thành là việc lâu dài. Đất phải qua nhiều mùa khô mưa. Người cũng phải có sức mà làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 152.95,
+          "start": 153,
           "end": 156.5,
           "speaker": "NV007",
           "text": "Vua đến kìa. Mọi người tạm đặt giỏ xuống nghỉ tay.",
@@ -241,70 +241,70 @@
         },
         {
           "start": 158,
-          "end": 160.9,
+          "end": 161,
           "speaker": "NV001",
           "text": "Hai ông đang bàn việc thành hay việc người?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 162.18,
-          "end": 165.72,
+          "start": 162.25,
+          "end": 165.75,
           "speaker": "NV002",
           "text": "Thưa vua, chúng thần đang bàn chuyện đất với sức người.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 167,
-          "end": 169.58,
+          "end": 169.75,
           "speaker": "NV007",
           "text": "Thưa vua, hai việc ấy khó tách nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 171.02,
-          "end": 174.56,
+          "start": 171.25,
+          "end": 174.75,
           "speaker": "NV007",
           "text": "Đất khô thì chắc, nhưng người đắp thì đã mỏi lưng.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 176,
-          "end": 188.9,
+          "end": 189,
           "speaker": "NV001",
           "text": "Ta muốn thành đứng được qua nhiều năm. Nhưng người làm thành cũng phải còn sức về cày ruộng. Nếu vì dựng thành mà làng mạc kiệt sức, thì thành có cao cũng chẳng còn ai được hưởng yên bình.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 190.85,
-          "end": 195.05,
+          "start": 191,
+          "end": 195.25,
           "speaker": "NV001",
           "text": "Hãy cho người làng thay phiên, nhà nào cũng còn người giữ ruộng.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 197,
-          "end": 204.42,
+          "end": 204.5,
           "speaker": "NV002",
           "text": "Thần sẽ nhớ. Những việc cần làm phải được cân nhắc, không cứ nhìn thành cao bao nhiêu mà coi việc đã xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 205.77,
-          "end": 209.65,
+          "start": 206,
+          "end": 209.75,
           "speaker": "NV007",
           "text": "Nghỉ tay uống bát nước đã, chiều ta đắp tiếp đoạn này.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 211,
-          "end": 223.58,
+          "end": 223.75,
           "speaker": "Ngọc Linh",
           "text": "Đoạn đối thoại là sáng tác để hình dung thời dựng nước. Khảo cổ Cổ Loa giúp hiểu thành đất là công trình có quy mô lớn, nhưng không cho biết nguyên văn mệnh lệnh của người xây dựng.",
           "label": "narration"
         },
         {
-          "start": 226.24,
-          "end": 237.54,
+          "start": 226.25,
+          "end": 237.75,
           "speaker": "Ngọc Linh",
           "text": "Bóng thành đổ dài trên đồng ruộng. Một công trình đất lớn như thế hẳn cần sức của rất nhiều người, và gắn với một trung tâm cư trú và quyền lực đang hình thành.",
           "label": "narration"
@@ -357,99 +357,99 @@
       "audio_direction": "Mưa nhỏ, đàn mộc thưa, âm huyền ảo riêng cho lớp truyện",
       "lines": [
         {
-          "start": 242.86,
-          "end": 249.64,
+          "start": 243,
+          "end": 249.75,
           "speaker": "Ngọc Linh",
           "text": "Từ đây, chúng ta bước sang lớp truyền thuyết. Nhãn trên màn hình nhắc rằng đây là chuyện người xưa kể.",
           "label": "narration"
         },
         {
           "start": 252,
-          "end": 265.55,
+          "end": 265.75,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuyết, nhà vua nhiều lần xây thành mà công việc không thuận lợi. Một nhân vật kỳ ảo xuất hiện: Rùa vàng Kim Quy. Người xưa gửi vào hình tượng ấy ước mong được giúp sức trong công việc lớn.",
           "label": "narration"
         },
         {
-          "start": 267.52,
-          "end": 272.03,
+          "start": 267.75,
+          "end": 272.25,
           "speaker": "NV001",
           "text": "Lại mưa. Mưa thế này, sáng mai bờ thành phía ngoài lại sụt mất.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 274,
-          "end": 279.16,
+          "end": 279.25,
           "speaker": "NV001",
           "text": "Thành dựng mãi còn đổ. Ta đã dốc công mà vẫn chưa biết điều gì thiếu.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 280.81,
-          "end": 284.35,
+          "start": 281,
+          "end": 284.5,
           "speaker": "NV001",
           "text": "Ai đó? Tiếng nói từ đâu giữa trời mưa thế này?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 286,
-          "end": 294.71,
+          "end": 294.75,
           "speaker": "NV006",
           "text": "Nhà vua nhìn thành mà quên hỏi lòng người sao? Thành là đất. Điều giữ cho tường thành bền còn có sức người và sự hiểu biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 296.58,
-          "end": 300.13,
+          "start": 296.75,
+          "end": 300.25,
           "speaker": "NV006",
           "text": "Thần kỳ chỉ giúp được người đã tự mình gắng sức.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 302,
-          "end": 306.84,
+          "end": 307,
           "speaker": "NV001",
           "text": "Nếu vậy, ta không thể chỉ mong một phép thần kỳ làm thay mọi việc.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 308.47,
-          "end": 311.37,
+          "start": 308.5,
+          "end": 311.5,
           "speaker": "NV001",
           "text": "Ta sẽ cùng dân đắp lại, từng lớp một.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 313,
-          "end": 324.29,
+          "end": 324.5,
           "speaker": "NV006",
           "text": "Nhà vua hãy nhớ điều ấy khi thành đã đứng vững. Đôi khi việc khó nhất không phải xây một bức tường mà là giữ được sự sáng suốt khi mọi việc đang thuận lợi.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 326.05,
-          "end": 330.24,
+          "start": 326.25,
+          "end": 330.5,
           "speaker": "NV001",
           "text": "Chén nước rung lên. Ta nghe rồi, ta sẽ ghi nhớ lời ngài.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 332,
-          "end": 338.77,
+          "end": 339,
           "speaker": "Ngọc Linh",
           "text": "Những lời Kim Quy ở đây thuộc phần sáng tác truyền thuyết, không phải lời chép từ một văn bản cổ.",
           "label": "narration"
         },
         {
-          "start": 341.67,
-          "end": 346.51,
+          "start": 341.75,
+          "end": 346.75,
           "speaker": "Ngọc Linh",
           "text": "Tương truyền, sau lần gặp gỡ ấy, công việc đắp thành mới dần thuận lợi.",
           "label": "narration"
         },
         {
-          "start": 348.91,
-          "end": 357.3,
+          "start": 349,
+          "end": 357.5,
           "speaker": "Ngọc Linh",
           "text": "Hình rùa trên màn hình hòa dần thành họa tiết, như cách truyền thuyết ấy đã đi vào ký ức văn hóa của nhiều thế hệ.",
           "label": "narration"
@@ -502,120 +502,120 @@
       "audio_direction": "Tiếng gỗ chạm nhẹ, nhạc dây mộc",
       "lines": [
         {
-          "start": 363.02,
-          "end": 369.48,
+          "start": 363.25,
+          "end": 369.5,
           "speaker": "NV001",
           "text": "Cao Lỗ, ông lại thức trắng bên đống gỗ và đồng này sao? Thành đã đứng, ông nên nghỉ ngơi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 372,
-          "end": 381.35,
+          "end": 381.5,
           "speaker": "NV002",
           "text": "Thưa vua, việc bảo vệ thành không thể chỉ trông vào sự may mắn. Người làm việc này phải học, phải biết giới hạn của đồ vật mình có.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 383.08,
-          "end": 387.27,
+          "start": 383.25,
+          "end": 387.5,
           "speaker": "NV002",
           "text": "Thần xin vua xem thử vật này. Nó còn phải sửa nhiều lần.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 389,
-          "end": 393.84,
+          "end": 394,
           "speaker": "NV001",
           "text": "Người đời sẽ nói có thứ vũ khí tốt thì thành sẽ không thể mất.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 395.15,
-          "end": 398.69,
+          "start": 395.25,
+          "end": 398.75,
           "speaker": "NV001",
           "text": "Có vật này, giặc nào dám nhòm ngó thành ta nữa?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 400,
-          "end": 408.39,
+          "end": 408.5,
           "speaker": "NV002",
           "text": "Thần không muốn vua tin lời ấy. Dù đồ vật tốt đến đâu cũng còn phụ thuộc người giữ nó và công việc của cả nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 409.92,
-          "end": 413.47,
+          "start": 410,
+          "end": 413.5,
           "speaker": "NV001",
           "text": "Mỵ Châu, con đứng ngoài cửa bao lâu rồi? Vào đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 415,
-          "end": 419.84,
+          "end": 420,
           "speaker": "NV003",
           "text": "Thưa cha, con nghe nói chú Cao Lỗ suốt ngày làm việc chẳng chịu nghỉ.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 421.31,
-          "end": 424.53,
+          "start": 421.5,
+          "end": 424.75,
           "speaker": "NV003",
           "text": "Chú nhớ ăn cơm cho đúng bữa, kẻo lại ốm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 426,
-          "end": 432.13,
+          "end": 432.25,
           "speaker": "NV002",
           "text": "Công chúa, sống giữa thành tốt, có người biết chăm lo cho thành, đó đã là điều đáng quý.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 433.47,
-          "end": 437.66,
+          "start": 433.5,
+          "end": 437.75,
           "speaker": "NV001",
           "text": "Con thấy đấy, những thứ này làm ra để giữ nhà, giữ làng.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 439,
-          "end": 444.81,
+          "end": 445,
           "speaker": "NV003",
           "text": "Vậy con mong mọi người không phải dùng đến những thứ làm ra chỉ để bảo vệ mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 446.13,
-          "end": 449.68,
+          "start": 446.25,
+          "end": 449.75,
           "speaker": "NV002",
           "text": "Công chúa nói phải, mong là chẳng bao giờ phải dùng.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 451,
-          "end": 452.29,
+          "end": 452.5,
           "speaker": "NV001",
           "text": "Cha cũng mong vậy.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 453.69,
-          "end": 456.6,
+          "start": 453.75,
+          "end": 456.75,
           "speaker": "NV003",
           "text": "Cha ơi, ra sân với con một lát nhé.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 458,
-          "end": 466.39,
+          "end": 466.5,
           "speaker": "Ngọc Linh",
           "text": "Những dấu tích đồ đồng và thành Cổ Loa là đối tượng khảo cổ; câu chuyện Cao Lỗ và nỏ thần đã đi vào truyền thuyết.",
           "label": "narration"
         },
         {
-          "start": 469.26,
-          "end": 477.33,
+          "start": 469.5,
+          "end": 477.5,
           "speaker": "Ngọc Linh",
           "text": "Ngoài sân, người lao động vẫn tiếp tục công việc thường ngày. Đồ đồng và thành lũy lớn đều cần bàn tay của nhiều người.",
           "label": "narration"
@@ -668,28 +668,28 @@
       "audio_direction": "Sáo nền, tiếng gió, không âm giao tranh",
       "lines": [
         {
-          "start": 484.19,
-          "end": 490.31,
+          "start": 484.25,
+          "end": 490.5,
           "speaker": "Ngọc Linh",
           "text": "Giờ hãy rời lớp chuyện kể, trở lại với những gì đất và hiện vật có thể cho biết.",
           "label": "narration"
         },
         {
           "start": 494,
-          "end": 514.65,
+          "end": 514.75,
           "speaker": "Ngọc Linh",
           "text": "Trong các nghiên cứu về Cổ Loa, người ta tìm hiểu cấu trúc thành, các lớp đất và đồ vật để hiểu công trình được xây dựng qua những thời kỳ nào. Cổ Loa không chỉ là một địa danh của câu chuyện nỏ thần. Nó là một dấu tích rất quan trọng đối với việc tìm hiểu xã hội cuối thời Đông Sơn.",
           "label": "narration"
         },
         {
-          "start": 517.4,
-          "end": 522.23,
+          "start": 517.5,
+          "end": 522.25,
           "speaker": "Ngọc Linh",
           "text": "Trên màn hình là những nhóm dấu tích: thành đất, vật dụng và đồ đồng.",
           "label": "narration"
         },
         {
-          "start": 524.48,
+          "start": 524.5,
           "end": 531.25,
           "speaker": "Ngọc Linh",
           "text": "Các công bố của Bảo tàng Lịch sử quốc gia về Cổ Loa dựa trên chính những loại dấu tích ấy.",
@@ -697,42 +697,42 @@
         },
         {
           "start": 534,
-          "end": 545.29,
+          "end": 545.5,
           "speaker": "Ngọc Linh",
           "text": "Những hiện vật liên quan đến nỏ gợi một nền kỹ thuật đã phát triển. Nhưng điều đó không chứng minh rằng có một chiếc nỏ với khả năng thần kỳ đúng như lời kể.",
           "label": "narration"
         },
         {
-          "start": 547.27,
-          "end": 552.11,
+          "start": 547.5,
+          "end": 552.25,
           "speaker": "Ngọc Linh",
           "text": "Nói cách khác, khảo cổ và truyền thuyết trả lời những câu hỏi khác nhau.",
           "label": "narration"
         },
         {
-          "start": 553.6,
-          "end": 561.02,
+          "start": 553.75,
+          "end": 561.25,
           "speaker": "Ngọc Linh",
           "text": "Giờ hãy nhìn lên họa đồ: tên Âu Lạc và Nam Việt được đặt tách riêng, không vẽ đường biên giới chính xác.",
           "label": "narration"
         },
         {
           "start": 563,
-          "end": 581.71,
+          "end": 581.75,
           "speaker": "Ngọc Linh",
           "text": "Âu Lạc và Nam Việt là hai tên gọi gắn với những chuyển biến chính trị vào cuối những thế kỷ trước Công nguyên. Các nguồn không hoàn toàn thống nhất về mốc năm hay diễn biến chính xác. Chúng ta chỉ dùng khoảng niên đại ước lệ, đồng thời giữ mở những câu hỏi còn tranh luận.",
           "label": "narration"
         },
         {
-          "start": 583.63,
-          "end": 591.37,
+          "start": 583.75,
+          "end": 591.5,
           "speaker": "Ngọc Linh",
           "text": "Bộ phim chọn khoảng từ năm hai trăm linh tám đến năm một trăm bảy mươi chín trước Công nguyên làm khung thời gian.",
           "label": "narration"
         },
         {
-          "start": 592.79,
-          "end": 598.28,
+          "start": 593,
+          "end": 598.5,
           "speaker": "Ngọc Linh",
           "text": "Đó là lựa chọn để kể chuyện, không phải kết luận cuối cùng của giới nghiên cứu.",
           "label": "narration"
@@ -785,127 +785,127 @@
       "audio_direction": "Chợ xa, sáo nhẹ chuyển dây trầm",
       "lines": [
         {
-          "start": 603.52,
-          "end": 609.98,
+          "start": 603.75,
+          "end": 610,
           "speaker": "NV001",
           "text": "Chiều nay chợ đông thật. Con nghe không, tiếng rao bán cá với tiếng gà vịt lẫn cả vào nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 613,
-          "end": 617.19,
+          "end": 617.25,
           "speaker": "NV003",
           "text": "Cha, người ở ngoài kia mỗi ngày có biết chuyện trong cung không?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 618.32,
-          "end": 621.87,
+          "start": 618.5,
+          "end": 622,
           "speaker": "NV003",
           "text": "Con thấy họ cười nói vui lắm, chẳng lo gì cả.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 623,
-          "end": 630.74,
+          "end": 630.75,
           "speaker": "NV001",
           "text": "Họ biết việc có ảnh hưởng đến bữa cơm và mùa cày của mình. Những chuyện khác có khi chỉ nghe qua lời đồn.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 631.93,
-          "end": 633.54,
+          "start": 632,
+          "end": 633.75,
           "speaker": "NV001",
           "text": "Gói vải gì thế con?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 634.23,
-          "end": 636.81,
+          "start": 634.25,
+          "end": 637,
           "speaker": "NV003",
           "text": "Ít bánh cho bà bán rau dưới chợ.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 638,
-          "end": 640.58,
+          "end": 640.75,
           "speaker": "NV003",
           "text": "Con chỉ mong họ được sống bình yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 641.85,
-          "end": 645.73,
+          "start": 642,
+          "end": 645.75,
           "speaker": "NV003",
           "text": "Năm nào mưa thuận gió hòa, ai cũng đủ ăn là được.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 647,
-          "end": 653.45,
+          "end": 653.5,
           "speaker": "NV001",
           "text": "Đó là điều người làm vua phải lo. Nhưng bình yên không có nghĩa bỏ hết trách nhiệm đề phòng.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 654.79,
-          "end": 658.66,
+          "start": 655,
+          "end": 658.75,
           "speaker": "NV002",
           "text": "Các người đi đường xa về à? Có tin gì, nói mau.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 660,
-          "end": 665.48,
+          "end": 665.5,
           "speaker": "NV002",
           "text": "Thưa vua, bên Nam Việt có biến động. Chúng ta cần cùng nhau xem xét tình thế.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 666.8,
-          "end": 670.68,
+          "start": 667,
+          "end": 670.75,
           "speaker": "NV002",
           "text": "Xin vua cho gọi các Lạc tướng về bàn ngay đêm nay.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 672,
-          "end": 676.52,
+          "end": 676.75,
           "speaker": "NV001",
           "text": "Ta nghe ông. Việc ấy không chỉ là chuyện của những người ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 678.15,
-          "end": 681.37,
+          "start": 678.25,
+          "end": 681.5,
           "speaker": "NV001",
           "text": "Gió ngoài sông lạnh rồi. Con khoác thêm áo vào.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 683,
-          "end": 687.84,
+          "end": 688,
           "speaker": "NV003",
           "text": "Con sẽ về trước. Khi cha rảnh, cha lại đi cùng con ra sân nhé.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 689.47,
-          "end": 692.37,
+          "start": 689.5,
+          "end": 692.5,
           "speaker": "NV001",
           "text": "Ừ, cha hứa. Đi đi con, kẻo trời tối.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 694,
-          "end": 704.97,
+          "end": 705,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuyết, cuộc đối đầu với Triệu Đà mở đầu phần khó khăn nhất trong câu chuyện Cổ Loa. Những chi tiết tiếp theo được đặt trong lớp truyện kể của người xưa.",
           "label": "narration"
         },
         {
-          "start": 708.39,
-          "end": 716.78,
+          "start": 708.5,
+          "end": 717,
           "speaker": "Ngọc Linh",
           "text": "Hồi thứ hai bắt đầu. Từ đây, câu chuyện Cổ Loa bước vào những ngày giao tranh và hòa hiếu, theo lời kể của truyền thuyết.",
           "label": "narration"
@@ -976,113 +976,113 @@
       "audio_direction": "Gió qua cửa, tiếng chén, dây trầm",
       "lines": [
         {
-          "start": 1203.69,
-          "end": 1209.81,
+          "start": 1203.75,
+          "end": 1210,
           "speaker": "Ngọc Linh",
           "text": "Theo truyền thuyết, sau cuộc giao tranh, câu chuyện Cổ Loa chuyển sang một hướng khác: lời cầu hòa.",
           "label": "narration"
         },
         {
           "start": 1213,
-          "end": 1216.23,
+          "end": 1216.25,
           "speaker": "NV007",
           "text": "Thưa vua, có tin phía Nam Việt muốn cầu hòa.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1217.34,
-          "end": 1220.89,
+          "start": 1217.5,
+          "end": 1221,
           "speaker": "NV007",
           "text": "Sứ giả đang chờ ngoài cổng thành, xin vua định liệu.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1222,
-          "end": 1228.77,
+          "end": 1229,
           "speaker": "NV001",
           "text": "Người dân đã chịu những ngày lo sợ. Nếu có thể không còn giao tranh, đó là việc nên cân nhắc.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1230.77,
-          "end": 1234.0,
+          "start": 1231,
+          "end": 1234.25,
           "speaker": "NV001",
           "text": "Cao Lỗ, ông ngồi im từ nãy. Ông nghĩ sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1236,
-          "end": 1243.42,
+          "end": 1243.5,
           "speaker": "NV002",
           "text": "Thần không phản đối việc giảng hòa. Nhưng việc hòa hiếu và việc giữ trách nhiệm với đất nước phải cùng tồn tại.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1244.77,
-          "end": 1248.65,
+          "start": 1245,
+          "end": 1248.75,
           "speaker": "NV002",
           "text": "Lời hòa nghe êm tai, nhưng thành vẫn phải có người canh.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1250,
-          "end": 1253.55,
+          "end": 1253.75,
           "speaker": "NV001",
           "text": "Ông nghĩ hòa hiếu sẽ làm ta mất sự tỉnh táo?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1255.0,
-          "end": 1258.55,
+          "start": 1255,
+          "end": 1258.75,
           "speaker": "NV002",
           "text": "Thần không dám nói vậy về vua. Thần chỉ lo xa.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1260,
-          "end": 1269.03,
+          "end": 1269.25,
           "speaker": "NV002",
           "text": "Thần nghĩ bất cứ ai, khi thấy sự yên ổn trước mắt, cũng dễ quên những việc cần làm lâu dài. Xin vua giữ điều ấy trong lòng.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1270.74,
-          "end": 1274.29,
+          "start": 1270.75,
+          "end": 1274.5,
           "speaker": "NV007",
           "text": "Thưa vua, sứ giả hỏi bao giờ vua cho lời đáp.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1276,
-          "end": 1281.16,
+          "end": 1281.25,
           "speaker": "NV001",
           "text": "Ta đã nghe. Để việc của hai bên được giải quyết, ta sẽ cho bàn tiếp.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1282.81,
-          "end": 1286.35,
+          "start": 1283,
+          "end": 1286.5,
           "speaker": "NV007",
           "text": "Thần xin ra truyền lời. Dân trong thành sẽ mừng lắm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1288,
-          "end": 1298.32,
+          "end": 1298.5,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết kể Triệu Đà cầu hòa, gắn với cuộc hôn nhân của Mỵ Châu và Trọng Thủy. Sử liệu không xác nhận được đầy đủ mọi tình tiết của câu chuyện.",
           "label": "narration"
         },
         {
-          "start": 1300.62,
-          "end": 1311.59,
+          "start": 1300.75,
+          "end": 1311.75,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện cầu hòa trong truyền thuyết cũng có dấu vết trong sách cũ: Đại Việt sử ký toàn thư chú dẫn Nam Việt Chí, có truyền bản về chuyện nỏ và cầu hòa.",
           "label": "narration"
         },
         {
-          "start": 1313.39,
-          "end": 1317.9,
+          "start": 1313.5,
+          "end": 1318,
           "speaker": "Ngọc Linh",
           "text": "Nhưng đó vẫn là lời kể mang màu truyền thuyết, không phải thực chứng.",
           "label": "narration"
@@ -1135,106 +1135,106 @@
       "audio_direction": "Nhạc tre mềm, tiếng vải",
       "lines": [
         {
-          "start": 1322.73,
-          "end": 1331.77,
+          "start": 1322.75,
+          "end": 1332,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết kể rằng Mỵ Châu được gả cho Trọng Thủy, hoàng tử Nam Việt. Những gì diễn ra trong ngày cưới, các bản kể không ghi rõ.",
           "label": "narration"
         },
         {
           "start": 1334,
-          "end": 1339.48,
+          "end": 1339.5,
           "speaker": "NV003",
           "text": "Ở quê anh, khi người ta làm lễ cưới, có buộc dải vải như thế này không?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1340.97,
-          "end": 1344.51,
+          "start": 1341,
+          "end": 1344.75,
           "speaker": "NV003",
           "text": "Anh sao không trả lời? Anh nhìn dải vải lâu thế.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1346,
-          "end": 1351.16,
+          "end": 1351.25,
           "speaker": "NV004",
           "text": "Những điều người ta kể về cuộc hôn nhân này, rồi sẽ có nhiều cách kể.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1352.48,
-          "end": 1356.68,
+          "start": 1352.5,
+          "end": 1356.75,
           "speaker": "NV004",
           "text": "Quê ta cũng có buộc vải, nhưng màu khác, cách thắt cũng khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1358,
-          "end": 1367.68,
+          "end": 1367.75,
           "speaker": "NV003",
           "text": "Con người ở hai nơi có thể học cách sống cùng nhau chứ? Con thường nghĩ nếu mỗi nhà không còn phải lo chiến tranh, việc ấy sẽ tốt hơn.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1369.08,
-          "end": 1373.6,
+          "start": 1369.25,
+          "end": 1373.75,
           "speaker": "NV003",
           "text": "Anh nghĩ vậy không? Em mong hai nhà mình không còn nghi ngại nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1375,
-          "end": 1376.61,
+          "end": 1376.75,
           "speaker": "NV004",
           "text": "Đó là điều đáng mong.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1382,
-          "end": 1389.1,
+          "end": 1389.25,
           "speaker": "NV003",
           "text": "Em không biết hết những việc các bậc làm vua bàn. Em chỉ muốn trong nhà không ai phải giấu nỗi buồn.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1390.61,
-          "end": 1394.49,
+          "start": 1390.75,
+          "end": 1394.5,
           "speaker": "NV003",
           "text": "Anh thắt giúp em nút này. Hứa với em, đừng để tuột.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1396,
-          "end": 1400.84,
+          "end": 1401,
           "speaker": "NV004",
           "text": "Đôi khi lời người ta nói và việc họ có thể làm không giống nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1402.15,
-          "end": 1405.69,
+          "start": 1402.25,
+          "end": 1405.75,
           "speaker": "NV003",
           "text": "Sao anh lại nói thế? Hôm nay là ngày vui mà.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1407,
-          "end": 1416.35,
+          "end": 1416.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối thoại thuộc lớp truyện truyền thuyết được sáng tác. Không thể xác nhận lịch sử mối quan hệ riêng tư này từ những ghi chép còn lại.",
           "label": "narration"
         },
         {
-          "start": 1419.09,
-          "end": 1426.83,
+          "start": 1419.25,
+          "end": 1427,
           "speaker": "Ngọc Linh",
           "text": "Dải vải là hình ảnh phim chọn để gợi lời hẹn ước trong truyền thuyết, và cũng để báo trước những ngày khó khăn.",
           "label": "narration"
         },
         {
-          "start": 1429.07,
-          "end": 1437.46,
+          "start": 1429.25,
+          "end": 1437.5,
           "speaker": "Ngọc Linh",
           "text": "Tương truyền, từ cuộc hôn nhân này, câu chuyện Cổ Loa bắt đầu rẽ sang hướng bi kịch mà người nghe đời sau còn day dứt.",
           "label": "narration"
@@ -1287,120 +1287,120 @@
       "audio_direction": "Mộc âm, gió, nhạc tắt",
       "lines": [
         {
-          "start": 1443.86,
-          "end": 1450.64,
+          "start": 1444,
+          "end": 1450.75,
           "speaker": "NV001",
           "text": "Cao Lỗ, trời đã xế sao ông còn đứng ngoài hiên? Trong cung đang vui, ai cũng hỏi ông đi đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1454,
-          "end": 1463.35,
+          "end": 1463.5,
           "speaker": "NV002",
           "text": "Thưa vua, điều thần lo không phải việc một người đến từ nơi khác. Điều thần lo là chúng ta không còn tự nhắc nhau trách nhiệm của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1464.92,
-          "end": 1469.43,
+          "start": 1465,
+          "end": 1469.5,
           "speaker": "NV002",
           "text": "Thần xin nói lại: thành vững hay không là ở lòng người giữ thành.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1471,
-          "end": 1473.26,
+          "end": 1473.5,
           "speaker": "NV001",
           "text": "Ông đã nói điều này nhiều lần.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1474.68,
-          "end": 1477.58,
+          "start": 1474.75,
+          "end": 1477.75,
           "speaker": "NV001",
           "text": "Và lần nào ta cũng phải nghe ông nhắc.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1479,
-          "end": 1489.0,
+          "end": 1489,
           "speaker": "NV002",
           "text": "Thần biết. Khi công việc thuận, nhắc điều bất trắc dễ làm người ta khó chịu. Nhưng nếu không ai nói thì người làm vua chỉ còn nghe lời thuận tai.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1490.24,
-          "end": 1494.76,
+          "start": 1490.25,
+          "end": 1495,
           "speaker": "NV002",
           "text": "Thần để lại mấy lời ghi. Biết rằng đây cũng là chuyện nhà vua.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1496,
-          "end": 1499.23,
+          "end": 1499.25,
           "speaker": "NV001",
           "text": "Chuyện của nhà ta cũng là chuyện của đất nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1500.34,
-          "end": 1503.89,
+          "start": 1500.5,
+          "end": 1504,
           "speaker": "NV001",
           "text": "Con gái ta đang vui, ta không muốn làm nó buồn.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1505,
-          "end": 1513.39,
+          "end": 1513.5,
           "speaker": "NV002",
           "text": "Chính vì thế càng khó lựa chọn. Thần chỉ mong vua phân biệt việc của gia đình với việc giữ sự yên ổn cho mọi nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1514.92,
-          "end": 1518.47,
+          "start": 1515,
+          "end": 1518.5,
           "speaker": "NV002",
           "text": "Thần đã nói hết lòng. Còn lại, xin vua tự định.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1520,
-          "end": 1521.29,
+          "end": 1521.5,
           "speaker": "NV001",
           "text": "Ta sẽ suy nghĩ.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1522.69,
-          "end": 1525.6,
+          "start": 1522.75,
+          "end": 1525.75,
           "speaker": "NV002",
           "text": "Thần xin cáo lui. Vua giữ gìn sức khỏe.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1527,
-          "end": 1536.03,
+          "end": 1536.25,
           "speaker": "Ngọc Linh",
           "text": "Đây là cảnh hư cấu gợi chủ đề của truyền thuyết: lời can gián, lòng tin và trách nhiệm. Không ghi nhận nguyên văn một buổi triều nghị.",
           "label": "narration"
         },
         {
-          "start": 1537.56,
-          "end": 1542.4,
+          "start": 1537.75,
+          "end": 1542.5,
           "speaker": "Ngọc Linh",
           "text": "Bóng thành kéo dài trên mặt đất như một câu hỏi chưa có lời đáp.",
           "label": "narration"
         },
         {
-          "start": 1543.44,
+          "start": 1543.5,
           "end": 1551.5,
           "speaker": "Ngọc Linh",
           "text": "Phim đặt Cao Lỗ vào vai người nhắc nhở để làm rõ chủ đề ấy, còn sử liệu không cho biết ông đã nói gì.",
           "label": "narration"
         },
         {
-          "start": 1552.54,
-          "end": 1558.67,
+          "start": 1552.75,
+          "end": 1558.75,
           "speaker": "Ngọc Linh",
           "text": "Ở phần tiếp theo, câu chuyện trở lại lớp truyền thuyết, nơi những ngày yên ổn sắp khép lại.",
           "label": "narration"
@@ -1453,99 +1453,99 @@
       "audio_direction": "Dây trầm, gió, tiếng cửa gỗ",
       "lines": [
         {
-          "start": 1563.06,
-          "end": 1571.44,
+          "start": 1563.25,
+          "end": 1571.5,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết bước vào đoạn buồn nhất. Những ngày hòa hiếu không kéo dài, và câu chuyện bắt đầu xoay quanh bí mật của chiếc nỏ.",
           "label": "narration"
         },
         {
           "start": 1574,
-          "end": 1590.13,
+          "end": 1590.25,
           "speaker": "Ngọc Linh",
           "text": "Trong những cách kể về nỏ thần, Trọng Thủy được gắn với việc bí mật của nỏ không còn được giữ. Có bản kể về chiếc lẫy nỏ bị đánh tráo. Nhưng không có bằng chứng khảo cổ chứng minh tình tiết ấy đã diễn ra đúng như truyền thuyết.",
           "label": "narration"
         },
         {
-          "start": 1591.82,
-          "end": 1597.31,
+          "start": 1592,
+          "end": 1597.5,
           "speaker": "NV001",
           "text": "Mỵ Châu, sân hôm nay vắng quá. Dải vải ngày cưới sao con lại để trên bàn?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1599,
-          "end": 1603.19,
+          "end": 1603.25,
           "speaker": "NV003",
           "text": "Cha, những ngày vừa qua con cứ nghĩ nhà mình sẽ được yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1604.32,
-          "end": 1607.87,
+          "start": 1604.5,
+          "end": 1608,
           "speaker": "NV003",
           "text": "Con đã buộc lại dải vải, mong mọi sự êm ấm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1609,
-          "end": 1614.16,
+          "end": 1614.25,
           "speaker": "NV001",
           "text": "Cha cũng mong điều đó. Nhưng bây giờ có tin cuộc đối đầu lại diễn ra.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1615.32,
-          "end": 1619.84,
+          "start": 1615.5,
+          "end": 1620,
           "speaker": "NV001",
           "text": "Cha đã cho đóng cửa ngoài. Từ giờ con đừng ra sân một mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1621,
-          "end": 1622.61,
+          "end": 1622.75,
           "speaker": "NV003",
           "text": "Con có thể làm gì?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1628,
-          "end": 1633.48,
+          "end": 1633.5,
           "speaker": "NV001",
           "text": "Con hãy ở nơi có người chăm sóc. Việc của đất nước, cha phải chịu trách nhiệm.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 1635.13,
-          "end": 1638.35,
+          "start": 1635.25,
+          "end": 1638.5,
           "speaker": "NV007",
           "text": "Thưa vua, các cửa thành đã có người canh giữ.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1640,
-          "end": 1651.61,
+          "end": 1651.75,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết đưa câu chuyện sang một bi kịch. Điều ta có thể hình dung qua lớp truyện không được dùng để buộc tội một người lịch sử bằng những tình tiết chưa được chứng minh.",
           "label": "narration"
         },
         {
-          "start": 1654.33,
-          "end": 1660.14,
+          "start": 1654.5,
+          "end": 1660.25,
           "speaker": "Ngọc Linh",
           "text": "Tương truyền, khi giao tranh trở lại, chiếc nỏ không còn giúp được thành Cổ Loa như trước.",
           "label": "narration"
         },
         {
-          "start": 1662.36,
-          "end": 1669.45,
+          "start": 1662.5,
+          "end": 1669.5,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết nói đến lông ngỗng, đến Rùa vàng, đến những lựa chọn cuối cùng của nhà vua và người con gái.",
           "label": "narration"
         },
         {
-          "start": 1671.67,
-          "end": 1677.48,
+          "start": 1671.75,
+          "end": 1677.5,
           "speaker": "Ngọc Linh",
           "text": "Thành Cổ Loa trên màn hình chìm dần trong mây xám, khi truyền thuyết bước vào hồi kết.",
           "label": "narration"
@@ -1616,71 +1616,71 @@
       "audio_direction": "Sóng và gió, nhạc dây lặng",
       "lines": [
         {
-          "start": 2283.22,
-          "end": 2291.28,
+          "start": 2283.25,
+          "end": 2291.5,
           "speaker": "Ngọc Linh",
           "text": "Theo truyền thuyết, câu chuyện khép lại bên bờ biển. Trên màn hình chỉ còn sóng, gió và một chiếc khăn vải nằm trên cát.",
           "label": "narration"
         },
         {
           "start": 2294,
-          "end": 2307.87,
+          "end": 2308,
           "speaker": "Ngọc Linh",
           "text": "Ở đoạn cuối, người xưa kể Rùa vàng xuất hiện để chỉ ra sự mất mát gắn với việc nhà vua đã không bảo vệ được bí mật. Truyền thuyết về Mỵ Châu, Trọng Thủy khép lại bằng những lựa chọn bi kịch.",
           "label": "narration"
         },
         {
-          "start": 2309.78,
-          "end": 2318.81,
+          "start": 2310,
+          "end": 2319,
           "speaker": "Ngọc Linh",
           "text": "Hình Rùa vàng thoáng hiện rồi tan vào mặt nước, như cách truyền thuyết để nhân vật kỳ ảo này xuất hiện ở đầu và cuối câu chuyện.",
           "label": "narration"
         },
         {
-          "start": 2320.22,
-          "end": 2324.09,
+          "start": 2320.25,
+          "end": 2324.25,
           "speaker": "Ngọc Linh",
           "text": "Tương truyền, đó là lúc nhà vua nhận ra điều đã mất.",
           "label": "narration"
         },
         {
           "start": 2326,
-          "end": 2340.19,
+          "end": 2340.25,
           "speaker": "Ngọc Linh",
           "text": "Những bản kể không phải chứng cứ vật lý cho lời nói hay cách thức cái chết. Bộ phim không tái hiện bạo lực. Ta giữ lại câu hỏi mà truyền thuyết đặt ra: lòng tin cần đi cùng trách nhiệm như thế nào?",
           "label": "narration"
         },
         {
-          "start": 2341.78,
-          "end": 2349.52,
+          "start": 2342,
+          "end": 2349.75,
           "speaker": "Ngọc Linh",
           "text": "Dấu chân trên cát bị sóng xóa dần. Truyền thuyết cũng thế: mỗi đời kể lại một chút khác, nhưng câu hỏi vẫn còn.",
           "label": "narration"
         },
         {
-          "start": 2350.61,
-          "end": 2356.41,
+          "start": 2350.75,
+          "end": 2356.5,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuyết, mất mát ấy vừa là chuyện một gia đình, vừa là chuyện một đất nước.",
           "label": "narration"
         },
         {
           "start": 2358,
-          "end": 2377.68,
+          "end": 2377.75,
           "speaker": "Ngọc Linh",
           "text": "Một con người có thể tin người thân. Một người đứng đầu đất nước còn phải biết rằng những quyết định của mình ảnh hưởng tới nhiều gia đình khác. Đó là ý nghĩa người đời có thể suy ngẫm từ câu chuyện, không phải đạo luật bất biến để phán xét một nhân vật có thật hay chưa xác minh.",
           "label": "narration"
         },
         {
-          "start": 2379.76,
-          "end": 2387.18,
+          "start": 2380,
+          "end": 2387.25,
           "speaker": "Ngọc Linh",
           "text": "Dòng chữ trên màn hình nhắc lại: đây là kết cục theo truyền thuyết, không phải biên bản của một ngày lịch sử.",
           "label": "narration"
         },
         {
-          "start": 2388.76,
-          "end": 2398.12,
+          "start": 2389,
+          "end": 2398.25,
           "speaker": "Ngọc Linh",
           "text": "Điều truyền thuyết để lại là nỗi trăn trở về lòng tin, về sự cảnh giác, và về cái giá khi yên ổn khiến người ta quên đề phòng.",
           "label": "narration"
@@ -1733,71 +1733,71 @@
       "audio_direction": "Nước nhỏ, âm tre mềm",
       "lines": [
         {
-          "start": 2404.2,
-          "end": 2411.3,
+          "start": 2404.25,
+          "end": 2411.5,
           "speaker": "Ngọc Linh",
           "text": "Sóng đã lặng, nhưng truyền thuyết chưa khép hẳn. Người xưa còn gửi gắm thêm một lớp ý nghĩa vào câu chuyện.",
           "label": "narration"
         },
         {
           "start": 2415,
-          "end": 2428.23,
+          "end": 2428.25,
           "speaker": "Ngọc Linh",
           "text": "Có một hình ảnh nổi tiếng khác trong truyền thuyết: ngọc trai và giếng nước. Người đời thường kể câu chuyện ấy như một lời nhắc về tình yêu, sự hiểu lầm và hậu quả của việc đánh mất niềm tin.",
           "label": "narration"
         },
         {
-          "start": 2429.92,
-          "end": 2438.31,
+          "start": 2430,
+          "end": 2438.5,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuyết, viên ngọc trắng và mặt nước trong là hai hình ảnh gắn bó, như hai con người không thể ở cạnh nhau nữa.",
           "label": "narration"
         },
         {
           "start": 2439.5,
-          "end": 2445.31,
+          "end": 2445.5,
           "speaker": "Ngọc Linh",
           "text": "Tương truyền, người đời đặt hai hình ảnh ấy cạnh nhau để giữ lại một nỗi tiếc thương.",
           "label": "narration"
         },
         {
           "start": 2447,
-          "end": 2466.68,
+          "end": 2466.75,
           "speaker": "Ngọc Linh",
           "text": "Nhưng một hình tượng đẹp trong truyện không chứng minh được rằng những con người ấy đã sống, nói, hoặc qua đời chính xác theo cách được kể. Cũng không thể chỉ vì một tình tiết nổi tiếng mà quên câu hỏi chính trị lớn của thời đại: sự tồn tại và mất đi của một nền tự chủ cổ xưa.",
           "label": "narration"
         },
         {
-          "start": 2468.46,
-          "end": 2475.56,
+          "start": 2468.5,
+          "end": 2475.75,
           "speaker": "Ngọc Linh",
           "text": "Vòng nước loang ra rồi hòa vào bóng thành Cổ Loa, nối hình ảnh trong truyền thuyết với vùng đất có thật.",
           "label": "narration"
         },
         {
-          "start": 2476.83,
-          "end": 2485.22,
+          "start": 2477,
+          "end": 2485.25,
           "speaker": "Ngọc Linh",
           "text": "Dòng chữ ngọc trai, giếng nước đi kèm nhãn truyền thuyết, để ta nhớ đây là ký ức được kể, không phải điều được khai quật.",
           "label": "narration"
         },
         {
           "start": 2487,
-          "end": 2499.9,
+          "end": 2500,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện Mỵ Châu thường khiến người nghe vừa thương vừa suy nghĩ. Chúng ta có thể đọc lại nó bằng lòng trắc ẩn, thay vì đơn giản đổ mọi trách nhiệm của việc nước lên một người con gái. ",
           "label": "narration"
         },
         {
-          "start": 2501.99,
-          "end": 2510.06,
+          "start": 2502,
+          "end": 2510.25,
           "speaker": "Ngọc Linh",
           "text": "Dải vải và cành hoa từ ngày cưới hiện lại rồi tan đi, như những gì truyền thuyết kể về một mối duyên không trọn.",
           "label": "narration"
         },
         {
-          "start": 2511.65,
-          "end": 2518.11,
+          "start": 2511.75,
+          "end": 2518.25,
           "speaker": "Ngọc Linh",
           "text": "Người đời nhắc lại truyền thuyết ấy để tự hỏi mình sẽ giữ lòng tin và trách nhiệm ra sao.",
           "label": "narration"
@@ -1850,71 +1850,71 @@
       "audio_direction": "Sáo mở chủ đề, gió và chim",
       "lines": [
         {
-          "start": 2523.36,
-          "end": 2530.14,
+          "start": 2523.5,
+          "end": 2530.25,
           "speaker": "Ngọc Linh",
           "text": "Rời bờ biển của truyền thuyết, ánh sáng ấm đã về trên những vòng thành đất quen thuộc từ đầu phim.",
           "label": "narration"
         },
         {
           "start": 2533,
-          "end": 2548.16,
+          "end": 2548.25,
           "speaker": "Ngọc Linh",
           "text": "Trở lại Cổ Loa, điều đáng quý là chúng ta có thể tiếp tục tìm hiểu vùng đất này bằng khoa học. Thành lũy, di vật, bằng chứng về kỹ thuật thời cổ cho ta một con đường tiếp cận những người đã tạo dựng nơi đây.",
           "label": "narration"
         },
         {
-          "start": 2549.97,
-          "end": 2557.07,
+          "start": 2550,
+          "end": 2557.25,
           "speaker": "Ngọc Linh",
           "text": "Những lớp đất, mảnh gốm và đồ đồng là loại bằng chứng có thể kiểm tra, so sánh và nghiên cứu tiếp.",
           "label": "narration"
         },
         {
-          "start": 2558.38,
-          "end": 2564.19,
+          "start": 2558.5,
+          "end": 2564.25,
           "speaker": "Ngọc Linh",
           "text": "Chúng cho thấy một cộng đồng cuối thời Đông Sơn đủ sức tổ chức một công trình lớn.",
           "label": "narration"
         },
         {
           "start": 2566,
-          "end": 2581.16,
+          "end": 2581.25,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện nỏ thần lại cho ta một con đường khác: hiểu cách cộng đồng qua nhiều thế hệ kể về sự mất nước, trách nhiệm của người đứng đầu và lòng tin. Hai con đường ấy có thể song hành nếu ta không đánh tráo chúng.",
           "label": "narration"
         },
         {
-          "start": 2582.97,
-          "end": 2590.71,
+          "start": 2583,
+          "end": 2590.75,
           "speaker": "Ngọc Linh",
           "text": "Dòng chữ trên màn hình tóm lại điều cả bộ phim muốn giữ: khảo cổ và truyền thuyết là hai loại nguồn khác nhau.",
           "label": "narration"
         },
         {
-          "start": 2592.03,
-          "end": 2597.19,
+          "start": 2592.25,
+          "end": 2597.25,
           "speaker": "Ngọc Linh",
           "text": "Phía sau, làng mạc và đồng ruộng vẫn tiếp nối đời sống quanh vùng thành cổ.",
           "label": "narration"
         },
         {
           "start": 2599,
-          "end": 2618.35,
+          "end": 2618.5,
           "speaker": "Ngọc Linh",
           "text": "Khi kể lịch sử Sử Việt, Ngọc Linh sẽ nhắc rõ nơi nào là sử liệu, nơi nào là truyền thuyết, nơi nào là hình ảnh và lời thoại được sáng tác để giúp khán giả hình dung. Lịch sử còn nhiều vấn đề chưa giải được; tôn trọng điều chưa biết cũng là một cách gìn giữ lịch sử.",
           "label": "narration"
         },
         {
-          "start": 2620.42,
-          "end": 2626.88,
+          "start": 2620.5,
+          "end": 2627,
           "speaker": "Ngọc Linh",
           "text": "Cổ Loa vì thế vừa là một di tích để nghiên cứu, vừa là một nơi chốn của ký ức.",
           "label": "narration"
         },
         {
-          "start": 2628.45,
-          "end": 2638.13,
+          "start": 2628.5,
+          "end": 2638.25,
           "speaker": "Ngọc Linh",
           "text": "Khi đứng trước những vòng thành đất ấy, ta có thể vừa tò mò như nhà khảo cổ, vừa lắng nghe như người ngồi nghe kể chuyện bên bếp lửa.",
           "label": "narration"
@@ -1965,36 +1965,36 @@
       "audio_direction": "Dây nhẹ rồi im",
       "lines": [
         {
-          "start": 2641.81,
-          "end": 2645.69,
+          "start": 2642,
+          "end": 2645.75,
           "speaker": "Ngọc Linh",
           "text": "Mỗi lớp đất ở Cổ Loa giữ lại một quãng thời gian.",
           "label": "narration"
         },
         {
           "start": 2647,
-          "end": 2667.0,
+          "end": 2667,
           "speaker": "Ngọc Linh",
           "text": "Sau thời đại của Âu Lạc, lịch sử vùng đất này trải qua nhiều biến chuyển và thời kỳ chịu sự cai trị từ phương Bắc. Nhưng khát vọng tự chủ không biến mất. Câu chuyện tiếp theo sẽ đưa chúng ta đến Mê Linh, nơi hai người phụ nữ đã ghi tên mình vào lịch sử: Trưng Trắc và Trưng Nhị.",
           "label": "narration"
         },
         {
-          "start": 2670.45,
-          "end": 2677.55,
+          "start": 2670.5,
+          "end": 2677.75,
           "speaker": "Ngọc Linh",
           "text": "Từ Âu Lạc đến thời Bắc thuộc là một chặng dài, và Sử Việt sẽ cùng các bạn đi qua từng chặng.",
           "label": "narration"
         },
         {
           "start": 2681,
-          "end": 2684.55,
+          "end": 2684.75,
           "speaker": "Ngọc Linh",
           "text": "Hẹn gặp lại các bạn trong phần Sử Việt tiếp theo.",
           "label": "narration"
         },
         {
-          "start": 2687.38,
-          "end": 2697.38,
+          "start": 2687.5,
+          "end": 2697.5,
           "speaker": "Ngọc Linh",
           "text": "Khung hình đang hòa về làng Mê Linh. Ở đó, câu chuyện về Hai Bà Trưng đang chờ chúng ta, cùng những câu hỏi mới về sử liệu và ký ức.",
           "label": "narration"

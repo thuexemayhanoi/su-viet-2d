@@ -293,10 +293,47 @@ def check_line(sc, spk, t, sp):
     return None
 
 
+Q = 0.25             # giờ câu làm tròn theo lưới 0,25 s: x*1000 luôn là số nguyên chính xác (screenplay_director)
+
+
+def ceilq(x):
+    return math.ceil(round(x / Q, 6)) * Q
+
+
+def floorq(x):
+    return math.floor(round(x / Q, 6)) * Q
+
+
+def quantize(lines, a, b):
+    """Đưa giờ các câu (đã xếp) về lưới 0,25 s, giữ thứ tự, không chồng nhau, mật độ ≤ 3,25 từ/s, nằm trong cảnh."""
+    lines = sorted(lines, key=lambda x: float(x["start"]))
+    need = [words(l["text"]) / 3.2 for l in lines]
+    prev = a
+    for l, nd in zip(lines, need):
+        st = ceilq(max(float(l["start"]), prev))
+        en = ceilq(max(float(l["end"]), st + nd))
+        l["start"], l["end"] = st, en
+        prev = en
+    lim = floorq(b)
+    for i in range(len(lines) - 1, -1, -1):          # lùi về nếu vượt cuối cảnh / chạm câu sau
+        l = lines[i]
+        if l["end"] > lim:
+            l["end"] = lim
+            l["start"] = min(l["start"], floorq(lim - words(l["text"]) / 3.25))
+        lim = l["start"]
+    for l in lines:
+        l["start"], l["end"] = float(l["start"]), float(l["end"])
+        if l["start"] == int(l["start"]):
+            l["start"] = int(l["start"])
+        if l["end"] == int(l["end"]):
+            l["end"] = int(l["end"])
+    return lines
+
+
 def place(slot, lines):
     """Đặt giờ các câu trong khe: khung = số từ / 3,1; quãng nghỉ chia đều. Thừa chỗ thì bỏ câu cuối."""
     ws = [max(words(x["text"]) / WIN_WPS, 1.2) for x in lines]
-    L = slot["e"] - slot["s"]
+    L = slot["e"] - slot["s"] - Q * len(lines)      # chừa chỗ cho làm tròn lưới 0,25 s
     dropped = 0
     while lines and sum(ws) > L:
         lines, ws, dropped = lines[:-1], ws[:-1], dropped + 1
@@ -343,7 +380,7 @@ def apply(item_id, out, meta, slots=None):
         if sc["id"] in added:
             for l in sc.get("lines", []):          # khung câu cũ thu gọn đúng như lúc tính khe
                 l["end"] = round(tight_end(l), 2)
-            sc["lines"] = sorted(sc.get("lines", []) + added[sc["id"]], key=lambda x: float(x["start"]))
+            sc["lines"] = quantize(sc.get("lines", []) + added[sc["id"]], float(sc["start"]), float(sc["end"]))
     tmp = p + ".densify_tmp"
     jdump(trial, tmp)
     real = SC.path_for
