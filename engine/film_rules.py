@@ -231,6 +231,23 @@ def window_preset(mod, scene_id, t0, t1):
     return False, None
 
 
+def window_span(mod, scene_id, t0, t1):
+    """(đầu_s, cuối_s) của cửa sổ META.scene_windows phủ quá nửa nhịp [t0, t1], hoặc None. Bản đồ khai một
+    cửa sổ trải nhiều nhịp thì chạy liền một mạch theo cửa sổ, không vẽ lại từ đầu ở mỗi nhịp."""
+    if mod is None:
+        return None
+    wins = ((getattr(mod, "META", {}) or {}).get("scene_windows") or {}).get(scene_id) or []
+    dur = max(1e-6, t1 - t0)
+    for w in wins:
+        try:
+            a, b = float(w[0]), float(w[1])
+        except (TypeError, ValueError, IndexError):
+            continue
+        if min(b, t1) - max(a, t0) > 0.5 * dur:
+            return a, b
+    return None
+
+
 def pick_preset(mod, scene_id, text=""):
     """preset của tài sản đồ họa cho cảnh: META.scene_presets → chữ trùng tựa preset → preset đầu."""
     meta = getattr(mod, "META", {}) or {}

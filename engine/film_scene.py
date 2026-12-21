@@ -150,6 +150,24 @@ def water_tag(lscene, dscene, sid):
     return f"{WATER_VERSION}:{tod}" if _WATER_CACHE[key] else None
 
 
+MAPWIN_VERSION = "mapwin-1"
+
+
+def mapwin_tag(dscene):
+    """MAPWIN_VERSION khi cảnh có cửa sổ bản đồ (META.scene_windows) trải từ nhịp thứ hai trở đi: diễn tiến
+    bản đồ ở các nhịp đó nay chạy tiếp từ đầu cửa sổ. film_build cộng vào băm, chỉ các đoạn đó dựng lại."""
+    sid = (dscene or {}).get("id") or ""
+    if not sid:
+        return None
+    mod = load_asset("maps", "MAP_" + sid.split("-")[0])[0]
+    for b in (dscene or {}).get("beats") or []:
+        t0, t1 = b.get("start_ms", 0) / 1000.0, b.get("end_ms", 0) / 1000.0
+        span = rules.window_span(mod, sid, t0, t1)
+        if span and (span[0] < t0 - 0.5 or span[1] > t1 + 0.5):
+            return MAPWIN_VERSION
+    return None
+
+
 CARD_VERSION = "card-1"
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
 
@@ -1500,7 +1518,9 @@ class SceneRenderer:
         own = rm is None and rules.accepts(mod.draw, "progress")
         if own:
             z, fx, fy = 1.0 + 0.035 * _ease(u), 0.5, 0.5
-            x = clamp((t - t_beat - 0.3) / max(1.5, 0.6 * (t_end - t_beat)), 0.0, 1.0)
+            # cửa sổ nhiều nhịp: hiện dần suốt ~3/4 cửa sổ để mỗi nhịp có thêm chi tiết mới
+            kspan = 0.75 if (len(s.map) > 4 and s.map[4]) else 0.6
+            x = clamp((t - t_beat - 0.3) / max(1.5, kspan * (t_end - t_beat)), 0.0, 1.0)
             prog = 0.15 + 0.85 * _ease(x)      # không để giấy trống: thấy tựa + nền ngay từ đầu nhịp
         else:
             z, fx, fy = self._map_cam(s, u)
@@ -1643,7 +1663,13 @@ class SceneRenderer:
         if gk == "map" and (s.fp == "graphic" or (s.fp in ("context", "space") and not speaking)):
             m = self._map_for(s)
             if m is not None:
-                s.mode, s.map, s.variant = "map", (m[0], m[1], beat_t0, beat_t1), s.si % 3
+                mt0, mt1, win = beat_t0, beat_t1, False
+                span = rules.window_span(m[0], self.sp.get("id", ""), beat_t0, beat_t1) if MAPWIN_VERSION else None
+                if span and (span[0] < beat_t0 - 0.5 or span[1] > beat_t1 + 0.5):
+                    # cửa sổ bản đồ trải nhiều nhịp: diễn tiến liền mạch theo cả cửa sổ (21/12, bảng khung P02-S07:
+                    # cùng một sơ đồ vẽ lại từ đầu 4 lần trong 144 s)
+                    mt0, mt1, win = min(beat_t0, span[0]), max(beat_t1, span[1]), True
+                s.mode, s.map, s.variant = "map", (m[0], m[1], mt0, mt1, win), s.si % 3
                 nb = len((s.beat or {}).get("shots") or []) or 1
                 s.map_role = "only" if nb == 1 else ("first" if s.si == 0 else ("last" if s.si >= nb - 1 else "mid"))
                 s.map_anim = self._map_anim(s, m[0], m[1])
@@ -2324,7 +2350,8 @@ class SceneRenderer:
         if s.title and not place_on:
             t0, dur, txt = s.title
             hud.caption(ctx, W, H, txt, alpha(t0, dur))
-        elif s.caption and not place_on:
+        elif s.caption and not place_on and not (s.mode == "map" and len(s.map or ()) > 4 and s.map[4]):
+            # bản đồ cửa sổ nhiều nhịp tự vẽ thẻ năm: không chồng thêm nhãn năm
             t0, dur, txt = s.caption
             hud.caption(ctx, W, H, txt, alpha(t0, dur))
         if s.gfx:

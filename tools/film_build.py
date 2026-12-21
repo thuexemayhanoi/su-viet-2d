@@ -902,6 +902,9 @@ def task_hash(task, rver, names=None):
     noboat = noboat_version(task)
     if noboat:          # trận gốc có thuyền nhưng bối cảnh cảnh không có nước: chỉ các cảnh đó dựng lại
         obj["noboat"] = noboat
+    mapwin = mapwin_version(task)
+    if mapwin:          # bản đồ trải nhiều nhịp chạy liền mạch: chỉ cảnh có cửa sổ bản đồ như vậy dựng lại
+        obj["mapwin"] = mapwin
     water = water_version(task)
     if water:           # sông lúc hoàng hôn/đêm nay dò được dải nước (thuyền chèo, cò): chỉ các đoạn đó dựng lại
         obj["water"] = water
@@ -916,6 +919,15 @@ def noboat_version(task):
     if not hasattr(ba, "noboat_tag"):
         return None
     return ba.noboat_tag(seg["battle_id"], seg["scene_id"])
+
+
+def mapwin_version(task):
+    if task["seg"]["renderer"] != "film_scene":
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "mapwin_tag"):
+        return None
+    return fs.mapwin_tag(task.get("dscene"))
 
 
 def water_version(task):
