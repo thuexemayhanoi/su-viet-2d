@@ -132,6 +132,8 @@ def life_tag(lscene, dscene, sid):
     else:
         if setting_watery(sid):
             tag += "+" + (LIFE_WATER if _water_found(sid) else LIFE_SHORE)
+            if LIFE_RIVERBANK and _water_found(sid):
+                tag += "+" + LIFE_RIVERBANK
         elif setting_palace(sid):
             tag += "+" + LIFE_PALACE
     return tag
