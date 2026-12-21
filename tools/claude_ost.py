@@ -77,15 +77,18 @@ def jload(p):
 
 
 def scenes():
-    """[(film_id, film_title, scene_id, label, [beats], [narration])] cho mọi cảnh có nhịp ứng viên."""
+    """[(film_id, film_title, scene_id, label, [beats], [narration], [mọi nhịp])] cho mọi cảnh có nhịp ứng viên:
+    cảnh phim (screenplay/director/films) rồi cảnh trận (screenplay/director/battles)."""
     out = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "screenplay", "director", "films", "P*.json"))):
+    srcs = [(f, "films") for f in sorted(glob.glob(os.path.join(ROOT, "screenplay", "director", "films", "P*.json")))] + \
+           [(f, "battles") for f in sorted(glob.glob(os.path.join(ROOT, "screenplay", "director", "battles", "T*.json")))]
+    for f, kind in srcs:
         fid = os.path.basename(f)[:-5]
         d = jload(f)
-        lp = os.path.join(ROOT, "screenplay", "films", fid + ".json")
+        lp = os.path.join(ROOT, "screenplay", kind, fid + ".json")
         lit = jload(lp) if os.path.exists(lp) else {"scenes": []}
         lits = {s["id"]: s for s in lit.get("scenes", [])}
-        title = d.get("title") or lit.get("title") or fid
+        title = d.get("title") or lit.get("title") or lit.get("name") or lit.get("ten") or fid
         for sc in d.get("scenes", []):
             beats = [b for b in sc.get("beats") or [] if is_candidate(b.get("source_beat", ""))]
             if not beats:
@@ -103,7 +106,7 @@ def prompt(item):
     if len(narr) > 6000:
         narr = narr[:6000] + " …"
     ask = "\n".join(f'- beat_id "{b["id"]}": {b.get("source_beat", "")}' for b in beats)
-    return (f"Phim {fid} «{title}», cảnh {sid}, nhãn cảnh: {label or 'historical'}.\n\n"
+    return (f"{'Trận' if fid.startswith('T') else 'Phim'} {fid} «{title}», cảnh {sid}, nhãn cảnh: {label or 'historical'}.\n\n"
             f"Toàn bộ nhịp hình của cảnh (để hiểu mạch):\n" + "\n".join(f"- {b}" for b in all_beats) +
             f"\n\nLời dẫn của MC trong cảnh:\n{narr or '- (không có)'}\n\n"
             f"Hãy soạn chữ hiển thị cho các nhịp sau:\n{ask}")
