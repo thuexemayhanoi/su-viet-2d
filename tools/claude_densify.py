@@ -10,8 +10,11 @@ nơi tính phần còn lại tới mức dừng (trừ cả tiền giữ chỗ c
     python3 tools/claude_densify.py collect                # thu kết quả, ghi sổ chi, áp vào kịch bản
     python3 tools/claude_densify.py status
 
-Quy tắc nội dung: docs/production/DENSIFY_SPEC.md. Kết quả chỉ được áp vào file khi qua kiểm tra máy
-(khung giờ, mật độ, người nói, nhãn, độ phủ, từ cấm); mục trượt được ghi lỗi để gửi lại.
+Cách làm: code tìm các khe trống giữa các câu sẵn có và tính số từ cần cho mỗi khe; model chỉ viết câu
+(người nói + lời) cho từng khe, code tự đặt giờ (khung = số từ / 3,1, nghỉ chia đều). Câu cũ giữ nguyên.
+Câu vi phạm (người nói lạ, chữ số, từ cấm, từ hiện đại trong thoại, thiếu nhãn truyền thuyết) bị loại từng câu;
+cảnh còn thiếu lời sẽ được lấp ở vòng sau (`--pending`). Quy tắc nội dung: docs/production/DENSIFY_SPEC.md.
+Mức nghĩ: biến môi trường DENSIFY_EFFORT (mặc định medium).
 """
 import argparse
 import datetime
@@ -32,7 +35,7 @@ OUT = os.path.join(ROOT, "out", "densify")
 MODEL = "claude-opus-5-5"
 # USD / 1 triệu token ở giá batch (50% giá thường): vào, ra, ghi cache, đọc cache
 BATCH_PRICE = {"claude-opus-5-5": (2.00, 10.00, 4.00, 0.10)}
-MAX_TOKENS = {"film": 40000, "battle": 16000}
+MAX_TOKENS = {"film": 48000, "battle": 24000}
 NARRATOR = "Ngọc Linh"
 FICTION = "hư cấu nghệ thuật"
 TARGET_SCENE = {"film": 0.60, "battle": 0.50}      # nhắm cao hơn ngưỡng để còn biên
@@ -66,76 +69,83 @@ def kind_of(i):
 
 
 # ---------------------------------------------------------------- yêu cầu
+# Cách làm: code tìm các KHE trống trong mỗi cảnh (giữa các câu sẵn có) và tính số từ cần cho mỗi khe.
+# Model chỉ viết câu (người nói + lời) cho từng khe; code tự đặt giờ, nên model không phải tính toán.
 SYSTEM = """Bạn là biên kịch phim tài liệu – chính kịch lịch sử Việt Nam cho series hoạt hình 2D "Sử Việt 2D".
-Việc của bạn: viết thêm và căn lại giờ các câu thoại, câu dẫn trong một tệp kịch bản để lời nói phủ đủ thời lượng,
-giữ nguyên cấu trúc cảnh, và tuyệt đối không bịa sử liệu.
+Việc của bạn: viết thêm câu thoại và câu dẫn để lấp các KHE trống trong kịch bản, để lời nói phủ đủ thời lượng,
+và tuyệt đối không bịa sử liệu.
 
-BỐI CẢNH KỸ THUẬT
-- Lời được đọc bằng TTS tiếng Việt, tốc độ thật khoảng 3,7 từ/giây (từ = âm tiết tách bằng dấu cách).
-- Mỗi câu có khung giờ [start, end] tính bằng giây phim. Câu thật dài ≈ số từ / 3,7 giây, đặt ở đầu khung.
-- Mật độ khung = số từ / (end − start) PHẢI ≤ 3,2. Nên 2,7–3,1.
-- Câu nằm trọn trong cảnh; câu đầu bắt đầu ≥ 1 giây sau đầu cảnh; các câu không chồng nhau, câu sau bắt đầu
-  sau end của câu trước ít nhất 0,5 giây. Thứ tự tăng dần theo start.
-- Mục tiêu mỗi cảnh: tổng (số từ / 3,7) của các câu ≥ tỉ lệ phủ yêu cầu × độ dài cảnh, và không có quãng nào
-  dài hơn khoảng lặng tối đa mà không có lời (tính từ chỗ lời thật kết thúc tới câu sau). Tệp cho sẵn số từ nên đạt.
-- Lời dẫn dài thì tách nhiều câu, mỗi câu 12–45 từ. Thoại thường 4–25 từ một câu.
+CÁCH LÀM
+- Mỗi cảnh cho sẵn dòng thời gian: các câu đã có (giữ nguyên) xen với các khe cần viết, kèm hình (beats) theo giây.
+- Với mỗi khe: viết các câu theo đúng thứ tự sẽ nói. Tổng số từ của khe nằm trong khoảng "tu" cho sẵn
+  (từ = âm tiết tách bằng dấu cách). Không viết quá cận trên. Máy tự đặt giờ, bạn KHÔNG ghi giờ.
+- Câu đầu khe nối mạch với câu ngay trước khe, câu cuối khe dẫn được sang câu ngay sau khe.
+  Nội dung khe bám hình đang chiếu trong khoảng giờ của khe.
+- Mỗi câu thoại 4–28 từ. Mỗi câu dẫn 10–40 từ. Khe dài thì chia nhiều câu, có đối đáp.
+- Không cần trả mọi khe nếu khe đó không hợp có lời (ví dụ khoảnh khắc lặng có chủ ý), nhưng cảnh vẫn phải đủ lời.
 
 NGƯỜI NÓI VÀ NHÃN
-- Lời dẫn: speaker "Ngọc Linh", label "narration". Ngọc Linh là MC duy nhất.
-- Thoại: speaker chỉ được lấy trong danh sách "người nói được phép" của tệp; label luôn "hư cấu nghệ thuật".
-- Không tạo người nói mới.
+- Lời dẫn: speaker "Ngọc Linh". Ngọc Linh là MC duy nhất.
+- Thoại: speaker chỉ được lấy trong danh sách "người nói được phép" của tệp (ghi đúng mã). Không tạo người nói mới.
+  Thoại là hư cấu nghệ thuật; máy tự gắn nhãn.
 
 CHỐNG BỊA SỬ LIỆU (quan trọng nhất)
 - Lời dẫn chỉ được nêu sự kiện có trong: lời dẫn sẵn có, context, outcome, historical_limits của tệp, và phạm vi
   (scope) các nguồn được liệt kê. Được diễn giải, nối ý, giải thích nguyên nhân – hệ quả đã có trong các trường đó,
-  mô tả điều đang hiện trên hình (beats), nói rõ giới hạn của nguồn.
+  mô tả điều đang hiện trên hình, nói rõ giới hạn của nguồn.
 - KHÔNG thêm con số mới (quân số, ngày tháng, năm, khoảng cách, số thuyền), KHÔNG thêm nhân vật lịch sử mới,
   KHÔNG thêm địa danh mới, KHÔNG đặt lời nguyên văn nếu nguồn không chép.
 - Điều chưa chắc: nói rõ "sử chưa ghi rõ", "có ý kiến cho rằng", "nhiều nhà nghiên cứu cho rằng".
-- Cảnh có nhãn "tradition": mọi câu dẫn kể chi tiết truyền thuyết phải có chữ "truyền thuyết" hoặc "tương truyền"
-  ngay trong câu đó. Cảnh "uncertain": nói rõ là chưa chắc.
+- Cảnh có nhãn "tradition": MỖI câu dẫn trong cảnh đó phải chứa chữ "truyền thuyết" hoặc "tương truyền".
+  Cảnh "uncertain": nói rõ là chưa chắc.
 - Tuân thủ tuyệt đối historical_limits của tệp.
 - Không mô tả máu, xác, chém giết, tự hại, cái chết bạo lực. Kết quả trận nói ở mức sử chép, không tả cảnh chết.
 - Lời dẫn gọi bên kia trung tính ("quân Nam Hán", "quân Tống", "quân Nguyên"…); thoại nhân vật được nói "giặc".
-- Năm và số trong lời dẫn viết bằng chữ ("năm chín trăm ba mươi tám"), không dùng chữ số.
-- Câu đính chính kiểu "cảnh này là hư cấu" tối đa một lần cả tệp (khung hình đã có nhãn).
+- Không dùng chữ số ở bất cứ đâu: năm và số viết bằng chữ ("năm chín trăm ba mươi tám").
+- Không viết câu đính chính kiểu "cảnh này là hư cấu" (khung hình đã có nhãn).
 
 NỘI DUNG NÊN VIẾT
 - Thoại: đời thường, cụ thể, đúng thời đại; nói về việc làm, gia đình, ruộng, sông, thời tiết, đồ ăn, nỗi lo,
   lời dặn, phản ứng với điều đang diễn ra trên hình. Câu ngắn, có đối đáp, có cảm xúc. Nhân vật không giảng sử,
-  không nói điều lịch sử mà lời dẫn không có căn cứ. Tránh từ hiện đại (chiến lược, hệ thống, tâm lý, quyền tự quyết…).
+  không nói điều lịch sử mà lời dẫn không có căn cứ. Tránh từ hiện đại (chiến lược, hệ thống, tâm lý, quyền tự quyết,
+  kế hoạch tác chiến, ok…).
 - Lời dẫn: giọng kể ấm, rõ, giải thích điều trên hình, bối cảnh, nguyên nhân, hệ quả, cách sử ghi và giới hạn nguồn.
-  Một ý không nhắc quá hai lần trong tệp. Bám beat_timeline: lời ở giây nào hợp với hình ở beat đó.
-- Trận: nhịp ngắn hơn, có lời dẫn diễn biến theo nguồn và tiếng hô, lệnh ngắn của nhân vật (hư cấu nghệ thuật).
-- Giữ các câu cũ tốt (có thể dời giờ trong cảnh); sửa câu cũ có từ hiện đại hoặc lặp ý.
+  Một ý không nhắc quá hai lần trong cả tệp; không lặp lại câu đã có.
+- Trận: nhịp ngắn hơn, có lời dẫn diễn biến theo nguồn và tiếng hô, lệnh ngắn của nhân vật.
 
 ĐẦU RA
-Trả JSON đúng lược đồ. "scenes" chỉ gồm các cảnh bạn thay đổi; mỗi cảnh trả TOÀN BỘ danh sách câu cuối cùng của cảnh
-đó (cả câu cũ giữ lại). "pronunciation_add": tên riêng mới khó đọc (hoặc chuỗi rỗng). "note": tóm tắt ngắn đã làm gì.
+JSON đúng lược đồ. "slots": mỗi phần tử là một khe (id đúng như cho) với các câu theo thứ tự nói.
+"pronunciation_add": tên riêng mới khó đọc (hoặc chuỗi rỗng). "note": tóm tắt ngắn đã làm gì.
 "unsourced_claims": liệt kê mọi ý lịch sử bạn đưa vào mà KHÔNG có trong tư liệu được cấp (lý tưởng là rỗng)."""
 
 SCHEMA = {
     "type": "object",
     "properties": {
-        "scenes": {"type": "array", "items": {
+        "slots": {"type": "array", "items": {
             "type": "object",
             "properties": {
                 "id": {"type": "string"},
                 "lines": {"type": "array", "items": {
                     "type": "object",
-                    "properties": {"start": {"type": "number"}, "end": {"type": "number"},
-                                   "speaker": {"type": "string"}, "label": {"type": "string"},
-                                   "text": {"type": "string"}},
-                    "required": ["start", "end", "speaker", "label", "text"],
-                    "additionalProperties": False}}},
+                    "properties": {"speaker": {"type": "string"}, "text": {"type": "string"}},
+                    "required": ["speaker", "text"], "additionalProperties": False}}},
             "required": ["id", "lines"], "additionalProperties": False}},
         "pronunciation_add": {"type": "string"},
         "note": {"type": "string"},
         "unsourced_claims": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["scenes", "pronunciation_add", "note", "unsourced_claims"],
+    "required": ["slots", "pronunciation_add", "note", "unsourced_claims"],
     "additionalProperties": False,
 }
+
+def words(t):
+    return SC.words(t)
+
+
+LEAD_SCENE = 1.0     # câu đầu cách đầu cảnh (giây)
+PAD = 0.5            # cách câu trước / câu sau
+SLOT_MIN = 4.5       # khe ngắn hơn thì bỏ qua
+WIN_WPS = 3.1        # khung mỗi câu = số từ / 3,1 (speech_coverage báo nhanh khi > 3,25)
 
 
 def allowed_speakers(d):
@@ -149,15 +159,50 @@ def allowed_speakers(d):
     return sp
 
 
+def tight_end(l):
+    """Khung gọn của câu có sẵn: đủ đọc ở 3,1 từ/s; phần khung thừa được nhường cho khe."""
+    return min(float(l["end"]), float(l["start"]) + max(words(l["text"]) / WIN_WPS, 1.2))
+
+
+def slots_of(item_id, d=None):
+    """Khe trống từng cảnh: [{id, scene, s, e, words, prev, next}]. Số từ tính để cảnh đạt TARGET_SCENE
+    và để khe dài không còn quãng lặng quá MAX_GAP_S."""
+    k = kind_of(item_id)
+    d = d or jload(SC.path_for(item_id))
+    target, maxgap = TARGET_SCENE[k], SC.MAX_GAP_S[k]
+    out = []
+    for sc in d["scenes"]:
+        if sc.get("battle_ref"):
+            continue
+        a, b = float(sc["start"]), float(sc["end"])
+        lines = sorted(sc.get("lines", []), key=lambda x: float(x["start"]))
+        speech = sum(min(b, float(l["start"]) + SC.words(l["text"]) / SC.RATE_WPS) - float(l["start"]) for l in lines)
+        bounds, t, prev = [], a, None
+        for l in lines:
+            bounds.append((t + (LEAD_SCENE if prev is None else PAD), float(l["start"]) - PAD, prev, l))
+            t, prev = max(t, tight_end(l)), l
+        bounds.append((t + (LEAD_SCENE if prev is None else PAD), b - 0.3, prev, None))
+        usable = [x for x in bounds if x[1] - x[0] >= SLOT_MIN]
+        tot = sum(x[1] - x[0] for x in usable)
+        if tot <= 0:
+            continue
+        f_scene = min(0.78, max(0.0, target * (b - a) - speech) / tot)
+        for j, (s0, s1, p, n) in enumerate(usable):
+            L = s1 - s0
+            f = max(f_scene, 0.62) if L > maxgap - 5 else f_scene
+            w = min(int(round(f * L * SC.RATE_WPS)), int(L * 2.9))
+            if w < 4:
+                continue
+            out.append({"id": f"{sc['id']}#{j + 1}", "scene": sc["id"], "s": round(s0, 2), "e": round(s1, 2),
+                        "words": w, "prev": p, "next": n})
+    return out
+
+
 def build_prompt(item_id, repair=None):
     k = kind_of(item_id)
     d = jload(SC.path_for(item_id))
     chars = jload(os.path.join(ROOT, "data", "characters.json"))
     sources = jload(os.path.join(ROOT, "screenplay", "sources.json"))
-    cov = SC.analyse(item_id)
-    rowmap = {r["scene"]: r for r in cov["rows"]}
-    target = TARGET_SCENE[k]
-    gap = SC.MAX_GAP_S[k] - 4
     sp = sorted(allowed_speakers(d))
     who = []
     for s in sp:
@@ -176,30 +221,38 @@ def build_prompt(item_id, repair=None):
             parts.append(f"{key}: {d[key]}")
     parts.append("NGUỒN ĐƯỢC LIỆT KÊ:\n" + ("\n".join(src) or "(không có)"))
     parts.append("NGƯỜI NÓI ĐƯỢC PHÉP:\n" + "\n".join(who))
-    parts.append(f"YÊU CẦU ĐỘ PHỦ: mỗi cảnh ≥ {int(target*100)}% thời lượng cảnh có lời thật; "
-                 f"không quãng lặng lời nào dài quá {gap} giây. Hiện tệp phủ {cov['cov']:.0%}.")
-    scenes = []
+    slots = slots_of(item_id, d)
+    by_scene = {}
+    for s in slots:
+        by_scene.setdefault(s["scene"], []).append(s)
+    blocks = []
     for sc in d["scenes"]:
-        if sc.get("battle_ref"):
+        if sc.get("battle_ref") or sc["id"] not in by_scene:
             continue
-        r = rowmap[sc["id"]]
-        dur = r["dur"]
-        need_words = max(0, math.ceil((target * dur - r["speech"]) * SC.RATE_WPS))
-        scenes.append({
-            "id": sc["id"], "start": sc["start"], "end": sc["end"], "label": sc.get("label"),
-            "setting": sc.get("setting"), "camera": sc.get("camera"), "light": sc.get("light"),
-            "audio_direction": sc.get("audio_direction"),
-            "beat_timeline": sc.get("beat_timeline") or sc.get("beats"),
-            "lines": [[ln["start"], ln["end"], ln["speaker"], ln["label"], ln["text"]] for ln in sc.get("lines", [])],
-            "phu_hien_tai": f"{r['cov']:.0%}", "lang_dai_nhat_s": round(r["max_gap"], 1),
-            "can_them_khoang_tu": need_words,
-        })
-    parts.append("CÁC CẢNH (lines: [start, end, speaker, label, text]):\n" + json.dumps(scenes, ensure_ascii=False))
+        tl = [("line", float(l["start"]), l) for l in sc.get("lines", [])]
+        tl += [("slot", s["s"], s) for s in by_scene[sc["id"]]]
+        tl.sort(key=lambda x: (x[1], x[0] == "slot"))
+        rows = []
+        for kind, _, x in tl:
+            if kind == "line":
+                rows.append(f"  [câu có sẵn {x['start']}s] {x['speaker']}: {x['text']}")
+            else:
+                lo, hi = max(4, int(x["words"] * 0.85)), int(x["words"] * 1.12) + 1
+                rows.append(f"  >>> KHE {x['id']} ({x['s']:.0f}–{x['e']:.0f}s): viết {lo}–{hi} từ")
+        beats = sc.get("beat_timeline") or [{"description": b} for b in sc.get("beats", [])]
+        bl = "; ".join((f"{b['start']:.0f}–{b['end']:.0f}s " if "start" in b else "") + b["description"] for b in beats)
+        blocks.append(f"CẢNH {sc['id']} ({sc['start']}–{sc['end']}s, nhãn {sc.get('label')}, bối cảnh {sc.get('setting')}, "
+                      f"máy {sc.get('camera')}, ánh sáng: {sc.get('light')}, âm thanh: {sc.get('audio_direction')})\n"
+                      f"  Hình: {bl}\n" + "\n".join(rows))
+    parts.append(f"CÁC CẢNH CẦN LẤP ({len(slots)} khe):\n\n" + "\n\n".join(blocks))
     if repair:
-        parts.append("LẦN TRƯỚC KẾT QUẢ BỊ TRẢ LẠI VÌ:\n" + "\n".join(f"- {e}" for e in repair[:60])
-                     + "\nHãy viết lại đầy đủ các cảnh liên quan để khắc phục hết.")
-    parts.append("Hãy viết lại các cảnh chưa đạt yêu cầu độ phủ (và các cảnh cần sửa) theo đúng quy tắc.")
+        parts.append("LẦN TRƯỚC CÓ CÂU BỊ LOẠI VÌ:\n" + "\n".join(f"- {e}" for e in repair[:40])
+                     + "\nTránh lặp lại các lỗi này.")
+    parts.append("Hãy viết câu cho các khe theo đúng quy tắc. Trả JSON.")
     return "\n\n".join(parts)
+
+
+EFFORT = os.environ.get("DENSIFY_EFFORT", "medium")
 
 
 def request_params(item_id, repair=None):
@@ -209,7 +262,7 @@ def request_params(item_id, repair=None):
         "max_tokens": MAX_TOKENS[k],
         "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
         "messages": [{"role": "user", "content": build_prompt(item_id, repair)}],
-        "output_config": {"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
+        "output_config": {"effort": EFFORT, "format": {"type": "json_schema", "schema": SCHEMA}},
     }
 
 
@@ -221,82 +274,76 @@ def worst_cost(params):
 
 
 # ---------------------------------------------------------------- kiểm và áp
-def words(t):
-    return SC.words(t)
+def check_line(sc, spk, t, sp):
+    """trả lý do loại câu (hoặc None)."""
+    low = t.lower()
+    if spk not in sp:
+        return f"người nói '{spk}' không được phép"
+    if re.search(r"\d", t):
+        return f"có chữ số: «{t[:60]}»"
+    for w in GORE:
+        if w in low:
+            return f"từ cấm '{w}': «{t[:60]}»"
+    if spk != NARRATOR:
+        for w in MODERN:
+            if w in f" {low}":
+                return f"thoại có từ hiện đại '{w.strip()}': «{t[:60]}»"
+    if spk == NARRATOR and sc.get("label") == "tradition" and not any(x in low for x in LEGEND):
+        return f"cảnh truyền thuyết, câu dẫn thiếu chữ 'truyền thuyết/tương truyền': «{t[:60]}»"
+    return None
 
 
-def validate_and_fix(item_id, d, out):
-    """trả (scenes_moi {id: lines}, lỗi[]). Tự sửa lỗi khung giờ nhỏ; lỗi nội dung thì báo."""
-    k = kind_of(item_id)
-    sp = allowed_speakers(d)
-    by = {sc["id"]: sc for sc in d["scenes"]}
-    errs, new = [], {}
-    for s in out.get("scenes", []):
-        sid = s["id"]
-        sc = by.get(sid)
-        if not sc:
-            errs.append(f"{sid}: cảnh không có trong tệp")
-            continue
-        if sc.get("battle_ref"):
-            errs.append(f"{sid}: cảnh battle_ref không được có câu")
-            continue
-        a, b = float(sc["start"]), float(sc["end"])
-        lines = sorted(s["lines"], key=lambda x: x["start"])
-        fixed = []
-        for i, ln in enumerate(lines):
-            t = ln["text"].strip()
-            n = words(t)
-            if not t or n == 0:
-                continue
-            spk, lab = ln["speaker"], ln["label"]
-            if spk not in sp:
-                errs.append(f"{sid}@{ln['start']}: người nói '{spk}' không được phép")
-                continue
-            if spk == NARRATOR and lab != "narration":
-                lab = "narration"
-            if spk != NARRATOR and lab != FICTION:
-                lab = FICTION
-            st = max(float(ln["start"]), a + 1.0, (fixed[-1]["end"] + 0.5) if fixed else a + 1.0)
-            need = n / 3.2
-            nxt = float(lines[i + 1]["start"]) if i + 1 < len(lines) else b
-            en = max(float(ln["end"]), st + need)
-            en = min(en, b - 0.2)
-            if en - st < need - 1e-6:
-                # không đủ chỗ trước câu sau: kéo giãn, câu sau sẽ bị đẩy; nếu hết cảnh thì báo lỗi
-                if st + need > b - 0.2:
-                    errs.append(f"{sid}@{ln['start']}: câu {n} từ không vừa trong cảnh (thiếu chỗ)")
-                    continue
-                en = st + need
-            if en > nxt and i + 1 < len(lines):
-                pass   # câu sau sẽ được đẩy lùi ở vòng sau
-            low = t.lower()
-            if re.search(r"\d", t):
-                errs.append(f"{sid}@{ln['start']}: có chữ số, phải viết bằng chữ: «{t[:60]}»")
-            for w in GORE:
-                if w in low:
-                    errs.append(f"{sid}@{ln['start']}: từ cấm '{w}': «{t[:60]}»")
-            if spk != NARRATOR:
-                for w in MODERN:
-                    if w in f" {low}":
-                        errs.append(f"{sid}@{ln['start']}: thoại có từ hiện đại '{w.strip()}'")
-            if spk == NARRATOR and sc.get("label") == "tradition" and not any(x in low for x in LEGEND):
-                errs.append(f"{sid}@{ln['start']}: cảnh truyền thuyết, câu dẫn thiếu chữ 'truyền thuyết/tương truyền'")
-            fixed.append({"start": round(st, 2), "end": round(en, 2), "speaker": spk, "text": t, "label": lab})
-        if fixed and fixed[-1]["end"] > b - 0.2 + 1e-6:
-            errs.append(f"{sid}: câu cuối vượt cuối cảnh")
-        new[sid] = fixed
-    return new, errs
+def place(slot, lines):
+    """Đặt giờ các câu trong khe: khung = số từ / 3,1; quãng nghỉ chia đều. Thừa chỗ thì bỏ câu cuối."""
+    ws = [max(words(x["text"]) / WIN_WPS, 1.2) for x in lines]
+    L = slot["e"] - slot["s"]
+    dropped = 0
+    while lines and sum(ws) > L:
+        lines, ws, dropped = lines[:-1], ws[:-1], dropped + 1
+    if not lines:
+        return [], dropped
+    p = (L - sum(ws)) / (len(lines) + 1)
+    t, out = slot["s"] + p, []
+    for x, w in zip(lines, ws):
+        out.append({"start": round(t, 2), "end": round(t + w, 2), "speaker": x["speaker"], "text": x["text"],
+                    "label": "narration" if x["speaker"] == NARRATOR else FICTION})
+        t += w + p
+    return out, dropped
 
 
-def apply(item_id, out, meta):
+def apply(item_id, out, meta, slots=None):
     p = SC.path_for(item_id)
     d = jload(p)
-    new, errs = validate_and_fix(item_id, d, out)
+    slots = {s["id"]: s for s in (slots or slots_of(item_id, d))}
+    sp = allowed_speakers(d)
+    by = {sc["id"]: sc for sc in d["scenes"]}
+    errs, added, before = [], {}, SC.analyse(item_id)["cov"]
+    for o in out.get("slots", []):
+        s = slots.get(o["id"])
+        if not s:
+            errs.append(f"{o['id']}: khe không có")
+            continue
+        sc = by[s["scene"]]
+        keep = []
+        for ln in o["lines"]:
+            t, spk = " ".join(ln["text"].split()), ln["speaker"].strip()
+            if not t:
+                continue
+            why = check_line(sc, spk, t, sp)
+            if why:
+                errs.append(f"{o['id']}: {why}")
+                continue
+            keep.append({"speaker": spk, "text": t})
+        placed, dropped = place(s, keep)
+        if dropped:
+            errs.append(f"{o['id']}: viết quá dài, bỏ {dropped} câu cuối")
+        added.setdefault(s["scene"], []).extend(placed)
     trial = json.loads(json.dumps(d))
     for sc in trial["scenes"]:
-        if sc["id"] in new:
-            sc["lines"] = new[sc["id"]]
-    # đo độ phủ trên bản thử
+        if sc["id"] in added:
+            for l in sc.get("lines", []):          # khung câu cũ thu gọn đúng như lúc tính khe
+                l["end"] = round(tight_end(l), 2)
+            sc["lines"] = sorted(sc.get("lines", []) + added[sc["id"]], key=lambda x: float(x["start"]))
     tmp = p + ".densify_tmp"
     jdump(trial, tmp)
     real = SC.path_for
@@ -310,16 +357,13 @@ def apply(item_id, out, meta):
         errs.append(f"{r['scene']}: phủ {r['cov']:.0%}, lặng dài nhất {r['max_gap']:.1f}s — chưa đạt ngưỡng")
     for f in cov["fast"]:
         errs.append(f"{f}: câu quá nhanh (> 3,25 từ/s)")
-    if cov["cov"] < SC.TARGET[kind_of(item_id)]:
-        errs.append(f"toàn tệp phủ {cov['cov']:.0%}, chưa đạt {SC.TARGET[kind_of(item_id)]:.0%}")
-    hard = [e for e in errs if "người nói" in e or "chữ số" in e or "từ cấm" in e or "không có trong tệp" in e
-            or "battle_ref" in e]
-    if hard:
-        return False, errs, cov
+    n_added = sum(len(v) for v in added.values())
+    if not n_added:
+        return False, errs or ["không có câu nào dùng được"], cov
     if out.get("pronunciation_add"):
         trial["pronunciation"] = (trial.get("pronunciation", "") + "; " + out["pronunciation_add"]).strip("; ")
     note = (f"DENSIFY API {datetime.date.today().strftime('%d/%m/%Y')} ({meta['model']}, lô {meta['batch']}): "
-            f"phủ {SC.analyse(item_id)['cov']:.0%} → {cov['cov']:.0%}. {out.get('note','')}")
+            f"thêm {n_added} câu, phủ {before:.0%} → {cov['cov']:.0%}. {out.get('note','')}")
     if out.get("unsourced_claims"):
         note += " Ý chưa có trong tư liệu cấp (cần duyệt): " + "; ".join(out["unsourced_claims"])
     trial.setdefault("issues", []).append(note)
@@ -352,7 +396,7 @@ def cmd_submit(ids, budget_left, repair_map=None):
     left = budget_left - pending_reserve(st)
     reqs, reserve = [], {}
     from anthropic.types.messages.batch_create_params import Request
-    stamp = datetime.datetime.utcnow().strftime("%m%d%H%M")
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%m%d%H%M")
     for i in ids:
         params = request_params(i, (repair_map or {}).get(i))
         w = worst_cost(params)
@@ -362,11 +406,14 @@ def cmd_submit(ids, budget_left, repair_map=None):
         cid = f"{i}-{stamp}"
         reqs.append(Request(custom_id=cid, params=params))
         reserve[cid] = round(w, 4)
+        os.makedirs(os.path.join(OUT, "slots"), exist_ok=True)
+        jdump([{k: v for k, v in x.items() if k not in ("prev", "next")} for x in slots_of(i)],
+              os.path.join(OUT, "slots", f"{cid}.json"))
     if not reqs:
         print("Không gửi được mục nào trong hạn mức còn lại.", file=sys.stderr)
         return 3
     batch = client().messages.batches.create(requests=reqs)
-    st["batches"].append({"id": batch.id, "created": datetime.datetime.utcnow().isoformat(timespec="seconds"),
+    st["batches"].append({"id": batch.id, "created": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                           "model": MODEL, "reserve": reserve, "collected": {}})
     jdump(st, STATE)
     print(json.dumps({"batch": batch.id, "requests": len(reqs), "reserve_usd": round(sum(reserve.values()), 2),
@@ -412,7 +459,9 @@ def cmd_collect(wait=False):
                        "usage": u.model_dump()}, os.path.join(OUT, "raw", f"{cid}.json"))
                 try:
                     out = json.loads(text)
-                    ok, errs, cov = apply(item, out, {"model": b["model"], "batch": b["id"]})
+                    sp = os.path.join(OUT, "slots", f"{cid}.json")
+                    ok, errs, cov = apply(item, out, {"model": b["model"], "batch": b["id"]},
+                                          jload(sp) if os.path.exists(sp) else None)
                     rec.update(applied=ok, errors=errs, cov=round(cov["cov"], 3))
                 except Exception as e:   # JSON hỏng hoặc bị cắt
                     rec.update(applied=False, errors=[f"không đọc được kết quả: {e}"])
@@ -447,8 +496,9 @@ def last_errors():
     errs = {}
     for b in st["batches"]:
         for cid, r in b["collected"].items():
-            if not r.get("applied"):
-                errs[r["item"]] = r.get("errors", [])
+            useful = [e for e in r.get("errors", []) if "không đọc được" not in e and "chưa đạt ngưỡng" not in e]
+            if useful:
+                errs[r["item"]] = useful
             else:
                 errs.pop(r["item"], None)
     return errs
