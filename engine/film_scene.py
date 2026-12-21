@@ -51,7 +51,7 @@ NARRATOR = "Ngọc Linh"
 CROWD = "Quân lính"          # người nói quần chúng trong kịch bản (không có mã NV)
 
 # Tăng tay mỗi khi đổi cách dựng hình (bộ ráp phim dùng trong mã băm checkpoint từng đoạn).
-RENDERER_VERSION = "film_scene-2026.12.21-9"
+RENDERER_VERSION = "film_scene-2026.12.21-10"
 
 # Bối cảnh chọn theo luật chung (engine/film_rules.py: BC + chữ ánh sáng + chữ nhịp + tham số tài sản).
 # Bảng dưới chỉ là NGOẠI LỆ chỉ đạo sản xuất của phim mẫu P13 (giữ hình đã duyệt); kịch bản có trường
@@ -1221,9 +1221,9 @@ class SceneRenderer:
         """(z, fx, fy) máy quay trên sơ đồ: rộng → đẩy vào khu cọc → rộng (khi có diễn tiến)."""
         rm = s.map_anim
         if rm is None:
-            z0, fx, fy = ((1.0, 0.5, 0.5), (1.22, 0.47, 0.53), (1.15, 0.55, 0.57))[s.variant % 3]
-            z = z0 * (1.0 + 0.05 * _ease(u))
-            fx += s.drift * 0.015 * u
+            # sơ đồ tĩnh (không diễn tiến cọc/sông): nhãn và chú thích nằm sát mép khung, đẩy sâu sẽ cắt chữ
+            # (pilot P13 v2 cắt mất "Nam Hán") nên chỉ trôi rất nhẹ quanh tâm.
+            z, fx, fy = 1.0 + 0.035 * _ease(u), 0.5, 0.5
         else:
             zx, zy = rm.zone
             fxm, fym = (zx + rm.mouth[0]) / 2, (zy + rm.mouth[1]) / 2
