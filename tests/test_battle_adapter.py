@@ -257,6 +257,25 @@ class TallArmyTests(unittest.TestCase):
         self.assertAlmostEqual(top, A.HEADROOM * 360, delta=1.0)
 
 
+class CloseRunTests(unittest.TestCase):
+    def test_long_dialogue_close_run_gets_two_shots(self):
+        # P31 T49-S02: 50 s of back-and-forth close-ups on two look-alike performers
+        d = A.director_doc("T49")
+        sc = next(x for x in d["scenes"] if x["id"] == "T49-S02")
+        lit = next((x for x in A.literary_doc("T49")["scenes"] if x["id"] == "T49-S02"), {})
+        beats = A.build_engine_script("T49", sc, lit)["cinematic"]["beats"]
+        run0 = None
+        for b in beats:
+            close = b.get("angle") == "close" and (b.get("cu") or {}).get("s", 0) >= 0.3
+            if close:
+                run0 = b["t"] if run0 is None else run0
+                self.assertLess(b["t"] - run0, A.CLOSE_RUN + 0.01, f"cận liên tục quá lâu ở {b['t']}")
+            else:
+                run0 = None
+        self.assertTrue(any(b.get("_closerun") for b in beats))
+        self.assertEqual(A.closerun_tag("T49", "T49-S02"), A.CLOSERUN_VERSION)
+
+
 class DryRunTests(unittest.TestCase):
     def test_all_81_battles_build(self):
         rep = A.dry_run_all()

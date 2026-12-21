@@ -923,6 +923,9 @@ def task_hash(task, rver, names=None):
     tall = tallcast_version(task)
     if tall:            # khung cận cạnh người cưỡi ngựa/voi giữ đầu người cưỡi: chỉ cảnh trận có shot đó dựng lại
         obj["tall"] = tall
+    crun = closerun_version(task)
+    if crun:            # chuỗi cận thoại dài chen khung hai người: chỉ cảnh trận đó dựng lại
+        obj["closerun"] = crun
     tarmy = tallarmy_version(task)
     if tarmy:           # voi/kỵ binh/tướng ngựa trong khung cận, vừa, thấp giữ đầu: chỉ cảnh trận đó dựng lại
         obj["tallarmy"] = tarmy
@@ -930,6 +933,16 @@ def task_hash(task, rver, names=None):
     if day:             # ngoại cảnh ban ngày có bóng mây trôi, 'cuối ngày' đọc thành chiều: chỉ các cảnh đó dựng lại
         obj["day"] = day
     return hobj(obj, 24)
+
+
+def closerun_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "closerun_tag"):
+        return None
+    return ba.closerun_tag(seg["battle_id"], seg["scene_id"])
 
 
 def tallarmy_version(task):

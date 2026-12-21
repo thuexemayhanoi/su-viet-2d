@@ -50,6 +50,7 @@ MIN_GAP = 2.25          # seconds a V3 beat must last before the next cut
 MAP_NOTE = "Sơ đồ ước lệ, không theo tỉ lệ"          # same wording as engine/assets/maps/MAP_P13.py
 STAKE_MAP_LABEL = "Ký hiệu bãi cọc (ước lệ)"
 REACH_GAP = {"general": 3.4, "spear": 3.0}   # m between armed extras in a row (> weapon reach + body)
+CLOSE_RUN = 12.0        # s of uninterrupted close-ups before a two-shot re-establishes the pair (closerun-1)
 REPEAT_WINDOW = 60.0   # s: the same (shot kind, subject) is not used twice inside this window, dialogue closes aside
 CIVIL_KIT = "K28"       # dân Việt, văn quan
 PRESET_FALLBACK = {"palace": "city", "temple": "village", "tomb": "plain"}
@@ -1183,8 +1184,14 @@ class _Planner:
             return b > a and cover >= 0.7 * (b - a)
 
         self._used = used
+        run0 = None             # start of the current run of close-ups (speaker/listener/group)
         for i, (t, pr, kind, subj, idx) in enumerate(beats):
             t_next = beats[i + 1][0] if i + 1 < len(beats) else dur
+            broke = False
+            if kind in ("close", "react") and run0 is not None and t - run0 >= CLOSE_RUN and len(self.cast) >= 2:
+                # back-and-forth close-ups of two look-alike performers (same kit) read as one held shot:
+                # a two-shot every CLOSE_RUN s re-establishes who is where (P31 T49-S02, 50 s of close-ups)
+                kind, subj, idx, broke = "two", None, 0, True
             if prev == (kind, subj) and kind in alt:
                 kind = alt[kind]
                 if kind in ("two", "estab_set", "wide", "high", "vista_medium"):
@@ -1204,6 +1211,9 @@ class _Planner:
             if not subj and b.get("group") and not hidden(t, t_next):
                 used[(kind, b["group"])] = t        # a vista aimed at a group: that group is "used" too
             b["_kind"] = kind
+            if broke:
+                b["_closerun"] = True
+            run0 = (t if run0 is None else run0) if kind in ("close", "react", "group_close") else None
             out.append(b)
             cam.append((t, ref))
         return out, cam
@@ -2261,6 +2271,26 @@ def tallcast_tag(battle_id, scene_id):
         if cu and cu.get("s", 0) >= 0.2 and b.get("group") in cast and b.get("group") not in tall:
             return TALLCAST_VERSION
     return None
+
+
+CLOSERUN_VERSION = "closerun-1"
+
+
+@functools.lru_cache(maxsize=None)
+def closerun_tag(battle_id, scene_id):
+    """CLOSERUN_VERSION nếu cảnh có chuỗi cận thoại dài hơn CLOSE_RUN được chen một khung hai người
+    (21/12, báo cáo P31 T49-S02): chỉ dựng lại các đoạn đó."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    beats = (script.get("cinematic") or {}).get("beats") or []
+    return CLOSERUN_VERSION if any(b.get("_closerun") for b in beats) else None
 
 
 TALLARMY_VERSION = "tallarmy-1"
