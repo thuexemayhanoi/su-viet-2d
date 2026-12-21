@@ -51,7 +51,7 @@ NARRATOR = "Ngọc Linh"
 CROWD = "Quân lính"          # người nói quần chúng trong kịch bản (không có mã NV)
 
 # Tăng tay mỗi khi đổi cách dựng hình (bộ ráp phim dùng trong mã băm checkpoint từng đoạn).
-RENDERER_VERSION = "film_scene-2026.12.21-11"
+RENDERER_VERSION = "film_scene-2026.12.21-12"
 
 # Bối cảnh chọn theo luật chung (engine/film_rules.py: BC + chữ ánh sáng + chữ nhịp + tham số tài sản).
 # Bảng dưới chỉ là NGOẠI LỆ chỉ đạo sản xuất của phim mẫu P13 (giữ hình đã duyệt); kịch bản có trường
