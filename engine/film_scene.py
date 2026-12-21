@@ -51,7 +51,7 @@ NARRATOR = "Ngọc Linh"
 CROWD = "Quân lính"          # người nói quần chúng trong kịch bản (không có mã NV)
 
 # Tăng tay mỗi khi đổi cách dựng hình (bộ ráp phim dùng trong mã băm checkpoint từng đoạn).
-RENDERER_VERSION = "film_scene-2026.12.21-8"
+RENDERER_VERSION = "film_scene-2026.12.21-9"
 
 # Bối cảnh chọn theo luật chung (engine/film_rules.py: BC + chữ ánh sáng + chữ nhịp + tham số tài sản).
 # Bảng dưới chỉ là NGOẠI LỆ chỉ đạo sản xuất của phim mẫu P13 (giữ hình đã duyệt); kịch bản có trường
@@ -664,6 +664,14 @@ class SceneRenderer:
             name = names.get(rid) or ""
             look = rules.role_look(name) if name else {}
             disp = name[:1].upper() + name[1:] if name else f"Người {'ABCDEFG'[idx % 7]}"
+            if rid not in ("QL_A", "QL_B") and load_asset("characters", rid)[0] is not None:
+                # vai hư cấu có tài sản riêng engine/assets/characters/<cast_role>.py (vd. P46_CHI, BAC_HA_CHA)
+                a = Actor(rid, kit_id="K28" if not military else kit, warnings=self.warn, asset_id=rid, name=disp)
+                a.role = "vai hư cấu"
+                a.unit = "civilian"
+                self.actors[rid] = a
+                self.fict_ids.append(rid)
+                continue
             a = Actor(rid, kit_id=kit, warnings=self.warn, asset_id="QC01", name=disp)
             a.role = "vai hư cấu"
             a.unit = "civilian"

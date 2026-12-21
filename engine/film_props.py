@@ -27,6 +27,11 @@ KEYWORDS = [
     (("lưới",), "net"),
     (("hốt", "thẻ quan", "thẻ"), "tablet"),
     (("cờ",), "flag"),
+    (("án thư", "cái sập", "sập gỗ", "trên sập", "bàn gỗ", "bàn thấp", "ghế gỗ"), "furniture"),
+    (("bao lương", "bao gạo", "bao thóc", "lương thực", "bao tải"), "sack"),
+    (("bia đá", "tấm bia", "văn bia", "dựng bia"), "stele"),
+    (("chum", "vò rượu", "vò nước", "hũ", "ấm trà", "ấm nước", "đồ gốm", "bình gốm", "gốm"), "pottery"),
+    (("ngọn nến", "chân nến", "cây nến", "nến"), "candle"),
     (("sổ", "văn tự", "văn thư", "chiếu", "sách", "thư", "dòng chữ", "chữ"), "scroll"),
     (("cọc",), "stakes"),
     (("mặt nước", "giọt nước", "sóng", "nước"), "water"),
@@ -34,7 +39,8 @@ KEYWORDS = [
 
 # đạo cụ → tài sản DC (mã tạm, xem engine/assets/provisional.json) và tham số theo chữ trong nhịp
 DC_MAP = {"bowl": "DC01", "basket": "DC02", "oar": "DC03", "cloth": "DC04", "scroll": "DC05",
-          "tablet": "DC06", "lamp": "DC07", "net": "DC08"}
+          "tablet": "DC06", "lamp": "DC07", "net": "DC08",
+          "furniture": "DC09", "sack": "DC10", "stele": "DC11", "pottery": "DC12", "candle": "DC13"}
 
 
 def _dc_kwargs(name, text):
@@ -51,6 +57,19 @@ def _dc_kwargs(name, text):
         return {"form": "phoi"}
     if name == "basket":
         return {"quai_moi": "quai mới" in s or "nối" in s}
+    if name == "furniture":
+        form = ("an_thu" if "án thư" in s else "sap" if "sập" in s else "ghe" if "ghế" in s else "ban")
+        return {"form": form, "do_tren": "giay" if form == "an_thu" else None}
+    if name == "sack":
+        return {"form": "dong" if any(w in s for w in ("chất", "đống", "kho")) else "bao",
+                "hat": "thoc" if "thóc" in s else "gao"}
+    if name == "pottery":
+        for w, f in (("chum", "chum"), ("vò", "vo"), ("hũ", "hu"), ("ấm", "am"), ("bình", "binh")):
+            if w in s:
+                return {"form": f}
+        return {"form": "nhom"}
+    if name == "candle":
+        return {"form": "chan_nen" if "chân nến" in s else "nen"}
     return {}
 
 
