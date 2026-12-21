@@ -14,9 +14,10 @@
   "context": "Mặt trận Lê Hoa năm 1427, song song chặng Chi Lăng–Xương Giang: Phạm Văn Xảo, Lê Khả và các tướng Lam Sơn đối diện lực lượng Mộc Thạnh.",
   "outcome": "Đạo quân Mộc Thạnh thất bại và rút lui khi tình thế viện binh phía đông đổ vỡ.",
   "historical_limits": "T71 kể song song, không đặt kết cục trước Chi Lăng/Xương Giang trong thời gian lịch sử. Bible gọi Trịnh Khả, Toàn thư dùng Lê Khả; chưa xác nhận mã NV Trịnh Khả riêng, không tự tạo mã. Không dựng đường truy kích.",
-  "pronunciation": "Lê Hoa; Phạm Văn Xảo; Trịnh Khả, dạng Lê Khả trong Toàn thư; Mộc Thạnh.",
+  "pronunciation": "Lê Hoa; Phạm Văn Xảo; Trịnh Khả, dạng Lê Khả trong Toàn thư; Mộc Thạnh.; Lãnh Câu; Đan Xá; Cần Trạm; Phố Cát; Lê Khuyển; Lê Trung",
   "issues": [
-    "Thiếu ID Trịnh Khả/Lê Khả, cần đối chiếu mã; lời dẫn làm rõ diễn biến đồng thời T72–T73."
+    "Thiếu ID Trịnh Khả/Lê Khả, cần đối chiếu mã; lời dẫn làm rõ diễn biến đồng thời T72–T73.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 44 câu, phủ 17% → 61%. Đã lấp đủ mười lăm khe. Lời dẫn chỉ dùng dữ kiện trong context, outcome, historical_limits và các câu dẫn sẵn có. Đã nói rõ quy ước mỹ thuật, giới hạn nguồn về tên Trịnh Khả và Lê Khả, vị trí địa danh. Kết cục Lê Hoa được nhấn là kể song song, không đặt trước Chi Lăng và Xương Giang trong thời gian lịch sử. Không dựng đường rút hay truy kích. Thoại đời thường cho cảnh dàn dựng, có tiếng hô ngắn ở cảnh trận. Không dùng chữ số. Ý chưa có trong tư liệu cấp (cần duyệt): Trịnh Khả và Lê Khả là cùng một người (suy từ historical_limits, nguồn được liệt kê không nêu trực tiếp); Tin tức giữa các vùng núi đi bằng chân người và đường mòn (mô tả chung, không có trong tư liệu)"
   ],
   "qa": {
     "history": {
@@ -91,17 +92,87 @@
       "audio_direction": "Gió, mộc âm thấp",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi bảy, câu chuyện kháng chiến Lam Sơn không diễn ra trên một mặt trận duy nhất.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 30,
+          "end": 26.75,
           "speaker": "Ngọc Linh",
           "text": "Trong khi lực lượng Liễu Thăng đối đầu với nghĩa quân ở Chi Lăng, một lực lượng viện binh khác của nhà Minh do Mộc Thạnh chỉ huy. Mặt trận gắn với họ là Lê Hoa.",
           "label": "narration"
         },
         {
+          "start": 29.75,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Dải núi và rừng cây hiện lên trong sương mỏng.",
+          "label": "narration"
+        },
+        {
+          "start": 35.25,
+          "end": 41.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không tả kỹ cảnh sắc nơi đây, nhưng ghi lại những người đã đứng ra giữ mặt trận này.",
+          "label": "narration"
+        },
+        {
           "start": 45,
-          "end": 66,
+          "end": 61.5,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư đặt Phạm Văn Xảo, Lê Khả, Lê Trung và Lê Khuyển trong cuộc đối đầu ở vùng này. Hai mặt trận có liên quan tới nhau. Ta tạm chuyển sang phía Lê Hoa, đồng thời nhớ rằng chặng chiến dịch ở Chi Lăng, Xương Giang vẫn đang diễn ra.",
+          "label": "narration"
+        },
+        {
+          "start": 63.25,
+          "end": 73.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Mộc Thạnh hiện lên trên màn hình: ông là tướng nhà Minh, chỉ huy một đạo viện binh tiến vào trong cùng thời gian với đạo quân của Liễu Thăng.",
+          "label": "narration"
+        },
+        {
+          "start": 74.5,
+          "end": 78.75,
+          "speaker": "Ngọc Linh",
+          "text": "Về phía Lam Sơn, có một điều cần nói rõ về tên gọi.",
+          "label": "narration"
+        },
+        {
+          "start": 80,
+          "end": 85,
+          "speaker": "Ngọc Linh",
+          "text": "Ông thường được biết đến với tên Trịnh Khả, còn Toàn thư chép là Lê Khả.",
+          "label": "narration"
+        },
+        {
+          "start": 86.25,
+          "end": 90,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là cùng một người, chỉ khác cách gọi trong từng nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 91.25,
+          "end": 103,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn đang bay trên hình, cùng màu áo và kiểu cờ của hai bên trong phim, là quy ước mỹ thuật để người xem dễ phân biệt, không phải bản phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 104.25,
+          "end": 109.5,
+          "speaker": "Ngọc Linh",
+          "text": "Số người lính vẽ trên màn hình không phản ánh quân số thật của bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 110.5,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ bám sát những gì Toàn thư ghi lại, và nói rõ chỗ nào sử chưa chép kỹ.",
           "label": "narration"
         }
       ],
@@ -145,38 +216,136 @@
       "audio_direction": "Tiếng gùi tre, gió",
       "lines": [
         {
+          "start": 123,
+          "end": 127.5,
+          "speaker": "NV148",
+          "text": "Nước suối hôm nay trong, chú gùi thêm một chuyến cho anh em nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 129.25,
+          "end": 132.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, gùi đã đầy. Tôi có điều muốn thưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 143,
+          "end": 140.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, người nơi tôi lo rằng viện quân đông thì chiến tranh phải kéo dài.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 142.25,
+          "end": 145.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi ở nhà chỉ mong lúa kịp gặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 147,
-          "end": 155,
+          "end": 153,
           "speaker": "NV148",
           "text": "Từ lúc dựng cờ nghĩa đến nay đã nhiều năm. Ai cũng mong cho việc ấy kết thúc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 154.5,
+          "end": 157.5,
+          "speaker": "NV148",
+          "text": "Uống ngụm nước đi, đường núi còn dốc lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 159,
-          "end": 163,
+          "end": 161,
           "speaker": "Quân lính",
           "text": "Có tin bên Chi Lăng chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 162.75,
+          "end": 165.25,
+          "speaker": "Quân lính",
+          "text": "Anh em trong trại cứ hỏi tôi mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 167,
-          "end": 174,
+          "end": 172,
           "speaker": "NV148",
           "text": "Chưa nên truyền tin chưa chắc. Ở nơi này chúng ta còn việc phải làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 173.5,
+          "end": 176.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi đi gùi thêm nước cho anh em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 178,
-          "end": 185,
+          "end": 183,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối thoại hư cấu, nhằm diễn tả khó khăn liên lạc giữa các vùng.",
+          "label": "narration"
+        },
+        {
+          "start": 185.25,
+          "end": 189.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa các vùng núi, tin tức đi bằng chân người và đường mòn.",
+          "label": "narration"
+        },
+        {
+          "start": 191.25,
+          "end": 199.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép cụ thể tin từ Chi Lăng tới Lê Hoa mất bao lâu, cũng không ghi những lời bàn bạc trong doanh trại.",
+          "label": "narration"
+        },
+        {
+          "start": 201,
+          "end": 204.5,
+          "speaker": "Quân lính",
+          "text": "Bản làng tôi ở phía kia, khói bếp còn lên đều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 206.25,
+          "end": 210.25,
+          "speaker": "NV148",
+          "text": "Giữ được khói bếp ấy, là giữ được cái gốc của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 212,
+          "end": 215.5,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ mong về kịp mùa cấy, cha tôi đã yếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217.25,
+          "end": 221.25,
+          "speaker": "NV148",
+          "text": "Ai ở đây cũng có người chờ. Hãy giữ sức, giữ cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 223,
+          "end": 227.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọn cờ lay trong gió là hình ảnh của một mặt trận đang chờ đợi.",
+          "label": "narration"
+        },
+        {
+          "start": 229.5,
+          "end": 236,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sử ghi, kết cục ở Lê Hoa sẽ gắn chặt với tình thế của đạo viện binh phía đông.",
           "label": "narration"
         }
       ],
@@ -220,17 +389,94 @@
       "audio_direction": "Dây trầm, nhịp gió",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại với chính sử, tên Lê Khả và Phạm Văn Xảo hiện lên, những tướng Lam Sơn đối diện lực lượng Mộc Thạnh.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 272,
+          "end": 268,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư đặt việc Mộc Thạnh rút chạy trong liên hệ với thất bại của đạo viện binh phía đông. Quân Lam Sơn giành kết quả thuận lợi tại những vùng được sử gọi là Lãnh Câu và Đan Xá.",
           "label": "narration"
         },
         {
+          "start": 271,
+          "end": 275,
+          "speaker": "Ngọc Linh",
+          "text": "Lãnh Câu và Đan Xá là tên gọi chép trong Toàn thư.",
+          "label": "narration"
+        },
+        {
+          "start": 277.5,
+          "end": 283.5,
+          "speaker": "Ngọc Linh",
+          "text": "Việc xác định vị trí chúng ngày nay cần đối chiếu thêm, nên phim không đặt lên bản đồ.",
+          "label": "narration"
+        },
+        {
           "start": 287,
-          "end": 303,
+          "end": 299.75,
           "speaker": "Ngọc Linh",
           "text": "Khi nghe tên Mộc Thạnh, ta còn nhớ ông từng xuất hiện trong câu chuyện chống Minh của Hậu Trần, ở Bô Cô. Nhưng ở đây là năm một nghìn bốn trăm hai mươi bảy, trong hoàn cảnh khác.",
+          "label": "narration"
+        },
+        {
+          "start": 301.25,
+          "end": 305.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc tới tin các thất bại ở phía đông.",
+          "label": "narration"
+        },
+        {
+          "start": 307,
+          "end": 311.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với đạo quân của Mộc Thạnh, đó là tin xấu nối tiếp tin xấu.",
+          "label": "narration"
+        },
+        {
+          "start": 312.75,
+          "end": 321.25,
+          "speaker": "Ngọc Linh",
+          "text": "Có thể hiểu rằng một đạo viện binh khó đứng vững khi đạo quân bạn ở hướng khác đã đổ vỡ, vì chỗ dựa cùng mất đi.",
+          "label": "narration"
+        },
+        {
+          "start": 322.5,
+          "end": 325.75,
+          "speaker": "NV126",
+          "text": "Phía đông không còn tin lành. Truyền lệnh thu quân!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 326.75,
+          "end": 329.75,
+          "speaker": "Quân lính",
+          "text": "Cờ giặc đang lùi! Anh em giữ vững hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330.75,
+          "end": 337.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Minh mờ dần trên hình gợi lại điều sử chép: đạo quân Mộc Thạnh thất bại và rút lui.",
+          "label": "narration"
+        },
+        {
+          "start": 338.75,
+          "end": 344.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không vẽ đường rút hay đường truy đuổi, vì nguồn không cho phép dựng chi tiết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 345.75,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nhớ rằng đây là cách kể song song: kết cục ở Lê Hoa được kể trước trong phim, nhưng không đặt trước Chi Lăng và Xương Giang trong dòng thời gian lịch sử.",
           "label": "narration"
         }
       ],
@@ -274,17 +520,80 @@
       "audio_direction": "Sáo ngắn, dây trầm",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình gợi lại một điều: cả hai đạo viện binh nhà Minh năm ấy đều không đạt được mục đích.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 391,
+          "end": 387.75,
           "speaker": "Ngọc Linh",
           "text": "Phần kể Lê Hoa đã cho thấy kết cục của mặt trận song song. Để hoàn chỉnh câu chuyện lịch sử, ta quay trở lại các sự kiện sau Chi Lăng trước thắng lợi cuối cùng ở Xương Giang.",
           "label": "narration"
         },
         {
+          "start": 390.5,
+          "end": 394.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh Lê Hoa hòa dần sang Chi Lăng trên màn hình.",
+          "label": "narration"
+        },
+        {
+          "start": 397,
+          "end": 402.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mạch kể trở về con đường của đạo viện binh phía đông, nơi câu chuyện còn dang dở.",
+          "label": "narration"
+        },
+        {
           "start": 406,
-          "end": 419,
+          "end": 416,
           "speaker": "Ngọc Linh",
           "text": "Ở phía đông, quân viện binh còn lại vẫn tiếp tục đối đầu với Lam Sơn. Cần Trạm và Phố Cát là những địa danh có ý nghĩa trong chặng này.",
+          "label": "narration"
+        },
+        {
+          "start": 418.75,
+          "end": 427,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Cần Trạm và Phố Cát hiện lên trên màn hình, như những mốc đánh dấu chặng đường còn lại trước Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 429.25,
+          "end": 436.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì diễn ra ở đó sẽ được kể ở phần tiếp theo, theo đúng trình tự mà chính sử ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 438.5,
+          "end": 449.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại mặt trận Lê Hoa, ta thấy cuộc kháng chiến năm ấy không chỉ là những trận đánh nổi tiếng nhất, mà còn là nhiều nơi cùng giữ thế, chờ tin và chịu đựng.",
+          "label": "narration"
+        },
+        {
+          "start": 452,
+          "end": 461.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên tuổi Phạm Văn Xảo, Lê Khả, Lê Trung, Lê Khuyển được Toàn thư nhắc đến, còn những người lính gùi nước, canh đường mòn thì sử không ghi tên.",
+          "label": "narration"
+        },
+        {
+          "start": 463.75,
+          "end": 467.75,
+          "speaker": "Quân lính",
+          "text": "Gió đổi chiều rồi. Mong sớm có tin lành từ phía đông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 470,
+          "end": 476,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh chiều phủ lên những dãy núi xa, khép lại phần kể về Lê Hoa trong bộ phim này.",
           "label": "narration"
         }
       ],

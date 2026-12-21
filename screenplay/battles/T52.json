@@ -20,7 +20,8 @@
   "historical_limits": "Không coi niên đại 1406 theo lịch âm là lỗi tuyệt đối. Toàn thư và tường thuật phía Minh có khác biệt chi tiết; không xác nhận hướng tấn công hay mẫu vũ khí. Hồ Nguyên Trừng là nhân vật chủ chốt của nhà Hồ nhưng chưa xác định ở ngay thành trong cảnh thất thủ.",
   "pronunciation": "Đa Bang; Hồ Nguyên Trừng; Đại Ngu; Mộc Thạnh; Trương Phụ.",
   "issues": [
-    "Bible ghi 1406, cần chú thích âm lịch; Nguyễn Tông Đỗ và Hồ Xạ không có ID xác nhận, chỉ gọi trong MC."
+    "Bible ghi 1406, cần chú thích âm lịch; Nguyễn Tông Đỗ và Hồ Xạ không có ID xác nhận, chỉ gọi trong MC.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 30 câu, phủ 18% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -97,17 +98,73 @@
       "audio_direction": "Trống thấp, gió",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mùa đông phủ sương lên đồng bãi ven sông. Từ xa, một tòa thành hiện ra giữa những năm tháng đầy biến động.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 35,
+          "end": 30.25,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm, Hồ Quý Ly thay nhà Trần, lập triều Hồ và đặt quốc hiệu Đại Ngu. Những thay đổi về chính trị, kinh tế và quân sự diễn ra trong thời gian ngắn. Nhưng sự chuyển ngôi cũng để lại những bất ổn.",
           "label": "narration"
         },
         {
+          "start": 33.75,
+          "end": 37.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Đại Ngu trên hình đánh dấu một triều đại mới.",
+          "label": "narration"
+        },
+        {
+          "start": 40,
+          "end": 46.25,
+          "speaker": "Ngọc Linh",
+          "text": "Triều Hồ vừa cải cách, vừa phải đối mặt với lòng người chưa yên và nguy cơ chiến tranh.",
+          "label": "narration"
+        },
+        {
           "start": 50,
-          "end": 66,
+          "end": 62,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm linh sáu, nhà Minh đưa quân xâm lược. Thành Đa Bang thuộc hệ thống phòng bị miền bắc, trở thành một trong những địa danh quan trọng của cuộc chiến chống Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 74,
+          "speaker": "Ngọc Linh",
+          "text": "Mây trên hình trôi qua từng mùa, như quãng thời gian ngắn ngủi giữa lúc triều Hồ thực hiện những thay đổi và lúc chiến tranh ập đến.",
+          "label": "narration"
+        },
+        {
+          "start": 76.25,
+          "end": 82.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép việc thành Đa Bang thất thủ vào tháng chạp năm Bính Tuất.",
+          "label": "narration"
+        },
+        {
+          "start": 84.75,
+          "end": 93.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh chính sử, còn có những tường thuật từ phía nhà Minh, và chúng không phải lúc nào cũng khớp nhau ở từng chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 95.5,
+          "end": 104,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, bộ phim không khẳng định quân Minh đánh vào từ hướng nào, cũng không vẽ lại chính xác loại vũ khí mỗi bên dùng.",
+          "label": "narration"
+        },
+        {
+          "start": 106.25,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Đa Bang đang hiện lên kia sẽ dẫn ta đi qua những ngày phòng thủ, lúc thành thất thủ, và con đường chiến tranh còn kéo dài phía sau.",
           "label": "narration"
         }
       ],
@@ -151,39 +208,123 @@
       "audio_direction": "Giấy, mộc âm",
       "lines": [
         {
+          "start": 122.75,
+          "end": 129,
+          "speaker": "NV123",
+          "text": "Thưa phụ hoàng, đêm đã khuya. Sổ sách các trấn gửi về, người xem đến giờ vẫn chưa nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 130.75,
+          "end": 132.5,
+          "speaker": "NV122",
+          "text": "Ta không nghỉ được đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 142,
+          "end": 140,
           "speaker": "NV122",
           "text": "Ta đã dành bao công sức sửa việc nước. Giờ phải giữ lấy cơ nghiệp.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 141.5,
+          "end": 144.25,
+          "speaker": "NV122",
+          "text": "Sao lòng người vẫn chưa theo, hả con?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 146,
-          "end": 156,
+          "end": 153,
           "speaker": "NV123",
           "text": "Những công việc lớn cần thời gian, thưa phụ hoàng. Người dân chưa kịp hiểu hết điều triều đình mong muốn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 155,
+          "end": 158,
+          "speaker": "NV123",
+          "text": "Con xin dâng bản tâu về việc trong nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 160,
-          "end": 164,
+          "end": 162,
           "speaker": "NV122",
           "text": "Vậy còn việc chống ngoại xâm?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 163.75,
+          "end": 166,
+          "speaker": "NV123",
+          "text": "Các nơi đã có người phòng giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 168,
-          "end": 178,
+          "end": 175.25,
           "speaker": "NV123",
           "text": "Trọng trách ấy không thể chỉ đặt lên vách thành. Còn ở việc người bên trong có cùng một lòng hay không.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 177,
+          "end": 180.25,
+          "speaker": "NV122",
+          "text": "Một lòng. Điều ấy không ra lệnh mà có được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 182,
-          "end": 190,
+          "end": 187.25,
           "speaker": "Ngọc Linh",
           "text": "Đoạn thoại tái dựng bối cảnh lo lắng về lòng dân, không trích nguyên văn sử.",
           "label": "narration"
+        },
+        {
+          "start": 190,
+          "end": 198,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống giữa hai cha con trên hình là cách phim gợi lại sức nặng của những quyết định khi chiến tranh đang tới gần.",
+          "label": "narration"
+        },
+        {
+          "start": 200.25,
+          "end": 204.25,
+          "speaker": "NV122",
+          "text": "Con nói thật đi. Nếu giặc sang, ta giữ được bao lâu?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 206.5,
+          "end": 211.25,
+          "speaker": "NV123",
+          "text": "Con không dám nói chắc. Chỉ biết phải chuẩn bị từng ngày, từng việc nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.5,
+          "end": 217.75,
+          "speaker": "NV122",
+          "text": "Mực trong nghiên khô rồi. Gọi người mài thêm, đêm nay còn dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 220,
+          "end": 229.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhìn lại nhà Hồ, người ta thường thấy hai mặt cùng tồn tại: những đổi thay lớn lao, và những bất ổn để lại sau cuộc chuyển ngôi.",
+          "label": "narration"
+        },
+        {
+          "start": 231.5,
+          "end": 236,
+          "speaker": "NV123",
+          "text": "Con xin lui. Sáng mai con sẽ đi xem lại các nơi phòng giữ.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -226,17 +367,73 @@
       "audio_direction": "Gió, tiếng bước chân",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh sáng lạnh trải trên mặt thành. Từ những trao đổi trong triều, câu chuyện trở về với nơi quân sĩ phải đứng giữ.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 274,
+          "end": 269.75,
           "speaker": "Ngọc Linh",
           "text": "Nhà Hồ có những nỗ lực đáng kể về phòng thủ. Thành Đa Bang, trong chú thích bản dịch Toàn thư, được liên hệ với vùng Ba Vì ngày nay. Sử ghi các tướng và quân sĩ được giao phòng giữ ở nhiều địa bàn.",
           "label": "narration"
         },
         {
+          "start": 274.5,
+          "end": 284,
+          "speaker": "Ngọc Linh",
+          "text": "Những vết bụi trên áo binh nhắc rằng phòng giữ thành không chỉ là chuyện của tướng lĩnh, mà còn là công sức của rất nhiều người lính vô danh.",
+          "label": "narration"
+        },
+        {
           "start": 289,
-          "end": 307,
+          "end": 302.75,
           "speaker": "Ngọc Linh",
           "text": "Hồ Nguyên Trừng giữ trọng trách trong triều, nhưng ghi chép không cho phép đặt ông ở mọi vị trí của trận đánh. Hình ảnh thành ở đây là phục dựng minh họa, chưa có đủ chứng cứ về từng kiến trúc.",
+          "label": "narration"
+        },
+        {
+          "start": 305,
+          "end": 315.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên hiện lên bằng chữ nhắc ta rằng phía sau việc phòng giữ là những con người cụ thể, dù vai trò của từng người cần được đọc kỹ trong nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 317.25,
+          "end": 325,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chỉ đặt tên lên hình như một lời nhắc, không dựng thêm hành động hay lời nói cho họ khi sử không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 326.75,
+          "end": 337.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ ở hai lớp nền tách biệt là quy ước mỹ thuật của phim, dùng để phân biệt hai bên, không phải phục dựng cờ hiệu thật hay thể hiện quân số.",
+          "label": "narration"
+        },
+        {
+          "start": 339.5,
+          "end": 344.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một bên là triều Hồ của nước Đại Ngu, đang dồn sức phòng giữ đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 346.5,
+          "end": 350.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên kia là quân Minh, đã tiến vào từ năm Bính Tuất.",
+          "label": "narration"
+        },
+        {
+          "start": 352,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trận đánh sắp tới sẽ cho thấy tình thế ấy nghiêng về phía nào.",
           "label": "narration"
         }
       ],
@@ -280,36 +477,50 @@
       "audio_direction": "Gió lạnh, tiếng bước chân",
       "lines": [
         {
+          "start": 362.75,
+          "end": 367,
+          "speaker": "Quân lính",
+          "text": "Tường lạnh buốt tay. Gió sông thổi qua đây chẳng chừa chỗ nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 368.75,
+          "end": 372.25,
+          "speaker": "Quân lính",
+          "text": "Anh mặc thêm áo vào, đứng gác cả đêm thế này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 383,
+          "end": 380.25,
           "speaker": "Quân lính",
           "text": "Đêm trước mẹ tôi đem cho một miếng vải lót áo. Bảo lạnh thì nhớ mặc.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 387,
-          "end": 393,
+          "end": 391,
           "speaker": "Quân lính",
           "text": "Tôi mang từ nhà cái túi nhỏ, trong túi có chút gạo.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 397,
-          "end": 401,
+          "end": 399.5,
           "speaker": "Quân lính",
           "text": "Anh nghĩ thành có giữ được không?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 405,
-          "end": 412,
+          "end": 410,
           "speaker": "Quân lính",
           "text": "Ta làm việc được giao. Còn chuyện ấy, không ai ở đây dám biết trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 416,
-          "end": 427,
+          "end": 424.25,
           "speaker": "Ngọc Linh",
           "text": "Không có tên người lính nào trong cảnh ghi lại từ sử. Đây là cách hình dung đời sống quân ngũ giữa thời biến động.",
           "label": "narration"

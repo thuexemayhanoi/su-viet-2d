@@ -14,9 +14,10 @@
   "context": "Chuyển đoạn dẫn vào trận Bạch Đằng 1288 trong bối cảnh quân Nguyên tìm cách rút khỏi Đại Việt.",
   "outcome": "Đưa khán giả vào không gian Bạch Đằng, chuẩn bị cho T50, không tính một thắng lợi độc lập.",
   "historical_limits": "T49 là đoạn mở của T50 theo cách chia Bible, không mô tả hành động dụ địch chi tiết hoặc đường tiến của tàu; không coi giả thuyết địa hình là chắc chắn.",
-  "pronunciation": "Bạch Đằng; Ô Mã Nhi; Trần Quốc Tuấn.",
+  "pronunciation": "Bạch Đằng; Ô Mã Nhi; Trần Quốc Tuấn.; Nguyễn Khoái; Vân Đồn; Vạn Kiếp; Trùng Hưng",
   "issues": [
-    "Trùng sự kiện T50 nếu xem như trận độc lập; giữ ID như chuyển đoạn."
+    "Trùng sự kiện T50 nếu xem như trận độc lập; giữ ID như chuyển đoạn.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 24 câu, phủ 20% → 58%. Lấp đủ mười hai khe trong giới hạn số từ. Lời dẫn chỉ dùng bối cảnh quân Nguyên rút khỏi Đại Việt, phạm vi nguồn S57 và S58 (hai vua, Nguyễn Khoái, mục Trùng Hưng năm thứ tư, các địa danh Vân Đồn, Vạn Kiếp, Thăng Long), quy ước cờ là dấu nhận biết, và nói rõ giả thuyết địa hình chưa chắc chắn. Không mô tả việc dụ địch, không nêu đường tiến của tàu, không thêm con số. Thoại đời thường giữa người lính và Trần Hưng Đạo, thêm một câu ngắn của Ô Mã Nhi mong rời vùng sông, khớp với bối cảnh rút quân."
   ],
   "qa": {
     "history": {
@@ -87,17 +88,59 @@
       "audio_direction": "Nước, âm tre đơn",
       "lines": [
         {
+          "start": 3,
+          "end": 6.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sương mỏng phủ mặt nước rộng, xám bạc và lặng lẽ.",
+          "label": "narration"
+        },
+        {
+          "start": 8.5,
+          "end": 12.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là vùng sông Bạch Đằng, nơi phần này bắt đầu.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 31,
+          "end": 27.75,
           "speaker": "Ngọc Linh",
           "text": "Bạch Đằng là một vùng sông đã hiện diện trong những trang sử trước nhà Trần. Nhưng cuộc chiến năm một nghìn hai trăm tám mươi tám là một sự kiện khác, với hoàn cảnh và con người khác.",
           "label": "narration"
         },
         {
+          "start": 32.75,
+          "end": 40.75,
+          "speaker": "Ngọc Linh",
+          "text": "Năm ấy, quân Nguyên tìm cách rút khỏi Đại Việt, và vùng sông dẫn ra cửa biển này trở thành nơi câu chuyện tiếp diễn.",
+          "label": "narration"
+        },
+        {
           "start": 46,
-          "end": 63,
+          "end": 59,
           "speaker": "Ngọc Linh",
           "text": "Đoàn thủy quân nhà Nguyên do Ô Mã Nhi cùng các tướng chỉ huy đang đứng trước sự kết thúc của cuộc chiến. Nhà Trần vẫn tiếp tục bảo vệ nền độc lập trước khi mọi nguy hiểm qua đi.",
+          "label": "narration"
+        },
+        {
+          "start": 62,
+          "end": 72,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Bạch Đằng, năm một nghìn hai trăm tám mươi tám, hiện lên trên mặt nước, đánh dấu chặng cuối của cuộc kháng chiến lần thứ ba chống quân Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 74.5,
+          "end": 84.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, theo bài tổng hợp của Bảo tàng Lịch sử quốc gia, cuộc kháng chiến đã trải qua những địa bàn như Vân Đồn, Vạn Kiếp và Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 86.5,
+          "end": 96.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép trận Bạch Đằng trong mục Trùng Hưng năm thứ tư, nhưng có những chi tiết các nhà nghiên cứu vẫn phải đối chiếu thêm.",
           "label": "narration"
         }
       ],
@@ -141,38 +184,115 @@
       "audio_direction": "Gỗ kẽo kẹt, nhạc nhẹ",
       "lines": [
         {
+          "start": 103.25,
+          "end": 106.75,
+          "speaker": "Quân lính",
+          "text": "Sương dày quá, nhìn mãi chẳng thấy bờ bên kia đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 108.75,
+          "end": 112,
+          "speaker": "NV092",
+          "text": "Ngươi cứ nhìn mãi mặt sông, đang nghĩ gì thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 115,
-          "end": 121,
+          "end": 119,
           "speaker": "Quân lính",
           "text": "Thưa Quốc công, tôi đã nghe người lớn kể về sông này.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 120.75,
+          "end": 123.25,
+          "speaker": "Quân lính",
+          "text": "Kể bên bếp lửa, những đêm mưa dầm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 125,
-          "end": 132,
+          "end": 129.75,
           "speaker": "NV092",
           "text": "Chuyện người xưa là điều đáng nhớ. Nhưng mỗi thời có việc của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 131.25,
+          "end": 134.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi chỉ mong giữ được làng, giữ được ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 136,
-          "end": 141,
+          "end": 139,
           "speaker": "Quân lính",
           "text": "Liệu con cháu sẽ nhớ đến chúng ta chăng?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 140.75,
+          "end": 143.25,
+          "speaker": "NV092",
+          "text": "Ngươi hỏi điều mà ta cũng từng nghĩ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 145,
-          "end": 154,
+          "end": 151.5,
           "speaker": "NV092",
           "text": "Hãy nghĩ đến việc để chúng có thể sống yên ổn trước đã. Việc nhớ hay không thuộc về chúng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 153.5,
+          "end": 156,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, xa kia có bóng cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 158,
-          "end": 165,
+          "end": 162.75,
           "speaker": "Ngọc Linh",
           "text": "Đó là một đối thoại tưởng tượng giữa người lính và người chỉ huy.",
+          "label": "narration"
+        },
+        {
+          "start": 164.25,
+          "end": 171.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử cũ ghi lại là những tên tuổi lớn: hai vua nhà Trần, Trần Quốc Tuấn và các tướng như Nguyễn Khoái.",
+          "label": "narration"
+        },
+        {
+          "start": 172.75,
+          "end": 179.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những người lính chèo thuyền, giữ cờ, đứng canh trong sương, thì hầu như không để lại tên trong thư tịch.",
+          "label": "narration"
+        },
+        {
+          "start": 180.75,
+          "end": 184,
+          "speaker": "NV092",
+          "text": "Giữ chắc tay, sương sớm làm ván thuyền trơn lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 185.25,
+          "end": 187.75,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi bám chắc rồi, thưa Quốc công.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 188.75,
+          "end": 197.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay giữ lan can ấy có thể là của bất kỳ ai trong số họ, những người góp sức mà sử không chép riêng từng tên.",
           "label": "narration"
         }
       ],
@@ -216,17 +336,66 @@
       "audio_direction": "Trống trầm, kết im",
       "lines": [
         {
+          "start": 204.25,
+          "end": 211.25,
+          "speaker": "Ngọc Linh",
+          "text": "Gợn nước lay những bóng gỗ mờ dưới mặt sông, gợi đến những gì có thể còn nằm dưới lớp phù sa.",
+          "label": "narration"
+        },
+        {
           "start": 215,
-          "end": 229,
+          "end": 225.75,
           "speaker": "Ngọc Linh",
           "text": "Các ghi chép về Bạch Đằng kể một trận thủy chiến nổi bật. Những phát hiện khảo cổ sau này còn giúp đặt thêm nhiều câu hỏi về cảnh quan vùng sông cổ.",
           "label": "narration"
         },
         {
+          "start": 230.5,
+          "end": 239.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ phía xa chỉ là dấu hiệu để người xem nhận ra thủy quân nhà Nguyên, không cho biết vị trí hay số thuyền thực tế.",
+          "label": "narration"
+        },
+        {
           "start": 244,
-          "end": 262,
+          "end": 258.25,
           "speaker": "Ngọc Linh",
           "text": "Đoạn phim này chỉ là bước mở. Câu chuyện chính của chiến thắng Bạch Đằng năm một nghìn hai trăm tám mươi tám bắt đầu ở phần tiếp theo, với cả sử liệu thành văn và những dấu tích còn lại qua thời gian.",
+          "label": "narration"
+        },
+        {
+          "start": 261,
+          "end": 265.5,
+          "speaker": "NV114",
+          "text": "Sương mãi chưa tan, ta chỉ mong sớm rời khỏi vùng sông nước này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267.75,
+          "end": 270.75,
+          "speaker": "NV092",
+          "text": "Tất cả giữ chắc mạn thuyền, chờ hiệu lệnh!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 272.75,
+          "end": 274,
+          "speaker": "Quân lính",
+          "text": "Tuân lệnh Quốc công!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276.25,
+          "end": 285,
+          "speaker": "Ngọc Linh",
+          "text": "Lòng sông cổ khi ấy trông ra sao vẫn là câu hỏi mở, và các giả thuyết về địa hình chưa thể coi là điều chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 296.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ đặt từng chi tiết bên cạnh lời chép của Đại Việt sử ký toàn thư, để phân biệt điều sử ghi và điều còn bàn.",
           "label": "narration"
         }
       ],

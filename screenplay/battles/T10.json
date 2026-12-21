@@ -17,7 +17,8 @@
   "pronunciation": "Phạm Tu; Lý Bí; Lâm Ấp; Nhật Nam; Cửu Đức; năm năm trăm bốn mươi ba.",
   "issues": [
     "Bắt buộc chỉnh Excel T10 từ đối phương Lương thành Lâm Ấp, kết quả trước quốc hiệu Vạn Xuân; giữ ID và thời lượng.",
-    "Chưa có kit và bối cảnh Cửu Đức đã kiểm, BC14 chỉ lớp trung tính. Không dùng K07 hoặc dựng trận."
+    "Chưa có kit và bối cảnh Cửu Đức đã kiểm, BC14 chỉ lớp trung tính. Không dùng K07 hoặc dựng trận.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 48 câu, phủ 23% → 59%. Đã lấp đủ mười chín khe, số từ nằm trong khoảng cho phép. Lời dẫn chỉ dùng các ý có trong context, outcome, historical_limits và phạm vi nguồn: Phạm Tu chống Lâm Ấp ở Cửu Đức sau xung đột ở Nhật Nam, thắng lợi theo Toàn thư và Việt Nam sử lược, trước quốc hiệu Vạn Xuân. Lời dẫn gọi đối phương là Lâm Ấp, không gọi là quân Lương như bible ghi nhầm; tiêu đề T10 vẫn cần sửa trong Excel. Cảnh uncertain có câu nói rõ sử chưa ghi rõ diễn biến. Màu cờ và mảng màu được nêu là quy ước mỹ thuật. Thoại chỉ xoay quanh đời thường, lời dặn và tiếng hô ngắn, không nêu quân số, kế đánh hay trang phục. Không có cảnh nào tả thương vong. Ý chưa có trong tư liệu cấp (cần duyệt): Câu ở T10-S08 nối giai đoạn thất bại những năm về sau của Vạn Xuân với quân Lương là suy từ việc ghép phạm vi nguồn S13 (giai đoạn thất bại năm năm trăm bốn mươi lăm đến năm năm trăm bốn mươi sáu) với S07 (kháng chiến nhà Lương); câu này cần đối chiếu lại văn bản nguồn."
   ],
   "qa": {
     "history": {
@@ -90,9 +91,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 30,
+          "end": 24.75,
           "speaker": "Ngọc Linh",
           "text": "Năm năm trăm bốn mươi ba, sau bước thắng lợi ở Long Biên, chính quyền của Lý Bí phải đối mặt với một cuộc xung đột khác. Theo Đại Việt sử ký toàn thư và Việt Nam sử lược, đối phương ở đây là Lâm Ấp. Sự kiện xảy ra tại miền phía nam, trước khi có quốc hiệu Vạn Xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 27,
+          "end": 36.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai cái tên Nhật Nam và Cửu Đức hiện lên, đánh dấu hướng câu chuyện rời Long Biên để đi về những vùng đất phía nam.",
+          "label": "narration"
+        },
+        {
+          "start": 38.25,
+          "end": 46.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng sau xung đột ở Nhật Nam, Lý Bí cử Phạm Tu đi chống Lâm Ấp, và cuộc giao tranh được ghi tại Cửu Đức.",
+          "label": "narration"
+        },
+        {
+          "start": 48.5,
+          "end": 57.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở thời điểm này, chính quyền của Lý Bí vừa có bước thắng lợi ở Long Biên, nên tin từ phương nam là một thử thách mới.",
           "label": "narration"
         }
       ]
@@ -114,23 +136,65 @@
       "lines": [
         {
           "start": 65,
-          "end": 75,
+          "end": 72.25,
           "speaker": "NV025",
           "text": "Ở phía nam lại có tin khiến người dân bất an. Họ mới hy vọng những ngày tháng cũ sẽ đổi khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 74,
+          "end": 78,
+          "speaker": "NV025",
+          "text": "Ông xem tấm vải này, tin dữ đến từ phía Nhật Nam.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 80,
-          "end": 90,
+          "end": 87,
           "speaker": "NV027",
           "text": "Tôi đã nghe tin ấy. Điều cần nhớ là nơi đó cũng có những gia đình đang đợi tin yên ổn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 88.5,
+          "end": 93.25,
+          "speaker": "NV027",
+          "text": "Nếu được giao, tôi xin đi, chỉ mong việc xong để bà con yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 95,
-          "end": 99,
+          "end": 97,
           "speaker": "NV025",
           "text": "Ta giao việc này cho ông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.25,
+          "end": 103,
+          "speaker": "NV027",
+          "text": "Tôi xin nhận việc. Ngài cứ giữ yên nơi này, đừng lo cho phía nam.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 103.5,
+          "end": 108.5,
+          "speaker": "NV025",
+          "text": "Đi đường xa, nhớ cho anh em ăn uống đủ, nghỉ khi trời mưa lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 109,
+          "end": 113.75,
+          "speaker": "NV027",
+          "text": "Tôi sẽ dặn từng người. Ai cũng có mẹ già, vợ con ở nhà chờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 114.25,
+          "end": 118.25,
+          "speaker": "NV025",
+          "text": "Ông lên đường đi, ta chờ tin yên ổn từ phương nam.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -152,23 +216,72 @@
       "lines": [
         {
           "start": 125,
-          "end": 131,
+          "end": 128.75,
           "speaker": "Quân lính",
           "text": "Chúng tôi chưa từng tới nơi mà mọi người đang nhắc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 130.25,
+          "end": 134.5,
+          "speaker": "Quân lính",
+          "text": "Nghe nói đường xa, sông nước lạ, chẳng biết ăn ở ra sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 136,
-          "end": 147,
+          "end": 143.75,
           "speaker": "NV027",
           "text": "Khi đến một nơi lạ, hãy đối xử tử tế với những người ở đó. Chúng ta đi vì sự yên ổn của họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 145.5,
+          "end": 150,
+          "speaker": "NV027",
+          "text": "Không lấy của ai một hạt gạo, không giẫm lên ruộng vườn nhà ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 152,
-          "end": 155,
+          "end": 153.75,
           "speaker": "Quân lính",
           "text": "Chúng tôi sẽ ghi nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 155.25,
+          "end": 159.75,
+          "speaker": "Quân lính",
+          "text": "Đây là nắm cơm mẹ tôi gói, tôi để đây chia cho anh em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 160.75,
+          "end": 165,
+          "speaker": "NV027",
+          "text": "Giữ lấy mà ăn dọc đường. Tay ấy còn phải cầm cờ lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 166,
+          "end": 169.25,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ mong mùa sau về kịp cấy cùng cha.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 170.25,
+          "end": 174.5,
+          "speaker": "NV027",
+          "text": "Ai cũng mong thế. Ta đi cho xong việc, rồi cùng nhau về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 175.25,
+          "end": 177.5,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi sẽ đi theo tướng quân.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -190,9 +303,30 @@
       "lines": [
         {
           "start": 185,
-          "end": 210,
+          "end": 204.75,
           "speaker": "Ngọc Linh",
           "text": "Sử Việt kể rằng vua Lâm Ấp gây sức ép tại Nhật Nam. Lý Bí cho Phạm Tu đối phó và sử chép cuộc giao tranh ở Cửu Đức. Chúng ta chưa đủ căn cứ để vẽ chính xác nơi diễn ra từng hoạt động, vì vậy đoạn phim dùng các dấu hiệu khái quát thay cho bản đồ chiến trận.",
+          "label": "narration"
+        },
+        {
+          "start": 207,
+          "end": 216,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mảng màu trên màn hình chỉ là quy ước mỹ thuật để phân biệt hai bên, không phải màu áo hay cờ hiệu được sử ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 217.5,
+          "end": 226.5,
+          "speaker": "Ngọc Linh",
+          "text": "Về phía Lâm Ấp, các nguồn đã kiểm không cho biết họ ăn mặc ra sao, nên phim không gán cho họ một bộ trang phục cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 228.25,
+          "end": 237.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia cũng nhắc vai trò của Phạm Tu, nhưng chỉ nên dùng để đối chiếu, không để thêm chi tiết.",
           "label": "narration"
         }
       ]
@@ -214,16 +348,58 @@
       "lines": [
         {
           "start": 245,
-          "end": 252,
+          "end": 249.75,
           "speaker": "Quân lính",
           "text": "Tôi nghĩ các nhà ở đây đều đang lo giống chúng tôi ngày trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 251.25,
+          "end": 255.25,
+          "speaker": "Quân lính",
+          "text": "Nhà nào cũng đóng cửa sớm, trẻ con chẳng dám ra đồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 257,
-          "end": 268,
+          "end": 265.5,
           "speaker": "NV027",
           "text": "Phải. Người ở vùng nào cũng cần được bình an. Chớ đem nỗi giận với một cuộc xung đột đặt lên bất cứ người dân nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267.5,
+          "end": 272.25,
+          "speaker": "Quân lính",
+          "text": "Có bà cụ hỏi tôi bao giờ thì yên, tôi chưa biết đáp sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 273.75,
+          "end": 278.5,
+          "speaker": "NV027",
+          "text": "Cứ nói thật là chúng ta đang cố. Đừng hứa điều mình chưa làm được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280.25,
+          "end": 285,
+          "speaker": "Quân lính",
+          "text": "Bà ấy còn múc cho chúng tôi bát canh rau, bảo ăn cho ấm bụng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 286.75,
+          "end": 291.5,
+          "speaker": "NV027",
+          "text": "Nhớ lấy bát canh ấy. Người ta tin mình thì mình càng phải giữ lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 297,
+          "speaker": "Quân lính",
+          "text": "Tôi hiểu rồi, tướng quân. Cờ này tôi sẽ giữ cho vững.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -245,9 +421,37 @@
       "lines": [
         {
           "start": 305,
-          "end": 326,
+          "end": 321.5,
           "speaker": "Ngọc Linh",
           "text": "Hai bộ sử ghi thắng lợi của lực lượng Phạm Tu ở Cửu Đức. Tư liệu đã kiểm không cho đủ chi tiết về quân phục, số quân hoặc từng hành động trong cuộc giao tranh. Cảnh này giữ khoảng cách, kể sự chuyển biến qua âm nhạc và ánh sáng.",
+          "label": "narration"
+        },
+        {
+          "start": 324.75,
+          "end": 335.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những bóng người chuyển động ở phía xa chỉ gợi không khí giao tranh; sử chưa ghi rõ trận diễn ra vào lúc nào, kéo dài bao lâu hay đánh theo cách nào.",
+          "label": "narration"
+        },
+        {
+          "start": 337.75,
+          "end": 339.75,
+          "speaker": "NV027",
+          "text": "Giữ hàng! Đừng tách khỏi nhau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 342.5,
+          "end": 343.75,
+          "speaker": "Quân lính",
+          "text": "Theo cờ mà đi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 346.25,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng trống dừng lại cũng là cách phim đánh dấu kết quả mà Toàn thư và Việt Nam sử lược cùng chép rõ: phần thắng thuộc về lực lượng Phạm Tu.",
           "label": "narration"
         }
       ]
@@ -269,23 +473,72 @@
       "lines": [
         {
           "start": 365,
-          "end": 370,
+          "end": 368.25,
           "speaker": "Quân lính",
           "text": "Tướng quân, mọi người mong sớm được biết tin tốt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 369.75,
+          "end": 373.5,
+          "speaker": "NV027",
+          "text": "Tin tốt thì có, nhưng nói sao cho đúng mới khó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 386,
+          "end": 383.5,
           "speaker": "NV027",
           "text": "Hãy nói rằng chúng ta vẫn cần chăm lo cho nơi này. Đừng để sự vui mừng khiến ai quên những người đang chịu khó khăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 385,
+          "end": 389.25,
+          "speaker": "NV027",
+          "text": "Ai còn sức thì giúp bà con dựng lại hàng rào, gánh nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 391,
-          "end": 396,
+          "end": 394,
           "speaker": "Quân lính",
           "text": "Vâng, chúng tôi sẽ làm điều còn cần làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 395.5,
+          "end": 399.75,
+          "speaker": "Quân lính",
+          "text": "Lâu lắm rồi mới được ngồi yên thế này, nghe gió qua lá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 400.5,
+          "end": 403.75,
+          "speaker": "Quân lính",
+          "text": "Tay tôi vẫn còn run, cờ nặng hơn tôi tưởng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 404.5,
+          "end": 409.5,
+          "speaker": "NV027",
+          "text": "Nghỉ một lát đi. Rồi ra chào bà con, để họ thấy mặt các anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 410.25,
+          "end": 414,
+          "speaker": "Quân lính",
+          "text": "Kìa, lũ trẻ đã dám ra đầu ngõ rồi, tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 414.75,
+          "end": 417.75,
+          "speaker": "NV027",
+          "text": "Thế là tốt. Đó mới là điều đáng mừng.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -307,9 +560,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 446,
+          "end": 441.25,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi ở Cửu Đức thuộc tiến trình củng cố quyền tự chủ do Lý Bí lãnh đạo. Năm ấy chưa có tên nước Vạn Xuân. Việc giữ đúng mốc giúp tránh nhầm cuộc xung đột phía nam với những đợt phản công của nhà Lương trong cùng thời kỳ.",
+          "label": "narration"
+        },
+        {
+          "start": 444,
+          "end": 453,
+          "speaker": "Ngọc Linh",
+          "text": "Trong Toàn thư, việc Phạm Tu chống Lâm Ấp được chép trong cùng giai đoạn với việc Lý Bí chiếm châu thành và việc dựng nước Vạn Xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 455.5,
+          "end": 465,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa chuyển dần về Long Biên, nơi câu chuyện đã mở đầu ở phần trước, để nối việc ở phía nam với mạch chung của chính quyền Lý Bí.",
+          "label": "narration"
+        },
+        {
+          "start": 467.5,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược cũng chép Phạm Tu và Cửu Đức, rồi kể tiếp những năm khó khăn về sau, khi Vạn Xuân gặp thất bại trước quân Lương.",
           "label": "narration"
         }
       ]
@@ -331,23 +605,65 @@
       "lines": [
         {
           "start": 485,
-          "end": 494,
+          "end": 491.5,
           "speaker": "NV025",
           "text": "Việc lớn hiện giờ là sắp xếp những điều đã giành được, để sự yên ổn có thể kéo dài.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 493.5,
+          "end": 497,
+          "speaker": "NV027",
+          "text": "Tôi đồng ý. Thắng một trận chưa phải là xong việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 499,
-          "end": 507,
+          "end": 504.25,
           "speaker": "NV027",
           "text": "Người dân cần biết ai chịu trách nhiệm với họ, cả khi không còn tiếng trống.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 506,
+          "end": 510.25,
+          "speaker": "NV027",
+          "text": "Họ đã tin chúng ta, xin ngài đừng để niềm tin ấy nguội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 512,
-          "end": 519,
+          "end": 517,
           "speaker": "NV025",
           "text": "Ta cũng mong xây dựng một chính quyền có thể đáp lại niềm tin ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 518.5,
+          "end": 522.75,
+          "speaker": "NV025",
+          "text": "Ông đi đường xa đã vất vả. Hãy về thăm nhà vài hôm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 523.75,
+          "end": 528,
+          "speaker": "NV027",
+          "text": "Đa tạ ngài. Anh em theo tôi cũng mong được về với ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 529,
+          "end": 532.5,
+          "speaker": "NV025",
+          "text": "Cho họ về. Mùa màng tốt thì lòng người mới yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 533.5,
+          "end": 537.75,
+          "speaker": "NV027",
+          "text": "Còn tấm bản đồ này, xin ngài giữ lấy cho những ngày tới.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -369,9 +685,30 @@
       "lines": [
         {
           "start": 545,
-          "end": 568,
+          "end": 562.75,
           "speaker": "Ngọc Linh",
           "text": "Năm sau, năm năm trăm bốn mươi bốn, Lý Bí xưng đế, lấy quốc hiệu Vạn Xuân. Cuộc thắng lợi ở Cửu Đức là một phần của tiến trình ấy. Trong chương sau, Vạn Xuân sẽ phải đối diện với cuộc phản công của nhà Lương, một thử thách khác với xung đột vừa kể.",
+          "label": "narration"
+        },
+        {
+          "start": 566,
+          "end": 574.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên màn hình chỉ là hình tượng trưng; màu sắc của nó không dựa trên ghi chép nào về cờ hiệu thời Lý Bí.",
+          "label": "narration"
+        },
+        {
+          "start": 577,
+          "end": 585,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng giữ lại từ câu chuyện này là thứ tự các mốc: Long Biên, rồi Cửu Đức, rồi quốc hiệu Vạn Xuân ra đời.",
+          "label": "narration"
+        },
+        {
+          "start": 587.75,
+          "end": 596.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với Phạm Tu, sử chép tên ông gắn với việc chống Lâm Ấp ở Cửu Đức, một đóng góp vào buổi đầu của chính quyền Lý Bí.",
           "label": "narration"
         }
       ]

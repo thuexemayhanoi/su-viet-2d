@@ -16,7 +16,8 @@
   "pronunciation": "Liêm Châu; Khâm Châu; Ung Châu; Lý Thường Kiệt; năm một nghìn không trăm bảy mươi lăm.",
   "issues": [
     "Nguồn chủ yếu tổng hợp chiến dịch; cần chính sử hai phía.",
-    "Không dùng preset hỏa hoạn mặc định để tái hiện chi tiết chưa kiểm chứng."
+    "Không dùng preset hỏa hoạn mặc định để tái hiện chi tiết chưa kiểm chứng.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 31 câu, phủ 24% → 62%. Đã lấp đủ mười một khe. Lời dẫn chỉ mô tả hình, nhắc giới hạn nguồn và nối các ý đã có trong context, outcome, historical_limits. Không thêm quân số, lời tuyên bố, nhân vật hay địa danh mới. Chủ ý không đọc tên Côn Lôn quan vì tư liệu được cấp không nhắc đến. Thoại giữa Lý Thường Kiệt và người lính xoay quanh đồ đan lát, nhớ nhà, mùa gặt và dân thường; không tả bạo lực."
   ],
   "qa": {
     "history": {
@@ -87,9 +88,44 @@
       "lines": [
         {
           "start": 5,
-          "end": 40,
+          "end": 32.75,
           "speaker": "Ngọc Linh",
           "text": "Trong cùng chiến dịch năm một nghìn không trăm bảy mươi lăm, sử sách ghi lực lượng Đại Việt chiếm Liêm Châu, cùng với Khâm Châu. Hai địa danh được kể nối nhau vì liên quan đến một cuộc xung đột lớn hơn. Liêm Châu không chỉ là một cái tên trong những bản tường thuật quân sự. Đây còn là một vùng đất có người dân sinh sống, với những công việc và mối liên hệ riêng bị đảo lộn khi chiến tranh xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 35.5,
+          "end": 43,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là thành Liêm Châu được vẽ theo lối ước lệ, với mặt nước xa xa và bầu trời còn sáng dịu.",
+          "label": "narration"
+        },
+        {
+          "start": 45.25,
+          "end": 55,
+          "speaker": "Ngọc Linh",
+          "text": "Chưa có nguồn đủ chi tiết để biết thành ấy được xây ra sao, kho tàng ở đâu, nên mọi đường nét ở đây chỉ là hình ảnh gợi tả.",
+          "label": "narration"
+        },
+        {
+          "start": 57,
+          "end": 66.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung chữ năm một nghìn không trăm bảy mươi lăm nhắc ta rằng đây là thời điểm căng thẳng giữa nhà Lý và nhà Tống đã lên cao.",
+          "label": "narration"
+        },
+        {
+          "start": 68.25,
+          "end": 76.5,
+          "speaker": "Ngọc Linh",
+          "text": "Quanh thành, người ta đi chợ, mang hàng, lo cái ăn cái mặc, như ở bao vùng đất khác trước khi chiến tranh ập đến.",
+          "label": "narration"
+        },
+        {
+          "start": 78.5,
+          "end": 86.25,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi màu trời chuyển dần sang xám trầm, báo hiệu cuộc sống ấy sắp bị cuốn vào một cuộc chiến giữa hai triều đình.",
           "label": "narration"
         }
       ]
@@ -112,31 +148,87 @@
       "lines": [
         {
           "start": 95,
-          "end": 102,
+          "end": 100,
           "speaker": "Quân lính",
           "text": "Ở nhà thần, những vật giống thế này vẫn được mang ra chợ mỗi ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 101.75,
+          "end": 105.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ thần đan rổ rá suốt mùa mưa để đổi gạo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 107,
-          "end": 114,
+          "end": 112,
           "speaker": "NV071",
           "text": "Những người ở đây cũng đã làm ra chúng bằng sức lao động của họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 113.5,
+          "end": 117.25,
+          "speaker": "NV071",
+          "text": "Ngươi nhìn nếp đan này xem, chẳng khác gì ở quê ngươi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 119,
-          "end": 129,
+          "end": 126.25,
           "speaker": "Quân lính",
           "text": "Thần từng nghĩ vùng đất bên kia biên giới rất khác, nhưng có những việc xem ra ở đâu cũng giống nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 128,
+          "end": 132,
+          "speaker": "Quân lính",
+          "text": "Cũng bếp lửa, cũng nồi cơm, cũng đứa trẻ chờ mẹ về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 134,
-          "end": 142,
+          "end": 139.25,
           "speaker": "NV071",
           "text": "Những điều bình thường trong cuộc sống thì ở đâu người ta cũng cần gìn giữ.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 141.5,
+          "end": 145.75,
+          "speaker": "NV071",
+          "text": "Ngươi nhớ nhà thì cứ nhớ, nhưng việc quân không được lơ là.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147.75,
+          "end": 152.25,
+          "speaker": "Quân lính",
+          "text": "Thần hiểu. Chỉ là gió chiều nay làm thần nhớ mùi rơm ở làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 154,
+          "end": 157.5,
+          "speaker": "NV071",
+          "text": "Ai trong quân cũng có một mái nhà để mong về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159.5,
+          "end": 167.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người lặng nhìn khoảng sân trong gió, một khoảnh khắc nhỏ giữa cuộc hành quân mà sử sách chỉ ghi bằng những mốc lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 169.25,
+          "end": 176.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những món đồ đan lát nằm yên bên sân, nhắc rằng nơi đây vốn là chốn sinh sống của những người dân thường.",
+          "label": "narration"
         }
       ]
     },
@@ -158,9 +250,44 @@
       "lines": [
         {
           "start": 185,
-          "end": 220,
+          "end": 213.5,
           "speaker": "Ngọc Linh",
           "text": "Triều đình nhà Lý cho rằng nguy cơ chiến tranh từ phía Tống đang đến gần. Lý Thường Kiệt giữ vai trò quan trọng trong quyết định chủ động tiến công. Những sự kiện tại Khâm và Liêm cần được đặt vào hoàn cảnh chính trị ấy. Tuy nhiên, các nguồn tóm tắt không cho phép ta khẳng định từng khu nhà, từng vật dụng hoặc mỗi diễn biến trong thành. Vì vậy phần lịch sử được kể bằng các mốc và kết quả đã có căn cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 216.25,
+          "end": 224.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Khâm Châu và Liêm Châu lần lượt hiện lên, hai thành được đặt riêng rẽ mà không kèm đường đi của quân.",
+          "label": "narration"
+        },
+        {
+          "start": 226.75,
+          "end": 234,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là chủ ý, bởi các nguồn được dùng ở đây không ghi rõ lộ trình hay vị trí từng cánh quân.",
+          "label": "narration"
+        },
+        {
+          "start": 236.25,
+          "end": 243.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử sách cho biết là hai địa danh này đều nằm trong chuỗi sự kiện Khâm, Liêm, Ung của cùng một chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 246,
+          "end": 255.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên hai triều Lý và Tống hiện ra để nhắc rằng đây là cuộc đối đầu giữa hai chính quyền, trong bối cảnh căng thẳng kéo dài trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 257.75,
+          "end": 266.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi cảnh lắng xuống, câu hỏi còn lại không chỉ là ai thắng, mà là những vùng đất ấy đã đổi thay thế nào sau biến động.",
           "label": "narration"
         }
       ]
@@ -183,9 +310,44 @@
       "lines": [
         {
           "start": 275,
-          "end": 308,
+          "end": 301.5,
           "speaker": "Ngọc Linh",
           "text": "Liêm Châu bị lực lượng Đại Việt chiếm trong giai đoạn đầu của cuộc chiến. Chiến sự khiến nhiều người chịu mất mát. Hậu quả ấy là một phần của lịch sử, cần được nhắc đến dù câu chuyện chủ yếu kể từ phía Đại Việt. Không thể đem đồng nhất chính quyền nhà Tống và những người dân bình thường, cũng không thể lấy một chiến thắng quân sự để thay cho việc hiểu toàn bộ hệ quả của chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 304.5,
+          "end": 313.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, lá cờ trên thành ước lệ đổi màu qua một lần hòa tan, thay cho mọi cảnh giao tranh mà nguồn không chép chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 315.75,
+          "end": 325.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách được dẫn ở đây chỉ ghi kết quả: thành rơi vào tay quân Đại Việt, còn cách diễn ra thì chưa có tư liệu đủ rõ để tái hiện.",
+          "label": "narration"
+        },
+        {
+          "start": 328.25,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Một góc sân với vài vật dụng sinh hoạt còn nằm lại, gợi nhắc những gia đình từng sống quanh đây.",
+          "label": "narration"
+        },
+        {
+          "start": 337.5,
+          "end": 346.25,
+          "speaker": "Ngọc Linh",
+          "text": "Họ không phải là đối phương trong cuộc chiến này, nhưng cuộc sống của họ vẫn chịu ảnh hưởng từ những quyết định của hai triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 348.75,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Liêm Châu bị chiếm khép lại chặng này, nhưng như các nguồn cho thấy, chiến dịch vẫn chưa dừng ở đó.",
           "label": "narration"
         }
       ]
@@ -207,24 +369,59 @@
       "lines": [
         {
           "start": 365,
-          "end": 371,
+          "end": 369.25,
           "speaker": "Quân lính",
           "text": "Thưa ngài, tôi sẽ nhớ cảnh những vật bị bỏ lại ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 370.75,
+          "end": 374.5,
+          "speaker": "NV071",
+          "text": "Ngươi xếp gọn lại là phải, đừng để chúng hư hỏng thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 376,
-          "end": 385,
+          "end": 382.5,
           "speaker": "NV071",
           "text": "Ta mong khi chiến tranh kết thúc, người dân ở mọi nơi có thể trở lại công việc thường ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 384,
+          "end": 388.5,
+          "speaker": "NV071",
+          "text": "Người ở quê ngươi, người ở đây, ai cũng muốn yên ổn làm ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 390,
-          "end": 395,
+          "end": 393.25,
           "speaker": "Quân lính",
           "text": "Vâng, cả những người đang chờ thần ở nhà nữa.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 395.75,
+          "end": 399.25,
+          "speaker": "NV071",
+          "text": "Vậy thì giữ mình cho tốt, còn đường dài phía trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 401.25,
+          "end": 407.25,
+          "speaker": "Quân lính",
+          "text": "Thần nhớ rồi. Mùa gặt tới, thần muốn về kịp phụ mẹ, kể cho con nghe về nơi này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 409.25,
+          "end": 417.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người lính rời khỏi món đồ, để nó lại nơi nó thuộc về, trong khi cuộc chiến vẫn chờ những chặng tiếp theo.",
+          "label": "narration"
         }
       ]
     },
@@ -245,9 +442,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 452,
+          "end": 446.75,
           "speaker": "Ngọc Linh",
           "text": "Sau Khâm và Liêm, Ung Châu trở thành địa danh trọng tâm được các nguồn nhắc đến ở chặng kế tiếp. Đây là một thành lớn của nhà Tống trong vùng. Câu chuyện tiếp theo sẽ kể những biến cố trong chiến dịch năm một nghìn không trăm bảy mươi sáu và phân biệt kết quả trước Ung Châu với cuộc chiến còn kéo dài sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 449,
+          "end": 456.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên nền trời chiều, tên Liêm Châu lùi lại thành một mốc đã qua, còn những dòng chữ mới hướng về Ung Châu.",
+          "label": "narration"
+        },
+        {
+          "start": 458,
+          "end": 467,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn được dẫn ở đây không mô tả chi tiết đường đi giữa các nơi ấy, nên hình chỉ đặt tên địa danh, không vẽ hành trình.",
+          "label": "narration"
+        },
+        {
+          "start": 468.75,
+          "end": 477.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi dãy núi xa hiện lên và tiếng sáo lặng dần, Liêm Châu khép lại như một chặng trong cuộc chiến còn tiếp diễn ở Ung Châu.",
           "label": "narration"
         }
       ]

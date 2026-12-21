@@ -37,7 +37,9 @@
     "BC72/73 cần variant địa danh và hậu quả phi giao chiến; ngăn tự chạy preset theo Bible T81.",
     "Chưa có binder gia đình, asset trước/sau và QA tập cuối.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 33 câu, phủ 11% → 19%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY 21/12/2026: bỏ 17 câu API thêm với speaker 'Quân lính' không gắn cast_role (tệp có vai hư cấu); lượt sau viết lại bằng mã vai."
   ],
   "qa": {
     "history": {
@@ -128,16 +130,93 @@
       "lines": [
         {
           "start": 5,
-          "end": 24,
+          "end": 20.25,
           "speaker": "Ngọc Linh",
           "text": "Tập trước đã kể Gián Khẩu, Hà Hồi và Ngọc Hồi. Chúng ta vẫn đang ở Tết Kỷ Dậu năm một nghìn bảy trăm tám mươi chín. Chương cuối dành cho Đống Đa, kết quả chung tại Thăng Long và những điều còn lại sau chiến tranh.",
           "label": "narration"
         },
         {
+          "start": 24.75,
+          "end": 32.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là tấm thẻ nhắc lại tập trước, nơi các trận Hà Hồi và Ngọc Hồi đã được kể theo nguồn tư liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 36.75,
+          "end": 47.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ tiếp theo ghi rõ cùng chặng Tết Kỷ Dậu, bởi Đống Đa không phải một cuộc chiến riêng ở thời khác, mà nằm trong cùng chiến dịch mùa xuân ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 51,
+          "end": 59.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ tên Khương Thượng hiện lên, một địa danh thường được nhắc cùng Đống Đa trong các bài tổng hợp về chiến thắng của Tây Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 63.5,
+          "end": 74.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim gọi chung là chặng Đống Đa và Khương Thượng, và chỉ kể những điều mà nguồn được liệt kê cho phép, không thêm con số hay chi tiết mà sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 78.5,
+          "end": 89.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tên Đống Đa hiện ra trên nền giấy, xin nhớ rằng nhiều bản kể gắn nơi này với một vị đô đốc của Tây Sơn, chuyện sẽ được xem kỹ ở phần sau.",
+          "label": "narration"
+        },
+        {
           "start": 95,
-          "end": 104,
+          "end": 102.25,
           "speaker": "Ngọc Linh",
           "text": "Điểm nhìn lần này trở lại với người cha và đứa con hư cấu đã ghi hai tên đất trên tờ lịch.",
+          "label": "narration"
+        },
+        {
+          "start": 106.25,
+          "end": 114.25,
+          "speaker": "Ngọc Linh",
+          "text": "Qua mái hiên nhỏ của họ, chúng ta sẽ nhìn những tên đất lớn bằng đôi mắt của người học, chậm rãi và cẩn thận.",
+          "label": "narration"
+        },
+        {
+          "start": 117.75,
+          "end": 128.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ Thăng Long nhắc rằng chặng cuối của chiến dịch không chỉ là một trận đánh, mà là kết quả chung khi quân Thanh rút lui và kinh thành được giải phóng.",
+          "label": "narration"
+        },
+        {
+          "start": 131.75,
+          "end": 142,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, phim sẽ nhìn sang chặng hậu chiến: việc bang giao với nhà Thanh, trong đó có vai trò của Ngô Thì Nhậm, và đời sống trở lại của người dân.",
+          "label": "narration"
+        },
+        {
+          "start": 145.5,
+          "end": 154.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh đó là những chuyện lưu truyền quanh mùa xuân ấy, được nhắc tới cẩn thận, với nhãn riêng, không trộn lẫn vào phần lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 157.5,
+          "end": 167.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa cuối hiện lên giữa tiếng gió: chương này khép lại cả bộ năm mươi phim, và câu chuyện dừng đúng ở năm một nghìn bảy trăm tám mươi chín.",
+          "label": "narration"
+        },
+        {
+          "start": 170.75,
+          "end": 175,
+          "speaker": "Ngọc Linh",
+          "text": "Mời bạn cùng ngồi xuống bên chiếc bàn nhỏ của hai cha con.",
           "label": "narration"
         }
       ]
@@ -195,40 +274,75 @@
       "lines": [
         {
           "start": 185,
-          "end": 194,
+          "end": 192,
           "speaker": "Ngọc Linh",
           "text": "Đứa con mở tờ lịch cho cha xem. Trên giấy có hai tên đất, bên cạnh là một ô còn trống.",
           "label": "narration"
         },
         {
+          "start": 204.75,
+          "end": 211.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh xuân rọi lên mặt giấy. Đứa con vuốt phẳng từng nếp gấp, rồi đặt tờ lịch ngay ngắn trước mặt cha.",
+          "label": "narration"
+        },
+        {
           "start": 221,
-          "end": 227,
+          "end": 225.25,
           "speaker": "Quân lính",
           "text": "Cha ơi, Ngọc Hồi và Đống Đa cùng thuộc năm này phải không?",
           "label": "hư cấu nghệ thuật",
           "cast_role": "BAC_HA_CON"
         },
         {
+          "start": 243.25,
+          "end": 250.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đứa con đặt ngón tay lên từng tên đất, rồi dừng lại ở ô trống bên cạnh, như còn điều muốn hỏi.",
+          "label": "narration"
+        },
+        {
           "start": 257,
-          "end": 265,
+          "end": 263.25,
           "speaker": "Quân lính",
           "text": "Ừ, con ghi riêng tên mỗi nơi rồi đặt cùng một năm. Chuyện mình chưa biết thì để trống.",
           "label": "hư cấu nghệ thuật",
           "cast_role": "BAC_HA_CHA"
         },
         {
+          "start": 276.25,
+          "end": 284.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người cha gõ nhẹ vào dòng năm ở đầu tờ lịch, nhắc con viết năm bằng chữ cho rõ ràng, không để ai đọc nhầm.",
+          "label": "narration"
+        },
+        {
           "start": 293,
-          "end": 300,
+          "end": 298.25,
           "speaker": "Quân lính",
           "text": "Con còn muốn biết những người trong câu chuyện là ai. Cha sẽ kể tiếp chứ?",
           "label": "hư cấu nghệ thuật",
           "cast_role": "BAC_HA_CON"
         },
         {
+          "start": 315.75,
+          "end": 322.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đứa con với lấy cây bút, chấm mực, nhưng còn ngập ngừng chưa dám đặt nét đầu tiên lên giấy.",
+          "label": "narration"
+        },
+        {
           "start": 329,
-          "end": 334,
+          "end": 333,
           "speaker": "Ngọc Linh",
           "text": "Cha kéo ghế sát bàn để hai người cùng nhìn tờ giấy.",
+          "label": "narration"
+        },
+        {
+          "start": 339.75,
+          "end": 347.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một dấu hỏi nhỏ hiện lên bên ô trống. Nó không phải lỗi viết sai, mà là lời hẹn sẽ còn tìm hiểu tiếp.",
           "label": "narration"
         }
       ]

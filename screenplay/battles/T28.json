@@ -19,7 +19,8 @@
   "issues": [
     "BC30 và công trình thành chỉ ước lệ; cần khảo cứu thêm tư liệu Tống.",
     "Không dùng các pha mặc định miêu tả chi tiết công phá/thiệt hại.",
-    "Thiếu dữ liệu nhân vật dân thường đúng bối cảnh, không xin tạo ID mới."
+    "Thiếu dữ liệu nhân vật dân thường đúng bối cảnh, không xin tạo ID mới.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 60 câu, phủ 23% → 62%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -94,9 +95,44 @@
       "lines": [
         {
           "start": 5,
-          "end": 37,
+          "end": 31,
           "speaker": "Ngọc Linh",
           "text": "Ung Châu là một thành quan trọng ở vùng biên phía Nam của nhà Tống thời ấy. Đầu năm một nghìn không trăm bảy mươi sáu, thành gắn liền với chặng cuối của cuộc tiến công do nhà Lý phát động. Nếu Khâm và Liêm là những địa danh xuất hiện trước đó, Ung Châu được ghi nhớ vì cuộc vây hãm kéo dài và những hậu quả rất lớn. Đây là phần cần được kể một cách cẩn trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 33,
+          "end": 43.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, khung thành Ung Châu hiện ra từ xa, nhà cửa và đường phố chỉ được gợi bằng vài nét, vì bộ phim không dựng lại chi tiết mà nguồn không ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 45.5,
+          "end": 54.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn không trăm bảy mươi sáu nhắc rằng đây là chặng cuối của cuộc tiến công, sau khi Khâm và Liêm đã bị chiếm.",
+          "label": "narration"
+        },
+        {
+          "start": 55.75,
+          "end": 66.25,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu vì sao nhà Lý đem quân tới đây, cần nhớ bối cảnh căng thẳng giữa hai triều đình, khi nhà Tống đang chuẩn bị chiến tranh nhắm vào Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 67.75,
+          "end": 76.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng sau những bức tường ấy không chỉ có quan quân, mà còn có những gia đình sống bằng buôn bán, ruộng vườn và công việc mỗi ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 78.5,
+          "end": 87,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa mở vào một khoảng sân sinh hoạt là lời nhắc: câu chuyện về Ung Châu cũng là câu chuyện của những người dân ấy.",
           "label": "narration"
         }
       ]
@@ -119,9 +155,44 @@
       "lines": [
         {
           "start": 95,
-          "end": 128,
+          "end": 122,
           "speaker": "Ngọc Linh",
           "text": "Tô Giám, có bản chép tên là Tô Dam, là viên quan nhà Tống gắn với việc giữ thành. Phía Đại Việt có Lý Thường Kiệt và Tông Đản trong chiến dịch. Nhiều tài liệu nhắc tới việc thành cố thủ trong một thời gian dài. Không nên dùng những câu chuyện truyền lại về cá nhân để khẳng định mọi suy nghĩ hoặc lời nói của họ. Nhân vật lịch sử phải được nhìn qua phần chứng cứ có thể xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 124,
+          "end": 133.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên viên quan giữ thành hiện trên màn hình kèm chú giải Tô Dam, vì các bản chép không thống nhất cách ghi, và bộ phim giữ cả hai.",
+          "label": "narration"
+        },
+        {
+          "start": 135,
+          "end": 145,
+          "speaker": "Ngọc Linh",
+          "text": "Về phía Đại Việt, Lý Thường Kiệt và Tông Đản được nhắc tên trong chiến dịch, nhưng những nguồn được dùng ở đây không chép lại lời họ nói trước thành.",
+          "label": "narration"
+        },
+        {
+          "start": 146.5,
+          "end": 155.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một số tài liệu còn ghi tên Tông Đản là Tôn Đản, một ví dụ nhỏ cho thấy việc chép tên qua nhiều đời có thể khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 157.25,
+          "end": 166.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi tên tướng và tên quan được ghi lại, những người dân trong thành gần như không để lại tên tuổi trong những nguồn được dùng ở đây.",
+          "label": "narration"
+        },
+        {
+          "start": 168.25,
+          "end": 177,
+          "speaker": "Ngọc Linh",
+          "text": "Quang cảnh sinh hoạt hiện lên sau những cái tên ấy, như một khoảng trống mà sử liệu để lại và người xem cần tự ghi nhớ.",
           "label": "narration"
         }
       ]
@@ -144,31 +215,87 @@
       "lines": [
         {
           "start": 185,
-          "end": 194,
+          "end": 191.25,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, những ngày qua chúng tôi nhìn thấy rất nhiều người phải rời công việc thường ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 193,
+          "end": 197.25,
+          "speaker": "Quân lính",
+          "text": "Có bà cụ ôm gánh rau đứng bên đường, chẳng biết đi đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 199,
-          "end": 207,
+          "end": 204.5,
           "speaker": "NV072",
           "text": "Khi một vùng đất gặp chiến sự, việc tưởng như nhỏ nhất cũng trở nên khó khăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 206.25,
+          "end": 210.5,
+          "speaker": "NV072",
+          "text": "Gánh nước, nấu cơm, gặt lúa, cái gì cũng phải lo trước sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 212,
-          "end": 219,
+          "end": 216.75,
           "speaker": "Quân lính",
           "text": "Ngay ở nhà mình, mất một vụ mùa đã là điều rất đáng lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 218.25,
+          "end": 222.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi phải vay thóc hàng xóm, cả năm chưa trả xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 224,
-          "end": 232,
+          "end": 230,
           "speaker": "NV072",
           "text": "Điều anh nói nhắc chúng ta rằng chiến tranh không chỉ liên quan tới những người cầm quân.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232,
+          "end": 236.5,
+          "speaker": "NV072",
+          "text": "Người ở nhà cũng đang gánh phần của họ, dù chẳng ai ghi tên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 238,
+          "end": 243.25,
+          "speaker": "Quân lính",
+          "text": "Chiếc áo này vợ tôi khâu lại trước hôm tôi đi, mũi chỉ vẫn còn chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 244.75,
+          "end": 250.25,
+          "speaker": "NV072",
+          "text": "Giữ lấy nó. Khi về, anh kể cho nhà nghe những gì anh đã thấy ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 251.75,
+          "end": 256.5,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi sẽ kể, cả những người ở đây cũng phải bỏ ruộng bỏ nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 258,
+          "end": 267,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng ra, nhắc rằng mối lo về mùa màng, nhà cửa và người thân không thuộc riêng một bên nào khi chiến sự kéo dài.",
+          "label": "narration"
         }
       ]
     },
@@ -190,9 +317,51 @@
       "lines": [
         {
           "start": 275,
-          "end": 309,
+          "end": 302.5,
           "speaker": "Ngọc Linh",
           "text": "Theo sử Việt, Ung Châu cố thủ trong một khoảng thời gian dài, khác với những địa danh đã bị chiếm trước đó. Tuy nhiên số ngày, lực lượng và diễn biến chi tiết cần đối chiếu thêm sử liệu hai bên. Khi một thành còn bị chiến sự đe dọa, rất nhiều lĩnh vực của cuộc sống bị ảnh hưởng: nguồn lương thực, sức khỏe người dân, việc chăm sóc người già và trẻ nhỏ. Đó là những hệ quả không thể bỏ qua.",
+          "label": "narration"
+        },
+        {
+          "start": 304.5,
+          "end": 311.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, thành hiện lên mà không có sơ đồ vây hãm, vì nguồn không cho phép dựng lại từng bước.",
+          "label": "narration"
+        },
+        {
+          "start": 313,
+          "end": 323.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màu trời đổi qua nhiều lớp chỉ để gợi thời gian trôi đi; nguồn sử hai bên ghi khác nhau về độ dài cuộc vây, nên bộ phim không nêu số ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 324.75,
+          "end": 332,
+          "speaker": "Ngọc Linh",
+          "text": "Trong thời gian đó, những người giữ thành dưới quyền Tô Giám vẫn cố thủ, còn phía Đại Việt tiếp tục vây.",
+          "label": "narration"
+        },
+        {
+          "start": 333.25,
+          "end": 340,
+          "speaker": "Ngọc Linh",
+          "text": "Theo những gì được ghi lại, có viện quân nhà Tống được gửi tới, nhưng viện quân ấy đã thất bại.",
+          "label": "narration"
+        },
+        {
+          "start": 341.5,
+          "end": 348.25,
+          "speaker": "Ngọc Linh",
+          "text": "Diễn biến cụ thể của lần cứu viện ấy, sử chưa ghi rõ trong phạm vi các nguồn của tập này.",
+          "label": "narration"
+        },
+        {
+          "start": 349.75,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những con phố vắng trên hình là cách gợi lại một thành phố mà nhịp sống thường ngày đã bị ngắt quãng.",
           "label": "narration"
         }
       ]
@@ -215,31 +384,87 @@
       "lines": [
         {
           "start": 365,
-          "end": 372,
+          "end": 369.75,
           "speaker": "NV072",
           "text": "Thời gian kéo dài, những người xa nhà đã quen với việc đếm ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 371.25,
+          "end": 375.25,
+          "speaker": "Quân lính",
+          "text": "Tôi khắc vạch lên cột lều, giờ đã kín cả một mặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 377,
-          "end": 384,
+          "end": 382,
           "speaker": "NV071",
           "text": "Còn người ở trong vùng chiến sự cũng đếm ngày, mong cuộc sống trở lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 383.75,
+          "end": 387.25,
+          "speaker": "Quân lính",
+          "text": "Thưa Thái úy, nước vừa đun, ngài uống cho ấm người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 389,
-          "end": 398,
+          "end": 395.25,
           "speaker": "Quân lính",
           "text": "Tôi nhớ việc cha tôi sửa hàng rào trước sân. Trước kia thấy đó chỉ là một việc nhỏ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 396.75,
+          "end": 401.25,
+          "speaker": "Quân lính",
+          "text": "Giờ tôi chỉ mong được về đóng lại từng cái cọc tre cùng cha.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 403,
-          "end": 411,
+          "end": 409,
           "speaker": "NV071",
           "text": "Khi không còn được làm một việc bình thường, người ta mới hiểu nó quý đến thế nào.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 410.75,
+          "end": 415,
+          "speaker": "NV072",
+          "text": "Bếp trong trại còn ít củi, mai phải cho người đi nhặt sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 416,
+          "end": 420,
+          "speaker": "NV071",
+          "text": "Dặn anh em giữ ấm, đừng để ai ốm vì gió đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 421,
+          "end": 425.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, áo chăn đã phơi khô cả, nồi cháo tối nay cũng đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 426.5,
+          "end": 435.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình dừng lại ở những vật dụng thường ngày trong trại: bát nước, đống củi, tấm áo phơi; những thứ nhỏ bé mà người lính nào cũng cần.",
+          "label": "narration"
+        },
+        {
+          "start": 437,
+          "end": 447.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một cuộc vây kéo dài không chỉ thử thách người trong thành, mà còn đòi hỏi sự bền bỉ của những người đóng quân bên ngoài, xa gia đình và ruộng đồng.",
+          "label": "narration"
         }
       ]
     },
@@ -261,9 +486,44 @@
       "lines": [
         {
           "start": 455,
-          "end": 486,
+          "end": 480.25,
           "speaker": "Ngọc Linh",
           "text": "Sau thời kỳ vây hãm kéo dài, Ung Châu thất thủ. Sử sách ghi Tô Giám chết và cuộc chiến đã gây ra tổn thất nghiêm trọng cho cư dân. Điều đó không cần được diễn lại bằng hình ảnh gây sốc. Việc thuật lại chiến thắng của một lực lượng không phủ nhận cái giá mà người khác phải trả. Nếu muốn hiểu lịch sử đầy đủ hơn, chúng ta cần nhìn thấy cả hai phần ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 482.75,
+          "end": 492.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Ung Châu thất thủ hiện lên trên nền thành vắng, hai sắc cờ tách ở hai phía khung hình, không có cảnh giao tranh nào được dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 494.25,
+          "end": 500.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo trình tự mà tư liệu ghi lại, thành bị chiếm sau khi viện quân không thể giải vây.",
+          "label": "narration"
+        },
+        {
+          "start": 502.5,
+          "end": 515,
+          "speaker": "Ngọc Linh",
+          "text": "Biểu tượng Tô Giám đi kèm niên đại một nghìn không trăm bảy mươi sáu; bộ phim không dựng lại những giờ phút cuối của ông, vì không có căn cứ để biết ông đã nghĩ hay nói gì.",
+          "label": "narration"
+        },
+        {
+          "start": 517,
+          "end": 526.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với cư dân Ung Châu, sự thất thủ ấy không phải là một dòng chữ, mà là nhà cửa, công việc và người thân bị cuốn vào chiến sự.",
+          "label": "narration"
+        },
+        {
+          "start": 528.25,
+          "end": 536.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng sân trống cuối cảnh là chỗ để dừng lại một chút, trước khi nói tiếp về cách các bản chép ghi lại hậu quả ấy.",
           "label": "narration"
         }
       ]
@@ -286,9 +546,44 @@
       "lines": [
         {
           "start": 545,
-          "end": 576,
+          "end": 569.75,
           "speaker": "Ngọc Linh",
           "text": "Những bản chép về Ung Châu cho thấy hậu quả rất lớn, nhưng các số liệu được ghi không thể mặc nhiên xem là số kiểm đếm chính xác. Chúng ta không cần dựa vào những con số lớn để hiểu rằng người dân chịu nhiều đau khổ. Khi nhìn lại chiến tranh cách hàng thế kỷ, sự thận trọng với số liệu cũng là sự tôn trọng con người đã sống trong thời đại ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 572.5,
+          "end": 581.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một chiếc bát vỡ, một bàn làm việc bỏ trống: những đạo cụ ước lệ này thay cho những con số mà bộ phim không muốn khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 584.25,
+          "end": 593.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ Việt Nam sử lược có ghi về hậu quả của chiến dịch này, nhưng những gì được chép vẫn cần đặt cạnh các nguồn khác để đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 596,
+          "end": 604.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi sử liệu được viết từ hai phía khác nhau, người đọc cần để ý xem mỗi bên chọn ghi điều gì và bỏ qua điều gì.",
+          "label": "narration"
+        },
+        {
+          "start": 607.25,
+          "end": 616.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa khép lại trên hình như một khoảng lặng dành cho những người đã sống ở Ung Châu, những người mà tên tuổi không còn được biết đến.",
+          "label": "narration"
+        },
+        {
+          "start": 619,
+          "end": 626,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những đồ vật nhỏ, câu chuyện trở lại với tên thành, nơi khép lại giai đoạn tiến công của nhà Lý.",
           "label": "narration"
         }
       ]
@@ -311,31 +606,87 @@
       "lines": [
         {
           "start": 635,
-          "end": 648,
+          "end": 645,
           "speaker": "Quân lính",
           "text": "Khi mới rời nhà thần nghĩ rằng chỉ cần thắng là mọi việc sẽ xong. Nhưng nhìn nơi này, lại thấy người ta còn nhiều việc phải lo sau chiến tranh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 647,
+          "end": 651.25,
+          "speaker": "Quân lính",
+          "text": "Ruộng cày lại, nhà dựng lại, đâu phải chuyện một sớm một chiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 653,
-          "end": 660,
+          "end": 657.75,
           "speaker": "NV072",
           "text": "Anh đã hiểu một điều không phải lúc nào người ta cũng nhắc đến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 659.25,
+          "end": 663.5,
+          "speaker": "NV072",
+          "text": "Thắng trận rồi, người ở lại vẫn phải tự gượng dậy mà sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 665,
-          "end": 673,
+          "end": 670.5,
           "speaker": "NV071",
           "text": "Ta mong đất nước được yên, và mọi nơi có thể trở lại công việc thường ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 672.25,
+          "end": 676.5,
+          "speaker": "NV071",
+          "text": "Khi về, các ngươi chăm ruộng, phụng dưỡng cha mẹ cho tử tế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 678,
-          "end": 682,
+          "end": 680,
           "speaker": "Quân lính",
           "text": "Vâng, thần cũng mong như vậy.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 682.25,
+          "end": 686.5,
+          "speaker": "NV072",
+          "text": "Áo sờn thế này, tối nay đem ra vá lại, kẻo gió lùa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 688.25,
+          "end": 692,
+          "speaker": "Quân lính",
+          "text": "Dạ, kim chỉ vợ thần gói cho vẫn còn trong tay nải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 693.75,
+          "end": 696.75,
+          "speaker": "NV071",
+          "text": "Uống bát nước đi đã, đường về còn xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 698.25,
+          "end": 707.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc bát nước khép lại cuộc trò chuyện, nhưng không khép lại câu hỏi mà người lính vừa nêu: sau chiến tranh, ai sẽ dựng lại cuộc sống.",
+          "label": "narration"
+        },
+        {
+          "start": 709,
+          "end": 716.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở cả hai phía biên giới, câu hỏi ấy thuộc về những cộng đồng phải sống tiếp sau khi quân đội đã rời đi.",
+          "label": "narration"
         }
       ]
     },
@@ -357,9 +708,44 @@
       "lines": [
         {
           "start": 725,
-          "end": 758,
+          "end": 751.25,
           "speaker": "Ngọc Linh",
           "text": "Sau những biến cố ở Khâm, Liêm và Ung, giai đoạn tiến công của nhà Lý trên vùng đất do nhà Tống quản lý kết thúc. Lực lượng Đại Việt trở về. Nhưng chiến tranh chưa chấm dứt. Triều Tống tiếp tục huy động lực lượng cho cuộc xâm lược Đại Việt, vì vậy các địa danh vừa kể là phần mở đầu của một cuộc kháng chiến sẽ còn kéo dài đến năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 753.5,
+          "end": 764,
+          "speaker": "Ngọc Linh",
+          "text": "Ba cái tên Khâm, Liêm, Ung lần lượt hiện lên, như ba chặng của cùng một chiến dịch mà Bảo tàng Lịch sử quốc gia đã nhắc lại trong tư liệu kỷ niệm.",
+          "label": "narration"
+        },
+        {
+          "start": 765.75,
+          "end": 775.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ kết thúc giai đoạn tiến công không có nghĩa là hòa bình đã trở lại; nó chỉ đánh dấu lúc lực lượng nhà Lý rút về nước.",
+          "label": "narration"
+        },
+        {
+          "start": 777,
+          "end": 787.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chính quyền được ghi bằng chữ thay cho bản đồ tuyến hành quân, bởi các nguồn của tập này không đủ để vẽ chính xác đường đi của từng đạo quân.",
+          "label": "narration"
+        },
+        {
+          "start": 789,
+          "end": 796,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, câu chuyện đổi hướng: Đại Việt phải chuẩn bị đối phó với lực lượng mà triều Tống đang huy động.",
+          "label": "narration"
+        },
+        {
+          "start": 797.75,
+          "end": 806.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màu hình chuyển sang sắc của thời kỳ mới, khi chính quê nhà của những người lính vừa trở về sẽ trở thành nơi diễn ra chiến sự.",
           "label": "narration"
         }
       ]
@@ -382,9 +768,44 @@
       "lines": [
         {
           "start": 815,
-          "end": 849,
+          "end": 842.25,
           "speaker": "Ngọc Linh",
           "text": "Diễn biến này cho thấy những quyết định chính trị giữa hai triều đình có thể làm thay đổi cuộc sống của rất nhiều cộng đồng ven biên giới. Việc nhà Lý chủ động tiến công cần được hiểu trong hoàn cảnh nhà Tống chuẩn bị chiến tranh. Tuy nhiên, việc giải thích lý do không có nghĩa là bỏ qua hậu quả. Tác phẩm giữ nguyên sự phân biệt ấy khi chuyển sang giai đoạn Đại Việt chống lại đội quân xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 844.25,
+          "end": 854.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, dòng năm một nghìn không trăm bảy mươi sáu chuyển dần sang năm một nghìn không trăm bảy mươi bảy, nối hai giai đoạn của cùng một cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 856,
+          "end": 866,
+          "speaker": "Ngọc Linh",
+          "text": "Biểu tượng nhà Lý và nhà Tống đứng cạnh nhau, nhắc rằng đây là xung đột giữa hai triều đình, còn những người chịu ảnh hưởng thì rộng hơn rất nhiều.",
+          "label": "narration"
+        },
+        {
+          "start": 867.5,
+          "end": 877.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngôi nhà ước lệ sau chiến tranh không gắn với một địa điểm cụ thể nào, mà đại diện cho mọi làng xóm ven biên giới phải bắt đầu lại.",
+          "label": "narration"
+        },
+        {
+          "start": 879,
+          "end": 889,
+          "speaker": "Ngọc Linh",
+          "text": "Ghi nhớ chiến công của cha ông và ghi nhớ nỗi đau của dân thường không mâu thuẫn với nhau; cả hai đều là một phần của ký ức lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 890.5,
+          "end": 897,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khoảng lặng này, bộ phim trở lại phía Đại Việt, nơi cuộc kháng chiến sắp bước vào chặng mới.",
           "label": "narration"
         }
       ]

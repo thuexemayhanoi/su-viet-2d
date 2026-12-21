@@ -21,7 +21,8 @@
   "historical_limits": "Bible ghi 1424 nhưng chính sử xếp diễn biến tiếp theo sau Trà Lân, cần chú thích chặng 1424–1425. Không gộp hai lần giao chiến thành một, không tạo quân số.",
   "pronunciation": "Khả Lưu; Bồ Ải; Trần Trí; Sơn Thọ; Phương Chính.",
   "issues": [
-    "Cần duyệt mốc lịch và kit chuyển tiếp K21/K22; không sửa dữ liệu gốc."
+    "Cần duyệt mốc lịch và kit chuyển tiếp K21/K22; không sửa dữ liệu gốc.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 66 câu, phủ 17% → 55%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -97,17 +98,66 @@
       "audio_direction": "Tiếng sông, đàn tre",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông xanh xám trôi qua vùng Nghệ An, nơi nghĩa quân Lam Sơn bước vào một chặng đường mới đầy thử thách.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 37,
+          "end": 32.25,
           "speaker": "Ngọc Linh",
           "text": "Trà Lân mở thêm điều kiện phát triển cho nghĩa quân Lam Sơn, nhưng quân Minh vẫn nắm nhiều thành và còn lực lượng đối đầu. Trong chặng cuối năm một nghìn bốn trăm hai mươi bốn sang năm sau, sử ghi những cuộc giao chiến ở vùng Khả Lưu và Bồ Ải.",
           "label": "narration"
         },
         {
+          "start": 37.5,
+          "end": 46.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, tên Khả Lưu và Bồ Ải hiện ở hai khung riêng. Mỗi cái tên gắn với một lần giao chiến được sử chép trong chặng này.",
+          "label": "narration"
+        },
+        {
           "start": 52,
-          "end": 63,
+          "end": 60.25,
           "speaker": "Ngọc Linh",
           "text": "Hai địa danh không nên bị thu gọn thành một cuộc đánh duy nhất. Chúng gắn với thế trận đang thay đổi ở Nghệ An.",
+          "label": "narration"
+        },
+        {
+          "start": 63,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Hình hồi tưởng đưa ta trở lại Trà Lân.",
+          "label": "narration"
+        },
+        {
+          "start": 68.25,
+          "end": 80.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu của Viện Sử học xem Đa Căng, Trà Lân rồi Khả Lưu, Bồ Ải như những bước nối nhau trong sự chuyển hướng của nghĩa quân từ năm một nghìn bốn trăm hai mươi bốn.",
+          "label": "narration"
+        },
+        {
+          "start": 82.75,
+          "end": 92.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần một chú thích: có tư liệu ghi các trận này vào năm một nghìn bốn trăm hai mươi bốn, còn chính sử xếp diễn biến tiếp sau Trà Lân.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 103.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim gọi đây là chặng từ năm một nghìn bốn trăm hai mươi bốn sang năm một nghìn bốn trăm hai mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 105.5,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn ở khoảng xa nhắc rằng nghĩa quân đang ở thế đi lên, nhưng con đường phía trước vẫn chịu áp lực của quân Minh và nỗi lo thiếu lương.",
           "label": "narration"
         }
       ],
@@ -151,17 +201,80 @@
       "audio_direction": "Dây trầm, âm gỗ",
       "lines": [
         {
+          "start": 124,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ đặt trên hai nền khác nhau, như hai lực lượng đang đối mặt trong cùng một vùng đất Nghệ An.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 149,
+          "end": 145.75,
           "speaker": "Ngọc Linh",
           "text": "Quân Lam Sơn đã phát triển hơn những năm đầu, song việc cung cấp lương thực vẫn là thách thức. Toàn thư đặt vấn đề thiếu lương trong diễn biến vùng Khả Lưu.",
           "label": "narration"
         },
         {
+          "start": 149,
+          "end": 153.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là tên ba tướng nhà Minh: Trần Trí, Phương Chính, Sơn Thọ.",
+          "label": "narration"
+        },
+        {
+          "start": 156,
+          "end": 160.5,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Minh vẫn giữ nhiều thành, còn nghĩa quân phải lo từng bữa ăn.",
+          "label": "narration"
+        },
+        {
           "start": 164,
-          "end": 184,
+          "end": 179.5,
           "speaker": "Ngọc Linh",
           "text": "Thiếu lương không chỉ có nghĩa bữa ăn ít đi. Nó ảnh hưởng khả năng duy trì lực lượng, sức khỏe con người và cả niềm tin vào cuộc chiến. Hiểu được điều ấy mới thấy thắng lợi trong hoàn cảnh khó khăn có ý nghĩa thế nào.",
+          "label": "narration"
+        },
+        {
+          "start": 182.25,
+          "end": 192.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những túi lương và đồ dùng thường ngày trên hình chỉ là vật tượng trưng, không phải hiện vật phục dựng, cũng không cho biết số gạo thật của nghĩa quân.",
+          "label": "narration"
+        },
+        {
+          "start": 194.25,
+          "end": 202.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi chuyện thiếu lương, nhưng lương được gom từ đâu, chia ra sao trong từng ngày thì nguồn được dẫn ở đây chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 204.75,
+          "end": 209,
+          "speaker": "Quân lính",
+          "text": "Túi này nhẹ quá, mai đi đường xa biết lấy gì mà nấu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 211,
+          "end": 215.5,
+          "speaker": "Quân lính",
+          "text": "Gắng nhịn chút, sương sông lạnh thế này ăn ít cũng phải giữ sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217.75,
+          "end": 227.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt sông đầy hơi nước gợi những ngày hành quân ẩm lạnh, khi mỗi bữa cơm vừa là sức lực, vừa là điều giữ người ở lại với nghĩa quân.",
+          "label": "narration"
+        },
+        {
+          "start": 229.5,
+          "end": 236.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh tiếp theo sẽ dừng lại bên một bát cơm, nơi các tướng phải tính chuyện chia phần cho công bằng.",
           "label": "narration"
         }
       ],
@@ -205,39 +318,137 @@
       "audio_direction": "Tiếng bát gỗ",
       "lines": [
         {
+          "start": 243,
+          "end": 246.75,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, nồi cơm hôm nay chỉ còn chừng này thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 248.75,
+          "end": 252.25,
+          "speaker": "NV141",
+          "text": "Đưa bát đây, chia đều ra, ai cũng phải có phần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 260,
+          "end": 258,
           "speaker": "NV141",
           "text": "Phần này để người đã làm việc cả buổi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 259.75,
+          "end": 262.25,
+          "speaker": "NV141",
+          "text": "Cầm lấy, anh gánh nước từ sáng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 264,
-          "end": 270,
+          "end": 268.25,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, tôi còn khỏe. Xin chia thêm cho người đang sốt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 269.75,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Người sốt nằm từ đêm qua chưa ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 274,
-          "end": 283,
+          "end": 280.25,
           "speaker": "NV145",
           "text": "Chúng ta cùng một việc, nhưng mỗi người có nhu cầu khác nhau. Phải liệu sao họ còn sức.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 281.5,
+          "end": 285.5,
+          "speaker": "NV141",
+          "text": "Nấu thêm nồi cháo loãng cho người ốm, lấy gạo phần ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 287,
-          "end": 292,
+          "end": 290.25,
           "speaker": "Quân lính",
           "text": "Thóc trong làng đã khó mà ta còn cần thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 291.75,
+          "end": 294.75,
+          "speaker": "Quân lính",
+          "text": "Hay mai ta xuống làng xin thêm ít thóc?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 296,
-          "end": 307,
+          "end": 303.75,
           "speaker": "NV141",
           "text": "Đừng để người trồng lúa chịu thiệt. Khi huy động của họ phải nhớ đó là sự giúp sức, không phải của vô chủ.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 305.75,
+          "end": 310.5,
+          "speaker": "NV145",
+          "text": "Ta đi xin thì phải trả bằng sức, giúp họ gặt, giúp họ đắp bờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 312,
+          "end": 317.5,
+          "speaker": "Quân lính",
+          "text": "Ở quê tôi, mẹ tôi cũng từng giấu thóc trong chum mỗi khi có quân đi qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 318.75,
+          "end": 324,
+          "speaker": "NV141",
+          "text": "Vậy thì càng phải để dân thấy ta khác. Ăn của ai, nhớ ơn người ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 325.25,
+          "end": 329,
+          "speaker": "Quân lính",
+          "text": "Bát này tôi ăn chậm thôi, để dành nửa cho bữa tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330.5,
+          "end": 334.25,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ mong mùa này nương lúa kia trổ bông cho kịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.75,
+          "end": 340.25,
+          "speaker": "NV145",
+          "text": "Lúa chín thì làng no, làng no thì quân mình mới đứng được lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341.5,
+          "end": 349.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nương lúa xa xa nhắc rằng mọi bước tiến của nghĩa quân đều gắn với ruộng nương và những người làm ra hạt thóc.",
+          "label": "narration"
+        },
+        {
+          "start": 350.75,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và chính trong lúc lương còn thiếu như thế, tiếng trống ở vùng Khả Lưu sắp vang lên.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -280,24 +491,101 @@
       "audio_direction": "Trống, nước, âm tắt",
       "lines": [
         {
+          "start": 363.25,
+          "end": 368,
+          "speaker": "Ngọc Linh",
+          "text": "Trống nổi, cờ hai bên xô vào nhau giữa làn bụi nước ở Khả Lưu.",
+          "label": "narration"
+        },
+        {
+          "start": 370,
+          "end": 372,
+          "speaker": "Quân lính",
+          "text": "Giữ hàng! Theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 394,
+          "end": 390,
           "speaker": "Ngọc Linh",
           "text": "Cuộc giao chiến ở vùng Khả Lưu giành kết quả thuận lợi cho nghĩa quân. Toàn thư còn mô tả các nỗ lực duy trì cuộc chiến sau đó. Quân Minh vẫn giữ lực lượng, nên thắng lợi đầu tiên chưa khép lại sự đối đầu.",
           "label": "narration"
         },
         {
+          "start": 392.25,
+          "end": 395.75,
+          "speaker": "NV141",
+          "text": "Anh em, đừng rời cờ, giữ chặt lấy nhau mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 398,
-          "end": 401,
+          "end": 399.25,
           "speaker": "Quân lính",
           "text": "Vì non sông!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 400.75,
+          "end": 403.5,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy bờ sông! Đừng để đứt hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 405,
-          "end": 415,
+          "end": 412.25,
           "speaker": "Ngọc Linh",
           "text": "Chặng Khả Lưu nối tiếp Bồ Ải, làm nổi rõ sự thay đổi về thế trận của Lam Sơn ở Nghệ An.",
+          "label": "narration"
+        },
+        {
+          "start": 415.25,
+          "end": 425,
+          "speaker": "Ngọc Linh",
+          "text": "Núi chỉ làm nền cho khung hình; phim không vẽ lại thế đất hay đường tiến quân, vì nguồn được dẫn không cho phép dựng chi tiết đến mức ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 427.5,
+          "end": 434.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ và người trên hình là quy ước mỹ thuật, không nên đếm từng hình người để đoán quân số hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 437.25,
+          "end": 442.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình giờ chuyển sang một bờ sông yên, tiếng trống tắt dần, chỉ còn tiếng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 445.25,
+          "end": 448.5,
+          "speaker": "Quân lính",
+          "text": "Trống im rồi. Anh em ngồi xuống thở một chút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 451,
+          "end": 454.25,
+          "speaker": "Quân lính",
+          "text": "Áo ướt hết, nhưng lòng thấy nhẹ hơn hôm qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 456.75,
+          "end": 464.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sự yên lặng ấy chỉ là khoảng nghỉ, vì sau Khả Lưu nghĩa quân vẫn phải lo giữ sức, giữ lương để đi tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 467,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Khả Lưu hiện lên như một dấu mốc, một nấc trong chuỗi giao chiến mà sử xếp tiếp sau Trà Lân và trước Bồ Ải.",
           "label": "narration"
         }
       ],
@@ -341,32 +629,123 @@
       "audio_direction": "Gió, âm dây mộc",
       "lines": [
         {
+          "start": 482.5,
+          "end": 486.25,
+          "speaker": "NV136",
+          "text": "Ngồi đi, đừng đứng dậy. Hôm nay ai cũng mệt rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 487.75,
+          "end": 489.5,
+          "speaker": "NV136",
+          "text": "Chân anh còn đau không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 490.75,
+          "end": 492.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, trầy chút thôi ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 503,
+          "end": 501,
           "speaker": "Quân lính",
           "text": "Chúa công, lúc ở Thanh Hóa chúng tôi từng nghĩ chỉ cần có gạo ăn đã là mừng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 502.5,
+          "end": 505.25,
+          "speaker": "Quân lính",
+          "text": "Giờ đã đi xa đến tận đất này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 507,
-          "end": 517,
+          "end": 514.5,
           "speaker": "NV136",
           "text": "Còn nhớ những ngày ấy thì tốt. Hôm nay có thắng thế cũng không được quên người từng chia cho mình bát cơm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 516.25,
+          "end": 519.25,
+          "speaker": "Quân lính",
+          "text": "Cái khăn này mẹ tôi dệt, sờn cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 521,
-          "end": 526,
+          "end": 524.25,
           "speaker": "Quân lính",
           "text": "Người ở vùng này liệu sẽ theo lâu dài không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 525.75,
+          "end": 528.5,
+          "speaker": "NV136",
+          "text": "Lòng người không giữ bằng lời hứa suông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 530,
-          "end": 540,
+          "end": 537.5,
           "speaker": "NV136",
           "text": "Phải để họ thấy công việc của chúng ta có ích cho làng bản, chứ không chỉ có ích cho người cầm quân.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 540,
+          "end": 545.25,
+          "speaker": "Quân lính",
+          "text": "Chúa công, khăn này tôi giữ để nhớ nhà. Mai đi tiếp, nó vẫn theo tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 547.25,
+          "end": 551.5,
+          "speaker": "NV136",
+          "text": "Giữ lấy. Người có nhà để nhớ thì biết mình đi vì đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 553.5,
+          "end": 563.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lợi nhìn dòng sông, không nói thêm. Khoảng lặng trên hình gợi những điều mà sử không chép: nỗi mệt, nỗi nhớ nhà và gánh nặng của người cầm quân.",
+          "label": "narration"
+        },
+        {
+          "start": 565.75,
+          "end": 575,
+          "speaker": "Ngọc Linh",
+          "text": "Câu hỏi người lính vừa nêu chạm đến điều mà giới nghiên cứu hiện đại coi trọng: thắng lợi không tách khỏi lòng dân và cái ăn hằng ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 577,
+          "end": 580.5,
+          "speaker": "Quân lính",
+          "text": "Gió sông lạnh rồi, chúa công. Để tôi nhóm lửa nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 582.75,
+          "end": 585.75,
+          "speaker": "NV136",
+          "text": "Nhóm đi. Rồi nghỉ sớm, mai còn đường dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 587.5,
+          "end": 596,
+          "speaker": "Ngọc Linh",
+          "text": "Nét mặt lắng lại của người chủ tướng khép cảnh nghỉ bên sông, trước khi câu chuyện quay về những dòng ghi chép về Bồ Ải.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -409,17 +788,87 @@
       "audio_direction": "Trống nhỏ rồi nhạc mở",
       "lines": [
         {
+          "start": 604,
+          "end": 611.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Khả Lưu, chữ Bồ Ải hiện lên, mở ra bước tiếp theo trong chuỗi giao chiến của nghĩa quân ở Nghệ An.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 630,
+          "end": 626.5,
           "speaker": "Ngọc Linh",
           "text": "Những cuộc giao chiến tiếp theo làm lực lượng quân Minh gặp thêm bất lợi, phải tập trung giữ thành Nghệ An. Nghĩa quân Lam Sơn có cơ hội mở rộng ở những vùng khác.",
           "label": "narration"
         },
         {
+          "start": 629.5,
+          "end": 633,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, tên các tướng hiện ra như trong ghi chép.",
+          "label": "narration"
+        },
+        {
+          "start": 635.5,
+          "end": 641.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía nhà Minh là những người đã được nhắc từ đầu, nay đứng trước tình thế bất lợi hơn.",
+          "label": "narration"
+        },
+        {
           "start": 645,
-          "end": 663,
+          "end": 658.75,
           "speaker": "Ngọc Linh",
           "text": "Nguồn Sử học hiện đại nhìn Đa Căng, Trà Lân, Khả Lưu, Bồ Ải trong một quá trình chuyển biến. Ta không nên đem chiến thắng kể rời khỏi điều kiện kinh tế, lòng dân và khả năng duy trì quân đội.",
+          "label": "narration"
+        },
+        {
+          "start": 660.75,
+          "end": 668,
+          "speaker": "Ngọc Linh",
+          "text": "Hình Khả Lưu mờ dần khỏi khung, nhường chỗ cho lá cờ Lam Sơn và bóng thành Nghệ An ở phía xa.",
+          "label": "narration"
+        },
+        {
+          "start": 669.5,
+          "end": 673.25,
+          "speaker": "Quân lính",
+          "text": "Đóng cổng thành! Lệnh trên bảo giữ thành, không ra nữa!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 674.75,
+          "end": 685.75,
+          "speaker": "Ngọc Linh",
+          "text": "Có thể hiểu rằng khi một bên phải dồn sức giữ thành, vùng nông thôn xung quanh bớt bị kiểm soát chặt, và đó là khoảng trống để nghĩa quân hoạt động rộng hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 687.5,
+          "end": 695.25,
+          "speaker": "Ngọc Linh",
+          "text": "Song thành vẫn còn đó. Giữ thành nghĩa là quân Minh chưa rời đi, và cuộc đối đầu ở Nghệ An còn kéo dài.",
+          "label": "narration"
+        },
+        {
+          "start": 697,
+          "end": 700.75,
+          "speaker": "Quân lính",
+          "text": "Thành kia còn đó, nhưng đường làng giờ ta đi được rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 702.5,
+          "end": 706,
+          "speaker": "NV136",
+          "text": "Đừng vội mừng. Giữ lấy lòng dân, giữ lấy kho lương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 707.75,
+          "end": 716.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ thế ấy, nghĩa quân Lam Sơn có điều kiện mở rộng chiến dịch, và tầm nhìn bắt đầu hướng ra cả những vùng ngoài Nghệ An.",
           "label": "narration"
         }
       ],
@@ -463,15 +912,29 @@
       "audio_direction": "Dây mở nhẹ",
       "lines": [
         {
+          "start": 723.75,
+          "end": 731.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sông núi mở rộng trên màn hình, như không gian hoạt động của nghĩa quân đang rộng ra sau chặng Khả Lưu, Bồ Ải.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 751,
+          "end": 747.5,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi lăm, thế đứng của nghĩa quân đã khác trước. Những vùng từng chứng kiến cuộc khởi nghĩa trong tình thế khó khăn nay xuất hiện trong các bước phát triển mới.",
           "label": "narration"
         },
         {
+          "start": 751.5,
+          "end": 761.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn bốn trăm hai mươi lăm hiện lên. Đây là lúc câu chuyện nhìn lại phía Thanh Hóa, nơi nghĩa quân đã qua những ngày gian khó.",
+          "label": "narration"
+        },
+        {
           "start": 766,
-          "end": 786,
+          "end": 781.5,
           "speaker": "Ngọc Linh",
           "text": "Ở Thanh Hóa, thành Tây Đô là một cứ điểm của nhà Minh. Lam Sơn gây sức ép và vây thành, trong khi chiến dịch ở Nghệ An vẫn tiếp tục. Câu chuyện tiếp theo sẽ cho thấy ý nghĩa của một cuộc vây chưa kết thúc ngay.",
           "label": "narration"

@@ -25,7 +25,8 @@
     "Kiểm bản Lam Sơn thực lục/Đại Việt thông sử và vấn đề tên trùng; không tự quyết niên đại.",
     "BC55 chỉ minh họa núi, cần variant không gian tưởng niệm và cast A/B; cảnh dân sự tách với người thật. Chưa có đạo cụ bàn lễ riêng.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 116 câu, phủ 18% → 51%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -116,16 +117,100 @@
       "lines": [
         {
           "start": 5,
-          "end": 24,
+          "end": 20,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi ban đầu ở Lạc Thủy không khiến những hiểm nguy của Lam Sơn biến mất. Cuộc khởi nghĩa còn phải trải qua một thời gian dài gian nan, và Chí Linh là một địa danh thường được nhắc khi kể về những năm ấy.",
           "label": "narration"
         },
         {
+          "start": 22.5,
+          "end": 31.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là dãy núi tượng trưng, lớp gần lớp xa chồng lên nhau trong sương, gợi lại vùng rừng núi nơi những người Lam Sơn bám trụ.",
+          "label": "narration"
+        },
+        {
+          "start": 33.75,
+          "end": 45.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ hiện ra ghi chặng buổi đầu, khoảng năm một nghìn bốn trăm mười tám đến một nghìn bốn trăm mười chín, một quãng thời gian mà nguồn tư liệu còn nhiều chỗ cần đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 47.75,
+          "end": 52.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người đứng đầu phong trào là Lê Lợi, chủ tướng của nghĩa quân Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 54.5,
+          "end": 60.75,
+          "speaker": "Ngọc Linh",
+          "text": "Quanh ông là những người cùng chí hướng, mỗi người góp một phần sức lực cho công việc chung.",
+          "label": "narration"
+        },
+        {
+          "start": 62.75,
+          "end": 71.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những dòng chữ tiếp theo nói về hoàn cảnh khó khăn: lực lượng còn hạn chế, đời sống thiếu thốn, và nhiều lần phải chịu sức ép.",
+          "label": "narration"
+        },
+        {
+          "start": 73.5,
+          "end": 83.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những ngày như thế, mỗi người ở lại với phong trào đều quý, và mỗi quyết định đều có thể ảnh hưởng tới sự còn mất của cả cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 85.75,
+          "end": 91,
+          "speaker": "Ngọc Linh",
+          "text": "Chính trong hoàn cảnh ấy, một cái tên đã được hậu thế ghi nhớ đặc biệt.",
+          "label": "narration"
+        },
+        {
           "start": 95,
-          "end": 129,
+          "end": 122.5,
           "speaker": "Ngọc Linh",
           "text": "Tập hôm nay mang tên Lê Lai. Trong ký ức lịch sử, ông gắn với sự hy sinh đã giúp bảo toàn phong trào. Nhưng để hiểu vì sao tên ông được nhiều thế hệ tưởng nhớ, chúng ta cần trở về hoàn cảnh của buổi đầu, phân biệt câu chuyện được truyền lại với những chi tiết đã có nguồn rõ ràng. Ngọc Linh sẽ vừa theo dõi phần sự kiện, vừa mở một lớp hồi tưởng hư cấu ở thời gian về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 125.25,
+          "end": 135.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đi tiếp, hãy nhìn lại dấu mốc ở tập trước: Đại Việt sử ký toàn thư có chép về Lạc Thủy trong năm một nghìn bốn trăm mười tám.",
+          "label": "narration"
+        },
+        {
+          "start": 137.25,
+          "end": 145.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một thắng lợi có ý nghĩa, nhưng như đã nói, nó chưa đủ để đưa nghĩa quân ra khỏi những ngày gian khó.",
+          "label": "narration"
+        },
+        {
+          "start": 147.5,
+          "end": 156.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Lạc Thủy, con đường phía trước vẫn dài, và những người theo Lê Lợi phải tiếp tục giữ lấy lực lượng của mình giữa núi rừng.",
+          "label": "narration"
+        },
+        {
+          "start": 158.5,
+          "end": 164.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, tên Lê Lai hiện lên trên màn hình, mở đầu cho câu chuyện của tập này.",
+          "label": "narration"
+        },
+        {
+          "start": 166.5,
+          "end": 176.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ đi qua ba lớp: con người ông theo giới thiệu của bảo tàng, câu chuyện hy sinh được truyền lại, và truyền thống tưởng niệm của hậu thế.",
           "label": "narration"
         }
       ]
@@ -183,44 +268,156 @@
       "lines": [
         {
           "start": 182,
-          "end": 204,
+          "end": 199.5,
           "speaker": "Ngọc Linh",
           "text": "Ở lớp hồi tưởng hư cấu, hai chị em chuẩn bị một góc nhỏ để tưởng niệm những người đã khuất. Họ không phải con cháu được sử sách xác nhận của Lê Lai. Em gái đặt chiếc khăn xuống bàn rồi hỏi vì sao tên một người vẫn được nhắc qua nhiều đời.",
           "label": "narration"
         },
         {
+          "start": 201.75,
+          "end": 206.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người chị trải tờ giấy lên mặt bàn vải, viết từng nét chậm rãi.",
+          "label": "narration"
+        },
+        {
+          "start": 208,
+          "end": 212.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cô em nghiêng đầu nhìn theo, chiếc khăn vẫn còn gấp dở trong tay.",
+          "label": "narration"
+        },
+        {
           "start": 215,
-          "end": 225,
+          "end": 222.75,
           "speaker": "Quân lính",
           "text": "Chị ơi, em cứ tưởng chỉ có tên vua mới được người ta kể mãi. Sao hôm nay chị ghi thêm tên Lê Lai?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 224.75,
+          "end": 230,
+          "speaker": "Quân lính",
+          "text": "Em gấp khăn lệch mép rồi kìa. Từ từ thôi, kéo hai góc cho thẳng đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 231.25,
+          "end": 236.25,
+          "speaker": "Quân lính",
+          "text": "Em mải nghĩ nên tay cứ lóng ngóng. Chị chưa trả lời em đâu đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 237.5,
+          "end": 242.5,
+          "speaker": "Quân lính",
+          "text": "Để chị đặt lại tờ giấy tên cho ngay ngắn, rồi chị kể em nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 258,
+          "end": 255,
           "speaker": "Quân lính",
           "text": "Người làm nên một thời đại không chỉ có người đứng đầu. Có những người đã chịu mất mát để người khác còn cơ hội sống và làm tiếp công việc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 256.5,
+          "end": 260.75,
+          "speaker": "Quân lính",
+          "text": "Mất mát để người khác còn sống... Nghe nặng lòng quá chị ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 261.75,
+          "end": 267.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, nặng lắm. Nên mỗi lần nhắc tên, mình nói chậm lại một chút, coi như cảm ơn họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268.75,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Cô em ngừng tay, ánh mắt hướng về chiếc ghế trống bên cạnh.",
+          "label": "narration"
+        },
+        {
           "start": 275,
-          "end": 280,
+          "end": 278.75,
           "speaker": "Quân lính",
           "text": "Vậy mình có biết hết những điều ông đã làm không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 281,
+          "end": 287.75,
+          "speaker": "Quân lính",
+          "text": "Chỗ ghế này ngày trước bà hay ngồi kể chuyện. Bà kể nhiều lắm, mà em chẳng nhớ được bao nhiêu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 289.5,
+          "end": 295.75,
+          "speaker": "Quân lính",
+          "text": "Bà cũng chỉ kể lại những điều bà được nghe từ người trước. Có chỗ bà bảo bà không chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 297.5,
+          "end": 302.25,
+          "speaker": "Quân lính",
+          "text": "Thế chuyện về ông Lê Lai, người ta biết được đến đâu hả chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 312,
+          "end": 310.5,
           "speaker": "Quân lính",
           "text": "Không hết. Mình nhớ công của ông, song điều chưa rõ vẫn phải để là chưa rõ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 313,
+          "end": 318.5,
+          "speaker": "Quân lính",
+          "text": "Thế thì có buồn không chị? Mình thương một người mà không biết hết về người ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 320.5,
+          "end": 326,
+          "speaker": "Quân lính",
+          "text": "Không buồn đâu em. Biết đến đâu nhớ đến đó, còn hơn tự vẽ thêm cho đầy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.75,
+          "end": 332,
+          "speaker": "Quân lính",
+          "text": "Vâng. Để em gấp lại khăn, lần này em làm cho thẳng mép.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 341,
+          "end": 340,
           "speaker": "Ngọc Linh",
           "text": "Em gấp lại chiếc khăn cẩn thận. Tờ giấy tên nằm riêng ở bên cạnh.",
+          "label": "narration"
+        },
+        {
+          "start": 342,
+          "end": 348.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong căn phòng nhỏ, không ai cần nói thêm, chỉ còn tiếng vải sột soạt và tiếng chim ngoài hiên.",
+          "label": "narration"
+        },
+        {
+          "start": 350,
+          "end": 357.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ góc tưởng niệm của hai chị em, chúng ta quay lại với những gì tư liệu kể về chính con người Lê Lai.",
           "label": "narration"
         }
       ]
@@ -278,16 +475,93 @@
       "lines": [
         {
           "start": 365,
-          "end": 390,
+          "end": 385.5,
           "speaker": "Ngọc Linh",
           "text": "Lê Lai được giới thiệu là người Mường, gắn với vùng đất thuộc Thanh Hóa. Ông cùng những người thân tham gia phong trào Lam Sơn. Tư liệu tưởng niệm nhắc đến việc ông có mặt trong hội thề Lũng Nhai. Những thông tin này cho ta biết thêm bối cảnh về con người đứng sau một câu chuyện đã rất quen thuộc.",
           "label": "narration"
         },
         {
+          "start": 388.25,
+          "end": 396.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc lại quê hương của ông ở Thanh Hóa và cộng đồng người Mường mà bảo tàng giới thiệu ông thuộc về.",
+          "label": "narration"
+        },
+        {
+          "start": 399,
+          "end": 410,
+          "speaker": "Ngọc Linh",
+          "text": "Chi tiết ấy nhắc chúng ta rằng phong trào Lam Sơn không chỉ là câu chuyện của một người hay một dòng họ, mà có sự góp mặt của những người như Lê Lai.",
+          "label": "narration"
+        },
+        {
+          "start": 412.25,
+          "end": 420,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm bảng tiếp theo ghi mốc Lũng Nhai, nơi tư liệu tưởng niệm nhắc đến một hội thề của những người cùng chí hướng.",
+          "label": "narration"
+        },
+        {
+          "start": 422.25,
+          "end": 431.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hội thề ấy cho thấy Lê Lai đã gắn bó với phong trào như một người cùng thề nguyện, chứ không chỉ được nhớ qua một khoảnh khắc.",
+          "label": "narration"
+        },
+        {
+          "start": 433.5,
+          "end": 440.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ cuối trong đoạn này ghi rằng, theo giới thiệu của bảo tàng, gia đình ông cũng tham gia phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 442.5,
+          "end": 451,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một chi tiết giản dị nhưng nặng ý nghĩa, vì nó cho thấy sự dấn thân ở đây là của cả một mái nhà.",
+          "label": "narration"
+        },
+        {
           "start": 455,
-          "end": 477,
+          "end": 472.5,
           "speaker": "Ngọc Linh",
           "text": "Không rõ chính xác năm sinh của ông. Những hình ảnh chân dung trong phim là minh họa, không phải ảnh hay tượng đương thời đã xác nhận diện mạo. Hãy ghi nhớ tên Lê Lai, chứ không nhận mặt lịch sử bằng một thiết kế trang phục được dựng nhiều thế kỷ sau.",
+          "label": "narration"
+        },
+        {
+          "start": 476.5,
+          "end": 485,
+          "speaker": "Ngọc Linh",
+          "text": "Việc thiếu năm sinh không làm ông kém đi trong ký ức, nhưng nó nhắc người kể chuyện phải dè dặt với mọi chi tiết đời tư.",
+          "label": "narration"
+        },
+        {
+          "start": 488.5,
+          "end": 497.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu được dùng trong phim không cho biết ông bao nhiêu tuổi khi tham gia hội thề, cũng không kể những năm tháng trước đó của ông.",
+          "label": "narration"
+        },
+        {
+          "start": 500.75,
+          "end": 510.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những khoảng trống ấy là bình thường với nhiều nhân vật của thời kỳ này, khi sử sách thường chỉ ghi lại người ta ở những thời điểm quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 513.75,
+          "end": 522.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, thay vì dựng thêm một tiểu sử đầy đủ, phim để trống những gì chưa biết và đặt trọng tâm vào điều đã được ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 526.25,
+          "end": 535.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh giờ hòa dần sang núi, đưa chúng ta trở lại vùng đất nơi những người Lam Sơn trải qua một quãng thời gian đầy thử thách.",
           "label": "narration"
         }
       ]
@@ -345,16 +619,93 @@
       "lines": [
         {
           "start": 545,
-          "end": 566,
+          "end": 562,
           "speaker": "Ngọc Linh",
           "text": "Sử liệu về những ngày đầu Lam Sơn nhắc đến hoàn cảnh lực lượng còn hạn chế và nhiều lần gặp sức ép. Trong mạch kể này, Chí Linh tượng trưng cho một giai đoạn khó khăn chứ không phải một trận duy nhất với tất cả chi tiết đã được biết.",
           "label": "narration"
         },
         {
+          "start": 564.5,
+          "end": 573,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khung hình chỉ dựng những lớp núi trừu tượng, không vẽ sơ đồ hay đường hành quân mà nguồn không cho phép xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 575.25,
+          "end": 584.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ Lam Sơn buổi đầu nhắc ta rằng cuộc khởi nghĩa lúc ấy chưa có được thế vững vàng, mỗi bước đi đều phải tính toán thận trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 586.75,
+          "end": 596.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những chữ thiếu thốn và bất ổn trên màn hình có thể hiểu theo nghĩa rất đời thường: lo cái ăn, lo chỗ trú, lo giữ người ở lại với nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 598.75,
+          "end": 608.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ từng ngày của quãng thời gian ấy, nên phim chỉ nói về cái chung, không dựng thêm những chi tiết không có trong tư liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 610.5,
+          "end": 620.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chính trong bối cảnh khó khăn chung đó, câu chuyện về Lê Lai được người đời sau kể lại như một khoảnh khắc có ý nghĩa sống còn với phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 622.5,
+          "end": 631,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chân dung minh họa hiện lên tách khỏi nền núi, như để nhắc rằng ở đây có hai con người, hai vai trò khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 635,
-          "end": 662,
+          "end": 657,
           "speaker": "Ngọc Linh",
           "text": "Ở câu chuyện được tưởng niệm về Lê Lai, điều cốt lõi là sự hy sinh để phong trào có thể tiếp tục. Bảo tàng Lịch sử quốc gia giới thiệu sự kiện vào năm một nghìn bốn trăm mười tám. Một số cách lập niên biểu đặt nó trong khoảng đầu khởi nghĩa. Ta giữ chú thích niên đại thay vì tự chọn một ngày chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 660.25,
+          "end": 671.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng trên màn hình đặt hai dòng cạnh nhau: một dòng ghi năm một nghìn bốn trăm mười tám, một dòng ghi khoảng một nghìn bốn trăm mười tám đến một nghìn bốn trăm mười chín.",
+          "label": "narration"
+        },
+        {
+          "start": 674.5,
+          "end": 682.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cách ghi này không mâu thuẫn gay gắt, nhưng chúng cho thấy niên đại của sự kiện chưa được thống nhất hoàn toàn.",
+          "label": "narration"
+        },
+        {
+          "start": 684.75,
+          "end": 695.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với người xem, điều quan trọng không phải là nhớ một con số thật chính xác, mà là hiểu sự hy sinh ấy diễn ra trong những năm đầu đầy khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 697.75,
+          "end": 706.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu sau này có nghiên cứu mới làm rõ hơn, dòng chú thích có thể được cập nhật mà không phải sửa lại cả câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 708.75,
+          "end": 716,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, hãy để một nhịp lặng trên nền núi, trước khi trở lại với hai chị em bên chiếc bàn vải.",
           "label": "narration"
         }
       ]
@@ -412,38 +763,157 @@
       "lines": [
         {
           "start": 725,
-          "end": 744,
+          "end": 740.5,
           "speaker": "Ngọc Linh",
           "text": "Trong câu chuyện hồi tưởng, người em lấy ra một cuốn sổ cũ của nhà mình. Nhiều trang đã phai, một số tên vẫn còn nguyên, nhưng ngày tháng không phải trang nào cũng có. Cô muốn viết thêm tên người được tưởng niệm lên khoảng giấy trống.",
           "label": "narration"
         },
         {
+          "start": 742.5,
+          "end": 748,
+          "speaker": "Quân lính",
+          "text": "Chị xem này, trang này còn trống một khoảng. Em viết tên ông vào đây được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 749.25,
+          "end": 753.5,
+          "speaker": "Quân lính",
+          "text": "Được, nhưng nhẹ tay thôi. Giấy cũ lắm rồi, mép đã giòn cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 754.75,
+          "end": 758.5,
+          "speaker": "Quân lính",
+          "text": "Em biết rồi. Mà cạnh tên, em muốn ghi cả ngày nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 761,
-          "end": 769,
+          "end": 767.25,
           "speaker": "Quân lính",
           "text": "Chị cho em ghi một ngày thật đẹp nhé. Có ngày tháng hẳn, sau này em sẽ nhớ được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 769.25,
+          "end": 772.75,
+          "speaker": "Quân lính",
+          "text": "Ngày đẹp là ngày nào? Em định lấy ở đâu ra?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 774.5,
+          "end": 780.5,
+          "speaker": "Quân lính",
+          "text": "Thì em chọn một ngày tròn trịa, nhìn cho gọn. Trang của ông bà ai cũng có ngày cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 782.25,
+          "end": 788,
+          "speaker": "Quân lính",
+          "text": "Không phải đâu. Em lật lại trang kia xem, có dòng chỉ còn tên, chỗ ngày để trống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 789.5,
+          "end": 794,
+          "speaker": "Quân lính",
+          "text": "Ơ, thật này. Sao ngày xưa không ai điền vào cho đủ hả chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 797,
-          "end": 811,
+          "end": 808,
           "speaker": "Quân lính",
           "text": "Em có thể ghi mốc năm đang được dùng. Nếu chưa biết ngày thì đừng đặt ngày. Cái mình cần giữ là sự thật đang có, không phải một trang giấy nhìn thật đầy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 810.5,
+          "end": 813.75,
+          "speaker": "Quân lính",
+          "text": "Nhưng để trống thì trông thiếu thiếu, em không quen.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 815.5,
+          "end": 822,
+          "speaker": "Ngọc Linh",
+          "text": "Người chị không viết vào cuốn sổ cũ mà lấy ra một tờ giấy khác, đặt ngay cạnh trang sổ.",
+          "label": "narration"
+        },
+        {
+          "start": 823.75,
+          "end": 830,
+          "speaker": "Quân lính",
+          "text": "Cái gì chắc thì ghi vào sổ. Cái gì còn phải hỏi thì ghi tờ này, để riêng ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 833,
-          "end": 841,
+          "end": 839.5,
           "speaker": "Quân lính",
           "text": "Vậy em để ngày ở trang ghi chú, còn tên ở đây. Sau này có bản rõ hơn mình sửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 841.5,
+          "end": 846.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, thế là phải. Giờ mình viết vài dòng ghi nhớ thôi, đừng dài quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 848,
+          "end": 853.75,
+          "speaker": "Quân lính",
+          "text": "Em viết là: người đã hy sinh để phong trào còn đi tiếp. Thế có được không chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 855.25,
+          "end": 860,
+          "speaker": "Quân lính",
+          "text": "Được. Đừng thêm lời nào mình không biết chắc, cứ giản dị thế là đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 861.5,
+          "end": 866,
+          "speaker": "Quân lính",
+          "text": "Em viết nắn nót một chút, để ai mở sổ ra cũng đọc được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 869,
-          "end": 876,
+          "end": 874.25,
           "speaker": "Ngọc Linh",
           "text": "Người chị kéo cuốn sổ lại gần, cùng em sắp hai tờ giấy theo thứ tự.",
           "label": "narration"
+        },
+        {
+          "start": 876.75,
+          "end": 883.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người em giữ lấy mép khăn, như sợ tờ giấy và chiếc khăn lệch đi khỏi chỗ đã sắp.",
+          "label": "narration"
+        },
+        {
+          "start": 885.75,
+          "end": 889.5,
+          "speaker": "Quân lính",
+          "text": "Chị ơi, mai em kể lại cho các bạn nghe được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 891.5,
+          "end": 897,
+          "speaker": "Quân lính",
+          "text": "Được, nhưng kể đúng như mình vừa ghi. Chỗ nào chưa rõ thì nói là chưa rõ.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -500,16 +970,100 @@
       "lines": [
         {
           "start": 905,
-          "end": 928,
+          "end": 923.75,
           "speaker": "Ngọc Linh",
           "text": "Trong câu chuyện lưu truyền về buổi đầu Lam Sơn, Lê Lai chấp nhận hy sinh và trở thành một nhân vật đặc biệt trong ký ức về cuộc khởi nghĩa. Người đời sau dùng hình tượng ấy để nói về sự gắn bó với mục đích chung, và về công lao mà cộng đồng không được quên.",
           "label": "narration"
         },
         {
+          "start": 927,
+          "end": 933.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình gọi tên ký ức ấy theo cách quen thuộc của dân gian: Lê Lai cứu chúa.",
+          "label": "narration"
+        },
+        {
+          "start": 936.25,
+          "end": 945.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ chúa ở đây chỉ người đứng đầu phong trào, tức Lê Lợi, người mà theo truyền thuật đã được bảo toàn nhờ sự hy sinh của Lê Lai.",
+          "label": "narration"
+        },
+        {
+          "start": 948.25,
+          "end": 957.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tài liệu giới thiệu được dùng chính trong phần này là bài viết của Bảo tàng Lịch sử quốc gia về Thái úy Phúc Quốc công Lê Lai.",
+          "label": "narration"
+        },
+        {
+          "start": 959.75,
+          "end": 969.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bài viết ấy gọi ông là đệ nhất khai quốc công thần của triều Lê, một danh hiệu cho thấy vị trí của ông trong cách ghi nhớ của hậu thế.",
+          "label": "narration"
+        },
+        {
+          "start": 972.5,
+          "end": 980.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tiếp theo nói về kết quả được ghi nhớ: người lãnh đạo được giữ an toàn, và phong trào có cơ hội đi tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 983,
+          "end": 990.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là phần mà truyền thuật nhấn mạnh nhất, và cũng là lý do tên ông thường được đặt cạnh tên Lê Lợi.",
+          "label": "narration"
+        },
+        {
           "start": 995,
-          "end": 1015,
+          "end": 1011.5,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta không có bản ghi nguyên vẹn từng lời nói hay từng hình ảnh của sự kiện. Phần dưới đây giữ trọng tâm vào sự kiện, ý nghĩa và kết quả được ghi nhớ; cảnh tượng bạo lực không cần xuất hiện để khán giả cảm nhận sự mất mát.",
+          "label": "narration"
+        },
+        {
+          "start": 1015.25,
+          "end": 1020,
+          "speaker": "Ngọc Linh",
+          "text": "Ô chữ trên màn hình ghi rõ: lời nói nguyên văn chưa được xác quyết.",
+          "label": "narration"
+        },
+        {
+          "start": 1023,
+          "end": 1031,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim không đặt vào miệng Lê Lai hay Lê Lợi bất cứ câu nào như thể đó là lời thật của các ông.",
+          "label": "narration"
+        },
+        {
+          "start": 1034.25,
+          "end": 1043.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cũng không đoán xem trong giây phút ấy các ông đã nghĩ gì, bởi đó là điều các nguồn ở đây không cho phép ta biết chắc.",
+          "label": "narration"
+        },
+        {
+          "start": 1046.25,
+          "end": 1055,
+          "speaker": "Ngọc Linh",
+          "text": "Cách làm và diễn biến cụ thể của sự kiện cũng được để ngoài khung hình, vì phim chỉ giữ những gì tư liệu cho phép nói.",
+          "label": "narration"
+        },
+        {
+          "start": 1058,
+          "end": 1065.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều còn lại đủ sức nặng: một người đã chấp nhận mất mát của riêng mình để phong trào chung còn có ngày mai.",
+          "label": "narration"
+        },
+        {
+          "start": 1068.75,
+          "end": 1075.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiếng nhạc lắng xuống, chúng ta bước vào đoạn kể riêng về Lê Lai, chậm rãi và trân trọng.",
           "label": "narration"
         }
       ]
@@ -602,16 +1156,100 @@
       "lines": [
         {
           "start": 1685,
-          "end": 1709,
+          "end": 1704.5,
           "speaker": "Ngọc Linh",
           "text": "Trong truyền thuật vừa kể, công lao của Lê Lai gắn với việc giúp phong trào giữ được người lãnh đạo và cơ hội tiếp tục. Không nên xem sự hy sinh ấy như chi tiết kịch tính để lặp nhiều lần, cũng không nên đánh giá giá trị của nó bằng cảnh giao tranh hay số lượng hình ảnh.",
           "label": "narration"
         },
         {
+          "start": 1707.5,
+          "end": 1713.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ đang hiện nói về ý nghĩa ấy bằng mấy chữ giản dị: bảo toàn phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 1715.75,
+          "end": 1725.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo toàn ở đây không chỉ là giữ một người, mà là giữ niềm tin, giữ sự gắn kết của những người đã cùng nhau theo đuổi mục đích chung.",
+          "label": "narration"
+        },
+        {
+          "start": 1727.75,
+          "end": 1737.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với một phong trào còn non trẻ, việc giữ được người lãnh đạo có ý nghĩa lớn, vì nhiều người đã đặt niềm tin vào sự dẫn dắt ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1739.75,
+          "end": 1748.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, chân dung minh họa của Lê Lai đứng riêng trên nền xám dịu, không có cảnh giao tranh, không có hình ảnh nào khác bên cạnh.",
+          "label": "narration"
+        },
+        {
+          "start": 1751,
+          "end": 1759.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sự tĩnh lặng ấy là cách phim bày tỏ lòng kính trọng với một người đã không đi đến cuối chặng đường của cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 1762,
+          "end": 1770.75,
+          "speaker": "Ngọc Linh",
+          "text": "Công lao của ông không nằm ở một chiến tích được kể lại thật dài, mà ở điều ông để lại cho những người còn tiếp bước.",
+          "label": "narration"
+        },
+        {
           "start": 1775,
-          "end": 1794,
+          "end": 1790.5,
           "speaker": "Ngọc Linh",
           "text": "Ký ức về một con người còn sống trong tên đất, trong nơi tưởng niệm, trong cách hậu thế nhắc đến họ. Từ đây bộ phim chuyển sang câu hỏi: những thông tin nào còn cần đối chiếu, và truyền thống tưởng niệm đã gìn giữ điều gì?",
+          "label": "narration"
+        },
+        {
+          "start": 1793.5,
+          "end": 1802.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Lam Sơn tiếp diễn nhắc rằng sau mất mát, cuộc khởi nghĩa vẫn còn đó và vẫn phải đi tiếp qua nhiều năm khó nhọc.",
+          "label": "narration"
+        },
+        {
+          "start": 1804.75,
+          "end": 1812.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những nhịp trống thưa vang lên như bước chân của những người còn ở lại, mang theo cả phần việc của người đã khuất.",
+          "label": "narration"
+        },
+        {
+          "start": 1814.75,
+          "end": 1826,
+          "speaker": "Ngọc Linh",
+          "text": "Để trả lời câu hỏi vừa đặt ra, chúng ta cần làm hai việc song song: đọc kỹ các dòng chép trong sử, và lắng nghe những gì truyền thống tưởng niệm đã giữ lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1828.5,
+          "end": 1837.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai nguồn ấy không phải lúc nào cũng nói cùng một điều, và người xem có quyền biết chỗ nào chúng gặp nhau, chỗ nào còn để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 1840,
+          "end": 1847,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hòa dần về chiếc bàn vải, nơi hai chị em vẫn đang giữ tờ giấy tên và cuốn sổ cũ.",
+          "label": "narration"
+        },
+        {
+          "start": 1849.5,
+          "end": 1856,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi trở lại với họ, hãy dừng ở một trang sử có chi tiết cần đọc thật cẩn thận.",
           "label": "narration"
         }
       ]
@@ -669,16 +1307,93 @@
       "lines": [
         {
           "start": 1865,
-          "end": 1888,
+          "end": 1883.75,
           "speaker": "Ngọc Linh",
           "text": "Khi đọc sử liệu, có một điểm cần chú ý. Một đoạn trong Đại Việt sử ký toàn thư ở năm một nghìn bốn trăm hai mươi bảy còn ghi một người mang tên Lê Lai. Điều này cần được đối chiếu với các tài liệu về người được tưởng niệm qua sự kiện buổi đầu Lam Sơn.",
           "label": "narration"
         },
         {
+          "start": 1886.75,
+          "end": 1895,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ đầu tiên là phần giới thiệu của bảo tàng, nơi Lê Lai được nhớ đến với sự hy sinh ở buổi đầu khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 1897.5,
+          "end": 1908,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ thứ hai dẫn từ Đại Việt sử ký toàn thư: ở mục năm một nghìn bốn trăm hai mươi bảy, sử chép một người mang chức Tư mã, tên là Lê Lai.",
+          "label": "narration"
+        },
+        {
+          "start": 1910.5,
+          "end": 1919.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu chỉ nhìn cái tên, người xem dễ nghĩ đây là cùng một người, và từ đó đặt câu hỏi về câu chuyện hy sinh ở buổi đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 1922,
+          "end": 1928.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hiện chưa chắc hai dòng ghi chép này nói về cùng một con người hay về hai người khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1931,
+          "end": 1940,
+          "speaker": "Ngọc Linh",
+          "text": "Muốn trả lời, cần xem xét văn cảnh của từng mục, chức vụ được ghi, và cách các bộ sử khác nhau chép về những người cùng thời.",
+          "label": "narration"
+        },
+        {
+          "start": 1942.5,
+          "end": 1950.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là công việc của các nhà nghiên cứu, và phim chỉ dừng ở việc nêu rõ rằng câu hỏi này vẫn đang để ngỏ.",
+          "label": "narration"
+        },
+        {
           "start": 1955,
-          "end": 1981,
+          "end": 1975.75,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta chưa đủ cơ sở ở đây để đồng nhất hai người chỉ vì trùng tên, cũng không dùng ghi chép muộn ấy để bác bỏ một cách vội vàng truyền thống tưởng niệm. Cả hai dòng được giữ riêng trong niên biểu, chờ nghiên cứu sâu hơn. Đó là cách để một bộ phim tôn trọng cả ký ức lẫn chứng cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 1979,
+          "end": 1987.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ba chữ cần đối chiếu trên thẻ không phải là lời phủ nhận, mà là một lời hẹn với những lần đọc sử kỹ hơn về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1990.5,
+          "end": 2001.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bộ phim lịch sử có thể khiến người xem tin vào điều chưa chắc chỉ bằng một hình ảnh đẹp, nên ở đây phim chọn cách nói thẳng về giới hạn của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 2004.25,
+          "end": 2012.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi niên biểu có hai dòng tách riêng, người xem vẫn nhận được đầy đủ thông tin, và có thể tự tìm đọc thêm nếu muốn.",
+          "label": "narration"
+        },
+        {
+          "start": 2015.5,
+          "end": 2025.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn với ký ức cộng đồng, tên Lê Lai gắn với sự hy sinh ở buổi đầu vẫn là cái tên được tưởng niệm, như bảo tàng đã giới thiệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2028,
+          "end": 2035.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh trở về với dòng tên ấy, sáng rõ trên trang giấy, trước khi ta quay lại bàn vải của hai chị em.",
           "label": "narration"
         }
       ]
@@ -736,35 +1451,133 @@
       "lines": [
         {
           "start": 2045,
-          "end": 2060,
+          "end": 2056.75,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp hồi tưởng, chiếc khăn đã được gấp xong. Người chị cho em xem hai thẻ ghi ngày theo truyền thống tưởng niệm. Cô em hiểu vì sao hai tên thường được nhắc gần nhau.",
           "label": "narration"
         },
         {
+          "start": 2058.75,
+          "end": 2063.75,
+          "speaker": "Quân lính",
+          "text": "Em đặt hai thẻ này liền nhau nhé. Thẻ của ông Lê Lai đặt trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2065.25,
+          "end": 2069.5,
+          "speaker": "Quân lính",
+          "text": "Sao lại đặt trước hả chị? Em tưởng phải theo thứ bậc chứ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2071.25,
+          "end": 2078.25,
+          "speaker": "Quân lính",
+          "text": "Người ta nhớ ơn ông, nên lệ giỗ nhắc ông trước một ngày. Thứ tự ấy là cách tỏ lòng biết ơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2081,
-          "end": 2089,
+          "end": 2087.25,
           "speaker": "Quân lính",
           "text": "Em đã hiểu. Người ta nhắc công của ông trước khi đến ngày giỗ người đứng đầu phong trào.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2088.5,
+          "end": 2094.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người chị đưa mắt kiểm lại từng tên trên tờ giấy, rồi nhẹ nhàng đẩy nó về phía em.",
+          "label": "narration"
+        },
+        {
+          "start": 2095.5,
+          "end": 2099.75,
+          "speaker": "Quân lính",
+          "text": "Tên viết đúng rồi. Em giữ tờ này, đừng để lẫn với sổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2100.5,
+          "end": 2105.75,
+          "speaker": "Quân lính",
+          "text": "Mà chị ơi, hồi ông còn sống thì chắc chưa có lệ giỗ này đâu nhỉ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2106.5,
+          "end": 2108.25,
+          "speaker": "Quân lính",
+          "text": "Ừ, làm sao có được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2109,
+          "end": 2114.5,
+          "speaker": "Quân lính",
+          "text": "Vậy là người đời sau nhớ ơn, rồi truyền nhau giữ cái lệ ấy, phải không chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2117,
-          "end": 2128,
+          "end": 2125.75,
           "speaker": "Quân lính",
           "text": "Đúng, đó là điều dân gian ghi nhớ. Mình phải nói đó là truyền thống về sau, không phải hôm nay đang đứng ở năm khởi nghĩa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2128.25,
+          "end": 2133.75,
+          "speaker": "Quân lính",
+          "text": "Nhưng nếu em kể cho bạn, bạn bảo câu ấy có từ hồi khởi nghĩa thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2135.5,
+          "end": 2142.75,
+          "speaker": "Quân lính",
+          "text": "Thì em nói nhẹ nhàng thôi: câu ấy là lời người sau nhớ ơn, còn chuyện năm ấy thì xem trong sử.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2144.5,
+          "end": 2150,
+          "speaker": "Ngọc Linh",
+          "text": "Cô em ngẩng lên nhìn chị, như vừa tìm ra chỗ đặt cho từng điều mình biết.",
+          "label": "narration"
+        },
+        {
           "start": 2153,
-          "end": 2159,
+          "end": 2157.25,
           "speaker": "Quân lính",
           "text": "Thế em sẽ ghi ở trang tưởng niệm. Trang sử vẫn để riêng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2160,
+          "end": 2168.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chị em ngồi lặng đi một lúc, không ai nói gì, chỉ có tiếng vải khẽ chạm mặt bàn và ánh chiều nghiêng qua cửa.",
+          "label": "narration"
+        },
+        {
+          "start": 2170.5,
+          "end": 2180,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khoảng lặng ấy, câu chuyện về Lê Lai không còn là một trang sách xa xôi, mà trở thành một điều được gìn giữ trong chính ngôi nhà nhỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 2182.25,
+          "end": 2185.75,
+          "speaker": "Quân lính",
+          "text": "Ừ. Em ghi xong thì mình cất sổ lên giá nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2189,
-          "end": 2197,
+          "end": 2195.25,
           "speaker": "Ngọc Linh",
           "text": "Hai người khép cuốn sổ. Trên màn hình, nhãn hồi tưởng vẫn còn cho tới khi cảnh kết thúc.",
           "label": "narration"

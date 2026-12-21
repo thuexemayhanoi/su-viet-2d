@@ -25,7 +25,8 @@
   "pronunciation": "Hoằng Chân; Chiêu Văn; Nam quốc sơn hà; Trương Hống, Trương Hát; Quách Quỳ; Triệu Tiết; Như Nguyệt.",
   "issues": [
     "Còn cần đối chiếu văn bản Tống và khảo cứu vai trò, kết cục của Hoằng Chân/Chiêu Văn.",
-    "BC33 chỉ dùng cảnh truyền thuyết; không xác nhận kiến trúc thời Lý."
+    "BC33 chỉ dùng cảnh truyền thuyết; không xác nhận kiến trúc thời Lý.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 60 câu, phủ 22% → 59%. Đã lấp đủ ba mươi mốt khe trong bảy cảnh, giữ số từ trong khoảng cho phép. Lời dẫn chỉ dựa vào context, outcome, lời dẫn sẵn có và phạm vi nguồn: vượt sông bất thành, phản công, thủy quân do Hoằng Chân và Chiêu Văn phụ trách theo các nghiên cứu, quân Tống thất thế. Cảnh truyền thuyết có chữ truyền thuyết hoặc tương truyền ở mọi câu dẫn. Không xác quyết tác giả bài thơ, không coi tiếng thơ là nguyên nhân duy nhất, không tả vị trí, giờ giấc hay cái chết. Thoại tập trung vào áo vá, lời hứa, danh sách tên, người chờ ở quê; lệnh trận ngắn, không chi tiết tác chiến."
   ],
   "qa": {
     "history": {
@@ -101,17 +102,59 @@
       "audio_direction": "Gió và dây trầm, dừng một nhịp khi chữ hiện",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu năm một nghìn không trăm bảy mươi bảy, sông Cầu chảy qua phòng tuyến Như Nguyệt, nơi hai bên đã giằng co.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 40,
+          "end": 35,
           "speaker": "Ngọc Linh",
           "text": "Sau những đợt giao tranh, không bên nào có thể coi cuộc chiến ở Như Nguyệt đã kết thúc. Lực lượng xâm lược nhà Tống gặp nhiều khó khăn, trong khi quân dân Đại Việt đã giữ được phòng tuyến qua một thời kỳ đầy thử thách. Sự kéo dài của chiến cuộc tác động đến đời sống của rất nhiều người.",
           "label": "narration"
         },
         {
+          "start": 41,
+          "end": 48.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên chiến tuyến Như Nguyệt, quân Tống đã có những đợt vượt sông bất thành, và mục tiêu của họ vẫn chưa đạt được.",
+          "label": "narration"
+        },
+        {
           "start": 55,
-          "end": 70,
+          "end": 66,
           "speaker": "Ngọc Linh",
           "text": "Trong hoàn cảnh đó, Lý Thường Kiệt lãnh đạo cuộc phản công nhằm thay đổi cục diện. Như Nguyệt từ một cuộc chiến giữ đất trở thành một bước ngoặt trong cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 69.75,
+          "end": 78.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía sau lá cờ là những gương mặt đã mệt, những người lính rời ruộng vườn, rời gia đình để giữ bờ sông qua nhiều ngày dài.",
+          "label": "narration"
+        },
+        {
+          "start": 81.5,
+          "end": 90.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách ghi tên các vị chỉ huy, nhưng chiến tuyến được giữ vững nhờ sức của rất nhiều người mà tên tuổi không còn lưu lại.",
+          "label": "narration"
+        },
+        {
+          "start": 93.5,
+          "end": 101.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các nghiên cứu về thủy quân thời Lý cũng nhắc tới vai trò của hai hoàng tử Hoằng Chân và Chiêu Văn trong giai đoạn này.",
+          "label": "narration"
+        },
+        {
+          "start": 105,
+          "end": 115.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, các tư liệu chưa thống nhất về hai vị, nên ở đây ta chỉ nhìn họ bên cạnh binh sĩ, không đi vào những chi tiết mà nguồn còn bỏ ngỏ.",
           "label": "narration"
         }
       ],
@@ -155,46 +198,130 @@
       "audio_direction": "Tiếng vải, nước, nhạc rút",
       "lines": [
         {
+          "start": 124.25,
+          "end": 131.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên bờ sông, trong lúc tạm nghỉ, hai hoàng tử ngồi xuống cạnh một người lính đang lặng lẽ khâu vạt áo.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 140,
+          "end": 137.75,
           "speaker": "NV076",
           "text": "Vạt áo anh đã vá lại rồi à?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 139.5,
+          "end": 142,
+          "speaker": "NV076",
+          "text": "Đường kim còn mới, chắc vừa khâu xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 144,
-          "end": 150,
+          "end": 148,
           "speaker": "Quân lính",
           "text": "Vâng. Người nhà gửi mảnh vải từ lâu, may còn dùng được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 149.75,
+          "end": 152.25,
+          "speaker": "Quân lính",
+          "text": "Mặc vào, tôi thấy như mẹ ở gần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 154,
-          "end": 164,
+          "end": 161,
           "speaker": "NV077",
           "text": "Anh giữ cẩn thận. Có người mới tới chưa quen cuộc sống ở đây, nếu biết việc gì thì giúp họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 162.5,
+          "end": 166.25,
+          "speaker": "Quân lính",
+          "text": "Vâng, người mới còn lạ nước lạ cái, tôi chỉ dần cho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 168,
-          "end": 177,
+          "end": 174.25,
           "speaker": "Quân lính",
           "text": "Tôi đã hứa với người cùng làng rằng nếu có tin về ai sẽ báo cho nhà người ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 176,
+          "end": 179.25,
+          "speaker": "Quân lính",
+          "text": "Nhà nào cũng dặn tôi, có tin thì nhắn ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 181,
-          "end": 189,
+          "end": 186.25,
           "speaker": "NV076",
           "text": "Lời hứa như thế đừng xem nhẹ. Chúng ta đều biết ở quê có người chờ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 188,
+          "end": 191.25,
+          "speaker": "NV077",
+          "text": "Kể cho nhà nghe cả chuyện bữa cơm, giấc ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 193,
-          "end": 201,
+          "end": 198.25,
           "speaker": "NV077",
           "text": "Để sau những ngày này, chuyện anh kể về đây không chỉ là những tiếng trống.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199.5,
+          "end": 204.5,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, chuyện bữa cơm thì có gì đâu, toàn cơm nắm với rau luộc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 205.25,
+          "end": 208.75,
+          "speaker": "NV076",
+          "text": "Chính những điều nhỏ ấy làm người ở nhà yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209.5,
+          "end": 213.5,
+          "speaker": "NV077",
+          "text": "Áo của anh đây, cầm lấy. Giữ cho kỹ, đừng để ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 214.25,
+          "end": 217.75,
+          "speaker": "Quân lính",
+          "text": "Đa tạ hai ngài. Tôi đi xem anh em mới tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 218.75,
+          "end": 229,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không ghi lại đời sống thường ngày của người lính bên phòng tuyến, nhưng chiến tuyến nào cũng được giữ bằng những người có ruộng, có nhà và có người chờ.",
+          "label": "narration"
+        },
+        {
+          "start": 229.75,
+          "end": 237.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ nhóm nhỏ ấy, câu chuyện chuyển sang một ký ức khác của vùng sông, nơi lịch sử và truyền thuyết đan vào nhau.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -237,17 +364,59 @@
       "audio_direction": "Tiếng gió và chuông rất nhẹ; đọc rõ, không hiệu ứng thần kỳ gây sợ",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa đền trên màn hình mở ra một lớp ký ức khác: lớp truyền thuyết của người dân ven sông.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 274,
+          "end": 269.75,
           "speaker": "Ngọc Linh",
           "text": "Trong ký ức của vùng sông Cầu, người ta còn lưu truyền câu chuyện về bài thơ Nam quốc sơn hà, gắn với đền thờ hai vị thần Trương Hống và Trương Hát. Truyền thuyết kể rằng tiếng thơ đã làm quân dân vững lòng.",
           "label": "narration"
         },
         {
+          "start": 275,
+          "end": 283.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thuyết, tiếng thơ ấy gắn với hai vị thần được thờ bên sông; ở đây họ chỉ hiện như họa tiết trên vách đền.",
+          "label": "narration"
+        },
+        {
           "start": 289,
-          "end": 319,
+          "end": 313.25,
           "speaker": "Ngọc Linh",
           "text": "Ý nghĩa của bài thơ là khẳng định nước Nam có cương vực và quyền tự chủ của mình. Nhưng các văn bản còn lưu truyền không cho biết chắc ai là tác giả. Có cả những dị bản gắn với thời Lê Đại Hành. Do đó, ta tưởng nhớ bài thơ và giá trị tinh thần của nó, không khẳng định Lý Thường Kiệt đã sáng tác hay thần linh thực sự hiện diện.",
+          "label": "narration"
+        },
+        {
+          "start": 316.25,
+          "end": 321.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, người nghe bài thơ thấy rõ hơn vì sao mình phải giữ đất, giữ sông.",
+          "label": "narration"
+        },
+        {
+          "start": 324,
+          "end": 334.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng truyền thuyết không thay được những gì đã diễn ra trên chiến tuyến: thắng lợi đến từ sự bền bỉ giữ phòng tuyến của quân dân và cuộc phản công sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 337,
+          "end": 346.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi kể truyền thuyết về tiếng thơ bên sông, ta coi đó là một phần ký ức tinh thần, không phải nguyên nhân duy nhất của chiến thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 349,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những dòng chữ tương truyền ấy giờ chìm xuống mặt sông, trở về với những người lính đang kể lại chuyện làng mình.",
           "label": "narration"
         }
       ],
@@ -291,39 +460,109 @@
       "audio_direction": "Nhạc dây một nốt giữ, nước và gió",
       "lines": [
         {
+          "start": 364.25,
+          "end": 371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại bờ sông, trong ánh đèn còn sót của đêm, một người lính rụt rè lên tiếng với chủ tướng.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 384,
+          "end": 381.5,
           "speaker": "Quân lính",
           "text": "Thưa ngài, ở làng tôi người già vẫn kể chuyện thần sông. Ai nghe cũng thấy nhớ đất mình ở.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 383,
+          "end": 386.5,
+          "speaker": "Quân lính",
+          "text": "Có đêm tôi nghĩ, chắc thần sông cũng đang giữ bờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 388,
-          "end": 400,
+          "end": 396.75,
           "speaker": "NV071",
           "text": "Những câu chuyện người đi trước để lại có thể giúp ta vững lòng. Nhưng không ai có thể làm thay phần trách nhiệm của chúng ta.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 398.5,
+          "end": 402.25,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, tôi hiểu. Bờ sông này phải do tay mình giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 404,
-          "end": 409,
+          "end": 407,
           "speaker": "Quân lính",
           "text": "Vậy điều chúng tôi cần nhớ nhất là gì?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 408.75,
+          "end": 411,
+          "speaker": "NV071",
+          "text": "Ta không cần anh nhớ lời hay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 413,
-          "end": 425,
+          "end": 421.75,
           "speaker": "NV071",
           "text": "Nhớ vì sao mỗi người đã có mặt ở đây. Nhớ những người đã giúp anh từ ngày đầu, và những nhà đang chờ tin ở làng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 423.5,
+          "end": 427.25,
+          "speaker": "NV071",
+          "text": "Cuộn vải ấy, anh giữ cho người làng như giữ lời hứa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 429,
-          "end": 434,
+          "end": 431.75,
           "speaker": "Quân lính",
           "text": "Vâng, tôi sẽ giữ lời hứa của mình.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 434.75,
+          "end": 439,
+          "speaker": "NV071",
+          "text": "Nghỉ đi một lát. Trời sắp sáng, nước sông cũng đổi màu rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 441.5,
+          "end": 444.75,
+          "speaker": "Quân lính",
+          "text": "Vâng. Tôi gói cuộn vải lại, để khỏi ướt sương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 447.25,
+          "end": 455.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộn vải trong cảnh này là một hình ảnh tượng trưng cho sợi dây nối người lính với làng quê, với những lời hứa chưa trọn.",
+          "label": "narration"
+        },
+        {
+          "start": 458.25,
+          "end": 466.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách ghi Lý Thường Kiệt là chủ tướng lãnh đạo cuộc kháng chiến, nhưng không chép những cuộc trò chuyện như thế bên bờ sông.",
+          "label": "narration"
+        },
+        {
+          "start": 469.25,
+          "end": 476,
+          "speaker": "Ngọc Linh",
+          "text": "Từ dòng sông này, câu chuyện quay sang phía bên kia, nơi quân Tống đóng trại trong những ngày khó khăn.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -366,17 +605,87 @@
       "audio_direction": "Nhạc trống lên rồi giảm, không dùng âm gây thương tích",
       "lines": [
         {
+          "start": 484.25,
+          "end": 491.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên kia sông, trại quân Tống hiện lên ước lệ, sau những đợt vượt sông bất thành và những ngày chờ đợi.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 522,
+          "end": 516.75,
           "speaker": "Ngọc Linh",
           "text": "Các tài liệu lịch sử ghi nhận cuộc phản công do Lý Thường Kiệt lãnh đạo khiến lực lượng nhà Tống chịu thất bại nặng. Vai trò của những lực lượng nhà Lý trên sông và trên đất liền là một phần quan trọng của thắng lợi. Tư liệu không giống nhau ở từng diễn biến, nên ta không lấy hình minh họa thay cho chứng cứ.",
           "label": "narration"
         },
         {
+          "start": 520.5,
+          "end": 525.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Quách Quỳ và Triệu Tiết, hai tướng cầm đầu đạo quân Tống, hiện trên thẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 529,
+          "end": 532.75,
+          "speaker": "Ngọc Linh",
+          "text": "Họ đã không thể đưa quân vượt qua chiến tuyến Như Nguyệt.",
+          "label": "narration"
+        },
+        {
           "start": 537,
-          "end": 552,
+          "end": 548.5,
           "speaker": "Ngọc Linh",
           "text": "Điều thay đổi rõ hơn là triển vọng của cuộc chiến. Nhà Tống không đạt được mục đích khuất phục Đại Việt, còn phía Đại Việt có khả năng đưa cuộc chiến đến hồi kết.",
+          "label": "narration"
+        },
+        {
+          "start": 550.25,
+          "end": 552.25,
+          "speaker": "Quân lính",
+          "text": "Trống lệnh! Anh em, theo cờ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 553.75,
+          "end": 556.25,
+          "speaker": "NV071",
+          "text": "Giữ hàng ngũ, nghe hiệu lệnh mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 557.75,
+          "end": 567,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn không cho phép ta kể từng diễn biến của cuộc phản công, nên hình ảnh chỉ còn là âm vọng xa, chuyển dần thành màu cờ Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 568.5,
+          "end": 577.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên mặt sông, thủy quân do hai hoàng tử Hoằng Chân và Chiêu Văn phụ trách được các nghiên cứu nhắc tới như một phần của cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 579.25,
+          "end": 582.75,
+          "speaker": "NV083",
+          "text": "Thưa chủ tướng, quân ta không thể qua sông nữa rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 584.25,
+          "end": 587.5,
+          "speaker": "NV082",
+          "text": "Ta biết. Mục đích sang đây, e không thành nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 589,
+          "end": 596.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng quân Tống thất thế; khung hình lặng lại, và từ đây điều kiện để chấm dứt chiến tranh dần hình thành.",
           "label": "narration"
         }
       ],
@@ -420,39 +729,109 @@
       "audio_direction": "Tiếng gió, bát nước, nhạc nhỏ",
       "lines": [
         {
+          "start": 603.75,
+          "end": 611.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những ngày biến động, người lính giữ lời hứa mở cuộn ghi tên những người cùng làng, một đồng đội ngồi bên cạnh.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 626,
+          "end": 623.25,
           "speaker": "Quân lính",
           "text": "Trong những cái tên tôi mang theo, có người hôm nay chưa có tin. Tôi không biết nói thế nào khi gặp người nhà họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 625,
+          "end": 628.25,
+          "speaker": "Quân lính",
+          "text": "Nói là còn hy vọng, tôi sợ họ chờ mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 630,
-          "end": 640,
+          "end": 637,
           "speaker": "NV071",
           "text": "Đừng nói điều mình chưa biết. Hãy để họ được nghe sự thật, kể cả khi chúng ta chưa biết đủ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 638.5,
+          "end": 642.25,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi sẽ nói đúng những gì mình biết, không thêm bớt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 644,
-          "end": 649,
+          "end": 647.25,
           "speaker": "Quân lính",
           "text": "Tôi mong những người chưa có tin sẽ trở về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 649.25,
+          "end": 651.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ họ vẫn để phần cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 653,
-          "end": 663,
+          "end": 660.25,
           "speaker": "NV071",
           "text": "Ta cũng mong như thế. Khi cuộc chiến qua đi, chúng ta còn phải chăm lo những người đã chịu mất mát.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 662.25,
+          "end": 664.75,
+          "speaker": "NV071",
+          "text": "Những cái tên này, đừng để mực phai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 667,
-          "end": 673,
+          "end": 671.25,
           "speaker": "Quân lính",
           "text": "Tôi sẽ giữ danh sách này, không để một người nào bị quên.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 674.5,
+          "end": 681.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống bên cạnh nét mực là chỗ cho những điều chưa biết, những người mà tin tức chưa về tới làng.",
+          "label": "narration"
+        },
+        {
+          "start": 684,
+          "end": 693,
+          "speaker": "Ngọc Linh",
+          "text": "Một cuộc chiến được sử ghi bằng thắng thua, nhưng với mỗi gia đình, nó còn là những bữa cơm chờ người và những mùa ruộng thiếu tay.",
+          "label": "narration"
+        },
+        {
+          "start": 695.75,
+          "end": 699.25,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ đọc lại từng cái tên, mỗi tối một lần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 701.75,
+          "end": 704,
+          "speaker": "NV071",
+          "text": "Đọc đi. Ta ngồi nghe cùng anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 706.75,
+          "end": 716,
+          "speaker": "Ngọc Linh",
+          "text": "Khi quân Tống đã thất thế, câu hỏi đặt ra không còn là ai thắng, mà là làm sao để những người còn chờ được đón người trở về.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -495,17 +874,59 @@
       "audio_direction": "Dây trầm chuyển hòa âm dịu, tiếng nước",
       "lines": [
         {
+          "start": 724.75,
+          "end": 730.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sông Cầu sáng dần; phía xa là những xóm làng đã sống bên chiến tuyến qua mùa khó khăn.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 761,
+          "end": 756,
           "speaker": "Ngọc Linh",
           "text": "Trong lịch sử thời Lý, thắng lợi ở Như Nguyệt đã góp phần bảo vệ nền độc lập của Đại Việt trước một cuộc xâm lược lớn. Song thắng lợi không chỉ được đo bằng việc đối phương chịu thất bại trên chiến trường. Cần một kết cục để người dân có thể trở lại làm ruộng, đi chợ, sửa nhà, sống những ngày thường.",
           "label": "narration"
         },
         {
+          "start": 761,
+          "end": 771,
+          "speaker": "Ngọc Linh",
+          "text": "Như Nguyệt năm một nghìn không trăm bảy mươi bảy được nhớ đến không chỉ như một trận thắng, mà còn như nơi mở ra con đường khép lại chiến tranh.",
+          "label": "narration"
+        },
+        {
           "start": 776,
-          "end": 793,
+          "end": 789.25,
           "speaker": "Ngọc Linh",
           "text": "Những người chỉ huy phía Đại Việt đã tìm cách kết thúc cuộc chiến bằng thương lượng. Câu chuyện cuối cùng của phần này sẽ không kết bằng một cảnh xung đột nữa, mà bằng ý nghĩa của sự giảng hòa.",
+          "label": "narration"
+        },
+        {
+          "start": 792.5,
+          "end": 801.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộn giấy và cây bút trên màn hình báo hiệu một chặng khác: sau tiếng trống là những lời phải được cân nhắc, viết ra và trao đổi.",
+          "label": "narration"
+        },
+        {
+          "start": 804.5,
+          "end": 814,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại, thắng lợi ở Như Nguyệt đến từ nhiều phía: những người giữ chiến tuyến, những người chỉ huy, và những làng quê đã gửi người ra bờ sông.",
+          "label": "narration"
+        },
+        {
+          "start": 816.75,
+          "end": 826.25,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết về bài thơ Nam quốc sơn hà vẫn được giữ như một lời nhắc về chủ quyền, dù tác giả của nó còn là câu hỏi mở.",
+          "label": "narration"
+        },
+        {
+          "start": 829,
+          "end": 836,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ kể về cuộc giảng hòa, chặng đường đưa người lính trở về với ruộng đồng và gia đình.",
           "label": "narration"
         }
       ],

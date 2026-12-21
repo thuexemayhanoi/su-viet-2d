@@ -20,7 +20,8 @@
   "pronunciation": "Giảng hòa; Như Nguyệt; Quách Quỳ; Đại Việt; năm một nghìn không trăm bảy mươi bảy.",
   "issues": [
     "Cần đối chiếu chính sử về các vấn đề lãnh thổ hậu chiến.",
-    "Cần adapter hội thoại; chỉ là hậu cảnh văn học."
+    "Cần adapter hội thoại; chỉ là hậu cảnh văn học.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 15 câu, phủ 27% → 57%. Lấp đủ mười một khe. Lời dẫn chỉ dùng context, outcome, historical_limits và lời dẫn sẵn có: hòa giải, quân Tống rút, thắng lợi, khôi phục đời sống, ngoại giao, vấn đề lãnh thổ còn xử lý sau. Không dựng hiệp định, điều khoản hay hội đàm; có nói rõ nguồn không chép chi tiết cuộc trao đổi. Thoại cảnh dramatization xoay quanh cuộn tên, vá áo, mong về cấy ruộng, nối mạch với các câu có sẵn."
   ],
   "qa": {
     "history": {
@@ -94,17 +95,45 @@
       "audio_direction": "Nhạc dây dịu, tiếng nước",
       "lines": [
         {
+          "start": 3.75,
+          "end": 8,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt sông Như Nguyệt đã lặng, cờ Đại Việt đứng yên trong sương.",
+          "label": "narration"
+        },
+        {
           "start": 11,
-          "end": 32,
+          "end": 27.5,
           "speaker": "Ngọc Linh",
           "text": "Sau khi thế chiến cuộc thay đổi, phía Đại Việt chủ động đề nghị hòa giải để chấm dứt chiến tranh. Quân Tống cuối cùng rút về. Lịch sử ghi nhận thắng lợi của cuộc kháng chiến và vai trò của Lý Thường Kiệt trong việc đi tới kết cục ấy.",
           "label": "narration"
         },
         {
+          "start": 32.75,
+          "end": 40.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên đặt riêng: Lý Thường Kiệt phía Đại Việt, Quách Quỳ phía quân Tống; nguồn không chép chi tiết cuộc trao đổi.",
+          "label": "narration"
+        },
+        {
           "start": 46,
-          "end": 61,
+          "end": 57,
           "speaker": "Ngọc Linh",
           "text": "Việc hai bên ngừng chiến không đồng nghĩa mọi vấn đề về biên giới đã được giải quyết ngay. Quan hệ giữa hai triều đình còn cần đến nhiều năm bang giao sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 59.25,
+          "end": 67.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ năm một nghìn không trăm bảy mươi bảy đánh dấu lúc quân Tống rút về và cuộc kháng chiến khép lại bằng thắng lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 69.25,
+          "end": 77.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với người dân Đại Việt, kết cục ấy mở ra điều kiện để khôi phục đời sống, còn triều đình tiếp tục con đường ngoại giao.",
           "label": "narration"
         }
       ],
@@ -148,32 +177,81 @@
       "audio_direction": "Tiếng vải, chim, nhạc nhẹ",
       "lines": [
         {
+          "start": 83.5,
+          "end": 89,
+          "speaker": "NV071",
+          "text": "Cuộn tên này anh ghi những ai? Đọc lại cho ta nghe, đừng bỏ sót người nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 92,
-          "end": 100,
+          "end": 97.25,
           "speaker": "Quân lính",
           "text": "Thưa ngài, khi về làng tôi sẽ hỏi xem còn nhà nào chưa nhận được tin.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 99,
+          "end": 102.25,
+          "speaker": "Quân lính",
+          "text": "Tôi sợ để lâu, chữ nhòe, tôi lại nhớ lẫn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 104,
-          "end": 110,
+          "end": 108.25,
           "speaker": "NV071",
           "text": "Vậy hãy làm việc ấy trước khi quên những điều anh đã ghi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 110,
+          "end": 112.25,
+          "speaker": "NV071",
+          "text": "Vá áo mà nghĩ gì thế anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 114,
-          "end": 124,
+          "end": 121.25,
           "speaker": "Quân lính",
           "text": "Ngày đầu tới đây, tôi chỉ nghĩ tới lúc thắng. Nay tôi mong tất cả có thể trở lại việc thường ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 123,
+          "end": 126.25,
+          "speaker": "Quân lính",
+          "text": "Mùa tới, tôi chỉ mong được cấy lại ruộng nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 128,
-          "end": 136,
+          "end": 133.5,
           "speaker": "NV071",
           "text": "Được làm những việc bình thường trong yên ổn là điều người ta không nên xem nhẹ.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 140,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, sông hôm nay êm quá, nghe rõ cả tiếng chim.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 142,
+          "end": 145.5,
+          "speaker": "NV071",
+          "text": "Ừ. Gấp cuộn ấy cho kỹ, về tới làng hẵng mở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147.5,
+          "end": 157,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình rời người lính, trở về bờ sông. Thắng lợi mở ra điều kiện khôi phục đời sống, và việc ấy bắt đầu từ từng làng, từng thửa ruộng.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -216,17 +294,45 @@
       "audio_direction": "Sáo và đàn, nhạc chủ đề kết",
       "lines": [
         {
+          "start": 163.25,
+          "end": 167.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh dấu mốc năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
           "start": 170,
-          "end": 188,
+          "end": 183.75,
           "speaker": "Ngọc Linh",
           "text": "Như Nguyệt là dấu mốc quan trọng của thời nhà Lý. Từ việc chống lực lượng xâm lược đến nỗ lực hòa giải, câu chuyện cho thấy bảo vệ nền độc lập và giữ gìn hòa bình đều là trách nhiệm lớn.",
           "label": "narration"
         },
         {
+          "start": 189,
+          "end": 196.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ quân đội nhường chỗ cho dòng sông và ruộng đồng, như đời sống thường ngày dần trở lại sau những năm binh lửa.",
+          "label": "narration"
+        },
+        {
           "start": 202,
-          "end": 221,
+          "end": 217,
           "speaker": "Ngọc Linh",
           "text": "Hai thế kỷ sau, Đại Việt bước vào thời nhà Trần và phải đối diện với một thế lực mới. Cuộc chiến đầu tiên xảy ra vào cuối năm một nghìn hai trăm năm mươi bảy và đầu năm một nghìn hai trăm năm mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 219.5,
+          "end": 230.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ kháng chiến thắng lợi khép lại câu chuyện Như Nguyệt, nhưng các vấn đề lãnh thổ và bang giao giữa Đại Việt và nhà Tống vẫn còn được xử lý sau chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 232.75,
+          "end": 237.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy lặng nghe dòng sông một chút trước khi bước sang thời đại mới.",
           "label": "narration"
         }
       ],

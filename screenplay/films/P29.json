@@ -32,7 +32,8 @@
     "S57 và S49 phải đối chiếu kỹ lịch âm/dương và thứ tự Vân Đồn/Vạn Kiếp, không lấy preset làm bản đồ. T47 được giữ mã nhưng không diễn như trận độc lập.",
     "Cần biến thể cảng dân sự, giỏ hàng/đồ gốm minh họa không giả đồ khảo cổ; binder hai vai chủ quán và người mua.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 86 câu, phủ 16% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -123,23 +124,114 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 22.5,
           "speaker": "Ngọc Linh",
           "text": "Biển ở Đông Bắc Đại Việt nối các vùng đất với nhau. Qua nhiều thế kỷ, tên Vân Đồn gắn với giao thương và với lịch sử bảo vệ đất nước. Những đảo đá trước mắt chỉ gợi cảnh quan rộng, không chỉ chính xác nơi một sự kiện quân sự từng xảy ra.",
           "label": "narration"
         },
         {
+          "start": 27.25,
+          "end": 39.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhìn những lớp đảo mờ trong sương. Chúng được vẽ theo lối ước lệ, giống một bức tranh thủy mặc hơn là một tấm bản đồ, để người xem cảm được không khí của vùng biển.",
+          "label": "narration"
+        },
+        {
+          "start": 43.25,
+          "end": 54.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước lặng, đường chân trời xám xanh kéo dài mãi về phía xa. Với người xưa sống bên biển, con nước, con gió và mùa thuyền là những điều quen thuộc như hơi thở.",
+          "label": "narration"
+        },
+        {
+          "start": 58.75,
+          "end": 66,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện hôm nay thuộc cuộc kháng chiến lần thứ ba chống quân Nguyên, và bắt đầu từ chính vùng biển này.",
+          "label": "narration"
+        },
+        {
+          "start": 70,
+          "end": 79.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tựa đề Vân Đồn sắp hiện lên. Nhưng trước khi đến với tên đất ấy, ta cần nhớ lại Đại Việt vừa đi qua những gì.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 105,
+          "end": 101.25,
           "speaker": "Ngọc Linh",
           "text": "Sau cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm, Đại Việt lại đối diện một cuộc xâm lược mới của nhà Nguyên. Lần này, những diễn biến liên quan đến vùng biển và việc duy trì cuộc chiến giữ vai trò quan trọng trong mạch lịch sử.",
           "label": "narration"
         },
         {
+          "start": 104,
+          "end": 115,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa đề hiện lên cùng hai mốc năm một nghìn hai trăm tám mươi bảy và một nghìn hai trăm tám mươi tám. Đó là khoảng thời gian của lần xâm lược thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 117.25,
+          "end": 128.5,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu lùi về năm một nghìn hai trăm tám mươi lăm. Khi ấy, quân dân Đại Việt đã phản công, với những tên đất như Hàm Tử, Chương Dương, Tây Kết và Vạn Kiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 130.75,
+          "end": 138.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc xâm lược lần thứ hai khép lại bằng thất bại của nhà Nguyên. Trước đó, lần thứ nhất cũng đã kết thúc không thành.",
+          "label": "narration"
+        },
+        {
+          "start": 141,
+          "end": 150.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lần thất bại không khiến cuộc đối đầu dừng lại. Nhà Nguyên lại đem quân sang, và Đại Việt một lần nữa phải đứng lên giữ đất.",
+          "label": "narration"
+        },
+        {
+          "start": 152.5,
+          "end": 161,
+          "speaker": "Ngọc Linh",
+          "text": "Lần này, câu chuyện không chỉ diễn ra trên những dòng sông quen thuộc. Vùng biển Đông Bắc, nơi có Vân Đồn, cũng bước vào mạch sử.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 186,
+          "end": 182.25,
           "speaker": "Ngọc Linh",
           "text": "Để hiểu Vân Đồn, hãy nhớ nó không chỉ có tên trong những câu chuyện chiến tranh. Nó còn là một không gian sinh hoạt và trao đổi hàng hóa lâu đời. Một trận thắng gắn với vùng biển ấy tác động đến nhiều điều hơn cảnh tượng xảy ra trên mặt nước.",
+          "label": "narration"
+        },
+        {
+          "start": 186.25,
+          "end": 195.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên đồ họa, Vân Đồn được ghi là một vùng thương cảng. Tên gọi ấy gợi đến thuyền ghé, hàng lên xuống và những cuộc mặc cả nơi bến nước.",
+          "label": "narration"
+        },
+        {
+          "start": 199.25,
+          "end": 209.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn mà bộ phim dựa vào không cho biết chi tiết từng mặt hàng hay từng người buôn ở đây. Vì vậy, những gì sắp xuất hiện chỉ là hình dung.",
+          "label": "narration"
+        },
+        {
+          "start": 213,
+          "end": 223.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hòa dần sang những món đồ gốm bày bên bến. Đồ gốm được chọn làm biểu tượng cho đời sống trao đổi, không phải một hiện vật được tìm thấy.",
+          "label": "narration"
+        },
+        {
+          "start": 226.75,
+          "end": 235.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy cùng dừng lại bên một quầy hàng nhỏ, nơi người bán và người mua đang chuẩn bị cho một buổi trao đổi rất đỗi bình thường.",
           "label": "narration"
         }
       ]
@@ -197,37 +289,191 @@
       "lines": [
         {
           "start": 245,
-          "end": 264,
+          "end": 260.5,
           "speaker": "Ngọc Linh",
           "text": "Bên một quầy hàng tưởng tượng, người bán đặt một chiếc bát xuống. Người mua xoay bát, nhìn phần men rồi hỏi về một vết nhỏ ở vành. Cuộc trò chuyện không có trong tài liệu lịch sử; nó thuộc lớp đời sống hư cấu của bộ phim.",
           "label": "narration"
         },
         {
+          "start": 262.25,
+          "end": 268,
+          "speaker": "Quân lính",
+          "text": "Bát này mới ra lò đợt trước. Men đều tay, anh cứ cầm lên mà xem cho kỹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269.25,
+          "end": 274.75,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi vừa vỡ cái bát ăn cơm của thằng út. Tôi cần một cái chắc chắn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275.75,
+          "end": 281,
+          "speaker": "Quân lính",
+          "text": "Bát dày, đựng canh nóng cũng không sao. Anh soi ra chỗ sáng mà nhìn vành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 282,
+          "end": 290.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người bán xoay chiếc bát một vòng trên tay, chậm rãi kiểm lại viền. Người mua nghiêng đầu, mắt dừng ở một chỗ men không phẳng.",
+          "label": "narration"
+        },
+        {
           "start": 293,
-          "end": 302,
+          "end": 300.25,
           "speaker": "Quân lính",
           "text": "Cái này có một vết hơi gợn. Tôi sợ dùng lâu sẽ nứt. Anh cho tôi xem chiếc bên cạnh được không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 301.5,
+          "end": 308.25,
+          "speaker": "Quân lính",
+          "text": "Vết ấy là lúc nung men chảy hơi lệch, không phải rạn. Tôi bán mấy năm nay, chưa ai mang trả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 309,
+          "end": 315.5,
+          "speaker": "Quân lính",
+          "text": "Anh nói vậy tôi cũng tin. Nhưng mẹ tôi già rồi, tay yếu, bát mà nứt thì bỏng như chơi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 316.25,
+          "end": 322.5,
+          "speaker": "Quân lính",
+          "text": "Có mẹ già thì phải cẩn thận thật. Hồi trước nhà tôi cũng vậy, cái gì cũng chọn kỹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 323.25,
+          "end": 328,
+          "speaker": "Quân lính",
+          "text": "Chiếc bên cạnh trông màu men sẫm hơn một chút. Giá có khác không, anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 328.75,
+          "end": 331.5,
+          "speaker": "Quân lính",
+          "text": "Cùng một lò, cùng một giá cả thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 332.25,
+          "end": 338.25,
+          "speaker": "Quân lính",
+          "text": "Nếu cùng giá thì tôi xem chiếc ấy. Anh cho tôi cầm thử, tôi muốn nhìn cả đáy nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 341,
-          "end": 351,
+          "end": 348.5,
           "speaker": "Quân lính",
           "text": "Được. Chiếc này còn nguyên. Tôi bọc vải cho anh, lúc mang về đỡ chạm vào đồ khác. Đừng để sát mép bàn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 350.5,
+          "end": 355.75,
+          "speaker": "Quân lính",
+          "text": "Để tôi nhìn đáy đã. Đáy phẳng, đặt xuống không cập kênh. Chiếc này được đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 357,
+          "end": 362.5,
+          "speaker": "Quân lính",
+          "text": "Anh đi đường xa không? Nếu phải lội ruộng thì tôi buộc thêm một nút cho chặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 364,
+          "end": 369.75,
+          "speaker": "Quân lính",
+          "text": "Cũng xa. Qua mấy bờ ruộng mới tới nhà. Trời mấy hôm nay hay mưa, đường trơn lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 371.25,
+          "end": 381,
+          "speaker": "Ngọc Linh",
+          "text": "Người bán gấp mép vải, quấn quanh thân bát rồi buộc lại. Người mua đưa tay sờ lớp vải, như muốn chắc rằng món đồ sẽ về nhà nguyên vẹn.",
+          "label": "narration"
+        },
+        {
+          "start": 382.5,
+          "end": 386,
+          "speaker": "Quân lính",
+          "text": "Thế này thì có ngã cũng khó vỡ. Anh ưng chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 389,
-          "end": 396,
+          "end": 394.5,
           "speaker": "Quân lính",
           "text": "Tôi lấy chiếc ấy. Lần sau nếu còn hàng, tôi muốn mua thêm vài cái cho nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 396.75,
+          "end": 403.25,
+          "speaker": "Quân lính",
+          "text": "Hàng thì lúc có lúc không, còn tùy thuyền về. Anh cứ ghé, tôi để dành cho mấy cái đẹp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 405,
+          "end": 411,
+          "speaker": "Quân lính",
+          "text": "Thế thì tốt quá. Nhà tôi đông người, đến bữa cứ phải ăn chung bát, chật chội lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 412.75,
+          "end": 418.25,
+          "speaker": "Quân lính",
+          "text": "Nhà đông thì vui. Tiền đây tôi nhận đủ rồi. Anh cầm bát bằng hai tay nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 420,
+          "end": 429.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người bán nhấc từng món đồ lên, xoay nhẹ rồi đặt lại cho ngay hàng. Người mua ôm gói vải vào lòng, bước chậm ra khỏi quầy.",
+          "label": "narration"
+        },
+        {
+          "start": 431,
+          "end": 433.5,
+          "speaker": "Quân lính",
+          "text": "Tôi về đây. Anh bán đắt hàng nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 437,
-          "end": 456,
+          "end": 452,
           "speaker": "Ngọc Linh",
           "text": "Người bán giữ lại mảnh vải thừa, xếp các vật lên mặt bàn. Một ngày bình thường của việc trao đổi hàng hóa chỉ cần những cử chỉ nhỏ như vậy. Chiến tranh sẽ làm thay đổi nhịp sống ấy theo những cách không giống nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 454.75,
+          "end": 464.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng, quầy hàng nhỏ lại giữa một bến buôn tưởng tượng. Ta không biết người dân Vân Đồn khi ấy đã sống ra sao trong từng ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 467,
+          "end": 477,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng sử liệu có ghi về những nhân vật và sự kiện đã đưa vùng biển này vào cuộc kháng chiến. Hãy cùng gặp lại họ qua những trang ghi chép.",
           "label": "narration"
         }
       ]
@@ -285,23 +531,114 @@
       "lines": [
         {
           "start": 485,
-          "end": 511,
+          "end": 506.5,
           "speaker": "Ngọc Linh",
           "text": "Trong những ghi chép về cuộc kháng chiến lần thứ ba, nhà Nguyên và Đại Việt lại xuất hiện với nhiều nhân vật từng được giới thiệu. Trần Khánh Dư là một tên nổi bật trong câu chuyện Vân Đồn. Phía nhà Nguyên có các tên như Thoát Hoan, Ô Mã Nhi và Trương Văn Hổ liên quan đến những chặng khác nhau của cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 510.25,
+          "end": 520.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung đầu tiên là Trần Khánh Dư, bên cạnh dòng chữ Nhân Huệ Vương. Nét vẽ chỉ là minh họa, không phải hình dung chính xác gương mặt của ông.",
+          "label": "narration"
+        },
+        {
+          "start": 523.75,
+          "end": 532.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chương này, tên ông gắn với những gì diễn ra ở vùng biển Vân Đồn. Phần kể về sự kiện ấy sẽ đến ở các cảnh sau.",
+          "label": "narration"
+        },
+        {
+          "start": 536.25,
+          "end": 546.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tiếp theo là Trần Quốc Tuấn, tức Trần Hưng Đạo. Người xem đã gặp ông trong những chương về cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 549.5,
+          "end": 560.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chân dung được đặt trên hai thẻ riêng. Cách trình bày ấy nhắc rằng mỗi người có vai trò riêng, và phim không ghép họ vào một cuộc trò chuyện tưởng tượng.",
+          "label": "narration"
+        },
+        {
           "start": 565,
-          "end": 581,
+          "end": 578,
           "speaker": "Ngọc Linh",
           "text": "Không thể biết mọi suy nghĩ của từng người chỉ từ một đoạn sử liệu. Điều được ghi lại rõ hơn là những sự kiện, vai trò và kết quả của một cuộc xâm lược kéo dài qua hai năm.",
           "label": "narration"
         },
         {
+          "start": 581.25,
+          "end": 590.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các ô bên phía nhà Nguyên lần lượt hiện lên: Hốt Tất Liệt, Thoát Hoan, Ô Mã Nhi và Trương Văn Hổ. Mỗi người được đặt trong một khung riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 593.5,
+          "end": 602.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những ô này giúp người xem nhận ra tên gọi khi chúng xuất hiện trong mạch kể, nhất là khi các chặng của cuộc chiến đan xen nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 605.25,
+          "end": 616.5,
+          "speaker": "Ngọc Linh",
+          "text": "Riêng Trương Văn Hổ, tên ông gắn với đoàn vận tải mà ta sẽ nhắc đến khi kể về Vân Đồn. Những gì xảy ra với cá nhân ông sau đó, phim không khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 619,
+          "end": 629.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ cuộc xâm lược lần thứ ba hiện ra giữa khung, kéo dài từ năm một nghìn hai trăm tám mươi bảy sang năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 632,
+          "end": 640.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong hai năm ấy, chiến sự không chỉ là chuyện thắng thua ở một trận. Nó còn là chuyện bên nào giữ được sức để đi tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 645,
-          "end": 665,
+          "end": 661.5,
           "speaker": "Ngọc Linh",
           "text": "Với một cuộc chiến ở quy mô lớn, việc duy trì hoạt động trong thời gian dài có ý nghĩa quan trọng. Trận Vân Đồn được nhắc đến trong mối liên hệ đó, nhưng không phải một công thức có thể suy ra từ mô phỏng hình ảnh trên màn hình.",
+          "label": "narration"
+        },
+        {
+          "start": 665.5,
+          "end": 676,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa trên màn hình chỉ gợi ý về kinh tế và sự duy trì. Nó không vẽ lại đường tiếp tế, kho hàng hay cách các bên tổ chức việc chuyên chở.",
+          "label": "narration"
+        },
+        {
+          "start": 679.5,
+          "end": 690.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một đạo quân ở xa nhà cần lương ăn, đồ dùng và phương tiện để đứng vững lâu ngày. Khi những thứ ấy thiếu hụt, mọi việc khác đều trở nên khó khăn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 693.75,
+          "end": 703.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia đặt Vân Đồn cạnh Vạn Kiếp và Thăng Long trong bối cảnh chung của cuộc kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 706.75,
+          "end": 715.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng chữ hạ dần, nhường chỗ cho sóng biển. Từ đây, ta bắt đầu đi vào câu chuyện Vân Đồn theo những gì nguồn sử cho biết.",
           "label": "narration"
         }
       ]
@@ -359,23 +696,121 @@
       "lines": [
         {
           "start": 725,
-          "end": 744,
+          "end": 740,
           "speaker": "Ngọc Linh",
           "text": "Các tài liệu về Vân Đồn cho biết giai đoạn đầu không thuận lợi đối với lực lượng dưới quyền Trần Khánh Dư. Sau đó, thắng lợi đối với đoàn vận tải của nhà Nguyên trở thành một sự kiện nổi bật của cuộc kháng chiến.",
           "label": "narration"
         },
         {
+          "start": 743.25,
+          "end": 753.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa chia khung thành hai vế. Bên này là lúc thất lợi, bên kia là lúc thắng lợi, và giữa hai vế là một khoảng mà nguồn không kể tường tận.",
+          "label": "narration"
+        },
+        {
+          "start": 756.25,
+          "end": 764,
+          "speaker": "Ngọc Linh",
+          "text": "Phim sẽ không lấp khoảng trống ấy bằng đường đi của thuyền, bằng nơi mai phục hay bằng một lối đánh tự nghĩ ra.",
+          "label": "narration"
+        },
+        {
+          "start": 766.5,
+          "end": 776,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tiếp theo nêu đoàn vận tải của Trương Văn Hổ. Thắng lợi được các tài liệu nhắc đến chính là thắng lợi trước đoàn vận tải này.",
+          "label": "narration"
+        },
+        {
+          "start": 778.75,
+          "end": 789.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một đoàn vận tải mang ý nghĩa khác với một đội quân ra trận. Nó gắn với khả năng giữ cho cuộc chiến của phía nhà Nguyên tiếp tục được trên đất Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 792.25,
+          "end": 800.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, các tài liệu đặt thắng lợi này trong mối liên hệ với tình thế khó khăn mà quân Nguyên phải đối mặt sau đó.",
+          "label": "narration"
+        },
+        {
           "start": 805,
-          "end": 824,
+          "end": 820,
           "speaker": "Ngọc Linh",
           "text": "Cần nhìn sự kiện ấy trong một quá trình, thay vì dựng một khoảnh khắc quyết định chỉ dựa vào vài câu kể. Ngay cả khi đã biết kết quả, ta vẫn còn nhiều câu hỏi về các chi tiết được ghi khác nhau trong nguồn.",
           "label": "narration"
         },
         {
+          "start": 822.5,
+          "end": 833.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chân dung minh họa, Trần Khánh Dư và Trương Văn Hổ, đứng ở hai khung tách rời. Họ không được vẽ đối mặt nhau, vì nguồn không cho ta một cảnh như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 835.75,
+          "end": 843.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn mà phim dựa vào không chép lời qua tiếng lại nào giữa hai người. Phim để khoảng lặng ấy nguyên như vậy.",
+          "label": "narration"
+        },
+        {
+          "start": 845.5,
+          "end": 855.25,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu bên dưới chỉ ghi hai mốc năm một nghìn hai trăm tám mươi bảy và một nghìn hai trăm tám mươi tám, không có ngày, không có giờ.",
+          "label": "narration"
+        },
+        {
+          "start": 857.5,
+          "end": 868.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một lựa chọn có chủ ý. Khi chưa có căn cứ chắc chắn về thời điểm cụ thể, đặt thêm một ngày giờ sẽ biến phỏng đoán thành điều trông như sự thật.",
+          "label": "narration"
+        },
+        {
+          "start": 871,
+          "end": 881.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn cả là thắng lợi ở Vân Đồn đã xảy ra trong chặng này của cuộc kháng chiến, và để lại tác động lên tình thế của quân Nguyên.",
+          "label": "narration"
+        },
+        {
           "start": 885,
-          "end": 902,
+          "end": 898.75,
           "speaker": "Ngọc Linh",
           "text": "Ở phần tiếp theo, Ngọc Linh sẽ kể mạch lịch sử Vân Đồn với trọng tâm là kết quả và tác động của sự kiện. Hình ảnh vùng biển vẫn chỉ là minh họa, không phải một mô phỏng địa điểm thật.",
+          "label": "narration"
+        },
+        {
+          "start": 903,
+          "end": 912,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn nhỏ ở góc màn hình nhắc rằng phim không công bố số thuyền, số người hay kết cục riêng của bất kỳ ai trong sự kiện này.",
+          "label": "narration"
+        },
+        {
+          "start": 916,
+          "end": 926,
+          "speaker": "Ngọc Linh",
+          "text": "Những con số và chi tiết ấy, nếu có xuất hiện ở đâu đó, cần được đối chiếu cẩn thận giữa các nguồn trước khi được kể lại cho người xem.",
+          "label": "narration"
+        },
+        {
+          "start": 929.75,
+          "end": 939.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách kể như vậy có thể khiến câu chuyện bớt kịch tính. Đổi lại, người xem biết rõ đâu là điều được ghi nhận, đâu là phần còn để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 943.25,
+          "end": 955,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa đề của phần kế tiếp đang hiện lên. Ta sẽ đi vào mạch sự kiện Vân Đồn, giữ đúng những giới hạn vừa nói, và lắng nghe những gì sử liệu thực sự cho biết.",
           "label": "narration"
         }
       ]
@@ -468,23 +903,114 @@
       "lines": [
         {
           "start": 1925,
-          "end": 1944,
+          "end": 1940.25,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi ở Vân Đồn làm tăng khó khăn cho lực lượng xâm lược trong việc duy trì cuộc chiến. Ý nghĩa của nó gắn với bức tranh rộng hơn của cuộc kháng chiến lần thứ ba, không chỉ với một khoảnh khắc giao tranh trên biển.",
           "label": "narration"
         },
         {
+          "start": 1945.25,
+          "end": 1954.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vịnh đảo hiện ra khi sương đã tan bớt. Mặt nước sáng hơn trước, nhưng phim không đặt lên đó bất cứ dấu vết nào của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 1958.75,
+          "end": 1969.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ thắng lợi Vân Đồn nổi lên giữa khung. Đây là kết quả được ghi nhận trong các tài liệu về cuộc kháng chiến lần thứ ba mà phim sử dụng.",
+          "label": "narration"
+        },
+        {
+          "start": 1973.75,
+          "end": 1985.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dù vậy, không nên quy toàn bộ kết quả của cuộc kháng chiến cho một sự kiện. Vân Đồn là một mắt xích, đứng cạnh nhiều nỗ lực khác ở những vùng khác của Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 1989.75,
+          "end": 1999,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng tiếp theo sẽ đặt chặng biển ấy vào bức tranh chung của cuộc chiến, để thấy nó góp phần như thế nào chứ không đứng riêng một mình.",
+          "label": "narration"
+        },
+        {
           "start": 2005,
-          "end": 2023,
+          "end": 2019.75,
           "speaker": "Ngọc Linh",
           "text": "Khi nhớ đến Trần Khánh Dư, ta cũng cần nhớ mạch sự kiện có cả thời điểm bất lợi trước khi có thắng lợi. Điều đó giúp người xem hiểu lịch sử như một quá trình không phải lúc nào cũng đi theo đường thẳng.",
           "label": "narration"
         },
         {
+          "start": 2022.75,
+          "end": 2033.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bảng, chặng biển được nối bằng những đường mảnh sang các ô khác của cuộc chiến chung. Đường nối ấy chỉ biểu thị mối liên hệ, không phải tuyến đường có thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2035.75,
+          "end": 2045.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một bên phải duy trì sự có mặt lâu dài trên đất người khác. Khi khả năng ấy bị lung lay, những khó khăn ở các nơi khác cũng nặng thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 2048.25,
+          "end": 2059,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ nhỏ mang tên Trần Khánh Dư hiện lên. Các tài liệu gắn tên ông với thắng lợi này, còn lời ông nói hay suy nghĩ của ông thì phim không dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2061.5,
+          "end": 2070.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một tấm thẻ nhỏ là đủ để ghi nhận một người. Phần còn lại thuộc về những trang sử mà người xem có thể tự tìm đọc thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 2073,
+          "end": 2080.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hàng gốm ước lệ sắp trở lại, như một sợi chỉ nối chuyện lớn với nhịp sống thường ngày nơi bến nước.",
+          "label": "narration"
+        },
+        {
           "start": 2085,
-          "end": 2106,
+          "end": 2102.25,
           "speaker": "Ngọc Linh",
           "text": "Tuy vậy, câu chuyện chưa thể kết thúc ở đây. Những diễn biến tại Vạn Kiếp, kinh thành và các địa danh khác còn cần được đặt đúng niên biểu. Trong một bộ phim kể theo chủ đề, đôi khi cần trở lại một thời điểm trước để làm sáng rõ bối cảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 2106.5,
+          "end": 2115.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những món gốm lại hiện lên, vẫn với bề mặt nhám và viền mềm. Chúng nhắc rằng Vân Đồn còn là nơi người ta sống và buôn bán.",
+          "label": "narration"
+        },
+        {
+          "start": 2119.25,
+          "end": 2130.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến sự đi qua một vùng thương cảng thì đời sống ở đó khó mà nguyên như cũ. Nhưng thay đổi cụ thể ra sao, các nguồn được dùng trong phim chưa cho biết.",
+          "label": "narration"
+        },
+        {
+          "start": 2134,
+          "end": 2143,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước được giữ yên trên màn hình. Không có thêm sự kiện nào được dựng ở đây, chỉ có sóng, gió và một khoảng lặng để nghĩ.",
+          "label": "narration"
+        },
+        {
+          "start": 2146.75,
+          "end": 2155,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi quay về niên biểu, ta ghé lại quầy hàng nhỏ quen thuộc, nơi hai người bán mua hôm trước vẫn còn chuyện dang dở.",
           "label": "narration"
         }
       ]
@@ -542,28 +1068,105 @@
       "lines": [
         {
           "start": 2165,
-          "end": 2180,
+          "end": 2176.75,
           "speaker": "Ngọc Linh",
           "text": "Quầy hàng tưởng tượng hiện lại. Người mua hôm trước còn nhớ chiếc bát, người bán vẫn giữ chiếc còn lại. Họ hỏi nhau về việc khi nào có thể tiếp tục trao đổi bình thường.",
           "label": "narration"
         },
         {
+          "start": 2180,
+          "end": 2185.75,
+          "speaker": "Quân lính",
+          "text": "Anh lại ghé à? Chiếc bát hôm nọ tôi vẫn để riêng đây, chưa bán cho ai cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2188.5,
+          "end": 2195,
+          "speaker": "Quân lính",
+          "text": "Tôi đi ngang qua chợ thôi. Nhìn quầy anh dạo này vắng quá, hàng bày cũng ít hơn trước nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2197.75,
+          "end": 2206,
+          "speaker": "Quân lính",
+          "text": "Ít thật. Tôi đếm đi đếm lại mấy lần, vẫn chỉ còn từng này. Thuyền hàng chưa thấy về, mà người mua cũng dè sẻn cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2210,
-          "end": 2221,
+          "end": 2218.75,
           "speaker": "Quân lính",
           "text": "Hôm trước tôi nói sẽ mua thêm, nhưng bây giờ chưa chắc được. Anh giữ lại cái bát này nhé, tôi không muốn mua rồi bỏ phí.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2221.5,
+          "end": 2226.5,
+          "speaker": "Quân lính",
+          "text": "Tôi hiểu mà. Bây giờ nhà nào cũng tính từng đồng, chẳng ai trách được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2228.5,
+          "end": 2234.5,
+          "speaker": "Quân lính",
+          "text": "Còn cái bát có vết gợn hôm nọ, anh có cách gì làm cho nó liền lại không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2236.5,
+          "end": 2242.75,
+          "speaker": "Quân lính",
+          "text": "Vết ấy nằm trong men, không phải nứt. Mài thì hỏng mặt bát, cứ để nguyên là tốt nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2245,
+          "end": 2251.5,
+          "speaker": "Quân lính",
+          "text": "Tôi cứ lo nhà mình dùng vụng, chẳng may sứt mẻ lại tiếc của. Thôi để lúc khác tính vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2255,
-          "end": 2263,
+          "end": 2261.5,
           "speaker": "Quân lính",
           "text": "Không sao. Khi nào có việc cần thì quay lại. Vết trên vành vẫn còn dùng được nếu cẩn thận.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2264.25,
+          "end": 2270.5,
+          "speaker": "Quân lính",
+          "text": "Anh giữ gìn nhé. Dạo này đi đâu cũng nghe người ta bàn chuyện giặc, ai cũng thấp thỏm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2272.75,
+          "end": 2279.25,
+          "speaker": "Quân lính",
+          "text": "Thấp thỏm thì cũng phải sống. Tôi vẫn mở quầy, có người hỏi thì bán, không thì ngồi lau bát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2281.5,
+          "end": 2290.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người bán lấy mảnh vải hôm trước, bọc lại chiếc bát chưa bán. Lần này, tay anh chậm hơn, như không vội đưa món đồ đi đâu.",
+          "label": "narration"
+        },
+        {
+          "start": 2292.5,
+          "end": 2296.25,
+          "speaker": "Quân lính",
+          "text": "Khi nào yên ổn, tôi sẽ quay lại lấy cả hai chiếc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2300,
-          "end": 2313,
+          "end": 2310.5,
           "speaker": "Ngọc Linh",
           "text": "Đoạn kể hư cấu chỉ nói về một công việc đời sống bị thay đổi. Nó không khẳng định mọi người ở Vân Đồn đã trải qua một hoàn cảnh giống nhau.",
           "label": "narration"

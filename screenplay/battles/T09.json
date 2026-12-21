@@ -19,10 +19,11 @@
   "context": "Khởi nghĩa Lý Bí khởi đầu khoảng 541–542 chống nhà Lương, được các hào trưởng hưởng ứng. Tiêu Tư rời Giao Châu, Lý Bí chiếm Long Biên.",
   "outcome": "Chính quyền nhà Lương mất châu thành; Lý Bí củng cố lực lượng và tiến tới quốc hiệu Vạn Xuân năm 544.",
   "historical_limits": "S12 ghi khởi sự năm 541, S06 nhấn năm 542. Không dựng cuộc công thành lớn hay cảnh Tiêu Tư tử trận khi nguồn ghi ông rời đi; không gắn Long Biên cổ với tọa độ quận hiện đại.",
-  "pronunciation": "Lý Bí, còn gọi Lý Bôn; Tiêu Tư; Tinh Thiều; Triệu Túc; Phạm Tu; Long Biên; năm năm trăm bốn mươi hai.",
+  "pronunciation": "Lý Bí, còn gọi Lý Bôn; Tiêu Tư; Tinh Thiều; Triệu Túc; Phạm Tu; Long Biên; năm năm trăm bốn mươi hai.; Cửu Đức; Lâm Ấp; Chu Diên",
   "issues": [
     "Khung engine dùng giao chiến và kill tướng mặc định, cần đổi thành cảnh chuyển quyền; không sản xuất.",
-    "Đối chiếu địa danh Long Biên cổ trước khi dựng."
+    "Đối chiếu địa danh Long Biên cổ trước khi dựng.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 32 câu, phủ 25% → 61%. Đã lấp đủ mười bốn khe. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn: mốc khởi sự khác nhau giữa Toàn thư và bài của Bảo tàng, việc Tiêu Tư rời đi, nhà Lương mất châu thành, Lý Bí củng cố lực lượng trước khi lập Vạn Xuân, Phạm Tu chống Lâm Ấp ở Cửu Đức. Lời dẫn nhắc rõ giới hạn nguồn về quân số, lộ trình, hình thức trận và vị trí Long Biên cổ. Thoại xoay quanh ruộng, thóc, chợ, nỗi lo của dân làng, không có cảnh giao tranh hay chết chóc."
   ],
   "qa": {
     "history": {
@@ -97,9 +98,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 29,
+          "end": 24.25,
           "speaker": "Ngọc Linh",
           "text": "Vào khoảng năm năm trăm bốn mươi mốt đến năm trăm bốn mươi hai, Lý Bí lãnh đạo cuộc nổi dậy chống chính quyền nhà Lương. Một số tài liệu gọi ông là Lý Bôn. Đây là giai đoạn quyền cai trị của nhà Lương ở Giao Châu bị thách thức mạnh mẽ bởi các lực lượng địa phương.",
+          "label": "narration"
+        },
+        {
+          "start": 26.5,
+          "end": 34.25,
+          "speaker": "Ngọc Linh",
+          "text": "Châu thành Long Biên trên hình được vẽ ước lệ, vì vị trí Long Biên cổ không thể gắn với một quận ngày nay.",
+          "label": "narration"
+        },
+        {
+          "start": 36,
+          "end": 48.25,
+          "speaker": "Ngọc Linh",
+          "text": "Về mốc thời gian, Đại Việt sử ký toàn thư chép việc khởi sự từ năm năm trăm bốn mươi mốt, còn bài của Bảo tàng Lịch sử quốc gia nhấn vào năm năm trăm bốn mươi hai.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 57.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước cổng thành, người dân vẫn gánh hàng, họp chợ, trong khi các hào trưởng nhiều nơi bắt đầu hưởng ứng Lý Bí.",
           "label": "narration"
         }
       ]
@@ -121,23 +143,58 @@
       "lines": [
         {
           "start": 65,
-          "end": 75,
+          "end": 72.25,
           "speaker": "NV026",
           "text": "Khi người ta chỉ xét xuất thân mà không xét điều một người có thể làm, nhiều tài năng bị bỏ phí.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 73.75,
+          "end": 78.25,
+          "speaker": "NV028",
+          "text": "Ở Chu Diên cũng thế, quan trên chẳng bao giờ hỏi han người làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 80,
-          "end": 88,
+          "end": 85.5,
           "speaker": "NV025",
           "text": "Việc cai trị nếu không nghe người ở địa phương, khó mà hiểu dân đang cần gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 87.25,
+          "end": 91.25,
+          "speaker": "NV026",
+          "text": "Người trong làng biết nước sông lên xuống, biết mùa nào đói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 99,
+          "end": 96.75,
           "speaker": "NV028",
           "text": "Vậy hãy để người có điều muốn nói được nói trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.5,
+          "end": 104.25,
+          "speaker": "NV026",
+          "text": "Vậy tôi xin nói trước. Tôi đã đặt bút xuống, không chờ người khác xét dòng họ nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 105.75,
+          "end": 111.5,
+          "speaker": "NV028",
+          "text": "Còn tôi đặt cái đấu thóc này xuống. Làng tôi gặt xong mà thóc chẳng còn bao nhiêu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 112.75,
+          "end": 117.75,
+          "speaker": "NV025",
+          "text": "Mỗi thứ đặt xuống đây là một nỗi lo. Ta nghe hết, rồi mới tính.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -159,23 +216,65 @@
       "lines": [
         {
           "start": 125,
-          "end": 135,
+          "end": 132,
           "speaker": "NV028",
           "text": "Tôi sẵn lòng góp sức, nếu việc chúng ta làm đem lại lợi ích cho những người đang chờ ngoài kia.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 134,
+          "end": 137.75,
+          "speaker": "NV027",
+          "text": "Lời hứa thì dễ, giữ được qua mùa nước lớn mới khó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 140,
-          "end": 147,
+          "end": 145,
           "speaker": "NV025",
           "text": "Ta cần những người cùng giữ trách nhiệm, không chỉ cùng đọc một lời thề.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 146.5,
+          "end": 150.25,
+          "speaker": "NV028",
+          "text": "Tôi không thề suông. Người Chu Diên làm thì làm đến cùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 152,
-          "end": 158,
+          "end": 156,
           "speaker": "NV027",
           "text": "Hãy nhìn xem dân chúng đang mong điều gì ở chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 157.25,
+          "end": 162.5,
+          "speaker": "NV028",
+          "text": "Họ mong được cày ruộng yên ổn, chợ họp đủ phiên, con trẻ khỏi lo đói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 163.25,
+          "end": 167,
+          "speaker": "NV026",
+          "text": "Thì việc đầu tiên là giữ cho chợ trước thành đừng tan.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168,
+          "end": 173.5,
+          "speaker": "NV025",
+          "text": "Được. Phạm Tu, ngươi đi cùng Triệu Túc, báo cho các làng biết ta đã nhận lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 174.25,
+          "end": 178,
+          "speaker": "NV027",
+          "text": "Tôi đi ngay. Dựng cờ lên, để người ngoài kia trông thấy.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -197,9 +296,30 @@
       "lines": [
         {
           "start": 185,
-          "end": 211,
+          "end": 205.75,
           "speaker": "Ngọc Linh",
           "text": "Cả Toàn thư và Việt Nam sử lược đều kể việc Lý Bí nhận được sự hỗ trợ của các lực lượng tại nhiều địa phương. Sự liên kết ấy làm chính quyền nhà Lương mất chỗ đứng. Đoạn phim sử dụng những nhóm người xuất hiện theo lớp để gợi ý quá trình tập hợp, không phải mô tả biên chế cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 208.25,
+          "end": 216.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hào trưởng là những người có uy tín ở địa phương, nên khi họ hưởng ứng, sức mạnh của cuộc khởi nghĩa lan qua nhiều vùng.",
+          "label": "narration"
+        },
+        {
+          "start": 218.5,
+          "end": 228.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những mảng màu cờ nối nhau trên hình chỉ là quy ước mỹ thuật; chúng không cho biết có bao nhiêu người, bởi các nguồn không cho phép suy ra quân số.",
+          "label": "narration"
+        },
+        {
+          "start": 230.75,
+          "end": 237.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở giữa là lược hình Long Biên, châu thành của Giao Châu, nơi các nhóm người ấy cùng hướng về.",
           "label": "narration"
         }
       ]
@@ -221,9 +341,30 @@
       "lines": [
         {
           "start": 245,
-          "end": 268,
+          "end": 263.5,
           "speaker": "Ngọc Linh",
           "text": "Theo sử Việt, Tiêu Tư không chống nổi tình hình và đã rời Giao Châu. Lý Bí chiếm châu thành Long Biên. Không có căn cứ để kể chi tiết một cuộc công thành đúng như khung mô phỏng mặc định. Vì thế hình ảnh cổng mở ở đây chỉ biểu thị sự chuyển giao quyền lực.",
+          "label": "narration"
+        },
+        {
+          "start": 266,
+          "end": 275.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Lương lùi dần vào nền xa là cách phim gợi lại việc Tiêu Tư rời đi, chứ không phải một cuộc truy đuổi hay giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 277.5,
+          "end": 287.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chỉ chép ngắn gọn kết quả: chính quyền nhà Lương mất châu thành, còn diễn biến từng giờ, quân số hay hình thức trận thì sử không ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 289.5,
+          "end": 297,
+          "speaker": "Ngọc Linh",
+          "text": "Người dân đứng nhìn ra khoảng sân vắng, nơi quyền lực vừa đổi chủ, và chờ xem trật tự mới sẽ ra sao.",
           "label": "narration"
         }
       ]
@@ -245,23 +386,65 @@
       "lines": [
         {
           "start": 305,
-          "end": 312,
+          "end": 310,
           "speaker": "NV026",
           "text": "Điều khó hơn là sắp xếp lại cuộc sống sau khi quyền cũ mất đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 311.75,
+          "end": 315.25,
+          "speaker": "NV027",
+          "text": "Ngoài sân, người ta vẫn đứng xa, chưa dám bước vào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 317,
-          "end": 325,
+          "end": 322.5,
           "speaker": "NV025",
           "text": "Nếu chúng ta muốn giữ được lòng người, trước hết phải hiểu những bất an đang còn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 324.5,
+          "end": 327.75,
+          "speaker": "NV026",
+          "text": "Họ sợ quan mới cũng thu thóc như quan cũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 330,
-          "end": 336,
+          "end": 334.25,
           "speaker": "NV027",
           "text": "Có tin từ nhiều vùng, người dân đang chờ việc này ổn định.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.5,
+          "end": 341,
+          "speaker": "NV025",
+          "text": "Vậy cho người về các làng nói rõ: ai về ruộng nấy, chợ cứ họp như thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341.75,
+          "end": 347,
+          "speaker": "NV026",
+          "text": "Tôi sẽ ghi tên từng vùng, xem nơi nào thiếu giống, nơi nào thiếu trâu cày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 347.75,
+          "end": 352.5,
+          "speaker": "NV027",
+          "text": "Còn tôi giữ cổng thành. Ai ra vào làm ăn thì cứ để họ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353.25,
+          "end": 358,
+          "speaker": "NV025",
+          "text": "Phải để dân thấy cửa này mở cho họ, không phải đóng lại với họ.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -283,9 +466,30 @@
       "lines": [
         {
           "start": 365,
-          "end": 388,
+          "end": 383.5,
           "speaker": "Ngọc Linh",
           "text": "Sự thay đổi tại Long Biên là một thắng lợi quan trọng, nhưng quốc hiệu Vạn Xuân chưa được đặt ngay ở thời điểm này. Đến năm năm trăm bốn mươi bốn, Lý Bí mới xưng đế và lập quốc hiệu ấy. Giữ thứ tự sự kiện giúp ta hiểu tiến trình hình thành chính quyền mới.",
+          "label": "narration"
+        },
+        {
+          "start": 386.5,
+          "end": 398,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, mốc năm năm trăm bốn mươi hai hiện rõ, còn mốc năm trăm bốn mươi bốn chỉ là một cái bóng ở phía xa, nhắc rằng giữa hai thời điểm còn một chặng đường.",
+          "label": "narration"
+        },
+        {
+          "start": 400.5,
+          "end": 405.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khoảng ấy, Lý Bí lo củng cố lực lượng sau khi đã nắm châu thành.",
+          "label": "narration"
+        },
+        {
+          "start": 408,
+          "end": 416.75,
+          "speaker": "Ngọc Linh",
+          "text": "Máy rời khỏi tường thành, hướng ra vùng đồng bằng, như để nói rằng chính quyền mới chỉ đứng vững khi ruộng đồng quanh đó được yên.",
           "label": "narration"
         }
       ]
@@ -307,9 +511,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 450,
+          "end": 444.5,
           "speaker": "Ngọc Linh",
           "text": "Khởi nghĩa chống nhà Lương tạo nền tảng cho nhà nước Vạn Xuân. Tuy nhiên trước khi quốc hiệu ấy ra đời, miền phía nam cũng xuất hiện một thử thách. Năm năm trăm bốn mươi ba, Phạm Tu được Lý Bí giao nhiệm vụ đối phó với lực lượng Lâm Ấp. Câu chuyện tiếp theo kể sự kiện đó.",
+          "label": "narration"
+        },
+        {
+          "start": 447.25,
+          "end": 457,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Long Biên, người dân đã trở lại với ruộng nương và phiên chợ, nhưng máy quay hướng về phía nam để nhắc rằng yên ổn ấy chưa trọn vẹn.",
+          "label": "narration"
+        },
+        {
+          "start": 459.25,
+          "end": 466.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hướng nhìn ấy chỉ mang tính tượng trưng; phim không vẽ đường hành quân, vì các nguồn được dùng không chép lộ trình.",
+          "label": "narration"
+        },
+        {
+          "start": 469,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép nơi Phạm Tu chống Lâm Ấp là Cửu Đức, và đó sẽ là điểm khởi đầu của câu chuyện tiếp theo.",
           "label": "narration"
         }
       ]

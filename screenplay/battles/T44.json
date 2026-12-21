@@ -19,7 +19,8 @@
   "historical_limits": "Không gộp lần giao chiến Tây Kết trước với lần Toa Đô tử trận. Không gán từng đơn vị, lời trăn trối hay tâm lý cho Toa Đô, không tái hiện thi thể.",
   "pronunciation": "Tây Kết; Toa Đô; Ô Mã Nhi; Thiên Mạc.",
   "issues": [
-    "Duyệt phân vai chỉ huy với nguồn bổ sung; tránh gọi hai trận thành một."
+    "Duyệt phân vai chỉ huy với nguồn bổ sung; tránh gọi hai trận thành một.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 56 câu, phủ 17% → 46%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -96,17 +97,66 @@
       "audio_direction": "Gió bãi, trống trầm",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mù sáng phủ lên một vùng đồng bãi ven dòng nước, nơi cái tên Tây Kết đã đi vào sử sách nước ta.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 36,
+          "end": 31.25,
           "speaker": "Ngọc Linh",
           "text": "Tây Kết không chỉ xuất hiện một lần trong ghi chép cuộc chiến năm một nghìn hai trăm tám mươi lăm. Trước đó sử đã nhắc giao chiến tại đây trong chặng phản công. Lần chúng ta đang tìm hiểu gắn với sự thất bại của lực lượng Toa Đô.",
           "label": "narration"
         },
         {
+          "start": 35.75,
+          "end": 46.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai dòng tiêu đề tách riêng hai lớp thời gian: một lần giao chiến được nhắc sớm hơn trong chặng phản công, và một lần sau gắn với kết cục của Toa Đô.",
+          "label": "narration"
+        },
+        {
           "start": 51,
-          "end": 64,
+          "end": 61,
           "speaker": "Ngọc Linh",
           "text": "Hai cuộc giao chiến không nên nhập thành một chỉ vì mang chung tên địa danh. Chúng thuộc một cuộc chiến mà tình thế thay đổi nhanh trên khắp đồng bằng.",
+          "label": "narration"
+        },
+        {
+          "start": 63.75,
+          "end": 74.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Tây Kết vì thế hiện lên hai lần, mỗi lần một khung riêng. Đó là cách để người xem giữ rõ ranh giới giữa hai cuộc giao chiến mà sử đã nhắc.",
+          "label": "narration"
+        },
+        {
+          "start": 77,
+          "end": 85.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phần kể này chỉ đi theo đoạn sau, đoạn thắng lợi đến sau cuộc phản công ở Chương Dương, khi lực lượng của Toa Đô thất bại.",
+          "label": "narration"
+        },
+        {
+          "start": 88,
+          "end": 97.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn chính là Đại Việt sử ký toàn thư, qua bản dịch số hóa. Bản dịch giúp ta đọc dễ hơn, nhưng vẫn cần phân biệt với nguyên bản.",
+          "label": "narration"
+        },
+        {
+          "start": 99.5,
+          "end": 106.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phía xa, dưới đường chân trời, khói bốc lên lặng lẽ, gợi một vùng đồng bằng đang sống trong chiến sự.",
+          "label": "narration"
+        },
+        {
+          "start": 108.5,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu vì sao Tây Kết quan trọng, ta cần trở lại tình thế của các đạo quân Nguyên sau những ngày phản công.",
           "label": "narration"
         }
       ],
@@ -150,17 +200,73 @@
       "audio_direction": "Âm dây trầm, nhịp đều",
       "lines": [
         {
+          "start": 124,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sơ đồ tách hai lực lượng quân Nguyên thành hai khối riêng, chỉ để dễ hình dung, không phải bản đồ hành quân.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 155,
+          "end": 150.25,
           "speaker": "Ngọc Linh",
           "text": "Đạo quân Toa Đô từng gây sức ép từ phía nam. Sau thắng lợi ở khu vực kinh thành, cuộc kháng chiến vẫn chưa hết nguy hiểm vì lực lượng ấy còn tồn tại. Chính sử nhắc Toa Đô và Ô Mã Nhi trong giai đoạn này.",
           "label": "narration"
         },
         {
+          "start": 153.25,
+          "end": 160.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa sông nước và ruộng đồng, đạo quân từ phía nam phải đứng trước một thế trận quanh kinh thành đã đổi chiều.",
+          "label": "narration"
+        },
+        {
+          "start": 163,
+          "end": 166.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép rõ phía họ đã bàn tính những gì.",
+          "label": "narration"
+        },
+        {
           "start": 170,
-          "end": 184,
+          "end": 180.5,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta không biết nội dung mọi mệnh lệnh phía họ. Điều có thể nói là nỗ lực liên kết giữa các lực lượng quân Nguyên không cứu vãn được tình thế.",
+          "label": "narration"
+        },
+        {
+          "start": 183,
+          "end": 192.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên màn hình chỉ là dấu hiệu tượng trưng cho quân Nguyên. Màu cờ và trang phục là quy ước mỹ thuật, không phải phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 194.75,
+          "end": 202.5,
+          "speaker": "Ngọc Linh",
+          "text": "Số người vẽ trên hình cũng không cho biết quân số thật. Ta không quy đổi những hình nhỏ ấy thành con số nào.",
+          "label": "narration"
+        },
+        {
+          "start": 204.5,
+          "end": 215.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ mất liên hệ hiện lên mà không kèm mũi tên chỉ hướng. Lý do đơn giản: nguồn được dùng ở đây không cho ta vẽ đường đi của từng cánh quân.",
+          "label": "narration"
+        },
+        {
+          "start": 217.25,
+          "end": 226.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn tổng kết là quân Trần phản công qua nhiều trận như Hàm Tử, Chương Dương và Tây Kết, khiến thế của quân Nguyên ngày càng rời rạc.",
+          "label": "narration"
+        },
+        {
+          "start": 228.75,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, ta chuyển sang một góc nhìn gần hơn, nơi những người ở phía Đại Việt đón nhận tin tức từ vùng bãi.",
           "label": "narration"
         }
       ],
@@ -204,31 +310,136 @@
       "audio_direction": "Tiếng gió, bước chân nặng",
       "lines": [
         {
+          "start": 242.75,
+          "end": 248.25,
+          "speaker": "NV091",
+          "text": "Mảnh vải này nhặt ở đâu? Bùn còn ướt, chắc người ta vừa bỏ chạy qua đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 250,
+          "end": 252.25,
+          "speaker": "Quân lính",
+          "text": "Tâu, ở bờ ruộng gần bãi ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 264,
+          "end": 261.5,
           "speaker": "Quân lính",
           "text": "Tâu bệ hạ, các làng vùng bãi còn chưa yên. Người chạy loạn hỏi liệu có thể về được chưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 263,
+          "end": 266.5,
+          "speaker": "Quân lính",
+          "text": "Tôi có nên bảo họ cứ yên tâm về không ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 268,
-          "end": 277,
+          "end": 274.25,
           "speaker": "NV091",
           "text": "Chưa nên hứa là hết nguy hiểm khi chiến cuộc chưa xong. Hãy nói thật để dân khỏi lầm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 276,
+          "end": 279.25,
+          "speaker": "Quân lính",
+          "text": "Tâu, người đưa tin vừa về từ phía kinh thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 281,
-          "end": 287,
+          "end": 285.25,
           "speaker": "NV092",
           "text": "Kinh thành đã có tin mừng. Nhưng còn việc nặng ở trước mặt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 286.75,
+          "end": 289.75,
+          "speaker": "Quân lính",
+          "text": "Tâu, có nên loan tin thắng khắp các làng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 291,
-          "end": 299,
+          "end": 296.25,
           "speaker": "NV091",
           "text": "Khi báo tin thắng, cũng phải nhớ báo nơi người dân có thể nhận trợ giúp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 298,
+          "end": 302.5,
+          "speaker": "Quân lính",
+          "text": "Tâu, để tôi chép tên các nơi có gạo và chỗ trú cho dân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 303.75,
+          "end": 308,
+          "speaker": "NV091",
+          "text": "Ừ, chép cho rõ. Người già và trẻ nhỏ phải được lo trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 309.25,
+          "end": 315,
+          "speaker": "NV092",
+          "text": "Bệ hạ, đạo quân từ phía nam vẫn còn đó. Dân ở vùng bãi chưa thể yên giấc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 316.25,
+          "end": 319.25,
+          "speaker": "NV091",
+          "text": "Quốc công nghĩ quân sĩ còn đủ sức không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 320.5,
+          "end": 326.25,
+          "speaker": "NV092",
+          "text": "Họ mệt, nhưng lòng chưa nguội. Cho họ ăn no một bữa, nghỉ một đêm, rồi hẵng tính.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.5,
+          "end": 331,
+          "speaker": "Quân lính",
+          "text": "Tâu, cơm nắm còn ít, nhưng anh em chia nhau được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 332.25,
+          "end": 339.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng lặng trên hình là lúc người ta cân nhắc giữa niềm vui vừa đến và mối nguy vẫn còn ở phía trước.",
+          "label": "narration"
+        },
+        {
+          "start": 341,
+          "end": 346.75,
+          "speaker": "NV091",
+          "text": "Được. Truyền cho các làng: ai về được thì về, ai chưa yên thì ở lại chỗ trú.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 348,
+          "end": 352.5,
+          "speaker": "NV092",
+          "text": "Thần sẽ cho người canh các bến sông, để dân đi lại khỏi lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353.75,
+          "end": 356,
+          "speaker": "Quân lính",
+          "text": "Tôi đi báo ngay, tâu bệ hạ.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -272,24 +483,94 @@
       "audio_direction": "Trống gấp thoáng, tiếng chân, im dần",
       "lines": [
         {
+          "start": 363.25,
+          "end": 368,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa màn bụi, cờ hai phe hiện lên chập chờn trên vùng bãi Tây Kết.",
+          "label": "narration"
+        },
+        {
+          "start": 370,
+          "end": 372,
+          "speaker": "Quân lính",
+          "text": "Giữ cờ! Theo trống mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 394,
+          "end": 389.75,
           "speaker": "Ngọc Linh",
           "text": "Tây Kết đánh dấu sự đổ vỡ của một trong những lực lượng xâm lược lớn năm ấy. Quân Trần giành thắng lợi trong cuộc giao chiến. Toa Đô tử trận. Ô Mã Nhi thoát đi và sẽ còn xuất hiện trong cuộc chiến sau.",
           "label": "narration"
         },
         {
+          "start": 392,
+          "end": 395.5,
+          "speaker": "Quân lính",
+          "text": "Đừng tách hàng! Bám sát nhau mà đi, giữ cho chặt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 398,
-          "end": 401,
+          "end": 399.5,
           "speaker": "Quân lính",
           "text": "Vững lòng, Đại Việt!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 400.75,
+          "end": 403.75,
+          "speaker": "Quân lính",
+          "text": "Giữ hàng lại! Chờ hiệu trống rồi hẵng tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 405,
-          "end": 416,
+          "end": 413.5,
           "speaker": "Ngọc Linh",
           "text": "Ta nhắc kết cục mà không tái dựng lời cuối của người đã chết hoặc gán một khoảnh khắc cụ thể khi không có chứng cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 415.75,
+          "end": 426.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những chuyển động mờ trên bãi sông chỉ gợi nhịp trận, không vẽ đường bao vây hay hướng tiến của từng đơn vị, vì nguồn không ghi chép chi tiết đến mức ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 428.5,
+          "end": 431.5,
+          "speaker": "Quân lính",
+          "text": "Giặc rối rồi! Anh em giữ vững chỗ đứng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 433.25,
+          "end": 443.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sử chép, quân Trần thắng ở Tây Kết, lực lượng do Toa Đô cầm đầu tan vỡ. Đây là mối đe dọa lớn còn lại mà quân Trần phải đối mặt.",
+          "label": "narration"
+        },
+        {
+          "start": 445.25,
+          "end": 453.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phía Nguyên, sử chỉ chép kết cục chung. Phim không tả lại từng bước đường đi của người thoát, mà dừng ở điều đã được ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 455.5,
+          "end": 464.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa của Tây Kết nằm ở chỗ đó: sau trận này, cuộc phản công không còn phải đối diện một đạo quân lớn từ phía nam.",
+          "label": "narration"
+        },
+        {
+          "start": 466.25,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh cắt thẳng sang một nhịp lắng. Sau tiếng trống là sự im lặng, và chiến thắng bắt đầu được nhìn bằng con mắt của những người vừa đi qua trận.",
           "label": "narration"
         }
       ],
@@ -333,39 +614,137 @@
       "audio_direction": "Nhạc mộc, tiếng bước chân ngắt",
       "lines": [
         {
+          "start": 483,
+          "end": 486.75,
+          "speaker": "Quân lính",
+          "text": "Về tới bãi nghỉ rồi. Đặt giáo xuống, uống ngụm nước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 488.75,
+          "end": 492.25,
+          "speaker": "NV091",
+          "text": "Các ngươi về cả rồi chứ? Sao ai cũng lặng thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 502,
+          "end": 500,
           "speaker": "Quân lính",
           "text": "Bệ hạ, tôi nghĩ mình phải reo. Mà giờ chỉ nghe tiếng thở của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 501.5,
+          "end": 504.5,
+          "speaker": "Quân lính",
+          "text": "Chân tôi run, tay cầm bát cũng không vững.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 506,
-          "end": 511,
+          "end": 508.75,
           "speaker": "NV091",
           "text": "Không cần phải reo nếu ngươi thấy mệt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 510.5,
+          "end": 513,
+          "speaker": "Quân lính",
+          "text": "Dậy nào, vịn vai tao mà đứng lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 515,
-          "end": 520,
+          "end": 517.75,
           "speaker": "Quân lính",
           "text": "Tôi muốn về thấy cha vẫn ở nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 519,
+          "end": 522.5,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi ở ven sông, cha già chỉ còn mình tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 524,
-          "end": 534,
+          "end": 531,
           "speaker": "NV091",
           "text": "Hãy nghỉ. Ngày bình an tới gần, nhưng người ta còn phải vượt qua những mất mát của ngày hôm nay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 533,
+          "end": 536,
+          "speaker": "Quân lính",
+          "text": "Bạn tôi chưa về. Tôi sẽ đợi ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 538,
-          "end": 547,
+          "end": 544.5,
           "speaker": "Ngọc Linh",
           "text": "Những người vô danh ở đây là tưởng tượng nghệ thuật, nhằm nhìn chiến tranh từ thân phận con người.",
           "label": "narration"
+        },
+        {
+          "start": 546.75,
+          "end": 551,
+          "speaker": "Quân lính",
+          "text": "Tâu bệ hạ, tôi được sai mang tin về các làng ven bãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 552.5,
+          "end": 556,
+          "speaker": "NV091",
+          "text": "Ngươi đi đường nào? Bến sông đã qua lại được chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 557.5,
+          "end": 561.25,
+          "speaker": "Quân lính",
+          "text": "Tâu, đò còn ít, nhưng người làng đã chèo sang đón.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 562.75,
+          "end": 569.5,
+          "speaker": "NV091",
+          "text": "Khi tới nơi, hãy nói rằng quân ta đã thắng. Nhưng nói cả việc ai cần gạo thì tìm đến đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 571,
+          "end": 575,
+          "speaker": "Quân lính",
+          "text": "Tâu, còn những nhà có người chưa về thì tôi nói sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 576.5,
+          "end": 581.5,
+          "speaker": "NV091",
+          "text": "Nói thật. Đừng hứa điều ngươi không biết. Hãy ngồi lại nghe họ một lúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 583,
+          "end": 590.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khuôn mặt nhà vua trong khung hình lặng đi. Niềm vui chiến thắng đặt bên những ngôi nhà còn chờ người thân trở về.",
+          "label": "narration"
+        },
+        {
+          "start": 592.25,
+          "end": 596.25,
+          "speaker": "Quân lính",
+          "text": "Tôi đi ngay, tâu bệ hạ. Trời tối là khó qua bãi.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -408,15 +787,29 @@
       "audio_direction": "Một âm trầm kéo rồi lặng",
       "lines": [
         {
+          "start": 603.75,
+          "end": 611.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên trang sử tượng trưng, các dòng chữ ghi lại Tây Kết ngắn gọn hơn so với những gì người đời sau muốn biết.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 633,
+          "end": 628.75,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư không chỉ lưu kết quả trận đánh mà còn ghi sự nhìn nhận của vua Trần đối với người tướng đã chết. Sử thần đời sau bàn về câu chuyện ấy từ quan niệm đạo đức của thời quân chủ.",
           "label": "narration"
         },
         {
+          "start": 633.5,
+          "end": 643,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Toa Đô và Ô Mã Nhi hiện bên nhau trên trang sử, nhắc rằng cùng một trận có thể khép lại theo những số phận rất khác.",
+          "label": "narration"
+        },
+        {
           "start": 648,
-          "end": 665,
+          "end": 661.25,
           "speaker": "Ngọc Linh",
           "text": "Ta không cần dựng thành cảnh khoe chiến công trên thi thể. Thắng lợi có ý nghĩa khi nó chấm dứt cuộc xâm lược, và việc ghi nhận số phận con người không làm giảm ý nghĩa bảo vệ đất nước.",
           "label": "narration"

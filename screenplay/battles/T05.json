@@ -19,10 +19,11 @@
   "context": "Cuộc kháng chiến của chính quyền Trưng Vương chống Đông Hán năm 42, địa danh Lãng Bạc được sử liệu nhắc; vị trí chính xác không khẳng định.",
   "outcome": "Lực lượng Trưng Vương thất bại ở Lãng Bạc và phải tiếp tục kháng chiến trong thế khó tại Cấm Khê.",
   "historical_limits": "S04 là bài tổng hợp, không chứng minh chính xác địa hình, quân số, trận tuyến hoặc thời điểm trong ngày; hình minh họa không thể coi là bản đồ lịch sử. Không tái dựng lời nói Mã Viện hay các hành vi bạo lực cụ thể.",
-  "pronunciation": "Lãng Bạc; Trưng Vương; Trưng Trắc; Trưng Nhị; Lưu Long; Mã Viện; Cấm Khê; năm bốn mươi hai.",
+  "pronunciation": "Lãng Bạc; Trưng Vương; Trưng Trắc; Trưng Nhị; Lưu Long; Mã Viện; Cấm Khê; năm bốn mươi hai.; Cẩm Khê; Mê Linh; Lê Chân",
   "issues": [
     "Toàn thư và Bảo tàng xác nhận kết cục Lãng Bạc, khác cách giải thích vị trí; giữ mô tả địa hình ước lệ.",
-    "Khung engine mặc định phe Hán bỏ chạy, trái kết quả; cần chuyển động đúng kết cục sau duyệt."
+    "Khung engine mặc định phe Hán bỏ chạy, trái kết quả; cần chuyển động đúng kết cục sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 71 câu, phủ 22% → 59%. Đã lấp đủ ba mươi khe. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi các nguồn S03, S04, S08: mốc năm bốn mươi, bốn mươi hai, bốn mươi ba; chính quyền Mê Linh; cách viết Cẩm Khê trong S04; di tích tưởng niệm không nguyên trạng thế kỷ thứ nhất; giới hạn về địa hình, quân số, thời điểm trong ngày và về địa danh, số phận. Không nêu tên hay tái dựng lời Mã Viện, Lưu Long; không tả bạo lực. Thoại tập trung vào nước uống, sương gió, gia đình, ruộng đồng, dìu đỡ nhau, có tiếng hô ngắn ở cảnh trận. Cảnh uncertain nói rõ sử chưa ghi rõ."
   ],
   "qa": {
     "history": {
@@ -99,9 +100,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 22.5,
           "speaker": "Ngọc Linh",
           "text": "Năm bốn mươi hai, cuộc phản công của Đông Hán đặt Trưng Vương trước một thử thách lớn. Tư liệu tổng hợp nhắc đến cuộc giao tranh ở Lãng Bạc. Cảnh trí trong phim chỉ giúp hình dung một miền sông nước; vị trí cụ thể của trận đánh cần tiếp tục khảo cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 25.25,
+          "end": 37,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là chữ Lãng Bạc cùng năm bốn mươi hai, một mốc mà Đại Việt sử ký toàn thư và các bài tổng hợp của Bảo tàng Lịch sử quốc gia đều nhắc đến.",
+          "label": "narration"
+        },
+        {
+          "start": 39,
+          "end": 48.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc khởi nghĩa năm bốn mươi đã dựng nên chính quyền Mê Linh, và nay chính quyền non trẻ ấy phải đối mặt với cuộc phản công của Đông Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 51,
+          "end": 56.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mảng cờ ở rất xa chỉ là quy ước mỹ thuật, không phải bản đồ trận tuyến.",
           "label": "narration"
         }
       ]
@@ -123,23 +145,65 @@
       "lines": [
         {
           "start": 65,
-          "end": 75,
+          "end": 72,
           "speaker": "NV016",
           "text": "Mọi người đều biết thử thách hôm nay khó hơn trước. Có người nhớ gia đình, có người không ngủ được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 73.75,
+          "end": 78,
+          "speaker": "NV016",
+          "text": "Đêm qua có anh lính trẻ ngồi bên bờ nước đến tận sáng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 80,
-          "end": 88,
+          "end": 85.25,
           "speaker": "NV009",
           "text": "Đừng trách họ vì sợ hãi. Em cũng nhớ những ngày yên ổn ở Mê Linh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 87,
+          "end": 91.25,
+          "speaker": "NV016",
+          "text": "Những mùa cấy lúa, những buổi chợ đông, tiếng trẻ con gọi nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 99,
+          "end": 97,
           "speaker": "NV008",
           "text": "Hãy nhắc nhau rằng chúng ta đang bảo vệ cuộc sống ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.5,
+          "end": 103,
+          "speaker": "NV016",
+          "text": "Thưa Nữ vương, tôi sẽ đi một vòng, nói với từng người như vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 103.75,
+          "end": 109.25,
+          "speaker": "NV008",
+          "text": "Đừng nói lớn. Hãy ngồi xuống cạnh họ, hỏi họ đã ăn chưa, đã ngủ được chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 110.25,
+          "end": 113.5,
+          "speaker": "NV009",
+          "text": "Em sẽ mang nước đến cho những người canh đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 114.25,
+          "end": 118,
+          "speaker": "NV008",
+          "text": "Được. Sương còn dày, ai cũng cần một ngụm nước ấm.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -161,23 +225,72 @@
       "lines": [
         {
           "start": 125,
-          "end": 130,
+          "end": 128.25,
           "speaker": "NV009",
           "text": "Cầm lấy nước đi. Ta thấy mọi người đã mệt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 129.75,
+          "end": 133.5,
+          "speaker": "NV009",
+          "text": "Ai thấy không đứng nổi thì cứ lui về phía sau nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 140,
+          "end": 137.75,
           "speaker": "Quân lính",
           "text": "Thưa nhị tướng, chúng tôi vẫn ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 139.25,
+          "end": 143.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi dặn phải về kịp mùa gặt, tôi vẫn nhớ lời ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 145,
-          "end": 154,
+          "end": 151.5,
           "speaker": "NV009",
           "text": "Còn ở đây thì còn phải quan tâm đến nhau. Hôm nay mỗi người đều có người thân dõi theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 153.25,
+          "end": 157.5,
+          "speaker": "Quân lính",
+          "text": "Áo nhị tướng ướt hết sương rồi, để tôi lấy tấm vải khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158.75,
+          "end": 162.75,
+          "speaker": "NV009",
+          "text": "Không cần. Giữ vải cho người đang run vì gió nước kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 164,
+          "end": 167,
+          "speaker": "Quân lính",
+          "text": "Gió vừa lặng rồi, lá cờ cũng đứng yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168.25,
+          "end": 173.75,
+          "speaker": "NV009",
+          "text": "Lặng gió thì nghe rõ tiếng trống hơn. Về chỗ của mình đi, nhớ đứng gần nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 175,
+          "end": 177.25,
+          "speaker": "Quân lính",
+          "text": "Vâng, nhị tướng. Chúng tôi đi ngay.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -199,9 +312,30 @@
       "lines": [
         {
           "start": 185,
-          "end": 209,
+          "end": 204.25,
           "speaker": "Ngọc Linh",
           "text": "Hai lực lượng bước vào cuộc giao tranh trong thế không cân bằng. Một bên là chính quyền mới hình thành, bên kia là lực lượng được đế chế Đông Hán huy động cho cuộc phản công. Tư liệu không cho ta đủ chi tiết để khôi phục từng trận tuyến. Bộ phim chỉ giữ cái nhìn toàn cảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 206,
+          "end": 216,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ của Đông Hán và của Trưng Vương trên hình chỉ là quy ước mỹ thuật, và số người được vẽ không phản ánh quân số thật của hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 217.5,
+          "end": 229,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép việc dựng quyền, việc chuẩn bị trước cuộc phản công và trận Lãng Bạc, nhưng đó là cách ghi của sử Việt, cần đối chiếu với những nguồn khác.",
+          "label": "narration"
+        },
+        {
+          "start": 230.5,
+          "end": 237.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, điều chắc chắn hơn cả là thế không cân bằng giữa hai phía, chứ không phải từng bước tiến lui.",
           "label": "narration"
         }
       ]
@@ -223,24 +357,80 @@
       "lines": [
         {
           "start": 245,
-          "end": 255,
+          "end": 252,
           "speaker": "NV008",
           "text": "Những ngày yên ổn vừa qua là điều đáng giữ gìn. Chúng ta đã từng cùng nhau làm nên điều đó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 253.75,
+          "end": 258,
+          "speaker": "NV008",
+          "text": "Hôm nay cũng vậy, hãy đứng sát vai nhau và cùng vững lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 260,
-          "end": 263,
+          "end": 261.25,
           "speaker": "Quân lính",
           "text": "Cùng vững lòng!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 262.75,
+          "end": 266.25,
+          "speaker": "Quân lính",
+          "text": "Ai mỏi tay thì đưa cờ đây, tôi cầm thay cho!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 268,
-          "end": 273,
+          "end": 271.25,
           "speaker": "NV008",
           "text": "Chớ để người bên cạnh phải một mình chịu đựng.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 272.5,
+          "end": 274.75,
+          "speaker": "NV009",
+          "text": "Chị, trống bên kia đã dồn rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275.25,
+          "end": 277.75,
+          "speaker": "NV008",
+          "text": "Giữ hàng! Cờ đi trước, người theo cờ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 278.25,
+          "end": 279.75,
+          "speaker": "Quân lính",
+          "text": "Theo cờ! Giữ hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280.25,
+          "end": 283.75,
+          "speaker": "NV016",
+          "text": "Phía bờ nước để tôi trông, nữ vương cứ yên tâm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 284.25,
+          "end": 287.75,
+          "speaker": "NV008",
+          "text": "Ai cũng nhớ: đỡ lấy nhau, không ai đứng một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 288.5,
+          "end": 297.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước gợn lên như báo trước một ngày dài; từ đây, những gì diễn ra ở Lãng Bạc chỉ có thể kể lại qua vài dòng ghi chép.",
+          "label": "narration"
         }
       ]
     },
@@ -261,9 +451,30 @@
       "lines": [
         {
           "start": 305,
-          "end": 328,
+          "end": 323.5,
           "speaker": "Ngọc Linh",
           "text": "Nguồn ghi nhận cuộc giao tranh quyết liệt. Những khoảnh khắc được kể sau đây không có biên bản chi tiết để đối chiếu. Hình ảnh xa, những lá cờ và tiếng động thay cho một lời khẳng định về từng đòn đánh. Điều đã biết là thế trận dần bất lợi cho lực lượng Trưng Vương.",
+          "label": "narration"
+        },
+        {
+          "start": 326,
+          "end": 334.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ trận đánh kéo dài bao lâu, diễn ra vào lúc nào trong ngày, hay hai bên đã dàn quân theo những hướng nào.",
+          "label": "narration"
+        },
+        {
+          "start": 336.5,
+          "end": 347.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia cũng không đủ để chứng minh địa hình hay quân số, nên lớp bụi và nước trên hình chỉ là cách gợi không khí.",
+          "label": "narration"
+        },
+        {
+          "start": 349.5,
+          "end": 357.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiếng trống dừng lại, ta chỉ còn một vùng nước trống, như chính khoảng trống trong tư liệu về những giờ phút ấy.",
           "label": "narration"
         }
       ]
@@ -285,30 +496,86 @@
       "lines": [
         {
           "start": 365,
-          "end": 370,
+          "end": 368,
           "speaker": "NV016",
           "text": "Có người đã mệt lả, xin để họ nghỉ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 369.75,
+          "end": 373.25,
+          "speaker": "NV016",
+          "text": "Họ đã gắng quá sức, chân không còn bước nổi nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 380,
+          "end": 378,
           "speaker": "NV009",
           "text": "Được. Ai còn sức hãy giúp người bên cạnh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 379.75,
+          "end": 383,
+          "speaker": "NV009",
+          "text": "Dựa vào vai ta mà đứng dậy, từ từ thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 385,
-          "end": 389,
+          "end": 387.5,
           "speaker": "Quân lính",
           "text": "Chúng tôi có thể đỡ nhau đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 388.75,
+          "end": 392.5,
+          "speaker": "Quân lính",
+          "text": "Anh ấy là người cùng làng tôi, tôi sẽ cõng anh ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 394,
-          "end": 401,
+          "end": 398.75,
           "speaker": "NV009",
           "text": "Chúng ta đã cùng nhau đến đây. Đừng để một người bị bỏ quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 399.75,
+          "end": 402.75,
+          "speaker": "NV016",
+          "text": "Nước trong bầu sắp cạn rồi, thưa nhị tướng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403.25,
+          "end": 406.5,
+          "speaker": "NV009",
+          "text": "Chia đều cho mọi người, người yếu nhất uống trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 407.25,
+          "end": 409,
+          "speaker": "Quân lính",
+          "text": "Còn nhị tướng thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 409.5,
+          "end": 414,
+          "speaker": "NV009",
+          "text": "Ta uống sau cùng. Hãy gọi những người ở phía sau tụ lại đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 414.75,
+          "end": 418,
+          "speaker": "NV016",
+          "text": "Tôi đi gọi ngay, không để ai lạc khỏi nhóm.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -330,9 +597,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 450,
+          "end": 444.5,
           "speaker": "Ngọc Linh",
           "text": "Tư liệu ghi rằng lực lượng của Hai Bà Trưng không giữ được thắng lợi ở Lãng Bạc. Thất bại ấy đặt chính quyền mới vào thế nguy hiểm. Không nên hiểu kết cục chỉ là chuyện của một khoảnh khắc. Nó phản ánh chênh lệch nguồn lực và sức ép mà cuộc kháng chiến non trẻ phải đối mặt.",
+          "label": "narration"
+        },
+        {
+          "start": 447,
+          "end": 455.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, những lớp bóng ở xa gợi sức ép giữa hai phía, còn máy quay trở về với những người đứng dưới cờ Trưng Vương.",
+          "label": "narration"
+        },
+        {
+          "start": 457.5,
+          "end": 467.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mảng cờ nghiêng và nhịp hình chậm lại báo hiệu một bước ngoặt: từ đây, chính quyền Mê Linh phải tìm cách đứng vững khi thế trận đã không còn thuận lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 470,
+          "end": 477,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bài tổng hợp của Bảo tàng Lịch sử quốc gia, đến năm bốn mươi ba, quyền tự chủ ấy bị mất.",
           "label": "narration"
         }
       ]
@@ -354,23 +642,72 @@
       "lines": [
         {
           "start": 485,
-          "end": 490,
+          "end": 488.25,
           "speaker": "NV009",
           "text": "Chị, họ đang chờ chúng ta nói điều gì đó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 489.75,
+          "end": 493.5,
+          "speaker": "NV009",
+          "text": "Có nên nói với họ rằng ngày mai sẽ khá hơn không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 505,
+          "end": 502.25,
           "speaker": "NV008",
           "text": "Ta không muốn hứa những điều chưa biết chắc. Hãy nói rằng chúng ta sẽ ở bên họ trong lúc khó khăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 504,
+          "end": 508.25,
+          "speaker": "NV008",
+          "text": "Đợi ta gấp lá cờ này. Cờ còn thì người còn thấy nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 510,
-          "end": 514,
+          "end": 512.5,
           "speaker": "NV009",
           "text": "Em sẽ cùng chị gặp mọi người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 514,
+          "end": 517.25,
+          "speaker": "NV009",
+          "text": "Mảnh vải này đã theo chúng ta từ Mê Linh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 518.5,
+          "end": 521.5,
+          "speaker": "NV008",
+          "text": "Phải. Gấp cẩn thận, đừng để nó dính bùn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 522.75,
+          "end": 526.5,
+          "speaker": "NV009",
+          "text": "Chị có mệt không? Từ sáng em chưa thấy chị ngồi xuống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 527.75,
+          "end": 532,
+          "speaker": "NV008",
+          "text": "Mệt chứ. Nhưng chừng nào mọi người chưa nghỉ, ta chưa ngồi được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 533.25,
+          "end": 537.5,
+          "speaker": "NV009",
+          "text": "Vậy em đứng cùng chị. Lê Chân đang chờ ta ở phía trước.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -392,23 +729,65 @@
       "lines": [
         {
           "start": 545,
-          "end": 554,
+          "end": 551.5,
           "speaker": "NV016",
           "text": "Mọi người có thể buồn vì hôm nay không như điều mình mong đợi. Xin hãy giữ gìn sức lực.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 553.25,
+          "end": 557.25,
+          "speaker": "NV016",
+          "text": "Đồ đạc ai nấy tự mang, nhẹ thôi, đừng cố ôm hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 559,
-          "end": 564,
+          "end": 561.75,
           "speaker": "Quân lính",
           "text": "Chúng tôi còn gia đình ở phía sau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 563.5,
+          "end": 567,
+          "speaker": "Quân lính",
+          "text": "Vợ con tôi còn chờ, ruộng nhà chưa ai cấy thay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 569,
-          "end": 576,
+          "end": 573.75,
           "speaker": "NV008",
           "text": "Gia đình của mọi người là điều chúng ta phải nhớ đến trước hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 575.75,
+          "end": 580.25,
+          "speaker": "NV008",
+          "text": "Ai có tin nhà, hãy nhắn cho nhau. Đừng giữ nỗi lo một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 581.75,
+          "end": 585.5,
+          "speaker": "Quân lính",
+          "text": "Thưa nữ vương, chúng tôi còn đi theo được bao lâu nữa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 587,
+          "end": 591.5,
+          "speaker": "NV008",
+          "text": "Ta không biết. Nhưng chừng nào các người còn bước, ta sẽ bước cùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 593,
+          "end": 597.25,
+          "speaker": "NV016",
+          "text": "Người già và người yếu sức đi giữa, người khỏe đi hai bên.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -430,9 +809,30 @@
       "lines": [
         {
           "start": 605,
-          "end": 628,
+          "end": 623.25,
           "speaker": "Ngọc Linh",
           "text": "Sau Lãng Bạc, cuộc kháng chiến tiếp tục trong hoàn cảnh khó khăn hơn ở Cấm Khê. Nguồn chép kết cục chung, còn từng cuộc trò chuyện hoặc cảnh rút lui trong phim mang tính tái dựng. Thất bại tại một địa điểm chưa làm mất ngay mọi lực lượng chống lại cuộc tái xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 625.25,
+          "end": 634.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không vẽ đường rút quân, vì nguồn không cho biết lực lượng Trưng Vương đã đi theo lối nào, mất bao lâu hay mang theo những ai.",
+          "label": "narration"
+        },
+        {
+          "start": 636,
+          "end": 648,
+          "speaker": "Ngọc Linh",
+          "text": "Trong bài tổng hợp của Bảo tàng Lịch sử quốc gia, tên vùng này được viết là Cẩm Khê; cũng như Lãng Bạc, vị trí của nó không nên được coi là đã xác định duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 649.5,
+          "end": 657.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những người vô danh đã cùng đi qua quãng đường ấy không được sử chép tên, nhưng họ là một phần của cuộc kháng chiến.",
           "label": "narration"
         }
       ]
@@ -454,23 +854,72 @@
       "lines": [
         {
           "start": 665,
-          "end": 672,
+          "end": 670,
           "speaker": "NV009",
           "text": "Hôm nay chúng ta đã đi qua một ngày rất khác những ngày tháng trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 671.75,
+          "end": 675.25,
+          "speaker": "NV009",
+          "text": "Có những người đã không còn sức theo kịp chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 677,
-          "end": 684,
+          "end": 682,
           "speaker": "NV008",
           "text": "Chị biết. Ta cần nhớ những người không thể đi cùng dễ dàng như xưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 683.75,
+          "end": 687.25,
+          "speaker": "NV008",
+          "text": "Lê Chân, nhờ em để mắt đến những người yếu sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 689,
-          "end": 693,
+          "end": 691,
           "speaker": "NV016",
           "text": "Chúng tôi sẽ ở bên họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 692.75,
+          "end": 696.75,
+          "speaker": "NV009",
+          "text": "Bầu nước sáng nay đây. Cầm lấy, uống đi cho ấm bụng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 698,
+          "end": 701.25,
+          "speaker": "Quân lính",
+          "text": "Nhị tướng giữ lấy, người cũng chưa uống ngụm nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 702.25,
+          "end": 706.75,
+          "speaker": "NV009",
+          "text": "Ta uống rồi. Chuyền cho người kia, anh ấy đi cả ngày không nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 708,
+          "end": 712.25,
+          "speaker": "NV016",
+          "text": "Lá cờ gấp xong rồi, thưa nữ vương. Tôi sẽ giữ nó khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 713.5,
+          "end": 717.25,
+          "speaker": "NV008",
+          "text": "Giữ cho kỹ. Đến nơi mới, ta sẽ lại giương nó lên.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -492,9 +941,30 @@
       "lines": [
         {
           "start": 725,
-          "end": 750,
+          "end": 744.5,
           "speaker": "Ngọc Linh",
           "text": "Lãng Bạc cho thấy khó khăn của việc giữ một nền tự chủ vừa giành được. Cuộc khởi nghĩa do Hai Bà Trưng lãnh đạo đã tạo ra một thay đổi lớn, nhưng sau đó lại đối mặt với một đế chế mạnh. Chính sự kiên trì trong thế bất lợi làm cho câu chuyện được ghi nhớ lâu dài.",
+          "label": "narration"
+        },
+        {
+          "start": 746.5,
+          "end": 755.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm bản đồ trên hình chỉ ghi tên vùng, không phải bản đồ lịch sử, và không đánh dấu nơi chắc chắn đã diễn ra giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 756.75,
+          "end": 768.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sự ghi nhớ ấy còn hiện diện ở di tích Đền Hai Bà Trưng, nơi tưởng niệm hai chị em đã lãnh đạo cuộc khởi nghĩa trong những năm từ bốn mươi đến bốn mươi ba.",
+          "label": "narration"
+        },
+        {
+          "start": 770,
+          "end": 777.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dẫu vậy, đền thờ là công trình tưởng niệm của đời sau, không phải hình dáng nguyên trạng từ thế kỷ thứ nhất.",
           "label": "narration"
         }
       ]
@@ -516,16 +986,44 @@
       "lines": [
         {
           "start": 785,
-          "end": 795,
+          "end": 792.25,
           "speaker": "NV008",
           "text": "Ta chưa thể nói trước ngày mai sẽ ra sao. Nhưng ta có thể giữ lời với người đã tin tưởng mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 794.5,
+          "end": 797.75,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi theo nữ vương, đi đâu cũng đi cùng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 800,
-          "end": 815,
+          "end": 811,
           "speaker": "Ngọc Linh",
           "text": "Từ đây câu chuyện bước sang Cấm Khê. Thử thách của Hai Bà Trưng không còn là giành lại một thành trì, mà là giữ gìn những gì cuộc khởi nghĩa từng đem đến.",
+          "label": "narration"
+        },
+        {
+          "start": 813,
+          "end": 821.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi ánh chiều rút khỏi mặt sông, những bóng người tụ lại bên nhau, và tên Lãng Bạc nhạt dần để nhường chỗ cho Cấm Khê.",
+          "label": "narration"
+        },
+        {
+          "start": 823,
+          "end": 825.5,
+          "speaker": "NV009",
+          "text": "Chị, đi thôi. Mọi người đã sẵn sàng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 827,
+          "end": 837.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng tiếp theo cần được kể thận trọng, vì về nơi chốn cũng như số phận của Hai Bà, các nguồn không nên được coi là chỉ có một cách hiểu duy nhất.",
           "label": "narration"
         }
       ]

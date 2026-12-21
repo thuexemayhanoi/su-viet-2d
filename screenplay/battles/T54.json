@@ -19,7 +19,8 @@
   "historical_limits": "Sử thần có cách đánh giá khác nhau về bất đồng sau trận; không phóng tác biện pháp quân sự, không dùng quân số ghi trong sử như số đã kiểm chứng.",
   "pronunciation": "Bô Cô, cũng viết Bồ Cô; Đặng Tất; Trần Ngỗi; Nguyễn Cảnh Chân; Mộc Thạnh.",
   "issues": [
-    "Cần bản đồ bến cổ và đối chiếu lịch dương; dùng BC50 theo Bible."
+    "Cần bản đồ bến cổ và đối chiếu lịch dương; dùng BC50 theo Bible.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 14 câu, phủ 18% → 24%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -96,17 +97,66 @@
       "audio_direction": "Nước, gió, dây mộc",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bến sông này là hình ảnh tượng trưng cho Bô Cô, nơi quân Hậu Trần từng giành một thắng lợi được sử ghi lại.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 35,
+          "end": 30.5,
           "speaker": "Ngọc Linh",
           "text": "Nhà Minh đặt quyền cai trị sau khi nhà Hồ thất bại. Những cuộc nổi dậy chống lại sự cai trị ấy xuất hiện, một trong số đó do Trần Ngỗi đứng đầu, lấy danh nghĩa nối lại nhà Trần. Ông được biết đến là Giản Định Đế.",
           "label": "narration"
         },
         {
+          "start": 35.5,
+          "end": 45,
+          "speaker": "Ngọc Linh",
+          "text": "Con chữ trên màn hình đánh dấu năm một nghìn bốn trăm linh tám. Khi ấy, danh nghĩa nhà Trần là ngọn cờ để quy tụ người chống Minh.",
+          "label": "narration"
+        },
+        {
           "start": 50,
-          "end": 63,
+          "end": 59.75,
           "speaker": "Ngọc Linh",
           "text": "Trong những người giúp ông có Đặng Tất và Nguyễn Cảnh Chân. Năm một nghìn bốn trăm linh tám, lực lượng ấy giành một thắng lợi lớn ở Bô Cô.",
+          "label": "narration"
+        },
+        {
+          "start": 63,
+          "end": 71.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Toàn thư, thắng lợi ấy diễn ra vào tháng mười hai năm Mậu Tý, tức năm một nghìn bốn trăm linh tám theo âm lịch.",
+          "label": "narration"
+        },
+        {
+          "start": 74,
+          "end": 82.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những mái nhà trên hình nhắc ta rằng sau mỗi đội quân là những gia đình, những thửa ruộng và những người mong được trở về.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 93.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màu áo, màu cờ trong phim là quy ước mỹ thuật, không phải phục dựng chứng minh, và số hình người cũng không phải quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 96.25,
+          "end": 103.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Hậu Trần đang hiện lên báo hiệu một khoảng thời gian đầy hy vọng, nhưng cũng chất chứa nhiều rạn nứt.",
+          "label": "narration"
+        },
+        {
+          "start": 106.25,
+          "end": 116,
+          "speaker": "Ngọc Linh",
+          "text": "Bởi sau chiến thắng, những bất đồng và biến cố năm một nghìn bốn trăm linh chín đã làm phong trào suy yếu, như phim sẽ kể ở phần sau.",
           "label": "narration"
         }
       ],
@@ -150,36 +200,85 @@
       "audio_direction": "Trống một phách, nước",
       "lines": [
         {
+          "start": 122.25,
+          "end": 126.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim tái dựng cuộc gặp giữa Giản Định Đế và Đặng Tất bên bến.",
+          "label": "narration"
+        },
+        {
+          "start": 128,
+          "end": 130,
+          "speaker": "NV129",
+          "text": "Đường xa, khanh có mệt không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 131,
+          "end": 132.75,
+          "speaker": "NV130",
+          "text": "Thần không sao, bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 142,
+          "end": 140,
           "speaker": "NV129",
           "text": "Quốc công, người từ các nơi đã đến. Có lẽ họ còn nhớ nhà Trần.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 142,
+          "end": 144,
+          "speaker": "NV129",
+          "text": "Khanh thấy lòng người thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 146,
-          "end": 155,
+          "end": 152.25,
           "speaker": "NV130",
           "text": "Họ cũng nhớ mái nhà của chính họ, thưa bệ hạ. Người ta mong thoát kiếp bị sai khiến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 153.75,
+          "end": 157.25,
+          "speaker": "Quân lính",
+          "text": "Lộ bên kia cũng đã tới, mang theo gạo và muối!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 159,
-          "end": 165,
+          "end": 163.25,
           "speaker": "NV129",
           "text": "Ta muốn chứng tỏ rằng cơ nghiệp xưa còn có thể dựng lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 164.75,
+          "end": 167.5,
+          "speaker": "NV131",
+          "text": "Thần cũng mong như thế, thưa bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 169,
-          "end": 175,
+          "end": 173.25,
           "speaker": "NV130",
           "text": "Muốn thế phải giữ được lòng tin của người đã đến theo mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 174.75,
+          "end": 177.5,
+          "speaker": "NV129",
+          "text": "Trẫm sẽ ghi nhớ lời ấy của khanh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 179,
-          "end": 186,
+          "end": 184,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối thoại tái dựng đặt trong một phong trào khôi phục quyền tự chủ.",
           "label": "narration"

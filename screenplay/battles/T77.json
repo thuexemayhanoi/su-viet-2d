@@ -18,7 +18,8 @@
   "historical_limits": "Nguồn có khác biệt cách gọi quân Lê/đồn tiền tiêu thuộc hệ thống Thanh; không xác quyết thành phần quân cụ thể hay giờ, tuyến vượt sông. Thoại vua tái dựng.",
   "pronunciation": "Gián Khẩu; Kỷ Dậu; Quang Trung; Lê Chiêu Thống.",
   "issues": [
-    "BC69 là Tam Điệp trong thư viện, cần kiểm hình Gián Khẩu riêng; không thay mã gốc."
+    "BC69 là Tam Điệp trong thư viện, cần kiểm hình Gián Khẩu riêng; không thay mã gốc.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 39 câu, phủ 16% → 58%. Lấp đủ mười lăm khe. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn: nêu khác biệt cách gọi quân giữ đồn, không xác quyết thành phần quân, giờ hay tuyến vượt sông, phân biệt Hoàng Lê nhất thống chí là tác phẩm chương hồi, nhắc quy ước mỹ thuật và sprite không phải quân số. Không nêu tên Thanh Quyết, Nhật Tảo trong lời dẫn vì nguồn không chép, chỉ gọi là những cái tên trên màn hình. Thoại quần chúng xoay quanh Tết, gia đình, cái rét. Không để vua chỉ huy trực tiếp tại Gián Khẩu, cảnh trận chỉ dùng tiếng hô của lính."
   ],
   "qa": {
     "history": {
@@ -93,17 +94,66 @@
       "audio_direction": "Gió, trống nhẹ",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm một nghìn bảy trăm tám mươi tám, đất Bắc Hà bước vào mùa đông với nhiều biến động lớn.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 33,
+          "end": 28.75,
           "speaker": "Ngọc Linh",
           "text": "Khi nhận tin quân Thanh tiến vào Bắc Hà, Nguyễn Huệ lên ngôi hoàng đế cuối năm một nghìn bảy trăm tám mươi tám, lấy niên hiệu Quang Trung. Trong chặng đầu Tết Kỷ Dậu, quân Tây Sơn mở cuộc phản công.",
           "label": "narration"
         },
         {
+          "start": 33,
+          "end": 43.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình núi Tam Điệp gợi lại chặng lui quân được Hoàng Lê nhất thống chí kể đến. Từ thế lui ấy, cuộc phản công đầu xuân bắt đầu hướng về Thăng Long.",
+          "label": "narration"
+        },
+        {
           "start": 48,
-          "end": 63,
+          "end": 59.75,
           "speaker": "Ngọc Linh",
           "text": "Gián Khẩu là một trong những đồn tiền tiêu được các tài liệu tổng hợp nhắc đến trong chặng mở đầu. Ta sẽ kể về kết quả này, không coi đó là toàn bộ chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 62,
+          "end": 72.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bến sông Gián Khẩu hiện lên trong sương mỏng buổi sớm mùa đông. Điều người xem nên biết trước tiên là các nguồn không gọi lực lượng giữ đồn theo cùng một cách.",
+          "label": "narration"
+        },
+        {
+          "start": 74.25,
+          "end": 85.5,
+          "speaker": "Ngọc Linh",
+          "text": "Có tài liệu nói đến quân Lê, có tài liệu xếp các đồn tiền tiêu vào hệ thống phòng giữ của quân Thanh, nên ta không khẳng định thành phần quân cụ thể ở đây.",
+          "label": "narration"
+        },
+        {
+          "start": 87.25,
+          "end": 95.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ tấn công và tuyến vượt sông cũng vậy: sử chưa ghi rõ để ta có thể vẽ lại từng bước một cách chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 97,
+          "end": 107.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Tây Sơn đang tung bay là quy ước mỹ thuật của phim, màu cờ và màu áo giúp người xem phân biệt các bên, không phải bằng chứng phục dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 109,
+          "end": 116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đến với kết quả ở Gián Khẩu, hãy dừng lại một chút bên những người lính đi đánh trận đúng dịp Tết.",
           "label": "narration"
         }
       ],
@@ -147,38 +197,136 @@
       "audio_direction": "Tiếng vải, mộc âm",
       "lines": [
         {
+          "start": 123,
+          "end": 127.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cảnh tái dựng, một người lính ngồi nhìn bọc cơm mang theo ngày Tết.",
+          "label": "narration"
+        },
+        {
+          "start": 129.75,
+          "end": 132.25,
+          "speaker": "NV164",
+          "text": "Sao ngươi chưa ăn? Cơm nguội rồi đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 146,
+          "end": 142.75,
           "speaker": "Quân lính",
           "text": "Tâu bệ hạ, nhà tôi năm nào đến Tết cũng có nồi bánh. Năm nay không biết vợ con có đón Tết được không.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 144.75,
+          "end": 148,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi già rồi, chắc đang ngồi ngóng ra ngõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 150,
-          "end": 158,
+          "end": 155.5,
           "speaker": "NV164",
           "text": "Nhiều nhà cũng vậy. Ngày đầu năm người ta mong bình an, không phải tin chiến trận.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 157.25,
+          "end": 160.25,
+          "speaker": "NV164",
+          "text": "Ngươi ăn đi cho ấm bụng, đường còn xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 162,
-          "end": 167,
+          "end": 164.75,
           "speaker": "Quân lính",
           "text": "Thần mong việc chóng xong để được về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 166.25,
+          "end": 169.25,
+          "speaker": "Quân lính",
+          "text": "Về kịp mùa cấy là nhà tôi mừng lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 171,
-          "end": 175,
+          "end": 173.5,
           "speaker": "NV164",
           "text": "Việc ta làm hướng đến ngày đó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 175,
+          "end": 177.25,
+          "speaker": "Quân lính",
+          "text": "Tạ ơn bệ hạ, thần ăn đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 179,
-          "end": 185,
+          "end": 182.75,
           "speaker": "Ngọc Linh",
           "text": "Đoạn thoại tưởng tượng gợi không khí Tết giữa chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 184.25,
+          "end": 189,
+          "speaker": "Quân lính",
+          "text": "Chiếc khăn này vợ tôi dệt, dặn đi đâu cũng quàng cho đỡ rét.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190,
+          "end": 193.25,
+          "speaker": "NV164",
+          "text": "Giữ lấy. Gió đầu năm lạnh lắm, đừng để ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 194.5,
+          "end": 197.75,
+          "speaker": "Quân lính",
+          "text": "Dạ. Có nó, thần thấy như nhà mình ở gần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199,
+          "end": 208.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc khăn, bọc cơm hay nồi bánh là những chi tiết đời thường giúp ta nhớ rằng phía sau mỗi cuộc hành quân là những gia đình đang chờ đợi.",
+          "label": "narration"
+        },
+        {
+          "start": 209.75,
+          "end": 218.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc phản công của quân Tây Sơn diễn ra đúng vào dịp đầu Tết Kỷ Dậu, khi người dân Bắc Hà lẽ ra đang đón năm mới.",
+          "label": "narration"
+        },
+        {
+          "start": 219.75,
+          "end": 223.5,
+          "speaker": "Quân lính",
+          "text": "Trời sáng dần rồi. Phía trước mờ quá, chẳng thấy bờ đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224.75,
+          "end": 228,
+          "speaker": "NV164",
+          "text": "Đi tiếp. Ai mệt thì báo, đừng gắng một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229.25,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía chân trời mờ sương là hướng đường tiến quân, nơi những đồn tiền tiêu như Gián Khẩu đang chờ ở chặng đầu.",
           "label": "narration"
         }
       ],
@@ -222,24 +370,94 @@
       "audio_direction": "Trống ngắn, nước",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Để kể về Gián Khẩu, phim dựa vào một tác phẩm chương hồi, một bài tổng hợp và một tư liệu của bảo tàng.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 270,
+          "end": 266.75,
           "speaker": "Ngọc Linh",
           "text": "Các bài tổng hợp lịch sử nhắc Gián Khẩu trong những vị trí tiền tiêu bị đánh bại khi Tây Sơn phản công. Hoàng Lê nhất thống chí cũng kể về chặng tiến quân đầu năm.",
           "label": "narration"
         },
         {
+          "start": 268,
+          "end": 269.75,
+          "speaker": "Quân lính",
+          "text": "Trống lệnh kìa, anh em!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 270.5,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Giữ hàng, nhìn cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 274,
-          "end": 276,
+          "end": 275.25,
           "speaker": "Quân lính",
           "text": "Tây Sơn!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 280,
-          "end": 296,
+          "end": 292.75,
           "speaker": "Ngọc Linh",
           "text": "Việc xác định lực lượng tại từng đồn và cách gọi của các nguồn cần đối chiếu kỹ hơn. Ta không lấy cảnh đông người ở một bến sông rồi đặt thành một đội hình được sử xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 296,
+          "end": 304,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, hình mặt sông và bờ bên kia chỉ để lại những đường nét mờ, đúng với mức hiểu biết mà nguồn cho phép.",
+          "label": "narration"
+        },
+        {
+          "start": 306.75,
+          "end": 309.25,
+          "speaker": "Quân lính",
+          "text": "Sương dày quá, bám sát người bên cạnh!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 312,
+          "end": 314.25,
+          "speaker": "Quân lính",
+          "text": "Đừng tách hàng, nghe trống mà đi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317,
+          "end": 328.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí là tác phẩm chương hồi, có lối kể sinh động của văn chương, nên khi dùng để dựng lại diễn biến, ta cần đặt nó cạnh các tài liệu khác.",
+          "label": "narration"
+        },
+        {
+          "start": 331,
+          "end": 337,
+          "speaker": "Ngọc Linh",
+          "text": "Điều tư liệu ghi nhận là kết quả: quân Tây Sơn giành thắng lợi ở chặng Gián Khẩu.",
+          "label": "narration"
+        },
+        {
+          "start": 339.75,
+          "end": 342.25,
+          "speaker": "Quân lính",
+          "text": "Đồn đã lấy được! Báo về phía sau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345,
+          "end": 355.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ thắng lợi chặng đầu khép lại cảnh này. Sau Gián Khẩu, quân Tây Sơn không dừng lại mà tiếp tục tiến công, hướng tới mục tiêu giải phóng Thăng Long.",
           "label": "narration"
         }
       ],
@@ -283,17 +501,73 @@
       "audio_direction": "Dây chuyển, gió",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi trống trận lắng xuống, mặt sông Gián Khẩu trên hình trở lại yên ả, nhưng cuộc tiến quân vẫn còn ở phía trước.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 391,
+          "end": 387.5,
           "speaker": "Ngọc Linh",
           "text": "Gián Khẩu thuộc chặng đầu của những thắng lợi liên tiếp trước khi quân Tây Sơn đến khu vực Ngọc Hồi và Thăng Long. Những đồn khác cũng được nhắc tên trong các tài liệu về chiến dịch.",
           "label": "narration"
         },
         {
+          "start": 392.5,
+          "end": 400.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên trên màn hình giúp hình dung chuỗi vị trí dọc đường tiến quân, và mỗi nơi được ghi chép ở mức khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 406,
-          "end": 420,
+          "end": 416.5,
           "speaker": "Ngọc Linh",
           "text": "Hà Hồi sẽ là một sự kiện đáng chú ý khác vào dịp Tết Kỷ Dậu. Tại đây, các ghi chép nói tới việc một lực lượng giữ đồn phải đầu hàng.",
+          "label": "narration"
+        },
+        {
+          "start": 420,
+          "end": 429,
+          "speaker": "Ngọc Linh",
+          "text": "Vùng đồn trại trên hình được vẽ theo lối tượng trưng: số hình người lính ta thấy không phải là quân số thật của bất kỳ bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 432,
+          "end": 435.25,
+          "speaker": "Quân lính",
+          "text": "Anh em nghỉ chân một lát, rồi còn đi tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 438,
+          "end": 441.75,
+          "speaker": "Quân lính",
+          "text": "Tết này ăn muộn cũng được, miễn còn về được nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 444.5,
+          "end": 453.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với Hà Hồi, ta cũng chỉ dừng ở điều các ghi chép nói tới, không thêm chi tiết về người chỉ huy hay quân số giữ đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 456.25,
+          "end": 466,
+          "speaker": "Ngọc Linh",
+          "text": "Chuỗi thắng lợi từ Gián Khẩu mở đường cho quân Tây Sơn tiến đến khu vực Ngọc Hồi và Thăng Long, những chặng sẽ được kể ở các phần sau.",
+          "label": "narration"
+        },
+        {
+          "start": 469,
+          "end": 475.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi màn hình tối dần, điều còn lại là một chặng mở đầu quan trọng trong mùa xuân Kỷ Dậu.",
           "label": "narration"
         }
       ],

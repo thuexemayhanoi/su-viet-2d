@@ -28,7 +28,8 @@
     "Đối chiếu S49/S55/S56 và các nghiên cứu về phạm vi chỉ huy, niên biểu giữa Tây Kết sớm và Hàm Tử; không cấp vai trận cho Quốc Toản/Toa Đô chưa đủ chứng cứ.",
     "Cần variant K13 cho người lưu vong, tách khỏi biểu tượng triều Tống; rig dân sự, tối thiểu hai giọng riêng cho vai học tiếng.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 56 câu, phủ 20% → 36%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -119,23 +120,100 @@
       "lines": [
         {
           "start": 5,
-          "end": 23,
+          "end": 19.25,
           "speaker": "Ngọc Linh",
           "text": "Trên những bến sông của đồng bằng Bắc Bộ, nước luôn mang theo câu chuyện từ nơi khác đến. Tên Hàm Tử đã đi vào lịch sử như một chặng quan trọng trong cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm.",
           "label": "narration"
         },
         {
+          "start": 21.75,
+          "end": 30.5,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi sáng trên mặt nước, ánh trời trải dài, những gợn sóng nhỏ cứ nối nhau trôi về phía xa như những trang sử được lật dần.",
+          "label": "narration"
+        },
+        {
+          "start": 32.25,
+          "end": 42.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chương phim này không dựng lại từng diễn biến của trận đánh, cũng không nêu giờ giấc, vị trí hay quân số, vì đó là những điều chưa thể khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 44,
+          "end": 53.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thay vào đó, chúng ta sẽ đi theo những gì Đại Việt sử ký toàn thư và các tài liệu tổng kết đã ghi nhận về chặng phản công này.",
+          "label": "narration"
+        },
+        {
+          "start": 55.75,
+          "end": 61.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chữ Hàm Tử cùng mốc năm một nghìn hai trăm tám mươi lăm hiện lên trên mặt nước.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 85,
+          "end": 81.5,
           "speaker": "Ngọc Linh",
           "text": "Những tập trước dừng ở giai đoạn khó khăn của Đại Việt, khi kinh thành chịu chiếm đóng và quân Trần gặp nhiều bất lợi. Nhưng đó không phải câu chuyện cuối cùng về năm ấy. Tại Hàm Tử, sử liệu bắt đầu cho chúng ta thấy một chiều hướng khác.",
           "label": "narration"
         },
         {
+          "start": 84,
+          "end": 93,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm niên biểu trên màn hình nhắc lại những tháng đầu năm, khi quân Trần phải lui và đối mặt với sức ép rất lớn từ quân Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 105,
+          "speaker": "Ngọc Linh",
+          "text": "Trong Toàn thư, các mục ghi chép của năm ấy có nhắc đến Vạn Kiếp và tấm gương Trần Bình Trọng, những tên gọi gắn với giai đoạn đầy thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 106.75,
+          "end": 115.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi cũng trong những ghi chép ấy, các tên Hàm Tử, Chương Dương và Tây Kết xuất hiện, đánh dấu lúc Đại Việt chuyển sang phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 117.5,
+          "end": 121.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hàm Tử là một mốc góp phần mở ra những chặng tiếp theo.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 142,
+          "end": 138.75,
           "speaker": "Ngọc Linh",
           "text": "Người được nhắc nhiều ở chặng này là Trần Nhật Duật. Câu chuyện về ông còn gợi một điều đặc biệt: giữa những cộng đồng có tiếng nói khác nhau, hiểu nhau đôi khi là một tài năng vô cùng quý giá.",
+          "label": "narration"
+        },
+        {
+          "start": 142,
+          "end": 153.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tài liệu của Bảo tàng Lịch sử Quốc gia, ông là một thành viên hoàng tộc được nhớ đến với năng lực ngôn ngữ, bên cạnh vai trò trong các sự kiện thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 156.25,
+          "end": 162.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chương này vì thế không chỉ nói về một bến sông, mà còn nói về việc lắng nghe người khác.",
+          "label": "narration"
+        },
+        {
+          "start": 165.5,
+          "end": 176.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi trở lại với sử liệu, hãy cùng nhìn vào một mảnh giấy nhỏ, nơi hai người xa lạ đang cố tìm một từ chung để gọi tên đồ vật quanh mình.",
           "label": "narration"
         }
       ]
@@ -193,37 +271,135 @@
       "lines": [
         {
           "start": 185,
-          "end": 203,
+          "end": 199.25,
           "speaker": "Ngọc Linh",
           "text": "Trong một cảnh tưởng tượng, hai người vô danh gặp nhau bên mẩu giấy. Người thứ nhất muốn hỏi cách gọi chiếc bát, người kia tưởng anh đang hỏi về nước. Họ nói khác nhau; vài lần đầu, cả hai đều chưa hiểu ý.",
           "label": "narration"
         },
         {
+          "start": 202.25,
+          "end": 208.5,
+          "speaker": "Quân lính",
+          "text": "Anh hỏi nước à? Nước đây, nước sông, nước uống. Anh nói gần đúng rồi, chỉ hơi nặng giọng thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 211,
+          "end": 217.75,
+          "speaker": "Quân lính",
+          "text": "Lắc đầu à? Thế anh muốn hỏi gì? Anh chỉ lại cho tôi xem nào, tôi đoán mãi vẫn không ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 221,
-          "end": 231,
+          "end": 228.5,
           "speaker": "Quân lính",
           "text": "Không, ý tôi là cái bát này. Còn nước thì tôi đã nghe mấy người nói, hình như tôi đọc vẫn chưa đúng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 231.25,
+          "end": 237.25,
+          "speaker": "Quân lính",
+          "text": "À, cái bát. Bát. Ở nhà tôi, mẹ vẫn dùng cái bát này đựng canh rau cho cả nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 239.5,
+          "end": 245,
+          "speaker": "Quân lính",
+          "text": "Bát... nước... Hai từ nghe na ná nhau quá. Tôi sợ lại nói lẫn, anh đừng trách.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 247,
+          "end": 253.75,
+          "speaker": "Quân lính",
+          "text": "Không trách đâu. Lúc mới tập nói, tôi cũng gọi nhầm đủ thứ, bị cả xóm trêu suốt một mùa gặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 257,
-          "end": 267,
+          "end": 264.75,
           "speaker": "Quân lính",
           "text": "Để tôi vẽ nhé. Đây là nước, đây là cái bát. Anh chỉ cái nào muốn hỏi, tôi nói lại từ ấy cho anh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 267.5,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Cái này, hình gợn sóng đây. Anh nói lại từ ấy cho tôi nghe đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 274.5,
+          "end": 281,
+          "speaker": "Quân lính",
+          "text": "Nước. Còn lúc nãy anh chỉ vào bát mà miệng lại nói nước, nên tôi mới tưởng anh hỏi nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 283.25,
+          "end": 289.75,
+          "speaker": "Quân lính",
+          "text": "Ha ha, thế là hai chúng ta cứ đoán vòng quanh nhau như hai con cò đứng hai bờ ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 293,
-          "end": 303,
+          "end": 300.5,
           "speaker": "Quân lính",
           "text": "Ra vậy. Tôi cứ tưởng anh nói tên cái bát. Lần sau tôi sẽ thử nói chậm hơn, khỏi khiến anh phải đoán.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 302.5,
+          "end": 308.5,
+          "speaker": "Quân lính",
+          "text": "Không sao. Giờ anh cầm bút, tự vẽ cái bát đi. Vẽ xong, anh đọc to tên nó lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 310,
+          "end": 315.75,
+          "speaker": "Quân lính",
+          "text": "Tay tôi quen cầm mái chèo hơn cầm bút. Cái bát này méo quá, trông như cái nồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317.25,
+          "end": 322.5,
+          "speaker": "Quân lính",
+          "text": "Méo cũng được, miễn hai ta cùng nhìn ra nó là cái bát. Nào, đọc đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 324,
+          "end": 326.25,
+          "speaker": "Quân lính",
+          "text": "Bát. Bát. Lần này đúng chưa anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 329,
-          "end": 342,
+          "end": 339.5,
           "speaker": "Ngọc Linh",
           "text": "Họ nhìn nhau cười. Hai vai không đại diện cho người Tống hay người Đại Việt cụ thể trong lịch sử, chỉ mở ra chủ đề của chương này: sự thông hiểu.",
+          "label": "narration"
+        },
+        {
+          "start": 341.5,
+          "end": 347.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên mảnh giấy giờ chỉ còn hai hình dễ hiểu: vài nét sóng và một chiếc bát hơi méo.",
+          "label": "narration"
+        },
+        {
+          "start": 349,
+          "end": 357.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng là điểm khởi đầu nhỏ, để rồi phim quay lại với một con người có thật, được tư liệu ghi nhận về năng lực ngôn ngữ.",
           "label": "narration"
         }
       ]
@@ -281,23 +457,93 @@
       "lines": [
         {
           "start": 365,
-          "end": 382,
+          "end": 378.75,
           "speaker": "Ngọc Linh",
           "text": "Trần Nhật Duật thuộc hoàng tộc nhà Trần, thường được gọi là Chiêu Văn Vương. Ông được biết đến không chỉ qua những sự kiện quân sự mà còn qua hiểu biết về ngôn ngữ và phong tục của nhiều cộng đồng.",
           "label": "narration"
         },
         {
+          "start": 381,
+          "end": 390.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên trang giấy, danh hiệu Chiêu Văn Vương hiện lên trước, rồi đến chân dung minh họa cùng niên đại theo hồ sơ của Bảo tàng Lịch sử Quốc gia.",
+          "label": "narration"
+        },
+        {
+          "start": 392.5,
+          "end": 401,
+          "speaker": "Ngọc Linh",
+          "text": "Tiểu sử ấy giới thiệu ông như một người thuộc hoàng tộc, có vai trò trong đời sống chính trị và quân sự của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 402.75,
+          "end": 411.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều khiến tên ông được nhắc riêng là năng lực ngôn ngữ, một nét được tiểu sử nhấn mạnh bên cạnh các việc quân, việc nước.",
+          "label": "narration"
+        },
+        {
+          "start": 413,
+          "end": 421.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các thẻ thông tin tiếp theo đặt ông trong gia đình nhà Trần, gắn với việc học tập và giao tiếp mà nguồn tư liệu nhắc đến.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 447,
+          "end": 443.25,
           "speaker": "Ngọc Linh",
           "text": "Một năng lực như vậy có giá trị trong một thời đại mà việc đi lại và giao tiếp giữa những người từ vùng đất khác nhau không đơn giản. Qua các ghi chép về Nhật Duật, người đọc có thể thấy ngôn ngữ gắn với sự am hiểu con người và công việc chính trị.",
           "label": "narration"
         },
         {
+          "start": 447,
+          "end": 458,
+          "speaker": "Ngọc Linh",
+          "text": "Hình đồ họa trên màn hình chỉ gợi nhiều tiếng nói đan vào nhau, chứ không liệt kê cụ thể những thứ tiếng ông biết, vì phim chỉ dùng điều đã được ghi chép.",
+          "label": "narration"
+        },
+        {
+          "start": 461.5,
+          "end": 470.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hiểu tiếng nói của người khác nghĩa là có thể nghe được nỗi lo, thói quen và cách sống của họ, rồi từ đó tìm cách cùng làm việc.",
+          "label": "narration"
+        },
+        {
+          "start": 474.25,
+          "end": 480.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó cũng là lý do câu chuyện ông thu nhận người Tống ở Hàm Tử đáng được chú ý.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 507,
+          "end": 502.75,
           "speaker": "Ngọc Linh",
           "text": "Không cần tưởng tượng ông nói trôi chảy mọi ngôn ngữ bằng một giọng phát âm hiện đại. Cũng không cần đặt vào miệng ông những câu nói không có văn bản. Những điều đã được ghi chép đủ để giới thiệu một nhân vật có vai trò đặc biệt trong lịch sử nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 506,
+          "end": 518.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Trần Nhật Duật được giữ đúng như sử ghi: một vương hầu nhà Trần, một người hiểu nhiều tiếng nói, và một người có mặt trong chặng phản công năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 521,
+          "end": 529.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những dòng chữ ấy, hình ảnh chuyển dần về một bến nước, nơi câu chuyện của ông gặp câu chuyện của những người từ phương xa.",
+          "label": "narration"
+        },
+        {
+          "start": 532.25,
+          "end": 536.5,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu họ là ai, cần lùi lại vài năm trước Hàm Tử.",
           "label": "narration"
         }
       ]
@@ -355,23 +601,93 @@
       "lines": [
         {
           "start": 545,
-          "end": 565,
+          "end": 561.25,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn hai trăm bảy mươi chín, nhà Tống chấm dứt. Nhưng sự kết thúc của một triều đại không làm tất cả những người từng sống dưới triều đại ấy biến mất. Các ghi chép về Đại Việt thời Trần còn nhắc đến những người Tống lưu vong.",
           "label": "narration"
         },
         {
+          "start": 564.25,
+          "end": 573.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lưu vong nghĩa là phải rời bỏ quê nhà, sống ở một nơi không phải quê hương mình, thường vì biến động mà bản thân không thể cưỡng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 576,
+          "end": 585,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn mà phim sử dụng không cho biết từng người Tống đã đến Đại Việt bằng con đường nào, vào lúc nào hay đông đến mức nào.",
+          "label": "narration"
+        },
+        {
+          "start": 587.5,
+          "end": 595.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, chiếc nhãn trên màn hình chỉ nói điều chắc chắn: có những người Tống lưu vong sống tại Đại Việt thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 597.75,
+          "end": 601.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trong số họ, có một cái tên được sử chép riêng.",
+          "label": "narration"
+        },
+        {
           "start": 605,
-          "end": 625,
+          "end": 621.5,
           "speaker": "Ngọc Linh",
           "text": "Trong câu chuyện Hàm Tử, Toàn thư ghi rằng Trần Nhật Duật thu nhận người Tống, trong đó có Triệu Trung. Họ là một phần của lực lượng dưới quyền ông. Điều ấy không có nghĩa một triều đình Tống còn tồn tại đã gửi quân chính thức tới Đại Việt.",
           "label": "narration"
         },
         {
+          "start": 625.5,
+          "end": 635.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bức chân dung Triệu Trung trên màn hình được đặt riêng, bởi ông được nhắc đến như một con người cụ thể, không phải đại diện cho cả một triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 638.75,
+          "end": 645.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô chữ tiếp theo đặt cạnh nhau một cái tên triều đại và hình ảnh những con người bình thường.",
+          "label": "narration"
+        },
+        {
+          "start": 649,
+          "end": 660.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép nhiều về đời riêng của họ, nhưng việc tên Triệu Trung còn lưu lại cho thấy sự góp mặt ấy đã được ghi nhận trong sử Đại Việt khi kể về Hàm Tử.",
+          "label": "narration"
+        },
+        {
           "start": 665,
-          "end": 686,
+          "end": 682.25,
           "speaker": "Ngọc Linh",
           "text": "Khi nhớ đến những tên gọi trên, chúng ta nên phân biệt một chính thể đã kết thúc với những con người có cuộc đời tiếp tục. Hàm Tử cho thấy các sự kiện ở Đại Việt cũng có thể liên hệ với những biến động lớn hơn của thế giới đương thời.",
+          "label": "narration"
+        },
+        {
+          "start": 685.25,
+          "end": 693.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những biến động đã đưa một số người rời quê cũ, mang theo tiếng nói và nếp sống của mình đến một vùng đất mới.",
+          "label": "narration"
+        },
+        {
+          "start": 696,
+          "end": 705,
+          "speaker": "Ngọc Linh",
+          "text": "Sống giữa một cộng đồng khác, điều đầu tiên họ cần có lẽ là những từ ngữ giản dị nhất để hỏi han, nhờ cậy và làm quen.",
+          "label": "narration"
+        },
+        {
+          "start": 707.5,
+          "end": 716.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không ghi lại những buổi học như thế, nên phim quay về với hai nhân vật tưởng tượng bên chiếc bàn thấp và mảnh giấy vẽ hình.",
           "label": "narration"
         }
       ]
@@ -429,35 +745,112 @@
       "lines": [
         {
           "start": 725,
-          "end": 738,
+          "end": 735,
           "speaker": "Ngọc Linh",
           "text": "Người thứ nhất đã học được hai từ. Anh mang chiếc bát tới, nói thử để người bạn nghe. Lần này anh nhầm một âm, nhưng người kia vẫn hiểu được.",
           "label": "narration"
         },
         {
+          "start": 736.25,
+          "end": 741.75,
+          "speaker": "Quân lính",
+          "text": "Bát... nước. Bát nước. Anh uống đi, nước tôi vừa múc ở bến lên, còn mát lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 742.5,
+          "end": 748.5,
+          "speaker": "Quân lính",
+          "text": "Cảm ơn anh. Chữ bát anh nói hơi giống bác, nhưng tôi vẫn hiểu anh mời tôi uống nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 749.25,
+          "end": 754,
+          "speaker": "Quân lính",
+          "text": "Bác là gì? Lại một chữ mới nữa à? Đầu tôi sắp chật mất rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 754.75,
+          "end": 759,
+          "speaker": "Quân lính",
+          "text": "Chuyện ấy để sau. Giờ anh nói lại chữ bát thật chậm xem.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 761,
-          "end": 769,
+          "end": 767.5,
           "speaker": "Quân lính",
           "text": "Anh nghe được chưa? Hôm trước tôi nói nhanh quá. Bây giờ tôi biết phải dừng ở chỗ nào rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 769.25,
+          "end": 774.75,
+          "speaker": "Quân lính",
+          "text": "Nghe được rồi. Chậm thế là vừa, như người ta chống sào qua chỗ nước nông ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 775.75,
+          "end": 781.25,
+          "speaker": "Quân lính",
+          "text": "Ở quê tôi, mẹ tôi cũng hay bảo ăn chậm nói chậm thì ít khi lỡ lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 782.5,
+          "end": 789.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ anh nói phải. Để tôi vẽ thêm một hình nữa, xem anh gọi nó là gì trong tiếng nhà anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 790.25,
+          "end": 794.5,
+          "speaker": "Quân lính",
+          "text": "Được. Nhưng anh phải nhắc lại chữ bát cho tôi một lần nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 797,
-          "end": 807,
+          "end": 804.75,
           "speaker": "Quân lính",
           "text": "Tôi hiểu. Anh nói lại một lần nữa là được. Đến lượt tôi hỏi từ anh biết nhé, đừng cười nếu tôi nói sai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 807.5,
+          "end": 813.25,
+          "speaker": "Quân lính",
+          "text": "Tôi không cười đâu. Lúc đầu anh cũng có cười tôi đâu, chỉ cười cái bát méo thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 815.5,
+          "end": 822.25,
+          "speaker": "Quân lính",
+          "text": "Thế thì được. Đây là tôi, còn đây là cái bát. Trong tiếng nhà anh, hai thứ này gọi thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 824.5,
+          "end": 829.75,
+          "speaker": "Quân lính",
+          "text": "Tôi hỏi thế có rõ không, hay lại rối như lúc nãy? Anh cứ bảo thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 833,
-          "end": 838,
+          "end": 836.25,
           "speaker": "Quân lính",
           "text": "Cứ hỏi. Nếu chưa hiểu, tôi sẽ nói cách khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 869,
-          "end": 888,
+          "end": 884,
           "speaker": "Ngọc Linh",
           "text": "Ở cảnh này, sự thay đổi nhỏ nằm ở nét mặt của người nghe và khoảng ngừng trước câu trả lời. Không có người thật nào được tái hiện, chỉ có một cách cho người xem thấy việc giao tiếp cần cả nói lẫn lắng nghe.",
           "label": "narration"

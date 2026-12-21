@@ -16,11 +16,12 @@
   "context": "Núi Mã Yên là địa danh gắn với kết quả trận Chi Lăng năm 1427; T70 là đoạn đào sâu, tưởng niệm và nối sang Cần Trạm, không phải trận độc lập.",
   "outcome": "Liên hệ Liễu Thăng tử trận tại Mã Yên với thắng lợi Chi Lăng; Lương Minh còn xuất hiện ở chặng sau tại Cần Trạm.",
   "historical_limits": "Bible gán Lương Minh vào Mã Yên; Toàn thư chú giải 1525 xác định trận kế tiếp ở Cần Trạm. Không dựng Lương Minh chết cùng Liễu Thăng. Liễu Thăng thạch là truyền tích, không sự thật vật lý.",
-  "pronunciation": "Mã Yên; núi Yên Ngựa; Liễu Thăng; Lương Minh; Cần Trạm.",
+  "pronunciation": "Mã Yên; núi Yên Ngựa; Liễu Thăng; Lương Minh; Cần Trạm.; Mộc Thạnh; Liễu Thăng thạch; Lê Hoa",
   "status": "REVISION_REQUIRED",
   "issues": [
     "Trùng sự kiện T69; gộp Lương Minh sai chặng; giữ ID và phút nhưng đổi chức năng văn học, chặn tích hợp.",
-    "Sửa 20/12/2026: cảnh tradition T70-S02 thêm nhãn \"truyền thuyết\" trong lời MC (@135, @164) theo quy định CLAUDE.md; đối chiếu S64 (Toàn thư chương 26): chính văn chép chém Lương Minh khi tiếp viện ải núi Mã Yên, chú thích 1525 ghi trận ấy ở Cần Trạm — giữ cách kể hiện tại. Còn chặn: preset và chức năng trận trong Bible trùng T69, cần chủ dự án quyết."
+    "Sửa 20/12/2026: cảnh tradition T70-S02 thêm nhãn \"truyền thuyết\" trong lời MC (@135, @164) theo quy định CLAUDE.md; đối chiếu S64 (Toàn thư chương 26): chính văn chép chém Lương Minh khi tiếp viện ải núi Mã Yên, chú thích 1525 ghi trận ấy ở Cần Trạm — giữ cách kể hiện tại. Còn chặn: preset và chức năng trận trong Bible trùng T69, cần chủ dự án quyết.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 35 câu, phủ 18% → 59%. Lấp đủ mười lăm khe. Cảnh S01 và S04 chỉ dùng lời dẫn bám context, outcome, historical_limits và quy ước hình. Riêng S04 giữ đúng thứ tự Chi Lăng rồi Cần Trạm, không đặt Lương Minh chết cùng Liễu Thăng. Cảnh S02 có nhãn tradition nên mọi câu dẫn đều chứa chữ truyền thuyết hoặc tương truyền, và không coi việc hóa đá là sự thật. Cảnh S03 là thoại đời thường giữa Lê Sát, Lưu Nhân Chú và quân lính về tên núi, nỗi nhớ nhà, cơm áo, kèm lời dẫn nối sang chặng sau. Không thêm con số, nhân vật hay địa danh mới; năm viết bằng chữ."
   ],
   "qa": {
     "history": {
@@ -95,17 +96,73 @@
       "audio_direction": "Gió núi, chim",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa vùng núi đá Chi Lăng, có một ngọn núi nhìn từ xa trông như chiếc yên đặt trên lưng ngựa.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 33,
+          "end": 29.25,
           "speaker": "Ngọc Linh",
           "text": "Mã Yên thường được gọi là núi Yên Ngựa, tên gắn với hình dạng của một ngọn núi trong vùng Chi Lăng. Toàn thư liên hệ nơi đây với cái chết của Liễu Thăng trong trận năm một nghìn bốn trăm hai mươi bảy.",
           "label": "narration"
         },
         {
+          "start": 33.5,
+          "end": 43.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Mã Yên hiện lên trong vùng Chi Lăng, như một địa điểm thuộc chính chiến dịch ấy, nơi sử chép Liễu Thăng, tổng binh viện binh nhà Minh, tử trận.",
+          "label": "narration"
+        },
+        {
           "start": 48,
-          "end": 63,
+          "end": 59,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta vừa kể thắng lợi Chi Lăng. Phần này không kể thêm một thắng lợi độc lập, mà giải thích một địa danh thường xuất hiện trong ký ức về chính trận ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 61,
+          "end": 67,
+          "speaker": "Ngọc Linh",
+          "text": "Bạn sẽ thấy ở đây không có sơ đồ trận, không có mũi tên đánh dấu từng cánh quân.",
+          "label": "narration"
+        },
+        {
+          "start": 68.5,
+          "end": 78.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lý do là tư liệu được dùng cho phần này cho biết địa danh và kết quả, nhưng không đủ để vẽ lại từng bước đi của hai bên tại chân núi.",
+          "label": "narration"
+        },
+        {
+          "start": 80.25,
+          "end": 90.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim chọn đứng lùi lại, để người xem nhìn ngọn núi như nó vẫn đứng đó, thay vì dựng một trận đánh mà sử chưa ghi rõ chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 91.5,
+          "end": 101.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cỏ và đá trên hình chỉ là hình ảnh tượng trưng cho vùng núi, không phải dấu vết còn sót lại của trận năm một nghìn bốn trăm hai mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 103,
+          "end": 110,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ký ức về Chi Lăng, Mã Yên là nơi người ta nhắc đến khi nói về số phận của Liễu Thăng.",
+          "label": "narration"
+        },
+        {
+          "start": 111.5,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Quanh ngọn núi ấy, về sau còn có cả truyền thuyết và những cách tưởng niệm riêng.",
           "label": "narration"
         }
       ],
@@ -149,17 +206,66 @@
       "audio_direction": "Gió, một âm tre",
       "lines": [
         {
+          "start": 124.25,
+          "end": 131.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tảng đá trên hình chỉ mang tính tượng trưng, giống cách một truyền thuyết dùng hình ảnh để giữ lại ký ức.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 149,
+          "end": 148,
           "speaker": "Ngọc Linh",
           "text": "Ở vùng Chi Lăng có một truyền thuyết, người dân quen gọi là truyền tích, kể về tảng đá gắn với Liễu Thăng. Một bài nghiên cứu văn hóa tín ngưỡng nhắc đến cách người dân kể câu chuyện ấy.",
           "label": "narration"
         },
         {
+          "start": 152.25,
+          "end": 159.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Liễu Thăng thạch nghĩa là đá Liễu Thăng; tương truyền viên tướng ấy đã hóa thành đá nơi núi rừng Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 164,
-          "end": 186,
+          "end": 181.5,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết ấy giúp hiểu một sự kiện được ghi nhớ qua các thế hệ như thế nào. Ta không coi việc hóa đá là sự thật lịch sử. Và ta không cần kể lại hình ảnh bạo lực để người xem hiểu ý nghĩa thất bại của lực lượng viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 184.75,
+          "end": 192.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì đây là truyền thuyết, phim không dựng cảnh một con người biến thành đá trong những phân đoạn kể chuyện lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 195,
+          "end": 204,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết sống ở một tầng khác: nó cho thấy người đời sau nhìn lại kết cục ở Mã Yên bằng con mắt của chính vùng đất này.",
+          "label": "narration"
+        },
+        {
+          "start": 206.75,
+          "end": 216.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài nghiên cứu về khu di tích Chi Lăng đặt truyền thuyết này cạnh những sinh hoạt tín ngưỡng tưởng niệm, nơi ký ức về chiến dịch được giữ gìn.",
+          "label": "narration"
+        },
+        {
+          "start": 219.25,
+          "end": 227.25,
+          "speaker": "Ngọc Linh",
+          "text": "Núi và tán cây trên hình vì thế không minh họa truyền thuyết, mà gợi khung cảnh nơi câu chuyện được người dân truyền miệng.",
+          "label": "narration"
+        },
+        {
+          "start": 230,
+          "end": 235.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ ta rời truyền thuyết, trở lại với những người lính Lam Sơn trong một đoạn tái hiện.",
           "label": "narration"
         }
       ],
@@ -203,38 +309,129 @@
       "audio_direction": "Âm gió, nhạc nhẹ",
       "lines": [
         {
+          "start": 242.75,
+          "end": 247,
+          "speaker": "NV149",
+          "text": "Gió trên núi lặng rồi. Anh em nghỉ chân, uống ngụm nước đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 248.5,
+          "end": 252.5,
+          "speaker": "Quân lính",
+          "text": "Bẩm tướng quân, núi kia trông lạ quá, như cái yên ngựa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 261,
+          "end": 259,
           "speaker": "Quân lính",
           "text": "Sau này người ta sẽ nhớ cái núi ấy bằng tên gì?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 260.5,
+          "end": 263.5,
+          "speaker": "NV140",
+          "text": "Núi thì vẫn là núi, tên do người đặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 265,
-          "end": 274,
+          "end": 271.5,
           "speaker": "NV149",
           "text": "Người ở đây có cách gọi của họ từ lâu. Chuyện ngày hôm nay rồi cũng sẽ được kể lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 273,
+          "end": 276.25,
+          "speaker": "Quân lính",
+          "text": "Tôi thì chỉ nhớ mấy đêm ngủ trên đá lạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 278,
-          "end": 288,
+          "end": 285,
           "speaker": "NV140",
           "text": "Điều đáng nhớ là vì sao chúng ta phải chiến đấu, chứ không phải chỉ nhớ chuyện người khác đã chết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 287,
+          "end": 290,
+          "speaker": "NV149",
+          "text": "Còn anh, xong việc rồi muốn về làm gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 292,
-          "end": 299,
+          "end": 297,
           "speaker": "Quân lính",
           "text": "Tôi muốn con mình được đi qua vùng núi mà không phải sợ chiến tranh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 298.5,
+          "end": 301.25,
+          "speaker": "NV140",
+          "text": "Ừ, để con cháu qua đèo yên ổn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 303,
-          "end": 307,
+          "end": 305.5,
           "speaker": "Ngọc Linh",
           "text": "Đoạn thoại là hư cấu nghệ thuật.",
+          "label": "narration"
+        },
+        {
+          "start": 308,
+          "end": 315.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên hình đang nghỉ trong gió, nhưng con đường của lực lượng viện binh nhà Minh chưa dừng ở Mã Yên.",
+          "label": "narration"
+        },
+        {
+          "start": 317.5,
+          "end": 321.25,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, chủ tướng giặc mất rồi, mình sắp được về chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 323.25,
+          "end": 327.5,
+          "speaker": "NV149",
+          "text": "Chưa đâu. Giặc vẫn còn người cầm quân, đường phía trước còn dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329.5,
+          "end": 333.5,
+          "speaker": "NV140",
+          "text": "Ăn nắm cơm, sửa lại dép cỏ, giữ sức cho chặng tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.5,
+          "end": 339,
+          "speaker": "Quân lính",
+          "text": "Dạ. Mẹ tôi dặn đi đâu cũng phải ăn cho no.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 343.75,
+          "speaker": "NV149",
+          "text": "Nhìn núi lần nữa đi, rồi lên đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.75,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Những gương mặt bình tĩnh trên hình là cách phim gợi một khoảnh khắc nghỉ ngơi ngắn ngủi giữa chiến dịch Chi Lăng, trước khi cuộc đối đầu chuyển sang chặng mới.",
           "label": "narration"
         }
       ],
@@ -278,17 +475,66 @@
       "audio_direction": "Dây trầm chuyển",
       "lines": [
         {
+          "start": 364.25,
+          "end": 371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi ngọn Mã Yên lùi dần về phía sau, câu chuyện của chiến dịch không khép lại cùng ngọn núi ấy.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 395,
+          "end": 391,
           "speaker": "Ngọc Linh",
           "text": "Sau cái chết của Liễu Thăng tại Mã Yên, lực lượng viện binh còn tiếp tục đối đầu với Lam Sơn. Lương Minh được sử nhắc trong trận sau, mà chú giải đặt vào vùng Cần Trạm. Ta không đặt ông vào cùng kết cục tại núi Mã Yên.",
           "label": "narration"
         },
         {
+          "start": 395.5,
+          "end": 405.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ tên Chi Lăng và Cần Trạm nhắc rằng đây là hai chặng nối tiếp nhau, và ta cần giữ đúng thứ tự mà sử cùng chú giải ghi lại.",
+          "label": "narration"
+        },
+        {
           "start": 410,
-          "end": 423,
+          "end": 420,
           "speaker": "Ngọc Linh",
           "text": "Trước khi trở lại cuộc đối đầu với lực lượng viện binh phía đông, cần nhìn sang mặt trận Lê Hoa, liên quan đến lực lượng do Mộc Thạnh chỉ huy.",
+          "label": "narration"
+        },
+        {
+          "start": 423.25,
+          "end": 432,
+          "speaker": "Ngọc Linh",
+          "text": "Đội hình quân Minh trên hình chỉ hiện mờ ở nền xa, như một lời nhắc rằng lực lượng viện binh vẫn còn đó sau Mã Yên.",
+          "label": "narration"
+        },
+        {
+          "start": 434.5,
+          "end": 444.5,
+          "speaker": "Ngọc Linh",
+          "text": "Màu áo, lá cờ và số hình người trong khung chỉ là quy ước vẽ của phim, không dùng để đếm quân, cũng không phải phục dựng chính xác tại chỗ.",
+          "label": "narration"
+        },
+        {
+          "start": 447.25,
+          "end": 455.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng Cần Trạm sẽ được kể ở phần riêng, khi ta có thể bám sát những gì sử và chú giải ghi về Lương Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 457.75,
+          "end": 464.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn lúc này, khung cảnh hòa dần sang một địa danh khác ở hướng khác của cuộc chiến: Lê Hoa.",
+          "label": "narration"
+        },
+        {
+          "start": 467,
+          "end": 476,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đó, câu chuyện xoay quanh lực lượng do Mộc Thạnh chỉ huy, một mặt trận cần đặt cạnh Chi Lăng để thấy rõ hơn bức tranh chung.",
           "label": "narration"
         }
       ],

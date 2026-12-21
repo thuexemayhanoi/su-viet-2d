@@ -14,10 +14,11 @@
   "context": "Trong chiến dịch 1075–1076, lực lượng nhà Tống do Trương Thủ Tiết chỉ huy được cử tới ứng cứu Ung Châu. Nhiều nguồn Việt ghi thất bại tại Côn Lôn quan.",
   "outcome": "Trương Thủ Tiết tử trận, lực lượng ứng cứu không thay đổi được tình thế Ung Châu. Kết quả tại Ung Châu thuộc T28.",
   "historical_limits": "Không tái dựng vị trí, thời điểm, đường đi, trình tự phục kích hay cách tử trận. Cần phân biệt tên địa danh Côn Lôn quan ở khu vực Ung Châu với Côn Lôn thường gặp trong những ngữ cảnh khác. Hình núi chỉ là mỹ thuật ước lệ.",
-  "pronunciation": "Côn Lôn quan; Trương Thủ Tiết; Lý Thường Kiệt; Ung Châu; năm một nghìn không trăm bảy mươi sáu.",
+  "pronunciation": "Côn Lôn quan; Trương Thủ Tiết; Lý Thường Kiệt; Ung Châu; năm một nghìn không trăm bảy mươi sáu.; Tô Giám",
   "issues": [
     "Nguồn phía Tống và khảo cứu địa hình chưa được đối chiếu.",
-    "Chưa có adapter để tách kết quả chiến dịch và trận."
+    "Chưa có adapter để tách kết quả chiến dịch và trận.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 42 câu, phủ 23% → 64%. Lấp đủ mười ba khe. Cảnh lịch sử dùng lời dẫn bám hình, chỉ nêu ý có trong context, outcome, lời dẫn sẵn có và giới hạn nguồn; không thêm số liệu, địa danh hay trình tự trận. Cảnh dựng kịch dùng thoại đời thường về quê nhà, ruộng, bữa cơm, kèm lời dẫn mô tả hình và khoảng lặng. Không dựng cảnh tử trận; có phân biệt địa danh Côn Lôn quan ở vùng Ung Châu."
   ],
   "qa": {
     "history": {
@@ -92,9 +93,44 @@
       "lines": [
         {
           "start": 5,
-          "end": 40,
+          "end": 33.5,
           "speaker": "Ngọc Linh",
           "text": "Khi cuộc chiến tiếp diễn tại vùng Ung Châu, triều Tống điều thêm lực lượng để ứng cứu. Một trong những địa danh được sử Việt nhắc đến là Côn Lôn quan. Tên gọi này nằm trong câu chuyện về Ung Châu ở thời nhà Lý. Cần phân biệt nó với những địa danh trùng tên ở các thời kỳ khác. Phần phim này kể biến cố liên quan tới viện quân nhà Tống và ý nghĩa của kết quả ấy đối với tình hình tại Ung Châu.",
+          "label": "narration"
+        },
+        {
+          "start": 35.75,
+          "end": 44.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là một khung núi tượng trưng cho Côn Lôn quan, cùng dòng chữ năm một nghìn không trăm bảy mươi sáu hiện lên giữa sương.",
+          "label": "narration"
+        },
+        {
+          "start": 46.25,
+          "end": 54.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dáng núi ấy chỉ là hình vẽ ước lệ, không phải bản đồ hay ảnh chụp của một nơi đã được xác định chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 56,
+          "end": 67,
+          "speaker": "Ngọc Linh",
+          "text": "Chuyện xảy ra trong chiến dịch kéo dài từ năm một nghìn không trăm bảy mươi lăm sang năm một nghìn không trăm bảy mươi sáu, khi nhà Lý và nhà Tống căng thẳng.",
+          "label": "narration"
+        },
+        {
+          "start": 68.75,
+          "end": 76.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tên Ung Châu được đặt riêng, để người xem nhớ rằng mọi điều kể ở đây đều xoay quanh việc ứng cứu thành ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 78.5,
+          "end": 86.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đường chân trời không có mũi tên hay sơ đồ quân sự, vì nguồn còn lại không cho phép vẽ lại đường đi của các bên.",
           "label": "narration"
         }
       ]
@@ -117,9 +153,51 @@
       "lines": [
         {
           "start": 95,
-          "end": 128,
+          "end": 121.5,
           "speaker": "Ngọc Linh",
           "text": "Theo Việt Nam sử lược và những bài tổng hợp về cuộc kháng chiến thời Lý, lực lượng ứng cứu có Trương Thủ Tiết chỉ huy. Kết quả tại Côn Lôn quan làm việc ứng cứu Ung Châu thất bại. Tuy nhiên, ghi chép tóm tắt không đủ để khẳng định mọi diễn biến xảy ra ở một địa điểm cụ thể theo sơ đồ chính xác. Tên nhân vật và kết quả cần được phân biệt với hình ảnh phục dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 123.5,
+          "end": 131.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Trương Thủ Tiết hiện cạnh cờ nhà Tống, được đặt ở một lớp hình riêng để không lẫn với phần phong cảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 133.25,
+          "end": 142.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn chỉ cho biết ông là người chỉ huy lực lượng được cử tới ứng cứu Ung Châu; dung mạo và tính cách của ông, nguồn không nói tới.",
+          "label": "narration"
+        },
+        {
+          "start": 143.75,
+          "end": 151.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía bên kia là tên Lý Thường Kiệt đặt cạnh cờ Đại Việt, gợi nhắc vị chủ tướng nhà Lý trong chiến dịch này.",
+          "label": "narration"
+        },
+        {
+          "start": 153,
+          "end": 162.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên đứng cạnh nhau giúp người xem nhận ra các bên, chứ không có nghĩa nguồn ghi lại cuộc gặp mặt hay đối đáp nào giữa họ.",
+          "label": "narration"
+        },
+        {
+          "start": 163.75,
+          "end": 169.5,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ và màu áo chỉ là quy ước mỹ thuật, không phải hiện vật được khảo cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 170.75,
+          "end": 177,
+          "speaker": "Ngọc Linh",
+          "text": "Máy lùi ra núi xa, chỉ còn lại một kết quả đã được ghi: cuộc ứng cứu không thành.",
           "label": "narration"
         }
       ]
@@ -142,31 +220,101 @@
       "lines": [
         {
           "start": 185,
-          "end": 193,
+          "end": 191,
           "speaker": "Quân lính",
           "text": "Thưa ngài, khi còn ở quê thần chưa từng nghĩ có lúc phải xa nhà lâu đến thế.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 192.75,
+          "end": 196.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ thần chắc giờ này đang ra đầu ngõ ngóng tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 198,
-          "end": 203,
+          "end": 201.25,
           "speaker": "NV071",
           "text": "Người ở nhà cũng đang chờ đợi từng tin tức.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 202.75,
+          "end": 206.5,
+          "speaker": "NV071",
+          "text": "Tin đi qua nhiều miệng, đến làng thường đã khác đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 208,
-          "end": 215,
+          "end": 213,
           "speaker": "Quân lính",
           "text": "Thần chỉ mong người thân đừng nghe tin không đúng mà thêm phần lo lắng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 214,
+          "end": 215.75,
+          "speaker": "NV071",
+          "text": "Uống bát nước này đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 216,
+          "end": 218.75,
+          "speaker": "Quân lính",
+          "text": "Đa tạ ngài, mong sao sớm được về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 220,
-          "end": 227,
+          "end": 224.75,
           "speaker": "NV071",
           "text": "Ta mong cuộc chiến không kéo dài hơn mức mà tình thế bắt buộc.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 226.25,
+          "end": 230.75,
+          "speaker": "Quân lính",
+          "text": "Vai này mang gùi lúa quen rồi, giờ mang giáo vẫn thấy nặng hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232,
+          "end": 236.25,
+          "speaker": "NV071",
+          "text": "Nghỉ một lát đi. Đường còn dài, giữ sức mà về với nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 237.25,
+          "end": 241.5,
+          "speaker": "Quân lính",
+          "text": "Thần nhớ mùa này ngoài đồng đang cấy, không biết ai làm thay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 242.75,
+          "end": 248.25,
+          "speaker": "Ngọc Linh",
+          "text": "Máy giữ lại khoảng lặng sau bát nước, khi tiếng gió vùng núi thay cho lời nói.",
+          "label": "narration"
+        },
+        {
+          "start": 249.25,
+          "end": 258.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách ghi tên chủ tướng và kết quả các trận, nhưng hầu như không chép nỗi nhớ nhà của những người cầm giáo đứng sau những dòng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 259.75,
+          "end": 267.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những khoảnh khắc như thế giúp ta nhớ rằng phía sau mỗi chiến dịch là những gia đình đang chờ người trở về.",
+          "label": "narration"
         }
       ]
     },
@@ -188,9 +336,44 @@
       "lines": [
         {
           "start": 275,
-          "end": 310,
+          "end": 303.25,
           "speaker": "Ngọc Linh",
           "text": "Kết quả giao tranh bất lợi cho lực lượng ứng cứu của nhà Tống; Trương Thủ Tiết tử trận. Điều quan trọng với câu chuyện là lực lượng của ông không giải quyết được tình hình tại Ung Châu. Sử sách không phải một cuốn phim đã quay sẵn. Khi những chi tiết về địa điểm, số người và trình tự còn chưa rõ, việc kể một kết quả có căn cứ đáng tin hơn việc trình bày mọi hình ảnh như chắc chắn đã xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 305.75,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung màu trên hình chỉ biểu trưng cho hai lực lượng, không cho biết bên nào đông hơn hay đứng ở đâu trên sườn núi.",
+          "label": "narration"
+        },
+        {
+          "start": 316,
+          "end": 324.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi khung hình hòa tan sang một khoảng vắng với dòng chữ viện binh thất bại, phim chỉ giữ lại điều mà nguồn ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 326.75,
+          "end": 335.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách Trương Thủ Tiết tử trận không được dựng thành cảnh, bởi các nguồn ở đây chỉ nêu kết quả chứ không tả lại khoảnh khắc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 337.5,
+          "end": 346.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với triều Tống, thất bại này có nghĩa là thành Ung Châu tiếp tục phải tự chống đỡ, không còn trông vào lực lượng ứng cứu này.",
+          "label": "narration"
+        },
+        {
+          "start": 348.25,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều nguồn Việt ghi lại thất bại này của viện quân như một mốc trong câu chuyện, trước khi trọng tâm quay về thành Ung Châu.",
           "label": "narration"
         }
       ]
@@ -213,31 +396,87 @@
       "lines": [
         {
           "start": 365,
-          "end": 371,
+          "end": 368.75,
           "speaker": "Quân lính",
           "text": "Tôi đã không còn nhớ mình vắng nhà bao nhiêu ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 370.5,
+          "end": 374,
+          "speaker": "Quân lính",
+          "text": "Chỉ nhớ lúc đi, lúa ngoài đồng mới vừa trổ bông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 376,
-          "end": 382,
+          "end": 380,
           "speaker": "NV071",
           "text": "Người đếm ngày ở nhà có khi còn nhớ rõ hơn anh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 381.75,
+          "end": 385.25,
+          "speaker": "Quân lính",
+          "text": "Vợ thần chắc vạch lên cột nhà mỗi tối một vạch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 387,
-          "end": 394,
+          "end": 391.75,
           "speaker": "Quân lính",
           "text": "Vậy mong một ngày thần lại nghe tiếng gọi đi ăn cơm như trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 393.5,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Canh rau với cá kho thôi, mà nhớ đến thắt lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 399,
-          "end": 407,
+          "end": 404.25,
           "speaker": "NV071",
           "text": "Điều anh mong cũng là điều rất nhiều người ở hai bên cuộc chiến đang mong.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 406.75,
+          "end": 411.25,
+          "speaker": "Quân lính",
+          "text": "Ở bên kia núi, chắc lính của họ cũng nhớ cơm nhà như ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 413.25,
+          "end": 417.75,
+          "speaker": "NV071",
+          "text": "Ai cũng có mẹ già, có ruộng chờ. Nghỉ đi, sáng mai còn việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 419.75,
+          "end": 428.75,
+          "speaker": "Ngọc Linh",
+          "text": "Máy lùi ra phong cảnh rộng, người lính ngồi nghỉ nhỏ dần giữa sườn núi phủ sương, như một chấm nhỏ trong câu chuyện của cả chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 430.75,
+          "end": 437.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng gió và tiếng áo sột soạt thay cho nhạc, để khoảng nghỉ ngắn ngủi ấy được nghe trọn vẹn.",
+          "label": "narration"
+        },
+        {
+          "start": 439.25,
+          "end": 446.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở cảnh tiếp theo, chúng ta trở lại với những gì sử còn ghi về số phận viện quân và thành Ung Châu.",
+          "label": "narration"
         }
       ]
     },
@@ -259,9 +498,44 @@
       "lines": [
         {
           "start": 455,
-          "end": 486,
+          "end": 479.75,
           "speaker": "Ngọc Linh",
           "text": "Viện quân không thể giúp Ung Châu giải quyết tình thế. Điều ấy có vai trò quan trọng trong diễn biến chung của chiến dịch, nhưng không có nghĩa những gì xảy ra tại Ung Châu sau đó là hệ quả duy nhất của Côn Lôn quan. Vẫn còn việc cố thủ của chính quyền địa phương, thời gian chiến sự kéo dài và những hậu quả nặng nề đối với dân cư sống trong thành.",
+          "label": "narration"
+        },
+        {
+          "start": 482,
+          "end": 487.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Ung Châu trở lại trên màn hình, bên cạnh tấm thẻ ghi kết quả Côn Lôn quan.",
+          "label": "narration"
+        },
+        {
+          "start": 489.5,
+          "end": 500.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Tô Giám cũng xuất hiện, gắn với thành Ung Châu phía nhà Tống; phim chưa dựng nhân vật này trong chiến sự, vì phần của ông thuộc câu chuyện tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 502,
+          "end": 513.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một lưu ý nhỏ về tên gọi: Côn Lôn quan trong câu chuyện này thuộc vùng Ung Châu, khác hẳn những nơi mang tên Côn Lôn mà người xem có thể từng nghe ở chỗ khác.",
+          "label": "narration"
+        },
+        {
+          "start": 515.5,
+          "end": 527.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt kết quả ở Côn Lôn quan cạnh tình hình Ung Châu, ta thấy một mối liên hệ rõ ràng nhưng có giới hạn: viện quân thất bại khiến thành mất đi một nguồn trợ giúp.",
+          "label": "narration"
+        },
+        {
+          "start": 529,
+          "end": 536.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi khung hình chuyển nhẹ về phía thành xa, câu hỏi đặt ra là những người trong thành sẽ đối diện với điều gì.",
           "label": "narration"
         }
       ]
@@ -283,9 +557,30 @@
       "lines": [
         {
           "start": 545,
-          "end": 570,
+          "end": 564.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc chiến tiếp tục gắn với một thành lớn và một viên quan nhà Tống tên Tô Giám. Các nguồn kể rằng Ung Châu chịu một thời kỳ vây hãm kéo dài. Phần tiếp theo sẽ chú ý không chỉ đến kết quả quân sự, mà còn tới cái giá mà những người sống trong và quanh thành đã phải trả.",
+          "label": "narration"
+        },
+        {
+          "start": 567,
+          "end": 576.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Côn Lôn quan và Ung Châu giờ hiện riêng rẽ, khép lại một chặng để mở sang chủ đề năm một nghìn không trăm bảy mươi sáu.",
+          "label": "narration"
+        },
+        {
+          "start": 578.25,
+          "end": 586.75,
+          "speaker": "Ngọc Linh",
+          "text": "Căn nhà trống trên hình chỉ là hình ảnh tượng trưng, không dựa vào một ngôi nhà hay một gia đình cụ thể nào được sử chép.",
+          "label": "narration"
+        },
+        {
+          "start": 588.5,
+          "end": 597.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nó nhắc rằng sau mỗi tên đất trong sử sách là những mái nhà, nơi người ở lại chờ đợi và gánh chịu hậu quả của chiến tranh.",
           "label": "narration"
         }
       ]

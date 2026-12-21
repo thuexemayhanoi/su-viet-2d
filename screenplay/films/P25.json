@@ -33,7 +33,8 @@
     "T40 đặt sau T39 theo thứ tự Bible nhưng là hồi cố. Dùng thẻ thời gian trước và sau tham chiếu, không đảo lịch sử; không bịa cảnh thành bị phá.",
     "Chưa có rig dân thường, đạo cụ bức thư và khăn; cần duyệt giọng, nhạc chủ đề và nhịp đối thoại.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật."
+    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 17 câu, phủ 17% → 22%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -124,23 +125,142 @@
       "lines": [
         {
           "start": 5,
-          "end": 31,
+          "end": 26.5,
           "speaker": "Ngọc Linh",
           "text": "Thăng Long năm một nghìn hai trăm tám mươi lăm lại đi vào một giai đoạn khó khăn. Hơn hai thập niên trước, kinh thành từng chịu chiếm đóng trong cuộc kháng chiến đầu tiên. Lần này, cuộc chiến diễn ra trong bối cảnh khác, với nhà Nguyên đã được thành lập và một thế hệ nhân vật khác đang giữ trọng trách ở Đại Việt.",
           "label": "narration"
         },
         {
+          "start": 29.75,
+          "end": 41.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia, cuộc kháng chiến đầu tiên diễn ra năm một nghìn hai trăm năm mươi tám, khi kinh thành từng bị bỏ trống rồi quân dân phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 44.25,
+          "end": 52,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm một nghìn hai trăm bảy mươi mốt, nhà Nguyên được lập, nên lần đối đầu sau mang một bối cảnh khác hẳn.",
+          "label": "narration"
+        },
+        {
+          "start": 54.75,
+          "end": 60.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những mái nhà xám trên màn hình gợi lại kinh thành trong một mùa đầy lo âu.",
+          "label": "narration"
+        },
+        {
+          "start": 63,
+          "end": 73.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn hai trăm tám mươi lăm hiện lên cùng hai địa danh Nội Bàng và Vạn Kiếp, những chặng mà sử sách nhắc tới ngay trước giai đoạn này.",
+          "label": "narration"
+        },
+        {
+          "start": 76.5,
+          "end": 80.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đi tiếp, hãy cùng nhìn lại hai chặng ấy một chút.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 105,
+          "end": 101.5,
           "speaker": "Ngọc Linh",
           "text": "Trong phần trước, Nội Bàng và Vạn Kiếp cho thấy những biến động chưa đem lại kết quả thuận lợi cho nhà Trần. Câu chuyện vẫn chưa đi tới chặng phản công. Đây là lúc lịch sử nhắc tới những lựa chọn rất khác nhau của những người sống cùng thời.",
           "label": "narration"
         },
         {
+          "start": 104.5,
+          "end": 112.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trang niên biểu đang mở cho thấy kinh thành trong thời chiến không còn là nơi yên ổn của triều đình và cư dân.",
+          "label": "narration"
+        },
+        {
+          "start": 114.75,
+          "end": 124.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, Toàn thư có chép việc duyệt binh năm một nghìn hai trăm tám mươi tư, cho thấy nhà Trần đã chuẩn bị cho một cuộc đối đầu mới.",
+          "label": "narration"
+        },
+        {
+          "start": 126.75,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thế nhưng khi quân Nguyên tiến vào, những chặng đầu không diễn ra thuận lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 134,
+          "end": 144,
+          "speaker": "Ngọc Linh",
+          "text": "Sách Lịch sử Việt Nam tập hai nhấn mạnh rằng sau Nội Bàng và Vạn Kiếp, việc bảo toàn lực lượng là điều được chú ý trong bối cảnh lúc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 146.25,
+          "end": 151.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những ngày ấy, mỗi người phải đối diện với câu hỏi mình sẽ đứng ở đâu.",
+          "label": "narration"
+        },
+        {
+          "start": 154.25,
+          "end": 160.75,
+          "speaker": "Ngọc Linh",
+          "text": "Có người chọn đầu hàng, có người chọn giữ trọn tấm lòng, và sử sách đã ghi lại cả hai.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 181,
+          "end": 178,
           "speaker": "Ngọc Linh",
           "text": "Một người trong số những tên tuổi được lưu lại là Trần Bình Trọng. Để hiểu vì sao ông trở thành một biểu tượng, trước hết ta cần nhớ thời điểm mà vận mệnh đất nước còn đầy khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 180.25,
+          "end": 187,
+          "speaker": "Ngọc Linh",
+          "text": "Hồ sơ chân dung hiện lên riêng, tách khỏi khung thành, để người xem nhận ra nhân vật được nhắc tới.",
+          "label": "narration"
+        },
+        {
+          "start": 188.5,
+          "end": 194.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nét vẽ chỉ là minh họa, nên điều ta dựa vào vẫn là những dòng sử chép về ông.",
+          "label": "narration"
+        },
+        {
+          "start": 196.25,
+          "end": 207.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép ông trong cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm, còn chuyện xuất thân và huyết thống của ông thì đến nay vẫn có những ý kiến khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 209,
+          "end": 215.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không xác quyết điều ấy, mà chỉ giữ lại những gì nguồn được đối chiếu cho phép nói.",
+          "label": "narration"
+        },
+        {
+          "start": 217,
+          "end": 227.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đi sâu vào câu chuyện của ông, ta rời khỏi trang sử để về một bến sông, nơi hai người lính trẻ vẫn giữ lá thư gấp dở từ chặng trước.",
+          "label": "narration"
+        },
+        {
+          "start": 229.25,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Họ không có tên trong sử sách, nhưng nỗi lo của họ giúp ta hình dung những ngày khó khăn ấy gần hơn.",
           "label": "narration"
         }
       ]

@@ -32,7 +32,8 @@
   "issues": [
     "Cần đối chiếu nguyên văn chính sử hai phía; T31 chưa TEXT_QA_PASS.",
     "Cần duyệt biểu diễn bài thơ và nhãn truyền thuyết, asset đền chưa xác nhận niên đại. Phần T32 giữ ở P20, không đếm lặp.",
-    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt."
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 84 câu, phủ 22% → 47%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -123,30 +124,135 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 22.5,
           "speaker": "Ngọc Linh",
           "text": "Một dòng sông có thể mang rất nhiều câu chuyện. Người dân đi qua nó, gieo trồng gần nó, lưu giữ tên nó trong ký ức. Như Nguyệt còn gắn với một cuộc kháng chiến có ý nghĩa đặc biệt trong lịch sử Đại Việt. Tập phim này bắt đầu ở dòng nước ấy.",
           "label": "narration"
         },
         {
+          "start": 24.5,
+          "end": 31,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi sớm, mặt nước còn phủ một lớp sáng nhạt, bụi cỏ ven bờ khẽ rung khi gió đi qua.",
+          "label": "narration"
+        },
+        {
+          "start": 32.25,
+          "end": 42,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, dòng chữ năm một nghìn không trăm bảy mươi bảy hiện lên bên cạnh cái tên Như Nguyệt, đánh dấu thời điểm mà tập phim muốn kể.",
+          "label": "narration"
+        },
+        {
+          "start": 43.5,
+          "end": 56,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, nhà Lý và nhà Tống đã có nhiều căng thẳng, và chiến dịch năm một nghìn không trăm bảy mươi lăm ở vùng Khâm Châu, Liêm Châu, Ung Châu đã để lại những hệ quả kéo dài.",
+          "label": "narration"
+        },
+        {
+          "start": 57.25,
+          "end": 62.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đến Như Nguyệt, những hệ quả ấy trở thành một cuộc đối đầu trực tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 85,
+          "end": 81.25,
           "speaker": "Ngọc Linh",
           "text": "Các sự kiện vừa kể ở vùng biên và vùng biển là bối cảnh của cuộc đối đầu tại Như Nguyệt. Chúng không biến mất khi camera chuyển về một con sông. Mỗi đoạn lịch sử được nhìn trong mối liên hệ với giai đoạn trước và sau của nó.",
           "label": "narration"
         },
         {
+          "start": 83.5,
+          "end": 93.25,
+          "speaker": "Ngọc Linh",
+          "text": "Máy quay nâng lên vừa đủ để thấy nhiều tầng cảnh quan: bãi cỏ gần, mặt sông ở giữa, những dải đất và cây xa dần về phía chân trời.",
+          "label": "narration"
+        },
+        {
+          "start": 95.25,
+          "end": 103.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên khung hình không có đoàn quân nào, vì bộ phim không phỏng đoán vị trí hay số lượng người tham chiến khi nguồn không cho phép.",
+          "label": "narration"
+        },
+        {
+          "start": 105.75,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các bài viết tổng hợp chỉ cho biết nhà Tống tiến quân từ cuối năm một nghìn không trăm bảy mươi sáu sang đầu năm sau, và Như Nguyệt trở thành chiến tuyến.",
+          "label": "narration"
+        },
+        {
+          "start": 118.25,
+          "end": 121.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phần còn lại, hình ảnh để cho dòng sông tự nói.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 145,
+          "end": 141.25,
           "speaker": "Ngọc Linh",
           "text": "Điều quan trọng không phải là làm cho hình ảnh nhiều người nhất hay âm thanh lớn nhất. Điều cần giữ là ý nghĩa của sự chống giữ, tác động của chiến tranh và cách ký ức về những năm tháng ấy được kể lại cho các thế hệ sau.",
           "label": "narration"
         },
         {
+          "start": 144.25,
+          "end": 150.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những gợn nước nhỏ va vào bờ đất rồi tan đi, lặp lại như nhịp thở của dòng sông.",
+          "label": "narration"
+        },
+        {
+          "start": 152.75,
+          "end": 162.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến tranh đi qua những vùng đất như thế không chỉ để lại tên trận, mà còn chạm vào ruộng đồng, bến nước và những gia đình sống ven bờ.",
+          "label": "narration"
+        },
+        {
+          "start": 164.75,
+          "end": 175.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, trên dòng thời gian, tên hai triều Lý và Tống lần lượt hiện ra, nhắc rằng đây là cuộc đối đầu giữa hai triều đại vốn đã căng thẳng từ trước.",
+          "label": "narration"
+        },
+        {
+          "start": 178,
+          "end": 181.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng bộ phim sẽ không chỉ kể về chiến trận.",
+          "label": "narration"
+        },
+        {
           "start": 185,
-          "end": 204,
+          "end": 200.25,
           "speaker": "Ngọc Linh",
           "text": "Bên cạnh sử liệu, chúng ta sẽ gặp một tác phẩm văn học thường được gọi là Nam quốc sơn hà. Lịch sử của cuộc chiến và truyền thống văn học sẽ đi song song trong phim, không trộn lẫn thành một khẳng định thiếu căn cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 204,
+          "end": 211.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình chuyển sang phông chân dung, nơi những nhân vật có tên trong sử sẽ được giới thiệu bằng vai trò của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 214.75,
+          "end": 225,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía Đại Việt có Thái úy Lý Thường Kiệt, người giữ vai trò chủ tướng; ở phía nhà Tống có Quách Quỳ, người được ghi là chủ tướng của đạo quân.",
+          "label": "narration"
+        },
+        {
+          "start": 228.25,
+          "end": 236,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung chỉ là minh họa, không phải dung mạo thật, và phim không đặt vào miệng họ những lời mà nguồn không chép.",
           "label": "narration"
         }
       ]
@@ -204,37 +310,177 @@
       "lines": [
         {
           "start": 245,
-          "end": 265,
+          "end": 261.25,
           "speaker": "Ngọc Linh",
           "text": "Chiếc giỏ cũ trở lại bên dòng sông. Hai nhân vật vô danh là người kể bằng hành động trong lớp hư cấu này. Chúng ta không gán cho họ ngày tháng hay một đơn vị cụ thể; điều họ quan tâm là những việc nhỏ làm nên đời sống.",
           "label": "narration"
         },
         {
+          "start": 263.5,
+          "end": 269.25,
+          "speaker": "Quân lính",
+          "text": "Anh đưa tôi sợi dây kia. Quai giỏ hôm trước nối vội, giờ phải buộc lại cho chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 271,
+          "end": 274.75,
+          "speaker": "Quân lính",
+          "text": "Đây. Tre còn tươi, anh vuốt nhẹ tay kẻo dằm đâm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276.5,
+          "end": 283,
+          "speaker": "Quân lính",
+          "text": "Giỏ này mẹ tôi đan từ mùa trước. Đựng gạo, đựng rau, giờ đựng mấy thứ lặt vặt của tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 284.75,
+          "end": 289.75,
+          "speaker": "Quân lính",
+          "text": "Thế thì càng phải giữ. Anh đang nghĩ gì mà cứ nhìn ra sông mãi thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 293,
-          "end": 311,
+          "end": 307.75,
           "speaker": "Quân lính",
           "text": "Nhìn dòng nước, tôi nhớ những buổi sáng ở nhà. Người lớn ra bờ từ sớm, trẻ con tìm chỗ có bóng mát. Chẳng ai khi ấy nghĩ tới chuyện một cái tên trên dòng sông sẽ đi vào câu chuyện của nhiều đời sau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 310.25,
+          "end": 317.75,
+          "speaker": "Quân lính",
+          "text": "Ở quê tôi cũng có sông, nhỏ hơn thế này. Mùa nước lên, cả xóm kéo nhau ra xem bờ có lở không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 320,
+          "end": 323.25,
+          "speaker": "Quân lính",
+          "text": "Nhà anh còn có ai ở lại trông ruộng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 325.25,
+          "end": 332,
+          "speaker": "Quân lính",
+          "text": "Cha tôi với đứa em gái. Lúc tôi đi, mạ vừa cấy xong, không biết giờ lúa đã lên tới đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 334.25,
+          "end": 337.5,
+          "speaker": "Quân lính",
+          "text": "Còn anh thì sao, nhớ nhất cái gì ở nhà?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 341,
-          "end": 359,
+          "end": 355.25,
           "speaker": "Quân lính",
           "text": "Ở nhà tôi có một con đường đất chạy cạnh ruộng. Đi xa rồi mới nhận ra mình quen cả những chỗ lồi lõm trên đó. Khi được trở về, tôi muốn đi hết con đường ấy chỉ để nghe tiếng người gọi nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 358,
+          "end": 363.75,
+          "speaker": "Quân lính",
+          "text": "Tiếng gọi nhau lúc chiều về là tôi nhớ nhất. Gọi trâu, gọi con, gọi nhau ăn cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 366,
+          "end": 370.25,
+          "speaker": "Quân lính",
+          "text": "Ở đây thì chỉ nghe tiếng nước với tiếng lá tre suốt ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 372.25,
+          "end": 376.75,
+          "speaker": "Quân lính",
+          "text": "Nhưng có anh ngồi cạnh, chia nhau nắm cơm, cũng đỡ thấy xa nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 379,
+          "end": 385.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, đúng thế. Mấy chuyện nhỏ thế này, sau này chẳng ai chép vào đâu, nhưng mình thì vẫn nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 389,
-          "end": 406,
+          "end": 403,
           "speaker": "Quân lính",
           "text": "Nếu một ngày có người hỏi chúng ta đã sống thế nào, tôi muốn họ biết còn có những buổi ngồi cùng nhau, chia một mảnh vải hay một bát nước, không phải chỉ có những lúc mọi thứ trở nên ồn ào.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 405.25,
+          "end": 409.75,
+          "speaker": "Quân lính",
+          "text": "Anh nói phải. Bát nước hôm qua anh nhường tôi, tôi còn nhớ đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 411.25,
+          "end": 416.25,
+          "speaker": "Quân lính",
+          "text": "Có gì đâu. Trời hanh, môi anh nứt cả ra, ai nhìn mà chẳng thương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 417.75,
+          "end": 425.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng ra mặt nước đang chảy và những tán lá rung trong gió, để lời của hai người lắng xuống một nhịp.",
+          "label": "narration"
+        },
+        {
+          "start": 427.5,
+          "end": 434,
+          "speaker": "Ngọc Linh",
+          "text": "Những điều họ nhắc tới rất giản dị, nhưng đó là phần đời sống mà chiến tranh luôn đe dọa.",
+          "label": "narration"
+        },
+        {
           "start": 437,
-          "end": 448,
+          "end": 446.25,
           "speaker": "Ngọc Linh",
           "text": "Máy quay không cắt ngay sau câu cuối. Để người xem nghe tiếng nước và thấy vật dụng bình thường trở thành dấu nối giữa các tập phim.",
+          "label": "narration"
+        },
+        {
+          "start": 448.5,
+          "end": 454.25,
+          "speaker": "Quân lính",
+          "text": "Đặt giỏ xuống đây đi, chỗ đất khô này. Tối nay còn phải gấp lại mấy tấm vải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 456.25,
+          "end": 460.25,
+          "speaker": "Quân lính",
+          "text": "Ừ. Quai chắc rồi, mai có xách nặng cũng không sợ đứt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 462,
+          "end": 469.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay đặt chiếc giỏ xuống thật nhẹ, như đặt xuống một phần ký ức mà hai người mang theo từ nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 471,
+          "end": 477,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những vật nhỏ ấy, bộ phim quay trở lại với điều sử liệu ghi về Như Nguyệt.",
           "label": "narration"
         }
       ]
@@ -292,30 +538,86 @@
       "lines": [
         {
           "start": 485,
-          "end": 508,
+          "end": 503.75,
           "speaker": "Ngọc Linh",
           "text": "Sử liệu đặt Lý Thường Kiệt ở vai trò nổi bật trong cuộc kháng chiến năm một nghìn không trăm bảy mươi bảy. Các ghi chép về Quách Quỳ và lực lượng nhà Tống tạo nên bối cảnh của sự đối đầu. Bộ phim dùng tên và vai trò, không dựng cuộc trò chuyện không có chứng cứ.",
           "label": "narration"
         },
         {
+          "start": 507.25,
+          "end": 514.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ô chân dung là hình minh họa Thái úy Lý Thường Kiệt, chủ tướng phía Đại Việt trong cuộc kháng chiến này.",
+          "label": "narration"
+        },
+        {
+          "start": 517.25,
+          "end": 526.25,
+          "speaker": "Ngọc Linh",
+          "text": "Gương mặt, dáng đứng và trang phục đều do họa sĩ hình dung, nên người xem chỉ nên coi đó là cách bộ phim nhận diện nhân vật.",
+          "label": "narration"
+        },
+        {
           "start": 530,
-          "end": 546,
+          "end": 542.75,
           "speaker": "Ngọc Linh",
           "text": "Khi người xem nhìn các màu trang phục, hãy hiểu đó là ký hiệu của bộ phim hoạt hình. Chúng không phải xác nhận từng loại vải hoặc hình dáng quân phục của tất cả những người tham gia.",
           "label": "narration"
         },
         {
+          "start": 547,
+          "end": 558,
+          "speaker": "Ngọc Linh",
+          "text": "Ô bên cạnh hiện tên Quách Quỳ, chủ tướng phía nhà Tống trong chiến dịch cuối năm một nghìn không trăm bảy mươi sáu sang đầu năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 561.75,
+          "end": 570.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô tên được đặt tách nhau, giúp người xem nhận ra hai phía của cuộc đối đầu mà không cần một cảnh gặp mặt tưởng tượng.",
+          "label": "narration"
+        },
+        {
           "start": 575,
-          "end": 596,
+          "end": 592,
           "speaker": "Ngọc Linh",
           "text": "Tại Như Nguyệt, cuộc chống giữ của Đại Việt gắn liền với những ghi nhận về sự đối đầu năm một nghìn không trăm bảy mươi bảy. Những tư liệu còn lưu lại không giống nhau về mọi chi tiết; điều chung là quân Tống không đạt được mục tiêu của mình.",
           "label": "narration"
         },
         {
+          "start": 595.5,
+          "end": 603.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các bài tổng hợp nhắc tới những đợt vượt sông của quân Tống không thành, và phòng tuyến Như Nguyệt vẫn được giữ vững.",
+          "label": "narration"
+        },
+        {
+          "start": 606.5,
+          "end": 616,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chú thích trên màn hình chỉ nêu điều ấy bằng chữ, không vẽ mũi tên hay đường tiến quân, vì nguồn không cho biết đủ để mô phỏng.",
+          "label": "narration"
+        },
+        {
           "start": 620,
-          "end": 636,
+          "end": 632.75,
           "speaker": "Ngọc Linh",
           "text": "Sự căng thẳng của câu chuyện không cần dựa vào số lượng hoặc kỹ thuật chiến đấu. Nhịp kể nên tạo cảm giác thời gian còn dài và kết quả chưa thể coi là đã định ngay từ đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 636,
+          "end": 646,
+          "speaker": "Ngọc Linh",
+          "text": "Những dòng chữ dần hạ xuống, nhường chỗ cho nhịp sống quen thuộc bên bờ sông: nước vẫn chảy, cây vẫn xanh, dù vùng đất này đang ở trong thời chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 649,
+          "end": 656.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với những người sống ở đây, mỗi ngày chống giữ cũng là một ngày phải lo cái ăn, giữ nhà và chờ tin.",
           "label": "narration"
         }
       ]
@@ -373,23 +675,93 @@
       "lines": [
         {
           "start": 665,
-          "end": 682,
+          "end": 679,
           "speaker": "Ngọc Linh",
           "text": "Khi đọc về Như Nguyệt, nhiều người nhớ ngay tới bài thơ nổi tiếng. Tuy vậy, phần chống giữ phải được kể trước theo bối cảnh lịch sử. Không nên dùng một truyền thuyết để thay thế các ghi chép về diễn biến.",
           "label": "narration"
         },
         {
+          "start": 682.75,
+          "end": 693.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên tờ giấy chỉ có hai chữ Như Nguyệt, không kèm sơ đồ hay mốc giờ, vì nhiều chi tiết của cuộc chống giữ đến nay vẫn chưa thể xác định chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 696.75,
+          "end": 708,
+          "speaker": "Ngọc Linh",
+          "text": "Góc máy chuyển xuống mặt nước, nơi không có cột mốc hay bến bãi nào được đánh dấu, bởi phim không muốn người xem tưởng rằng mình đang nhìn đúng một địa điểm giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 711.25,
+          "end": 720.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, hai cụm chữ lịch sử và truyền tụng hiện ra tách biệt, như hai ngăn mà câu chuyện về Như Nguyệt cần được đặt vào riêng rẽ.",
+          "label": "narration"
+        },
+        {
           "start": 725,
-          "end": 745,
+          "end": 741,
           "speaker": "Ngọc Linh",
           "text": "Khi tư liệu có những cách mô tả khác nhau, người viết phim không tự chọn một mốc quá chi tiết rồi biến nó thành hình ảnh. Một lời dẫn trung thực có thể làm câu chuyện rõ hơn mà không cần đưa ra điều chưa thể xác định.",
           "label": "narration"
         },
         {
+          "start": 744.75,
+          "end": 752.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn không trăm bảy mươi bảy được giữ lâu trên màn hình, đủ để người xem đọc và ghi nhớ.",
+          "label": "narration"
+        },
+        {
+          "start": 756,
+          "end": 767.25,
+          "speaker": "Ngọc Linh",
+          "text": "Năm ấy là mốc mà các nguồn cùng nhắc tới, còn ngày giờ cụ thể của từng đợt giao tranh, phim không nêu ra vì các tư liệu không thống nhất ở mọi chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 770.5,
+          "end": 780.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở cận cảnh, gợn sóng vẫn nối nhau vỗ vào bờ, âm nhạc nhỏ dần, như một khoảng lặng để chúng ta tách điều đã biết khỏi điều còn để ngỏ.",
+          "label": "narration"
+        },
+        {
           "start": 785,
-          "end": 800,
+          "end": 797,
           "speaker": "Ngọc Linh",
           "text": "Từ Như Nguyệt, câu chuyện cũng dẫn tới một phần ký ức văn học của dân tộc. Sau chặng lịch sử ấy, Ngọc Linh sẽ cùng các bạn tìm hiểu những câu thơ đã được truyền lại.",
+          "label": "narration"
+        },
+        {
+          "start": 800,
+          "end": 807.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước khi đến với thơ, phim cần đi qua phần chống giữ, phần mà sử liệu ghi nhận rõ hơn cả.",
+          "label": "narration"
+        },
+        {
+          "start": 809.75,
+          "end": 820,
+          "speaker": "Ngọc Linh",
+          "text": "Bên phía Đại Việt, ngoài Lý Thường Kiệt, các bài viết còn nhắc tới hoàng tử Hoằng Chân, hoàng tử Chiêu Văn và vai trò của thủy quân trong cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 822.5,
+          "end": 830.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim nêu tên họ như những người có mặt trong ghi chép, không phỏng đoán họ đã đứng ở đâu hay nói những lời gì.",
+          "label": "narration"
+        },
+        {
+          "start": 833,
+          "end": 836.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ, hãy để tiếng nước lắng xuống thêm một nhịp.",
           "label": "narration"
         }
       ]
@@ -482,30 +854,121 @@
       "lines": [
         {
           "start": 1565,
-          "end": 1584,
+          "end": 1580.5,
           "speaker": "Ngọc Linh",
           "text": "Phần vừa qua kể một giai đoạn của cuộc kháng chiến. Các tài liệu cho biết lực lượng nhà Tống không đạt được mục tiêu mong muốn tại Như Nguyệt ở những đợt giao tranh được nhắc tới. Đây chưa phải kết quả cuối cùng của cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 1584.75,
+          "end": 1593.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước lúc này phẳng lặng hơn, nhưng hình ảnh không cho biết đó là buổi nào hay bao lâu sau những đợt giao tranh vừa kể.",
+          "label": "narration"
+        },
+        {
+          "start": 1597.25,
+          "end": 1605.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các bài viết tổng hợp, quân Tống đã nhiều lần tìm cách vượt sông nhưng không thành, và phòng tuyến Như Nguyệt vẫn còn đứng đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1609.5,
+          "end": 1620.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng tiêu đề chống giữ tại Như Nguyệt hiện lên, nhấn vào chính điều ấy: giữ được phòng tuyến bên dòng sông là khiến quân Tống không đạt mục tiêu đã đặt ra.",
+          "label": "narration"
+        },
+        {
           "start": 1625,
-          "end": 1644,
+          "end": 1640.5,
           "speaker": "Ngọc Linh",
           "text": "Có những mốc được ghi ở các văn bản khác nhau. Để hiểu chắc, người nghiên cứu phải đặt chúng cạnh nhau. Nhưng điều có thể kể ở đây là sự chống giữ vẫn tiếp tục, và câu chuyện chưa chuyển ngay từ đối đầu sang hòa bình.",
           "label": "narration"
         },
         {
+          "start": 1644.75,
+          "end": 1654.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung minh họa Lý Thường Kiệt xuất hiện thoáng qua, nhắc rằng ông là người được sử liệu đặt ở vai trò chủ tướng trong cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1658,
+          "end": 1665.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không gắn cho ông một câu nói hay một cử chỉ nào, vì điều đó vượt quá những gì nguồn ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1669.25,
+          "end": 1680,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi máy quay dừng trên trang giấy của người kể, nơi những dòng ghi chép được xếp cạnh nhau, chờ đối chiếu, như cách các nhà nghiên cứu vẫn làm với tư liệu cũ.",
+          "label": "narration"
+        },
+        {
           "start": 1685,
-          "end": 1704,
+          "end": 1700.5,
           "speaker": "Ngọc Linh",
           "text": "Người ta thường nhớ các biến cố lớn bằng hình tượng. Với Như Nguyệt, một hình tượng đặc biệt là những lời thơ gắn với chủ quyền và ý chí bảo vệ đất nước. Hình tượng ấy sống trong văn học và ký ức qua nhiều thế hệ.",
           "label": "narration"
         },
         {
+          "start": 1703.75,
+          "end": 1707.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng hình tượng và sự kiện là hai thứ khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1710.25,
+          "end": 1720.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sự kiện cần nguồn để kiểm chứng, còn hình tượng lớn lên qua cách người đời sau kể lại, đọc lại và gửi gắm vào đó niềm tự hào của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 1723,
+          "end": 1733,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung cảnh sông đặt cạnh nhau trên màn hình: một bên là dòng sông trong ghi chép về cuộc chiến, một bên là dòng sông trong ký ức văn học.",
+          "label": "narration"
+        },
+        {
+          "start": 1735.75,
+          "end": 1740.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng giống nhau ở dáng nước, nhưng mỗi bên cần được đọc theo một cách riêng.",
+          "label": "narration"
+        },
+        {
           "start": 1745,
-          "end": 1759,
+          "end": 1756.5,
           "speaker": "Ngọc Linh",
           "text": "Giờ đây bộ phim sẽ chậm lại, chuyển từ điều sử liệu ghi về cuộc chiến sang lịch sử tiếp nhận một tác phẩm. Sự chuyển đổi ấy được đánh dấu rõ trên màn hình.",
+          "label": "narration"
+        },
+        {
+          "start": 1760.5,
+          "end": 1768,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh dòng sông từ từ hòa vào sắc giấy, báo hiệu rằng phần tiếp theo thuộc về văn học và truyền tụng.",
+          "label": "narration"
+        },
+        {
+          "start": 1771.5,
+          "end": 1784.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phần này, điều chúng ta tìm hiểu không phải là trận đánh diễn ra thế nào, mà là một bài thơ đã được truyền lại, được gắn với Như Nguyệt và được hiểu ra sao qua các thời kỳ.",
+          "label": "narration"
+        },
+        {
+          "start": 1788,
+          "end": 1795.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì sắp xuất hiện có thể là truyền thuyết, có thể là văn bản, và phim sẽ gọi đúng tên từng loại.",
           "label": "narration"
         }
       ]
@@ -563,30 +1026,114 @@
       "lines": [
         {
           "start": 1805,
-          "end": 1827,
+          "end": 1823.25,
           "speaker": "Ngọc Linh",
           "text": "Truyền thuyết gắn bài thơ với hai vị thần Trương Hống và Trương Hát đã trở thành một phần ký ức văn hóa về sông Như Nguyệt. Các câu chuyện được kể lại qua nhiều dạng văn bản. Chúng ta bước vào lớp truyền tụng ấy, không coi hình ảnh đền là bằng chứng khảo cổ.",
           "label": "narration"
         },
         {
+          "start": 1827.25,
+          "end": 1835.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng nhãn truyền thuyết hiện lên trước tiên, để người xem biết rằng từ đây mọi hình ảnh đều thuộc về lớp kể dân gian.",
+          "label": "narration"
+        },
+        {
+          "start": 1839,
+          "end": 1848,
+          "speaker": "Ngọc Linh",
+          "text": "Mái đền trên màn hình là nét vẽ ước lệ để gợi không gian truyền thuyết, không mô phỏng một công trình kiến trúc có từ thời Lý.",
+          "label": "narration"
+        },
+        {
+          "start": 1851.5,
+          "end": 1860.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, những lời thơ về sông núi gắn với hai vị thần ấy, và câu chuyện đã được kể đi kể lại qua nhiều đời người.",
+          "label": "narration"
+        },
+        {
           "start": 1865,
-          "end": 1885,
+          "end": 1881,
           "speaker": "Ngọc Linh",
           "text": "Có người biết đến bài thơ từ sách giáo khoa, có người nghe câu chuyện từ người khác. Cách bài thơ được nhớ có thể thay đổi tùy thời đại. Điều thú vị là một văn bản ngắn vẫn có sức sống lâu dài trong đời sống tinh thần.",
           "label": "narration"
         },
         {
+          "start": 1885.25,
+          "end": 1894.25,
+          "speaker": "Ngọc Linh",
+          "text": "Làn khói hương cách điệu và ánh đèn ấm trên màn hình chỉ là cách gợi ra bầu không khí mà truyền thuyết thường được kể trong đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1898,
+          "end": 1906.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một tiếng chuông ngân xa, không rõ từ đâu vọng lại, nhưng phim không gán cho nó điều gì huyền bí ngoài nhịp kể của truyền thuyết.",
+          "label": "narration"
+        },
+        {
+          "start": 1910.5,
+          "end": 1920,
+          "speaker": "Ngọc Linh",
+          "text": "Người nghe truyền thuyết qua nhiều đời có thể không nhớ hết các tình tiết, nhưng vẫn thường nhớ cảm giác thiêng liêng gắn với sông núi quê nhà mình.",
+          "label": "narration"
+        },
+        {
           "start": 1925,
-          "end": 1941,
+          "end": 1937.75,
           "speaker": "Ngọc Linh",
           "text": "Bộ phim không dựng một vị thần xuất hiện trên màn hình để tuyên bố biến cố đã xảy ra thật. Hình ảnh đèn, khói và dòng chữ chỉ dùng để mở ra không gian kể chuyện dân gian.",
           "label": "narration"
         },
         {
+          "start": 1942,
+          "end": 1951.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên hai vị thần Trương Hống, Trương Hát hiện trên phông đọc như hai nhân vật của truyền thuyết, không đi kèm chân dung hay hình dáng nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1955,
+          "end": 1965.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong truyền thuyết, tên họ gắn với ký ức về sông Như Nguyệt, nên phim chỉ để tên họ ở dạng chữ, đúng với vị trí của họ trong lời kể dân gian.",
+          "label": "narration"
+        },
+        {
+          "start": 1969.75,
+          "end": 1980,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi màn hình chuyển sang một trang thơ, chỉ như biểu tượng cho lời truyền thuyết đã đi vào văn chương, không phải bản chép cổ được tìm thấy ở đâu đó.",
+          "label": "narration"
+        },
+        {
           "start": 1985,
-          "end": 2000,
+          "end": 1997.5,
           "speaker": "Ngọc Linh",
           "text": "Và khi trở lại với lịch sử văn bản, một câu hỏi còn được đặt ra: bài thơ được sáng tác bởi ai, vào thời điểm nào, và các dị bản có quan hệ thế nào với nhau?",
+          "label": "narration"
+        },
+        {
+          "start": 2001.5,
+          "end": 2010.5,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết không trả lời trọn vẹn những câu hỏi ấy, và cũng không nên bị buộc phải trả lời thay cho các nhà nghiên cứu văn bản.",
+          "label": "narration"
+        },
+        {
+          "start": 2014,
+          "end": 2024.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh truyền thuyết gắn với Như Nguyệt, có những lời kể khác đặt bài thơ vào bối cảnh khác, khiến câu hỏi về nguồn gốc càng cần được xem xét thận trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 2028.25,
+          "end": 2035.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn truyền thuyết vẫn được giữ suốt cảnh, cho tới khi hình đền hòa dần vào trang giấy của phần tiếp theo.",
           "label": "narration"
         }
       ]
@@ -644,28 +1191,70 @@
       "lines": [
         {
           "start": 2045,
-          "end": 2069,
+          "end": 2064.5,
           "speaker": "Ngọc Linh",
           "text": "Các nghiên cứu lưu ý rằng Nam quốc sơn hà có nhiều dị bản và tác giả chưa được xác định chắc chắn. Cách gọi quen thuộc ngày nay là một phần lịch sử tiếp nhận của tác phẩm. Không nên chỉ vì bài thơ gắn với một nhân vật nổi tiếng mà khẳng định người ấy là tác giả.",
           "label": "narration"
         },
         {
+          "start": 2068,
+          "end": 2074.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tác giả chưa xác định được đặt riêng trên màn hình, không đi kèm tên người nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2077.25,
+          "end": 2090,
+          "speaker": "Ngọc Linh",
+          "text": "Bài thơ thường được nhắc cùng tên Lý Thường Kiệt, nhưng bài viết trên Báo Văn nghệ mà phim tham khảo đã phản biện cách gắn tác giả ấy và không coi đó là điều đã được xác quyết.",
+          "label": "narration"
+        },
+        {
+          "start": 2093,
+          "end": 2100.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, ở đây chúng ta để câu hỏi mở, và coi việc chưa biết chắc cũng là một thông tin cần nói ra.",
+          "label": "narration"
+        },
+        {
           "start": 2105,
-          "end": 2127,
+          "end": 2122.5,
           "speaker": "Ngọc Linh",
           "text": "Có những câu chuyện về bài thơ liên hệ với các giai đoạn lịch sử khác nhau. Từ đời này sang đời khác, chúng trở thành một phần của ký ức văn hóa. Giá trị của truyền thuyết không nhất thiết phụ thuộc vào việc mọi chi tiết đều có thể được xác minh.",
           "label": "narration"
         },
         {
+          "start": 2126.75,
+          "end": 2135.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô văn bản hiện lên cạnh nhau, chỉ ghi rằng có những khác biệt về dạng văn bản, chứ không dựng lại một bản chép cổ nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2139.5,
+          "end": 2147.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cũng không nói bản nào là nguyên văn duy nhất, bởi đó chính là điều các nhà nghiên cứu vẫn đang thảo luận.",
+          "label": "narration"
+        },
+        {
+          "start": 2150.75,
+          "end": 2160.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đằng sau những khác biệt ấy, điều còn lại là nội dung mà nhiều thế hệ người đọc đã tìm thấy và gìn giữ trong bài thơ ngắn ấy.",
+          "label": "narration"
+        },
+        {
           "start": 2165,
-          "end": 2184,
+          "end": 2180.5,
           "speaker": "Ngọc Linh",
           "text": "Ý nghĩa được nhiều thế hệ nhắc tới là khẳng định sông núi, quyền tự chủ và tinh thần bảo vệ đất nước. Có thể giải thích ý nghĩa ấy mà không tự đặt một người đọc cụ thể vào một thời điểm chính xác của cuộc chiến.",
           "label": "narration"
         },
         {
           "start": 2225,
-          "end": 2244,
+          "end": 2240.25,
           "speaker": "Ngọc Linh",
           "text": "Những bản thơ được truyền lại khác nhau đôi chút về từ ngữ. Điều đó cũng làm cho việc đọc và tìm hiểu tác phẩm thêm phong phú. Dù đọc bản nào, người đọc cũng nhận ra mối liên hệ giữa sông núi và quyền tự chủ.",
           "label": "narration"

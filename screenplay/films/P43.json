@@ -30,7 +30,8 @@
     "Đối chiếu mục Lê Triện và nhóm tướng Xương Giang; thiếu ID Kim Dận, Lý Nhậm, giữ tên bằng chữ nếu cần.",
     "BC61 không gắn trạng thái chiếm thành; BC62 variant hạ thành khác BC65 trận về sau; cần variant triển lãm khảo cổ, vai chép giấy và đạo cụ.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 127 câu, phủ 19% → 61%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -121,23 +122,107 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 22.5,
           "speaker": "Ngọc Linh",
           "text": "Sau Tốt Động và Chúc Động, lịch sử Lam Sơn bước vào chặng cuối với nhiều diễn biến liên quan đến thành Đông Quan. Năm một nghìn bốn trăm hai mươi bảy không chỉ có những sự kiện quân sự. Các văn thư và việc thương lượng cũng góp phần làm nên câu chuyện.",
           "label": "narration"
         },
         {
+          "start": 24.25,
+          "end": 35.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, dòng chữ chạy từ cuối năm một nghìn bốn trăm hai mươi sáu sang năm một nghìn bốn trăm hai mươi bảy, nối hai chặng của cùng một cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 36.5,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng ở Tốt Động và Chúc Động mở ra thế mới, để Lam Sơn có thể gây sức ép lên Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 45.25,
+          "end": 52.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phía xa là thành Đông Quan được vẽ theo lối ước lệ, không phải bản đồ hay hình dáng thật của tòa thành.",
+          "label": "narration"
+        },
+        {
+          "start": 54,
+          "end": 62.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đứng đầu Lam Sơn lúc này là Bình Định Vương Lê Lợi, cùng các tướng và quân sư đối diện tòa thành còn cố thủ ấy.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 86,
+          "end": 82.25,
           "speaker": "Ngọc Linh",
           "text": "Nguyễn Trãi là nhân vật đặc biệt trong mạch này. Chính sử nhắc đến công việc soạn thảo văn thư tại Bồ Đề. Hôm nay chúng ta sẽ nhìn vào vai trò của lời văn, rồi đi tới một sự kiện khác: thành Xương Giang bị hạ trước trận Xương Giang về sau.",
           "label": "narration"
         },
         {
+          "start": 85,
+          "end": 94.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tên Lê Lợi nhắc rằng Lam Sơn có một vị chủ tướng, còn những trang văn thư là một phần trong công việc chung của cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 96.5,
+          "end": 105,
+          "speaker": "Ngọc Linh",
+          "text": "Đến thẻ Nguyễn Trãi, phim không đặt vào miệng ông câu nào tự nghĩ ra, cũng không chép lại thư bằng lời của người làm phim.",
+          "label": "narration"
+        },
+        {
+          "start": 107.25,
+          "end": 115.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Bồ Đề hiện lên chỉ như một nhãn gắn với văn thư, không kèm sơ đồ hay công trình nào được dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 117.5,
+          "end": 121.5,
+          "speaker": "Ngọc Linh",
+          "text": "Còn Xương Giang là một thành khác, với một kết quả khác.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 131,
+          "end": 129.25,
           "speaker": "Ngọc Linh",
           "text": "Đừng nhập hai thành và hai kết quả trong cùng một hình ảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 132.5,
+          "end": 144.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Quan trong chương này vẫn là thành chưa thất thủ, còn Xương Giang là thành đã bị hạ vào tháng chín âm lịch năm một nghìn bốn trăm hai mươi bảy, theo ghi chép của chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 147.25,
+          "end": 158,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim sẽ đi qua vai trò văn thư trước, rồi tới việc hạ thành Xương Giang, sau đó nhìn lại những phát hiện khảo cổ năm hai nghìn không trăm mười hai.",
+          "label": "narration"
+        },
+        {
+          "start": 160.75,
+          "end": 170,
+          "speaker": "Ngọc Linh",
+          "text": "Xen giữa các phần ấy là một lớp truyện hư cấu về hai người chép giấy, giúp ta hình dung vì sao từng chữ trong thư đều quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 172.75,
+          "end": 176.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và đây là tựa của chương hôm nay: Vây Đông Quan.",
           "label": "narration"
         }
       ]
@@ -195,44 +280,156 @@
       "lines": [
         {
           "start": 185,
-          "end": 200,
+          "end": 197.5,
           "speaker": "Ngọc Linh",
           "text": "Một người học nghề chép giấy trong lớp truyện hư cấu nhìn lại bản nháp vừa viết. Em đã nhầm tên người nhận. Người lớn tuổi bên cạnh không trách em ngay, mà đặt hai bản cạnh nhau.",
           "label": "narration"
         },
         {
+          "start": 199.5,
+          "end": 204,
+          "speaker": "Quân lính",
+          "text": "Con lại đây. Ta trải sẵn tờ giấy sạch rồi, nhưng chưa chép vội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 205.75,
+          "end": 212.5,
+          "speaker": "Quân lính",
+          "text": "Đặt bản nháp của con cạnh đây. Con đọc lại dòng tên người nhận xem, có thấy chỗ nào lạ không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 215,
-          "end": 221,
+          "end": 219.25,
           "speaker": "Quân lính",
           "text": "Con chỉ viết nhầm một chữ thôi. Người nhận chắc vẫn hiểu mà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 221.75,
+          "end": 226.75,
+          "speaker": "Quân lính",
+          "text": "Hiểu hay không là việc của người nhận. Còn chép cho đúng là việc của mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 228.5,
+          "end": 234,
+          "speaker": "Quân lính",
+          "text": "Nhưng chữ này với chữ kia nét gần giống nhau, con nhìn lướt nên tưởng là một.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 236,
+          "end": 242,
+          "speaker": "Quân lính",
+          "text": "Ta không trách con. Mắt ai cũng có lúc mỏi. Nhưng con nhìn đây, chỗ ta chỉ tay này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 255,
+          "end": 252.5,
           "speaker": "Quân lính",
           "text": "Một chữ có thể làm đổi tên một người. Nếu thư nói chuyện của người khác, sai tên thì họ sẽ hiểu nhầm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 254.5,
+          "end": 259.5,
+          "speaker": "Quân lính",
+          "text": "Con chưa nghĩ tới chuyện ấy. Con cứ tưởng chỉ cần chữ đẹp là được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 260.75,
+          "end": 268,
+          "speaker": "Quân lính",
+          "text": "Chữ đẹp mà sai tên thì người đọc càng tin cái sai. Con đặt hai bản cạnh nhau, so từng dòng một.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269.5,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Dạ. Đúng là ở đây con viết sai thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 275,
-          "end": 281,
+          "end": 279.25,
           "speaker": "Quân lính",
           "text": "Vậy con sửa tờ này. Nhưng con sợ người ta thấy vết sửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 281.75,
+          "end": 286.5,
+          "speaker": "Quân lính",
+          "text": "Vết sửa không phải điều đáng xấu hổ. Giấu lỗi đi mới đáng lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 288.5,
+          "end": 294,
+          "speaker": "Quân lính",
+          "text": "Nhưng mực đã khô, con cạo đi thì giấy mỏng, mà để nguyên thì trông lem nhem.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 296,
+          "end": 301.75,
+          "speaker": "Quân lính",
+          "text": "Đừng cạo. Giấy quý, con lại mất công. Ta chỉ con cách này, con nghe cho kỹ nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 314,
+          "end": 312.25,
           "speaker": "Quân lính",
           "text": "Bản nháp cứ giữ vết sửa. Khi kiểm xong mới chép bản mới. Nhờ thế ta biết mình từng sai ở đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 314.5,
+          "end": 319,
+          "speaker": "Quân lính",
+          "text": "Vậy bản nháp là để con học, còn bản mới là để gửi đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 320.5,
+          "end": 325.75,
+          "speaker": "Quân lính",
+          "text": "Phải. Giờ ta trả lại con. Con tự sửa, ta không cầm tay viết hộ đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.25,
+          "end": 332.25,
+          "speaker": "Quân lính",
+          "text": "Dạ. Con mài thêm mực, đọc tên từng chữ thành tiếng rồi mới hạ bút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 344,
+          "end": 342.25,
           "speaker": "Ngọc Linh",
           "text": "Em kéo tờ giấy về, chép lại tên. Hai người tưởng tượng này không phải thuộc hạ có thật của Nguyễn Trãi.",
+          "label": "narration"
+        },
+        {
+          "start": 344.25,
+          "end": 351,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng tên đã chỉnh nằm gọn trên tờ giấy mới, còn bản nháp với vết sửa vẫn được giữ bên cạnh.",
+          "label": "narration"
+        },
+        {
+          "start": 352.5,
+          "end": 357.75,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện nhỏ ấy dẫn ta trở lại với người có thật trong sử: Nguyễn Trãi.",
           "label": "narration"
         }
       ]
@@ -290,23 +487,100 @@
       "lines": [
         {
           "start": 365,
-          "end": 393,
+          "end": 387.75,
           "speaker": "Ngọc Linh",
           "text": "Trong các tài liệu về Lam Sơn, Nguyễn Trãi gắn với công việc văn thư và những vấn đề chính trị. Thư từ gửi đi và nhận lại thuộc một quá trình lâu dài. Chính sử có ghi việc soạn thảo thư từ ở Bồ Đề, nhưng bộ phim không giả tạo một căn phòng có kích thước, vị trí hay người ngồi cụ thể nếu chưa đủ chứng cứ.",
           "label": "narration"
         },
         {
+          "start": 390.75,
+          "end": 399.5,
+          "speaker": "Ngọc Linh",
+          "text": "Song song với sức ép quân sự, nguồn tư liệu nhắc tới các cuộc thương lượng, và văn thư là một phần của mạch chính trị ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 402.25,
+          "end": 413.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Bồ Đề đứng trên màn hình như một mốc chữ, đủ để người xem nhớ nơi sử gắn với việc soạn thư, chứ không phải lời mời bước vào một căn phòng cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 416.5,
+          "end": 421.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hàng chữ tiếp theo gọi tên công việc ấy một cách giản dị: văn thư.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 445,
+          "end": 441.5,
           "speaker": "Ngọc Linh",
           "text": "Việc viết một lá thư có thể nói lên điều kiện, ý định và lập trường của người gửi. Muốn hiểu đúng, cần biết ai viết, gửi cho ai, trong thời gian nào. Một lời diễn giải của người dẫn chuyện cũng phải phân biệt với câu chữ trong tài liệu.",
           "label": "narration"
         },
         {
+          "start": 444.25,
+          "end": 454.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ này đặt cạnh nhau hai điều: nội dung hướng tới hòa hiếu và kết quả chính trị, nhưng không chép lại câu chữ của bất kỳ lá thư nào.",
+          "label": "narration"
+        },
+        {
+          "start": 456.5,
+          "end": 466.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lý do rất rõ: các nguồn mà phim dựa vào không chép nguyên văn để trích, và phim không muốn người xem tưởng một câu tự soạn là lời của Nguyễn Trãi.",
+          "label": "narration"
+        },
+        {
+          "start": 469,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thương lượng cũng không đồng nghĩa với kết thúc: ở mốc này, Đông Quan vẫn chưa mở cửa ra hàng.",
+          "label": "narration"
+        },
+        {
+          "start": 477.5,
+          "end": 481.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và nhãn kế tiếp trên màn hình nhắc thêm một điều nữa.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 496,
+          "end": 493.5,
           "speaker": "Ngọc Linh",
           "text": "Ở đây, Ngọc Linh sẽ kể vai trò của văn thư, còn những lời nhân vật trong lớp truyện hư cấu vẫn được ghi nhãn riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 496.25,
+          "end": 505.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn ấy ghi rằng không có bản ghi âm nào về giọng nói của người xưa; mọi giọng đọc trong phim đều là giọng của người hôm nay.",
+          "label": "narration"
+        },
+        {
+          "start": 507.5,
+          "end": 516.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi nghe nhắc tới Nguyễn Trãi, người xem nên hiểu đó là lời kể về vai trò của ông, không phải tiếng ông vọng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 518.5,
+          "end": 527.5,
+          "speaker": "Ngọc Linh",
+          "text": "Văn thư có sức nặng riêng: một lá thư được gửi đúng lúc, đúng người, có thể góp phần mở ra hay khép lại một cuộc thương lượng.",
+          "label": "narration"
+        },
+        {
+          "start": 529.75,
+          "end": 536.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những trang giấy ấy, chúng ta quay về với tòa thành mà các cuộc thương lượng xoay quanh: Đông Quan.",
           "label": "narration"
         }
       ]
@@ -364,16 +638,93 @@
       "lines": [
         {
           "start": 545,
-          "end": 569,
+          "end": 564.5,
           "speaker": "Ngọc Linh",
           "text": "Đông Quan trong năm một nghìn bốn trăm hai mươi bảy là tâm điểm của một giai đoạn phức tạp. Lực lượng nhà Minh còn cố thủ, trong khi Lam Sơn gây sức ép và có các cuộc thương lượng. Tình thế này kéo dài qua nhiều diễn biến, nên không kể thành đã thất thủ ở mốc hiện tại.",
           "label": "narration"
         },
         {
+          "start": 567.5,
+          "end": 576,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai chân dung được đặt trên hai nền tách biệt: Lê Lợi phía Lam Sơn, và Vương Thông, tổng binh phía nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 578.75,
+          "end": 586.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung hình không chung một nền, vì phim không dựng cảnh hai người đối mặt khi sử không tả một cuộc gặp như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 589.25,
+          "end": 598,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Tốt Động và Chúc Động, Lam Sơn chuyển sang gây sức ép, nhưng thành Đông Quan vẫn đứng đó với lực lượng nhà Minh bên trong.",
+          "label": "narration"
+        },
+        {
+          "start": 600.75,
+          "end": 608.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ thành còn cố thủ hiện lên rõ ràng, để người xem không nhầm sức ép bên ngoài với việc cửa thành đã mở.",
+          "label": "narration"
+        },
+        {
+          "start": 611.5,
+          "end": 618.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cố thủ nghĩa là bên trong vẫn giữ thành, nên chặng này không khép lại bằng một trận quyết định ở Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 621.5,
+          "end": 630.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, bên cạnh vây ép, các cuộc thương lượng trở thành một mạch song hành, và tấm thẻ sắp hiện ra gọi tên cả hai việc ấy.",
+          "label": "narration"
+        },
+        {
           "start": 635,
-          "end": 655,
+          "end": 651.25,
           "speaker": "Ngọc Linh",
           "text": "Phần sau trình bày chặng Đông Quan với kết quả trung gian. Một số thành khác cũng đi vào niên biểu, và không phải tình thế của thành nào cũng giống nhau. Chúng ta sẽ giữ riêng hai tên Đông Quan và Xương Giang, cùng trạng thái của từng nơi.",
+          "label": "narration"
+        },
+        {
+          "start": 655.5,
+          "end": 660,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng ghi kết quả lúc này rất ngắn gọn: Đông Quan chưa ra hàng.",
+          "label": "narration"
+        },
+        {
+          "start": 663.75,
+          "end": 673.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong niên biểu, một kết quả trung gian vẫn có giá trị riêng, vì nó cho biết tình thế đang ở đâu trước khi những diễn biến tiếp theo xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 677.5,
+          "end": 688.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người đọc sử dễ muốn nhảy thẳng tới phần kết, nhưng nếu bỏ qua chặng chưa ngã ngũ này, ta sẽ khó hiểu vì sao việc đối phó viện binh lại quan trọng đến thế.",
+          "label": "narration"
+        },
+        {
+          "start": 692.75,
+          "end": 700.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh Đông Quan ở đây vì thế giữ màu trung tính, không gắn biểu tượng chiến thắng, cũng không gắn dấu hiệu thất thủ.",
+          "label": "narration"
+        },
+        {
+          "start": 704.5,
+          "end": 714.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn chuyển cảnh này khép lại phần giới thiệu Đông Quan; những diễn biến chi tiết hơn của chặng vây ép sẽ được kể tiếp, luôn bám vào điều nguồn đã ghi.",
           "label": "narration"
         }
       ]
@@ -466,44 +817,177 @@
       "lines": [
         {
           "start": 1204,
-          "end": 1222,
+          "end": 1218.25,
           "speaker": "Ngọc Linh",
           "text": "Người học nghề trong lớp truyện hư cấu đã chép lại tờ giấy. Lần này người lớn tuổi đưa thêm một lá giấy khác, có một câu chưa rõ nên đọc như câu hỏi hay lời xác nhận. Em đọc thành tiếng rồi dừng.",
           "label": "narration"
         },
         {
+          "start": 1220,
+          "end": 1222.75,
+          "speaker": "Quân lính",
+          "text": "Sao con dừng? Câu ấy khó đọc à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1224,
+          "end": 1229.75,
+          "speaker": "Quân lính",
+          "text": "Dạ, chữ cuối câu bị nhòe mực, con không rõ người viết đang hỏi hay đang khẳng định.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1231,
+          "end": 1232.75,
+          "speaker": "Quân lính",
+          "text": "Vậy con đoán thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1235,
-          "end": 1240,
+          "end": 1238,
           "speaker": "Quân lính",
           "text": "Con nghĩ người viết đã biết chắc chuyện này.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1239.25,
+          "end": 1245.25,
+          "speaker": "Quân lính",
+          "text": "Con nghĩ thế vì đâu? Trong thư có chỗ nào nói người ấy đã thấy tận mắt không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1246,
+          "end": 1250.5,
+          "speaker": "Quân lính",
+          "text": "Dạ… con chỉ thấy giọng thư chắc chắn, nên con đọc theo cảm giác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1251.25,
+          "end": 1258,
+          "speaker": "Quân lính",
+          "text": "Cảm giác thì để ngoài bàn giấy. Con đặt ngón tay theo từng dòng, đọc chậm lại câu đứng trước nó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1259,
+          "end": 1262.75,
+          "speaker": "Quân lính",
+          "text": "Để con xem lại… à, câu trước còn nói là chưa rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1265,
-          "end": 1275,
+          "end": 1272.75,
           "speaker": "Quân lính",
           "text": "Con nhìn kỹ, người ấy chỉ hỏi có đúng không. Nếu chép thành lời khẳng định, người nhận sẽ nhận một thông tin khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1274.5,
+          "end": 1279,
+          "speaker": "Quân lính",
+          "text": "Đúng vậy. Một câu hỏi là người viết còn chờ người khác trả lời.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1280,
+          "end": 1287.5,
+          "speaker": "Quân lính",
+          "text": "Còn lời xác nhận là người viết đã nhận phần trách nhiệm về điều mình nói. Hai thứ ấy nặng nhẹ khác nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1288.5,
+          "end": 1292.75,
+          "speaker": "Quân lính",
+          "text": "Con hiểu rồi. Mình chép sai giọng là đổi cả ý người ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1295,
-          "end": 1302,
+          "end": 1300.5,
           "speaker": "Quân lính",
           "text": "Vậy con giữ nguyên câu hỏi. Chỗ nào không đọc được, con đánh dấu chứ không đoán.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1302,
+          "end": 1305.5,
+          "speaker": "Quân lính",
+          "text": "Con đánh dấu thế nào cho người sau cũng nhận ra?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1306.25,
+          "end": 1311.75,
+          "speaker": "Quân lính",
+          "text": "Con chấm một nét son nhỏ bên lề, rồi ghi rằng chữ này nhòe, chưa đọc được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1312.5,
+          "end": 1317.75,
+          "speaker": "Quân lính",
+          "text": "Được. Đừng viết đè lên chữ cũ, cũng đừng thêm chữ nào cho câu trôi hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1318.5,
+          "end": 1322.75,
+          "speaker": "Quân lính",
+          "text": "Dạ, con chép đúng những gì có trên giấy, thiếu thì để thiếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1325,
-          "end": 1336,
+          "end": 1333.5,
           "speaker": "Quân lính",
           "text": "Đúng rồi. Thư có thể đi xa người viết. Bản chép phải để người đọc hiểu điều đã được nói, không phải điều con muốn thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1335.25,
+          "end": 1340,
+          "speaker": "Quân lính",
+          "text": "Vậy bản nháp có nét son để ngăn này, bản chép sạch để ngăn kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1341.25,
+          "end": 1347.25,
+          "speaker": "Quân lính",
+          "text": "Ừ. Nhớ đừng để gió lùa, giấy bay lẫn sang nhau là mất công kiểm lại từ đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1348.5,
+          "end": 1352.75,
+          "speaker": "Quân lính",
+          "text": "Con chặn hòn đá lên trên rồi ạ. Tờ nào ra tờ ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1355,
-          "end": 1365,
+          "end": 1362.5,
           "speaker": "Ngọc Linh",
           "text": "Em đặt hai bản vào hai ngăn riêng. Việc này chỉ là hư cấu về học nghề, không tái dựng văn thư thật.",
+          "label": "narration"
+        },
+        {
+          "start": 1364,
+          "end": 1371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn giấy giờ đã gọn: câu hỏi vẫn là câu hỏi, chỗ nhòe vẫn mang dấu son, không ai đoán thay người viết.",
+          "label": "narration"
+        },
+        {
+          "start": 1372.25,
+          "end": 1378.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách đọc cẩn trọng ấy cũng cần khi chúng ta mở sang một tên thành khác trong niên biểu.",
           "label": "narration"
         }
       ]
@@ -561,23 +1045,107 @@
       "lines": [
         {
           "start": 1385,
-          "end": 1406,
+          "end": 1402.25,
           "speaker": "Ngọc Linh",
           "text": "Thành Xương Giang xuất hiện trong một sự kiện khác của năm một nghìn bốn trăm hai mươi bảy. Chính sử ghi việc thành bị hạ trước những diễn biến cuối cùng liên quan đến viện binh nhà Minh. Trần Nguyên Hãn và Lê Sát là những tên được nhắc ở chặng này.",
           "label": "narration"
         },
         {
+          "start": 1404.25,
+          "end": 1414,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thời gian hiện trên màn hình là tháng chín âm lịch năm một nghìn bốn trăm hai mươi bảy, theo cách ghi của Đại Việt sử ký toàn thư.",
+          "label": "narration"
+        },
+        {
+          "start": 1415.5,
+          "end": 1423.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là tháng tính theo âm lịch, vì vậy phim giữ nguyên cách ghi của sử thay vì tự quy đổi sang một ngày cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 1425.5,
+          "end": 1435.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc này cũng cần được đặt cạnh các mục trước trong sử để kiểm lại, vì một sự kiện có thể được nhắc ở nhiều chỗ với chi tiết khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1437,
+          "end": 1442,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh mốc ấy là hai chân dung có nhãn: Trần Nguyên Hãn và Lê Sát.",
+          "label": "narration"
+        },
+        {
           "start": 1445,
-          "end": 1468,
+          "end": 1463.5,
           "speaker": "Ngọc Linh",
           "text": "Danh sách tướng tham gia cần được đọc cùng các mục trước và sau trong sử, vì một số chi tiết và tên gọi còn cần đối chiếu. Nếu một nhân vật chưa có hồ sơ hình ảnh hoặc chưa đủ căn cứ về vai trò, phim chỉ giữ tên ở phần lời dẫn và văn bản.",
           "label": "narration"
         },
         {
+          "start": 1465.25,
+          "end": 1476.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một bài tổng hợp về danh nhân thời Lê và Mạc kể về vai trò của Trần Nguyên Hãn ở Xương Giang, nhưng đó là tài liệu tổng hợp, không phải văn bản gốc.",
+          "label": "narration"
+        },
+        {
+          "start": 1477.5,
+          "end": 1487,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy phim dùng bài ấy để biết tên ông gắn với nơi này, chứ không lấy từ đó lời nói hay chi tiết chưa được chính sử ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 1488.25,
+          "end": 1496.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ kế tiếp nêu thêm tên Lê Triện, một nhân vật mà vai trò ở chặng này còn phải đối chiếu với các mục trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1497.75,
+          "end": 1502.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tất cả những tên ấy thuộc về một việc xảy ra trước trận cuối.",
+          "label": "narration"
+        },
+        {
           "start": 1505,
-          "end": 1513,
+          "end": 1511,
           "speaker": "Ngọc Linh",
           "text": "Sự kiện hạ thành là một mốc riêng, không đồng nhất với trận Xương Giang ở tập cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 1514,
+          "end": 1524,
+          "speaker": "Ngọc Linh",
+          "text": "Trên niên biểu, việc hạ thành Xương Giang đứng trước, còn trận Xương Giang mà nhiều người quen nghe tới thuộc về chặng đối phó viện binh nhà Minh về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1526.5,
+          "end": 1534.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng một địa danh nhưng là hai sự kiện, nên phim không mượn hình ảnh của trận sau để kể việc hạ thành trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1536.75,
+          "end": 1546.5,
+          "speaker": "Ngọc Linh",
+          "text": "Về chuyện thành bị hạ, chính sử ghi kết quả, còn cách thức cụ thể ra sao thì phim không mô phỏng, cũng không vẽ vị trí hay khí giới.",
+          "label": "narration"
+        },
+        {
+          "start": 1549,
+          "end": 1556.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình dừng lại ở niên biểu, để mốc hạ thành đứng yên một lúc, tách hẳn khỏi phần kết của chiến dịch.",
           "label": "narration"
         }
       ]
@@ -635,16 +1203,93 @@
       "lines": [
         {
           "start": 1565,
-          "end": 1586,
+          "end": 1582,
           "speaker": "Ngọc Linh",
           "text": "Các cảnh thành cổ trong phim cần thể hiện trạng thái theo đúng sự kiện. Sẽ sai nếu cùng một hình hiệu chiến thắng được dùng ở Đông Quan đang cố thủ và Xương Giang đã bị hạ. Chúng ta giữ kết quả thành Xương Giang ở phần riêng của niên biểu.",
           "label": "narration"
         },
         {
+          "start": 1585,
+          "end": 1595.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những mái và tường thành trên nền giấy chỉ là kiến trúc ước lệ; màu sắc, độ cao hay bố cục của chúng không phản ánh hình dạng thật của thành Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 1598.5,
+          "end": 1605.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình dáng thật của tòa thành năm xưa ra sao, các nguồn được dùng trong tập này không đủ để dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1608.25,
+          "end": 1617.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chữ Xương Giang hiện lên, đó là lời nhắc rằng ta đang ở một nơi khác với Đông Quan, với một số phận khác trong cùng năm.",
+          "label": "narration"
+        },
+        {
+          "start": 1620,
+          "end": 1628.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ năm một nghìn bốn trăm hai mươi bảy giữ cho hai câu chuyện chung một mốc thời gian, nhưng mỗi thành có một trạng thái riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 1631.25,
+          "end": 1641.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một tòa thành có thể đổi chủ, có thể vẫn bị vây, có thể còn đang giằng co; người làm niên biểu phải ghi đúng trạng thái ở từng thời điểm.",
+          "label": "narration"
+        },
+        {
+          "start": 1644,
+          "end": 1650.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn sắp hiện ra sẽ cho thấy điều đó: thành đã đổi chủ hay chưa, tính theo đúng niên biểu.",
+          "label": "narration"
+        },
+        {
           "start": 1655,
-          "end": 1677,
+          "end": 1672.75,
           "speaker": "Ngọc Linh",
           "text": "Phần tiếp theo trình bày sự kiện và ý nghĩa lịch sử ở mức kết quả, không biến hình ảnh kiến trúc ước lệ thành một bản dựng đầy đủ về trận đánh. Sau phần ấy, bộ phim sẽ dành thời gian nhìn lại những dấu tích mà nghiên cứu khảo cổ đã phát hiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1676.75,
+          "end": 1686,
+          "speaker": "Ngọc Linh",
+          "text": "Ở nhãn này, Xương Giang được đánh dấu là đã đổi chủ sau khi thành bị hạ, còn Đông Quan ở mốc này vẫn mang dấu chưa ra hàng.",
+          "label": "narration"
+        },
+        {
+          "start": 1689.5,
+          "end": 1698.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phần ghi chú tiếp theo liệt kê những hình dự kiến dùng cho đoạn sau: chữ, thẻ thời gian, chân dung có nhãn và kiến trúc ước lệ.",
+          "label": "narration"
+        },
+        {
+          "start": 1701.75,
+          "end": 1709.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong danh sách ấy không có cảnh công phá, không có sơ đồ bố trí quân, cũng không có trang bị được vẽ chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 1713.25,
+          "end": 1724.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lý do là các nguồn dùng ở đây chủ yếu nói về kết quả, chưa cho biết đủ cách thức, và hình ảnh đẹp mắt dễ khiến người xem tin vào điều chưa có căn cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 1728.25,
+          "end": 1735.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ chúng ta chuyển sang phần hạ thành, với điều sử ghi và ý nghĩa của nó trong cả chặng năm ấy.",
           "label": "narration"
         }
       ]
@@ -737,23 +1382,93 @@
       "lines": [
         {
           "start": 2465,
-          "end": 2489,
+          "end": 2484.25,
           "speaker": "Ngọc Linh",
           "text": "Các nghiên cứu khảo cổ ở thành Xương Giang đã góp phần tìm hiểu dấu tích kiến trúc và sinh hoạt tại di tích. Bài giới thiệu về đợt khai quật năm hai nghìn không trăm mười hai nhắc đến nhiều loại vật liệu và hiện vật, giúp người đọc hình dung phần nào quá khứ của nơi này.",
           "label": "narration"
         },
         {
+          "start": 2488,
+          "end": 2497.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ khảo cổ năm hai nghìn không trăm mười hai đánh dấu một góc nhìn khác: không phải từ trang sử chép tay, mà từ lòng đất của di tích.",
+          "label": "narration"
+        },
+        {
+          "start": 2501.25,
+          "end": 2509,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bài giới thiệu của Bảo tàng Lịch sử quốc gia, đợt khai quật ấy tìm thấy vật liệu kiến trúc và đồ gốm.",
+          "label": "narration"
+        },
+        {
+          "start": 2512.25,
+          "end": 2520.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những mảnh gạch và gốm sắp hiện ra trên màn hình giúp người xem hình dung loại hiện vật được nhắc tới trong bài viết.",
+          "label": "narration"
+        },
+        {
           "start": 2525,
-          "end": 2551,
+          "end": 2546,
           "speaker": "Ngọc Linh",
           "text": "Tuy nhiên, mỗi hiện vật có phạm vi giải thích nhất định. Không thể từ một mảnh gốm hoặc một dấu tích kiến trúc mà khẳng định chính xác mọi diễn biến của sự kiện quân sự đã qua. Phần hình trưng bày ở đây chỉ là đồ họa minh họa, không giả nhận ảnh hiện vật gốc nếu chưa có quyền và chứng cứ.",
           "label": "narration"
         },
         {
+          "start": 2549,
+          "end": 2557.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng câu hỏi trên màn hình nêu những điều mà người nghiên cứu thường phải xét: hiện vật thuộc niên đại nào, nằm ở lớp đất nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2560,
+          "end": 2570.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một mảnh gốm có thể đã được dùng trước, trong hoặc sau sự kiện năm một nghìn bốn trăm hai mươi bảy, nên vị trí của nó cần được xác định cẩn thận.",
+          "label": "narration"
+        },
+        {
+          "start": 2572.75,
+          "end": 2581.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu hỏi ấy không làm giảm giá trị của đợt khai quật, mà giúp ta biết hiện vật nói được gì và chưa nói được gì.",
+          "label": "narration"
+        },
+        {
           "start": 2585,
-          "end": 2596,
+          "end": 2593.75,
           "speaker": "Ngọc Linh",
           "text": "Đọc sử qua hiện vật và đọc văn bản là hai cách có thể hỗ trợ nhau, nhưng luôn cần nêu giới hạn của điều tìm được.",
+          "label": "narration"
+        },
+        {
+          "start": 2596.5,
+          "end": 2607,
+          "speaker": "Ngọc Linh",
+          "text": "Ô chữ trên màn hình nói rõ điều ấy: dấu tích và vật liệu tìm được xác nhận một phạm vi nghiên cứu, nhưng không chứng minh toàn bộ diễn biến trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 2609.25,
+          "end": 2616,
+          "speaker": "Ngọc Linh",
+          "text": "Bài giới thiệu cũng không dùng hiện vật để xác định trận địa, và phim tôn trọng đúng giới hạn đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2618,
+          "end": 2626.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, khi nói về việc hạ thành, ta vẫn dựa vào chính sử, còn khảo cổ là nguồn bổ sung cho hiểu biết về nơi chốn.",
+          "label": "narration"
+        },
+        {
+          "start": 2629,
+          "end": 2636.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình quay về niên biểu năm một nghìn bốn trăm hai mươi bảy, nơi mỗi sự kiện vẫn đứng đúng chỗ của nó.",
           "label": "narration"
         }
       ]
@@ -811,37 +1526,156 @@
       "lines": [
         {
           "start": 2645,
-          "end": 2661,
+          "end": 2657.75,
           "speaker": "Ngọc Linh",
           "text": "Người học nghề đợi tới khi bản giấy đã khô. Em cầm bản nháp có vết sửa và hỏi vì sao không bỏ đi. Người lớn lấy một sợi dây nhỏ, giúp em buộc riêng những bản đã kiểm.",
           "label": "narration"
         },
         {
+          "start": 2659.25,
+          "end": 2665.25,
+          "speaker": "Quân lính",
+          "text": "Con hỏi sao không bỏ bản nháp đi à? Thế con định đốt nó hay đem lót nồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2666.25,
+          "end": 2670.5,
+          "speaker": "Quân lính",
+          "text": "Con chưa nghĩ tới. Chỉ thấy để chung một chỗ thì rối mắt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2671.75,
+          "end": 2678.75,
+          "speaker": "Quân lính",
+          "text": "Cầm lấy sợi dây này. Buộc bản nào thì buộc, nhưng trước hết con nói thật ta nghe, con ngại điều gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2681,
-          "end": 2687,
+          "end": 2686,
           "speaker": "Quân lính",
           "text": "Con muốn giữ bản sạch thôi. Nhìn bản cũ thấy mình viết sai nhiều quá.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2688.25,
+          "end": 2693.5,
+          "speaker": "Quân lính",
+          "text": "Sai nhiều mà biết mình sai ở đâu thì còn hơn sai ít mà không biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2695.25,
+          "end": 2702.5,
+          "speaker": "Quân lính",
+          "text": "Hồi ta mới học, thầy cũng bắt ta giữ từng tờ hỏng. Có tờ ta còn viết nhầm cả tên làng mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2704.25,
+          "end": 2706.5,
+          "speaker": "Quân lính",
+          "text": "Thật ạ? Vậy thầy có mắng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2708.25,
+          "end": 2713.75,
+          "speaker": "Quân lính",
+          "text": "Không mắng. Thầy chỉ bảo ta lấy giấy riêng, ghi lại chỗ sai và vì sao sai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2717,
-          "end": 2728,
+          "end": 2725.5,
           "speaker": "Quân lính",
           "text": "Nếu giữ bản cũ, con sẽ biết vì sao bản sau đúng hơn. Còn người khác đọc bản sạch thì không phải thấy các lỗi ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2727.5,
+          "end": 2732.5,
+          "speaker": "Quân lính",
+          "text": "Con nói đúng. Bản sạch là để người ta dùng, bản nháp là để mình nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2734,
+          "end": 2739.5,
+          "speaker": "Quân lính",
+          "text": "Bút đây, ta trả con. Ghi xong thì nhớ rửa bút, kẻo mực khô cứng đầu lông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2741,
+          "end": 2746.5,
+          "speaker": "Quân lính",
+          "text": "Dạ. Nhưng hai thứ để cạnh nhau trên bàn, lỡ gió thổi lẫn vào thì sao ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2748,
+          "end": 2750.25,
+          "speaker": "Quân lính",
+          "text": "Thì dùng sợi dây ta đưa ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2753,
-          "end": 2759,
+          "end": 2757.25,
           "speaker": "Quân lính",
           "text": "Vậy con để riêng, không lẫn tờ chưa kiểm vào bản đã chép.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2759.5,
+          "end": 2765.25,
+          "speaker": "Quân lính",
+          "text": "Phải. Tờ chưa kiểm mà lẫn vào, người đọc sau sẽ tưởng nó đã được xem kỹ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2767,
+          "end": 2772.75,
+          "speaker": "Quân lính",
+          "text": "Con buộc chặt bó bản đã chép bằng dây, còn bản nháp con kẹp riêng bằng thanh tre.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2774.5,
+          "end": 2780,
+          "speaker": "Quân lính",
+          "text": "Khéo đấy. Trời sắp chiều rồi, cất xong thì đi ăn cơm, mẹ con chắc đang đợi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2781.75,
+          "end": 2786,
+          "speaker": "Quân lính",
+          "text": "Dạ, con ghi thêm một dòng cho mình nữa rồi con về ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2789,
-          "end": 2800,
+          "end": 2797.75,
           "speaker": "Ngọc Linh",
           "text": "Em viết một ghi chú cho mình. Hình ảnh hai bản giấy giải thích một điều đơn giản về việc giữ lại chứng cứ và sửa sai.",
+          "label": "narration"
+        },
+        {
+          "start": 2800.5,
+          "end": 2807.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh chiều phủ lên bàn giấy, nơi bản nháp và bản sạch nằm tách riêng, mỗi bản giữ một vai của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 2810,
+          "end": 2817,
+          "speaker": "Ngọc Linh",
+          "text": "Đọc lịch sử cũng vậy: giữ lại dấu vết của những câu hỏi, rồi mới đi tới điều có thể khẳng định.",
           "label": "narration"
         }
       ]
@@ -899,21 +1733,77 @@
       "lines": [
         {
           "start": 2825,
-          "end": 2849,
+          "end": 2844.75,
           "speaker": "Ngọc Linh",
           "text": "Kết thúc chương này, chúng ta có hai trạng thái cần nhớ: Đông Quan chưa ra hàng, còn thành Xương Giang đã bị hạ. Hai kết quả thuộc năm một nghìn bốn trăm hai mươi bảy nhưng không phải cùng một sự kiện. Chặng tiếp theo sẽ liên quan đến viện binh nhà Minh và những biến động tại Chi Lăng.",
           "label": "narration"
         },
         {
+          "start": 2847.25,
+          "end": 2856,
+          "speaker": "Ngọc Linh",
+          "text": "Ô thứ nhất ghi Đông Quan còn bị vây ép: lực lượng nhà Minh vẫn giữ thành, còn Lam Sơn vừa gây sức ép vừa thương lượng.",
+          "label": "narration"
+        },
+        {
+          "start": 2858,
+          "end": 2866,
+          "speaker": "Ngọc Linh",
+          "text": "Ô thứ hai ghi thành Xương Giang đã bị hạ, một kết quả có trong chính sử và được tách khỏi trận đánh về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2868,
+          "end": 2876,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô nằm cạnh nhau cho thấy năm ấy chưa khép lại, và câu hỏi tiếp theo là điều gì sẽ đến từ phương Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 2878,
+          "end": 2881.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ kế tiếp trả lời ngắn gọn: viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
           "start": 2885,
-          "end": 2902,
+          "end": 2899,
           "speaker": "Ngọc Linh",
           "text": "Nguyễn Trãi còn trở lại ở phần kết của cuộc khởi nghĩa với công việc văn thư và tác phẩm nổi tiếng về việc lập lại nền độc lập. Phim chưa đưa văn kiện kết thúc ấy vào trước niên đại của nó.",
           "label": "narration"
         },
         {
+          "start": 2902,
+          "end": 2910.25,
+          "speaker": "Ngọc Linh",
+          "text": "Quay lại với tấm thẻ viện binh, chương này chỉ mở cửa cho chặng đối phó viện binh, chứ chưa kể diễn biến của chặng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2912.75,
+          "end": 2923,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên như Liễu Thăng và Mộc Thạnh đang hiện trên màn hình sẽ được giới thiệu ở chương sau, khi phim đối chiếu nguồn cho từng người và từng việc.",
+          "label": "narration"
+        },
+        {
+          "start": 2925.5,
+          "end": 2935.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chặng ấy, chúng ta sẽ lại cần sự cẩn trọng như người học nghề bên bàn giấy: phân biệt điều sử chép với điều người đời sau kể thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 2937.75,
+          "end": 2941.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và tựa của chương tiếp theo đã hiện lên: Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 2945,
-          "end": 2950,
+          "end": 2948.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn gặp các bạn ở chương Chi Lăng.",
           "label": "narration"

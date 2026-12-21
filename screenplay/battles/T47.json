@@ -15,9 +15,10 @@
   "context": "Hồi cố Vạn Kiếp cuối 1287, trước hoặc đồng thời chiến sự đường biển Vân Đồn, quân Nguyên tiến vào và lập trại.",
   "outcome": "Thế trận trước mắt bất lợi cho nhà Trần nhưng lực lượng chủ yếu còn được bảo toàn.",
   "historical_limits": "Không lẫn T38 Vạn Kiếp 1285, không xác định một trận dàn hàng lớn riêng biệt hoặc quân số cụ thể.",
-  "pronunciation": "Vạn Kiếp; Hưng Đạo Vương; Thoát Hoan.",
+  "pronunciation": "Vạn Kiếp; Hưng Đạo Vương; Thoát Hoan.; Vân Đồn",
   "issues": [
-    "Cần đoạn hồi cố rõ khi nối T46; không dùng pha giằng co làm kết luận về toàn cuộc chiến."
+    "Cần đoạn hồi cố rõ khi nối T46; không dùng pha giằng co làm kết luận về toàn cuộc chiến.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 37 câu, phủ 19% → 60%. Đã lấp đủ mười bốn khe. Lời dẫn chỉ dùng context, outcome, historical_limits và các câu dẫn sẵn có: quân Nguyên vào Vạn Kiếp trước hoặc cùng lúc chiến sự Vân Đồn, đoàn vận tải thất bại, thế bất lợi trước mắt nhưng lực lượng chủ yếu được bảo toàn, thiếu lương quanh Thăng Long. Lời dẫn nói rõ cờ và hình người chỉ là quy ước, không có trận dàn hàng hay quân số cụ thể, và tách bạch Vạn Kiếp một nghìn hai trăm tám mươi lăm với lần này. Thoại hư cấu chỉ đặt trong cảnh dramatization và một câu quần chúng ở cảnh mở đầu, xoay quanh việc nghỉ chân, ruộng nhà, bao lương, giữ lửa và giữ quân. Không dùng chữ số, không thêm nhân vật, địa danh hay con số mới. Ý chưa có trong tư liệu cấp (cần duyệt): Diễn giải rằng nhà Trần chủ động chấp nhận thế bất lợi để giữ lực lượng, suy ra từ outcome chứ nguồn không nói trực tiếp đó là chủ ý.; Diễn giải lương thực của quân Nguyên ở Thăng Long cạn dần, suy ra từ câu dẫn sẵn có về những ngày thiếu lương."
   ],
   "qa": {
     "history": {
@@ -92,18 +93,74 @@
       "audio_direction": "Trống nhẹ, tiếng gió",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sương còn vắt ngang những ngọn đồi, tiếng trống nhẹ vọng lên như gọi ta trở về một vùng đất quen thuộc trong sử.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 34,
+          "end": 29.75,
           "speaker": "Ngọc Linh",
           "text": "Ta lùi lại một chút trong thời gian. Vạn Kiếp từng chứng kiến những ngày hiểm nghèo của năm một nghìn hai trăm tám mươi lăm. Cuối năm một nghìn hai trăm tám mươi bảy, cuộc chiến mới lại đẩy vùng này vào sóng gió.",
           "label": "narration"
         },
         {
+          "start": 33,
+          "end": 38.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là vùng sông đồi Vạn Kiếp, nơi những dòng nước và triền đồi đan vào nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 41.25,
+          "end": 45.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm ấy, một đạo quân lại hướng về chính vùng đất này.",
+          "label": "narration"
+        },
+        {
           "start": 49,
-          "end": 66,
+          "end": 62,
           "speaker": "Ngọc Linh",
           "text": "Quân Nguyên do Thoát Hoan nắm trọng trách tiến tới và lập doanh trại. Giữ từng vùng đất bằng mọi giá hay giữ được sức mạnh để chống trả lâu dài là vấn đề triều Trần lại phải đối diện.",
           "label": "narration"
+        },
+        {
+          "start": 64.75,
+          "end": 75.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ Nguyên ở hậu cảnh chỉ là quy ước mỹ thuật, không phải phục dựng chính xác, và số hình người trên màn hình cũng không nói lên quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 77.75,
+          "end": 87.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn được dùng ở đây không ghi một trận dàn hàng lớn riêng biệt tại Vạn Kiếp lần này, cũng không cho biết quân số cụ thể của mỗi bên.",
+          "label": "narration"
+        },
+        {
+          "start": 90.25,
+          "end": 98.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói là việc quân Nguyên vào Vạn Kiếp diễn ra trước hoặc cùng lúc với chiến sự trên đường biển ở Vân Đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 101,
+          "end": 108.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh giờ chuyển sang phía quân Trần, những người phải lùi khỏi vùng đất quen mà vẫn giữ được hàng ngũ của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 111,
+          "end": 116.25,
+          "speaker": "Quân lính",
+          "text": "Sương dày thế này, anh em đi sát nhau, đừng để rơi ai lại phía sau.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -146,32 +203,123 @@
       "audio_direction": "Gió, tiếng đai vải",
       "lines": [
         {
+          "start": 123,
+          "end": 126.75,
+          "speaker": "NV092",
+          "text": "Anh em cứ ngồi nghỉ, tháo đai ra cho chân bớt mỏi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.75,
+          "end": 132.25,
+          "speaker": "Quân lính",
+          "text": "Đội tôi đi suốt đêm qua, chân ai cũng phồng cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 145,
+          "end": 142.5,
           "speaker": "Quân lính",
           "text": "Thưa Quốc công, lần trước chúng ta cũng đã phải rời vùng này. Người trong làng hỏi sao giặc lại đến được nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 144,
+          "end": 147.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi cũng hỏi, mà tôi không biết đáp sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 149,
-          "end": 160,
+          "end": 156.75,
           "speaker": "NV092",
           "text": "Cuộc chiến chưa kết thúc ở lần trước, dù ta đã đuổi được quân xâm lược. Hôm nay phải nhìn vào việc hôm nay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 158.5,
+          "end": 162.25,
+          "speaker": "Quân lính",
+          "text": "Bên kia đồi là ruộng nhà tôi, lúa vừa gặt xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 164,
-          "end": 169,
+          "end": 167.25,
           "speaker": "Quân lính",
           "text": "Nếu mất đất thì dân sẽ nghĩ ta bỏ họ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 168.75,
+          "end": 171.5,
+          "speaker": "NV092",
+          "text": "Ta không bỏ ai, ngươi hãy nhớ lấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 173,
-          "end": 183,
+          "end": 180,
           "speaker": "NV092",
           "text": "Phải để họ biết rằng đất còn có thể lấy lại, và việc giữ người là một phần bảo vệ đất.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 186,
+          "speaker": "Quân lính",
+          "text": "Bao lương này còn nửa, tôi gấp gọn lại cho khỏi ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 187.75,
+          "end": 192.5,
+          "speaker": "NV092",
+          "text": "Giữ cho kỹ. Đi đường dài, một nắm gạo cũng quý như một thanh gươm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 194.25,
+          "end": 198.75,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, ta còn lùi nữa không ạ? Anh em sốt ruột lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 200.5,
+          "end": 206.25,
+          "speaker": "NV092",
+          "text": "Lùi hay đứng là việc của ta. Việc của các ngươi là giữ sức, giữ nhau, chờ lệnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 208,
+          "end": 212.25,
+          "speaker": "Quân lính",
+          "text": "Dạ. Tối nay đội tôi thổi cơm sớm, ăn xong là tắt lửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 214,
+          "end": 217.75,
+          "speaker": "NV092",
+          "text": "Tốt. Đừng để khói bay lên đầu đồi, giặc nhìn thấy đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219.5,
+          "end": 224,
+          "speaker": "Quân lính",
+          "text": "Gió đổi chiều rồi, đêm nay chắc lạnh, anh em đắp chung chăn nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 225.75,
+          "end": 236,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời trao đổi bên bao lương gợi lại một lựa chọn mà sử sách cho thấy rõ qua kết quả: lực lượng chủ yếu của nhà Trần vẫn được bảo toàn.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -214,17 +362,73 @@
       "audio_direction": "Âm dây trầm",
       "lines": [
         {
+          "start": 244,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Vạn Kiếp một nghìn hai trăm tám mươi bảy hiện lên, và ta hãy xem các nguồn ghi lại điều gì.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 277,
+          "end": 272.25,
           "speaker": "Ngọc Linh",
           "text": "Những tài liệu tổng hợp về kháng chiến lần thứ ba ghi việc Thoát Hoan tiến đến Vạn Kiếp và củng cố sự hiện diện tại đó. Đó là một thắng thế trước mắt của quân Nguyên. Nhưng đạo quân chủ yếu nhà Trần và bộ máy triều đình chưa bị khuất phục.",
           "label": "narration"
         },
         {
+          "start": 275.5,
+          "end": 281.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung hình đặt cạnh nhau: ký ức năm một nghìn hai trăm tám mươi lăm và hiện tại.",
+          "label": "narration"
+        },
+        {
+          "start": 284.5,
+          "end": 288.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng một vùng đất, nhưng là hai lần chiến sự khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 292,
-          "end": 305,
+          "end": 302,
           "speaker": "Ngọc Linh",
           "text": "Không nên chỉ thấy một vùng đất bị chiếm mà coi cuộc chiến đã ngã ngũ. Sức kháng cự và khả năng duy trì cuộc chiến là vấn đề lớn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 305.25,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Nguyên trên hình chỉ mang tính tượng trưng cho sự hiện diện của doanh trại, chứ không cho biết đạo quân ấy đông đến đâu.",
+          "label": "narration"
+        },
+        {
+          "start": 316.75,
+          "end": 327,
+          "speaker": "Ngọc Linh",
+          "text": "Phần lớn điều ta biết về Vạn Kiếp năm ấy đến từ các bài tổng hợp về kháng chiến lần thứ ba, nên nhiều chi tiết cụ thể sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 329.75,
+          "end": 337,
+          "speaker": "Ngọc Linh",
+          "text": "Bờ sông giờ vắng lặng, chỉ còn tiếng nước và tiếng gió, như khoảng trống mà quân Trần để lại khi rời đi.",
+          "label": "narration"
+        },
+        {
+          "start": 339.75,
+          "end": 347.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, bờ sông vắng không có nghĩa là vùng đất đã bị bỏ quên, mà là cuộc chiến đang chuyển sang những nơi khác.",
+          "label": "narration"
+        },
+        {
+          "start": 350.5,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Thế trận trước mắt bất lợi cho nhà Trần, nhưng câu chuyện còn đang ở phía trước.",
           "label": "narration"
         }
       ],
@@ -268,17 +472,73 @@
       "audio_direction": "Nhạc chuyển căng nhẹ",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ phấp phới nơi chân trời xa, nhưng cuộc chiến lúc này không chỉ diễn ra trên đất liền mà còn trên đường biển.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 396,
+          "end": 391.25,
           "speaker": "Ngọc Linh",
           "text": "Cùng thời gian ấy, ở vùng biển Đông Bắc, đoàn vận tải của quân Nguyên gặp thất bại. Hai diễn biến trái ngược ấy báo trước rằng một lực lượng có thể kiểm soát nhiều địa bàn mà vẫn đứng trước nguy cơ thiếu điều kiện duy trì chiến tranh.",
           "label": "narration"
         },
         {
+          "start": 394.75,
+          "end": 399.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông đổi sắc theo chiều tà, như thời cuộc cũng đang chuyển mình.",
+          "label": "narration"
+        },
+        {
+          "start": 402.25,
+          "end": 407,
+          "speaker": "Ngọc Linh",
+          "text": "Dù đoàn vận tải gặp thất bại, quân Nguyên vẫn tiến về phía kinh thành.",
+          "label": "narration"
+        },
+        {
           "start": 411,
-          "end": 425,
+          "end": 421.5,
           "speaker": "Ngọc Linh",
           "text": "Khi quân Nguyên tiến vào kinh thành, họ chưa đạt được thắng lợi cuối cùng. Câu chuyện sau đó là những ngày thiếu lương, chống cự và chịu đựng quanh Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 424.25,
+          "end": 431.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh Vạn Kiếp hòa dần vào kinh thành Thăng Long, nối hai chặng của cùng một cuộc kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 434,
+          "end": 443.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Vạn Kiếp, nhà Trần chấp nhận một thế bất lợi trước mắt để giữ lấy lực lượng chủ yếu, điều sẽ còn cần đến trong những ngày sau.",
+          "label": "narration"
+        },
+        {
+          "start": 445.5,
+          "end": 454,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Thăng Long, cái khó của quân Nguyên không nằm ở việc tiến vào, mà ở việc ở lại khi lương thực ngày một cạn dần.",
+          "label": "narration"
+        },
+        {
+          "start": 456.25,
+          "end": 466.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ một nghìn hai trăm tám mươi tám hiện lên, mở ra chặng tiếp theo của cuộc kháng chiến, khi sức bền của hai bên được đặt lên bàn cân.",
+          "label": "narration"
+        },
+        {
+          "start": 468.5,
+          "end": 476.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn Vạn Kiếp, một lần nữa, ở lại trong sử như vùng đất chứng kiến những lựa chọn khó khăn của người cầm quân.",
           "label": "narration"
         }
       ],

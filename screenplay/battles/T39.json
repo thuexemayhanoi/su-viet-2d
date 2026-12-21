@@ -18,7 +18,8 @@
   "pronunciation": "Trần Bình Trọng; Bảo Nghĩa Vương; Thiên Mạc; Đà Mạc; một nghìn hai trăm tám mươi lăm.",
   "issues": [
     "Cần khảo cứu địa danh lịch sử; không tự tạo ID.",
-    "Preset giao chiến phải tránh dựng cảnh bạo lực; chưa adapter."
+    "Preset giao chiến phải tránh dựng cảnh bạo lực; chưa adapter.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 46 câu, phủ 25% → 59%. Đã lấp đủ hai mươi khe. Lời dẫn chỉ dùng dữ kiện trong context, outcome, historical_limits và phạm vi nguồn: chú thích Đà Mạc/Thiên Mạc, không gán huyết thống, không dựng cảnh bắt giữ hay lời cuối, nhắc lời từ chối gián tiếp qua sử chép và phân biệt bản dịch với nguyên bản, không khẳng định thứ tự trước sau với diễn biến Thăng Long. Thoại người lính và Trần Bình Trọng xoay quanh thẻ tên, mực, sương, cơm nắm, mẹ ở quê, không giảng sử. Không dùng chữ số, không tả cảnh bạo lực."
   ],
   "qa": {
     "history": {
@@ -92,17 +93,66 @@
       "audio_direction": "Tiếng nước, sáo trầm",
       "lines": [
         {
+          "start": 4.5,
+          "end": 11,
+          "speaker": "Ngọc Linh",
+          "text": "Sương phủ mặt sông, lau lay nhẹ bên một bến nước được vẽ ước lệ, không phải bản đồ thật.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 47,
+          "end": 41,
           "speaker": "Ngọc Linh",
           "text": "Trong giai đoạn khó khăn đầu năm một nghìn hai trăm tám mươi lăm, một địa danh ven sông đi vào sử sách cùng tên Bảo Nghĩa Vương Trần Bình Trọng. Đại Việt sử ký toàn thư gọi nơi giao chiến là bãi Đà Mạc, còn nhiều tài liệu sau này nhắc tên Thiên Mạc. Đó là một phần của cuộc kháng chiến nhà Trần trong khi quân Nguyên tiến sâu và triều đình phải đối diện nhiều thử thách.",
           "label": "narration"
         },
         {
+          "start": 43,
+          "end": 51.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ trên màn hình đặt hai tên gọi cạnh nhau: Đà Mạc theo cách chép của Toàn thư, Thiên Mạc theo nhiều tài liệu đời sau.",
+          "label": "narration"
+        },
+        {
+          "start": 53.25,
+          "end": 59.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim dùng cả hai tên, và không tự khẳng định vị trí chính xác của bãi sông ấy ngày nay.",
+          "label": "narration"
+        },
+        {
           "start": 62,
-          "end": 81,
+          "end": 77,
           "speaker": "Ngọc Linh",
           "text": "Trần Bình Trọng được nhớ tới không chỉ vì đã tham gia cuộc chiến, mà còn vì lời từ chối khuất phục được sử Việt ghi lại. Câu chuyện của ông là một câu chuyện về lòng trung nghĩa trong hoàn cảnh vô cùng ngặt nghèo.",
+          "label": "narration"
+        },
+        {
+          "start": 79.5,
+          "end": 88,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là dòng năm một nghìn hai trăm tám mươi lăm cùng tước hiệu Bảo Nghĩa Vương, cách sử sách gọi Trần Bình Trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 90.25,
+          "end": 98.75,
+          "speaker": "Ngọc Linh",
+          "text": "Về gốc gác gia đình ông, các bài viết đời sau còn có những ý kiến khác nhau, nên phim không nêu điều chưa được thống nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 101,
+          "end": 109.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Trần hiện lên gần, không kèm bản đồ, vì phim không vẽ lại đường đi của các cánh quân khi chưa thể xác minh.",
+          "label": "narration"
+        },
+        {
+          "start": 111.75,
+          "end": 116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ, hãy đến gần những người lính bình thường đang chờ bên bến nước ấy.",
           "label": "narration"
         }
       ],
@@ -146,46 +196,137 @@
       "audio_direction": "Tiếng gỗ, gió và sóng",
       "lines": [
         {
+          "start": 123.25,
+          "end": 126.5,
+          "speaker": "Quân lính",
+          "text": "Gió sông lạnh quá, mực cứ khô trên đầu bút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.5,
+          "end": 132,
+          "speaker": "NV096",
+          "text": "Anh viết gì lên mảnh gỗ ấy mà nắn nót vậy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 143,
+          "end": 141,
           "speaker": "Quân lính",
           "text": "Thưa vương, tôi vốn không biết viết nhiều chữ. Tôi chỉ học viết tên mình và tên quê.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 142.5,
+          "end": 145.25,
+          "speaker": "Quân lính",
+          "text": "Ai hỏi thì tôi chìa thẻ ra thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 147,
-          "end": 159,
+          "end": 155.75,
           "speaker": "NV096",
           "text": "Vậy là anh đã giữ được hai điều quan trọng. Khi người khác hỏi anh là ai, anh có thể cho họ biết mình từ đâu tới.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 158,
+          "end": 161,
+          "speaker": "NV096",
+          "text": "Sao anh lại muốn viết tên quê lên thẻ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 163,
-          "end": 170,
+          "end": 167.75,
           "speaker": "Quân lính",
           "text": "Những ngày này tôi sợ người ở quê không biết mình còn ở đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 169.5,
+          "end": 172,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi chắc vẫn ngóng ra đầu ngõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 174,
-          "end": 184,
+          "end": 181.5,
           "speaker": "NV096",
           "text": "Đừng vì nỗi lo ấy mà quên những người đang cùng gánh việc với anh. Hãy chăm nom nhau khi còn có thể.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 183.25,
+          "end": 186.25,
+          "speaker": "Quân lính",
+          "text": "Tôi nhớ. Chỗ giấy trống này tôi để dành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 188,
-          "end": 193,
+          "end": 191.25,
           "speaker": "Quân lính",
           "text": "Tôi mong sau này vẫn được giữ thẻ tên này.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 193.25,
+          "end": 195.25,
+          "speaker": "Quân lính",
+          "text": "Còn vương, vương mong điều gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 197,
-          "end": 202,
+          "end": 200,
           "speaker": "NV096",
           "text": "Ta mong mọi người có ngày được trở về.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 202.25,
+          "end": 206,
+          "speaker": "Quân lính",
+          "text": "Vậy tôi đặt thẻ ở đây, cạnh bó lau, cho khỏi ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207.75,
+          "end": 212,
+          "speaker": "NV096",
+          "text": "Cất kỹ vào. Sương xuống nặng, gỗ ngấm nước là chữ nhòe ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.75,
+          "end": 217.25,
+          "speaker": "Quân lính",
+          "text": "Vương đã ăn gì chưa? Bọn tôi còn ít cơm nắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219,
+          "end": 222.25,
+          "speaker": "NV096",
+          "text": "Chia cho anh em đứng gác trước. Ta ăn sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224,
+          "end": 226.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi mang cơm ra cho họ ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 228.25,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ gỗ được đặt xuống, mang hai thứ người lính muốn giữ: tên mình và tên quê. Phía trước, bãi sông vẫn chìm trong sương.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -228,17 +369,73 @@
       "audio_direction": "Nhạc thấp rồi lặng, tiếng nước",
       "lines": [
         {
+          "start": 244.75,
+          "end": 250.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ được đặt trong hai khung tách biệt: một bên Đại Việt, một bên quân Nguyên.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 275,
+          "end": 271,
           "speaker": "Ngọc Linh",
           "text": "Trong cuộc giao tranh ở bãi Đà Mạc, lực lượng Trần Bình Trọng chịu bất lợi. Sử chép ông bị quân Nguyên bắt. Tư liệu còn ghi rằng ông nhất quyết không chấp nhận đổi sự khuất phục lấy danh vị ở phương Bắc. Sau đó ông bị giết.",
           "label": "narration"
         },
         {
+          "start": 274,
+          "end": 279,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chỉ để tiếng giao tranh vọng lại từ xa, không dựng cảnh bắt giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 281.5,
+          "end": 286.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư có chép lời từ chối của ông, qua ngòi bút người chép sử.",
+          "label": "narration"
+        },
+        {
           "start": 290,
-          "end": 313,
+          "end": 308.5,
           "speaker": "Ngọc Linh",
           "text": "Lời ấy được hậu thế lưu truyền với những cách diễn đạt khác nhau: có bản chép làm ma nước Nam, có câu quen thuộc dùng chữ quỷ. Điều cốt lõi là sự từ chối đánh đổi lòng trung nghĩa. Tác phẩm nhắc lại phần sử đã ghi, không tái dựng những gì không thể xác minh.",
+          "label": "narration"
+        },
+        {
+          "start": 311.5,
+          "end": 318.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc rằng chi tiết ông bị bắt đến từ sử chép, không phải hình ảnh phim tự dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 321.25,
+          "end": 330,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đọc Toàn thư hôm nay, nhiều người tiếp cận qua bản dịch, và câu chữ bản dịch có thể khác sắc thái so với nguyên bản.",
+          "label": "narration"
+        },
+        {
+          "start": 332.25,
+          "end": 339.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy phim không đặt lời ấy vào miệng nhân vật, cũng không đoán ông đã nghĩ gì trong những giờ phút cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 342.25,
+          "end": 347.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hòa dần sang một bến sông vắng, chỉ còn tiếng nước vỗ vào bờ lau.",
+          "label": "narration"
+        },
+        {
+          "start": 350,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng lặng ấy dành cho người xem, trước khi câu chuyện quay về những người lính bên bến nước.",
           "label": "narration"
         }
       ],
@@ -282,24 +479,108 @@
       "audio_direction": "Một nốt sáo ngắn, nước, im lặng",
       "lines": [
         {
+          "start": 363.5,
+          "end": 366.5,
+          "speaker": "Quân lính",
+          "text": "Thẻ của ai còn để trên tấm ván này?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 368.5,
+          "end": 371.75,
+          "speaker": "Quân lính",
+          "text": "Của tôi. Mấy hôm nay tôi chưa dám cầm lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 389,
+          "end": 385.5,
           "speaker": "Quân lính",
           "text": "Hôm trước tôi còn nói với vương rằng tôi chỉ biết viết vài chữ. Giờ tôi đã hiểu vì sao một người không muốn người khác quyết định thay mình là ai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 387.5,
+          "end": 390.75,
+          "speaker": "Quân lính",
+          "text": "Cầm lấy đi anh. Sương chưa làm nhòe chữ đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 393,
-          "end": 409,
+          "end": 405.5,
           "speaker": "Quân lính",
           "text": "Tôi sẽ giữ tên quê và nhớ những người đã cùng đi. Nếu có ngày kể lại chuyện ở đây, tôi sẽ kể cả những điều chưa biết, không thêm vào điều mình không tận mắt chứng kiến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 407.25,
+          "end": 411,
+          "speaker": "Quân lính",
+          "text": "Phải đấy. Điều gì chưa rõ thì cứ nói là chưa rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 413,
-          "end": 426,
+          "end": 422.75,
           "speaker": "Ngọc Linh",
           "text": "Những người lính trong cảnh này là nhân vật hư cấu đại diện. Không có tư liệu xác nhận một vật kỷ niệm hay cuộc đối thoại như vừa thấy.",
+          "label": "narration"
+        },
+        {
+          "start": 425.25,
+          "end": 429.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người lính gấp tờ giấy lại, giữ nguyên khoảng trống chưa viết.",
+          "label": "narration"
+        },
+        {
+          "start": 431.5,
+          "end": 438.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các tư liệu phim dựa vào không cho biết tên những người lính đã đứng bên ông ở bãi sông ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 440,
+          "end": 443.5,
+          "speaker": "Quân lính",
+          "text": "Tờ giấy này tôi gấp làm tư, nhét vào trong áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 445.5,
+          "end": 448.5,
+          "speaker": "Quân lính",
+          "text": "Về quê, anh định kể với mẹ thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 450.25,
+          "end": 456,
+          "speaker": "Quân lính",
+          "text": "Kể là con còn đây. Kể là ở bến sông, có người dặn bọn con chăm nom nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457.75,
+          "end": 459.75,
+          "speaker": "Quân lính",
+          "text": "Còn chỗ giấy trống thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 461.5,
+          "end": 465.5,
+          "speaker": "Quân lính",
+          "text": "Để đó. Ai biết thêm điều gì thật thì viết vào sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 467.25,
+          "end": 476,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống trên tờ giấy cũng giống những chỗ sử để ngỏ: người kể chuyện hôm nay nên dừng lại ở đó, thay vì tự điền vào.",
           "label": "narration"
         }
       ],
@@ -343,17 +624,59 @@
       "audio_direction": "Sáo trầm, tiếng nước chuyển thành gió phố",
       "lines": [
         {
+          "start": 484.5,
+          "end": 491,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh hoàng hôn phủ lên bến nước, nơi tên Bảo Nghĩa Vương Trần Bình Trọng hiện dần trên mặt sông.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 522,
+          "end": 516.75,
           "speaker": "Ngọc Linh",
           "text": "Trần Bình Trọng qua đời khi cuộc kháng chiến còn ở giai đoạn đầy khó khăn, chưa được chứng kiến thắng lợi sau cùng. Hậu thế tưởng nhớ ông như một biểu tượng của lòng trung nghĩa. Sự hy sinh ấy không phải một chiến thắng quân sự tại Thiên Mạc; ý nghĩa của nó nằm ở việc không chịu khuất phục trong hoàn cảnh bất lợi.",
           "label": "narration"
         },
         {
+          "start": 522,
+          "end": 531.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Trần trầm màu cuối ngày, nhắc rằng Thiên Mạc chỉ là một mảnh trong cuộc kháng chiến lớn hơn của cả triều đình và quân dân.",
+          "label": "narration"
+        },
+        {
           "start": 537,
-          "end": 556,
+          "end": 551.75,
           "speaker": "Ngọc Linh",
           "text": "Để hiểu vì sao những ngày ấy lại gian nan đến thế, phần tiếp theo sẽ trở lại câu chuyện kinh thành Thăng Long trong cùng giai đoạn của cuộc chiến. Nhà Trần từng phải rời kinh đô trước khi có thể lấy lại nó.",
+          "label": "narration"
+        },
+        {
+          "start": 555.5,
+          "end": 564.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng năm một nghìn hai trăm tám mươi lăm hiện lên như một mốc chung cho nhiều biến cố diễn ra gần nhau trong cùng cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 567.75,
+          "end": 574.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không khẳng định chuyện ở bãi sông này xảy ra trước hay sau mọi diễn biến ở kinh thành Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 578.25,
+          "end": 585.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình chuyển sang một phố thành vắng, có nhãn hồi cố: phần tiếp theo nhìn lại lúc triều đình rời kinh đô.",
+          "label": "narration"
+        },
+        {
+          "start": 589,
+          "end": 595.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng nước bên bến lặng dần, nhường chỗ cho gió thổi qua những con phố không người của kinh thành.",
           "label": "narration"
         }
       ],

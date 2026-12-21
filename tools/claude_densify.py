@@ -14,7 +14,9 @@ Cách làm: code tìm các khe trống giữa các câu sẵn có và tính số
 (người nói + lời) cho từng khe, code tự đặt giờ (khung = số từ / 3,1, nghỉ chia đều). Câu cũ giữ nguyên.
 Câu vi phạm (người nói lạ, chữ số, từ cấm, từ hiện đại trong thoại, thiếu nhãn truyền thuyết) bị loại từng câu;
 cảnh còn thiếu lời sẽ được lấp ở vòng sau (`--pending`). Quy tắc nội dung: docs/production/DENSIFY_SPEC.md.
-Mức nghĩ: biến môi trường DENSIFY_EFFORT (mặc định medium).
+Mỗi tệp được chia thành nhiều yêu cầu theo cảnh (≤ DENSIFY_PART_WORDS từ mục tiêu, mặc định 1100) để phần
+nghĩ và đầu ra không vượt max_tokens; kết quả bị cắt cụt vẫn dùng được các khe trọn vẹn (salvage).
+Mức nghĩ: biến môi trường DENSIFY_EFFORT (mặc định low).
 """
 import argparse
 import datetime
@@ -139,7 +141,9 @@ SCHEMA = {
 }
 
 def words(t):
-    return SC.words(t)
+    """số từ để tính khung: lấy số lớn hơn giữa cách đếm của speech_coverage và của screenplay_director
+    (tách theo dấu cách, kể cả dấu gạch –)."""
+    return max(SC.words(t), len(t.split()))
 
 
 LEAD_SCENE = 1.0     # câu đầu cách đầu cảnh (giây)
@@ -156,6 +160,10 @@ def allowed_speakers(d):
     for a in d.get("asset_ids", []) or []:
         if isinstance(a, str) and a.startswith("NV"):
             sp.add(a)
+    roles = d.get("fictional_roles") or {}
+    if roles:                     # tệp có vai hư cấu: thoại quần chúng phải gắn vai, không dùng "Quân lính" trơn
+        sp.discard("Quân lính")
+        sp.update(roles)
     return sp
 
 
@@ -198,15 +206,38 @@ def slots_of(item_id, d=None):
     return out
 
 
-def build_prompt(item_id, repair=None):
+def parts_of(item_id):
+    """Chia các khe theo cảnh thành từng phần ≤ PART_WORDS từ mục tiêu."""
+    parts, cur, cw, last = [], [], 0, None
+    for s in slots_of(item_id):
+        if cur and s["scene"] != last and cw + s["words"] > PART_WORDS:
+            parts.append(cur)
+            cur, cw = [], 0
+        cur.append(s)
+        cw += s["words"]
+        last = s["scene"]
+    if cur:
+        parts.append(cur)
+    return parts
+
+
+def item_of(cid):
+    return cid.rsplit("-", 1)[0].split("~")[0]
+
+
+def build_prompt(item_id, repair=None, part=None, part_no=None):
     k = kind_of(item_id)
     d = jload(SC.path_for(item_id))
     chars = jload(os.path.join(ROOT, "data", "characters.json"))
     sources = jload(os.path.join(ROOT, "screenplay", "sources.json"))
     sp = sorted(allowed_speakers(d))
     who = []
+    roles = d.get("fictional_roles") or {}
     for s in sp:
         c = chars.get(s)
+        if s in roles:
+            who.append(f"- {s}: {roles[s].get('name', s)} (vai hư cấu của phim; ghi đúng mã {s})")
+            continue
         who.append(f"- {s}: {c['ten']} — {c.get('vai_tro','')}, {c.get('phe','')}, {c.get('thoi_ky','')}" if c
                    else f"- {s}" + (" (MC dẫn chuyện)" if s == NARRATOR else " (vai quần chúng)"))
     src = []
@@ -221,7 +252,7 @@ def build_prompt(item_id, repair=None):
             parts.append(f"{key}: {d[key]}")
     parts.append("NGUỒN ĐƯỢC LIỆT KÊ:\n" + ("\n".join(src) or "(không có)"))
     parts.append("NGƯỜI NÓI ĐƯỢC PHÉP:\n" + "\n".join(who))
-    slots = slots_of(item_id, d)
+    slots = part if part is not None else slots_of(item_id, d)
     by_scene = {}
     for s in slots:
         by_scene.setdefault(s["scene"], []).append(s)
@@ -244,7 +275,10 @@ def build_prompt(item_id, repair=None):
         blocks.append(f"CẢNH {sc['id']} ({sc['start']}–{sc['end']}s, nhãn {sc.get('label')}, bối cảnh {sc.get('setting')}, "
                       f"máy {sc.get('camera')}, ánh sáng: {sc.get('light')}, âm thanh: {sc.get('audio_direction')})\n"
                       f"  Hình: {bl}\n" + "\n".join(rows))
-    parts.append(f"CÁC CẢNH CẦN LẤP ({len(slots)} khe):\n\n" + "\n\n".join(blocks))
+    head = f"CÁC CẢNH CẦN LẤP ({len(slots)} khe"
+    if part_no:
+        head += f"; đây là phần {part_no[0]}/{part_no[1]} của tệp, các cảnh khác do lượt khác viết"
+    parts.append(head + "):\n\n" + "\n\n".join(blocks))
     if repair:
         parts.append("LẦN TRƯỚC CÓ CÂU BỊ LOẠI VÌ:\n" + "\n".join(f"- {e}" for e in repair[:40])
                      + "\nTránh lặp lại các lỗi này.")
@@ -252,16 +286,18 @@ def build_prompt(item_id, repair=None):
     return "\n\n".join(parts)
 
 
-EFFORT = os.environ.get("DENSIFY_EFFORT", "medium")
+EFFORT = os.environ.get("DENSIFY_EFFORT", "low")
+PART_WORDS = int(os.environ.get("DENSIFY_PART_WORDS", "1100"))   # số từ mục tiêu tối đa mỗi yêu cầu
+PART_MAX_TOKENS = 24000
 
 
-def request_params(item_id, repair=None):
+def request_params(item_id, repair=None, part=None, part_no=None):
     k = kind_of(item_id)
     return {
         "model": MODEL,
-        "max_tokens": MAX_TOKENS[k],
+        "max_tokens": PART_MAX_TOKENS if part is not None else MAX_TOKENS[k],
         "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
-        "messages": [{"role": "user", "content": build_prompt(item_id, repair)}],
+        "messages": [{"role": "user", "content": build_prompt(item_id, repair, part, part_no)}],
         "output_config": {"effort": EFFORT, "format": {"type": "json_schema", "schema": SCHEMA}},
     }
 
@@ -344,6 +380,8 @@ def place(slot, lines):
     for x, w in zip(lines, ws):
         out.append({"start": round(t, 2), "end": round(t + w, 2), "speaker": x["speaker"], "text": x["text"],
                     "label": "narration" if x["speaker"] == NARRATOR else FICTION})
+        if x.get("cast_role"):
+            out[-1]["cast_role"] = x["cast_role"]
         t += w + p
     return out, dropped
 
@@ -371,6 +409,8 @@ def apply(item_id, out, meta, slots=None):
                 errs.append(f"{o['id']}: {why}")
                 continue
             keep.append({"speaker": spk, "text": t})
+            if spk in (d.get("fictional_roles") or {}):
+                keep[-1] = {"speaker": "Quân lính", "cast_role": spk, "text": t}
         placed, dropped = place(s, keep)
         if dropped:
             errs.append(f"{o['id']}: viết quá dài, bỏ {dropped} câu cuối")
@@ -434,18 +474,25 @@ def cmd_submit(ids, budget_left, repair_map=None):
     reqs, reserve = [], {}
     from anthropic.types.messages.batch_create_params import Request
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%m%d%H%M")
+    full = False
     for i in ids:
-        params = request_params(i, (repair_map or {}).get(i))
-        w = worst_cost(params)
-        if sum(reserve.values()) + w > left:
-            print(f"· dừng thêm ở {i}: giữ chỗ {sum(reserve.values()):.2f} + {w:.2f} > còn {left:.2f} USD", file=sys.stderr)
+        parts = parts_of(i)
+        for k, part in enumerate(parts, 1):
+            params = request_params(i, (repair_map or {}).get(i), part, (k, len(parts)))
+            w = worst_cost(params)
+            if sum(reserve.values()) + w > left:
+                print(f"· dừng thêm ở {i} phần {k}: giữ chỗ {sum(reserve.values()):.2f} + {w:.2f} > còn {left:.2f} USD",
+                      file=sys.stderr)
+                full = True
+                break
+            cid = f"{i}~{k}-{stamp}"
+            reqs.append(Request(custom_id=cid, params=params))
+            reserve[cid] = round(w, 4)
+            os.makedirs(os.path.join(OUT, "slots"), exist_ok=True)
+            jdump([{kk: v for kk, v in x.items() if kk not in ("prev", "next")} for x in part],
+                  os.path.join(OUT, "slots", f"{cid}.json"))
+        if full:
             break
-        cid = f"{i}-{stamp}"
-        reqs.append(Request(custom_id=cid, params=params))
-        reserve[cid] = round(w, 4)
-        os.makedirs(os.path.join(OUT, "slots"), exist_ok=True)
-        jdump([{k: v for k, v in x.items() if k not in ("prev", "next")} for x in slots_of(i)],
-              os.path.join(OUT, "slots", f"{cid}.json"))
     if not reqs:
         print("Không gửi được mục nào trong hạn mức còn lại.", file=sys.stderr)
         return 3
@@ -454,7 +501,7 @@ def cmd_submit(ids, budget_left, repair_map=None):
                           "model": MODEL, "reserve": reserve, "collected": {}})
     jdump(st, STATE)
     print(json.dumps({"batch": batch.id, "requests": len(reqs), "reserve_usd": round(sum(reserve.values()), 2),
-                      "ids": [c.rsplit("-", 1)[0] for c in reserve]}, ensure_ascii=False))
+                      "ids": sorted({item_of(c) for c in reserve})}, ensure_ascii=False))
     return 0
 
 
@@ -481,7 +528,7 @@ def cmd_collect(wait=False):
             cid = res.custom_id
             if cid in b["collected"]:
                 continue
-            item = cid.rsplit("-", 1)[0]
+            item = item_of(cid)
             rec = {"item": item, "type": res.result.type, "cost": 0.0}
             if res.result.type == "succeeded":
                 msg = res.result.message
@@ -495,7 +542,7 @@ def cmd_collect(wait=False):
                 jdump({"custom_id": cid, "stop_reason": msg.stop_reason, "text": text,
                        "usage": u.model_dump()}, os.path.join(OUT, "raw", f"{cid}.json"))
                 try:
-                    out = json.loads(text)
+                    out = parse_or_salvage(text)
                     sp = os.path.join(OUT, "slots", f"{cid}.json")
                     ok, errs, cov = apply(item, out, {"model": b["model"], "batch": b["id"]},
                                           jload(sp) if os.path.exists(sp) else None)
@@ -508,6 +555,50 @@ def cmd_collect(wait=False):
             print(json.dumps(rec, ensure_ascii=False)[:400])
     jdump(st, STATE)
     return report
+
+
+def parse_or_salvage(text):
+    """JSON đầy đủ; nếu bị cắt cụt (max_tokens) thì giữ các khe trọn vẹn cuối cùng."""
+    try:
+        return json.loads(text)
+    except Exception:
+        pass
+    if '"slots"' not in text:
+        raise ValueError("không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)")
+    pos = len(text)
+    while True:
+        j = text.rfind("}]}", 0, pos)
+        if j < 0:
+            raise ValueError("không cứu được khe trọn vẹn nào")
+        try:
+            o = json.loads(text[:j + 3] + '],"pronunciation_add":"","note":"(đầu ra bị cắt cụt; chỉ dùng các khe '
+                           'trọn vẹn)","unsourced_claims":[]}')
+            o["_salvaged"] = True
+            return o
+        except Exception:
+            pos = j
+
+
+def cmd_salvage():
+    """Áp lại các kết quả đã thu nhưng chưa áp được (bị cắt cụt) từ out/densify/raw, không gọi API."""
+    st = state()
+    for b in st["batches"]:
+        for cid, r in b["collected"].items():
+            if r.get("applied") or r.get("type") != "succeeded":
+                continue
+            rp = os.path.join(OUT, "raw", f"{cid}.json")
+            sp = os.path.join(OUT, "slots", f"{cid}.json")
+            if not os.path.exists(rp):
+                continue
+            try:
+                out = parse_or_salvage(jload(rp)["text"])
+                ok, errs, cov = apply(r["item"], out, {"model": b["model"], "batch": b["id"] + " (cứu)"},
+                                      jload(sp) if os.path.exists(sp) else None)
+                r.update(applied=ok, errors=errs, cov=round(cov["cov"], 3), salvaged=True)
+            except Exception as e:
+                r.update(errors=[f"không đọc được kết quả: {e}"])
+            print(json.dumps({k: r.get(k) for k in ("item", "applied", "cov", "salvaged")}, ensure_ascii=False))
+            jdump(st, STATE)
 
 
 def cmd_status():
@@ -524,7 +615,7 @@ def cmd_status():
 
 def pending_ids():
     st = state()
-    inflight = {cid.rsplit("-", 1)[0] for b in st["batches"] for cid in b["reserve"] if cid not in b["collected"]}
+    inflight = {item_of(cid) for b in st["batches"] for cid in b["reserve"] if cid not in b["collected"]}
     return [i for i in SC.all_ids() if i not in inflight and not SC.analyse(i)["ok"]]
 
 
@@ -554,6 +645,7 @@ def main():
     c = sub.add_parser("collect")
     c.add_argument("--wait", action="store_true")
     sub.add_parser("status")
+    sub.add_parser("salvage")
     a = ap.parse_args()
     if a.cmd == "prompt":
         pr = request_params(a.id)
@@ -566,6 +658,8 @@ def main():
         sys.exit(cmd_submit(ids, a.budget_left, last_errors()))
     elif a.cmd == "collect":
         cmd_collect(a.wait)
+    elif a.cmd == "salvage":
+        cmd_salvage()
     else:
         cmd_status()
 

@@ -28,7 +28,8 @@
     "Cần duyệt S58/S59, khác biệt 938/1288 và giới hạn của niên đại hiện vật; không coi tất cả bãi cọc là cùng một trận.",
     "T49 là dẫn nhập có điều kiện, không dùng mô phỏng chiến thuật; cần kiểm phục trang/role Yết Kiêu, Dã Tượng và BC22 variant.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 16 câu, phủ 16% → 21%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -119,23 +120,135 @@
       "lines": [
         {
           "start": 5,
-          "end": 29,
+          "end": 24.75,
           "speaker": "Ngọc Linh",
           "text": "Có những địa danh chỉ cần nghe tên đã gợi lên nhiều chương lịch sử. Bạch Đằng là một trong số đó. Năm chín trăm ba mươi tám và năm một nghìn hai trăm tám mươi tám thuộc hai thời đại khác nhau, cách nhau nhiều thế kỷ. Cùng một tên dòng sông không làm hai sự kiện trở thành một.",
           "label": "narration"
         },
         {
+          "start": 28.25,
+          "end": 35,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình lúc này là một mặt nước ước lệ, không phải bản vẽ của một khúc sông có thật.",
+          "label": "narration"
+        },
+        {
+          "start": 38,
+          "end": 46,
+          "speaker": "Ngọc Linh",
+          "text": "Gió nhẹ, sóng nhỏ và ánh sáng tản trên nước chỉ là cách bộ phim mở lòng người xem trước khi đi vào chữ nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 59.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màu sắc ở đây là quy ước của người vẽ, không dùng lại sắc màu của những cảnh về năm chín trăm ba mươi tám để làm chứng cứ cho điều gì.",
+          "label": "narration"
+        },
+        {
+          "start": 62.25,
+          "end": 68.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi trên nền giấy hiện lên hai chữ Bạch Đằng, đi kèm năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 71.75,
+          "end": 80.5,
+          "speaker": "Ngọc Linh",
+          "text": "Con số năm được đặt ngay cạnh tên sông, để mỗi lần nhắc đến Bạch Đằng, chúng ta đều biết mình đang đứng ở thời nhà Trần.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 110,
+          "end": 105.5,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta đang đi tới phần cuối cuộc kháng chiến lần thứ ba của nhà Trần. Những diễn biến ở Vân Đồn và Thăng Long trong các tập trước là bối cảnh của chặng này. Tập phim sẽ dành thời gian để hiểu tên đất, con người và ký ức về Bạch Đằng trước khi kể đến kết quả trận ở chương sau.",
           "label": "narration"
         },
         {
+          "start": 108.75,
+          "end": 118.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhìn hai hàng niên biểu đang hiện trên màn hình: một hàng ghi năm chín trăm ba mươi tám, một hàng ghi năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 121.5,
+          "end": 130.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống giữa hai dòng chữ ấy là nhiều thế kỷ, với bao lớp người đã sống, làm ruộng, đi sông và nối nhau qua nhiều đời.",
+          "label": "narration"
+        },
+        {
+          "start": 133,
+          "end": 141,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim cố ý để hai hàng tách nhau, vì người kể chuyện dễ gộp chúng làm một khi chỉ nhớ đến tên dòng sông.",
+          "label": "narration"
+        },
+        {
+          "start": 144,
+          "end": 149.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mốc có những con người riêng, hoàn cảnh riêng và cách sử sách ghi chép riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 152.25,
+          "end": 160.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lát nữa, hình sông sẽ hòa vào một tấm thẻ ghi tên đất, giống như cách một địa danh đi từ đời sống vào trang giấy.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 178,
+          "end": 175,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn bắt đầu bằng mặt nước, thay vì mở ngay một cảnh giao tranh. Dòng sông còn thuộc về đời sống của những người ở bên bờ.",
+          "label": "narration"
+        },
+        {
+          "start": 178,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi có tên trong sách, một khúc sông là nơi người ta lấy nước, đi lại, đánh cá và nhìn trời đoán mưa nắng.",
+          "label": "narration"
+        },
+        {
+          "start": 188.25,
+          "end": 196,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta không biết tên của từng người dân ven Bạch Đằng thời ấy, và bộ phim sẽ không đặt tên thay cho họ.",
+          "label": "narration"
+        },
+        {
+          "start": 198.5,
+          "end": 206.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh trên màn hình đang hòa từ mặt nước sang một tấm thẻ nhỏ, nơi tên đất được viết ra để ghi nhớ.",
+          "label": "narration"
+        },
+        {
+          "start": 208.5,
+          "end": 217.25,
+          "speaker": "Ngọc Linh",
+          "text": "Việc ghi lại ấy tưởng đơn giản, nhưng chính nó giúp những thế hệ sau giữ được ký ức mà không bị lẫn giữa các thời kỳ.",
+          "label": "narration"
+        },
+        {
+          "start": 219.5,
+          "end": 227,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, xin dừng lại vài nhịp ở khung cảnh trống này, chỉ còn tiếng nước, tiếng gió và vài nốt đàn thưa.",
+          "label": "narration"
+        },
+        {
+          "start": 229.25,
+          "end": 236,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, chúng ta sẽ ghé một hiên nhà tưởng tượng, nơi có hai người đang học cách đọc tên đất.",
           "label": "narration"
         }
       ]

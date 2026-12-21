@@ -13,9 +13,10 @@
   "context": "Đầu 1288, quân Nguyên chiếm Thăng Long nhưng thiếu tiếp tế, chịu sức kháng cự của quân dân Đại Việt.",
   "outcome": "Sức ép tích lũy của thiếu lương, chống cự và khó duy trì chiếm đóng góp phần dẫn đến quyết định rút quân.",
   "historical_limits": "Đây là montage chiến tranh nhân dân tổng hợp, không phải sự kiện phục kích đơn lẻ có ngày, tướng, đội hình được xác nhận.",
-  "pronunciation": "Thăng Long; dân binh; Nguyên Mông.",
+  "pronunciation": "Thăng Long; dân binh; Nguyên Mông.; Vân Đồn; Vạn Kiếp; Hàm Tử; Chương Dương; Tây Kết",
   "issues": [
-    "Preset ambush_field là minh họa, không khẳng định một trận duy nhất."
+    "Preset ambush_field là minh họa, không khẳng định một trận duy nhất.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 37 câu, phủ 18% → 61%. Đã lấp đủ mười bốn khe trong giới hạn số từ. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn S57, S56 (Vân Đồn, Vạn Kiếp, Thăng Long; phản công năm một nghìn hai trăm tám mươi lăm). Không nêu tên vùng cửa sông vì nguồn không ghi, nhấn rõ tính tổng hợp của montage. Thoại quần chúng xoay quanh nhà cửa, bát cơm, chiếc chiếu, nỗi nhớ làng; Trần Hưng Đạo chỉ có lời dặn chung, không gắn mưu lược cụ thể."
   ],
   "qa": {
     "history": {
@@ -88,17 +89,59 @@
       "audio_direction": "Gió, cánh cửa kẽo kẹt",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gió lùa qua những cánh cửa đóng im, kinh thành vắng tiếng người, chỉ còn tiếng gỗ kẽo kẹt giữa buổi sáng lạnh.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 29,
+          "end": 25.75,
           "speaker": "Ngọc Linh",
           "text": "Thăng Long đã từng trải qua cảnh này. Đầu năm một nghìn hai trăm tám mươi tám, triều đình nhà Trần lại tạm rời kinh thành, nhưng cuộc kháng chiến vẫn tiếp tục.",
           "label": "narration"
         },
         {
+          "start": 30.25,
+          "end": 39.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khu chợ vắng lặng gợi lại bức tranh ấy: quân Nguyên vào được Thăng Long, nhưng quanh họ là phố xá không người và những con đường im lặng.",
+          "label": "narration"
+        },
+        {
           "start": 44,
-          "end": 64,
+          "end": 59.5,
           "speaker": "Ngọc Linh",
           "text": "Chiếm một thành phố không có nghĩa chiếm được đất nước. Muốn giữ sự hiện diện lâu dài, đạo quân từ xa còn cần lương thực, khả năng liên lạc và sự ổn định. Quanh Thăng Long, những điều ấy không có được như quân Nguyên mong muốn.",
+          "label": "narration"
+        },
+        {
+          "start": 63.25,
+          "end": 74.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ quân Nguyên vẫn bay trên nền xa, nhưng một lá cờ trên thành không bảo đảm được bữa ăn cho binh lính hay sự yên ổn cho những con đường quanh đó.",
+          "label": "narration"
+        },
+        {
+          "start": 77.25,
+          "end": 87.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bài tổng hợp của Bảo tàng Lịch sử quốc gia, đạo quân chiếm đóng khi ấy vừa thiếu tiếp tế, vừa phải chịu sức kháng cự của quân dân Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 90.75,
+          "end": 99.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những khoảng trống dài trên hình không phải là sự yên bình, mà là khoảng cách giữa người chiếm thành và vùng đất họ chưa thể làm chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 102.75,
+          "end": 115.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo là một bức tranh tổng hợp về chiến tranh nhân dân, không dựng lại một trận phục kích riêng lẻ nào, vì sử chưa ghi rõ ngày, tên tướng hay đội hình của từng lần chống cự.",
           "label": "narration"
         }
       ],
@@ -142,31 +185,115 @@
       "audio_direction": "Âm mộc, hơi thở",
       "lines": [
         {
+          "start": 123,
+          "end": 126.75,
+          "speaker": "Quân lính",
+          "text": "Ngồi xuống nghỉ chân đi anh, cả đêm chưa chợp mắt rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.75,
+          "end": 132.25,
+          "speaker": "Quân lính",
+          "text": "Ngủ sao được. Cứ nhắm mắt là thấy cái sân nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 141,
+          "end": 139.25,
           "speaker": "Quân lính",
           "text": "Nhà tôi có một cái cối đá. Chắc giờ vẫn còn ở sân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 140.75,
+          "end": 143.75,
+          "speaker": "Quân lính",
+          "text": "Cái cối thì chạy đâu được, anh lo gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 145,
-          "end": 154,
+          "end": 151.5,
           "speaker": "Quân lính",
           "text": "Tôi nhớ cái cối, nhớ giọng con bé gọi ăn cơm. Chứ nhà trống thế này đâu có phải nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 153,
+          "end": 156.5,
+          "speaker": "Quân lính",
+          "text": "Úp bát lại đi, mai còn chưa biết có gì ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 158,
-          "end": 163,
+          "end": 161.25,
           "speaker": "Quân lính",
           "text": "Phải qua được những ngày này rồi hãy trở lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 162.75,
+          "end": 165.75,
+          "speaker": "Quân lính",
+          "text": "Con bé nhà tôi chắc đã cao hơn rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 167,
-          "end": 183,
+          "end": 179.75,
           "speaker": "Ngọc Linh",
           "text": "Những gia đình tưởng tượng đại diện cho nỗi xáo trộn của dân cư giữa chiến tranh. Sử liệu không ghi tên họ. Câu chuyện này không được dùng như một tài liệu xác định vị trí kháng cự.",
+          "label": "narration"
+        },
+        {
+          "start": 181.75,
+          "end": 189.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa gỗ khép nhẹ, như cách nhiều gia đình phải khép lại nếp sống thường ngày khi chiến tranh tràn đến gần kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 191.5,
+          "end": 195,
+          "speaker": "Quân lính",
+          "text": "Lúc đi, tôi dặn mẹ nó cài then cửa cho chặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 196.5,
+          "end": 202,
+          "speaker": "Quân lính",
+          "text": "Then cửa giữ được nhà, chứ đâu giữ được người. Người thì phải tự giữ lấy nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 203.75,
+          "end": 207.5,
+          "speaker": "Quân lính",
+          "text": "Cái chiếu này cũ rồi, mà vẫn còn mùi rơm nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209,
+          "end": 213.75,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy. Mai mốt về, trải nó ra giữa sân mà nằm hóng gió.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 215.25,
+          "end": 228,
+          "speaker": "Ngọc Linh",
+          "text": "Những đồ vật nhỏ như chiếc chiếu, cái bát hay cánh cửa giúp người xem hình dung cái giá mà chiến tranh đặt lên đời sống thường dân, điều mà sử sách thường chỉ ghi bằng vài dòng tổng quát.",
+          "label": "narration"
+        },
+        {
+          "start": 229.75,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng chính sức chịu đựng ấy của dân cư là một phần nền móng cho cuộc kháng cự quanh Thăng Long.",
           "label": "narration"
         }
       ],
@@ -210,17 +337,59 @@
       "audio_direction": "Dây căng rồi dịu",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những bao lương lép trên hình là cách kể bằng hình ảnh về điều nguồn tư liệu nhấn mạnh: quân Nguyên thiếu tiếp tế.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 272,
+          "end": 268,
           "speaker": "Ngọc Linh",
           "text": "Việc mất đoàn vận tải ở Vân Đồn khiến khó khăn về tiếp tế thêm nghiêm trọng. Các hình thức kháng cự của quân Trần và dân binh cũng làm cho việc duy trì chiếm đóng trở nên bất lợi.",
           "label": "narration"
         },
         {
+          "start": 272.25,
+          "end": 282.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bên là nỗi thiếu lương của đạo quân xa nhà, một bên là sức chống cự của quân dân Đại Việt, cả hai cùng đè lên lá cờ ở hậu cảnh.",
+          "label": "narration"
+        },
+        {
           "start": 287,
-          "end": 303,
+          "end": 299.75,
           "speaker": "Ngọc Linh",
           "text": "Hai yếu tố ấy tác động lâu dài chứ không phải một khoảnh khắc. Những tháng ngày ấy cho thấy vì sao quân sự phải được nhìn cùng với kinh tế và sức chịu đựng của cả xã hội.",
+          "label": "narration"
+        },
+        {
+          "start": 304,
+          "end": 312.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm bản đồ cắt qua chữ Vân Đồn để nhắc rằng chuyện thiếu lương ở Thăng Long có gốc rễ từ cả những vùng ngoài kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 316.75,
+          "end": 328.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp ấy đặt Vân Đồn, Vạn Kiếp và Thăng Long trong cùng một bối cảnh kháng chiến những năm một nghìn hai trăm tám mươi bảy đến một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 332.25,
+          "end": 341.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn như vậy, đường tiếp tế của quân Nguyên giống một sợi dây dài: đứt ở một đoạn thì cả đạo quân phía trong đều bị ảnh hưởng.",
+          "label": "narration"
+        },
+        {
+          "start": 345.25,
+          "end": 355,
+          "speaker": "Ngọc Linh",
+          "text": "Các lớp cảnh thu nhỏ lại để nhắc rằng sức ép này được tích lũy dần qua thời gian, và về sau góp phần dẫn đến quyết định rút quân.",
           "label": "narration"
         }
       ],
@@ -264,17 +433,108 @@
       "audio_direction": "Gió và trống một phách",
       "lines": [
         {
+          "start": 363,
+          "end": 367.5,
+          "speaker": "Quân lính",
+          "text": "Bẩm Quốc công, anh em ngoài kia hỏi bao giờ mới được về làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 369.25,
+          "end": 372.25,
+          "speaker": "Quân lính",
+          "text": "Ai cũng nhớ nhà, nhưng chẳng ai bỏ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 386,
+          "end": 383.25,
           "speaker": "NV092",
           "text": "Không ai muốn nhìn kinh thành thế này mãi. Hãy nhớ mục tiêu là cho người dân sống lại những ngày không phải lánh đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 385,
+          "end": 388.25,
+          "speaker": "Quân lính",
+          "text": "Thưa Quốc công, anh em vẫn bám đất, bám làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 390,
-          "end": 411,
+          "end": 407,
           "speaker": "Ngọc Linh",
           "text": "Khi việc duy trì chiến tranh trở nên ngày càng khó khăn, quân Nguyên phải tính đến rút lui. Lần này, ở một vùng cửa sông, cuộc chiến sẽ đi đến bước ngoặt nổi tiếng nhất. Tên vùng sông ấy đã gắn với lịch sử Đại Việt từ nhiều thế kỷ trước.",
+          "label": "narration"
+        },
+        {
+          "start": 408.5,
+          "end": 411,
+          "speaker": "Quân lính",
+          "text": "Đặt bát xuống thôi, trời sắp tối rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 412,
+          "end": 414.25,
+          "speaker": "Quân lính",
+          "text": "Ăn vội thế này, mai lại đói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 415.25,
+          "end": 418.75,
+          "speaker": "Quân lính",
+          "text": "Đói thì chịu đói. Miễn là được thấy làng mình yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 419.75,
+          "end": 427.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh sông nước trải dài nhắc người xem rằng ở Đại Việt, sông ngòi nhiều lần gắn với những bước chuyển của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 428.5,
+          "end": 439.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cuộc kháng chiến trước, năm một nghìn hai trăm tám mươi lăm, tài liệu tổng kết đã nhắc đến những trận phản công ở Hàm Tử, Chương Dương, Tây Kết và Vạn Kiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 440.5,
+          "end": 453.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chặng này, điều đẩy quân Nguyên đến chỗ phải tính đường về không phải một trận đơn lẻ quanh kinh thành, mà là sức ép cộng dồn của thiếu lương, chống cự và việc khó giữ vùng chiếm đóng.",
+          "label": "narration"
+        },
+        {
+          "start": 454.25,
+          "end": 456.5,
+          "speaker": "Quân lính",
+          "text": "Nhìn kìa, cờ mình ở cuối trời!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457.5,
+          "end": 461,
+          "speaker": "Quân lính",
+          "text": "Ừ. Giữ lấy lá cờ ấy, rồi cùng nhau về nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 462,
+          "end": 466.25,
+          "speaker": "NV092",
+          "text": "Đêm nay nghỉ cho lại sức. Đường còn dài, phải đi đến cùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 467.25,
+          "end": 476.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Đại Việt ở chân trời khép lại những tháng ngày khó khăn quanh Thăng Long, và hướng về bước ngoặt đang chờ ở vùng cửa sông.",
           "label": "narration"
         }
       ],

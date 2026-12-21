@@ -16,10 +16,11 @@
   "context": "Trong chiến dịch nhà Tống xâm lược Đại Việt cuối 1076–đầu 1077, các lực lượng vùng biên giới do Thân Cảnh Phúc và các thủ lĩnh địa phương giữ vai trò cản bước quân Tống. Quyết Lý và Giáp Khẩu được nhắc tới trong nghiên cứu.",
   "outcome": "Quân Tống tiến sâu hơn nhưng sự kháng cự tại vùng biên vẫn tiếp diễn, không coi kết quả mất một chỗ đứng là toàn bộ thất bại.",
   "historical_limits": "Mốc cuối 1076/đầu 1077 dùng theo toàn chiến dịch, không xác quyết ngày riêng tại Quyết Lý. BC40 trong thư viện là Ải Nội Bàng – Lạng Sơn, không phải Quyết Lý; ở đây giữ chỉ như tham chiếu Bible cho khung núi ước lệ, chặn tích hợp cho tới khi có mã và ảnh phục dựng đúng. Không tả đường hành quân, điểm bố trí hay kế hoạch tác chiến.",
-  "pronunciation": "Thân Cảnh Phúc; Quyết Lý; Giáp Khẩu; Quách Quỳ; Triệu Tiết; cuối năm một nghìn không trăm bảy mươi sáu, đầu năm một nghìn không trăm bảy mươi bảy.",
+  "pronunciation": "Thân Cảnh Phúc; Quyết Lý; Giáp Khẩu; Quách Quỳ; Triệu Tiết; cuối năm một nghìn không trăm bảy mươi sáu, đầu năm một nghìn không trăm bảy mươi bảy.; Đông Kênh; Như Nguyệt",
   "issues": [
     "BLOCK: Bible gán BC40 (Ải Nội Bàng – Lạng Sơn) cho Quyết Lý. Không tạo ID hoặc sửa Bible, cần xử lý tham chiếu.",
-    "Nguồn ngày tháng không nhất quán khi đổi âm lịch/dương lịch; mở rộng khoảng năm."
+    "Nguồn ngày tháng không nhất quán khi đổi âm lịch/dương lịch; mở rộng khoảng năm.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 31 câu, phủ 23% → 62%. Đã lấp đủ mười hai khe. Lời dẫn bám hình, nêu rõ giới hạn nguồn: không có ngày riêng cho Quyết Lý, khung núi chỉ là ước lệ, màu cờ là quy ước mỹ thuật. Lời dẫn không thêm số liệu, nhân vật hay địa danh mới và không tả bố trí hay đường hành quân. Phần thoại xoay quanh bản làng, gia đình, đồ vật mang theo và lời dặn giữ nhau; cảnh cuối dẫn sang Đông Kênh và Như Nguyệt."
   ],
   "qa": {
     "history": {
@@ -94,9 +95,37 @@
       "lines": [
         {
           "start": 5,
-          "end": 37,
+          "end": 31,
           "speaker": "Ngọc Linh",
           "text": "Cuối năm một nghìn không trăm bảy mươi sáu và đầu năm một nghìn không trăm bảy mươi bảy, cuộc chiến chuyển vào lãnh thổ Đại Việt. Ở vùng biên giới phía Bắc, nhiều cộng đồng địa phương tham gia bảo vệ đất nước. Thân Cảnh Phúc là một danh tướng được nhắc tới trong các nghiên cứu về giai đoạn này. Tên ông gắn với vùng Quyết Lý và Giáp Khẩu trong những ghi chép về cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 34,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là một khung núi ước lệ, sương phủ từng lớp, chỉ để gợi không khí miền biên viễn chứ không vẽ lại đúng một địa điểm cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 46.5,
+          "end": 59.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Quyết Lý và Giáp Khẩu được nhắc trong bộ Lịch sử Việt Nam tập hai và trong bài tổng hợp của Bảo tàng Lịch sử quốc gia, nhưng ghi chép còn ngắn và cần đối chiếu thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 62,
+          "end": 70.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thời gian trên màn hình được tính theo toàn bộ chiến dịch; sử chưa ghi rõ ngày riêng của những gì diễn ra tại Quyết Lý.",
+          "label": "narration"
+        },
+        {
+          "start": 73.25,
+          "end": 86.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phía xa, những nóc nhà của một bản làng tượng trưng hiện lên sau màn sương, nhắc rằng nơi biên giới ấy không chỉ có đồn ải mà còn có ruộng nương, bếp lửa và những gia đình đang sống.",
           "label": "narration"
         }
       ]
@@ -119,30 +148,93 @@
       "lines": [
         {
           "start": 95,
-          "end": 106,
+          "end": 102.75,
           "speaker": "Quân lính",
           "text": "Ở bản tôi, mỗi nhà đều biết nhà bên cạnh đang nuôi bao nhiêu người. Có việc khó thì mọi người sang giúp nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 104.5,
+          "end": 109,
+          "speaker": "Quân lính",
+          "text": "Mùa gặt nhà nào thiếu tay, cả bản kéo sang cắt lúa giúp ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 111,
-          "end": 119,
+          "end": 117,
           "speaker": "NV078",
           "text": "Điều đó rất đáng quý. Những ngày bất an, người ta càng cần biết ai đang thiếu thốn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 118.5,
+          "end": 122.25,
+          "speaker": "NV078",
+          "text": "Anh rời bản đi theo ta, trong lòng có lo gì không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 124,
-          "end": 130,
+          "end": 127.75,
           "speaker": "Quân lính",
           "text": "Thần chỉ mong những người còn ở nhà được bình yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 129.25,
+          "end": 133.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ thần già rồi, vợ thần một mình gánh nước, lên nương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 141,
+          "end": 139.25,
           "speaker": "NV078",
           "text": "Ta hiểu. Việc chung không thể tách rời việc của mỗi gia đình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 141.5,
+          "end": 145.5,
+          "speaker": "NV078",
+          "text": "Anh cầm gì trong tay thế? Trông như ống tre đựng nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 147.25,
+          "end": 152.5,
+          "speaker": "Quân lính",
+          "text": "Vâng, cha thần đẽo cho thần từ hồi còn nhỏ, đi đâu thần cũng mang theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 154.25,
+          "end": 158.75,
+          "speaker": "NV078",
+          "text": "Giữ cẩn thận. Đồ của nhà nhắc ta vì sao phải đứng ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 160.5,
+          "end": 165.5,
+          "speaker": "Quân lính",
+          "text": "Sáng nay sương dày quá, thần nhìn mãi mà không thấy khói bếp bên bản.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167.25,
+          "end": 172.5,
+          "speaker": "NV078",
+          "text": "Sương tan thì khói lại hiện. Người ở nhà vẫn nấu cơm, vẫn đợi các anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 174.25,
+          "end": 176.5,
+          "speaker": "Quân lính",
+          "text": "Thần sẽ nhớ lời ấy, thưa ngài.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -165,9 +257,37 @@
       "lines": [
         {
           "start": 185,
-          "end": 220,
+          "end": 212.75,
           "speaker": "Ngọc Linh",
           "text": "Quách Quỳ và Triệu Tiết giữ vai trò chỉ huy trong cuộc xâm lược của nhà Tống. Những nghiên cứu về giai đoạn này ghi các lực lượng do Thân Cảnh Phúc và thủ lĩnh địa phương phụ trách đã tham gia kháng cự ở vùng biên. Những cộng đồng ở miền núi có vai trò đáng kể trong cuộc đấu tranh chung. Không nên coi toàn bộ lịch sử giữ nước chỉ diễn ra ở kinh thành hoặc các nơi được nhiều người biết tên.",
+          "label": "narration"
+        },
+        {
+          "start": 216,
+          "end": 227,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên hai tướng nhà Tống và tên Thân Cảnh Phúc được đặt ở những thẻ chữ riêng, cờ mỗi bên cũng tách biệt, chỉ để người xem phân biệt các phía.",
+          "label": "narration"
+        },
+        {
+          "start": 229.5,
+          "end": 239,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ, màu áo theo quy ước mỹ thuật của phim, không phải hình mẫu được sử sách mô tả, và cũng không thể hiện cách bố trí quân.",
+          "label": "narration"
+        },
+        {
+          "start": 241.5,
+          "end": 252.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn nghiên cứu nhắc tới vai trò cản bước quân Tống của những lực lượng vùng biên, nhưng diễn biến cụ thể ở Quyết Lý và Giáp Khẩu vẫn chưa được ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 255.25,
+          "end": 266.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi phong cảnh dần chuyển từ núi cao xuống vùng trung du, ta thấy cuộc chiến đang lan vào sâu hơn, và gánh nặng không còn chỉ đè lên những người giữ vùng biên.",
           "label": "narration"
         }
       ]
@@ -190,9 +310,37 @@
       "lines": [
         {
           "start": 275,
-          "end": 305,
+          "end": 299,
           "speaker": "Ngọc Linh",
           "text": "Quân Tống tiếp tục tiến sâu vào Đại Việt. Nhưng các lực lượng ở vùng biên không vì vậy mà không còn ý nghĩa. Việc kháng cự vẫn diễn ra trong điều kiện mới. Cần hiểu khác biệt giữa việc không giữ được một chỗ đứng và việc toàn bộ cuộc chiến đã thất bại. Đối với người chỉ huy và người dân địa phương, những tháng ngày thử thách vẫn còn tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 303.25,
+          "end": 313.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hai lá cờ tách nhau trong khung không phải là sơ đồ trận đánh; nó chỉ nhắc rằng hai bên vẫn còn đối mặt sau khi quân Tống tiến sâu hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 317.5,
+          "end": 328.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ những người giữ Quyết Lý và Giáp Khẩu đã sống những ngày ấy ra sao, nên phim chỉ dựng lại một bản làng lặng đi, không thêm điều nguồn không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 332.5,
+          "end": 341.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nhà nghiên cứu nhấn mạnh là sự kháng cự ở vùng biên vẫn tiếp diễn, góp phần làm bước tiến của quân Tống không hề dễ dàng.",
+          "label": "narration"
+        },
+        {
+          "start": 345.5,
+          "end": 355.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, ở khung hình cuối, lá cờ Đại Việt vẫn còn hiện ra giữa núi và mây, như một lời nhắc rằng câu chuyện miền biên chưa khép lại.",
           "label": "narration"
         }
       ]
@@ -214,30 +362,79 @@
       "lines": [
         {
           "start": 365,
-          "end": 371,
+          "end": 369,
           "speaker": "Quân lính",
           "text": "Khi trở về tôi muốn sửa lại mái nhà trước mùa mưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 370.25,
+          "end": 374.75,
+          "speaker": "Quân lính",
+          "text": "Năm ngoái mái tranh dột, cả nhà phải kê chum hứng nước suốt đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 376,
-          "end": 381,
+          "end": 379.25,
           "speaker": "NV078",
           "text": "Ở nhà anh có người chờ việc ấy đúng không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 380.75,
+          "end": 384.5,
+          "speaker": "NV078",
+          "text": "Chắc là người mẹ già vẫn ngày ngày ngóng ra đầu bản?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 386,
-          "end": 388,
+          "end": 387.25,
           "speaker": "Quân lính",
           "text": "Vâng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 388.5,
+          "end": 391.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ dặn thần đi đâu cũng phải giữ cái này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 393,
-          "end": 400,
+          "end": 398,
           "speaker": "NV078",
           "text": "Mong rồi sẽ đến ngày mọi người lại được lo những việc của nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 399,
+          "end": 404,
+          "speaker": "Quân lính",
+          "text": "Thần cất kỹ vào túi vải rồi. Mưa gió thế nào cũng không ướt được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 404.5,
+          "end": 409.5,
+          "speaker": "NV078",
+          "text": "Tốt. Đêm nay lạnh, nhớ chia nhau tấm chăn, đừng để ai ngồi một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 410,
+          "end": 414.25,
+          "speaker": "Quân lính",
+          "text": "Thần biết rồi. Anh em trong bản vẫn ngồi sát nhau mà ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 415,
+          "end": 418.25,
+          "speaker": "NV078",
+          "text": "Ừ, giữ lấy nhau, như ở bản vẫn giữ nhau.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -259,9 +456,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 453,
+          "end": 447,
           "speaker": "Ngọc Linh",
           "text": "Cuộc kháng chiến diễn ra trên nhiều vùng khác nhau. Cùng lúc với những thử thách ở miền núi, lực lượng nhà Lý có nhiệm vụ bảo vệ vùng biển và sông. Tên Lý Kế Nguyên gắn với Đông Kênh. Việc kể các phần này theo một mạch giúp ta hiểu chiến thắng Như Nguyệt là kết quả của công sức từ nhiều vùng và nhiều lực lượng.",
+          "label": "narration"
+        },
+        {
+          "start": 449,
+          "end": 458,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Thân Cảnh Phúc và vùng biên được đặt cạnh mốc đầu năm một nghìn không trăm bảy mươi bảy, như một chặng trong cùng một mạch kể.",
+          "label": "narration"
+        },
+        {
+          "start": 459.25,
+          "end": 469.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ Lịch sử Việt Nam tập hai nhắc Quyết Lý, Giáp Khẩu cùng Đông Kênh trong một đoạn, gợi rằng các nhà nghiên cứu nhìn chúng như những mảnh ghép liền nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 471,
+          "end": 477.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ miền núi, câu chuyện sẽ đi tiếp về phía sông nước, nơi chiến tuyến Như Nguyệt đang chờ phía trước.",
           "label": "narration"
         }
       ]

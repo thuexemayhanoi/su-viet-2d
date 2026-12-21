@@ -17,10 +17,11 @@
   "context": "Mùa xuân năm 40, phong trào chống sự cai trị của Đông Hán do Trưng Trắc và Trưng Nhị lãnh đạo; Luy Lâu là một trung tâm chính quyền.",
   "outcome": "Chính quyền Đông Hán sụp đổ tại vùng khởi nghĩa, Trưng Trắc dựng chính quyền tại Mê Linh.",
   "historical_limits": "Không vẽ Tô Định cải trang hay chết như sự kiện đã xác minh; tránh khẳng định Thi Sách chết làm nguyên nhân duy nhất. Số thành chỉ có thể nói theo sử liệu khi đã đối chiếu; ở đây không ghi con số. Voi và cờ là hình tượng phục dựng.",
-  "pronunciation": "Trưng Trắc; Trưng Nhị; Luy Lâu; Mê Linh; Đông Hán; năm bốn mươi sau Công nguyên.",
+  "pronunciation": "Trưng Trắc; Trưng Nhị; Luy Lâu; Mê Linh; Đông Hán; năm bốn mươi sau Công nguyên.; Lãng Bạc; Cẩm Khê; Trưng Nữ Vương",
   "issues": [
     "Toàn thư chép cái chết Thi Sách, chưa đối chiếu Hậu Hán thư; không đưa vào như nguyên nhân duy nhất.",
-    "Engine hiện dùng cảnh giao tranh mặc định; cần adapter cảnh thoại."
+    "Engine hiện dùng cảnh giao tranh mặc định; cần adapter cảnh thoại.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 44 câu, phủ 23% → 60%. Đã lấp đủ hai mươi hai khe. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi các nguồn S03, S04, S08; không thêm quân số, không nêu số thành, không dựng số phận Tô Định hay Thi Sách, nói rõ voi, cờ, bản đồ và triều đình là phục dựng. Thoại đời thường về ruộng, chợ, nước, cháo, sửa nhà, không giảng sử, không tả bạo lực."
   ],
   "qa": {
     "history": {
@@ -96,9 +97,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 28,
+          "end": 23.5,
           "speaker": "Ngọc Linh",
           "text": "Năm bốn mươi sau Công nguyên, Giao Chỉ đang chịu sự cai trị của nhà Đông Hán. Những bất bình tích tụ trong đời sống và trong quan hệ với các thủ lĩnh bản địa. Cuộc nổi dậy do Trưng Trắc và Trưng Nhị lãnh đạo quy tụ nhiều người đang mong thoát khỏi tình cảnh ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 26.5,
+          "end": 35.75,
+          "speaker": "Ngọc Linh",
+          "text": "Luy Lâu khi ấy là một trung tâm chính quyền của nhà Đông Hán ở Giao Chỉ, nơi đời sống chợ búa, nhà cửa quây quần quanh tường thành.",
+          "label": "narration"
+        },
+        {
+          "start": 38.25,
+          "end": 45,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên cổng thành nhắc người qua lại rằng mệnh lệnh nơi đây đến từ một chính quyền ở xa.",
+          "label": "narration"
+        },
+        {
+          "start": 47.25,
+          "end": 56.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu không chép tên những người dân thường sống quanh đây, ta chỉ có thể hình dung họ qua những dáng người lặng lẽ nhìn về cửa thành.",
           "label": "narration"
         }
       ]
@@ -120,23 +142,58 @@
       "lines": [
         {
           "start": 65,
-          "end": 73,
+          "end": 70.25,
           "speaker": "NV009",
           "text": "Chị nghe họ nói không? Có người còn chẳng dám nhắc đến điều mình bị mất.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 72,
+          "end": 76.25,
+          "speaker": "NV009",
+          "text": "Người kia đưa bọc vải mà chẳng nói một lời nào, chị ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 78,
-          "end": 88,
+          "end": 85,
           "speaker": "NV008",
           "text": "Ta đã nghe. Chỉ lòng giận dữ của riêng một nhà thì không thể thay đổi được đời sống cả vùng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 86.5,
+          "end": 91.25,
+          "speaker": "NV008",
+          "text": "Phải có nhiều nhà cùng góp tiếng, cùng góp sức thì mới thành việc lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 98,
+          "end": 95.75,
           "speaker": "NV009",
           "text": "Vậy hãy để những người ấy được nói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 97.25,
+          "end": 104.5,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi bao năm làm ruộng ven sông mà lúc nào cũng thấp thỏm lo. Tôi chỉ mong con cháu được yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 105.5,
+          "end": 111.25,
+          "speaker": "NV008",
+          "text": "Bác cứ giữ bọc vải này. Điều bác mong cũng là điều chúng ta đứng lên để giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 112.5,
+          "end": 118,
+          "speaker": "NV009",
+          "text": "Chị à, hãy để họ về báo với xóm làng, ai muốn góp sức thì cùng đến.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -158,16 +215,44 @@
       "lines": [
         {
           "start": 125,
-          "end": 147,
+          "end": 142.25,
           "speaker": "Ngọc Linh",
           "text": "Phong trào năm bốn mươi phát triển nhanh trong nhiều địa phương. Các lực lượng hưởng ứng cùng hướng đến mục tiêu giành quyền tự chủ. Tài liệu ghi lại quy mô rộng của cuộc nổi dậy, nhưng hình ảnh những người tập hợp và những lá cờ ở đây là tái dựng.",
           "label": "narration"
         },
         {
+          "start": 145,
+          "end": 149.25,
+          "speaker": "Quân lính",
+          "text": "Làng trên xóm dưới đều đã đến, ai cũng mang theo nắm cơm!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 152,
-          "end": 159,
+          "end": 156.75,
           "speaker": "NV008",
           "text": "Chúng ta cùng đứng lên vì một cuộc sống do chính mình làm chủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158.5,
+          "end": 162.25,
+          "speaker": "Quân lính",
+          "text": "Chúng tôi theo hai bà! Đất này là đất của cha ông!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 163.5,
+          "end": 172.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn chép rằng hai chị em là người lãnh đạo cuộc khởi nghĩa, còn từng nhóm người cụ thể đến từ đâu thì sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 174,
+          "end": 177.75,
+          "speaker": "NV009",
+          "text": "Mọi người nghe đây, giữ hàng cho ngay, chuẩn bị lên đường!",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -189,24 +274,66 @@
       "lines": [
         {
           "start": 185,
-          "end": 193,
+          "end": 190.25,
           "speaker": "NV009",
           "text": "Mọi người hãy nghe nhau. Ai có người thân đi cùng thì đừng để lạc nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 191.75,
+          "end": 196.25,
+          "speaker": "Quân lính",
+          "text": "Anh em làng tôi đi cạnh nhau, có gì cũng gọi nhau một tiếng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 198,
-          "end": 201,
+          "end": 199.75,
           "speaker": "Quân lính",
           "text": "Cùng giữ lấy quê hương!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 201,
+          "end": 204.5,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy ruộng vườn, giữ lấy mái nhà cho con cháu!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 206,
-          "end": 215,
+          "end": 212.25,
           "speaker": "NV008",
           "text": "Chúng ta đi vì những làng xóm đang tin tưởng. Hãy mang sự tin cậy ấy đi cùng mình.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.5,
+          "end": 218.75,
+          "speaker": "NV009",
+          "text": "Chị ơi, hàng sau toàn người trẻ, có cả những anh mới rời ruộng hôm qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219.5,
+          "end": 225.5,
+          "speaker": "NV008",
+          "text": "Hãy xếp họ đi cùng người làng mình, có người quen bên cạnh thì bước chân sẽ vững hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 226.25,
+          "end": 229,
+          "speaker": "Quân lính",
+          "text": "Trống đã giục rồi! Đi thôi anh em!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229.75,
+          "end": 238,
+          "speaker": "Ngọc Linh",
+          "text": "Hình con voi ở phía xa là hình tượng phục dựng, các nguồn không cho biết đoàn người đi bằng những gì và đông đến đâu.",
+          "label": "narration"
         }
       ]
     },
@@ -227,9 +354,30 @@
       "lines": [
         {
           "start": 245,
-          "end": 269,
+          "end": 263.75,
           "speaker": "Ngọc Linh",
           "text": "Nguồn tổng hợp lịch sử ghi rằng chính quyền Đông Hán ở Luy Lâu bị lật đổ trong cuộc khởi nghĩa. Đây là một bước ngoặt quan trọng. Không có cơ sở để phim mô tả chính xác mọi bước của cuộc giao tranh, nên đoạn này thể hiện thay đổi quyền lực bằng những hình ảnh rộng.",
+          "label": "narration"
+        },
+        {
+          "start": 266,
+          "end": 275.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, lá cờ Đông Hán mờ dần và nhường chỗ cho lá cờ của phong trào, một cách gợi lại sự đổi chủ của trung tâm chính quyền này.",
+          "label": "narration"
+        },
+        {
+          "start": 277.25,
+          "end": 286.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì xảy ra với các viên quan Đông Hán ở Luy Lâu sau đó, phim không dựng lại, vì đó là những chi tiết chưa được xác minh.",
+          "label": "narration"
+        },
+        {
+          "start": 288.25,
+          "end": 297.5,
+          "speaker": "Ngọc Linh",
+          "text": "Còn với người dân đứng sau khung cửa thành, điều họ chứng kiến là một chính quyền cũ vừa sụp đổ ngay trên vùng đất mình sinh sống.",
           "label": "narration"
         }
       ]
@@ -251,23 +399,65 @@
       "lines": [
         {
           "start": 305,
-          "end": 310,
+          "end": 308.25,
           "speaker": "NV009",
           "text": "Chúng ta đã làm được điều tưởng như không thể.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 309.75,
+          "end": 313.5,
+          "speaker": "Quân lính",
+          "text": "Cửa thành mở rồi! Bà con ơi, ra đây mà xem!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 315,
-          "end": 324,
+          "end": 321.5,
           "speaker": "NV008",
           "text": "Hôm nay mới chỉ bước qua một ngưỡng cửa. Người dân đang hỏi ngày mai họ sẽ sống thế nào.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 323,
+          "end": 327.5,
+          "speaker": "Quân lính",
+          "text": "Thưa bà, rồi mùa tới chúng tôi có được yên ổn cày cấy không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 329,
-          "end": 334,
+          "end": 331.75,
           "speaker": "NV009",
           "text": "Ta phải trả lời bằng việc mình làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 333.25,
+          "end": 340,
+          "speaker": "NV008",
+          "text": "Bà con cứ về lo ruộng nương, sửa lại nhà cửa. Có điều gì khó, hãy đến nói với chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 340.75,
+          "end": 344.75,
+          "speaker": "Quân lính",
+          "text": "Vậy là chợ lại họp được rồi, mẹ tôi sẽ mừng lắm!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.75,
+          "end": 352,
+          "speaker": "NV009",
+          "text": "Em sẽ cho người đi khắp các xóm, báo tin để ai đang trốn tránh cũng yên lòng trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353,
+          "end": 358,
+          "speaker": "NV008",
+          "text": "Tốt lắm. Lá cờ dựng lên rồi, giờ đến lượt lòng tin của bà con.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -289,30 +479,65 @@
       "lines": [
         {
           "start": 365,
-          "end": 371,
+          "end": 369.25,
           "speaker": "NV008",
           "text": "Ngày vui cũng phải nhớ những nhà đang chờ người thân trở về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 370.75,
+          "end": 374.5,
+          "speaker": "NV008",
+          "text": "Em uống chút nước đi, rồi ta cùng đến hỏi han họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 376,
-          "end": 381,
+          "end": 379.25,
           "speaker": "NV009",
           "text": "Em sẽ cùng họ thu xếp những việc trước mắt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 380.75,
+          "end": 384.5,
+          "speaker": "NV009",
+          "text": "Ai mệt thì cứ nghỉ, ai còn sức thì giúp bà con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 386,
-          "end": 390,
+          "end": 388,
           "speaker": "Quân lính",
           "text": "Chúng tôi xin phụ một tay!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 389.5,
+          "end": 393.5,
+          "speaker": "Quân lính",
+          "text": "Để tôi gánh nước, nấu nồi cháo cho những nhà đang chờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 395,
-          "end": 403,
+          "end": 401,
           "speaker": "NV008",
           "text": "Chúng ta cần giữ yên cuộc sống của mọi nhà, đó là lời hứa có ý nghĩa nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 404,
+          "end": 408.5,
+          "speaker": "NV009",
+          "text": "Chị nói đúng. Lời hứa ấy, em sẽ giữ từ bát cháo hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 411.25,
+          "end": 416.75,
+          "speaker": "Quân lính",
+          "text": "Bà con ơi, ai chưa có tin người nhà thì lại đây, chúng tôi cùng hỏi giúp!",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -334,9 +559,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 448,
+          "end": 443.5,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi lan rộng đưa đến việc Trưng Trắc được tôn làm vua. Mê Linh trở thành trung tâm của chính quyền mới. Đây là bước phục hồi quyền tự chủ sau thời kỳ bị cai trị. Sự kiện ấy cũng cho thấy vai trò nổi bật của phụ nữ trong đời sống chính trị thời cổ.",
+          "label": "narration"
+        },
+        {
+          "start": 446.75,
+          "end": 454,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư dành riêng một phần cho triều Trưng Nữ Vương, chép việc dựng quyền vào năm bốn mươi.",
+          "label": "narration"
+        },
+        {
+          "start": 456.75,
+          "end": 465,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, những địa danh và nguyên nhân cá nhân trong sách là cách chép của sử Việt, cần được đối chiếu với các nguồn khác.",
+          "label": "narration"
+        },
+        {
+          "start": 467.75,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, bản đồ trên hình chỉ gợi những vùng hưởng ứng, còn triều đình mới được vẽ lược, không phải mô hình kiến trúc nguyên trạng.",
           "label": "narration"
         }
       ]
@@ -358,23 +604,65 @@
       "lines": [
         {
           "start": 485,
-          "end": 491,
+          "end": 489,
           "speaker": "NV009",
           "text": "Chị nhìn xem, họ đã lại bắt đầu công việc thường ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 490.75,
+          "end": 494.25,
+          "speaker": "Quân lính",
+          "text": "Đưa tôi thêm cây tre, mái hiên này sắp xong rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 496,
-          "end": 507,
+          "end": 504.5,
           "speaker": "NV008",
           "text": "Đó là điều ta mong từ đầu. Nhưng sức mạnh của một chính quyền còn ở cách đối xử với họ khi tiếng trống đã ngừng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 506,
+          "end": 510.25,
+          "speaker": "NV009",
+          "text": "Em hiểu. Giữ được lòng người còn khó hơn mở được cửa thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 512,
-          "end": 516,
+          "end": 514.5,
           "speaker": "NV009",
           "text": "Ta còn rất nhiều việc phải làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 516,
+          "end": 522.25,
+          "speaker": "NV008",
+          "text": "Phải. Nhưng nhìn những bàn tay kia cùng sửa một mái hiên, ta biết mình không làm một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 523.25,
+          "end": 528,
+          "speaker": "Quân lính",
+          "text": "Trời sắp tối rồi, ai về nhà nấy, mai lại ra làm tiếp nhé!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 529,
+          "end": 534.5,
+          "speaker": "NV009",
+          "text": "Chị nghỉ đi. Mai em sẽ ra bến sông xem thuyền bè đã đi lại được chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 535.75,
+          "end": 537.75,
+          "speaker": "NV008",
+          "text": "Ừ, em đi cẩn thận nhé.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -396,9 +684,30 @@
       "lines": [
         {
           "start": 545,
-          "end": 568,
+          "end": 563.5,
           "speaker": "Ngọc Linh",
           "text": "Năm bốn mươi, cuộc khởi nghĩa giành thắng lợi. Hai Bà Trưng trở thành biểu tượng của khả năng lãnh đạo và khát vọng tự quyết. Nhưng chính quyền mới còn phải xây dựng trong một hoàn cảnh nhiều sức ép. Chương sau sẽ theo chân Trưng Vương khi thử thách từ phía Đông Hán lại đến.",
+          "label": "narration"
+        },
+        {
+          "start": 566,
+          "end": 573.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thành Luy Lâu giờ đã yên hơn, nhưng thắng lợi ấy chỉ mở đầu cho một giai đoạn ngắn ngủi mà đầy biến động.",
+          "label": "narration"
+        },
+        {
+          "start": 575.5,
+          "end": 585.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo nguồn tổng hợp lịch sử, năm bốn mươi hai nhà Đông Hán phản công, và cuộc kháng cự của Trưng Vương thất bại ở Lãng Bạc rồi Cẩm Khê.",
+          "label": "narration"
+        },
+        {
+          "start": 587.25,
+          "end": 597.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm bốn mươi ba, quyền tự chủ lại mất; còn những chi tiết về số phận hai Bà, các nguồn không coi một cách giải thích nào là duy nhất.",
           "label": "narration"
         }
       ]

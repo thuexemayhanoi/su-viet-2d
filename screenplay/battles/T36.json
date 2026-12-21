@@ -18,10 +18,11 @@
   "context": "Năm 1284, trước nguy cơ xâm lược nhà Nguyên, nhà Trần duyệt binh lớn tại Đông Bộ Đầu; Quốc công Tiết chế Trần Quốc Tuấn điều các lực lượng vương hầu.",
   "outcome": "Cuộc chuẩn bị quân sự được củng cố. Không phải trận giao chiến độc lập; dẫn đến cuộc kháng chiến 1285.",
   "historical_limits": "Không khẳng định quân số hoặc đọc Hịch tướng sĩ đúng tại buổi duyệt khi nguồn còn tranh luận. Không đồng nhất bến 1284 với phố hiện đại. Đây là chuyển đoạn chiến dịch, không thêm trận thứ 82.",
-  "pronunciation": "Đông Bộ Đầu; Quốc công Tiết chế; Hưng Đạo Vương; Trần Nhân Tông; một nghìn hai trăm tám mươi bốn.",
+  "pronunciation": "Đông Bộ Đầu; Quốc công Tiết chế; Hưng Đạo Vương; Trần Nhân Tông; một nghìn hai trăm tám mươi bốn.; Vạn Kiếp; Hàm Tử; Chương Dương; Tây Kết",
   "issues": [
     "Engine preset giao chiến không phù hợp duyệt binh; chuyển loại nội dung văn học, không chạy.",
-    "Chưa adapter thoại."
+    "Chưa adapter thoại.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 28 câu, phủ 23% → 61%. Lấp đủ mười hai khe trong giới hạn số từ. Lời dẫn nhấn giới hạn nguồn (không khẳng định quân số, không gán vị trí vương hầu, không đồng nhất bến xưa với phố nay), giữ tính chất chuyển đoạn sang năm một nghìn hai trăm tám mươi lăm; các tên đất năm một nghìn hai trăm tám mươi lăm lấy từ phạm vi nguồn S49. Thoại cảnh dramatization xoay quanh vua, Quốc công và một lính trẻ mới tới, nói chuyện gia đình, lời dặn, kỷ luật, không giảng sử, không nhắc việc đọc Hịch tướng sĩ."
   ],
   "qa": {
     "history": {
@@ -96,17 +97,59 @@
       "audio_direction": "Trống đều, tiếng bước chân xa, không nhạc dồn dập",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nắng trải trên mặt sông và bến thuyền nơi kinh thành, nơi cái tên Đông Bộ Đầu từng đi vào sử sách.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 44,
+          "end": 38.25,
           "speaker": "Ngọc Linh",
           "text": "Hai mươi sáu năm sau chiến thắng Đông Bộ Đầu, bến sông của kinh thành lại gắn với một sự kiện quan trọng. Năm một nghìn hai trăm tám mươi bốn, nhà Trần tổ chức cuộc duyệt binh lớn tại đây. Triều Nguyên của Hốt Tất Liệt đang gây sức ép ngày càng mạnh với Đại Việt. Hưng Đạo Vương Trần Quốc Tuấn được giao trọng trách thống lĩnh các lực lượng.",
           "label": "narration"
         },
         {
+          "start": 44,
+          "end": 53.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng các vương hầu đưa lực lượng của mình về Đông Bộ Đầu, đặt dưới sự điều động chung của Quốc công Tiết chế Trần Quốc Tuấn.",
+          "label": "narration"
+        },
+        {
           "start": 59,
-          "end": 75,
+          "end": 71.5,
           "speaker": "Ngọc Linh",
           "text": "Buổi duyệt binh không phải một trận đánh. Nó là một phần trong quá trình chuẩn bị, cùng với những cuộc hội họp và quyết định chính trị đã diễn ra trước khi cuộc xâm lược bùng nổ.",
+          "label": "narration"
+        },
+        {
+          "start": 74.25,
+          "end": 84,
+          "speaker": "Ngọc Linh",
+          "text": "Những hàng người đứng xa kia chỉ là cách vẽ quy ước, vì các nguồn hiện có không cho phép khẳng định chắc chắn quân số tham dự buổi duyệt.",
+          "label": "narration"
+        },
+        {
+          "start": 86.5,
+          "end": 94.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màu áo, lá cờ hay số hình người trên khung chỉ giúp người xem dễ hình dung, không phải con số được sử chép.",
+          "label": "narration"
+        },
+        {
+          "start": 96.5,
+          "end": 106.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử cho thấy rõ hơn là vai trò của những người đứng đầu: vua Trần Nhân Tông ở ngôi, còn Trần Quốc Tuấn giữ chức Quốc công Tiết chế.",
+          "label": "narration"
+        },
+        {
+          "start": 108.75,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phần tiếp theo, hãy cùng lại gần hơn với vua và vị tướng, nghe những điều họ trăn trở giữa buổi duyệt binh.",
           "label": "narration"
         }
       ],
@@ -150,38 +193,136 @@
       "audio_direction": "Tiếng vải, bước chân, không trống khi thoại",
       "lines": [
         {
+          "start": 124.75,
+          "end": 130.75,
+          "speaker": "NV092",
+          "text": "Thưa bệ hạ, các vương hầu đã đưa người về, hàng ngũ đứng chỉnh tề từ sáng sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 144,
+          "end": 141.25,
           "speaker": "NV091",
           "text": "Quân đã tập hợp đông, nhưng điều ta muốn biết không phải chỉ là số người đứng trong sân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 143,
+          "end": 146.25,
+          "speaker": "NV091",
+          "text": "Ta muốn biết họ có cùng một lòng hay không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 148,
-          "end": 161,
+          "end": 158,
           "speaker": "NV092",
           "text": "Thưa bệ hạ, người mới và người cũ đều phải hiểu trách nhiệm của mình. Một người có sức mà không biết giữ kỷ luật cũng làm người khác vất vả.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 160,
+          "end": 163,
+          "speaker": "NV092",
+          "text": "Cậu kia, sao cứ kéo vạt áo mãi thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 165,
-          "end": 171,
+          "end": 168.75,
           "speaker": "Quân lính",
           "text": "Thưa Quốc công, tôi mới tới, còn nhiều việc chưa biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 170.25,
+          "end": 173.25,
+          "speaker": "NV092",
+          "text": "Không biết thì không có gì đáng xấu hổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 175,
-          "end": 184,
+          "end": 181.5,
           "speaker": "NV092",
           "text": "Vậy hãy học điều nhỏ trước. Có việc chưa rõ thì hỏi, có người cần giúp thì đừng bỏ mặc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 183.5,
+          "end": 186,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi xin nhớ lời Quốc công dặn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 188,
-          "end": 196,
+          "end": 193.5,
           "speaker": "NV091",
           "text": "Ta mong sự chuẩn bị lần này giúp đất nước vượt qua những ngày khó sắp tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 194.75,
+          "end": 200.25,
+          "speaker": "NV092",
+          "text": "Bệ hạ, đất nước vượt qua được hay không là nhờ từng người như cậu lính này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 200.75,
+          "end": 203.25,
+          "speaker": "NV091",
+          "text": "Nhà ngươi ở đâu, ở nhà còn ai?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 204,
+          "end": 209.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, nhà tôi ở ven sông, còn mẹ già với đứa em gái lo mấy sào ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 210,
+          "end": 213.25,
+          "speaker": "NV091",
+          "text": "Lời mẹ ngươi dặn cũng là điều ta muốn dặn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.75,
+          "end": 218,
+          "speaker": "Quân lính",
+          "text": "Lúc đi, mẹ dặn tôi giữ sức, đừng để ai phải đợi mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 218.5,
+          "end": 223.75,
+          "speaker": "NV092",
+          "text": "Giữ sức, giữ hàng, giữ lời hứa với người ở nhà. Ba điều ấy đừng quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224.25,
+          "end": 226,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi xin khắc ghi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 226.5,
+          "end": 231.25,
+          "speaker": "NV091",
+          "text": "Quốc công, chiều nay ta muốn đi hết các hàng, nghe thêm người khác nói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 231.75,
+          "end": 237,
+          "speaker": "NV092",
+          "text": "Thần xin theo hầu bệ hạ. Quân thấy vua lắng nghe, lòng họ sẽ vững hơn.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -225,17 +366,73 @@
       "audio_direction": "Nhạc chủ đề nhà Trần lên chậm, gió",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là danh vị Quốc công Tiết chế, gắn với Trần Quốc Tuấn trong những năm chuẩn bị kháng chiến.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 286,
+          "end": 280.25,
           "speaker": "Ngọc Linh",
           "text": "Bên cạnh Trần Quốc Tuấn còn có các vương hầu và tướng lĩnh nhà Trần, cùng những người tham gia từ nhiều địa phương. Sử ghi việc tập hợp quân của các vương hầu ở Đông Bộ Đầu và chuẩn bị cho cuộc kháng chiến. Hịch tướng sĩ được lưu truyền như một văn bản khích lệ tinh thần trách nhiệm; chưa đủ căn cứ để khẳng định một buổi đọc cụ thể tại chính cuộc duyệt này.",
           "label": "narration"
         },
         {
+          "start": 283.75,
+          "end": 290.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bến sông từng ghi dấu năm một nghìn hai trăm năm mươi tám nay lại chứng kiến cuộc chuẩn bị.",
+          "label": "narration"
+        },
+        {
+          "start": 293.25,
+          "end": 297,
+          "speaker": "Ngọc Linh",
+          "text": "Bến xưa ấy không nên đồng nhất với con phố ngày nay.",
+          "label": "narration"
+        },
+        {
           "start": 301,
-          "end": 312,
+          "end": 309.25,
           "speaker": "Ngọc Linh",
           "text": "Sau những chuẩn bị ấy, thử thách đã thực sự đến. Năm một nghìn hai trăm tám mươi lăm, quân Nguyên tiến vào Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 311.25,
+          "end": 321.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên vương hầu hiện lên ở đây không kèm vị trí đóng quân, bởi nguồn chúng ta dùng không cho phép gán từng người vào một nơi cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 322.75,
+          "end": 331,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn là tinh thần chung: triều đình và các vương hầu cùng chuẩn bị, để sẵn sàng hơn khi chiến tranh đến.",
+          "label": "narration"
+        },
+        {
+          "start": 332.5,
+          "end": 341.75,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi duyệt binh vì thế là một chuyển đoạn, khép lại những tháng chuẩn bị và mở ra cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 343.5,
+          "end": 351,
+          "speaker": "Ngọc Linh",
+          "text": "Những tên đất như Vạn Kiếp, Hàm Tử, Chương Dương và Tây Kết sẽ lần lượt xuất hiện trong chặng đường phía trước.",
+          "label": "narration"
+        },
+        {
+          "start": 352.5,
+          "end": 357,
+          "speaker": "Ngọc Linh",
+          "text": "Từ bến sông kinh thành, câu chuyện giờ hướng về miền núi biên giới.",
           "label": "narration"
         }
       ],

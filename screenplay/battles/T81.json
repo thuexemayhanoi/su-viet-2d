@@ -19,10 +19,11 @@
   "context": "Kết cục cuộc kháng chiến chống Thanh dịp Tết Kỷ Dậu 1789, khi thắng lợi Ngọc Hồi và Khương Thượng–Đống Đa làm quân Thanh rời Thăng Long. Hoàng Lê nhất thống chí kể sự hỗn loạn ở cầu phao sông Hồng.",
   "outcome": "Quân Thanh thất bại, Thăng Long được giải phóng; triều Tây Sơn chuyển sang việc ổn định và bang giao.",
   "historical_limits": "T81 là đoạn hậu chiến, không đủ chứng cứ coi cầu phao là trận truy kích độc lập. Nguồn văn học ghi cầu phao đứt, không mô phỏng sự hỗn loạn, hành trình cá nhân, chết đuối, hoặc quy trách nhiệm cụ thể. Không gán tâm lý Tôn Sĩ Nghị/Lê Chiêu Thống. Không coi hòa bình chấm dứt mọi xung đột nội bộ.",
-  "pronunciation": "Sông Hồng; Tôn Sĩ Nghị; Lê Chiêu Thống; Ngô Thì Nhậm; Thăng Long.",
+  "pronunciation": "Sông Hồng; Tôn Sĩ Nghị; Lê Chiêu Thống; Ngô Thì Nhậm; Thăng Long.; Kỷ Dậu",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "Preset bridge_collapse giả định trận truy kích, nguồn S77 kể hậu quả tháo lui; cần chuyển chức năng và duyệt trước tích hợp. Giữ BC73 và ID T81."
+    "Preset bridge_collapse giả định trận truy kích, nguồn S77 kể hậu quả tháo lui; cần chuyển chức năng và duyệt trước tích hợp. Giữ BC73 và ID T81.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 56 câu, phủ 20% → 59%. Đã lấp đủ hai mươi bốn khe trong khoảng số từ cho phép. Lời dẫn bám context, outcome, historical_limits và phạm vi nguồn: chỉ nêu việc Hoàng Lê nhất thống chí ghi cầu phao đứt, không mô phỏng hỗn loạn, không coi là trận truy kích riêng, không quy trách nhiệm, không gán suy nghĩ cho Tôn Sĩ Nghị hay Lê Chiêu Thống. Cảnh S03 và S04 là thoại đời thường của quân lính và đối đáp hư cấu giữa Quang Trung với Ngô Thì Nhậm về bang giao và việc dân. Cảnh S06 không gọi tên các địa danh trên hình hòa cảnh, chỉ mô tả chung. Không dùng chữ số, không thêm con số, nhân vật hay địa danh mới. Ý chưa có trong tư liệu cấp (cần duyệt): Chi tiết địa lý phổ thông: sông Hồng chảy qua đất Thăng Long (dùng để mô tả hình, không có trong trường tư liệu)."
   ],
   "qa": {
     "history": {
@@ -96,17 +97,80 @@
       "audio_direction": "Nước, tiếng gió, dây trầm",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu xuân năm một nghìn bảy trăm tám mươi chín, sông Hồng vẫn chảy qua kinh thành Thăng Long, giữa một mùa đổi thay.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 33,
+          "end": 28.75,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi tại Ngọc Hồi và Khương Thượng, Đống Đa đã làm tình thế chiếm giữ Thăng Long của quân Thanh sụp đổ. Tôn Sĩ Nghị phải rời Đại Việt; Lê Chiêu Thống cũng không giữ được địa vị ở kinh thành.",
           "label": "narration"
         },
         {
+          "start": 32,
+          "end": 35.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thành Thăng Long trên hình chỉ là nét vẽ tượng trưng.",
+          "label": "narration"
+        },
+        {
+          "start": 38.25,
+          "end": 44.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi quân Thanh rời kinh thành, những gì xảy ra bên bờ sông được kể lại qua văn chương.",
+          "label": "narration"
+        },
+        {
           "start": 48,
-          "end": 66,
+          "end": 62,
           "speaker": "Ngọc Linh",
           "text": "Hoàng Lê nhất thống chí kể lại sự hỗn loạn liên quan đến cầu phao trên sông Hồng. Phần này là câu chuyện về hậu quả của thất bại, không phải xác nhận tồn tại một trận đánh mới mang tên cầu phao.",
+          "label": "narration"
+        },
+        {
+          "start": 64.5,
+          "end": 70,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình ghi Tết Kỷ Dậu, năm một nghìn bảy trăm tám mươi chín.",
+          "label": "narration"
+        },
+        {
+          "start": 71.75,
+          "end": 79.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là thời điểm cuộc kháng chiến chống quân Thanh đi đến kết cục, sau những thắng lợi liên tiếp dịp đầu xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 81.25,
+          "end": 89,
+          "speaker": "Ngọc Linh",
+          "text": "Với người dân kinh thành, kết cục ấy có nghĩa là Thăng Long được giải phóng, quân Thanh không còn đóng giữ trong thành.",
+          "label": "narration"
+        },
+        {
+          "start": 91,
+          "end": 97.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Hoàng Lê nhất thống chí, cầu phao bắc qua sông Hồng đã bị đứt trong lúc quân Thanh rút đi.",
+          "label": "narration"
+        },
+        {
+          "start": 99.5,
+          "end": 106.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chỉ nhắc chi tiết ấy theo lời sách, không dựng lại cảnh hỗn loạn hay số phận của từng người.",
+          "label": "narration"
+        },
+        {
+          "start": 108.25,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước lặng trên hình nhắc rằng sau chiến sự, điều đáng kể là hậu quả chính trị và con đường trở về đời thường.",
           "label": "narration"
         }
       ],
@@ -150,17 +214,80 @@
       "audio_direction": "Gió, tiếng nước, khoảng lặng",
       "lines": [
         {
+          "start": 124,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy dừng lại ở cuốn sách đã kể chuyện cầu phao, vì cách ta đọc sách quyết định ta hiểu đoạn kết này.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 160,
+          "end": 154.5,
           "speaker": "Ngọc Linh",
           "text": "Hoàng Lê nhất thống chí là tác phẩm chương hồi gắn với nhiều biến động cuối thế kỷ mười tám. Khi đọc, ta có thể thấy sự thay đổi của thời thế qua cách tác giả khắc họa nhân vật. Nhưng không nên coi mọi miêu tả tâm lý và lời thoại là sự thật được xác nhận độc lập.",
           "label": "narration"
         },
         {
+          "start": 157.75,
+          "end": 162.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên trên màn hình gắn với cuộc can thiệp của nhà Thanh.",
+          "label": "narration"
+        },
+        {
+          "start": 165.25,
+          "end": 171.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sách có thể khắc họa họ bằng nhiều nét, nhưng phim không đoán điều họ nghĩ hay cảm thấy.",
+          "label": "narration"
+        },
+        {
           "start": 175,
-          "end": 187,
+          "end": 184.25,
           "speaker": "Ngọc Linh",
           "text": "Điều vững chắc hơn là kết cục chính trị: quân Thanh thất bại và sự can thiệp nhằm khôi phục địa vị của Lê Chiêu Thống không thành.",
+          "label": "narration"
+        },
+        {
+          "start": 186.25,
+          "end": 192.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc cầu phao ở xa trên hình chỉ là một biểu tượng, không phải bản vẽ phục dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 193.75,
+          "end": 202.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sách chép rằng cầu phao bị đứt, nhưng từ một chi tiết văn chương, ta không đủ căn cứ để coi đó là một trận truy kích riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 204.5,
+          "end": 211.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn hiện có cũng không đủ để chỉ ra ai phải chịu trách nhiệm cho từng việc xảy ra bên bờ sông.",
+          "label": "narration"
+        },
+        {
+          "start": 213.25,
+          "end": 218.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, khung hình dừng ở xa, không chiếu cảnh người bị nạn trên sông.",
+          "label": "narration"
+        },
+        {
+          "start": 219.75,
+          "end": 226,
+          "speaker": "Ngọc Linh",
+          "text": "Điều gì sách không kể rõ, phim để lại khoảng trống, thay vì lấp đầy bằng trí tưởng tượng.",
+          "label": "narration"
+        },
+        {
+          "start": 227.5,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng lặng ấy cũng là sự tôn trọng dành cho những con người đã ở bên dòng sông mùa xuân năm ấy, dù họ đứng về phía nào.",
           "label": "narration"
         }
       ],
@@ -204,39 +331,144 @@
       "audio_direction": "Tiếng vải và nước",
       "lines": [
         {
+          "start": 242.75,
+          "end": 247.5,
+          "speaker": "Quân lính",
+          "text": "Gió xuân dịu hẳn rồi. Anh nhìn kìa, mái thành ở xa sáng cả lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249.25,
+          "end": 252.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, mấy hôm nay mới thấy khói bếp bốc lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 263,
+          "end": 260.25,
           "speaker": "Quân lính",
           "text": "Nghe nói kinh thành đã yên. Tôi cứ nghĩ đến những người còn ở trong nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 261.75,
+          "end": 265.25,
+          "speaker": "Quân lính",
+          "text": "Tôi cũng vậy. Mẹ tôi chắc vẫn ngồi đợi bên bếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 267,
-          "end": 274,
+          "end": 272,
           "speaker": "Quân lính",
           "text": "Họ đã chịu nhiều lo lắng. Bây giờ có khi còn chưa dám mở cửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 273.5,
+          "end": 276.5,
+          "speaker": "Quân lính",
+          "text": "Cất gọn đồ đi, rồi mình tính chuyện về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 278,
-          "end": 283,
+          "end": 281,
           "speaker": "Quân lính",
           "text": "Tôi muốn trông thấy một phiên chợ trở lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 282.75,
+          "end": 285.25,
+          "speaker": "Quân lính",
+          "text": "Có bánh chưng, có rau mới ngoài bãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 287,
-          "end": 293,
+          "end": 291.25,
           "speaker": "Quân lính",
           "text": "Rồi người bán hàng lại gọi nhau, trẻ con lại chạy ra đường.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 292.75,
+          "end": 295.5,
+          "speaker": "Quân lính",
+          "text": "Nghe anh nói mà tôi thấy nhớ nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 297,
-          "end": 307,
+          "end": 304.5,
           "speaker": "Ngọc Linh",
           "text": "Đây là cuộc đối thoại của hai người vô danh hư cấu, tượng trưng cho hy vọng trở về đời sống thường ngày.",
           "label": "narration"
+        },
+        {
+          "start": 306.5,
+          "end": 310,
+          "speaker": "Quân lính",
+          "text": "Anh uống ngụm nước đi. Nước giếng làng bên, mát lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 311.5,
+          "end": 315.75,
+          "speaker": "Quân lính",
+          "text": "Cảm ơn anh. Mấy hôm nay đi đường, cổ họng khô như rơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317.25,
+          "end": 321,
+          "speaker": "Quân lính",
+          "text": "Về đến nhà, việc đầu tiên tôi làm là ra thăm ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322.5,
+          "end": 326.5,
+          "speaker": "Quân lính",
+          "text": "Mùa xuân rồi, mạ phải gieo cho kịp, kẻo lỡ cả vụ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 328,
+          "end": 331.5,
+          "speaker": "Quân lính",
+          "text": "Anh nhìn ngoài sông kìa, thuyền nhà ai đã ra rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 333,
+          "end": 336.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, người chài lại thả lưới. Thế là sông cũng yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 338,
+          "end": 341,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ nấu nồi cháo cá cho mẹ ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 342.25,
+          "end": 350.75,
+          "speaker": "Ngọc Linh",
+          "text": "Với người lính và người dân, kết thúc chiến sự trước hết là được trở về với ruộng đồng, bến nước và mâm cơm gia đình.",
+          "label": "narration"
+        },
+        {
+          "start": 352.25,
+          "end": 356,
+          "speaker": "Quân lính",
+          "text": "Đi thôi anh. Đường về còn xa, mà người nhà đang đợi.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -279,38 +511,108 @@
       "audio_direction": "Giấy, dây mộc",
       "lines": [
         {
+          "start": 364.5,
+          "end": 371,
+          "speaker": "NV166",
+          "text": "Tâu bệ hạ, kinh thành đã yên trở lại. Thần mong dân quanh thành sớm được mở cửa, ra chợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 384,
+          "end": 381.5,
           "speaker": "NV164",
           "text": "Nhà Thanh đã thất bại trong cuộc chiến này. Nhưng việc sau chiến thắng cũng phải được lo cẩn thận.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 383.5,
+          "end": 385.75,
+          "speaker": "NV164",
+          "text": "Khanh nghĩ việc nào phải lo trước?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 388,
-          "end": 396,
+          "end": 394,
           "speaker": "NV166",
           "text": "Muốn dân được yên lâu dài, cần xử lý quan hệ với phương Bắc bằng việc bang giao.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 395.75,
+          "end": 398,
+          "speaker": "NV166",
+          "text": "Bệ hạ muốn lời lẽ thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 400,
-          "end": 408,
+          "end": 406,
           "speaker": "NV164",
           "text": "Đất nước phải được tôn trọng, đồng thời người dân không phải lại chịu một cuộc chiến mới.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 407.75,
+          "end": 410,
+          "speaker": "NV164",
+          "text": "Lời mềm, nhưng ý không được lùi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 412,
-          "end": 418,
+          "end": 415.75,
           "speaker": "NV166",
           "text": "Thần hiểu. Việc ấy cần công sức và sự cân nhắc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 417.25,
+          "end": 420.25,
+          "speaker": "NV164",
+          "text": "Khanh uống chén trà đã, rồi ta bàn tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 422,
-          "end": 428,
+          "end": 426.25,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại hư cấu, không phải văn thư hoặc biên bản triều nghị.",
+          "label": "narration"
+        },
+        {
+          "start": 429.75,
+          "end": 434.25,
+          "speaker": "NV166",
+          "text": "Thư từ gửi sang phương Bắc, thần sẽ soạn từng chữ cho cẩn trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 441.25,
+          "speaker": "NV164",
+          "text": "Tốt. Còn việc trong nước, phải để dân sớm về với ruộng vườn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 444,
+          "end": 452.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có căn cứ là sau chiến thắng, triều Tây Sơn chuyển sang hai việc lớn: ổn định đất nước và bang giao với nhà Thanh.",
+          "label": "narration"
+        },
+        {
+          "start": 455.25,
+          "end": 465.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tài liệu của Bảo tàng Lịch sử quốc gia nhắc đến Ngô Thì Nhậm như một gương mặt tiêu biểu của Bắc thành thời Tây Sơn, gắn với công việc bang giao ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 468.75,
+          "end": 475.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng trên chiến trường mở ra một chặng mới, nơi việc giữ nước cần đến sự khéo léo và kiên nhẫn.",
           "label": "narration"
         }
       ],
@@ -354,17 +656,59 @@
       "audio_direction": "Sáo dịu, tiếng gió",
       "lines": [
         {
+          "start": 484,
+          "end": 491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên trên trang giấy là Ngô Thì Nhậm, một mưu sĩ của triều Tây Sơn trong những năm đầy biến động ấy.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 512,
+          "end": 508,
           "speaker": "Ngọc Linh",
           "text": "Sau thắng lợi đầu xuân, Ngô Thì Nhậm được giao giữ vai trò quan trọng trong công việc ngoại giao với nhà Thanh. Sự kiện ấy nhắc rằng bảo vệ nền độc lập không chỉ diễn ra trên chiến trường.",
           "label": "narration"
         },
         {
+          "start": 513.25,
+          "end": 521.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ bang giao trên màn hình nhắc đến một mặt trận khác, nơi ngòi bút và lời lẽ được cân nhắc kỹ như từng bước quân.",
+          "label": "narration"
+        },
+        {
           "start": 527,
-          "end": 547,
+          "end": 543,
           "speaker": "Ngọc Linh",
           "text": "Giữ hòa bình, lập lại trật tự và ổn định đời sống đều cần những quyết định chính trị về sau. Tuy nhiên, đất nước còn những mâu thuẫn nội bộ; thắng quân Thanh không có nghĩa tất cả cuộc chiến trong thời Tây Sơn đều đã kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 547.25,
+          "end": 556.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thành và làng ở xa trên hình gợi lại hai phía của một đất nước sau chiến tranh: kinh thành cần trật tự, còn làng quê cần mùa vụ.",
+          "label": "narration"
+        },
+        {
+          "start": 560.25,
+          "end": 570,
+          "speaker": "Ngọc Linh",
+          "text": "Những trang tư liệu được dùng ở đây không kể chi tiết đời sống ở từng làng sau mùa xuân ấy, nên phim chỉ dừng lại ở hình ảnh chung.",
+          "label": "narration"
+        },
+        {
+          "start": 573.75,
+          "end": 582.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cây nảy lộc ở cuối cảnh là một hình ảnh ước lệ của mùa xuân, gợi niềm mong mỏi được sống yên sau những tháng ngày binh lửa.",
+          "label": "narration"
+        },
+        {
+          "start": 586.5,
+          "end": 595,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng lộc non chỉ là khởi đầu: muốn cây lớn, cần chăm bón lâu dài, cũng như hòa bình cần được giữ gìn qua nhiều thế hệ.",
           "label": "narration"
         }
       ],
@@ -408,17 +752,66 @@
       "audio_direction": "Nhạc tổng kết trang nghiêm, kết lặng",
       "lines": [
         {
+          "start": 604.25,
+          "end": 611.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại với sông Hồng lúc bình minh, dòng nước vẫn chảy qua đất Thăng Long, mang theo bao đổi thay.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 643,
+          "end": 637,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng đầu xuân Kỷ Dậu ghi dấu một cuộc kháng chiến bảo vệ quyền tự chủ của đất nước. Từ những câu chuyện rất xa của Âu Lạc đến các cuộc kháng chiến thời nhà Trần, Lam Sơn và Tây Sơn, lịch sử chứa nhiều biến đổi, không chỉ có chiến thắng mà còn có thất bại, lựa chọn khó khăn và câu hỏi chưa giải được.",
           "label": "narration"
         },
         {
+          "start": 638.75,
+          "end": 645.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những người dân làm việc trên hình tượng trưng cho đời thường, điều mọi cuộc kháng chiến đều mong giữ lại.",
+          "label": "narration"
+        },
+        {
+          "start": 646.75,
+          "end": 655.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách thường ghi tên vua, tướng và các trận đánh, nhưng phía sau là biết bao người vô danh đã chờ đợi và dựng lại cuộc sống.",
+          "label": "narration"
+        },
+        {
           "start": 658,
-          "end": 677,
+          "end": 672.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin khép lại phần chiến trường của câu chuyện Sử Việt bằng hình ảnh con sông chảy qua những làng quê. Điều quý giá nhất của việc giữ nước là để người dân được sống và xây dựng quê hương trong hòa bình.",
+          "label": "narration"
+        },
+        {
+          "start": 675.25,
+          "end": 686,
+          "speaker": "Ngọc Linh",
+          "text": "Từ xa, những bãi sông và cửa ải của các thời trước hiện lên rồi hòa vào nhau, như nhắc rằng việc giữ đất đã được nhiều thế hệ nối nhau gánh vác.",
+          "label": "narration"
+        },
+        {
+          "start": 688,
+          "end": 698,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng mỗi câu chuyện cần được đọc với đúng nguồn của nó: có chuyện được chính sử ghi, có chuyện đến từ văn chương, và có chuyện vẫn còn bỏ ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 700,
+          "end": 707.25,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện cầu phao trên sông Hồng là một ví dụ: ta giữ lấy điều sách kể, nhưng không tô vẽ thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 709.25,
+          "end": 716.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông vẫn chảy, mang theo ký ức của những người từng sống bên bờ về phía những mùa xuân yên bình hơn.",
           "label": "narration"
         }
       ],

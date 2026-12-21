@@ -21,7 +21,8 @@
   "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Nam Hán; năm chín trăm ba mươi tám.",
   "issues": [
     "Bible tách T20 và T21, cần giữ như chuyển đoạn chứ không đếm hai trận độc lập.",
-    "T20 cần đồng nhất BC21/BC22 và màu cờ ở phần kế tiếp."
+    "T20 cần đồng nhất BC21/BC22 và màu cờ ở phần kế tiếp.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 18 câu, phủ 29% → 59%. Lấp đủ mười khe: lời dẫn mô tả hình, đời sống ven sông và giới hạn nguồn; thoại đời thường về gia đình, bữa ăn, thuyền lưới, bát nước. Không nêu vị trí, thời điểm, hướng di chuyển hay kỹ thuật; không kể kết quả trận; không thêm số liệu, nhân vật hay địa danh mới."
   ],
   "qa": {
     "history": {
@@ -91,9 +92,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 35,
+          "end": 28.75,
           "speaker": "Ngọc Linh",
           "text": "Bạch Đằng là vùng sông cửa biển gắn bó lâu đời với đời sống của những cộng đồng ven nước. Năm chín trăm ba mươi tám, nơi đây trở thành một địa danh quyết định trong cuộc đấu tranh do Ngô Quyền lãnh đạo. Những con người quen với dòng sông trước hết là người sống bằng sông: họ làm ăn, nuôi gia đình và gìn giữ những tập quán của quê hương.",
+          "label": "narration"
+        },
+        {
+          "start": 30.5,
+          "end": 37.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, tiền cảnh là những khóm lau, xa hơn là mặt nước màu bạc và dãy núi mờ trong sương tầng xa.",
+          "label": "narration"
+        },
+        {
+          "start": 39,
+          "end": 46.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người dân chèo thuyền, gánh đồ, làm những công việc quen thuộc mỗi ngày, như cha ông họ vẫn làm bên dòng sông này.",
+          "label": "narration"
+        },
+        {
+          "start": 48.25,
+          "end": 57.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách chép ít về đời sống thường ngày của họ, nên những hình ảnh này chỉ giúp ta hình dung vùng đất ấy trước khi biến cố xảy đến.",
           "label": "narration"
         }
       ]
@@ -115,23 +137,51 @@
       "lines": [
         {
           "start": 65,
-          "end": 77,
+          "end": 73.75,
           "speaker": "NV057",
           "text": "Cha ta sống bên sông, đến đời con ta cũng vậy. Những ngày trời yên, nhìn mấy đứa nhỏ chạy trên bờ thấy lòng nhẹ hơn nhiều.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 75.75,
+          "end": 80,
+          "speaker": "NV057",
+          "text": "Chiều chiều bà nhà ta nấu canh cá, gọi tụi nhỏ về ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 82,
-          "end": 92,
+          "end": 89,
           "speaker": "NV058",
           "text": "Ở nhà tôi cũng vậy. Khi đi xa, những điều rất bình thường lại là những thứ làm mình nhớ nhất.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 91,
+          "end": 94.75,
+          "speaker": "NV058",
+          "text": "Tôi nhớ mẹ tôi ngồi vá lưới trước hiên mỗi sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 97,
-          "end": 103,
+          "end": 101.25,
           "speaker": "NV057",
           "text": "Mong mấy đứa nhỏ vẫn được ra bờ chơi sau những ngày này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 104.25,
+          "end": 108.5,
+          "speaker": "NV058",
+          "text": "Bác ơi, tay bác chai sạn thế, chắc kéo lưới cả đời rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111,
+          "end": 116.75,
+          "speaker": "NV057",
+          "text": "Ừ, tay này thuộc nước sông hơn thuộc chữ. Nhìn sóng là biết hôm nay có cá không.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -153,30 +203,65 @@
       "lines": [
         {
           "start": 125,
-          "end": 133,
+          "end": 130.25,
           "speaker": "NV054",
           "text": "Những người sống ở ven sông đã phải chịu nhiều biến động trong những năm qua.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 132.25,
+          "end": 136,
+          "speaker": "NV054",
+          "text": "Bà con ở đây, thuyền lưới mùa này còn giữ được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 138,
-          "end": 143,
+          "end": 141.25,
           "speaker": "NV057",
           "text": "Chúng tôi chỉ mong còn được làm ăn ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 143,
+          "end": 146.25,
+          "speaker": "NV057",
+          "text": "Thuyền còn, lưới còn, chỉ sợ ngày mai không yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 148,
-          "end": 158,
+          "end": 155.25,
           "speaker": "NV054",
           "text": "Ta hiểu. Đất này có được những ngày bình yên thì mọi người mới có thể cùng nhau gây dựng cuộc sống.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 156.75,
+          "end": 161.25,
+          "speaker": "NV054",
+          "text": "Rồi sẽ có ngày trẻ nhỏ lại chạy trên bờ, thuyền lại ra sông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 163,
-          "end": 166,
+          "end": 164.5,
           "speaker": "NV057",
           "text": "Mong đến ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 167.25,
+          "end": 171,
+          "speaker": "NV057",
+          "text": "Mời ngài uống bát nước cho ấm, sương bên sông lạnh lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 173.25,
+          "end": 177,
+          "speaker": "NV054",
+          "text": "Cảm ơn lão. Bát nước của bà con, ta xin ghi nhớ.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -198,9 +283,30 @@
       "lines": [
         {
           "start": 185,
-          "end": 210,
+          "end": 205,
           "speaker": "Ngọc Linh",
           "text": "Nam Hán đưa lực lượng do Lưu Hoằng Tháo chỉ huy sang. Ngô Quyền nhận lấy trách nhiệm bảo vệ chính quyền tự chủ. Sử sách lưu lại tên hai phía và gắn cuộc đối đầu với sông Bạch Đằng. Những tháng năm từ lúc họ Khúc gây dựng chính quyền địa phương đã dẫn tới thời khắc rất quan trọng này.",
+          "label": "narration"
+        },
+        {
+          "start": 207.75,
+          "end": 219.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh lúc này chỉ cho thấy mặt nước và bờ sông từ trên cao; hai sắc cờ đặt ở hai khung hình riêng để gọi tên hai phía, không phải để chỉ nơi đóng quân.",
+          "label": "narration"
+        },
+        {
+          "start": 221.75,
+          "end": 228.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với người dân ven sông, đó là lúc nỗi lo cho ruộng, thuyền và con trẻ trở nên rất gần.",
+          "label": "narration"
+        },
+        {
+          "start": 230.5,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không tái dựng từng bước đi của mỗi bên, chỉ kể những gì các nguồn sử còn ghi lại.",
           "label": "narration"
         }
       ]
@@ -222,9 +328,30 @@
       "lines": [
         {
           "start": 245,
-          "end": 274,
+          "end": 268,
           "speaker": "Ngọc Linh",
           "text": "Trước khi kể kết quả ở phần tiếp theo, hãy nhớ rằng đây không phải là hai trận đánh khác nhau. Những cảnh vừa qua là phần dẫn vào trận Bạch Đằng, giúp ta hiểu vùng đất và những con người liên quan đến biến cố năm ấy. Điều đang bị thử thách là khả năng người Việt tự quyết định công việc của mình sau nhiều thế kỷ lệ thuộc.",
+          "label": "narration"
+        },
+        {
+          "start": 270.5,
+          "end": 278.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông trên hình đứng yên trong vài nhịp, như để người xem dừng lại cùng những con người đang chờ đợi bên bờ.",
+          "label": "narration"
+        },
+        {
+          "start": 280,
+          "end": 287.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những người sống bằng sông, quen từng mùa nước, cũng là một phần của câu chuyện dù sử sách hiếm khi chép tên họ.",
+          "label": "narration"
+        },
+        {
+          "start": 289.75,
+          "end": 297.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi cảnh hòa vào cửa biển, câu chuyện bước sang chính trận Bạch Đằng, mốc mà sử sách gắn với tên Ngô Quyền.",
           "label": "narration"
         }
       ]

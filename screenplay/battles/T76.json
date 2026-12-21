@@ -19,7 +19,8 @@
   "historical_limits": "Đây là chuyển đoạn rút quân, không phải trận đánh; không vẽ tuyến rút cụ thể. Hoàng Lê nhất thống chí là tác phẩm lịch sử chương hồi, không dùng lời thoại như biên bản.",
   "pronunciation": "Tam Điệp; Biện Sơn; Ngô Văn Sở; Ngô Thì Nhậm; Tôn Sĩ Nghị.",
   "issues": [
-    "BC69 dùng chung Gián Khẩu nhưng cảnh Tam Điệp cần phân biệt; không lấy preset march làm trận chiến."
+    "BC69 dùng chung Gián Khẩu nhưng cảnh Tam Điệp cần phân biệt; không lấy preset march làm trận chiến.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 19 câu, phủ 26% → 57%. Đã lấp đủ mười hai khe: lời dẫn bám hình và chỉ dùng context, outcome, historical_limits, phạm vi nguồn; không thêm số liệu, nhân vật hay địa danh mới; không vẽ tuyến rút; nhắc giới hạn của Hoàng Lê nhất thống chí; thoại đời thường giữa Ngô Văn Sở và Ngô Thì Nhậm."
   ],
   "qa": {
     "history": {
@@ -95,17 +96,59 @@
       "audio_direction": "Gió, dây thấp",
       "lines": [
         {
+          "start": 4,
+          "end": 9.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là Bắc Hà, nơi câu chuyện của chúng ta bắt đầu, trong những ngày sương lạnh.",
+          "label": "narration"
+        },
+        {
           "start": 13,
-          "end": 33,
+          "end": 28.25,
           "speaker": "Ngọc Linh",
           "text": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống cầu viện nhà Thanh trong cuộc tranh chấp quyền lực tại Bắc Hà. Quân Thanh tiến sang và Thăng Long đổi chủ. Lực lượng Tây Sơn ở miền Bắc đứng trước tình thế khó khăn.",
           "label": "narration"
         },
         {
+          "start": 31.75,
+          "end": 37.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên hình là quy ước mỹ thuật, báo hiệu quân Thanh đã vào Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 40.25,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Các tướng Tây Sơn ở Bắc Hà phải tính bước tiếp theo.",
+          "label": "narration"
+        },
+        {
           "start": 48,
-          "end": 63,
+          "end": 59,
           "speaker": "Ngọc Linh",
           "text": "Ngô Thì Nhậm đề xuất một quyết định quan trọng: tạm rút về Tam Điệp, giữ lại lực lượng để chờ phối hợp với Nguyễn Huệ. Ngô Văn Sở chấp nhận chủ trương ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 61,
+          "end": 71.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dãy núi trên hình tượng trưng cho Tam Điệp, còn Biện Sơn được nhắc cùng trong chủ trương ấy, theo tư liệu về Ngô Thì Nhậm của Bảo tàng Lịch sử quốc gia.",
+          "label": "narration"
+        },
+        {
+          "start": 73,
+          "end": 79,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là một cuộc chuyển quân, không phải một trận đánh, và phim không vẽ đường rút cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 80.25,
+          "end": 87.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Tây Sơn vẫn đứng đó: lực lượng ở Bắc Hà chưa bị đánh tan, và vẫn chờ tin từ Phú Xuân.",
           "label": "narration"
         }
       ],
@@ -149,38 +192,108 @@
       "audio_direction": "Gió, tiếng bước chân",
       "lines": [
         {
+          "start": 92.75,
+          "end": 96.25,
+          "speaker": "NV166",
+          "text": "Gió núi lạnh quá, Đại tư mã ngồi nghỉ một lát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98,
+          "end": 99.75,
+          "speaker": "NV170",
+          "text": "Ngồi mà lòng không yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 102,
-          "end": 108,
+          "end": 105.75,
           "speaker": "NV170",
           "text": "Người ở kinh thành có thể nghĩ quân ta bỏ họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 107.75,
+          "end": 110,
+          "speaker": "NV166",
+          "text": "Đại tư mã đừng tự trách mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 112,
-          "end": 123,
+          "end": 119.75,
           "speaker": "NV166",
           "text": "Việc tạm rời một nơi không có nghĩa từ bỏ nơi ấy. Nếu còn giữ được lực lượng, còn có thể làm việc lớn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 122,
+          "end": 125,
+          "speaker": "NV170",
+          "text": "Nhìn kìa, anh em vẫn ngoái lại nhìn cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 127,
-          "end": 132,
+          "end": 129.75,
           "speaker": "NV170",
           "text": "Ta nhận trách nhiệm về quyết định này.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 131.5,
+          "end": 134,
+          "speaker": "NV166",
+          "text": "Trách nhiệm ấy, ta cùng gánh với ngài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 136,
-          "end": 144,
+          "end": 141.5,
           "speaker": "NV166",
           "text": "Điều quan trọng là tin phải đến được Phú Xuân, để việc chung có người định đoạt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 143.5,
+          "end": 146,
+          "speaker": "NV170",
+          "text": "Uống chén nước đi, rồi còn lên đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 148,
-          "end": 159,
+          "end": 156.25,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối thoại là hư cấu. Trong lịch sử, lựa chọn Tam Điệp–Biện Sơn góp phần chuẩn bị cuộc phản công đầu năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 157.25,
+          "end": 161.5,
+          "speaker": "Ngọc Linh",
+          "text": "Núi xa hiện ra, nơi quân Tây Sơn tạm dừng chân giữ sức.",
+          "label": "narration"
+        },
+        {
+          "start": 162.25,
+          "end": 165.75,
+          "speaker": "NV170",
+          "text": "Truyền các đội đi cho gọn, đừng để ai tụt lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 166.5,
+          "end": 170,
+          "speaker": "NV166",
+          "text": "Trời sắp tối rồi, đến núi hãy nhóm lửa nấu cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 170.75,
+          "end": 178.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người xem nên nhớ, Hoàng Lê nhất thống chí là tác phẩm chương hồi, lời nhân vật trong sách không phải biên bản.",
           "label": "narration"
         }
       ],
@@ -223,17 +336,38 @@
       "audio_direction": "Gió, sáo thấp",
       "lines": [
         {
+          "start": 182.75,
+          "end": 186.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tam Điệp – Biện Sơn, nơi quân Tây Sơn dừng chân.",
+          "label": "narration"
+        },
+        {
           "start": 188,
-          "end": 206,
+          "end": 201.75,
           "speaker": "Ngọc Linh",
           "text": "Hoàng Lê nhất thống chí kể việc báo tin về Phú Xuân, còn các tư liệu về Ngô Thì Nhậm ghi nhận chủ trương tạm lui. Giữ được lực lượng là một bước chuẩn bị, không phải kết cục của cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 206,
+          "end": 212.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trang thư trên hình là tượng trưng cho tin báo về Phú Xuân, nơi Nguyễn Huệ sẽ quyết định việc lớn.",
+          "label": "narration"
+        },
+        {
           "start": 217,
-          "end": 226,
+          "end": 223.25,
           "speaker": "Ngọc Linh",
           "text": "Sau thời gian ấy, Nguyễn Huệ lên ngôi Quang Trung và mở cuộc phản công đầu Tết Kỷ Dậu.",
+          "label": "narration"
+        },
+        {
+          "start": 228,
+          "end": 235.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bảy trăm tám mươi chín khép lại chặng chuyển quân này, phần tiếp theo xin hẹn ở tập sau.",
           "label": "narration"
         }
       ],

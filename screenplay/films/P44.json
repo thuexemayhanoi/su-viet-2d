@@ -27,14 +27,15 @@
   "context": "1427, sau khi thành Xương Giang bị hạ: Hai lực lượng viện binh nhà Minh gắn với Liễu Thăng và Mộc Thạnh. Chi Lăng là sự kiện đầu chặng Chi Lăng–Xương Giang; Lê Hoa là mạch diễn biến song song.",
   "outcome": "Chi Lăng thắng lợi, Liễu Thăng tử trận gắn với Mã Yên. T70 là nhánh ghi nhớ địa danh, không phải trận mới. Lê Hoa trình bày kết quả song song bằng nhãn nhìn trước; P45 trở lại mạch phía đông.",
   "historical_limits": "Không tái hiện đường tới, dụ địch, vị trí, hành động, thời điểm cụ thể, trang bị, quân số hay hành vi tử vong. S64/S70/S71: Mã Yên thuộc trận Chi Lăng; Lương Minh mất ở chặng Cần Trạm, không đặt kết quả đó tại Mã Yên. Lê Hoa kết nối T72–73, giữ nhãn song song/nhìn trước. Không khẳng định truyền tích đá Liễu Thăng là hóa thạch lịch sử. Trần Lựu/dạng tên và Lê Khả/Trịnh Khả phải được đối chiếu. Vai kể chuyện hậu thế hư cấu.",
-  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Ninh Kiều, Tốt Động, Chúc Động, Đông Quan, Bồ Đề, Xương Giang, Chi Lăng, Mã Yên, Lê Hoa, Cần Trạm, Phố Cát, Vương Thông, Liễu Thăng, Thôi Tụ, Nguyễn Trãi; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Ninh Kiều, Tốt Động, Chúc Động, Đông Quan, Bồ Đề, Xương Giang, Chi Lăng, Mã Yên, Lê Hoa, Cần Trạm, Phố Cát, Vương Thông, Liễu Thăng, Thôi Tụ, Nguyễn Trãi; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Trần Trọng Kim; Lê Sát; Lưu Nhân Chú; Trần Lựu; Mộc Thạnh; Lương Minh; Phạm Văn Xảo; Lê Khả; Trịnh Khả; Bình Ngô đại cáo",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "T70 trùng sự kiện T69, chỉ khai triển địa danh và tưởng niệm, chặn tích hợp battle như trận độc lập. Lê Hoa có phần nhìn trước sau trận cuối ở phía đông; phải báo quay lại ở P45.",
     "Thiếu mã Lê Khả/Trịnh Khả, không giả ID; BC63/BC64 variant di tích và phong cảnh trung tính, binder hai vai hư cấu.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 116 câu, phủ 18% → 62%. Đã lấp đủ ba mươi khe. Lời dẫn chỉ dùng các ý có trong context, outcome, historical_limits và phạm vi nguồn: Chi Lăng thắng lợi, Liễu Thăng tử trận gắn Mã Yên, Mã Yên thuộc cùng sự kiện, Lương Minh để ở chặng Cần Trạm, Lê Hoa là mạch song song nhìn trước, truyền tích đá Liễu Thăng chỉ là chuyện lưu truyền. Không thêm số liệu, địa danh hay nhân vật mới, không tả đường đi, vị trí hay giao tranh. Hai cảnh hồi tưởng hư cấu dùng vai Quân lính đối đáp đời thường về cách xếp thẻ. Hạn chế nhắc lại một ý quá hai lần."
   ],
   "qa": {
     "history": {
@@ -125,23 +126,107 @@
       "lines": [
         {
           "start": 5,
-          "end": 26,
+          "end": 22.25,
           "speaker": "Ngọc Linh",
           "text": "Ở tập trước, thành Xương Giang đã được giới thiệu như một sự kiện riêng của năm một nghìn bốn trăm hai mươi bảy. Đông Quan vẫn chưa ra hàng. Bây giờ câu chuyện chuyển đến chặng liên quan tới viện binh nhà Minh, với một địa danh nổi bật là Chi Lăng.",
           "label": "narration"
         },
         {
+          "start": 24.5,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là bảng mốc ghi thành Xương Giang đã bị hạ, một việc đã khép lại trước khi câu chuyện hôm nay bắt đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 34.75,
+          "end": 42,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng chiến sự năm một nghìn bốn trăm hai mươi bảy chưa dừng ở đó, vì nhà Minh vẫn đưa viện binh sang.",
+          "label": "narration"
+        },
+        {
+          "start": 44,
+          "end": 52.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh núi Chi Lăng hiện lên trong sương mỏng, như một dấu mốc để người xem định hướng tên đất trước khi đi vào diễn biến.",
+          "label": "narration"
+        },
+        {
+          "start": 54.5,
+          "end": 61.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo mạch sử được ghi, viện binh ấy không đi thành một khối duy nhất, mà được chép thành hai lực lượng riêng.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 87,
+          "end": 83.25,
           "speaker": "Ngọc Linh",
           "text": "Liễu Thăng và Mộc Thạnh gắn với hai lực lượng khác nhau trong mạch sự kiện. Chúng ta sẽ giữ hai mạch ấy tách biệt, chỉ nối chúng ở kết quả chung. Tập này dành phần lớn thời gian cho Chi Lăng và ký ức về Mã Yên, rồi nhìn sang kết quả ở Lê Hoa.",
           "label": "narration"
         },
         {
+          "start": 85.5,
+          "end": 94,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tên đang hiện trên màn hình là Liễu Thăng, cái tên mà các nguồn gắn với một trong hai lực lượng viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 95.75,
+          "end": 103,
+          "speaker": "Ngọc Linh",
+          "text": "Số phận của ông khép lại ở chặng Chi Lăng, và nơi được nhắc đến cùng kết cục ấy là Mã Yên.",
+          "label": "narration"
+        },
+        {
+          "start": 104.75,
+          "end": 112.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim chỉ nêu kết quả ở mức sử đã chép, không dựng lại thời điểm hay hành động cụ thể của cuộc giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 114.75,
+          "end": 121.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ viện binh nhà Minh nhắc chúng ta rằng đây là một chặng lớn, gồm nhiều địa danh nối tiếp nhau.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 135,
+          "end": 132.75,
           "speaker": "Ngọc Linh",
           "text": "Những khung núi rừng chỉ là cảnh quan minh họa, không phải bản dựng có thể xác định vị trí lịch sử cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 135.75,
+          "end": 145.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, màu núi, dáng rừng hay làn sương trên màn hình chỉ giúp tạo không khí, chứ không chỉ ra con đường hay nơi đứng của bất kỳ ai.",
+          "label": "narration"
+        },
+        {
+          "start": 147.75,
+          "end": 155.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những điều sử liệu chép được là tên đất, tên người và kết quả; những gì nằm ngoài phạm vi ấy, phim xin để trống.",
+          "label": "narration"
+        },
+        {
+          "start": 158,
+          "end": 168.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu của tập này dựa trên Đại Việt sử ký toàn thư, Việt Nam sử lược của Trần Trọng Kim và các bài viết của Bảo tàng Lịch sử quốc gia.",
+          "label": "narration"
+        },
+        {
+          "start": 170.75,
+          "end": 176.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và giờ, tựa Chi Lăng hiện lên, mở đầu cho chặng đầu tiên của câu chuyện viện binh.",
           "label": "narration"
         }
       ]
@@ -199,23 +284,107 @@
       "lines": [
         {
           "start": 185,
-          "end": 202,
+          "end": 198.75,
           "speaker": "Ngọc Linh",
           "text": "Các tên Lê Sát, Lưu Nhân Chú và Trần Lựu đã được đặt trong mạch lịch sử của chương này. Cần đối chiếu cách gọi từng người qua các bản sử trước khi gắn chân dung và vai trò thật cụ thể.",
           "label": "narration"
         },
         {
+          "start": 200.75,
+          "end": 210.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ đầu tiên ghi tên Lê Sát, một tướng của Lam Sơn; phim chỉ đặt tên ông trên nền giấy, không gán cho ông một tư thế hay hành động nào.",
+          "label": "narration"
+        },
+        {
+          "start": 212.25,
+          "end": 221.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tiếp theo là Lưu Nhân Chú, cũng là tướng Lam Sơn, được giới thiệu theo cùng cách để người xem nhớ tên trước khi nghe kết quả.",
+          "label": "narration"
+        },
+        {
+          "start": 222.75,
+          "end": 231.75,
+          "speaker": "Ngọc Linh",
+          "text": "Riêng thẻ Trần Lựu có thêm một dòng ghi chú, vì cách viết tên này cần được so lại giữa các bản sử trước khi dùng chính thức.",
+          "label": "narration"
+        },
+        {
+          "start": 233.5,
+          "end": 242,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không tả vai trò cụ thể của từng người ở Chi Lăng, vì điều đó vượt khỏi phạm vi mà tập này được phép nói.",
+          "label": "narration"
+        },
+        {
           "start": 245,
-          "end": 264,
+          "end": 260.25,
           "speaker": "Ngọc Linh",
           "text": "Ở phía nhà Minh, Liễu Thăng gắn với chặng Chi Lăng, còn Mộc Thạnh thuộc mạch sự kiện khác. Việc kể xen hai cái tên không có nghĩa họ cùng xuất hiện trong cùng một cảnh. Mỗi người được giới thiệu trên một thẻ niên biểu riêng.",
           "label": "narration"
         },
         {
+          "start": 263,
+          "end": 272.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Liễu Thăng nay hiện ở giữa khung hình, tách hẳn khỏi các thẻ của phía Lam Sơn, như một lời nhắc rằng ông thuộc phía viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 274.75,
+          "end": 283.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thẻ chỉ có tên, năm và dòng chữ gắn với Chi Lăng, không có hình dáng giáp trụ hay bất kỳ cảnh giao tranh nào.",
+          "label": "narration"
+        },
+        {
+          "start": 285.5,
+          "end": 293.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay sau đó, thẻ Mộc Thạnh sẽ xuất hiện ở một cột khác, vì tên ông thuộc mạch Lê Hoa chứ không thuộc chặng Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 296,
+          "end": 301.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cột ấy cùng nằm trong một năm, nhưng mỗi cột có kết quả riêng của nó.",
+          "label": "narration"
+        },
+        {
           "start": 305,
-          "end": 315,
+          "end": 312.75,
           "speaker": "Ngọc Linh",
           "text": "Điều quan trọng là người xem phân biệt hai phần kết quả và ghi nhớ mốc Chi Lăng trước những diễn biến tiếp sau.",
+          "label": "narration"
+        },
+        {
+          "start": 316,
+          "end": 326.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Mộc Thạnh nằm ở mạch khác, và phần về ông sẽ được kể ở đoạn Lê Hoa, nơi có những người Lam Sơn được sử ghi tên như Phạm Văn Xảo.",
+          "label": "narration"
+        },
+        {
+          "start": 328.75,
+          "end": 337,
+          "speaker": "Ngọc Linh",
+          "text": "Còn tấm niên biểu năm một nghìn bốn trăm hai mươi bảy đang mở ra cho thấy nhiều việc lớn cùng chen trong một năm.",
+          "label": "narration"
+        },
+        {
+          "start": 339.5,
+          "end": 347,
+          "speaker": "Ngọc Linh",
+          "text": "Viện binh nhà Minh tiến sang, rồi đến các chặng mang tên Chi Lăng, Cần Trạm, Phố Cát, mỗi chặng một ô riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 349.5,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt từng việc vào đúng ô là cách để mỗi tên đất giữ đúng vị trí của nó trong câu chuyện.",
           "label": "narration"
         }
       ]
@@ -273,45 +442,171 @@
       "lines": [
         {
           "start": 363,
-          "end": 382,
+          "end": 378.5,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp hồi tưởng hư cấu, một người trẻ đang tập sắp các thẻ tên đất cho buổi kể chuyện. Em có hai tờ, một ghi Chi Lăng, một ghi Mã Yên. Vì cả hai cùng ghi năm một nghìn bốn trăm hai mươi bảy, em băn khoăn.",
           "label": "narration"
         },
         {
+          "start": 380.75,
+          "end": 385.5,
+          "speaker": "Quân lính",
+          "text": "Cháu cầm gì mà đứng ngẩn ra thế? Lại đây, ngồi xuống hiên cho mát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 387,
+          "end": 392.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, hai tờ tên đất ạ. Cháu sợ xếp sai thì mai kể lại lẫn lộn hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 395,
-          "end": 404,
+          "end": 402,
           "speaker": "Quân lính",
           "text": "Cháu xếp hai tờ này thành hai câu chuyện riêng có được không? Hai nơi có hai tên khác nhau mà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 403.5,
+          "end": 408.5,
+          "speaker": "Quân lính",
+          "text": "Khoan đã. Cháu đưa đây, ông đặt hai tờ nằm cạnh nhau cho cháu nhìn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 409.5,
+          "end": 415.5,
+          "speaker": "Quân lính",
+          "text": "Tên khác nhau thật, nhưng cùng ghi một năm. Thế thì là một chuyện hay hai chuyện ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 416.5,
+          "end": 422.75,
+          "speaker": "Quân lính",
+          "text": "Hai tên đất thì không sai. Cái khó là cháu muốn kể thêm về chỗ nào, và vì sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 425,
-          "end": 437,
+          "end": 434.5,
           "speaker": "Quân lính",
           "text": "Có thể kể sâu thêm về một nơi, nhưng phải xem nó có thuộc cùng sự kiện không. Nếu cùng một trận thì đừng đếm như hai lần thắng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 436.25,
+          "end": 442,
+          "speaker": "Quân lính",
+          "text": "Nhưng sao hai tên lại cùng một năm hả ông? Cháu cứ tưởng mỗi tên là một trận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 443.25,
+          "end": 449.5,
+          "speaker": "Quân lính",
+          "text": "Cùng năm vì cùng một câu chuyện. Mã Yên là nơi người sau nhắc đến khi kể về Chi Lăng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 450.75,
+          "end": 452.75,
+          "speaker": "Quân lính",
+          "text": "À, thế thì cháu hiểu rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 455,
-          "end": 462,
+          "end": 460.25,
           "speaker": "Quân lính",
           "text": "Vậy cháu để tờ Mã Yên dưới tờ Chi Lăng, ghi là một phần câu chuyện.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 461.5,
+          "end": 467.5,
+          "speaker": "Quân lính",
+          "text": "Dưới thì được, nhưng đừng úp kín. Xếp chồng lên là người xem chỉ thấy một tên thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 468.25,
+          "end": 474.75,
+          "speaker": "Quân lính",
+          "text": "Vậy cháu viết thêm một dòng nhỏ: thuộc cùng sự kiện Chi Lăng. Như thế có rõ hơn không ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 475.5,
+          "end": 477.75,
+          "speaker": "Quân lính",
+          "text": "Rõ hơn. Còn chữ năm thì sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 478.5,
+          "end": 482.75,
+          "speaker": "Quân lính",
+          "text": "Cháu chỉ ghi năm ở tờ trên, tờ dưới không cần ghi lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 485,
-          "end": 492,
+          "end": 490.25,
           "speaker": "Quân lính",
           "text": "Ừ. Tên đất giúp người ta nhớ, nhưng cách xếp phải để người đọc hiểu đúng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 492.5,
+          "end": 500.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ngón tay người lớn chỉ vào dòng nhãn nhỏ dưới tờ Mã Yên, nơi người trẻ vừa ghi rằng nó thuộc cùng sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 502.25,
+          "end": 505.5,
+          "speaker": "Quân lính",
+          "text": "Cháu viết chữ hơi nhỏ, ông đọc có rõ không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 507.25,
+          "end": 512,
+          "speaker": "Quân lính",
+          "text": "Rõ. Giờ cháu cầm tờ dưới, ông giữ tờ trên, mình xếp lại cho ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 515,
-          "end": 522,
+          "end": 520.5,
           "speaker": "Ngọc Linh",
           "text": "Hai người đặt thẻ thứ hai hơi thấp hơn, để chữ của cả hai vẫn nhìn được.",
           "label": "narration"
+        },
+        {
+          "start": 522,
+          "end": 527.25,
+          "speaker": "Quân lính",
+          "text": "Thế này thì nhìn là thấy cả hai tên, mà vẫn biết chúng đi cùng nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 528.25,
+          "end": 533.25,
+          "speaker": "Quân lính",
+          "text": "Đúng rồi. Mai kể, cháu cứ nói Chi Lăng trước, rồi mới nhắc tới Mã Yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 534.25,
+          "end": 538.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, cháu nhớ rồi. Để cháu cất vào tập cho khỏi bay.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -368,23 +663,100 @@
       "lines": [
         {
           "start": 545,
-          "end": 566,
+          "end": 562.25,
           "speaker": "Ngọc Linh",
           "text": "Chi Lăng là sự kiện quan trọng trong chặng liên quan đến viện binh năm một nghìn bốn trăm hai mươi bảy. Các nguồn kể về kết quả và những người liên quan, nhưng bộ phim không cần tạo sơ đồ hành động hoặc tái hiện từng chi tiết của cuộc giao tranh.",
           "label": "narration"
         },
         {
+          "start": 565,
+          "end": 573.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khung núi đang hiện ra chỉ là phông nền, giống như trang bìa của một chương sách chứ không phải bức vẽ chiến trường.",
+          "label": "narration"
+        },
+        {
+          "start": 575.5,
+          "end": 583.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều mà các nguồn cùng ghi nhận khá rõ là kết quả: Chi Lăng là một thắng lợi của phía Lam Sơn trong chặng viện binh.",
+          "label": "narration"
+        },
+        {
+          "start": 586,
+          "end": 595.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ năm trên màn hình đặt thắng lợi ấy vào năm một nghìn bốn trăm hai mươi bảy, ở vị trí mở đầu của chặng Chi Lăng đến Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 598,
+          "end": 601.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và cái tên tiếp theo sắp hiện lên là Liễu Thăng.",
+          "label": "narration"
+        },
+        {
           "start": 605,
-          "end": 627,
+          "end": 623.25,
           "speaker": "Ngọc Linh",
           "text": "Phần tiếp theo giữ sự kiện Chi Lăng ở vị trí đầu trong mạch này. Sau đó sẽ trở lại tên Mã Yên để tìm hiểu ý nghĩa địa danh và phần tưởng niệm. Nhờ tách rõ hai chức năng, người xem không phải nghe lại cùng một chiến thắng như thể hai trận khác nhau.",
           "label": "narration"
         },
         {
+          "start": 626.75,
+          "end": 636.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Liễu Thăng đứng riêng trên màn hình, vì kết cục của ông là điều sử ghi nhận ở chặng này, gắn với cả Chi Lăng lẫn tên đất Mã Yên.",
+          "label": "narration"
+        },
+        {
+          "start": 640,
+          "end": 648,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ chặng đầu viện binh cho biết Chi Lăng mở màn cho một chuỗi sự kiện, chứ chưa phải hồi kết của cả năm.",
+          "label": "narration"
+        },
+        {
+          "start": 651,
+          "end": 660.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sắp tới, một nhãn nhỏ sẽ nhắc rằng phim không vẽ lại đường đi hay vị trí của hai bên, vì tư liệu không cho phép dựng chi tiết ấy.",
+          "label": "narration"
+        },
+        {
           "start": 665,
-          "end": 670,
+          "end": 668,
           "speaker": "Ngọc Linh",
           "text": "Xin mời các bạn theo dõi phần Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 672,
+          "end": 682.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi bước vào phần ấy, xin để ý rằng Việt Nam sử lược của Trần Trọng Kim là bản kể nối các chặng Chi Lăng, Cần Trạm, Phố Cát và Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 686,
+          "end": 695.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bài viết của Bảo tàng Lịch sử quốc gia về khu di tích Chi Lăng thì giúp hiểu thêm về Mã Yên, về truyền tích và việc tưởng niệm.",
+          "label": "narration"
+        },
+        {
+          "start": 698.75,
+          "end": 707.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi khung hình chuyển sang phần Chi Lăng, hãy nghe theo ba lớp: điều sử chép, điều còn phải đối chiếu, và điều chỉ là minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 711,
+          "end": 715.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gió núi lặng dần, tựa Chi Lăng hiện lên, và câu chuyện bắt đầu.",
           "label": "narration"
         }
       ]
@@ -477,23 +849,107 @@
       "lines": [
         {
           "start": 1805,
-          "end": 1822,
+          "end": 1818.25,
           "speaker": "Ngọc Linh",
           "text": "Trong mạch lịch sử này, Liễu Thăng tử trận gắn với Chi Lăng và Mã Yên. Hai tên địa danh được lưu giữ trong câu chuyện sử, nhưng Mã Yên không được cộng như một chiến thắng độc lập lần nữa.",
           "label": "narration"
         },
         {
+          "start": 1821,
+          "end": 1829.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ kết quả trên màn hình ghi ngắn gọn: Chi Lăng thắng lợi, mở đầu cho chặng viện binh mà phía Lam Sơn phải đương đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 1831.5,
+          "end": 1839.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh là thẻ Mã Yên, nối với thẻ Chi Lăng bằng một dấu ngoặc, cho thấy hai tên đất cùng thuộc một sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1841.75,
+          "end": 1852,
+          "speaker": "Ngọc Linh",
+          "text": "Cả Việt Nam sử lược và bài viết của Bảo tàng Lịch sử quốc gia đều đặt Mã Yên trong câu chuyện Chi Lăng, chứ không tách ra thành một trận riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 1854,
+          "end": 1861.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tiếp theo nói về Liễu Thăng: sử ghi ông tử trận, và phim dừng lại ở đúng mức ghi chép ấy.",
+          "label": "narration"
+        },
+        {
           "start": 1865,
-          "end": 1883,
+          "end": 1879.25,
           "speaker": "Ngọc Linh",
           "text": "Cũng cần giữ các nhân vật khác ở đúng chặng. Lương Minh xuất hiện trong mạch diễn biến Cần Trạm về sau. Bộ phim không chuyển sự kiện ấy tới Mã Yên chỉ để kết thúc tập phim bằng một kết quả lớn hơn.",
           "label": "narration"
         },
         {
+          "start": 1882.25,
+          "end": 1892.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó cũng là lý do nhãn không đếm trận mới đang hiện lên: Mã Yên được nhắc vì gắn với kết cục của Liễu Thăng, không phải vì có thêm một chiến thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 1895.25,
+          "end": 1903.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với Lương Minh cũng vậy: tên ông được để sang chặng Cần Trạm, nơi Việt Nam sử lược kể tiếp mạch viện binh sau Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 1906,
+          "end": 1913.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi Lương Minh mất ở chặng ấy, và tập sau sẽ nói đến điều này đúng chỗ của nó trong niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 1915.75,
+          "end": 1921.25,
+          "speaker": "Ngọc Linh",
+          "text": "Như vậy, khép lại phần kết quả, Chi Lăng chỉ mang những gì thuộc về Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 1925,
-          "end": 1937,
+          "end": 1934.5,
           "speaker": "Ngọc Linh",
           "text": "Phần sau của chương không kể lại trận Chi Lăng. Đó là khoảng nhìn lại địa danh, ý nghĩa của sự kiện và những lớp ký ức hậu thế.",
+          "label": "narration"
+        },
+        {
+          "start": 1937.5,
+          "end": 1944.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Lương Minh được đặt sang một bên, chờ đến tập sau, còn khung giữa dành cho tên đất Mã Yên.",
+          "label": "narration"
+        },
+        {
+          "start": 1946.75,
+          "end": 1958.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bài viết của Bảo tàng Lịch sử quốc gia, ở khu di tích Chi Lăng, ký ức về chiến dịch được gìn giữ qua tín ngưỡng tưởng niệm và những truyền tích gắn với địa danh.",
+          "label": "narration"
+        },
+        {
+          "start": 1961.25,
+          "end": 1970.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trong số ấy có truyền tích đá Liễu Thăng, một câu chuyện lưu truyền được kể lại, nhưng không phải hóa thạch hay vật chứng của sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1972.75,
+          "end": 1976.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ đi vào những lớp ký ức ấy.",
           "label": "narration"
         }
       ]
@@ -586,37 +1042,163 @@
       "lines": [
         {
           "start": 2465,
-          "end": 2478,
+          "end": 2475.5,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp truyện hậu thế, người trẻ đã nghe một truyền tích về địa danh và muốn đưa vào tập thẻ. Người lớn đề nghị em đặt nó ở một ô khác.",
           "label": "narration"
         },
         {
+          "start": 2476.75,
+          "end": 2482.25,
+          "speaker": "Quân lính",
+          "text": "Ô khác là ô nào hả ông? Cháu định viết luôn vào tờ Mã Yên cho gọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2483.25,
+          "end": 2488,
+          "speaker": "Quân lính",
+          "text": "Gọn thì gọn, nhưng lẫn mất. Cháu lấy tờ mới, viết cho ông xem nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2489,
+          "end": 2494.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ cúi xuống viết, còn người lớn nghiêng đầu đọc từng chữ trên tờ giấy mới.",
+          "label": "narration"
+        },
+        {
+          "start": 2495.5,
+          "end": 2498.75,
+          "speaker": "Quân lính",
+          "text": "Chữ đẹp đấy. Thế cháu định ghi gì vào đây?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2501,
-          "end": 2510,
+          "end": 2508.25,
           "speaker": "Quân lính",
           "text": "Cháu nghe người ta kể về đá Liễu Thăng. Cháu có nên ghi rằng nó là bằng chứng của chuyện xưa không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2510.5,
+          "end": 2512.5,
+          "speaker": "Quân lính",
+          "text": "Cháu nghe ai kể chuyện ấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2514.25,
+          "end": 2518.75,
+          "speaker": "Quân lính",
+          "text": "Mấy người đi chợ phiên kể, ai cũng nói chắc như đinh đóng cột.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2520.5,
+          "end": 2528.25,
+          "speaker": "Quân lính",
+          "text": "Người ta kể chắc là vì thương chuyện cũ, giữ nó lâu qua nhiều đời. Nhưng kể chắc chưa phải là chép trong sử.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2530,
+          "end": 2533.75,
+          "speaker": "Quân lính",
+          "text": "Vậy cháu cứ ghi nó là vật chứng thật, được không ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2537,
-          "end": 2548,
+          "end": 2545.5,
           "speaker": "Quân lính",
           "text": "Không. Cháu có thể ghi là chuyện lưu truyền. Người ta vẫn có thể gìn giữ câu chuyện ấy mà không gọi nó là vật chứng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2547,
+          "end": 2553.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người lớn lấy một mảnh nhãn nhỏ, viết hai chữ truyền tụng rồi dán riêng ở góc tờ giấy mới.",
+          "label": "narration"
+        },
+        {
+          "start": 2554.25,
+          "end": 2561.5,
+          "speaker": "Quân lính",
+          "text": "Đây, có cái nhãn này thì ai đọc cũng biết đó là chuyện người ta kể, không lẫn với chuyện sử chép.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2562.25,
+          "end": 2567.25,
+          "speaker": "Quân lính",
+          "text": "Nhưng cháu vẫn muốn giữ nó, ông ạ. Chuyện hay thế bỏ đi thì tiếc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2568,
+          "end": 2570.75,
+          "speaker": "Quân lính",
+          "text": "Ai bảo bỏ. Giữ, nhưng đặt đúng chỗ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2573,
-          "end": 2581,
+          "end": 2579.5,
           "speaker": "Quân lính",
           "text": "Thế cháu để thẻ truyền tích bên cạnh thẻ địa danh, còn năm và sự kiện ở một dòng khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2581.75,
+          "end": 2587.5,
+          "speaker": "Quân lính",
+          "text": "Được. Tên đất đi với chuyện kể về đất, còn năm thì đi với việc đã xảy ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2589,
+          "end": 2594.25,
+          "speaker": "Quân lính",
+          "text": "Cháu gạch chữ bằng chứng đi rồi. Giờ chỉ còn ghi là người ta kể lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2595.75,
+          "end": 2602,
+          "speaker": "Quân lính",
+          "text": "Thế là đủ. Mai ai hỏi, cháu cứ nói thật đây là chuyện lưu truyền, nghe để nhớ đất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2603.5,
+          "end": 2606,
+          "speaker": "Quân lính",
+          "text": "Dạ. Cháu xếp lại cho thẳng hàng đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2609,
-          "end": 2623,
+          "end": 2620,
           "speaker": "Ngọc Linh",
           "text": "Người trẻ chỉnh lại ba tờ giấy. Phần này gợi ý cách phân biệt ký ức cộng đồng, truyền tích và sự kiện lịch sử, không tái dựng hiện tượng kỳ bí như thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2622,
+          "end": 2630,
+          "speaker": "Ngọc Linh",
+          "text": "Ba tờ giấy giờ nằm thành hàng: một tờ ghi sự kiện và năm, một tờ ghi địa danh, một tờ mang nhãn truyền tích.",
+          "label": "narration"
+        },
+        {
+          "start": 2631.5,
+          "end": 2638,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi tờ giữ một việc riêng, và cả ba cùng giúp câu chuyện được nhớ mà không bị nhầm lẫn.",
           "label": "narration"
         }
       ]
@@ -674,23 +1256,107 @@
       "lines": [
         {
           "start": 2645,
-          "end": 2668,
+          "end": 2663.75,
           "speaker": "Ngọc Linh",
           "text": "Bây giờ phim chuyển sang một mạch khác cùng năm: Lê Hoa. Phần này liên quan tới Mộc Thạnh và những người của Lam Sơn được sử liệu ghi tên, trong đó có Phạm Văn Xảo. Dạng tên Lê Khả hay Trịnh Khả còn cần đối chiếu, vì vậy không đưa một hình nhân vật khác thay vào.",
           "label": "narration"
         },
         {
+          "start": 2666,
+          "end": 2673.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phông nền lúc này cũng đổi khác, để người xem nhận ra ngay rằng đây không còn là khung núi của phần Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 2675.5,
+          "end": 2684.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Mộc Thạnh hiện lên ở cột riêng; ông gắn với một trong hai lực lượng viện binh nhà Minh, khác với lực lượng gắn với Liễu Thăng.",
+          "label": "narration"
+        },
+        {
+          "start": 2686.25,
+          "end": 2695.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì hai mạch diễn ra trong cùng một năm, phim đặt chúng cạnh nhau như hai cột của một trang niên biểu, chứ không nối thành một đường.",
+          "label": "narration"
+        },
+        {
+          "start": 2697,
+          "end": 2702,
+          "speaker": "Ngọc Linh",
+          "text": "Bên phía Lam Sơn, thẻ đầu tiên của mạch này mang tên Phạm Văn Xảo.",
+          "label": "narration"
+        },
+        {
           "start": 2705,
-          "end": 2726,
+          "end": 2722.25,
           "speaker": "Ngọc Linh",
           "text": "Xin chú ý nhãn nhìn trước trên màn hình. Kết quả ở Lê Hoa liên hệ với toàn bộ chặng viện binh, bao gồm những sự kiện chúng ta sẽ kể trong tập tiếp theo. Đây không phải việc các sự kiện phía đông đã hoàn toàn kết thúc ngay sau Chi Lăng.",
           "label": "narration"
         },
         {
+          "start": 2724.5,
+          "end": 2733.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Phạm Văn Xảo chỉ ghi tên và mạch Lê Hoa, không kèm hình dáng hay hành động nào, giống như cách các thẻ trước được trình bày.",
+          "label": "narration"
+        },
+        {
+          "start": 2735,
+          "end": 2743.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay bên dưới là ghi chú về dạng tên Lê Khả hay Trịnh Khả, một cái tên mà các bản sử có thể chép khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2745.25,
+          "end": 2753.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chưa đối chiếu xong, phim để ô chân dung trống, vì một gương mặt đặt nhầm còn khó sửa hơn một dòng chữ để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 2755.25,
+          "end": 2762,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng lúc, nhãn nhìn trước hiện lên ở góc khung hình, giữ cho phần sắp kể đúng tư cách của nó.",
+          "label": "narration"
+        },
+        {
           "start": 2765,
-          "end": 2772,
+          "end": 2770.25,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi phần Lê Hoa như một nhánh song song của niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 2773.75,
+          "end": 2783.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn trước nghĩa là phim tạm bước qua một đoạn thời gian để cho thấy kết quả của mạch Lê Hoa, rồi sẽ quay lại phía đông ở tập sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2786.5,
+          "end": 2794.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì xảy ra ở Cần Trạm, Phố Cát và trận Xương Giang vẫn đang chờ trong niên biểu, chưa được kể trong tập này.",
+          "label": "narration"
+        },
+        {
+          "start": 2797.5,
+          "end": 2806,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mạch chỉ gặp nhau ở kết quả chung của chặng viện binh, giống như hai dòng chữ cùng dẫn về một trang cuối của năm.",
+          "label": "narration"
+        },
+        {
+          "start": 2809,
+          "end": 2815.75,
+          "speaker": "Ngọc Linh",
+          "text": "Gió đổi hướng trên nền núi mới, tiếng đàn dây trầm xuống, và chữ Lê Hoa hiện ra giữa khung hình.",
           "label": "narration"
         }
       ]
@@ -783,23 +1449,107 @@
       "lines": [
         {
           "start": 3305,
-          "end": 3328,
+          "end": 3323.75,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta đã đi qua Chi Lăng, Mã Yên và phần kết quả ở Lê Hoa. Mã Yên là một phần của câu chuyện Chi Lăng, còn Lê Hoa là mạch khác. Hai dòng niên biểu trên màn hình giúp người xem không lấy thứ tự kể chuyện làm thứ tự xảy ra của tất cả sự kiện.",
           "label": "narration"
         },
         {
+          "start": 3326.5,
+          "end": 3335.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở dòng trên, Chi Lăng và Mã Yên được nối bằng một dấu ngoặc: một thắng lợi, gắn với kết cục của Liễu Thăng theo sử chép.",
+          "label": "narration"
+        },
+        {
+          "start": 3337.5,
+          "end": 3345,
+          "speaker": "Ngọc Linh",
+          "text": "Ở dòng dưới là ô Lê Hoa, vẫn mang nhãn song song và nhìn trước, cùng tên Mộc Thạnh và Phạm Văn Xảo.",
+          "label": "narration"
+        },
+        {
+          "start": 3347.25,
+          "end": 3351.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa hai dòng còn một khoảng trống, dành cho những chặng chưa được kể.",
+          "label": "narration"
+        },
+        {
+          "start": 3354,
+          "end": 3361.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là Cần Trạm, Phố Cát và Xương Giang, những tên đất đang hiện mờ ở cuối khung hình, chờ đến lượt mình.",
+          "label": "narration"
+        },
+        {
           "start": 3365,
-          "end": 3380,
+          "end": 3377.5,
           "speaker": "Ngọc Linh",
           "text": "Tập tiếp theo sẽ quay lại mạch phía đông, bắt đầu sau Chi Lăng và trước kết quả trận Xương Giang. Cần Trạm và Phố Cát sẽ được đặt trong đúng chặng, không đưa trở lại Mã Yên.",
           "label": "narration"
         },
         {
+          "start": 3381,
+          "end": 3389.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai tên Cần Trạm và Phố Cát cùng chữ Xương Giang vẫn mang nhãn chưa kể, như những trang sách còn gấp mép.",
+          "label": "narration"
+        },
+        {
+          "start": 3392.75,
+          "end": 3400.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dấu quay lại trên màn hình là lời hẹn: câu chuyện sẽ nhặt lại sợi chỉ phía đông ở đúng chỗ đã tạm buông.",
+          "label": "narration"
+        },
+        {
+          "start": 3403.75,
+          "end": 3414.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi trở lại, phim vẫn giữ cách làm của tập này: nêu kết quả theo sử chép, nói rõ chỗ nào còn phải đối chiếu, và không vẽ thêm điều nguồn không ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 3417.5,
+          "end": 3420.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và tất cả vẫn nằm trong cùng một năm.",
+          "label": "narration"
+        },
+        {
           "start": 3425,
-          "end": 3434,
+          "end": 3432.25,
           "speaker": "Ngọc Linh",
           "text": "Những diễn biến ấy dẫn tới kết quả cuối năm một nghìn bốn trăm hai mươi bảy và câu chuyện hòa nghị.",
+          "label": "narration"
+        },
+        {
+          "start": 3435.5,
+          "end": 3443.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Việt Nam sử lược, kết quả của viện quân và hòa nghị là phần khép lại chuỗi sự kiện mà Chi Lăng mở đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 3446.5,
+          "end": 3455.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ năm một nghìn bốn trăm hai mươi bảy trên màn hình vì thế không chỉ là một mốc, mà là cả một chuỗi việc nối tiếp nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 3458.5,
+          "end": 3467.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Quan vẫn là một mạch cần theo dõi, và người xem sẽ thấy các tên đất trong tập này nằm ở đâu trên chặng đường tới hồi kết.",
+          "label": "narration"
+        },
+        {
+          "start": 3470.75,
+          "end": 3476,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa chương sau đang dần hiện lên, mở ra phần cuối của hành trình Lam Sơn.",
           "label": "narration"
         }
       ]
@@ -851,9 +1601,72 @@
       "lines": [
         {
           "start": 3485,
-          "end": 3502,
+          "end": 3498.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin hẹn các bạn ở chương kết của phần Lam Sơn. Hãy giữ đúng tên đất, đúng mốc năm và nhớ rằng một địa danh có thể được kể nhiều lần mà không trở thành nhiều sự kiện lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 3502,
+          "end": 3511.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, núi rừng ước lệ lại hiện ra trong ánh sáng mềm, như lúc tập phim bắt đầu, nhưng giờ mỗi tên đất đã có chỗ của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 3514.25,
+          "end": 3523.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chi Lăng, năm một nghìn bốn trăm hai mươi bảy, là thắng lợi mở đầu chặng viện binh, khi các lực lượng nhà Minh tiến sang tiếp ứng.",
+          "label": "narration"
+        },
+        {
+          "start": 3526,
+          "end": 3535.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mã Yên đứng ngay bên cạnh, thuộc cùng sự kiện ấy, là nơi ký ức hậu thế gắn với kết cục của Liễu Thăng và với việc tưởng niệm.",
+          "label": "narration"
+        },
+        {
+          "start": 3538.25,
+          "end": 3546.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lớp hồi tưởng hư cấu cũng khép lại tại đây: người trẻ gấp tập thẻ, mang theo cách xếp tên đất mà em vừa học được.",
+          "label": "narration"
+        },
+        {
+          "start": 3549.25,
+          "end": 3560,
+          "speaker": "Ngọc Linh",
+          "text": "Đó cũng là điều bộ phim mong người xem giữ lại: nghe kỹ điều sử chép, nói rõ điều còn phải đối chiếu, và trân trọng ký ức của những người đi sau.",
+          "label": "narration"
+        },
+        {
+          "start": 3562.75,
+          "end": 3570.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía còn lại của năm ấy, Lê Hoa đã được nhìn trước, còn Cần Trạm, Phố Cát và trận Xương Giang vẫn đang chờ.",
+          "label": "narration"
+        },
+        {
+          "start": 3573.5,
+          "end": 3577.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa chương kết đã hiện lên: Xương Giang và Bình Ngô đại cáo.",
+          "label": "narration"
+        },
+        {
+          "start": 3580.5,
+          "end": 3585.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đó, mạch phía đông sẽ được kể tiếp cho đến kết quả cuối năm.",
+          "label": "narration"
+        },
+        {
+          "start": 3588,
+          "end": 3594.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã đồng hành cùng Ngọc Linh qua những dãy núi của Chi Lăng, và hẹn gặp lại.",
           "label": "narration"
         }
       ]

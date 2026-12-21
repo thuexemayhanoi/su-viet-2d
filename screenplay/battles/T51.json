@@ -15,12 +15,13 @@
   "context": "Chặng quân Nguyên rút khỏi Đại Việt năm 1288, Nội Bàng được bài tổng hợp Bảo tàng Lịch sử quốc gia liệt kê trong các vùng giao chiến.",
   "outcome": "Quân Nguyên thất bại và phải rút về nước; kết thúc kháng chiến lần ba.",
   "historical_limits": "Toàn thư (S58) các mục năm 1288 không nhắc Nội Bàng (chỉ có chú thích 833 về ải Nội Bàng, bản doanh Hưng Đạo Vương ở lần kháng chiến trước) và không nhắc Phạm Ngũ Lão (tên ông xuất hiện ở mục năm 1290). Toàn thư ghi Nguyễn Khoái ở Bạch Đằng (bắt Áo Lỗ Xích; chú thích 899 nói thực ra Áo Lỗ Xích thoát). Thoát Hoan trốn về Tư Minh; chú thích 902: theo đường bộ, đã thoát. Nội Bàng 1288 chỉ dựa vào bài tổng hợp S57; không dựng hai tướng giao chiến tại đây.",
-  "pronunciation": "Nội Bàng; Phạm Ngũ Lão; Nguyễn Khoái; Thoát Hoan; Tư Minh.",
+  "pronunciation": "Nội Bàng; Phạm Ngũ Lão; Nguyễn Khoái; Thoát Hoan; Tư Minh.; Áo Lỗ Xích; Hưng Đạo Vương",
   "status": "REVISION_REQUIRED",
   "issues": [
     "Thiếu đối chứng tên hai người chỉ huy tại Nội Bàng, chưa dựng họ giao chiến ở đây.",
     "Sửa 20/12/2026: đối chiếu S58 (Toàn thư, bản dịch vnthuquan chương 20) — mục 1288 không có Nội Bàng và Phạm Ngũ Lão; sửa lời MC S03 @290 và S04 @375 cho khớp (Thoát Hoan trốn về Tư Minh, chú thích bản dịch: đã thoát theo đường bộ).",
-    "Còn chặn: Bible gán NV098 Phạm Ngũ Lão và NV101 Nguyễn Khoái làm tướng (engine_group_refs tuong_A_NV098, tuong_A_NV101) nên engine sẽ dựng họ chỉ huy tại Nội Bàng; cần chủ dự án quyết trong Excel (bỏ vai chỉ huy hoặc tìm nguồn khác như Cương mục/Nguyên sử) rồi chạy lại excel_to_json; điểm history 7,5 chưa đạt rubric."
+    "Còn chặn: Bible gán NV098 Phạm Ngũ Lão và NV101 Nguyễn Khoái làm tướng (engine_group_refs tuong_A_NV098, tuong_A_NV101) nên engine sẽ dựng họ chỉ huy tại Nội Bàng; cần chủ dự án quyết trong Excel (bỏ vai chỉ huy hoặc tìm nguồn khác như Cương mục/Nguyên sử) rồi chạy lại excel_to_json; điểm history 7,5 chưa đạt rubric.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 48 câu, phủ 19% → 60%. Lấp đủ mười tám khe. Thoại chỉ dùng vai Quân lính vô danh, không để Phạm Ngũ Lão, Nguyễn Khoái hay Thoát Hoan lên tiếng tại Nội Bàng, theo historical_limits. Lời dẫn bám context, outcome, chú thích Toàn thư (ải Nội Bàng là bản doanh lần trước, Áo Lỗ Xích thực ra thoát, Phạm Ngũ Lão ở mục năm một nghìn hai trăm chín mươi) và phạm vi S57, S58. Lời dẫn nói rõ giới hạn nguồn và quy ước mỹ thuật, không thêm số liệu hay địa danh mới. Mọi số đều viết bằng chữ."
   ],
   "qa": {
     "history": {
@@ -95,17 +96,73 @@
       "audio_direction": "Gió đồi, trống thưa",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mây trắng trôi trên dải núi năm một nghìn hai trăm tám mươi tám, khi kháng chiến lần thứ ba vào chặng cuối.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 38,
+          "end": 32.75,
           "speaker": "Ngọc Linh",
           "text": "Thất bại của đạo thủy quân tại Bạch Đằng không phải toàn bộ câu chuyện kết thúc cuộc xâm lược. Các lực lượng trên bộ của quân Nguyên cũng phải rời Đại Việt. Tài liệu tổng hợp về cuộc chiến nhắc Nội Bàng trong số những vùng có giao chiến khi quân Nguyên rút đi.",
           "label": "narration"
         },
         {
+          "start": 36.25,
+          "end": 41,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình hiện tên Nội Bàng cùng năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 44,
+          "end": 49.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên ấy từng xuất hiện trong sử từ trước, trong một bối cảnh khác hẳn.",
+          "label": "narration"
+        },
+        {
           "start": 53,
-          "end": 66,
+          "end": 62.5,
           "speaker": "Ngọc Linh",
           "text": "Nội Bàng đã hiện diện trong câu chuyện năm một nghìn hai trăm tám mươi lăm, nhưng ở đây chúng ta đang nói đến cuộc chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh lùi về Vạn Kiếp, nơi bài tổng hợp của Bảo tàng Lịch sử quốc gia đặt cùng Vân Đồn và Thăng Long trong mạch kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 77,
+          "end": 87.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn ở Toàn thư, ải Nội Bàng chỉ hiện ra trong một chú thích của bản dịch, nói đó từng là bản doanh của Hưng Đạo Vương ở lần kháng chiến trước.",
+          "label": "narration"
+        },
+        {
+          "start": 89.25,
+          "end": 97.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nghĩa là cùng một vùng đồi núi, nhưng hai thời điểm, hai lớp tư liệu khác nhau, và người xem nên giữ chúng tách bạch.",
+          "label": "narration"
+        },
+        {
+          "start": 99.5,
+          "end": 108.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màu áo, cờ hiệu và số người trên hình chỉ là quy ước mỹ thuật của phim, không phục dựng đội hình thật và không quy ra quân số.",
+          "label": "narration"
+        },
+        {
+          "start": 110.75,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều tư liệu cho phép nói chắc là kết cục: quân Nguyên thất bại, phải rút về nước.",
           "label": "narration"
         }
       ],
@@ -149,38 +206,129 @@
       "audio_direction": "Tiếng lá và vải",
       "lines": [
         {
+          "start": 122.75,
+          "end": 126.75,
+          "speaker": "Quân lính",
+          "text": "Ngồi xuống đây nghỉ chân đã, dốc này leo mỏi cả gối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.25,
+          "end": 132.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, tựa lưng vào vách đá cho mát, sương còn đọng trên lá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 139,
+          "end": 137.5,
           "speaker": "Quân lính",
           "text": "Anh là người ở miền này à?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 138.75,
+          "end": 141.5,
+          "speaker": "Quân lính",
+          "text": "Thấy anh thuộc từng lối mòn trên đồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 143,
-          "end": 152,
+          "end": 149.25,
           "speaker": "Quân lính",
           "text": "Phải. Khi còn nhỏ tôi theo cha lên dốc, chưa bao giờ nghĩ nơi ấy lại có chiến tranh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 150.5,
+          "end": 154.5,
+          "speaker": "Quân lính",
+          "text": "Thế còn anh, nhà ở đâu mà đeo bọc cơm to thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 156,
-          "end": 162,
+          "end": 159.75,
           "speaker": "Quân lính",
           "text": "Tôi ở xa hơn. Có tin yên là sẽ quay về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 161.25,
+          "end": 164.5,
+          "speaker": "Quân lính",
+          "text": "Cơm nắm với chút muối mẹ gói, anh ăn đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 166,
-          "end": 176,
+          "end": 173,
           "speaker": "Quân lính",
           "text": "Nếu được về thì anh gửi lời cho nhà rằng người ở đây cũng chỉ mong cấy được một vụ lúa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 174.5,
+          "end": 178.25,
+          "speaker": "Quân lính",
+          "text": "Được, tôi nhớ. Chia đôi nắm cơm này, mỗi người một nửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 180,
-          "end": 188,
+          "end": 185.25,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại tái dựng của người vô danh, không khẳng định một toán quân có thật.",
+          "label": "narration"
+        },
+        {
+          "start": 187,
+          "end": 191.25,
+          "speaker": "Quân lính",
+          "text": "Nhỏ quá, anh cầm phần to hơn đi, anh còn phải đi xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 192.5,
+          "end": 196,
+          "speaker": "Quân lính",
+          "text": "Thôi, chia đều. Ăn cho ấm bụng rồi còn canh đồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197.5,
+          "end": 207,
+          "speaker": "Ngọc Linh",
+          "text": "Bữa cơm vội giữa sườn đồi gợi lại phần đời ít được ghi chép: sử sách thường chép tên tướng, hiếm khi chép những người mang bọc cơm lên núi.",
+          "label": "narration"
+        },
+        {
+          "start": 208.5,
+          "end": 213.25,
+          "speaker": "Quân lính",
+          "text": "Kia là làng tôi, chỗ có hàng tre ấy. Khói bếp hôm nay thưa quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 214.5,
+          "end": 219.25,
+          "speaker": "Quân lính",
+          "text": "Chắc người ta dắt trâu lên rừng tránh rồi. Ruộng bỏ không thì tiếc lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 220.75,
+          "end": 224.5,
+          "speaker": "Quân lính",
+          "text": "Qua mùa này, tôi sẽ xuống giúp anh tát nước cấy lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 225.75,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nỗi mong được trở về ruộng cũ ấy là phần cảm xúc phim gửi gắm, còn diễn biến cụ thể của giao tranh tại Nội Bàng, tư liệu hiện có không kể chi tiết.",
           "label": "narration"
         }
       ],
@@ -224,17 +372,66 @@
       "audio_direction": "Âm dây nhẹ",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên nền mờ, tên Phạm Ngũ Lão hiện lên trước tiên, rồi sẽ đến những cái tên khác của cuộc chiến.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 275,
+          "end": 270.5,
           "speaker": "Ngọc Linh",
           "text": "Phạm Ngũ Lão và Nguyễn Khoái là những tên tuổi gắn với nhà Trần trong cuộc kháng chiến. Tuy nhiên, phải phân biệt vai trò được ghi cụ thể ở từng trận với danh sách tướng của toàn chiến dịch. Toàn thư nhắc Nguyễn Khoái ở Bạch Đằng.",
           "label": "narration"
         },
         {
+          "start": 276.25,
+          "end": 284.25,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép ông bắt được Áo Lỗ Xích, nhưng chú thích của bản dịch lưu ý rằng thực ra viên tướng ấy đã thoát.",
+          "label": "narration"
+        },
+        {
           "start": 290,
-          "end": 305,
+          "end": 304.25,
           "speaker": "Ngọc Linh",
           "text": "Trong các mục về năm một nghìn hai trăm tám mươi tám, Toàn thư không nhắc Nội Bàng và không nhắc Phạm Ngũ Lão. Vì thế phim không dựng hai vị tướng cùng chỉ huy ở đây, không lấp khoảng trống bằng phỏng đoán.",
+          "label": "narration"
+        },
+        {
+          "start": 307.25,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên cuối cùng là Thoát Hoan, người mà Toàn thư gắn với cuộc rút quân của phía Nguyên năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 316.5,
+          "end": 324.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ba cái tên, ba vị trí khác nhau trên trang sử, và không phải cái tên nào cũng gắn được với ngọn đồi này.",
+          "label": "narration"
+        },
+        {
+          "start": 326.75,
+          "end": 335.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong Toàn thư, tên Phạm Ngũ Lão xuất hiện ở mục năm một nghìn hai trăm chín mươi, tức là sau khi cuộc chiến đã khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 337.75,
+          "end": 347.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, ở Nội Bàng, phim chỉ dựng những người lính không tên, và để lời dẫn đi sát những gì bài tổng hợp của Bảo tàng ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 349.75,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống trong nguồn cũng là một phần của câu chuyện, và người kể cần để nó được nhìn thấy.",
           "label": "narration"
         }
       ],
@@ -278,25 +475,102 @@
       "audio_direction": "Trống ngắn rồi tiếng gió",
       "lines": [
         {
+          "start": 363.5,
+          "end": 367.75,
+          "speaker": "Quân lính",
+          "text": "Cờ giặc kia rồi! Giữ chặt lối đèo, đừng để lộ chỗ nấp!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 370,
+          "end": 372,
+          "speaker": "Quân lính",
+          "text": "Trống lên! Anh em sẵn sàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 395,
+          "end": 392.25,
           "speaker": "Ngọc Linh",
           "text": "Quân Nguyên gặp chống cự trong quá trình rút khỏi Đại Việt. Toàn thư chép Thoát Hoan dẫn quân trốn về Tư Minh; chú thích của bản dịch cho biết ông theo đường bộ và đã thoát. Mục đích biến Đại Việt thành vùng thuộc quyền cai trị của nhà Nguyên không thành.",
           "label": "narration"
         },
         {
+          "start": 394,
+          "end": 397.25,
+          "speaker": "Quân lính",
+          "text": "Giặc rút rồi! Hô to lên cho cả núi nghe!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 399,
-          "end": 401,
+          "end": 400.25,
           "speaker": "Quân lính",
           "text": "Đại Việt!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 405,
-          "end": 416,
+          "end": 412.75,
           "speaker": "Ngọc Linh",
           "text": "Đến đây, những trang sử về ba lần kháng chiến của nhà Trần có thể khép lại với nền độc lập được giữ vững.",
           "label": "narration"
+        },
+        {
+          "start": 415,
+          "end": 424,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiếng trống lặng đi, sườn đồi trở lại trống trải; tư liệu không cho biết giao tranh ở đây kéo dài bao lâu hay ai chỉ huy.",
+          "label": "narration"
+        },
+        {
+          "start": 425.75,
+          "end": 428,
+          "speaker": "Quân lính",
+          "text": "Lặng rồi. Anh em đủ cả chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 429.5,
+          "end": 432.75,
+          "speaker": "Quân lính",
+          "text": "Đủ cả. Thu cờ lại, ta xuống suối lấy nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 434.5,
+          "end": 444,
+          "speaker": "Ngọc Linh",
+          "text": "Những mục năm ấy của Toàn thư dồn nhiều dòng cho Bạch Đằng, cho hai vua và các tướng bị bắt; đó là phần được chép kỹ của chặng cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 445.75,
+          "end": 453.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn về mặt sử, kết cục đã rõ: cuộc kháng chiến lần thứ ba kết thúc, Đại Việt giữ được nền tự chủ của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 455.5,
+          "end": 465.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bó lúa trên hình là hình ảnh tượng trưng phim dùng để khép cảnh, gợi lại mong ước về một vụ lúa của những người lính vô danh lúc trước.",
+          "label": "narration"
+        },
+        {
+          "start": 466.75,
+          "end": 471,
+          "speaker": "Quân lính",
+          "text": "Mùa tới, cấy được rồi, anh nhớ ghé làng tôi ăn cơm mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 472.75,
+          "end": 476.25,
+          "speaker": "Quân lính",
+          "text": "Nhất định rồi. Tôi mang theo cả vò rượu nhà làm.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -339,17 +613,80 @@
       "audio_direction": "Nhạc bình hòa, ngừng giữa hai thời đại",
       "lines": [
         {
+          "start": 484,
+          "end": 491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khói bếp lại bay lên trên làng ngoài thung lũng, khép lại phần phim về những năm kháng chiến dưới thời nhà Trần.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 521,
+          "end": 516,
           "speaker": "Ngọc Linh",
           "text": "Ba lần thử thách diễn ra trong thế kỷ mười ba. Thắng lợi của nhà Trần là một phần quan trọng của lịch sử đất nước. Nhưng các triều đại đều biến đổi theo thời gian. Hơn một thế kỷ sau, khi nhà Hồ thay nhà Trần, một cuộc xâm lược khác từ phương Bắc sẽ đặt nền tự chủ trước tình thế hiểm nghèo.",
           "label": "narration"
         },
         {
+          "start": 518.5,
+          "end": 521.5,
+          "speaker": "Quân lính",
+          "text": "Nước về ruộng rồi, mai ta gieo mạ thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 523.5,
+          "end": 526,
+          "speaker": "Quân lính",
+          "text": "Gieo sớm cho kịp vụ, trời đang thuận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 528,
+          "end": 533,
+          "speaker": "Ngọc Linh",
+          "text": "Còn cuộc xâm lược thời nhà Hồ thì phải đợi rất lâu sau mới tới.",
+          "label": "narration"
+        },
+        {
           "start": 536,
-          "end": 544,
+          "end": 541.5,
           "speaker": "Ngọc Linh",
           "text": "Đó là một câu chuyện mới, không phải sự tiếp diễn trực tiếp của trận Nội Bàng.",
+          "label": "narration"
+        },
+        {
+          "start": 544.25,
+          "end": 556.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình hiện ba mốc năm: một nghìn hai trăm năm mươi tám, một nghìn hai trăm tám mươi lăm và một nghìn hai trăm tám mươi tám, ba lần thử thách của thế kỷ mười ba.",
+          "label": "narration"
+        },
+        {
+          "start": 558.5,
+          "end": 568.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mốc có những nguồn riêng, mạnh yếu khác nhau; có trận được chép kỹ, có nơi như Nội Bàng chỉ được nhắc trong danh sách các vùng giao chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 570.5,
+          "end": 578,
+          "speaker": "Ngọc Linh",
+          "text": "Ghi nhớ những khoảng lặng ấy giúp ta trân trọng chiến thắng mà không thêm thắt vào đó những điều sử không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 580.25,
+          "end": 586.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh chuyển dần sang nét đá của thế kỷ mười lăm, khi nhà Hồ đã thay nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 588.5,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ mở ra từ đó, với những con người, những lựa chọn và những nguồn sử riêng của thời đại ấy.",
           "label": "narration"
         }
       ],

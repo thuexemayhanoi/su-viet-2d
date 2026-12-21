@@ -35,7 +35,8 @@
   "issues": [
     "BLOCK: T29 và T30 dùng nhầm bối cảnh BC40/BC27; cần duyệt mã phù hợp trước tích hợp; chưa sửa Bible.",
     "Cần đối chiếu niên đại, tên địa danh và nhiệm vụ thủy quân từ nguồn hai phía; không lấy sơ đồ nghệ thuật làm bằng chứng.",
-    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt."
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 128 câu, phủ 24% → 63%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -126,30 +127,114 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 22.75,
           "speaker": "Ngọc Linh",
           "text": "Sau chiến dịch 1075–1076, cuộc chiến giữa Đại Việt và nhà Tống bước sang một giai đoạn khác. Trong phần này, mạch phim rời các địa danh Khâm, Liêm và Ung để trở lại những sự kiện trên đất Đại Việt. Tên Như Nguyệt sẽ xuất hiện nhiều lần trong ba tập tiếp theo.",
           "label": "narration"
         },
         {
+          "start": 26.25,
+          "end": 37.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là một dòng sông rộng, sương sáng phủ nhẹ mặt nước. Không có mũi tên, không có ký hiệu đồn trại, chỉ có nước, gió và những bờ tre đang xào xạc.",
+          "label": "narration"
+        },
+        {
+          "start": 40.5,
+          "end": 49.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng thời gian nối tập trước với khoảng cuối năm một nghìn không trăm bảy mươi sáu và đầu năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 52.25,
+          "end": 61,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các tư liệu, đây là lúc cuộc chiến chuyển sang giai đoạn Đại Việt chống cuộc xâm lược của nhà Tống, ngay trên đất nước mình.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 84,
+          "end": 80,
           "speaker": "Ngọc Linh",
           "text": "Dòng sông đã mang nhiều dấu tích của thời gian. Địa hình ngày nay không hẳn giống những gì người xưa từng biết. Hình ảnh trên màn ảnh giúp ta nhận ra địa danh, còn những bờ bãi của thời Lý vẫn cần được khảo cứu.",
           "label": "narration"
         },
         {
+          "start": 84,
+          "end": 95.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô chữ hiện lên: một bên là Đại Việt dưới triều Lý, một bên là nhà Tống. Màu sắc của hai ô chỉ là quy ước để người xem phân biệt, không mang ý khen chê.",
+          "label": "narration"
+        },
+        {
+          "start": 99.25,
+          "end": 108.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở các tập trước, mạch phim đã nói tới căng thẳng giữa hai bên và chiến dịch gắn với các tên Khâm Châu, Liêm Châu và Ung Châu.",
+          "label": "narration"
+        },
+        {
+          "start": 111.75,
+          "end": 120.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, hướng của câu chuyện đảo lại: lực lượng nhà Tống tiến vào, còn Đại Việt phải đứng ra chống giữ ở nhiều nơi khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 145,
+          "end": 141.25,
           "speaker": "Ngọc Linh",
           "text": "Tư liệu ghi nhận vai trò của lực lượng biên giới, lực lượng thủy quân và sự kháng cự tại Như Nguyệt. Để hiểu đúng, chúng ta cần xem từng vai trò trong chuỗi sự kiện, không biến câu chuyện thành một trận đơn lẻ kéo dài suốt ba tập.",
           "label": "narration"
         },
         {
+          "start": 144.5,
+          "end": 157.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bức tranh hòa dần thành hình ảnh tượng trưng của một cuộc sang sông. Đó không phải là bản vẽ về một lần vượt sông có thật, mà chỉ gợi ra cảm giác về một ranh giới bằng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 160,
+          "end": 171,
+          "speaker": "Ngọc Linh",
+          "text": "Theo kết cục được ghi nhận, lực lượng nhà Tống tiến sâu về phía Như Nguyệt. Những gì xảy ra trên dòng sông ấy sẽ được kể dần, không dồn hết vào một lúc.",
+          "label": "narration"
+        },
+        {
+          "start": 174,
+          "end": 181,
+          "speaker": "Ngọc Linh",
+          "text": "Còn lúc này, hãy để những gợn nước nhỏ giữ nhịp thở cho bộ phim trước khi ta bước vào từng chặng.",
+          "label": "narration"
+        },
+        {
           "start": 185,
-          "end": 205,
+          "end": 201.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh sẽ lần lượt dẫn qua những địa danh được nhắc trong sử, chỉ dừng ở điều nguồn có thể hỗ trợ. Những người bình thường trong phần tái dựng sẽ có nhãn riêng; không phải ai xuất hiện trên màn hình cũng là một nhân chứng lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 204.75,
+          "end": 214.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Như Nguyệt hiện lên trên nền mờ. Theo các tư liệu, đây là trọng tâm của phần còn lại trong cuộc đối đầu giữa Đại Việt và nhà Tống.",
+          "label": "narration"
+        },
+        {
+          "start": 217.75,
+          "end": 226.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước khi đến dòng sông ấy, chúng ta sẽ ghé qua những người chỉ huy được sử nhắc tên, rồi tới vùng biên và vùng biển.",
+          "label": "narration"
+        },
+        {
+          "start": 229.25,
+          "end": 236,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi nơi giữ một mảnh của câu chuyện, và chỉ khi đặt chúng cạnh nhau, bức tranh mới dần rõ hơn.",
           "label": "narration"
         }
       ]
@@ -207,30 +292,93 @@
       "lines": [
         {
           "start": 245,
-          "end": 265,
+          "end": 261.25,
           "speaker": "Ngọc Linh",
           "text": "Trong các ghi chép về cuộc xâm lược, Quách Quỳ và Triệu Tiết được nhắc với vai trò chỉ huy lực lượng nhà Tống. Ở phía Đại Việt, Lý Thường Kiệt là một nhân vật chủ chốt. Các bức chân dung ở đây chỉ giúp người xem nhận diện tên.",
           "label": "narration"
         },
         {
+          "start": 264.75,
+          "end": 272,
+          "speaker": "Ngọc Linh",
+          "text": "Bức chân dung đầu tiên mang tên Quách Quỳ, người được ghi là chủ tướng phía nhà Tống trong giai đoạn này.",
+          "label": "narration"
+        },
+        {
+          "start": 275,
+          "end": 286,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng tiếp theo là Triệu Tiết, với dòng chú thích là phó tướng. Hai bảng chỉ ghi tên và vai trò, không kèm lời nói hay hành động nào được dựng thêm cho họ.",
+          "label": "narration"
+        },
+        {
           "start": 290,
-          "end": 311,
+          "end": 307.25,
           "speaker": "Ngọc Linh",
           "text": "Màu áo và tạo hình không chứng minh diện mạo thật của họ. Bộ phim không tự đặt ra cuộc họp hay lời mệnh lệnh nguyên văn. Có một khoảng cách rất lớn giữa việc sử liệu ghi tên một người và việc biết người đó đã nói gì ở từng thời điểm.",
           "label": "narration"
         },
         {
+          "start": 310.25,
+          "end": 321.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng thứ ba là Lý Thường Kiệt, giữ chức Thái úy dưới triều Lý. Tên ông đã xuất hiện ở các tập trước và sẽ còn trở lại khi câu chuyện tới Như Nguyệt.",
+          "label": "narration"
+        },
+        {
+          "start": 323.75,
+          "end": 331.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, máy lùi về dòng thời gian. Không có mũi tên, cũng không có con số quân nào được gắn vào các mốc.",
+          "label": "narration"
+        },
+        {
           "start": 335,
-          "end": 355,
+          "end": 351.5,
           "speaker": "Ngọc Linh",
           "text": "Nhiều con số trong tài liệu quân sự cần được đọc thận trọng. Việc màn hình có một nhóm người hoặc nhiều hình sprite không phải dữ kiện về quy mô lực lượng trong lịch sử. Vì vậy không dùng con số hình ảnh để thay cho điều chưa kiểm chứng.",
           "label": "narration"
         },
         {
+          "start": 354.75,
+          "end": 363.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai hệ màu vẫn được giữ tách biệt để người xem không lẫn phe này với phe kia khi các tên gọi xuất hiện dày hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 365.75,
+          "end": 376.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn cả là cuộc chiến đã chuyển sang thế Đại Việt chống giữ, và tâm điểm dần dịch về Như Nguyệt. Những chi tiết khác sẽ được nói kèm nguồn.",
+          "label": "narration"
+        },
+        {
           "start": 380,
-          "end": 390,
+          "end": 388.25,
           "speaker": "Ngọc Linh",
           "text": "Giờ câu chuyện chuyển sang vùng biên và những cộng đồng sống ở đó, nơi lịch sử không chỉ có một nhân vật duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 390.5,
+          "end": 399.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh trở về mặt nước. Ở những miền xa kinh đô, có những cộng đồng sống giữa núi rừng và sông suối, cũng bị cuốn vào cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 401.5,
+          "end": 408.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép tên vài người đứng đầu, còn phần lớn những người dân, người lính bình thường thì không để lại tên.",
+          "label": "narration"
+        },
+        {
+          "start": 410.5,
+          "end": 417.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đến với vùng biên, bộ phim dừng lại một chút bên bờ nước cùng hai con người như thế.",
           "label": "narration"
         }
       ]
@@ -288,30 +436,128 @@
       "lines": [
         {
           "start": 425,
-          "end": 446,
+          "end": 442,
           "speaker": "Ngọc Linh",
           "text": "Một đoạn tái dựng đặt hai người vô danh ở bên bờ nước. Họ không được gán đơn vị, cấp bậc hoặc tên có trong sử. Hình ảnh mang ý nghĩa đời thường: người ta tiếp tục sống, đỡ đần nhau và gìn giữ những đồ dùng trong hoàn cảnh bất định.",
           "label": "narration"
         },
         {
+          "start": 443.75,
+          "end": 448.25,
+          "speaker": "Quân lính",
+          "text": "Nắng lên rồi. Anh giũ giúp tôi tấm này, nó ẩm từ đêm qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 449.5,
+          "end": 455,
+          "speaker": "Quân lính",
+          "text": "Sương ở bờ sông nặng thật. Ở quê tôi, mẹ hay phơi chiếu ngoài sân từ sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 456.25,
+          "end": 461.75,
+          "speaker": "Quân lính",
+          "text": "Anh nhìn cái bè tre kia xem, ai buộc lạt khéo quá, nước lên cũng không bung.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 462.75,
+          "end": 467.25,
+          "speaker": "Quân lính",
+          "text": "Người làng chài chắc. Thôi, đưa tôi một tấm, tôi cất cho khỏi ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 470,
-          "end": 485,
+          "end": 481.75,
           "speaker": "Quân lính",
           "text": "Miếng vải này còn khô, anh lấy đi. Tôi sẽ giũ cái kia ở ngoài nắng một chút. Nếu ngày mai trời đổi, ít nhất chúng ta có một thứ không phải tìm lại từ đầu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 485,
+          "end": 490.75,
+          "speaker": "Quân lính",
+          "text": "Tôi giữ tấm khô này nhé. Ơ, anh đánh rơi cái gì kìa, dưới chân bụi tre ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 493.75,
+          "end": 499.5,
+          "speaker": "Quân lính",
+          "text": "Cái túi nhỏ đựng kim chỉ. Vợ tôi khâu cho trước lúc tôi đi, mất thì tiếc lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 502.25,
+          "end": 511,
+          "speaker": "Quân lính",
+          "text": "Đây, cầm lấy. Phủi cát đi đã. May mà nó rơi chỗ đất khô, chứ lăn xuống nước thì khó tìm. Ngồi nghỉ một lát đi anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 515,
-          "end": 527,
+          "end": 524.75,
           "speaker": "Quân lính",
           "text": "Cảm ơn. Có lúc tôi chỉ muốn ngồi nhìn nước chảy như thuở trước. Hễ mọi sự ồn ào ngoài kia lắng xuống, tiếng nước lại khiến tôi nhớ nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 527,
+          "end": 532.5,
+          "speaker": "Quân lính",
+          "text": "Tôi cũng thế. Nhà tôi gần một con sông nhỏ, sáng nào cũng nghe tiếng mái chèo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 534,
+          "end": 536.25,
+          "speaker": "Quân lính",
+          "text": "Thế ruộng nhà anh giờ ai trông?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 538,
+          "end": 543.75,
+          "speaker": "Quân lính",
+          "text": "Bố tôi với đứa em trai. Em tôi còn nhỏ, cày chưa thạo, chỉ mong trời đừng hạn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 545.5,
+          "end": 551.25,
+          "speaker": "Quân lính",
+          "text": "Rồi sẽ qua thôi. Giờ cứ giữ cho nhau từng tấm vải khô, từng bữa cơm nóng đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 552.75,
+          "end": 556.75,
+          "speaker": "Quân lính",
+          "text": "Ừ. Anh nghe xem, gió đổi rồi, tiếng nước cũng khác đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 560,
-          "end": 578,
+          "end": 574.75,
           "speaker": "Ngọc Linh",
           "text": "Những lời ấy thuộc câu chuyện hư cấu của phim. Chúng không mô tả một địa điểm quân sự thật và không thay thế dữ kiện. Hãy giữ cảnh đủ yên để người xem hiểu rằng đời sống bình thường vẫn có giá trị riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 577.5,
+          "end": 586.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng gió hạ dần, bờ nước lùi xa. Hai con người ấy không có tên, và bộ phim cũng không gán cho họ một số phận cụ thể nào.",
+          "label": "narration"
+        },
+        {
+          "start": 589,
+          "end": 597,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ ta rời bờ nước để lên vùng biên, nơi sử liệu bắt đầu nhắc tới những cái tên và những vùng đất có thật.",
           "label": "narration"
         }
       ]
@@ -369,30 +615,107 @@
       "lines": [
         {
           "start": 605,
-          "end": 625,
+          "end": 621.25,
           "speaker": "Ngọc Linh",
           "text": "Tại vùng biên, Thân Cảnh Phúc và những người thuộc các cộng đồng địa phương được nhắc trong các nghiên cứu về giai đoạn 1076–1077. Đóng góp của những lực lượng ấy không nên bị mất đi chỉ vì câu chuyện thường tập trung vào một vài tên tuổi.",
           "label": "narration"
         },
         {
+          "start": 624,
+          "end": 633.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bức chân dung minh họa Thân Cảnh Phúc hiện lên. Tư liệu nhắc ông với tư cách phò mã, đồng thời là một thủ lĩnh địa phương ở vùng biên.",
+          "label": "narration"
+        },
+        {
+          "start": 635.75,
+          "end": 647,
+          "speaker": "Ngọc Linh",
+          "text": "Danh hiệu phò mã gợi mối liên hệ giữa triều đình và vùng biên. Những chi tiết về hoạt động của ông được nhắc trong các bài tổng hợp, và vẫn cần đối chiếu thêm.",
+          "label": "narration"
+        },
+        {
           "start": 650,
-          "end": 671,
+          "end": 667.25,
           "speaker": "Ngọc Linh",
           "text": "Quyết Lý và Giáp Khẩu là hai địa danh được nhắc trong các tài liệu mà bộ phim đối chiếu. Vị trí, cách ghi tên và niên đại chi tiết cần tiếp tục nghiên cứu. Do đó màn hình không đưa ra sơ đồ hành quân hoặc các điểm bố trí cụ thể.",
           "label": "narration"
         },
         {
+          "start": 669.25,
+          "end": 677,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Quyết Lý và Giáp Khẩu đứng riêng trên nền giấy, không có chấm định vị, không có đường nối giữa chúng.",
+          "label": "narration"
+        },
+        {
+          "start": 678.5,
+          "end": 683.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các bài tổng hợp nhắc chúng cùng tên Thân Cảnh Phúc trong cuộc kháng chiến này.",
+          "label": "narration"
+        },
+        {
+          "start": 685,
+          "end": 692.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía sau là dãy núi vẽ ước lệ trên giấy, chỉ để gợi không khí miền biên, không phải một tấm bản đồ.",
+          "label": "narration"
+        },
+        {
           "start": 695,
-          "end": 711,
+          "end": 707.75,
           "speaker": "Ngọc Linh",
           "text": "Tên gọi địa phương có thể thay đổi theo từng thời kỳ. Những nghiên cứu về địa danh trong sử sách giúp chúng ta hiểu thêm mối liên hệ giữa vùng biên và các sự kiện của cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 710,
+          "end": 719,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chú thích hiện ra ở góc khung hình. Cảnh ải núi mà phim dùng làm nền vốn được vẽ cho một nơi khác, không phải Quyết Lý.",
+          "label": "narration"
+        },
+        {
+          "start": 720.75,
+          "end": 731,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, hình ảnh ấy chỉ là phông nền gợi cảm giác núi đèo. Người xem không nên coi đó là dáng vẻ thật của bất kỳ địa danh nào vừa nhắc.",
+          "label": "narration"
+        },
+        {
+          "start": 732.75,
+          "end": 737.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều còn lại là cái tên và vai trò mà tư liệu ghi nhận.",
+          "label": "narration"
+        },
+        {
           "start": 740,
-          "end": 753,
+          "end": 750.75,
           "speaker": "Ngọc Linh",
           "text": "Những sự kiện ở vùng biên là một phần của cuộc kháng chiến. Từ đó, ta thấy bức tranh về cuộc chiến không chỉ giới hạn ở con sông thường được nhắc đến.",
+          "label": "narration"
+        },
+        {
+          "start": 752.5,
+          "end": 759.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình chuyển sang chặng kể tiếp theo, nơi vùng biên được nhìn kỹ hơn qua những gì tư liệu còn giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 761,
+          "end": 770.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhớ rằng người dân vùng biên sống giữa núi đèo, nương rẫy và bản làng, và cuộc chiến đi ngang qua chính cuộc sống thường ngày của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 771.75,
+          "end": 777.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi trở lại, ta sẽ xem một chặng ở vùng biên có ý nghĩa thế nào trong toàn cuộc.",
           "label": "narration"
         }
       ]
@@ -485,30 +808,100 @@
       "lines": [
         {
           "start": 1265,
-          "end": 1288,
+          "end": 1283.5,
           "speaker": "Ngọc Linh",
           "text": "Kết quả của một chặng ở vùng biên không đồng nghĩa với kết quả của toàn bộ cuộc chiến. Các nguồn cho thấy việc kháng cự còn tiếp tục ở nhiều nơi. Mạch phim tránh nói rằng mọi lực lượng đã thất bại hoặc thắng lợi chỉ vì một địa danh xuất hiện trên dòng thời gian.",
           "label": "narration"
         },
         {
+          "start": 1285.25,
+          "end": 1291,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung minh họa Thân Cảnh Phúc trở lại, lần này đứng giữa nền núi giấy nhạt màu.",
+          "label": "narration"
+        },
+        {
+          "start": 1292.25,
+          "end": 1301.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh ông, khung nhận diện chỉ ghi tên và vai trò. Phim không dựng lại lời ông nói, cũng không đặt ông vào một trận đánh cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 1302.75,
+          "end": 1307.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ông là gương mặt đại diện, nhưng không phải người duy nhất giữ vùng biên.",
+          "label": "narration"
+        },
+        {
           "start": 1310,
-          "end": 1328,
+          "end": 1324.25,
           "speaker": "Ngọc Linh",
           "text": "Phần này để một khoảng nghỉ cho người xem hiểu vai trò của các cộng đồng ở vùng biên. Những gì nghiên cứu chưa xác định, như địa điểm cụ thể trong một mô tả, vẫn phải được giữ dưới dạng chưa chắc chắn.",
           "label": "narration"
         },
         {
+          "start": 1326.25,
+          "end": 1336,
+          "speaker": "Ngọc Linh",
+          "text": "Máy tiến sát dòng ghi chú, nơi mỗi địa danh đi kèm tên nguồn, như một bài của Bảo tàng Lịch sử quốc gia hay bộ Lịch sử Việt Nam.",
+          "label": "narration"
+        },
+        {
+          "start": 1337.5,
+          "end": 1345.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn ấy cùng nhắc Quyết Lý và Giáp Khẩu, nhưng một bài tổng hợp và một bộ sử có cách viết khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1346.75,
+          "end": 1352.25,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi khung hình để trống trong vài nhịp, đủ để người xem đọc lại và ghi nhớ.",
+          "label": "narration"
+        },
+        {
           "start": 1355,
-          "end": 1372,
+          "end": 1369,
           "speaker": "Ngọc Linh",
           "text": "Khi chuyển sang vùng biển, tên Lý Kế Nguyên xuất hiện trong tài liệu tổng hợp. Đó là một chiều khác của cuộc chiến: có những lực lượng không chỉ được nhắc ở mặt đất mà còn gắn với những vùng nước rộng.",
           "label": "narration"
         },
         {
+          "start": 1372.5,
+          "end": 1383.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màu nước loang dần từ sắc núi xám sang sắc biển xanh. Sự chuyển màu ấy là cách phim nói rằng cuộc kháng chiến còn có những lực lượng ở vùng duyên hải.",
+          "label": "narration"
+        },
+        {
+          "start": 1386.25,
+          "end": 1396,
+          "speaker": "Ngọc Linh",
+          "text": "Báo Quân đội nhân dân, trong một bài tổng hợp, nhắc tới Lý Kế Nguyên, Dương Tùng Tiên và tên Đông Kênh khi nói về nhiệm vụ trên vùng biển.",
+          "label": "narration"
+        },
+        {
           "start": 1400,
-          "end": 1415,
+          "end": 1411.75,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta sẽ không tái hiện một tuyến biển hoặc một diễn biến cụ thể khi tài liệu chưa đủ. Mục đích của cảnh nối là hiểu vai trò ấy trong tổng thể cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1415.25,
+          "end": 1424,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Lý Kế Nguyên hiện rõ trên nền xanh. Tên ông là cầu nối giữa phần núi rừng vừa xem và phần biển sắp mở ra.",
+          "label": "narration"
+        },
+        {
+          "start": 1427,
+          "end": 1436.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với vùng nước rộng, dấu vết trên mặt sóng không còn lại cho đời sau, nên hiểu biết của ta chủ yếu dựa vào chữ nghĩa trong tư liệu.",
           "label": "narration"
         }
       ]
@@ -566,30 +959,100 @@
       "lines": [
         {
           "start": 1445,
-          "end": 1466,
+          "end": 1462,
           "speaker": "Ngọc Linh",
           "text": "Lý Kế Nguyên được các tài liệu về cuộc kháng chiến nhắc trong vai trò liên quan tới thủy quân Đại Việt. Dương Tùng Tiên xuất hiện trong ghi chép về thủy quân nhà Tống. Việc giới thiệu hai người bằng chân dung không có nghĩa họ từng đối thoại trực tiếp.",
           "label": "narration"
         },
         {
+          "start": 1465.5,
+          "end": 1475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chân dung hiện trong hai ô tách rời. Bên trái là Lý Kế Nguyên, tướng thủy quân Đại Việt; bên phải là Dương Tùng Tiên, tướng thủy quân nhà Tống.",
+          "label": "narration"
+        },
+        {
+          "start": 1478.5,
+          "end": 1486,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa hai ô là một khoảng nước trống. Khoảng nước ấy chỉ nhắc rằng cả hai bên đều có lực lượng trên vùng biển.",
+          "label": "narration"
+        },
+        {
           "start": 1490,
-          "end": 1510,
+          "end": 1506.5,
           "speaker": "Ngọc Linh",
           "text": "Đông Kênh được gắn với vùng biển trong các nghiên cứu. Điều được nhấn mạnh ở đây là lực lượng thủy quân nhà Tống không thực hiện được việc phối hợp như dự kiến. Không cần một mô hình đường đi để người xem hiểu vai trò của sự kiện đó.",
           "label": "narration"
         },
         {
+          "start": 1509.75,
+          "end": 1519.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Đông Kênh hiện lên kèm một dòng ghi chú nhỏ: địa danh này còn cần được thẩm định. Phim không đặt nó lên bất kỳ khúc bờ biển nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1522,
+          "end": 1531.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đó có nghĩa là lực lượng nhà Tống trên bộ, khi tiến sâu về Như Nguyệt, đã không có được sự phối hợp từ phía biển như đã tính.",
+          "label": "narration"
+        },
+        {
           "start": 1535,
-          "end": 1551,
+          "end": 1547.75,
           "speaker": "Ngọc Linh",
           "text": "Những ghi nhận liên quan đến Đông Kênh mở ra một góc nhìn về vùng biển trong cuộc chiến. Dấu tích địa hình và tên địa danh qua nhiều thế kỷ vẫn là những vấn đề cần tìm hiểu.",
           "label": "narration"
         },
         {
+          "start": 1549.75,
+          "end": 1559.5,
+          "speaker": "Ngọc Linh",
+          "text": "Máy dừng trên những gợn nước nhỏ. Không có đội hình thuyền, không có hướng đi nào được vẽ ra, chỉ có mặt nước xanh xám lặng lẽ chuyển động.",
+          "label": "narration"
+        },
+        {
+          "start": 1561,
+          "end": 1571.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình bến thuyền phía sau được làm mờ đi. Đó là phông nền dựng cho cảnh Khâm Châu, không phải Đông Kênh, nên phim không để nó đứng thay một địa danh khác.",
+          "label": "narration"
+        },
+        {
+          "start": 1573.25,
+          "end": 1577.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn ghi chú vẫn được giữ ở góc hình để nhắc điều đó.",
+          "label": "narration"
+        },
+        {
           "start": 1580,
-          "end": 1591,
+          "end": 1588.5,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện giờ chuyển về vùng biển, nơi quan hệ giữa các lực lượng cũng góp phần định hình kết quả chung của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1591,
+          "end": 1595.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ vùng biển, mạch phim chuẩn bị chuyển sang chặng kể kế tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 1597.25,
+          "end": 1608.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cần mang theo là cái tên Lý Kế Nguyên, cái tên Đông Kênh, và những dòng ghi chú nhắc rằng hiểu biết của ta về vùng nước này còn đang được bổ sung.",
+          "label": "narration"
+        },
+        {
+          "start": 1610.25,
+          "end": 1617,
+          "speaker": "Ngọc Linh",
+          "text": "Sóng biển dần lắng xuống, nhường chỗ cho một khoảng lặng nhỏ, nơi những con người không tên lại xuất hiện.",
           "label": "narration"
         }
       ]
@@ -682,30 +1145,163 @@
       "lines": [
         {
           "start": 2105,
-          "end": 2125,
+          "end": 2121.5,
           "speaker": "Ngọc Linh",
           "text": "Một cảnh nghệ thuật nối vùng biển với dòng sông bằng hình ảnh một mảnh vải và chiếc dây cũ. Không khẳng định đây là đồ dùng của người tham gia Đông Kênh. Hình tượng ấy đã xuất hiện ở các tập trước để giữ mạch cảm xúc cho người xem.",
           "label": "narration"
         },
         {
+          "start": 2124.5,
+          "end": 2128.25,
+          "speaker": "Quân lính",
+          "text": "Ướt sũng cả rồi. Vắt mãi mà nước vẫn chảy ròng ròng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2130.5,
+          "end": 2136.75,
+          "speaker": "Quân lính",
+          "text": "Anh để tôi ngồi xuống đây phụ một tay. Đêm qua mưa to quá, chẳng ai kịp cất gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2139,
+          "end": 2144.75,
+          "speaker": "Quân lính",
+          "text": "Cái dây buộc cũng sờn rồi. Tôi vừa nối lại đoạn đứt, chẳng biết có chịu nổi không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2147.25,
+          "end": 2153,
+          "speaker": "Quân lính",
+          "text": "Để tôi xem. Nút này anh thắt kiểu người miền xuôi, chắc lắm đấy, chỉ cần đừng giật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2155.25,
+          "end": 2161,
+          "speaker": "Quân lính",
+          "text": "Bực thật. Chỉ một tấm vải với sợi dây mà cả buổi sáng tôi cứ loay hoay mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2165,
-          "end": 2180,
+          "end": 2177,
           "speaker": "Quân lính",
           "text": "Khi đồ dùng bị ướt, người ta dễ nóng ruột. Anh đưa tôi mảnh vải; tôi sẽ hong nó ra rồi trả lại. Đừng kéo mạnh sợi dây vừa sửa, khi khô nó còn phải dùng thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2179.25,
+          "end": 2183.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, anh cầm lấy. Tay tôi lạnh cóng, vắt mãi cũng không ráo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2185.25,
+          "end": 2190.25,
+          "speaker": "Quân lính",
+          "text": "Kìa, cái gì nổi bên tấm ván kia thế? Trông như cái phao lưới của ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2192,
+          "end": 2196.5,
+          "speaker": "Quân lính",
+          "text": "Phao lưới thật. Chắc của người đánh cá, trôi theo từ hôm nước lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2198.25,
+          "end": 2203.75,
+          "speaker": "Quân lính",
+          "text": "Vớt lên phơi cùng tấm vải đi. Mai có ai qua hỏi thì trả cho người ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2205.5,
+          "end": 2212.25,
+          "speaker": "Quân lính",
+          "text": "Anh lúc nào cũng nghĩ cho người khác. Ở nhà chắc anh là người hay vá víu, sửa sang mọi thứ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2214,
+          "end": 2221.5,
+          "speaker": "Quân lính",
+          "text": "Thì nhà nghèo, cái gì hỏng cũng phải tự làm. Sau này yên rồi, tôi chỉ anh cách thắt nút cho chắc nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2225,
-          "end": 2238,
+          "end": 2235.75,
           "speaker": "Quân lính",
           "text": "Được. Hôm nào có ở nhà, tôi muốn vá lại tất cả những đồ đã cũ. Việc nhỏ ấy bình thường tới mức ngày trước chẳng bao giờ tôi nghĩ là đáng nhớ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2239.25,
+          "end": 2246.25,
+          "speaker": "Quân lính",
+          "text": "Nghe anh nói, tôi lại nhớ mẹ tôi. Bà hay ngồi vá áo dưới hiên, vừa vá vừa kể chuyện ngày xưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2249.25,
+          "end": 2255.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi thì hay nấu nồi canh cua mỗi khi trời trở gió. Giờ nghĩ đến mùi ấy mà thèm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2258.75,
+          "end": 2263.5,
+          "speaker": "Quân lính",
+          "text": "Thế này được chưa? Tay anh khéo thật, sợi dây cũ mà trông như mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2266.5,
+          "end": 2272.5,
+          "speaker": "Quân lính",
+          "text": "Không mới được đâu, nhưng còn dùng thêm được ít lâu. Đồ cũ cũng như người, chăm thì bền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2275.5,
+          "end": 2280.5,
+          "speaker": "Quân lính",
+          "text": "Nhìn mặt nước kìa, lặng quá. Giá như ngày nào cũng yên như lúc này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2285,
-          "end": 2305,
+          "end": 2301.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc trò chuyện không dấu mốc lịch sử này là hư cấu. Nó cho ta một nhịp không chiến đấu trong cuộn phim dài. Từ những điều nhỏ, người xem có thể trở lại dòng nước và hiểu rằng các địa danh khác nhau thuộc cùng một câu chuyện rộng hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 2304.75,
+          "end": 2316.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước rộng dần, rồi hòa sang một bờ sông khác. Đó là hình ảnh gợi bờ Như Nguyệt, nhưng được vẽ như một cảnh quan, không phải một vị trí cụ thể trên bản đồ.",
+          "label": "narration"
+        },
+        {
+          "start": 2319,
+          "end": 2329.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những mảnh đời nhỏ ấy, ta trở về với dòng sông mà sử sách gọi tên, nơi lực lượng nhà Tống đã tiến sâu tới, và nơi phía Đại Việt chống giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 2332.25,
+          "end": 2336.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì diễn ra tại đây sẽ được kể chậm, từng bước một.",
           "label": "narration"
         }
       ]
@@ -763,30 +1359,107 @@
       "lines": [
         {
           "start": 2345,
-          "end": 2362,
+          "end": 2359,
           "speaker": "Ngọc Linh",
           "text": "Như Nguyệt thường được gắn với ký ức về cuộc kháng chiến năm 1077. Khi nhìn hình ảnh sông Cầu ngày nay, không nên giả vờ rằng mọi đường bờ, độ rộng và hình dạng mặt nước đều còn giống như thời Lý.",
           "label": "narration"
         },
         {
+          "start": 2360.75,
+          "end": 2367.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ sông Cầu ngày nay hiện dưới tên Như Nguyệt, giúp người xem hôm nay hình dung khúc sông xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 2368.75,
+          "end": 2375.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mối liên hệ ấy chỉ mang tính khái quát, đủ để định hướng chứ không đủ để vẽ lại từng khúc bờ.",
+          "label": "narration"
+        },
+        {
+          "start": 2377,
+          "end": 2387.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bài viết của Bảo tàng Lịch sử quốc gia về Như Nguyệt đặt nơi này vào bối cảnh cuộc tiến quân của nhà Tống cuối năm một nghìn không trăm bảy mươi sáu.",
+          "label": "narration"
+        },
+        {
           "start": 2390,
-          "end": 2409,
+          "end": 2405,
           "speaker": "Ngọc Linh",
           "text": "Sử liệu nói về việc Đại Việt chống giữ tại Như Nguyệt. Bộ phim dùng dòng sông như một yếu tố kể chuyện, nhưng không chuyển kiến thức lịch sử thành sơ đồ bố trí lực lượng hoặc một mô phỏng cho người xem áp dụng.",
           "label": "narration"
         },
         {
+          "start": 2408.75,
+          "end": 2417.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng ra những lớp nước nối tiếp nhau tới tận chân trời, nơi ánh sương nhạt làm mờ ranh giới giữa sông và trời.",
+          "label": "narration"
+        },
+        {
+          "start": 2420.75,
+          "end": 2430.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh rộng giúp người xem cảm được tầm vóc của một dòng sông, nhưng không cho biết người xưa đã đứng ở đâu hay đã làm gì trên từng khúc bờ.",
+          "label": "narration"
+        },
+        {
           "start": 2435,
-          "end": 2453,
+          "end": 2449.25,
           "speaker": "Ngọc Linh",
           "text": "Như Nguyệt còn là nơi nhiều thế hệ sau gửi gắm ký ức về cuộc kháng chiến. Một dòng sông vừa thuộc về cảnh quan, vừa mang ý nghĩa lịch sử. Câu chuyện về ký ức ấy sẽ trở lại trong tập kế tiếp.",
           "label": "narration"
         },
         {
+          "start": 2451,
+          "end": 2456.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chú thích nhắc rằng địa hình quanh sông đã biến đổi qua nhiều thế kỷ.",
+          "label": "narration"
+        },
+        {
+          "start": 2457.5,
+          "end": 2462,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh dòng thời gian, chân dung nhỏ của Lý Thường Kiệt xuất hiện.",
+          "label": "narration"
+        },
+        {
+          "start": 2463.5,
+          "end": 2471.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ông được ghi là Thái úy, chủ tướng phía Đại Việt, và tên ông sẽ còn trở lại nhiều lần trong các tập tới.",
+          "label": "narration"
+        },
+        {
+          "start": 2472.5,
+          "end": 2477.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung được đặt nhỏ, để dòng sông vẫn là tâm điểm của khung hình.",
+          "label": "narration"
+        },
+        {
           "start": 2480,
-          "end": 2493,
+          "end": 2490,
           "speaker": "Ngọc Linh",
           "text": "Tại đây, mạch phim chuẩn bị bước sang chặng đối đầu tiếp theo. Để hiểu chặng ấy, cần nhớ những sự kiện vùng biên và vùng biển vừa được giới thiệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2493.75,
+          "end": 2503.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông trở lại yên ả. Mặt nước lúc này không cho biết gì về những ngày sắp tới, và bộ phim cũng không vội kể trước điều gì.",
+          "label": "narration"
+        },
+        {
+          "start": 2506.5,
+          "end": 2516,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi khép tập, hãy cùng nhìn lại ba mảnh ghép đã đi qua: vùng biên với những cộng đồng địa phương, vùng biển với thủy quân, và Như Nguyệt.",
           "label": "narration"
         }
       ]
@@ -844,30 +1517,100 @@
       "lines": [
         {
           "start": 2525,
-          "end": 2545,
+          "end": 2541,
           "speaker": "Ngọc Linh",
           "text": "Nếu đặt các đoạn kể cạnh nhau, ta thấy cuộc kháng chiến không chỉ có một địa danh. Tư liệu đề cập vùng biên giới, vùng biển và Như Nguyệt. Bộ phim nối chúng bằng dòng thời gian chứ không chia thành những câu chuyện chiến thắng độc lập.",
           "label": "narration"
         },
         {
+          "start": 2544,
+          "end": 2554.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ba ô chữ nằm cạnh nhau trên nền trung tính. Không có mũi tên nối giữa chúng, bởi phim không muốn gợi ra một đường đi hay một thứ tự giao chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2557,
+          "end": 2566.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên hai chặng kể trước hiện lên như những trang mục lục: một chặng cho vùng biên, một chặng cho vùng biển với Lý Kế Nguyên và Đông Kênh.",
+          "label": "narration"
+        },
+        {
           "start": 2570,
-          "end": 2587,
+          "end": 2584,
           "speaker": "Ngọc Linh",
           "text": "Việc một lực lượng không đạt mục tiêu phối hợp là một phần của bức tranh ấy. Tuy nhiên không thể lấy riêng nó để giải thích toàn bộ kết quả. Mỗi tư liệu thường chỉ nói rõ một góc của sự kiện.",
           "label": "narration"
         },
         {
+          "start": 2587.25,
+          "end": 2596.5,
+          "speaker": "Ngọc Linh",
+          "text": "Máy tiến sát những dấu mục lục. Vùng núi nơi biên giới, vùng nước ven biển và dòng sông trong đất liền là ba không gian rất khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2599.5,
+          "end": 2611.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi không gian có con người, địa hình và kiểu tư liệu riêng: vài bài tổng hợp nhắc thủ lĩnh vùng biên, một bài báo về nhiệm vụ trên biển, một bài bảo tàng về Như Nguyệt.",
+          "label": "narration"
+        },
+        {
           "start": 2615,
-          "end": 2630,
+          "end": 2627.5,
           "speaker": "Ngọc Linh",
           "text": "Vì thế, khi nhớ về cuộc kháng chiến, ta nên nhớ rằng những vùng đất khác nhau góp phần tạo thành bức tranh rộng lớn. Không phải mọi địa danh còn giữ được đủ ghi chép như nhau.",
           "label": "narration"
         },
         {
+          "start": 2629.75,
+          "end": 2636.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung nước và bờ trở về sắc trung tính. Trên đó, một nhãn nhỏ hiện lên: kết quả còn tiếp diễn.",
+          "label": "narration"
+        },
+        {
+          "start": 2638.5,
+          "end": 2648.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đến lúc khép lại tập này, cuộc đối đầu giữa Đại Việt và nhà Tống vẫn chưa có hồi kết. Mọi kết luận về thắng thua đều phải chờ những chặng sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2650.75,
+          "end": 2657,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn ấy được giữ lâu hơn bình thường một chút, như một lời nhắc rằng câu chuyện còn dài.",
+          "label": "narration"
+        },
+        {
           "start": 2660,
-          "end": 2675,
+          "end": 2671.75,
           "speaker": "Ngọc Linh",
           "text": "Ở phần tiếp theo, câu chuyện sẽ dành nhiều thời gian hơn cho Như Nguyệt. Hãy nhớ các vai trò khác nhau vừa được giới thiệu, bởi chính chúng tạo nên ngữ cảnh cho tập sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2673.5,
+          "end": 2679.5,
+          "speaker": "Ngọc Linh",
+          "text": "Máy lùi khỏi những ô chữ, để đồ họa nhạt dần và dòng sông hiện ra phía sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2680.75,
+          "end": 2690.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những trang ghi chú và tên nguồn, bộ phim muốn trả lại cho người xem một chút hơi thở của đời thường, trước khi tập này khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2691.5,
+          "end": 2697.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người không tên bên bờ nước lại xuất hiện, vẫn với tấm vải và sợi dây quen thuộc.",
           "label": "narration"
         }
       ]
@@ -925,30 +1668,142 @@
       "lines": [
         {
           "start": 2705,
-          "end": 2722,
+          "end": 2718.75,
           "speaker": "Ngọc Linh",
           "text": "Trong nhịp phim cuối, đồ vật trở lại lần nữa. Không cần một cảnh kịch tính để khép thời lượng; đôi khi sự tiếp nối của một hành động nhỏ cho khán giả biết câu chuyện của con người vẫn chưa dừng.",
           "label": "narration"
         },
         {
+          "start": 2721,
+          "end": 2725.75,
+          "speaker": "Quân lính",
+          "text": "Nắng chiều còn ấm. Anh xem đường may này có bung chỗ nào không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2727.5,
+          "end": 2732.75,
+          "speaker": "Quân lính",
+          "text": "Để tôi soi ra chỗ sáng. Mũi chỉ đều đấy, chỉ có góc này hơi lỏng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2734.75,
+          "end": 2739.75,
+          "speaker": "Quân lính",
+          "text": "Tôi khâu vội từ hôm mưa. Tay đàn ông vụng, khâu không khéo bằng mẹ tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2741.75,
+          "end": 2746.75,
+          "speaker": "Quân lính",
+          "text": "Thế này là chắc rồi. Thêm hai mũi nữa ở góc là dùng được lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2750,
-          "end": 2760,
+          "end": 2758.25,
           "speaker": "Quân lính",
           "text": "Mảnh vải hôm trước đã khô. Anh có cần không? Tôi còn giữ một chút dây, đủ sửa thêm một lần nữa nếu phải dùng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2760.5,
+          "end": 2764.25,
+          "speaker": "Quân lính",
+          "text": "Anh cứ giữ lấy. Tôi còn tấm cũ, vá thêm là đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2766,
+          "end": 2770,
+          "speaker": "Quân lính",
+          "text": "Sao anh ngồi im thế? Nhìn gì ngoài sông mà lâu vậy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2771.75,
+          "end": 2778.5,
+          "speaker": "Quân lính",
+          "text": "Chẳng nhìn gì cả. Chỉ thấy nước chiều nay đục hơn mọi hôm, lại nghĩ không biết ngày mai thế nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2780.25,
+          "end": 2786,
+          "speaker": "Quân lính",
+          "text": "Lo cũng chẳng được gì. Mình cứ làm cho xong việc trong tay, việc mai để mai tính.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2787.75,
+          "end": 2791.5,
+          "speaker": "Quân lính",
+          "text": "Ừ. Vậy mảnh vải với cuộn dây này để đâu cho tiện?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2795,
-          "end": 2808,
+          "end": 2805,
           "speaker": "Quân lính",
           "text": "Cứ đặt ở chỗ dễ thấy. Nếu người khác cần trước, họ có thể lấy. Khi mọi sự yên hơn, mình sẽ có thời gian làm những việc còn dang dở.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2807,
+          "end": 2812.75,
+          "speaker": "Quân lính",
+          "text": "Anh nói phải. Việc dang dở của tôi nhiều lắm, nào cái liếp tre, nào bờ ruộng lở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2814,
+          "end": 2819.5,
+          "speaker": "Quân lính",
+          "text": "Của tôi là lời hứa với thằng cu nhà tôi, đan cho nó cái lờ bắt cá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2820.75,
+          "end": 2825.75,
+          "speaker": "Quân lính",
+          "text": "Thằng bé chắc lớn lắm rồi. Hôm nào về, nhớ đan cái thật chắc cho nó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2827.25,
+          "end": 2831,
+          "speaker": "Quân lính",
+          "text": "Chắc chắn rồi. Thôi, xếp nốt chỗ này đi, trời sắp tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2832.25,
+          "end": 2837,
+          "speaker": "Quân lính",
+          "text": "Nắng tắt nhanh thật. Mới đấy mà bóng tre đã dài ra tới mép nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2840,
-          "end": 2855,
+          "end": 2852.5,
           "speaker": "Ngọc Linh",
           "text": "Nhân vật không tên giúp câu chuyện giữ mạch cảm xúc mà không thêm sự kiện vào lịch sử. Mạch phim sắp chuyển về một dòng sông có tên trong sử, nơi những bất định chưa chấm dứt.",
+          "label": "narration"
+        },
+        {
+          "start": 2855.5,
+          "end": 2864.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh hoàng hôn nhạt dần trên mặt nước. Tấm vải được gấp lại, cuộn dây được cất đi, và hai người không tên lặng lẽ rời khỏi khung hình.",
+          "label": "narration"
+        },
+        {
+          "start": 2867.5,
+          "end": 2876.75,
+          "speaker": "Ngọc Linh",
+          "text": "Họ để lại một cảm giác giản dị: giữa những ngày bất an, con người vẫn chăm chút cho nhau và cho những gì mình mong được trở về.",
           "label": "narration"
         }
       ]
@@ -1000,23 +1855,65 @@
       "lines": [
         {
           "start": 2885,
-          "end": 2901,
+          "end": 2898,
           "speaker": "Ngọc Linh",
           "text": "Tập này kết lại ở Như Nguyệt, khi cuộc chiến còn tiếp diễn. Chúng ta đã đi qua tên những vùng biên và thủy quân, nhưng chưa bước vào phần kể về những sự kiện tiếp theo trên dòng sông.",
           "label": "narration"
         },
         {
+          "start": 2901.25,
+          "end": 2910.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông trải rộng, không có bóng người hay bóng thuyền. Rồi trên nền tối, dòng chữ ghi năm một nghìn không trăm bảy mươi bảy hiện lên.",
+          "label": "narration"
+        },
+        {
+          "start": 2912.75,
+          "end": 2921.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là mốc mà các tập tiếp theo sẽ đi vào, với những điều sử chép về cuộc chống giữ của Đại Việt bên bờ Như Nguyệt.",
+          "label": "narration"
+        },
+        {
           "start": 2925,
-          "end": 2945,
+          "end": 2941,
           "speaker": "Ngọc Linh",
           "text": "Trong tập sau, Nam quốc sơn hà sẽ xuất hiện với mối liên hệ giữa lịch sử và văn học. Cần nhớ rằng truyền tụng, tác giả và thời điểm ra đời của một bài thơ có thể là câu hỏi khác với kết quả của một cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 2943.5,
+          "end": 2954.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, một nhãn truyền thuyết xuất hiện bên cạnh tựa đề. Nhãn ấy giúp người xem tách điều được kể lại qua nhiều đời khỏi điều có thể kiểm chứng bằng tư liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2957,
+          "end": 2962,
+          "speaker": "Ngọc Linh",
+          "text": "Cả hai loại hiểu biết ấy đều quý, nhưng cần được gọi đúng tên của nó.",
+          "label": "narration"
+        },
+        {
           "start": 2965,
-          "end": 2978,
+          "end": 2975.5,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn các bạn ở chương kế tiếp, với câu chuyện được kể chậm, giữ đúng những gì đã biết và để những điều chưa chắc ở vị trí của chúng.",
+          "label": "narration"
+        },
+        {
+          "start": 2978.25,
+          "end": 2987.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhịp nước cuối cùng vẫn chảy đều trước khi màn hình tối lại. Dòng sông ấy đã chứng kiến nhiều điều mà sử sách chỉ kịp ghi một phần.",
+          "label": "narration"
+        },
+        {
+          "start": 2990,
+          "end": 2997,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã cùng đi qua vùng biên, vùng biển và dừng chân bên Như Nguyệt trong tập phim này.",
           "label": "narration"
         }
       ]

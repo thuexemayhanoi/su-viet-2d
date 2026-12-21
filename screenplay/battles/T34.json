@@ -22,7 +22,8 @@
   "pronunciation": "Bình Lệ Nguyên; Trần Thái Tông; Lê Tần; Ngột Lương Hợp Thai; một nghìn hai trăm năm mươi tám.",
   "issues": [
     "BLOCK: kiểm và tắt chữ 元 của K16, cũng như họa tiết Sát Thát chưa xác nhận ở 1258; không sửa asset gốc.",
-    "Engine không có lớp thoại; khung Bình Lệ Nguyên không được đổi thành thắng lợi."
+    "Engine không có lớp thoại; khung Bình Lệ Nguyên không được đổi thành thắng lợi.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 54 câu, phủ 23% → 51%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -97,17 +98,59 @@
       "audio_direction": "Gió đồng, trống thấp",
       "lines": [
         {
+          "start": 4.75,
+          "end": 10.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một cánh đồng ước lệ trong ánh bình minh mờ, nơi câu chuyện về Bình Lệ Nguyên bắt đầu.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 42,
+          "end": 36.5,
           "speaker": "Ngọc Linh",
           "text": "Ở thế kỷ thứ mười ba, đế quốc Mông Cổ mở rộng quyền lực trên một phạm vi rộng lớn của châu Á. Đại Việt thời Trần trở thành một trong những vùng đất bị đặt trước yêu cầu khuất phục. Triều đình Trần Thái Tông không chấp nhận. Cuối năm một nghìn hai trăm năm mươi bảy và đầu năm sau, cuộc chiến xảy ra.",
           "label": "narration"
         },
         {
+          "start": 42,
+          "end": 51.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên hình ghi mốc cuối năm một nghìn hai trăm năm mươi bảy sang đầu năm sau, khi đạo quân xâm lược tiến vào Đại Việt.",
+          "label": "narration"
+        },
+        {
           "start": 57,
-          "end": 79,
+          "end": 74.5,
           "speaker": "Ngọc Linh",
           "text": "Lúc này triều Nguyên chưa được thành lập, vì vậy chúng ta gọi lực lượng xâm lược là quân Mông Cổ. Một trong những cuộc đụng độ đầu tiên ở Đại Việt gắn với địa danh Bình Lệ Nguyên. Vị vua đang trị vì là Trần Thái Tông trực tiếp tham gia chỉ huy.",
+          "label": "narration"
+        },
+        {
+          "start": 76.5,
+          "end": 87.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai cái tên đứng ở hai phía: Trần Thái Tông, vị vua nhà Trần, và Ngột Lương Hợp Thai, người cầm đầu lực lượng Mông Cổ tiến vào Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 88.75,
+          "end": 99,
+          "speaker": "Ngọc Linh",
+          "text": "Sắc áo của hai phía mà bạn đang thấy chỉ là quy ước mỹ thuật để người xem dễ phân biệt, không phải hình mẫu chính xác của quân phục thời ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 100.25,
+          "end": 110.75,
+          "speaker": "Ngọc Linh",
+          "text": "Số người trên hình cũng không phản ánh quân số thật, bởi các nguồn chúng tôi dựa vào không cho phép xác quyết quân số hay vị trí giao tranh cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 112,
+          "end": 117.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các tư liệu nhấn mạnh nằm ở lời khuyên của người tướng đi cạnh nhà vua.",
           "label": "narration"
         }
       ],
@@ -151,38 +194,136 @@
       "audio_direction": "Tiếng vải, gió, không nhạc dưới lời",
       "lines": [
         {
+          "start": 123,
+          "end": 126.25,
+          "speaker": "Quân lính",
+          "text": "Bệ hạ ra tận đây, anh em thấy ấm lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.25,
+          "end": 132.25,
+          "speaker": "NV089",
+          "text": "Thưa bệ hạ, gió đồng lạnh, sao Người không ở phía sau?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 148,
+          "end": 144.5,
           "speaker": "NV087",
           "text": "Lần này triều đình không thể chỉ trao việc cho người khác rồi ngồi đợi tin. Những người đang ở đây cần biết rằng ta cũng có trách nhiệm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 146.25,
+          "end": 150,
+          "speaker": "NV087",
+          "text": "Ta muốn đứng cùng các ngươi, dù bụi đất bám đầy áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 152,
-          "end": 162,
+          "end": 159.5,
           "speaker": "NV089",
           "text": "Thưa bệ hạ, trách nhiệm ấy còn lớn hơn một cuộc giao tranh. Người còn sống thì việc nước mới còn người gánh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 161,
+          "end": 164.5,
+          "speaker": "NV089",
+          "text": "Áo bụi thì giặt được, còn người thì không thay được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 166,
-          "end": 173,
+          "end": 171,
           "speaker": "NV087",
           "text": "Ta hiểu. Nhưng nếu thế cuộc không như mong đợi, nhiều người sẽ thấy lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 172.5,
+          "end": 175.25,
+          "speaker": "Quân lính",
+          "text": "Anh em lo, nhưng vẫn tin bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 177,
-          "end": 185,
+          "end": 182.5,
           "speaker": "NV089",
           "text": "Vậy khi cần quyết định khó, xin bệ hạ đừng lấy lòng nôn nóng làm thước đo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 184,
+          "end": 187.25,
+          "speaker": "NV087",
+          "text": "Ta nghe. Còn các ngươi, các ngươi mong điều gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 189,
-          "end": 194,
+          "end": 192,
           "speaker": "Quân lính",
           "text": "Chúng thần chỉ mong cùng giữ được đất nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 194,
+          "end": 198.25,
+          "speaker": "NV087",
+          "text": "Giữ đất nước là việc của cả triều đình, không riêng các ngươi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 199.5,
+          "end": 206.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bên kia bãi đồng, một nhóm lính đang ngồi nghỉ, tranh thủ chút thời gian trước khi mọi việc lại tiếp diễn.",
+          "label": "narration"
+        },
+        {
+          "start": 208.25,
+          "end": 211.75,
+          "speaker": "Quân lính",
+          "text": "Ăn miếng cơm nắm đi, còn nguội nhưng vẫn chắc bụng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.25,
+          "end": 216.5,
+          "speaker": "Quân lính",
+          "text": "Giờ này ở quê chắc mẹ tôi đang ra đồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217.75,
+          "end": 221.5,
+          "speaker": "Quân lính",
+          "text": "Tôi dặn vợ giữ kỹ thóc giống, đợi tôi về cấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 222.75,
+          "end": 226.5,
+          "speaker": "Quân lính",
+          "text": "Gió đồng này lạnh quá, quấn chặt áo vào mà ngồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 227.75,
+          "end": 231.75,
+          "speaker": "Quân lính",
+          "text": "Nghe nói bệ hạ đứng ngay đằng kia, không ở xa đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 233.25,
+          "end": 236.5,
+          "speaker": "Quân lính",
+          "text": "Vậy thì anh em mình càng phải giữ cho vững.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -226,17 +367,73 @@
       "audio_direction": "Trống thấp, tiếng gió mạnh, không âm chấn thương",
       "lines": [
         {
+          "start": 244.5,
+          "end": 251,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, cánh đồng ước lệ trải rộng dưới mây xám, gió mạnh lùa qua đến tận chân núi.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 278,
+          "end": 273.5,
           "speaker": "Ngọc Linh",
           "text": "Quân Mông Cổ do Ngột Lương Hợp Thai chỉ huy có kinh nghiệm quân sự đáng kể từ những cuộc chiến trước đó. Trong cuộc giao tranh ở Bình Lệ Nguyên, quân Trần gặp sức ép lớn. Sử liệu và nghiên cứu về thời Trần ghi nhận người trực tiếp đi cùng nhà vua là Lê Tần.",
           "label": "narration"
         },
         {
+          "start": 278.25,
+          "end": 288,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ chữ trên hình nêu tên Ngột Lương Hợp Thai và A Truật ở phía Mông Cổ; nguồn không mô tả chi tiết từng động thái của họ trong trận.",
+          "label": "narration"
+        },
+        {
           "start": 293,
-          "end": 312,
+          "end": 308,
           "speaker": "Ngọc Linh",
           "text": "Kết quả của cuộc đụng độ này không phải là một thắng lợi ngay lập tức của Đại Việt. Trong những ngày đầu cuộc kháng chiến, lực lượng nhà Trần phải đối diện với thực tế khó khăn và lựa chọn cách tiếp tục cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 309.75,
+          "end": 315.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai sắc màu tách đôi khung hình, như hai phía đứng trước nhau trên cùng một vùng đồng.",
+          "label": "narration"
+        },
+        {
+          "start": 317,
+          "end": 323,
+          "speaker": "Ngọc Linh",
+          "text": "Với nhà Trần, đây là cuộc thử thách trực diện trước một đối thủ đã quen chinh chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 324.25,
+          "end": 329.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sức ép dồn lên, và thế trận nghiêng dần về phía bất lợi cho quân Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 330.75,
+          "end": 337,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng trống thấp vẫn vang, nhưng âm thanh giao tranh xa dần, rồi nhường chỗ cho một khoảng lặng.",
+          "label": "narration"
+        },
+        {
+          "start": 338.5,
+          "end": 347.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng lặng ấy là lúc một người phải quyết định: ở lại cố giữ một chỗ đứng, hay rời đi để còn người, còn sức cho những ngày sau.",
+          "label": "narration"
+        },
+        {
+          "start": 349.25,
+          "end": 357,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia, chính Lê Tần là người lên tiếng khuyên nhà vua trong giờ phút ấy.",
           "label": "narration"
         }
       ],
@@ -280,38 +477,129 @@
       "audio_direction": "Tiếng gió, nhạc dừng hẳn trong lời",
       "lines": [
         {
+          "start": 363,
+          "end": 366,
+          "speaker": "Quân lính",
+          "text": "Thần vẫn đứng được, chỉ là chân hơi run.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 368,
+          "end": 372.25,
+          "speaker": "NV087",
+          "text": "Ngồi xuống thở đi. Lê Tần, lại đây, ta có điều muốn hỏi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 383,
+          "end": 380.5,
           "speaker": "NV087",
           "text": "Nếu ta không còn giữ được nơi này, những người tin vào triều đình sẽ nghĩ sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 382,
+          "end": 385.25,
+          "speaker": "NV087",
+          "text": "Ta sợ lòng người tan trước khi giặc kịp tiến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 387,
-          "end": 399,
+          "end": 396.25,
           "speaker": "NV089",
           "text": "Thưa bệ hạ, giữ một danh tiếng trước mắt mà để mất những người còn có thể bảo vệ đất nước thì không thể gọi là giữ nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 398,
+          "end": 401.25,
+          "speaker": "NV089",
+          "text": "Thần nói thật lòng, dẫu biết lời này trái tai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 403,
-          "end": 407,
+          "end": 405.5,
           "speaker": "NV087",
           "text": "Ngươi dám nói thẳng điều khó nghe.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 407.25,
+          "end": 409.25,
+          "speaker": "NV089",
+          "text": "Nếu có tội, thần xin chịu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 411,
-          "end": 422,
+          "end": 418.75,
           "speaker": "NV089",
           "text": "Thần chỉ xin Người cân nhắc điều còn có thể cứu vãn. Cuộc chiến không thể kết thúc chỉ vì hôm nay bất lợi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 420.5,
+          "end": 424.25,
+          "speaker": "NV087",
+          "text": "Ngươi không có tội. Lời thật hôm nay quý hơn lời êm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 426,
-          "end": 434,
+          "end": 431.25,
           "speaker": "NV087",
           "text": "Ta sẽ nhớ điều ngươi nói. Hãy lo cho những người đang cần được giúp đỡ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 433.75,
+          "end": 438,
+          "speaker": "NV089",
+          "text": "Tuân lệnh bệ hạ. Thần sẽ cho người dìu anh em đi trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439.75,
+          "end": 443,
+          "speaker": "Quân lính",
+          "text": "Còn lá cờ, thưa tướng quân, có hạ xuống không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 445,
+          "end": 448.75,
+          "speaker": "NV089",
+          "text": "Không hạ. Cờ còn thì anh em còn biết đường mà theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 450.75,
+          "end": 459,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ chưa buông trên hình là một hình ảnh mỹ thuật, gợi rằng rời một trận địa chưa có nghĩa là bỏ cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 461,
+          "end": 466.75,
+          "speaker": "Ngọc Linh",
+          "text": "Gió vẫn thổi qua lá cờ, còn những người lính mệt mỏi bắt đầu nâng nhau đứng dậy.",
+          "label": "narration"
+        },
+        {
+          "start": 468.75,
+          "end": 471.25,
+          "speaker": "Quân lính",
+          "text": "Đứng lên nào, bám vai tôi mà đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 473.25,
+          "end": 476.25,
+          "speaker": "Quân lính",
+          "text": "Đi chậm thôi, đừng để ai lại phía sau.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -355,17 +643,66 @@
       "audio_direction": "Nhạc dây trầm, gió rồi tiếng nước",
       "lines": [
         {
+          "start": 484.75,
+          "end": 490.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh đồng rộng dần vắng bóng người, chỉ còn lá cờ Đại Việt hiện lên giữa ánh trời nhạt.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 523,
+          "end": 517.5,
           "speaker": "Ngọc Linh",
           "text": "Lê Tần đã khuyên Trần Thái Tông bảo toàn lực lượng khi tình thế bất lợi. Nhà vua chấp nhận rời trận địa. Đây là một sự kiện cho thấy trong chiến tranh, quyết định chịu mất một chỗ đứng có thể là lựa chọn rất khó nhưng cần thiết. Không phải cứ giành thắng lợi ngay từ cuộc gặp đầu tiên mới có thể giữ được độc lập.",
           "label": "narration"
         },
         {
+          "start": 523.25,
+          "end": 532,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên hình ghi lại kết quả theo đúng mức sử chép: tại Bình Lệ Nguyên, quân Trần gặp bất lợi và phải rời trận địa.",
+          "label": "narration"
+        },
+        {
           "start": 538,
-          "end": 551,
+          "end": 547.5,
           "speaker": "Ngọc Linh",
           "text": "Sức kháng cự của nhà Trần vẫn tiếp tục. Cuộc chiến sẽ chuyển qua những vùng khác, và kinh thành Thăng Long cũng đứng trước nguy cơ bị chiếm.",
+          "label": "narration"
+        },
+        {
+          "start": 550.25,
+          "end": 559,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ bảo toàn lực lượng hiện trên màn hình nghe thì đơn giản, nhưng đặt vào giờ phút ấy lại là một lựa chọn nặng nề.",
+          "label": "narration"
+        },
+        {
+          "start": 561,
+          "end": 569.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nó có nghĩa là chấp nhận để lại một vùng đất, để những người còn sức tiếp tục đứng cùng triều đình trong những ngày sau.",
+          "label": "narration"
+        },
+        {
+          "start": 571.75,
+          "end": 578.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh đồng bằng giờ hòa dần vào dòng sông và bóng thành, báo hiệu chặng đường tiếp theo của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 581,
+          "end": 588,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các tư liệu, sau trận này, Thăng Long đã bị quân Mông Cổ chiếm, nhưng chỉ trong một thời gian ngắn.",
+          "label": "narration"
+        },
+        {
+          "start": 590.25,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những người lính vừa rời đồng, họ mang theo cả nỗi mệt lẫn nỗi lo cho quê nhà.",
           "label": "narration"
         }
       ],
@@ -409,36 +746,78 @@
       "audio_direction": "Gió, bát nước, một nốt đàn nhẹ",
       "lines": [
         {
+          "start": 603.25,
+          "end": 606.5,
+          "speaker": "NV089",
+          "text": "Ngồi xuống đây, tựa lưng vào bờ đất mà nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 608.75,
+          "end": 612,
+          "speaker": "Quân lính",
+          "text": "Đa tạ tướng quân. Chân thần nặng như đeo đá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 615,
-          "end": 624,
+          "end": 621.25,
           "speaker": "Quân lính",
           "text": "Thưa ngài, nếu người ở nhà nghe tin chúng ta không giữ được nơi này, họ sẽ rất lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 623,
+          "end": 626.25,
+          "speaker": "Quân lính",
+          "text": "Họ sẽ nghĩ mọi việc đã qua rồi, thưa ngài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 628,
-          "end": 636,
+          "end": 634,
           "speaker": "NV089",
           "text": "Anh đừng nói rằng mọi việc đã qua. Điều cần nói là cuộc kháng chiến chưa kết thúc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 635.5,
+          "end": 638.25,
+          "speaker": "Quân lính",
+          "text": "Lời ấy liệu có đủ cho quê nhà?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 640,
-          "end": 650,
+          "end": 647,
           "speaker": "NV087",
           "text": "Ta biết việc giữ lòng người không thể chỉ bằng lời. Những người đã chịu khó khăn phải được chăm lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 648.75,
+          "end": 652,
+          "speaker": "Quân lính",
+          "text": "Bát nước này mát quá, thần cảm tạ bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 654,
-          "end": 661,
+          "end": 658.75,
           "speaker": "Quân lính",
           "text": "Thần còn có thể góp sức, nhưng xin hỏi những người mệt thì sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 660.25,
+          "end": 663.25,
+          "speaker": "NV087",
+          "text": "Lê Tần, ngươi tính sao với những người ấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 665,
-          "end": 673,
+          "end": 671,
           "speaker": "NV089",
           "text": "Để họ nghỉ trước đã. Không ai bị buộc phải chứng minh sức mình trong giờ phút ấy.",
           "label": "hư cấu nghệ thuật"

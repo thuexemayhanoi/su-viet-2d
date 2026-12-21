@@ -16,10 +16,11 @@
   "context": "Ninh Kiều 1426 gắn với chặng nghĩa quân Lam Sơn tiến ra Bắc, các cuộc đối đầu gần Đông Quan.",
   "outcome": "Quân Lam Sơn giành thắng lợi ở Ninh Kiều, gây sức ép lên Đông Quan.",
   "historical_limits": "Toàn thư ghi Lê Triện, Lê Khả và Lê Bí ở Ninh Kiều trong mục tháng 9. Bible gán Đinh Lễ/Nguyễn Xí, chưa đủ đối chứng trực tiếp; không trộn với Tốt Động–Chúc Động.",
-  "pronunciation": "Ninh Kiều; Lý Triện (Lê Triện trong bản dịch); Lê Khả; Lê Bí; Đông Quan.",
+  "pronunciation": "Ninh Kiều; Lý Triện (Lê Triện trong bản dịch); Lê Khả; Lê Bí; Đông Quan.; Vương Thông; Trần Trí; Phương Chính",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "Gán chỉ huy Bible khác S64; giữ NV144/NV143 ở tham chiếu nhưng không đặt trực tiếp tại trận, chưa dựng pha gốc."
+    "Gán chỉ huy Bible khác S64; giữ NV144/NV143 ở tham chiếu nhưng không đặt trực tiếp tại trận, chưa dựng pha gốc.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 51 câu, phủ 18% → 59%. Đã lấp đủ mười tám khe. Lời dẫn chỉ dùng context, outcome, historical_limits, visual_convention và các câu dẫn sẵn có; không thêm số liệu, địa danh hay nhân vật mới. Thoại của Lý Triện và quân lính là đời thường, xoay quanh kỷ luật với dân, lệnh ngắn trong trận và nỗi nhớ nhà. Không đặt Đinh Lễ, Nguyễn Xí, Trần Trí hay Phương Chính vào trận Ninh Kiều. Không tả cảnh chết chóc. Ý tách trận Ninh Kiều khỏi Tốt Động–Chúc Động không được nhắc thêm ngoài hai câu đã có sẵn. Ý chưa có trong tư liệu cấp (cần duyệt): Gọi Trần Trí và Phương Chính là người thuộc phía nhà Minh trong bối cảnh chung: thông tin này lấy từ danh sách nhân vật và mô tả hình, không lấy từ nguồn S64; lời dẫn cũng nói rõ nguồn không xác định họ có mặt tại trận."
   ],
   "qa": {
     "history": {
@@ -95,17 +96,80 @@
       "audio_direction": "Gió, nước, trống nhỏ",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gió lướt trên ruộng nước ven sông, đồng lúa còn lặng lẽ, và đây là nơi câu chuyện của chúng ta bắt đầu.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 38,
+          "end": 33.25,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi sáu, lực lượng Lam Sơn tiến ra miền Bắc. Vùng Đông Quan là trung tâm quan trọng của bộ máy nhà Minh. Ninh Kiều thuộc khu vực được chú giải với vùng Chương Mỹ ngày nay, là một địa danh gắn với những cuộc giao tranh trong năm ấy.",
           "label": "narration"
         },
         {
+          "start": 36.5,
+          "end": 41.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là tên Ninh Kiều cùng năm một nghìn bốn trăm hai mươi sáu.",
+          "label": "narration"
+        },
+        {
+          "start": 44.25,
+          "end": 49.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép trận này trong mục tháng chín của năm ấy.",
+          "label": "narration"
+        },
+        {
           "start": 53,
-          "end": 64,
+          "end": 61.25,
           "speaker": "Ngọc Linh",
           "text": "Ta cần tách trận ở Ninh Kiều khỏi trận lớn tại Tốt Động, Chúc Động diễn ra sau đó, dù các địa danh gần nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 63.75,
+          "end": 69.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở nền xa, tên kinh thành Đông Quan hiện lên, nơi nhà Minh đặt bộ máy cai trị.",
+          "label": "narration"
+        },
+        {
+          "start": 71.5,
+          "end": 78.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, mọi cuộc giao tranh ở những vùng quanh đó đều chạm tới chỗ dựa quan trọng nhất của quân Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 80.5,
+          "end": 89.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng tiến ra Bắc của nghĩa quân Lam Sơn năm ấy gồm nhiều cuộc đối đầu gần Đông Quan, và Ninh Kiều là một trong số đó.",
+          "label": "narration"
+        },
+        {
+          "start": 91.25,
+          "end": 100.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn đang tung bay trên hình, cùng màu áo và binh chủng trong phim, là quy ước mỹ thuật chứ không phải phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 102.5,
+          "end": 108,
+          "speaker": "Ngọc Linh",
+          "text": "Số người lính vẽ trên khung hình cũng không cho biết quân số thật của bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 110,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ bám sát những gì Toàn thư chép, và nói rõ chỗ nào nguồn còn để ngỏ.",
           "label": "narration"
         }
       ],
@@ -149,39 +213,130 @@
       "audio_direction": "Mộc âm, bước chân",
       "lines": [
         {
+          "start": 122.75,
+          "end": 127.75,
+          "speaker": "NV147",
+          "text": "Anh em ăn cơm xong chưa? Đường lội ruộng cả ngày, chân ai cũng nặng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 129.5,
+          "end": 132.5,
+          "speaker": "Quân lính",
+          "text": "Dạ xong rồi, nhưng có chuyện tôi muốn thưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 144,
+          "end": 141.25,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, tôi nghe dân ở ngoài Đông Quan mong quân mình đến, nhưng họ vẫn e ngại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 143,
+          "end": 146,
+          "speaker": "Quân lính",
+          "text": "Có nhà thấy bóng cờ là đóng cửa ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 148,
-          "end": 155,
+          "end": 152.75,
           "speaker": "NV147",
           "text": "Trải qua lâu ngày chịu chiến tranh, họ có lý do để thận trọng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 154.25,
+          "end": 157.25,
+          "speaker": "Quân lính",
+          "text": "Ông lão kia dựng cuốc, cứ đứng nhìn mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 159,
-          "end": 163,
+          "end": 161.5,
           "speaker": "Quân lính",
           "text": "Ta nên nói gì cho họ tin?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 162.75,
+          "end": 165.75,
+          "speaker": "Quân lính",
+          "text": "Hay mình kể chuyện thắng trận cho họ nghe?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 167,
-          "end": 178,
+          "end": 175.5,
           "speaker": "NV147",
           "text": "Không phải nói nhiều. Đừng làm hỏng một mái nhà, đừng lấy của họ tùy tiện. Những việc mỗi ngày sẽ nói rõ hơn lời hứa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 177,
+          "end": 180.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi sẽ dặn anh em giữ đúng lời tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 182,
-          "end": 188,
+          "end": 186.25,
           "speaker": "Ngọc Linh",
           "text": "Cảnh hư cấu, gắn với ghi chép sử về kỷ luật quân đội.",
           "label": "narration"
+        },
+        {
+          "start": 188.5,
+          "end": 193.25,
+          "speaker": "Quân lính",
+          "text": "Bà cho cháu mấy củ khoai này ạ? Cháu xin trả tiền, bà đừng ngại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 195,
+          "end": 199.75,
+          "speaker": "NV147",
+          "text": "Nhận thì phải trả, nhớ lấy. Giỏ trả lại cho bà, đừng làm sứt mẻ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 201.5,
+          "end": 205.5,
+          "speaker": "Quân lính",
+          "text": "Dạ. Bà còn dặn mai trời mưa, đường bờ ruộng trơn lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207,
+          "end": 217.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một giỏ nhỏ trao tay, một mái nhà không bị đụng tới, những chi tiết như thế giúp hình dung quan hệ giữa nghĩa quân và người dân ven đường hành quân.",
+          "label": "narration"
+        },
+        {
+          "start": 219.25,
+          "end": 225.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép tên những người dân này, cũng không ghi họ đã nói gì với quân Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 227,
+          "end": 230.75,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, dân làng mở cổng rồi, có người mang nước ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232.5,
+          "end": 236.5,
+          "speaker": "NV147",
+          "text": "Uống xong thì cảm ơn đàng hoàng, rồi chuẩn bị lên đường.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -224,17 +379,73 @@
       "audio_direction": "Trống nhẹ",
       "lines": [
         {
+          "start": 244.5,
+          "end": 251,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ hãy rời khung cảnh làng quê để trở lại với những dòng chữ mà sử cũ còn lưu lại.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 268,
+          "end": 265,
           "speaker": "Ngọc Linh",
           "text": "Trong mục năm ấy, Toàn thư ghi Lê Triện, Lê Khả và Lê Bí trong cuộc giao chiến ở Ninh Kiều. Sau thất bại, quân Minh phải lo giữ Đông Quan.",
           "label": "narration"
         },
         {
+          "start": 269.75,
+          "end": 278.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhân vật trên hình là Lý Triện; trong bản dịch Toàn thư, tên ông được chép là Lê Triện, nên hai cách gọi chỉ cùng một người.",
+          "label": "narration"
+        },
+        {
           "start": 283,
-          "end": 304,
+          "end": 299.25,
           "speaker": "Ngọc Linh",
           "text": "Đinh Lễ và Nguyễn Xí có vai trò quan trọng trong chặng Bắc tiến, nhưng chưa đủ chứng cứ từ nguồn đang dùng để gán họ là người chỉ huy trực tiếp trận Ninh Kiều. Cần giữ những phân biệt ấy để tránh làm lẫn lịch sử của các tướng.",
+          "label": "narration"
+        },
+        {
+          "start": 301.5,
+          "end": 309.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, tên Trần Trí và Phương Chính hiện lên như một phần bối cảnh chung của phía nhà Minh trong những năm chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 311.25,
+          "end": 319.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, nguồn đang dùng không cho biết hai người này có mặt tại Ninh Kiều hay giữ vai trò gì trong cuộc giao chiến ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 321.25,
+          "end": 326,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế phim không đặt họ vào trận, cũng không dựng lời nói của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 327.75,
+          "end": 335.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn cả là mục tháng chín trong Toàn thư gắn trận này với tên ba vị tướng Lam Sơn vừa nhắc.",
+          "label": "narration"
+        },
+        {
+          "start": 337.25,
+          "end": 347,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì vượt ra ngoài dòng ghi ấy, như đội hình, đường tiến quân hay diễn biến từng giờ, sử chưa ghi rõ trong phần tư liệu ta đang có.",
+          "label": "narration"
+        },
+        {
+          "start": 348.5,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi các lá cờ hòa vào nhau trên màn hình, câu chuyện chuyển từ những cái tên sang khung cảnh giao tranh được minh họa.",
           "label": "narration"
         }
       ],
@@ -278,24 +489,108 @@
       "audio_direction": "Trống ngắn, gió",
       "lines": [
         {
+          "start": 363,
+          "end": 368,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, cờ và bụi nước bốc lên ở phía xa trên cánh đồng.",
+          "label": "narration"
+        },
+        {
+          "start": 370,
+          "end": 372.25,
+          "speaker": "NV147",
+          "text": "Lội qua ruộng, đừng để rơi cờ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 387,
+          "end": 384.25,
           "speaker": "Ngọc Linh",
           "text": "Nghĩa quân giành thắng lợi tại Ninh Kiều, tạo thêm sức ép lên lực lượng giữ Đông Quan. Quân Minh phải tìm cách đối phó tình hình mới.",
           "label": "narration"
         },
         {
+          "start": 386.25,
+          "end": 388.75,
+          "speaker": "NV147",
+          "text": "Anh em, tiến lên! Theo cờ mà đi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 391,
-          "end": 394,
+          "end": 392.75,
           "speaker": "Quân lính",
           "text": "Lam Sơn! Vì non sông!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 398,
-          "end": 416,
+          "end": 412.25,
           "speaker": "Ngọc Linh",
           "text": "Không phải cứ đánh thắng ở một nơi thì ngay hôm đó thành lớn bên cạnh sẽ mất. Nhưng kết quả như vậy cho thấy lực lượng Lam Sơn đã có thể tạo sức ép ở vùng trung tâm cai trị của nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 414.75,
+          "end": 416.5,
+          "speaker": "Quân lính",
+          "text": "Giặc lui rồi, tướng quân!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 418.5,
+          "end": 423,
+          "speaker": "NV147",
+          "text": "Đừng reo vội. Đếm lại người, xem ai bị thương thì dìu vào trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 425,
+          "end": 428,
+          "speaker": "Quân lính",
+          "text": "Dạ. Cờ còn nguyên, chỉ ướt sũng nước ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 430,
+          "end": 434.5,
+          "speaker": "NV147",
+          "text": "Phơi khô rồi giương lên. Để dân trong làng nhìn thấy mà yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 436.5,
+          "end": 443.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn đang dùng trong phim chưa cho phép nói chắc về thiệt hại của hai bên hay trận kéo dài bao lâu.",
+          "label": "narration"
+        },
+        {
+          "start": 445.5,
+          "end": 453.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sau tiếng trống, cánh đồng trở lại im ắng, chỉ còn gió lướt qua mặt nước và những lá cờ Lam Sơn hiện rõ dần.",
+          "label": "narration"
+        },
+        {
+          "start": 455.75,
+          "end": 459.25,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, tối nay anh em được nấu cơm nóng chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 461.25,
+          "end": 465.5,
+          "speaker": "NV147",
+          "text": "Được. Nhưng canh gác vẫn phải đủ người, không ai được lơi tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 467.5,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với người lính, đó là một ngày dài khép lại; còn với cả cuộc chiến, những chặng gay go hơn vẫn đang chờ phía trước.",
           "label": "narration"
         }
       ],
@@ -339,17 +634,80 @@
       "audio_direction": "Dây trầm chuyển căng",
       "lines": [
         {
+          "start": 484,
+          "end": 491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ruộng đồng và xóm làng quanh vùng Đông Quan chưa thể yên, bởi phía nhà Minh không chịu buông vùng trung tâm này.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 508,
+          "end": 504.75,
           "speaker": "Ngọc Linh",
           "text": "Nhà Minh cử thêm lực lượng do Vương Thông giữ vai trò chỉ huy quan trọng. Cuộc chiến ở vùng Đông Quan bước vào một chặng mới đầy quyết liệt.",
           "label": "narration"
         },
         {
+          "start": 509,
+          "end": 518.75,
+          "speaker": "Ngọc Linh",
+          "text": "Con số một nghìn bốn trăm hai mươi sáu hiện lại trên màn hình, nhắc rằng chỉ trong một năm, cục diện quanh Đông Quan đã thay đổi rất nhiều.",
+          "label": "narration"
+        },
+        {
           "start": 523,
-          "end": 544,
+          "end": 539.5,
           "speaker": "Ngọc Linh",
           "text": "Tốt Động và Chúc Động sẽ trở thành tên gọi của một trong những thắng lợi lớn của Lam Sơn năm một nghìn bốn trăm hai mươi sáu. Đó là câu chuyện tiếp theo, cần tách riêng những gì nguồn sử ghi và những điều chưa thể tái dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 542.25,
+          "end": 549.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Vương Thông xuất hiện trên màn hình, đánh dấu lúc phía nhà Minh dồn thêm lực lượng vào vùng Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 551.25,
+          "end": 554.5,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, nghe nói giặc lại kéo thêm quân sang.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 556.75,
+          "end": 561.25,
+          "speaker": "NV147",
+          "text": "Thì ta càng phải giữ hàng ngũ cho chặt, giữ lòng dân cho vững.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 563.25,
+          "end": 568,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi ở quê chắc đang mong mùa gặt. Không biết bao giờ tôi về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 570.25,
+          "end": 574.5,
+          "speaker": "NV147",
+          "text": "Ai cũng có người chờ ở nhà. Cứ giữ sức, đường còn dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 576.5,
+          "end": 585.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại, những gì ta biết về Ninh Kiều đến từ ghi chép trong Toàn thư, và phim đã cố giữ đúng giới hạn của ghi chép ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 587.5,
+          "end": 596,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình đang hòa dần sang Tốt Động và Chúc Động, nơi câu chuyện của mùa chiến sự năm ấy bước sang một trang lớn hơn.",
           "label": "narration"
         }
       ],

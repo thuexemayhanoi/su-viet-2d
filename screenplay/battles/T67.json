@@ -15,9 +15,10 @@
   "context": "Vây Đông Quan 1427, sau thắng Tốt Động–Chúc Động cuối 1426. Lam Sơn gây sức ép, thương lượng và đối phó việc nhà Minh cử viện quân.",
   "outcome": "Đông Quan bị vây ép, quân Minh chưa ra hàng ngay; chiến cuộc chuyển sang việc đánh viện và kết thúc bằng hòa nghị.",
   "historical_limits": "Không tuyên bố Đông Quan thất thủ qua công thành trong T67; hội thề và rút quân sau Xương Giang là sự kiện sau đó. Thoại Nguyễn Trãi không phải trích thư nguyên văn.",
-  "pronunciation": "Đông Quan; Vương Thông; Nguyễn Trãi; Bình Định Vương.",
+  "pronunciation": "Đông Quan; Vương Thông; Nguyễn Trãi; Bình Định Vương.; Xương Giang; Tốt Động; Chúc Động",
   "issues": [
-    "Preset siege không được mặc định kết quả hạ thành."
+    "Preset siege không được mặc định kết quả hạ thành.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 36 câu, phủ 18% → 59%. Lấp đủ mười lăm khe. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn: vây ép, thương lượng, nhà Minh chuẩn bị viện quân, chuyển sang đánh viện và hòa nghị. Không nói Đông Quan thất thủ; hội thề và rút quân chỉ nhắc là sự kiện sau Xương Giang. Thoại Lê Lợi, Nguyễn Trãi, Vương Thông là đời thường, không trích thư. Không thêm số, địa danh hay nhân vật mới; mọi số viết bằng chữ."
   ],
   "qa": {
     "history": {
@@ -93,17 +94,66 @@
       "audio_direction": "Gió, nhạc dây",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Làn sương sáng lạnh phủ tường thành Đông Quan, nơi quân Minh vẫn đóng giữ khi chiến cuộc bước sang giai đoạn mới.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 28,
+          "end": 24.5,
           "speaker": "Ngọc Linh",
           "text": "Sau Tốt Động, Chúc Động, Vương Thông còn giữ Đông Quan. Trong năm một nghìn bốn trăm hai mươi bảy, áp lực của Lam Sơn tiếp tục lớn lên.",
           "label": "narration"
         },
         {
+          "start": 27.25,
+          "end": 31,
+          "speaker": "Ngọc Linh",
+          "text": "Bên ngoài thành, cờ Lam Sơn xuất hiện ngày một nhiều.",
+          "label": "narration"
+        },
+        {
+          "start": 33.25,
+          "end": 39.75,
+          "speaker": "Ngọc Linh",
+          "text": "Số lá cờ trên hình chỉ là quy ước mỹ thuật, không cho biết quân số thật của mỗi bên.",
+          "label": "narration"
+        },
+        {
           "start": 43,
-          "end": 64,
+          "end": 59.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc vây quanh một trung tâm cai trị không chỉ là sự đối đầu quân sự. Trong thành có lực lượng nhà Minh; ngoài thành là vùng cư dân và lực lượng Lam Sơn đang phát triển. Kết thúc chiến tranh cũng đòi hỏi giải quyết quan hệ giữa hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 63.5,
+          "end": 73.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình minh họa một phiên chợ nhỏ tách biệt khỏi thành, nhắc rằng quanh vùng vây ép vẫn có cư dân cần cày cấy, buôn bán và sống qua ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 76.5,
+          "end": 86.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ đời sống thường ngày của họ trong những tháng ấy, nên phim chỉ dựng lại ở mức gợi tả, không thêm chi tiết mà nguồn không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 90,
+          "end": 102.25,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi bảy hiện lên như một mốc đánh dấu: Lam Sơn vừa gây sức ép quanh thành, vừa mở đường thương lượng, vừa phải tính tới việc nhà Minh cử viện quân.",
+          "label": "narration"
+        },
+        {
+          "start": 105.75,
+          "end": 115.5,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Minh trong thành chưa ra hàng ngay, nên câu hỏi đặt ra không chỉ là giữ vòng vây bao lâu, mà là làm sao để chiến tranh khép lại.",
           "label": "narration"
         }
       ],
@@ -147,39 +197,137 @@
       "audio_direction": "Giấy, bút, âm trầm",
       "lines": [
         {
+          "start": 123.25,
+          "end": 126.25,
+          "speaker": "NV136",
+          "text": "Ông sửa tờ giấy ấy đã mấy lượt rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.5,
+          "end": 132,
+          "speaker": "NV136",
+          "text": "Mực khô cả trên nghiên mà vẫn chưa vừa ý sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 142,
+          "end": 139.75,
           "speaker": "NV137",
           "text": "Chúa công, viết một bức thư cũng phải biết việc mình mong đạt được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 141.25,
+          "end": 144.5,
+          "speaker": "NV137",
+          "text": "Ta mong quân trong thành kia không ở lại nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 146,
-          "end": 151,
+          "end": 149.25,
           "speaker": "NV136",
           "text": "Ông muốn nói tới việc họ rời khỏi đất nước?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 150.75,
+          "end": 153.75,
+          "speaker": "NV136",
+          "text": "Không đánh đến cùng, mà để họ tự về?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 155,
-          "end": 166,
+          "end": 163.5,
           "speaker": "NV137",
           "text": "Phải. Không nên để chiến tranh kéo dài chỉ nhằm làm lòng ta hả giận. Điều cần là quyền tự chủ và đời sống yên bình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 165,
+          "end": 168.5,
+          "speaker": "NV137",
+          "text": "Ngày dân được yên ruộng, yên sông, ấy mới là thắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 170,
-          "end": 177,
+          "end": 174.75,
           "speaker": "NV136",
           "text": "Ta muốn ngày ấy đến, nhưng còn phải bảo đảm nó thật sự đến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 176,
+          "end": 179.5,
+          "speaker": "NV137",
+          "text": "Để thần viết lại, lời phải mềm mà ý phải vững.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 181,
-          "end": 187,
+          "end": 185,
           "speaker": "Ngọc Linh",
           "text": "Thoại hư cấu, không trích nguyên văn Quân trung từ mệnh tập.",
           "label": "narration"
+        },
+        {
+          "start": 187.25,
+          "end": 191.5,
+          "speaker": "NV136",
+          "text": "Nước nguội cả rồi. Mấy hôm nay ta uống chẳng thấy vị gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 193.25,
+          "end": 198.75,
+          "speaker": "NV137",
+          "text": "Chúa công lo cho trận, thần lo cho chữ. Một chữ nặng tay cũng thành mồi lửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 200.5,
+          "end": 204.75,
+          "speaker": "NV136",
+          "text": "Anh em ngoài lũy thì mong đánh cho xong, về kịp mùa cấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 206.5,
+          "end": 212,
+          "speaker": "NV137",
+          "text": "Họ muốn về nhà. Thì lời thư cũng phải mở đường cho người trong thành về nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.75,
+          "end": 217,
+          "speaker": "Ngọc Linh",
+          "text": "Qua khung cửa, thành Đông Quan hiện xa trong sương.",
+          "label": "narration"
+        },
+        {
+          "start": 218.75,
+          "end": 224.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn trong thành, Vương Thông vẫn cố thủ, trong khi nhà Minh đang chuẩn bị viện quân.",
+          "label": "narration"
+        },
+        {
+          "start": 226.25,
+          "end": 230,
+          "speaker": "NV136",
+          "text": "Viết đi. Nhưng gươm giáo ngoài lũy, ta chưa cho ai buông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 231.75,
+          "end": 236,
+          "speaker": "NV137",
+          "text": "Thần hiểu. Lời hòa chỉ có sức nặng khi vòng vây còn vững.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -222,17 +370,73 @@
       "audio_direction": "Trống thưa",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bề mặt tường trên hình chỉ mang tính tượng trưng; phim không phục dựng hình dáng thật của thành Đông Quan.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 278,
+          "end": 273.5,
           "speaker": "Ngọc Linh",
           "text": "Nguồn sử ghi các cuộc giao tranh và thương lượng trong thời gian Đông Quan còn bị vây. Lê Lợi không coi công thành kéo dài là lựa chọn duy nhất. Điều ông cần là kết thúc được sự hiện diện của quân Minh trên đất nước, trong hoàn cảnh nhà Minh đang chuẩn bị viện lực.",
           "label": "narration"
         },
         {
+          "start": 277,
+          "end": 281.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía bên kia là Vương Thông, viên tổng binh nhà Minh giữ Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 284.25,
+          "end": 289.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ông cố thủ trong thành, trong lúc giữa hai bên có thư từ qua lại.",
+          "label": "narration"
+        },
+        {
           "start": 293,
-          "end": 305,
+          "end": 302.25,
           "speaker": "Ngọc Linh",
           "text": "Những lời trao đổi cụ thể trong thư từ phải được trích xuất và đối chiếu riêng. Cảnh đối thoại trong phim chỉ là diễn ý nghệ thuật.",
+          "label": "narration"
+        },
+        {
+          "start": 305.75,
+          "end": 315.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thành xa, cờ quân Minh vẫn còn đó, cho thấy thế giằng co: trong thành vẫn giữ được, còn bên ngoài là sức ép ngày một lớn của Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 319,
+          "end": 322.75,
+          "speaker": "NV154",
+          "text": "Đóng chặt cửa, giữ cho vững. Rồi sẽ có tin viện binh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 326,
+          "end": 336.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với Lam Sơn, tin về viện quân nhà Minh khiến bài toán trở nên gấp hơn: nếu vòng vây kéo dài mà viện binh kéo đến, thế trận có thể đổi khác.",
+          "label": "narration"
+        },
+        {
+          "start": 339.5,
+          "end": 343.75,
+          "speaker": "NV136",
+          "text": "Giữ vòng vây, nhưng mắt phải nhìn cả về phía đường viện binh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 346.75,
+          "end": 355.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngoài thành, lực lượng Lam Sơn vẫn giữ thế vây ép Đông Quan, còn trọng tâm chiến cuộc dần chuyển sang việc đánh viện quân nhà Minh.",
           "label": "narration"
         }
       ],
@@ -276,17 +480,66 @@
       "audio_direction": "Dây căng nhẹ",
       "lines": [
         {
+          "start": 364.75,
+          "end": 370.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chiều xám buông xuống, cửa thành Đông Quan vẫn khép, vòng vây kéo dài mà chưa có hồi kết.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 391,
+          "end": 387.5,
           "speaker": "Ngọc Linh",
           "text": "Khi Đông Quan còn cố thủ, một thành khác giữ vị trí quan trọng trong hệ thống cai trị của nhà Minh là Xương Giang. Lam Sơn đã gây sức ép tại đó trong một thời gian dài.",
           "label": "narration"
         },
         {
+          "start": 391.5,
+          "end": 401.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, hai cái tên Xương Giang và Đông Quan được tách riêng, để nhắc rằng đây là hai thành khác nhau, với hai câu chuyện không nên lẫn vào nhau.",
+          "label": "narration"
+        },
+        {
           "start": 406,
-          "end": 425,
+          "end": 420.75,
           "speaker": "Ngọc Linh",
           "text": "Đến năm một nghìn bốn trăm hai mươi bảy, việc hạ thành Xương Giang tạo ra thay đổi lớn trước khi các đạo viện binh tới. Chúng ta sẽ tìm hiểu cuộc hạ thành này trước khi kể trận Xương Giang diễn ra sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 422.75,
+          "end": 432.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh làng quê yên ả trên hình gợi lại đời sống mà chiến tranh đã làm xáo trộn, và cũng là điều mà một cuộc hòa nghị hướng tới.",
+          "label": "narration"
+        },
+        {
+          "start": 434,
+          "end": 443.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại cả giai đoạn này, Đông Quan bị vây ép nhưng không mở cửa ngay; chiến cuộc chuyển sang việc đánh viện quân, rồi khép lại bằng hòa nghị.",
+          "label": "narration"
+        },
+        {
+          "start": 445.25,
+          "end": 456.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không kể Đông Quan bị hạ bằng một trận công thành; hội thề và việc rút quân là những sự kiện diễn ra sau trận Xương Giang, sẽ được kể ở phần sau.",
+          "label": "narration"
+        },
+        {
+          "start": 457.75,
+          "end": 470.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư có mục năm một nghìn bốn trăm hai mươi bảy, còn bài tổng hợp của Bảo tàng Lịch sử quốc gia cần đối chiếu chính sử trước khi dùng mốc hay số liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 471.75,
+          "end": 477,
+          "speaker": "Ngọc Linh",
+          "text": "Vòng vây Đông Quan vẫn còn đó, trong khi câu chuyện chuyển hướng về Xương Giang.",
           "label": "narration"
         }
       ],

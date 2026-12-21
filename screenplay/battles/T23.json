@@ -21,10 +21,11 @@
   "context": "Triều Tống lợi dụng khủng hoảng sau thời Đinh để xâm lược Đại Cồ Việt. Năm 981 diễn ra chiến sự đường thủy và đường bộ, Bạch Đằng là một địa danh quan trọng trong nhiều nghiên cứu.",
   "outcome": "Các lực lượng Tống không đạt mục tiêu xâm lược, chiến tranh kết thúc với thắng lợi của Đại Cồ Việt. Không coi phần Bạch Đằng là toàn bộ chiến dịch.",
   "historical_limits": "Không sao chép chiến thuật hay địa hình năm 938 sang 981. Nguồn ghi diễn biến và người chỉ huy ở Bạch Đằng khác nhau. Sử lược ghi có thời điểm quân Lê phải lùi, nghiên cứu hiện đại có cách giải thích khác. Không khẳng định chính xác thứ tự, vị trí hoặc số quân.",
-  "pronunciation": "Lê Đại Hành; Hầu Nhân Bảo; Lưu Trừng; Tôn Toàn Hưng; Trần Khâm Tộ; Đại Cồ Việt; Bạch Đằng; năm chín trăm tám mươi mốt.",
+  "pronunciation": "Lê Đại Hành; Hầu Nhân Bảo; Lưu Trừng; Tôn Toàn Hưng; Trần Khâm Tộ; Đại Cồ Việt; Bạch Đằng; năm chín trăm tám mươi mốt.; Cương mục; Tây Kết; Chi Lăng; Lạng Sơn; Toàn thư; Việt sử lược",
   "issues": [
     "Nguồn khác nhau về chỉ huy từng giao tranh và địa danh cuối chiến dịch; liên hệ T24.",
-    "BC22 trùng T21 nhưng cờ K12/K13 thay đổi; không dùng lại mô tả 938."
+    "BC22 trùng T21 nhưng cờ K12/K13 thay đổi; không dùng lại mô tả 938.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 43 câu, phủ 24% → 64%. Đã lấp đủ mười bốn khe. Cảnh lịch sử chỉ dùng lời dẫn, bám context, outcome, historical_limits và phạm vi nguồn S32, S33, S34; không thêm số liệu, ngày tháng, nhân vật hay địa danh ngoài tư liệu; không gán vai chỉ huy cụ thể cho tướng Tống; không chép chiến thuật năm chín trăm ba mươi tám sang; nhắc giới hạn nguồn về việc quân Lê phải lùi và tranh luận địa danh. Cảnh dựng kịch dùng thoại đời thường về áo vá, bát nước, cơm, muối, gia đình, kết bằng khoảng lặng. Không có chữ số. Ý chưa có trong tư liệu cấp (cần duyệt): Gọi Lê Hoàn là Lê Đại Hành dựa vào danh sách người nói và mục pronunciation, không trích trực tiếp từ phạm vi nguồn.; Cụm 'chống Tống lần thứ nhất' lấy theo chữ trên hình của cảnh, không có trong phạm vi nguồn."
   ],
   "qa": {
     "history": {
@@ -95,9 +96,44 @@
       "lines": [
         {
           "start": 5,
-          "end": 38,
+          "end": 32,
           "speaker": "Ngọc Linh",
           "text": "Bốn mươi ba năm sau thắng lợi của Ngô Quyền, vùng sông Bạch Đằng lại xuất hiện trong câu chuyện giữ nền độc lập. Đất nước lúc này mang quốc hiệu Đại Cồ Việt, trải qua nhà Đinh và bước tới thời Lê Hoàn. Năm chín trăm tám mươi mốt, lực lượng nhà Tống tiến sang. Đây là một cuộc chiến khác, do những nhân vật khác lãnh đạo, trong một hoàn cảnh chính trị khác hẳn năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 34,
+          "end": 43.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là dòng sông rộng dưới mây mùa, núi xa mờ dần, và hàng chữ ghi năm chín trăm tám mươi mốt cùng quốc hiệu Đại Cồ Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 45.25,
+          "end": 55,
+          "speaker": "Ngọc Linh",
+          "text": "Triều Tống đã lợi dụng cơn khủng hoảng sau thời Đinh để đem quân xâm lược, khi triều đình vừa trải qua những biến cố khiến lòng người chưa yên.",
+          "label": "narration"
+        },
+        {
+          "start": 56.5,
+          "end": 65.5,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm tám mươi, Lê Hoàn được tôn lên ngôi, và chỉ ít lâu sau, chiến sự đã nổ ra cả trên đường thủy lẫn đường bộ.",
+          "label": "narration"
+        },
+        {
+          "start": 67,
+          "end": 77,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trong khung hình mang màu khác với cờ ở phần trước, đó chỉ là quy ước mỹ thuật phân biệt hai thời kỳ, không phải hình dạng cờ thật.",
+          "label": "narration"
+        },
+        {
+          "start": 78.5,
+          "end": 87,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước trong khung hình đang lặng, nhưng trong nhiều nghiên cứu, Bạch Đằng vẫn là một địa danh quan trọng của cuộc kháng chiến này.",
           "label": "narration"
         }
       ]
@@ -120,31 +156,80 @@
       "lines": [
         {
           "start": 95,
-          "end": 106,
+          "end": 102.75,
           "speaker": "Quân lính",
           "text": "Thưa bệ hạ, ở Hoa Lư nhiều người vẫn còn kể những biến động năm trước. Nay lại nghe nói quân nhà Tống sang.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 104.5,
+          "end": 109,
+          "speaker": "Quân lính",
+          "text": "Mẹ thần dặn giữ mình, mà thần nghĩ tới ruộng nhà chưa ai cấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 111,
-          "end": 123,
+          "end": 120.25,
           "speaker": "NV059",
           "text": "Những việc vừa qua chưa ai quên được. Người dân không thể vì hết một nỗi lo mà ngay lập tức phải chịu thêm một nỗi lo khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 122.5,
+          "end": 125.75,
+          "speaker": "NV059",
+          "text": "Nhà ngươi còn ai? Họ hẳn đang ngóng ngươi về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 128,
-          "end": 133,
+          "end": 131,
           "speaker": "Quân lính",
           "text": "Gia đình thần cũng mong có ngày được yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 132.5,
+          "end": 136.5,
+          "speaker": "Quân lính",
+          "text": "Thần có đứa con nhỏ, nó chưa biết gọi cha cho rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 138,
-          "end": 144,
+          "end": 141.75,
           "speaker": "NV059",
           "text": "Ta hiểu. Đó là điều chúng ta đang phải bảo vệ.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 144.25,
+          "end": 150.25,
+          "speaker": "NV059",
+          "text": "Cầm lấy bát nước này. Áo vá xong thì nghỉ một lát, gió sông về chiều lạnh lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 152.25,
+          "end": 156.75,
+          "speaker": "Quân lính",
+          "text": "Tạ ơn bệ hạ. Mũi kim của thần vụng, vá mãi vẫn còn lệch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159,
+          "end": 162.5,
+          "speaker": "NV059",
+          "text": "Lệch cũng được, miễn kín gió. Ngày mai còn nhiều việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 164.75,
+          "end": 176.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phía chân trời, dòng sông trải rộng. Cuộc kháng chiến sắp tới sẽ diễn ra cả trên sông lẫn trên đất liền, và gánh nặng ấy đè lên vai những người lính rất bình thường như thế.",
+          "label": "narration"
         }
       ]
     },
@@ -166,9 +251,37 @@
       "lines": [
         {
           "start": 185,
-          "end": 218,
+          "end": 212,
           "speaker": "Ngọc Linh",
           "text": "Nhà Tống đưa các lực lượng do Hầu Nhân Bảo, Tôn Toàn Hưng, Lưu Trừng, Trần Khâm Tộ và những tướng khác chỉ huy tham gia cuộc tiến quân. Tư liệu kể về nhiều đợt giao tranh, chứ không chỉ một trận xảy ra đúng một địa điểm. Trong các cuộc chiến thời cổ, danh xưng địa phương cũng có thể thay đổi theo thế kỷ, khiến việc đối chiếu những ghi chép về địa danh trở thành công việc rất quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 214.75,
+          "end": 224.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên các tướng nhà Tống hiện trong những khung chữ riêng, vì nguồn ghi khác nhau về việc ai chỉ huy cánh nào và ai có mặt ở vùng Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 227.25,
+          "end": 239.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim tách riêng hai không gian, một bên là sông nước, một bên là đất liền, và cố ý không vẽ đường tiến quân, bởi thứ tự và vị trí các mũi tiến chưa thể khẳng định chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 242.25,
+          "end": 252.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ hai bên cũng chỉ là quy ước của bộ hình, không phải sử liệu, và số lượng hình người lính trên màn hình không phản ánh quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 254.75,
+          "end": 266.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sách Lịch sử tư tưởng quân sự Việt Nam đã đặt Việt sử lược bên cạnh Toàn thư để so sánh, và cho thấy mỗi bộ sử kể cuộc tiến quân này theo một cách riêng.",
           "label": "narration"
         }
       ]
@@ -191,9 +304,37 @@
       "lines": [
         {
           "start": 275,
-          "end": 308,
+          "end": 302,
           "speaker": "Ngọc Linh",
           "text": "Nhiều người khi nghe tên Bạch Đằng thường nhớ tới Ngô Quyền. Nhưng chiến thắng năm chín trăm ba mươi tám không được phép thay thế cho tư liệu của cuộc kháng chiến năm chín trăm tám mươi mốt. Các nguồn có cách trình bày khác nhau về lực lượng nhà Tống tại vùng sông và về kết quả từng đợt giao tranh. Tác phẩm giữ sự khác biệt của hai thời kỳ, đồng thời chưa xác quyết một sơ đồ trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 305,
+          "end": 316.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai dòng năm chín trăm ba mươi tám và chín trăm tám mươi mốt được ngăn bằng một thẻ chữ, nhắc rằng đây là hai cuộc chiến riêng biệt, cách nhau cả một thế hệ.",
+          "label": "narration"
+        },
+        {
+          "start": 319,
+          "end": 329.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình dòng sông ở hai thời kỳ được vẽ mà không bố trí gì trên mặt nước, vì không thể đem cách đánh hay địa hình của trận trước gán sang trận sau.",
+          "label": "narration"
+        },
+        {
+          "start": 332.5,
+          "end": 342.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên hiện rõ trên màn hình là Lê Đại Hành, tức Lê Hoàn, người được tôn lên ngôi năm chín trăm tám mươi và đứng đầu cuộc kháng chiến này.",
+          "label": "narration"
+        },
+        {
+          "start": 345.25,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn mặt nước gợn, ta nên nhớ rằng mỗi thắng lợi cần được hiểu bằng chính tư liệu của nó, chứ không phải bằng ánh hào quang của một trận đánh nổi tiếng hơn.",
           "label": "narration"
         }
       ]
@@ -216,9 +357,44 @@
       "lines": [
         {
           "start": 365,
-          "end": 398,
+          "end": 391.5,
           "speaker": "Ngọc Linh",
           "text": "Có tài liệu mô tả thời điểm lực lượng nhà Lê gặp khó khăn tại vùng sông, trong khi một số nghiên cứu hiện đại đặt Bạch Đằng vào một chuỗi giao tranh rộng lớn hơn. Vì vậy, kết quả của toàn bộ cuộc kháng chiến không đồng nghĩa mọi lần giao tranh đều diễn ra thuận lợi. Những đoạn sử ngắn cần được đọc trong mối liên hệ với các nguồn khác trước khi khẳng định một diễn biến cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 394.5,
+          "end": 402,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ hiện trong hai khung rộng tách biệt, như hai dòng ghi chép chưa thể ghép thành một bản đồ chung.",
+          "label": "narration"
+        },
+        {
+          "start": 404.5,
+          "end": 413.25,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược chép rằng có lúc quân Lê phải lùi, còn một số nghiên cứu hiện đại lại giải thích việc ấy theo cách khác.",
+          "label": "narration"
+        },
+        {
+          "start": 415.75,
+          "end": 425.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, âm thanh giao tranh chỉ vọng lại từ xa, mặt nước chuyển động, và phim không dựng lại một khoảnh khắc mà các nguồn còn kể khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 428,
+          "end": 437.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi khung hình lùi ra bao quát cả chiến dịch, Bạch Đằng hiện lên như một phần trong bức tranh lớn, chứ không phải toàn bộ cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 440,
+          "end": 446,
+          "speaker": "Ngọc Linh",
+          "text": "Kết cục chung của chiến tranh thì rõ, còn diễn biến từng đợt vẫn cần tiếp tục đối chiếu.",
           "label": "narration"
         }
       ]
@@ -241,30 +417,93 @@
       "lines": [
         {
           "start": 455,
-          "end": 463,
+          "end": 460.25,
           "speaker": "Quân lính",
           "text": "Thưa bệ hạ, đi qua nhiều ngày mà có khi không biết tin người cùng làng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 462.25,
+          "end": 466,
+          "speaker": "Quân lính",
+          "text": "Thần vừa trở lại, còn đứa em họ vẫn chưa thấy tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 468,
-          "end": 474,
+          "end": 472.25,
           "speaker": "NV059",
           "text": "Ta mong từng người có thể báo tin về nhà khi được yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 473.75,
+          "end": 477.5,
+          "speaker": "Quân lính",
+          "text": "Tạ ơn bệ hạ. Cơm nóng thế này, thần nhớ nhà quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 479,
-          "end": 489,
+          "end": 486,
           "speaker": "Quân lính",
           "text": "Chúng tôi đã nghe nhiều chuyện về những năm trước, về cách đất nước này từng giành lại quyền tự chủ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 487.75,
+          "end": 492,
+          "speaker": "Quân lính",
+          "text": "Ông thần hay kể bên bếp lửa, giờ đến lượt thần ra đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 494,
-          "end": 501,
+          "end": 498.75,
           "speaker": "NV059",
           "text": "Điều mà thế hệ trước làm được, thế hệ này phải biết giữ gìn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 500.75,
+          "end": 505,
+          "speaker": "Quân lính",
+          "text": "Bệ hạ dạy phải. Thần ăn xong sẽ ra sửa lại mái chèo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 506.75,
+          "end": 511.25,
+          "speaker": "NV059",
+          "text": "Không vội. Nghỉ cho lại sức đã, tay còn run thì chèo sao vững.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 513,
+          "end": 516.5,
+          "speaker": "Quân lính",
+          "text": "Anh em ơi, ai còn chút muối thì chia nhau với.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 518,
+          "end": 522.25,
+          "speaker": "Quân lính",
+          "text": "Còn đây này. Ăn xong rồi ngủ một giấc, mai còn đi sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 524,
+          "end": 532.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách hiếm khi chép tên những người lính bình thường, nhưng cuộc kháng chiến nào cũng dựa vào sức lực và sự bền bỉ của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 534.5,
+          "end": 536.75,
+          "speaker": "NV059",
+          "text": "Ngủ đi. Ta canh thêm một lúc.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -287,9 +526,37 @@
       "lines": [
         {
           "start": 545,
-          "end": 577,
+          "end": 571,
           "speaker": "Ngọc Linh",
           "text": "Cuối cùng, cuộc xâm lược của nhà Tống không đạt được mục đích. Lực lượng Đại Cồ Việt bảo vệ được nền độc lập. Tuy nhiên, nếu chỉ dừng ở một cảnh thắng lợi trên sông, ta sẽ bỏ qua các diễn biến khác của chiến dịch và sự khác nhau giữa các nguồn. Đặc biệt, cái chết của Hầu Nhân Bảo và địa danh Chi Lăng là vấn đề cần đọc kỹ trước khi làm một đoạn phim riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 574,
+          "end": 585.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Bạch Đằng và năm chín trăm tám mươi mốt được giữ lại, còn các địa danh cần đối chiếu hiện ra mà không gắn vào một điểm nào trên bản đồ.",
+          "label": "narration"
+        },
+        {
+          "start": 587.75,
+          "end": 599.25,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược nhắc tới Chi Lăng ở Lạng Sơn, trong khi Cương mục, theo đoạn trích tại kỷ yếu hội thảo về khu di tích Chi Lăng, lại ghi là sông Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 601.75,
+          "end": 611.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sách Lịch sử tư tưởng quân sự Việt Nam lại xác định là Bạch Đằng, ở chỗ mà một số ghi chép khác gọi là sông Chi Lăng hay Tây Kết.",
+          "label": "narration"
+        },
+        {
+          "start": 614.25,
+          "end": 626.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt kỷ yếu cạnh sách kia có thể thấy các giả thuyết về địa điểm không đồng nhất, nên phim chỉ chuyển dần sang sắc đất núi ước lệ, không chọn hộ người xem một đáp án.",
           "label": "narration"
         }
       ]
@@ -312,9 +579,44 @@
       "lines": [
         {
           "start": 635,
-          "end": 669,
+          "end": 662.25,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng trước nhà Tống cho thấy Đại Cồ Việt đã có thể đứng vững trong những thập niên đầu độc lập. Sau cuộc chiến, ngoại giao vẫn có vai trò lớn để giữ môi trường hòa bình. Phần tiếp theo sẽ kể giai đoạn dẫn tới kết thúc chiến dịch, đồng thời làm rõ vì sao các nhà nghiên cứu không phải lúc nào cũng xác định giống nhau về địa điểm của một sự kiện cách chúng ta hơn một nghìn năm.",
+          "label": "narration"
+        },
+        {
+          "start": 664.25,
+          "end": 674.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông nhìn từ xa giờ đã yên, và hàng chữ trên màn hình gọi đây là cuộc kháng chiến chống Tống lần thứ nhất, năm chín trăm tám mươi mốt.",
+          "label": "narration"
+        },
+        {
+          "start": 675.75,
+          "end": 686,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược còn ghi lại những bước ngoại giao sau chiến tranh, cho thấy thắng lợi trên chiến trường mới chỉ là một phần của việc giữ yên bờ cõi.",
+          "label": "narration"
+        },
+        {
+          "start": 687.5,
+          "end": 695.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiêu đề phần sau hiện lên, dòng chú thích nhắc rằng tranh luận về địa danh vẫn còn mở, từ Bạch Đằng tới Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 697.25,
+          "end": 706.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phần ấy sẽ đặt các bản chép cạnh nhau, chỉ ra chỗ chúng gặp nhau và chỗ chúng khác nhau, thay vì vẽ một sơ đồ duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 707.75,
+          "end": 717,
+          "speaker": "Ngọc Linh",
+          "text": "Còn lúc này, hãy dừng lại cùng khoảng trời trên sông, nhớ tới một thế hệ người Đại Cồ Việt đã giữ được nền độc lập còn non trẻ.",
           "label": "narration"
         }
       ]

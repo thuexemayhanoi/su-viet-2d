@@ -19,7 +19,8 @@
   "pronunciation": "Triệu Thị Trinh; Triệu Quốc Đạt; Cửu Chân; Đông Ngô; năm hai trăm bốn mươi tám.",
   "issues": [
     "Hai bài tổng hợp khác nhau về cái chết Triệu Quốc Đạt; giữ trung tính cho P05.",
-    "Cảnh đời sống và đối thoại chưa có adapter."
+    "Cảnh đời sống và đối thoại chưa có adapter.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 36 câu, phủ 25% → 61%. Đã lấp đủ mười bảy khe trong giới hạn số từ. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn S05, S10. Cảnh truyền thuyết có chữ 'truyền thuyết' hoặc 'tương truyền' trong mọi câu dẫn. Cảnh chưa chắc nêu hai cách ghi khác nhau về việc Triệu Quốc Đạt mất mà không dựng nguyên nhân. Không thêm con số, nhân vật hay địa danh mới. Thoại xoay quanh ruộng, nhà, nỗi lo và việc sửa chỗ ở."
   ],
   "qa": {
     "history": {
@@ -94,9 +95,37 @@
       "lines": [
         {
           "start": 5,
-          "end": 28,
+          "end": 23.25,
           "speaker": "Ngọc Linh",
           "text": "Năm hai trăm bốn mươi tám, Cửu Chân là một địa bàn của cuộc nổi dậy chống sự cai trị của nhà Ngô. Người đời nhớ đến Triệu Thị Trinh, tức Bà Triệu, cùng anh là Triệu Quốc Đạt. Những vùng quê ấy đã trở thành nơi lưu giữ nhiều câu chuyện về cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 25,
+          "end": 33,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, những người mang cuốc, mang liềm đi qua một làng quê tượng trưng, gợi lại đời sống nông nghiệp của vùng đất ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 34.25,
+          "end": 40.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép tên từng người dân, nhưng phong trào lớn lên được là nhờ những con người như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 41.75,
+          "end": 50,
+          "speaker": "Ngọc Linh",
+          "text": "Nhịp hình rời ruộng lúa để lên sườn núi, như dõi theo con đường từ đời thường của làng quê đến quyết định đứng lên.",
+          "label": "narration"
+        },
+        {
+          "start": 51.25,
+          "end": 57.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ kể những gì các nguồn còn ghi lại, và cả những chỗ nguồn chưa nói rõ.",
           "label": "narration"
         }
       ]
@@ -118,23 +147,65 @@
       "lines": [
         {
           "start": 65,
-          "end": 76,
+          "end": 72.75,
           "speaker": "NV024",
           "text": "Những nhà ở phía dưới nhờ chúng tôi nói thay điều họ lo lắng. Nhiều người chỉ muốn được sống yên trên ruộng mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 75,
+          "end": 78.75,
+          "speaker": "NV022",
+          "text": "Họ còn lo điều gì nữa, cứ nói hết cho ta nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 81,
-          "end": 86,
+          "end": 84,
           "speaker": "NV021",
           "text": "Vậy hãy nghe họ trước khi nói chuyện lớn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 85.5,
+          "end": 89.5,
+          "speaker": "NV021",
+          "text": "Đất này nuôi họ, nên lời họ phải được đặt lên trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 91,
-          "end": 100,
+          "end": 97.5,
           "speaker": "NV022",
           "text": "Em nói phải. Việc chúng ta chọn làm sẽ ảnh hưởng đến rất nhiều người, không riêng anh em mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.5,
+          "end": 103,
+          "speaker": "NV021",
+          "text": "Anh nhìn xem, khói bếp vẫn bốc lên từ những mái nhà dưới kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 103.5,
+          "end": 108.25,
+          "speaker": "NV022",
+          "text": "Mỗi làn khói là một nhà, có cha mẹ già, có trẻ nhỏ chờ cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 108.75,
+          "end": 113.75,
+          "speaker": "NV024",
+          "text": "Chỉ mong mùa này lúa được gặt mà không ai phải bỏ ruộng chạy đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 114.25,
+          "end": 118.5,
+          "speaker": "NV021",
+          "text": "Vậy ta làm việc gì cũng phải nghĩ đến những mái nhà ấy.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -156,31 +227,66 @@
       "lines": [
         {
           "start": 125,
-          "end": 130,
+          "end": 128.25,
           "speaker": "NV024",
           "text": "Tôi chưa từng đứng giữa nhiều người như hôm nay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 130,
+          "end": 133.25,
+          "speaker": "NV024",
+          "text": "Tay tôi cứ run, dù chỉ cầm một mảnh vải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 144,
+          "end": 141.5,
           "speaker": "NV021",
           "text": "Ngươi không cần làm ra vẻ mình không sợ. Cứ nhớ điều muốn bảo vệ và giữ lòng thành thực.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 143.25,
+          "end": 147.25,
+          "speaker": "NV021",
+          "text": "Còn các ngươi, mỗi người đứng đây là muốn giữ điều gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 149,
-          "end": 153,
+          "end": 151.5,
           "speaker": "Quân lính",
           "text": "Chúng tôi muốn quê nhà được yên!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 153,
+          "end": 156.25,
+          "speaker": "NV024",
+          "text": "Được yên mà cày cấy, được yên mà nuôi con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 158,
-          "end": 163,
+          "end": 161,
           "speaker": "NV021",
           "text": "Điều ấy đáng để chúng ta cùng đứng lên.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 163.5,
+          "end": 168,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn không ghi lại những lời Bà Triệu nói với từng nghĩa binh.",
+          "label": "narration"
+        },
+        {
+          "start": 170,
+          "end": 177.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng nỗi sợ và mong muốn được sống yên của người thường là điều dễ hiểu ở mọi làng quê lúc có biến.",
+          "label": "narration"
         }
       ]
     },
@@ -201,9 +307,37 @@
       "lines": [
         {
           "start": 185,
-          "end": 209,
+          "end": 203.75,
           "speaker": "Ngọc Linh",
           "text": "Hình tượng Bà Triệu trên lưng voi được gìn giữ qua nhiều thế hệ. Ở đây, voi và màu áo là cách thể hiện nghệ thuật của bộ phim. Hình tượng ấy giúp ta nhận ra nhân vật, còn số lượng hoặc sự hiện diện của từng con trong một trận không có căn cứ để khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 205.25,
+          "end": 213.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thuyết lưu lại trong dân gian, Bà Triệu hiện lên như một nữ tướng cưỡi voi, dáng đứng vững giữa cờ và tiếng trống.",
+          "label": "narration"
+        },
+        {
+          "start": 214.75,
+          "end": 221.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những chi tiết thần tích và truyền thuyết cần được phân biệt với điều các tư liệu lịch sử xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 222.5,
+          "end": 229,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, lời hiệu triệu tương truyền của bà cũng không được đặt thành câu nói nguyên văn trong phim.",
+          "label": "narration"
+        },
+        {
+          "start": 230,
+          "end": 237.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều truyền thuyết giữ lại rõ nhất là lòng người nhiều đời vẫn nhớ đến một người phụ nữ đứng lên vì quê hương.",
           "label": "narration"
         }
       ]
@@ -225,9 +359,37 @@
       "lines": [
         {
           "start": 245,
-          "end": 270,
+          "end": 264.5,
           "speaker": "Ngọc Linh",
           "text": "Các tư liệu tổng hợp ghi những thắng lợi ban đầu của phong trào tại Cửu Chân. Sức hưởng ứng làm cuộc khởi nghĩa trở thành thử thách lớn đối với bộ máy cai trị. Do chưa có ghi chép chi tiết của từng cuộc đụng độ, cảnh này dùng hình ảnh khái quát để thể hiện sự thay đổi.",
+          "label": "narration"
+        },
+        {
+          "start": 266.25,
+          "end": 273.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, những thành ấp biểu tượng lần lượt đổi màu, chỉ để gợi rằng thế cai trị ở nhiều nơi đã lung lay.",
+          "label": "narration"
+        },
+        {
+          "start": 275,
+          "end": 282,
+          "speaker": "Ngọc Linh",
+          "text": "Màu sắc ấy không cho biết tên thành, ngày giờ hay số người tham gia, vì nguồn không ghi những điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 283.25,
+          "end": 291.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người làng bước ra từ hai phía là cách phim nói về sự hưởng ứng, điều đã giúp phong trào giành thắng lợi ở nhiều nơi.",
+          "label": "narration"
+        },
+        {
+          "start": 292.75,
+          "end": 297.75,
+          "speaker": "Ngọc Linh",
+          "text": "Và lá cờ nghĩa quân trở thành điểm tụ lại của những con người ấy.",
           "label": "narration"
         }
       ]
@@ -249,30 +411,65 @@
       "lines": [
         {
           "start": 305,
-          "end": 310,
+          "end": 307.75,
           "speaker": "NV024",
           "text": "Mọi người đã lại dám bước ra đường.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 309.25,
+          "end": 313.25,
+          "speaker": "NV024",
+          "text": "Bà cụ đầu xóm còn mang cơm nắm ra mời anh em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 315,
-          "end": 326,
+          "end": 323.5,
           "speaker": "NV021",
           "text": "Niềm vui của họ nhắc chúng ta còn nhiều việc phải làm. Ai mệt hãy nghỉ, ai còn sức hãy giúp sửa chỗ ở bị hư.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 325.25,
+          "end": 329.25,
+          "speaker": "NV021",
+          "text": "Mái nhà nào dột, bờ ruộng nào lở, cứ báo cho ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 331,
-          "end": 334,
+          "end": 332.75,
           "speaker": "Quân lính",
           "text": "Chúng tôi xin cùng làm!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 334,
+          "end": 337.5,
+          "speaker": "NV024",
+          "text": "Tôi đi chặt tre, tối nay lợp lại mái cho kịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 339,
-          "end": 345,
+          "end": 343,
           "speaker": "NV021",
           "text": "Thắng lợi chỉ đáng quý khi cuộc sống người dân tốt hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.75,
+          "end": 350.25,
+          "speaker": "NV024",
+          "text": "Bà xem, người ta lại cười, lũ trẻ lại chạy ra bờ ruộng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 352.25,
+          "end": 357.25,
+          "speaker": "NV021",
+          "text": "Giữ được tiếng cười ấy mới khó. Đừng ai lơi tay khi chưa yên hẳn.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -294,9 +491,37 @@
       "lines": [
         {
           "start": 365,
-          "end": 386,
+          "end": 382,
           "speaker": "Ngọc Linh",
           "text": "Các nguồn kể khác nhau về việc Triệu Quốc Đạt mất. Chúng ta chỉ có thể nói rằng Bà Triệu tiếp tục lãnh đạo phong trào. Không có căn cứ chắc để dựng cách ông qua đời. Khoảng trống trong khung là lời tưởng nhớ một người đồng hành đã không còn.",
+          "label": "narration"
+        },
+        {
+          "start": 384.25,
+          "end": 391.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trong các tư liệu được dùng cho phim, một nguồn ghi ông tử trận, còn nguồn khác cho biết ông lâm bệnh.",
+          "label": "narration"
+        },
+        {
+          "start": 393,
+          "end": 399.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chưa đủ căn cứ để biết bên nào đúng, phim chọn cách để chiếc ghế trống nói thay.",
+          "label": "narration"
+        },
+        {
+          "start": 401,
+          "end": 408.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người nghĩa binh lặng lẽ đặt mảnh vải lên ghế, như một cử chỉ tưởng nhớ giản dị của những người ở lại.",
+          "label": "narration"
+        },
+        {
+          "start": 410.25,
+          "end": 417,
+          "speaker": "Ngọc Linh",
+          "text": "Bà Triệu vẫn ở lại cùng nghĩa binh, mang theo nỗi mất mát ấy mà tiếp tục con đường đã chọn.",
           "label": "narration"
         }
       ]
@@ -318,17 +543,45 @@
       "lines": [
         {
           "start": 425,
-          "end": 444,
+          "end": 439.75,
           "speaker": "Ngọc Linh",
           "text": "Phong trào lớn lên khiến nhà Ngô phải điều người có chức quyền đến đàn áp. Lục Dận là nhân vật được các nguồn nhắc đến trong cuộc phản công ấy. Cuộc khởi nghĩa tại Cửu Chân sắp bước qua một giai đoạn rất khác.",
           "label": "narration"
         },
         {
+          "start": 442,
+          "end": 446.5,
+          "speaker": "NV024",
+          "text": "Bà ơi, mây kéo đen cả phía chân trời, chắc sắp có biến lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 449,
-          "end": 457,
+          "end": 454.25,
           "speaker": "NV021",
           "text": "Chúng ta hãy nhớ những lời mình đã nói với người dân khi ngày mai đến.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455.75,
+          "end": 459.75,
+          "speaker": "NV024",
+          "text": "Dù thế nào, tôi vẫn đứng cạnh bà, như hôm đầu tiên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 460.75,
+          "end": 470,
+          "speaker": "Ngọc Linh",
+          "text": "Những thắng lợi ở nhiều nơi đã buộc chính quyền Đông Ngô tổ chức phản công, và từ đây, phong trào phải đối mặt với thử thách lớn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 471,
+          "end": 478,
+          "speaker": "Ngọc Linh",
+          "text": "Vệt sáng hẹp nơi chân trời là điều còn lại của buổi chiều ấy, trước khi câu chuyện sang phần tiếp theo.",
+          "label": "narration"
         }
       ]
     }

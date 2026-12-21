@@ -18,10 +18,11 @@
   "context": "Trong nửa sau thế kỷ VIII, anh em Phùng Hưng và Phùng Hải lãnh đạo phong trào chống chính quyền nhà Đường. Nghĩa quân kiểm soát vùng rộng quanh Đường Lâm và Phong Châu, về sau làm chủ Tống Bình. Toàn thư đặt biến cố vây phủ vào năm 791 và ghi thuế nặng dưới Cao Chính Bình.",
   "outcome": "Cao Chính Bình chết trong thời kỳ vây thành theo các ghi chép; Phùng Hưng quản lý Tống Bình một thời gian, về sau được tôn Bố Cái Đại Vương.",
   "historical_limits": "Niên đại khởi nghĩa và thời gian Phùng Hưng nắm quyền khác nhau giữa các nguồn. Không khẳng định mỗi tháng vây thành hay nội tâm Cao Chính Bình; không sử dụng thần tích làm chứng cứ trực tiếp. Địa điểm Đường Lâm cổ còn cần thận trọng.",
-  "pronunciation": "Phùng Hưng; Phùng Hải; Đỗ Anh Hàn; Tống Bình; Cao Chính Bình; Bố Cái Đại Vương; khoảng cuối thế kỷ thứ tám.",
+  "pronunciation": "Phùng Hưng; Phùng Hải; Đỗ Anh Hàn; Tống Bình; Cao Chính Bình; Bố Cái Đại Vương; khoảng cuối thế kỷ thứ tám.; Phong Châu; Đường thư",
   "issues": [
     "NV042 dùng K29, không mặc nhiên là phục trang đã kiểm chứng; kết cục engine mẫu cần thay.",
-    "Niên đại chính xác chưa thống nhất."
+    "Niên đại chính xác chưa thống nhất.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 29 câu, phủ 30% → 62%. Đã lấp đủ mười bốn khe. Lời dẫn chỉ dùng context, outcome, historical_limits, phạm vi nguồn S19 và S20 cùng mô tả hình: thận trọng về vị trí Đường Lâm, không tái hiện cái chết hay nội tâm Cao Chính Bình, nêu chú thích Đường thư, phân biệt thần tích, không tái dựng lễ lên ngôi. Thoại đời thường xoay quanh thóc giống, mùa gặt, kho lương, mái dột, không giảng sử. Không dùng chữ số, không thêm nhân vật hay địa danh mới."
   ],
   "qa": {
     "history": {
@@ -96,9 +97,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 36,
+          "end": 30.25,
           "speaker": "Ngọc Linh",
           "text": "Sau thời Mai Thúc Loan, người Việt vẫn sống dưới sự cai trị của nhà Đường. Trong nửa sau thế kỷ thứ tám, một phong trào khác do Phùng Hưng và anh em ông lãnh đạo xuất hiện. Các sách sử và chuyện kể về Đường Lâm không hoàn toàn thống nhất thời điểm khởi nghĩa. Nhưng tên Phùng Hưng đã gắn với một giai đoạn quyền lực của chính quyền đô hộ bị thách thức mạnh mẽ.",
+          "label": "narration"
+        },
+        {
+          "start": 32,
+          "end": 38.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là khung thành Tống Bình được vẽ theo lối ước lệ, đặt ở khoảng cuối thế kỷ thứ tám.",
+          "label": "narration"
+        },
+        {
+          "start": 39.75,
+          "end": 48.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phía dưới, người dân vẫn họp chợ, làm ruộng, chở hàng trên sông, nhưng mọi việc đều nằm dưới bóng chính quyền đô hộ nhà Đường.",
+          "label": "narration"
+        },
+        {
+          "start": 49.25,
+          "end": 58,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện hôm nay dựa chủ yếu vào Đại Việt sử ký toàn thư và những tư liệu được giới nghiên cứu phân biệt với thần tích.",
           "label": "narration"
         }
       ]
@@ -120,23 +142,51 @@
       "lines": [
         {
           "start": 65,
-          "end": 76,
+          "end": 73.5,
           "speaker": "NV040",
           "text": "Những người từ nơi khác tới nói nhiều chuyện giống nhau. Điều họ muốn trước hết là được sống bằng những gì họ tự làm ra.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 75.25,
+          "end": 79.25,
+          "speaker": "NV040",
+          "text": "Ruộng cấy xong, thóc chưa kịp vào nhà đã phải nộp đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 81,
-          "end": 91,
+          "end": 88.25,
           "speaker": "NV038",
           "text": "Nghe một người còn nghĩ là chuyện riêng. Nghe nhiều người từ các vùng khác nhau thì thấy đó là chuyện chung.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 90,
+          "end": 94,
+          "speaker": "NV040",
+          "text": "Họ còn e dè, chưa ai dám nói to trước đám đông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 96,
-          "end": 103,
+          "end": 101,
           "speaker": "NV037",
           "text": "Vậy hãy để họ cùng nói. Đừng để việc chung chỉ do vài người bàn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 104.5,
+          "end": 109,
+          "speaker": "NV038",
+          "text": "Em sẽ về các xóm, ngồi ăn bát cơm với họ rồi hãy hỏi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111.75,
+          "end": 116.5,
+          "speaker": "NV040",
+          "text": "Đi nhẹ thôi, đừng mang gươm theo. Người ta sợ gươm hơn sợ đói.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -158,9 +208,30 @@
       "lines": [
         {
           "start": 125,
-          "end": 154,
+          "end": 146,
           "speaker": "Ngọc Linh",
           "text": "Ở Tống Bình, Cao Chính Bình cai trị với mức thuế nặng theo ghi chép của Toàn thư. Sử Việt đặt biến cố vây phủ vào năm bảy trăm chín mươi mốt, nhưng thời điểm bắt đầu phong trào chưa rõ. Việc Phùng Hưng và các lực lượng hưởng ứng làm chủ thành đánh dấu một thay đổi lớn về quyền lực tại địa phương.",
+          "label": "narration"
+        },
+        {
+          "start": 148.75,
+          "end": 157.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các ghi chép, nghĩa quân trước hết kiểm soát một vùng rộng quanh Đường Lâm và Phong Châu, rồi về sau mới làm chủ Tống Bình.",
+          "label": "narration"
+        },
+        {
+          "start": 159.5,
+          "end": 167.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chữ Đường Lâm hiện trên hình không kèm sơ đồ, vì vị trí Đường Lâm cổ đến nay vẫn cần được xác định thận trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 170,
+          "end": 177,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ của nghĩa quân và nhà Đường chỉ là quy ước mỹ thuật để người xem dễ phân biệt hai bên.",
           "label": "narration"
         }
       ]
@@ -182,23 +253,58 @@
       "lines": [
         {
           "start": 185,
-          "end": 194,
+          "end": 191.5,
           "speaker": "NV038",
           "text": "Anh xem, bao nhiêu người rời việc nhà mà tới đây. Người già ở quê họ sẽ sống thế nào?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 193.25,
+          "end": 197.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi ở nhà một mình, mùa gặt tới chẳng ai đỡ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 199,
-          "end": 208,
+          "end": 205.25,
           "speaker": "NV037",
           "text": "Điều ấy phải được ghi nhớ. Đã đi cùng nhau thì không thể chỉ nghĩ đến việc của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 207.25,
+          "end": 210.75,
+          "speaker": "NV038",
+          "text": "Uống đi đã, rồi kể xem nhà anh còn những ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 213,
-          "end": 219,
+          "end": 217.25,
           "speaker": "NV040",
           "text": "Chúng ta hãy hỏi từng người xem nhà họ còn thiếu điều gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219,
+          "end": 223.25,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi thiếu thóc giống, mùa tới chưa biết lấy gì mà gieo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224.5,
+          "end": 229,
+          "speaker": "NV040",
+          "text": "Ghi lại. Thóc giống, trâu cày, người trông nhà, việc nào gấp làm trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 230.25,
+          "end": 237.75,
+          "speaker": "NV037",
+          "text": "Ai có mẹ già, con nhỏ thì cho về trước mùa gặt. Đi đường dài mà lòng không yên thì chân cũng chẳng vững.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -220,9 +326,30 @@
       "lines": [
         {
           "start": 245,
-          "end": 275,
+          "end": 268.75,
           "speaker": "Ngọc Linh",
           "text": "Các ghi chép về sự kiện này kể rằng Cao Chính Bình chết khi tình thế của chính quyền đô hộ tại Tống Bình trở nên bất lợi. Phùng Hưng nắm quyền ở thành. Những chi tiết lưu truyền về ngày tháng, thời gian vây thành hay diễn biến bên trong không giống nhau ở mọi tài liệu. Điều chắc chắn hơn là phong trào đã đạt được một thắng lợi quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 271,
+          "end": 280.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh lá cờ nhà Đường nhạt dần trước cổng thành để trống chỉ gợi sự đổi chủ ở Tống Bình, không tái hiện lúc Cao Chính Bình qua đời.",
+          "label": "narration"
+        },
+        {
+          "start": 282.5,
+          "end": 288.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không cho biết ông nghĩ gì trong những ngày ấy, và cũng không nên đoán thay người xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 290.5,
+          "end": 297.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bản Toàn thư được số hóa còn kèm chú thích rằng sách Đường thư ghi việc này với trọng tâm khác.",
           "label": "narration"
         }
       ]
@@ -244,23 +371,58 @@
       "lines": [
         {
           "start": 305,
-          "end": 312,
+          "end": 310,
           "speaker": "Quân lính",
           "text": "Thưa ngài, những nhà ở phía ngoài thành còn nhiều việc chưa thể làm lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 311.5,
+          "end": 315.25,
+          "speaker": "Quân lính",
+          "text": "Kho lương còn ít, mà người đến xin mỗi ngày một đông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 317,
-          "end": 329,
+          "end": 325.75,
           "speaker": "NV037",
           "text": "Hôm nay đã thay đổi được một việc. Ngày mai còn phải lo những việc khác. Hãy ghi việc của người dân trước những lời chúc mừng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 327.5,
+          "end": 332,
+          "speaker": "NV040",
+          "text": "Vâng. Tôi sẽ ghi từng nhà, nhà nào thiếu gạo, nhà nào hỏng mái.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 334,
-          "end": 340,
+          "end": 337.75,
           "speaker": "NV038",
           "text": "Tôi sẽ cùng họ kiểm tra xem ai đang cần giúp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 339.5,
+          "end": 343.75,
+          "speaker": "NV039",
+          "text": "Thưa cha, con xin đi cùng chú. Con đếm được, cũng gánh được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345,
+          "end": 351.5,
+          "speaker": "NV037",
+          "text": "Đi thì nhớ cúi đầu chào người già trước. Đừng để ai nghĩ chúng ta vào thành để làm quan.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353,
+          "end": 357.75,
+          "speaker": "NV038",
+          "text": "Chiều nay trời có vẻ mưa. Mái nhà nào dột thì lợp lại trước đã.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -282,9 +444,30 @@
       "lines": [
         {
           "start": 365,
-          "end": 395,
+          "end": 389,
           "speaker": "Ngọc Linh",
           "text": "Sau khi Phùng Hưng mất, sử Việt nhắc đến Phùng An, con ông. Chính quyền mà anh em họ Phùng gây dựng không giữ được lâu, nhà Đường lại khôi phục sự cai trị. Dân gian về sau tôn Phùng Hưng là Bố Cái Đại Vương. Tên hiệu ấy thể hiện sự tưởng nhớ của cộng đồng, không nên kể như một danh hiệu được xác lập đầy đủ bằng tài liệu đương thời.",
+          "label": "narration"
+        },
+        {
+          "start": 391,
+          "end": 399.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Phùng Hưng rồi Phùng An hiện lên theo thứ tự mà sử Việt nhắc tới, nối một đời cha với một đời con.",
+          "label": "narration"
+        },
+        {
+          "start": 401,
+          "end": 409.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sân thành trên hình không dựng lại một lễ lên ngôi nào, vì các nguồn cũng không thống nhất Phùng Hưng nắm quyền trong bao lâu.",
+          "label": "narration"
+        },
+        {
+          "start": 411,
+          "end": 417.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo tàng Lịch sử quốc gia lưu ý cần phân biệt sử sách với các bản thần tích lưu truyền.",
           "label": "narration"
         }
       ]
@@ -306,9 +489,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 454,
+          "end": 448,
           "speaker": "Ngọc Linh",
           "text": "Phong trào Phùng Hưng là một trong những dấu mốc cuối thời Bắc thuộc. Hơn một thế kỷ sau, biến động ở Trung Hoa tạo điều kiện cho họ Khúc xác lập quyền tự chủ. Sử Việt từ đây bước gần hơn tới thời kỳ chính quyền do người Việt quản lý lâu dài. Nhưng quyền tự chủ ấy vẫn còn phải bảo vệ trước những thế lực mới xuất hiện.",
+          "label": "narration"
+        },
+        {
+          "start": 450.25,
+          "end": 459.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông và thành Tống Bình lại trở về nhịp bình lặng, nhưng cái tên Bố Cái Đại Vương thì vẫn ở lại trong ký ức cộng đồng.",
+          "label": "narration"
+        },
+        {
+          "start": 461,
+          "end": 470.75,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện anh em họ Phùng cho thấy chính quyền đô hộ có thể bị thách thức, nhưng giữ được thành lâu dài lại là một việc khó hơn nhiều.",
+          "label": "narration"
+        },
+        {
+          "start": 472.5,
+          "end": 477.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi mốc đầu thế kỷ thứ mười hiện lên, câu chuyện chuyển sang họ Khúc.",
           "label": "narration"
         }
       ]

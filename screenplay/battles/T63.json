@@ -15,9 +15,10 @@
   "context": "Năm 1425, Lam Sơn gây sức ép ở Tây Đô; Toàn thư ghi Lê Lễ, Lê Sát, Lê Nhân Chú, Lê Triện, Lê Bị tham gia; thành Minh cố thủ.",
   "outcome": "Vây Tây Đô, thu phục vùng ngoài thành và được dân hưởng ứng; không khẳng định thành thất thủ ngay 1425.",
   "historical_limits": "Nhân Chú/Lưu Nhân Chú và Lê Triện/Lý Triện có dạng tên trong nguồn. Thiếu mã tướng phụ, không tạo ID; Lê Lợi chỉ là lãnh tụ chiến dịch, không xác quyết chỉ huy trực tiếp tại thành.",
-  "pronunciation": "Tây Đô; Lê Sát; Lưu Nhân Chú; Lý Triện.",
+  "pronunciation": "Tây Đô; Lê Sát; Lưu Nhân Chú; Lý Triện.; Lê Lễ; Lê Bị",
   "issues": [
-    "Cần giữ kết quả vây chứ không dùng preset chiếm thành; các dạng tên cần duyệt."
+    "Cần giữ kết quả vây chứ không dùng preset chiếm thành; các dạng tên cần duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 43 câu, phủ 17% → 59%. Đã lấp đủ mười lăm khe theo khung số từ. Lời dẫn chỉ dùng context, outcome, lời dẫn sẵn có và mô tả hình; nêu tên các tướng theo Toàn thư kèm dạng tên Lưu Nhân Chú; không khẳng định thành thất thủ; không để Lê Lợi xuất hiện như chỉ huy trực tiếp tại thành. Thoại quần chúng và tướng mang tính đời thường, không tả bạo lực, không thêm số liệu hay địa danh mới."
   ],
   "qa": {
     "history": {
@@ -92,17 +93,73 @@
       "audio_direction": "Gió, tiếng chim",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là thành Tây Đô được minh họa, tường cao, cửa kín, giữa gió và tiếng chim của vùng đất này.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 32,
+          "end": 28,
           "speaker": "Ngọc Linh",
           "text": "Tây Đô là kinh đô thời nhà Hồ, sau đó trở thành một trong những cứ điểm của quân Minh. Vào năm một nghìn bốn trăm hai mươi lăm, lực lượng Lam Sơn gây sức ép tới khu vực này.",
           "label": "narration"
         },
         {
+          "start": 32.5,
+          "end": 42.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nghĩa quân kéo đến gần, những cánh cửa thành khép lại. Bên trong là quân Minh, bên ngoài là đồng ruộng và làng xóm vẫn phải sống qua từng ngày.",
+          "label": "narration"
+        },
+        {
           "start": 47,
-          "end": 67,
+          "end": 63,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư ghi cuộc giao tranh và việc quân Minh đóng cửa thành cố thủ, trong khi người dân vùng ngoài thành được thu phục. Không nên gọi đây là lúc toàn bộ thành đã bị hạ. Một cuộc vây có thể kéo dài và có nhiều giai đoạn.",
+          "label": "narration"
+        },
+        {
+          "start": 65.75,
+          "end": 73,
+          "speaker": "Ngọc Linh",
+          "text": "Ngoài tường thành, cuộc sống ở các xóm làng vẫn tiếp diễn, và chính nơi đây quyết định nhiều điều hơn ta tưởng.",
+          "label": "narration"
+        },
+        {
+          "start": 75.25,
+          "end": 79.5,
+          "speaker": "Quân lính",
+          "text": "Nhìn kìa, khói bếp vẫn bay lên từ mấy mái nhà ngoài kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 81.75,
+          "end": 85.25,
+          "speaker": "Quân lính",
+          "text": "Dân còn ở lại, nghĩa là họ chưa sợ chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 87.5,
+          "end": 95.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một tòa thành cố thủ cần người cầm cự bên trong, nhưng nghĩa quân bên ngoài lại cần sự đồng lòng của dân làng.",
+          "label": "narration"
+        },
+        {
+          "start": 97.5,
+          "end": 107.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn bốn trăm hai mươi lăm hiện lên như một mốc: cuộc vây Tây Đô nằm trong năm mà phong trào Lam Sơn lan rộng khỏi vùng núi.",
+          "label": "narration"
+        },
+        {
+          "start": 110,
+          "end": 116,
+          "speaker": "Ngọc Linh",
+          "text": "Năm ấy, khi cửa thành còn đóng, đời sống ngoài thành trở thành nơi nghĩa quân tìm chỗ dựa.",
           "label": "narration"
         }
       ],
@@ -146,38 +203,143 @@
       "audio_direction": "Tiếng chợ thưa, vải",
       "lines": [
         {
+          "start": 123.25,
+          "end": 127.5,
+          "speaker": "NV140",
+          "text": "Anh là người xóm ngoài thành phải không? Đứng lên, không cần quỳ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 129.5,
+          "end": 132,
+          "speaker": "NV140",
+          "text": "Mấy hôm nay bà con sống thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 142,
+          "end": 139.75,
           "speaker": "Quân lính",
           "text": "Thưa các tướng quân, mấy hôm trước nhà tôi còn không dám mở cửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 141.25,
+          "end": 144.5,
+          "speaker": "Quân lính",
+          "text": "Đêm nào trẻ con cũng khóc, chẳng ai dám ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 146,
-          "end": 154,
+          "end": 151.5,
           "speaker": "NV147",
           "text": "Giờ việc của chúng ta là để mọi người yên tâm. Ai cần giúp đỡ hãy báo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 153.25,
+          "end": 156.25,
+          "speaker": "NV140",
+          "text": "Nghe đây, truyền cho anh em khắp các đội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 158,
-          "end": 163,
+          "end": 161,
           "speaker": "NV140",
           "text": "Không lấy đồ của dân mà không có phép.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 162.25,
+          "end": 165.5,
+          "speaker": "Quân lính",
+          "text": "Rõ, thưa tướng quân, một hạt thóc cũng không đụng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 167,
-          "end": 172,
+          "end": 170.25,
           "speaker": "Quân lính",
           "text": "Tôi muốn góp gạo, để quân sĩ có cái ăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 171.75,
+          "end": 174.5,
+          "speaker": "Quân lính",
+          "text": "Gạo nhà tôi không nhiều, nhưng đủ chia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 176,
-          "end": 184,
+          "end": 182,
           "speaker": "NV147",
           "text": "Ta ghi nhớ cái tình ấy. Nhưng còn phải để gia đình anh ăn qua những ngày tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 183.75,
+          "end": 189,
+          "speaker": "Quân lính",
+          "text": "Thôi thì tướng quân nhận giỏ rau này, rau vườn nhà tôi mới hái sáng nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190.25,
+          "end": 194.5,
+          "speaker": "NV140",
+          "text": "Rau thì ta nhận, nhưng sẽ trả công, không để nhà anh thiệt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 195.75,
+          "end": 200,
+          "speaker": "Quân lính",
+          "text": "Tướng quân cứ nhận đi, mùa này mưa thuận, rau lên xanh lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 201.25,
+          "end": 205.25,
+          "speaker": "NV147",
+          "text": "Anh em, đem rau về nấu canh, nhớ ghi tên nhà này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 206.5,
+          "end": 215.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép ngắn gọn về quan hệ giữa nghĩa quân và dân ngoài thành, còn những chi tiết đời thường như thế này thì sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 216.75,
+          "end": 221,
+          "speaker": "Quân lính",
+          "text": "Mẹ ơi, mở cửa ra đi, các anh ấy không làm gì đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 222.25,
+          "end": 226.25,
+          "speaker": "Quân lính",
+          "text": "Ừ, mở cho nắng vào, mấy hôm nay nhà ẩm lắm rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 227.5,
+          "end": 231,
+          "speaker": "NV140",
+          "text": "Cửa nhà mở được, ấy là bà con đã tin ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232.5,
+          "end": 236.25,
+          "speaker": "NV147",
+          "text": "Giữ được lòng tin ấy còn khó hơn giữ một mặt đồn.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -221,17 +383,87 @@
       "audio_direction": "Trống thấp, gió",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại với những gì sử chép, trên màn hình là tên các tướng được Toàn thư nhắc đến trong cuộc vây Tây Đô.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 271,
+          "end": 267.75,
           "speaker": "Ngọc Linh",
           "text": "Sử ghi nhiều tướng tham gia, trong đó có Lê Sát và người được gọi là Lê Triện trong bản dịch, thường được biết đến là Lý Triện. Sự tham gia của dân cư ngoài thành được nhấn mạnh.",
           "label": "narration"
         },
         {
+          "start": 270.5,
+          "end": 276.75,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư còn ghi Lê Lễ, Lê Nhân Chú, thường được biết là Lưu Nhân Chú, và Lê Bị.",
+          "label": "narration"
+        },
+        {
+          "start": 279.25,
+          "end": 282.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên hình chỉ là biểu trưng cho nghĩa quân.",
+          "label": "narration"
+        },
+        {
           "start": 286,
-          "end": 302,
+          "end": 298.75,
           "speaker": "Ngọc Linh",
           "text": "Giữa lúc quân Minh cố thủ, nghĩa quân có khả năng mở rộng ảnh hưởng ra những vùng chung quanh. Kết quả như vậy khác với việc kéo cờ trên thành rồi tuyên bố mọi việc đã hoàn tất.",
+          "label": "narration"
+        },
+        {
+          "start": 301,
+          "end": 307.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cửa thành trên hình vẫn đóng, bởi theo nguồn, quân Minh chọn cố thủ sau những bức tường của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 309.5,
+          "end": 313.25,
+          "speaker": "Quân lính",
+          "text": "Trên mặt thành vẫn có người canh, đêm nào đuốc cũng sáng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 315.25,
+          "end": 318.75,
+          "speaker": "NV140",
+          "text": "Cứ giữ vòng ngoài cho chặt, không ai được nóng vội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 320.75,
+          "end": 325.25,
+          "speaker": "NV149",
+          "text": "Thành cao thì cứ để nó cao, ta lo đường làng, lo dân trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.25,
+          "end": 335.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một cuộc vây vì thế không chỉ là đứng trước cửa thành, mà còn là giữ được vùng chung quanh và lòng người ở đó.",
+          "label": "narration"
+        },
+        {
+          "start": 337.25,
+          "end": 344.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người dân trên hình được đặt ở một nền riêng, để nhắc rằng họ không chỉ là phông nền của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 346.25,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, sử chưa ghi rõ từng làng đã hưởng ứng ra sao, ai đứng ra góp sức, hay đời sống ngoài thành thay đổi thế nào qua những ngày vây.",
           "label": "narration"
         }
       ],
@@ -275,17 +507,87 @@
       "audio_direction": "Sáo, dây mở",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn từ xa, cửa thành Tây Đô chỉ còn là một điểm nhỏ giữa khung hình, trong khi câu chuyện bắt đầu mở rộng.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 393,
+          "end": 389.25,
           "speaker": "Ngọc Linh",
           "text": "Từ việc gây sức ép ở Tây Đô, ta thấy cuộc khởi nghĩa không còn bị giới hạn trong những vùng núi ban đầu. Trong cùng năm một nghìn bốn trăm hai mươi lăm, Lam Sơn mở rộng xuống Tân Bình và Thuận Hóa.",
           "label": "narration"
         },
         {
+          "start": 392.25,
+          "end": 395.5,
+          "speaker": "Ngọc Linh",
+          "text": "Làng mạc và đồng ruộng dần chiếm trọn khung hình.",
+          "label": "narration"
+        },
+        {
+          "start": 398,
+          "end": 404.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những vùng đất phía nam ấy xa Tây Đô, và việc tiến xuống đó cần đến những lực lượng riêng.",
+          "label": "narration"
+        },
+        {
           "start": 408,
-          "end": 420,
+          "end": 417.25,
           "speaker": "Ngọc Linh",
           "text": "Đó là một chặng khác của cuộc chiến, cần nhìn riêng để hiểu vai trò của Trần Nguyên Hãn và những lực lượng được cử đến hỗ trợ.",
+          "label": "narration"
+        },
+        {
+          "start": 420,
+          "end": 429.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên Tân Bình và Thuận Hóa hiện trên màn hình, đánh dấu hướng đi mới của nghĩa quân trong năm một nghìn bốn trăm hai mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 432,
+          "end": 436.5,
+          "speaker": "Quân lính",
+          "text": "Nghe nói anh em sắp đi xa về phía nam, xa nhà lắm đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439,
+          "end": 443.75,
+          "speaker": "Quân lính",
+          "text": "Đi đâu cũng được, miễn bà con chỗ ấy cũng mở cửa như ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 446.25,
+          "end": 451,
+          "speaker": "Quân lính",
+          "text": "Mang theo cơm nắm, giữ lấy kỷ luật, đi đến đâu dân yên đến đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 453.5,
+          "end": 457.75,
+          "speaker": "Quân lính",
+          "text": "Đường xa thì đi chậm mà chắc, chớ để anh em lạc nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 460.25,
+          "end": 468,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi đó, vòng vây quanh Tây Đô vẫn còn đó, một mặt trận để lại phía sau khi phần câu chuyện chuyển hướng.",
+          "label": "narration"
+        },
+        {
+          "start": 470.5,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình chuyển dần về phía nam, nơi những con đường mới đang chờ nghĩa quân.",
           "label": "narration"
         }
       ],

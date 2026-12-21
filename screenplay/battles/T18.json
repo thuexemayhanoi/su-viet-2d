@@ -22,10 +22,11 @@
   "context": "Dương Đình Nghệ, tướng cũ của họ Khúc, tập hợp lực lượng ở Ái Châu. Năm 931 đánh đuổi chính quyền Nam Hán tại Đại La; quân tiếp viện do Trình Bảo (có nguồn chép Trần Bảo) không đảo ngược kết quả.",
   "outcome": "Lấy lại Đại La, Dương Đình Nghệ tự xưng Tiết độ sứ, tiếp tục chính quyền tự chủ đến biến cố 937.",
   "historical_limits": "Sử kể có các nghĩa tử nhưng không dùng số liệu để bố trí màn hình. Giữ NV052 theo Bible là Trình Bảo, ghi dị bản Trần Bảo; không lẫn hai người hoặc tạo ID mới. Không phục dựng đường hành quân, trình tự trận hay đội hình chính xác.",
-  "pronunciation": "Dương Đình Nghệ; Ái Châu; Đại La; Lý Tiến; Trình Bảo, có nguồn chép Trần Bảo; Ngô Quyền; năm chín trăm ba mươi mốt.",
+  "pronunciation": "Dương Đình Nghệ; Ái Châu; Đại La; Lý Tiến; Trình Bảo, có nguồn chép Trần Bảo; Ngô Quyền; năm chín trăm ba mươi mốt.; Khúc Thừa Mỹ; Việt sử tiêu án; Bạch Đằng",
   "issues": [
     "Tên Trình Bảo/Trần Bảo cần ghi chú dữ liệu; không đổi ID.",
-    "BC18 và BC19 dùng hai địa điểm, cần hỗ trợ chuyển cảnh đối thoại."
+    "BC18 và BC19 dùng hai địa điểm, cần hỗ trợ chuyển cảnh đối thoại.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 42 câu, phủ 28% → 63%. Đã lấp đủ mười tám khe, đúng khoảng từ. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn S14, S21, S22, S23: dị biệt mốc năm của Khúc Thừa Mỹ, dị bản Trần Bảo trong trích dẫn Việt sử tiêu án, kết quả Bạch Đằng ở mức nhắc trước. Nói rõ quy ước màu cờ, không phục dựng đường hành quân hay đội hình, không dùng số nghĩa tử. Thoại là chuyện đời thường: ruộng, nước, cơm, gia đình, danh sách nhà trở về."
   ],
   "qa": {
     "history": {
@@ -100,9 +101,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 33,
+          "end": 27,
           "speaker": "Ngọc Linh",
           "text": "Khi Khúc Thừa Mỹ bị Nam Hán bắt, Dương Đình Nghệ là một trong những người có khả năng tập hợp lực lượng tiếp tục công việc của họ Khúc. Ông gắn với Ái Châu, vùng Thanh Hóa ngày nay. Từ những mối liên hệ đã hình thành qua nhiều năm, một phong trào được gây dựng nhằm giành lại Đại La và khôi phục quyền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 28.75,
+          "end": 36.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là Ái Châu với nhịp sống làng quê ước lệ, bởi sử không chép tỉ mỉ đời thường nơi đây thuở ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 37.75,
+          "end": 47.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn cũng ghi mốc Khúc Thừa Mỹ bị bắt chưa thống nhất: có nơi chép năm chín trăm hai mươi ba, có bộ sử chọn năm chín trăm ba mươi.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 57.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều rõ hơn là Dương Đình Nghệ, tướng cũ của họ Khúc, lấy Ái Châu làm nơi tập hợp lực lượng, chờ ngày đánh về Đại La.",
           "label": "narration"
         }
       ]
@@ -124,23 +146,58 @@
       "lines": [
         {
           "start": 65,
-          "end": 76,
+          "end": 72.75,
           "speaker": "NV048",
           "text": "Những người từng làm việc với họ Khúc nay phải rời chỗ cũ. Có người hỏi ta liệu còn có ngày trở về không.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 74.75,
+          "end": 79,
+          "speaker": "Quân lính",
+          "text": "Ai cũng nhớ mảnh ruộng, bờ ao bỏ lại sau lưng, thưa ngài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 81,
-          "end": 88,
+          "end": 85.75,
           "speaker": "NV054",
           "text": "Điều họ mong là việc đã được gây dựng trước kia không mất hết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 87.5,
+          "end": 91,
+          "speaker": "Quân lính",
+          "text": "Nhưng mỗi nhà một nỗi lo, khó mà chung một lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 102,
+          "end": 99.25,
           "speaker": "NV048",
           "text": "Ta mong chúng ta hiểu rõ việc chung ấy để không ai chỉ nghĩ đến phần của riêng mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 101,
+          "end": 106,
+          "speaker": "NV054",
+          "text": "Tôi sẽ đi nói với từng người, bắt đầu từ những nhà có con nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 107.25,
+          "end": 111.75,
+          "speaker": "NV048",
+          "text": "Nói thật với họ. Đường còn xa, nhưng không ai phải gánh một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 113.25,
+          "end": 117.75,
+          "speaker": "Quân lính",
+          "text": "Để tôi rót thêm nước, trời trưa nắng lắm, hai ngài nghỉ một chút.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -162,23 +219,65 @@
       "lines": [
         {
           "start": 125,
-          "end": 134,
+          "end": 131.5,
           "speaker": "Quân lính",
           "text": "Tôi nghe người ta gọi nhiều người theo ngài Dương là con nuôi. Chúng tôi vốn chẳng cùng một họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 133.25,
+          "end": 137.25,
+          "speaker": "NV050",
+          "text": "Cùng họ hay không, đến bữa thì vẫn chia nhau bát cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 139,
-          "end": 149,
+          "end": 146,
           "speaker": "NV050",
           "text": "Người ở đây từ nhiều vùng khác nhau. Điều đáng quý là họ biết mình phải có trách nhiệm với nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 147.5,
+          "end": 152.25,
+          "speaker": "NV050",
+          "text": "Người mới tới chưa quen đường, anh nhớ chỉ chỗ lấy nước cho họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 154,
-          "end": 160,
+          "end": 158,
           "speaker": "Quân lính",
           "text": "Vậy tôi yên lòng hơn khi nghĩ đến những người mới tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159.5,
+          "end": 163.5,
+          "speaker": "NV050",
+          "text": "Ăn đi cho nóng. Mai còn phải ra bãi tập từ sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 164.5,
+          "end": 169.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi dặn đi đâu cũng nhớ giữ sức, đừng để ốm giữa mùa mưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 170.5,
+          "end": 175.25,
+          "speaker": "NV050",
+          "text": "Mẹ anh nói phải. Giữ sức cho mình cũng là giữ cho người đứng cạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 176.5,
+          "end": 177.75,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi nhớ rồi.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -200,9 +299,30 @@
       "lines": [
         {
           "start": 185,
-          "end": 214,
+          "end": 208,
           "speaker": "Ngọc Linh",
           "text": "Sử kể Dương Đình Nghệ nhận các nghĩa tử và có nhiều nha tướng dưới quyền. Trong số những tên tuổi được nhắc đến có Ngô Quyền và những nhân vật sẽ xuất hiện trong các biến cố sau này. Sự tập hợp ấy có ý nghĩa chính trị, vì một chính quyền tự chủ không thể được duy trì chỉ bằng việc thay một người giữ chức Tiết độ sứ.",
+          "label": "narration"
+        },
+        {
+          "start": 209.75,
+          "end": 218.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những nhóm người trên hình được vẽ ước lệ, không phản ánh biên chế hay quân số thật, vì nguồn không đủ để dựng lại điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 220,
+          "end": 231,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên hiện lên là Ngô Quyền, Đinh Công Trứ và Kiều Công Tiễn. Cùng đứng dưới một trướng lúc này, nhưng về sau mỗi người sẽ đi một con đường rất khác.",
+          "label": "narration"
+        },
+        {
+          "start": 232.25,
+          "end": 237.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, câu chuyện chuyển về Đại La, nơi chính quyền Nam Hán đang đặt trị sở.",
           "label": "narration"
         }
       ]
@@ -224,9 +344,30 @@
       "lines": [
         {
           "start": 245,
-          "end": 272,
+          "end": 266.75,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi mốt, Dương Đình Nghệ giành lại Đại La. Lý Tiến, người giữ quyền cai trị cho Nam Hán, rời đi. Đây là bước ngoặt của cuộc đấu tranh, song Nam Hán vẫn còn ý định duy trì ảnh hưởng. Vì thế thắng lợi ở thành không lập tức giải quyết hết những thử thách mà chính quyền tự chủ phải đối diện.",
+          "label": "narration"
+        },
+        {
+          "start": 268.75,
+          "end": 277.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai sắc cờ trên hình chỉ là quy ước mỹ thuật để người xem phân biệt hai bên, không phải màu cờ được sử ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 278.75,
+          "end": 287.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử cũng không chép rõ đường hành quân, trình tự giao tranh hay đội hình hai bên, nên phim không phục dựng những chi tiết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 288.75,
+          "end": 297.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn là kết quả: Đại La đổi chủ, quyền kiểm soát thành trở về tay người Việt dưới sự dẫn dắt của Dương Đình Nghệ.",
           "label": "narration"
         }
       ]
@@ -248,23 +389,65 @@
       "lines": [
         {
           "start": 305,
-          "end": 313,
+          "end": 310.5,
           "speaker": "NV054",
           "text": "Những người từng phải rời thành đang hỏi khi nào họ có thể trở về làm việc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 312.25,
+          "end": 316.5,
+          "speaker": "NV054",
+          "text": "Có nhà còn để lại khung cửi, chum tương, chưa kịp mang theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 318,
-          "end": 325,
+          "end": 323,
           "speaker": "NV048",
           "text": "Hãy để họ biết rằng chuyện cần lo nhất vẫn là cuộc sống ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 324.5,
+          "end": 328.25,
+          "speaker": "NV048",
+          "text": "Mở cổng cho họ về, đừng để ai đứng chờ ngoài nắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 330,
-          "end": 340,
+          "end": 337,
           "speaker": "Quân lính",
           "text": "Tôi nhớ trước kia đi qua sân thành nghe tiếng người bàn việc làng. Mong lại có những ngày như vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 338.25,
+          "end": 342.75,
+          "speaker": "NV048",
+          "text": "Áo anh sờn cả vai rồi. Lâu lắm chưa về thăm nhà phải không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 343.75,
+          "end": 348.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, từ mùa gặt trước. Vợ tôi chắc đã cấy xong ruộng sau nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 349,
+          "end": 353.25,
+          "speaker": "NV054",
+          "text": "Khi trong thành yên ổn, anh sẽ được về giúp vợ một mùa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 354,
+          "end": 358,
+          "speaker": "Quân lính",
+          "text": "Được vậy thì tôi mang về cho con mấy quả ổi chín.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -286,9 +469,37 @@
       "lines": [
         {
           "start": 365,
-          "end": 392,
+          "end": 386.5,
           "speaker": "Ngọc Linh",
           "text": "Nam Hán đưa quân tiếp viện, do người được nhiều nguồn gọi là Trình Bảo chỉ huy; cũng có tài liệu chép Trần Bảo. Cuộc tiếp viện không giúp Nam Hán giành lại Đại La. Dương Đình Nghệ tiếp tục nắm quyền. Ta giữ tên Trình Bảo theo cách ghi của bộ niên biểu, đồng thời ghi nhận tên khác để người xem không nhầm lẫn.",
+          "label": "narration"
+        },
+        {
+          "start": 387.75,
+          "end": 397.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dị bản Trần Bảo xuất hiện trong phần trích dẫn sách Việt sử tiêu án mà Bảo tàng Lịch sử quốc gia nêu khi viết về Dương Đình Nghệ.",
+          "label": "narration"
+        },
+        {
+          "start": 398.25,
+          "end": 403.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dù tên chép khác nhau, đó vẫn là một nhân vật, phim không tách thành hai người.",
+          "label": "narration"
+        },
+        {
+          "start": 404.75,
+          "end": 411.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không phục dựng diễn biến cuộc đối đầu với quân tiếp viện, chỉ nêu kết quả mà sử đã chép.",
+          "label": "narration"
+        },
+        {
+          "start": 412.25,
+          "end": 417.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh khép lại ở Đại La, nơi chính quyền của Dương Đình Nghệ vẫn đứng vững.",
           "label": "narration"
         }
       ]
@@ -310,23 +521,65 @@
       "lines": [
         {
           "start": 425,
-          "end": 438,
+          "end": 435,
           "speaker": "NV048",
           "text": "Khi được gọi là Tiết độ sứ, điều trước tiên ta phải nhớ là việc của vùng đất này. Những người không có tên trong sổ công vẫn phải sống được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 437.25,
+          "end": 440.75,
+          "speaker": "NV048",
+          "text": "Ngươi ngồi xuống đây, ta có mấy việc muốn dặn trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 443,
-          "end": 446,
+          "end": 444.25,
           "speaker": "NV054",
           "text": "Tôi xin nghe.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 445.75,
+          "end": 449.25,
+          "speaker": "NV048",
+          "text": "Đừng để ai thấy người mới tới lấn phần người cũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 451,
-          "end": 460,
+          "end": 457.25,
           "speaker": "NV048",
           "text": "Những người từ Ái Châu tới cũng mong thấy gia đình ở đây bình yên như gia đình mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 458.5,
+          "end": 463,
+          "speaker": "NV054",
+          "text": "Đây là tờ người chép việc vừa ghi, tên các nhà xin trở về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 463.75,
+          "end": 467.5,
+          "speaker": "NV048",
+          "text": "Mở ra ta xem. Chữ nhỏ quá, đọc chậm cho ta nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 468.25,
+          "end": 473.5,
+          "speaker": "NV054",
+          "text": "Nhà ông thợ gốm bên sông, nhà bà bán cá, mấy nhà làm ruộng ven thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 474.25,
+          "end": 478,
+          "speaker": "NV048",
+          "text": "Ghi thêm một dòng: ai về trước thì giúp người về sau.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -348,9 +601,30 @@
       "lines": [
         {
           "start": 485,
-          "end": 512,
+          "end": 506.75,
           "speaker": "Ngọc Linh",
           "text": "Dương Đình Nghệ tự xưng Tiết độ sứ, giữ quyền cai quản của người Việt. Tên gọi chức vụ vẫn thuộc hệ thống danh nghĩa của thời đại, nhưng thực quyền tại địa phương đã do chính quyền tự chủ nắm giữ. Đó là sự tiếp nối quan trọng sau thời họ Khúc. Trong những năm tiếp theo, Nam Hán không lật đổ được chính quyền ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 509,
+          "end": 516,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh trao đổi hàng hóa trên hình mang tính tượng trưng, gợi lại nhịp sống thường ngày trong thành sau biến động.",
+          "label": "narration"
+        },
+        {
+          "start": 517.75,
+          "end": 526.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không ghi cụ thể chợ búa hay việc làm ăn ở Đại La những năm ấy, nên hình ảnh chỉ để người xem hình dung.",
+          "label": "narration"
+        },
+        {
+          "start": 528,
+          "end": 537.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ được đặt nhỏ ở nền, như một lời nhắc rằng quyền tự chủ được giữ bằng việc cai quản hằng ngày hơn là bằng sự phô trương.",
           "label": "narration"
         }
       ]
@@ -372,9 +646,30 @@
       "lines": [
         {
           "start": 545,
-          "end": 572,
+          "end": 566.5,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi năm chín trăm ba mươi mốt tạo nền tảng để người Việt tiếp tục xây dựng quyền tự chủ. Song biến động lớn lại đến từ bên trong chính quyền. Năm chín trăm ba mươi bảy, Dương Đình Nghệ bị Kiều Công Tiễn sát hại. Cuộc tranh chấp ấy sẽ dẫn tới sự xuất hiện của Ngô Quyền với vai trò lãnh đạo mới.",
+          "label": "narration"
+        },
+        {
+          "start": 568.25,
+          "end": 578.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên hình chuyển từ năm chín trăm ba mươi mốt sang năm chín trăm ba mươi bảy, khép lại quãng thời gian Dương Đình Nghệ giữ quyền ở Đại La.",
+          "label": "narration"
+        },
+        {
+          "start": 580,
+          "end": 590,
+          "speaker": "Ngọc Linh",
+          "text": "Những biến cố liên quan đến Kiều Công Tiễn, Ngô Quyền và Nam Hán sau đó được Đại Việt sử ký toàn thư chép lại, dẫn tới chiến thắng Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 591.5,
+          "end": 597.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng đó là câu chuyện của phần sau. Còn lúc này, Ngô Quyền vẫn đứng lặng trong khung hình.",
           "label": "narration"
         }
       ]

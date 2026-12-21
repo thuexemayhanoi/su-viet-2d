@@ -20,7 +20,8 @@
   "historical_limits": "S64 ghi hai mốc riêng và chú giải 1525–1526; không gộp Lương Minh vào Mã Yên, không mô tả vị trí hoặc cách chết chi tiết.",
   "pronunciation": "Cần Trạm; Phố Cát; Lương Minh; Lý Khánh; Thôi Tụ; Hoàng Phúc.",
   "issues": [
-    "BC65 dùng chung Xương Giang, cần ghi chú minh họa vùng đồng bằng, không xác định chính xác Cần Trạm/Phố Cát."
+    "BC65 dùng chung Xương Giang, cần ghi chú minh họa vùng đồng bằng, không xác định chính xác Cần Trạm/Phố Cát.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 37 câu, phủ 18% → 60%. Lấp đủ mười lăm khe. Lời dẫn chỉ dùng các ý trong context, outcome, historical_limits và phạm vi S64, S71: hai mốc Cần Trạm, Phố Cát tách riêng; Lương Minh tử trận, Lý Khánh chết sau đó; Thôi Tụ, Hoàng Phúc còn tiếp tục; thành Xương Giang đã hạ trước; viện binh tổn thất nghiêm trọng trước Xương Giang. Không nêu vị trí hay cách chết, không nhắc Mã Yên, không quy đổi sprite thành quân số. Cảnh tái dựng S02 dùng thoại đời thường của Lê Sát, Lưu Nhân Chú và quân lính. Mọi con số đều viết bằng chữ. Ý chưa có trong tư liệu cấp (cần duyệt): Chức danh 'tướng' của Lương Minh và 'thượng thư theo quân' của Lý Khánh lấy từ danh sách người nói của tệp, không lấy từ phạm vi nguồn S64, S71.; Việc gắn Lương Minh với thẻ Cần Trạm và Lý Khánh với thẻ Phố Cát dựa theo hình (beats) và chú giải được context nhắc, không có trích dẫn trực tiếp."
   ],
   "qa": {
     "history": {
@@ -95,17 +96,66 @@
       "audio_direction": "Gió, dây thấp",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi bảy, ba cái tên Chi Lăng, Cần Trạm, Phố Cát hiện lên trên đường viện binh.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 38,
+          "end": 33.5,
           "speaker": "Ngọc Linh",
           "text": "Sau thất bại ở Chi Lăng, lực lượng viện binh của nhà Minh vẫn còn tiếp tục cuộc đối đầu. Sử ghi Lương Minh tử trận trong một cuộc giao chiến tiếp theo, sau đó là cái chết của Lý Khánh. Chú giải bản dịch Toàn thư liên hệ hai mốc với Cần Trạm và Phố Cát.",
           "label": "narration"
         },
         {
+          "start": 38,
+          "end": 48.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên những đồi thấp, cuộc đối đầu không dừng ở một trận; sử chưa ghi rõ địa thế từng nơi, nên khung hình chỉ gợi vùng đồi, không vẽ lại chiến trường.",
+          "label": "narration"
+        },
+        {
           "start": 53,
-          "end": 63,
+          "end": 60,
           "speaker": "Ngọc Linh",
           "text": "Đây không phải các tên khác của cùng một trận Chi Lăng, mà là những đoạn riêng của chặng chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 62.25,
+          "end": 71.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ trên màn hình chỉ là dấu hiệu quy ước cho hai bên: một bên là nghĩa quân Lam Sơn, một bên là viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 73.5,
+          "end": 82.5,
+          "speaker": "Ngọc Linh",
+          "text": "Số người đứng dưới cờ không phản ánh quân số thật, vì nguồn chúng ta dùng ở đây không cho phép quy đổi hình vẽ thành con số.",
+          "label": "narration"
+        },
+        {
+          "start": 84.5,
+          "end": 95.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi rõ là sau Chi Lăng, viện binh vẫn tiếp tục đối đầu, và qua các cuộc giao tranh ở Cần Trạm rồi Phố Cát, lực lượng ấy suy yếu dần.",
+          "label": "narration"
+        },
+        {
+          "start": 97,
+          "end": 105,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược của Trần Trọng Kim cũng kể chặng này nối từ Chi Lăng sang Cần Trạm, Phố Cát rồi tới Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 107,
+          "end": 116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Con chữ trên màn hình đánh dấu năm một nghìn bốn trăm hai mươi bảy, khi viện binh nhà Minh bị tổn thất nghiêm trọng ngay trước chặng Xương Giang.",
           "label": "narration"
         }
       ],
@@ -149,38 +199,136 @@
       "audio_direction": "Tiếng gió, vải",
       "lines": [
         {
+          "start": 122.75,
+          "end": 128.25,
+          "speaker": "NV140",
+          "text": "Anh em cứ ngồi, đừng đứng dậy. Đường còn dài, nghỉ được lúc nào hay lúc ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 129.75,
+          "end": 132.75,
+          "speaker": "NV149",
+          "text": "Mấy hôm nay anh em nghe được tin gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 142,
+          "end": 140,
           "speaker": "Quân lính",
           "text": "Khi nghe tin Liễu Thăng đã mất, nhiều người tưởng viện quân không còn nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 141.5,
+          "end": 144.5,
+          "speaker": "Quân lính",
+          "text": "Có người còn bàn chuyện về gặt lúa rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 146,
-          "end": 152,
+          "end": 150,
           "speaker": "NV140",
           "text": "Tin ấy quan trọng, nhưng lực lượng còn lại vẫn ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 151.5,
+          "end": 154.5,
+          "speaker": "Quân lính",
+          "text": "Khăn này mẹ tôi dệt, ướt sũng cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 156,
-          "end": 164,
+          "end": 161.5,
           "speaker": "NV149",
           "text": "Người ở các nơi cũng chưa được yên. Phải biết việc nào đã xong, việc nào chưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 163.25,
+          "end": 166.25,
+          "speaker": "NV140",
+          "text": "Gửi tin về làng thì nói cho đúng việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 168,
-          "end": 174,
+          "end": 172,
           "speaker": "Quân lính",
           "text": "Chúng tôi sẽ không nói với làng rằng đã hết chiến tranh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 173.75,
+          "end": 176.25,
+          "speaker": "NV149",
+          "text": "Thắng một trận chưa phải là xong việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 178,
-          "end": 186,
+          "end": 183.5,
           "speaker": "Ngọc Linh",
           "text": "Lời tái dựng, nhấn mạnh khác biệt giữa thắng một trận và kết thúc cả chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 185.5,
+          "end": 188.5,
+          "speaker": "Quân lính",
+          "text": "Nước suối đây, tướng quân uống trước đi ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190,
+          "end": 193.75,
+          "speaker": "NV140",
+          "text": "Để bát ở giữa, ai khát thì uống, không phân trước sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 195.25,
+          "end": 199.5,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, giặc mất chủ tướng rồi, sao còn chưa chịu về?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 201,
+          "end": 205.5,
+          "speaker": "NV149",
+          "text": "Còn người cầm quân thì còn đi tiếp. Mình phải canh từng ngả đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207,
+          "end": 211.25,
+          "speaker": "Quân lính",
+          "text": "Vậy đêm nay lại thức canh. Cơm nắm còn đủ cho hai bữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 212.75,
+          "end": 217.25,
+          "speaker": "NV140",
+          "text": "Ăn dè một chút. Ngủ thì thay phiên, đừng để ai gục giữa đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 218.75,
+          "end": 226.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bát nước đặt giữa vòng người gợi sự sẻ chia của những người lính bình thường, những người mà sử sách hiếm khi chép tên.",
+          "label": "narration"
+        },
+        {
+          "start": 228.25,
+          "end": 236.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với họ, tin Chi Lăng là niềm vui, nhưng các chặng Cần Trạm và Phố Cát cho thấy cuộc đối đầu vẫn còn kéo dài.",
           "label": "narration"
         }
       ],
@@ -224,17 +372,73 @@
       "audio_direction": "Trống nhẹ ngắt, nhạc trầm",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thẻ Cần Trạm hiện tên Lương Minh, một tướng của viện binh nhà Minh trong năm một nghìn bốn trăm hai mươi bảy.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 272,
+          "end": 268,
           "speaker": "Ngọc Linh",
           "text": "Trong chặng Cần Trạm và Phố Cát, quân Minh chịu thêm thất bại. Toàn thư ghi Lương Minh tử trận, Lý Khánh chết sau đó. Thôi Tụ và Hoàng Phúc vẫn được nhắc đến trong các diễn biến tiếp theo.",
           "label": "narration"
         },
         {
+          "start": 271,
+          "end": 276.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ thứ hai mang tên Lý Khánh, vị thượng thư theo quân, gắn với Phố Cát.",
+          "label": "narration"
+        },
+        {
+          "start": 278.75,
+          "end": 283.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chỉ nêu ông chết sau Lương Minh, không dựng lại hoàn cảnh cụ thể.",
+          "label": "narration"
+        },
+        {
           "start": 287,
-          "end": 306,
+          "end": 301.75,
           "speaker": "Ngọc Linh",
           "text": "Ta không có đủ căn cứ để kể chính xác lời nói, tâm lý hoặc hành động từng người tại mỗi thời điểm. Nhưng việc phân biệt các nhân vật và những chặng khác nhau là điều quan trọng đối với một phim lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 304.75,
+          "end": 313,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ được đặt tách nhau, không chồng lên nhau, vì Toàn thư ghi đây là hai mốc riêng chứ không phải một sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 315.5,
+          "end": 323.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chú giải trong bản dịch cũng tách riêng từng địa danh, giúp người đọc thấy Cần Trạm và Phố Cát là hai chặng nối tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 326.25,
+          "end": 335.25,
+          "speaker": "Ngọc Linh",
+          "text": "Gộp hai mốc làm một sẽ dễ khiến người xem nhầm lẫn nhân vật, nhầm thứ tự, và hiểu sai cách viện binh suy yếu qua từng bước.",
+          "label": "narration"
+        },
+        {
+          "start": 338,
+          "end": 346,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ hiện lên hai cái tên khác là Thôi Tụ và Hoàng Phúc, những người còn tiếp tục cuộc chiến sau các tổn thất ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 348.75,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Lực lượng của họ chưa tan hẳn, nhưng đã hao hụt nặng nề, và chặng đường phía trước dẫn tới Xương Giang.",
           "label": "narration"
         }
       ],
@@ -278,17 +482,73 @@
       "audio_direction": "Nhạc căng nhẹ",
       "lines": [
         {
+          "start": 364,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Cần Trạm và Phố Cát, đường chân trời đồng bằng mở ra trước những gì còn lại của viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 390,
+          "end": 386,
           "speaker": "Ngọc Linh",
           "text": "Thành Xương Giang đã bị quân Lam Sơn hạ từ trước. Khi lực lượng viện binh phải tìm cách tiếp tục cuộc chiến trong hoàn cảnh đó, tình thế càng trở nên bất lợi.",
           "label": "narration"
         },
         {
+          "start": 390.75,
+          "end": 400.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tòa thành ở phía xa chỉ là hình biểu trưng: một chỗ dựa mà viện binh không còn trông vào được, vì thành đã nằm trong tay quân Lam Sơn.",
+          "label": "narration"
+        },
+        {
           "start": 405,
-          "end": 422,
+          "end": 418.25,
           "speaker": "Ngọc Linh",
           "text": "Chặng tiếp theo là trận Xương Giang trên vùng đồng ruộng ngoài thành. Việc giành thành và việc đánh bại lực lượng viện binh là hai sự kiện khác nhau, nhưng có quan hệ rất chặt chẽ trong kết quả chung.",
+          "label": "narration"
+        },
+        {
+          "start": 421,
+          "end": 429,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ thành đã hạ đánh dấu thứ tự cần nhớ: việc giành thành diễn ra trước, rồi mới đến trận đánh với viện binh.",
+          "label": "narration"
+        },
+        {
+          "start": 431,
+          "end": 438.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tới chặng ấy, viện binh đã mất Lương Minh, mất Lý Khánh, và chịu tổn thất nghiêm trọng qua Cần Trạm, Phố Cát.",
+          "label": "narration"
+        },
+        {
+          "start": 440.75,
+          "end": 448,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình lúc này mở ra vùng đồng ruộng ngoài thành, nơi chặng kế tiếp của cuộc đối đầu sẽ diễn ra.",
+          "label": "narration"
+        },
+        {
+          "start": 450,
+          "end": 456.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Chi Lăng đến những cánh đồng này, tình thế của viện binh nhà Minh mỗi lúc một thêm bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 458.75,
+          "end": 466.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong Việt Nam sử lược, sau Xương Giang là phần kể về kết quả của viện quân và việc hòa nghị giữa hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 468.5,
+          "end": 476.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những điều đó thuộc về các tập sau; ở tập này, chúng ta dừng lại ở những gì nguồn cho phép nói chắc chắn.",
           "label": "narration"
         }
       ],

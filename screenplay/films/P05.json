@@ -22,7 +22,8 @@
   "historical_limits": "S05 và S10 khác nhau về cái chết Triệu Quốc Đạt và tháng Bà Triệu mất; không chọn một dị bản. Voi trắng, áo giáp vàng, lời hiệu triệu nổi tiếng là hình tượng truyền thống; không khẳng định màu, lời nói nguyên văn hoặc quân số. S88 chép từ phía Ngô, không đồng nhất số gia đình quy thuận hoặc số quân của chặng khác với quân số trận. Không tái hiện hành động tự hại. NV024 là hư cấu nghệ thuật.",
   "pronunciation": "Cửu Chân; Đông Ngô; Triệu Thị Trinh; Triệu Quốc Đạt; Nhụy Kiều; núi Nưa; Lục Dận; núi Tùng; Xích Ô; năm hai trăm bốn mươi tám; Lý Bí.",
   "issues": [
-    "K03 dùng chung Hai Bà và Bà Triệu, cờ chữ Trưng không hợp năm 248; chỉ tham chiếu kit, không xác nhận dùng cờ đó. T08 preset engine trái kết quả, cần điều chỉnh khi dự án duyệt tích hợp. Bối cảnh BC11/12 chưa phải bản đồ khảo cổ chính xác; không thay tài sản."
+    "K03 dùng chung Hai Bà và Bà Triệu, cờ chữ Trưng không hợp năm 248; chỉ tham chiếu kit, không xác nhận dùng cờ đó. T08 preset engine trái kết quả, cần điều chỉnh khi dự án duyệt tích hợp. Bối cảnh BC11/12 chưa phải bản đồ khảo cổ chính xác; không thay tài sản.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 101 câu, phủ 32% → 65%. Đã lấp đủ năm mươi lăm khe theo khoảng từ cho phép. Thoại đời thường (gạo, giỏ, mưa, mẹ già, bữa cơm) bám hình từng cảnh; lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn S05, S10, S88. Cảnh tradition (S03, S08) mọi câu dẫn đều có 'tương truyền' hoặc 'truyền thuyết'; cảnh uncertain (S10) nêu rõ khác biệt về tháng mất giữa hai nguồn mà không chọn dị bản. Không thêm con số, nhân vật, địa danh mới; không tả cái chết; không dùng chữ số."
   ],
   "status": "REVISION_REQUIRED",
   "qa": {
@@ -83,24 +84,87 @@
       "audio_direction": "Gió lúa, tiếng tre, sáo chủ đề mới",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bình minh trên đồng Cửu Chân. Sương còn phủ trên những thửa ruộng, gió lùa qua lúa và rặng tre ven làng.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 48,
+          "end": 41.5,
           "speaker": "Ngọc Linh",
           "text": "Hơn hai trăm năm đã qua kể từ cuộc khởi nghĩa Hai Bà Trưng. Ở phương bắc, nhà Hán đã sụp đổ; thời Tam Quốc mở ra với các thế lực tranh quyền. Giao Châu khi ấy thuộc phạm vi cai quản của nhà Đông Ngô. Những cư dân ở Cửu Chân không phải đang sống dưới đúng triều đại từng đối đầu Hai Bà. Quyền lực đổi tên, nhưng vấn đề lệ thuộc vào chính quyền từ bên ngoài vẫn còn.",
           "label": "narration"
         },
         {
+          "start": 43.25,
+          "end": 48.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những bàn tay đong gạo, bện quai giỏ là nhịp sống quen thuộc của người làm ruộng.",
+          "label": "narration"
+        },
+        {
+          "start": 50,
+          "end": 61,
+          "speaker": "Ngọc Linh",
+          "text": "Đời sống thường ngày vẫn tiếp diễn, nhưng nó diễn ra dưới sự cai quản của một chính quyền đặt từ bên ngoài. Rồi đến một năm, vùng đất này bước vào sử sách.",
+          "label": "narration"
+        },
+        {
           "start": 63,
-          "end": 92,
+          "end": 86,
           "speaker": "Ngọc Linh",
           "text": "Năm hai trăm bốn mươi tám, một cuộc nổi dậy khiến vùng Giao Chỉ và Cửu Chân được nhắc tới trong Tam quốc chí, ở truyện Lục Dận. Sách ấy viết từ phía chính quyền Ngô. Tư liệu và truyền thống Việt Nam lưu lại câu chuyện một người phụ nữ gắn với núi Nưa và núi Tùng, thuộc vùng Thanh Hóa ngày nay. Người ấy được gọi là Bà Triệu.",
           "label": "narration"
         },
         {
+          "start": 88.25,
+          "end": 96.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nói rõ ngay từ đầu: Tam quốc chí xác nhận có nổi dậy ở Giao Chỉ, Cửu Chân, nhưng không nêu Bà Triệu đích danh.",
+          "label": "narration"
+        },
+        {
+          "start": 98.25,
+          "end": 104.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên tuổi bà, người anh Triệu Quốc Đạt và núi Nưa được giữ lại qua truyền thống sử Việt.",
+          "label": "narration"
+        },
+        {
           "start": 107,
-          "end": 137,
+          "end": 130.75,
           "speaker": "Ngọc Linh",
           "text": "Trong phim, ta sẽ gặp cả những nhân vật có tên trong nguồn và một người nghĩa binh hư cấu. Điểm nhìn của người thường giúp chúng ta nhận ra lý do vì sao một cuộc nổi dậy có thể trở thành ký ức của cộng đồng. Đồng ruộng, nhà cửa và phục trang là những hình ảnh minh họa, không phải bản sao một làng cụ thể của thế kỷ thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 134,
+          "end": 143.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bản đồ trên màn hình chỉ vẽ khái quát Giao Châu, nơi có Giao Chỉ và Cửu Chân, không đánh dấu ranh giới tuyệt đối của thời ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 146,
+          "end": 150.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, ta chỉ dùng nó để định hướng, không để đo đạc.",
+          "label": "narration"
+        },
+        {
+          "start": 153.25,
+          "end": 163.25,
+          "speaker": "Ngọc Linh",
+          "text": "Con đường đất nối làng với rặng núi phía xa. Truyền thống Việt gắn cuộc khởi nghĩa với vùng núi Nưa; còn những lối mòn trên hình chỉ là minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 166.25,
+          "end": 175.75,
+          "speaker": "Ngọc Linh",
+          "text": "Câu hỏi của phim không chỉ là chuyện thắng thua, mà là vì sao những người quen đong gạo, bện giỏ lại có thể tìm đến một cuộc nổi dậy.",
           "label": "narration"
         }
       ],
@@ -151,53 +215,151 @@
       "audio_direction": "Gió lá, dao chạm tre nhẹ, không nhạc dưới lời thoại",
       "lines": [
         {
+          "start": 182.75,
+          "end": 188.25,
+          "speaker": "NV022",
+          "text": "Lại thêm mấy người nữa đi lên. Có người vác giỏ, có người chỉ đi tay không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 189.75,
+          "end": 192.75,
+          "speaker": "Quân lính",
+          "text": "Anh Đạt ơi, người dưới đồng hỏi đường lên!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 195,
-          "end": 217,
+          "end": 212.25,
           "speaker": "Ngọc Linh",
           "text": "Truyền thống Việt Nam kể rằng Bà Triệu có người anh là Triệu Quốc Đạt, cả hai gắn với phong trào ở Cửu Chân. Những năm tháng trẻ tuổi, tính tình và nhiều lời đối đáp của bà được kể qua các dị bản. Cuộc trò chuyện này là tái dựng nghệ thuật.",
           "label": "narration"
         },
         {
+          "start": 214.25,
+          "end": 219,
+          "speaker": "NV021",
+          "text": "Anh đứng đây từ sớm sao? Em vừa từ mấy nhà dưới chân núi về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 221,
-          "end": 232,
+          "end": 229.5,
           "speaker": "NV022",
           "text": "Em vẫn tới nghe chuyện từng nhà ở vùng núi sao? Đã có người từ đồng lên, có người đến chỉ để hỏi rồi trở về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 231,
+          "end": 234.5,
+          "speaker": "NV022",
+          "text": "Sao em không để người khác đi thay, cho đỡ mệt?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 236,
-          "end": 253,
+          "end": 249.25,
           "speaker": "NV021",
           "text": "Vì nếu em chỉ nghe những người đã đồng ý với mình, em sẽ không biết những người còn lại đang lo điều gì. Có người muốn giữ ruộng, có người muốn giữ con ở nhà, có người không dám nói.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 251.25,
+          "end": 255,
+          "speaker": "NV021",
+          "text": "Em muốn mỗi nhà thấy việc này cũng là việc của họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 257,
-          "end": 265,
+          "end": 262.5,
           "speaker": "NV022",
           "text": "Anh hiểu. Nhưng mong thay đổi một nếp sống đâu phải chỉ hỏi một câu là đủ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 264,
+          "end": 267.5,
+          "speaker": "NV021",
+          "text": "Anh ơi, anh đang đan chiếc giỏ ấy cho ai vậy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 269,
-          "end": 282,
+          "end": 279,
           "speaker": "NV024",
           "text": "Tôi đan chiếc quai mới cho giỏ. Hôm qua có người đưa gạo đến, hôm nay lại phải về chăm cha. Tôi không biết họ còn đến được bao nhiêu lần.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 280.5,
+          "end": 284.75,
+          "speaker": "NV022",
+          "text": "Người ta còn ruộng, còn cha mẹ. Mình không giữ họ mãi được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 286,
-          "end": 297,
+          "end": 294.25,
           "speaker": "NV021",
           "text": "Người giúp việc chung không phải lúc nào cũng đứng trước chúng ta. Khi họ về nuôi cha mẹ, hãy nhớ phần họ đã góp.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 295.5,
+          "end": 299.5,
+          "speaker": "NV024",
+          "text": "Còn những người chưa đến, họ vẫn đứng xa mà nhìn thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 301,
-          "end": 307,
+          "end": 305.25,
           "speaker": "NV022",
           "text": "Vậy ta sẽ nghe thêm ý kiến từ những người còn ngần ngại.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 307.5,
+          "end": 313.5,
+          "speaker": "NV024",
+          "text": "Tôi quen mấy nhà ở xóm dưới. Họ ngại lắm, nhưng tối nào cũng ngồi bàn chuyện ruộng nương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 315.25,
+          "end": 321.75,
+          "speaker": "NV021",
+          "text": "Anh đưa tôi xuống đó. Tôi sẽ ngồi bên bếp nhà họ, ăn bát cơm của họ rồi mới hỏi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 323.25,
+          "end": 328.25,
+          "speaker": "NV022",
+          "text": "Đi đường núi phải mang áo tơi. Mấy hôm nay trời hay đổ mưa chiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329.75,
+          "end": 334.75,
+          "speaker": "NV024",
+          "text": "Để tôi đan xong cái quai này, mai mang theo ít gạo xuống biếu họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 336.25,
+          "end": 347.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ba người không bàn đến trận mạc hay đội hình. Phim tưởng tượng những buổi trò chuyện như thế để hiểu một phong trào có thể được nối bằng quan hệ giữa người với người.",
+          "label": "narration"
+        },
+        {
+          "start": 349.25,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn lời Bà Triệu được hậu thế truyền tụng thì thuộc về một lớp khác: lớp truyền thuyết và ký ức dân gian.",
+          "label": "narration"
         }
       ],
       "act": 1,
@@ -247,45 +409,129 @@
       "audio_direction": "Nhạc sáo và trống nhẹ, ngừng trước lời Bà",
       "lines": [
         {
+          "start": 363.5,
+          "end": 372,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, Bà Triệu gắn với hình ảnh con voi. Con voi ở xa kia chỉ là biểu trưng, phim không xác định màu thật của nó.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 405,
+          "end": 398.75,
           "speaker": "Ngọc Linh",
           "text": "Một câu nói nổi tiếng thường được truyền tụng về Bà Triệu, gắn khát vọng sống tự do với gió lớn, với sóng biển và việc thoát khỏi sự lệ thuộc. Chúng ta không đọc lời truyền tụng như một bản ghi phát ngôn có người chép tại chỗ. Trong văn bản và tưởng tượng của hậu thế, đó là hình ảnh một người phụ nữ không chịu sống theo sự áp đặt.",
           "label": "narration"
         },
         {
+          "start": 400.25,
+          "end": 403,
+          "speaker": "NV024",
+          "text": "Để tôi vá giúp bà chỗ rách ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 404,
+          "end": 407,
+          "speaker": "NV021",
+          "text": "Áo mình thì mình vá, anh cứ ngồi đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 409,
-          "end": 421,
+          "end": 418.25,
           "speaker": "NV024",
           "text": "Có người kể với tôi rằng bà chẳng chấp nhận những điều người khác nói một cô gái phải làm. Bà có thật sự không sợ họ sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 420,
+          "end": 423.25,
+          "speaker": "NV024",
+          "text": "Tôi thì sợ, nhất là những đêm nằm nhớ nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 425,
-          "end": 438,
+          "end": 435,
           "speaker": "NV021",
           "text": "Tôi cũng là người, làm sao không biết lo. Điều tôi muốn là người ta được nói về cuộc đời mình, không phải nhận hết điều kẻ khác đã đặt sẵn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 436.5,
+          "end": 440.5,
+          "speaker": "NV021",
+          "text": "Nên tôi mới đi hỏi từng người họ muốn sống ra sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 442,
-          "end": 449,
+          "end": 446.75,
           "speaker": "NV024",
           "text": "Vậy nếu có ngày chúng tôi không làm được điều mong muốn thì sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 448.25,
+          "end": 451.25,
+          "speaker": "NV021",
+          "text": "Anh hỏi thật, thì tôi cũng trả lời thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 453,
-          "end": 464,
+          "end": 461.25,
           "speaker": "NV021",
           "text": "Chúng ta không có quyền hứa trước kết quả. Chúng ta chỉ có thể biết điều mình làm hôm nay và vì sao lại làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 462.5,
+          "end": 466.5,
+          "speaker": "NV024",
+          "text": "Vậy tôi sẽ nhớ hôm nay, nhớ vì sao mình ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 468,
-          "end": 489,
+          "end": 484.5,
           "speaker": "Ngọc Linh",
           "text": "Những câu vừa nghe là sáng tác, không thay thế câu truyền tụng. Trong mỹ thuật hiện đại, bà thường xuất hiện trên voi với sắc vàng rực rỡ; đó là biểu tượng văn hóa, không phải kết luận về một bộ giáp hoặc một con voi đã được tìm thấy.",
+          "label": "narration"
+        },
+        {
+          "start": 487.75,
+          "end": 497.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, khi ra trận bà mặc áo giáp vàng; hình bóng cách điệu trên màn hình là cách hậu thế vẽ lại lời kể ấy, không phải hiện vật.",
+          "label": "narration"
+        },
+        {
+          "start": 500,
+          "end": 504.25,
+          "speaker": "NV021",
+          "text": "Áo nào rồi cũng phải giặt, phải vá. Anh đưa tôi cây kim.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 507,
+          "end": 511.25,
+          "speaker": "NV024",
+          "text": "Kim đây. Chỉ còn ít, để dành vá áo cho anh em nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 513.75,
+          "end": 524.75,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết thích những sắc màu rực rỡ, còn đời sống thường ngày thì mang màu vải nâu, màu đất. Phim để hai lớp ấy đứng cạnh nhau, không lớp nào xóa lớp nào.",
+          "label": "narration"
+        },
+        {
+          "start": 527.5,
+          "end": 536,
+          "speaker": "Ngọc Linh",
+          "text": "Những chi tiết tương truyền về voi, về giáp, về lời nói của bà cho thấy cộng đồng đã ghi nhớ bà bằng niềm ngưỡng mộ.",
           "label": "narration"
         }
       ],
@@ -336,52 +582,143 @@
       "audio_direction": "Tiếng chợ thưa, tiếng trống mộc, sáo xuống thấp",
       "lines": [
         {
+          "start": 543.25,
+          "end": 552.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ góc cao, xóm làng hiện ra cùng dòng người tụ lại. Để hiểu dòng người ấy, trước hết ta nhìn vào cách sử phương bắc ghi năm.",
+          "label": "narration"
+        },
+        {
           "start": 555,
-          "end": 587,
+          "end": 581,
           "speaker": "Ngọc Linh",
           "text": "Xích Ô là một niên hiệu của nước Ngô. Năm Xích Ô thứ mười một tương ứng với năm hai trăm bốn mươi tám. Trong phần chép về Lục Dận, Tam quốc chí xác nhận sự nổi dậy ở Giao Chỉ và Cửu Chân, cùng sự xáo động trong phạm vi Giao Châu. Dù nguồn không ghi tên Bà Triệu trong đoạn này, nó đem lại mốc thời gian và bối cảnh để đối chiếu với các nguồn Việt Nam.",
           "label": "narration"
         },
         {
+          "start": 582.75,
+          "end": 589,
+          "speaker": "Ngọc Linh",
+          "text": "Còn ở các làng Cửu Chân, phim trở lại với những con người mà truyền thống Việt còn nhớ.",
+          "label": "narration"
+        },
+        {
           "start": 591,
-          "end": 602,
+          "end": 599.5,
           "speaker": "NV022",
           "text": "Những lời nói trên núi đã đi tới nhiều nhà. Anh thấy người ta nhắc tới chuyện thay đổi cả khi đang làm việc thường ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 600.75,
+          "end": 604.75,
+          "speaker": "NV024",
+          "text": "Sáng nay bến sông, mấy bà vo gạo cũng bàn chuyện ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 606,
-          "end": 616,
+          "end": 613,
           "speaker": "NV021",
           "text": "Điều ấy có nghĩa là họ không chỉ tới xem chúng ta. Mỗi người mang câu chuyện riêng của làng họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 614.75,
+          "end": 618,
+          "speaker": "NV022",
+          "text": "Nhìn kìa, bát nhà này đặt cạnh giỏ nhà kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 620,
-          "end": 631,
+          "end": 627.75,
           "speaker": "NV024",
           "text": "Tôi từng nghĩ việc của tôi chỉ là đan giỏ, đưa gạo. Giờ tôi muốn nghe người khác kể vì sao họ có mặt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 629.5,
+          "end": 633.25,
+          "speaker": "NV022",
+          "text": "Người làng bên nói giọng khác, chắc lúc đầu khó nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 635,
-          "end": 643,
+          "end": 640.25,
           "speaker": "NV021",
           "text": "Vậy hãy gọi họ ngồi cùng. Đừng bắt người ở làng khác phải nói như mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 641.75,
+          "end": 645.25,
+          "speaker": "NV024",
+          "text": "Anh em ơi, ngồi lại cả đây! Ai cũng có phần!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 647,
-          "end": 650,
+          "end": 648.5,
           "speaker": "Quân lính",
           "text": "Giữ lấy việc chung!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 649.75,
+          "end": 652.5,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy việc chung! Giữ lấy làng mình!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 654,
-          "end": 669,
+          "end": 665.75,
           "speaker": "Ngọc Linh",
           "text": "Đó là lời hiệu triệu hư cấu của nhân vật tập thể. Sử liệu xác nhận tình trạng nổi dậy, không xác định được hình thức buổi tập hợp, câu hô hay số người cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 668,
+          "end": 674.5,
+          "speaker": "NV021",
+          "text": "Ai mang gạo thì để chung một chỗ. Ai còn mẹ già ở nhà thì cứ về trước mùa gặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 676.25,
+          "end": 679.25,
+          "speaker": "NV024",
+          "text": "Bà cho về mà vẫn tính phần họ sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 681,
+          "end": 685.25,
+          "speaker": "NV022",
+          "text": "Phần ai góp thì người ấy được nhớ. Em tôi vẫn nói thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 687,
+          "end": 691.25,
+          "speaker": "NV024",
+          "text": "Mai tôi xuống làng dưới, báo cho mẹ một tiếng rồi lại lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 693,
+          "end": 704,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Cửu Chân hiện lên trên dòng thời gian. Sử không chép những buổi gặp gỡ ấy, nhưng biến động ở vùng này đủ lớn để chính quyền Ngô phải tìm cách đối phó.",
+          "label": "narration"
+        },
+        {
+          "start": 705.75,
+          "end": 716.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn Việt Nam, như tài liệu của Bảo tàng Lịch sử quốc gia, kể bà cùng nghĩa quân chống lại chính quyền ấy; còn diễn biến từng trận, sử chưa ghi rõ.",
           "label": "narration"
         }
       ],
@@ -450,45 +787,129 @@
       "audio_direction": "Mưa nhỏ, trống dừng, tiếng thở nhẹ",
       "lines": [
         {
+          "start": 1204.5,
+          "end": 1211,
+          "speaker": "Ngọc Linh",
+          "text": "Mưa rừng rơi trên mái lá. Chiếc giỏ được đặt bên cửa, như vẫn chờ một người quen bước vào.",
+          "label": "narration"
+        },
+        {
           "start": 1215,
-          "end": 1243,
+          "end": 1237,
           "speaker": "Ngọc Linh",
           "text": "Trong quá trình khởi nghĩa, các nguồn tổng hợp về Bà Triệu kể Triệu Quốc Đạt không còn. Song Bảo tàng Lịch sử quốc gia và một nguồn về di sản ghi khác nhau về nguyên nhân. Một bài nói ông mất trong chiến đấu, bài khác kể ông mắc bệnh. Bộ phim không chọn chi tiết chưa đồng nhất ấy, cũng không xác định lời trăng trối.",
           "label": "narration"
         },
         {
+          "start": 1239.5,
+          "end": 1244.5,
+          "speaker": "Quân lính",
+          "text": "Mưa thế này củi ướt hết rồi, tối nay chắc khó nhóm bếp anh ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1247,
-          "end": 1257,
+          "end": 1254.25,
           "speaker": "NV024",
           "text": "Chiếc chỗ ngồi bên cửa còn trống. Tôi vẫn quen nghe hai người nói qua nói lại mỗi lần có tin mới.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1255.75,
+          "end": 1259.25,
+          "speaker": "NV024",
+          "text": "Giờ có tin, tôi chẳng biết nên kể cho ai trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1261,
-          "end": 1271,
+          "end": 1268.5,
           "speaker": "NV021",
           "text": "Tôi cũng vậy. Có những chuyện hôm qua ta còn nghĩ sẽ nói tiếp vào ngày mai, bây giờ lại chẳng còn dịp.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1270,
+          "end": 1273.25,
+          "speaker": "NV021",
+          "text": "Chiếc áo tơi của anh tôi vẫn còn treo đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1275,
-          "end": 1282,
+          "end": 1279.75,
           "speaker": "NV024",
           "text": "Chúng tôi phải làm gì khi người từng đứng cùng bà không còn nữa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1281.25,
+          "end": 1284.25,
+          "speaker": "NV021",
+          "text": "Trước hết, ăn bát cơm cho ấm người đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1286,
-          "end": 1302,
+          "end": 1298.5,
           "speaker": "NV021",
           "text": "Đừng quên vì sao các anh em từng tìm tới đây. Tôi không phải người duy nhất có thể nhớ điều đó. Tôi muốn nghe tất cả những điều mọi người đang lo, không chỉ lời tán thành.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1300,
+          "end": 1304.25,
+          "speaker": "NV024",
+          "text": "Vậy tôi sẽ đi hỏi từng người, kể cả người im lặng nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1306,
-          "end": 1326,
+          "end": 1321.25,
           "speaker": "Ngọc Linh",
           "text": "Đây là cuộc trao đổi hư cấu về sự mất mát, đặt ở mức khái quát. Truyền thống kể Bà Triệu tiếp tục lãnh đạo nghĩa quân; không đủ tài liệu để xác định một nghi lễ trao quyền đúng từng lời hay từng người tham gia.",
+          "label": "narration"
+        },
+        {
+          "start": 1324.5,
+          "end": 1333,
+          "speaker": "Ngọc Linh",
+          "text": "Giọt mưa đọng trên vạt áo. Sự mất mát trong cảnh này được nói bằng khoảng lặng, bằng chỗ ngồi trống, không bằng cảnh tái hiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1335.75,
+          "end": 1341,
+          "speaker": "NV021",
+          "text": "Mọi người lại gần đây. Mưa còn lâu mới tạnh, ta ngồi sát vào cho ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1343.75,
+          "end": 1347.25,
+          "speaker": "Quân lính",
+          "text": "Bà ơi, nhà tôi ở dưới xuôi nhắn lên hỏi tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1350.25,
+          "end": 1355,
+          "speaker": "NV021",
+          "text": "Anh cứ nhắn về rằng anh vẫn khỏe. Đừng để mẹ anh thức trắng đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1357.75,
+          "end": 1363,
+          "speaker": "NV024",
+          "text": "Tôi sẽ giữ chiếc giỏ bên cửa. Ai đi xa về cũng biết chỗ để gạo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1365.75,
+          "end": 1375.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thống, sau mất mát ấy, những người còn lại vẫn tụ họp quanh Bà Triệu. Nhưng chính quyền Ngô không đứng yên trước biến động ở Giao Châu.",
           "label": "narration"
         }
       ],
@@ -539,45 +960,143 @@
       "audio_direction": "Gió, âm giấy nhẹ, nền trầm không gợi phấn khích",
       "lines": [
         {
+          "start": 1383,
+          "end": 1392.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng phụ đề giới thiệu một nhân vật ở phía bên kia: Lục Dận. Khác với nhiều người trong phim, tên ông được chép rõ trong sử phương bắc.",
+          "label": "narration"
+        },
+        {
           "start": 1395,
-          "end": 1432,
+          "end": 1424.75,
           "speaker": "Ngọc Linh",
           "text": "Nhà Ngô đối phó với biến động ở Giao Châu bằng cách cử Lục Dận tới, giữ chức thứ sử Giao Châu và An Nam hiệu úy. Tam quốc chí mô tả ông dùng cả biện pháp chiêu dụ, quà tặng và sức mạnh của chính quyền để đạt sự quy phục của nhiều cộng đồng. Cách kể đó phản ánh góc nhìn của phía chiến thắng. Những con số ghi ở các chặng trong tiểu truyện không thể tự động coi là quân số đối đầu trực tiếp với Bà Triệu.",
           "label": "narration"
         },
         {
+          "start": 1426.25,
+          "end": 1430.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ giáp trên hình chỉ là quy ước để nhận ra phía Ngô.",
+          "label": "narration"
+        },
+        {
+          "start": 1431.5,
+          "end": 1434,
+          "speaker": "Quân lính",
+          "text": "Làng bên có mấy nhà nhận quà rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1436,
-          "end": 1446,
+          "end": 1443.5,
           "speaker": "NV024",
           "text": "Biết có người đã thay đổi lựa chọn, tôi thấy hoang mang. Có phải trước đây chúng ta đã nghe họ chưa đủ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1445,
+          "end": 1448.25,
+          "speaker": "NV021",
+          "text": "Anh đừng vội trách mình, cũng đừng vội trách họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1450,
-          "end": 1464,
+          "end": 1460.5,
           "speaker": "NV021",
           "text": "Không phải ai cũng đứng trong cùng một hoàn cảnh. Người có con nhỏ, người có mẹ đau, người sợ mất ruộng, đều có lý do riêng. Tôi không biết hết được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1462,
+          "end": 1466.25,
+          "speaker": "NV024",
+          "text": "Mẹ tôi cũng ốm, bà ạ. Tôi đã nghĩ đến chuyện về nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1468,
-          "end": 1473,
+          "end": 1471,
           "speaker": "NV024",
           "text": "Tôi muốn biết mình còn được tin tưởng không.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1472.5,
+          "end": 1475.5,
+          "speaker": "NV021",
+          "text": "Nghĩ đến mẹ thì có gì là lỗi, anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1477,
-          "end": 1487,
+          "end": 1484,
           "speaker": "NV021",
           "text": "Anh hãy làm điều anh cho là đúng đối với người đang dựa vào anh, và nói thật với chúng tôi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1485.5,
+          "end": 1489.25,
+          "speaker": "NV024",
+          "text": "Vậy tôi sẽ về thăm mẹ, rồi nói thật mọi điều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1491,
-          "end": 1504,
+          "end": 1500.75,
           "speaker": "Ngọc Linh",
           "text": "Phần đối thoại mở ra từ tình thế lịch sử nhưng là sáng tác. Phim không tái tạo lời nói, tâm lý hoặc hành trình cụ thể của Lục Dận.",
+          "label": "narration"
+        },
+        {
+          "start": 1502.5,
+          "end": 1512,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là những dấu hiệu lo lắng ở các làng. Đó là minh họa cho một thời điểm khó, khi sức ép từ chính quyền Ngô ngày càng rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 1513.25,
+          "end": 1525.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tam quốc chí ghi kết quả theo cách nhìn của bên cai trị: có chiêu dụ, có quy phục, có kiểm soát được lập lại. Tiếng nói của người dân Cửu Chân ít được nghe trong trang sách ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1527,
+          "end": 1531.75,
+          "speaker": "NV024",
+          "text": "Tấm vải này mẹ tôi dệt. Tôi gấp lại mang về, kẻo mưa làm mục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1533,
+          "end": 1537.5,
+          "speaker": "NV021",
+          "text": "Về đi, anh. Nhớ nói với mẹ rằng anh đã làm điều anh tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1538.5,
+          "end": 1541.5,
+          "speaker": "NV024",
+          "text": "Nếu còn đường, tôi sẽ trở lại núi Nưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1542.5,
+          "end": 1549,
+          "speaker": "Ngọc Linh",
+          "text": "Người nghĩa binh gấp tấm vải, một cử chỉ nhỏ giữa lúc phong trào đứng trước nhiều lựa chọn khó.",
+          "label": "narration"
+        },
+        {
+          "start": 1550.25,
+          "end": 1557,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, phim trở lại lớp truyền thuyết để hiểu vì sao hình ảnh Bà Triệu được hậu thế giữ gìn.",
           "label": "narration"
         }
       ],
@@ -628,45 +1147,143 @@
       "audio_direction": "Trống nhịp chậm, tiếng chim, nhạc lui khi nói",
       "lines": [
         {
+          "start": 1563,
+          "end": 1572.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, người nữ tướng cưỡi voi ra trận. Trên phông núi ước lệ, hình tượng áo vàng và con voi hiện lên như trong lời kể dân gian.",
+          "label": "narration"
+        },
+        {
           "start": 1575,
-          "end": 1601,
+          "end": 1595.75,
           "speaker": "Ngọc Linh",
           "text": "Trong ký ức dân gian, Bà Triệu trở thành Nhụy Kiều tướng quân, một hình ảnh thường được kể cùng voi và áo giáp. Trang phục vàng, voi trắng và những chi tiết tạo hình đặc sắc không được xem là dữ kiện khảo cổ chắc chắn. Vì vậy cảnh này là lớp hình tượng, khác về ánh sáng với các cảnh đời sống.",
           "label": "narration"
         },
         {
+          "start": 1598,
+          "end": 1602.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đàn voi xa kia thuộc về lời tương truyền, không phải cảnh có chứng cứ.",
+          "label": "narration"
+        },
+        {
           "start": 1605,
-          "end": 1616,
+          "end": 1613.5,
           "speaker": "NV024",
           "text": "Người ta kể về bà bằng những hình ảnh lớn đến mức tôi đôi khi quên bà cũng biết mệt, cũng cần ăn một bữa cơm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1615.5,
+          "end": 1618,
+          "speaker": "NV021",
+          "text": "Tôi vẫn mệt, vẫn đói như anh thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1620,
-          "end": 1631,
+          "end": 1628.25,
           "speaker": "NV021",
           "text": "Vậy đừng quên. Khi người ta nhắc tới những người đứng đầu, họ cũng nên nhớ tới bàn tay đã làm ra bữa cơm ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1630,
+          "end": 1633,
+          "speaker": "Quân lính",
+          "text": "Cơm hôm nay là chị xóm dưới nấu đấy!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1635,
-          "end": 1643,
+          "end": 1640.25,
           "speaker": "NV024",
           "text": "Đôi khi một lời kể giúp tôi tin rằng mình không phải một người đơn độc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1641.75,
+          "end": 1645.5,
+          "speaker": "NV024",
+          "text": "Đêm canh một mình, tôi hay nhẩm lại chuyện người ta kể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1647,
-          "end": 1659,
+          "end": 1656.25,
           "speaker": "NV021",
           "text": "Anh không đơn độc. Nhưng lời kể đẹp đến đâu cũng không thể sống thay những người đang có mặt. Hãy nhớ tên những người từng giúp anh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1658,
+          "end": 1661.25,
+          "speaker": "NV024",
+          "text": "Tôi nhớ. Chị nấu cơm, ông lão cho mượn thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1663,
-          "end": 1682,
+          "end": 1677.75,
           "speaker": "Ngọc Linh",
           "text": "Từ hình tượng trở lại sự kiện, phong trào phải đối mặt với sức ép của chính quyền Ngô và suy yếu. Hồi cuối nối đến núi Tùng, địa danh gắn với tưởng niệm Bà Triệu, mà không khẳng định mọi chi tiết kết cục.",
+          "label": "narration"
+        },
+        {
+          "start": 1680,
+          "end": 1683.75,
+          "speaker": "NV021",
+          "text": "Nhà anh còn ai? Mẹ anh có biết anh ở đây không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1685.75,
+          "end": 1690,
+          "speaker": "NV024",
+          "text": "Mẹ tôi biết. Bà dặn đừng để đói, đừng để ướt chân lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1691.75,
+          "end": 1697.75,
+          "speaker": "NV021",
+          "text": "Vậy nghe lời mẹ. Ngày nào anh còn ăn đủ, ngủ được, ngày ấy mẹ anh còn yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1699.75,
+          "end": 1702.75,
+          "speaker": "NV024",
+          "text": "Còn bà, nhà bà ai nhắc bà ăn ngủ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1704.5,
+          "end": 1707,
+          "speaker": "NV021",
+          "text": "Có các anh đây rồi. Thế là đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1708.75,
+          "end": 1718.75,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết giữ lại uy phong của người nữ tướng trên lưng voi. Những lời dặn đời thường vừa nghe là sáng tác của phim, đặt cạnh lớp hình tượng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1720.5,
+          "end": 1724.25,
+          "speaker": "NV024",
+          "text": "Tôi sẽ giữ tấm khăn này, như giữ lời bà dặn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1726,
+          "end": 1736,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm khăn mờ dần, khép lại lớp truyền thuyết. Phần tiếp theo trở về với những gì các nguồn còn ghi: phong trào của Bà Triệu cuối cùng bị đàn áp.",
           "label": "narration"
         }
       ],
@@ -735,31 +1352,94 @@
       "audio_direction": "Gió đồng, sáo chủ đề được chơi rất nhỏ",
       "lines": [
         {
+          "start": 2464,
+          "end": 2471.5,
+          "speaker": "Ngọc Linh",
+          "text": "Núi Tùng hiện lên ở phía xa, vẽ theo lối ước lệ. Đây là địa danh gắn với ký ức về Bà Triệu.",
+          "label": "narration"
+        },
+        {
           "start": 2475,
-          "end": 2500,
+          "end": 2494.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc nổi dậy thất bại. Bà Triệu mất năm hai trăm bốn mươi tám. Các tài liệu về sự kiện còn khác nhau ở các mốc trong năm, và những lời nói cuối cùng thường thuộc lớp truyền thống. Bộ phim không tái dựng cái chết của bà, không dùng một dị bản để xóa bỏ các dị bản còn lại.",
           "label": "narration"
         },
         {
+          "start": 2497.5,
+          "end": 2501.25,
+          "speaker": "Quân lính",
+          "text": "Anh về rồi đấy à? Vào nhà đi, mẹ anh chờ mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2504,
-          "end": 2527,
+          "end": 2522.5,
           "speaker": "NV024",
           "text": "Tôi đã từng đan chiếc giỏ trên núi Nưa. Khi trở về, người ta hỏi tôi Bà Triệu là người thế nào. Tôi không muốn kể rằng tôi biết mọi điều về bà. Tôi chỉ có thể kể về người đứng lên trong thời chúng tôi sống, về lý do có những người đã tìm tới núi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2524.75,
+          "end": 2528.75,
+          "speaker": "Quân lính",
+          "text": "Thế anh cứ kể đi, cả những chuyện anh chưa chắc nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2531,
-          "end": 2557,
+          "end": 2551.5,
           "speaker": "Ngọc Linh",
           "text": "Người nghĩa binh và lời kể của anh là hư cấu nghệ thuật. Ở Thanh Hóa ngày nay, các không gian tưởng niệm Bà Triệu tiếp tục lưu giữ truyền thống của cộng đồng. Ta có thể trân trọng những lời ca và hình tượng dân gian ấy mà vẫn phân biệt chúng với chứng cứ của một cuộc chiến vào năm 248.",
           "label": "narration"
         },
         {
+          "start": 2554,
+          "end": 2558.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm vải vàng chỉ gợi không khí tưởng niệm, không phải hiện vật thật.",
+          "label": "narration"
+        },
+        {
           "start": 2561,
-          "end": 2582,
+          "end": 2577.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc nổi dậy không thành lập một nhà nước độc lập lâu dài. Tuy vậy, sự tồn tại của câu chuyện cho thấy những khát vọng tự chủ, và vai trò của phụ nữ trong các phong trào chống sự lệ thuộc, vẫn được nhiều thế hệ Việt Nam ghi nhớ.",
+          "label": "narration"
+        },
+        {
+          "start": 2579.75,
+          "end": 2592.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm hai trăm bốn mươi tám đi kèm một ghi chú. Tài liệu của Bảo tàng Lịch sử quốc gia và tài liệu của Cục Di sản văn hóa không thống nhất về tháng Bà Triệu mất.",
+          "label": "narration"
+        },
+        {
+          "start": 2594.25,
+          "end": 2601.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì chưa đủ căn cứ để chọn, phim giữ nguyên sự khác biệt ấy thay vì đưa ra một ngày tháng cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 2603.25,
+          "end": 2612.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn cùng ghi nhận là năm hai trăm bốn mươi tám, vùng Cửu Chân, sự xuất hiện của Lục Dận và một phong trào không thành.",
+          "label": "narration"
+        },
+        {
+          "start": 2614,
+          "end": 2623.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vị trí khu di tích được nêu bằng chữ trên màn hình. Phim không dựng lại đền thờ, vì hình ảnh giả dựng dễ bị nhầm với hiện trạng thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2625.5,
+          "end": 2636.75,
+          "speaker": "Ngọc Linh",
+          "text": "Núi Tùng và khu di tích Bà Triệu gắn với ký ức của cộng đồng về bà. Sự tưởng niệm vẫn tiếp diễn, dù nhiều chi tiết về những ngày cuối chưa thể khẳng định.",
           "label": "narration"
         }
       ],
@@ -808,10 +1488,38 @@
       "audio_direction": "Tiếng sáo chuyển chủ đề, ngắt nhạc ở cuối",
       "lines": [
         {
+          "start": 2642.25,
+          "end": 2646.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rặng núi lặng im, trang sử khép lại nhưng ký ức còn mở.",
+          "label": "narration"
+        },
+        {
           "start": 2648,
-          "end": 2673,
+          "end": 2667.75,
           "speaker": "Ngọc Linh",
           "text": "Năm hai trăm bốn mươi tám thuộc thế kỷ thứ ba. Phải gần ba thế kỷ nữa, cuộc khởi nghĩa do Lý Bí lãnh đạo mới đưa câu chuyện tự chủ sang một bước khác. Năm năm trăm bốn mươi hai mở đầu chặng ấy. Hẹn gặp lại quý vị trong câu chuyện Lý Nam Đế và nhà nước Vạn Xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 2670.75,
+          "end": 2677,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm hai trăm bốn mươi tám tan dần, nhường chỗ cho năm năm trăm bốn mươi hai.",
+          "label": "narration"
+        },
+        {
+          "start": 2679.25,
+          "end": 2687,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim dừng ở đây, nhưng câu chuyện về người phụ nữ ở Cửu Chân vẫn được nhiều thế hệ Việt Nam ghi nhớ.",
+          "label": "narration"
+        },
+        {
+          "start": 2689.5,
+          "end": 2696.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía đường chân trời, một chặng mới đang chờ: tập sau sẽ đi tiếp con đường tự chủ ấy cùng Lý Bí.",
           "label": "narration"
         }
       ],

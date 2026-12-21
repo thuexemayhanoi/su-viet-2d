@@ -31,7 +31,8 @@
     "T45 cần đối chiếu địa danh và cách gọi sự kiện với S49/S56; không hợp thức hóa tên trận bằng hình ảnh.",
     "T44 cần phân biệt các lần Tây Kết. Đạo cụ đèn, bối cảnh nhà ở và rig vai hư cấu cần binder riêng; không dùng preset chiến đấu cho hậu chiến.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 131 câu, phủ 19% → 61%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -122,23 +123,107 @@
       "lines": [
         {
           "start": 5,
-          "end": 24,
+          "end": 20,
           "speaker": "Ngọc Linh",
           "text": "Tập trước đã nhìn tới việc lấy lại kinh thành và những ý nghĩa của thái bình. Chúng ta bây giờ trở lại dòng thời gian của cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm, để kể nốt những diễn biến còn lại.",
           "label": "narration"
         },
         {
+          "start": 22.5,
+          "end": 30.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là một cánh đồng ước lệ, nước phản chiếu mềm và chữ một nghìn hai trăm tám mươi lăm hiện rõ ở góc khung.",
+          "label": "narration"
+        },
+        {
+          "start": 32.75,
+          "end": 41.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh đồng nước này không chỉ một địa điểm cụ thể nào, nó chỉ mở lại không gian của một năm chiến tranh dài trên đất Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 43.75,
+          "end": 52.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ niên biểu đưa ta về thời điểm sau thắng lợi Chương Dương, khi cuộc phản công của nhà Trần đã tạo ra những chuyển biến lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 54.5,
+          "end": 61.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phía trước còn những chặng cuối, dẫn tới thất bại của quân Nguyên và kết thúc cuộc kháng chiến lần thứ hai.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 85,
+          "end": 81.5,
           "speaker": "Ngọc Linh",
           "text": "Tây Kết là một tên xuất hiện hơn một lần trong những ghi chép về năm ấy. Vì vậy cần biết phần đang kể là chặng nào. Trong chương này, trọng tâm là thắng lợi gắn với sự thất bại của lực lượng Toa Đô trong giai đoạn cuối cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 83.75,
+          "end": 95.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô trên màn hình tách riêng một chặng Tây Kết sớm hơn và chặng Tây Kết ở giai đoạn cuối, đúng như Đại Việt sử ký toàn thư ghi hơn một chặng gắn với tên này.",
+          "label": "narration"
+        },
+        {
+          "start": 97.25,
+          "end": 103.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng sớm không được nhập vào chặng cuối, và cũng không được kể như lần Toa Đô tử trận.",
+          "label": "narration"
+        },
+        {
+          "start": 105,
+          "end": 114,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Toa Đô và Ô Mã Nhi được đặt trên hai thẻ riêng, vì số phận của hai tướng Nguyên này trong các ghi chép không giống nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 115.5,
+          "end": 122,
+          "speaker": "Ngọc Linh",
+          "text": "Gộp các lần giao chiến làm một sẽ khiến câu chuyện gọn hơn, nhưng sai với điều sử đã ghi.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 138,
+          "end": 135.75,
           "speaker": "Ngọc Linh",
           "text": "Việc nhận đúng chặng lịch sử giúp người xem hiểu vì sao một thắng lợi không thể được dùng thay cho tất cả những điều đã xảy ra ở cùng một địa danh.",
+          "label": "narration"
+        },
+        {
+          "start": 137.75,
+          "end": 146.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, mỗi khi nghe nhắc tới Tây Kết, xin người xem tự hỏi: đó là chặng nào, ai có mặt, và nguồn nào ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 147.5,
+          "end": 158.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim dựa chủ yếu vào bản dịch Đại Việt sử ký toàn thư và một tài liệu tổng kết của Thư viện Quốc hội, nên chỉ kể những gì các nguồn ấy cho phép.",
+          "label": "narration"
+        },
+        {
+          "start": 160,
+          "end": 169,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ hình ảnh rời bảng niên biểu, đi vào ánh đèn của một gian nhà tưởng tượng, nơi những con người vô danh vẫn sống giữa thời chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 170.5,
+          "end": 177.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lớp kể ấy không thay cho sử, chỉ giúp ta nhớ rằng phía sau niên biểu là đời sống thường ngày.",
           "label": "narration"
         }
       ]
@@ -196,37 +281,156 @@
       "lines": [
         {
           "start": 184,
-          "end": 206,
+          "end": 201.5,
           "speaker": "Ngọc Linh",
           "text": "Trong một gian nhà tưởng tượng, hai người thắp một ngọn đèn. Người lớn hơn dùng khăn lau mặt bàn, người trẻ đặt một mảnh giấy bên cạnh. Họ không biết đầy đủ mọi diễn biến của cuộc chiến, nhưng vẫn mong các công việc của gia đình có ngày trở lại bình thường.",
           "label": "narration"
         },
         {
+          "start": 203.25,
+          "end": 209,
+          "speaker": "Quân lính",
+          "text": "Đặt đèn xuống đây, chỗ mặt bàn phẳng nhất. Gió ngoài sông lùa vào thì dễ tắt lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 210.25,
+          "end": 215.75,
+          "speaker": "Quân lính",
+          "text": "Để tôi kéo mép khăn lại cho gọn. Khăn vướng chân đèn, lỡ tay là đổ cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 216.75,
+          "end": 218.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, khéo tay thế là được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 221,
-          "end": 229,
+          "end": 227,
           "speaker": "Quân lính",
           "text": "Hôm nay ánh đèn có vẻ sáng hơn. Tôi vừa lau chỗ bụi bám, đặt lại cho thẳng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 228.75,
+          "end": 234.5,
+          "speaker": "Quân lính",
+          "text": "Sáng thật. Nhìn rõ cả vân gỗ trên mặt bàn, mấy hôm trước tối quá chẳng thấy gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 236,
+          "end": 241.75,
+          "speaker": "Quân lính",
+          "text": "Mấy hôm trước mưa dầm, nước sông lên, ai cũng lo dọn đồ chứ đâu ngồi lau bàn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 243.25,
+          "end": 248.25,
+          "speaker": "Quân lính",
+          "text": "Giờ nhà cửa tạm yên một chút. Tôi muốn viết nốt mấy dòng gửi người nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249.75,
+          "end": 254.25,
+          "speaker": "Quân lính",
+          "text": "Tối nay đèn còn cháy được lâu không? Viết đến khuya thì tốn lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 257,
-          "end": 266,
+          "end": 264,
           "speaker": "Quân lính",
           "text": "Có sáng thì ngồi làm thêm một chút. Nhưng nhớ để mảnh giấy cách đèn, lần trước suýt làm hỏng rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 266,
+          "end": 270.5,
+          "speaker": "Quân lính",
+          "text": "Lần trước mép giấy xém vàng một góc, may mà còn đọc được chữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 272,
+          "end": 277.75,
+          "speaker": "Quân lính",
+          "text": "Thì đấy. Giấy quý, mua được một tờ đâu dễ. Đặt xa ra, nghiêng về phía tay trái.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 279.25,
+          "end": 283.5,
+          "speaker": "Quân lính",
+          "text": "Thế này được chưa? Tay tôi vẫn với tới mà không vướng đèn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 285,
+          "end": 290,
+          "speaker": "Quân lính",
+          "text": "Được rồi. Mà viết gì thì viết, đừng ngồi quá khuya, mai còn ra đồng sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 293,
-          "end": 301,
+          "end": 299,
           "speaker": "Quân lính",
           "text": "Được. Tôi còn một đoạn chưa viết xong. Khi yên hơn, hy vọng người nhà có thể đọc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 300.75,
+          "end": 305,
+          "speaker": "Quân lính",
+          "text": "Người nhà ở xa, chẳng biết bây giờ đã về được làng chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 306.5,
+          "end": 310.75,
+          "speaker": "Quân lính",
+          "text": "Rồi sẽ có tin. Kìa, giấy lại sát đèn rồi, dời ra đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 312.25,
+          "end": 316.75,
+          "speaker": "Quân lính",
+          "text": "Ôi, tôi mải nghĩ quá. Để tôi kê nó sang góc bàn bên này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 318,
+          "end": 326.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mảnh giấy được dời khỏi nguồn sáng. Một cử chỉ nhỏ, nhưng cho thấy điều họ giữ gìn là những dòng chữ gửi người thân.",
+          "label": "narration"
+        },
+        {
           "start": 329,
-          "end": 338,
+          "end": 336.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọn đèn là motif hư cấu của chương này, không phải một dấu hiệu có thật tại một địa điểm lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 338,
+          "end": 347.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh đèn trong gian nhà nhỏ nhắc rằng chiến tranh chạm tới cả những mái nhà bình thường, nơi người ta vẫn lau bàn, giữ giấy và chờ tin.",
+          "label": "narration"
+        },
+        {
+          "start": 349,
+          "end": 358,
+          "speaker": "Ngọc Linh",
+          "text": "Ta rời ánh đèn để trở lại bảng niên biểu, nơi các chặng cuối của năm một nghìn hai trăm tám mươi lăm đang chờ được sắp xếp.",
           "label": "narration"
         }
       ]
@@ -284,23 +488,100 @@
       "lines": [
         {
           "start": 365,
-          "end": 382,
+          "end": 379,
           "speaker": "Ngọc Linh",
           "text": "Nhà Nguyên vẫn là một đối thủ lớn trong những diễn biến cuối của cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Những tên tuổi như Toa Đô, Ô Mã Nhi từng xuất hiện trong mạch sự kiện trước đó.",
           "label": "narration"
         },
         {
+          "start": 381.5,
+          "end": 392.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên niên biểu, Hàm Tử và Chương Dương là hai mốc của cuộc phản công năm một nghìn hai trăm tám mươi lăm, được cả Toàn thư lẫn tài liệu tổng kết nhắc tới.",
+          "label": "narration"
+        },
+        {
+          "start": 394.5,
+          "end": 400.25,
+          "speaker": "Ngọc Linh",
+          "text": "Kế đó, khung hình nhắc tới một chặng Tây Kết sớm hơn theo ghi chép của Toàn thư.",
+          "label": "narration"
+        },
+        {
+          "start": 402.5,
+          "end": 410.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn cho biết chặng ấy có diễn ra, còn chi tiết cách giao chiến, đường đi hay thời khắc thì phim không dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 412.25,
+          "end": 421.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cần giữ là chặng sớm này đứng riêng, không phải lần Toa Đô tử trận, và tên Tây Kết lần sau sẽ được đặt trong một khung khác.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 445,
+          "end": 441.5,
           "speaker": "Ngọc Linh",
           "text": "Các tài liệu về Tây Kết đặt chặng thắng lợi được nói tới ở đây sau những chuyển biến lớn của cuộc phản công. Một điểm phải ghi nhớ là sự khác biệt giữa việc một địa danh xuất hiện nhiều lần và việc đó là cùng một cuộc đối đầu.",
           "label": "narration"
         },
         {
+          "start": 444,
+          "end": 450,
+          "speaker": "Ngọc Linh",
+          "text": "Khung riêng này dành cho Tây Kết ở chặng sau, nơi câu chuyện của phim sẽ dừng lâu hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 452,
+          "end": 463,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Toa Đô và Ô Mã Nhi xuất hiện tĩnh lặng, không gợi một hành động hay một nét tính cách nào, vì nguồn không cho phép phim đoán nội tâm của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 465,
+          "end": 473,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng kết quả bên dưới vẫn còn để trống, vì trước khi nói kết quả, cần đặt chặng này vào đúng vị trí của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 475,
+          "end": 481.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là thứ tự mà phim chọn để người xem không vội nhìn kết cục trước khi hiểu mạch sự việc.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 498,
+          "end": 495.5,
           "speaker": "Ngọc Linh",
           "text": "Khi đặt đúng bối cảnh, người xem có thể hiểu Tây Kết như một phần của kết quả chung, không tách nó thành một câu chuyện cường điệu về riêng một người.",
+          "label": "narration"
+        },
+        {
+          "start": 499.75,
+          "end": 509.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ở Tây Kết đến sau cả một chuỗi chuyển biến, trong đó cuộc phản công ở Hàm Tử và Chương Dương đã làm cục diện thay đổi.",
+          "label": "narration"
+        },
+        {
+          "start": 513,
+          "end": 523,
+          "speaker": "Ngọc Linh",
+          "text": "Tài liệu tổng kết của Thư viện Quốc hội cũng xếp Tây Kết bên cạnh Hàm Tử, Chương Dương, Vạn Kiếp và vùng Đông Bắc trong cùng một mạch phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 526.75,
+          "end": 535.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ trên màn hình hạ xuống, chỉ còn mặt nước, như một khoảng nghỉ trước khi nhắc lại những người đã gánh vác cuộc kháng chiến.",
           "label": "narration"
         }
       ]
@@ -358,23 +639,100 @@
       "lines": [
         {
           "start": 545,
-          "end": 568,
+          "end": 563.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc kháng chiến của nhà Trần gắn với nhiều người thuộc hoàng tộc và nhiều lực lượng khác nhau. Sau thắng lợi Chương Dương, việc kể Tây Kết không cần đưa tất cả các nhân vật vào cùng một khung cảnh. Các nguồn cho ta biết một số vai trò, còn nhiều chi tiết không được lưu lại.",
           "label": "narration"
         },
         {
+          "start": 567.75,
+          "end": 575.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Quang Khải được đặt ở mốc trước trên niên biểu, gắn với những chặng đã kể, chứ không được kéo sang khung Tây Kết.",
+          "label": "narration"
+        },
+        {
+          "start": 579.25,
+          "end": 589.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thượng hoàng Trần Thánh Tông và vua Trần Nhân Tông hiện trên những thẻ riêng, vì phim không dựng một cuộc họp hay lời bàn bạc nào mà nguồn không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 592.75,
+          "end": 600.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếp đó là chân dung Quốc công tiết chế Trần Quốc Tuấn, người được nhiều thế hệ biết tới với tên Trần Hưng Đạo.",
+          "label": "narration"
+        },
+        {
           "start": 605,
-          "end": 621,
+          "end": 617.75,
           "speaker": "Ngọc Linh",
           "text": "Người xem đã gặp Trần Quốc Tuấn, Trần Nhân Tông, Trần Thánh Tông ở những chương trước. Những tên tuổi đó thuộc về một lịch sử chung, nhưng mỗi sự kiện cần được kể trong ngữ cảnh của nó.",
           "label": "narration"
         },
         {
+          "start": 620,
+          "end": 629.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, khi nói tới Tây Kết, phim không gán cho ai một mệnh lệnh, một lời nói hay một mặt trận cụ thể nếu nguồn không ghi điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 631.25,
+          "end": 640,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc rằng sau Chương Dương, cuộc kháng chiến vẫn còn tiếp diễn, quân Nguyên vẫn còn hiện diện trên đất Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 641.75,
+          "end": 650.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những chặng tiếp theo đòi hỏi sức bền của cả triều đình lẫn quân dân, chứ không chỉ của một vài người có tên trong sử.",
+          "label": "narration"
+        },
+        {
+          "start": 652,
+          "end": 662,
+          "speaker": "Ngọc Linh",
+          "text": "Trang giấy cận cảnh ghi phạm vi nguồn: phần bản kỷ của Toàn thư và vài trang tổng kết, đủ để nêu kết quả nhưng không đủ để kể từng bước.",
+          "label": "narration"
+        },
+        {
           "start": 665,
-          "end": 674,
+          "end": 672.25,
           "speaker": "Ngọc Linh",
           "text": "Bây giờ, câu chuyện sẽ chuyển tới chặng Tây Kết cuối cuộc kháng chiến, với kết quả được sử sách ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 675.25,
+          "end": 686.25,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư được dùng ở đây qua bản dịch số hóa, nên người xem cần phân biệt lời dịch với nguyên bản chữ Hán, và không coi phần diễn giải là lời người xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 688.5,
+          "end": 696.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tài liệu tổng kết thì nhìn cả cuộc phản công trong một mạch ngắn gọn, không đi vào giai thoại hay số liệu thương vong.",
+          "label": "narration"
+        },
+        {
+          "start": 699,
+          "end": 706.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ các nguồn ấy, điều được ghi nhận rõ là chặng Tây Kết cuối gắn với thất bại của lực lượng Toa Đô.",
+          "label": "narration"
+        },
+        {
+          "start": 709,
+          "end": 716.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa Tây Kết hiện lên trên nền giấy, mở ra phần kể kế tiếp, vẫn trong giới hạn mà sử sách cho phép.",
           "label": "narration"
         }
       ]
@@ -467,23 +825,100 @@
       "lines": [
         {
           "start": 1685,
-          "end": 1707,
+          "end": 1702.75,
           "speaker": "Ngọc Linh",
           "text": "Sử ghi chặng Tây Kết này kết thúc với thất bại của lực lượng Toa Đô; ông tử trận. Ô Mã Nhi còn xuất hiện trong các ghi chép về những sự kiện sau. Chỉ riêng điều đó cũng cho thấy cần phân biệt kết quả của từng nhân vật và toàn bộ cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 1705.5,
+          "end": 1713,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn kết quả Tây Kết hiện lên trên mặt nước tĩnh, chỉ ghi điều sử đã chép, không kèm hình ảnh giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 1715.25,
+          "end": 1724,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không dựng giờ khắc, đường đi hay cách thức của cuộc giao chiến, vì nguồn được dùng không cho phép kể chắc chắn những điều ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1726.25,
+          "end": 1735.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với Đại Việt, thắng lợi ở chặng này là một phần của chuỗi phản công đưa tới thất bại của quân Nguyên và việc họ rời khỏi đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 1737.75,
+          "end": 1741.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là điều sử ghi nhận ở cấp độ kết quả.",
+          "label": "narration"
+        },
+        {
           "start": 1745,
-          "end": 1765,
+          "end": 1761,
           "speaker": "Ngọc Linh",
           "text": "Những diễn biến như vậy có ý nghĩa lớn đối với lịch sử Đại Việt, nhưng chiến tranh cũng đồng nghĩa với những mất mát đối với con người. Bộ phim không cần tái tạo cảnh tử vong để người xem hiểu mức độ nghiêm trọng của sự kiện.",
           "label": "narration"
         },
         {
+          "start": 1765,
+          "end": 1776.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, dòng chữ về Toa Đô chỉ nói đúng điều sử chép: ông tử trận ở chặng Tây Kết này, ngoài ra phim không thêm chi tiết nào về hoàn cảnh hay giây phút cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 1780.25,
+          "end": 1789.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tiểu sử của Ô Mã Nhi đứng riêng, vì tên ông còn xuất hiện trong ghi chép về những sự kiện sau, vượt ra ngoài chặng Tây Kết.",
+          "label": "narration"
+        },
+        {
+          "start": 1793.25,
+          "end": 1800.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mất mát thời chiến không chỉ thuộc về một phía, và nhớ điều ấy cũng là một cách tôn trọng lịch sử.",
+          "label": "narration"
+        },
+        {
           "start": 1805,
-          "end": 1816,
+          "end": 1814.25,
           "speaker": "Ngọc Linh",
           "text": "Chặng Tây Kết sẽ được đặt cạnh những biến động cuối của cuộc kháng chiến, trước khi ta nhìn lại điều thắng lợi mang lại cho đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 1816.75,
+          "end": 1826,
+          "speaker": "Ngọc Linh",
+          "text": "Trên niên biểu, Tây Kết chỉ được đánh dấu bằng một điểm, không có mũi tên hay tuyến hành quân, vì điểm ấy chỉ để định mốc thời gian.",
+          "label": "narration"
+        },
+        {
+          "start": 1828,
+          "end": 1834,
+          "speaker": "Ngọc Linh",
+          "text": "Điểm ấy đứng sau Hàm Tử và Chương Dương, khi cuộc kháng chiến đã bước vào giai đoạn cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 1836,
+          "end": 1846,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, câu chuyện lịch sử còn những biến động cuối trước khi quân Nguyên rời Đại Việt, nhưng ngoài đời, người dân vẫn phải sống qua từng ngày chờ đợi.",
+          "label": "narration"
+        },
+        {
+          "start": 1848,
+          "end": 1856.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhạc lắng xuống. Trước khi đi tiếp, ta trở lại gian nhà tưởng tượng, nơi ngọn đèn vẫn sáng và mảnh giấy còn một đoạn bỏ trống.",
           "label": "narration"
         }
       ]
@@ -541,37 +976,177 @@
       "lines": [
         {
           "start": 1865,
-          "end": 1875,
+          "end": 1872.75,
           "speaker": "Ngọc Linh",
           "text": "Hai người trong căn nhà hư cấu ngồi trước ngọn đèn. Họ chưa biết khi nào những ngày khó khăn sẽ thực sự qua.",
           "label": "narration"
         },
         {
+          "start": 1874.25,
+          "end": 1879.25,
+          "speaker": "Quân lính",
+          "text": "Mảnh giấy hôm trước đây. Tôi gấp kỹ quá, giờ mở ra còn nguyên nếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1880.25,
+          "end": 1885,
+          "speaker": "Quân lính",
+          "text": "Vuốt phẳng ra kẻo rách. Ngoài cửa nước vẫn vỗ, đêm nay chắc lại mưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1886,
+          "end": 1888.5,
+          "speaker": "Quân lính",
+          "text": "Viết đến đâu rồi? Đọc tôi nghe với.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1889.5,
+          "end": 1894.25,
+          "speaker": "Quân lính",
+          "text": "Mới được mấy dòng hỏi thăm, kể chuyện ruộng nhà, chuyện con trâu ốm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1895.25,
+          "end": 1898.5,
+          "speaker": "Quân lính",
+          "text": "Thế còn chỗ này? Dòng này sao lại bỏ trống?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1901,
-          "end": 1908,
+          "end": 1906.5,
           "speaker": "Quân lính",
           "text": "Đoạn này tôi muốn để trống. Chưa biết rõ mà viết trước thì sau này phải sửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1908.5,
+          "end": 1910.25,
+          "speaker": "Quân lính",
+          "text": "Chưa biết rõ chuyện gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1911.75,
+          "end": 1917.25,
+          "speaker": "Quân lính",
+          "text": "Chuyện bao giờ yên. Người ta đồn mỗi người một kiểu, nghe ai cũng thấy chưa chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1918.75,
+          "end": 1924.25,
+          "speaker": "Quân lính",
+          "text": "Ừ, tin đồn thì nhiều. Hôm qua ở bến còn có người bảo khác hẳn hôm kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1925.5,
+          "end": 1930.5,
+          "speaker": "Quân lính",
+          "text": "Thế nên tôi không dám viết. Lỡ người nhà đọc rồi mừng hụt thì khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1932,
+          "end": 1934,
+          "speaker": "Quân lính",
+          "text": "Cẩn thận như thế cũng phải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1937,
-          "end": 1947,
+          "end": 1944.75,
           "speaker": "Quân lính",
           "text": "Thế cứ ghi việc mình biết. Hôm nay cái bàn còn sửa được, đèn còn sáng, người bên cạnh vẫn có thể giúp nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1947,
+          "end": 1951.5,
+          "speaker": "Quân lính",
+          "text": "Phải rồi. Để tôi lật sang mặt sau, mặt này kín chữ cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1953.25,
+          "end": 1957.5,
+          "speaker": "Quân lính",
+          "text": "Ghi cả chuyện mạ đã cấy xong, chuyện mái bếp vừa lợp lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1959,
+          "end": 1963.25,
+          "speaker": "Quân lính",
+          "text": "Còn chuyện bên ngoài thì thôi, mình có biết gì đâu mà kể.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1964.75,
+          "end": 1970,
+          "speaker": "Quân lính",
+          "text": "Ừ, người nhà chỉ cần biết mình vẫn khỏe, vẫn ngồi được bên đèn thế này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1973,
-          "end": 1983,
+          "end": 1980.75,
           "speaker": "Quân lính",
           "text": "Có lẽ tôi sẽ viết thêm rằng một ngày nào đó muốn mở cửa cho ánh sáng vào, không chỉ ngồi bên ngọn đèn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1982.5,
+          "end": 1987.25,
+          "speaker": "Quân lính",
+          "text": "Mở cửa đón nắng sớm, ngồi ăn bát cháo ngoài hiên như ngày trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1988.5,
+          "end": 1992.75,
+          "speaker": "Quân lính",
+          "text": "Viết thế hay đấy. Đọc lên nghe như đã thấy trời sáng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1993.75,
+          "end": 1998.75,
+          "speaker": "Quân lính",
+          "text": "Nhưng giờ thì vẫn phải nhờ ngọn đèn này. Khêu bấc lên một chút đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2000,
+          "end": 2006.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọn đèn vẫn sáng trong cận cảnh, giữ cho mảnh giấy và hai bàn tay đủ ánh để viết tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 2009,
-          "end": 2019,
+          "end": 2017.25,
           "speaker": "Ngọc Linh",
           "text": "Đó là lời thoại hư cấu về hy vọng của hai vai vô danh, không mô tả một gia đình có thật trong cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2018.75,
+          "end": 2027.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh đèn hòa dần vào nền giấy niên biểu, như nối đời sống thường ngày với những trang sử về chặng cuối của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2028.25,
+          "end": 2038.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, ta theo những ghi chép về các sự kiện khép lại cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm, khi quân Nguyên đi tới thất bại.",
           "label": "narration"
         }
       ]
@@ -629,23 +1204,107 @@
       "lines": [
         {
           "start": 2045,
-          "end": 2062,
+          "end": 2058.75,
           "speaker": "Ngọc Linh",
           "text": "Các sự kiện cuối cuộc kháng chiến thường được kể cùng với tên Vạn Kiếp và vùng Đông Bắc. Một số tên gọi phổ biến trong sách kể chuyện không hẳn là tên của một trận riêng được mọi nguồn xác nhận.",
           "label": "narration"
         },
         {
+          "start": 2062,
+          "end": 2071.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Vạn Kiếp và tên sông Cầu được đặt trong hai ô tách riêng, kèm ghi chú rằng cách gọi này còn cần nghiên cứu thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 2074.25,
+          "end": 2081.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vạn Kiếp có mặt trong phạm vi ghi chép của Toàn thư và trong tài liệu tổng kết về cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 2084,
+          "end": 2093.5,
+          "speaker": "Ngọc Linh",
+          "text": "Còn một trận riêng mang tên sông Cầu, như một số sách kể chuyện vẫn gọi, thì chưa đủ căn cứ để khẳng định trong các nguồn của phim.",
+          "label": "narration"
+        },
+        {
+          "start": 2096.25,
+          "end": 2100.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng trích yếu chỉ ghi điều chắc chắn hơn cả: quân Nguyên thất bại.",
+          "label": "narration"
+        },
+        {
           "start": 2105,
-          "end": 2130,
+          "end": 2125,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện ống đồng cũng đã trở thành hình ảnh nổi tiếng trong các cách kể về năm một nghìn hai trăm tám mươi lăm. Trong chương này, nó được giữ như một vấn đề về nguồn và cách truyền lại câu chuyện, chứ không biến thành cảnh mô phỏng chắc chắn một vật có thật hoặc một hành động cụ thể.",
           "label": "narration"
         },
         {
+          "start": 2127.25,
+          "end": 2135.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ ống đồng vì thế nằm trong một ô riêng, dành cho những cách kể về sau, tách khỏi phần sử chép về kết quả.",
+          "label": "narration"
+        },
+        {
+          "start": 2137,
+          "end": 2144.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không vẽ hình chiếc ống, không mô tả nó được dùng ra sao, và cũng không xác nhận vật ấy từng có thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2146.5,
+          "end": 2157,
+          "speaker": "Ngọc Linh",
+          "text": "Một chi tiết được nhắc nhiều qua nhiều đời chưa chắc đã là chi tiết được nguồn xác nhận; người xem nên hỏi nó bắt đầu từ đâu và được chép ra sao.",
+          "label": "narration"
+        },
+        {
+          "start": 2158.75,
+          "end": 2162,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn nguồn hiện lên để ghi rõ giới hạn ấy.",
+          "label": "narration"
+        },
+        {
           "start": 2165,
-          "end": 2176,
+          "end": 2173.5,
           "speaker": "Ngọc Linh",
           "text": "Điều quan trọng hơn trong mạch lịch sử là kết quả của cuộc xâm lược: quân Nguyên thất bại, Đại Việt giữ được nền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 2176,
+          "end": 2184.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nền tự chủ ấy được bảo vệ sau nhiều chặng giao tranh, chứ không nhờ một chi tiết ly kỳ hay một nhân vật duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2186.25,
+          "end": 2197.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn nguồn trên màn hình nhắc lại: Toàn thư cho biết các chặng như Vạn Kiếp, Hàm Tử, Chương Dương và Tây Kết, còn tài liệu tổng kết đặt chúng trong cùng một mạch phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 2199.5,
+          "end": 2205.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cả hai đều không cho phép phim nêu số thương vong hay kể lại từng bước hành quân.",
+          "label": "narration"
+        },
+        {
+          "start": 2207.25,
+          "end": 2217,
+          "speaker": "Ngọc Linh",
+          "text": "Với giới hạn ấy, phần kế tiếp sẽ dùng một tên gọi quen thuộc làm tựa, nhưng chỉ như một cách gọi, chưa phải bằng chứng về một trận riêng.",
           "label": "narration"
         }
       ]
@@ -738,23 +1397,100 @@
       "lines": [
         {
           "start": 3065,
-          "end": 3085,
+          "end": 3081,
           "speaker": "Ngọc Linh",
           "text": "Như vậy, cuộc kháng chiến lần thứ hai chống nhà Nguyên kết thúc với thắng lợi của Đại Việt. Những chương từ Nội Bàng, Vạn Kiếp tới Hàm Tử, Chương Dương và Tây Kết giúp thấy sự thay đổi của cục diện qua một năm rất nhiều biến động.",
           "label": "narration"
         },
         {
+          "start": 3083.25,
+          "end": 3091,
+          "speaker": "Ngọc Linh",
+          "text": "Khung thành tĩnh trên màn hình nối với hình ảnh kinh thành ở tập trước, nơi chuyện lấy lại kinh thành đã được kể.",
+          "label": "narration"
+        },
+        {
+          "start": 3093,
+          "end": 3102.75,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu giờ chốt ở năm một nghìn hai trăm tám mươi lăm: quân Nguyên thất bại và rời khỏi Đại Việt, cuộc kháng chiến lần thứ hai khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 3104.5,
+          "end": 3114.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cục diện đổi chiều qua nhiều chặng nối tiếp, chứ không trong một trận duy nhất, và mỗi chặng chỉ có ý nghĩa khi đặt cạnh các chặng còn lại.",
+          "label": "narration"
+        },
+        {
+          "start": 3116.25,
+          "end": 3121.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô tiếp theo tách kết quả cuộc kháng chiến khỏi những việc của thời hậu chiến.",
+          "label": "narration"
+        },
+        {
           "start": 3125,
-          "end": 3145,
+          "end": 3141.25,
           "speaker": "Ngọc Linh",
           "text": "Một điều cần phân biệt là nền tự chủ được bảo vệ không đồng nghĩa mọi nguy cơ bên ngoài đã hết. Hậu chiến còn có việc khôi phục đời sống và xử lý các quan hệ chính trị. Những thách thức mới sẽ trở lại trong những năm sau.",
           "label": "narration"
         },
         {
+          "start": 3144.25,
+          "end": 3152.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ khôi phục đời sống nhắc rằng sau chiến tranh, ruộng đồng, nhà cửa và những công việc thường ngày cần được gây dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 3155.25,
+          "end": 3163.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn sử được dùng trong phim không chép chi tiết từng làng, từng nhà đã trở lại ra sao, nên phim chỉ nói ở mức khái quát.",
+          "label": "narration"
+        },
+        {
+          "start": 3166.25,
+          "end": 3175,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi mở ra cơ hội để đời sống ấy được nối lại, nhưng không có nghĩa mọi khó khăn biến mất trong một sớm một chiều.",
+          "label": "narration"
+        },
+        {
+          "start": 3177.5,
+          "end": 3181,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa hạ xuống, để lộ một hiên nhà quen thuộc.",
+          "label": "narration"
+        },
+        {
           "start": 3185,
-          "end": 3198,
+          "end": 3195.5,
           "speaker": "Ngọc Linh",
           "text": "Hình ảnh kinh thành ở đây là cách khép niên biểu, không khẳng định một lễ hội, một đoàn người hoặc một buổi trở về cụ thể ngoài điều nguồn đã ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 3199.75,
+          "end": 3210.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cũng không vẽ một khung cảnh yên bình trọn vẹn, vì nguồn không cho phép khẳng định mọi quan hệ đã ổn định sau năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 3214,
+          "end": 3222.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hiên nhà trên màn hình thuộc về lớp kể hư cấu, nơi hai con người vô danh đã ngồi bên ngọn đèn suốt những ngày chờ đợi.",
+          "label": "narration"
+        },
+        {
+          "start": 3226.5,
+          "end": 3235.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi hình hòa vào ánh sáng nơi khung cửa, câu chuyện nhỏ của họ cũng đi tới đoạn kết, song song với niên biểu vừa khép lại.",
           "label": "narration"
         }
       ]
@@ -812,37 +1548,170 @@
       "lines": [
         {
           "start": 3245,
-          "end": 3258,
+          "end": 3255.5,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp kể hư cấu, ánh sáng của gian nhà thay đổi. Người lớn mở cửa; người trẻ nhìn ngọn đèn đặt trên bàn. Mảnh giấy hôm trước vẫn nằm ở đó.",
           "label": "narration"
         },
         {
+          "start": 3257.75,
+          "end": 3263.5,
+          "speaker": "Quân lính",
+          "text": "Cửa này kẹt mấy hôm nay, đẩy mãi mới mở được. Nắng tràn cả vào bàn rồi kìa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3265.5,
+          "end": 3271.25,
+          "speaker": "Quân lính",
+          "text": "Mặt bàn lau hôm trước còn sạch bóng. Có nắng thế này thì chẳng cần thắp đèn nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3273.25,
+          "end": 3278,
+          "speaker": "Quân lính",
+          "text": "Ngoài ngõ đã nghe tiếng người đi chợ. Lâu lắm mới thấy rộn ràng thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3281,
-          "end": 3287,
+          "end": 3285.25,
           "speaker": "Quân lính",
           "text": "Bây giờ sáng rồi. Tôi sẽ viết nốt cái đoạn còn bỏ trống.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3287.25,
+          "end": 3294.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc đèn không còn thắp nằm cạnh mảnh giấy, như dấu vết của những đêm chờ đợi đã qua trong lớp kể này.",
+          "label": "narration"
+        },
+        {
+          "start": 3296,
+          "end": 3297.75,
+          "speaker": "Quân lính",
+          "text": "Định viết gì vào đấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3299,
+          "end": 3304.5,
+          "speaker": "Quân lính",
+          "text": "Viết rằng sáng nay nhà mình mở cửa, nắng vào tận bàn, đèn để nguội một bên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3305.75,
+          "end": 3307.25,
+          "speaker": "Quân lính",
+          "text": "Chỉ thế thôi à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3308.5,
+          "end": 3314,
+          "speaker": "Quân lính",
+          "text": "Thế là đủ. Người nhà đọc được dòng ấy thì biết bên này đã đỡ lo rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3317,
-          "end": 3328,
+          "end": 3325.5,
           "speaker": "Quân lính",
           "text": "Viết gì thì viết cho đúng điều mình biết. Rồi mang cái bàn ra sửa cái chân còn lệch, kẻo hôm nào đặt đồ lại đổ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3327.5,
+          "end": 3331.75,
+          "speaker": "Quân lính",
+          "text": "Chân bàn ấy lệch từ hồi nước lên, gỗ ngấm ẩm nên cong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3333.25,
+          "end": 3338.5,
+          "speaker": "Quân lính",
+          "text": "Chiều nay kê lại, chêm thêm miếng gỗ là được. Rồi còn phải ra thăm ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3340,
+          "end": 3343.25,
+          "speaker": "Quân lính",
+          "text": "Ruộng bỏ mấy tháng, cỏ chắc mọc kín bờ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3344.75,
+          "end": 3350.25,
+          "speaker": "Quân lính",
+          "text": "Thì làm dần. Hôm nay bờ này, mai bờ kia, ai rảnh tay thì phụ một chút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3353,
-          "end": 3358,
+          "end": 3355.5,
           "speaker": "Quân lính",
           "text": "Vâng. Còn nhiều việc để làm thật.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3356.75,
+          "end": 3361,
+          "speaker": "Quân lính",
+          "text": "Để tôi xếp giấy vào mép bàn đã, kẻo gió thổi bay mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3362,
+          "end": 3365.75,
+          "speaker": "Quân lính",
+          "text": "Lấy hòn đá nhỏ chặn lên. Tờ ấy còn phải gửi đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3366.75,
+          "end": 3371,
+          "speaker": "Quân lính",
+          "text": "Còn cái đèn, tôi cất lên gác nhé? Ban ngày chẳng dùng đến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3372,
+          "end": 3376.75,
+          "speaker": "Quân lính",
+          "text": "Cứ để đấy. Tối lại cần, mà nhìn nó cũng nhớ mấy đêm ngồi chờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3377.75,
+          "end": 3386.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ xếp mảnh giấy gọn bên mép bàn. Những việc nhỏ như thế là cách lớp kể hư cấu nói về đời sống được nối lại.",
+          "label": "narration"
+        },
+        {
           "start": 3389,
-          "end": 3404,
+          "end": 3400.75,
           "speaker": "Ngọc Linh",
           "text": "Gian nhà và ngọn đèn không phải là một địa điểm được ghi trong sử. Chúng chỉ kết lại câu chuyện hư cấu về thời bình, như một khoảng lặng sau chuỗi sự kiện lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 3402.75,
+          "end": 3410.5,
+          "speaker": "Ngọc Linh",
+          "text": "Máy lùi ra hiên, ánh trời phủ lên nền nhà, và câu chuyện nhỏ của hai con người vô danh khép lại ở đây.",
+          "label": "narration"
+        },
+        {
+          "start": 3412,
+          "end": 3417.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn dòng lịch sử thì vẫn chảy tiếp, sang những năm sau của Đại Việt và nhà Nguyên.",
           "label": "narration"
         }
       ]
@@ -900,21 +1769,70 @@
       "lines": [
         {
           "start": 3425,
-          "end": 3449,
+          "end": 3444.25,
           "speaker": "Ngọc Linh",
           "text": "Từ năm một nghìn hai trăm tám mươi lăm đến năm một nghìn hai trăm tám mươi bảy, câu chuyện Đại Việt và nhà Nguyên vẫn tiếp tục. Những biến động ấy sẽ dẫn tới cuộc xâm lược lần thứ ba trong những năm một nghìn hai trăm tám mươi bảy và một nghìn hai trăm tám mươi tám.",
           "label": "narration"
         },
         {
+          "start": 3448,
+          "end": 3457.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ hai năm sau được đặt cách xa mốc kết thúc lần thứ hai, để người xem không hiểu cuộc xâm lược tiếp theo như chuyện ngay sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 3461.25,
+          "end": 3469.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên nhà Nguyên và Đại Việt vẫn đứng hai bên niên biểu, cho thấy quan hệ giữa hai phía chưa thể coi là đã khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 3473,
+          "end": 3480.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những diễn biến trong khoảng giữa cần được tìm hiểu theo nguồn riêng, không suy đoán từ kết quả của lần thứ hai.",
+          "label": "narration"
+        },
+        {
           "start": 3485,
-          "end": 3498,
+          "end": 3495,
           "speaker": "Ngọc Linh",
           "text": "Để nhớ đúng cuộc kháng chiến lần thứ hai, hãy giữ các mốc vừa qua trên niên biểu, thay vì trộn nhiều trận có tên giống nhau giữa các cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 3498,
+          "end": 3506.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhắc lại các tên đã gặp: Vạn Kiếp, Hàm Tử, Chương Dương và Tây Kết, mỗi tên là một mốc riêng trong cùng cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 3509.25,
+          "end": 3519.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi sang cuộc kháng chiến lần thứ ba, một vài địa danh có thể lại xuất hiện, nhưng đó là câu chuyện của một cuộc chiến khác, với hoàn cảnh khác.",
+          "label": "narration"
+        },
+        {
+          "start": 3521.75,
+          "end": 3528.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa Vân Đồn hiện lên, mở đầu phần kể về cuộc kháng chiến lần thứ ba của Đại Việt trước nhà Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 3531.25,
+          "end": 3541.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vân Đồn sẽ được đặt vào đúng niên biểu của nó, giống như cách chương này đã làm với Tây Kết, để mỗi địa danh mang đúng câu chuyện của mình.",
+          "label": "narration"
+        },
+        {
           "start": 3545,
-          "end": 3561,
+          "end": 3557.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn các bạn ở Vân Đồn. Lần tới chúng ta sẽ trở về vùng biển và một địa danh có vai trò quan trọng đối với cuộc kháng chiến năm một nghìn hai trăm tám mươi tám.",
           "label": "narration"

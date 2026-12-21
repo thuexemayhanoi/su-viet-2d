@@ -24,14 +24,15 @@
   "context": "Năm 1425, Lam Sơn tiếp tục phát triển sau chặng Nghệ An. Tây Đô bị vây nhưng thành chưa thất thủ; tại Tân Bình–Thuận Hóa nhiều vùng quy thuận trong khi lực lượng nhà Minh còn cố thủ.",
   "outcome": "Nhấn mạnh kết quả mở rộng địa bàn, sự hưởng ứng của dân cư và chưa kết thúc cuộc chiến. Chuyển sang giai đoạn năm 1426.",
   "historical_limits": "Phân biệt thành Tây Đô năm 1425 với Tây Đô thời nhà Hồ; S64 còn ghi thành chưa hạ cuối cuộc chiến. Trong T64, sử ghi Trần Hãn (Trần Nguyên Hãn) và Lê Nỗ, tiếp theo có Lê Ngân, Lê Bôi, Lê Văn An. Không tái hiện hành quân, đoàn thuyền quân sự, tuyến, số quân hay trang bị. Tân Bình và Thuận Hóa là địa danh lịch sử, không áp ranh hiện đại; không tuyên bố mọi thành đều đã được chiếm trong 1425. Hai vai nhà dân là hư cấu.",
-  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Trần Nguyên Hãn, Trần Hãn, Lê Nỗ, Lê Ngân, Lê Bôi, Lê Văn An, Lê Lễ, Lê Sát, Lê Nhân Chú, Lê Triện, Lê Bị, Tây Đô, Thanh Hóa",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "S64 đối chiếu tên Lê Lễ/Đinh Lễ, Lê Triện/Lý Triện, Lê Nhân Chú/Lưu Nhân Chú, Lê Bị/Bùi Bị trước khi gắn cast. Không tự xác nhận dạng tên từ mã NV.",
     "Lê Nỗ, Lê Bôi, Nhậm Năng thiếu mã riêng; chỉ dùng tên nếu cần. BC49 variant nhà Minh chiếm giữ năm 1425, BC58 variant đời sống dân thường; binder A/B và đạo cụ chưa có.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 110 câu, phủ 21% → 62%. Đã lấp đủ ba mươi sáu khe. Lời dẫn chỉ dùng các ý có trong context, outcome, historical_limits, câu dẫn sẵn và chữ trên hình: Tây Đô năm một nghìn bốn trăm hai mươi lăm bị vây chưa thất thủ, phân biệt với Tây Đô nhà Hồ, ghi chép cho thấy thành chưa hạ đến cuối cuộc chiến, Tân Bình và Thuận Hóa có vùng quy thuận trong khi lực lượng nhà Minh cố thủ, thứ tự tên Trần Hãn, Lê Nỗ rồi Lê Ngân, Lê Bôi, Lê Văn An, chuyển sang năm một nghìn bốn trăm hai mươi sáu. Không thêm số liệu, địa danh, nhân vật mới, không dựng hành quân. Các tên Lê Triện, Lê Nhân Chú chỉ nêu là cần đối chiếu, không khẳng định đồng nhất. Thoại hai mẹ con dùng vai Quân lính (vai được phép duy nhất cho quần chúng), xoay quanh chiếc rổ để dành, đổi muối, giúp nhà bên, không giảng sử."
   ],
   "qa": {
     "history": {
@@ -122,23 +123,86 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 23.25,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta từng gặp Tây Đô trong tập phim về nhà Hồ. Bây giờ tên đất ấy xuất hiện trong một bối cảnh mới, năm một nghìn bốn trăm hai mươi lăm, khi Lam Sơn đã trải qua bước chuyển quan trọng tại Nghệ An. Khoảng cách giữa hai câu chuyện là nhiều năm lịch sử.",
           "label": "narration"
         },
         {
+          "start": 26.5,
+          "end": 36.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh toàn thành trên màn hình chỉ là minh họa ước lệ, với tông đá xanh được chọn riêng để người xem không nhầm với Tây Đô thời nhà Hồ.",
+          "label": "narration"
+        },
+        {
+          "start": 39,
+          "end": 48.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn bốn trăm hai mươi lăm sẽ luôn hiện rõ, như một chiếc mốc để ta nhớ mình đang đứng ở chặng nào của câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 51.5,
+          "end": 61.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Nghệ An, phong trào Lam Sơn tiếp tục lớn mạnh, và Tây Đô trở thành nơi bị vây. Nhưng bị vây chưa có nghĩa là thành đã thất thủ.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 85,
+          "end": 81,
           "speaker": "Ngọc Linh",
           "text": "Tây Đô lúc này còn do lực lượng nhà Minh giữ. Cần phân biệt việc phong trào Lam Sơn phát triển ở vùng xung quanh với việc thành đã đổi chủ. Cùng một tên thành, nhưng niên đại, những người liên quan và tình thế chính trị đã khác.",
           "label": "narration"
         },
         {
+          "start": 84.75,
+          "end": 93.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ hồi cố vừa mở ra rồi khép lại, chỉ để nhắc rằng tên Tây Đô từng gắn với một thời khác, với những con người khác.",
+          "label": "narration"
+        },
+        {
+          "start": 97.25,
+          "end": 107.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không kéo câu chuyện nhà Hồ sang đây. Ta để quá khứ ấy ở đúng chỗ của nó, rồi quay về với năm một nghìn bốn trăm hai mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 110.5,
+          "end": 120.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Thanh Hóa trên màn hình là tên vùng đất theo cách gọi được dùng trong phim, không nên đem ranh giới hôm nay áp vào một cách máy móc.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 137,
+          "end": 134.5,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn theo dõi câu chuyện Tây Đô, rồi chuyển đến Tân Bình và Thuận Hóa trong cùng năm một nghìn bốn trăm hai mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 138.75,
+          "end": 147,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên hình lúc này ghi rõ: chính quyền nhà Minh vẫn còn giữ thành. Đó là điều cần nhớ suốt cả phần sau.",
+          "label": "narration"
+        },
+        {
+          "start": 150.75,
+          "end": 160.5,
+          "speaker": "Ngọc Linh",
+          "text": "Quanh tòa thành, phong trào Lam Sơn đã có thêm chỗ đứng. Nhưng trong thành, lực lượng nhà Minh vẫn cố thủ, và cuộc vây chưa đi đến hồi kết.",
+          "label": "narration"
+        },
+        {
+          "start": 164.25,
+          "end": 175.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đi vào phần ấy, phim ghé qua một góc đời thường, nơi người dân vẫn lo bữa ăn, chiếc rổ và buổi chợ của mình giữa những năm tháng nhiều biến động.",
           "label": "narration"
         }
       ]
@@ -196,44 +260,170 @@
       "lines": [
         {
           "start": 183,
-          "end": 204,
+          "end": 200,
           "speaker": "Ngọc Linh",
           "text": "Ở lớp truyện hư cấu tại một vùng dân cư phía nam, người mẹ và con đang dọn chiếc sạp nhỏ để trao đổi đồ dùng. Người con muốn đem hết đồ ra vì lâu rồi mới có một buổi chợ đông hơn. Mẹ giữ lại mấy món còn cần cho nhà.",
           "label": "narration"
         },
         {
+          "start": 203,
+          "end": 211.75,
+          "speaker": "Quân lính",
+          "text": "Con xếp chồng rổ nhỏ lên trên, rổ to để dưới. Xếp cho khéo, người ta đi qua nhìn vào mới thấy đồ nhà mình chắc tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 215,
-          "end": 224,
+          "end": 222.25,
           "speaker": "Quân lính",
           "text": "Mẹ, hôm nay con muốn bày hết cả ra. Chỉ cần đổi được nhiều, mai mẹ không phải mang sạp ra nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 223.25,
+          "end": 229,
+          "speaker": "Quân lính",
+          "text": "Bày hết ra thì sạp chật, người ta khó chọn. Mà con lật cái kia lên xem đáy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229.75,
+          "end": 234.25,
+          "speaker": "Quân lính",
+          "text": "Đáy vẫn chắc, mẹ ạ. Nhưng chỗ mép này nan bị bung một sợi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 234.75,
+          "end": 240,
+          "speaker": "Quân lính",
+          "text": "Đưa mẹ. Cái này để sang bên, tối mẹ đan lại mép rồi hẵng đem ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 240.5,
+          "end": 243,
+          "speaker": "Quân lính",
+          "text": "Còn chiếc rổ nhà mình hay dùng, mẹ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 256,
+          "end": 253.5,
           "speaker": "Quân lính",
           "text": "Con để lại chiếc rổ dùng ở nhà. Người ta có cần thì ta làm thêm, đừng đổi hết đồ rồi tối lại thiếu cái đựng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 255,
+          "end": 260.25,
+          "speaker": "Quân lính",
+          "text": "Vâng, con để chiếc ấy dưới gầm sạp, lấy tấm vải che lại cho khỏi lẫn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 261.25,
+          "end": 268.25,
+          "speaker": "Quân lính",
+          "text": "Thế là phải. Còn mấy cái lành, con lau qua bụi rồi xếp ra phía ngoài cho người đi chợ dễ thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269.25,
+          "end": 272.75,
+          "speaker": "Quân lính",
+          "text": "Sáng nay chợ đông thật, mẹ ạ. Lắm người lạ quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 275,
-          "end": 284,
+          "end": 282.25,
           "speaker": "Quân lính",
           "text": "Con thấy có người từ nơi xa đến hỏi tên làng. Người ta kể nhiều chuyện nhưng mỗi người kể một khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 284,
+          "end": 287,
+          "speaker": "Quân lính",
+          "text": "Họ kể những gì mà con nghe chăm thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 288,
+          "end": 294.75,
+          "speaker": "Quân lính",
+          "text": "Người bảo đường xa yên hơn trước, người bảo chưa yên. Có bác còn nhờ con nhắn tin về làng trên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 296,
+          "end": 298,
+          "speaker": "Quân lính",
+          "text": "Thế con đã nhận lời chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 299.25,
+          "end": 302.5,
+          "speaker": "Quân lính",
+          "text": "Con chưa nhận. Con bảo để về hỏi mẹ đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 315,
+          "end": 312.5,
           "speaker": "Quân lính",
           "text": "Con cứ nghe, nhưng đừng nhận lời mang tin đi nếu mình chưa biết rõ. Hôm nay làm tốt việc của mình trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 313.5,
+          "end": 318.5,
+          "speaker": "Quân lính",
+          "text": "Vâng. Thế con trả lời bác ấy là con bận buôn bán, không đi được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 319,
+          "end": 324.5,
+          "speaker": "Quân lính",
+          "text": "Nói nhẹ nhàng thôi. Người ta đi đường xa cũng mệt, mình mời bát nước là được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 325,
+          "end": 329.25,
+          "speaker": "Quân lính",
+          "text": "Con biết rồi. Mẹ xem, con xếp lại thế này đã gọn chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329.75,
+          "end": 333,
+          "speaker": "Quân lính",
+          "text": "Gọn rồi. Kéo tấm vải cho phẳng nữa là xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 341,
+          "end": 339.75,
           "speaker": "Ngọc Linh",
           "text": "Hai người sửa lại sạp. Người con để riêng chiếc rổ mẹ đã dặn.",
+          "label": "narration"
+        },
+        {
+          "start": 341.25,
+          "end": 352,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc sạp nhỏ giờ chỉ còn những món đem ra trao đổi, mỗi món một chỗ. Một việc rất thường ngày, nhưng cũng là cách người dân giữ nếp sống giữa thời loạn.",
+          "label": "narration"
+        },
+        {
+          "start": 353,
+          "end": 358.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ ta trở lại với sử liệu, xem các ghi chép nói gì về năm ấy.",
           "label": "narration"
         }
       ]
@@ -291,23 +481,100 @@
       "lines": [
         {
           "start": 365,
-          "end": 389,
+          "end": 384.75,
           "speaker": "Ngọc Linh",
           "text": "Sử liệu về Tây Đô năm một nghìn bốn trăm hai mươi lăm nhắc đến một số tướng lĩnh, với cách viết tên có thể khác giữa sách và danh mục nhân vật. Khi đối chiếu, chúng ta phải nhận ra dạng gọi Lê Lễ hay Đinh Lễ, và kiểm các tên khác theo từng nguồn trước khi đặt chân dung.",
           "label": "narration"
         },
         {
+          "start": 387,
+          "end": 393.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là các tên theo bản dịch: Lê Lễ, Lê Sát, Lê Nhân Chú, Lê Triện và Lê Bị.",
+          "label": "narration"
+        },
+        {
+          "start": 395.5,
+          "end": 405,
+          "speaker": "Ngọc Linh",
+          "text": "Một số tên trong đó có thể tương ứng với dạng gọi khác trong danh mục nhân vật, nhưng phim chỉ ghép tên khi đã đối chiếu từng nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 406.5,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu chưa chắc, tên được giữ bằng chữ trên bảng, không vội gắn với một gương mặt cụ thể, để tránh biến một suy đoán thành điều mặc nhiên.",
+          "label": "narration"
+        },
+        {
+          "start": 417.75,
+          "end": 422,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng ghi chú trên hình lúc này nhắc đúng việc đối chiếu ấy.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 443,
+          "end": 439.75,
           "speaker": "Ngọc Linh",
           "text": "Điều quan trọng ở sự kiện này là thành còn cố thủ, trong khi khu vực xung quanh có những thay đổi và dân cư hưởng ứng phong trào. Không nên dùng một hình cờ trên thành để thay cho việc xác minh kết quả.",
           "label": "narration"
         },
         {
+          "start": 443.75,
+          "end": 452.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, dòng chữ Tây Đô còn cố thủ được đặt rõ trên hình, thay vì một cảnh cửa thành mở ra hay một lá cờ đổi màu.",
+          "label": "narration"
+        },
+        {
+          "start": 456.25,
+          "end": 465,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng thành bị vây nhưng chưa thất thủ trong năm này. Thậm chí, theo ghi chép, đến cuối cuộc chiến thành vẫn chưa bị hạ.",
+          "label": "narration"
+        },
+        {
+          "start": 468.5,
+          "end": 480.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn bảng tiếp theo nói về vùng ngoài thành, nơi phong trào Lam Sơn phát triển và nhận được sự hưởng ứng của cư dân. Hai ô chữ ấy đi cạnh nhau nhưng không lẫn vào nhau.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 495,
+          "end": 492.5,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi phần Tây Đô với niên đại và kết quả riêng, rồi tiếp tục câu chuyện của năm đó.",
+          "label": "narration"
+        },
+        {
+          "start": 495.25,
+          "end": 505.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phần ấy, phim không dựng cảnh tiến quân hay phá thành. Thay vào đó là những tấm bảng, tên đất, tên người và các dòng kết quả theo đúng ghi chép.",
+          "label": "narration"
+        },
+        {
+          "start": 507.75,
+          "end": 516.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách làm ấy có vẻ chậm, nhưng giúp người xem phân biệt điều sử đã chép với điều chỉ là suy đoán hoặc tưởng tượng về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 518.75,
+          "end": 530,
+          "speaker": "Ngọc Linh",
+          "text": "Bạn hãy để ý tấm bảng vùng ngoài thành: đó là nơi những thay đổi được ghi nhận trong năm một nghìn bốn trăm hai mươi lăm, trong khi bức tường đá vẫn đứng đó.",
+          "label": "narration"
+        },
+        {
+          "start": 532.25,
+          "end": 536.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và giờ, tựa đề phần Tây Đô đã hiện lên trên màn hình.",
           "label": "narration"
         }
       ]
@@ -400,23 +667,86 @@
       "lines": [
         {
           "start": 1025,
-          "end": 1044,
+          "end": 1040.25,
           "speaker": "Ngọc Linh",
           "text": "Sau phần vừa rồi, hãy giữ hai trạng thái tách biệt: một vùng có sự hưởng ứng của dân cư và một thành còn bị giữ. Nếu gộp hai trạng thái thành cùng một chiến thắng tuyệt đối, người xem sẽ hiểu sai diễn biến lịch sử.",
           "label": "narration"
         },
         {
+          "start": 1044.25,
+          "end": 1053.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng kết quả trên hình vì thế được chia làm hai ô. Ô bên này ghi vùng ngoài thành, nơi phong trào Lam Sơn được cư dân hưởng ứng.",
+          "label": "narration"
+        },
+        {
+          "start": 1057,
+          "end": 1066.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ô bên kia ghi tòa thành vẫn do lực lượng nhà Minh nắm giữ. Hai ô sáng riêng, không có mũi tên nào nối chúng thành một chiến thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 1069.75,
+          "end": 1080.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tiếp theo nói gọn điều cốt lõi: trong năm một nghìn bốn trăm hai mươi lăm, Tây Đô bị vây nhưng không thất thủ. Thành chưa đổi chủ ở mốc này.",
+          "label": "narration"
+        },
+        {
           "start": 1085,
-          "end": 1104,
+          "end": 1100,
           "speaker": "Ngọc Linh",
           "text": "Những ghi chép sau này còn cho thấy có các thành phải chờ đến chặng kết thúc cuộc chiến mới giải quyết được tình thế. Vì vậy phim không đặt kết quả cuối cùng của năm một nghìn bốn trăm hai mươi bảy vào mốc này.",
           "label": "narration"
         },
         {
+          "start": 1103.75,
+          "end": 1114,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mốc năm giữ đúng phần việc của nó. Điều xảy ra ở chặng sau không được kéo ngược về đây để làm câu chuyện năm này có vẻ trọn vẹn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 1117.25,
+          "end": 1129,
+          "speaker": "Ngọc Linh",
+          "text": "Tờ ghi chép đang hiện cận cảnh nói về sự hưởng ứng của dân cư. Đó là một kết quả có thật của năm này, dù nó không mang hình dáng một tòa thành bị hạ.",
+          "label": "narration"
+        },
+        {
+          "start": 1132.25,
+          "end": 1140.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép tên từng người dân, nên phim chỉ nói ở mức chung, để không đặt vào miệng họ những lời không có trong sách.",
+          "label": "narration"
+        },
+        {
           "start": 1145,
-          "end": 1159,
+          "end": 1156,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi lăm vẫn có nhiều chuyển biến quan trọng. Phần sau kể về Tân Bình và Thuận Hóa, nơi Lam Sơn mở rộng ảnh hưởng trong cùng chặng.",
+          "label": "narration"
+        },
+        {
+          "start": 1160,
+          "end": 1170.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ chuyển cảnh đặt hai tên Tân Bình và Thuận Hóa cạnh nhau. Ở đó, theo ghi chép, nhiều vùng quy thuận, trong khi lực lượng nhà Minh vẫn còn cố thủ.",
+          "label": "narration"
+        },
+        {
+          "start": 1174.25,
+          "end": 1184.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một lần nữa, hai trạng thái lại cùng tồn tại, giống như điều ta vừa thấy ở Tây Đô, chỉ khác về vùng đất và những người được sử nhắc tên.",
+          "label": "narration"
+        },
+        {
+          "start": 1187.75,
+          "end": 1195.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước khi đến đó, hình ảnh hòa dần về chiếc sạp nhỏ, nơi hai mẹ con vẫn đang lo buổi chợ của mình.",
           "label": "narration"
         }
       ]
@@ -474,44 +804,177 @@
       "lines": [
         {
           "start": 1205,
-          "end": 1220,
+          "end": 1216.75,
           "speaker": "Ngọc Linh",
           "text": "Người con mải mời người khách xem đồ, suýt lấy nhầm chiếc rổ mẹ để dành. Mẹ chỉ tay vào nó, rồi chỉ chiếc bên cạnh. Con đổi lại, có chút ngượng vì quên lời dặn.",
           "label": "narration"
         },
         {
+          "start": 1218.25,
+          "end": 1223.25,
+          "speaker": "Quân lính",
+          "text": "Bác xem chiếc này, nan đan dày, đựng gạo hay đựng rau đều bền cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1224.25,
+          "end": 1228.5,
+          "speaker": "Quân lính",
+          "text": "Con ơi, không phải chiếc ấy. Chiếc bên cạnh kia mới đem ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1229.5,
+          "end": 1232.75,
+          "speaker": "Quân lính",
+          "text": "Ôi, con xin lỗi bác, bác đợi con một chút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1235,
-          "end": 1243,
+          "end": 1241,
           "speaker": "Quân lính",
           "text": "Con quên mất cái đó dùng ở nhà. Mẹ cứ để vào trong, lát con lại lấy nhầm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1243.25,
+          "end": 1248.5,
+          "speaker": "Quân lính",
+          "text": "Để mẹ đặt nó vào trong góc, lấy cái nón úp lên cho con dễ nhận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1250.25,
+          "end": 1255,
+          "speaker": "Quân lính",
+          "text": "Bác ơi, bác xem chiếc này. Nan cũng chắc, mà mép đan khít hơn nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1257,
+          "end": 1262,
+          "speaker": "Quân lính",
+          "text": "Mẹ, con vội quá, chẳng nhớ lời mẹ dặn từ sáng. Mẹ có giận con không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1265,
-          "end": 1275,
+          "end": 1272.75,
           "speaker": "Quân lính",
           "text": "Không sao. Nhớ là đủ. Mình còn hai chiếc lành cho người ta xem. Hôm nay nếu bán được một chiếc cũng tốt rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1274,
+          "end": 1278.25,
+          "speaker": "Quân lính",
+          "text": "Bác ấy cầm lên xem lâu lắm, mẹ ạ. Chắc bác ấy ưng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1279,
+          "end": 1285,
+          "speaker": "Quân lính",
+          "text": "Ưng thì người ta quay lại. Mình cứ để giá vừa phải, đổi gạo hay muối cũng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1285.75,
+          "end": 1290,
+          "speaker": "Quân lính",
+          "text": "Nếu đổi được muối thì tối nay mẹ muối được vại cà rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1290.5,
+          "end": 1292.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, cà ngoài vườn cũng vừa lứa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1295,
-          "end": 1304,
+          "end": 1302.25,
           "speaker": "Quân lính",
           "text": "Mai con muốn sang phụ người ở nhà bên. Họ bảo góc cửa bị hỏng lâu rồi. Mẹ cho con sang nhé?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1303.5,
+          "end": 1307.75,
+          "speaker": "Quân lính",
+          "text": "Nhà bên hỏng chỗ nào? Con có biết làm không mà đòi sang?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1308.5,
+          "end": 1314.5,
+          "speaker": "Quân lính",
+          "text": "Góc cửa bị mọt, mưa hắt vào ướt cả hiên. Con biết vót nan, biết buộc lạt, phụ được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1315.25,
+          "end": 1319.5,
+          "speaker": "Quân lính",
+          "text": "Nhà ấy chỉ còn bà cụ với đứa cháu nhỏ, phải không con?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1320.25,
+          "end": 1322.75,
+          "speaker": "Quân lính",
+          "text": "Vâng, bà cụ nhờ con từ hôm trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1325,
-          "end": 1334,
+          "end": 1332,
           "speaker": "Quân lính",
           "text": "Được, khi xong việc ở đây thì đi. Nói với người ta mình giúp được phần nào, đừng hứa quá sức.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1333.5,
+          "end": 1339.25,
+          "speaker": "Quân lính",
+          "text": "Con nhớ rồi. Con chỉ hứa buộc lại góc cửa, còn thay cột thì phải chờ người lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1340.25,
+          "end": 1345.75,
+          "speaker": "Quân lính",
+          "text": "Thế là biết lo. Đây, con đặt chiếc rổ này ra giữa, người qua đường dễ thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1346.75,
+          "end": 1352.75,
+          "speaker": "Quân lính",
+          "text": "Bác lúc nãy quay lại rồi kìa mẹ. Bác lấy chiếc rổ lành, đổi cho mình một gói muối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1355,
-          "end": 1368,
+          "end": 1365,
           "speaker": "Ngọc Linh",
           "text": "Tiếng chợ nhỏ dần theo thời gian. Những cảnh dân sự là hư cấu để kể về sinh hoạt, không xác nhận một địa điểm hoặc ngày lịch sử cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 1366.75,
+          "end": 1372.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa buổi chợ ấy, những tin tức từ xa vẫn lan đến, rời rạc và chưa rõ ràng.",
+          "label": "narration"
+        },
+        {
+          "start": 1373.75,
+          "end": 1378.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn sử liệu lại hướng ta đến hai tên đất của cùng năm ấy.",
           "label": "narration"
         }
       ]
@@ -569,23 +1032,86 @@
       "lines": [
         {
           "start": 1385,
-          "end": 1405,
+          "end": 1401,
           "speaker": "Ngọc Linh",
           "text": "Tân Bình và Thuận Hóa là hai tên vùng lịch sử xuất hiện ở chặng năm một nghìn bốn trăm hai mươi lăm. Cần hiểu chúng trong cách gọi địa lý của thời ấy, thay vì lấy ngay ranh giới hành chính ngày nay rồi coi là giống hệt.",
           "label": "narration"
         },
         {
+          "start": 1404.75,
+          "end": 1415,
+          "speaker": "Ngọc Linh",
+          "text": "Nền phong cảnh sông nước phía sau tấm thẻ chỉ là minh họa. Nó gợi một vùng đất, chứ không đánh dấu một địa điểm hay một ranh giới cụ thể nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1418.25,
+          "end": 1429.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng ở Tân Bình và Thuận Hóa, nhiều vùng đã quy thuận. Nhưng sử cũng không cho phép ta nói rằng mọi thành trì ở đó đều đã được chiếm trong năm này.",
+          "label": "narration"
+        },
+        {
+          "start": 1432.75,
+          "end": 1440.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gương mặt vừa hiện lên mang tên Trần Nguyên Hãn. Ông là một trong những người được ghi chép nhắc đến ở chặng này.",
+          "label": "narration"
+        },
+        {
           "start": 1445,
-          "end": 1467,
+          "end": 1463.25,
           "speaker": "Ngọc Linh",
           "text": "Chính sử nhắc đến Trần Nguyên Hãn, được gọi tắt là Trần Hãn trong bản đọc, và Lê Nỗ trong chặng này. Các tên Lê Ngân, Lê Bôi và Lê Văn An xuất hiện tiếp theo trong ghi chép. Những nhân vật chưa có hồ sơ tạo hình sẽ được giữ bằng chữ và lời dẫn.",
           "label": "narration"
         },
         {
+          "start": 1466.75,
+          "end": 1477.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Lê Nỗ được giữ bằng chữ trên màn hình. Không có chân dung không có nghĩa là vai trò nhỏ hơn, mà chỉ vì phim chưa có tư liệu tạo hình đáng tin.",
+          "label": "narration"
+        },
+        {
+          "start": 1481,
+          "end": 1490.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ tiếp theo ghi ba tên Lê Ngân, Lê Bôi và Lê Văn An, theo đúng thứ tự xuất hiện sau Trần Hãn và Lê Nỗ trong ghi chép.",
+          "label": "narration"
+        },
+        {
+          "start": 1494,
+          "end": 1500.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phạm vi tư liệu của tập này, phim không tự gán thêm việc làm hay chiến công cho từng người.",
+          "label": "narration"
+        },
+        {
           "start": 1505,
-          "end": 1518,
+          "end": 1515.75,
           "speaker": "Ngọc Linh",
           "text": "Phần sự kiện tiếp theo cho thấy kết quả trên bình diện rộng. Không cần vẽ một tuyến tiến công hoặc tái tạo đoàn quân để hiểu sự chuyển biến trong lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1519.5,
+          "end": 1529.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thay cho mũi tên và đoàn quân, phim dùng chữ năm một nghìn bốn trăm hai mươi lăm làm điểm tựa, để mọi diễn biến được đặt đúng vào niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 1532.75,
+          "end": 1541.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng chú ý trong ghi chép là địa bàn của Lam Sơn đã mở rộng, và cư dân ở nhiều nơi đã hưởng ứng phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 1544.5,
+          "end": 1555.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một bước tiến lớn, nhưng cuộc chiến vẫn chưa kết thúc. Tựa sự kiện trên màn hình mở ra phần kể kế tiếp, với kết quả được nêu ở mức sử đã ghi.",
           "label": "narration"
         }
       ]
@@ -678,23 +1204,86 @@
       "lines": [
         {
           "start": 2165,
-          "end": 2187,
+          "end": 2182.5,
           "speaker": "Ngọc Linh",
           "text": "Qua những diễn biến ở Tân Bình và Thuận Hóa, Lam Sơn có thêm những điều kiện để tiếp tục phát triển. Nhiều vùng và cư dân quy thuận, song lực lượng nhà Minh vẫn còn giữ một số thành. Hai mặt của tình thế đó phải được giữ đồng thời trên niên biểu.",
           "label": "narration"
         },
         {
+          "start": 2185.75,
+          "end": 2194.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ đầu tiên khép lại phần kết quả theo hướng rộng mở: địa bàn được nới thêm, và người dân nhiều nơi đứng về phía phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 2197.75,
+          "end": 2207.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay bên dưới là dòng chữ một số thành còn cố thủ. Dòng ấy có thể không gây ấn tượng bằng chữ quy thuận, nhưng không kém phần quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 2210,
+          "end": 2221,
+          "speaker": "Ngọc Linh",
+          "text": "Những thành ấy còn trong tay lực lượng nhà Minh, nên con đường phía trước của Lam Sơn vẫn còn dài. Hai tên Tân Bình và Thuận Hóa cũng được tách riêng trên bảng.",
+          "label": "narration"
+        },
+        {
           "start": 2225,
-          "end": 2241,
+          "end": 2238,
           "speaker": "Ngọc Linh",
           "text": "Đây không phải ngày kết thúc chiến tranh. Khi xem lại tập phim, nếu hình ảnh minh họa chỉ mang cảm giác chiến thắng mà thiếu dòng kết quả còn dang dở, nó chưa phản ánh đầy đủ câu chuyện.",
           "label": "narration"
         },
         {
+          "start": 2241.75,
+          "end": 2253.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tên vùng được đặt riêng vì mỗi nơi có hoàn cảnh của nó. Gộp chúng làm một khối sẽ dễ khiến người xem hình dung sai về một vùng đất liền mạch như ngày nay.",
+          "label": "narration"
+        },
+        {
+          "start": 2256.5,
+          "end": 2266.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm hai mươi lăm hiện lên tiếp theo, nhắc rằng mọi điều vừa kể thuộc về năm ấy, không sớm hơn và cũng không muộn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 2269.75,
+          "end": 2280.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi máy tiến gần vào dòng chữ quá trình chưa kết thúc. Lam Sơn đã đi thêm một chặng, nhưng phía trước vẫn còn những tòa thành chưa mở, những năm tháng chưa yên.",
+          "label": "narration"
+        },
+        {
           "start": 2285,
-          "end": 2300,
+          "end": 2296.75,
           "speaker": "Ngọc Linh",
           "text": "Ở lớp dân sự, người mẹ và con vẫn phải thu xếp công việc của ngày mai, bởi sự kiện lịch sử không khiến mọi người có cùng số phận hoặc hưởng lợi ngay lập tức.",
+          "label": "narration"
+        },
+        {
+          "start": 2300.5,
+          "end": 2310.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với người ở làng, một tin tốt từ xa không lập tức đổi được bữa cơm hay mái nhà. Ruộng vẫn phải cày, rổ vẫn phải đan, chợ vẫn phải họp.",
+          "label": "narration"
+        },
+        {
+          "start": 2313.75,
+          "end": 2322.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu thường ghi tên tướng, tên vùng và kết quả, còn đời sống thường ngày của người dân thì hiếm khi được chép lại cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 2325.75,
+          "end": 2335.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế lớp truyện dân sự chỉ gợi lại nhịp sống ấy, qua một buổi chợ, một chiếc rổ để dành và một lời mẹ dặn con trước khi trời tối.",
           "label": "narration"
         }
       ]
@@ -752,45 +1341,164 @@
       "lines": [
         {
           "start": 2345,
-          "end": 2358,
+          "end": 2355.75,
           "speaker": "Ngọc Linh",
           "text": "Cuối buổi, hai người thu gọn sạp. Chiếc rổ mẹ dặn giữ lại vẫn còn ở đó. Con đặt nó vào lòng, rồi hỏi mẹ về những người đã gặp trong buổi chợ.",
           "label": "narration"
         },
         {
+          "start": 2358,
+          "end": 2363.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ ơi, bác đổi muối lúc trưa ấy ở làng nào thế mẹ? Bác nói giọng lạ lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2365.25,
+          "end": 2372.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ cũng không hỏi. Người ta đi chợ xa, đổi xong thì về, mình cứ tử tế với người ta là được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2375,
-          "end": 2383,
+          "end": 2381,
           "speaker": "Quân lính",
           "text": "Hôm nay con thấy người ta cười nói nhiều hơn. Con muốn mai lại có buổi như vậy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2383,
+          "end": 2388,
+          "speaker": "Quân lính",
+          "text": "Chợ đông thì nhà mình đổi được muối, được gạo. Mẹ đỡ phải đi xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2389.5,
+          "end": 2392.75,
+          "speaker": "Quân lính",
+          "text": "Con thấy người ta vui, vậy con có vui không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2394.5,
+          "end": 2402.25,
+          "speaker": "Quân lính",
+          "text": "Con vui chứ. Lâu lắm rồi mới thấy cô bác ngồi lại nói chuyện lâu như thế, chẳng ai vội vã gánh hàng về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2405,
-          "end": 2415,
+          "end": 2412.75,
           "speaker": "Quân lính",
           "text": "Mẹ cũng muốn. Nhưng ngày mai chưa biết thế nào. Con giúp mẹ mang đồ về, rồi có thời gian thì sang nhà bên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2414.25,
+          "end": 2419,
+          "speaker": "Quân lính",
+          "text": "Vâng. Con mang gánh đồ về trước, rồi quay ra cuộn tấm vải giúp mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2420,
+          "end": 2425.75,
+          "speaker": "Quân lính",
+          "text": "Tấm vải để mẹ. Con nhớ cầm chiếc rổ để dành, tối nay nhà còn phải đựng cà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2426.5,
+          "end": 2433,
+          "speaker": "Quân lính",
+          "text": "Sang nhà bên thì về trước khi bà cụ thổi cơm, đừng để người ta phải lo cơm cho con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2435,
-          "end": 2441,
+          "end": 2440,
           "speaker": "Quân lính",
           "text": "Con sẽ không để mẹ chờ. Còn chiếc rổ này, con không quên nữa đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2442.25,
+          "end": 2446.75,
+          "speaker": "Quân lính",
+          "text": "Sân vắng hẳn rồi, mẹ nhỉ. Lúc sáng chẳng còn chỗ mà đặt chân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2448.5,
+          "end": 2454.25,
+          "speaker": "Quân lính",
+          "text": "Chợ nào chẳng thế. Đông rồi vãn, vãn rồi lại đông. Ngồi xuống nghỉ một lát đã con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2456,
+          "end": 2462.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ ơi, chiếc rổ mép bung lúc sáng, tối nay mẹ đan lại, mai con đem ra được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2465,
-          "end": 2471,
+          "end": 2469.75,
           "speaker": "Quân lính",
           "text": "Thế là được. Món đồ mình giữ lại hôm nay sẽ giúp ngày mai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2471.25,
+          "end": 2476.5,
+          "speaker": "Quân lính",
+          "text": "Con hiểu rồi. Đổi hết thì vui một hôm, giữ lại thì đỡ lo nhiều hôm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2477.5,
+          "end": 2483,
+          "speaker": "Quân lính",
+          "text": "Con nói đúng. Mẹ ngày bé cũng hay bày hết, bà ngoại phải nhắc mãi mới nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2484.25,
+          "end": 2488.5,
+          "speaker": "Quân lính",
+          "text": "Thật hả mẹ? Thế mà giờ mẹ nhớ hết mọi thứ trong nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2489.5,
+          "end": 2492.5,
+          "speaker": "Quân lính",
+          "text": "Nhớ vì phải lo. Rồi con cũng sẽ thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2495,
-          "end": 2509,
+          "end": 2506,
           "speaker": "Ngọc Linh",
           "text": "Hai người nghỉ một lát rồi khép sạp. Nhịp kết không vội, nhưng cần giữ biểu cảm và chuyển động tự nhiên; không coi sự im lặng dài là thay thế cho diễn xuất.",
           "label": "narration"
+        },
+        {
+          "start": 2508.25,
+          "end": 2512,
+          "speaker": "Quân lính",
+          "text": "Mẹ, mình về thôi. Con xách rổ, mẹ cầm tấm vải nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2513.5,
+          "end": 2517.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, mình về thôi. Mai còn bao nhiêu việc đang chờ con đấy.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -847,23 +1555,86 @@
       "lines": [
         {
           "start": 2525,
-          "end": 2548,
+          "end": 2543.75,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta vừa theo dõi năm một nghìn bốn trăm hai mươi lăm, từ tình thế ở Tây Đô đến chặng Tân Bình và Thuận Hóa. Cuộc khởi nghĩa đã đi một quãng dài kể từ những ngày Lũng Nhai và Lam Sơn. Sự phát triển của phong trào không đồng nghĩa mọi khó khăn đã chấm dứt.",
           "label": "narration"
         },
         {
+          "start": 2546.75,
+          "end": 2557,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm bảng cuối đặt hai câu chuyện cạnh nhau. Ở Tây Đô, thành bị vây mà chưa hạ. Ở Tân Bình và Thuận Hóa, ảnh hưởng của Lam Sơn lan rộng thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 2559.5,
+          "end": 2567.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cả hai đều mang cùng một dấu chung, được nhắc trên dòng chữ đang hiện: vẫn còn những thành do lực lượng nhà Minh cố thủ.",
+          "label": "narration"
+        },
+        {
+          "start": 2570.25,
+          "end": 2581.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại từ những ngày đầu, phong trào đã đi xa. Nhưng con đường ấy chưa khép lại, và những người dân bình thường vẫn sống từng ngày giữa hai trạng thái chưa ngã ngũ.",
+          "label": "narration"
+        },
+        {
           "start": 2585,
-          "end": 2601,
+          "end": 2598,
           "speaker": "Ngọc Linh",
           "text": "Tập sau sẽ mở một chặng khác vào năm một nghìn bốn trăm hai mươi sáu. Xin giữ các địa danh và kết quả trong đúng niên đại để không đưa sự kiện của chương sau vào chương hiện tại.",
           "label": "narration"
         },
         {
+          "start": 2601.75,
+          "end": 2612.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên vừa gặp trong tập này lần lượt hiện lại: Trần Nguyên Hãn, Lê Nỗ, Lê Ngân, Lê Bôi và Lê Văn An, cùng các tướng được nhắc trong phần Tây Đô.",
+          "label": "narration"
+        },
+        {
+          "start": 2616,
+          "end": 2627,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi tên được gắn với chặng sử đã chép về họ trong năm một nghìn bốn trăm hai mươi lăm, không hơn, để tập sau có thể tiếp nối mà không phải sửa lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2630.25,
+          "end": 2640.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi thẻ năm một nghìn bốn trăm hai mươi sáu xuất hiện. Đó là cánh cửa sang chặng mới, nơi những gì còn dang dở của năm này sẽ được kể tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 2645,
-          "end": 2664,
+          "end": 2660.5,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin hẹn gặp lại. Chiếc sạp và hai nhân vật vừa xuất hiện là hư cấu; các tên địa danh và nhân vật lịch sử được đặt riêng trong niên biểu. Cảm ơn các bạn đã cùng theo dõi chặng đầu của khởi nghĩa Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 2664,
+          "end": 2676.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi màn khép lại, xin bạn mang theo một điều giản dị: lịch sử thường không đi theo một đường thẳng, và một năm có thể vừa mở ra hy vọng vừa để lại nhiều việc dang dở.",
+          "label": "narration"
+        },
+        {
+          "start": 2679,
+          "end": 2689,
+          "speaker": "Ngọc Linh",
+          "text": "Tòa thành đá còn đứng đó, những vùng đất mới hưởng ứng phong trào, và ở đâu đó, một người mẹ vẫn dặn con giữ lại chiếc rổ cho ngày mai.",
+          "label": "narration"
+        },
+        {
+          "start": 2691.75,
+          "end": 2696.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hẹn gặp lại các bạn ở chặng tiếp theo của câu chuyện Lam Sơn.",
           "label": "narration"
         }
       ]

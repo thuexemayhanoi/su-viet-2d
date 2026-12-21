@@ -32,7 +32,8 @@
     "Cần đối chiếu Ninh Kiều trong S64 và cách gọi chỉ huy; giữ mã đã đăng ký nhưng không gán vai trực tiếp sai. Địa danh cổ cần kiểm thêm.",
     "Thiếu bối cảnh lớp học dân sự, bảng gỗ/thẻ giấy và binder hai vai, variant BC59/BC61 1426.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 108 câu, phủ 19% → 48%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -123,16 +124,86 @@
       "lines": [
         {
           "start": 5,
-          "end": 31,
+          "end": 25.75,
           "speaker": "Ngọc Linh",
           "text": "Ở những tập trước, chúng ta đã theo dõi Lam Sơn vượt qua những năm gian nan, rồi chuyển sang chặng Nghệ An và mở rộng hoạt động trong năm một nghìn bốn trăm hai mươi lăm. Năm sau, phong trào đi vào giai đoạn mới ở phía Bắc. Những địa danh ở quanh Đông Quan dần trở thành trọng tâm trong mạch sử.",
           "label": "narration"
         },
         {
+          "start": 29.5,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là một cánh đồng ước lệ với bờ cây chạy dài, khung cảnh quen thuộc của làng quê xưa, không phải hình chụp của một nơi cụ thể nào.",
+          "label": "narration"
+        },
+        {
+          "start": 43.25,
+          "end": 53,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ năm một nghìn bốn trăm hai mươi lăm lùi dần về phía sau, khép lại chặng Lam Sơn phát triển ở Nghệ An, Tân Bình và Thuận Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 56.25,
+          "end": 63.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là những vùng phía Nam, nơi lực lượng khởi nghĩa có thêm chỗ đứng trước khi tính đến những bước xa hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 67,
+          "end": 77,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi chữ năm một nghìn bốn trăm hai mươi sáu hiện lên, mốc thời gian mà các ghi chép gắn với việc Lam Sơn mở rộng hoạt động ra phía Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 80.25,
+          "end": 90,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Lam Sơn được đặt cạnh vùng phía Bắc, như một lời nhắc rằng tầm hoạt động của phong trào giờ đã khác hẳn những năm gian nan đã qua.",
+          "label": "narration"
+        },
+        {
           "start": 95,
-          "end": 124,
+          "end": 118.25,
           "speaker": "Ngọc Linh",
           "text": "Tựa đề ba đạo Bắc tiến là cách nhận diện một bước chuyển của cuộc khởi nghĩa. Tập này không cần dựng một bản đồ bố trí quân cụ thể để người xem hiểu ý nghĩa lịch sử của sự kiện. Ngọc Linh mời các bạn nhìn vào sự thay đổi của thời đại qua những ghi chép, và qua một câu chuyện hư cấu về hai người ở một làng nhỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 121.5,
+          "end": 130.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi vào câu chuyện ấy, hãy nhìn những thẻ chân dung đang hiện lên. Mỗi tướng được đặt trong một khung riêng, không xếp thành đội hình.",
+          "label": "narration"
+        },
+        {
+          "start": 133,
+          "end": 141.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cách trình bày ấy có lý do: phim chưa có căn cứ để nói ai đi cùng ai, ai đứng ở đâu trong từng đạo quân.",
+          "label": "narration"
+        },
+        {
+          "start": 143.75,
+          "end": 151.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ba đạo Bắc tiến vì thế chỉ được nhắc ở mức niên biểu, cùng với kết quả chung mà các ghi chép để lại.",
+          "label": "narration"
+        },
+        {
+          "start": 154.25,
+          "end": 163.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hàng chữ Bắc tiến dần hiện rõ trên nền giấy. Đó là hướng đi mới của cuộc khởi nghĩa, từ những vùng đã đứng vững tiến về gần Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 166.25,
+          "end": 176,
+          "speaker": "Ngọc Linh",
+          "text": "Còn bây giờ, chúng ta tạm rời niên biểu để ghé một hiên nhà nhỏ, nơi có một người dạy chữ và một em học trò không tên trong sử.",
           "label": "narration"
         }
       ]
@@ -190,45 +261,164 @@
       "lines": [
         {
           "start": 184,
-          "end": 200,
+          "end": 196.75,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp truyện hư cấu, một người dạy chữ đang kê lại chiếc bàn thấp. Học trò của ông tìm đến sau nhiều ngày nghỉ. Em mang theo một quyển vở cũ, trong đó còn nhiều trang chưa viết.",
           "label": "narration"
         },
         {
+          "start": 199,
+          "end": 204,
+          "speaker": "Quân lính",
+          "text": "Ai đứng ngoài hiên đấy? Vào đi con, nắng sớm hắt vào tận bàn rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 205.75,
+          "end": 212.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người thầy mở tờ vở cũ em mang theo. Mép giấy đã quăn, nét mực ở vài chỗ nhòe đi.",
+          "label": "narration"
+        },
+        {
           "start": 215,
-          "end": 223,
+          "end": 221.25,
           "speaker": "Quân lính",
           "text": "Thưa thầy, con tưởng hôm nay cửa vẫn đóng. Con đi ngang qua mấy lần mà không dám gọi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 222.75,
+          "end": 229.5,
+          "speaker": "Quân lính",
+          "text": "Mấy hôm nay thầy cũng ít ra khỏi nhà. Ngoài đường người qua lại vội, ai cũng lo việc nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 230.75,
+          "end": 236.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ con bảo phải ra đồng giúp gặt, nên con không đi học được. Bút con vẫn giữ đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 238,
+          "end": 242.75,
+          "speaker": "Quân lính",
+          "text": "Đặt bút xuống đã. Cái bàn này chênh, để thầy kê lại chân cho vững.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 255,
+          "end": 253.25,
           "speaker": "Quân lính",
           "text": "Cửa mở rồi. Con để vở xuống đây, xem còn nhớ chữ nào. Hôm trước chúng ta dừng ở một chữ con chưa viết được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 254.5,
+          "end": 259.75,
+          "speaker": "Quân lính",
+          "text": "Con nhớ rồi, là chữ có nhiều nét ngang. Con tập mãi mà nét cứ xiêu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 260.5,
+          "end": 266.25,
+          "speaker": "Quân lính",
+          "text": "Bàn chênh thì nét cũng xiêu. Giờ bàn vững rồi, con đọc thử dòng đầu cho thầy nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267.25,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Em cúi xuống tờ vở cũ, đọc chậm từng chữ, rồi ngập ngừng khi lật sang trang sau.",
+          "label": "narration"
+        },
+        {
           "start": 275,
-          "end": 282,
+          "end": 280.25,
           "speaker": "Quân lính",
           "text": "Con viết ở nhà, nhưng trang giấy bị ướt. Con không muốn giở cho thầy xem.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 281.5,
+          "end": 284,
+          "speaker": "Quân lính",
+          "text": "Ướt vì sao? Con đánh đổ nước à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 285,
+          "end": 291,
+          "speaker": "Quân lính",
+          "text": "Mái nhà con dột. Đêm mưa to, nước nhỏ đúng chỗ con để vở. Sáng ra chữ nhòe hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 291.75,
+          "end": 296.5,
+          "speaker": "Quân lính",
+          "text": "Con sợ thầy bảo con không biết giữ của. Giấy đâu có dễ mà mua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 297.25,
+          "end": 302.75,
+          "speaker": "Quân lính",
+          "text": "Mưa dột đâu phải lỗi của con. Thầy cũng từng mất cả tập giấy vì nước lụt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 313,
+          "end": 311.25,
           "speaker": "Quân lính",
           "text": "Giấy ướt có thể hong khô. Chữ chưa biết có thể học lại. Cứ mở ra, không phải ngại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 313.5,
+          "end": 320.5,
+          "speaker": "Ngọc Linh",
+          "text": "Em mở trang giấy đã nhăn. Ngón tay người thầy lần theo từng dòng, dừng lại ở những chữ còn đọc được.",
+          "label": "narration"
+        },
+        {
+          "start": 322.25,
+          "end": 327.75,
+          "speaker": "Quân lính",
+          "text": "Đây này, chữ này vẫn rõ. Chữ này mờ một nửa, nhưng con nhìn là nhận ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329.25,
+          "end": 332.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, con nhận ra. Vậy là con chưa quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 347,
+          "end": 344.75,
           "speaker": "Ngọc Linh",
           "text": "Em đặt quyển vở lên bàn. Người dạy chữ không lấy mất trang bị hỏng, mà đặt bên cạnh một tờ mới. Hai người bắt đầu buổi học trở lại.",
           "label": "narration"
+        },
+        {
+          "start": 347,
+          "end": 352,
+          "speaker": "Quân lính",
+          "text": "Hôm nay ta viết lại chữ còn dở. Con mài mực đi, thầy trải giấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353.75,
+          "end": 357.5,
+          "speaker": "Quân lính",
+          "text": "Dạ. Lần này con sẽ viết thật chậm, cho nét khỏi xiêu.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -285,23 +475,93 @@
       "lines": [
         {
           "start": 365,
-          "end": 388,
+          "end": 383.5,
           "speaker": "Ngọc Linh",
           "text": "Phạm Văn Xảo, Lý Triện, Đinh Lễ và Lưu Nhân Chú là những cái tên sẽ xuất hiện trong giai đoạn này. Các bản chép và cách trình bày lịch sử có thể dùng dạng họ hoặc tên khác nhau. Mỗi nhân vật cần được đối chiếu trước khi gắn một chân dung vào một sự kiện.",
           "label": "narration"
         },
         {
+          "start": 387.25,
+          "end": 396.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ đầu tiên là Phạm Văn Xảo, một tướng của Lam Sơn có tên trong danh mục nhân vật của chặng năm một nghìn bốn trăm hai mươi sáu.",
+          "label": "narration"
+        },
+        {
+          "start": 400,
+          "end": 408.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tiếp theo ghi hai cách gọi: Lý Triện và Lê Triện. Dòng chú nhỏ bên dưới nhắc rằng cách gọi này cần được đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 411.5,
+          "end": 420.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong bản dịch Đại Việt sử ký toàn thư, một số tướng có thể được chép với một họ khác so với cách gọi quen thuộc hiện nay.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 447,
+          "end": 443.25,
           "speaker": "Ngọc Linh",
           "text": "Trong toàn bộ phong trào, nhiều người cùng góp phần vào những thay đổi lớn. Danh sách những người nổi tiếng không có nghĩa tất cả họ cùng có mặt ở từng trận. Chúng ta sẽ giữ tên của từng người trong niên biểu, rồi chỉ xác định vai trò cụ thể khi nguồn cho phép.",
           "label": "narration"
         },
         {
+          "start": 446.5,
+          "end": 456.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Đinh Lễ cũng mang hai dạng tên, Đinh Lễ và Lê Lễ. Đây là ví dụ cho thấy một nhân vật có thể xuất hiện dưới những cách ghi khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 459.75,
+          "end": 469,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếp đó là Lưu Nhân Chú. Thẻ của ông, như các thẻ khác, chỉ ghi tên và vai trò tướng Lam Sơn, không gắn vào một trận cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 472,
+          "end": 481,
+          "speaker": "Ngọc Linh",
+          "text": "Những gương mặt trên thẻ cũng là hình vẽ minh họa. Không có chân dung nào ở đây được coi là dung mạo thật của người trong sử.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 498,
+          "end": 495.75,
           "speaker": "Ngọc Linh",
           "text": "Chặng năm một nghìn bốn trăm hai mươi sáu cũng gắn với những biến động liên quan đến Đông Quan. Hãy ghi nhớ tên gọi này trước khi nghe phần về Ninh Kiều.",
+          "label": "narration"
+        },
+        {
+          "start": 498.5,
+          "end": 507,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Quan là tòa thành do lực lượng nhà Minh đóng giữ. Trong suốt tập này, hãy nhớ rằng thành ấy vẫn nằm trong tay quân Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 509.25,
+          "end": 519,
+          "speaker": "Ngọc Linh",
+          "text": "Ninh Kiều sẽ được kể như một thắng lợi trên đường Lam Sơn tiến ra Bắc, còn câu chuyện về Đông Quan sẽ còn kéo dài sang những tập sau.",
+          "label": "narration"
+        },
+        {
+          "start": 521,
+          "end": 529.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng tên khép lại với bốn vị tướng đứng cạnh nhau, mỗi người một ô riêng, chờ đến lúc vai trò của từng người được làm rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 531.75,
+          "end": 536.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ chúng ta trở lại hiên nhà nhỏ, nơi buổi học vẫn đang tiếp diễn.",
           "label": "narration"
         }
       ]
@@ -359,45 +619,164 @@
       "lines": [
         {
           "start": 545,
-          "end": 557,
+          "end": 554.75,
           "speaker": "Ngọc Linh",
           "text": "Trong buổi học tưởng tượng, tiếng người nói ngoài sân khiến học trò phân tâm. Em đứng dậy định chạy ra, nhưng rồi lại nhìn trang giấy đang bỏ dở.",
           "label": "narration"
         },
         {
+          "start": 556.75,
+          "end": 560,
+          "speaker": "Quân lính",
+          "text": "Con nghe gì ngoài sân mà đứng bật dậy thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 561.25,
+          "end": 566.75,
+          "speaker": "Quân lính",
+          "text": "Có mấy người đi chợ về, nói to lắm. Con nghe loáng thoáng tên một chỗ xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 568.25,
+          "end": 572.5,
+          "speaker": "Quân lính",
+          "text": "Ngồi xuống đã. Mực còn ướt, con đứng lên là nhòe cả dòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 575,
-          "end": 581,
+          "end": 580,
           "speaker": "Quân lính",
           "text": "Họ nhắc chuyện ở phía Đông Quan. Con muốn biết đã xảy ra việc gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 582,
+          "end": 589,
+          "speaker": "Quân lính",
+          "text": "Người ta bảo dạo này nhiều người qua lại đường lớn lắm. Bố con dặn đi đâu cũng phải về trước tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 590.5,
+          "end": 597.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người thầy nhìn bàn tay em vẫn cầm bút. Ông không giật lấy, chỉ chờ em tự quyết định ngồi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 598.5,
+          "end": 602.5,
+          "speaker": "Quân lính",
+          "text": "Thầy ơi, con ra hỏi một câu thôi, rồi con vào ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 605,
-          "end": 614,
+          "end": 612,
           "speaker": "Quân lính",
           "text": "Con nghe được chuyện gì thì hỏi sau. Bây giờ có câu đang viết dở, con đọc lại cho thầy nghe.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 614,
+          "end": 617,
+          "speaker": "Quân lính",
+          "text": "Dạ. Ngày mưa con ngồi trong nhà, nhìn ra...",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 618.5,
+          "end": 625.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng bước chân ngoài sân lại vang lên. Em ngừng đọc, mắt hướng ra cổng, câu chữ bỏ lửng giữa chừng.",
+          "label": "narration"
+        },
+        {
+          "start": 627,
+          "end": 632.25,
+          "speaker": "Quân lính",
+          "text": "Thầy vẫn ngồi đây. Con nhìn đủ rồi thì quay lại, câu ấy còn chờ con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 635,
-          "end": 641,
+          "end": 639.25,
           "speaker": "Quân lính",
           "text": "Nếu mai cửa đóng nữa thì sao? Con chỉ sợ chưa học xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 641.75,
+          "end": 647.25,
+          "speaker": "Quân lính",
+          "text": "Thầy cũng không biết trước được ngày mai. Trời còn chẳng ai đoán nổi mưa hay nắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 649,
+          "end": 654.5,
+          "speaker": "Quân lính",
+          "text": "Lần trước nghỉ lâu quá, con quên mất mấy chữ. Con sợ lần này quên nhiều hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 656.25,
+          "end": 662,
+          "speaker": "Quân lính",
+          "text": "Quên thì nhắc lại. Con có biết cây lúa gặp hạn vẫn đợi mưa để xanh lại không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 665,
-          "end": 675,
+          "end": 672.5,
           "speaker": "Quân lính",
           "text": "Vậy hôm nay học điều vừa sức. Khi phải nghỉ, con giữ vở cẩn thận. Khi học lại, ta tiếp từ trang này.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 674.75,
+          "end": 679,
+          "speaker": "Quân lính",
+          "text": "Dạ. Vậy con viết nốt chữ hôm trước, chữ còn thiếu hai nét.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 680.75,
+          "end": 685.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên trang giấy, chữ ấy vẫn dừng ở nửa chừng, nét cuối chưa được kéo xuống.",
+          "label": "narration"
+        },
+        {
+          "start": 687.5,
+          "end": 692.25,
+          "speaker": "Quân lính",
+          "text": "Ngồi cho ngay lưng con. Tay con thả lỏng, đừng ghì bút mạnh quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 695,
-          "end": 709,
+          "end": 706.5,
           "speaker": "Ngọc Linh",
           "text": "Em ngồi xuống. Người thầy đưa tay giữ mép giấy để gió không làm lật. Đây là lời thoại hư cấu, không nhằm xác định cuộc sống của một làng cụ thể trong năm ấy.",
           "label": "narration"
+        },
+        {
+          "start": 708.25,
+          "end": 713.75,
+          "speaker": "Ngọc Linh",
+          "text": "Em tự cầm bút viết tiếp. Nét cuối còn run, nhưng em không nhờ thầy cầm tay.",
+          "label": "narration"
+        },
+        {
+          "start": 715.25,
+          "end": 717.75,
+          "speaker": "Quân lính",
+          "text": "Được rồi. Chậm mà chắc, thế là tốt.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -454,23 +833,100 @@
       "lines": [
         {
           "start": 725,
-          "end": 744,
+          "end": 740.25,
           "speaker": "Ngọc Linh",
           "text": "Ninh Kiều được nhắc đến trong những ghi chép về chặng Lam Sơn phát triển ra Bắc. Tên đất này cần được đặt đúng trong niên biểu, không lấy các hình ảnh của một địa danh hiện đại cùng tên để minh chứng cho cảnh quan xưa.",
           "label": "narration"
         },
         {
+          "start": 743.25,
+          "end": 753.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh đồng nước trên màn hình là hình vẽ ước lệ. Phim không dùng bản đồ, vì vị trí cổ của Ninh Kiều chưa được chốt trong tư liệu của tập này.",
+          "label": "narration"
+        },
+        {
+          "start": 756.25,
+          "end": 768.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ năm một nghìn bốn trăm hai mươi sáu hiện lên để đặt sự kiện vào đúng chỗ của nó: sau khi Lam Sơn đã đứng vững ở các vùng phía Nam và bắt đầu mở rộng ra Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 771.25,
+          "end": 781.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi thẻ Đông Quan xuất hiện. Đặt hai tên đất gần nhau giúp người xem thấy hướng chuyển động của phong trào, chứ không phải khoảng cách hay đường đi cụ thể.",
+          "label": "narration"
+        },
+        {
           "start": 785,
-          "end": 810,
+          "end": 805,
           "speaker": "Ngọc Linh",
           "text": "Một số nhân vật được đưa vào danh mục phim vì có vai trò ở cả chặng, nhưng vị trí hay vai trò trực tiếp tại từng trận cần kiểm chứng riêng. Điều chắc chắn hơn trong mạch kể là kết quả thắng lợi ở Ninh Kiều và tình thế gây sức ép đối với lực lượng nhà Minh ở Đông Quan.",
           "label": "narration"
         },
         {
+          "start": 808.25,
+          "end": 817,
+          "speaker": "Ngọc Linh",
+          "text": "Ví dụ, phim không đặt Đinh Lễ hay Nguyễn Xí trực tiếp ở Ninh Kiều, vì tư liệu hiện có chưa cho phép khẳng định điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 819.5,
+          "end": 828.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng tên trên màn hình xếp Ninh Kiều cùng những địa danh của chặng sau như Tốt Động và Chúc Động. Mỗi tên nằm ở một dòng riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 831,
+          "end": 841.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bài tổng hợp của Bảo tàng Lịch sử quốc gia, Tốt Động và Chúc Động cũng thuộc năm một nghìn bốn trăm hai mươi sáu, gắn với việc vây Đông Quan.",
+          "label": "narration"
+        },
+        {
           "start": 845,
-          "end": 856,
+          "end": 854.25,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi phần sự kiện Ninh Kiều. Chú ý tên và năm, để phân biệt với Tốt Động và Chúc Động ở tập tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 856.5,
+          "end": 865.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn nhỏ ở góc hình ghi rõ địa điểm cổ chưa được chốt, và nhãn ấy sẽ đi cùng mọi khung hình về Ninh Kiều trong tập này.",
+          "label": "narration"
+        },
+        {
+          "start": 867.5,
+          "end": 876.75,
+          "speaker": "Ngọc Linh",
+          "text": "Về diễn biến, phim không dựng lại cách đánh hay vị trí từng cánh quân. Điều được kể là kết quả: Lam Sơn giành thắng lợi tại Ninh Kiều.",
+          "label": "narration"
+        },
+        {
+          "start": 878.75,
+          "end": 884.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những khung hình tiếp theo chỉ gợi không khí của trận, không có cảnh giao tranh chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 886.5,
+          "end": 888.5,
+          "speaker": "Quân lính",
+          "text": "Giữ hàng! Theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 890.25,
+          "end": 896.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, chúng ta sẽ nhìn kết quả ấy trên nền giấy, đặt cạnh những điều còn cần khảo chứng.",
           "label": "narration"
         }
       ]
@@ -528,16 +984,100 @@
       "lines": [
         {
           "start": 905,
-          "end": 927,
+          "end": 922.5,
           "speaker": "Ngọc Linh",
           "text": "Khi một cuộc khởi nghĩa đi đến chặng rộng lớn hơn, ý nghĩa của mỗi sự kiện nằm trong mối liên hệ với những bước tiếp theo. Ninh Kiều là một phần của quá trình đó. Kết quả ở đây chưa phải sự đầu hàng của chính quyền nhà Minh trong thành Đông Quan.",
           "label": "narration"
         },
         {
+          "start": 925,
+          "end": 935,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Ninh Kiều hiện lên trên nền giấy ngà. Bên cạnh tên đất là năm một nghìn bốn trăm hai mươi sáu, mốc mà tập phim này luôn giữ cố định.",
+          "label": "narration"
+        },
+        {
+          "start": 936.75,
+          "end": 946.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ thắng lợi bước đầu được chọn có chủ ý. Nó cho biết Lam Sơn đã thắng ở đây, nhưng cũng nhắc rằng con đường phía trước còn dài.",
+          "label": "narration"
+        },
+        {
+          "start": 948.5,
+          "end": 951.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì sao một thắng lợi như vậy lại quan trọng?",
+          "label": "narration"
+        },
+        {
+          "start": 953.5,
+          "end": 961,
+          "speaker": "Ngọc Linh",
+          "text": "Bởi nó diễn ra khi phong trào vừa mở rộng ra phía Bắc, nơi chính quyền nhà Minh đóng ở thành Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 963,
+          "end": 970.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một thắng lợi ở chặng này làm tình thế của quân Minh trở nên khó khăn hơn, dù họ vẫn còn giữ thành.",
+          "label": "narration"
+        },
+        {
+          "start": 972.25,
+          "end": 983.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Đông Quan vì thế được vẽ với dòng chú vẫn do quân Minh giữ. Phim không đổi màu cờ, không vẽ cổng thành mở, để tránh gợi một kết quả chưa xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 985.25,
+          "end": 991,
+          "speaker": "Ngọc Linh",
+          "text": "Còn một điều nữa cần nói rõ, đó là cách các nguồn ghi tên người và tên đất.",
+          "label": "narration"
+        },
+        {
           "start": 995,
-          "end": 1021,
+          "end": 1015.75,
           "speaker": "Ngọc Linh",
           "text": "Những trang sử đôi khi dùng cách định địa danh và ghi tên khác với cách chúng ta gọi ngày nay. Một hình phục dựng chỉ nên có vai trò gợi không gian. Khi chưa xác định được đủ chứng cứ, phim giữ mốc chung và tên đã được ghi nhận, không tạo thêm những chi tiết như thể đó là phát hiện mới.",
+          "label": "narration"
+        },
+        {
+          "start": 1019.25,
+          "end": 1029,
+          "speaker": "Ngọc Linh",
+          "text": "Ghi chú đang hiện trên màn hình nói về người chỉ huy. Ai trực tiếp cầm quân ở Ninh Kiều là điều phim chưa đủ căn cứ để khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 1032,
+          "end": 1041.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phần bản dịch Đại Việt sử ký toàn thư mà phim tham khảo ghi các mốc như Lạc Thủy, Lê Thạch, sách Khôi và Đa Căng ở các năm trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1044.75,
+          "end": 1054.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia thì nói về Tốt Động và Chúc Động, nhưng chính bài ấy cũng cần được đối chiếu với chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1057.25,
+          "end": 1064.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, mọi con số về quân, về thuyền hay về khoảng cách sẽ không xuất hiện trong phần sắp tới.",
+          "label": "narration"
+        },
+        {
+          "start": 1067.25,
+          "end": 1075.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa Ninh Kiều đang hiện dần. Mời các bạn bước vào phần minh họa, với nhịp kể ngắn hơn và chỉ những gì nguồn ghi nhận.",
           "label": "narration"
         }
       ]
@@ -630,45 +1170,171 @@
       "lines": [
         {
           "start": 1685,
-          "end": 1700,
+          "end": 1697.5,
           "speaker": "Ngọc Linh",
           "text": "Sau phần minh họa lịch sử, trở lại lớp hư cấu. Em học trò đem đến một tin vừa nghe. Thầy nghe hết câu rồi hỏi điều em biết chắc và điều em chỉ nghe người khác kể.",
           "label": "narration"
         },
         {
+          "start": 1698.75,
+          "end": 1701.25,
+          "speaker": "Quân lính",
+          "text": "Thầy ơi! Thầy ơi, con có tin này!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1702,
+          "end": 1707.25,
+          "speaker": "Quân lính",
+          "text": "Đứng lại thở đã. Chạy từ đầu xóm đến đây à? Áo ướt cả lưng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1708,
+          "end": 1713,
+          "speaker": "Ngọc Linh",
+          "text": "Người thầy đặt hai tờ giấy cạnh nhau trên bàn, rồi ra hiệu cho em ngồi.",
+          "label": "narration"
+        },
+        {
           "start": 1715,
-          "end": 1724,
+          "end": 1722,
           "speaker": "Quân lính",
           "text": "Con nghe mọi người bảo có thắng lợi rồi. Thế là mình sắp không phải nghỉ học nữa, phải không thầy?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1724.25,
+          "end": 1727.25,
+          "speaker": "Quân lính",
+          "text": "Thắng lợi ở đâu? Con kể lại chậm thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1728.75,
+          "end": 1737.5,
+          "speaker": "Quân lính",
+          "text": "Ở một nơi tên là Ninh Kiều. Con nghe rõ mỗi cái tên ấy. Còn lại thì người này nói một kiểu, người kia nói một kiểu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1739.25,
+          "end": 1742.25,
+          "speaker": "Quân lính",
+          "text": "Chú hàng xóm còn bảo sắp yên hết rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1745,
-          "end": 1755,
+          "end": 1753.25,
           "speaker": "Quân lính",
           "text": "Có một tin tốt không có nghĩa mọi khó khăn đã hết. Ai kể con nghe? Họ biết điều gì, hay cũng chỉ nghe lại?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1754.75,
+          "end": 1758.5,
+          "speaker": "Quân lính",
+          "text": "Con nghe ở bến nước, mấy bà đi giặt kể với nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1759.5,
+          "end": 1766.75,
+          "speaker": "Quân lính",
+          "text": "Thế các bà ấy nghe từ đâu? Có ai tận mắt thấy, hay cũng do người đi chợ xa về kể lại?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1767.75,
+          "end": 1772.75,
+          "speaker": "Ngọc Linh",
+          "text": "Em ngẩn ra. Câu hỏi của thầy làm em nhận ra mình chưa từng nghĩ tới.",
+          "label": "narration"
+        },
+        {
           "start": 1775,
-          "end": 1780,
+          "end": 1778,
           "speaker": "Quân lính",
           "text": "Con chẳng biết. Họ vui nên con cũng vui.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1780,
+          "end": 1785.5,
+          "speaker": "Quân lính",
+          "text": "Con định về viết vào vở là giặc chạy hết rồi, để mai khoe với các bạn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1787,
+          "end": 1789,
+          "speaker": "Quân lính",
+          "text": "Con có thấy ai chạy không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1790.25,
+          "end": 1794.75,
+          "speaker": "Quân lính",
+          "text": "Dạ không. Con chỉ nghe mấy bà nói thắng, rồi con tự nghĩ thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1796.25,
+          "end": 1802.25,
+          "speaker": "Quân lính",
+          "text": "Thầy không trách con vui. Cả xóm mong yên ổn để còn cày cấy, ai mà chẳng vui.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1805,
-          "end": 1817,
+          "end": 1814.5,
           "speaker": "Quân lính",
           "text": "Vui thì cứ vui. Nhưng khi ghi lại, con đừng thêm những việc con chưa biết. Hôm nay con viết tên đất ấy, còn phần khác để ngày sau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1816,
+          "end": 1820.5,
+          "speaker": "Quân lính",
+          "text": "Dạ. Con viết hai chữ Ninh Kiều thôi. Thầy xem nét có đúng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1821.75,
+          "end": 1828.5,
+          "speaker": "Quân lính",
+          "text": "Đúng rồi. Bên cạnh, con ghi thêm là nghe ở bến nước, để sau này còn nhớ tin từ đâu ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1829.5,
+          "end": 1832.75,
+          "speaker": "Quân lính",
+          "text": "Con hiểu rồi. Nghe ở đâu thì ghi ở đó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1835,
-          "end": 1847,
+          "end": 1844.5,
           "speaker": "Ngọc Linh",
           "text": "Em gấp tờ giấy đặt vào vở. Cả hai tiếp tục buổi học. Câu chuyện không được coi là phản ứng đã ghi lại của cư dân lịch sử.",
           "label": "narration"
+        },
+        {
+          "start": 1846.75,
+          "end": 1853.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bàn còn lại nghiên mực đã khô và tờ giấy cũ. Ngoài sân, tiếng người nói đã thưa dần.",
+          "label": "narration"
+        },
+        {
+          "start": 1855.25,
+          "end": 1857.5,
+          "speaker": "Quân lính",
+          "text": "Mai con đến sớm, ta học tiếp.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -725,23 +1391,100 @@
       "lines": [
         {
           "start": 1865,
-          "end": 1891,
+          "end": 1886.5,
           "speaker": "Ngọc Linh",
           "text": "Những kết quả quân sự trong năm một nghìn bốn trăm hai mươi sáu đi cùng sự thay đổi của tình thế ở nhiều vùng. Người dân có thể chịu tác động rất khác nhau; không thể nói tất cả các làng cùng thay đổi trong một ngày. Sử liệu cho chúng ta những mốc lớn, còn từng câu chuyện nhỏ cần có chứng cứ riêng.",
           "label": "narration"
         },
         {
+          "start": 1889.5,
+          "end": 1898.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ thắng lợi Ninh Kiều nay được đặt vào bảng phát triển của phong trào, nối tiếp những bước ở Nghệ An, Tân Bình và Thuận Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 1901,
+          "end": 1909.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn theo chuỗi ấy, có thể thấy Lam Sơn đã đi từ chỗ giữ vững một vùng sang chỗ tạo được thắng lợi ở phía Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 1912.25,
+          "end": 1921.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tiếp theo nhắc về dân cư. Việc đời sống ở từng làng thay đổi ra sao, các nguồn của tập này không ghi chép cụ thể.",
+          "label": "narration"
+        },
+        {
           "start": 1925,
-          "end": 1943,
+          "end": 1940,
           "speaker": "Ngọc Linh",
           "text": "Vương Thông là cái tên gắn với lực lượng nhà Minh trong giai đoạn tiếp theo. Việc ông xuất hiện trong niên biểu báo trước một chặng đối đầu mới. Kết quả Ninh Kiều không nên bị kể lặp như kết quả Tốt Động–Chúc Động.",
           "label": "narration"
         },
         {
+          "start": 1942.75,
+          "end": 1952.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Vương Thông được đặt riêng, tách khỏi thẻ Ninh Kiều. Cách đặt ấy cho thấy ông thuộc về chặng kế tiếp, phim không gắn ông vào trận vừa kể.",
+          "label": "narration"
+        },
+        {
+          "start": 1955,
+          "end": 1961.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ông được vẽ trung tính, không có lời thoại, vì phim không đoán lời nói thật của người trong sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1964,
+          "end": 1972.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì ông làm, và kết quả ra sao, thuộc về các tập sau. Ở đây chỉ cần ghi nhớ tên ông cùng mốc thời gian.",
+          "label": "narration"
+        },
+        {
+          "start": 1974.5,
+          "end": 1981.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, mốc cuối năm một nghìn bốn trăm hai mươi sáu hiện lên như dấu khép lại chặng này.",
+          "label": "narration"
+        },
+        {
           "start": 1985,
-          "end": 1994,
+          "end": 1992,
           "speaker": "Ngọc Linh",
           "text": "Phần chính của tập hôm nay dừng ở cuộc khởi nghĩa đã đổi tầm vóc, nhưng chưa kết thúc chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 1994.75,
+          "end": 2003.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đổi tầm vóc, vì từ một phong trào bám trụ ở vài vùng, Lam Sơn đã có những thắng lợi khiến tình thế ở phía Bắc thay đổi.",
+          "label": "narration"
+        },
+        {
+          "start": 2006.25,
+          "end": 2013,
+          "speaker": "Ngọc Linh",
+          "text": "Chưa kết thúc chiến tranh, vì phía trước còn những cuộc đối đầu mà phim sẽ kể ở các chương sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2015.25,
+          "end": 2026,
+          "speaker": "Ngọc Linh",
+          "text": "Hai vế ấy cần được nghe cùng nhau. Chỉ nhớ vế đầu, ta dễ tưởng mọi việc đã xong; chỉ nhớ vế sau, ta lại bỏ qua bước tiến của cả một năm.",
+          "label": "narration"
+        },
+        {
+          "start": 2028.25,
+          "end": 2036.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình đang hòa dần sang phong cảnh. Tiếng gió đưa chúng ta trở lại hiên nhà, nơi buổi học hư cấu sắp khép lại.",
           "label": "narration"
         }
       ]
@@ -799,42 +1542,56 @@
       "lines": [
         {
           "start": 2045,
-          "end": 2058,
+          "end": 2055.5,
           "speaker": "Ngọc Linh",
           "text": "Buổi học kết thúc. Người em đã viết được chữ mà trước đó bỏ dở. Em đặt trang từng bị ướt cùng tờ mới. Thầy không bắt em bỏ trang cũ đi.",
           "label": "narration"
         },
         {
+          "start": 2057.75,
+          "end": 2063.25,
+          "speaker": "Quân lính",
+          "text": "Thầy ơi, con viết xong chữ này rồi. Nét cuối con kéo một hơi, không run nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2065.25,
+          "end": 2072.25,
+          "speaker": "Quân lính",
+          "text": "Để thầy xem. Ừ, nét này đứng được rồi. Còn trang cũ đã hong khô kia, con mở ra xem lại đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2075,
-          "end": 2083,
+          "end": 2081,
           "speaker": "Quân lính",
           "text": "Thầy xem, con vẫn đọc được mấy chữ ở đây. Con cứ nghĩ trang này hỏng hết rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2105,
-          "end": 2114,
+          "end": 2112,
           "speaker": "Quân lính",
           "text": "Nó không còn nguyên như trước, nhưng con biết mình đã học gì. Giữ nó, và hôm sau mang vở đến.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2135,
-          "end": 2143,
+          "end": 2141,
           "speaker": "Quân lính",
           "text": "Nếu thầy chưa mở cửa, con sẽ chờ ở nhà. Con không chạy đi hỏi khắp nơi nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2165,
-          "end": 2171,
+          "end": 2169.25,
           "speaker": "Quân lính",
           "text": "Ừ. Về giúp người nhà trước. Còn chữ, có ngày ta học tiếp.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2195,
-          "end": 2203,
+          "end": 2201.25,
           "speaker": "Ngọc Linh",
           "text": "Em cầm quyển vở bằng hai tay. Cánh cửa vẫn mở khi khung hình chuyển dần ra ngoài sân.",
           "label": "narration"

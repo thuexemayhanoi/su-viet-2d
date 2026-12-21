@@ -17,10 +17,11 @@
   "context": "Sau thắng lợi năm 40, Đông Hán chuẩn bị phản công. Năm 42 Mã Viện chỉ huy cuộc tiến quân; cảnh biên giới chỉ là chuyển đoạn tổng hợp.",
   "outcome": "Cuộc phản công tiếp tục, đặt chính quyền Trưng Vương trước thử thách lớn dẫn đến Lãng Bạc.",
   "historical_limits": "Mốc 41–42 là khoảng chuẩn bị và cuộc phản công, không có nguồn ở đây xác nhận một trận chặn biên giới riêng theo tên T04. Không tái dựng đường tiến cụ thể hoặc đặt lời của Mã Viện như nguyên văn. Toàn thư ghi chuẩn bị vào năm 41 và giao tranh năm 42; không xác nhận riêng tên trận T04.",
-  "pronunciation": "Mã Viện; Trưng Vương; Đông Hán; năm bốn mươi hai.",
+  "pronunciation": "Mã Viện; Trưng Vương; Đông Hán; năm bốn mươi hai.; Mê Linh; Lãng Bạc; Cẩm Khê",
   "issues": [
     "Cần phân loại T04 thành cảnh chuyển đoạn chiến dịch trong Bible; chưa có bằng chứng một trận độc lập.",
-    "NV016 thuộc P03 nhưng vai trò trực tiếp trong cảnh chỉ là tái dựng; engine thiếu nhóm nhân vật này."
+    "NV016 thuộc P03 nhưng vai trò trực tiếp trong cảnh chỉ là tái dựng; engine thiếu nhóm nhân vật này.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 24 câu, phủ 23% → 60%. Đã lấp đủ mười hai khe. Lời dẫn chỉ dùng mốc chuẩn bị năm bốn mươi mốt, giao tranh năm bốn mươi hai theo Toàn thư, cùng Mê Linh, Lãng Bạc, Cẩm Khê và mất quyền tự chủ năm bốn mươi ba theo phạm vi nguồn S04. Cảnh uncertain nói rõ không xác nhận trận chặn biên giới riêng và không tái dựng đường tiến. Không cho Mã Viện nói. Thoại đời thường, không giảng sử."
   ],
   "qa": {
     "history": {
@@ -93,9 +94,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 28,
+          "end": 23.5,
           "speaker": "Ngọc Linh",
           "text": "Quyền tự chủ được khôi phục năm bốn mươi không còn yên ổn lâu. Triều Đông Hán chuẩn bị một cuộc phản công, và năm bốn mươi hai Mã Viện được giao chỉ huy lực lượng đánh Trưng Vương. Không khí bình yên của những năm đầu bị thay thế bằng nỗi lo chiến tranh trở lại.",
+          "label": "narration"
+        },
+        {
+          "start": 26.5,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép rằng nhà Đông Hán chuẩn bị phản công từ năm bốn mươi mốt, rồi giao tranh diễn ra vào năm bốn mươi hai.",
+          "label": "narration"
+        },
+        {
+          "start": 38.5,
+          "end": 45,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, nhịp sống vùng núi vẫn tiếp diễn: người lên nương, người gánh nước, trẻ nhỏ chạy theo mẹ.",
+          "label": "narration"
+        },
+        {
+          "start": 47.25,
+          "end": 56.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng ở phía xa, lá cờ Đông Hán đã xuất hiện, như lời nhắc rằng chính quyền vừa dựng ở Mê Linh sắp phải bước vào thử thách lớn.",
           "label": "narration"
         }
       ]
@@ -117,24 +139,59 @@
       "lines": [
         {
           "start": 65,
-          "end": 72,
+          "end": 69.75,
           "speaker": "NV016",
           "text": "Tin từ phía xa đã đến. Những người ở vùng đó rất lo lắng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 71.25,
+          "end": 75.5,
+          "speaker": "NV016",
+          "text": "Mặt anh tái đi, chân còn dính bùn, chắc đã đi suốt đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 77,
-          "end": 88,
+          "end": 84.75,
           "speaker": "NV009",
           "text": "Chúng ta chưa thể biết mọi việc sẽ diễn ra thế nào. Trước hết cần giữ bình tĩnh để người dân khỏi hoảng sợ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 86.5,
+          "end": 91.25,
+          "speaker": "NV009",
+          "text": "Lê Chân, về với dân, dặn họ giữ lúa giống, đừng bỏ nhà mà chạy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 93,
-          "end": 97,
+          "end": 95.5,
           "speaker": "NV016",
           "text": "Vâng, tôi sẽ ở cùng mọi người.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 96.75,
+          "end": 101.5,
+          "speaker": "NV009",
+          "text": "Còn người đưa tin, cho anh ấy bát cháo, nghỉ một đêm rồi hẵng đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 102.5,
+          "end": 107.75,
+          "speaker": "NV016",
+          "text": "Tôi sẽ lo. Trẻ con trong bản đã thôi chơi đùa, chúng cũng biết có chuyện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 108.5,
+          "end": 118.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ tin về cuộc phản công đã lan đến các vùng ra sao, nhưng nỗi lo đè nặng lên những người vừa giành lại quyền tự chủ.",
+          "label": "narration"
         }
       ]
     },
@@ -155,9 +212,30 @@
       "lines": [
         {
           "start": 125,
-          "end": 143,
+          "end": 139.25,
           "speaker": "Ngọc Linh",
           "text": "Tư liệu xác nhận cuộc phản công của nhà Đông Hán, nhưng chưa đủ để khẳng định một trận chặn biên giới riêng biệt với từng bước diễn biến. Cảnh phim mô tả tình hình trong chặng chuẩn bị bằng hình ảnh ước lệ.",
+          "label": "narration"
+        },
+        {
+          "start": 142.75,
+          "end": 150.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, những hàng người đứng bên đường và lá cờ hiện từ xa trên hình không chỉ một địa điểm cụ thể nào.",
+          "label": "narration"
+        },
+        {
+          "start": 153.5,
+          "end": 162.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử chép khá rõ là trình tự: Toàn thư ghi việc chuẩn bị vào năm bốn mươi mốt và giao tranh vào năm bốn mươi hai.",
+          "label": "narration"
+        },
+        {
+          "start": 165.25,
+          "end": 176,
+          "speaker": "Ngọc Linh",
+          "text": "Còn quân Đông Hán đã đi đường nào, dừng ở đâu, gặp sự kháng cự ra sao trước khi tới Lãng Bạc, thì sử chưa ghi rõ trong các nguồn mà phim sử dụng.",
           "label": "narration"
         }
       ]
@@ -179,23 +257,65 @@
       "lines": [
         {
           "start": 185,
-          "end": 196,
+          "end": 192.75,
           "speaker": "NV008",
           "text": "Những người đã cùng ta đứng lên năm trước đang nhìn về đây. Ta không thể để họ nghĩ rằng mình bị quên lãng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 194.5,
+          "end": 199,
+          "speaker": "NV008",
+          "text": "Hãy nói với họ: ta vẫn ở đây, cùng họ giữ ruộng, giữ làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 201,
-          "end": 206,
+          "end": 204,
           "speaker": "NV016",
           "text": "Thưa Vương, chúng tôi sẽ nhắc nhau điều ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 205.25,
+          "end": 209.5,
+          "speaker": "NV008",
+          "text": "Các em cũng vậy. Đừng để ai phải gánh nỗi lo một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 211,
-          "end": 217,
+          "end": 215,
           "speaker": "NV009",
           "text": "Chúng ta phải cùng chịu trách nhiệm cho những gì đã chọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 216.5,
+          "end": 222.5,
+          "speaker": "NV008",
+          "text": "Phải. Ngày ấy ta đứng lên không phải vì mình ta, mà vì bao nhà đã chịu khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 223.5,
+          "end": 228.25,
+          "speaker": "NV016",
+          "text": "Tôi sẽ mang lá cờ này về, treo ở nơi dân trong vùng nhìn thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229.5,
+          "end": 233.75,
+          "speaker": "NV009",
+          "text": "Gấp cho gọn, đừng để nước mưa làm ướt. Đường về còn xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 234.75,
+          "end": 237.75,
+          "speaker": "NV016",
+          "text": "Tôi biết rồi. Tôi đi ngay khi trời sáng.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -217,9 +337,30 @@
       "lines": [
         {
           "start": 245,
-          "end": 268,
+          "end": 263.5,
           "speaker": "Ngọc Linh",
           "text": "Đông Hán là một đế chế có nguồn lực lớn. Chính quyền Trưng Vương vừa hình thành phải đối mặt với sức ép ấy. Cuộc phản công tiếp tục và những cuộc giao tranh lớn sẽ diễn ra. Đây là bối cảnh để hiểu Lãng Bạc, nơi hai lực lượng tiến vào một giai đoạn quyết liệt.",
+          "label": "narration"
+        },
+        {
+          "start": 266,
+          "end": 275.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bản đồ khái quát, hai lực lượng chỉ hiện như những ký hiệu, vì nguồn không cho phép vẽ lại đường tiến cụ thể của quân Đông Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 277.25,
+          "end": 284,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ và số hình người trên màn hình chỉ là quy ước mỹ thuật, không phản ánh quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 286,
+          "end": 297,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nền núi nhạt dần sang mặt nước xa, câu chuyện chuyển về phía Lãng Bạc, nơi sử Việt và Bảo tàng Lịch sử quốc gia đều ghi nhận một thất bại nặng nề.",
           "label": "narration"
         }
       ]
@@ -241,23 +382,51 @@
       "lines": [
         {
           "start": 305,
-          "end": 310,
+          "end": 307.75,
           "speaker": "NV009",
           "text": "Chị ơi, con đường trước mặt còn dài.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 309.75,
+          "end": 313,
+          "speaker": "NV009",
+          "text": "Gió núi lạnh rồi, chị khoác thêm áo kẻo ốm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 315,
-          "end": 323,
+          "end": 320.5,
           "speaker": "NV008",
           "text": "Ừ. Dù thế nào, ta cũng không quên vì sao mọi người đã chọn đứng bên nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 322.25,
+          "end": 326.5,
+          "speaker": "NV009",
+          "text": "Em sẽ đi cạnh chị, như từ ngày đầu ta cùng đứng lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 328,
-          "end": 341,
+          "end": 337.5,
           "speaker": "Ngọc Linh",
           "text": "Sau những tín hiệu đầu tiên của cuộc phản công, thử thách lớn của chính quyền Trưng Vương đang tới gần. Lãng Bạc sẽ là bước ngoặt đau đớn.",
+          "label": "narration"
+        },
+        {
+          "start": 339.5,
+          "end": 346.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bóng hai chị em dần mờ trên đường núi, và cái tên Lãng Bạc hiện lên ở khung hình kế tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 347.75,
+          "end": 357.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đó, theo tổng hợp của Bảo tàng Lịch sử quốc gia, cuộc khởi nghĩa còn trải qua Cẩm Khê trước khi quyền tự chủ mất vào năm bốn mươi ba.",
           "label": "narration"
         }
       ]

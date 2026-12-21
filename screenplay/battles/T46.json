@@ -17,7 +17,8 @@
   "historical_limits": "Không khẳng định Trương Văn Hổ tử trận (nguồn tóm tắt khác nhau); không gán số thuyền hoặc lịch trình cụ thể, không dựng tuyến phục kích.",
   "pronunciation": "Vân Đồn; Trần Khánh Dư; Trương Văn Hổ; Mậu Tý.",
   "issues": [
-    "Cần đối chiếu Nguyên sử về số phận Văn Hổ; cờ và thương cảng mỹ thuật cần chuyên gia duyệt."
+    "Cần đối chiếu Nguyên sử về số phận Văn Hổ; cờ và thương cảng mỹ thuật cần chuyên gia duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 41 câu, phủ 18% → 40%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -88,17 +89,73 @@
       "audio_direction": "Sóng, chim biển, tiếng gỗ",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rạng sáng, những hòn đảo xa hiện lên từng lớp trên mặt nước bạc, nơi cửa biển Vân Đồn của vùng Đông Bắc.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 37,
+          "end": 32.5,
           "speaker": "Ngọc Linh",
           "text": "Vân Đồn có lịch sử của một vùng giao thương ven biển lâu trước ngày diễn ra trận đánh này. Những con thuyền đến mang theo hàng hóa, tin tức, những câu chuyện từ phương xa. Nhưng khi nhà Nguyên mở cuộc xâm lược thứ ba, vùng biển ấy mang một ý nghĩa khác.",
           "label": "narration"
         },
         {
+          "start": 38.25,
+          "end": 46.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bến gỗ, hàng hóa được chất lên rồi lại dỡ xuống, bởi đây là một thương cảng và cũng là cửa biển trọng yếu.",
+          "label": "narration"
+        },
+        {
           "start": 52,
-          "end": 65,
+          "end": 62,
           "speaker": "Ngọc Linh",
           "text": "Đoàn quân từ xa tới phải có lương thực để tồn tại. Nhà Nguyên tổ chức một lực lượng vận tải lớn, trong đó sử sách nhắc tên Trương Văn Hổ.",
+          "label": "narration"
+        },
+        {
+          "start": 64,
+          "end": 67.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhìn những con thuyền đang rẽ sóng qua vùng biển.",
+          "label": "narration"
+        },
+        {
+          "start": 68.75,
+          "end": 80,
+          "speaker": "Ngọc Linh",
+          "text": "Với quân Nguyên trong cuộc xâm lược lần thứ ba, đường biển không chỉ là lối đi của hàng hóa, mà là sợi dây nối đoàn quân trên bộ với nguồn lương nuôi sống họ.",
+          "label": "narration"
+        },
+        {
+          "start": 81.25,
+          "end": 89,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu sợi dây ấy đứt, đoàn quân dù đông tới đâu cũng sẽ rơi vào cảnh thiếu thốn giữa một vùng đất xa lạ.",
+          "label": "narration"
+        },
+        {
+          "start": 90.25,
+          "end": 96.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, vùng biển quanh Vân Đồn trở thành nơi hai bên đều phải dõi theo từng cánh buồm.",
+          "label": "narration"
+        },
+        {
+          "start": 97.75,
+          "end": 107,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách không chép đủ lịch trình hay số thuyền của đoàn vận tải, nên điều đáng nhớ không nằm ở con số, mà ở vai trò của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 108.25,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện mà chúng ta sắp theo dõi diễn ra trên mặt nước này, nơi tên gọi Vân Đồn đi vào sử sách của cuộc kháng chiến.",
           "label": "narration"
         }
       ],
@@ -142,17 +199,87 @@
       "audio_direction": "Tiếng sóng gấp, nhạc trầm",
       "lines": [
         {
+          "start": 123.75,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mây xám kéo thấp trên vùng bến, nơi quân Trần đang trụ lại giữa những ngày căng thẳng của cuộc kháng chiến thứ ba.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 151,
+          "end": 147,
           "speaker": "Ngọc Linh",
           "text": "Trần Khánh Dư giữ trách nhiệm ở vùng biển Đông Bắc. Không phải mọi trận của ông đều thắng. Toàn thư ghi rằng sau một thất lợi, ông đứng trước nguy cơ bị đưa về trị tội.",
           "label": "narration"
         },
         {
+          "start": 150,
+          "end": 153.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm cờ chùng xuống, những mạn thuyền đang được vá lại.",
+          "label": "narration"
+        },
+        {
+          "start": 156.25,
+          "end": 162.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây không dựng lại diễn biến trận thất lợi ấy, chỉ biết người chỉ huy phải gánh trách nhiệm.",
+          "label": "narration"
+        },
+        {
           "start": 166,
-          "end": 185,
+          "end": 181,
           "speaker": "Ngọc Linh",
           "text": "Chi tiết ấy rất quan trọng. Câu chuyện Vân Đồn không bắt đầu từ một vị tướng luôn đúng, mà từ một người đang phải đối diện với hậu quả của lần trước. Khả năng sửa sai sẽ được thử thách trong hoàn cảnh khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 183,
+          "end": 190,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Khánh Dư bước chậm giữa những người lính đã thấm mệt, áo còn ướt hơi biển, tay còn vương dây thừng.",
+          "label": "narration"
+        },
+        {
+          "start": 191.75,
+          "end": 196.5,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, mái chèo gãy mấy chiếc, anh em đang đẽo lại cho kịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198,
+          "end": 202.5,
+          "speaker": "NV097",
+          "text": "Cứ làm cho chắc tay. Sóng ngoài kia không chờ ai vội vàng đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 204,
+          "end": 208.25,
+          "speaker": "Quân lính",
+          "text": "Nhiều người cả đêm không chợp mắt, tay run không cầm nổi sào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209.75,
+          "end": 214.75,
+          "speaker": "NV097",
+          "text": "Đổi phiên cho họ. Người còn sức thì canh, người kiệt sức thì nằm nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 216.25,
+          "end": 225,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa hai dải đảo, mặt nước trống trải đến lạ. Ở thời điểm ấy, chưa ai biết vùng biển này sẽ chứng kiến một cuộc đổi chiều.",
+          "label": "narration"
+        },
+        {
+          "start": 226.5,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một vị tướng vừa thất lợi, những con thuyền cần vá víu, những người lính cần nghỉ ngơi, và phía trước là đoàn vận tải của quân Nguyên đang tiến về.",
           "label": "narration"
         }
       ],
@@ -196,39 +323,123 @@
       "audio_direction": "Nước nhỏ, gỗ kẽo kẹt",
       "lines": [
         {
+          "start": 244,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khoang thuyền, ánh sáng lọt qua tấm rèm, Trần Khánh Dư ngồi lặng cạnh một tấm áo còn ướt sũng nước biển.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 260,
+          "end": 257.75,
           "speaker": "NV097",
           "text": "Có bao nhiêu chiếc áo đã khô rồi?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 259.25,
+          "end": 262.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, mới hong được ít, trời âm u quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 264,
-          "end": 269,
+          "end": 267.25,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, còn nhiều người chưa có áo thay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 268.75,
+          "end": 271.5,
+          "speaker": "NV097",
+          "text": "Lấy áo của ta mà chia cho họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 273,
-          "end": 283,
+          "end": 280.25,
           "speaker": "NV097",
           "text": "Những người mệt phải được nghỉ trước. Ta không vì sợ tội mà coi sức của quân sĩ như chẳng đáng gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 281.75,
+          "end": 285.25,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, anh em cứ thì thầm mãi một chuyện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 287,
-          "end": 291,
+          "end": 289,
           "speaker": "Quân lính",
           "text": "Ngài sẽ phải về triều chăng?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 290.75,
+          "end": 293,
+          "speaker": "NV097",
+          "text": "Ngươi ngẩng mặt lên mà hỏi ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 295,
-          "end": 308,
+          "end": 304.5,
           "speaker": "NV097",
           "text": "Việc ấy do triều đình quyết. Phần việc ở đây còn chưa hoàn tất. Ta phải chịu trách nhiệm với cả việc đã qua lẫn việc còn trước mặt.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 306.25,
+          "end": 312,
+          "speaker": "Ngọc Linh",
+          "text": "Ông đặt lại chén nước lên tấm ván, khẽ khàng như sợ làm đổ thêm một điều gì.",
+          "label": "narration"
+        },
+        {
+          "start": 313.25,
+          "end": 317.75,
+          "speaker": "Quân lính",
+          "text": "Tướng quân uống chút nước đi, từ sáng tới giờ ngài chưa ăn gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 319,
+          "end": 322.75,
+          "speaker": "NV097",
+          "text": "Để phần cơm cho người chèo thuyền. Họ cần sức hơn ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 324,
+          "end": 328.25,
+          "speaker": "Quân lính",
+          "text": "Ở quê, mẹ con dặn: đi biển, ăn no mới giữ được sào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329.5,
+          "end": 334,
+          "speaker": "NV097",
+          "text": "Mẹ ngươi dặn phải. Vậy ngươi ăn trước, rồi ra xem lại dây buồm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.25,
+          "end": 345,
+          "speaker": "Ngọc Linh",
+          "text": "Trong nhịp lặng ấy, điều đáng chú ý không phải là lời hứa lập công, mà là cách một người chỉ huy nhìn vào những người đang đi cùng mình.",
+          "label": "narration"
+        },
+        {
+          "start": 346.25,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng Trần Khánh Dư đứng trước nguy cơ bị trị tội, nhưng không chép những đêm như thế này; ở đây, chúng ta chỉ hình dung một khoảnh khắc chờ đợi.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -271,17 +482,73 @@
       "audio_direction": "Sóng đều, âm gỗ và vải",
       "lines": [
         {
+          "start": 364.25,
+          "end": 371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phía bên kia, trên những con thuyền tải của quân Nguyên, các bao lương được chằng buộc bằng dây thừng chắc chắn.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 391,
+          "end": 387,
           "speaker": "Ngọc Linh",
           "text": "Trong cuộc chiến trước, vấn đề tiếp tế đã gây trở ngại nặng nề cho quân Nguyên. Lần này đoàn vận tải giữ vị trí đặc biệt. Người chỉ huy được nhắc tên là Trương Văn Hổ.",
           "label": "narration"
         },
         {
+          "start": 391.5,
+          "end": 401.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các bản tóm tắt không thống nhất về số phận của ông sau trận, nên ở đây chúng ta chỉ dừng ở điều chắc chắn: ông chỉ huy đoàn vận tải.",
+          "label": "narration"
+        },
+        {
           "start": 406,
-          "end": 424,
+          "end": 420,
           "speaker": "Ngọc Linh",
           "text": "Đừng chỉ nhìn những cánh buồm như biểu tượng một đạo quân. Sau mỗi chuyến thuyền là khối lượng lớn công sức của người làm lương thực và người chuyên chở. Chiến tranh kéo dài tới đâu, nhu cầu ấy lớn tới đó.",
+          "label": "narration"
+        },
+        {
+          "start": 423,
+          "end": 432,
+          "speaker": "Ngọc Linh",
+          "text": "Những người thủy thủ kéo dây, kiểm lại bao lương, tát nước đọng dưới khoang, những việc lặng lẽ nhưng không thể thiếu trên một chuyến thuyền dài.",
+          "label": "narration"
+        },
+        {
+          "start": 434.5,
+          "end": 438.5,
+          "speaker": "NV119",
+          "text": "Biển này lắm đảo quá, nhìn đảo nào cũng giống đảo nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 441,
+          "end": 444.25,
+          "speaker": "Quân lính",
+          "text": "Gạo mà ướt thì mốc mất, phải che kỹ lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 446.5,
+          "end": 456,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi bao lương trên thuyền là phần ăn của những người lính đang ở rất xa, chờ đợi từng chuyến hàng để có thể tiếp tục cuộc hành quân.",
+          "label": "narration"
+        },
+        {
+          "start": 458.5,
+          "end": 466.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước rộng mở trước mũi thuyền, nhưng trên biển, không ai đoán trước được điều gì đang chờ ở phía những dải đảo.",
+          "label": "narration"
+        },
+        {
+          "start": 468.75,
+          "end": 475.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía bên này, những người lính Trần vẫn đang vá thuyền, chờ một cơ hội để sửa lại thất lợi trước.",
           "label": "narration"
         }
       ],
@@ -325,22 +592,43 @@
       "audio_direction": "Tiếng nước và trống dồn ngắn, không mô phỏng đòn đánh",
       "lines": [
         {
+          "start": 483.75,
+          "end": 491.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, hai dải thuyền hiện ra ở xa; sử ghi lại kết quả của cuộc giao tranh nhiều hơn là từng diễn biến.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 515,
+          "end": 510.25,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi của Trần Khánh Dư trước đoàn vận tải là bước ngoặt của vùng biển Đông Bắc. Lương thực và vật tư quý giá của quân Nguyên không đến được nơi mong đợi. Toàn thư nhấn mạnh việc quân Trần thu được nhiều nguồn tiếp tế.",
           "label": "narration"
         },
         {
+          "start": 512,
+          "end": 514,
+          "speaker": "NV097",
+          "text": "Giữ hàng! Áp sát thuyền lương!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 515,
+          "end": 517,
+          "speaker": "Quân lính",
+          "text": "Theo cờ tướng quân, tiến lên!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 519,
-          "end": 521,
+          "end": 520.25,
           "speaker": "Quân lính",
           "text": "Đại Việt!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 525,
-          "end": 539,
+          "end": 535.75,
           "speaker": "Ngọc Linh",
           "text": "Không cần xác quyết số lượng từng thuyền chìm hoặc số người có mặt. Ý nghĩa của sự kiện nằm ở hậu quả mà nó gây ra cho toàn bộ cuộc xâm lược.",
           "label": "narration"

@@ -20,7 +20,8 @@
   "pronunciation": "Kiều Công Tiễn; Dương Đình Nghệ; Ngô Quyền; Nam Hán; Đại La; năm chín trăm ba mươi bảy, năm chín trăm ba mươi tám.",
   "issues": [
     "BC20 là nội cảnh; cần BC18 khi minh họa thành rộng; giữ nhãn ước lệ.",
-    "Không sử dụng default siege phá cổng và cảnh sát hại."
+    "Không sử dụng default siege phá cổng và cảnh sát hại.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 31 câu, phủ 29% → 63%. Đã lấp đủ mười hai khe trong giới hạn số từ. Lời dẫn chỉ diễn giải context, outcome và phạm vi nguồn: phân biệt xung đột nội bộ với nguy cơ Nam Hán, nói rõ sử không chép chi tiết cầu cứu hay diễn biến trong thành, không tả bạo lực, không dựng nội tâm Kiều Công Tiễn. Thoại dùng NV054 và Quân lính, xoay quanh lo âu, gia đình, ruộng đồng, việc người dân trở về, không giảng sử."
   ],
   "qa": {
     "history": {
@@ -94,9 +95,30 @@
       "lines": [
         {
           "start": 5,
-          "end": 36,
+          "end": 30,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi bảy, Dương Đình Nghệ bị Kiều Công Tiễn sát hại. Sự kiện làm đứt quãng nền chính quyền tự chủ mà ông đã gây dựng từ năm chín trăm ba mươi mốt. Đại La rơi vào một cuộc tranh chấp quyền lực. Sau những năm đánh đuổi Nam Hán, người dân lại phải đối mặt với viễn cảnh chính quyền ở đây bị đặt dưới ảnh hưởng của thế lực bên ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 32.5,
+          "end": 38.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, chỗ ngồi của người đứng đầu phủ bỏ trống, lá cờ treo im không lay động.",
+          "label": "narration"
+        },
+        {
+          "start": 40.5,
+          "end": 49,
+          "speaker": "Ngọc Linh",
+          "text": "Đó chỉ là cách tượng trưng cho một khoảng trống quyền lực, vì sử không chép lại từng việc diễn ra trong phủ những ngày ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 51,
+          "end": 57,
+          "speaker": "Ngọc Linh",
+          "text": "Câu hỏi lúc này là ai sẽ giữ Đại La, và Đại La sẽ đứng về phía nào.",
           "label": "narration"
         }
       ]
@@ -118,23 +140,58 @@
       "lines": [
         {
           "start": 65,
-          "end": 73,
+          "end": 70.25,
           "speaker": "Quân lính",
           "text": "Thưa ngài, những người từng theo Tiết độ sứ Dương Đình Nghệ đang rất bất an.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 72,
+          "end": 76.25,
+          "speaker": "Quân lính",
+          "text": "Tin Tiết độ sứ mất đã truyền khắp các làng ven thành rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 78,
-          "end": 90,
+          "end": 86.75,
           "speaker": "NV054",
           "text": "Ta biết tin ấy không chỉ là chuyện một gia đình. Những năm vừa qua có rất nhiều người đã góp sức để giữ quyền tự chủ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 88.5,
+          "end": 93,
+          "speaker": "NV054",
+          "text": "Người ở thành, người ở ruộng, ai cũng hỏi ngày mai sẽ ra sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 95,
-          "end": 101,
+          "end": 99.25,
           "speaker": "Quân lính",
           "text": "Họ chỉ mong những gì đã có không một lần nữa mất đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 100.75,
+          "end": 105.5,
+          "speaker": "NV054",
+          "text": "Ta đặt cuộn giấy này xuống, nhưng việc trong ấy thì chưa thể gác lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 106.5,
+          "end": 110.5,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, anh em ngoài trại hỏi nên chuẩn bị thế nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 111.25,
+          "end": 118.25,
+          "speaker": "NV054",
+          "text": "Bảo họ giữ yên doanh trại, đừng để ai hoảng mà bỏ nhà. Ta cần nghe thêm tin rồi mới quyết.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -156,9 +213,30 @@
       "lines": [
         {
           "start": 125,
-          "end": 154,
+          "end": 148.25,
           "speaker": "Ngọc Linh",
           "text": "Kiều Công Tiễn cầu cứu Nam Hán. Đây là một biến cố có hệ quả rất lớn, bởi Nam Hán từng chiếm Đại La ở thời Khúc Thừa Mỹ và vẫn muốn mở rộng quyền lực xuống phía Nam. Cuộc tranh chấp nội bộ vì thế không còn là việc riêng của những người đang giữ quyền ở Đại La. Nguy cơ can thiệp từ bên ngoài xuất hiện một lần nữa.",
+          "label": "narration"
+        },
+        {
+          "start": 150.5,
+          "end": 160.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là một văn thư tượng trưng: sử chép việc cầu cứu, nhưng không cho biết lời lẽ hay cách thư được đưa đi, nên phim không dựng cảnh trao nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 162.25,
+          "end": 170.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cần phân biệt hai chuyện: cuộc tranh chấp giữa những người Việt trong Đại La, và nguy cơ quân Nam Hán kéo vào từ bên ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 172.25,
+          "end": 177.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, hai chuyện ấy đan vào nhau, đặt Đại La trước một lựa chọn khó.",
           "label": "narration"
         }
       ]
@@ -180,9 +258,30 @@
       "lines": [
         {
           "start": 185,
-          "end": 215,
+          "end": 209,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi tám, Ngô Quyền đánh bại Kiều Công Tiễn. Theo sử Việt, Kiều Công Tiễn bị giết trước khi sự can thiệp của Nam Hán có thể giúp ông giữ được quyền lực. Các ghi chép không đủ để tái hiện chính xác mọi diễn biến trong thành. Điều đã thay đổi là vai trò lãnh đạo của Ngô Quyền và sự kết thúc quyền lực của Kiều Công Tiễn.",
+          "label": "narration"
+        },
+        {
+          "start": 211.5,
+          "end": 220.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ đổi trên thành là cách phim gợi lại sự chuyển quyền; sử không chép trận đánh ấy diễn ra ở cổng nào hay kéo dài bao lâu.",
+          "label": "narration"
+        },
+        {
+          "start": 222.75,
+          "end": 231.25,
+          "speaker": "Ngọc Linh",
+          "text": "Quyền kiểm soát Đại La trở về lực lượng do Ngô Quyền lãnh đạo, nhưng đây vẫn là cuộc xung đột giữa những người trong nước.",
+          "label": "narration"
+        },
+        {
+          "start": 233.25,
+          "end": 237,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối đầu với Nam Hán thì vẫn còn ở phía trước.",
           "label": "narration"
         }
       ]
@@ -204,16 +303,51 @@
       "lines": [
         {
           "start": 245,
-          "end": 252,
+          "end": 250,
           "speaker": "Quân lính",
           "text": "Thưa ngài, có người hỏi liệu từ nay thành đã thực sự bình yên chưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 251.5,
+          "end": 255.25,
+          "speaker": "Quân lính",
+          "text": "Người ấy có mẹ già và hai đứa nhỏ ở ngoài thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 257,
-          "end": 273,
+          "end": 269.5,
           "speaker": "NV054",
           "text": "Ta mong điều ấy, nhưng không thể nói rằng mọi lo lắng đã qua. Nhiều gia đình đã phải rời nơi họ sống. Điều cần nhớ là họ vẫn đang chờ trở lại những công việc bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 271.25,
+          "end": 277,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, nhìn kìa, mấy nhà ở xóm dưới đã gánh nồi niêu, chiếu cói quay lại sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 278.5,
+          "end": 284,
+          "speaker": "NV054",
+          "text": "Thế là tốt. Bảo anh em giúp họ một tay, đừng để người già phải gánh nặng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 285.25,
+          "end": 290.5,
+          "speaker": "Quân lính",
+          "text": "Họ hỏi mùa này còn kịp cấy không, ruộng bỏ mấy hôm nay cỏ đã lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 292,
+          "end": 297.5,
+          "speaker": "NV054",
+          "text": "Còn kịp thì cứ làm. Ruộng có người, chợ có người, thành mới thật sự đứng vững.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -235,16 +369,58 @@
       "lines": [
         {
           "start": 305,
-          "end": 316,
+          "end": 313.25,
           "speaker": "Quân lính",
           "text": "Người ta nhắc đến những năm Tiết độ sứ Dương Đình Nghệ giữ thành. Có người vẫn còn muốn kể lại cho con cái nghe.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 315,
+          "end": 319.25,
+          "speaker": "Quân lính",
+          "text": "Nhưng có người sợ kể nhiều thì lại khơi chuyện buồn, thưa ngài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 321,
-          "end": 331,
+          "end": 328.5,
           "speaker": "NV054",
           "text": "Hãy để họ kể. Rất nhiều người đã góp sức để có được những năm ấy. Ta nhớ điều đó cũng như họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 336.75,
+          "speaker": "NV054",
+          "text": "Chuyện buồn cũng là chuyện thật. Con cái biết cả, mai sau mới hiểu vì sao cha ông phải giữ thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 337.5,
+          "end": 341.25,
+          "speaker": "Quân lính",
+          "text": "Cuộn sổ này cũ quá rồi, chữ đã mờ nhiều chỗ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 342,
+          "end": 346.5,
+          "speaker": "NV054",
+          "text": "Giấy mờ thì người nhớ. Ngươi cất cẩn thận, đừng để mưa dột vào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 347.5,
+          "end": 352.25,
+          "speaker": "Quân lính",
+          "text": "Thưa ngài, còn chuyện bên ngoài, anh em vẫn ngóng tin về giặc Nam Hán.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353.25,
+          "end": 357.75,
+          "speaker": "NV054",
+          "text": "Ta biết. Đêm nay đóng cửa sớm, sáng mai gọi các tướng đến đây.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -266,9 +442,30 @@
       "lines": [
         {
           "start": 365,
-          "end": 394,
+          "end": 388,
           "speaker": "Ngọc Linh",
           "text": "Sau khi đánh bại Kiều Công Tiễn, Ngô Quyền vẫn phải đối diện Nam Hán. Nhìn lại các sự kiện từ họ Khúc đến Dương Đình Nghệ, có thể thấy mối đe dọa này đã xuất hiện nhiều lần. Năm chín trăm ba mươi tám sẽ là bước ngoặt lớn hơn: không chỉ giành lại một chính quyền ở Đại La, mà còn bảo vệ khả năng tự chủ lâu dài.",
+          "label": "narration"
+        },
+        {
+          "start": 390,
+          "end": 402.25,
+          "speaker": "Ngọc Linh",
+          "text": "Biểu tượng Nam Hán ở rìa khung hình gợi một điều: lời cầu cứu của Kiều Công Tiễn đã kéo Nam Hán vào chuyện của Đại La, và việc ông mất quyền không làm lời ấy biến mất.",
+          "label": "narration"
+        },
+        {
+          "start": 403.75,
+          "end": 412.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn chép rằng sau đó Ngô Quyền dẫn quân ra đối đầu với Nam Hán, và cuộc đối đầu ấy diễn ra trên sông nước.",
+          "label": "narration"
+        },
+        {
+          "start": 413.75,
+          "end": 417.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh vì thế chuyển dần từ tường thành sang mặt sông.",
           "label": "narration"
         }
       ]
@@ -290,9 +487,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 453,
+          "end": 447.75,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện chuyển tới vùng cửa sông Bạch Đằng, một địa danh đã đi vào lịch sử nhiều lần. Ở đây, Ngô Quyền lãnh đạo cuộc đối đầu với lực lượng Nam Hán. Những gì sẽ xảy ra có ý nghĩa vượt xa một trận thắng của riêng một người chỉ huy. Đó là bước tiến quyết định để chấm dứt thời kỳ lệ thuộc kéo dài nhiều thế kỷ.",
+          "label": "narration"
+        },
+        {
+          "start": 449.5,
+          "end": 457.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhỏ chuyển dần về phía mặt nước như báo rằng điểm quyết định không còn nằm trong thành Đại La, mà ở trên sông.",
+          "label": "narration"
+        },
+        {
+          "start": 459,
+          "end": 468.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt ghi lại kết quả là chiến thắng Bạch Đằng, còn từng diễn biến cụ thể của trận đánh sẽ được kể riêng, dựa trên những gì nguồn chép.",
+          "label": "narration"
+        },
+        {
+          "start": 469.75,
+          "end": 478,
+          "speaker": "Ngọc Linh",
+          "text": "Từ cuộc tranh chấp trong thành đến cuộc đối đầu trên sông, năm chín trăm ba mươi tám trở thành một năm không thể quên.",
           "label": "narration"
         }
       ]

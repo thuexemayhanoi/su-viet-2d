@@ -14,9 +14,10 @@
   "context": "Truyền thống sử liệu về Lê Lai cứu Lê Lợi trong buổi đầu Lam Sơn, được Bảo tàng Lịch sử quốc gia ghi năm 1418, Bible 1418–1419.",
   "outcome": "Lê Lai được tưởng niệm vì hy sinh góp phần bảo toàn lãnh tụ và lực lượng nghĩa quân.",
   "historical_limits": "Dị bản niên đại và nhắc một Tư mã Lê Lai ở mục 1427: không nhập hai ghi chép thành một tiểu sử chắc chắn; không dàn dựng hành trình phá vây, cảnh tự hy sinh hay hành hình trực diện, không coi thoại là nguyên văn.",
-  "pronunciation": "Lê Lai; Lũng Nhai; Dựng Tú; Bình Định Vương.",
+  "pronunciation": "Lê Lai; Lũng Nhai; Dựng Tú; Bình Định Vương.; Lê Thạch; sách Khôi; Ai Lao; Phúc Quốc công; Tư mã",
   "issues": [
-    "Cần đối chiếu Lam Sơn thực lục, Đại Việt thông sử và vấn đề trùng tên Lê Lai; mốc 1418 theo S65, không tự quyết 1419."
+    "Cần đối chiếu Lam Sơn thực lục, Đại Việt thông sử và vấn đề trùng tên Lê Lai; mốc 1418 theo S65, không tự quyết 1419.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 39 câu, phủ 18% → 59%. Đã lấp đủ hai mươi mốt khe. Lời dẫn chỉ dùng dữ kiện từ context, outcome, historical_limits và phạm vi S64, S65: hội thề Lũng Nhai, gia đình tham gia Lam Sơn, danh hiệu trong nhan đề tư liệu Bảo tàng, mục Tư mã Lê Lai năm một nghìn bốn trăm hai mươi bảy được để ngỏ, các chặng Lê Thạch, sách Khôi và quan hệ Ai Lao. Phim không dựng hành trình phá vây, không dựng cảnh hy sinh hay hành hình và không gán lời nguyên văn. Thoại đời thường, ngắn, nối mạch với các câu có sẵn."
   ],
   "qa": {
     "history": {
@@ -91,17 +92,66 @@
       "audio_direction": "Gió, đàn dây thấp",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sương phủ những dãy núi rừng, nơi nghĩa quân Lam Sơn đã trải qua buổi đầu gian khó. Ở đó có Lê Lai.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 33,
+          "end": 29,
           "speaker": "Ngọc Linh",
           "text": "Lê Lai là người gắn bó với Lê Lợi từ buổi đầu chuẩn bị khởi nghĩa. Tư liệu Bảo tàng Lịch sử quốc gia nhắc ông là người Mường, quê vùng Dựng Tú, và gia đình có nhiều người tham gia Lam Sơn.",
           "label": "narration"
         },
         {
+          "start": 33.25,
+          "end": 43.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu ấy, Lê Lai có mặt trong hội thề Lũng Nhai, khi những người cùng chí hướng tụ lại quanh Lê Lợi. Tên ông gắn với Lam Sơn từ đó.",
+          "label": "narration"
+        },
+        {
           "start": 48,
-          "end": 66,
+          "end": 62,
           "speaker": "Ngọc Linh",
           "text": "Trong ký ức lịch sử, tên ông gắn với một sự hy sinh đặc biệt để bảo toàn người lãnh đạo khởi nghĩa. Niên đại có cách ghi khác nhau; ở đây ta đặt câu chuyện trong những năm đầu đầy khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 72.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh Lũng Nhai trên màn hình chỉ mang tính tượng trưng, gợi lại lúc những người cùng chí hướng gắn bó với nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 75,
+          "end": 83.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu nhắc hội thề ấy trong tiểu sử Lê Lai, nhưng nơi thề trông ra sao, lời thề nói những gì, ta không tự dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 86.25,
+          "end": 92.75,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi đầu ấy, nghĩa quân Lam Sơn còn nhỏ bé trước núi rừng, như bóng người đang đứng trên hình.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 103.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép những chặng gian nan của Lê Lợi trong năm một nghìn bốn trăm mười tám và các năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 105.75,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn chuyện Lê Lai cứu chúa, Bảo tàng Lịch sử quốc gia ghi vào năm ấy, trong khi có cách tính khác kéo sang năm sau. Ta giữ cả hai khả năng.",
           "label": "narration"
         }
       ],
@@ -145,38 +195,108 @@
       "audio_direction": "Lửa nhỏ, gió",
       "lines": [
         {
+          "start": 122.75,
+          "end": 127,
+          "speaker": "NV136",
+          "text": "Lửa nhỏ quá, củi ướt cả rồi. Anh em ngủ chẳng yên giấc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 128.5,
+          "end": 132.5,
+          "speaker": "NV138",
+          "text": "Đói rét thế này, ai cũng mỏi. Nhưng chẳng ai bỏ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 142,
+          "end": 139.75,
           "speaker": "NV138",
           "text": "Ngày tụ nghĩa, chúng ta đã nói sẽ cùng nhau vượt qua việc lớn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 141.25,
+          "end": 144.5,
+          "speaker": "NV136",
+          "text": "Phải. Ta chưa quên ngày ấy, chưa quên ai cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 146,
-          "end": 154,
+          "end": 151.25,
           "speaker": "NV136",
           "text": "Ta còn nhớ những người từ nhiều làng tìm đến. Giờ ai cũng phải chịu khổ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 152.75,
+          "end": 156.25,
+          "speaker": "NV138",
+          "text": "Khổ thì chịu được. Mất lòng tin mới khó gượng dậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 158,
-          "end": 169,
+          "end": 165.75,
           "speaker": "NV138",
           "text": "Vậy đừng để lời hẹn ấy mất đi. Dù có chuyện gì, xin người nhớ cả những gia đình không còn được đoàn tụ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 167.5,
+          "end": 171.25,
+          "speaker": "NV136",
+          "text": "Những nhà ấy, ta đều ghi trong lòng, không sót một ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 173,
-          "end": 178,
+          "end": 175.75,
           "speaker": "NV136",
           "text": "Ta nợ họ nhiều hơn lời cảm tạ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 177.25,
+          "end": 180.5,
+          "speaker": "NV138",
+          "text": "Vậy là đủ. Áo này, tôi gấp lại cho gọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 182,
-          "end": 190,
+          "end": 187.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc trò chuyện tưởng tượng, không phải lời ghi chính xác trước một hành động cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 191.25,
+          "end": 199.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc áo được gấp trên hình chỉ là một biểu tượng của sự gắn bó, không phải chi tiết ta khẳng định từ sử liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 202.25,
+          "end": 213,
+          "speaker": "Ngọc Linh",
+          "text": "Điều tư liệu Bảo tàng Lịch sử quốc gia nhấn mạnh là mối gắn bó lâu dài giữa Lê Lai và Lê Lợi, từ hội thề đến những ngày nghĩa quân ngặt nghèo.",
+          "label": "narration"
+        },
+        {
+          "start": 216,
+          "end": 224,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người lặng im bên lửa. Máy quay lùi lại, giữ khoảng cách, vì những gì họ nghĩ trong đêm ấy, sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 227,
+          "end": 235.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ta chỉ biết rằng về sau, Lê Lai được tưởng niệm vì sự hy sinh góp phần giữ lại người lãnh đạo và lực lượng nghĩa quân.",
           "label": "narration"
         }
       ],
@@ -220,17 +340,59 @@
       "audio_direction": "Nhạc một câu, rồi lặng",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại với những gì tư liệu còn giữ, đường may trên tấm áo này chỉ là hình ảnh gợi nhớ.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 270,
+          "end": 266,
           "speaker": "Ngọc Linh",
           "text": "Những tài liệu kể về Lê Lai ghi việc ông chấp nhận nguy hiểm thay người lãnh đạo trong lúc nghĩa quân ngặt nghèo. Câu chuyện thường được gọi là Lê Lai cứu chúa.",
           "label": "narration"
         },
         {
+          "start": 270.75,
+          "end": 280.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu Bảo tàng Lịch sử quốc gia xếp chuyện này vào phần truyền thuật cứu chúa. Cách gọi ấy cho thấy câu chuyện sống bền trong lời kể.",
+          "label": "narration"
+        },
+        {
           "start": 285,
-          "end": 308,
+          "end": 303.5,
           "speaker": "Ngọc Linh",
           "text": "Không cần thuật lại từng động tác hoặc cái chết để hiểu giá trị của sự kiện: ký ức về ông thể hiện lòng gắn bó với cuộc khởi nghĩa và mong muốn giữ lại cơ hội cho phong trào. Đây là một trong những câu chuyện có sức sống lâu dài của lịch sử Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 307,
+          "end": 314.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọn lửa và bàn tay giữ chặt mảnh vải gợi lại lòng trung thành mà ký ức Lam Sơn dành cho Lê Lai.",
+          "label": "narration"
+        },
+        {
+          "start": 317.5,
+          "end": 327,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay nhan đề tư liệu của Bảo tàng Lịch sử quốc gia đã gọi ông là Thái úy Phúc Quốc công, đệ nhất khai quốc công thần triều Lê.",
+          "label": "narration"
+        },
+        {
+          "start": 330,
+          "end": 342.25,
+          "speaker": "Ngọc Linh",
+          "text": "Danh hiệu ấy cho thấy triều Lê về sau đặt ông ở hàng đầu những người có công mở nghiệp nhà Lê. Còn những gì xảy ra trong giờ phút ngặt nghèo, phim để khoảng lặng thay lời.",
+          "label": "narration"
+        },
+        {
+          "start": 345.5,
+          "end": 355.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sự im lặng ấy không làm nhẹ đi câu chuyện. Nó nhắc ta rằng sử chép kết quả và lòng người nhớ ơn, còn từng khoảnh khắc thì nguồn chưa ghi rõ.",
           "label": "narration"
         }
       ],
@@ -274,38 +436,108 @@
       "audio_direction": "Gió sớm, không nhạc vài nhịp",
       "lines": [
         {
+          "start": 363.25,
+          "end": 366.5,
+          "speaker": "Quân lính",
+          "text": "Trời sáng rồi. Bếp tàn từ lúc nào chẳng hay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 368.5,
+          "end": 372,
+          "speaker": "Quân lính",
+          "text": "Cái áo ai để bên bếp kia? Đừng ai động vào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 379,
+          "end": 377.5,
           "speaker": "Quân lính",
           "text": "Chỗ ngồi ấy bây giờ trống rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 378.75,
+          "end": 381.75,
+          "speaker": "Quân lính",
+          "text": "Có nên dọn đi cho anh em ngồi không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 383,
-          "end": 390,
+          "end": 388,
           "speaker": "NV136",
           "text": "Hãy để nó trống một lúc. Có những người ta không thể gọi trở lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 389.25,
+          "end": 392.75,
+          "speaker": "Quân lính",
+          "text": "Anh em đã dậy cả, đang chờ lệnh của chủ tướng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 394,
-          "end": 398,
+          "end": 396,
           "speaker": "Quân lính",
           "text": "Chúng ta còn bao nhiêu người?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 397.75,
+          "end": 400.25,
+          "speaker": "NV136",
+          "text": "Ít hay nhiều, ai cũng quý như nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 402,
-          "end": 413,
+          "end": 409.75,
           "speaker": "NV136",
           "text": "Đừng quên mỗi người còn có một nhà. Việc chúng ta đang làm phải có ngày đem lại bình an cho những nhà ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 411.5,
+          "end": 415.25,
+          "speaker": "Quân lính",
+          "text": "Vâng. Chúng tôi sẽ giữ lời, như người ấy đã giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 417,
-          "end": 426,
+          "end": 423.25,
           "speaker": "Ngọc Linh",
           "text": "Đây là cảnh tưởng niệm hư cấu; nó không tái dựng một phản ứng đã được sử xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 427,
+          "end": 434.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lợi đứng nhìn về phía ngọn đồi. Ông nghĩ gì trong buổi sáng ấy, các nguồn ta dựa vào không chép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 437.75,
+          "end": 447.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử cho biết là cuộc khởi nghĩa không dừng lại. Người lãnh đạo còn đó, lực lượng còn đó, và Lam Sơn đi tiếp qua những năm gian khó.",
+          "label": "narration"
+        },
+        {
+          "start": 450.75,
+          "end": 459.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chén nước để đó, như một chỗ dành cho người vắng mặt. Lòng biết ơn với Lê Lai được giữ lâu dài trong truyền thống nhà Lê.",
+          "label": "narration"
+        },
+        {
+          "start": 463,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu Bảo tàng Lịch sử quốc gia cũng nhắc rằng gia đình ông có nhiều người góp sức cho Lam Sơn. Vì thế, ký ức về ông gắn với cả những mái nhà đứng phía sau nghĩa quân.",
           "label": "narration"
         }
       ],
@@ -349,17 +581,59 @@
       "audio_direction": "Sáo trầm, khoảng lặng",
       "lines": [
         {
+          "start": 484.25,
+          "end": 491.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đối chiếu tư liệu, ta gặp một điểm cần thận trọng, nằm ngay trong Đại Việt sử ký toàn thư.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 515,
+          "end": 510.25,
           "speaker": "Ngọc Linh",
           "text": "Các bản sử còn có mục nhắc một người mang tên Lê Lai về sau, khiến việc đối chiếu các tài liệu và cách dùng tên có ý nghĩa quan trọng. Ta không tự ghép mọi dòng thành một người khi chưa giải được điểm bất nhất.",
           "label": "narration"
         },
         {
+          "start": 514.75,
+          "end": 525.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cụ thể, ở mục năm một nghìn bốn trăm hai mươi bảy, sách chép một Tư mã Lê Lai. Người ấy có phải là Lê Lai cứu chúa hay không, ta để ngỏ.",
+          "label": "narration"
+        },
+        {
           "start": 530,
-          "end": 545,
+          "end": 541.75,
           "speaker": "Ngọc Linh",
           "text": "Điều được tưởng niệm trong câu chuyện Lê Lai cứu chúa tồn tại sâu đậm trong truyền thống nhà Lê. Lam Sơn vẫn phải tiếp tục qua nhiều năm sống trong thiếu thốn và hiểm nguy.",
+          "label": "narration"
+        },
+        {
+          "start": 545,
+          "end": 555.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những năm đầu ấy, Đại Việt sử ký toàn thư còn chép nghĩa quân qua Lê Thạch năm một nghìn bốn trăm hai mươi mốt, rồi sách Khôi năm sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 558.25,
+          "end": 566.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sách cũng có những dòng về quan hệ với Ai Lao. Các ghi chép ấy cho thấy con đường Lam Sơn còn dài và nhiều thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 569.75,
+          "end": 582.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong con đường ấy, câu chuyện Lê Lai đứng ở buổi đầu, khi nghĩa quân còn nhỏ và mỗi người đều quý. Sự hy sinh của ông được nhớ như một phần giúp phong trào có cơ hội đi tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 585.25,
+          "end": 596,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn nhỏ trong mây khép lại tập phim. Khi ghi nhớ Lê Lai, ta giữ cả lòng biết ơn lẫn sự cẩn trọng với những gì nguồn còn để ngỏ.",
           "label": "narration"
         }
       ],

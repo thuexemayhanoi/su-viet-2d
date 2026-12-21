@@ -33,7 +33,8 @@
     "Cần đối chiếu nguồn Nguyên, S49/S52/S53 về Nội Bàng và Vạn Kiếp, tách 1285 khỏi 1287–1288. T37/T38 cần QA lịch sử.",
     "Cảnh lặng và thư hư cấu chưa bind rig; cần bố trí bối cảnh dân sự, không mặc định kit quân là áo dân.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật."
+    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 117 câu, phủ 16% → 47%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -124,23 +125,128 @@
       "lines": [
         {
           "start": 5,
-          "end": 24,
+          "end": 20,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn hai trăm tám mươi lăm mở ra một cuộc thử thách mới đối với nhà Trần. Những cuộc hội nghị và quá trình chuẩn bị ở chương trước chưa thể xóa đi những khó khăn khi cuộc xâm lược thực sự xảy ra.",
           "label": "narration"
         },
         {
+          "start": 23.5,
+          "end": 32.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, những lớp núi chồng lên nhau chỉ là hình ước lệ, giúp người xem bước vào một chặng đường nhiều gian nan của thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 35.5,
+          "end": 43.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa đề của chương hiện lên với hai cái tên Nội Bàng và Vạn Kiếp, đặt cạnh năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 46.75,
+          "end": 56,
+          "speaker": "Ngọc Linh",
+          "text": "Đầu năm ấy, quân Nguyên tiến vào xâm lược Đại Việt, và những gì nhà Trần đã chuẩn bị bắt đầu phải đối diện với thực tế chiến trường.",
+          "label": "narration"
+        },
+        {
+          "start": 59.25,
+          "end": 68.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, Đại Việt sử ký toàn thư có chép việc duyệt binh vào năm một nghìn hai trăm tám mươi tư, một dấu mốc của cuộc chuẩn bị.",
+          "label": "narration"
+        },
+        {
+          "start": 71.5,
+          "end": 80.25,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu trên màn hình nối những mốc ấy lại, từ các cuộc hội nghị, cuộc duyệt binh cho tới lúc quân Nguyên thực sự kéo đến.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 108,
+          "end": 103.5,
           "speaker": "Ngọc Linh",
           "text": "Quân Nguyên đặt Đại Việt trước sức ép lớn. Những tên tuổi đã gặp ở phần trước, từ vua Trần Nhân Tông tới Trần Quốc Tuấn, sẽ còn gắn với các chặng của cuộc kháng chiến. Lịch sử không khẳng định chỉ vì một triều đình đã chuẩn bị mà mọi cuộc đối đầu đều thuận lợi.",
           "label": "narration"
         },
         {
+          "start": 107,
+          "end": 115.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai bức chân dung đang hiện ra được đặt tách riêng, vua Trần Nhân Tông ở một khung và Trần Quốc Tuấn ở một khung khác.",
+          "label": "narration"
+        },
+        {
+          "start": 118.25,
+          "end": 127.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách bày như vậy là có chủ ý, vì phim không dựng lại một buổi bàn bạc nào giữa hai người khi không có căn cứ để làm vậy.",
+          "label": "narration"
+        },
+        {
+          "start": 130.5,
+          "end": 138.5,
+          "speaker": "Ngọc Linh",
+          "text": "Màu áo và dáng đứng trong tranh chỉ là quy ước minh họa, không phải hình dung chính xác về dung mạo của người xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 141.5,
+          "end": 151,
+          "speaker": "Ngọc Linh",
+          "text": "Trong giai đoạn đầu năm một nghìn hai trăm tám mươi lăm, quân Trần gặp nhiều bất lợi, nhưng triều đình và quân đội vẫn duy trì cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 154,
+          "end": 160.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chính khoảng thời gian gian nan ấy là điều chương phim muốn dừng lại để kể một cách chậm rãi.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 182,
+          "end": 178.25,
           "speaker": "Ngọc Linh",
           "text": "Chặng này kể về Nội Bàng và Vạn Kiếp. Đây là hai địa danh giúp người xem hiểu rằng một cuộc kháng chiến có thể đi qua những thời điểm bất lợi trước khi hoàn thành mục tiêu rộng lớn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 182,
+          "end": 190,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tấm bảng tên Đại Việt và nhà Nguyên được đặt cạnh nhau mà không kèm mũi tên hay sơ đồ bố trí quân nào.",
+          "label": "narration"
+        },
+        {
+          "start": 193.25,
+          "end": 202.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lý do rất giản dị: các nguồn được dùng cho chương này không cho phép vẽ lại đường đi, cửa ải hay thế trận một cách chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 205.25,
+          "end": 213.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều ta biết được là kết quả chung: Đại Việt chưa giữ được một số địa điểm, dù cuộc kháng chiến vẫn chưa hề khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 216.75,
+          "end": 225.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh lại trở về với những chiếc lá rung trong gió, như một khoảng lặng trước khi câu chuyện đi vào từng chặng cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 228.25,
+          "end": 235.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước hết, chúng ta sẽ lần lượt làm quen với những cái tên phía quân Nguyên mà sử sách còn nhắc tới.",
           "label": "narration"
         }
       ]
@@ -198,23 +304,135 @@
       "lines": [
         {
           "start": 245,
-          "end": 264,
+          "end": 260.25,
           "speaker": "Ngọc Linh",
           "text": "Các ghi chép về cuộc xâm lược lần thứ hai nhắc đến Thoát Hoan, Toa Đô và Ô Mã Nhi. Cần nhớ những tên này theo vai trò ở từng nguồn. Không phải mọi sự kiện của cuộc chiến đều do một người thực hiện trực tiếp.",
           "label": "narration"
         },
         {
+          "start": 263.25,
+          "end": 271,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa đang chiếu chỉ ghi mốc năm một nghìn hai trăm tám mươi lăm, không có mũi tên nào chỉ hướng tiến quân.",
+          "label": "narration"
+        },
+        {
+          "start": 273.75,
+          "end": 281.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là cách giữ cho người xem không nhầm một hình minh họa với một bản đồ hành quân đã được khảo cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 283.75,
+          "end": 291.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, ba cái tên Thoát Hoan, Toa Đô và Ô Mã Nhi lần lượt hiện lên, mỗi tên trên một khung riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 293.75,
+          "end": 302.5,
+          "speaker": "Ngọc Linh",
+          "text": "Việc tách riêng như vậy nhắc ta rằng Đại Việt sử ký toàn thư có phân biệt vai trò của Ô Mã Nhi với những người khác.",
+          "label": "narration"
+        },
+        {
+          "start": 305,
+          "end": 314.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim không gán cho Thoát Hoan trực tiếp mọi diễn biến, dù cái tên ấy thường được nhắc đến đầu tiên khi nói về cuộc xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 317,
+          "end": 320.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, ta hướng sang tấm thẻ của phía Đại Việt.",
+          "label": "narration"
+        },
+        {
           "start": 325,
-          "end": 349,
+          "end": 344.5,
           "speaker": "Ngọc Linh",
           "text": "Phía Đại Việt có Trần Quốc Tuấn, giữ trọng trách lớn trong quân đội nhà Trần. Cùng với các vua và nhiều người khác, ông gắn với cuộc kháng chiến trong nhiều giai đoạn. Khi đọc sử, ta có thể lần theo những mốc chính mà không cần giả định biết hết quyết định chi tiết của từng nhân vật.",
           "label": "narration"
         },
         {
+          "start": 347.5,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những dòng chú thích trên màn hình cho biết chương phim dựa vào ba loại tư liệu, mỗi loại có cách ghi chép và giới hạn riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 358.75,
+          "end": 367.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước hết là Đại Việt sử ký toàn thư, mà ở đây ta đọc qua một bản dịch, nên cần phân biệt lời dịch với nguyên bản.",
+          "label": "narration"
+        },
+        {
+          "start": 370.25,
+          "end": 380.25,
+          "speaker": "Ngọc Linh",
+          "text": "Kế đến là bộ Lịch sử Việt Nam, tập hai, phần viết về thời Trần, nơi các nhà nghiên cứu đặt Nội Bàng và Vạn Kiếp vào bối cảnh rộng hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 382.75,
+          "end": 393,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối cùng là một bài viết trên báo Quân đội nhân dân có nhắc tới Nội Bàng, nhưng không phải chi tiết nào trong bài cũng được phim coi là chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 395.75,
+          "end": 400.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt các nguồn cạnh nhau giúp ta thận trọng hơn trước những gì đã xảy ra.",
+          "label": "narration"
+        },
+        {
           "start": 405,
-          "end": 420,
+          "end": 417.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối đầu sẽ làm thay đổi tình hình trong nước. Kết quả của chặng đầu đặt ra thử thách đối với khả năng tiếp tục kháng chiến và đối với những người đang sống trong thời chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 421,
+          "end": 429.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thử thách ấy không chỉ dành cho những người cầm quân, mà còn đè lên đời sống của biết bao gia đình có người thân đi lính.",
+          "label": "narration"
+        },
+        {
+          "start": 432.75,
+          "end": 441.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Trần Quốc Tuấn được đặt dưới danh hiệu Quốc công Tiết chế, như một thẻ nhận diện để người xem dễ theo dõi.",
+          "label": "narration"
+        },
+        {
+          "start": 444.5,
+          "end": 453.5,
+          "speaker": "Ngọc Linh",
+          "text": "Danh hiệu cho biết vị trí của ông trong quân đội nhà Trần, nhưng không cho ta biết từng mệnh lệnh ông đưa ra trong những ngày ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 456.5,
+          "end": 466,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cũng không đặt vào miệng ông những lời sử chép trong một cuộc hội thoại dựng lại, để giữ cho lời của người xưa đúng với văn cảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 469,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng chữ hòa dần vào núi mờ, và câu chuyện chuyển sang hai con người bình thường giữa thời chiến.",
           "label": "narration"
         }
       ]
@@ -272,37 +490,233 @@
       "lines": [
         {
           "start": 485,
-          "end": 503,
+          "end": 499.25,
           "speaker": "Ngọc Linh",
           "text": "Hai người lính không tên ngồi bên một mảnh giấy nhỏ. Một người biết chữ, người còn lại nhờ anh viết giúp những lời bình thường gửi về nhà. Câu chuyện không xác định lá thư ấy có người nhận hay được gửi đi.",
           "label": "narration"
         },
         {
+          "start": 501.25,
+          "end": 508,
+          "speaker": "Ngọc Linh",
+          "text": "Mảnh giấy còn dở dang, mực chưa khô hẳn ở mấy nét cuối, và tiếng nước sông vọng lại đều đều.",
+          "label": "narration"
+        },
+        {
+          "start": 509.25,
+          "end": 514,
+          "speaker": "Quân lính",
+          "text": "Mực sắp hết rồi. Anh định nhắn gì về nhà thì nói luôn đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 515.25,
+          "end": 518.5,
+          "speaker": "Quân lính",
+          "text": "Tôi nghĩ mãi từ sáng mà chưa ra câu nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 520,
+          "end": 524.5,
+          "speaker": "Quân lính",
+          "text": "Không cần hay. Cứ nói như lúc đứng ở đầu ngõ chào mẹ ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 525.75,
+          "end": 530,
+          "speaker": "Quân lính",
+          "text": "Đầu ngõ nhà tôi có cây bưởi. Mẹ đứng đấy mãi không vào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 533,
-          "end": 546,
+          "end": 543.5,
           "speaker": "Quân lính",
           "text": "Anh viết giúp tôi một câu thôi. Rằng tôi vẫn giữ cái khăn mẹ đưa. Tôi không biết nói gì cho phải. Nếu viết dài quá, người nhà đọc lại lo thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 545.25,
+          "end": 550,
+          "speaker": "Quân lính",
+          "text": "Ừ, ngắn thôi. Tôi viết rồi đây: con vẫn giữ cái khăn mẹ đưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 551.25,
+          "end": 558,
+          "speaker": "Quân lính",
+          "text": "Thêm một câu nữa được không? Ở nhà chỉ còn mẹ với em gái, ruộng thì lúc nào cũng cần người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 559.5,
+          "end": 561.75,
+          "speaker": "Quân lính",
+          "text": "Anh muốn dặn em gái chuyện gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 563.25,
+          "end": 568,
+          "speaker": "Quân lính",
+          "text": "Bảo nó nhớ đắp lại bờ ruộng phía sông, đừng để nước tràn vào mạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 569.5,
+          "end": 572.75,
+          "speaker": "Quân lính",
+          "text": "Dặn thế dài lắm. Tôi gói lại cho gọn nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 574.25,
+          "end": 577.75,
+          "speaker": "Quân lính",
+          "text": "Anh gói sao cũng được, miễn mẹ đọc không thấy lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 581,
-          "end": 591,
+          "end": 588.5,
           "speaker": "Quân lính",
           "text": "Thế tôi viết rằng anh vẫn nhớ việc ở nhà. Còn câu về cái khăn, anh đọc lại xem có đúng ý chưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 589.5,
+          "end": 594,
+          "speaker": "Quân lính",
+          "text": "Tôi có biết chữ đâu mà đọc. Anh đọc to lên cho tôi nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 594.75,
+          "end": 599.5,
+          "speaker": "Quân lính",
+          "text": "Con vẫn giữ cái khăn mẹ đưa. Con vẫn nhớ việc nhà. Mẹ đừng lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 600,
+          "end": 604,
+          "speaker": "Quân lính",
+          "text": "Nghe anh đọc, tôi cứ như thấy mẹ đang ngồi bên bếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 604.5,
+          "end": 608.25,
+          "speaker": "Quân lính",
+          "text": "Cuối thư còn chỗ trống. Thường người ta ký tên vào đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 609,
+          "end": 613.25,
+          "speaker": "Quân lính",
+          "text": "Tên tôi viết thế nào? Anh vạch thử cho tôi xem một nét.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 613.75,
+          "end": 618,
+          "speaker": "Quân lính",
+          "text": "Cầm bút thế này. Nét ngang trước, kéo chậm thôi, đừng ấn mạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 618.5,
+          "end": 622.25,
+          "speaker": "Quân lính",
+          "text": "Tay tôi quen cầm cuốc, cầm cái bút này cứ run run.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 622.75,
+          "end": 626,
+          "speaker": "Quân lính",
+          "text": "Tập trên mẩu giấy khác trước đã, rồi hãy ký.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 629,
-          "end": 639,
+          "end": 637.25,
           "speaker": "Quân lính",
           "text": "Được rồi. Để tôi tập viết tên mình ở cuối. Sau này nếu có dịp, tôi muốn tự viết chứ không phải nhờ anh mãi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 639.25,
+          "end": 643.75,
+          "speaker": "Quân lính",
+          "text": "Thế thì tốt. Học chữ chẳng ai cười đâu, cứ mỗi hôm một ít.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 645.5,
+          "end": 649,
+          "speaker": "Quân lính",
+          "text": "Anh xem này, nét này cong quá, trông như con giun.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 650.75,
+          "end": 655.25,
+          "speaker": "Quân lính",
+          "text": "Lần đầu ai chẳng thế. Hôm nay để thư khô đã, tôi gấp lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 657,
+          "end": 662.5,
+          "speaker": "Quân lính",
+          "text": "Anh gấp chung với cái khăn giúp tôi. Để hai thứ ở một chỗ cho khỏi lạc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 664,
+          "end": 668,
+          "speaker": "Quân lính",
+          "text": "Ừ. Bọc vải cẩn thận thế này, gặp mưa cũng không ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 669.5,
+          "end": 673.5,
+          "speaker": "Quân lính",
+          "text": "Còn mẩu giấy nháp tôi giữ. Tối nào rảnh tôi lại tập.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 677,
-          "end": 692,
+          "end": 689,
           "speaker": "Ngọc Linh",
           "text": "Việc học một nét chữ trở thành mạch hư cấu của chương phim. Sự kiện lịch sử vẫn được dẫn theo sử liệu, còn lá thư kể một câu chuyện về đời sống giữa những biến động.",
+          "label": "narration"
+        },
+        {
+          "start": 691.5,
+          "end": 698.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình lùi ra một bến sông ước lệ, nơi hai người lính chỉ là hai dáng nhỏ giữa trời nước rộng.",
+          "label": "narration"
+        },
+        {
+          "start": 700.75,
+          "end": 707.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bức thư nằm yên trong lớp vải, cạnh chiếc khăn của người mẹ, chờ một ngày nào đó có thể đi tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 710,
+          "end": 717,
+          "speaker": "Ngọc Linh",
+          "text": "Còn câu chuyện lịch sử lúc này hướng về một địa danh gắn với những ngày đầu đầy khó khăn: Nội Bàng.",
           "label": "narration"
         }
       ]
@@ -360,23 +774,149 @@
       "lines": [
         {
           "start": 725,
-          "end": 746,
+          "end": 742.25,
           "speaker": "Ngọc Linh",
           "text": "Nội Bàng xuất hiện trong những ghi chép về giai đoạn đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Tình hình ở đây không thuận lợi cho quân Trần. Trong mạch kể tiếp theo, ta sẽ thấy sự bất lợi ấy dẫn tới những biến động ở Vạn Kiếp.",
           "label": "narration"
         },
         {
+          "start": 745.25,
+          "end": 754.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Nội Bàng hiện lên cạnh năm một nghìn hai trăm tám mươi lăm, như một chiếc mốc nhỏ trên con đường dài của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 756.5,
+          "end": 765.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bài viết trên báo Quân đội nhân dân và bộ Lịch sử Việt Nam đều nhắc tới Nội Bàng trong giai đoạn quân Trần gặp bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 767.75,
+          "end": 775,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn ấy không cho phép ta kể giờ giấc, thế bố trí hay thương vong, nên phim cũng không tự vẽ thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 777.5,
+          "end": 785.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều được ghi nhận là sau những bất lợi ở đây, quân Trần không dừng cuộc kháng chiến, và câu chuyện còn đi tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 787.75,
+          "end": 794.5,
+          "speaker": "Ngọc Linh",
+          "text": "Màu núi xanh xám chỉ là quy ước của phim, không nói gì về thời tiết hay mùa vụ hôm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 796.75,
+          "end": 800.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vậy khung cảnh núi non ta đang nhìn có ý nghĩa gì?",
+          "label": "narration"
+        },
+        {
           "start": 805,
-          "end": 823,
+          "end": 819.75,
           "speaker": "Ngọc Linh",
           "text": "Đối với một địa danh thuộc về lịch sử xa xưa, cảnh núi trên màn hình không thể thay thế khảo cứu địa lý. Điều đáng nhớ trong phần này là kết quả chung của chặng đối đầu và việc cuộc kháng chiến tiếp tục.",
           "label": "narration"
         },
         {
+          "start": 822.75,
+          "end": 830,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ nhận diện của Trần Quốc Tuấn xuất hiện để nhắc rằng tên ông gắn với chặng đầu đầy khó khăn này.",
+          "label": "narration"
+        },
+        {
+          "start": 832.5,
+          "end": 840.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh đó là hai ô chữ đặt song song: một ô ghi tình thế bất lợi, một ô ghi cuộc chiến vẫn tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 843.25,
+          "end": 852,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô ấy không mâu thuẫn với nhau. Chúng cùng mô tả một thực tế mà các nhà nghiên cứu nhấn mạnh khi viết về năm này.",
+          "label": "narration"
+        },
+        {
+          "start": 854.75,
+          "end": 861.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bên là thế yếu trước mắt, bên kia là một triều đình vẫn chưa chịu khuất phục trước sức ép.",
+          "label": "narration"
+        },
+        {
+          "start": 864.25,
+          "end": 873,
+          "speaker": "Ngọc Linh",
+          "text": "Đọc lịch sử theo cách ấy, ta sẽ không vội coi một lần bất lợi là dấu chấm hết, cũng không tô vẽ nó thành chiến thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 875.5,
+          "end": 880.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ thì hãy cùng nhìn kỹ hơn vào cái tên đã mở đầu chặng này.",
+          "label": "narration"
+        },
+        {
           "start": 885,
-          "end": 893,
+          "end": 891.5,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn theo dõi phần Nội Bàng, rồi chúng ta trở lại với bức tranh rộng hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 894.5,
+          "end": 904.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chú thích nhỏ ở góc hình ghi rõ đây là địa danh minh họa, nghĩa là hình vẽ chỉ giúp gợi tên đất chứ không phục dựng nơi chốn thật.",
+          "label": "narration"
+        },
+        {
+          "start": 907,
+          "end": 915.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những mái nhà hay con đường của các làng quê ngày nay cũng không được đưa vào như thể chúng đã có mặt từ thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 918,
+          "end": 926,
+          "speaker": "Ngọc Linh",
+          "text": "Một cái tên đất có thể tồn tại qua nhiều thế kỷ, nhưng cảnh vật quanh nó đã đổi thay rất nhiều theo thời gian.",
+          "label": "narration"
+        },
+        {
+          "start": 928.5,
+          "end": 937.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phần tiếp theo, hãy chú ý tới ba điều: tên đất, năm một nghìn hai trăm tám mươi lăm và kết quả mà các nguồn ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 940,
+          "end": 948.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ba điều ấy giúp ta không lẫn Nội Bàng với Vạn Kiếp, cũng không lẫn chặng đầu khó khăn với những biến cố về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 950.75,
+          "end": 955.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa đề của phần mới đang hiện lên, khép lại lời giới thiệu của chặng này.",
           "label": "narration"
         }
       ]
@@ -469,23 +1009,128 @@
       "lines": [
         {
           "start": 1685,
-          "end": 1704,
+          "end": 1700.25,
           "speaker": "Ngọc Linh",
           "text": "Sau Nội Bàng, Vạn Kiếp trở thành một địa danh nổi bật trong giai đoạn khó khăn của nhà Trần. Những ghi chép về năm một nghìn hai trăm tám mươi lăm còn nhắc tới Ô Mã Nhi trong các biến động liên quan đến vùng này.",
           "label": "narration"
         },
         {
+          "start": 1704.25,
+          "end": 1712.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình rời những dãy núi để mở ra một mặt nước xám sáng, như báo hiệu câu chuyện đã bước sang một chặng khác.",
+          "label": "narration"
+        },
+        {
+          "start": 1715.75,
+          "end": 1723.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài viết trên báo Quân đội nhân dân nhắc tới việc quân Trần lui về Vạn Kiếp sau những bất lợi ở Nội Bàng.",
+          "label": "narration"
+        },
+        {
+          "start": 1727,
+          "end": 1736.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ Lịch sử Việt Nam, tập viết về thời Trần, nhìn việc lui quân ấy gắn với yêu cầu bảo toàn lực lượng để còn tiếp tục kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1740,
+          "end": 1748.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lui quân trong hoàn cảnh ấy không đồng nghĩa với buông tay, mà là giữ lại sức người để còn đối mặt với những ngày tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 1752.25,
+          "end": 1759.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Vạn Kiếp hiện trên một phông nền trung tính, không kèm hình doanh trại hay thuyền bè nào được tưởng tượng thêm.",
+          "label": "narration"
+        },
+        {
           "start": 1765,
-          "end": 1787,
+          "end": 1782.75,
           "speaker": "Ngọc Linh",
           "text": "Việc nhắc một địa danh không có nghĩa chúng ta biết được mọi cảnh tượng tại đó. Hình ảnh sông nước ở đây chỉ là cách giúp người xem chuyển sang chặng lịch sử mới. Nội Bàng và Vạn Kiếp cần được phân biệt cả về tên, thời điểm và kết quả được ghi nhận.",
           "label": "narration"
         },
         {
+          "start": 1786.5,
+          "end": 1795,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng niên biểu trên màn hình nối hai địa danh bằng một đường mảnh, chỉ để nói về thứ tự trước sau trong cùng một năm.",
+          "label": "narration"
+        },
+        {
+          "start": 1798,
+          "end": 1805.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đường nối ấy không phải là con đường hành quân, cũng không cho biết quân Trần đã đi qua những nơi nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1808.25,
+          "end": 1815.25,
+          "speaker": "Ngọc Linh",
+          "text": "Kế đó là chân dung Trần Quốc Tuấn đứng riêng một khung, không có bàn họp hay tướng lĩnh vây quanh.",
+          "label": "narration"
+        },
+        {
+          "start": 1818.25,
+          "end": 1826.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì ông nghĩ và bàn bạc trong từng ngày của chặng này, các nguồn được dùng ở đây không cho phép kể lại chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 1829.75,
+          "end": 1840.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, ta dừng lại ở điều chắc chắn hơn: tên ông, vị trí của ông, và năm một nghìn hai trăm tám mươi lăm đầy thử thách đối với nhà Trần.",
+          "label": "narration"
+        },
+        {
           "start": 1845,
-          "end": 1864,
+          "end": 1860.25,
           "speaker": "Ngọc Linh",
           "text": "Các nghiên cứu lịch sử nhìn lại đây như một giai đoạn mà phía Đại Việt phải duy trì khả năng tiếp tục kháng chiến trong tình thế rất khó khăn. Không nên lấy kết quả tạm thời đó thay cho kết cục của cả cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1863.75,
+          "end": 1871,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Ô Mã Nhi hiện lên đúng như cách nguồn ghi, gắn với những biến động quanh vùng Vạn Kiếp trong năm này.",
+          "label": "narration"
+        },
+        {
+          "start": 1874,
+          "end": 1881.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên ấy đứng riêng, không đặt cạnh hình người cầm quân nào, để người xem tự đối chiếu với lời chép trong Toàn thư.",
+          "label": "narration"
+        },
+        {
+          "start": 1884.5,
+          "end": 1893.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đọc bản dịch, ta nên nhớ mỗi chữ dịch ra đã qua một lần chọn lựa của người dịch, nên đối chiếu thêm luôn là việc có ích.",
+          "label": "narration"
+        },
+        {
+          "start": 1896.75,
+          "end": 1905.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước vẫn được giữ lại trên khung hình, cùng dòng chữ cuộc kháng chiến tiếp tục, như một nốt nhạc lặng sau chuỗi tin không vui.",
+          "label": "narration"
+        },
+        {
+          "start": 1908.25,
+          "end": 1915.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lúc ấy, ở một góc khác của câu chuyện, hai người lính không tên vẫn giữ bức thư chưa gửi của mình.",
           "label": "narration"
         }
       ]
@@ -543,30 +1188,170 @@
       "lines": [
         {
           "start": 1925,
-          "end": 1938,
+          "end": 1935.75,
           "speaker": "Ngọc Linh",
           "text": "Người lính trẻ tiếp tục tập viết. Anh không nói với bạn về cách cuộc chiến sẽ kết thúc. Anh chỉ muốn chữ ký trong bức thư được ngay ngắn hơn lần trước.",
           "label": "narration"
         },
         {
+          "start": 1938,
+          "end": 1942.25,
+          "speaker": "Quân lính",
+          "text": "Nếp gấp vẫn còn nguyên. Anh chưa mở thư ra lần nào à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1944,
+          "end": 1947.75,
+          "speaker": "Quân lính",
+          "text": "Chưa. Tôi sợ mở nhiều thì giấy rách, cái khăn cũng nhàu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1949.5,
+          "end": 1954,
+          "speaker": "Quân lính",
+          "text": "Thế mấy tối nay tập trên mẩu giấy nháp được bao nhiêu chữ rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1955.75,
+          "end": 1960.75,
+          "speaker": "Quân lính",
+          "text": "Vẫn chỉ cái tên thôi. Mỗi tối viết một lần, viết chậm như cấy lúa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1962.5,
+          "end": 1966.75,
+          "speaker": "Quân lính",
+          "text": "Chậm mà chắc. Viết tiếp cho tôi xem nào, tôi ngồi ngay đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1970,
-          "end": 1976,
+          "end": 1974.75,
           "speaker": "Quân lính",
           "text": "Cái nét này tôi viết ngược rồi phải không? Chữ nhỏ mà khó thật.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1976.5,
+          "end": 1982.25,
+          "speaker": "Quân lính",
+          "text": "Đâu, đưa tôi xem. À, nét này phải kéo từ trên xuống, anh lại kéo từ dưới lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1983.5,
+          "end": 1987,
+          "speaker": "Quân lính",
+          "text": "Thảo nào nhìn nó cứ như cây mạ bị gió quật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1988.25,
+          "end": 1992.5,
+          "speaker": "Quân lính",
+          "text": "Không sao. Chữ của anh vẫn đọc ra được, chỉ chưa thẳng thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1993.75,
+          "end": 1998.75,
+          "speaker": "Quân lính",
+          "text": "Hồi bé tôi chỉ biết vạch que xuống đất chơi, nào có ai dạy chữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2000,
+          "end": 2006.25,
+          "speaker": "Quân lính",
+          "text": "Tôi cũng học được ít chữ nhờ sư thầy ở chùa làng. Giờ đến lượt tôi chỉ lại cho anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2007.75,
+          "end": 2012,
+          "speaker": "Quân lính",
+          "text": "Thế tôi viết lại ngay vào thư nhé, kẻo quên mất cách kéo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2015,
-          "end": 2023,
+          "end": 2021.25,
           "speaker": "Quân lính",
           "text": "Ừ, thử lại trên giấy nháp. Anh đừng vội lấy bức thư ra viết ngay, còn chỗ trống mà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2022.75,
+          "end": 2026,
+          "speaker": "Quân lính",
+          "text": "Được. Tôi viết lại đây. Từ trên xuống, chậm thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2027.25,
+          "end": 2029.75,
+          "speaker": "Quân lính",
+          "text": "Đấy, thẳng hơn hẳn rồi. Anh thấy chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2030.75,
+          "end": 2034.25,
+          "speaker": "Quân lính",
+          "text": "Thẳng thật. Để tôi viết thêm lần nữa cho tay nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2035.5,
+          "end": 2039.25,
+          "speaker": "Quân lính",
+          "text": "Cái khăn kia anh vẫn để cạnh thư. Khăn mẹ dệt à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2040.5,
+          "end": 2046.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi tự dệt, ngồi bên khung cửi mấy đêm liền. Mẹ bảo lạnh thì quàng vào cổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2047.25,
+          "end": 2050.75,
+          "speaker": "Quân lính",
+          "text": "Thế mà anh chẳng quàng, cứ gấp cất kỹ thế kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2052,
+          "end": 2056.75,
+          "speaker": "Quân lính",
+          "text": "Quàng vào thì nó bẩn mất. Tôi muốn mang về còn nguyên cho mẹ thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2060,
-          "end": 2077,
+          "end": 2073.75,
           "speaker": "Ngọc Linh",
           "text": "Động tác nhỏ lặp lại nhưng mỗi lần nét chữ thay đổi một chút. Trong phần hư cấu, sự kiên trì của hai người giúp ta nhìn thời gian bằng một cách khác, không chỉ bằng các địa danh và niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 2076.75,
+          "end": 2084.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc khăn và bức thư nằm cạnh nhau, hai vật nhỏ đi theo người lính qua từng chặng đường mà phim không vẽ ra.",
+          "label": "narration"
+        },
+        {
+          "start": 2087,
+          "end": 2096.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình bức thư nhạt dần, nhường chỗ cho tựa đề của chặng tiếp theo, nơi câu chuyện trở lại với Vạn Kiếp năm một nghìn hai trăm tám mươi lăm.",
           "label": "narration"
         }
       ]
@@ -659,21 +1444,56 @@
       "lines": [
         {
           "start": 2585,
-          "end": 2604,
+          "end": 2600.5,
           "speaker": "Ngọc Linh",
           "text": "Vạn Kiếp năm một nghìn hai trăm tám mươi lăm là một chặng khó khăn của Đại Việt. Sự bất lợi ở đó chưa khép lại cuộc chiến. Những sự kiện sau đó tại kinh thành và các vùng khác sẽ tiếp tục làm thay đổi cục diện.",
           "label": "narration"
         },
         {
+          "start": 2604.5,
+          "end": 2613.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh Vạn Kiếp mở rộng trước mắt nhưng không có bóng quân, không có thuyền, chỉ có trời sông đục nhạt và những lớp bờ ước lệ.",
+          "label": "narration"
+        },
+        {
+          "start": 2616.75,
+          "end": 2625.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sự trống trải ấy là có chủ ý, để người xem tập trung vào điều sử ghi nhận thay vì một cảnh tượng được hình dung thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 2628.75,
+          "end": 2638,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm bảng chữ hiện lên với một dòng ngắn gọn: quân Trần gặp bất lợi, và đó cũng là cách các nguồn nghiên cứu mô tả chặng này.",
+          "label": "narration"
+        },
+        {
+          "start": 2641.25,
+          "end": 2648.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hệ quả trước mắt là Đại Việt chưa giữ được một số địa điểm, và những ngày phía trước còn nhiều thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 2652,
+          "end": 2660,
+          "speaker": "Ngọc Linh",
+          "text": "Với những người dân sống ven sông, đó có lẽ là những ngày đầy lo âu, dù sử không chép lại tiếng nói của họ.",
+          "label": "narration"
+        },
+        {
           "start": 2665,
-          "end": 2688,
+          "end": 2683.75,
           "speaker": "Ngọc Linh",
           "text": "Khi viết hoặc đọc một niên biểu, ta thường dễ nhớ các tên của những trận đánh kết thúc bằng chiến thắng. Nhưng lịch sử còn có nhiều chặng mà kết quả trước mắt không như mong đợi. Nhìn lại những chặng ấy giúp hiểu rõ hơn ý nghĩa của sự bền bỉ trong một cuộc kháng chiến.",
           "label": "narration"
         },
         {
           "start": 2745,
-          "end": 2762,
+          "end": 2758.75,
           "speaker": "Ngọc Linh",
           "text": "Nội Bàng và Vạn Kiếp cần được đặt đúng năm. Cũng tại một vùng đất có thể xảy ra nhiều sự kiện trong những cuộc chiến khác nhau. Việc có cùng tên không làm chúng trở thành một sự kiện duy nhất.",
           "label": "narration"

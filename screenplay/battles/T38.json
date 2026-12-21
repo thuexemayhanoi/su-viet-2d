@@ -21,7 +21,8 @@
   "historical_limits": "Không kể sơ đồ bố trí hoặc trình tự quân sự chính xác. Không gán Thoát Hoan trực tiếp làm mọi việc khi S49 ghi Ô Mã Nhi. Không đặt thất bại Vạn Kiếp như kết cục toàn chiến dịch.",
   "pronunciation": "Vạn Kiếp; Phả Lại; Ô Mã Nhi; Thoát Hoan; Trần Quốc Tuấn.",
   "issues": [
-    "Preset và cue engine phải giữ kết quả bất lợi; chưa adapter."
+    "Preset và cue engine phải giữ kết quả bất lợi; chưa adapter.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 32 câu, phủ 24% → 60%. Đã lấp đủ mười sáu khe trong giới hạn từ. Lời dẫn chỉ dùng các ý có trong context, outcome, historical_limits, lời dẫn sẵn có và phạm vi nguồn: Ô Mã Nhi đánh Vạn Kiếp và Phả Lại, quân Trần bất lợi, lui quân bảo toàn lực lượng, quân Nguyên áp sát kinh thành. Lời dẫn cũng nói rõ giới hạn nguồn (bản dịch và nguyên bản, không có sơ đồ bố trí) và nhấn mạnh Vạn Kiếp không phải kết cục chiến dịch. Thoại đời thường xoay quanh việc lui quân, chăm nom người, dặn dò gia đình; không thêm số liệu, nhân vật hay địa danh mới."
   ],
   "qa": {
     "history": {
@@ -92,18 +93,60 @@
       "audio_direction": "Nước, trống thấp, gió",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước mắt là một vùng sông nước được vẽ ước lệ, sương phủ mặt nước và núi xa chìm trong gió.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 40,
+          "end": 34.75,
           "speaker": "Ngọc Linh",
           "text": "Sau Nội Bàng, Vạn Kiếp trở thành một địa danh trọng yếu trong những tháng đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Đây là vùng gắn với nhiều sông ngòi và lịch sử của Trần Quốc Tuấn. Đại Việt đã tập hợp lực lượng ở khu vực này, nhưng quân Nguyên tiếp tục gây sức ép.",
           "label": "narration"
         },
         {
+          "start": 40.25,
+          "end": 49.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Vạn Kiếp, năm một nghìn hai trăm tám mươi lăm, đánh dấu một chặng khó của nhà Trần, vậy sử cũ chép gì về nơi này?",
+          "label": "narration"
+        },
+        {
           "start": 55,
-          "end": 76,
+          "end": 71.25,
           "speaker": "Ngọc Linh",
           "text": "Đại Việt sử ký toàn thư ghi Ô Mã Nhi đánh vào Vạn Kiếp và núi Phả Lại, khiến lực lượng nhà Trần chịu thất thế. Cần phân biệt nhân vật trực tiếp được nhắc ở cuộc giao tranh này với Thoát Hoan, người chỉ huy lớn của phía Nguyên.",
           "label": "narration"
+        },
+        {
+          "start": 74.5,
+          "end": 84,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Hưng Đạo Vương và Ô Mã Nhi được đặt riêng hai bên, để người xem nhớ ai là người được sử nhắc tới ở chặng này.",
+          "label": "narration"
+        },
+        {
+          "start": 86.75,
+          "end": 97,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các sách nghiên cứu, sau Nội Bàng, quân Trần lui về Vạn Kiếp, và lựa chọn của Trần Quốc Tuấn là giữ lấy lực lượng thay vì liều đánh đến cùng.",
+          "label": "narration"
+        },
+        {
+          "start": 99.75,
+          "end": 109,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ hiện riêng chỉ là quy ước mỹ thuật; sử liệu không chép sơ đồ bố trí hay trình tự giao tranh chính xác ở nơi này.",
+          "label": "narration"
+        },
+        {
+          "start": 111.75,
+          "end": 116.25,
+          "speaker": "Quân lính",
+          "text": "Gió đổi chiều rồi, giữ chặt cán cờ, đừng để nó rơi xuống nước!",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -146,46 +189,123 @@
       "audio_direction": "Tiếng giấy, nước, lặng khi thoại",
       "lines": [
         {
+          "start": 124.25,
+          "end": 131.25,
+          "speaker": "NV092",
+          "text": "Thưa bệ hạ, giặc đánh vào Vạn Kiếp và Phả Lại. Quân ta bất lợi, thần đã cho anh em lui.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 145,
+          "end": 142.5,
           "speaker": "NV091",
           "text": "Những vùng vừa mất đều có người dân sinh sống. Nếu quân Nguyên tiến sâu, việc triều đình phải lo sẽ càng nhiều.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 144.5,
+          "end": 146.75,
+          "speaker": "NV091",
+          "text": "Vậy khanh định lui quân nữa sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 149,
-          "end": 162,
+          "end": 158.75,
           "speaker": "NV092",
           "text": "Thưa bệ hạ, nay điều quan trọng là cuộc kháng chiến còn người tiếp tục. Không thể đổi hết sức lực còn lại để giữ một nơi bằng mọi giá.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 160.5,
+          "end": 164.25,
+          "speaker": "Quân lính",
+          "text": "Thưa, đây là những việc còn dở, nhiều làng chưa kịp báo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 166,
-          "end": 172,
+          "end": 170,
           "speaker": "NV091",
           "text": "Ta không muốn lòng người nghĩ rằng triều đình từ bỏ họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 171.5,
+          "end": 174.5,
+          "speaker": "Quân lính",
+          "text": "Có người hỏi quân mình còn quay lại không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 176,
-          "end": 182,
+          "end": 180,
           "speaker": "NV092",
           "text": "Vậy phải để họ biết chúng ta vẫn còn gánh trách nhiệm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 181.5,
+          "end": 184.5,
+          "speaker": "NV091",
+          "text": "Người bị thương, người già, ai lo cho họ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 186,
-          "end": 195,
+          "end": 192.5,
           "speaker": "Quân lính",
           "text": "Thưa bệ hạ, nhiều người đã quen đi cùng nhau. Xin cho chúng thần biết ai cần được chăm nom.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 194.5,
+          "end": 197,
+          "speaker": "NV092",
+          "text": "Thần sẽ cho ghi tên từng người một.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 199,
-          "end": 202,
+          "end": 200.75,
           "speaker": "NV091",
           "text": "Việc ấy không được quên.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 203,
+          "end": 207.5,
+          "speaker": "NV092",
+          "text": "Bệ hạ yên lòng, mất đất còn lấy lại được, mất người thì khó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209,
+          "end": 213.5,
+          "speaker": "NV091",
+          "text": "Ta hiểu. Nhưng mỗi bước lui, khanh phải cho dân biết đường mà tránh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 215.25,
+          "end": 219.5,
+          "speaker": "Quân lính",
+          "text": "Giấy này thần gấp lại, giữ trong áo, nước sông không thấm được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 221,
+          "end": 225.5,
+          "speaker": "NV092",
+          "text": "Đi đi. Dặn anh em ăn no, nghỉ chút, sương xuống là lên đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 227.25,
+          "end": 237,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép lại những lời bàn bạc như thế; điều được ghi là quân Trần gặp bất lợi, và Trần Quốc Tuấn tiếp tục lui quân để giữ sức.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -228,17 +348,73 @@
       "audio_direction": "Nhạc trầm rút, nước",
       "lines": [
         {
+          "start": 244,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Trần vẫn còn bay trong gió, nhưng phía sau nó là một quyết định khó khăn của người cầm quân.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 274,
+          "end": 270,
           "speaker": "Ngọc Linh",
           "text": "Tại Vạn Kiếp, quân nhà Trần vẫn gặp bất lợi. Trần Quốc Tuấn tiếp tục lựa chọn bảo toàn lực lượng. Những hành động ấy phải được hiểu trong toàn bộ chiến cuộc, khi triều đình còn đối diện các lực lượng Nguyên ở nhiều vùng.",
           "label": "narration"
         },
         {
+          "start": 274.5,
+          "end": 284.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt sông vắng dần, và với người đương thời, rời bỏ một vùng trọng yếu có lẽ không phải điều dễ chấp nhận, dù đó là cách giữ sức người.",
+          "label": "narration"
+        },
+        {
           "start": 289,
-          "end": 310,
+          "end": 306,
           "speaker": "Ngọc Linh",
           "text": "Không thể từ thắng lợi cuối cùng của năm ấy mà kể mọi cuộc giao tranh đều là chiến thắng của Đại Việt. Có những chặng mất mát và thất thế. Chính khả năng vượt qua những chặng khó đó mới giúp nhà Trần tìm được cơ hội phản công sau này.",
+          "label": "narration"
+        },
+        {
+          "start": 307.75,
+          "end": 318.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nói ngắn gọn: Vạn Kiếp chưa giữ được. Đó là một thất bại có thật, nhưng chỉ là một chặng, không phải kết cục của cả chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 319.75,
+          "end": 328.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì ta biết đến từ bản dịch Đại Việt sử ký toàn thư, cần phân biệt với nguyên bản, cùng các công trình nghiên cứu về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 330,
+          "end": 339.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn ấy không cho phép vẽ lại chính xác từng cánh quân, nên ta chỉ kể ở mức sử chép: thất thế, lui quân và giữ lực lượng.",
+          "label": "narration"
+        },
+        {
+          "start": 340.75,
+          "end": 344,
+          "speaker": "Quân lính",
+          "text": "Đội trưởng ơi, mình đi về phía nào bây giờ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.25,
+          "end": 348.25,
+          "speaker": "Quân lính",
+          "text": "Cứ theo cờ mà đi, đừng ai rời hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 349.5,
+          "end": 357,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi đó, quân Nguyên vẫn tiến, và tấm thẻ Thăng Long cho thấy nguy cơ đang dồn dần về phía kinh thành.",
           "label": "narration"
         }
       ],
@@ -282,17 +458,66 @@
       "audio_direction": "Nhạc thấp, tiếng gió và nước",
       "lines": [
         {
+          "start": 364.25,
+          "end": 371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vạn Kiếp lùi dần vào sương, nhưng câu chuyện của năm một nghìn hai trăm tám mươi lăm vẫn chưa khép lại.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 400,
+          "end": 395,
           "speaker": "Ngọc Linh",
           "text": "Sau Vạn Kiếp, quân Nguyên tiếp tục tiến về vùng kinh thành. Nhà Trần phải xử lý cùng lúc việc giữ lực lượng, bảo vệ triều đình và giảm tổn thất cho dân. Những sự kiện sau đó gắn với các tên tuổi nổi tiếng, trong đó có Bảo Nghĩa Vương Trần Bình Trọng, người đã không khuất phục trước quân Nguyên.",
           "label": "narration"
         },
         {
+          "start": 400.25,
+          "end": 409.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng thời gian vẫn dừng ở cùng một năm, cho thấy các biến cố nối nhau rất gần, khiến triều đình gần như không có lúc nào ngơi tay.",
+          "label": "narration"
+        },
+        {
           "start": 415,
-          "end": 435,
+          "end": 430.5,
           "speaker": "Ngọc Linh",
           "text": "Các phần tiếp theo sẽ kể cuộc đối đầu ở Thiên Mạc và việc rời kinh thành trong cùng giai đoạn năm một nghìn hai trăm tám mươi lăm. Đó là những câu chuyện có liên hệ chặt chẽ, chưa phải đoạn kết thắng lợi của chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 433,
+          "end": 441.25,
+          "speaker": "Ngọc Linh",
+          "text": "Biểu tượng kinh thành và những mái nhà dân nhắc rằng mỗi bước tiến của quân Nguyên đều chạm tới đời sống của người thường.",
+          "label": "narration"
+        },
+        {
+          "start": 443.25,
+          "end": 447.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ ơi, gạo cất kỹ, có tin gì thì theo xóm mà tránh nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 449.75,
+          "end": 454,
+          "speaker": "NV092",
+          "text": "Lui không phải là bỏ. Giữ được người thì còn ngày quay lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455.75,
+          "end": 465.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiêu đề Thiên Mạc và Thăng Long mở sang chặng kế tiếp, nơi nhà Trần còn phải đối mặt với nhiều thử thách trước khi có cơ hội xoay chuyển.",
+          "label": "narration"
+        },
+        {
+          "start": 467.5,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vạn Kiếp vì thế nên được nhớ như một lần thất thế có thật, và là lúc việc giữ lực lượng được đặt lên trên việc giữ đất.",
           "label": "narration"
         }
       ],

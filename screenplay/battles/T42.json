@@ -16,7 +16,8 @@
   "historical_limits": "Chưa xác nhận Phạm Ngũ Lão trực tiếp chỉ huy tại Chương Dương; không mô phỏng hỏa công hay đội hình chi tiết; danh sách tướng của nguồn không đồng nghĩa tất cả đứng cùng chỗ.",
   "pronunciation": "Chương Dương; Quang Khải; Khả Lạp; Nguyễn Truyền.",
   "issues": [
-    "Bible ghi Phạm Ngũ Lão nhưng chưa có đối chứng tại trận này; bổ sung Quốc Toản đúng Toàn thư, chưa sửa dữ liệu gốc."
+    "Bible ghi Phạm Ngũ Lão nhưng chưa có đối chứng tại trận này; bổ sung Quốc Toản đúng Toàn thư, chưa sửa dữ liệu gốc.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 67 câu, phủ 17% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -88,17 +89,80 @@
       "audio_direction": "Gió, hơi dây đàn thấp",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên những cọc bến, vết nước lên xuống còn hằn lại, như dấu thời gian của một dòng sông chưa từng ngừng chảy.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 38,
+          "end": 33.25,
           "speaker": "Ngọc Linh",
           "text": "Chương Dương nằm bên dòng sông nuôi sống kinh thành. Thuyền lúa, thuyền hàng từng qua lại những bến như thế. Khi chiến tranh tới, con đường giao thương cũng trở thành không gian quân sự. Năm một nghìn hai trăm tám mươi lăm, cuộc phản công của nhà Trần đã tiến vào khu vực này.",
           "label": "narration"
         },
         {
+          "start": 36.25,
+          "end": 43.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà ven sông vắng tiếng chợ, vì khi quân Nguyên chiếm giữ vùng kinh thành, nhiều người đã phải rời quê nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 46,
+          "end": 49.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc phản công mang theo mong muốn đưa họ trở về.",
+          "label": "narration"
+        },
+        {
           "start": 53,
-          "end": 63,
+          "end": 60.5,
           "speaker": "Ngọc Linh",
           "text": "Tướng được sử nhắc đến là Thượng tướng Trần Quang Khải, cùng nhiều người khác và lực lượng dân binh từ các lộ.",
+          "label": "narration"
+        },
+        {
+          "start": 62.75,
+          "end": 71,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bản đồ, tên Chương Dương hiện lên bên dòng sông, gắn với khu vực kinh thành Thăng Long mà quân Nguyên đang chiếm giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 72.75,
+          "end": 81.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn chính cho trận này là Đại Việt sử ký toàn thư, mà ta đang đọc qua bản dịch, nên cần phân biệt lời dịch với nguyên bản.",
+          "label": "narration"
+        },
+        {
+          "start": 83.5,
+          "end": 93.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các bản tổng kết hiện đại đặt Chương Dương trong chuỗi phản công năm một nghìn hai trăm tám mươi lăm, cùng với Hàm Tử, Tây Kết và Vạn Kiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 102,
+          "speaker": "Ngọc Linh",
+          "text": "Những con thuyền phía xa trên hình chỉ là quy ước mỹ thuật, không cho biết quân số hay đội hình thật.",
+          "label": "narration"
+        },
+        {
+          "start": 103.75,
+          "end": 111,
+          "speaker": "Ngọc Linh",
+          "text": "Danh sách các tướng mà sử ghi cũng không có nghĩa tất cả họ đứng cùng một chỗ, vào cùng một lúc.",
+          "label": "narration"
+        },
+        {
+          "start": 112.75,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ta hãy đến gần hơn với những con người ở bến sông.",
           "label": "narration"
         }
       ],
@@ -142,31 +206,122 @@
       "audio_direction": "Tiếng tre, giỏ sột soạt, không nhạc",
       "lines": [
         {
+          "start": 123.75,
+          "end": 131.5,
+          "speaker": "NV093",
+          "text": "Tiểu hầu nhìn kìa, dân kéo thuyền mà vai còn ướt sương. Họ không cầm giáo, nhưng thuyền này đi được là nhờ họ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 147,
+          "end": 143.75,
           "speaker": "NV095",
           "text": "Thưa Thượng tướng, con cứ nghĩ thắng trận là việc lớn hơn mọi chuyện khác. Giờ nhìn cả nắm gạo này, con lại không biết nói gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 145.5,
+          "end": 149,
+          "speaker": "NV095",
+          "text": "Giỏ rách mất rồi, hạt gạo rơi lẫn cả xuống ván.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 151,
-          "end": 158,
+          "end": 156,
           "speaker": "NV093",
           "text": "Tiểu hầu thấy một nắm gạo. Người trồng nó đã thấy cả mùa mưa nắng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 157.25,
+          "end": 160.5,
+          "speaker": "NV093",
+          "text": "Ruộng bỏ hoang một mùa, người nông dân xót lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 162,
-          "end": 168,
+          "end": 165.75,
           "speaker": "NV095",
           "text": "Nếu kinh thành trở về thì họ sẽ gieo lại chứ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 167.25,
+          "end": 170.5,
+          "speaker": "NV093",
+          "text": "Hạt giống thì còn, chỉ sợ lòng người chưa yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 172,
-          "end": 179,
+          "end": 176.75,
           "speaker": "NV093",
           "text": "Chúng ta phải làm cho họ tin rằng ngày mai còn có thể gieo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 178.75,
+          "end": 182.5,
+          "speaker": "NV095",
+          "text": "Thượng tướng ngồi xuống đây ạ, bậc bến này còn khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 184,
+          "end": 188.5,
+          "speaker": "NV093",
+          "text": "Ngồi thì ngồi. Đứng mãi, chân cũng biết mỏi như chân người kéo thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190.25,
+          "end": 195.5,
+          "speaker": "NV095",
+          "text": "Mẹ con ngày trước hay bảo, rơi một hạt gạo là phụ một giọt mồ hôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197,
+          "end": 201.25,
+          "speaker": "NV093",
+          "text": "Thế thì nhặt lên. Việc nhỏ nhưng chẳng ai làm thay mình được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 203,
+          "end": 214,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay nhặt từng hạt rơi trên bậc bến. Phía sau những trận đánh được sử ghi lại là lúa gạo, sức kéo thuyền và công sức của nhiều người không để lại tên.",
+          "label": "narration"
+        },
+        {
+          "start": 215.75,
+          "end": 220,
+          "speaker": "Quân lính",
+          "text": "Hầu gia, để tôi lấy lá chuối gói chỗ gạo ấy lại cho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 221.5,
+          "end": 224.75,
+          "speaker": "NV095",
+          "text": "Cảm ơn anh. Gói chặt vào, đường còn ướt lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 226.5,
+          "end": 230.75,
+          "speaker": "NV093",
+          "text": "Gạo này sẽ theo thuyền đi. Ăn no rồi mới chèo được xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232.25,
+          "end": 236,
+          "speaker": "NV095",
+          "text": "Con hiểu rồi. Giữ được hạt gạo cũng là giữ người.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -210,17 +365,94 @@
       "audio_direction": "Trống chậm, tiếng chân trên gỗ",
       "lines": [
         {
+          "start": 242.75,
+          "end": 247,
+          "speaker": "Ngọc Linh",
+          "text": "Hàng quân có người tóc đã điểm bạc, có người còn rất trẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 248.5,
+          "end": 252.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh Trần Quang Khải, sử còn ghi thêm nhiều tên khác.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 273,
+          "end": 269.25,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư nêu cả Hoài Văn hầu Trần Quốc Toản và những người ít được nhớ tên hơn: Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền. Sử còn nhắc dân binh các lộ. Các địa phương không chỉ đứng ngoài chờ triều đình thắng trận.",
           "label": "narration"
         },
         {
+          "start": 272.25,
+          "end": 278.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ và mạn thuyền ở đây chỉ là quy ước, không gắn với đơn vị hay quân số cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 281,
+          "end": 284.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử cho biết chắc hơn là tên những người cầm quân.",
+          "label": "narration"
+        },
+        {
           "start": 288,
-          "end": 301,
+          "end": 297.75,
           "speaker": "Ngọc Linh",
           "text": "Quang Khải thuộc hoàng tộc, là người đảm nhiệm trọng trách của triều Trần. Quốc Toản còn rất trẻ. Cả hai được ghi tên trong cùng chặng phản công này.",
+          "label": "narration"
+        },
+        {
+          "start": 300.25,
+          "end": 305.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dân binh trên hình mang theo nồi, chiếu, gùi đồ, những thứ của đời sống thường ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 307.75,
+          "end": 313.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chỉ nhắc chung họ là dân binh, không ghi rõ họ là ai hay đến từ làng nào.",
+          "label": "narration"
+        },
+        {
+          "start": 315.75,
+          "end": 322.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, tên các tướng lần lượt hiện lên: Trần Quang Khải, Trần Quốc Toản, Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền.",
+          "label": "narration"
+        },
+        {
+          "start": 324.75,
+          "end": 330.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép rõ từng người giữ vị trí nào, vào lúc nào, trong cuộc phản công ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 332.5,
+          "end": 340.25,
+          "speaker": "Ngọc Linh",
+          "text": "Riêng Phạm Ngũ Lão, việc ông trực tiếp chỉ huy tại Chương Dương hiện chưa được xác nhận trong các nguồn ta đang dùng.",
+          "label": "narration"
+        },
+        {
+          "start": 342.25,
+          "end": 350,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn là cuộc phản công này không chỉ của triều đình, mà có sức người từ nhiều địa phương góp vào.",
+          "label": "narration"
+        },
+        {
+          "start": 352,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và rồi, trên mặt sông trước bến Chương Dương, giao tranh bắt đầu.",
           "label": "narration"
         }
       ],
@@ -264,31 +496,129 @@
       "audio_direction": "Trống gấp, gỗ va, tiếng hô thoáng",
       "lines": [
         {
+          "start": 363,
+          "end": 365,
+          "speaker": "Quân lính",
+          "text": "Chèo nhanh lên! Giữ lấy mạn!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 367,
+          "end": 372.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thuyền và cờ trên hình chỉ gợi lại không khí giao tranh một cách khái quát.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 391,
+          "end": 387.75,
           "speaker": "Ngọc Linh",
           "text": "Những ghi chép còn lại cho ta biết kết cục lớn nhưng không phải bản đồ từng mái chèo hay từng khoảnh khắc chiến đấu. Chương Dương và vùng kinh thành chứng kiến quân Nguyên thất thế nghiêm trọng.",
           "label": "narration"
         },
         {
+          "start": 389.75,
+          "end": 393,
+          "speaker": "Quân lính",
+          "text": "Khói dày quá, không nhìn rõ thuyền bên kia nữa!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 395,
-          "end": 397,
+          "end": 396.25,
           "speaker": "Quân lính",
           "text": "Vững lòng!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 401,
-          "end": 403,
+          "end": 402.25,
           "speaker": "Quân lính",
           "text": "Đại Việt!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 407,
-          "end": 422,
+          "end": 418,
           "speaker": "Ngọc Linh",
           "text": "Điều quan trọng là cục diện đổi chiều. Những người từng phải rời quê nhà nay có cơ hội trở lại. Từ bến sông, ý nghĩa của thắng lợi lan đến tận Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 419.75,
+          "end": 422.75,
+          "speaker": "NV093",
+          "text": "Giữ nhịp chèo! Đừng để thuyền tách khỏi nhau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 423.5,
+          "end": 425.25,
+          "speaker": "Quân lính",
+          "text": "Rõ! Bên này vững rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 426.25,
+          "end": 436.25,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi thắng lợi ở Chương Dương bằng những dòng ngắn gọn; các bản tổng kết hiện đại cũng chỉ nêu nó như một mắt xích của cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 437.25,
+          "end": 439.25,
+          "speaker": "Quân lính",
+          "text": "Giữ chặt mái chèo, anh em!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 440.25,
+          "end": 441.5,
+          "speaker": "Quân lính",
+          "text": "Giặc đang lùi rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 442.75,
+          "end": 450,
+          "speaker": "Ngọc Linh",
+          "text": "Kết cục mà sử ghi nhận là quân Nguyên thất thế, và thế chiếm đóng Thăng Long của họ bắt đầu sụp đổ.",
+          "label": "narration"
+        },
+        {
+          "start": 451.25,
+          "end": 456.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình cắt qua những người lính Trần ở bến: mệt, ướt áo, nhưng vẫn đứng vững.",
+          "label": "narration"
+        },
+        {
+          "start": 457.25,
+          "end": 461,
+          "speaker": "Quân lính",
+          "text": "Kéo thuyền lên bờ! Ai còn sức thì giúp một tay!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 462,
+          "end": 465,
+          "speaker": "Quân lính",
+          "text": "Uống ngụm nước đi, rồi ta còn đi tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 466,
+          "end": 469,
+          "speaker": "NV093",
+          "text": "Ai về chỗ nấy. Chưa phải lúc nghỉ đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 470,
+          "end": 476,
+          "speaker": "Ngọc Linh",
+          "text": "Một trận thắng trên sông, nhưng con đường trở về của người dân thì vẫn còn ở phía trước.",
           "label": "narration"
         }
       ],
@@ -332,38 +662,157 @@
       "audio_direction": "Nước, nhịp thở, dây trầm",
       "lines": [
         {
+          "start": 482.5,
+          "end": 484.5,
+          "speaker": "NV095",
+          "text": "Anh giữ ván chắc tay quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 486,
+          "end": 489.5,
+          "speaker": "Quân lính",
+          "text": "Ở quê tôi cũng toàn ván với cọc, hầu gia ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 491,
+          "end": 492.5,
+          "speaker": "NV095",
+          "text": "Quê anh ở đâu?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 503,
+          "end": 500.5,
           "speaker": "Quân lính",
           "text": "Tôi ở lộ xa, nghe tiếng gọi thì đi. Chưa có lần nào nhìn thấy kinh thành.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 502.5,
+          "end": 505,
+          "speaker": "Quân lính",
+          "text": "Người ta bảo kinh thành đông vui lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 507,
-          "end": 512,
+          "end": 510,
           "speaker": "NV095",
           "text": "Vậy khi vào đó, anh muốn thấy gì trước?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 511.5,
+          "end": 514.5,
+          "speaker": "Quân lính",
+          "text": "Gì trước à? Tôi chẳng mong gì to tát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 516,
-          "end": 524,
+          "end": 521.25,
           "speaker": "Quân lính",
           "text": "Một hàng quán mở cửa. Tôi đã quên mất tiếng người mặc cả ngoài chợ rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 522.75,
+          "end": 526.5,
+          "speaker": "NV095",
+          "text": "Lên đây, nắm tay ta. Anh sẽ được nghe tiếng mặc cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 528,
-          "end": 538,
+          "end": 535,
           "speaker": "NV093",
           "text": "Muốn có phiên chợ thì trước tiên phải có người bình an trở về. Hãy cùng nhau giữ lấy ngày ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 536.5,
+          "end": 540.25,
+          "speaker": "Quân lính",
+          "text": "Giỏ lương trống cả rồi, mai lại phải đi gánh tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 542,
-          "end": 547,
+          "end": 545.25,
           "speaker": "Ngọc Linh",
           "text": "Những mong ước nhỏ nối chiến thắng với cuộc sống.",
+          "label": "narration"
+        },
+        {
+          "start": 546.75,
+          "end": 554.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người gánh giỏ lương trống bước qua bến, nhắc rằng trong chiến tranh lương thực luôn là nỗi lo của cả quân lẫn dân.",
+          "label": "narration"
+        },
+        {
+          "start": 555.5,
+          "end": 560,
+          "speaker": "Quân lính",
+          "text": "Nhà tôi còn mấy thúng thóc giống, không biết có ai trông hộ không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 561,
+          "end": 565.25,
+          "speaker": "Quân lính",
+          "text": "Bác đừng lo quá. Làng mình người già vẫn còn ở lại giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 566.25,
+          "end": 568,
+          "speaker": "NV093",
+          "text": "Bác gánh có nặng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 568.75,
+          "end": 572,
+          "speaker": "Quân lính",
+          "text": "Bẩm, giỏ trống thì nhẹ vai, mà nặng lòng ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 573,
+          "end": 576.5,
+          "speaker": "NV093",
+          "text": "Ta biết. Đưa đây, ta gánh một đoạn cho bác nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 577.5,
+          "end": 579.25,
+          "speaker": "Quân lính",
+          "text": "Không dám đâu, Thượng tướng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 580.25,
+          "end": 585.25,
+          "speaker": "NV093",
+          "text": "Ở bến này, ai cũng là người kéo thuyền, gánh gạo cả. Bác cứ nghỉ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 586.25,
+          "end": 589,
+          "speaker": "NV095",
+          "text": "Thượng tướng gánh trước, con gánh đoạn sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 590,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một cử chỉ nhỏ, không khoa trương, nhưng đủ để những người mệt mỏi thấy mình không đứng một mình.",
           "label": "narration"
         }
       ],
@@ -407,15 +856,36 @@
       "audio_direction": "Giai điệu trầm chuyển mở",
       "lines": [
         {
+          "start": 604.25,
+          "end": 611.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngọn cờ trên bến dần đứng yên, khi tiếng trống thưa đi và mặt sông lắng lại sau giao tranh.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 636,
+          "end": 631.25,
           "speaker": "Ngọc Linh",
           "text": "Sử chép quân Trần giành thắng lợi tại Chương Dương và vùng kinh thành, trong lúc Thoát Hoan phải rời bỏ thế chiếm giữ trước đó. Không phải tất cả những cuộc giao chiến ấy đều có thể phân tách rành rọt theo những mốc phút của một bộ phim.",
           "label": "narration"
         },
         {
+          "start": 634.25,
+          "end": 641,
+          "speaker": "Ngọc Linh",
+          "text": "Có những chi tiết sử chưa ghi rõ: thuyền nào đi trước, ai đứng ở đâu, trận kéo dài bao lâu.",
+          "label": "narration"
+        },
+        {
+          "start": 643.75,
+          "end": 647.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không lấp những chỗ trống bằng con số tưởng tượng.",
+          "label": "narration"
+        },
+        {
           "start": 651,
-          "end": 665,
+          "end": 661.75,
           "speaker": "Ngọc Linh",
           "text": "Nhưng về ý nghĩa lịch sử, thắng lợi này là một bước ngoặt. Kinh thành không còn là biểu tượng của thất bại. Nó lại trở thành đích đến của người trở về.",
           "label": "narration"

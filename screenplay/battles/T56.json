@@ -16,9 +16,10 @@
   "context": "Sau thất bại 1413, lực lượng Trùng Quang suy sụp, các lãnh đạo bị bắt, bị giải về Đông Quan và phương Bắc trong 1414.",
   "outcome": "Phong trào Hậu Trần chấm dứt, nhà Minh duy trì cai trị; các phong trào chống Minh khác tiếp tục.",
   "historical_limits": "Không xác quyết tháng bắt từng người do nguồn S62 và S63 khác nhau; không diễn giải cái chết chi tiết, không coi chấm dứt Hậu Trần là chấm dứt mọi kháng cự.",
-  "pronunciation": "Trùng Quang; Trần Quý Khoáng; Nguyễn Cảnh Dị; Đặng Dung.",
+  "pronunciation": "Trùng Quang; Trần Quý Khoáng; Nguyễn Cảnh Dị; Đặng Dung.; Cảm hoài",
   "issues": [
-    "Timeline là đoạn chuyển chiến dịch, không phải một trận riêng."
+    "Timeline là đoạn chuyển chiến dịch, không phải một trận riêng.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 36 câu, phủ 18% → 61%. Đã lấp đủ mười lăm khe: lời dẫn bám hình (mưa, cờ mờ, làng xa, tờ sử, mốc năm), nêu giới hạn nguồn Toàn thư và nghiên cứu về Cảm hoài mà không xác quyết tháng bắt; cảnh hồi tưởng có đối đáp đời thường giữa Trùng Quang, Đặng Dung, Nguyễn Cảnh Dị; không tả cảnh bắt hay chết; không dùng Trương Phụ vì ngoài niên đại; cảnh cuối dẫn sang Lam Sơn chỉ dùng dữ kiện có sẵn, mọi số viết bằng chữ. Ý chưa có trong tư liệu cấp (cần duyệt): Phần lớn người lính, người dân theo Hậu Trần không được ghi tên trong sử (nhận xét chung, không có trong tư liệu cấp)."
   ],
   "qa": {
     "history": {
@@ -93,17 +94,66 @@
       "audio_direction": "Gió, dây trầm",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mưa nhạt phủ lên đồi và sông. Hình ảnh ấy mở đầu câu chuyện về những ngày gắng gượng cuối cùng của Hậu Trần.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 38,
+          "end": 32.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc chống Minh dưới danh nghĩa Hậu Trần đi tới chặng cuối. Sau những cuộc giao tranh năm một nghìn bốn trăm mười ba, lực lượng Trùng Quang suy yếu. Đặng Dung, Nguyễn Cảnh Dị và các nhân vật lãnh đạo khác lần lượt không còn khả năng tiếp tục việc kháng cự như trước.",
           "label": "narration"
         },
         {
+          "start": 38.25,
+          "end": 47.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc cuối năm một nghìn bốn trăm mười ba hiện lên. Sau thất bại năm ấy, lực lượng Trùng Quang suy sụp và không còn đủ sức gượng dậy.",
+          "label": "narration"
+        },
+        {
           "start": 53,
-          "end": 66,
+          "end": 62.75,
           "speaker": "Ngọc Linh",
           "text": "Trong chính sử, sự kiện những người đứng đầu bị bắt được đặt vào cuối năm ấy; năm sau còn có việc đưa họ về Đông Quan và phương Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 65.5,
+          "end": 76.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Hậu Trần trên hình mờ dần trong mưa. Đó là cách phim gợi lại một danh nghĩa đang mất chỗ đứng, chứ không phải hình vẽ chính xác lá cờ năm xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 78.5,
+          "end": 82.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn chính để kể chặng này là Đại Việt sử ký toàn thư.",
+          "label": "narration"
+        },
+        {
+          "start": 84.75,
+          "end": 94.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh đó, các nhà nghiên cứu văn học khi tìm hiểu thời điểm Đặng Dung viết bài Cảm hoài cũng phải dựng lại diễn biến những năm cuối ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 96.5,
+          "end": 105.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai hướng tư liệu này không hoàn toàn trùng nhau ở mốc thời gian, nên phim chỉ nói những điều chung nhất mà cả hai cùng xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 107.75,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Xa xa là những khung làng lặng lẽ, nơi việc Hậu Trần thất bại đồng nghĩa với sự cai trị của nhà Minh vẫn được duy trì.",
           "label": "narration"
         }
       ],
@@ -147,38 +197,129 @@
       "audio_direction": "Tiếng mưa, không nhạc",
       "lines": [
         {
+          "start": 123.25,
+          "end": 125.5,
+          "speaker": "NV133",
+          "text": "Đêm nay mưa không dứt, bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 127.75,
+          "end": 132,
+          "speaker": "NV133",
+          "text": "Ngồi nghe mưa, thần lại nhớ những ngày đầu cùng nhau dựng cờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 141,
+          "end": 139.25,
           "speaker": "NV132",
           "text": "Trẫm đã nhiều lần tưởng có thể dựng lại một thời đã qua.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 140.75,
+          "end": 143.5,
+          "speaker": "NV132",
+          "text": "Giờ nghĩ lại, có lẽ trẫm đã sai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 145,
-          "end": 154,
+          "end": 151.25,
           "speaker": "NV134",
           "text": "Thời trước không thể trở lại giống hệt như cũ. Người dân chỉ mong không còn chịu sai khiến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 153,
+          "end": 156.25,
+          "speaker": "NV132",
+          "text": "Chén nước còn chẳng đầy, huống chi là việc lớn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 158,
-          "end": 167,
+          "end": 164.25,
           "speaker": "NV133",
           "text": "Việc ấy chưa thành. Nhưng không phải vì chưa thành mà công sức đã bỏ ra thành vô nghĩa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 165.5,
+          "end": 169.5,
+          "speaker": "NV134",
+          "text": "Anh em đã theo đến đây, chẳng ai hối tiếc, bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 171,
-          "end": 177,
+          "end": 175,
           "speaker": "NV132",
           "text": "Những điều khanh nói, trẫm mong người ở đời sau cũng hiểu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 176.75,
+          "end": 179,
+          "speaker": "NV133",
+          "text": "Thôi, cứ ngồi nghe mưa một lúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 181,
-          "end": 187,
+          "end": 185.25,
           "speaker": "Ngọc Linh",
           "text": "Cảnh tưởng tượng, không phải lời nói cuối cùng của các nhân vật.",
+          "label": "narration"
+        },
+        {
+          "start": 187.5,
+          "end": 196.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách không chép những đêm như thế; điều ta biết chắc chỉ là kết cục của họ, còn nỗi lòng từng người thì nguồn không ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 198.25,
+          "end": 202,
+          "speaker": "NV134",
+          "text": "Mai trời tạnh, thần sẽ đi xem đường núi còn lối nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 203.75,
+          "end": 207,
+          "speaker": "NV132",
+          "text": "Khanh cứ nghỉ đi. Đường núi lúc này trơn lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 208.5,
+          "end": 213,
+          "speaker": "NV133",
+          "text": "Thần quen rồi, bệ hạ. Chỉ lo anh em ở trại thiếu áo ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 214.75,
+          "end": 218,
+          "speaker": "NV132",
+          "text": "Ai còn ở lại bên trẫm, trẫm đều ghi nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 219.5,
+          "end": 228,
+          "speaker": "Ngọc Linh",
+          "text": "Đặng Dung được nhớ đến qua bài Cảm hoài, nhưng thời điểm ông viết bài thơ ấy vẫn là điều các nhà nghiên cứu còn bàn.",
+          "label": "narration"
+        },
+        {
+          "start": 229.75,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh đèn tắt dần, khép lại khoảnh khắc lặng của những người đã gắn đời mình với danh nghĩa Hậu Trần.",
           "label": "narration"
         }
       ],
@@ -222,17 +363,73 @@
       "audio_direction": "Âm dây rất nhỏ",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là tên Trùng Quang, Đặng Dung và những người cùng chung số phận trong chặng cuối của Hậu Trần.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 275,
+          "end": 270.5,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư ghi sự chấm dứt của lực lượng Hậu Trần. Các nguồn nghiên cứu có khác biệt nhỏ về tháng bắt giữ từng người. Điều thống nhất là đến năm một nghìn bốn trăm mười bốn, phong trào này không còn giữ được vị thế trước đó.",
           "label": "narration"
         },
         {
+          "start": 275.5,
+          "end": 285,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm mười bốn gắn với việc giải những người bị bắt về Đông Quan, rồi đưa sang phương Bắc, theo ghi chép trong Toàn thư.",
+          "label": "narration"
+        },
+        {
           "start": 290,
-          "end": 306,
+          "end": 302.75,
           "speaker": "Ngọc Linh",
           "text": "Thất bại của họ là một mất mát lớn trong lịch sử chống Minh. Nó cũng cho thấy dựng lại một triều đại không thể chỉ dựa vào danh nghĩa hoàng tộc và lòng dũng cảm của vài người.",
+          "label": "narration"
+        },
+        {
+          "start": 304.75,
+          "end": 314.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tờ sử ký trên hình chỉ là hình tượng trưng, gợi nhắc rằng những gì ta biết về chặng cuối này đều đi qua ngòi bút của người chép sử.",
+          "label": "narration"
+        },
+        {
+          "start": 316,
+          "end": 324.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép việc bắt giữ và việc giải đi, nhưng không cho ta một bức tranh đầy đủ về từng ngày của những người trong cuộc.",
+          "label": "narration"
+        },
+        {
+          "start": 326,
+          "end": 330.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim không dựng cảnh bắt bớ hay cảnh cuối đời của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 332.25,
+          "end": 336.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi được nói đúng như sử ghi, và dừng lại ở đó.",
+          "label": "narration"
+        },
+        {
+          "start": 338.25,
+          "end": 348.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những người lính, người dân từng đi theo cờ Hậu Trần thì phần lớn không được ghi tên, và sử chưa ghi rõ số phận của họ sau năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 350,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những trang ấy khép lại một chặng đường, để lại cho người đời sau nhiều câu hỏi hơn là lời đáp.",
           "label": "narration"
         }
       ],
@@ -276,17 +473,73 @@
       "audio_direction": "Sáo mộc, âm chủ đề Lam Sơn",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mưa tan, lá cờ Hậu Trần chìm dần vào sương. Nhưng sự kết thúc ấy không có nghĩa mọi kháng cự đều chấm dứt.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 390,
+          "end": 386.5,
           "speaker": "Ngọc Linh",
           "text": "Dưới quyền cai trị của nhà Minh, các cuộc nổi dậy không chỉ có Hậu Trần. Chính trong những năm khó khăn ấy, một lực lượng khác được chuẩn bị ở miền tây Thanh Hóa.",
           "label": "narration"
         },
         {
+          "start": 390.75,
+          "end": 400.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên những cánh đồng, người dân vẫn đi qua ruộng, lo mùa màng như bao năm. Trong nhịp sống lặng lẽ ấy, một cuộc khởi binh mới đang dần thành hình.",
+          "label": "narration"
+        },
+        {
           "start": 405,
-          "end": 423,
+          "end": 418.75,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm mười tám, Lê Lợi khởi binh tại Lam Sơn. Chúng ta sẽ bước sang câu chuyện của cuộc khởi nghĩa kéo dài mười năm, bắt đầu từ những thắng lợi nhỏ xen lẫn rất nhiều gian nan.",
+          "label": "narration"
+        },
+        {
+          "start": 420.75,
+          "end": 427.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Thanh Hóa hiện lên, nhắc lại vùng đất ở miền tây xứ ấy, nơi câu chuyện tiếp theo sẽ bắt đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 429.25,
+          "end": 437,
+          "speaker": "Ngọc Linh",
+          "text": "Từ thất bại của Hậu Trần, câu hỏi còn lại là làm sao một cuộc kháng cự có thể đi được đường dài hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 438.5,
+          "end": 449.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở các tập tới, màu áo và cờ của từng bên vẫn chỉ là quy ước để người xem dễ phân biệt, không phải bằng chứng về trang phục hay quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 450.5,
+          "end": 459.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm mười tám sáng lên giữa sườn núi xanh, như một trang mới sau những ngày mưa dài của chương Hậu Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 460.75,
+          "end": 470.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những người của Hậu Trần không đi trọn con đường mình chọn, nhưng tên tuổi của họ vẫn còn lại trong sử sách, để người đời sau nhắc đến.",
+          "label": "narration"
+        },
+        {
+          "start": 471.75,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Và từ đây, câu chuyện chuyển sang một vùng đất khác, với những con người khác.",
           "label": "narration"
         }
       ],

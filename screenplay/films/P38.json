@@ -27,7 +27,8 @@
     "Cần phân tách các mục năm 1421, 1422, 1423 và địa danh, không tái dùng T59 như trận độc lập.",
     "Giữ nhân vật Lê Thạch/Lê Sát đúng tên; binder A/B từ P36 chưa có. Bàn sửa mái và gốm cần variant dân sự BC54.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 135 câu, phủ 22% → 62%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -118,23 +119,100 @@
       "lines": [
         {
           "start": 5,
-          "end": 31,
+          "end": 25.75,
           "speaker": "Ngọc Linh",
           "text": "Những năm đầu Lam Sơn kéo dài hơn một câu chuyện về một trận thắng hay một người anh hùng. Sau năm một nghìn bốn trăm mười tám, phong trào còn phải đối diện với những khó khăn kéo dài. Những trang sử về các năm tiếp theo nhắc nhiều đến miền núi, tình trạng thiếu thốn và những biến động gây tổn thất.",
           "label": "narration"
         },
         {
+          "start": 27.5,
+          "end": 35.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ đầu tiên trên màn hình đánh dấu những năm mà sử sách gắn với thiếu thốn và gian nan của Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 36.75,
+          "end": 44.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dãy núi hiện ra phía sau chỉ là hình ước lệ, màu đồi và lớp mây không vẽ theo một địa điểm có thật nào.",
+          "label": "narration"
+        },
+        {
+          "start": 46,
+          "end": 53.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở tập trước, chúng ta dừng lại ở mốc năm một nghìn bốn trăm mười tám, gắn với những ghi chép về Lạc Thủy.",
+          "label": "narration"
+        },
+        {
+          "start": 55.25,
+          "end": 62.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ mốc ấy lùi dần về phía xa, nhường chỗ cho một chặng đường dài hơn và ít ánh hào quang hơn.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 91,
+          "end": 85.75,
           "speaker": "Ngọc Linh",
           "text": "Chí Linh được dùng làm hình tượng của chặng gian nan này. Tuy nhiên các sự kiện trong niên biểu không đều xảy ra ở một địa điểm và một thời điểm. Tập phim theo dõi một chặng từ năm một nghìn bốn trăm hai mươi đến năm một nghìn bốn trăm hai mươi ba, trước khi cuộc khởi nghĩa bước sang chương mới.",
           "label": "narration"
         },
         {
+          "start": 88.75,
+          "end": 97.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Lê Lợi xuất hiện như điểm tựa của câu chuyện, bởi ông là chủ tướng đứng đầu phong trào Lam Sơn trong suốt những năm này.",
+          "label": "narration"
+        },
+        {
+          "start": 100.5,
+          "end": 110.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nét vẽ chân dung chỉ là quy ước minh họa; chúng ta không biết chắc diện mạo thật, và phim cũng không đặt vào miệng ông những lời sử không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 113,
+          "end": 121.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ tiếp theo nhắc rằng gian nan ở đây không phải chuyện một ngày, mà là nhiều năm thiếu thốn, mệt mỏi và chờ đợi.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 133,
+          "end": 131,
           "speaker": "Ngọc Linh",
           "text": "Ta sẽ bắt đầu bằng một mái nhà trong lớp truyện hư cấu đã gặp ở tập đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 134.25,
+          "end": 143.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là căn nhà của hai anh em làm gốm, những nhân vật tưởng tượng đã cùng người xem đi qua các tập trước của chương Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 145.75,
+          "end": 156.25,
+          "speaker": "Ngọc Linh",
+          "text": "Họ không có tên trong sử sách, và cũng không đại diện cho một gia đình có thật nào, mà chỉ giúp ta hình dung đời sống thường ngày giữa thời loạn.",
+          "label": "narration"
+        },
+        {
+          "start": 159,
+          "end": 168.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lớp kể sẽ đi song song: một bên là niên biểu theo sử liệu, một bên là mái nhà, chiếc bàn gốm và những bữa cơm đạm bạc.",
+          "label": "narration"
+        },
+        {
+          "start": 171,
+          "end": 176,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa tập hiện lên: Những ngày Chí Linh. Còn trong căn nhà nhỏ, trời đang mưa.",
           "label": "narration"
         }
       ]
@@ -192,44 +270,156 @@
       "lines": [
         {
           "start": 183,
-          "end": 204,
+          "end": 200.25,
           "speaker": "Ngọc Linh",
           "text": "Chiếc bát sứt vẫn ở cạnh giá gỗ, nhưng bàn gốm không còn được bày như trước. Một chỗ mái bị dột. Hai anh em trong câu chuyện tưởng tượng đang tìm cách giữ những đồ còn dùng được cho khô. Người em nhìn phần sân ướt rồi nhìn số đồ để dành.",
           "label": "narration"
         },
         {
+          "start": 202,
+          "end": 208.25,
+          "speaker": "Quân lính",
+          "text": "Em đặt cái chậu sát vào chỗ nước nhỏ xuống ấy. Để lệch ra là ướt hết chân bàn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209.5,
+          "end": 212.75,
+          "speaker": "Quân lính",
+          "text": "Vâng, em đặt rồi. Nước rơi nhanh lắm anh ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 215,
-          "end": 223,
+          "end": 221.25,
           "speaker": "Quân lính",
           "text": "Anh xem, cái chỗ này mưa hắt vào nhiều hơn hôm trước. Em tưởng sửa một lần là xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 223.25,
+          "end": 229,
+          "speaker": "Quân lính",
+          "text": "Mái cũ rồi, lá lợp mục dần. Sửa một chỗ thì nước lại tìm chỗ khác mà chảy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 230.5,
+          "end": 235.5,
+          "speaker": "Quân lính",
+          "text": "Góc bàn này ướt cả rồi. Mấy cái bình mới nặn có hỏng không anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 237,
+          "end": 242.5,
+          "speaker": "Quân lính",
+          "text": "Bình đã nung thì không sao. Chỉ sợ mấy cái còn mộc, gặp nước là nhão ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 257,
+          "end": 254.5,
           "speaker": "Quân lính",
           "text": "Mình dời bàn vào trong trước. Bát lành để trên giá khô, đừng ôm nhiều thứ một lúc. Em gọi mẹ giúp anh xem chỗ nào còn ướt nhé.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 256.5,
+          "end": 260.75,
+          "speaker": "Quân lính",
+          "text": "Cái bát sứt này em để sát tường nhé. Chỗ này khô nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 262.25,
+          "end": 265.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, cẩn thận. Bát ấy mẹ quý, đừng để rơi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Anh ơi, đừng gọi mẹ ra. Em lau mặt bàn này được, anh xem em làm này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 275,
-          "end": 285,
+          "end": 282.5,
           "speaker": "Quân lính",
           "text": "Em nghe mẹ ho từ tối. Hôm nay để mẹ nghỉ, em làm được. Lúc trời tạnh anh em mình làm lại sân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 284.5,
+          "end": 289.5,
+          "speaker": "Quân lính",
+          "text": "Em lau khéo hơn anh tưởng. Vắt khăn ra ngoài hiên, đừng vắt vào chậu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 291,
+          "end": 296.5,
+          "speaker": "Quân lính",
+          "text": "Sân lầy hết rồi. Tạnh mưa, em sẽ rải thêm đất khô và quét chỗ đọng nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 298,
+          "end": 302.25,
+          "speaker": "Quân lính",
+          "text": "Em làm một mạch cho xong, anh ạ. Để lâu nước lại tràn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 313,
+          "end": 311,
           "speaker": "Quân lính",
           "text": "Ừ. Nhưng nhớ ăn trước đã. Không ai làm tốt việc nếu cứ cố chịu đói cả ngày.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 312.25,
+          "end": 316.25,
+          "speaker": "Quân lính",
+          "text": "Vâng. Em ngồi một lát thôi. Chân em lạnh quá anh ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317,
+          "end": 322.75,
+          "speaker": "Quân lính",
+          "text": "Ngồi đây, lưng quay vào trong cho đỡ gió. Còn nồi cháo, anh để trên bếp cho ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 323.5,
+          "end": 327.5,
+          "speaker": "Quân lính",
+          "text": "Anh nhìn mái kìa. Chỗ lá thủng to bằng bàn tay rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 328.25,
+          "end": 332.75,
+          "speaker": "Quân lính",
+          "text": "Mai tạnh thì anh trèo lên. Hôm nay mình giữ đồ khô là được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 349,
+          "end": 346,
           "speaker": "Ngọc Linh",
           "text": "Hai anh em không sửa được mọi thứ trong một buổi, song họ cùng dọn khoảng hiên nhỏ. Vết nước trên bàn và vị trí chiếc bát phải giữ liên tục ở cảnh sau.",
+          "label": "narration"
+        },
+        {
+          "start": 348.5,
+          "end": 357.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mưa vẫn rơi đều. Câu chuyện nhỏ tạm dừng ở đó, và ta trở lại với những trang niên biểu của năm một nghìn bốn trăm hai mươi mốt.",
           "label": "narration"
         }
       ]
@@ -287,23 +477,93 @@
       "lines": [
         {
           "start": 365,
-          "end": 391,
+          "end": 386.5,
           "speaker": "Ngọc Linh",
           "text": "Lê Thạch là một trong những người đã xuất hiện ở buổi đầu Lam Sơn. Sử liệu ghi ông mất năm một nghìn bốn trăm hai mươi mốt. Đây là một tổn thất trong giai đoạn mà cuộc khởi nghĩa còn gặp nhiều khó khăn. Những tên tuổi khác như Lê Sát thuộc mạch lịch sử riêng và sẽ còn được nhắc ở các tập sau.",
           "label": "narration"
         },
         {
+          "start": 389.5,
+          "end": 399.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi lại năm mất của Lê Thạch, nhưng phim không dựng lại hoàn cảnh hay chi tiết về giây phút ấy, vì đó là điều không nên tô vẽ thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 402,
+          "end": 409.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên ông được đặt riêng trên màn hình, để người xem nhớ đến một con người, chứ không chỉ một dòng trong niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 412.25,
+          "end": 421.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Lê Sát và Lê Lợi được tách thành hai khung, bởi mỗi người có mạch sự kiện riêng, không nên gộp vào cùng một khoảnh khắc.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 444,
+          "end": 440.5,
           "speaker": "Ngọc Linh",
           "text": "Khi kể nhiều sự kiện liên tiếp, một bộ phim có thể khiến người xem tưởng chúng xảy ra trong cùng một ngày. Vì vậy, các năm một nghìn bốn trăm hai mươi mốt và một nghìn bốn trăm hai mươi hai được tách rõ trên màn hình.",
           "label": "narration"
         },
         {
+          "start": 442.75,
+          "end": 453,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ đang hiện nhắc đến một số tổn thất trong phong trào. Sử liệu cho biết có những mất mát, nhưng không phải mọi chi tiết đều được chép đầy đủ.",
+          "label": "narration"
+        },
+        {
+          "start": 454.75,
+          "end": 462.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim không đưa ra con số, không vẽ cảnh giao tranh, và không đoán thêm những điều mà nguồn không nhắc tới.",
+          "label": "narration"
+        },
+        {
+          "start": 464.25,
+          "end": 475.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với những năm như thế, điều có thể nói chắc là Lam Sơn đã trải qua nhiều khó khăn, và những người đi cùng phong trào phải gánh chịu thiếu thốn lẫn chia ly.",
+          "label": "narration"
+        },
+        {
+          "start": 476.75,
+          "end": 482,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm hai mươi hai sắp hiện lên ở hàng kế tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 503,
+          "end": 499.75,
           "speaker": "Ngọc Linh",
           "text": "Sự tiếp tục của phong trào qua những năm ấy không có nghĩa mọi người đều tránh được mất mát. Những tổn thất cần được nhìn như phần của lịch sử con người, không phải chỉ là một biến số trong câu chuyện thắng thua.",
+          "label": "narration"
+        },
+        {
+          "start": 503,
+          "end": 512.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ năm một nghìn bốn trăm hai mươi hai đứng ở hàng riêng. Phim không gộp nó với năm trước, dù cả hai đều thuộc quãng gian nan.",
+          "label": "narration"
+        },
+        {
+          "start": 515,
+          "end": 524.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì xảy ra trong năm ấy, ta sẽ nhìn lại ở phần tổng hợp phía sau, theo cách nói rõ điều đã chắc và điều còn để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 527.5,
+          "end": 536,
+          "speaker": "Ngọc Linh",
+          "text": "Còn lúc này, thẻ chuyển chặng đưa chúng ta về một nỗi lo nhỏ hơn: một người quen lâu ngày vắng bóng trong căn nhà làm gốm.",
           "label": "narration"
         }
       ]
@@ -361,44 +621,149 @@
       "lines": [
         {
           "start": 544,
-          "end": 561,
+          "end": 558,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp truyện, người em hỏi về một người quen từng giúp họ mang gốm đi đổi. Đã lâu anh em không gặp người ấy. Anh trai không có tin tức chắc chắn, nên không muốn hứa một điều mà mình không biết.",
           "label": "narration"
         },
         {
+          "start": 560,
+          "end": 565.25,
+          "speaker": "Quân lính",
+          "text": "Tấm vải này phơi trong bếp cả đêm mới khô. Anh để tạm trên ghế nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 566.75,
+          "end": 572.5,
+          "speaker": "Quân lính",
+          "text": "Vâng. Bát này khô rồi anh ạ, gõ nghe tiếng trong lắm. Chỉ còn vết bùn ở thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 575,
-          "end": 583,
+          "end": 581.25,
           "speaker": "Quân lính",
           "text": "Anh ơi, trước đây bác ấy hay sang ngồi ở đây lúc mưa. Sao lâu rồi bác không đến?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 583.25,
+          "end": 588,
+          "speaker": "Quân lính",
+          "text": "Anh cũng không biết nữa. Dạo này đường sang làng bên ít người qua lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 589.5,
+          "end": 596.25,
+          "speaker": "Quân lính",
+          "text": "Dấu tay trên thành bát này là của bác đấy. Hôm bác giúp em xếp lò, tay bác dính đầy bùn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 597.5,
+          "end": 602.5,
+          "speaker": "Quân lính",
+          "text": "Anh có hỏi ai ở chợ chưa? Người ta có nhắc gì về bác không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 605,
-          "end": 617,
+          "end": 614.5,
           "speaker": "Quân lính",
           "text": "Anh chưa gặp ai biết tin rõ. Bác có thể đang ở nhà họ hàng. Mình chưa biết thì đừng nói với mẹ rằng đã có chuyện chẳng lành.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 616,
+          "end": 621.5,
+          "speaker": "Quân lính",
+          "text": "Em không nói với mẹ đâu. Nhưng em cứ nghĩ mãi, đêm qua em ngủ không được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 622.5,
+          "end": 627.75,
+          "speaker": "Quân lính",
+          "text": "Anh biết. Thời này nhà ai cũng có người đi xa, có người lâu không về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 628.75,
+          "end": 633,
+          "speaker": "Quân lính",
+          "text": "Mình lo thì cứ lo, nhưng đừng tự nghĩ ra điều xấu nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 635,
-          "end": 642,
+          "end": 640.5,
           "speaker": "Quân lính",
           "text": "Em chỉ nhớ hôm ấy bác bảo sẽ đem cho em một cái rổ. Em chờ mãi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 642.75,
+          "end": 648.75,
+          "speaker": "Quân lính",
+          "text": "Bác ấy hứa thì bác ấy nhớ. Chỉ là bây giờ đi lại khó, chưa chắc đã sang được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 650.5,
+          "end": 656,
+          "speaker": "Quân lính",
+          "text": "Em còn để dành cái ghế bác hay ngồi. Em không cho ai ngồi vào đấy cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 657.5,
+          "end": 662.25,
+          "speaker": "Quân lính",
+          "text": "Anh ngồi xuống đây với em. Nhìn anh này, em không phải chờ một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 665,
-          "end": 676,
+          "end": 674.25,
           "speaker": "Quân lính",
           "text": "Em cứ giữ chỗ trống bên kia bàn. Khi có tin, anh sẽ nói với em. Còn cái rổ, hôm nào anh em mình tự làm cũng được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 676,
+          "end": 680,
+          "speaker": "Quân lính",
+          "text": "Anh biết đan rổ à? Em chỉ thấy anh nặn bát thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 681.25,
+          "end": 686.5,
+          "speaker": "Quân lính",
+          "text": "Hồi bé anh học của ông. Đan xấu một chút, nhưng đựng được rau với khoai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 688,
+          "end": 692.5,
+          "speaker": "Quân lính",
+          "text": "Thế để em đi cắt tre. Nhưng em vẫn chờ cái rổ của bác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 695,
-          "end": 707,
+          "end": 704.75,
           "speaker": "Ngọc Linh",
           "text": "Người em gấp miếng vải và đặt vào góc bàn. Đó là sự lo lắng của nhân vật hư cấu, không phải lời kể của một thân nhân lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 708,
+          "end": 716.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngoài cửa, gió thổi qua mái lá. Hai anh em ngồi im, còn câu chuyện lịch sử đưa ta trở lại với vùng núi trong ghi chép.",
           "label": "narration"
         }
       ]
@@ -456,23 +821,93 @@
       "lines": [
         {
           "start": 725,
-          "end": 748,
+          "end": 743.5,
           "speaker": "Ngọc Linh",
           "text": "Những ghi chép về các năm một nghìn bốn trăm hai mươi mốt, một nghìn bốn trăm hai mươi hai cho thấy một thời kỳ đầy biến động. Không chỉ có cuộc đối đầu với lực lượng nhà Minh; quan hệ với các lực lượng từ Ai Lao trong sử liệu cũng thay đổi theo hoàn cảnh.",
           "label": "narration"
         },
         {
+          "start": 747,
+          "end": 756,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng thời gian đặt hai năm ở hai cột riêng. Mỗi cột chỉ ghi những gì sử liệu nói đến, không thêm chi tiết để lấp chỗ trống.",
+          "label": "narration"
+        },
+        {
+          "start": 758.75,
+          "end": 766.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình núi Chí Linh trên màn hình vẫn chỉ là ước lệ, không phải bản đồ của một nơi đã được xác định chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 769.75,
+          "end": 781,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tiếp theo cho thấy ghi chép về những năm này nhắc đến nhiều địa danh; bản dịch có kèm chú thích, nhưng không phải nơi nào cũng dễ đối chiếu với ngày nay.",
+          "label": "narration"
+        },
+        {
           "start": 785,
-          "end": 802,
+          "end": 798.75,
           "speaker": "Ngọc Linh",
           "text": "Ta không thể lấy một vài sự kiện để nói rằng mọi cộng đồng hay mọi người của một vùng đất có cùng một thái độ. Lịch sử của những quan hệ ấy phải được đặt vào từng bối cảnh cụ thể.",
           "label": "narration"
         },
         {
+          "start": 801,
+          "end": 809.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ đang hiện chia quan hệ với Ai Lao theo từng năm, bởi trong sử liệu, quan hệ ấy biến động chứ không đứng yên.",
+          "label": "narration"
+        },
+        {
+          "start": 811.5,
+          "end": 821.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một ghi chép ở năm này không thể thay cho cả những năm khác, vì mỗi dòng sử gắn với hoàn cảnh và những lực lượng cụ thể của thời điểm đó.",
+          "label": "narration"
+        },
+        {
+          "start": 823.75,
+          "end": 833.75,
+          "speaker": "Ngọc Linh",
+          "text": "Về động cơ và cách nhìn của từng bên ở thời ấy, sử chưa ghi rõ, nên phim chỉ đặt các mốc cạnh nhau mà không vẽ thêm lời giải thích.",
+          "label": "narration"
+        },
+        {
+          "start": 835.5,
+          "end": 841.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cách đọc ấy cũng giúp ta tránh biến một biến cố thành định kiến về cả một cộng đồng.",
+          "label": "narration"
+        },
+        {
           "start": 845,
-          "end": 863,
+          "end": 859.25,
           "speaker": "Ngọc Linh",
           "text": "Phần kế tiếp tổng hợp chặng gian khó của Lam Sơn. Nó không phải một trận được xác định đầy đủ về thời gian, địa điểm và diễn biến. Chúng ta sẽ theo dõi kết quả chung và những vấn đề còn để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 863,
+          "end": 871.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn chặng tổng hợp sẽ nằm ở góc khung hình suốt đoạn tiếp theo, như một lời nhắc rằng nhiều sự việc được gom lại để kể.",
+          "label": "narration"
+        },
+        {
+          "start": 875,
+          "end": 885.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người xem sẽ không thấy sơ đồ giao chiến, cũng không thấy cách bày binh hay vũ khí được dựng lại, vì nguồn không cho phép mô tả chắc chắn những điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 889,
+          "end": 895.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều được giữ lại là sức ép kéo dài và cách phong trào vẫn đứng vững qua những năm khó khăn.",
           "label": "narration"
         }
       ]
@@ -565,23 +1000,100 @@
       "lines": [
         {
           "start": 1385,
-          "end": 1404,
+          "end": 1400.25,
           "speaker": "Ngọc Linh",
           "text": "Những khó khăn về lương thực, sự mệt mỏi và mất mát là nội dung được sử sách nhắc đến về buổi đầu Lam Sơn. Các câu chuyện ấy cho thấy cuộc khởi nghĩa không tiến triển nhanh chóng và thuận lợi ngay từ lúc bắt đầu.",
           "label": "narration"
         },
         {
+          "start": 1404,
+          "end": 1413.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ các năm gian khó không đánh dấu một ngày cụ thể, mà gom lại một quãng dài, khi sức chịu đựng của phong trào được thử thách liên tục.",
+          "label": "narration"
+        },
+        {
+          "start": 1416.75,
+          "end": 1427.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên nền mặt nước mờ, dòng chữ nhắc lại tên Lê Thạch cùng năm một nghìn bốn trăm hai mươi mốt, để mất mát ấy không bị lẫn vào những dòng tổng kết chung.",
+          "label": "narration"
+        },
+        {
+          "start": 1430.75,
+          "end": 1440.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi chữ khan hiếm lương thực hiện lên; phim chỉ nói đến hậu quả của sự thiếu lương, như cái đói, sự mệt mỏi và những bữa ăn phải chia nhỏ.",
+          "label": "narration"
+        },
+        {
           "start": 1445,
-          "end": 1468,
+          "end": 1463.75,
           "speaker": "Ngọc Linh",
           "text": "Có những điều có thể được kể bằng hình ảnh một bữa ăn ít ỏi hoặc một khoảnh khắc nghỉ ngơi, thay vì tái hiện những cảnh khắc nghiệt đến mức gây ám ảnh. Phần hình minh họa cần giữ phẩm giá của người được kể, dù là người có tên trong sử hay những vai hư cấu.",
           "label": "narration"
         },
         {
+          "start": 1466.5,
+          "end": 1471.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ tiếp theo ghi rằng Lam Sơn nhiều lần gặp sức ép trong chặng này.",
+          "label": "narration"
+        },
+        {
+          "start": 1473.5,
+          "end": 1481.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không gán từng lần ấy vào một nơi chốn hay một thời điểm cụ thể, vì nguồn chưa cho phép nói chắc như vậy.",
+          "label": "narration"
+        },
+        {
+          "start": 1483.75,
+          "end": 1491.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều phim muốn người xem cảm nhận là sự bền bỉ: một phong trào nhiều lần bị dồn vào thế khó nhưng vẫn chưa tan.",
+          "label": "narration"
+        },
+        {
+          "start": 1493.75,
+          "end": 1501.5,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình cũng sẽ không hiện quân số, bởi những con số ấy không có trong phần tư liệu mà tập này dựa vào.",
+          "label": "narration"
+        },
+        {
           "start": 1505,
-          "end": 1518,
+          "end": 1515.5,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp truyện, chúng ta lại gặp hai anh em. Vấn đề của họ không phải quyết định lịch sử, mà chỉ là cách sống với những điều chưa thể thay đổi.",
+          "label": "narration"
+        },
+        {
+          "start": 1517.75,
+          "end": 1523.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước mờ trên nền dần nhạt đi, nhường chỗ cho ánh bếp vàng của căn nhà làm gốm.",
+          "label": "narration"
+        },
+        {
+          "start": 1525.75,
+          "end": 1536,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu ở phần niên biểu, sự thiếu thốn chỉ là vài chữ trên bảng, thì trong lớp truyện, nó hiện ra thành một nồi cơm nhỏ và những cái bát không đầy.",
+          "label": "narration"
+        },
+        {
+          "start": 1537.75,
+          "end": 1548,
+          "speaker": "Ngọc Linh",
+          "text": "Hai anh em không phải người lính, cũng không phải người của một sự kiện có thật; họ chỉ là cách để ta nghĩ về những gia đình sống qua thời loạn.",
+          "label": "narration"
+        },
+        {
+          "start": 1550,
+          "end": 1557,
+          "speaker": "Ngọc Linh",
+          "text": "Bữa cơm tối nay giản dị, và câu chuyện bên mâm xoay quanh một điều quen thuộc: phần ăn dành cho mẹ.",
           "label": "narration"
         }
       ]
@@ -639,51 +1151,212 @@
       "lines": [
         {
           "start": 1565,
-          "end": 1582,
+          "end": 1579,
           "speaker": "Ngọc Linh",
           "text": "Hai anh em ngồi lại bên bàn. Người em chia phần mình và muốn để thêm cho mẹ. Người anh kéo bát lại gần em. Họ đã nói chuyện này nhiều lần, lần nào cũng kết thúc bằng việc người kia muốn nhường.",
           "label": "narration"
         },
         {
+          "start": 1580.5,
+          "end": 1586.25,
+          "speaker": "Quân lính",
+          "text": "Cơm chín rồi đấy. Anh xới hai bát, phần mẹ anh để riêng trong nồi cho khỏi nguội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1587.25,
+          "end": 1591.75,
+          "speaker": "Quân lính",
+          "text": "Bát của anh sao ít thế? Anh lại san sang bát em phải không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1592.75,
+          "end": 1597,
+          "speaker": "Quân lính",
+          "text": "Anh ăn nhiều lúc trưa rồi. Em ngồi xuống, đừng đứng mà ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1599,
-          "end": 1606,
+          "end": 1604.5,
           "speaker": "Quân lính",
           "text": "Mẹ ăn ít quá, em muốn cho mẹ thêm. Anh cũng đừng để phần anh lại nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1606.5,
+          "end": 1612,
+          "speaker": "Quân lính",
+          "text": "Em xúc bớt sang phần mẹ một ít nhé. Mẹ cả ngày ngồi đan, lại còn ho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1613.5,
+          "end": 1618.5,
+          "speaker": "Quân lính",
+          "text": "Hôm qua em cũng làm thế. Mẹ biết, mẹ lại xúc trả về bát em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1620,
+          "end": 1623.5,
+          "speaker": "Quân lính",
+          "text": "Thì em để vào đáy nồi, mẹ không nhận ra đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1625,
+          "end": 1630,
+          "speaker": "Quân lính",
+          "text": "Mẹ nhận ra hết đấy. Mẹ nấu cơm cho anh em mình bao nhiêu năm rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1633,
-          "end": 1641,
+          "end": 1639.5,
           "speaker": "Quân lính",
           "text": "Mẹ muốn hai anh em khỏe để mẹ yên lòng. Mình sẽ hỏi mẹ trước. Đừng tự quyết thay mẹ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1641.25,
+          "end": 1645.25,
+          "speaker": "Quân lính",
+          "text": "Bát của em đây. Anh kéo lại gần rồi, ăn cho nóng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1646.5,
+          "end": 1653,
+          "speaker": "Quân lính",
+          "text": "Vâng, em sẽ hỏi mẹ. Nhưng tối nào em cũng nghe mẹ dậy xem bếp, xem lại thóc trong chum.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1654.25,
+          "end": 1659.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ lo thì mẹ đếm thóc. Anh em mình lo thì phải giữ sức mà làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1660.75,
+          "end": 1664.25,
+          "speaker": "Quân lính",
+          "text": "Em biết thế, anh ạ. Nhưng mà em vẫn không yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1667,
-          "end": 1676,
+          "end": 1674,
           "speaker": "Quân lính",
           "text": "Em sợ mình không làm được gì cho mẹ. Nhìn bàn gốm ít đồ hơn trước em cứ thấy khó chịu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1675.75,
+          "end": 1680.25,
+          "speaker": "Quân lính",
+          "text": "Bàn gốm ít đồ vì mưa làm hỏng mẻ trước, đâu phải tại em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1681.5,
+          "end": 1685.75,
+          "speaker": "Quân lính",
+          "text": "Nhưng mẻ ấy em nặn. Em nặn vội, nên mới nứt mấy cái.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1686.75,
+          "end": 1693,
+          "speaker": "Quân lính",
+          "text": "Thời loạn, chợ vắng, đất sét cũng khó lấy. Một mình em sao gánh được hết những chuyện ấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1694.25,
+          "end": 1699.25,
+          "speaker": "Quân lính",
+          "text": "Tay em cầm đũa mà cứ thấy nặng. Em không biết nên ăn hay nên để.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1702,
-          "end": 1714,
+          "end": 1711.5,
           "speaker": "Quân lính",
           "text": "Việc gì làm được hôm nay thì làm. Mẹ không cần em mang cả cái sân về nhà. Mẹ cần em ăn, nghỉ, và nói thật khi có chuyện.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1713.75,
+          "end": 1717,
+          "speaker": "Quân lính",
+          "text": "Vâng. Em ăn đây. Anh đừng nhìn em mãi thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1719,
+          "end": 1725.25,
+          "speaker": "Quân lính",
+          "text": "Mai trời ráo thì anh lên lợp lại mái. Cái kệ bên hiên cũng xiêu rồi, phải chèn thêm chân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1727.25,
+          "end": 1733,
+          "speaker": "Quân lính",
+          "text": "Em giữ thang cho anh, xong thì đi xem mấy hạt giống mẹ cất có còn khô không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1736,
-          "end": 1744,
+          "end": 1742.25,
           "speaker": "Quân lính",
           "text": "Vậy hôm mai em sẽ giúp sửa cái kệ. Cái bát hạt giống em vẫn để nguyên, nhé anh.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1744,
+          "end": 1748.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, cứ để nguyên. Bát sứt mà đựng hạt giống thì vẫn dùng tốt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1750,
+          "end": 1754.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ bảo hạt ấy là hạt bầu, gieo cạnh rào thì leo đẹp lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1756,
+          "end": 1761.5,
+          "speaker": "Quân lính",
+          "text": "Thế thì có giàn bầu, mẹ lại có chỗ ngồi hóng mát. Ăn chậm thôi, kẻo nghẹn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1762.75,
+          "end": 1767.25,
+          "speaker": "Quân lính",
+          "text": "Em ăn chậm mà. Cơm hôm nay anh nấu dẻo hơn hôm trước đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1770,
-          "end": 1786,
+          "end": 1783,
           "speaker": "Ngọc Linh",
           "text": "Người anh mỉm cười. Hai người ăn trong khoảng lặng ngắn, rồi dọn bàn cho mẹ. Cảnh không cần ép nhân vật rơi nước mắt; sự nhường nhịn được thể hiện bằng khoảng cách bát, ánh mắt và giọng nói.",
+          "label": "narration"
+        },
+        {
+          "start": 1786.5,
+          "end": 1796.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bữa cơm nhỏ khép lại trong tiếng gió ngoài cửa. Từ căn bếp ấy, câu chuyện trở về với niên biểu, nơi một mốc năm mới đang chờ được mở ra.",
           "label": "narration"
         }
       ]
@@ -741,23 +1414,100 @@
       "lines": [
         {
           "start": 1805,
-          "end": 1827,
+          "end": 1822.75,
           "speaker": "Ngọc Linh",
           "text": "Sau nhiều năm gian nan, năm một nghìn bốn trăm hai mươi ba có một giai đoạn hòa hoãn giữa Lam Sơn và nhà Minh. Đây là một khoảng tạm dừng trong cuộc xung đột, không phải hòa bình lâu dài. Các diễn biến về sau cho thấy sự hòa hoãn không được duy trì.",
           "label": "narration"
         },
         {
+          "start": 1826.5,
+          "end": 1837.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ hòa hoãn được viết rõ trên nền sáng dịu. Với Lam Sơn, sau những năm thiếu thốn và mất mát, đó có thể được xem như một quãng ngắn để lấy lại hơi thở.",
+          "label": "narration"
+        },
+        {
+          "start": 1841,
+          "end": 1851.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những chi tiết cụ thể của cuộc hòa hoãn không được trình bày trong tập này, nên phim không dựng lời nói của bất kỳ người trong cuộc nào về chuyện ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1854.5,
+          "end": 1860.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tấm thẻ kế tiếp sẽ đặt chiến tranh và hòa bình lâu dài ở hai phía khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 1865,
-          "end": 1888,
+          "end": 1883.5,
           "speaker": "Ngọc Linh",
           "text": "Đọc đến mốc này, người xem cần nhớ cuộc khởi nghĩa vẫn còn tiếp tục. Những lựa chọn về tổ chức, con người và hướng phát triển sẽ trở thành vấn đề của tập tiếp theo. Chúng ta chưa đi đến sự kiện năm một nghìn bốn trăm hai mươi bốn trong phần niên biểu hiện tại.",
           "label": "narration"
         },
         {
+          "start": 1886,
+          "end": 1894.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ về quan hệ hai bên cho thấy Lam Sơn và nhà Minh vẫn đứng ở hai phía; khoảng hòa hoãn không xóa đi điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1896.75,
+          "end": 1902.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ mỗi bên nghĩ gì trong quãng ấy, và phim cũng không đoán thay họ.",
+          "label": "narration"
+        },
+        {
+          "start": 1904.75,
+          "end": 1912.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói là hòa hoãn mở ra một khoảng chuyển, nối chặng gian nan vừa qua với chương Nghệ An ở phía trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1914.75,
+          "end": 1921.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn khoảng chuyển xuất hiện để người xem đọc mốc này như một bản lề, chứ không phải một cái kết.",
+          "label": "narration"
+        },
+        {
           "start": 1925,
-          "end": 1938,
+          "end": 1935.5,
           "speaker": "Ngọc Linh",
           "text": "Khoảng thời gian giữa hai chặng cũng nhắc một điều: người dân sống qua những biến động cần có cơ hội trở lại công việc, dù cơ hội ấy còn ngắn ngủi.",
+          "label": "narration"
+        },
+        {
+          "start": 1937.75,
+          "end": 1948.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách về giai đoạn này chủ yếu ghi việc của phong trào và các bên đối đầu; đời sống của những gia đình bình thường hầu như không được chép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1950,
+          "end": 1958.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi muốn nghĩ về những người trở lại với ruộng, với lò, với mái nhà, phim chỉ có thể nhờ đến lớp truyện tưởng tượng.",
+          "label": "narration"
+        },
+        {
+          "start": 1960.75,
+          "end": 1967,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa của chặng mới đã hiện, nhưng vẫn để mờ; nó sẽ chỉ được mở ra ở tập sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1968.75,
+          "end": 1977,
+          "speaker": "Ngọc Linh",
+          "text": "Còn lúc này, nắng sớm đang len qua cửa căn nhà làm gốm, nơi hai anh em bắt đầu một buổi sáng khô ráo hơn.",
           "label": "narration"
         }
       ]
@@ -815,44 +1565,170 @@
       "lines": [
         {
           "start": 1984,
-          "end": 2000,
+          "end": 1996.75,
           "speaker": "Ngọc Linh",
           "text": "Buổi sáng trong lớp truyện, người em đem tấm vải đã khô ra hiên. Bàn gốm chưa đầy như ngày trước, nhưng ít nhất họ đã dọn được chỗ đặt đồ. Người anh mở cửa cho ánh sáng vào.",
           "label": "narration"
         },
         {
+          "start": 1998.25,
+          "end": 2003.75,
+          "speaker": "Quân lính",
+          "text": "Mở cửa thế này cho gió lùa vào, mấy hôm nữa nền nhà sẽ hết mùi ẩm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2004.5,
+          "end": 2009.5,
+          "speaker": "Quân lính",
+          "text": "Tấm vải thơm mùi nắng rồi anh ạ. Em gấp lại để lót giỏ nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2010.25,
+          "end": 2013,
+          "speaker": "Quân lính",
+          "text": "Ừ, anh đặt cái giỏ lại bàn đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2015,
-          "end": 2021,
+          "end": 2020,
           "speaker": "Quân lính",
           "text": "Anh nhìn kìa, chỗ này khô rồi. Em muốn làm thêm vài cái bát nhỏ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2022.5,
+          "end": 2027.75,
+          "speaker": "Quân lính",
+          "text": "Bát nhỏ thì dễ đổi hơn, em ạ. Người ta giờ ít mua đồ to lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2029.75,
+          "end": 2035.5,
+          "speaker": "Quân lính",
+          "text": "Em sẽ nặn chậm thôi, không vội như mẻ trước nữa. Để khô kỹ rồi mới đem nung.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2037.5,
+          "end": 2041.75,
+          "speaker": "Quân lính",
+          "text": "Em kê bàn xoay ra giữa hiên, chỗ có nắng, được không anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2045,
-          "end": 2052,
+          "end": 2050.25,
           "speaker": "Quân lính",
           "text": "Được, nhưng mình để một chỗ cho mẹ ngồi. Mẹ thích nhìn sân có ánh sáng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2051.75,
+          "end": 2057.25,
+          "speaker": "Quân lính",
+          "text": "Vâng, em để cái ghế thấp của mẹ ở góc này, vừa có nắng vừa khuất gió.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2058.25,
+          "end": 2062.75,
+          "speaker": "Quân lính",
+          "text": "Đưa anh xem cái bát sứt. Chỗ mẻ không loang thêm, đáy vẫn khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2063.75,
+          "end": 2068.5,
+          "speaker": "Quân lính",
+          "text": "Hôm mưa em đã để nó sát tường mà. Hạt giống bên trong vẫn nguyên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2069.5,
+          "end": 2072.75,
+          "speaker": "Quân lính",
+          "text": "Em giữ cẩn thận thật. Mẹ biết chắc sẽ vui.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2075,
-          "end": 2083,
+          "end": 2081,
           "speaker": "Quân lính",
           "text": "Em có còn giữ cái bát sứt đây. Khi gieo được hạt, mẹ sẽ thấy mầm đầu tiên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2082.5,
+          "end": 2086.25,
+          "speaker": "Quân lính",
+          "text": "Cầm lấy khăn này, lau tay cho khô rồi hẵng bốc hạt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2087.25,
+          "end": 2092.75,
+          "speaker": "Quân lính",
+          "text": "Em định gieo dọc hàng rào, chỗ đất tơi nhất. Đất sau mưa mềm, gieo dễ lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2093.75,
+          "end": 2099.25,
+          "speaker": "Quân lính",
+          "text": "Đừng gieo dày quá. Mỗi hố vài hạt thôi, để dành ít hạt phòng khi không lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2100.25,
+          "end": 2102.5,
+          "speaker": "Quân lính",
+          "text": "Vâng. Em sẽ gieo ngay chiều nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2105,
-          "end": 2112,
+          "end": 2110.5,
           "speaker": "Quân lính",
           "text": "Thế thì đừng quên đánh dấu chỗ đã gieo. Việc nào chưa xong, mình làm từ từ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2112.75,
+          "end": 2118.75,
+          "speaker": "Quân lính",
+          "text": "Anh ạ, sáng nay em thấy dễ chịu hơn. Lâu lắm rồi mới có hôm nắng thế này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2120.5,
+          "end": 2125,
+          "speaker": "Quân lính",
+          "text": "Sân vẫn còn ẩm, chiều nay đừng đi chân đất ra đấy kẻo trơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2126.75,
+          "end": 2132.25,
+          "speaker": "Quân lính",
+          "text": "Em biết rồi. Mình kéo ghế ra ngồi một lát, rồi gọi mẹ ra xem nắng nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2135,
-          "end": 2146,
+          "end": 2144.25,
           "speaker": "Ngọc Linh",
           "text": "Hai anh em kéo ghế ra. Câu chuyện trong sân mang theo hy vọng nhỏ bé, không đồng nhất điều ấy với việc cuộc chiến đã kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 2147.25,
+          "end": 2157,
+          "speaker": "Ngọc Linh",
+          "text": "Sân vẫn còn ẩm, mái nhà chưa mới, nhưng buổi sáng ấy có nắng. Từ khoảng sân nhỏ, ta lùi xa để nhìn lại cả chặng đường vừa đi qua.",
           "label": "narration"
         }
       ]
@@ -910,21 +1786,91 @@
       "lines": [
         {
           "start": 2165,
-          "end": 2187,
+          "end": 2183.25,
           "speaker": "Ngọc Linh",
           "text": "Từ những năm khó khăn ở Chí Linh đến khoảng hòa hoãn năm một nghìn bốn trăm hai mươi ba, Lam Sơn vẫn tiếp tục tồn tại. Tập này đã đi qua một chặng tổng hợp, nên người xem không nên lấy mỗi khung hình của núi rừng làm một địa danh lịch sử xác định.",
           "label": "narration"
         },
         {
+          "start": 2185.5,
+          "end": 2192.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngôi làng ước lệ trên màn hình là nơi lớp truyện và lớp sử đứng cạnh nhau, nhưng không hòa vào nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2194.5,
+          "end": 2207.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng chặng từ năm một nghìn bốn trăm hai mươi đến năm một nghìn bốn trăm hai mươi hai cho thấy những điều sử ghi hiện ra thành từng mảnh: thiếu thốn, mất mát, và sức ép từ nhiều phía.",
+          "label": "narration"
+        },
+        {
+          "start": 2209.25,
+          "end": 2218.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa những mảnh ấy là sự bền bỉ của một phong trào chưa bao giờ được bảo đảm sẽ tồn tại, nhưng vẫn tiếp tục qua từng mùa.",
+          "label": "narration"
+        },
+        {
+          "start": 2220,
+          "end": 2231.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và bên cạnh đó là những hệ quả dân sự của thời loạn, thứ sử ít ghi, mà phim chỉ có thể gợi lại qua một mái nhà dột và một bữa cơm nhường nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2233.25,
+          "end": 2241.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ năm một nghìn bốn trăm hai mươi ba với chữ hòa hoãn khép lại chặng ấy, như một khoảng lặng ngắn trước bước tiếp theo.",
+          "label": "narration"
+        },
+        {
           "start": 2245,
-          "end": 2265,
+          "end": 2261.5,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi bốn mở ra bước chuyển quan trọng. Một cái tên sẽ nổi bật trong phần tiếp theo: Nguyễn Chích. Câu chuyện về Nghệ An không chỉ là danh sách các chiến thắng, mà còn cho thấy phong trào thay đổi tầm vóc ra sao.",
           "label": "narration"
         },
         {
+          "start": 2264.5,
+          "end": 2273.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ hòa hoãn vẫn còn trên màn hình thêm một lúc, để người xem không vội bước sang chương mới khi chặng này chưa được nhìn trọn.",
+          "label": "narration"
+        },
+        {
+          "start": 2275.75,
+          "end": 2284,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi khung hình dừng ở tên Nguyễn Chích. Ở đây, phim chỉ giới thiệu cái tên ấy, chưa kể ông là ai hay đã làm gì.",
+          "label": "narration"
+        },
+        {
+          "start": 2286.5,
+          "end": 2297,
+          "speaker": "Ngọc Linh",
+          "text": "Những điều về ông sẽ được đối chiếu với sử liệu ở tập sau, để tránh việc gán cho một con người những lời nói hay hành động mà nguồn không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 2299.5,
+          "end": 2309.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Nghệ An cùng năm một nghìn bốn trăm hai mươi bốn hiện lên như cánh cửa của chương tiếp theo, nhưng cánh cửa ấy hôm nay vẫn chỉ hé mở.",
+          "label": "narration"
+        },
+        {
+          "start": 2311.75,
+          "end": 2321,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ghi chép của năm ấy có nhắc đến Đa Căng; việc gì đã diễn ra ở đó, ta sẽ cùng đọc kỹ khi chương mới bắt đầu.",
+          "label": "narration"
+        },
+        {
           "start": 2325,
-          "end": 2342,
+          "end": 2338.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin khép tập ở mốc hòa hoãn. Căn nhà, giỏ gốm và chiếc bát là lớp hư cấu nối tiếp từ tập đầu. Sử liệu và những nhân vật được xác nhận vẫn đứng ở phần niên biểu riêng.",
           "label": "narration"

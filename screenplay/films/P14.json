@@ -24,9 +24,10 @@
   "context": "Năm 979 Đinh Tiên Hoàng và Đinh Liễn mất trong biến cố cung đình. Đinh Toàn còn nhỏ; Lê Hoàn giữ vai trò nhiếp chính, bất đồng với Đinh Điền, Nguyễn Bặc. Năm 980 trước nguy cơ nhà Tống, Lê Hoàn được tôn lên ngôi.",
   "outcome": "Chuyển giao nhà Đinh sang nhà Tiền Lê trong hoàn cảnh xung đột nội bộ và nguy cơ bên ngoài. Lê Đại Hành đứng đầu Đại Cồ Việt trong cuộc chiến 981.",
   "historical_limits": "Không phục dựng vụ sát hại, cách chết hoặc giờ. Việt sử lược và nguồn tổng hợp ghi sự bất đồng; không quyết định động cơ riêng, kết tội một phe bằng ngôn ngữ hiện đại. Áo long cổn trao cho Lê Hoàn thuộc ghi chép truyền thống, chi tiết nghi lễ và lời nói không được xác nhận từng hành động. Không tái tạo trang phục cụ thể của Dương thái hậu, Đinh Toàn, Lê Hoàn theo trí tưởng tượng mà coi là chứng cứ.",
-  "pronunciation": "Đinh Tiên Hoàng; Đinh Liễn; Đinh Toàn (Đinh Tuệ); Dương Vân Nga; Lê Hoàn; Lê Đại Hành; Đinh Điền; Nguyễn Bặc; Phạm Cự Lượng; Hoa Lư; Đại Cồ Việt; long cổn; năm chín trăm bảy mươi chín, chín trăm tám mươi.",
+  "pronunciation": "Đinh Tiên Hoàng; Đinh Liễn; Đinh Toàn (Đinh Tuệ); Dương Vân Nga; Lê Hoàn; Lê Đại Hành; Đinh Điền; Nguyễn Bặc; Phạm Cự Lượng; Hoa Lư; Đại Cồ Việt; long cổn; năm chín trăm bảy mươi chín, chín trăm tám mươi.; Hầu Nhân Bảo; Tiền Lê; Tống Thái Tông",
   "issues": [
-    "T22 mới đối chiếu thêm Việt sử lược; hình tượng áo long cổn và nội cảnh cần nhãn minh họa. Chưa xác nhận chi tiết nơi giao chiến nội bộ. K12 chữ Lê chưa dùng cho nhà Đinh; tránh cờ khi minh họa chặng 979."
+    "T22 mới đối chiếu thêm Việt sử lược; hình tượng áo long cổn và nội cảnh cần nhãn minh họa. Chưa xác nhận chi tiết nơi giao chiến nội bộ. K12 chữ Lê chưa dùng cho nhà Đinh; tránh cờ khi minh họa chặng 979.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 135 câu, phủ 26% → 63%. Đã lấp đủ sáu mươi lăm khe. Lời dẫn bám hình từng khoảng giờ, chỉ dùng dữ kiện trong context, outcome, historical_limits và phạm vi nguồn; không tả vụ sát hại hay cảnh giao tranh, không gán động cơ riêng, nói rõ áo long cổn thuộc ghi chép truyền thống và là hình cách điệu. Thoại hư cấu đời thường giữa thái hậu, Đinh Toàn, Lê Hoàn, Phạm Cự Lượng, có một đối đáp ngắn của Đinh Điền và Nguyễn Bặc chỉ nói lên mối lo cho vua nhỏ như nguồn cổ giải thích. Không dùng chữ số, không thêm con số, nhân vật hay địa danh mới. Ý chưa có trong tư liệu cấp (cần duyệt): Diễn giải rằng triều Tống dường như xem biến động ở Hoa Lư là lúc thuận để can thiệp (suy từ việc Hầu Nhân Bảo đề nghị đưa quân năm chín trăm tám mươi).; Diễn giải rằng sau xung đột, Lê Hoàn giữ vai trò nổi bật trong việc điều hành (suy từ việc ông thắng và chính quyền do những người còn lại điều hành).; Mô tả chung về đời sống dân quanh Hoa Lư (ruộng chưa gặt, đường nước, việc làng) là hình dung minh họa, không có trong nguồn."
   ],
   "status": "REVISION_REQUIRED",
   "qa": {
@@ -87,31 +88,108 @@
       "audio_direction": "Gió núi, chim, nhạc trầm từ P13",
       "lines": [
         {
+          "start": 3.5,
+          "end": 12,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi sớm, sương mỏng phủ những dãy núi đá. Giữa vòng núi ấy là Hoa Lư, nơi một triều đại độc lập từng đặt kinh đô.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 40,
+          "end": 35,
           "speaker": "Ngọc Linh",
           "text": "Sau thời nhà Ngô và những biến động cát cứ, Đinh Bộ Lĩnh thống nhất đất nước, xưng đế năm 968, đặt quốc hiệu Đại Cồ Việt và kinh đô Hoa Lư. Một chính quyền độc lập đã được xây dựng. Nhưng việc duy trì sự ổn định không phải một công việc có thể hoàn thành chỉ trong một đời vua.",
           "label": "narration"
         },
         {
+          "start": 36.75,
+          "end": 46.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Đại Cồ Việt hiện lên cùng mốc năm chín trăm sáu mươi tám. Đó là lời khẳng định một nước có vua, có kinh đô, có triều đình riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 47.75,
+          "end": 53.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng chỉ hơn mười năm sau, chính triều đình ấy rơi vào một biến cố cung đình.",
+          "label": "narration"
+        },
+        {
           "start": 55,
-          "end": 72,
+          "end": 68,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm bảy mươi chín, Đinh Tiên Hoàng và con là Đinh Liễn bị sát hại. Phim không diễn lại hành động ấy; chỉ giữ kết quả và việc triều đình phải đối diện một khủng hoảng kế vị.",
           "label": "narration"
         },
         {
+          "start": 69.25,
+          "end": 78.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình tượng Đinh Tiên Hoàng trên màn hình chỉ là nét vẽ ước lệ, không phải chân dung. Ông là người dựng nên triều đình ở Hoa Lư.",
+          "label": "narration"
+        },
+        {
+          "start": 79.25,
+          "end": 85.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi cả ông và Đinh Liễn cùng mất, câu hỏi ai sẽ nối ngôi bỗng trở nên gấp gáp.",
+          "label": "narration"
+        },
+        {
           "start": 87,
-          "end": 112,
+          "end": 107,
           "speaker": "Ngọc Linh",
           "text": "Đinh Toàn, còn gặp tên Đinh Tuệ trong một số tài liệu, được đưa lên ngôi khi còn nhỏ. Lê Hoàn, người giữ vai trò quân sự quan trọng dưới nhà Đinh, tham gia nhiếp chính. Dương thái hậu có vai trò trong chặng chuyển giao chính trị. Các lực lượng ở triều đình không thống nhất cách xử lý tình thế.",
           "label": "narration"
         },
         {
+          "start": 108.75,
+          "end": 119.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc bát và tấm thẻ trên màn hình là vật tượng trưng cho đời sống và việc cai quản hằng ngày. Ngoài cung, ruộng vẫn phải cày, việc làng vẫn cần người lo.",
+          "label": "narration"
+        },
+        {
+          "start": 120.5,
+          "end": 125,
+          "speaker": "Ngọc Linh",
+          "text": "Một khủng hoảng ở triều đình chạm tới cả những việc bình thường ấy.",
+          "label": "narration"
+        },
+        {
           "start": 127,
-          "end": 145,
+          "end": 140.75,
           "speaker": "Ngọc Linh",
           "text": "Ở tập này, thay vì phán xét bằng một câu đơn giản ai đúng ai sai, ta sẽ nhìn vấn đề kế vị, trách nhiệm của người trưởng thành với một vị vua nhỏ tuổi và nguy cơ xâm lược bên ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 142.5,
+          "end": 151,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm chín trăm bảy mươi chín hiện lên trên nền cung điện. Từ đây, ta bước vào những tháng nhiều biến động của triều Đinh.",
+          "label": "narration"
+        },
+        {
+          "start": 152.25,
+          "end": 161,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn sử ghi lại các mốc lớn: người đứng đầu mất, vua mới còn nhỏ, người nhiếp chính nắm việc, rồi bất đồng giữa các đại thần.",
+          "label": "narration"
+        },
+        {
+          "start": 162.25,
+          "end": 167.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng sử không chép những bữa cơm, những câu hỏi của một đứa trẻ trong nội điện.",
+          "label": "narration"
+        },
+        {
+          "start": 169,
+          "end": 177.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh tiếp theo đưa ta vào nội điện, nơi một người mẹ và một vị vua nhỏ đang chờ đợi những tin tức từ bên ngoài.",
           "label": "narration"
         }
       ],
@@ -162,52 +240,178 @@
       "audio_direction": "Tiếng vải, bát, nhạc một nốt",
       "lines": [
         {
+          "start": 182.75,
+          "end": 188.5,
+          "speaker": "NV060",
+          "text": "Con lại đứng cạnh cái ghế ấy cả buổi. Lại đây với mẹ, đèn sắp tắt bớt rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190,
+          "end": 192.5,
+          "speaker": "NV062",
+          "text": "Con chờ xem có ai vào nữa không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 195,
-          "end": 205,
+          "end": 202.5,
           "speaker": "NV062",
           "text": "Mẹ, hôm nay mọi người đến rồi lại đi. Có người không nói với con, chỉ nói với những người đứng ngoài cửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 204,
+          "end": 207.25,
+          "speaker": "NV062",
+          "text": "Họ bàn chuyện gì mà phải giấu con hả mẹ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 209,
-          "end": 218,
+          "end": 215.5,
           "speaker": "NV060",
           "text": "Con còn nhỏ. Việc họ đang bàn là những điều rất khó, và không phải ai cũng hiểu giống nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 217,
+          "end": 220.5,
+          "speaker": "NV060",
+          "text": "Mẹ để bát cơm ở đây. Con ngồi xuống ăn đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 222,
-          "end": 227,
+          "end": 225.25,
           "speaker": "NV062",
           "text": "Con có phải ngồi ở chỗ cha từng ngồi không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 226.5,
+          "end": 229.75,
+          "speaker": "NV062",
+          "text": "Cái ghế ấy to quá, con ngồi không chạm đất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 231,
-          "end": 239,
+          "end": 236.5,
           "speaker": "NV060",
           "text": "Có những việc người lớn phải giúp con hiểu. Con không cần biết hết ngay hôm nay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 238,
+          "end": 241.25,
+          "speaker": "NV060",
+          "text": "Bây giờ con muốn điều gì nhất, nói mẹ nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 243,
-          "end": 248,
+          "end": 246.25,
           "speaker": "NV062",
           "text": "Con muốn người ta đừng nói lớn trước cửa nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 247.75,
+          "end": 250.5,
+          "speaker": "NV062",
+          "text": "Họ nói to làm con không ngủ được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 252,
-          "end": 258,
+          "end": 255.75,
           "speaker": "NV060",
           "text": "Ta sẽ nhắc họ. Con hãy ăn một chút trước đã.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 256.75,
+          "end": 260.75,
+          "speaker": "NV062",
+          "text": "Mẹ, cái này của cha phải không? Con cầm có được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 262,
-          "end": 291,
+          "end": 285.25,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối thoại giữa Dương thái hậu và Đinh Toàn là hư cấu. Chúng ta không có chứng cứ về những lời bà nói với con trong những ngày ấy. Cảnh không giải thích chính sách bằng một tâm lý được gán cho bà, mà nhấn vào một thực tế chính trị: một người còn nhỏ tuổi giữ ngôi vua trong lúc người lớn phải đưa ra quyết định về triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 287,
+          "end": 291.75,
+          "speaker": "NV060",
+          "text": "Ai đứng ngoài cửa đấy? Vua đang ăn, có việc gì thì đợi một lát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 296.5,
+          "speaker": "NV062",
+          "text": "Bóng người ấy cứ đi qua đi lại mãi, mẹ ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 297.75,
+          "end": 302.5,
+          "speaker": "NV060",
+          "text": "Họ cũng đang lo như mẹ thôi. Trời lạnh, con kéo áo lên cho ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 303.75,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Những bóng người ngoài cửa chỉ là hình ảnh gợi không khí. Sử không cho biết ai ra vào nội điện trong những ngày ấy, cũng không chép họ đã nói gì.",
+          "label": "narration"
+        },
+        {
+          "start": 315.25,
+          "end": 323.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn cho thấy là triều đình lúc ấy chia thành nhiều ý kiến, và mỗi quyết định đều dính tới quyền của vị vua nhỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 324.75,
+          "end": 327.75,
+          "speaker": "NV062",
+          "text": "Mẹ ôm cái gì thế? Áo của con à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 328.75,
+          "end": 334.25,
+          "speaker": "NV060",
+          "text": "Chỉ là cuộn vải mẹ cất đi thôi. Con ăn xong rồi mẹ kể chuyện cho nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.5,
+          "end": 338.5,
+          "speaker": "NV062",
+          "text": "Mẹ kể chuyện ngày xưa ở Hoa Lư nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 339.5,
+          "end": 349.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộn vải trong tay thái hậu là một vật gợi hình. Nó báo trước một chặng chuyển giao mà nguồn truyền thống sẽ gắn với hình ảnh áo long cổn.",
+          "label": "narration"
+        },
+        {
+          "start": 350.25,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đến đó, ta cần xem người được giao nắm việc triều chính lúc ấy là ai.",
           "label": "narration"
         }
       ],
@@ -258,45 +462,129 @@
       "audio_direction": "Gió, âm giấy, dây rất thấp",
       "lines": [
         {
+          "start": 363.5,
+          "end": 372,
+          "speaker": "Ngọc Linh",
+          "text": "Ba khung hình tách biệt đặt cạnh nhau: Lê Hoàn, Dương thái hậu và Đinh Toàn. Mỗi người mang một phần của câu hỏi kế vị.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 398,
+          "end": 393.25,
           "speaker": "Ngọc Linh",
           "text": "Việt sử lược ghi sau biến cố, Lê Hoàn nắm việc quốc chính, xưng Phó Vương. Đó là một vai trò quan trọng trong chính quyền vừa mất người đứng đầu. Nhưng địa vị mới cũng gây tranh luận về việc bảo vệ quyền của Đinh Toàn và giới hạn quyền lực của người nhiếp chính.",
           "label": "narration"
         },
         {
+          "start": 395.25,
+          "end": 399.75,
+          "speaker": "NV060",
+          "text": "Phó Vương, người trong triều đang hỏi nhau ông sẽ giữ việc đến đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 402,
-          "end": 416,
+          "end": 412.75,
           "speaker": "NV059",
           "text": "Thưa thái hậu, có những công việc phải có người xử lý ngay. Có người lo rằng khi tôi nhận việc ấy, người ta sẽ nghĩ ngôi vua không còn được tôn trọng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 414,
+          "end": 418.5,
+          "speaker": "NV059",
+          "text": "Xin thái hậu cho biết ý mình, để tôi biết phải làm thế nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 420,
-          "end": 434,
+          "end": 430.75,
           "speaker": "NV060",
           "text": "Ta cần những người đứng đầu công việc nói rõ trách nhiệm của mình. Vua còn nhỏ, những người lớn không được lợi dụng việc đó để bỏ qua điều dân đang lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 432.25,
+          "end": 436.5,
+          "speaker": "NV060",
+          "text": "Có người sẽ khen, có người sẽ trách. Ông đã nghĩ tới chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 438,
-          "end": 445,
+          "end": 442.75,
           "speaker": "NV059",
           "text": "Việc khó là nhiều người đánh giá một quyết định theo cách khác nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 443.75,
+          "end": 447.75,
+          "speaker": "NV059",
+          "text": "Tôi chỉ mong nói rõ một lần để mọi người cùng nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 449,
-          "end": 455,
+          "end": 453.25,
           "speaker": "NV060",
           "text": "Đừng tưởng rằng chỉ một câu nói sẽ khiến tất cả đồng ý.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 454.25,
+          "end": 457.75,
+          "speaker": "NV059",
+          "text": "Vậy tôi sẽ làm từng việc, để việc tự nói thay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 459,
-          "end": 474,
+          "end": 470.5,
           "speaker": "Ngọc Linh",
           "text": "Đây là đối thoại nghệ thuật, không phải cuộc bàn việc được nguồn ghi lại. Phim giữ rõ sự khác biệt giữa các sự kiện chính trị và lời diễn giải do biên kịch viết.",
+          "label": "narration"
+        },
+        {
+          "start": 474,
+          "end": 484,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, Lê Hoàn nghe một người trình việc. Đây không phải một buổi họp được sử chép, mà là cách gợi ra khối việc dồn lên vai người nhiếp chính.",
+          "label": "narration"
+        },
+        {
+          "start": 487,
+          "end": 497,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, Lê Hoàn đã giữ vai trò quân sự quan trọng dưới nhà Đinh. Nay ông vừa nắm việc quốc chính, vừa đứng cạnh một vị vua còn nhỏ tuổi.",
+          "label": "narration"
+        },
+        {
+          "start": 500,
+          "end": 505.75,
+          "speaker": "NV059",
+          "text": "Việc nào gấp thì đưa lên trước. Việc nào cần hỏi ý thái hậu thì ghi riêng ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 509,
+          "end": 517.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sự kết hợp ấy khiến quyền lực tập trung vào một người, và cũng khiến nhiều người trong triều lo ngại cho ngôi của Đinh Toàn.",
+          "label": "narration"
+        },
+        {
+          "start": 520.25,
+          "end": 525.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộn sổ chưa viết xong ở khung cuối là hình ảnh của một năm còn dang dở.",
+          "label": "narration"
+        },
+        {
+          "start": 528.75,
+          "end": 535.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu hỏi về kế vị chưa có lời đáp, và tranh luận sắp chuyển thành điều căng thẳng hơn.",
           "label": "narration"
         }
       ],
@@ -347,24 +635,108 @@
       "audio_direction": "Gió núi, trống trầm rất thưa",
       "lines": [
         {
+          "start": 543.25,
+          "end": 552.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ba tấm thẻ tên hiện lên: Đinh Điền, Nguyễn Bặc và Lê Hoàn. Ba con người cùng phụng sự nhà Đinh, nhưng đứng ở những phía khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 555,
-          "end": 585,
+          "end": 579.25,
           "speaker": "Ngọc Linh",
           "text": "Đinh Điền và Nguyễn Bặc là những người có vị trí quan trọng dưới nhà Đinh. Việt sử lược ghi họ khởi binh chống Lê Hoàn vì lo ngại quyền lợi của vị vua nhỏ tuổi. Đây là cách nguồn cổ giải thích biến cố; các tài liệu khác có cách nhìn khác nhau. Không cần gọi họ bằng một nhãn kết tội, cũng không cần suy diễn một âm mưu không được chứng minh.",
           "label": "narration"
         },
         {
+          "start": 581.5,
+          "end": 591.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hoa Lư hiện lên dưới dạng ước lệ, không đánh dấu nơi nào xảy ra giao tranh. Nguồn không cho phép ta vẽ lại từng bước chân của các bên.",
+          "label": "narration"
+        },
+        {
+          "start": 593,
+          "end": 597.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn ghi là các đại thần đã chọn những con đường khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 600,
-          "end": 618,
+          "end": 614,
           "speaker": "Ngọc Linh",
           "text": "Sự bất đồng cuối cùng không dừng ở triều chính mà chuyển thành xung đột. Dương thái hậu, Đinh Toàn và những người giữ vai trò quân sự đang ở một thời điểm mà quyền lực trong nước có thể bị rạn nứt.",
           "label": "narration"
         },
         {
+          "start": 615.75,
+          "end": 621.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trang Việt sử lược trên màn hình nhắc ta rằng điều còn lại đến nay là những dòng chép.",
+          "label": "narration"
+        },
+        {
+          "start": 623,
+          "end": 631,
+          "speaker": "Ngọc Linh",
+          "text": "Sách ghi sự bất đồng và việc khởi binh, nhưng không chép từng lời họ nói với nhau. Khoảng trống ấy cần được để ngỏ.",
+          "label": "narration"
+        },
+        {
           "start": 633,
-          "end": 654,
+          "end": 650,
           "speaker": "Ngọc Linh",
           "text": "Bộ phim không đặt Đinh Điền, Nguyễn Bặc và Lê Hoàn vào một cuộc cãi vã giả rồi coi đó là nguyên nhân trực tiếp. Chặng tiếp theo kể dữ kiện được ghi và hậu quả của cuộc xung đột, không xác định địa điểm hay hành động cá nhân cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 653.25,
+          "end": 659.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung cảnh đứng tách nhau trên màn hình, như hai cách nhìn khác nhau về cùng một tình thế.",
+          "label": "narration"
+        },
+        {
+          "start": 662.5,
+          "end": 670.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo cách nguồn cổ trình bày, một bên lo rằng quyền lớn trong tay người nhiếp chính sẽ lấn át vị vua nhỏ tuổi.",
+          "label": "narration"
+        },
+        {
+          "start": 673.25,
+          "end": 678.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những suy tính riêng của từng người, sử không đủ chứng cứ để kết luận.",
+          "label": "narration"
+        },
+        {
+          "start": 681.25,
+          "end": 685.5,
+          "speaker": "NV063",
+          "text": "Vua còn nhỏ quá. Ai sẽ đứng ra giữ ngôi cho người đây?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 688.25,
+          "end": 691.75,
+          "speaker": "NV064",
+          "text": "Tôi cũng lo điều ấy. Đêm qua tôi không ngủ được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 694.5,
+          "end": 704.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với người dân quanh Hoa Lư, một cuộc xung đột giữa những người đứng đầu nghĩa là ruộng đồng, đường sá và việc làng đều có thể bị xáo trộn.",
+          "label": "narration"
+        },
+        {
+          "start": 707.25,
+          "end": 715.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình khép lại ở mốc xung đột nội bộ. Từ đây, câu hỏi kế vị không còn chỉ là chuyện bàn bạc trong cung.",
           "label": "narration"
         }
       ],
@@ -433,45 +805,136 @@
       "audio_direction": "Tiếng gió núi, nền nhạc thấp",
       "lines": [
         {
+          "start": 1203.5,
+          "end": 1212,
+          "speaker": "Ngọc Linh",
+          "text": "Sân điện vắng người, chỉ còn một dòng chữ ghi kết quả. Sau những ngày căng thẳng, Hoa Lư bước vào một khoảng lặng nặng nề.",
+          "label": "narration"
+        },
+        {
           "start": 1215,
-          "end": 1234,
+          "end": 1230,
           "speaker": "Ngọc Linh",
           "text": "Lê Hoàn thắng trong cuộc xung đột. Đinh Điền và Nguyễn Bặc mất, chính quyền tiếp tục do những người còn lại điều hành. Các nguồn chép những chi tiết khác nhau về những giờ phút cuối, phim không đưa chúng thành một cảnh bạo lực.",
           "label": "narration"
         },
         {
+          "start": 1231.75,
+          "end": 1236.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Đinh Điền và Nguyễn Bặc hiện lên rồi lùi dần vào trang sử.",
+          "label": "narration"
+        },
+        {
           "start": 1238,
-          "end": 1252,
+          "end": 1248.75,
           "speaker": "NV060",
           "text": "Người bên ngoài cửa lại hỏi có phải mọi việc đã được giải quyết. Ta không muốn trả lời rằng việc trong nước không còn vấn đề khi người ta vẫn đang lo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1250,
+          "end": 1254.5,
+          "speaker": "NV060",
+          "text": "Phó Vương, ông nói thật cho ta biết, trong triều bây giờ thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1256,
-          "end": 1264,
+          "end": 1262,
           "speaker": "NV059",
           "text": "Thưa thái hậu, một xung đột kết thúc không có nghĩa là mọi lòng người đã thống nhất.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1263,
+          "end": 1266.75,
+          "speaker": "NV059",
+          "text": "Còn nhiều người im lặng, nhưng chưa chắc họ đã yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1268,
-          "end": 1277,
+          "end": 1274.25,
           "speaker": "NV060",
           "text": "Và chúng ta đang nghe thêm tin từ phía bắc. Có điều không thể chỉ giữ trong nội điện.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1275.25,
+          "end": 1279.75,
+          "speaker": "NV060",
+          "text": "Tin ấy sẽ lan ra ngoài. Khi dân hỏi, ta trả lời thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1281,
-          "end": 1287,
+          "end": 1285.25,
           "speaker": "NV059",
           "text": "Khi việc ấy rõ ràng, chúng ta phải nói đúng điều đã biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1286.5,
+          "end": 1289.75,
+          "speaker": "NV060",
+          "text": "Được. Ta sẽ cho người ghi lại từng tin một.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1291,
-          "end": 1305,
+          "end": 1301.5,
           "speaker": "Ngọc Linh",
           "text": "Đoạn trao đổi là hư cấu, không phải lời của Dương thái hậu hay Lê Hoàn sau xung đột. Bước ngoặt tiếp theo xảy ra khi nhà Tống chuẩn bị can thiệp.",
+          "label": "narration"
+        },
+        {
+          "start": 1305.25,
+          "end": 1316,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc khăn và cuốn sổ trên bàn là những đồ vật bình thường của nội điện. Chúng nhắc rằng sau một cuộc xung đột, công việc của triều đình vẫn phải tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 1319.25,
+          "end": 1328,
+          "speaker": "Ngọc Linh",
+          "text": "Sau kết quả ấy, việc điều hành triều chính nằm chủ yếu trong tay những người còn lại, trong đó Lê Hoàn giữ vai trò nổi bật.",
+          "label": "narration"
+        },
+        {
+          "start": 1331.25,
+          "end": 1340,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng Đinh Toàn vẫn là vua nhỏ tuổi, và câu hỏi ai thật sự gánh trách nhiệm cho đất nước vẫn chưa có lời đáp trọn vẹn.",
+          "label": "narration"
+        },
+        {
+          "start": 1343.25,
+          "end": 1346.25,
+          "speaker": "NV062",
+          "text": "Mẹ ơi, sao hôm nay trong sân vắng thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1349.5,
+          "end": 1353.75,
+          "speaker": "NV060",
+          "text": "Người ta về nhà cả rồi. Con ngồi yên với mẹ một lúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1357,
+          "end": 1364.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hoàng cung lặng đi. Một triều đình vừa trải qua chia rẽ thì khó đối diện ngay với sức ép từ bên ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 1368,
+          "end": 1374.75,
+          "speaker": "Ngọc Linh",
+          "text": "Và đúng lúc ấy, ở phương bắc, nhà Tống cũng đang để mắt tới những gì xảy ra ở Hoa Lư.",
           "label": "narration"
         }
       ],
@@ -523,38 +986,122 @@
       "audio_direction": "Gió, âm trống thấp, tiếng giấy",
       "lines": [
         {
+          "start": 1383.25,
+          "end": 1392.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm chín trăm tám mươi hiện lên cạnh hai cái tên: nhà Tống và Đại Cồ Việt. Câu chuyện giờ không còn chỉ diễn ra trong cung.",
+          "label": "narration"
+        },
+        {
           "start": 1395,
-          "end": 1416,
+          "end": 1411.5,
           "speaker": "Ngọc Linh",
           "text": "Trong thời gian Hoa Lư có khủng hoảng, nhà Tống ở phương bắc chuẩn bị cuộc chiến. Việt sử lược ghi Hầu Nhân Bảo đề nghị đưa quân đánh Đại Cồ Việt năm 980. Sử Việt còn nhắc việc Phạm Cự Lượng được trao vai trò trong việc chống quân Tống.",
           "label": "narration"
         },
         {
+          "start": 1413.5,
+          "end": 1418,
+          "speaker": "NV059",
+          "text": "Đại tướng quân, ông vừa từ ngoài về. Dân các nơi đang nói gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1420,
-          "end": 1435,
+          "end": 1431.5,
           "speaker": "NV065",
           "text": "Điều người trong vùng hỏi chúng tôi hôm nay không phải chỉ có chuyện triều đình. Họ đã nghe tin bên ngoài, muốn biết ai sẽ chịu trách nhiệm với việc bảo vệ đất nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1433,
+          "end": 1437.25,
+          "speaker": "NV065",
+          "text": "Họ hỏi thẳng: nếu có chiến sự, ai là người đứng ra lo?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1439,
-          "end": 1449,
+          "end": 1446.5,
           "speaker": "NV059",
           "text": "Ai có việc nấy, nhưng công việc phải có người chịu trách nhiệm sau cùng. Chúng ta đang ở tình thế không dễ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1448,
+          "end": 1451.25,
+          "speaker": "NV059",
+          "text": "Còn binh lính thì sao? Họ có yên lòng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1453,
-          "end": 1462,
+          "end": 1459.5,
           "speaker": "NV065",
           "text": "Người đứng trong hàng ngũ cũng lo. Nhiều người muốn biết việc họ làm sẽ được nhìn nhận ra sao.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1461,
+          "end": 1464.25,
+          "speaker": "NV059",
+          "text": "Ta sẽ không để công sức của họ bị quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1466,
-          "end": 1484,
+          "end": 1479.75,
           "speaker": "Ngọc Linh",
           "text": "Những câu nói không phải lời hiệu triệu lịch sử của Phạm Cự Lượng. Điều được ghi là việc nhà Tống chuẩn bị tiến công, sự ủng hộ của các tướng và chuyển giao quyền lực cho Lê Hoàn vào năm 980.",
+          "label": "narration"
+        },
+        {
+          "start": 1483.25,
+          "end": 1491.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình minh họa Phạm Cự Lượng nhận trọng trách. Nguồn không chép buổi giao việc ấy diễn ra ở đâu, gồm những ai, nói những gì.",
+          "label": "narration"
+        },
+        {
+          "start": 1495,
+          "end": 1500,
+          "speaker": "NV065",
+          "text": "Thưa Phó Vương, quân các nơi cần một lệnh rõ ràng. Tôi xin nhận việc ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1503.25,
+          "end": 1507.75,
+          "speaker": "NV059",
+          "text": "Ông lo việc quân. Còn ruộng nương mùa này, đừng để dân bỏ dở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1511,
+          "end": 1514.75,
+          "speaker": "NV065",
+          "text": "Tôi sẽ dặn các nơi, việc đồng áng cứ làm như thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1518,
+          "end": 1528.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh những việc dân còn dở dang: thửa ruộng chưa gặt, gánh hàng chưa tới chợ. Tin chiến sự không làm ngừng mùa màng, nhưng khiến mỗi nhà thêm một nỗi lo.",
+          "label": "narration"
+        },
+        {
+          "start": 1531.75,
+          "end": 1541.5,
+          "speaker": "Ngọc Linh",
+          "text": "Câu hỏi đặt ra lúc ấy là: một vị vua nhỏ tuổi giữ danh nghĩa, còn ai sẽ đủ uy tín để ra lệnh cho quân và trấn an dân?",
+          "label": "narration"
+        },
+        {
+          "start": 1544.5,
+          "end": 1555,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình chuyển sang câu hỏi kế vị. Từ đây, quyết định không còn chỉ là chuyện người nhiếp chính, mà chạm tới chính Dương thái hậu và đứa con của bà.",
           "label": "narration"
         }
       ],
@@ -610,45 +1157,150 @@
       "audio_direction": "Tiếng vải, im nhạc giữa lời",
       "lines": [
         {
+          "start": 1562.75,
+          "end": 1567.5,
+          "speaker": "NV060",
+          "text": "Con ngồi đây lâu rồi đấy. Tay lạnh cả rồi, để mẹ lấy thêm áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1569,
+          "end": 1572.5,
+          "speaker": "NV062",
+          "text": "Con đang nghe ngóng bên ngoài, mẹ ạ. Con nghe mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1575,
-          "end": 1580,
+          "end": 1578.25,
           "speaker": "NV062",
           "text": "Mẹ, bên ngoài đã bớt tiếng người nói lớn chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1579.5,
+          "end": 1582.75,
+          "speaker": "NV062",
+          "text": "Người ta còn hỏi con những chuyện con không hiểu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1584,
-          "end": 1593,
+          "end": 1590.5,
           "speaker": "NV060",
           "text": "Còn nhiều việc. Con không phải là người có thể trả lời tất cả những câu hỏi ấy bây giờ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1592,
+          "end": 1595.25,
+          "speaker": "NV060",
+          "text": "Những câu ấy để người lớn lo. Con đừng sợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1597,
-          "end": 1600,
+          "end": 1598.75,
           "speaker": "NV062",
           "text": "Vậy con sẽ làm gì?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1604,
-          "end": 1612,
+          "end": 1609.25,
           "speaker": "NV060",
           "text": "Con sẽ được lớn lên. Những người lớn còn phải giải quyết việc họ đã nhận.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1610.75,
+          "end": 1614.25,
+          "speaker": "NV062",
+          "text": "Lớn lên rồi con có được ngồi cạnh mẹ nữa không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1616,
-          "end": 1633,
+          "end": 1629,
           "speaker": "Ngọc Linh",
           "text": "Đoạn thoại hư cấu không được xem là lời Dương thái hậu nói trước khi tôn Lê Hoàn. Nhân vật Đinh Toàn được nhìn như một đứa trẻ, không gán cho cậu quyết định chính trị mà không có nguồn.",
           "label": "narration"
         },
         {
+          "start": 1631,
+          "end": 1635,
+          "speaker": "NV060",
+          "text": "Mẹ vẫn ở đây. Con ăn nốt bát cơm đi, kẻo nguội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1637,
-          "end": 1665,
+          "end": 1659.5,
           "speaker": "Ngọc Linh",
           "text": "Có nhiều cách đánh giá vai trò Dương thái hậu trong giai đoạn này, nhất là khi đặt giữa quyền kế vị của nhà Đinh và nhu cầu đối diện nguy cơ bên ngoài. Phim không thay thế công việc đánh giá của sử học bằng một đoạn tâm lý kịch tính. Điều được ghi là sự tham gia của thái hậu trong việc đưa Lê Hoàn lên ngôi.",
+          "label": "narration"
+        },
+        {
+          "start": 1662,
+          "end": 1664,
+          "speaker": "NV062",
+          "text": "Mẹ nhìn gì ngoài sân thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1666.25,
+          "end": 1670.5,
+          "speaker": "NV060",
+          "text": "Mẹ nhìn trời. Mây kéo qua núi, có lẽ đêm nay sẽ lạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1672.5,
+          "end": 1676,
+          "speaker": "NV062",
+          "text": "Con không sợ lạnh. Con chỉ sợ mẹ đi đâu xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1678.25,
+          "end": 1683.25,
+          "speaker": "NV060",
+          "text": "Mẹ không đi đâu cả. Con ngủ trước đi, mẹ gấp nốt chỗ vải này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1685.25,
+          "end": 1695.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dương thái hậu nhìn ra sân. Ta không biết bà đã nghĩ gì, cũng không có nguồn nào chép lại bà đã cân nhắc ra sao trước khi triều đình đổi chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 1697.75,
+          "end": 1707.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn là vị trí của bà: vừa là mẹ của vị vua nhỏ, vừa đứng ở trung tâm của một quyết định liên quan đến cả triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 1710,
+          "end": 1715.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mảnh vải thường trong tay bà chuyển dần thành tấm áo nghi lễ mang tính biểu trưng.",
+          "label": "narration"
+        },
+        {
+          "start": 1717.75,
+          "end": 1724.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo ghi chép truyền thống, chính hình ảnh áo long cổn sẽ đánh dấu việc ngôi vua được trao sang người khác.",
+          "label": "narration"
+        },
+        {
+          "start": 1727,
+          "end": 1735.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm áo trên hình không phải bản phục dựng. Nó chỉ là dấu hiệu để người xem theo dõi một bước ngoặt mà sử đã ghi.",
           "label": "narration"
         }
       ],
@@ -699,38 +1351,122 @@
       "audio_direction": "Trống nghi lễ trầm, âm vải",
       "lines": [
         {
+          "start": 1743.75,
+          "end": 1751.5,
+          "speaker": "Ngọc Linh",
+          "text": "Âm trống nghi lễ vang lên trầm và thưa. Trên màn hình là phụ đề về một quyết định của các tướng nhà Đinh.",
+          "label": "narration"
+        },
+        {
           "start": 1755,
-          "end": 1779,
+          "end": 1773.75,
           "speaker": "Ngọc Linh",
           "text": "Sử Việt kể Phạm Cự Lượng cùng các tướng tôn Lê Hoàn trong tình thế vua Đinh còn nhỏ, nguy cơ nhà Tống đang rõ hơn. Truyền thống sử học ghi hình ảnh thái hậu trao áo long cổn. Không có đủ chứng cứ để phục chế chính xác chiếc áo hay từng cử chỉ trong nghi thức.",
           "label": "narration"
         },
         {
+          "start": 1775.5,
+          "end": 1781.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dương thái hậu và Lê Hoàn hiện lên trên nền tấm áo biểu tượng, giữa những người chờ.",
+          "label": "narration"
+        },
+        {
           "start": 1783,
-          "end": 1793,
+          "end": 1790.5,
           "speaker": "NV065",
           "text": "Thưa các vị, người nhận trách nhiệm hôm nay sẽ phải đứng trước cả việc trong nước và mối đe dọa bên ngoài.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1791.5,
+          "end": 1795.75,
+          "speaker": "NV065",
+          "text": "Các tướng đều đã có mặt, chỉ chờ một lời của Phó Vương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1797,
-          "end": 1802,
+          "end": 1800.25,
           "speaker": "NV059",
           "text": "Tôi hiểu trách nhiệm đó không dừng ở danh hiệu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1802,
+          "end": 1804.25,
+          "speaker": "NV059",
+          "text": "Tôi xin nghe ý thái hậu trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1806,
-          "end": 1818,
+          "end": 1814.75,
           "speaker": "NV060",
           "text": "Việc làm hôm nay sẽ được những người đến sau nhìn nhận bằng nhiều cách. Trước mắt đất nước đang có những việc không thể để mặc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1816.75,
+          "end": 1820,
+          "speaker": "NV060",
+          "text": "Vậy hãy nhận lấy việc này, và gánh cho trọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1822,
-          "end": 1845,
+          "end": 1840.5,
           "speaker": "Ngọc Linh",
           "text": "Lời nói vừa rồi do biên kịch xây dựng, không trích câu nói trong nguồn. Hình ảnh áo long cổn là minh họa sự chuyển giao, không phải một tuyên bố rằng mọi chi tiết được ghi ở các nguồn đều thống nhất. Năm 980, Lê Hoàn lên ngôi, sử thường gọi ông là Lê Đại Hành.",
+          "label": "narration"
+        },
+        {
+          "start": 1844,
+          "end": 1856,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh áo long cổn được vẽ cách điệu. Màu sắc và hoa văn ở đây là quy ước mỹ thuật, không dựa trên một chiếc áo được tìm thấy hay mô tả chi tiết trong nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 1859,
+          "end": 1867,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ghi chép truyền thống, việc thái hậu trao áo thường được hiểu như dấu hiệu ngôi báu chuyển từ nhà Đinh sang Lê Hoàn.",
+          "label": "narration"
+        },
+        {
+          "start": 1870,
+          "end": 1879.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người đời sau đánh giá chi tiết ấy theo nhiều hướng. Có người nhấn vào nguy cơ bên ngoài, có người nhấn vào quyền kế vị của Đinh Toàn.",
+          "label": "narration"
+        },
+        {
+          "start": 1882.25,
+          "end": 1885.75,
+          "speaker": "NV065",
+          "text": "Từ hôm nay, việc quân việc nước đều trông vào người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1888.75,
+          "end": 1893.25,
+          "speaker": "NV059",
+          "text": "Ta nhận. Việc trước mắt là giữ yên trong nước và lo phía bắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1896.25,
+          "end": 1903.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung toàn triều đình hiện lên theo lối ước lệ. Số người trên hình không phản ánh số quan tướng có mặt thật.",
+          "label": "narration"
+        },
+        {
+          "start": 1906.75,
+          "end": 1915,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cần nhớ là từ thời điểm này, người đứng đầu Đại Cồ Việt đã đổi, trong khi chiến sự với nhà Tống đang đến gần.",
           "label": "narration"
         }
       ],
@@ -781,38 +1517,129 @@
       "audio_direction": "Nhạc nghi lễ chuyển nhẹ, âm đời thường",
       "lines": [
         {
+          "start": 1923.75,
+          "end": 1931.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh sáng mới phủ lên những núi đá quanh Hoa Lư. Trên màn hình, mốc thời gian gắn với một cái tên triều đại mới.",
+          "label": "narration"
+        },
+        {
           "start": 1935,
-          "end": 1955,
+          "end": 1951,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm tám mươi, Lê Hoàn lên ngôi, mở đầu nhà Tiền Lê. Quốc hiệu Đại Cồ Việt vẫn được giữ. Việc chuyển giao không có nghĩa là biến mất tất cả những gì nhà Đinh đã xây dựng. Hoa Lư tiếp tục là trung tâm chính trị.",
           "label": "narration"
         },
         {
+          "start": 1952.75,
+          "end": 1957,
+          "speaker": "NV065",
+          "text": "Thưa bệ hạ, các tướng đã về chỗ của mình, chờ lệnh mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1959,
-          "end": 1967,
+          "end": 1965,
           "speaker": "NV059",
           "text": "Việc lớn trước mắt còn ở phía bắc, nhưng không phải vì thế việc trong nước ngừng lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1966.25,
+          "end": 1969.5,
+          "speaker": "NV059",
+          "text": "Còn dân quanh kinh thành, họ đang hỏi những gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1971,
-          "end": 1983,
+          "end": 1980.25,
           "speaker": "NV065",
           "text": "Có những người đã hỏi về ruộng và việc gia đình. Nếu chúng ta để họ đợi mà không nói, lời đồn sẽ đến trước câu trả lời.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1981.75,
+          "end": 1985.25,
+          "speaker": "NV065",
+          "text": "Vậy bệ hạ muốn trả lời họ thế nào cho phải?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1987,
-          "end": 1998,
+          "end": 1995.5,
           "speaker": "NV059",
           "text": "Hãy để người nhận việc ghi lại điều họ hỏi. Đừng coi việc cai quản là chuyện chỉ có thể làm khi không còn khó khăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1997,
+          "end": 2000.25,
+          "speaker": "NV065",
+          "text": "Thần sẽ cho người đi các làng ngay sáng mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2002,
-          "end": 2023,
+          "end": 2018.25,
           "speaker": "Ngọc Linh",
           "text": "Đoạn trao đổi là sáng tác. Điều cốt lõi là một triều đại mới đứng trước một cuộc chiến với nhà Tống, trong khi đất nước mới thống nhất hơn mười năm. Sự tiếp nối với nhà Đinh và việc giữ quyền độc lập là chủ đề của hồi tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 2021.5,
+          "end": 2031,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, người dân vẫn tiếp tục đến trình việc. Đổi triều đại không làm ruộng đồng ngừng lại; nước vẫn lên xuống, mùa vụ vẫn đến theo tiết trời.",
+          "label": "narration"
+        },
+        {
+          "start": 2033.75,
+          "end": 2037,
+          "speaker": "NV059",
+          "text": "Người kia hỏi chuyện gì mà đứng chờ lâu thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2039.5,
+          "end": 2044.5,
+          "speaker": "NV065",
+          "text": "Ông ấy hỏi đường nước vào ruộng làng năm nay ai lo, thưa bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2047,
+          "end": 2051.25,
+          "speaker": "NV059",
+          "text": "Bảo người ghi lại, rồi trả lời ông ấy trước khi trời tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2054,
+          "end": 2061,
+          "speaker": "Ngọc Linh",
+          "text": "Việc cai quản một đất nước luôn gồm cả những câu hỏi nhỏ như vậy, về nước, về ruộng, về việc làng.",
+          "label": "narration"
+        },
+        {
+          "start": 2063.75,
+          "end": 2072.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh tấm thẻ Đại Cồ Việt. Quốc hiệu từ thời Đinh Tiên Hoàng vẫn đứng đó, như một sợi dây nối triều cũ với triều mới.",
+          "label": "narration"
+        },
+        {
+          "start": 2075,
+          "end": 2086.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng một cái tên chung chưa đủ để giữ yên đất nước. Lê Đại Hành phải vừa ổn định triều đình sau xung đột, vừa đối diện một nước lớn ở phương bắc đang nhìn sang.",
+          "label": "narration"
+        },
+        {
+          "start": 2089.25,
+          "end": 2095.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và cái nhìn ấy sớm hiện ra trên giấy, qua những văn thư đi lại giữa hai triều.",
           "label": "narration"
         }
       ],
@@ -863,45 +1690,122 @@
       "audio_direction": "Âm giấy, gió trầm, nhạc ngừng",
       "lines": [
         {
+          "start": 2103.5,
+          "end": 2112,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bàn là những văn thư chỉ được vẽ bằng hình dáng tượng trưng. Ta không đọc được chữ, vì phim không giả lời trong thư.",
+          "label": "narration"
+        },
+        {
           "start": 2115,
-          "end": 2139,
+          "end": 2133.75,
           "speaker": "Ngọc Linh",
           "text": "Triều Tống ở phía bắc nhìn thấy khủng hoảng kế vị của Đại Cồ Việt. Sử lược kể cả sự qua lại văn thư và việc nhà Tống không chấp nhận tình thế chính trị đã thay đổi ở Hoa Lư. Không phải mọi chi tiết của văn thư đều được giữ nguyên dưới dạng tài liệu gốc.",
           "label": "narration"
         },
         {
+          "start": 2136,
+          "end": 2140.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Tống Thái Tông hiện lên, đối diện với cái tên Đại Cồ Việt.",
+          "label": "narration"
+        },
+        {
           "start": 2143,
-          "end": 2152,
+          "end": 2149.25,
           "speaker": "NV065",
           "text": "Thưa bệ hạ, người ta hỏi liệu văn thư qua lại có thể giúp cuộc chiến không xảy ra.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2150.5,
+          "end": 2154.5,
+          "speaker": "NV065",
+          "text": "Thần cũng mong vậy, nhưng chưa thấy phía bắc trả lời rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2156,
-          "end": 2166,
+          "end": 2163.5,
           "speaker": "NV059",
           "text": "Ta chưa biết họ sẽ chấp nhận điều gì. Ta muốn giữ đường nói chuyện, nhưng không thể coi nguy cơ đã qua.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2164.75,
+          "end": 2168.75,
+          "speaker": "NV059",
+          "text": "Ông về dặn các nơi, việc chuẩn bị không được lơi tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2170,
-          "end": 2176,
+          "end": 2174.25,
           "speaker": "NV065",
           "text": "Người dân sẽ cần biết việc nào ở trong nước phải tiếp tục.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2175.25,
+          "end": 2178.75,
+          "speaker": "NV065",
+          "text": "Và thần không muốn dân phải đoán mò, thưa bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2180,
-          "end": 2188,
+          "end": 2186,
           "speaker": "NV059",
           "text": "Ta hiểu. Những người đứng đầu phải chịu cả trách nhiệm đối với điều chưa thể đoán trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2187.25,
+          "end": 2190.5,
+          "speaker": "NV059",
+          "text": "Có tin gì từ phía bắc, báo ngay cho ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2192,
-          "end": 2213,
+          "end": 2208.25,
           "speaker": "Ngọc Linh",
           "text": "Lời nói là hư cấu. Sự chuẩn bị của nhà Tống, tình thế của Lê Hoàn và cuộc kháng chiến năm 981 là các dữ kiện mà tập sau sẽ đi sâu. Không xây dựng cuộc chiến như hệ quả của một câu nói hoặc một cá tính đơn lẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 2212.75,
+          "end": 2224,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Hoàn lặng nhìn tập văn thư trên bàn. Với triều Tống, những biến động ở Hoa Lư dường như là lúc thuận để can thiệp, như đề nghị của Hầu Nhân Bảo cho thấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2227.75,
+          "end": 2238.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với Đại Cồ Việt, đó là thử thách kép: vừa phải giữ triều đình mới đứng vững, vừa phải chuẩn bị cho chiến sự có thể nổ ra bất cứ lúc nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2242,
+          "end": 2246.25,
+          "speaker": "NV059",
+          "text": "Giữ được lời qua lại thì giữ. Nhưng quân không được ngủ quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2250.25,
+          "end": 2260.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình mở ra chân trời núi. Phía sau những dãy núi ấy, nhà Tống đang chuẩn bị; phía trước, triều Tiền Lê mới lập phải bước vào chặng gian nan đầu tiên.",
+          "label": "narration"
+        },
+        {
+          "start": 2264.75,
+          "end": 2274.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến ấy sẽ là phép thử cho chính quyết định đã đưa Lê Hoàn lên ngôi: liệu triều đại mới có giữ được độc lập mà nhà Đinh đã dựng.",
           "label": "narration"
         }
       ],
@@ -951,17 +1855,59 @@
       "audio_direction": "Gió núi, trống thấp, dừng ở cuối",
       "lines": [
         {
+          "start": 2283.5,
+          "end": 2292,
+          "speaker": "Ngọc Linh",
+          "text": "Các mốc hiện trên núi Hoa Lư: chín trăm sáu mươi tám, chín trăm bảy mươi chín, chín trăm tám mươi, chín trăm tám mươi mốt.",
+          "label": "narration"
+        },
+        {
           "start": 2295,
-          "end": 2323,
+          "end": 2317.75,
           "speaker": "Ngọc Linh",
           "text": "Việc nhà Tiền Lê thành lập năm 980 xảy ra từ một khủng hoảng kế vị và nguy cơ chiến tranh. Trong những năm sau, nền độc lập của Đại Cồ Việt vẫn phải được bảo vệ và việc cai quản vẫn cần tiếp tục. Khi xem lại chặng này, ta cần nhớ cả Đinh Toàn, Dương thái hậu, những quan tướng có lựa chọn khác nhau và Lê Hoàn.",
           "label": "narration"
         },
         {
+          "start": 2319.75,
+          "end": 2326.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Lê Đại Hành hiện lên. Đó là tên sử thường dùng để gọi Lê Hoàn khi đã ở ngôi vua.",
+          "label": "narration"
+        },
+        {
+          "start": 2328.25,
+          "end": 2335.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người từng giữ việc quân dưới nhà Đinh, rồi làm Phó Vương, nay đứng đầu Đại Cồ Việt trước một cuộc chiến lớn.",
+          "label": "narration"
+        },
+        {
           "start": 2338,
-          "end": 2363,
+          "end": 2357.5,
           "speaker": "Ngọc Linh",
           "text": "Đến năm chín trăm tám mươi mốt, nhà Tống đưa quân sang. Những địa danh và chi tiết của cuộc chiến còn được các nhà nghiên cứu đối chiếu. Tập tới sẽ kể chiến thắng của Đại Cồ Việt và ý nghĩa chính trị sau cuộc chiến, đồng thời thận trọng với câu chuyện về Chi Lăng và Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 2360.75,
+          "end": 2372.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình sông và ải trên màn hình chỉ là tượng trưng, chưa gắn với nơi nào cụ thể. Đọc tên địa danh trong sách cũ không đủ để xác định vị trí trên bản đồ hôm nay.",
+          "label": "narration"
+        },
+        {
+          "start": 2375.5,
+          "end": 2387.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ một vị vua nhỏ tuổi trong nội điện đến một triều đại mới đứng trước chiến tranh, chặng đường ấy chỉ kéo dài trong ít năm, nhưng để lại nhiều câu hỏi cho người đời sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2390.5,
+          "end": 2396.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tập sau: Lê Đại Hành và cuộc kháng chiến chống quân Tống năm chín trăm tám mươi mốt.",
           "label": "narration"
         }
       ],

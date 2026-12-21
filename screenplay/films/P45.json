@@ -39,7 +39,8 @@
     "Kiểm riêng niên biểu T72/T73 và việc nối nhìn trước Lê Hoa; Lý Khánh chỉ ghi mất, không mô tả hành vi. BC65 variant Cần Trạm/Phố Cát chỉ ước lệ.",
     "S95/S96 đã bổ sung trong registry; kiểm mốc hội thề/việc rút quân theo lịch, dùng nguyên tác/bản dịch có quyền khi thu giọng. Chưa có cast A/B, variant đời sống hậu chiến.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 39 câu, phủ 20% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -130,23 +131,86 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 23.25,
           "speaker": "Ngọc Linh",
           "text": "Tập trước đã kể Chi Lăng và Mã Yên, rồi nhìn trước kết quả ở nhánh Lê Hoa. Bây giờ chúng ta quay lại chặng phía đông sau Chi Lăng. Cần Trạm, Phố Cát và Xương Giang là những tên đất thuộc mạch diễn biến tiếp theo của năm một nghìn bốn trăm hai mươi bảy.",
           "label": "narration"
         },
         {
+          "start": 26,
+          "end": 36,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tấm thẻ quay lại đánh dấu rằng mạch kể đang lùi về thời điểm ngay sau Chi Lăng, trước khi những kết quả cuối cùng được biết đến.",
+          "label": "narration"
+        },
+        {
+          "start": 38.5,
+          "end": 48.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng nhìn trước ở nhánh Lê Hoa giờ được gập lại, vì phần ấy đã cho thấy hướng kết thúc, còn tập này cần đi lại từng bước theo đúng thứ tự.",
+          "label": "narration"
+        },
+        {
+          "start": 51.25,
+          "end": 61.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách kể ấy giúp người xem không lẫn điều đã biết trước với điều đang diễn ra trong niên biểu, nhất là khi một tên đất có thể xuất hiện nhiều lần.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 85,
+          "end": 81.5,
           "speaker": "Ngọc Linh",
           "text": "Xin nhớ rằng thành Xương Giang đã bị hạ trước đó, trong chương về Đông Quan. Trận Xương Giang ở tập này thuộc chặng khác. Chúng ta sẽ đi từ các mốc ấy đến hòa nghị, rồi tới năm một nghìn bốn trăm hai mươi tám và Bình Ngô đại cáo.",
           "label": "narration"
         },
         {
+          "start": 84.5,
+          "end": 95.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn bốn trăm hai mươi bảy hiện trên nền đồng bằng ước lệ, nhắc rằng phần lớn những gì sắp kể thuộc về những tháng cuối của năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 97.75,
+          "end": 108,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếp theo là hai tên Cần Trạm và Phố Cát, được Việt Nam sử lược chép trong chương về mười năm đánh quân Tàu, cùng mạch với Chi Lăng và Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 110.5,
+          "end": 121.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi đến Xương Giang. Hình chỉ đặt tên lên nền đồng, không vẽ đường hành quân hay vị trí giao tranh, vì nguồn được dùng ở đây không cho phép tái dựng điều ấy.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 131,
+          "end": 130,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn theo dõi chương kết của cuộc khởi nghĩa Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 134.25,
+          "end": 144.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là phim thứ mười, cũng là phim cuối của loạt Lam Sơn. Chương này sẽ khép lại bằng kết quả lịch sử, chứ không bằng một cảnh chiến trận được dựng thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 148.75,
+          "end": 159,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ đi qua bốn chặng: các sự kiện sau Chi Lăng, trận Xương Giang, Hội thề Đông Quan, rồi năm Lê Lợi lên ngôi cùng bản Bình Ngô đại cáo.",
+          "label": "narration"
+        },
+        {
+          "start": 162.75,
+          "end": 175.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hội thề và việc lên ngôi thuộc hai năm khác nhau, nên sẽ được kể tách riêng. Xen giữa các chặng ấy là tuyến hư cấu về hai anh em làm gốm, những người đã đi cùng loạt phim.",
           "label": "narration"
         }
       ]
@@ -204,23 +268,86 @@
       "lines": [
         {
           "start": 185,
-          "end": 205,
+          "end": 201,
           "speaker": "Ngọc Linh",
           "text": "Sau Chi Lăng, sử liệu ghi thêm những sự kiện ở Cần Trạm và Phố Cát. Hai tên đất này không thay thế cho Mã Yên, và cần được giữ ở đúng vị trí trong niên biểu. Lương Minh và Lý Khánh thuộc mạch nhân vật của chặng này.",
           "label": "narration"
         },
         {
+          "start": 204.25,
+          "end": 215.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ Chi Lăng giờ được đặt sang một bên, đánh dấu một chặng đã kể xong. Phần tiếp theo không mở lại Chi Lăng, mà nhìn vào những gì sử ghi ngay sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 218.25,
+          "end": 229,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Cần Trạm hiện lên trên nền giấy trơn. Không có sơ đồ đi kèm, bởi tư liệu được dùng cho tập này chỉ đủ để giữ tên đất và thứ tự sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 231.75,
+          "end": 241.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Cần Trạm, phim chỉ giữ lại một điều chắc chắn: đây là một mốc trong chuỗi bất lợi nối tiếp của viện binh nhà Minh sau Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 245,
-          "end": 267,
+          "end": 262.5,
           "speaker": "Ngọc Linh",
           "text": "Việc kể rõ mốc là cần thiết hơn việc lặp lại hình giao tranh. Sử sách mô tả những tổn thất nghiêm trọng của lực lượng viện binh; phim chỉ trình bày kết quả chung và các tên liên quan, không dùng những con số chưa đối chứng hay hình ảnh gây ám ảnh.",
           "label": "narration"
         },
         {
+          "start": 265.5,
+          "end": 275.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Phố Cát được đặt ngay cạnh Cần Trạm. Hai tên đất đi liền nhau trong cách chép của Việt Nam sử lược, nên phim cũng giữ chúng thành một chặng.",
+          "label": "narration"
+        },
+        {
+          "start": 278.25,
+          "end": 287.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên dưới là thẻ tên Lương Minh và Lý Khánh, hai nhân vật phía nhà Minh, được giới thiệu trong phim với vai tướng và thượng thư theo quân.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 301.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chỉ nêu tên và vai trò của họ trong mạch viện binh, không đặt lời nói hay dựng lại số phận riêng của từng người, vì điều đó vượt quá phạm vi tư liệu.",
+          "label": "narration"
+        },
+        {
           "start": 305,
-          "end": 313,
+          "end": 311.5,
           "speaker": "Ngọc Linh",
           "text": "Chặng Cần Trạm–Phố Cát sẽ giúp nối kết câu chuyện Chi Lăng với trận Xương Giang ở phần sau.",
+          "label": "narration"
+        },
+        {
+          "start": 315.5,
+          "end": 327.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ cuối năm một nghìn bốn trăm hai mươi bảy hiện lên như một cái mốc chung. Trong khoảng thời gian ấy, các sự kiện nối nhau và cùng dẫn tới hòa nghị ở Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 331,
+          "end": 342.5,
+          "speaker": "Ngọc Linh",
+          "text": "Góc màn hình có dòng ghi chú cảnh quan chỉ là minh họa. Màu đất, dáng đồi hay dòng nước đều là quy ước của phim, không phải hình ảnh của nơi xảy ra sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 346,
+          "end": 355.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đi tiếp, phim tạm rời niên biểu để trở về một mái hiên nhỏ, nơi tuyến truyện hư cấu của hai anh em làm gốm vẫn tiếp diễn.",
           "label": "narration"
         }
       ]
@@ -278,44 +405,149 @@
       "lines": [
         {
           "start": 363,
-          "end": 384,
+          "end": 380,
           "speaker": "Ngọc Linh",
           "text": "Trong tuyến truyện hư cấu, hai anh em làm gốm từ những ngày đầu Lam Sơn lại xuất hiện. Nhiều năm trôi qua. Chiếc bát sứt họ giữ vẫn nằm trên giá, nay không còn dùng để ăn. Người em đem nó ra vì muốn dọn lại khoảng hiên trước mùa mới.",
           "label": "narration"
         },
         {
+          "start": 382.25,
+          "end": 386.75,
+          "speaker": "Quân lính",
+          "text": "Em lấy cái bát này xuống làm gì thế? Bụi bám dày cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 388.75,
+          "end": 392.25,
+          "speaker": "Quân lính",
+          "text": "Vết nứt vẫn y như cũ, chẳng dài thêm chút nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 395,
-          "end": 403,
+          "end": 401.5,
           "speaker": "Quân lính",
           "text": "Anh còn nhớ ngày em định bỏ cái bát này không? Lúc ấy em chỉ nghĩ nó không bán được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 403.5,
+          "end": 409.75,
+          "speaker": "Quân lính",
+          "text": "Lò hôm ấy nóng quá tay, mẻ bát ra cái nào cũng méo, cái này còn nứt một đường dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 411.25,
+          "end": 417.25,
+          "speaker": "Quân lính",
+          "text": "Anh chỉ nhớ mẻ ấy mình phải đổi gạo bằng mấy cái chum, chứ bát thì chẳng ai lấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 418.75,
+          "end": 422.5,
+          "speaker": "Quân lính",
+          "text": "Thế anh có nhớ ai bảo em đừng vứt nó đi không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 425,
-          "end": 433,
+          "end": 431.5,
           "speaker": "Quân lính",
           "text": "Nhớ chứ. Sau đó em giữ hạt giống trong nó. Từ lần mái dột đến giờ, nó vẫn ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 433.5,
+          "end": 440.25,
+          "speaker": "Quân lính",
+          "text": "Em vẫn giữ mấy mảnh tre đánh dấu từng loại hạt đây. Hạt bầu, hạt mướp, cả hạt rau mẹ thích.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 441.5,
+          "end": 447,
+          "speaker": "Quân lính",
+          "text": "Để đấy đã. Mùa mới gieo một ít thử, xem đất sau nhà còn ăn hạt không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 448.25,
+          "end": 452.5,
+          "speaker": "Quân lính",
+          "text": "Còn đầu bàn này anh chừa lại, chỗ mẹ hay ngồi nhặt rau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 455,
-          "end": 463,
+          "end": 461.25,
           "speaker": "Quân lính",
           "text": "Em muốn sửa lại cái kệ cho mẹ. Tấm gỗ cũ còn chắc, nhưng chỗ bên kia phải thay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 463.5,
+          "end": 470,
+          "speaker": "Quân lính",
+          "text": "Gỗ bên kia mục từ mùa mưa năm trước rồi. Để anh xem nhà mình còn tấm nào thay được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 471.75,
+          "end": 477.5,
+          "speaker": "Quân lính",
+          "text": "Việc nhiều quá anh ạ. Mái, kệ, lò, rồi cả ruộng, em chẳng biết bắt đầu từ đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 479.25,
+          "end": 482.25,
+          "speaker": "Quân lính",
+          "text": "Hay mình cất cái bát đi cho gọn chỗ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 485,
-          "end": 496,
+          "end": 493.75,
           "speaker": "Quân lính",
           "text": "Mình làm từng việc. Cái bát giữ lại, không phải vì nó quý hơn những món khác, mà vì nó nhắc mình về những ngày đã qua.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 495.75,
+          "end": 501,
+          "speaker": "Quân lính",
+          "text": "Vậy em đặt nó ở góc này, cạnh chỗ mẹ ngồi, ai đi qua cũng thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 502.25,
+          "end": 507.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, nhẹ tay thôi. Nó nứt sẵn rồi, va thêm lần nữa là tách đôi đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 509,
+          "end": 512.5,
+          "speaker": "Quân lính",
+          "text": "Em biết. Xong chỗ này, mình ra lau cái lò nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 515,
-          "end": 525,
+          "end": 523.25,
           "speaker": "Ngọc Linh",
           "text": "Hai người thu gọn bàn. Cảnh nối motif dân sự từ hai tập trước và không xác nhận một gia đình lịch sử cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 525.25,
+          "end": 538,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện của hai anh em chỉ là một lát cắt nhỏ, không đại diện cho mọi gia đình thời ấy. Phim trở lại với niên biểu, nơi các sự kiện sau Chi Lăng đang chờ được kể tiếp.",
           "label": "narration"
         }
       ]
@@ -373,21 +605,63 @@
       "lines": [
         {
           "start": 545,
-          "end": 564,
+          "end": 560.25,
           "speaker": "Ngọc Linh",
           "text": "Những diễn biến nối tiếp Chi Lăng làm thay đổi tình thế của lực lượng viện binh nhà Minh. Cần Trạm và Phố Cát xuất hiện ở chặng ấy. Câu chuyện sẽ tiếp tục đến Xương Giang, với những nhân vật như Thôi Tụ và Hoàng Phúc.",
           "label": "narration"
         },
         {
+          "start": 563,
+          "end": 575.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Cần Trạm và Phố Cát lại hiện lên, lần này trên nền đồng rộng. Đây là chặng mà phim cần đặt cạnh Mã Yên để người xem thấy rõ chúng là những địa danh khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 577.25,
+          "end": 588,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm hai mươi bảy được nhắc lại vì mọi sự kiện của chặng này đều nằm trong cùng một năm, trước khi có hòa nghị ở Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 590,
+          "end": 601.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư và Việt Nam sử lược là hai nguồn chính được đối chiếu; cách chép tên đất và thứ tự giữa các bộ sử có thể không hoàn toàn trùng nhau.",
+          "label": "narration"
+        },
+        {
           "start": 605,
-          "end": 621,
+          "end": 618,
           "speaker": "Ngọc Linh",
           "text": "Phần phim tiếp theo giữ trình tự theo niên biểu. Hình đồng bằng không khẳng định một vị trí diễn ra sự kiện; tên đất và kết quả dựa trên nguồn sử, với những giới hạn còn cần đối chiếu.",
           "label": "narration"
         },
         {
+          "start": 622.25,
+          "end": 632.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ kết quả trên màn hình chỉ ghi điều chung nhất mà nguồn cho biết: sau những cuộc giao tranh này, viện binh nhà Minh càng khó xoay chuyển tình thế.",
+          "label": "narration"
+        },
+        {
+          "start": 636,
+          "end": 645.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ không ghi số người, số ngựa hay thời điểm cụ thể, vì những chi tiết đó cần đối chứng kỹ hơn những gì một tập phim có thể làm.",
+          "label": "narration"
+        },
+        {
+          "start": 649.5,
+          "end": 660,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh là thẻ tên Thôi Tụ và Hoàng Phúc. Phần kết của hai nhân vật này được để ngỏ ở đây và sẽ chỉ được nhắc khi câu chuyện đến Xương Giang.",
+          "label": "narration"
+        },
+        {
           "start": 665,
-          "end": 673,
+          "end": 671,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi đoạn Cần Trạm và Phố Cát trước khi bước đến trận Xương Giang.",
           "label": "narration"

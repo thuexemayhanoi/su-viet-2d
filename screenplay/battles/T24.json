@@ -23,7 +23,8 @@
   "issues": [
     "BLOCK: tiêu đề/BC26 và pha quân sự trong Bible cần chủ dự án quyết định sau nghiên cứu chính sử; chưa đủ căn cứ coi là trận Chi Lăng 981 tại Lạng Sơn.",
     "T23 và T24 có nguy cơ lặp một sự kiện, cần duyệt lại phân chia P15.",
-    "Thiếu bộ cảnh kết thúc và đối thoại."
+    "Thiếu bộ cảnh kết thúc và đối thoại.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 55 câu, phủ 24% → 63%. Lấp đủ mười tám khe. Lời dẫn bám hình đang chiếu, nhấn giới hạn nguồn về địa điểm (Chi Lăng, sông Chi Lăng, Bạch Đằng, Tây Kết) theo S32, S33, S34; không dựng ải, phục kích hay sơ đồ; nói về Hầu Nhân Bảo bằng cách nói giảm, không tả cái chết. Các cảnh dramatization dùng thoại đời thường về mẹ, ruộng, con cái, bát nước, đồ dùng. Không thêm con số, địa danh hay nhân vật mới; không nêu tên các tướng Tống khác trong lời dẫn."
   ],
   "qa": {
     "history": {
@@ -99,9 +100,44 @@
       "lines": [
         {
           "start": 5,
-          "end": 40,
+          "end": 32.75,
           "speaker": "Ngọc Linh",
           "text": "Khi tìm hiểu cuộc kháng chiến năm chín trăm tám mươi mốt, nhiều người từng đọc rằng chiến công của Lê Đại Hành gắn với Chi Lăng. Cách kể ấy xuất hiện rõ trong Việt Nam sử lược và một số tài liệu phổ biến. Tuy nhiên, các nhà nghiên cứu khác lưu ý rằng địa danh được ghi trong sử cổ không nhất thiết tương ứng với vị trí ải Chi Lăng mà ta quen biết hiện nay. Đây là vấn đề cần phân biệt.",
+          "label": "narration"
+        },
+        {
+          "start": 35.25,
+          "end": 45.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là một dãy núi ải ước lệ, không có đội quân nào, vì sử liệu hiện có chưa cho phép ta dựng lại một trận đánh cụ thể tại đây.",
+          "label": "narration"
+        },
+        {
+          "start": 47.5,
+          "end": 56.75,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược xác định nơi diễn ra chiến thắng năm chín trăm tám mươi mốt theo cách truyền thống, tức là ải Chi Lăng thuộc Lạng Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 58.75,
+          "end": 69.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng khi đọc kỹ các bản chép cũ, nhiều nhà nghiên cứu nhận thấy chữ Chi Lăng có lúc gắn với một dòng sông, chứ không hẳn là một cửa ải trên núi.",
+          "label": "narration"
+        },
+        {
+          "start": 71.25,
+          "end": 79.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, cái tên trên màn hình chỉ là đầu mối văn bản để ta lần theo, chưa phải tọa độ chắc chắn của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 81.5,
+          "end": 86.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy cùng mở các trang chữ để xem mỗi bộ sử đã ghi lại điều gì.",
           "label": "narration"
         }
       ]
@@ -124,9 +160,44 @@
       "lines": [
         {
           "start": 95,
-          "end": 129,
+          "end": 122.25,
           "speaker": "Ngọc Linh",
           "text": "Một công trình về lịch sử tư tưởng quân sự Việt Nam đối chiếu các ghi chép cũ và giải thích địa điểm của trận đánh quyết định có thể là vùng Bạch Đằng, thay vì ải Chi Lăng ở Lạng Sơn. Các nghiên cứu không nhất trí về việc xác định mọi địa danh. Thừa nhận điều chưa rõ không làm giảm ý nghĩa của chiến thắng; trái lại, nó giúp ta biết giới hạn của tư liệu mà mình đang sử dụng.",
+          "label": "narration"
+        },
+        {
+          "start": 124.25,
+          "end": 135.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai thẻ chữ ghi tên Toàn thư và Việt sử lược được đặt cạnh nhau, vì đó là hai bộ sử mà công trình nghiên cứu này mang ra đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 136.75,
+          "end": 145.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các tên Chi Lăng, Ninh Giang và Bạch Đằng được tách riêng từng ô, để người xem thấy rằng mỗi tên gắn với một cách đọc khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 147.25,
+          "end": 157.5,
+          "speaker": "Ngọc Linh",
+          "text": "Có ý kiến giữ cách hiểu truyền thống về ải Chi Lăng; có ý kiến khác cho rằng chữ sông Chi Lăng trong sử cũ nên hiểu là vùng sông Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 159,
+          "end": 169.5,
+          "speaker": "Ngọc Linh",
+          "text": "Công trình ấy còn nhắc tới Tây Kết, nhưng tư liệu được dùng ở đây không cho phép ta vẽ một sơ đồ chính xác nối các địa danh lại với nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 171,
+          "end": 177,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh giờ hòa về mặt sông, như một cách nhắc rằng câu trả lời vẫn còn để ngỏ.",
           "label": "narration"
         }
       ]
@@ -149,31 +220,87 @@
       "lines": [
         {
           "start": 185,
-          "end": 194,
+          "end": 191.25,
           "speaker": "Quân lính",
           "text": "Ở quê thần, mỗi khi nói đến chuyện đi xa người ta đều hỏi đã có tin gì chưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 192.75,
+          "end": 197.25,
+          "speaker": "Quân lính",
+          "text": "Đây là túi vải mẹ thần khâu, bảo đeo theo cho đỡ nhớ nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 199,
-          "end": 204,
+          "end": 202,
           "speaker": "NV059",
           "text": "Người ở quê anh vẫn mong anh trở về?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 203.75,
+          "end": 207,
+          "speaker": "NV059",
+          "text": "Anh ở làng nào? Mẹ anh còn ngóng tin chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 209,
-          "end": 219,
+          "end": 216.25,
           "speaker": "Quân lính",
           "text": "Vâng. Mẹ thần đã trải qua nhiều năm lo lắng, còn mong có được một mùa không phải nghe tin quân lính.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 218,
+          "end": 222.25,
+          "speaker": "Quân lính",
+          "text": "Mùa ấy chỉ mong trời thuận, lúa chín, cả nhà ăn cơm chung.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 224,
-          "end": 229,
+          "end": 227.25,
           "speaker": "NV059",
           "text": "Ta mong cuộc sống ấy lại đến với mọi người.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 229.5,
+          "end": 234,
+          "speaker": "Quân lính",
+          "text": "Trước khi đi, mẹ thần dặn giữ áo cho ấm, đừng uống nước lã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 235.5,
+          "end": 240.5,
+          "speaker": "NV059",
+          "text": "Mẹ anh dặn đúng. Giữ sức cho mình cũng là giữ lời hứa với nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 242,
+          "end": 246.5,
+          "speaker": "Quân lính",
+          "text": "Thần hứa sẽ mang cái túi này về, còn nguyên như lúc mẹ trao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 248.25,
+          "end": 256.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người lính quay nhìn về phía chân trời, nơi mặt nước và trời gặp nhau, còn khung hình chậm rãi mở rộng ra bên bờ nước.",
+          "label": "narration"
+        },
+        {
+          "start": 258.25,
+          "end": 267,
+          "speaker": "Ngọc Linh",
+          "text": "Các bộ sử được dẫn trong phim ghi lại kết cục cuộc kháng chiến, nhưng không chép những nỗi nhớ nhà, những lời mẹ dặn như thế.",
+          "label": "narration"
         }
       ]
     },
@@ -195,9 +322,44 @@
       "lines": [
         {
           "start": 275,
-          "end": 308,
+          "end": 302,
           "speaker": "Ngọc Linh",
           "text": "Hầu Nhân Bảo là một nhân vật quan trọng trong lực lượng nhà Tống. Các nguồn đều gắn thất bại của quân Tống với cái chết của ông, dù cách ghi về địa điểm và một số chi tiết không hoàn toàn giống nhau. Bộ phim chỉ khẳng định phần có đủ chứng cứ chung. Một mẩu ghi chép trong sử không phải giấy phép để dựng thêm lời nói, nét mặt hoặc hoàn cảnh cuối đời của một nhân vật lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 304,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thẻ lịch sử, tên Hầu Nhân Bảo được đặt cùng tên các tướng khác của nhà Tống, như những dấu mốc chữ nghĩa chứ không phải chân dung chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 315.75,
+          "end": 326.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chiến dịch năm chín trăm tám mươi mốt hiện ra giản lược, vì các nguồn không cho phép vẽ lại từng bước tiến quân hay một sơ đồ trận đánh đáng tin.",
+          "label": "narration"
+        },
+        {
+          "start": 328,
+          "end": 336.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các tư liệu cùng thống nhất là quân Tống thất bại, Hầu Nhân Bảo không trở về, và cuộc tiến quân không thể tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 338,
+          "end": 347.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn ông gặp kết cục ở đâu, trong hoàn cảnh nào, thì các bản ghi không trùng khớp, nên phim để trống những khoảng mà sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 349,
+          "end": 357,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ Tống nhạt dần trong chuyển cảnh, khép lại một chiến dịch mà kết quả đã rõ, dù nhiều chi tiết vẫn còn mờ.",
           "label": "narration"
         }
       ]
@@ -220,9 +382,44 @@
       "lines": [
         {
           "start": 365,
-          "end": 396,
+          "end": 390.25,
           "speaker": "Ngọc Linh",
           "text": "Nhà Tống không duy trì được cuộc xâm lược. Cuộc kháng chiến đi đến thắng lợi của Đại Cồ Việt. Điều này không chỉ liên quan đến kết quả của một cuộc đụng độ, mà còn tới việc chính quyền non trẻ đã vượt qua một thử thách lớn sau biến cố cuối triều Đinh. Sau nhiều năm quyền lực trong nước thay đổi, đất nước vẫn giữ được khả năng tự quyết định công việc của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 393.25,
+          "end": 402,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ được đặt trong hai khung riêng, màu sắc chỉ là quy ước mỹ thuật, không phải hình mẫu cờ hiệu được sử chép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 404.75,
+          "end": 414.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thay cho cảnh giao chiến, phim dùng mây và nước, bởi điều chắc chắn nhất mà ta biết là kết quả, chứ không phải từng diễn biến trên chiến trường.",
+          "label": "narration"
+        },
+        {
+          "start": 417,
+          "end": 426.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ hiện lên ghi rằng Đại Cồ Việt bảo vệ được nền độc lập, không lâu sau khi Lê Hoàn được tôn lên ngôi năm chín trăm tám mươi.",
+          "label": "narration"
+        },
+        {
+          "start": 429.25,
+          "end": 438,
+          "speaker": "Ngọc Linh",
+          "text": "Với một triều đại vừa hình thành, việc đứng vững trước quân Tống cho thấy chính quyền mới đã đủ sức đứng ra gánh việc giữ nước.",
+          "label": "narration"
+        },
+        {
+          "start": 440.5,
+          "end": 446,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình lặng dần về một phong cảnh vắng, như khoảng nghỉ sau những ngày căng thẳng.",
           "label": "narration"
         }
       ]
@@ -245,31 +442,87 @@
       "lines": [
         {
           "start": 455,
-          "end": 463,
+          "end": 460.5,
           "speaker": "Quân lính",
           "text": "Khi rời nhà, thần nhờ người khác trông ruộng. Giờ chẳng biết cỏ đã mọc đến đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 462.25,
+          "end": 466.25,
+          "speaker": "Quân lính",
+          "text": "Người trông giúp là ông cậu, tuổi đã cao, lưng còng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 468,
-          "end": 478,
+          "end": 475.5,
           "speaker": "NV059",
           "text": "Anh đã có người trông nom giúp thì còn may. Nhiều người ra đi mà không ai thay được công việc ở nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 477,
+          "end": 481.25,
+          "speaker": "NV059",
+          "text": "Khi về, anh nhớ cảm ơn ông cậu và bà con trong xóm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 483,
-          "end": 487,
+          "end": 485.5,
           "speaker": "Quân lính",
           "text": "Thần mong được gặp họ, bệ hạ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 486.75,
+          "end": 490.5,
+          "speaker": "Quân lính",
+          "text": "Anh em ai cũng mong về kịp mùa cấy, bệ hạ ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 492,
-          "end": 499,
+          "end": 497,
           "speaker": "NV059",
           "text": "Ta cũng mong người dân sớm trở lại cuộc sống trước lúc có chiến sự.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 499.25,
+          "end": 503.75,
+          "speaker": "Quân lính",
+          "text": "Bát nước này chuyền hết một vòng rồi, ai còn khát thì múc thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 505.25,
+          "end": 508.5,
+          "speaker": "Quân lính",
+          "text": "Để phần người gác bên bờ, họ chưa được nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 510.25,
+          "end": 514.75,
+          "speaker": "NV059",
+          "text": "Phải rồi. Ai mệt thì nghỉ trước, đổi lượt cho nhau mà giữ sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 516.5,
+          "end": 526.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình lùi dần ra xa, để thấy những người lính ngồi quanh bát nước trong ánh chiều, câu chuyện của họ xoay quanh ruộng đồng và người thân ở nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 528.25,
+          "end": 537,
+          "speaker": "Ngọc Linh",
+          "text": "Đằng sau mỗi cuộc kháng chiến là những cánh đồng thiếu người cày cấy, và mong ước trở về cũng là một phần của cuộc giữ nước.",
+          "label": "narration"
         }
       ]
     },
@@ -291,9 +544,44 @@
       "lines": [
         {
           "start": 545,
-          "end": 576,
+          "end": 569.75,
           "speaker": "Ngọc Linh",
           "text": "Sau cuộc kháng chiến, quan hệ với nhà Tống vẫn là điều chính quyền Lê Hoàn phải xử lý. Việt Nam sử lược kể việc cử sứ và trả người bị bắt, rồi quá trình bang giao được nối lại. Hòa bình không thể chỉ dựa vào kết quả trên chiến trường. Việc giữ một quan hệ đối ngoại phù hợp trở thành phần quan trọng của công việc bảo vệ nền độc lập lâu dài.",
+          "label": "narration"
+        },
+        {
+          "start": 572.75,
+          "end": 582.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bản ghi trên màn hình nhắc ta rằng sau tiếng trống trận, công việc tiếp theo là của những người đi sứ và những cuộc đi lại giữa hai triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 585.25,
+          "end": 593.25,
+          "speaker": "Ngọc Linh",
+          "text": "Như vậy, chiến dịch khép lại không chỉ bằng kết quả quân sự, mà còn bằng những bước đi ngoại giao của triều Tiền Lê.",
+          "label": "narration"
+        },
+        {
+          "start": 595.75,
+          "end": 605.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Tống và Đại Cồ Việt được đặt cân bằng trong khung hình, gợi một mối quan hệ mà cả hai bên đều phải tính đến sau chiến sự.",
+          "label": "narration"
+        },
+        {
+          "start": 607.75,
+          "end": 616,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không dựng lại lời lẽ hay nghi lễ của các sứ đoàn, vì những chi tiết ấy nằm ngoài phạm vi tư liệu đang dùng.",
+          "label": "narration"
+        },
+        {
+          "start": 618.5,
+          "end": 626,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước trong khung cận đã ngừng gợn, rồi hình ảnh hòa dần sang những cảnh sinh hoạt thường ngày của người dân.",
           "label": "narration"
         }
       ]
@@ -316,24 +604,80 @@
       "lines": [
         {
           "start": 635,
-          "end": 645,
+          "end": 642,
           "speaker": "Quân lính",
           "text": "Thưa bệ hạ, hôm trước tôi kể chuyện ruộng nhà. Giờ điều mong nhất là được thấy mẹ và các con.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 643.5,
+          "end": 648.25,
+          "speaker": "Quân lính",
+          "text": "Con út lúc thần đi chưa biết gọi cha, giờ chắc chạy khắp sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 650,
-          "end": 663,
+          "end": 659.75,
           "speaker": "NV059",
           "text": "Người đã trải qua những ngày này không nhất thiết phải ghi nhớ chỉ tiếng trống hay tiếng hô. Hãy nhớ cả lý do khiến mình luôn mong trở về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 661.5,
+          "end": 666,
+          "speaker": "NV059",
+          "text": "Về nhà, hãy kể các con nghe chuyện anh em chuyền nhau bát nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 668,
-          "end": 671,
+          "end": 669.25,
           "speaker": "Quân lính",
           "text": "Thần sẽ nhớ.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 672,
+          "end": 675.75,
+          "speaker": "Quân lính",
+          "text": "Ai đánh rơi cái nón này đây? Vành còn ướt nước sông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 678,
+          "end": 682,
+          "speaker": "Quân lính",
+          "text": "Của tôi đấy. Nón vợ tôi đan, mất thì về bị mắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 684,
+          "end": 688.25,
+          "speaker": "Quân lính",
+          "text": "Thế thì giữ cho kỹ. Gói cả cái túi mẹ anh vào luôn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 690.5,
+          "end": 695.25,
+          "speaker": "NV059",
+          "text": "Nồi niêu, chiếu cói, cái gì còn dùng được thì nhặt lại, đừng bỏ phí.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 697.5,
+          "end": 706.5,
+          "speaker": "Ngọc Linh",
+          "text": "Không có tiệc mừng lớn trong khung hình này, chỉ có những người lính lặng lẽ thu dọn đồ dùng và nghĩ về con đường trở về nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 708.75,
+          "end": 716.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Hoàn đứng lại bên bờ nước, lắng nghe những câu chuyện ấy, và khung hình dừng lại nơi mép sông yên ả.",
+          "label": "narration"
         }
       ]
     },
@@ -354,9 +698,30 @@
       "lines": [
         {
           "start": 725,
-          "end": 754,
+          "end": 748,
           "speaker": "Ngọc Linh",
           "text": "Với những tư liệu hiện có, Chi Lăng năm chín trăm tám mươi mốt là tên gọi cần chú giải, không nên biến thành một cảnh chiến trận tại ải đã được xác nhận chắc chắn. Cũng không nên gộp sự kiện này với chiến thắng Chi Lăng năm một nghìn bốn trăm hai mươi bảy. Hai thời kỳ cách nhau rất xa, với bối cảnh và nhân vật khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 750.75,
+          "end": 758,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, khung núi ải trên màn hình mang nhãn còn tranh luận, và không có đội quân nào xuất hiện trong đó.",
+          "label": "narration"
+        },
+        {
+          "start": 760.25,
+          "end": 769.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn cả là mốc năm chín trăm tám mươi mốt và kết quả của cuộc kháng chiến, còn địa điểm thì chưa thể khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 771.5,
+          "end": 777,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh giờ hòa tan về dòng thời gian, đưa ta trở lại với mốc năm ấy.",
           "label": "narration"
         }
       ]
@@ -378,9 +743,30 @@
       "lines": [
         {
           "start": 785,
-          "end": 817,
+          "end": 811,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi của Lê Đại Hành là một phần quan trọng trong lịch sử giữ nền độc lập sau năm chín trăm ba mươi tám. Đại Cồ Việt tiếp tục tồn tại, rồi bước sang nhà Lý. Gần một thế kỷ sau, mối quan hệ Đại Việt và nhà Tống lại trở nên căng thẳng. Cuộc chiến năm một nghìn không trăm bảy mươi lăm đến một nghìn không trăm bảy mươi bảy sẽ đặt ra những thử thách mới.",
+          "label": "narration"
+        },
+        {
+          "start": 813,
+          "end": 822.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Bạch Đằng đứng cạnh mốc năm chín trăm tám mươi mốt, như một trong những cách đọc mà giới nghiên cứu đã đưa ra.",
+          "label": "narration"
+        },
+        {
+          "start": 823.75,
+          "end": 832.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ kháng chiến chống Tống lần thứ nhất khép lại chương này, trước khi câu chuyện bước sang thế kỷ mười một với triều Lý.",
+          "label": "narration"
+        },
+        {
+          "start": 833.75,
+          "end": 837.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hẹn gặp lại các bạn ở chặng đường tiếp theo ấy.",
           "label": "narration"
         }
       ]

@@ -29,14 +29,15 @@
   "context": "Năm 1288, thắng lợi Bạch Đằng và thất bại chung của cuộc xâm lược nhà Nguyên đánh dấu chặng kết thúc ba cuộc kháng chiến của nhà Trần.",
   "outcome": "Quân Nguyên phải rút, cuộc kháng chiến lần thứ ba kết thúc. Giữ kết quả độc lập và ý nghĩa hậu chiến; không nói mọi căng thẳng, bang giao chấm dứt ngay.",
   "historical_limits": "Không mô tả cách đánh, giờ, tọa độ, hành động, trình tự, phương thức vũ khí hay số thương vong. T50 và T51 là hai chặng theo Bible, T49 là dẫn nhập, không tính trùng. Nguồn S58 nêu các tướng bị bắt, không dựng cảnh bắt giữ đối thoại. Nguyễn Khoái/Đỗ Hành gắn với ghi chép Bạch Đằng; không tự gán Nguyễn Khoái hay Phạm Ngũ Lão vai trực tiếp ở Nội Bàng. Không đồng nhất bãi cọc khảo cổ với một sơ đồ duy nhất. S58 có chi tiết Văn Hổ cần tiếp tục so sánh với Vân Đồn.",
-  "pronunciation": "Đọc năm bằng chữ; Bạch Đằng, Cao Quỳ, Trần Quốc Tuấn, Hồ Quý Ly, Đa Bang, Hồ Nguyên Trừng, Bô Cô, Đặng Tất, Nguyễn Cảnh Chân, Trùng Quang; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Bạch Đằng, Cao Quỳ, Trần Quốc Tuấn, Hồ Quý Ly, Đa Bang, Hồ Nguyên Trừng, Bô Cô, Đặng Tất, Nguyễn Cảnh Chân, Trùng Quang; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Ô Mã Nhi, Phàn Tiếp, Tích Lệ Cơ Ngọc, Văn Hổ, Vạn Kiếp, Vân Đồn, Mậu Tý, Nội Bàng",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "Cần duyệt nguồn Nguyên và niên biểu trước khi nghiệm thu T50/T51. Không render mô hình Bạch Đằng 938 thành 1288; chưa xác nhận variant BC22 và T51.",
     "Kiểm chính tả Tích Lệ Cơ Ngọc, tên phiên âm Phàn Tiếp; không khẳng định tình tiết bắt giữ ngoài nguồn. Cần cảnh dân sự/hậu chiến và casting A/B.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 115 câu, phủ 17% → 62%. Đã viết đủ hai mươi sáu khe trong khoảng số từ cho phép. Cảnh lịch sử chỉ dùng lời dẫn của Ngọc Linh, bám hình đang chiếu, nhắc giới hạn nguồn (Cao Quỳ cần khảo cứu tiếp, không ghép bãi cọc thành một sơ đồ, chi tiết Văn Hổ cần đối chiếu với Vân Đồn, không gán Nguyễn Khoái hay Phạm Ngũ Lão vào Nội Bàng). Tướng bị bắt chỉ nêu tên, không dựng cảnh. Hai cảnh dựng (hộp thẻ) dùng vai Quân lính đối đáp đời thường, không giảng sử. Phần hậu chiến nêu rõ căng thẳng và bang giao không chấm dứt ngay. Không dùng chữ số, không mô tả giao tranh hay thương vong. Ý chưa có trong tư liệu cấp (cần duyệt): Gọi năm một nghìn hai trăm tám mươi tám là năm Mậu Tý (lấy từ chữ trên hình, không có trong trường nguồn); Xếp năm một nghìn hai trăm tám mươi lăm là cuộc kháng chiến lần thứ hai (suy từ ba mốc năm của tệp); Nêu cụ thể Ô Mã Nhi, Phàn Tiếp, Tích Lệ Cơ Ngọc là những người bị bắt theo Toàn thư (suy từ lời dẫn sẵn có 'trong đó có những cái tên vừa được giới thiệu' và phạm vi S58); Cụm 'sức ép lớn từ phương Bắc' là diễn giải khái quát, không có nguyên văn trong tư liệu"
   ],
   "qa": {
     "history": {
@@ -127,23 +128,128 @@
       "lines": [
         {
           "start": 5,
-          "end": 27,
+          "end": 22.75,
           "speaker": "Ngọc Linh",
           "text": "Tập trước đã dừng lại ở chủ đề Bạch Đằng, với hai niên đại cần phân biệt và những câu hỏi từ khảo cổ học. Hôm nay chúng ta sẽ kể phần kết quả của trận Bạch Đằng năm một nghìn hai trăm tám mươi tám, thuộc cuộc kháng chiến lần thứ ba nhà Trần.",
           "label": "narration"
         },
         {
+          "start": 26.5,
+          "end": 34,
+          "speaker": "Ngọc Linh",
+          "text": "Mảnh giấy ghi năm một nghìn hai trăm tám mươi tám mở ra, rồi hòa dần vào mặt sông lặng trong buổi sáng.",
+          "label": "narration"
+        },
+        {
+          "start": 37,
+          "end": 45.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo cách gọi can chi, đó là năm Mậu Tý, năm thắng lợi Bạch Đằng đánh dấu chặng kết thúc ba cuộc kháng chiến của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 48.75,
+          "end": 57,
+          "speaker": "Ngọc Linh",
+          "text": "Ở tập trước, chúng ta đã đặt hai niên đại Bạch Đằng cạnh nhau để không nhầm lẫn giữa những thời đại cách xa nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 60,
+          "end": 67.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ trên màn hình nhắc lại đoạn dẫn ấy, như một sợi chỉ nối chương trước với câu chuyện hôm nay.",
+          "label": "narration"
+        },
+        {
+          "start": 70.25,
+          "end": 80.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lần này, trọng tâm không còn là việc phân biệt niên đại, mà là ý nghĩa của kết quả năm một nghìn hai trăm tám mươi tám đối với Đại Việt.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 105,
+          "end": 101,
           "speaker": "Ngọc Linh",
           "text": "Đó là một mốc trong câu chuyện kéo dài từ những biến động cuối năm một nghìn hai trăm tám mươi bảy. Vân Đồn, Thăng Long và các chặng khác đã tạo nên bối cảnh. Không phải chỉ một sự kiện duy nhất giải thích toàn bộ cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 103.75,
+          "end": 112,
+          "speaker": "Ngọc Linh",
+          "text": "Trên niên biểu, các chặng của cuộc kháng chiến lần thứ ba nằm nối tiếp nhau, mỗi chặng có tên đất và ô ghi chú riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 114.25,
+          "end": 127,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia nhắc tới Vân Đồn, Vạn Kiếp và Thăng Long trong bối cảnh những năm một nghìn hai trăm tám mươi bảy và một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 129.25,
+          "end": 138.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Trần Quốc Tuấn hiện lên tĩnh lặng, một cái tên mà các ghi nhận về Bạch Đằng năm Mậu Tý thường gắn với phía Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 140.5,
+          "end": 150.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bức chân dung là minh họa, không phải hình vẽ đúng diện mạo thật, nên chúng ta nhìn nó như một dấu hiệu nhắc tên chứ không như một tấm ảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 152.75,
+          "end": 161,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi hai chữ Bạch Đằng xuất hiện cùng tên năm Mậu Tý, đưa câu chuyện về với dòng sông nơi chặng kết thúc được ghi lại.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 181,
+          "end": 177.75,
           "speaker": "Ngọc Linh",
           "text": "Người xem sẽ gặp lại những tên tuổi được ghi nhận trong sử liệu. Tập phim dành phần kết cho ý nghĩa của việc cuộc xâm lược chấm dứt, chứ không kết thúc bằng một hình ảnh bạo lực.",
+          "label": "narration"
+        },
+        {
+          "start": 181,
+          "end": 190,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn cảnh dòng sông trên màn hình chỉ là hình ước lệ, không có thuyền bè hay vị trí nào được sắp đặt như một sơ đồ trận.",
+          "label": "narration"
+        },
+        {
+          "start": 192.75,
+          "end": 201,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu cho biết những diễn biến và kết quả, nhưng không phải chi tiết nào cũng đủ rõ để vẽ lại thành từng khung hình.",
+          "label": "narration"
+        },
+        {
+          "start": 203.75,
+          "end": 212.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, tập phim sẽ đi theo ba lớp: điều sử chép, điều khảo cổ học gợi mở, và những khoảng mà nguồn chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 215,
+          "end": 225.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư là bộ sử chính được dùng cho phần Bạch Đằng, còn nghiên cứu ở Cao Quỳ bổ sung câu hỏi về dấu vết và cảnh quan.",
+          "label": "narration"
+        },
+        {
+          "start": 228,
+          "end": 235.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi tới dòng sông ấy, hãy quay về chiếc hiên quen thuộc, nơi hai người bạn đồng hành vẫn đang giữ hộp thẻ.",
           "label": "narration"
         }
       ]
@@ -201,30 +307,149 @@
       "lines": [
         {
           "start": 245,
-          "end": 261,
+          "end": 258,
           "speaker": "Ngọc Linh",
           "text": "Hai người hư cấu từ chương trước mở chiếc hộp đựng thẻ. Tờ ghi năm một nghìn hai trăm tám mươi tám được đặt riêng. Người trẻ còn nhớ câu hỏi về cùng một địa danh nhưng nhiều thời đại.",
           "label": "narration"
         },
         {
+          "start": 259.75,
+          "end": 263.5,
+          "speaker": "Quân lính",
+          "text": "Hộp này cháu buộc dây chặt quá, bác gỡ mãi mới ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264.75,
+          "end": 269,
+          "speaker": "Quân lính",
+          "text": "Tại hôm trước gió to, cháu sợ giấy bay xuống sân ướt hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 270.25,
+          "end": 275,
+          "speaker": "Quân lính",
+          "text": "Lấy tờ có chữ năm Mậu Tý ra đây. Hôm nay mình đọc tờ ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276.25,
+          "end": 282.5,
+          "speaker": "Quân lính",
+          "text": "Cháu vẫn nhớ hôm trước bác hỏi: cùng một con sông, sao lại có hai lần được nhắc đến?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 283.5,
+          "end": 287.25,
+          "speaker": "Quân lính",
+          "text": "Ừ, nên phải để mỗi tờ một chỗ, đừng xếp chồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 290,
-          "end": 297,
+          "end": 295.5,
           "speaker": "Quân lính",
           "text": "Cháu để tờ năm trước ở ngăn kia. Hôm nay kể nhà Trần thôi, phải không bác?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 297.5,
+          "end": 303,
+          "speaker": "Quân lính",
+          "text": "Đúng rồi. Tờ chín trăm ba mươi tám để yên trong ngăn ấy, kẻo lát lại lẫn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 304.5,
+          "end": 309.25,
+          "speaker": "Quân lính",
+          "text": "Cháu kẹp thêm cái lá khô đánh dấu. Nhìn là biết ngăn của thời trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 310.75,
+          "end": 318.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tờ ghi năm chín trăm ba mươi tám được cất sang một ô khác, đúng như lời hẹn: hôm nay chỉ kể chuyện thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 320.25,
+          "end": 324.5,
+          "speaker": "Quân lính",
+          "text": "Giờ đọc chậm thôi. Tờ này có những tên đất, tên người nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 325.75,
+          "end": 332,
+          "speaker": "Quân lính",
+          "text": "Bạch Đằng, Vân Đồn, Thăng Long. Có cả tên Nguyễn Khoái, Đỗ Hành. Cháu chép hết vào đây nhé?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 348,
+          "end": 345,
           "speaker": "Quân lính",
           "text": "Ừ. Nhưng nếu nhắc đến người nào, cháu ghi rõ điều đã đọc được. Một cái tên xuất hiện trong sách không có nghĩa mình biết tất cả việc họ làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 347.25,
+          "end": 352.75,
+          "speaker": "Quân lính",
+          "text": "Vậy bên cạnh tên Đỗ Hành, cháu ghi sách chép ông gắn với trận sông này thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 354.5,
+          "end": 359.75,
+          "speaker": "Quân lính",
+          "text": "Thế là phải. Khoan, để bác xem lại chữ năm đã. Mắt bác dạo này kém.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 361.25,
+          "end": 365.5,
+          "speaker": "Quân lính",
+          "text": "Cháu đợi. Bác cứ dò từng chữ, cháu rót thêm bát nước chè.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 367.25,
+          "end": 377,
+          "speaker": "Ngọc Linh",
+          "text": "Người lớn tuổi dò lại từng chữ của năm một nghìn hai trăm tám mươi tám, vì một chữ viết nhầm có thể đẩy cả câu chuyện sang thời khác.",
+          "label": "narration"
+        },
+        {
           "start": 380,
-          "end": 393,
+          "end": 390,
           "speaker": "Ngọc Linh",
           "text": "Họ mở thêm trang giấy dành cho những chặng cuối cuộc kháng chiến. Chiếc hộp vẫn là một đạo cụ hư cấu để việc học lịch sử có mạch liên tục.",
+          "label": "narration"
+        },
+        {
+          "start": 393.25,
+          "end": 397.75,
+          "speaker": "Quân lính",
+          "text": "Đúng rồi, không sai chữ nào. Giờ lật sang tờ tên người đi cháu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 400.25,
+          "end": 404.25,
+          "speaker": "Quân lính",
+          "text": "Tên nào cháu cũng chép kèm chỗ đọc được, bác yên tâm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 406.75,
+          "end": 416.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ tấm thẻ trên bàn, hình chuyển sang những chân dung minh họa, nơi các tên người trong sử liệu được đặt vào từng ô riêng để dễ đối chiếu.",
           "label": "narration"
         }
       ]
@@ -282,23 +507,107 @@
       "lines": [
         {
           "start": 425,
-          "end": 447,
+          "end": 442.75,
           "speaker": "Ngọc Linh",
           "text": "Các ghi nhận về Bạch Đằng năm một nghìn hai trăm tám mươi tám có nhiều tên người. Phía Đại Việt gắn với Trần Quốc Tuấn, các vua nhà Trần và những người tham gia cuộc kháng chiến. Những tên như Nguyễn Khoái và Đỗ Hành cũng xuất hiện trong nguồn sử về chặng này.",
           "label": "narration"
         },
         {
+          "start": 445.5,
+          "end": 455,
+          "speaker": "Ngọc Linh",
+          "text": "Hai vua nhà Trần được đặt ở hai ô tách biệt, vì Đại Việt sử ký toàn thư nhắc đến hai vua trong những ghi chép về năm này.",
+          "label": "narration"
+        },
+        {
+          "start": 457,
+          "end": 464.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi ô chỉ ghi điều nguồn cho phép, không gộp các vai trò thành một bức tranh chung đẹp đẽ nhưng thiếu căn cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 467,
+          "end": 475.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ của Nguyễn Khoái và Đỗ Hành cũng vậy: tên hai ông gắn với ghi chép về Bạch Đằng, và tập phim giữ đúng phạm vi ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 478,
+          "end": 481.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên kia bảng tên là những người thuộc phía đối phương.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 499,
+          "end": 496.5,
           "speaker": "Ngọc Linh",
           "text": "Phía nhà Nguyên có Ô Mã Nhi cùng các tướng khác. Tên phiên âm có thể khác nhau giữa những bản văn và công trình nghiên cứu, nên cần giữ rõ nguồn khi trình bày.",
           "label": "narration"
         },
         {
+          "start": 498.75,
+          "end": 510,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là ba thẻ tên: Ô Mã Nhi, Phàn Tiếp và Tích Lệ Cơ Ngọc, đều thuộc phía nhà Nguyên trong những ghi chép về năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 512,
+          "end": 521.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách viết tên như Tích Lệ Cơ Ngọc cần được thống nhất trong toàn bộ phim, nên một dòng ghi chú phiên âm được đặt ngay bên cạnh thẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 523.25,
+          "end": 530.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là những tên đã được phiên âm, cần đọc theo tiếng Việt, không chuyển sang cách đọc của một ngôn ngữ khác.",
+          "label": "narration"
+        },
+        {
+          "start": 532.75,
+          "end": 541.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép việc một số tướng nhà Nguyên bị bắt, và tập phim sẽ chỉ nói đến điều ấy ở phần kết quả.",
+          "label": "narration"
+        },
+        {
           "start": 545,
-          "end": 556,
+          "end": 554.25,
           "speaker": "Ngọc Linh",
           "text": "Bộ phim không đặt các chân dung trong một cuộc gặp tưởng tượng. Những gì chúng ta biết về kết quả sẽ được kể ở phần Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 557,
+          "end": 565,
+          "speaker": "Ngọc Linh",
+          "text": "Cách sắp xếp này giúp tách bạch hai việc: biết một người có tên trong sử, và biết người ấy đã làm gì cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 567.25,
+          "end": 574.75,
+          "speaker": "Ngọc Linh",
+          "text": "Với nhiều tên tuổi ở cả hai phía, sử chưa ghi rõ từng lời nói hay từng việc làm trong những ngày ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 577,
+          "end": 585.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim không để các nhân vật lịch sử trò chuyện với nhau, và cũng không dựng lại cảnh nào mà nguồn không mô tả.",
+          "label": "narration"
+        },
+        {
+          "start": 587.75,
+          "end": 596.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ bảng tên, chúng ta chuyển sang câu hỏi về chính dòng sông: những loại tư liệu nào đang giúp người hôm nay hiểu về Bạch Đằng?",
           "label": "narration"
         }
       ]
@@ -356,23 +665,107 @@
       "lines": [
         {
           "start": 605,
-          "end": 625,
+          "end": 621,
           "speaker": "Ngọc Linh",
           "text": "Bạch Đằng là một sự kiện lịch sử được nghiên cứu qua nhiều loại nguồn. Các văn bản cho biết những diễn biến và kết quả; khảo cổ học bổ sung những câu hỏi về dấu vết và cảnh quan. Mỗi loại tư liệu có phạm vi của nó.",
           "label": "narration"
         },
         {
+          "start": 623.75,
+          "end": 632,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng nhãn chữ nhắc đến Cao Quỳ, nơi có báo cáo kết quả nghiên cứu năm hai nghìn không trăm mười chín về một bãi cọc.",
+          "label": "narration"
+        },
+        {
+          "start": 634.25,
+          "end": 643.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo tàng Lịch sử quốc gia giới thiệu phát hiện này trong mối liên hệ với trận thủy chiến trên sông Bạch Đằng, kèm nhận định về niên đại.",
+          "label": "narration"
+        },
+        {
+          "start": 646,
+          "end": 654.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo chính báo cáo ấy, cảnh quan xưa của vùng sông vẫn cần được khảo cứu tiếp, nên mọi hình dung hôm nay đều còn để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 656.75,
+          "end": 661.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông đang hiện trên màn hình vì thế chỉ là hình ước lệ.",
+          "label": "narration"
+        },
+        {
           "start": 665,
-          "end": 682,
+          "end": 678.25,
           "speaker": "Ngọc Linh",
           "text": "Không thể từ một hình phục dựng xác nhận mọi chi tiết của thời điểm giao tranh. Phần tiếp theo giữ nguyên tên trận, năm và kết quả, đồng thời để những vấn đề chưa thống nhất ở chỗ của chúng.",
           "label": "narration"
         },
         {
+          "start": 680.75,
+          "end": 690.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng phân biệt đặt văn bản và khảo cổ ở hai cột: một bên là điều sử chép, một bên là dấu vết vật chất đang được nghiên cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 692,
+          "end": 700.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cột ấy bổ sung cho nhau, nhưng không nên ghép bãi cọc khảo cổ thành một sơ đồ duy nhất cho toàn bộ trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 702.25,
+          "end": 712.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay cả các bản văn cũng cần đối chiếu, chẳng hạn chi tiết về Văn Hổ trong Toàn thư vẫn phải được so sánh thêm với những ghi chép về Vân Đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 714.5,
+          "end": 721.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, dòng chữ trận Bạch Đằng năm một nghìn hai trăm tám mươi tám hiện lên như tên của chặng chính.",
+          "label": "narration"
+        },
+        {
           "start": 725,
-          "end": 733,
+          "end": 731.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn theo dõi phần trận chính Bạch Đằng trong mạch kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 734.5,
+          "end": 743,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ trên màn hình ghi rõ: phần vừa xem là dẫn nhập, còn phần sắp tới là trận chính, hai phần không được tính trùng.",
+          "label": "narration"
+        },
+        {
+          "start": 745.75,
+          "end": 754.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau trận chính sẽ là một chặng khác của giai đoạn cuối, để thấy Bạch Đằng nằm trong mạch kết thúc chung của cuộc xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 757,
+          "end": 766.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi kể phần trận, phim sẽ bám theo những gì sử chép về kết quả và về những người được nêu tên, không dựng thêm diễn biến ngoài nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 769.25,
+          "end": 776,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng nước lắng xuống, nhạc dây lùi dần, và tựa của chặng chính sắp hiện lên trên mặt sông yên tĩnh.",
           "label": "narration"
         }
       ]
@@ -465,23 +858,107 @@
       "lines": [
         {
           "start": 2225,
-          "end": 2244,
+          "end": 2240,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng Bạch Đằng đánh dấu một bước ngoặt lớn trong chặng kết thúc cuộc xâm lược năm một nghìn hai trăm tám mươi tám. Sử liệu ghi nhận việc nhiều tướng nhà Nguyên bị bắt, trong đó có những cái tên vừa được giới thiệu.",
           "label": "narration"
         },
         {
+          "start": 2243,
+          "end": 2252.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt sông trên màn hình được giữ yên, bởi phim chỉ nhắc kết quả ở mức sử chép, không dựng lại những gì đã xảy ra trên dòng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 2254.75,
+          "end": 2262.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chữ chiến thắng Bạch Đằng hiện lên, ghi nhận thắng lợi của Đại Việt ở chặng kết thúc cuộc kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 2265.25,
+          "end": 2273.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Đại Việt sử ký toàn thư, những người phía nhà Nguyên bị bắt có Ô Mã Nhi, Phàn Tiếp và Tích Lệ Cơ Ngọc.",
+          "label": "narration"
+        },
+        {
+          "start": 2275.75,
+          "end": 2281.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các thẻ tên tiếp theo chỉ ghi tên, không kèm hình ảnh nào về việc bắt giữ.",
+          "label": "narration"
+        },
+        {
           "start": 2285,
-          "end": 2306,
+          "end": 2302,
           "speaker": "Ngọc Linh",
           "text": "Kết quả ấy cần nhìn trong mạch rộng hơn của cả cuộc chiến. Câu chuyện còn có những biến động trên đất liền và việc quân Nguyên phải rút khỏi Đại Việt. Những sự kiện ấy không phải nội dung có thể thay thế bằng việc kể lại Bạch Đằng lần nữa.",
           "label": "narration"
         },
         {
+          "start": 2304.5,
+          "end": 2312.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô kết quả được tách riêng: một ô cho thắng lợi tại Bạch Đằng, một ô cho kết cục chung của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2314.75,
+          "end": 2322.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở ô thứ hai, điều sử ghi nhận là quân Nguyên phải rút, và cuộc kháng chiến lần thứ ba của nhà Trần khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2324.75,
+          "end": 2334.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt hai ô cạnh nhau giúp ta thấy một trận lớn quan trọng đến đâu, nhưng vẫn chỉ là một phần trong thất bại chung của cuộc xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 2336.25,
+          "end": 2341.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên năm một nghìn hai trăm tám mươi tám được phóng to dần trên màn hình.",
+          "label": "narration"
+        },
+        {
           "start": 2345,
-          "end": 2358,
+          "end": 2355,
           "speaker": "Ngọc Linh",
           "text": "Hãy giữ tên năm trên màn hình, bởi Nội Bàng đã xuất hiện trong cuộc kháng chiến trước đó. Chúng ta sẽ trở lại tên đất ấy ở bối cảnh khác.",
+          "label": "narration"
+        },
+        {
+          "start": 2357.75,
+          "end": 2366.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một tên đất gặp lại ở hai cuộc kháng chiến dễ khiến người xem gộp hai sự kiện làm một, nếu không có tên năm đi kèm.",
+          "label": "narration"
+        },
+        {
+          "start": 2368.75,
+          "end": 2376.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, trên niên biểu, mỗi tên đất luôn đi cùng một năm, để từng sự kiện giữ đúng vị trí của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 2378.25,
+          "end": 2386.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng kết quả Bạch Đằng được hạ xuống, nhường chỗ cho niên biểu những chặng tiếp theo của năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 2389,
+          "end": 2396.75,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện rời mặt nước để trở lại đất liền, nơi giai đoạn cuối của cuộc kháng chiến còn những diễn biến cần kể.",
           "label": "narration"
         }
       ]
@@ -539,23 +1016,142 @@
       "lines": [
         {
           "start": 2405,
-          "end": 2424,
+          "end": 2420,
           "speaker": "Ngọc Linh",
           "text": "Nội Bàng trong câu chuyện này khác với chặng đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Một tên đất có thể xuất hiện trong nhiều sự kiện, giống như Bạch Đằng đã xuất hiện trong hai thời đại rất xa nhau.",
           "label": "narration"
         },
         {
+          "start": 2424,
+          "end": 2431.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dãy núi phía sau chỉ là nền minh họa, không đánh dấu đường đi hay vị trí của bất kỳ đạo quân nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2434.75,
+          "end": 2444.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu và các bài tổng hợp chưa cho phép vẽ lại địa hình của từng nơi một cách chắc chắn, nên phim chỉ dùng hình gợi tả chung.",
+          "label": "narration"
+        },
+        {
+          "start": 2447.75,
+          "end": 2457.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng hai cột xuất hiện: một cột ghi Nội Bàng năm một nghìn hai trăm tám mươi lăm, một cột ghi Nội Bàng năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 2461.25,
+          "end": 2469.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cột thứ nhất thuộc chặng đầu cuộc kháng chiến lần thứ hai, cột thứ hai thuộc giai đoạn cuối cuộc kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 2472.75,
+          "end": 2479.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi cột có ô ghi chú riêng, để những điều biết về năm này không bị mặc nhiên chuyển sang năm kia.",
+          "label": "narration"
+        },
+        {
           "start": 2485,
-          "end": 2506,
+          "end": 2502,
           "speaker": "Ngọc Linh",
           "text": "Các tài liệu tổng hợp về cuộc kháng chiến lần ba nhắc Nội Bàng trong những diễn biến ở giai đoạn cuối. Tuy nhiên việc xác định người trực tiếp chỉ huy tại từng nơi cần thêm chứng cứ, không thể chỉ dựa vào danh sách các tướng nổi tiếng thời Trần.",
           "label": "narration"
         },
         {
+          "start": 2504.5,
+          "end": 2514.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn trên màn hình xếp Nội Bàng vào chặng kết thúc của cuộc xâm lược thứ ba, cùng giai đoạn với kết quả Bạch Đằng và việc quân Nguyên phải rút.",
+          "label": "narration"
+        },
+        {
+          "start": 2516.5,
+          "end": 2525.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những cái tên như Phạm Ngũ Lão hay Nguyễn Khoái rất quen thuộc với người đọc sử thời Trần, và vì thế càng dễ bị gán vào nhiều trận.",
+          "label": "narration"
+        },
+        {
+          "start": 2527.75,
+          "end": 2536.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn mà tập phim sử dụng gắn Nguyễn Khoái với ghi chép về Bạch Đằng, chứ không cho thấy ông trực tiếp chỉ huy ở Nội Bàng.",
+          "label": "narration"
+        },
+        {
+          "start": 2538.5,
+          "end": 2545.75,
+          "speaker": "Ngọc Linh",
+          "text": "Với Phạm Ngũ Lão cũng vậy, phim không tự đặt ông vào chặng này khi các nguồn đang dùng chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 2547.75,
+          "end": 2554.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ để trống ô người chỉ huy là một cách trung thực: điều chưa biết thì giữ là chưa biết.",
+          "label": "narration"
+        },
+        {
+          "start": 2556.5,
+          "end": 2561,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi tựa Nội Bàng năm một nghìn hai trăm tám mươi tám hiện lên.",
+          "label": "narration"
+        },
+        {
           "start": 2565,
-          "end": 2578,
+          "end": 2575.5,
           "speaker": "Ngọc Linh",
           "text": "Phần sau kể chặng kết thúc của lực lượng xâm lược ở bối cảnh năm một nghìn hai trăm tám mươi tám, nối với kết quả Bạch Đằng vừa được giới thiệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2578,
+          "end": 2587.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu Bạch Đằng là chặng chính được kể kỹ ở phần trước, thì phần sắp tới là chặng thứ hai trong mạch kết thúc của cuộc xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 2589.25,
+          "end": 2597,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chặng được kể riêng, không lặp lại nhau, và chúng cùng giúp giải thích vì sao quân Nguyên phải rút khỏi Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 2599.25,
+          "end": 2609,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia đặt những chặng ấy trong bối cảnh rộng, với những tên đất như Vân Đồn, Vạn Kiếp và Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 2611,
+          "end": 2619.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim sẽ không mô tả giờ khắc, đường hành quân hay cách giao tranh, vì đó là những điều nằm ngoài phạm vi các nguồn đang dùng.",
+          "label": "narration"
+        },
+        {
+          "start": 2622,
+          "end": 2629.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chúng ta giữ lại là năm, tên đất và kết quả chung: cuộc kháng chiến lần thứ ba đi tới hồi kết.",
+          "label": "narration"
+        },
+        {
+          "start": 2631.5,
+          "end": 2636.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng gió lướt qua trang giấy, và câu chuyện bước sang chặng tiếp theo.",
           "label": "narration"
         }
       ]
@@ -648,30 +1244,156 @@
       "lines": [
         {
           "start": 3245,
-          "end": 3262,
+          "end": 3258.75,
           "speaker": "Ngọc Linh",
           "text": "Người trẻ xếp ba tờ ghi các năm một nghìn hai trăm năm mươi tám, một nghìn hai trăm tám mươi lăm và một nghìn hai trăm tám mươi tám. Ba tờ nằm cạnh nhau nhưng đều có ô sự kiện riêng.",
           "label": "narration"
         },
         {
+          "start": 3261.25,
+          "end": 3265,
+          "speaker": "Quân lính",
+          "text": "Tờ kết thúc lần ba, cháu đặt vào ngăn cuối cùng ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3267.25,
+          "end": 3271,
+          "speaker": "Quân lính",
+          "text": "Vâng. Ba tờ nằm cạnh nhau trông cứ như ba bậc thềm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3273.25,
+          "end": 3278,
+          "speaker": "Quân lính",
+          "text": "Bậc nào cũng có người đi qua. Đừng để tờ này đè lên tờ kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3280,
+          "end": 3286.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cả ba mốc giờ nằm trọn trong tầm mắt, mỗi tờ vẫn giữ khoảng cách nhỏ với tờ bên cạnh.",
+          "label": "narration"
+        },
+        {
           "start": 3290,
-          "end": 3298,
+          "end": 3296.25,
           "speaker": "Quân lính",
           "text": "Cháu tưởng tờ cuối chỉ cần ghi thắng lợi là đủ. Còn chỗ trống dưới này để làm gì?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3298.75,
+          "end": 3303,
+          "speaker": "Quân lính",
+          "text": "Cháu đoán thử xem. Bác giúp cháu xếp lại cho thẳng hàng đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3305.25,
+          "end": 3309.75,
+          "speaker": "Quân lính",
+          "text": "Để ghi tên thêm các tướng ạ? Hay ghi trận nào đánh ở đâu?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3311.75,
+          "end": 3316,
+          "speaker": "Quân lính",
+          "text": "Không phải. Tên với trận, mấy tờ trên đã ghi theo sách rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3318.25,
+          "end": 3325.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người lớn tuổi không trả lời ngay. Ông cùng người trẻ chỉnh lại mép từng tờ, để câu hỏi lắng xuống một nhịp.",
+          "label": "narration"
+        },
+        {
+          "start": 3327.75,
+          "end": 3331.25,
+          "speaker": "Quân lính",
+          "text": "Vậy bác nói cháu nghe, chỗ trống ấy dành cho gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3335,
-          "end": 3347,
+          "end": 3344.5,
           "speaker": "Quân lính",
           "text": "Để ghi điều xảy ra sau đó. Hết chiến tranh đâu có nghĩa mọi việc đã xong. Còn đời sống, bang giao và công việc của rất nhiều người.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3346.5,
+          "end": 3352,
+          "speaker": "Quân lính",
+          "text": "Đời sống thì cháu hiểu. Hết giặc thì người ta lại lo cày cấy, lo cơm áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3353.5,
+          "end": 3357.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, cái ăn cái mặc là việc trước mắt của mọi nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3359,
+          "end": 3362.5,
+          "speaker": "Quân lính",
+          "text": "Còn bang giao thì sao bác? Cháu ghi gì vào đó?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3364,
+          "end": 3369.25,
+          "speaker": "Quân lính",
+          "text": "Bác chưa đọc kỹ phần ấy. Chưa đọc kỹ thì đừng viết, cứ để trống đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3370.75,
+          "end": 3376.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người trẻ vuốt phẳng tờ giấy cuối, rồi dừng lại trước ô hậu chiến còn bỏ trống.",
+          "label": "narration"
+        },
+        {
           "start": 3380,
-          "end": 3390,
+          "end": 3387.5,
           "speaker": "Ngọc Linh",
           "text": "Người trẻ không viết vội. Anh giữ khoảng trống cho phần hậu chiến, như một lời nhắc rằng lịch sử còn tiếp diễn.",
+          "label": "narration"
+        },
+        {
+          "start": 3389.5,
+          "end": 3394.75,
+          "speaker": "Quân lính",
+          "text": "Cháu sẽ đọc thêm rồi mới viết. Ô này cháu khoanh nhẹ một vòng để nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3396.25,
+          "end": 3400.25,
+          "speaker": "Quân lính",
+          "text": "Thế là được. Đóng hộp lại đi, nắng lên tới hiên rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3401.75,
+          "end": 3409.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh trời tràn khắp hiên nhà, phủ lên chiếc hộp thẻ đã khép lại với ba mốc năm nằm ngay ngắn bên trong.",
+          "label": "narration"
+        },
+        {
+          "start": 3410.75,
+          "end": 3417.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ chiếc hộp nhỏ ấy, chúng ta nhìn lại toàn bộ chặng đường ba lần kháng chiến của nhà Trần.",
           "label": "narration"
         }
       ]
@@ -729,23 +1451,107 @@
       "lines": [
         {
           "start": 3425,
-          "end": 3444,
+          "end": 3440.25,
           "speaker": "Ngọc Linh",
           "text": "Ba cuộc kháng chiến chống quân Mông Cổ và nhà Nguyên đã trở thành những chương nổi bật của lịch sử nhà Trần. Qua từng chặng, Đại Việt gặp nhiều khó khăn và cuối cùng bảo vệ được nền tự chủ trước các cuộc xâm lược ấy.",
           "label": "narration"
         },
         {
+          "start": 3442.75,
+          "end": 3451.75,
+          "speaker": "Ngọc Linh",
+          "text": "Kinh thành hiện lên trong ánh sáng trung tính, như một điểm dừng để nhìn lại cả ba lần Đại Việt đối mặt với các cuộc xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 3453.75,
+          "end": 3464.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng tổng kết đặt ba mốc cạnh nhau: năm một nghìn hai trăm năm mươi tám, năm một nghìn hai trăm tám mươi lăm và năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 3466.25,
+          "end": 3476,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi lần có hoàn cảnh và diễn biến riêng, nhưng cả ba cùng nằm trong một thời kỳ mà nhà Trần phải đứng trước sức ép lớn từ phương Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 3477.75,
+          "end": 3481.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng năm Mậu Tý là ô cuối cùng của bảng ấy.",
+          "label": "narration"
+        },
+        {
           "start": 3485,
-          "end": 3506,
+          "end": 3502.25,
           "speaker": "Ngọc Linh",
           "text": "Ý nghĩa của chiến thắng còn nằm ở khả năng tiếp tục cuộc sống sau chiến tranh. Những năm hòa bình, quan hệ với các nước khác và những biến động bên trong triều đình đều thuộc phần lịch sử tiếp theo, dù bộ phim này không thể kể hết mọi sự kiện.",
           "label": "narration"
         },
         {
+          "start": 3504.75,
+          "end": 3512,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ bảo vệ nền tự chủ là điều cốt lõi mà kết quả năm Mậu Tý để lại cho Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 3514,
+          "end": 3523.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ô hậu chiến bên cạnh nói về phục hồi và bang giao, nhưng được để ở mức khái quát, vì phim không kể chi tiết những năm sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 3525.5,
+          "end": 3535.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần nhớ rằng chiến tranh kết thúc không có nghĩa mọi căng thẳng với nhà Nguyên tan biến ngay; quan hệ hai bên vẫn còn những chặng phải đi.",
+          "label": "narration"
+        },
+        {
+          "start": 3537.25,
+          "end": 3541.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, niên biểu bắt đầu mở rộng sang những trang tiếp theo.",
+          "label": "narration"
+        },
+        {
           "start": 3545,
-          "end": 3560,
+          "end": 3557.5,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta sẽ chuyển qua nhiều thế hệ để tới nhà Hồ, năm một nghìn bốn trăm. Đây không phải sự kiện xảy ra ngay sau Bạch Đằng. Ngọc Linh hẹn các bạn ở một thời đại mới.",
+          "label": "narration"
+        },
+        {
+          "start": 3560,
+          "end": 3570.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ chuyển cảnh nhắc rằng giữa năm một nghìn hai trăm tám mươi tám và năm một nghìn bốn trăm là một quãng dài, với nhiều thế hệ nối tiếp nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 3572.25,
+          "end": 3579.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì xảy ra trong quãng ấy sẽ cần những nguồn khác, và không thể suy ra chỉ từ kết quả Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 3581.75,
+          "end": 3589.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc hộp thẻ trên hiên vẫn còn ô hậu chiến để trống, chờ được điền bằng những điều đọc kỹ từ sử liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 3591.25,
+          "end": 3596.75,
+          "speaker": "Ngọc Linh",
+          "text": "Và giờ, tựa Nhà Hồ hiện lên, mở ra một chương mới của lịch sử Việt Nam.",
           "label": "narration"
         }
       ]

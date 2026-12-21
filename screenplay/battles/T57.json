@@ -15,9 +15,10 @@
   "context": "Lê Lợi khởi binh Lam Sơn đầu 1418, xưng Bình Định Vương; thắng lợi Lạc Thủy ghi trong Toàn thư có Lê Thạch, Lê Ngân và các tướng.",
   "outcome": "Nghĩa quân thắng cuộc giao tranh đầu 1418 nhưng tiếp tục gặp hiểm nguy và thiếu lương.",
   "historical_limits": "Lạc Thủy có các giả thuyết vị trí; BC54 chỉ minh họa rừng Lam Sơn. Dị bản quan hệ Lê Thạch với Lê Lợi không đặt thành lời xác quyết.",
-  "pronunciation": "Lam Sơn; Lạc Thủy; Bình Định Vương; Mã Kỳ; Lê Thạch.",
+  "pronunciation": "Lam Sơn; Lạc Thủy; Bình Định Vương; Mã Kỳ; Lê Thạch.; Lê Lai; Tư mã",
   "issues": [
-    "Cần thêm nguồn khảo địa danh Lạc Thủy; dùng BC54 tượng trưng."
+    "Cần thêm nguồn khảo địa danh Lạc Thủy; dùng BC54 tượng trưng.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 48 câu, phủ 18% → 60%. Đã lấp đủ mười lăm khe theo đúng khoảng từ. Lời dẫn bám context, outcome, historical_limits và phạm vi nguồn S64. Không xác quyết vị trí Lạc Thủy, không nêu quan hệ Lê Thạch với Lê Lợi. Không kể chi tiết truyền kể về Lê Lai, chỉ nhắc mục năm một nghìn bốn trăm hai mươi bảy có Tư mã Lê Lai theo phạm vi nguồn. Không gọi tên địa danh Chí Linh trên hình vì tư liệu không có căn cứ. Thoại đời thường về nương rẫy, gia đình, lương ăn, sương rừng; phần trận dùng lệnh ngắn, không tả thương vong. Mã Kỳ không được đặt lời. Ý chưa có trong tư liệu cấp (cần duyệt): Gọi tên Thanh Hóa trong lời dẫn chỉ dựa theo mô tả hình (beat 'Rừng núi Thanh Hóa'), không có trong context hay nguồn được liệt kê.; Câu 'Sử không chép tên những người bình thường tìm về Lam Sơn buổi đầu' là nhận định về giới hạn nguồn, suy từ việc tư liệu được cấp chỉ nêu tên các tướng."
   ],
   "qa": {
     "history": {
@@ -92,17 +93,80 @@
       "audio_direction": "Chim rừng, sáo trầm",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bình minh lên trên những dãy rừng núi Thanh Hóa. Ở vùng đất này, một cuộc khởi nghĩa sắp bắt đầu.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 34,
+          "end": 29.75,
           "speaker": "Ngọc Linh",
           "text": "Đầu năm một nghìn bốn trăm mười tám, Lê Lợi dựng cờ khởi nghĩa tại Lam Sơn, xưng Bình Định Vương. Đất nước đã chịu sự cai trị của nhà Minh hơn mười năm. Nhiều cuộc nổi dậy đã diễn ra và không thành công.",
           "label": "narration"
         },
         {
+          "start": 33,
+          "end": 36,
+          "speaker": "Quân lính",
+          "text": "Trời sáng rồi, lên nương thôi, kẻo nắng gắt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 38.75,
+          "end": 45.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những bóng người làm nương trên hình chỉ là minh họa cho đời sống vùng rừng núi quanh Lam Sơn.",
+          "label": "narration"
+        },
+        {
           "start": 49,
-          "end": 67,
+          "end": 62.75,
           "speaker": "Ngọc Linh",
           "text": "Lực lượng Lam Sơn còn ít và phải đối diện với một bộ máy cai trị có quân đội. Toàn thư ghi trận thắng đầu ở Lạc Thủy, nơi việc xác định địa điểm cụ thể vẫn có ý kiến khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 64.75,
+          "end": 73.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trên hình dùng màu sắc theo quy ước mỹ thuật của phim, không phải phục dựng chính xác lá cờ của nghĩa quân năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 75.25,
+          "end": 78.5,
+          "speaker": "Quân lính",
+          "text": "Cờ đã dựng rồi, anh em giữ cho chắc tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 80,
+          "end": 83.25,
+          "speaker": "Quân lính",
+          "text": "Gió núi mạnh lắm, buộc thêm dây vào cán đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 85,
+          "end": 97.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì ta biết về trận Lạc Thủy chủ yếu đến từ Đại Việt sử ký toàn thư, trong phần chép về Lê Thái Tổ. Sách ghi tên người, ghi kết quả, nhưng không kể hết mọi chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 99.25,
+          "end": 109,
+          "speaker": "Ngọc Linh",
+          "text": "Con số một nghìn bốn trăm mười tám trên màn hình đánh dấu năm mở đầu ấy, khi Lê Lợi đứng đầu nghĩa quân với danh hiệu Bình Định Vương.",
+          "label": "narration"
+        },
+        {
+          "start": 110.5,
+          "end": 116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi đầu tiên sẽ đến, nhưng con đường phía sau vẫn còn rất dài và nhiều hiểm nguy.",
           "label": "narration"
         }
       ],
@@ -146,38 +210,143 @@
       "audio_direction": "Tiếng lá, tiếng chân",
       "lines": [
         {
+          "start": 123,
+          "end": 127.5,
+          "speaker": "NV136",
+          "text": "Anh từ đâu đến? Đường rừng xa, chắc đi từ lúc trời còn tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 129.25,
+          "end": 132.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi đi từ đêm qua, thưa chủ tướng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 140,
+          "end": 138.25,
           "speaker": "Quân lính",
           "text": "Tôi là người làm nương. Chưa từng ở trong quân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 140,
+          "end": 142.25,
+          "speaker": "Quân lính",
+          "text": "Tôi sợ mình không giúp được gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 144,
-          "end": 155,
+          "end": 152.5,
           "speaker": "NV136",
           "text": "Người biết trồng cây, biết nuôi gia đình, biết sống cùng xóm làng thì đã có việc đáng quý của mình. Đến đây sẽ học thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 154.25,
+          "end": 157.25,
+          "speaker": "NV146",
+          "text": "Để giỏ xuống đây, trong này có ít khoai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 159,
-          "end": 164,
+          "end": 162,
           "speaker": "NV146",
           "text": "Anh uống nước đi. Đường núi còn vất vả.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 163.5,
+          "end": 166.5,
+          "speaker": "Quân lính",
+          "text": "Ở đây ai cũng ăn uống như vậy sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 168,
-          "end": 178,
+          "end": 175,
           "speaker": "NV141",
           "text": "Ta còn phải cùng nhau chịu đói rét. Đừng nghĩ có cờ nghĩa rồi thì mọi việc tự nhiên dễ dàng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 176.5,
+          "end": 180.25,
+          "speaker": "NV136",
+          "text": "Anh nghĩ kỹ đi. Muốn về nhà thì không ai trách.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 182,
-          "end": 185,
+          "end": 183.75,
           "speaker": "Quân lính",
           "text": "Vâng, tôi xin ở lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 185.5,
+          "end": 189,
+          "speaker": "NV141",
+          "text": "Uống thêm ngụm nữa. Nước suối này mát, uống chậm thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 190,
+          "end": 193,
+          "speaker": "Quân lính",
+          "text": "Ở nhà còn mẹ già với hai đứa nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 194.25,
+          "end": 196.75,
+          "speaker": "NV146",
+          "text": "Mùa này nương rẫy ai trông cho họ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198,
+          "end": 201,
+          "speaker": "Quân lính",
+          "text": "Hàng xóm hứa đỡ đần. Tôi cũng lo lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 202,
+          "end": 206.5,
+          "speaker": "NV136",
+          "text": "Lo cho nhà là phải. Ai ở đây cũng có người thân để nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207.75,
+          "end": 212.25,
+          "speaker": "NV141",
+          "text": "Tối nay anh ngủ cạnh bếp lửa, sáng mai theo tôi đi lấy củi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.5,
+          "end": 222.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép tên những người bình thường tìm về Lam Sơn buổi đầu, nhưng nghĩa quân cần từng bàn tay để giữ lửa, lo cơm và giữ rừng.",
+          "label": "narration"
+        },
+        {
+          "start": 224,
+          "end": 233,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ phía sau được đặt khiêm tốn, như một lời nhắc rằng lực lượng Lam Sơn khi ấy còn nhỏ và phải giữ mình giữa núi rừng.",
+          "label": "narration"
+        },
+        {
+          "start": 234.25,
+          "end": 236.5,
+          "speaker": "Quân lính",
+          "text": "Ngày mai tôi sẽ học cầm giáo.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -221,25 +390,116 @@
       "audio_direction": "Trống thoáng, gió",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi đến cuộc giao tranh đầu tiên được sử chép. Tên gọi Lạc Thủy hiện lên, gắn với thắng lợi mở màn của nghĩa quân.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 268,
+          "end": 264.75,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư ghi lực lượng của Mã Kỳ đối đầu nghĩa quân. Lê Thạch, Lê Ngân, Đinh Bồ cùng các tướng khác được nêu tên trong thắng lợi Lạc Thủy.",
           "label": "narration"
         },
         {
+          "start": 266.5,
+          "end": 270,
+          "speaker": "NV146",
+          "text": "Anh em giữ hàng! Chưa có lệnh, chưa ai được động!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 272,
-          "end": 275,
+          "end": 273.75,
           "speaker": "Quân lính",
           "text": "Giữ lòng vì quê hương!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 279,
-          "end": 299,
+          "end": 294.25,
           "speaker": "Ngọc Linh",
           "text": "Đây là một kết quả đáng khích lệ đối với cuộc khởi nghĩa mới bắt đầu. Nhưng sử cũng chép ngay sau đó lực lượng Lam Sơn gặp tình thế rất nguy hiểm. Thắng một trận chưa đủ để an toàn trước một đối phương lớn hơn.",
           "label": "narration"
+        },
+        {
+          "start": 296,
+          "end": 307.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ trên hình, của quân Minh và của Lam Sơn, dùng màu theo quy ước mỹ thuật. Số hình người trên màn hình cũng không phản ánh quân số thật của hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 308.25,
+          "end": 313.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi kết quả, còn nhịp trận đánh từng lúc thì không được kể tỉ mỉ.",
+          "label": "narration"
+        },
+        {
+          "start": 314.5,
+          "end": 317.75,
+          "speaker": "NV136",
+          "text": "Đợi giặc vào gần hơn nữa. Chưa được nóng vội!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 319,
+          "end": 321.5,
+          "speaker": "Quân lính",
+          "text": "Họ tới rồi! Cờ họ đã thấy rõ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322.5,
+          "end": 325.75,
+          "speaker": "NV141",
+          "text": "Bên trái theo tôi! Giữ chặt hàng, đừng tách nhau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327,
+          "end": 329,
+          "speaker": "NV136",
+          "text": "Nổi trống! Anh em tiến lên!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 332,
+          "speaker": "Quân lính",
+          "text": "Tiến lên! Giữ lấy đất quê!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 333,
+          "end": 335.5,
+          "speaker": "NV146",
+          "text": "Đừng đuổi xa! Quay về giữ chỗ cũ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 336.75,
+          "end": 348,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả được Toàn thư ghi lại: nghĩa quân thắng cuộc giao tranh này. Với một cuộc khởi nghĩa vừa dựng cờ, đó là niềm tin đầu tiên rằng việc lớn có thể làm được.",
+          "label": "narration"
+        },
+        {
+          "start": 349,
+          "end": 352,
+          "speaker": "Quân lính",
+          "text": "Ta thắng rồi! Về báo cho bà con biết!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 353,
+          "end": 356,
+          "speaker": "NV141",
+          "text": "Mừng thì mừng, nhưng kiểm lại lương ăn ngay.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -282,17 +542,94 @@
       "audio_direction": "Nhạc chậm, tiếng gió",
       "lines": [
         {
+          "start": 364.25,
+          "end": 371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau niềm vui ở Lạc Thủy, con đường lại dẫn sâu vào rừng núi, nơi hiểm nguy vẫn bám theo từng bước.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 388,
+          "end": 384.75,
           "speaker": "Ngọc Linh",
           "text": "Nghĩa quân phải chịu thiếu thốn nghiêm trọng và những mất mát ngay trong thời gian đầu. Lê Lợi và những người còn lại tìm cách duy trì lực lượng.",
           "label": "narration"
         },
         {
+          "start": 386.75,
+          "end": 390.75,
+          "speaker": "Quân lính",
+          "text": "Bao gạo còn lưng chừng, nấu cháo loãng cho đủ người ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 392.25,
+          "end": 396.25,
+          "speaker": "NV136",
+          "text": "Chia đều cho mọi người. Phần ta cũng như phần anh em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397.75,
+          "end": 400.25,
+          "speaker": "NV141",
+          "text": "Tôi sẽ dẫn người đi đào củ rừng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 403,
-          "end": 422,
+          "end": 417.75,
           "speaker": "Ngọc Linh",
           "text": "Giai đoạn ấy còn gắn với một nhân vật được tưởng niệm đặc biệt trong lịch sử nhà Lê: Lê Lai. Câu chuyện về ông có nhiều truyền kể, và cần được đọc cùng những nguồn sử ghi người, việc của buổi đầu Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 420,
+          "end": 433,
+          "speaker": "Ngọc Linh",
+          "text": "Trong Toàn thư, Lê Lai còn được nhắc ở mục năm một nghìn bốn trăm hai mươi bảy với chức Tư mã. Những chi tiết khác về ông cần được đối chiếu cẩn thận giữa sử chép và truyền kể.",
+          "label": "narration"
+        },
+        {
+          "start": 435,
+          "end": 437.5,
+          "speaker": "Quân lính",
+          "text": "Sương xuống dày quá, không thấy lối nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439.5,
+          "end": 442,
+          "speaker": "NV146",
+          "text": "Bám vai nhau mà đi. Đừng ai lạc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 444,
+          "end": 447.5,
+          "speaker": "NV136",
+          "text": "Còn người là còn tất cả. Giữ nhau cho bằng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 449.5,
+          "end": 452.75,
+          "speaker": "NV141",
+          "text": "Lửa nhóm nhỏ thôi, khói bay cao là lộ chỗ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 454.5,
+          "end": 466.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay sau thắng lợi đầu tiên, nghĩa quân vẫn phải chống chọi với thiếu lương và những lần bị dồn vào thế hiểm. Những năm sau, Toàn thư còn chép nhiều thử thách khác của Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 468.5,
+          "end": 476.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màn sương dày khép lại chặng đầu của Lam Sơn: một trận thắng để giữ niềm tin, và một chặng đường dài phía trước.",
           "label": "narration"
         }
       ],

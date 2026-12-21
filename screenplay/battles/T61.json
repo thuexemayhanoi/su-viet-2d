@@ -16,9 +16,10 @@
   "context": "Chặng cuối 1424–đầu 1425, nghĩa quân Lam Sơn thu phục Trà Lân sau việc Cầm Bành cố thủ rồi quy hàng.",
   "outcome": "Lam Sơn củng cố thế đứng ở miền núi Nghệ An, tạo điều kiện cho Khả Lưu–Bồ Ải.",
   "historical_limits": "Tên Trà Lân/Trà Long theo nguồn, giai đoạn vây kéo dài sang năm sau tùy cách ghi; không xác định Đinh Lễ trực tiếp chỉ huy từng phần, không gán thoại Cầm Bành thiếu NV.",
-  "pronunciation": "Trà Lân, Trà Long; Cầm Bành; Phương Chính; Sơn Thọ.",
+  "pronunciation": "Trà Lân, Trà Long; Cầm Bành; Phương Chính; Sơn Thọ.; Khả Lưu; Bồ Ải; Đa Căng",
   "issues": [
-    "Cầm Bành là nhân vật quan trọng còn thiếu ID; chưa tạo mã. Cần đối chiếu mốc kết thúc vây theo âm lịch."
+    "Cầm Bành là nhân vật quan trọng còn thiếu ID; chưa tạo mã. Cần đối chiếu mốc kết thúc vây theo âm lịch.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 50 câu, phủ 18% → 62%. Đã lấp đủ hai mươi mốt khe trong giới hạn số từ. Lời dẫn chỉ dùng context, outcome, historical_limits, lời dẫn sẵn có và phạm vi nguồn S64, S66: tên Trà Lân/Trà Long, cuộc vây có thể kéo dài tùy cách ghi, Cầm Bành cố thủ rồi quy hàng, vị trí Đa Căng còn tranh luận, quy ước mỹ thuật. Thoại hư cấu xoay quanh dân sinh, thóc giống, nước uống và cách đối xử với người trong đồn. Không gán thoại cho Cầm Bành, không gán vai chỉ huy cho Đinh Lễ, không tả cảnh bạo lực, không dùng chữ số. Ý chưa có trong tư liệu cấp (cần duyệt): Phương Chính và Sơn Thọ được giới thiệu là tướng phía Minh năm một nghìn bốn trăm hai mươi tư: thông tin này lấy từ danh sách người nói của tệp, không có trong context hay outcome."
   ],
   "qa": {
     "history": {
@@ -96,17 +97,73 @@
       "audio_direction": "Nước núi, sáo trầm",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nắng sớm trải trên những dải đồi và dòng nước núi Nghệ An, nơi nghĩa quân Lam Sơn bước vào một chặng mới.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 36,
+          "end": 31.25,
           "speaker": "Ngọc Linh",
           "text": "Sau Đa Căng, cuộc khởi nghĩa Lam Sơn tiếp tục phát triển ở Nghệ An. Trà Lân, có tài liệu gọi Trà Long, là một vùng quan trọng trong chặng này. Người giữ thành dưới quyền nhà Minh là Cầm Bành, không chịu quy hàng ngay khi được chiêu dụ.",
           "label": "narration"
         },
         {
+          "start": 34.25,
+          "end": 40.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên trên màn hình là cách các nguồn ghi khác nhau về cùng một vùng đất.",
+          "label": "narration"
+        },
+        {
+          "start": 42.75,
+          "end": 47.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim dùng chữ Trà Lân, nhưng nhắc rằng có nơi chép là Trà Long.",
+          "label": "narration"
+        },
+        {
           "start": 51,
-          "end": 62,
+          "end": 59.25,
           "speaker": "Ngọc Linh",
           "text": "Việc làm chủ một vùng đất không chỉ liên quan đến thành lũy mà còn tới những người sống ở các làng bản quanh đó.",
+          "label": "narration"
+        },
+        {
+          "start": 61.25,
+          "end": 71.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ngôi đồn nhìn từ xa trên hình chỉ là hình minh họa, không phải bản phục dựng theo dấu tích tại chỗ, vì sử chưa ghi rõ hình dáng của thành.",
+          "label": "narration"
+        },
+        {
+          "start": 73,
+          "end": 85.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn xếp việc này vào cuối năm một nghìn bốn trăm hai mươi tư sang đầu năm một nghìn bốn trăm hai mươi lăm, và tùy cách ghi, cuộc vây có thể kéo dài sang năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 86.75,
+          "end": 96.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ Lam Sơn bay trên đồi dùng màu theo quy ước mỹ thuật của phim, và số người vẽ trên hình không phải là quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 97.75,
+          "end": 107.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi chắc chắn hơn là hướng đi: sau Đa Căng, nghĩa quân tiếp tục bám vào miền núi Nghệ An, nơi có làng bản, ruộng nương và đường sông.",
+          "label": "narration"
+        },
+        {
+          "start": 109.5,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu vùng đất ấy, ta hãy ghé một nơi nghỉ chân, nơi chủ tướng ngồi cạnh một người lính quê ở đây.",
           "label": "narration"
         }
       ],
@@ -150,38 +207,136 @@
       "audio_direction": "Chim, tiếng bát chạm",
       "lines": [
         {
+          "start": 122.75,
+          "end": 125.25,
+          "speaker": "NV136",
+          "text": "Ngồi xuống đây, ăn cho ấm bụng đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 126.75,
+          "end": 129,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi xin ngồi cạnh chủ tướng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 130.75,
+          "end": 132.5,
+          "speaker": "NV136",
+          "text": "Anh là người vùng nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 144,
+          "end": 141.25,
           "speaker": "Quân lính",
           "text": "Tôi đến từ một làng ở vùng núi này. Cha tôi từng mang hàng đến chợ ở dưới kia.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 142.75,
+          "end": 146.25,
+          "speaker": "Quân lính",
+          "text": "Gánh muối lên, gánh măng xuống, đi từ tờ mờ sáng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 148,
-          "end": 153,
+          "end": 150.75,
           "speaker": "NV136",
           "text": "Người ở làng anh mong điều gì nhất?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 152.25,
+          "end": 155.5,
+          "speaker": "Quân lính",
+          "text": "Mong gì ạ... chủ tướng nhìn bát cơm này thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 157,
-          "end": 164,
+          "end": 161.75,
           "speaker": "Quân lính",
           "text": "Muốn còn giữ được thóc giống. Còn sống được bằng mảnh đất mình có.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 163.25,
+          "end": 166.5,
+          "speaker": "Quân lính",
+          "text": "Năm nào mất thóc giống, năm sau cả nhà đói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 168,
-          "end": 176,
+          "end": 174,
           "speaker": "NV136",
           "text": "Vậy khi vùng ấy được yên, quân ta phải giữ cho họ cả thóc giống lẫn ngày mùa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 175.25,
+          "end": 178.5,
+          "speaker": "Quân lính",
+          "text": "Chủ tướng nói vậy, tôi về kể cả làng nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 180,
-          "end": 188,
+          "end": 185.25,
           "speaker": "Ngọc Linh",
           "text": "Đối thoại hư cấu về ý nghĩa dân sinh của việc mở rộng vùng căn cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 186.75,
+          "end": 193.25,
+          "speaker": "Quân lính",
+          "text": "Quê tôi có con suối chảy qua mấy thửa ruộng. Mùa nước lên, trẻ con ra bắt cá cả buổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 194.25,
+          "end": 196.25,
+          "speaker": "NV136",
+          "text": "Mẹ anh còn ở đó chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197.25,
+          "end": 202.25,
+          "speaker": "Quân lính",
+          "text": "Dạ còn. Mẹ dặn đi đâu cũng nhớ đường về, đừng để người ta chỉ trỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 203.5,
+          "end": 209,
+          "speaker": "NV136",
+          "text": "Lời mẹ anh đúng. Quân đi qua làng nào, làng ấy phải nhớ ta bằng điều tốt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 209.75,
+          "end": 220.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung làng xa phía sau là hình minh họa, nhắc rằng mỗi vùng căn cứ mở rộng đều gắn với những người làm ruộng, đi chợ và giữ thóc giống quanh đó.",
+          "label": "narration"
+        },
+        {
+          "start": 221.25,
+          "end": 230,
+          "speaker": "Ngọc Linh",
+          "text": "Đối với một lực lượng đang tìm chỗ đứng ở miền núi, lòng tin của làng bản quanh vùng có ý nghĩa không kém một tòa thành.",
+          "label": "narration"
+        },
+        {
+          "start": 231,
+          "end": 237,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước mắt, tòa thành ở Trà Lân vẫn đóng cửa, và người giữ thành chưa chịu bước ra.",
           "label": "narration"
         }
       ],
@@ -225,17 +380,73 @@
       "audio_direction": "Trống thấp, gió",
       "lines": [
         {
+          "start": 244.5,
+          "end": 251,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên hiện trên màn hình là Cầm Bành, người giữ Trà Lân dưới quyền nhà Minh trong chặng này.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 272,
+          "end": 268.25,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư ghi Cầm Bành cố thủ trong một thời gian và mong viện quân. Sự đối đầu quanh Trà Lân kéo dài, trong bối cảnh quân Minh ở Nghệ An cũng gặp khó khăn trong việc duy trì thế giữ.",
           "label": "narration"
         },
         {
+          "start": 271.5,
+          "end": 275.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa đồn đóng chặt trên hình là hình tượng minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 277.75,
+          "end": 283.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép từng ngày bên trong thành, nên phim không dựng lại lời của người trong đồn.",
+          "label": "narration"
+        },
+        {
           "start": 287,
-          "end": 305,
+          "end": 300.75,
           "speaker": "Ngọc Linh",
           "text": "Cuối cùng Cầm Bành mở cửa quy hàng. Sử chép Lê Lợi ra lệnh không xâm phạm những người đầu hàng. Ta không tái hiện chi tiết đàm phán như một lời nói đã được ghi âm hay văn bản nguyên gốc.",
+          "label": "narration"
+        },
+        {
+          "start": 303.75,
+          "end": 312,
+          "speaker": "Ngọc Linh",
+          "text": "Ở khung riêng là hai cái tên Phương Chính và Sơn Thọ, những tướng phía nhà Minh trong năm một nghìn bốn trăm hai mươi tư.",
+          "label": "narration"
+        },
+        {
+          "start": 314.5,
+          "end": 324.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim đặt họ tách khỏi cảnh cửa đồn, vì các tư liệu được dùng ở đây không cho phép ta gắn họ với từng diễn biến bên trong Trà Lân.",
+          "label": "narration"
+        },
+        {
+          "start": 326.75,
+          "end": 335,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói, theo những dòng sử đã dẫn, là viện quân mà Cầm Bành trông đợi rốt cuộc không giúp ông giữ được thành.",
+          "label": "narration"
+        },
+        {
+          "start": 337.5,
+          "end": 345,
+          "speaker": "Ngọc Linh",
+          "text": "Mây trôi qua vùng đồi như nhịp thời gian chậm của cuộc vây, mà tùy cách ghi, có nguồn kéo sang năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 347.5,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Khi cửa thành mở, việc còn lại là làm cho người trong đồn và dân quanh vùng tin rằng thắng lợi không mang đến thêm nỗi sợ.",
           "label": "narration"
         }
       ],
@@ -279,38 +490,129 @@
       "audio_direction": "Gỗ, tiếng bước chân",
       "lines": [
         {
+          "start": 362.75,
+          "end": 367.5,
+          "speaker": "Quân lính",
+          "text": "Uống đi, nước suối mát lắm. Từ sáng đến giờ cổ họng ai cũng khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 369.25,
+          "end": 372.5,
+          "speaker": "Quân lính",
+          "text": "Nghe tiếng gỗ kêu kìa, cửa đồn mở thật rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 381,
+          "end": 378.75,
           "speaker": "Quân lính",
           "text": "Đã mở cửa rồi, chúng ta có được nghỉ ngơi chăng?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 380.25,
+          "end": 383.25,
+          "speaker": "NV136",
+          "text": "Nghỉ thì có, nhưng chưa phải lúc buông lỏng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 385,
-          "end": 397,
+          "end": 394.25,
           "speaker": "NV136",
           "text": "Trước hết phải để mọi người an tâm. Nếu họ vẫn sợ quân ta như sợ ngày trước, ta đã làm hỏng ý nghĩa của việc hôm nay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 395.5,
+          "end": 399.5,
+          "speaker": "Quân lính",
+          "text": "Dân bản quanh đây vẫn còn đứng xa, chưa dám lại gần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 401,
-          "end": 405,
+          "end": 403,
           "speaker": "Quân lính",
           "text": "Những người trong đồn thì sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 404.75,
+          "end": 407.25,
+          "speaker": "NV136",
+          "text": "Họ đã mở cửa, họ đã buông giáo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 409,
-          "end": 419,
+          "end": 416.5,
           "speaker": "NV136",
           "text": "Việc đối xử với họ phải có phép. Không để một niềm vui thắng trận trở thành cái cớ xâm phạm người khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 418.25,
+          "end": 421.25,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ dặn anh em giữ tay, giữ miệng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 423,
-          "end": 431,
+          "end": 428.25,
           "speaker": "Ngọc Linh",
           "text": "Lời diễn ý hư cấu, gắn với ghi chép chính sử về lệnh không xâm phạm.",
+          "label": "narration"
+        },
+        {
+          "start": 430,
+          "end": 434.75,
+          "speaker": "NV136",
+          "text": "Cho người mang nước và cơm ra cổng. Ai đói thì được ăn trước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 436,
+          "end": 438.25,
+          "speaker": "Quân lính",
+          "text": "Cả người trong đồn cũng được ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439.5,
+          "end": 444.25,
+          "speaker": "NV136",
+          "text": "Cả họ. Bụng no thì lòng mới yên, lòng yên thì mới tin lời ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 445.5,
+          "end": 450.75,
+          "speaker": "Quân lính",
+          "text": "Kìa chủ tướng, dân bản vẫn đứng ở bìa rừng, có đứa trẻ níu áo mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 452,
+          "end": 456.5,
+          "speaker": "NV136",
+          "text": "Đừng vội gọi họ. Cứ để họ nhìn quân ta làm việc vài hôm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457.5,
+          "end": 464.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những người dân bản đứng xa gợi khoảng cách giữa làng bản và một đội quân vừa đến vùng đất của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 466,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ dân quanh Trà Lân đã đón nghĩa quân ra sao; điều ta biết là vùng này sau đó trở thành chỗ đứng của Lam Sơn ở miền núi Nghệ An.",
           "label": "narration"
         }
       ],
@@ -354,17 +656,66 @@
       "audio_direction": "Dây và sáo nhấc dần",
       "lines": [
         {
+          "start": 484.5,
+          "end": 491,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, bản làng có người qua lại giữa màu xanh đồng ruộng, sau những ngày cửa đồn đóng chặt.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 516,
+          "end": 511.25,
           "speaker": "Ngọc Linh",
           "text": "Trà Lân trở thành một bước quan trọng để mở rộng thế đứng của nghĩa quân ở miền núi Nghệ An. Các nghiên cứu đặt chiến thắng này sau Đa Căng và trước Khả Lưu, Bồ Ải. Chặng thắng lợi không diễn ra chỉ trong một buổi hoặc một mùa.",
           "label": "narration"
         },
         {
+          "start": 516,
+          "end": 526,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu của Viện Sử học xem chặng này là một phần của sự chuyển hướng năm một nghìn bốn trăm hai mươi tư, khi nghĩa quân hướng về Nghệ An.",
+          "label": "narration"
+        },
+        {
           "start": 531,
-          "end": 544,
+          "end": 540.75,
           "speaker": "Ngọc Linh",
           "text": "Lam Sơn đang thay đổi từ một lực lượng phải tìm cách tồn tại sang một phong trào có thêm sức người, sức của và điều kiện để phát triển.",
+          "label": "narration"
+        },
+        {
+          "start": 543,
+          "end": 554,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông trên hình gợi vùng Khả Lưu, chặng tiếp theo của nghĩa quân; thế đứng có được ở Trà Lân tạo điều kiện cho các trận Khả Lưu và Bồ Ải về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 555.75,
+          "end": 565,
+          "speaker": "Ngọc Linh",
+          "text": "Phong cảnh này chỉ là minh họa, bởi ngay vị trí của Đa Căng, trận ngay trước đó, cũng vẫn là chỗ giới nghiên cứu còn tranh luận.",
+          "label": "narration"
+        },
+        {
+          "start": 566.75,
+          "end": 575.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn rộng ra, Trà Lân cho thấy một thắng lợi đến từ sự bền bỉ: vây giữ, chờ đợi, cho tới khi người giữ thành tự mở cửa.",
+          "label": "narration"
+        },
+        {
+          "start": 577.5,
+          "end": 588.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ và màu áo trên hình vẫn chỉ là quy ước mỹ thuật; thứ có thật là một vùng núi Nghệ An mà nghĩa quân giờ đã có thể đứng chân.",
+          "label": "narration"
+        },
+        {
+          "start": 590,
+          "end": 596.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, câu chuyện Lam Sơn bước sang Khả Lưu và Bồ Ải, những chặng mà ta sẽ theo dõi tiếp.",
           "label": "narration"
         }
       ],

@@ -16,9 +16,10 @@
   "context": "Năm 1285, quân Trần chuyển sang phản công sau giai đoạn bảo toàn lực lượng; Hàm Tử trên hệ thống sông Hồng thuộc chặng phản công.",
   "outcome": "Đạo quân Trần Nhật Duật và lực lượng có người Tống lưu vong giành thắng lợi, tạo điều kiện phản công tiếp vào Chương Dương.",
   "historical_limits": "Toàn thư ghi Nhật Duật và người Tống như Triệu Trung; không xác nhận Quốc Toản hoặc Toa Đô có mặt trực tiếp tại trận Hàm Tử. Kit Tống chỉ là tham khảo áo người lưu vong, không phải nhà Tống còn tồn tại.",
-  "pronunciation": "Hàm Tử; Nhật Duật; Triệu Trung; 1285: một nghìn hai trăm tám mươi lăm.",
+  "pronunciation": "Hàm Tử; Nhật Duật; Triệu Trung; 1285: một nghìn hai trăm tám mươi lăm.; Chương Dương; Tây Kết; Vạn Kiếp; Chiêu Văn vương",
   "issues": [
-    "Không đưa Quốc Toản, Toa Đô vào khuôn hình sự kiện vì chứng cứ chưa xác định vị trí. Cần kiểm kit K13 với người Tống lưu vong."
+    "Không đưa Quốc Toản, Toa Đô vào khuôn hình sự kiện vì chứng cứ chưa xác định vị trí. Cần kiểm kit K13 với người Tống lưu vong.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 72 câu, phủ 18% → 57%. Đã lấp đủ ba mươi mốt khe trong giới hạn số từ. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi các nguồn Toàn thư, Bảo tàng Lịch sử Quốc gia, Thư viện Quốc hội. Không nêu tên Quốc Toản hay Toa Đô, chỉ nói Toàn thư không xác nhận thêm gương mặt khác. Lời dẫn nhắc quy ước áo người Tống lưu vong và cờ tượng trưng. Không có số thương vong, không tả sát thương. Thoại xoay quanh chữ viết, bài hát, vá áo, khăn của mẹ, chèo thuyền và giữ hàng."
   ],
   "qa": {
     "history": {
@@ -90,17 +91,73 @@
       "audio_direction": "Sáo trầm, nước vỗ mạn",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông Hồng vẫn chảy qua những bãi bồi, mang theo phù sa và nỗi lo của một đất nước bị xâm lược.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 42,
+          "end": 36.75,
           "speaker": "Ngọc Linh",
           "text": "Đầu năm ấy, nhìn đâu cũng thấy dấu vết của những đoàn quân đã đi qua. Nhưng đến lúc mùa nóng tràn về miền đồng bằng, Đại Việt vẫn còn quân đội, triều đình và những người dân sẵn lòng góp sức. Những chiến thắng phản công trên sông Hồng làm thay đổi cục diện. Hàm Tử là một cái tên bước ra từ thời khắc ấy.",
           "label": "narration"
         },
         {
+          "start": 40.25,
+          "end": 46.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những chiếc thuyền dân thấp thoáng phía xa nhắc rằng chiến tranh không chỉ là chuyện của quân đội.",
+          "label": "narration"
+        },
+        {
+          "start": 49.25,
+          "end": 53.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Hàm Tử, sử còn ghi lại một điều ít ai ngờ.",
+          "label": "narration"
+        },
+        {
           "start": 57,
-          "end": 68,
+          "end": 64.75,
           "speaker": "Ngọc Linh",
           "text": "Trong một cuộc chiến tưởng chỉ có hai bên, ở đây lại hiện diện những con người đến từ một vương triều đã mất.",
+          "label": "narration"
+        },
+        {
+          "start": 67.5,
+          "end": 75.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên tấm bản đồ, cái tên Hàm Tử nằm bên hệ thống sông Hồng, nơi dòng nước nối những vùng đất của đồng bằng.",
+          "label": "narration"
+        },
+        {
+          "start": 77.5,
+          "end": 86.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bản đồ chỉ ghi địa danh, không vẽ mũi tên hay đường tiến quân, vì nguồn sử không cho phép ta khẳng định từng bước di chuyển.",
+          "label": "narration"
+        },
+        {
+          "start": 88.5,
+          "end": 95.25,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn hai trăm tám mươi lăm, sau giai đoạn bảo toàn lực lượng, quân Trần chuyển sang phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 97.5,
+          "end": 105.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hàm Tử thuộc chặng phản công ấy, cùng với những tên như Chương Dương và Tây Kết mà Toàn thư chép trong cùng một mạch.",
+          "label": "narration"
+        },
+        {
+          "start": 107.75,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Đại Việt ở chân trời không đánh dấu một vị trí cụ thể, mà là hình ảnh của một đất nước chưa chịu khuất phục.",
           "label": "narration"
         }
       ],
@@ -144,31 +201,108 @@
       "audio_direction": "Mộc âm, tiếng giấy, mái chèo xa",
       "lines": [
         {
+          "start": 124.75,
+          "end": 130.75,
+          "speaker": "NV094",
+          "text": "Ở đây người ta viết chữ nhà như thế này. Người nhìn xem, có giống chữ quê người không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 145,
+          "end": 142.5,
           "speaker": "NV106",
           "text": "Chữ ấy ở quê tôi cũng có nghĩa là nhà. Nhưng viết ra rồi, có khi không biết nhà mình ở đâu nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 144,
+          "end": 147.25,
+          "speaker": "NV094",
+          "text": "Ta hiểu. Xa quê lâu, chữ cũng thành nỗi nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 149,
-          "end": 157,
+          "end": 154.25,
           "speaker": "NV094",
           "text": "Người ta có thể sống ở một nơi khác mà không quên nơi mình sinh ra.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 156,
+          "end": 159.25,
+          "speaker": "NV106",
+          "text": "Chén nước của tôi vẫn rót theo kiểu nhà cũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 161,
-          "end": 170,
+          "end": 167.25,
           "speaker": "NV106",
           "text": "Điều tôi sợ nhất không phải quên tiếng cũ, mà là không còn chỗ để nói với con mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 168.75,
+          "end": 172.25,
+          "speaker": "NV106",
+          "text": "Đêm nào tôi cũng hát ru con bằng tiếng quê mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 174,
-          "end": 182,
+          "end": 179.25,
           "speaker": "NV094",
           "text": "Vậy người hãy giữ lấy lời ấy. Trên thuyền này, chúng ta hiểu nhau là đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 182,
+          "end": 186.5,
+          "speaker": "NV106",
+          "text": "Đây là tên làng tôi. Giờ chắc chẳng còn ai gọi như thế nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 188.75,
+          "end": 193.5,
+          "speaker": "NV094",
+          "text": "Người đọc cho ta nghe một lần. Ta muốn nhớ cách người gọi nó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 195.75,
+          "end": 205,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo tàng Lịch sử Quốc gia giới thiệu Chiêu Văn vương Trần Nhật Duật như một người có năng lực ngôn ngữ, giữ vai trò đáng kể thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 207.25,
+          "end": 216,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ những người Tống lưu vong đã sống ra sao trên đất Đại Việt, chỉ cho biết họ góp sức trong cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 218.25,
+          "end": 222.75,
+          "speaker": "NV106",
+          "text": "Sông ở đây đục hơn sông quê tôi, nhưng chảy cũng mạnh như thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 225,
+          "end": 229.25,
+          "speaker": "NV094",
+          "text": "Mùa này nước lên nhanh. Người chèo thuyền phải thuộc từng con nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 231.5,
+          "end": 235.75,
+          "speaker": "NV106",
+          "text": "Vậy tôi xin học thêm một điều nữa: học đọc dòng sông này.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -212,39 +346,116 @@
       "audio_direction": "Kim chạm vải, nhạc dây thấp",
       "lines": [
         {
+          "start": 243.75,
+          "end": 251.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một bàn tay đang vá lại chiếc áo đã sờn, đường kim chậm rãi như thể người vá đang nhớ về một nơi rất xa.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 270,
+          "end": 266,
           "speaker": "Ngọc Linh",
           "text": "Nhà Tống đã mất vài năm trước cuộc xâm lược này. Một số người tìm nơi nương náu ở Đại Việt và góp sức với nhà Trần. Sử chép Triệu Trung trong số ấy.",
           "label": "narration"
         },
         {
+          "start": 268.25,
+          "end": 271.75,
+          "speaker": "Quân lính",
+          "text": "Áo ông rách cả vai rồi, sao không xin áo mới?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 274,
-          "end": 281,
+          "end": 279,
           "speaker": "NV106",
           "text": "Cái áo đã theo ta qua bao mùa, vá một lần nữa vẫn mặc được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 280.75,
+          "end": 283,
+          "speaker": "NV106",
+          "text": "Chỉ này ngắn quá, khó buộc lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 285,
-          "end": 289,
+          "end": 287.5,
           "speaker": "Quân lính",
           "text": "Để tôi buộc hộ ông mối chỉ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 288.75,
+          "end": 291.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi dạy, buộc hai vòng mới chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 293,
-          "end": 299,
+          "end": 297,
           "speaker": "NV106",
           "text": "Cảm ơn. Mối chỉ nhỏ thôi mà giữ được hai mép áo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 298.75,
+          "end": 301.25,
+          "speaker": "Quân lính",
+          "text": "Ông nói chậm thôi, tôi nghe chưa kịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 303,
-          "end": 309,
+          "end": 307.25,
           "speaker": "Ngọc Linh",
           "text": "Cùng một việc phải làm, họ không nhất thiết nói cùng một tiếng.",
           "label": "narration"
+        },
+        {
+          "start": 310,
+          "end": 321.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, áo của người Tống lưu vong được vẽ theo một quy ước mỹ thuật, chỉ để người xem dễ nhận ra họ, không phải để nói về một nhà Tống còn tồn tại.",
+          "label": "narration"
+        },
+        {
+          "start": 323.5,
+          "end": 326.75,
+          "speaker": "Quân lính",
+          "text": "Bên ấy gọi cái mái chèo là gì hả ông?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329,
+          "end": 332.5,
+          "speaker": "NV106",
+          "text": "Gọi khác đấy, nhưng chèo thì cũng đẩy nước như nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 334.75,
+          "end": 337.75,
+          "speaker": "Quân lính",
+          "text": "Thế thì ông cứ chèo, tôi đếm nhịp cho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 339.75,
+          "end": 349.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Trần Nhật Duật cùng những người Tống như Triệu Trung trong trận Hàm Tử, nhưng không cho biết họ đã sống chung và luyện tập ra sao.",
+          "label": "narration"
+        },
+        {
+          "start": 351.5,
+          "end": 356.25,
+          "speaker": "NV094",
+          "text": "Ai cũng mỏi rồi. Ăn chút cơm nắm rồi nghỉ, sáng mai còn việc.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -287,24 +498,101 @@
       "audio_direction": "Trống dồn rồi ngắt, tiếng nước",
       "lines": [
         {
+          "start": 364,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên dòng sông rộng, những cụm cờ hai bên chỉ mang tính tượng trưng, không cho biết vị trí hay số quân thật.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 403,
+          "end": 397.75,
           "speaker": "Ngọc Linh",
           "text": "Đại Việt sử ký toàn thư đặt thắng lợi Hàm Tử trong loạt phản công mùa hè năm một nghìn hai trăm tám mươi lăm. Bên cạnh quân Trần Nhật Duật có cả người Tống. Sự tham gia ấy là một phần đặc biệt của lịch sử trận này. Không nên vì vài dòng ghi lại mà tưởng rằng chúng ta biết tên tất cả những ai đã có mặt.",
           "label": "narration"
         },
         {
+          "start": 399.25,
+          "end": 401,
+          "speaker": "Quân lính",
+          "text": "Nước hắt vào mạn rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 402,
+          "end": 405,
+          "speaker": "NV094",
+          "text": "Chèo đều tay! Thuyền sát thuyền, đừng để hở!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 407,
-          "end": 410,
+          "end": 408.5,
           "speaker": "Quân lính",
           "text": "Giữ vững hàng quân!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 410.25,
+          "end": 412.25,
+          "speaker": "NV106",
+          "text": "Anh em, theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 414,
-          "end": 416,
+          "end": 415.25,
           "speaker": "Quân lính",
           "text": "Đại Việt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 418.25,
+          "end": 428,
+          "speaker": "Ngọc Linh",
+          "text": "Khói mờ phía xa được giữ ở mức gợi tả, bởi sử không để lại cho ta một bản đồ chi tiết về từng đợt giao chiến ở Hàm Tử.",
+          "label": "narration"
+        },
+        {
+          "start": 430.25,
+          "end": 433.25,
+          "speaker": "NV094",
+          "text": "Giữ nhịp trống! Không ai được tách khỏi hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 435.75,
+          "end": 437,
+          "speaker": "Quân lính",
+          "text": "Rõ! Theo lệnh vương!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439.25,
+          "end": 448.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều Toàn thư cho biết là kết quả: đạo quân của Trần Nhật Duật, cùng lực lượng có người Tống lưu vong, đã giành thắng lợi tại Hàm Tử.",
+          "label": "narration"
+        },
+        {
+          "start": 451.25,
+          "end": 458.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không dựa vào con số thương vong hay giai thoại, mà chỉ kể theo những gì các nguồn tổng kết.",
+          "label": "narration"
+        },
+        {
+          "start": 460.75,
+          "end": 469,
+          "speaker": "Ngọc Linh",
+          "text": "Hàng quân Đại Việt hiện ra trên mặt nước: những người lính đã đi qua giai đoạn bảo toàn lực lượng, nay cùng nhau tiến lên.",
+          "label": "narration"
+        },
+        {
+          "start": 471.5,
+          "end": 475.75,
+          "speaker": "NV094",
+          "text": "Thắng rồi cũng không được rối hàng. Kiểm lại người, kiểm lại thuyền!",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -348,39 +636,137 @@
       "audio_direction": "Chèo gỗ, trống lắng",
       "lines": [
         {
+          "start": 483.5,
+          "end": 488,
+          "speaker": "Quân lính",
+          "text": "Sóng mạnh quá, tôi trượt chân xuống nước, may mà níu được mạn thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 490.25,
+          "end": 492,
+          "speaker": "NV106",
+          "text": "Bám vào tay tôi đây!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 500,
+          "end": 497.75,
           "speaker": "NV106",
           "text": "Ngồi xuống, thở đã. Đừng vội đứng dậy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 499.25,
+          "end": 502.25,
+          "speaker": "Quân lính",
+          "text": "Khoan đã, cái khăn buộc cổ tôi đâu rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 504,
-          "end": 509,
+          "end": 506.75,
           "speaker": "Quân lính",
           "text": "Tôi đánh rơi cái khăn của mẹ rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 508.5,
+          "end": 511,
+          "speaker": "Quân lính",
+          "text": "Mẹ dệt cho tôi lúc tôi ra đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 513,
-          "end": 520,
+          "end": 517.75,
           "speaker": "NV106",
           "text": "Khăn mất còn có thể dệt lại. Người về được, mẹ mới yên lòng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 519.25,
+          "end": 522.25,
+          "speaker": "Quân lính",
+          "text": "Thưa vương, thuyền bên cạnh còn người ướt lạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 524,
-          "end": 532,
+          "end": 529.5,
           "speaker": "NV094",
           "text": "Việc của chúng ta chưa xong, nhưng không ai phải bỏ đồng đội chỉ vì thắng trận.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 531.5,
+          "end": 534,
+          "speaker": "Quân lính",
+          "text": "Rõ! Ném dây sang, kéo họ lại gần!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 536,
-          "end": 548,
+          "end": 545.25,
           "speaker": "Ngọc Linh",
           "text": "Mặt sông trở lại với âm thanh tưởng như rất bình thường. Đối với người sống sót, cái bình thường ấy quý hơn bất cứ tiếng reo nào.",
           "label": "narration"
+        },
+        {
+          "start": 547.5,
+          "end": 550.75,
+          "speaker": "NV106",
+          "text": "Cờ ướt nặng quá, để tôi vắt bớt nước cho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 552.75,
+          "end": 555.5,
+          "speaker": "Quân lính",
+          "text": "Ướt thế mà màu vẫn còn, ông nhỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 557.25,
+          "end": 561,
+          "speaker": "NV106",
+          "text": "Còn chứ. Màu cờ không phai vì một trận mưa sông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 562.75,
+          "end": 570.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ sẫm màu vì nước là hình ảnh của một trận giao tranh trên sông, khi người và thuyền đều thấm mệt.",
+          "label": "narration"
+        },
+        {
+          "start": 572.5,
+          "end": 581.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép kết quả bằng vài dòng ngắn gọn, còn nỗi mệt, cái lạnh và những lời hỏi han giữa đồng đội thì không được ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 583.25,
+          "end": 586.5,
+          "speaker": "NV094",
+          "text": "Ai còn lạnh thì thay phiên chèo cho ấm người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 588.5,
+          "end": 590.75,
+          "speaker": "Quân lính",
+          "text": "Tôi chèo trước! Tay tôi còn khỏe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 592.75,
+          "end": 596,
+          "speaker": "NV106",
+          "text": "Chèo chậm thôi, giữ sức cho những ngày còn lại.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -423,17 +809,66 @@
       "audio_direction": "Nhạc chuyển ấm, không reo kéo dài",
       "lines": [
         {
+          "start": 604,
+          "end": 611.5,
+          "speaker": "Ngọc Linh",
+          "text": "Màn khói trên sông dịu dần xuống, và mặt nước lại hiện ra, phẳng hơn, lặng hơn sau những gì vừa diễn ra.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 641,
+          "end": 635.5,
           "speaker": "Ngọc Linh",
           "text": "Sử Việt ghi Hàm Tử là một thắng lợi. Kết quả ấy đáng kể không chỉ vì quân xâm lược mất thế chủ động; nó còn mở ra hy vọng rằng kinh thành sẽ không phải nằm mãi dưới quyền quân Nguyên. Nhưng mỗi địa danh tiếp theo là một phần khác của chiến dịch, với những con người và hoàn cảnh riêng.",
           "label": "narration"
         },
         {
+          "start": 640.25,
+          "end": 651,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ ướt vẫn phấp phới trong gió, như nhắc rằng thắng lợi ở Hàm Tử thuộc về cả một đạo quân, trong đó có những người từng phải rời bỏ quê nhà.",
+          "label": "narration"
+        },
+        {
           "start": 656,
-          "end": 665,
+          "end": 662.25,
           "speaker": "Ngọc Linh",
           "text": "Hãy nhớ tên Nhật Duật, nhớ cả Triệu Trung, người mang theo ký ức của một quê hương khác.",
+          "label": "narration"
+        },
+        {
+          "start": 664.75,
+          "end": 671.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bờ bãi hiện dần sau làn bụi nước, và cùng với nó là con đường phía trước của cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 673.75,
+          "end": 679.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ở Hàm Tử tạo điều kiện để quân Trần phản công tiếp vào Chương Dương.",
+          "label": "narration"
+        },
+        {
+          "start": 681.25,
+          "end": 690.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các tài liệu tổng kết về cuộc kháng chiến cũng đặt Hàm Tử bên cạnh Chương Dương, Tây Kết và Vạn Kiếp trong cùng một mùa phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 692.5,
+          "end": 703,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Hàm Tử, năm một nghìn hai trăm tám mươi lăm, là một mốc nhỏ trên tấm bản đồ, nhưng phía sau nó là cả một mùa hè chèo chống trên sông.",
+          "label": "narration"
+        },
+        {
+          "start": 705.25,
+          "end": 716.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi kể lại trận này, điều đáng giữ là sự thận trọng: tôn trọng những gì nguồn chép, và không gán thêm những gương mặt mà Toàn thư không xác nhận có mặt tại trận.",
           "label": "narration"
         }
       ],
@@ -477,24 +912,94 @@
       "audio_direction": "Nhạc tre và dây, nước vỗ",
       "lines": [
         {
+          "start": 723,
+          "end": 727,
+          "speaker": "NV094",
+          "text": "Thu chén lại thôi. Trời sắp tối, thuyền còn phải đi tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 729,
+          "end": 732.25,
+          "speaker": "NV106",
+          "text": "Chén của tôi, xin vương cứ giữ lấy mà dùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 735,
-          "end": 741,
+          "end": 739,
           "speaker": "NV106",
           "text": "Ngày nào yên, tôi muốn dạy lũ trẻ một bài hát cũ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 740.75,
+          "end": 743.25,
+          "speaker": "NV106",
+          "text": "Bài về dòng sông chảy qua làng tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 745,
-          "end": 751,
+          "end": 748.75,
           "speaker": "NV094",
           "text": "Rồi chúng cũng sẽ dạy lại người bài hát ở đây.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 750,
+          "end": 753.5,
+          "speaker": "NV106",
+          "text": "Vậy thì hai dòng sông sẽ cùng ở trong một bài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 755,
-          "end": 778,
+          "end": 773.25,
           "speaker": "Ngọc Linh",
           "text": "Đó là một cuộc trò chuyện tưởng tượng, nhưng câu chuyện của những người Tống trong hàng ngũ Đại Việt là có thật. Khi đất nước đứng trước thử thách, sức mạnh đôi khi đến từ những mối liên hệ ít được nhắc tới. Từ Hàm Tử, câu chuyện chúng ta tiếp tục đến Chương Dương.",
+          "label": "narration"
+        },
+        {
+          "start": 776.75,
+          "end": 786.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những chiếc thuyền Đại Việt rời khúc sông Hàm Tử, hướng về phía dòng nước mở rộng, mang theo cả người Việt lẫn những người Tống lưu vong cùng góp sức.",
+          "label": "narration"
+        },
+        {
+          "start": 789.5,
+          "end": 792.25,
+          "speaker": "Quân lính",
+          "text": "Nước xuôi rồi, anh em chèo đều tay!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 795.25,
+          "end": 798.5,
+          "speaker": "NV094",
+          "text": "Đi thôi. Phía trước còn nhiều khúc sông phải qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 801.25,
+          "end": 810.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với người Tống lưu vong, Đại Việt là nơi nương náu; với nhà Trần, họ là những người cùng chung một việc khi đất nước cần thêm sức.",
+          "label": "narration"
+        },
+        {
+          "start": 813.25,
+          "end": 823,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng nước cứ chảy liên tục, như cuộc phản công chưa dừng lại sau một thắng lợi, mà tiếp nối sang những chặng tiếp theo trên hệ thống sông Hồng.",
+          "label": "narration"
+        },
+        {
+          "start": 826,
+          "end": 835.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau một khoảng lặng, cái tên Chương Dương hiện lên trên mặt nước, mở ra chặng kế tiếp của cuộc phản công mà các nguồn sử còn ghi lại.",
           "label": "narration"
         }
       ],

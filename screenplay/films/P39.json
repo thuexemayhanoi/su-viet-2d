@@ -26,14 +26,15 @@
   "context": "Năm 1424 là bước chuyển của Lam Sơn sang chặng Nghệ An, gắn với đề xuất của Nguyễn Chích. Các sự kiện Đa Căng, Trà Lân, Khả Lưu–Bồ Ải nối tiếp trong giai đoạn 1424–1425.",
   "outcome": "Mở rộng địa bàn hoạt động, củng cố phong trào ở Nghệ An. Không đồng nhất thắng lợi với việc mọi thành trì đã thuộc Lam Sơn.",
   "historical_limits": "Đa Căng được chính sử và nghiên cứu gọi đồn; chưa xác định vị trí cuối cùng, không dựng thành lớn. Trà Lân gắn với Cầm Bành, còn thiếu mã diễn viên. Khả Lưu–Bồ Ải cần duyệt mốc lịch, không tái hiện mưu kế, đốt lửa, bẫy, đường đi hay trang bị. Không gán lời hội nghị cho Nguyễn Chích. Cảnh người đan chiếu hư cấu dùng bối cảnh vùng Nghệ An ước lệ.",
-  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Cầm Bành; Lê Thái Tổ",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "S64/S66; Đa Căng vị trí chưa thống nhất, Trà Lân quy hàng và niên đại chuyển năm; cần kiểm riêng cho mỗi trận.",
     "Thiếu NV Cầm Bành, Lương Nhữ Hốt, Nguyễn Suất Anh; chỉ nêu tên nếu nguồn xác nhận. BC56/BC57 variant riêng theo địa danh và K21/K22 cần duyệt.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 113 câu, phủ 21% → 62%. Đã lấp đủ ba mươi ba khe. Cảnh sử liệu chỉ dùng lời dẫn của Ngọc Linh, bám hình và giới hạn nguồn: Đa Căng gọi là đồn, vị trí còn khảo chứng; Cầm Bành chỉ hiện bằng chữ; Khả Lưu–Bồ Ải không tái hiện mưu kế, đường đi, mốc lịch chờ đối chiếu; không gán lời cho Nguyễn Chích hay tướng lĩnh. Cảnh hư cấu làm chiếu dùng thoại đời thường (Quân lính) về sửa mép chiếu, chợ, trao đổi vải, muối, nồi đất. Không dùng chữ số, không thêm số liệu, nhân vật hay địa danh mới ngoài tư liệu. Ý chưa có trong tư liệu cấp (cần duyệt): Thanh Hóa là nơi phong trào khởi đầu (suy từ lời dẫn có sẵn về những năm khó khăn ở Thanh Hóa và tên Lam Sơn); Lê Lợi là chủ tướng lãnh đạo phong trào (lấy từ mô tả nhân vật NV136 trong danh sách người nói)"
   ],
   "qa": {
     "history": {
@@ -124,23 +125,107 @@
       "lines": [
         {
           "start": 5,
-          "end": 28,
+          "end": 23.5,
           "speaker": "Ngọc Linh",
           "text": "Khi năm một nghìn bốn trăm hai mươi bốn mở ra, Lam Sơn đã đi qua một thời kỳ rất gian nan. Một quyết định được các công trình lịch sử nhấn mạnh là đề xuất của Nguyễn Chích liên quan đến Nghệ An. Đó là dấu mốc của sự chuyển biến lớn trong cuộc khởi nghĩa.",
           "label": "narration"
         },
         {
+          "start": 25.5,
+          "end": 34.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, mốc năm một nghìn bốn trăm hai mươi ba lùi dần về phía sau, nhường chỗ cho năm một nghìn bốn trăm hai mươi bốn.",
+          "label": "narration"
+        },
+        {
+          "start": 35.75,
+          "end": 42.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những năm trước đó, nghĩa quân Lam Sơn hoạt động trong những điều kiện khó khăn ở vùng Thanh Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 43.75,
+          "end": 51.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bước sang năm mới, câu hỏi đặt ra là phong trào có thể phát triển ra sao khi địa bàn cũ còn nhiều hạn chế.",
+          "label": "narration"
+        },
+        {
+          "start": 53.25,
+          "end": 62.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ chân dung minh họa Nguyễn Chích hiện lên, gắn với đề xuất hướng về Nghệ An mà các nhà nghiên cứu coi là một lối mở mới.",
+          "label": "narration"
+        },
+        {
           "start": 65,
-          "end": 90,
+          "end": 85.5,
           "speaker": "Ngọc Linh",
           "text": "Nguyễn Chích xuất hiện ở tập này trong bối cảnh vai trò ấy, chứ không phải một người chỉ có một câu thoại quyết định mọi sự việc. Từ một phong trào gặp nhiều khó khăn, Lam Sơn dần phát triển qua các sự kiện nối tiếp nhau. Đa Căng, Trà Lân, Khả Lưu và Bồ Ải là những tên cần ghi nhớ.",
           "label": "narration"
         },
         {
+          "start": 87.75,
+          "end": 96.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ Nghệ An xuất hiện như tên một vùng đất mà phong trào sẽ hướng tới, không phải một đường hành quân được vẽ sẵn trên bản đồ.",
+          "label": "narration"
+        },
+        {
+          "start": 98.75,
+          "end": 106.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn tư liệu cho thấy, tại đây nghĩa quân có thêm điều kiện để mở rộng địa bàn hoạt động và củng cố phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 108.5,
+          "end": 116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ bước chuyển nhắc chúng ta rằng thay đổi ấy diễn ra dần dần, qua nhiều sự kiện, chứ không đến trong một ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 118.25,
+          "end": 121.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng lịch sử không chỉ có tướng lĩnh và trận mạc.",
+          "label": "narration"
+        },
+        {
           "start": 125,
-          "end": 133,
+          "end": 131.5,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn trước hết nhìn một vùng đất qua đời sống bình thường của một gia đình hư cấu.",
+          "label": "narration"
+        },
+        {
+          "start": 134.5,
+          "end": 142.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là khung cảnh minh họa: những mái nhà thấp, sườn đồi, tiếng chợ vọng lại từ xa và gió thổi qua những khoảng ruộng.",
+          "label": "narration"
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "speaker": "Ngọc Linh",
+          "text": "Bối cảnh được dựng theo lối ước lệ, không nhằm chỉ ra một làng cụ thể hay khẳng định một nghề gắn với một địa điểm nhất định.",
+          "label": "narration"
+        },
+        {
+          "start": 156.5,
+          "end": 165,
+          "speaker": "Ngọc Linh",
+          "text": "Trong ngôi nhà ấy có hai người làm chiếu, một người đã quen tay và một người còn trẻ, đang học cách làm cho cẩn thận.",
+          "label": "narration"
+        },
+        {
+          "start": 167.25,
+          "end": 176.25,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện của họ không kể lại sự kiện lịch sử, mà giúp ta hình dung những lo toan thường ngày khi thời cuộc còn nhiều biến động.",
           "label": "narration"
         }
       ]
@@ -198,44 +283,177 @@
       "lines": [
         {
           "start": 184,
-          "end": 202,
+          "end": 198.25,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp truyện hư cấu, một người làm chiếu đang dạy người trẻ sắp xếp những sợi còn lại. Người trẻ thích làm thật nhanh để kịp đưa chiếu ra chợ. Người lớn nhận ra chỗ mép bị lệch và bảo em dừng lại.",
           "label": "narration"
         },
         {
+          "start": 200.5,
+          "end": 205.75,
+          "speaker": "Quân lính",
+          "text": "Khoan đã em. Nhìn cái góc này xem, sợi chỗ này chạy lệch ra ngoài rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207.5,
+          "end": 212.25,
+          "speaker": "Quân lính",
+          "text": "Em đưa chị dải sợi kia, rồi ngồi xuống đây nhìn cho kỹ trước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 215,
-          "end": 223,
+          "end": 221.5,
           "speaker": "Quân lính",
           "text": "Em làm từ sáng tới giờ. Chỉ còn cái góc này thôi, mai người ta cũng chẳng để ý đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 223.25,
+          "end": 226.75,
+          "speaker": "Quân lính",
+          "text": "Em làm cả buổi chị biết, tay em cũng mỏi rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 227.75,
+          "end": 231.75,
+          "speaker": "Quân lính",
+          "text": "Thì đó, chị cho em gập lại luôn đi, kẻo muộn mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 232.75,
+          "end": 239.25,
+          "speaker": "Quân lính",
+          "text": "Người ta có thể không để ý lúc mua. Nhưng lúc trải ra nằm thì lưng người ta biết ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 240.25,
+          "end": 242.5,
+          "speaker": "Quân lính",
+          "text": "Lưng nào mà kỹ thế hả chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 255,
+          "end": 252.5,
           "speaker": "Quân lính",
           "text": "Nếu người mua đem về trải cho mẹ nằm, chỗ mép khó chịu thì sao? Mình sửa một chút rồi mới đem đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 254.25,
+          "end": 257.5,
+          "speaker": "Quân lính",
+          "text": "Sửa thì phải tháo cả đoạn này ra à chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 258.5,
+          "end": 263,
+          "speaker": "Quân lính",
+          "text": "Không cần cả đoạn. Chỉ từ chỗ sợi thứ ba đổ ra mép thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 264.25,
+          "end": 268,
+          "speaker": "Quân lính",
+          "text": "Em đừng giật mạnh, kéo nhẹ từng sợi thì sợi không xơ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 269.25,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Vâng. Mà sửa xong chắc cũng quá trưa mất rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 275,
-          "end": 282,
+          "end": 280.5,
           "speaker": "Quân lính",
           "text": "Nhưng chợ dạo này lúc mở lúc nghỉ. Em sợ làm chậm thì lại phải mang về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 282,
+          "end": 287.75,
+          "speaker": "Quân lính",
+          "text": "Chị cũng lo như em. Mấy phiên trước chị mang ra, lại phải ôm về nguyên cả tấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 288.75,
+          "end": 291.75,
+          "speaker": "Quân lính",
+          "text": "Thế sao chị không bán rẻ đi cho xong?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 292.5,
+          "end": 297.75,
+          "speaker": "Quân lính",
+          "text": "Bán rẻ thì còn được. Bán món hỏng thì lần sau ai còn tin mình nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 298.5,
+          "end": 302.75,
+          "speaker": "Quân lính",
+          "text": "Em cầm sợi rồi đây. Chị bảo tháo chỗ nào thì em tháo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 316,
+          "end": 313.75,
           "speaker": "Quân lính",
           "text": "Chậm một chút còn hơn để người ta mua một món không dùng được. Nếu hôm nay không có người mua, ta giữ nó cho ngày mai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 315.25,
+          "end": 319.25,
+          "speaker": "Quân lính",
+          "text": "Giữ cho ngày mai thì nhà mình có đủ gạo không chị?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 320,
+          "end": 324.25,
+          "speaker": "Quân lính",
+          "text": "Còn khoai trong chạn, đủ mấy bữa. Em đừng lo chuyện đó trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 325.25,
+          "end": 329.25,
+          "speaker": "Quân lính",
+          "text": "Vậy em giữ góc, chị chỉ em kéo sợi lại cho thẳng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 332.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, giữ chặt tay vào. Thế, đúng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 335,
-          "end": 347,
+          "end": 344.5,
           "speaker": "Ngọc Linh",
           "text": "Người trẻ đặt dải sợi xuống và giữ góc chiếu. Cả hai chọn cách sửa cho tử tế. Mạch dân sự sẽ trở lại giữa các phần sử liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 347.25,
+          "end": 357.25,
+          "speaker": "Ngọc Linh",
+          "text": "Góc chiếu giờ đã nằm phẳng, và trong khi đời thường vẫn tiếp diễn như thế, câu chuyện lịch sử đưa chúng ta trở lại với Nguyễn Chích và Nghệ An.",
           "label": "narration"
         }
       ]
@@ -293,23 +511,93 @@
       "lines": [
         {
           "start": 365,
-          "end": 388,
+          "end": 383.5,
           "speaker": "Ngọc Linh",
           "text": "Những nghiên cứu về chặng Nghệ An xem đề xuất của Nguyễn Chích như một bước ngoặt. Từ đây các sự kiện quân sự nối tiếp và phong trào có điều kiện phát triển hơn giai đoạn trước. Câu chuyện không cần tái tạo một cuộc họp cụ thể với lời nói do phim tự đặt ra.",
           "label": "narration"
         },
         {
+          "start": 387.25,
+          "end": 396.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim chỉ nêu điều nguồn cho phép: có một đề xuất gắn với tên Nguyễn Chích, hướng sự chú ý của nghĩa quân về Nghệ An.",
+          "label": "narration"
+        },
+        {
+          "start": 399.5,
+          "end": 408.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu của Viện Sử học đặt đề xuất ấy trong quá trình chuyển hướng của nghĩa quân vào năm một nghìn bốn trăm hai mươi bốn.",
+          "label": "narration"
+        },
+        {
+          "start": 411.25,
+          "end": 420.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm ấy trên màn hình là điểm tựa để theo dõi các sự kiện kế tiếp, bắt đầu từ một tên đất cần được giới thiệu cẩn thận.",
+          "label": "narration"
+        },
+        {
           "start": 425,
-          "end": 445,
+          "end": 441.25,
           "speaker": "Ngọc Linh",
           "text": "Đa Căng là tên đất xuất hiện ở đầu chặng này. Chính sử và nghiên cứu gọi nơi ấy là một đồn. Địa điểm của đồn cổ vẫn còn cần được khảo chứng, vì vậy hình ảnh không thể lấy một kiến trúc thành lớn làm bản dựng chính xác.",
           "label": "narration"
         },
         {
+          "start": 445,
+          "end": 454.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ đồn trên màn hình được giữ đúng như cách sử ghi, để người xem không hình dung nơi ấy như một tòa thành có tường cao và cổng lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 458,
+          "end": 468.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư chép sự kiện Đa Căng trong phần về Lê Thái Tổ, còn các nhà nghiên cứu vẫn đang trao đổi về vị trí cụ thể của đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 472,
+          "end": 480.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn khảo chứng vì thế xuất hiện cạnh tên đất, như một lời nhắc rằng có những câu hỏi sử học chưa có lời đáp cuối cùng.",
+          "label": "narration"
+        },
+        {
           "start": 485,
-          "end": 495,
+          "end": 492.75,
           "speaker": "Ngọc Linh",
           "text": "Phần tiếp theo là sự kiện Đa Căng, với kết quả lịch sử và mốc thời gian được giữ ở mức đã đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 496.25,
+          "end": 505.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tên Nghệ An và Thanh Hóa được đặt cạnh nhau dưới dạng chữ, không kèm mũi tên hay đường nối, vì phim không dựng lại lộ trình tiến quân.",
+          "label": "narration"
+        },
+        {
+          "start": 508.5,
+          "end": 518,
+          "speaker": "Ngọc Linh",
+          "text": "Thanh Hóa là nơi phong trào khởi đầu và trải qua nhiều năm gian khó, còn Nghệ An là vùng mà đề xuất gắn với Nguyễn Chích hướng tới.",
+          "label": "narration"
+        },
+        {
+          "start": 520.75,
+          "end": 528.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là hai vùng đất, hai chặng của cùng một phong trào, và tập phim này kể về lúc trọng tâm bắt đầu dịch chuyển.",
+          "label": "narration"
+        },
+        {
+          "start": 531.5,
+          "end": 536,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ, chúng ta cùng bước vào sự kiện đầu tiên của chặng đường mới.",
           "label": "narration"
         }
       ]
@@ -402,44 +690,170 @@
       "lines": [
         {
           "start": 904,
-          "end": 920,
+          "end": 916.75,
           "speaker": "Ngọc Linh",
           "text": "Người trẻ trở về với tin rằng một người đã hỏi mua chiếc chiếu. Em chưa bán ngay vì người ấy muốn xem cùng người nhà vào ngày hôm sau. Người lớn cười, đặt lại chiếc chiếu lên bàn.",
           "label": "narration"
         },
         {
+          "start": 918.25,
+          "end": 921.75,
+          "speaker": "Quân lính",
+          "text": "Thế người ta hỏi gì? Có chê chỗ nào không em?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 923,
+          "end": 927.75,
+          "speaker": "Quân lính",
+          "text": "Không chê đâu chị. Họ chỉ bảo mai đưa cả bà cụ ra xem cùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 929,
+          "end": 932.75,
+          "speaker": "Quân lính",
+          "text": "Vậy là người ta mua để dùng thật. Em kể tiếp đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 935,
-          "end": 943,
+          "end": 941,
           "speaker": "Quân lính",
           "text": "Em tưởng không ai hỏi nữa. Người ta còn sờ cái góc mình sửa, nói nó nằm phẳng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 943.25,
+          "end": 948,
+          "speaker": "Quân lính",
+          "text": "Đấy, cái góc em suýt bỏ qua lại là chỗ người ta sờ trước tiên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 950,
+          "end": 954.75,
+          "speaker": "Quân lính",
+          "text": "Em thấy ngượng lắm chị ạ. May mà hôm ấy chị bắt em dừng tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 956.5,
+          "end": 962,
+          "speaker": "Quân lính",
+          "text": "Người ta còn hỏi nhà mình có làm thêm tấm nữa không. Em định gật đầu luôn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 965,
-          "end": 973,
+          "end": 971,
           "speaker": "Quân lính",
           "text": "Thế là tốt. Nhưng đừng hứa giao thêm khi mình chưa làm xong. Cứ để người ta chọn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 972.5,
+          "end": 977.25,
+          "speaker": "Quân lính",
+          "text": "Vâng. À, em còn đổi được miếng vải này với bà bán muối đầu chợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 978.25,
+          "end": 982.75,
+          "speaker": "Quân lính",
+          "text": "Vải dày đấy, may được cái áo cho mùa rét. Em đổi bằng gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 983.75,
+          "end": 988,
+          "speaker": "Quân lính",
+          "text": "Bằng mấy bó sợi thừa hôm trước. Bà ấy cần để buộc đồ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 989,
+          "end": 992.5,
+          "speaker": "Quân lính",
+          "text": "Hôm nay chợ có đông không? Người ta bàn chuyện gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 995,
-          "end": 1004,
+          "end": 1002,
           "speaker": "Quân lính",
           "text": "Em nghe người ngoài chợ nhắc tên đất Trà Lân, mà em chưa từng đến. Chị có biết nơi ấy không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1004.25,
+          "end": 1009,
+          "speaker": "Quân lính",
+          "text": "Họ nói nhỏ lắm, em chỉ nghe được cái tên rồi người ta đi mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1010.75,
+          "end": 1015.75,
+          "speaker": "Quân lính",
+          "text": "Ngoài chợ ai cũng nghe một câu rồi kể thêm mười câu. Em đừng vội tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1017.5,
+          "end": 1022.25,
+          "speaker": "Quân lính",
+          "text": "Em không tin đâu, em chỉ tò mò. Mà chị nghe bao giờ chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1025,
-          "end": 1036,
+          "end": 1034.25,
           "speaker": "Quân lính",
           "text": "Chị chỉ nghe tên. Chúng ta còn chưa biết hết chuyện gần nhà, huống chi chuyện ở xa. Để hôm nào có người kể rõ rồi hỏi thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1035.5,
+          "end": 1039.25,
+          "speaker": "Quân lính",
+          "text": "Vâng. Giờ mình trải chiếu ra xem lại một lượt chị nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1040,
+          "end": 1043.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, em cầm đầu kia. Kéo từ từ cho khỏi nhăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1044.25,
+          "end": 1048.5,
+          "speaker": "Quân lính",
+          "text": "Phẳng thật chị ạ. Góc này giờ nhìn không ra chỗ sửa nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1049.25,
+          "end": 1052.75,
+          "speaker": "Quân lính",
+          "text": "Thế thì gói lại, mai mang ra cho người ta xem.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1055,
-          "end": 1064,
+          "end": 1062,
           "speaker": "Ngọc Linh",
           "text": "Họ gói chiếc chiếu, không vẽ đường đi hay cố dựng lại tin tức thực của một ngày trong quá khứ.",
+          "label": "narration"
+        },
+        {
+          "start": 1065.25,
+          "end": 1076.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi hai người cất phần đồ giữ lại, cái tên Trà Lân vừa nghe ngoài chợ dẫn chúng ta trở lại với địa danh tiếp theo trong phần sử liệu của tập phim hôm nay.",
           "label": "narration"
         }
       ]
@@ -497,23 +911,100 @@
       "lines": [
         {
           "start": 1085,
-          "end": 1107,
+          "end": 1103.25,
           "speaker": "Ngọc Linh",
           "text": "Sau Đa Căng, Trà Lân trở thành một sự kiện quan trọng trong mạch khởi nghĩa. Sử liệu kể về Cầm Bành và kết quả quy hàng. Đây là chặng kéo dài qua các mốc cuối năm một nghìn bốn trăm hai mươi bốn và sang giai đoạn đầu năm tiếp theo tùy cách ghi lịch.",
           "label": "narration"
         },
         {
+          "start": 1107,
+          "end": 1114.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tên Đa Căng lùi lại, nhường chỗ cho thẻ Trà Lân, như cách các sự kiện nối tiếp nhau trong chặng Nghệ An.",
+          "label": "narration"
+        },
+        {
+          "start": 1118,
+          "end": 1128.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ cuối năm một nghìn bốn trăm hai mươi bốn sang đầu năm một nghìn bốn trăm hai mươi lăm cho thấy sự kiện này không gói gọn trong một ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 1131.5,
+          "end": 1140.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cách quy đổi giữa lịch cũ và lịch ngày nay khiến mốc thời gian có thể được ghi khác nhau, nên phim chỉ nêu khoảng thời gian chung.",
+          "label": "narration"
+        },
+        {
           "start": 1145,
-          "end": 1162,
+          "end": 1159,
           "speaker": "Ngọc Linh",
           "text": "Nếu cùng một bối cảnh đồ họa dùng cho Đa Căng và Trà Lân, màn hình vẫn phải phân biệt rõ hai địa danh. Cầm Bành cũng cần được giới thiệu bằng đúng tên, không lấy chân dung một tướng khác để thay.",
           "label": "narration"
         },
         {
+          "start": 1162,
+          "end": 1169.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, trên màn hình, tên Cầm Bành chỉ hiện lên bằng chữ, không kèm khuôn mặt hay trang phục do phim tưởng tượng.",
+          "label": "narration"
+        },
+        {
+          "start": 1172.5,
+          "end": 1181.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cách làm này giúp người xem nhớ đúng một con người có tên trong sử, thay vì gắn tên ấy với một hình ảnh thiếu căn cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 1183.75,
+          "end": 1187.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ tiếp theo tách riêng hai phần: quá trình và kết quả.",
+          "label": "narration"
+        },
+        {
+          "start": 1190.25,
+          "end": 1201,
+          "speaker": "Ngọc Linh",
+          "text": "Về kết quả, nguồn ghi việc Cầm Bành quy hàng; còn về quá trình, phim chỉ kể ở mức tư liệu cho phép, không thêm lời đối đáp hay chi tiết giao tranh.",
+          "label": "narration"
+        },
+        {
           "start": 1205,
-          "end": 1218,
+          "end": 1215.75,
           "speaker": "Ngọc Linh",
           "text": "Qua phần Trà Lân, chúng ta sẽ thấy phong trào có điều kiện phát triển ở vùng Nghệ An, nhưng chưa thể gọi đó là sự kết thúc của mọi cuộc giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 1218.75,
+          "end": 1227.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phong trào ở Nghệ An được củng cố dần qua từng sự kiện, nhưng con đường phía trước vẫn còn dài và còn nhiều thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 1229.75,
+          "end": 1238.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi xem phần Trà Lân, xin các bạn để ý rằng các mốc thời gian được ghi theo khoảng, và tên người, tên đất đều hiện bằng chữ.",
+          "label": "narration"
+        },
+        {
+          "start": 1241.25,
+          "end": 1250.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình minh họa đồi làng chỉ là nền ước lệ, giúp câu chuyện có không gian, chứ không phải bản dựng lại địa hình thật của Trà Lân.",
+          "label": "narration"
+        },
+        {
+          "start": 1252.75,
+          "end": 1256.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, mời các bạn cùng bước vào phần Trà Lân.",
           "label": "narration"
         }
       ]
@@ -606,23 +1097,93 @@
       "lines": [
         {
           "start": 1865,
-          "end": 1886,
+          "end": 1882.25,
           "speaker": "Ngọc Linh",
           "text": "Những thắng lợi tiếp theo ở Khả Lưu và Bồ Ải thuộc chặng mở rộng của cuộc khởi nghĩa. Các tên địa danh xuất hiện trong nguồn sử về Nghệ An, nối với Trà Lân trước đó. Điều cần ghi nhớ là kết quả làm thay đổi tình thế chung của phong trào.",
           "label": "narration"
         },
         {
+          "start": 1885.75,
+          "end": 1894.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tên Khả Lưu và Bồ Ải hiện trên hai thẻ riêng, vì đây là hai địa danh khác nhau dù thường được nhắc liền nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1897.25,
+          "end": 1910.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thời gian của sự kiện này vẫn cần được đối chiếu kỹ giữa các nguồn, nên phim chỉ đặt nó trong chặng năm một nghìn bốn trăm hai mươi bốn đến năm một nghìn bốn trăm hai mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 1913.25,
+          "end": 1920.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây, điều phim giữ lại là tên đất, khoảng thời gian và ý nghĩa của kết quả đối với cả phong trào.",
+          "label": "narration"
+        },
+        {
           "start": 1925,
-          "end": 1947,
+          "end": 1943.25,
           "speaker": "Ngọc Linh",
           "text": "Mặc dù cùng nằm trong một chương phim, các trận không nên bị gộp lại thành một lần giao tranh. Cách tính mốc năm, tên đất và diễn biến cần được giữ riêng. Những phần còn chưa chắc chắn sẽ không được lấp bằng sự sắp đặt một sơ đồ hoặc lời thoại của tướng lĩnh.",
           "label": "narration"
         },
         {
+          "start": 1947.25,
+          "end": 1956,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung minh họa Lê Lợi xuất hiện cùng các nhân vật khác, mỗi người chỉ được nhắc khi có nguồn riêng ghi tên và vai trò.",
+          "label": "narration"
+        },
+        {
+          "start": 1959.5,
+          "end": 1967.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lợi là chủ tướng của nghĩa quân, và các sự kiện của chặng này đều nằm trong phong trào do ông lãnh đạo.",
+          "label": "narration"
+        },
+        {
+          "start": 1970.75,
+          "end": 1980.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn không phục dựng diễn biến trực tiếp nhắc rằng màn hình sẽ cho thấy tên, thời kỳ và kết quả, chứ không dựng lại từng bước của trận đánh.",
+          "label": "narration"
+        },
+        {
           "start": 1985,
-          "end": 1992,
+          "end": 1990.5,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi phần Khả Lưu và Bồ Ải trước khi nhìn lại toàn chặng.",
+          "label": "narration"
+        },
+        {
+          "start": 1993.5,
+          "end": 2003.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu của Viện Sử học xem Đa Căng, Trà Lân, Khả Lưu và Bồ Ải như những mắt xích nối tiếp trong sự chuyển biến về thế trận của nghĩa quân.",
+          "label": "narration"
+        },
+        {
+          "start": 2006.25,
+          "end": 2015.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mắt xích có tên đất, thời điểm và kết quả riêng, nhưng khi đặt cạnh nhau, chúng cho thấy phong trào không còn bó hẹp như những năm trước.",
+          "label": "narration"
+        },
+        {
+          "start": 2018.25,
+          "end": 2028,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phần sắp tới, xin các bạn chú ý đến cách lời dẫn phân biệt điều sử đã chép với điều còn đang được các nhà nghiên cứu đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 2030.25,
+          "end": 2036.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và hãy nhớ, kết quả ấy đã góp phần làm thay đổi tình thế chung của cuộc khởi nghĩa.",
           "label": "narration"
         }
       ]
@@ -715,44 +1276,170 @@
       "lines": [
         {
           "start": 2883,
-          "end": 2902,
+          "end": 2898.25,
           "speaker": "Ngọc Linh",
           "text": "Trong câu chuyện hư cấu, chiếc chiếu đã hoàn thành và người trẻ mang về một vật dụng đổi được. Không có phép màu nào khiến mọi khó khăn biến mất. Công việc đã làm tốt chỉ giúp họ có thêm một cơ hội cho ngày sau.",
           "label": "narration"
         },
         {
+          "start": 2900,
+          "end": 2903.25,
+          "speaker": "Quân lính",
+          "text": "Người ta xem kỹ lắm à? Kể chị nghe nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2904.25,
+          "end": 2910,
+          "speaker": "Quân lính",
+          "text": "Kỹ lắm chị ạ. Bà cụ nhà ấy lật cả mặt dưới lên, rồi vuốt dọc từng mép.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2911.25,
+          "end": 2913,
+          "speaker": "Quân lính",
+          "text": "Thế bà ấy nói gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2915,
-          "end": 2925,
+          "end": 2922.5,
           "speaker": "Quân lính",
           "text": "Em biết vì sao chị cứ bảo sửa chỗ mép rồi. Người ta trải ra xem ngay. May là mình đã làm lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2924.75,
+          "end": 2929.25,
+          "speaker": "Quân lính",
+          "text": "Ừ. Đưa chị xem tấm này lần cuối. Chị trải xuống sàn cho phẳng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2930.75,
+          "end": 2935,
+          "speaker": "Quân lính",
+          "text": "Chị xem cả bốn góc đi, em làm chậm hơn mọi lần đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2936.75,
+          "end": 2942.25,
+          "speaker": "Quân lính",
+          "text": "Góc này đều tay, mép cũng thẳng. Chị nhớ chỗ này hôm qua còn lệch cơ mà?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2945,
-          "end": 2952,
+          "end": 2950.25,
           "speaker": "Quân lính",
           "text": "Em tự sửa đấy. Từ lần sau, em không cần chờ chị nhắc từng chút nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2952.75,
+          "end": 2956.25,
+          "speaker": "Quân lính",
+          "text": "Chị thấy rồi. Em làm được thế là chị mừng lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2958.25,
+          "end": 2966.25,
+          "speaker": "Quân lính",
+          "text": "Em đánh dấu vào tờ giấy này, mỗi tấm xong là một vạch, cho khỏi quên. Chị ngồi thử lên mép xem có êm không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2968,
+          "end": 2972,
+          "speaker": "Quân lính",
+          "text": "Ừ, êm đấy. Học được cách này là em lên tay rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2975,
-          "end": 2983,
+          "end": 2981,
           "speaker": "Quân lính",
           "text": "Em sẽ học thêm. Hôm nào chợ đông, em muốn đổi thêm một tấm cho người ở nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2982.75,
+          "end": 2985.25,
+          "speaker": "Quân lính",
+          "text": "Em muốn đổi được gì cho nhà mình?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2986.5,
+          "end": 2992,
+          "speaker": "Quân lính",
+          "text": "Một ít muối với cái nồi đất. Cái nồi cũ nứt rồi, nấu cháo cứ rỉ nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2993.25,
+          "end": 2997.5,
+          "speaker": "Quân lính",
+          "text": "Chị cũng thấy rồi. Mùa này mà có nồi mới thì đỡ lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2998.5,
+          "end": 3002.5,
+          "speaker": "Quân lính",
+          "text": "Hôm nay thuận quá, em cứ nghĩ phiên nào cũng được thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3005,
-          "end": 3016,
+          "end": 3013.5,
           "speaker": "Quân lính",
           "text": "Mình cứ làm từng tấm, rồi gặp người cần thì trao đổi. Đừng lấy một ngày thuận lợi làm lời hứa rằng ngày nào cũng vậy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3014.75,
+          "end": 3018,
+          "speaker": "Quân lính",
+          "text": "Vâng, em nhớ rồi. Làm tấm nào chắc tấm ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3018.75,
+          "end": 3023.5,
+          "speaker": "Quân lính",
+          "text": "Thế mới là làm nghề. Chị cũng học thế từ người dạy chị ngày trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3024.25,
+          "end": 3027.5,
+          "speaker": "Quân lính",
+          "text": "Chị cười gì thế? Em nói sai chỗ nào à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3028.25,
+          "end": 3032.75,
+          "speaker": "Quân lính",
+          "text": "Không sai. Chị chỉ thấy em lớn rồi. Thôi, nhặt sợi thừa đi em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3035,
-          "end": 3048,
+          "end": 3045.5,
           "speaker": "Ngọc Linh",
           "text": "Hai người dọn sàn. Đây là cách kể về một đổi thay nhỏ trong đời thường, không suy ra từ chiến thắng rằng tất cả làng xóm ngay lập tức ổn định.",
+          "label": "narration"
+        },
+        {
+          "start": 3048.25,
+          "end": 3057.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những sợi thừa được buộc lại cho lần sau, và câu chuyện lịch sử đưa chúng ta trở lại để nhìn tổng thể cả chặng đường vừa qua.",
           "label": "narration"
         }
       ]
@@ -810,23 +1497,128 @@
       "lines": [
         {
           "start": 3065,
-          "end": 3088,
+          "end": 3083.75,
           "speaker": "Ngọc Linh",
           "text": "Kết thúc tập, chúng ta có thể nhìn thấy một thay đổi lớn so với những năm khó khăn ở Thanh Hóa: Lam Sơn dần có điều kiện phát triển tại Nghệ An. Đề xuất gắn với Nguyễn Chích là một dấu mốc quan trọng, và các sự kiện nối tiếp đã góp phần vào quá trình ấy.",
           "label": "narration"
         },
         {
+          "start": 3086.25,
+          "end": 3094,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bảng tổng kết, bốn tên đất lần lượt hiện ra, mỗi tên một ô riêng, theo thứ tự mà tập phim đã kể.",
+          "label": "narration"
+        },
+        {
+          "start": 3095.75,
+          "end": 3099.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đa Căng là sự kiện mở đầu cho chặng đường mới ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 3101.25,
+          "end": 3107.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trà Lân tiếp nối, gắn với tên Cầm Bành, kéo dài qua khoảng giao thời giữa hai năm.",
+          "label": "narration"
+        },
+        {
+          "start": 3109,
+          "end": 3116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi đến Khả Lưu và Bồ Ải, hai tên đất được giữ trên hai thẻ riêng, với mốc lịch vẫn đang chờ đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 3118.5,
+          "end": 3129.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tất cả được đặt trong khoảng năm một nghìn bốn trăm hai mươi bốn đến năm một nghìn bốn trăm hai mươi lăm, một quãng thời gian không dài nhưng nhiều đổi thay.",
+          "label": "narration"
+        },
+        {
+          "start": 3131,
+          "end": 3141.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng nhất là hướng đi chung: từ một thời kỳ gian nan, nghĩa quân mở rộng được địa bàn hoạt động và phong trào được củng cố tại Nghệ An.",
+          "label": "narration"
+        },
+        {
           "start": 3145,
-          "end": 3167,
+          "end": 3163.25,
           "speaker": "Ngọc Linh",
           "text": "Tuy vậy, kết quả ở nhiều vùng không có nghĩa mọi thành đều được thu phục ngay. Cần phân biệt địa bàn phong trào ảnh hưởng, sự hưởng ứng của cư dân và việc một thành trì đã đổi chủ. Chúng ta sẽ gặp lại câu hỏi này ở Tây Đô, Tân Bình và Thuận Hóa.",
           "label": "narration"
         },
         {
+          "start": 3166.25,
+          "end": 3175.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ô thành Nghệ An trên bảng được đánh dấu là còn vấn đề, bởi phong trào phát triển trong vùng không có nghĩa thành ấy đã đổi chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 3177.75,
+          "end": 3186.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trong cùng một thời gian, có thể có nơi cư dân hưởng ứng phong trào, trong khi thành trì gần đó vẫn chưa thuộc về nghĩa quân.",
+          "label": "narration"
+        },
+        {
+          "start": 3188.75,
+          "end": 3198.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Tân Bình và Thuận Hóa giờ xuất hiện cùng mốc năm một nghìn bốn trăm hai mươi lăm, như lời báo trước cho chương tiếp theo của bộ phim.",
+          "label": "narration"
+        },
+        {
+          "start": 3201,
+          "end": 3211,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chưa kể những gì đã diễn ra ở hai vùng đất ấy, vì các sự kiện đó thuộc về một chặng khác và cần được trình bày theo nguồn riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 3213.5,
+          "end": 3221,
+          "speaker": "Ngọc Linh",
+          "text": "Điều tập này để lại là một câu hỏi mở: từ nền tảng ở Nghệ An, phong trào sẽ đi tiếp thế nào?",
+          "label": "narration"
+        },
+        {
           "start": 3225,
-          "end": 3248,
+          "end": 3243.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn các bạn ở chương năm một nghìn bốn trăm hai mươi lăm. Tập phim hôm nay đã nối ba phần sự kiện vào một mạch, không đếm lặp thời lượng hoặc kết quả. Những nhân vật làm chiếu là hư cấu, còn các địa danh được giữ theo tư liệu và ghi chú khảo chứng.",
+          "label": "narration"
+        },
+        {
+          "start": 3247.75,
+          "end": 3256.5,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện chiếc chiếu khép lại với một góc mép được sửa cho ngay ngắn, một việc nhỏ nhưng làm bằng sự cẩn thận và kiên nhẫn.",
+          "label": "narration"
+        },
+        {
+          "start": 3259.75,
+          "end": 3271.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhìn lại lịch sử, chúng ta cũng cần sự kiên nhẫn như thế: phân biệt điều sử đã chép với điều còn phải khảo chứng, và không vội lấp khoảng trống bằng trí tưởng tượng.",
+          "label": "narration"
+        },
+        {
+          "start": 3274.75,
+          "end": 3282.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa chương sau đã hiện trên màn hình, mở ra những câu hỏi mới về các vùng đất mà phong trào sẽ còn đi qua.",
+          "label": "narration"
+        },
+        {
+          "start": 3286,
+          "end": 3295.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã đồng hành cùng tập phim Lam Sơn bốn, Kế Nghệ An, và hẹn gặp lại ở chặng đường tiếp theo của cuộc khởi nghĩa.",
           "label": "narration"
         }
       ]

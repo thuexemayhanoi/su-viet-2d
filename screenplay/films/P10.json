@@ -29,7 +29,8 @@
   "pronunciation": "Dương Đình Nghệ (cũng gặp Dương Diên Nghệ); Ái Châu; Đinh Công Trứ; Ngô Quyền; Lý Tiến; Trình Bảo (Trần Bảo); Đại La; Tiết độ sứ; Kiều Công Tiễn; năm chín trăm ba mươi mốt, chín trăm ba mươi bảy.",
   "issues": [
     "T18 dạng tên Trình/Trần Bảo, cờ K10 chữ Ngô chưa hợp thời Dương Đình Nghệ. Thiếu cảnh gia cư và triều chính, dùng BC19/18/20 ước lệ. Cần kiểm niên đại sự tham gia của Đinh Công Trứ, không ghi chứng thực hiện diện từng cảnh.",
-    "DENSIFY 20/12/2026: làm dày lời dẫn và thoại cho mọi cảnh không phải trận. Đã đối chiếu trực tiếp trang nguồn: S14 (Toàn thư, Đời Nam Bắc phân tranh, mục 931 và 937), S93 (trang số hóa 129), S21, S22 (bài Bảo tàng Lịch sử quốc gia), S23 (PDF Lịch sử Việt Nam tập 2, tr. 34–38: hào trưởng địa phương, con nuôi mang họ Dương, trường đánh vật theo Việt sử tiêu án, đền ở làng Ràng – chi tiết tương truyền), S92 (Việt Nam sử lược: Ngô Quyền người Đường Lâm, được gả con gái, giữ Ái Châu). Giữ hai dạng tên Trần Bảo/Trình Bảo; câu đính chính hư cấu chỉ còn một lần (S01); bỏ số viết bằng chữ số trong lời dẫn; không nêu tên Lý Khắc Chính, Dương Tam Kha để khỏi thêm nhân vật lịch sử mới."
+    "DENSIFY 20/12/2026: làm dày lời dẫn và thoại cho mọi cảnh không phải trận. Đã đối chiếu trực tiếp trang nguồn: S14 (Toàn thư, Đời Nam Bắc phân tranh, mục 931 và 937), S93 (trang số hóa 129), S21, S22 (bài Bảo tàng Lịch sử quốc gia), S23 (PDF Lịch sử Việt Nam tập 2, tr. 34–38: hào trưởng địa phương, con nuôi mang họ Dương, trường đánh vật theo Việt sử tiêu án, đền ở làng Ràng – chi tiết tương truyền), S92 (Việt Nam sử lược: Ngô Quyền người Đường Lâm, được gả con gái, giữ Ái Châu). Giữ hai dạng tên Trần Bảo/Trình Bảo; câu đính chính hư cấu chỉ còn một lần (S01); bỏ số viết bằng chữ số trong lời dẫn; không nêu tên Lý Khắc Chính, Dương Tam Kha để khỏi thêm nhân vật lịch sử mới.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 30 câu, phủ 54% → 60%. Đã lấp đủ hai mươi sáu khe trong giới hạn số từ. Các khe ngắn ở cảnh S01 và S02 dùng thoại quần chúng hoặc thoại của Dương Đình Nghệ. Lời dẫn chỉ diễn giải context, outcome và các câu dẫn sẵn có. Tên viên tướng cứu viện được nêu theo cả hai dạng Trần Bảo và Trình Bảo, không chọn tên duy nhất. Không tả cảnh giết, không đặt lời hay đoán ý nghĩ cho Kiều Công Tiễn. Không thêm con số, nhân vật hay địa danh mới; năm viết bằng chữ."
   ],
   "status": "REVISION_REQUIRED",
   "qa": {
@@ -91,14 +92,14 @@
       "lines": [
         {
           "start": 3,
-          "end": 17.5,
+          "end": 17.25,
           "speaker": "Ngọc Linh",
           "text": "Đầu thế kỷ thứ mười, họ Khúc từng giữ quyền tự chủ ở Đại La. Rồi Nam Hán, một nước nhỏ do họ Lưu lập ra ở phương Bắc thời Ngũ đại thập quốc, đem quân sang chiếm thành và bắt Khúc Thừa Mỹ.",
           "label": "narration"
         },
         {
           "start": 18,
-          "end": 30.5,
+          "end": 30,
           "speaker": "Ngọc Linh",
           "text": "Nhưng sách Lịch sử Việt Nam nhận xét rằng chính quyền Nam Hán chỉ giữ được Đại La và vùng quanh đó. Ở các làng, các giáp, quyền vẫn nằm trong tay những hào trưởng địa phương.",
           "label": "narration"
@@ -112,35 +113,49 @@
         },
         {
           "start": 37,
-          "end": 42.5,
+          "end": 42.25,
           "speaker": "Quân lính",
           "text": "Đòi thì cứ đòi. Người trong làng vẫn nghe lời các cụ nhà mình trước đã.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 43,
-          "end": 52.5,
+          "end": 52.25,
           "speaker": "Ngọc Linh",
           "text": "Một trong những hào trưởng ấy là Dương Đình Nghệ, người Ái Châu, vùng Thanh Hóa ngày nay. Sách xưa còn chép tên ông là Dương Diên Nghệ.",
           "label": "narration"
         },
         {
+          "start": 55.75,
+          "end": 57.5,
+          "speaker": "Quân lính",
+          "text": "Kìa, ông Dương ra đồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 61,
-          "end": 71,
+          "end": 70.5,
           "speaker": "Ngọc Linh",
           "text": "Ông là bộ tướng dưới thời Khúc Hạo và Khúc Thừa Mỹ. Quê ông ở làng Giàng, đất Thiệu Hóa; họ Dương ở đây là một dòng họ lớn.",
           "label": "narration"
         },
         {
           "start": 73,
-          "end": 85.5,
+          "end": 85,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư chép ông nuôi ba nghìn con nuôi, còn sách Cương mục chép là ba nghìn tráng sĩ làm nha binh. Đó là con số sử chép, không phải một bản kê tên còn giữ được.",
           "label": "narration"
         },
         {
+          "start": 89,
+          "end": 90.75,
+          "speaker": "Quân lính",
+          "text": "Vào sân, anh em ơi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 94.5,
-          "end": 107,
+          "end": 106.5,
           "speaker": "Ngọc Linh",
           "text": "Sách Việt sử tiêu án kể ông đặt trường đánh vật để chiêu tập hào kiệt. Những người con nuôi mang họ Dương, ngày thường là thuộc hạ thân cận, khi có việc thì cầm khí giới.",
           "label": "narration"
@@ -161,7 +176,7 @@
         },
         {
           "start": 122.5,
-          "end": 127.5,
+          "end": 127.25,
           "speaker": "Quân lính",
           "text": "Nó bảo được ông nhận thì xin mang họ Dương, coi ông như cha.",
           "label": "hư cấu nghệ thuật"
@@ -182,14 +197,14 @@
         },
         {
           "start": 145,
-          "end": 151.5,
+          "end": 151.25,
           "speaker": "Quân lính",
           "text": "Thưa ông, có người từ Đại La về. Bên ấy lại cho người đi dò hỏi việc trong châu.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 156,
-          "end": 161,
+          "end": 160.75,
           "speaker": "NV048",
           "text": "Cứ để họ hỏi. Ai hỏi gì, người làng cứ đáp chuyện cày cấy.",
           "label": "hư cấu nghệ thuật"
@@ -203,7 +218,7 @@
         },
         {
           "start": 169,
-          "end": 172.5,
+          "end": 172.25,
           "speaker": "NV048",
           "text": "Thì bảo nhà ta đông con. Mà đúng thế thật.",
           "label": "hư cấu nghệ thuật"
@@ -257,14 +272,14 @@
       "lines": [
         {
           "start": 183,
-          "end": 193.5,
+          "end": 193,
           "speaker": "Ngọc Linh",
           "text": "Ngô Quyền người làng Đường Lâm. Sách Việt Nam sử lược chép rằng Dương Đình Nghệ thấy ông có tài trí, gả con gái cho và giao cho giữ Ái Châu.",
           "label": "narration"
         },
         {
           "start": 194,
-          "end": 204,
+          "end": 203.5,
           "speaker": "Ngọc Linh",
           "text": "Sử không cho biết hai người gặp nhau lần đầu vào lúc nào. Đường Lâm là đất của họ Ngô, cũng như Phong Châu là đất của họ Kiều.",
           "label": "narration"
@@ -278,56 +293,77 @@
         },
         {
           "start": 209,
-          "end": 215,
+          "end": 214.5,
           "speaker": "NV054",
           "text": "Dạ, đi bộ dọc sông rồi xin đò. Con ăn cơm nắm dọc đường, không sao ạ.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 215.5,
-          "end": 223.5,
+          "end": 223.25,
           "speaker": "NV048",
           "text": "Mùa này nước lên, đò chống khó. Lần sau đi đường bộ, qua làng nào có người họ Dương thì cứ xin nghỉ chân.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 224,
-          "end": 229.5,
+          "end": 229.25,
           "speaker": "NV048",
           "text": "Áo này ta mặc từ hồi còn theo họ Khúc. Vá mấy lần rồi vẫn tiếc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 232,
+          "end": 234.5,
+          "speaker": "NV048",
+          "text": "Con xem, chỗ vai này rách hai lần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 237.5,
-          "end": 242,
+          "end": 241.75,
           "speaker": "NV054",
           "text": "Áo cũ mà đường may còn chắc. Con thấy còn hơn áo mới.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 246,
-          "end": 250.5,
+          "end": 250.25,
           "speaker": "NV048",
           "text": "Con mắt tinh đấy. Vợ ta vá cho, mũi kim nào cũng đều.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 253,
-          "end": 256.5,
+          "end": 256.25,
           "speaker": "Quân lính",
           "text": "Anh lại xin về à? Mới lên được nửa tháng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 260.5,
+          "end": 264.25,
+          "speaker": "Quân lính",
+          "text": "Về thì phải có cớ. Anh định thưa với ông thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 268.5,
-          "end": 273.5,
+          "end": 273.25,
           "speaker": "Quân lính",
           "text": "Mẹ tôi ốm, ruộng không ai cấy. Tôi về ít hôm rồi lên ngay.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 275.75,
+          "end": 277.75,
+          "speaker": "Quân lính",
+          "text": "Tôi sợ ông không cho về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 280.5,
-          "end": 285,
+          "end": 284.75,
           "speaker": "Quân lính",
           "text": "Thế thì xin ông đi. Đứng đây than với tôi thì được gì.",
           "label": "hư cấu nghệ thuật"
@@ -341,21 +377,21 @@
         },
         {
           "start": 295,
-          "end": 299.5,
+          "end": 299.25,
           "speaker": "NV054",
           "text": "Dạ. Không cho họ về thì họ ở lại cũng chẳng yên lòng.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 300,
-          "end": 308,
+          "end": 307.5,
           "speaker": "NV048",
           "text": "Ta đã nhận họ làm con thì phải lo cho họ như cha lo cho con. Cho nó về, gửi thêm ít thóc.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 308.5,
-          "end": 320.5,
+          "end": 320.25,
           "speaker": "Ngọc Linh",
           "text": "Có ý kiến cho rằng việc nhận rất nhiều con nuôi là bắt chước lối phương Bắc thời ấy. Một bài viết của Bảo tàng Lịch sử quốc gia coi nhận xét đó là phiến diện.",
           "label": "narration"
@@ -390,7 +426,7 @@
         },
         {
           "start": 342,
-          "end": 347.5,
+          "end": 347.25,
           "speaker": "NV048",
           "text": "Mai con theo ta ra sân xem người ta vật. Xem ai khỏe, ai thật thà.",
           "label": "hư cấu nghệ thuật"
@@ -404,7 +440,7 @@
         },
         {
           "start": 352,
-          "end": 356.5,
+          "end": 356.25,
           "speaker": "NV048",
           "text": "Ngã thì đứng dậy. Ở sân ấy có ai chưa từng ngã đâu.",
           "label": "hư cấu nghệ thuật"
@@ -878,9 +914,16 @@
       "lines": [
         {
           "start": 1323,
-          "end": 1334.5,
+          "end": 1334,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư chép: quân cứu viện chưa tới thì thành đã bị hạ, Lý Tiến trốn về. Khi viên tướng cứu viện tới vây thành, Dương Đình Nghệ ra đánh, quân Nam Hán thua.",
+          "label": "narration"
+        },
+        {
+          "start": 1335.25,
+          "end": 1346.25,
+          "speaker": "Ngọc Linh",
+          "text": "Viên tướng cứu viện ấy, bản Toàn thư số hóa chép là Trần Bảo, có nơi khác ghi là Trình Bảo; các bản chưa thống nhất nên phim không chọn một tên duy nhất.",
           "label": "narration"
         },
         {
@@ -892,14 +935,21 @@
         },
         {
           "start": 1357,
-          "end": 1371,
+          "end": 1370.75,
           "speaker": "Ngọc Linh",
           "text": "Theo bài của Bảo tàng Lịch sử quốc gia, Tiết độ sứ vốn là chức quan đô hộ. Với Dương Đình Nghệ, đó là danh xưng tạm dùng cho tế nhị trong bang giao; trên thực tế ông điều hành việc nước.",
           "label": "narration"
         },
         {
+          "start": 1371.5,
+          "end": 1378.5,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi mốt, quyền tự chủ được khôi phục sau những năm Đại La bị Nam Hán chiếm giữ.",
+          "label": "narration"
+        },
+        {
           "start": 1379.5,
-          "end": 1391,
+          "end": 1390.5,
           "speaker": "Ngọc Linh",
           "text": "Bài viết cũng coi đây là lần đọ sức bằng vũ lực đầu tiên với phương Bắc kể từ thời họ Khúc, và là nguồn cổ vũ tinh thần lớn cho người đương thời.",
           "label": "narration"
@@ -912,15 +962,22 @@
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1398.75,
+          "end": 1404,
+          "speaker": "Quân lính",
+          "text": "Tôi hỏi rồi, hàng muối cũng bày ra rồi. Có cả người đổi gạo lấy muối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1405,
-          "end": 1409.5,
+          "end": 1409.25,
           "speaker": "Quân lính",
           "text": "Thế thì về bảo vợ con, mai mang gạo lên mà đổi muối.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1413,
-          "end": 1418,
+          "end": 1417.75,
           "speaker": "Quân lính",
           "text": "Muối đắt lắm. Thuyền muối từ cửa biển mấy hôm nay mới dám vào.",
           "label": "hư cấu nghệ thuật"
@@ -934,7 +991,7 @@
         },
         {
           "start": 1429,
-          "end": 1434.5,
+          "end": 1434.25,
           "speaker": "NV048",
           "text": "Bảo các giáp ghi lại nhà nào mất trâu, mất thóc trong những ngày vây thành.",
           "label": "hư cấu nghệ thuật"
@@ -948,21 +1005,21 @@
         },
         {
           "start": 1445,
-          "end": 1451,
+          "end": 1450.5,
           "speaker": "NV048",
           "text": "Lấy tre trong kho mà chia. Chia cho đủ, đừng để ai phải đi xin hai lần.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1453,
-          "end": 1457,
+          "end": 1456.75,
           "speaker": "NV050",
           "text": "Còn mấy nhà đã bỏ đi nơi khác, chưa thấy về.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1459,
-          "end": 1463.5,
+          "end": 1463.25,
           "speaker": "NV048",
           "text": "Để ruộng của họ đấy. Người về thì ruộng vẫn là của họ.",
           "label": "hư cấu nghệ thuật"
@@ -976,14 +1033,14 @@
         },
         {
           "start": 1472,
-          "end": 1477.5,
+          "end": 1477.25,
           "speaker": "NV054",
           "text": "Anh đọc tên và tên làng cho tôi. Tôi sẽ cho người đi hỏi từng trại.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1478,
-          "end": 1482,
+          "end": 1481.75,
           "speaker": "Quân lính",
           "text": "Mẹ anh ấy ngày nào cũng ra đầu làng đứng chờ.",
           "label": "hư cấu nghệ thuật"
@@ -1058,42 +1115,42 @@
       "lines": [
         {
           "start": 1503,
-          "end": 1515,
+          "end": 1514.75,
           "speaker": "Ngọc Linh",
           "text": "Sau năm chín trăm ba mươi mốt, sử chép rất ít về những năm Dương Đình Nghệ cầm quyền. Không có ghi chép đủ về từng chức việc, từng ngày ở Đại La và Ái Châu.",
           "label": "narration"
         },
         {
           "start": 1516.5,
-          "end": 1524.5,
+          "end": 1524,
           "speaker": "Ngọc Linh",
           "text": "Theo Việt Nam sử lược, Ngô Quyền được giao giữ Ái Châu. Phim đặt ông ở vùng đất ấy trong những năm này.",
           "label": "narration"
         },
         {
           "start": 1525.5,
-          "end": 1536.5,
+          "end": 1536.25,
           "speaker": "Ngọc Linh",
           "text": "Ái Châu là đất gốc của Dương Đình Nghệ, nơi ông đã tập hợp người trước khi ra Đại La. Giao vùng đất ấy cho con rể là một sự tin cậy lớn.",
           "label": "narration"
         },
         {
           "start": 1537,
-          "end": 1541.5,
+          "end": 1541.25,
           "speaker": "NV050",
           "text": "Mùa mưa sắp đến rồi. Mái kho thóc phía sau dột mấy chỗ.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1546,
-          "end": 1549.5,
+          "end": 1549.25,
           "speaker": "NV054",
           "text": "Gọi thợ làng bên sang, trả công bằng thóc mới.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1552,
-          "end": 1556.5,
+          "end": 1556.25,
           "speaker": "NV050",
           "text": "Thợ bên ấy đang lợp nhà cho mấy nhà vừa về lại làng.",
           "label": "hư cấu nghệ thuật"
@@ -1107,35 +1164,49 @@
         },
         {
           "start": 1566.5,
-          "end": 1571.5,
+          "end": 1571.25,
           "speaker": "NV050",
           "text": "Tôi cũng nghĩ thế. Thóc ướt còn phơi lại được, người ướt thì ốm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1573,
-          "end": 1577.5,
+          "end": 1577.25,
           "speaker": "Quân lính",
           "text": "Đưa tôi bó lá kia! Buộc cho chặt, gió lên là bay hết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1578,
+          "end": 1581.25,
+          "speaker": "Quân lính",
+          "text": "Đây, cầm lấy. Lạt tre mới chẻ, còn dẻo lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1581.25,
+          "end": 1584,
+          "speaker": "Quân lính",
+          "text": "Anh nhìn hộ nút này, đã chặt chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1585,
-          "end": 1589,
+          "end": 1588.75,
           "speaker": "Quân lính",
           "text": "Chặt rồi. Trèo xuống ăn cơm đi, nắng gắt lắm rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1593,
-          "end": 1598,
+          "end": 1597.75,
           "speaker": "Quân lính",
           "text": "Ăn xong lợp nốt mái bên kia, kẻo tối mưa thì ướt cả bếp.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1602,
-          "end": 1606.5,
+          "end": 1606.25,
           "speaker": "Quân lính",
           "text": "Bếp ướt thì mai cả nhà ăn cơm nguội. Biết rồi, biết rồi.",
           "label": "hư cấu nghệ thuật"
@@ -1149,35 +1220,35 @@
         },
         {
           "start": 1618,
-          "end": 1622,
+          "end": 1621.75,
           "speaker": "NV054",
           "text": "Con vẫn nhớ lời ấy, từ hôm cha nói ngoài sân.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1624,
-          "end": 1628.5,
+          "end": 1628.25,
           "speaker": "NV048",
           "text": "Nhớ thì làm cho người ta thấy. Nói mãi họ không tin đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1631,
-          "end": 1636,
+          "end": 1635.75,
           "speaker": "NV054",
           "text": "Dạ. Con sẽ đi từng làng, xem tận mắt trước khi quyết việc gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1638,
-          "end": 1644,
+          "end": 1643.5,
           "speaker": "NV048",
           "text": "Đi thì ăn với họ một bữa. Ngồi mâm cơm mới biết nhà ấy no hay đói.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1645,
-          "end": 1656,
+          "end": 1655.75,
           "speaker": "Ngọc Linh",
           "text": "Trong những năm này, những người quanh Dương Đình Nghệ không phải ai cũng cùng một lòng. Biến cố về sau cho thấy mâu thuẫn nằm ngay trong hàng nha tướng thân cận.",
           "label": "narration"
@@ -1191,10 +1262,17 @@
         },
         {
           "start": 1667,
-          "end": 1672.5,
+          "end": 1672.25,
           "speaker": "NV054",
           "text": "Cất đi. Áo của cha để lại hôm trước, cũng gấp vào đấy cho cẩn thận.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1673,
+          "end": 1679.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc áo gấp và cuốn sổ cất vào hòm khép lại những ngày bình thường mà sử không chép lại.",
+          "label": "narration"
         }
       ],
       "act": 2,
@@ -1245,56 +1323,56 @@
       "lines": [
         {
           "start": 1683,
-          "end": 1686.5,
+          "end": 1686.25,
           "speaker": "NV048",
           "text": "Anh đi từ làng tới đây, đường có ngập không?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1690.5,
-          "end": 1694,
+          "end": 1693.75,
           "speaker": "Quân lính",
           "text": "Dạ, nước rút rồi, chỉ còn bùn ngập mắt cá.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1695.5,
-          "end": 1698.5,
+          "end": 1698.25,
           "speaker": "NV048",
           "text": "Lúa ngoài đồng có bị úng nhiều không?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1700,
-          "end": 1704.5,
+          "end": 1704.25,
           "speaker": "Quân lính",
           "text": "Chân ruộng trũng thì hỏng mất một ít. Ruộng cao vẫn còn tốt.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1706,
-          "end": 1711.5,
+          "end": 1711.25,
           "speaker": "NV048",
           "text": "Ngồi xuống đây. Tờ việc hôm qua còn mấy dòng chưa ghi hết, để đấy đã.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1713,
-          "end": 1716,
+          "end": 1715.75,
           "speaker": "NV048",
           "text": "Hôm nay anh muốn nói việc gì trước?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1717,
-          "end": 1723.5,
+          "end": 1723.25,
           "speaker": "Quân lính",
           "text": "Thưa ông, tôi theo ông từ hồi ở Ái Châu. Giờ em tôi muốn về cấy ruộng cho mẹ.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1728,
-          "end": 1732,
+          "end": 1731.75,
           "speaker": "Quân lính",
           "text": "Nó sợ người ta bảo nó bỏ anh em mà đi.",
           "label": "hư cấu nghệ thuật"
@@ -1308,14 +1386,14 @@
         },
         {
           "start": 1739,
-          "end": 1743.5,
+          "end": 1743.25,
           "speaker": "Quân lính",
           "text": "Từ hồi còn ở Ái Châu, lúc nó mới đủ sức vác cày.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1745.5,
-          "end": 1751.5,
+          "end": 1751,
           "speaker": "NV048",
           "text": "Về nuôi mẹ thì có gì mà sợ. Bảo nó cứ về, lúc cần ta lại gọi.",
           "label": "hư cấu nghệ thuật"
@@ -1329,42 +1407,42 @@
         },
         {
           "start": 1757,
-          "end": 1762.5,
+          "end": 1762.25,
           "speaker": "NV048",
           "text": "Đã gọi ta là cha thì vẫn là con. Ở đây hay về làng cũng thế.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1763.5,
-          "end": 1767.5,
+          "end": 1767.25,
           "speaker": "Quân lính",
           "text": "Tôi sẽ nói lại với nó. Mẹ tôi chắc mừng lắm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1768,
-          "end": 1772,
+          "end": 1771.75,
           "speaker": "NV048",
           "text": "Mang ít thóc về cho bà. Bảo là của ta gửi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1772.5,
-          "end": 1776.5,
+          "end": 1776.25,
           "speaker": "Quân lính",
           "text": "Đội ơn ông. Bà vẫn nhắc ông mỗi lần thắp hương.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1777,
-          "end": 1781.5,
+          "end": 1781.25,
           "speaker": "NV048",
           "text": "Bảo bà giữ sức. Mùa sau ta qua làng ấy, sẽ ghé thăm.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 1782,
-          "end": 1786,
+          "end": 1785.75,
           "speaker": "Quân lính",
           "text": "Thế thì cả làng phải quét ngõ từ sáng sớm mất.",
           "label": "hư cấu nghệ thuật"
@@ -1378,30 +1456,58 @@
         },
         {
           "start": 1790,
-          "end": 1801,
+          "end": 1800.75,
           "speaker": "Ngọc Linh",
           "text": "Phim không đặt đây là buổi làm việc cuối cùng của Dương Đình Nghệ. Sử không cho biết những ngày cuối của ông diễn ra thế nào, ai ở bên, nói những gì.",
           "label": "narration"
         },
         {
+          "start": 1802,
+          "end": 1809.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn còn để lại là cách người đời sau nhìn ông như một người cầm quyền biết gắn bó với thuộc hạ.",
+          "label": "narration"
+        },
+        {
           "start": 1811,
-          "end": 1821.5,
+          "end": 1821,
           "speaker": "Ngọc Linh",
           "text": "Bài viết của Bảo tàng Lịch sử quốc gia ghi rằng ông chăm lo đoàn kết trong hàng ngũ, tận tâm thương yêu tướng sĩ, nên họ đồng lòng với ông.",
           "label": "narration"
         },
         {
+          "start": 1822.5,
+          "end": 1826.75,
+          "speaker": "NV048",
+          "text": "Đi đường cẩn thận. Tối rồi, cầm theo bó đuốc mà soi lối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1828,
-          "end": 1832.5,
+          "end": 1832.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọn đèn trong cảnh chỉ để giữ nhịp, không báo trước điều gì.",
           "label": "narration"
         },
         {
+          "start": 1833.75,
+          "end": 1838.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nó cháy đều, như những buổi tối người trong châu ngồi bàn chuyện mùa màng.",
+          "label": "narration"
+        },
+        {
           "start": 1840,
-          "end": 1852,
+          "end": 1851.5,
           "speaker": "Ngọc Linh",
           "text": "Giữa năm chín trăm ba mươi mốt và năm chín trăm ba mươi bảy, Toàn thư không chép thêm việc gì của Dương Đình Nghệ. Những năm ấy để lại một khoảng trống trong sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1852.75,
+          "end": 1858.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống ấy khép lại bằng một biến cố đến từ chính hàng nha tướng thân cận của ông.",
           "label": "narration"
         }
       ],
@@ -1453,56 +1559,91 @@
       "lines": [
         {
           "start": 1863,
-          "end": 1871.5,
+          "end": 1871.25,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi bảy, Toàn thư chép: nha tướng Kiều Công Tiễn giết Dương Đình Nghệ và thay ông làm Tiết độ sứ.",
           "label": "narration"
         },
         {
+          "start": 1874.25,
+          "end": 1881.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người từng được ông tin dùng nay đoạt lấy chức vị của ông, và chính quyền tự chủ rơi vào khủng hoảng.",
+          "label": "narration"
+        },
+        {
           "start": 1884.5,
-          "end": 1896,
+          "end": 1895.5,
           "speaker": "Ngọc Linh",
           "text": "Phim không dựng lại biến cố ấy, không đặt lời cho người gây ra nó và không đoán người ấy nghĩ gì. Sử chỉ ghi việc đã xảy ra và kết quả của nó.",
           "label": "narration"
         },
         {
           "start": 1898,
-          "end": 1908,
+          "end": 1907.75,
           "speaker": "Ngọc Linh",
           "text": "Khung hình chỉ giữ cửa thành tĩnh và chiếc ghế trống. Các nguồn phim dùng không cho biết biến cố diễn ra ở đâu và vào lúc nào trong ngày.",
           "label": "narration"
         },
         {
+          "start": 1910.25,
+          "end": 1914.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc ghế để trống gợi một chỗ ngồi vừa mất người cầm quyền.",
+          "label": "narration"
+        },
+        {
           "start": 1917,
-          "end": 1931,
+          "end": 1930.75,
           "speaker": "Ngọc Linh",
           "text": "Từ năm chín trăm ba mươi mốt đến năm chín trăm ba mươi bảy, quyền tự chủ được giữ trong sáu năm. Các sách về sau coi biến cố này là lúc nền tự chủ bị đe dọa ngay từ bên trong.",
           "label": "narration"
         },
         {
           "start": 1933,
-          "end": 1940,
+          "end": 1939.5,
           "speaker": "Ngọc Linh",
           "text": "Kiều Công Tiễn là hào trưởng đất Phong Châu; sách An Nam kỷ yếu cũng ghi quê ông ở đó.",
           "label": "narration"
         },
         {
+          "start": 1941.25,
+          "end": 1947,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng như hào trưởng nhiều địa phương khác, ông đứng trong hàng nha tướng của Dương Đình Nghệ.",
+          "label": "narration"
+        },
+        {
+          "start": 1948,
+          "end": 1953.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau biến cố, chức Tiết độ sứ về tay ông, và quyền ở Đại La đổi chủ.",
+          "label": "narration"
+        },
+        {
           "start": 1955.5,
-          "end": 1964.5,
+          "end": 1964.25,
           "speaker": "Ngọc Linh",
           "text": "Theo bài của Bảo tàng Lịch sử quốc gia, ông là tướng dưới quyền Dương Đình Nghệ, từng được nhận làm con nuôi và được trọng dụng.",
           "label": "narration"
         },
         {
           "start": 1968,
-          "end": 1980,
+          "end": 1979.5,
           "speaker": "Ngọc Linh",
           "text": "Vì biến cố này mà có người trách việc nuôi nhiều con nuôi. Bài viết ấy đáp rằng trong số rất đông người được nhận làm con, chỉ có Kiều Công Tiễn phản lại ông.",
           "label": "narration"
         },
         {
+          "start": 1981.75,
+          "end": 1986.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo cách nhìn ấy, lỗi ở một người chứ không ở lối nhận con.",
+          "label": "narration"
+        },
+        {
           "start": 1988.5,
-          "end": 1996.5,
+          "end": 1996.25,
           "speaker": "Ngọc Linh",
           "text": "Bài viết còn dẫn một số tài liệu cho rằng ngay trong họ Kiều cũng nhiều người không đồng tình với việc làm ấy.",
           "label": "narration"
@@ -1523,7 +1664,7 @@
         },
         {
           "start": 2008.5,
-          "end": 2012,
+          "end": 2011.75,
           "speaker": "Quân lính",
           "text": "Còn tờ xin khất thóc của làng mình thì sao?",
           "label": "hư cấu nghệ thuật"
@@ -1537,7 +1678,7 @@
         },
         {
           "start": 2016.5,
-          "end": 2021,
+          "end": 2020.75,
           "speaker": "Quân lính",
           "text": "Bà cụ nhà tôi hỏi có phải đóng cửa nhà thờ họ không.",
           "label": "hư cấu nghệ thuật"
@@ -1551,7 +1692,7 @@
         },
         {
           "start": 2026.5,
-          "end": 2030.5,
+          "end": 2030.25,
           "speaker": "Quân lính",
           "text": "Tôi chỉ mong đừng có ai bắt trai làng đi đâu.",
           "label": "hư cấu nghệ thuật"
@@ -1612,10 +1753,24 @@
       "lines": [
         {
           "start": 2043,
-          "end": 2052,
+          "end": 2051.5,
           "speaker": "Ngọc Linh",
           "text": "Ở Ái Châu, Ngô Quyền là con rể và là tướng của Dương Đình Nghệ. Sử không chép ông nhận tin dữ lúc nào, ở đâu.",
           "label": "narration"
+        },
+        {
+          "start": 2053,
+          "end": 2056.25,
+          "speaker": "NV054",
+          "text": "Mưa thế này thì mạ ngoài chân trũng ngập mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2057.25,
+          "end": 2061.75,
+          "speaker": "Quân lính",
+          "text": "Mai tôi cho người ra tháo nước. Mưa này đường bộ cũng lầy lắm.",
+          "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2063.5,
@@ -1626,42 +1781,63 @@
         },
         {
           "start": 2071,
-          "end": 2076,
+          "end": 2075.75,
           "speaker": "NV054",
           "text": "Cho anh ấy vào. Mang nước ra đây. Dắt ngựa ra sau cho ăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2078,
-          "end": 2083.5,
+          "end": 2083.25,
           "speaker": "Quân lính",
           "text": "Thưa ông, Dương công không còn nữa. Người ta nói Kiều Công Tiễn đã giữ thành.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2084.75,
+          "end": 2090.25,
+          "speaker": "Quân lính",
+          "text": "Tôi đi từ chập tối, không dám nghỉ ở làng nào, sợ lời đồn chạy trước mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2091.25,
+          "end": 2093.25,
+          "speaker": "NV054",
+          "text": "Khoan. Anh nói lại, chậm thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2095,
-          "end": 2099,
+          "end": 2098.75,
           "speaker": "NV054",
           "text": "Ai nói với anh? Anh tận mắt thấy hay nghe lại?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2099.25,
+          "end": 2103.75,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi không dám nói bừa. Để tôi kể đúng những gì tôi biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2104.5,
-          "end": 2109,
+          "end": 2108.75,
           "speaker": "Quân lính",
           "text": "Tôi nghe người trong thành nói, rồi thấy cửa thành đổi người canh.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2113,
-          "end": 2117.5,
+          "end": 2117.25,
           "speaker": "NV054",
           "text": "Ngồi xuống, uống bát nước đã. Rồi kể lại từ đầu, chậm thôi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2120.5,
-          "end": 2124,
+          "end": 2123.75,
           "speaker": "Quân lính",
           "text": "Trong thành nhà nào cũng đóng cửa. Chợ không họp.",
           "label": "hư cấu nghệ thuật"
@@ -1675,7 +1851,7 @@
         },
         {
           "start": 2130.5,
-          "end": 2135.5,
+          "end": 2135.25,
           "speaker": "Quân lính",
           "text": "Tôi không vào được. Chỉ nghe nói cửa nhà ấy có người lạ canh.",
           "label": "hư cấu nghệ thuật"
@@ -1689,79 +1865,86 @@
         },
         {
           "start": 2143,
-          "end": 2148,
+          "end": 2147.75,
           "speaker": "NV054",
           "text": "Đưa anh ấy ra nhà ngoài nghỉ. Để tôi vào nói với vợ tôi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2149,
-          "end": 2152.5,
+          "end": 2152.25,
           "speaker": "NV050",
           "text": "Người các làng sẽ hỏi bây giờ nghe lệnh ai.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2154,
-          "end": 2159.5,
+          "end": 2159.25,
           "speaker": "NV054",
           "text": "Bảo họ cứ giữ làng, giữ ruộng. Chưa ai được tự ý kéo người đi đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2160,
-          "end": 2163.5,
+          "end": 2163.25,
           "speaker": "NV050",
           "text": "Còn lời đồn thì sao? Mỗi người kể một kiểu.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2164.5,
-          "end": 2170,
+          "end": 2169.75,
           "speaker": "NV054",
           "text": "Ai biết gì thật thì nói. Không biết thì im. Tôi cần người tận mắt thấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2170.5,
-          "end": 2176.5,
+          "end": 2176,
           "speaker": "NV050",
           "text": "Tôi có người quen buôn muối, hay ra vào cửa đông. Để tôi nhờ anh ta hỏi.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2177,
-          "end": 2182,
+          "end": 2181.75,
           "speaker": "NV054",
           "text": "Dặn anh ta cẩn thận. Đừng để ai biết anh ta hỏi cho ta.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2183,
-          "end": 2186.5,
+          "end": 2186.25,
           "speaker": "NV050",
           "text": "Còn việc thắp hương cho Dương công, làm thế nào?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2187,
-          "end": 2192.5,
+          "end": 2192.25,
           "speaker": "NV054",
           "text": "Lập bàn thờ ở nhà trong. Người ở đây ai muốn vào lạy thì cứ vào.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2193,
-          "end": 2201.5,
+          "end": 2201.25,
           "speaker": "Ngọc Linh",
           "text": "Sử không xác nhận Đinh Công Trứ có mặt trong buổi này. Những việc Ngô Quyền làm sau biến cố được kể ở tập sau.",
           "label": "narration"
         },
         {
           "start": 2205.5,
-          "end": 2213,
+          "end": 2212.75,
           "speaker": "Ngọc Linh",
           "text": "Dòng nước trong cảnh cuối giữ một khoảng lặng cho mất mát ấy, trước khi câu chuyện bước sang một chặng mới.",
+          "label": "narration"
+        },
+        {
+          "start": 2213.75,
+          "end": 2219.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, ta lùi lại một bước để nhìn cả chặng đường tự chủ đã đi qua.",
           "label": "narration"
         }
       ],
@@ -1813,86 +1996,114 @@
       "lines": [
         {
           "start": 2223,
-          "end": 2235,
+          "end": 2234.5,
           "speaker": "Ngọc Linh",
           "text": "Nhìn lại cả chặng đường: năm chín trăm lẻ năm, Khúc Thừa Dụ dấy nghiệp. Năm chín trăm lẻ bảy, Khúc Hạo nối quyền. Năm chín trăm mười bảy, Khúc Thừa Mỹ nối nghiệp cha.",
           "label": "narration"
         },
         {
+          "start": 2237,
+          "end": 2242.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ba đời họ Khúc giữ quyền tự chủ, trong lúc phương Bắc chia thành nhiều nước.",
+          "label": "narration"
+        },
+        {
           "start": 2245,
-          "end": 2255.5,
+          "end": 2255,
           "speaker": "Ngọc Linh",
           "text": "Khúc Thừa Mỹ nhận chức của nhà Lương chứ không thần phục Nam Hán, rồi bị Nam Hán bắt. Các bộ sử chép năm xảy ra việc ấy không giống nhau.",
           "label": "narration"
         },
         {
           "start": 2257,
-          "end": 2269,
+          "end": 2268.5,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi mốt, Dương Đình Nghệ khôi phục quyền tự chủ; năm chín trăm ba mươi bảy, ông bị giết. Họ Khúc và họ Dương nối nhau, không cùng lúc cầm quyền.",
           "label": "narration"
         },
         {
           "start": 2271,
-          "end": 2280.5,
+          "end": 2280.25,
           "speaker": "Ngọc Linh",
           "text": "Ở quê ông, làng Ràng nay thuộc xã Thiệu Dương, Thanh Hóa, còn đền thờ Dương Đình Nghệ. Tương truyền đền dựng trên nền nhà cũ của ông.",
           "label": "narration"
         },
         {
           "start": 2282,
-          "end": 2293.5,
+          "end": 2293,
           "speaker": "Ngọc Linh",
           "text": "Tương truyền quanh đền còn những tên đất như Kho Lúa, Kho Tiền, Đồng Khổ, gắn với việc nuôi quân thuở trước. Hà Nội và Thanh Hóa nay có đường phố mang tên ông.",
           "label": "narration"
         },
         {
           "start": 2294,
-          "end": 2306,
+          "end": 2305.5,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư chép những năm này trong phần Ngoại kỷ, dưới tên gọi Đời Nam Bắc phân tranh. Cái tên ấy nói lên một thời mà quyền ở Đại La liên tục bị tranh giành.",
           "label": "narration"
         },
         {
           "start": 2309.5,
-          "end": 2315,
+          "end": 2314.75,
           "speaker": "Ngọc Linh",
           "text": "Ngô Quyền, con rể và tướng của Dương Đình Nghệ, là người đi tiếp câu chuyện.",
           "label": "narration"
         },
         {
           "start": 2318.5,
-          "end": 2329,
+          "end": 2328.5,
           "speaker": "Ngọc Linh",
           "text": "Ông sẽ phải đối diện với khủng hoảng ở Đại La và với sự can dự của Nam Hán. Tập sau xem các nguồn sử kể quá trình ấy ra sao.",
           "label": "narration"
         },
         {
           "start": 2330,
-          "end": 2342,
+          "end": 2341.5,
           "speaker": "Ngọc Linh",
           "text": "Sông Bạch Đằng rồi sẽ thành một địa danh trọng yếu. Nhưng trước khi tới dòng sông ấy, cần nhớ quyền tự chủ đã được nhiều thế hệ dựng lên, đánh mất và dựng lại.",
           "label": "narration"
         },
         {
+          "start": 2345,
+          "end": 2350.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dương Đình Nghệ là người dựng lại lần ấy, sau khi Nam Hán chiếm Đại La.",
+          "label": "narration"
+        },
+        {
           "start": 2354,
-          "end": 2364,
+          "end": 2363.5,
           "speaker": "Ngọc Linh",
           "text": "Dòng sông rộng trên màn hình chưa phải một trận đánh. Nó chỉ nhắc rằng những gì xảy ra ở Đại La sẽ còn lan xa hơn bờ thành.",
           "label": "narration"
         },
         {
           "start": 2367,
-          "end": 2370,
+          "end": 2369.75,
           "speaker": "Ngọc Linh",
           "text": "Tập tiếp theo: Ngô Quyền, phần thứ nhất.",
           "label": "narration"
         },
         {
+          "start": 2373.25,
+          "end": 2379,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện đi tiếp từ khủng hoảng năm chín trăm ba mươi bảy, nơi tập này dừng lại.",
+          "label": "narration"
+        },
+        {
           "start": 2382.5,
-          "end": 2391.5,
+          "end": 2391,
           "speaker": "Ngọc Linh",
           "text": "Trong tập ấy, phim tiếp tục tách bạch điều sử chép với phần tái dựng trên màn hình, như đã làm từ đầu chặng đường này.",
+          "label": "narration"
+        },
+        {
+          "start": 2393.5,
+          "end": 2397.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã theo dõi. Hẹn gặp lại ở tập sau.",
           "label": "narration"
         }
       ],

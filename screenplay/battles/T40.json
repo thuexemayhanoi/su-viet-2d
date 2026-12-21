@@ -17,10 +17,11 @@
   "context": "Đầu cuộc kháng chiến 1285, triều Trần rời Thăng Long, kinh thành chịu sự chiếm đóng của quân Nguyên. Bible đặt sau T39, đây là hồi cố cùng giai đoạn, không phải trận độc lập.",
   "outcome": "Quân Nguyên chiếm kinh thành nhưng nhà Trần vẫn còn sức kháng cự; mở ra giai đoạn phản công.",
   "historical_limits": "Không mô tả tuyến rời thành, vị trí, thời điểm hoặc biện pháp hậu cần cụ thể. Không cho rằng mọi dân cư đều đi cùng một lúc. Không dựng mọi chi tiết giống 1258. Hồi cố rõ trên màn để không đảo thứ tự lịch sử T39/T40.",
-  "pronunciation": "Thăng Long; Trần Nhân Tông; Thượng hoàng Trần Thánh Tông; Thoát Hoan; năm một nghìn hai trăm tám mươi lăm.",
+  "pronunciation": "Thăng Long; Trần Nhân Tông; Thượng hoàng Trần Thánh Tông; Thoát Hoan; năm một nghìn hai trăm tám mươi lăm.; Hàm Tử",
   "issues": [
     "T40 không phải giao chiến độc lập; cần cảnh dân sinh, chưa có adapter.",
-    "Giữ label hồi cố trong phim P25."
+    "Giữ label hồi cố trong phim P25.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 22 câu, phủ 27% → 58%. Đã lấp đủ mười một khe, giữ tổng từ trong khoảng cho phép. Lời dẫn chỉ mô tả hình, nhấn tính tượng trưng của chìa khóa và cờ, nói rõ giới hạn sử chép; không nêu tuyến rời thành, thời điểm, hậu cần hay chi tiết năm một nghìn hai trăm năm mươi tám. Thoại đời thường về mẹ, nhà, cây khế, cơm nắm, lời dặn giữ sức người."
   ],
   "qa": {
     "history": {
@@ -95,17 +96,66 @@
       "audio_direction": "Gió phố và gỗ, nhạc thấp",
       "lines": [
         {
+          "start": 4.25,
+          "end": 10.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đi tiếp, chúng ta lùi lại một chút, trở về những ngày đầu của chiến cuộc.",
+          "label": "narration"
+        },
+        {
           "start": 14,
-          "end": 42,
+          "end": 36.75,
           "speaker": "Ngọc Linh",
           "text": "Ở chặng đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm, quân Nguyên tiến tới vùng kinh thành. Triều đình nhà Trần không thể giữ Thăng Long trong hoàn cảnh lúc ấy. Nhiều người dân rời nơi ở để tránh chiến sự, kinh thành bị quân Nguyên chiếm. Cảnh này là hồi cố về cùng giai đoạn đã dẫn tới những mất mát như tại Thiên Mạc.",
           "label": "narration"
         },
         {
+          "start": 41,
+          "end": 45.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là phố thành cách điệu, từng cánh cửa dần khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 52.25,
+          "speaker": "Quân lính",
+          "text": "Bà con đi chậm thôi, dắt trẻ nhỏ cho chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 57,
-          "end": 73,
+          "end": 69,
           "speaker": "Ngọc Linh",
           "text": "Việc chiếm một kinh thành từng đem lại cho quân Nguyên một lợi thế lớn. Tuy nhiên, triều đình Đại Việt vẫn tiếp tục cuộc kháng chiến. Những người đã rời thành mong có ngày trở lại.",
+          "label": "narration"
+        },
+        {
+          "start": 71.25,
+          "end": 75,
+          "speaker": "Quân lính",
+          "text": "Gói thêm nắm cơm, đường còn xa, trời lại hanh gió.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 76.75,
+          "end": 81,
+          "speaker": "Quân lính",
+          "text": "Nhà cửa để lại, ruộng để lại, chỉ mong người còn đủ cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 82.75,
+          "end": 89,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Nguyên hiện lên trên mái thành chỉ là một dấu hiệu tượng trưng cho việc chiếm đóng.",
+          "label": "narration"
+        },
+        {
+          "start": 91,
+          "end": 97,
+          "speaker": "Ngọc Linh",
+          "text": "Kinh thành đổi chủ, nhưng điều quyết định cuộc chiến chưa nằm ở bức tường hay cánh cửa ấy.",
           "label": "narration"
         }
       ],
@@ -149,32 +199,95 @@
       "audio_direction": "Tiếng gỗ, gió nhẹ",
       "lines": [
         {
+          "start": 104.25,
+          "end": 111.25,
+          "speaker": "Ngọc Linh",
+          "text": "Rời xa kinh thành, nhà vua và thượng hoàng cùng dừng lại, lặng nhìn về phía những mái thành mờ trong gió.",
+          "label": "narration"
+        },
+        {
           "start": 115,
-          "end": 122,
+          "end": 119.75,
           "speaker": "NV091",
           "text": "Thưa thượng hoàng, lần này kinh thành không được yên như chúng ta mong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 121.75,
+          "end": 124,
+          "speaker": "NV091",
+          "text": "Con thấy lòng nặng như đeo đá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 126,
-          "end": 139,
+          "end": 135.75,
           "speaker": "NV090",
           "text": "Ta đã trải qua cuộc chiến năm trước khi lên ngôi. Việc mất một nơi không nhất thiết là mất cả đất nước. Nhưng người chịu khó khăn là dân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 138,
+          "end": 141,
+          "speaker": "NV091",
+          "text": "Người lính kia, trong tay anh cầm gì vậy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 143,
-          "end": 150,
+          "end": 148,
           "speaker": "Quân lính",
           "text": "Thần vẫn giữ chiếc khóa cửa nhà, dù không biết khi nào lại dùng được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 149.5,
+          "end": 152.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ thần tự tay khóa, dặn thần giữ kỹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 154,
-          "end": 165,
+          "end": 162.5,
           "speaker": "NV091",
           "text": "Vậy hãy mong đến ngày anh có thể dùng nó. Ta không muốn những nhà đang bỏ trống trở thành nơi không còn ai trở lại.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 164.75,
+          "end": 168.5,
+          "speaker": "Quân lính",
+          "text": "Thần xin giữ nó sát người, như giữ lời hứa với mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 170.25,
+          "end": 173.5,
+          "speaker": "NV091",
+          "text": "Nhà anh ở phố nào, trồng cây gì trước sân?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 175.25,
+          "end": 179.75,
+          "speaker": "Quân lính",
+          "text": "Thưa, nhà thần gần bến sông, trước sân có cây khế mẹ thần trồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 181.5,
+          "end": 185,
+          "speaker": "NV090",
+          "text": "Cây còn thì nhà còn. Người còn thì thành sẽ còn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 186.75,
+          "end": 196.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa đã khép vẫn đứng đó. Sử sách ghi việc triều đình rời kinh thành, còn nỗi lòng của từng người lính, từng gia đình thì không được chép lại.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -217,17 +330,59 @@
       "audio_direction": "Nhạc dây chuyển nhịp mới, tiếng gió",
       "lines": [
         {
+          "start": 204.25,
+          "end": 210.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc chìa khóa trên hình chỉ là hình ảnh tượng trưng, không phải hiện vật được tìm thấy.",
+          "label": "narration"
+        },
+        {
           "start": 214,
-          "end": 234,
+          "end": 229.25,
           "speaker": "Ngọc Linh",
           "text": "Cuộc chiến không kết thúc khi Thăng Long bị chiếm. Đại Việt tiếp tục duy trì sức kháng cự, và những tháng sau đó tạo nên một bước ngoặt. Tình hình của quân Nguyên trở nên khó khăn hơn, phía nhà Trần có cơ hội phản công.",
           "label": "narration"
         },
         {
+          "start": 235,
+          "end": 243.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn hai trăm tám mươi lăm nhắc rằng ta vẫn đang ở chặng đầu cuộc kháng chiến, trước những trận phản công.",
+          "label": "narration"
+        },
+        {
           "start": 249,
-          "end": 272,
+          "end": 267.25,
           "speaker": "Ngọc Linh",
           "text": "Những tên Hàm Tử, Chương Dương và Tây Kết sẽ xuất hiện trong phần tiếp theo. Khi đến đó, câu chuyện lấy lại kinh thành sẽ mang một ý nghĩa đặc biệt: không phải chỉ thay màu cờ trên thành, mà còn là khả năng của cả một đất nước trở lại đời sống tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 269.25,
+          "end": 277.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở nền khung hình, lá cờ nhà Trần vẫn còn xuất hiện, như một cách nói rằng triều đình và quân dân chưa buông tay.",
+          "label": "narration"
+        },
+        {
+          "start": 278.75,
+          "end": 283,
+          "speaker": "NV092",
+          "text": "Giữ lấy sức người, giữ lấy thuyền bè. Ngày trở về chưa xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 284.25,
+          "end": 287.75,
+          "speaker": "Quân lính",
+          "text": "Tuân lệnh! Anh em, buộc chặt mái chèo, chờ hiệu lệnh!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 289.25,
+          "end": 297.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, câu chuyện chuyển sang cái tên Hàm Tử, nơi giai đoạn phản công của nhà Trần sẽ được kể tiếp ở phần sau.",
           "label": "narration"
         }
       ],

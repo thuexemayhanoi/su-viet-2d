@@ -14,9 +14,10 @@
   "context": "Năm 1424, nghĩa quân phá đồn Đa Căng trước chặng mở rộng vào Nghệ An theo kế hoạch Nguyễn Chích.",
   "outcome": "Thắng lợi Đa Căng tạo điều kiện chuẩn bị lực lượng và mở chặng phát triển mới.",
   "historical_limits": "Địa điểm Đa Căng còn tranh luận (Cương mục ghi giả thuyết Quan Hóa, Phan Huy Lê–Phan Đại Doãn đề xuất Bất Căng Thọ Xuân). Chỉ dùng BC56 tượng trưng, không khẳng định vị trí chính xác.",
-  "pronunciation": "Đa Căng; Bất Căng; Nguyễn Chích; Lương Nhữ Hốt.",
+  "pronunciation": "Đa Căng; Bất Căng; Nguyễn Chích; Lương Nhữ Hốt.; Phan Huy Lê; Phan Đại Doãn; Quan Hóa; Thọ Xuân; Trà Lân; Khả Lưu; Bồ Ải",
   "issues": [
-    "Tên thành trong Bible, sử gọi đồn; không dựng thành lớn. Thiếu ID Lương Nhữ Hốt/Nguyễn Suất Anh, nêu MC nếu cần."
+    "Tên thành trong Bible, sử gọi đồn; không dựng thành lớn. Thiếu ID Lương Nhữ Hốt/Nguyễn Suất Anh, nêu MC nếu cần.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 29 câu, phủ 19% → 61%. Đã lấp đủ mười hai khe. Lời dẫn chỉ dùng thông tin từ context, outcome, historical_limits và phạm vi nguồn. Phần tranh luận vị trí Đa Căng nêu cả hai giả thuyết, không khẳng định địa điểm. Thoại xoay quanh túi thóc, sức dân và lệnh trận ngắn. Không tả thương vong, không dùng chữ số, không thêm người hay con số mới."
   ],
   "qa": {
     "history": {
@@ -91,17 +92,73 @@
       "audio_direction": "Sáo và trống chậm",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Núi rừng Thanh Hóa hiện lên trong nắng sớm, nơi nghĩa quân Lam Sơn đã bám trụ qua bao mùa gian khó.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 32,
+          "end": 28.25,
           "speaker": "Ngọc Linh",
           "text": "Sau nhiều năm hoạt động phần lớn ở miền núi Thanh Hóa, nghĩa quân Lam Sơn chuẩn bị một bước chuyển. Nguyễn Chích đề xuất mở rộng vào Nghệ An, vùng có khả năng tạo chỗ dựa mới cho phong trào.",
           "label": "narration"
         },
         {
+          "start": 33,
+          "end": 42.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đề xuất ấy mở ra một hướng đi mới, nhưng trước khi tiến xa hơn, câu chuyện dừng lại ở một cái tên hiện trên màn hình: Đa Căng.",
+          "label": "narration"
+        },
+        {
           "start": 47,
-          "end": 65,
+          "end": 61.25,
           "speaker": "Ngọc Linh",
           "text": "Trước chặng ấy, Lê Lợi chỉ huy nghĩa quân giành thắng lợi tại đồn Đa Căng. Sử ghi sự kiện năm một nghìn bốn trăm hai mươi bốn. Vị trí Đa Căng còn là câu hỏi được giới nghiên cứu tiếp tục khảo chứng.",
+          "label": "narration"
+        },
+        {
+          "start": 63.25,
+          "end": 72.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đồn nhỏ trên màn hình chỉ là hình minh họa, không phải bản đồ, vì sử liệu chưa cho phép xác định chắc chắn đồn Đa Căng nằm ở đâu.",
+          "label": "narration"
+        },
+        {
+          "start": 74.25,
+          "end": 78.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sách Cương mục ghi một giả thuyết đặt Đa Căng ở vùng Quan Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "speaker": "Ngọc Linh",
+          "text": "Còn các nhà sử học Phan Huy Lê và Phan Đại Doãn thì đề xuất một địa điểm khác là Bất Căng, thuộc Thọ Xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 89.5,
+          "end": 97.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ý kiến ấy cho thấy câu hỏi về vị trí vẫn đang để ngỏ, nên phim chỉ dựng một khung cảnh tượng trưng.",
+          "label": "narration"
+        },
+        {
+          "start": 98.5,
+          "end": 108.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh chuyển dần từ rừng núi sang xóm làng, gợi hướng đi mà Nguyễn Chích đề xuất: tìm một chỗ dựa mới, rộng hơn những cánh rừng quen thuộc.",
+          "label": "narration"
+        },
+        {
+          "start": 109.5,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước chặng ấy, hãy trở lại lúc ý tưởng này được đem ra bàn bạc giữa chủ tướng và người hiến kế.",
           "label": "narration"
         }
       ],
@@ -145,38 +202,115 @@
       "audio_direction": "Mộc âm, tiếng vải",
       "lines": [
         {
+          "start": 123,
+          "end": 129,
+          "speaker": "NV136",
+          "text": "Ông Chích, ông nói ông có điều muốn bàn. Ở đây chỉ có hai ta, cứ nói thẳng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 130.75,
+          "end": 132.25,
+          "speaker": "NV139",
+          "text": "Dạ, thưa chúa công.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 146,
+          "end": 143.25,
           "speaker": "NV139",
           "text": "Chúa công, chỉ sống qua từng mùa khốn khó thì chưa đủ. Nghĩa quân còn cần một nơi có thể dựa vào nhiều người hơn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 145,
+          "end": 148.25,
+          "speaker": "NV136",
+          "text": "Anh em đã quen bám rừng, quen chịu đói rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 150,
-          "end": 156,
+          "end": 153.75,
           "speaker": "NV136",
           "text": "Ý ông là phải mở rộng chỗ đứng cho phong trào?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 155.25,
+          "end": 158.25,
+          "speaker": "NV139",
+          "text": "Thưa phải. Chúa công nhìn túi thóc này xem.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 160,
-          "end": 170,
+          "end": 167.5,
           "speaker": "NV139",
           "text": "Phải có sức dân và khả năng nuôi quân lâu dài. Nếu không, một trận thắng rồi lại trở về cảnh thiếu thốn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 169,
+          "end": 172.5,
+          "speaker": "NV136",
+          "text": "Ta biết. Túi thóc này còn phải chia cho bao người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 174,
-          "end": 179,
+          "end": 177,
           "speaker": "NV136",
           "text": "Điều ông nói đáng để mọi người cùng bàn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 178.75,
+          "end": 181,
+          "speaker": "NV139",
+          "text": "Đa tạ chúa công đã lắng nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 183,
-          "end": 189,
+          "end": 187.25,
           "speaker": "Ngọc Linh",
           "text": "Đây là lời tái dựng tóm ý chủ trương, không phải nguyên văn.",
+          "label": "narration"
+        },
+        {
+          "start": 189.75,
+          "end": 200.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu của Viện Sử học xem đề xuất của Nguyễn Chích như một bước chuyển trong cách nghĩa quân nhìn thế trận: từ bám trụ miền núi sang tìm chỗ dựa rộng hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 203,
+          "end": 212,
+          "speaker": "Ngọc Linh",
+          "text": "Khung làng sau tấm vải gợi đến những nơi đông dân mà đề xuất hướng tới, dù sử chưa ghi rõ cuộc bàn bạc diễn ra thế nào.",
+          "label": "narration"
+        },
+        {
+          "start": 214,
+          "end": 218.5,
+          "speaker": "NV139",
+          "text": "Mỗi hạt thóc là công sức của người cày. Có dân, mới có thóc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 220.5,
+          "end": 225.5,
+          "speaker": "NV136",
+          "text": "Vậy trước hết, anh em phải giữ được thắng lợi ở nơi mình đang đứng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 227.5,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong trình tự sử ghi, chặng Nghệ An được mở ra sau thắng lợi ở đồn Đa Căng, và đó là nơi câu chuyện chuyển sang tiếng trống.",
           "label": "narration"
         }
       ],
@@ -220,17 +354,87 @@
       "audio_direction": "Trống ngắn rồi tiếng gió",
       "lines": [
         {
+          "start": 243.5,
+          "end": 247,
+          "speaker": "NV136",
+          "text": "Anh em, giữ chặt hàng ngũ! Nghe trống thì cùng tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249.25,
+          "end": 251.75,
+          "speaker": "NV139",
+          "text": "Cờ đã dựng cao! Theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 271,
+          "end": 267.75,
           "speaker": "Ngọc Linh",
           "text": "Việc phá đồn Đa Căng cho nghĩa quân một thắng lợi quan trọng. Nghiên cứu của Viện Sử học đặt sự kiện trong cả quá trình chuyển biến thế trận, thay vì xem đó là một trận biệt lập.",
           "label": "narration"
         },
         {
+          "start": 272.5,
+          "end": 281.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những tấm thẻ địa danh lần lượt hiện lên, mỗi tên đất là một nấc trong chặng đường ấy, và Đa Căng đứng ở nấc mở đầu.",
+          "label": "narration"
+        },
+        {
           "start": 286,
-          "end": 306,
+          "end": 301.5,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi giúp chuẩn bị thêm điều kiện để bước sang chiến dịch Nghệ An. Sau Đa Căng còn có Trà Lân, Khả Lưu và Bồ Ải. Đó là những địa danh của giai đoạn Lam Sơn từ chỗ chống đỡ dần vươn lên giành thế chủ động.",
+          "label": "narration"
+        },
+        {
+          "start": 303.5,
+          "end": 310.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh đồn mờ dần sau giao tranh, và điều sử chép là kết quả: nghĩa quân đã phá được đồn Đa Căng.",
+          "label": "narration"
+        },
+        {
+          "start": 312.25,
+          "end": 320,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không dựng lại từng bước giao tranh, mà chỉ giữ ở mức kết quả mà tư liệu của tập này cho phép nói.",
+          "label": "narration"
+        },
+        {
+          "start": 321.25,
+          "end": 328.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ, áo và đội hình trên màn hình là quy ước mỹ thuật, không phản ánh quân số của bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 329.5,
+          "end": 336.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dải đồi mới hiện ra, gợi chặng đường phía trước: cuộc mở rộng vào Nghệ An theo đề xuất của Nguyễn Chích.",
+          "label": "narration"
+        },
+        {
+          "start": 338.25,
+          "end": 342,
+          "speaker": "NV136",
+          "text": "Anh em nghỉ chân, rồi chuẩn bị cho đường xa phía trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 343.5,
+          "end": 346.75,
+          "speaker": "NV139",
+          "text": "Thưa chúa công, đất phía trước đang đợi nghĩa quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 348.25,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ thắng lợi ở đồn Đa Căng, câu chuyện Lam Sơn bước sang chặng mới, nơi những địa danh tiếp theo sẽ lần lượt được kể.",
           "label": "narration"
         }
       ],

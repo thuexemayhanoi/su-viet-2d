@@ -26,7 +26,9 @@
     "Cần variant BC66 dân sự và phủ thành Châu Thành; kiểm kiến trúc, tạo hình ba anh em theo tuổi từng mốc.",
     "Phân biệt giai thoại và lịch sử; không dịch lời nói nhân vật thật thành thoại tự tạo.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 37 câu, phủ 13% → 23%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY 21/12/2026: bỏ 14 câu API thêm với speaker 'Quân lính' không gắn cast_role (tệp có vai hư cấu); lượt sau viết lại bằng mã vai."
   ],
   "qa": {
     "history": {
@@ -117,16 +119,107 @@
       "lines": [
         {
           "start": 5,
-          "end": 25,
+          "end": 21.25,
           "speaker": "Ngọc Linh",
           "text": "Những năm cuối thế kỷ mười tám, Đàng Trong trải qua nhiều biến động. Từ vùng Tây Sơn, một phong trào lớn nổi lên vào năm một nghìn bảy trăm bảy mươi mốt. Sự kiện ấy mở đầu một chương mới không thể hiểu chỉ qua những ngày thắng trận.",
           "label": "narration"
         },
         {
+          "start": 23.5,
+          "end": 32.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy bắt đầu từ những ngọn đồi ước lệ trên màn hình, nơi gió sớm thổi qua rặng cây và con đường đất dẫn xuống đồng bằng.",
+          "label": "narration"
+        },
+        {
+          "start": 34,
+          "end": 41.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đồi núi ở đây chỉ là hình vẽ quy ước, không phải bản đồ chính xác của bất kỳ vùng đất nào.",
+          "label": "narration"
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "speaker": "Ngọc Linh",
+          "text": "Dải chữ đang hiện ra nhắc tên Đàng Trong ở thế kỷ mười tám, khung không gian và thời gian của cả tập phim này.",
+          "label": "narration"
+        },
+        {
+          "start": 52.75,
+          "end": 61.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ năm một nghìn bảy trăm bảy mươi mốt đánh dấu lúc phong trào Tây Sơn hình thành, theo cách các tài liệu tổng hợp thường ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 63.5,
+          "end": 72.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng một mốc năm chỉ là điểm neo; quanh nó còn biết bao người sống, làm ăn và lo toan mà sử sách không kịp ghi tên.",
+          "label": "narration"
+        },
+        {
+          "start": 74,
+          "end": 81.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình chợ trên màn hình là một khung cảnh dân sự chung: người bán vải, người gánh hàng, người mặc cả từng đồng.",
+          "label": "narration"
+        },
+        {
+          "start": 83.25,
+          "end": 91,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là nhịp sống mà bất kỳ biến động lớn nào cũng chạm tới, dù sớm hay muộn, dù ồn ào hay lặng lẽ.",
+          "label": "narration"
+        },
+        {
           "start": 95,
-          "end": 117,
+          "end": 113.25,
           "speaker": "Ngọc Linh",
           "text": "Ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ sẽ lần lượt xuất hiện trong câu chuyện. Bộ phim đặt cuộc đời bình dân bên cạnh niên biểu. Hai chị em trong câu chuyện nhỏ sau đây là nhân vật hư cấu, sống bằng nghề may vá ở một xóm không mang địa danh thật.",
+          "label": "narration"
+        },
+        {
+          "start": 115.75,
+          "end": 123.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ba tấm thẻ tên đặt cạnh nhau với cùng một cỡ chữ, để người xem dễ nhớ mặt chữ trước khi nghe từng con người.",
+          "label": "narration"
+        },
+        {
+          "start": 125.75,
+          "end": 133.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cỡ chữ ngang nhau không có nghĩa vai trò của ba người lúc nào cũng như nhau; phần sau sẽ nói rõ hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 135.25,
+          "end": 148,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện sẽ đi trên hai lối song song: một lối theo niên biểu từ năm một nghìn bảy trăm bảy mươi mốt đến năm một nghìn bảy trăm bảy mươi bảy, một lối theo hiên nhà hai chị em.",
+          "label": "narration"
+        },
+        {
+          "start": 150,
+          "end": 159.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lối thứ hai không thay cho sử liệu; nó chỉ giúp ta hình dung một ngày bình thường có thể ra sao khi giá cả và tin đồn đổi thay.",
+          "label": "narration"
+        },
+        {
+          "start": 161.75,
+          "end": 168.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa tập đã hiện lên: Tây Sơn tam kiệt, cái tên bộ phim dùng để gọi chung ba anh em.",
+          "label": "narration"
+        },
+        {
+          "start": 170.25,
+          "end": 176.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn bây giờ, mời các bạn ghé vào hiên thấp, nơi chiếc giỏ vải đang chờ hai chị em.",
           "label": "narration"
         }
       ]
@@ -184,42 +277,70 @@
       "lines": [
         {
           "start": 185,
-          "end": 199,
+          "end": 196.5,
           "speaker": "Ngọc Linh",
           "text": "Chiếc áo cuối cùng còn nằm trên giỏ. Người em đem về ít tiền bán hàng, rồi ngồi bên chị. Cả hai biết nếu không bán được vải, ngày mai họ sẽ khó xoay xở.",
           "label": "narration"
         },
         {
           "start": 221,
-          "end": 229,
+          "end": 227,
           "speaker": "Quân lính",
           "text": "Chị giữ tiền đi. Em không mua được cuộn vải mới, họ bảo giá hôm nay đã khác.",
           "label": "hư cấu nghệ thuật",
           "cast_role": "P46_EM"
         },
         {
+          "start": 241.5,
+          "end": 249.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người chị đặt nút chỉ vừa gỡ xong sang bên, kéo giỏ lại gần và lật từng mảnh vải lên so với đường may cũ.",
+          "label": "narration"
+        },
+        {
           "start": 257,
-          "end": 265,
+          "end": 263.5,
           "speaker": "Quân lính",
           "text": "Ta còn những mảnh ở đáy giỏ. Đừng bỏ chúng. Em ghép thử hai màu này xem có được không.",
           "label": "hư cấu nghệ thuật",
           "cast_role": "P46_CHI"
         },
         {
+          "start": 277.75,
+          "end": 284.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người em lấy ra mấy đồng tiền bán hàng, đặt xuống mép chiếu, đếm lại một lượt rồi khẽ thở dài.",
+          "label": "narration"
+        },
+        {
           "start": 293,
-          "end": 298,
+          "end": 296.75,
           "speaker": "Quân lính",
           "text": "Khách sẽ thấy đường vá mất. Em sợ họ không mua.",
           "label": "hư cấu nghệ thuật",
           "cast_role": "P46_EM"
         },
         {
+          "start": 311.75,
+          "end": 320.25,
+          "speaker": "Ngọc Linh",
+          "text": "Người chị đẩy mấy đồng tiền thừa về phía em, không nói thêm. Trong nhà nghèo, việc chia nhau từng đồng cũng là một cách giữ nhau.",
+          "label": "narration"
+        },
+        {
           "start": 329,
-          "end": 339,
+          "end": 336.75,
           "speaker": "Quân lính",
           "text": "Thì nói rõ đây là áo sửa. Ai cần áo mới sẽ đi chỗ khác; ai cần áo bền thì ta làm cho tốt.",
           "label": "hư cấu nghệ thuật",
           "cast_role": "P46_CHI"
+        },
+        {
+          "start": 349,
+          "end": 357.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chị em cùng nhìn ra cửa hàng vắng. Ngoài kia, những đổi thay lớn của Đàng Trong đang diễn ra mà họ chưa thể gọi tên.",
+          "label": "narration"
         }
       ]
     },
@@ -276,14 +397,56 @@
       "lines": [
         {
           "start": 365,
-          "end": 385,
+          "end": 381,
           "speaker": "Ngọc Linh",
           "text": "Nguyễn Nhạc là người giữ vai trò nổi bật ở giai đoạn đầu của phong trào. Nguyễn Huệ và Nguyễn Lữ cũng góp phần vào quá trình phát triển của Tây Sơn. Những danh hiệu thường dùng về sau không nên đặt nguyên vẹn vào mọi cảnh thời trẻ.",
           "label": "narration"
         },
         {
+          "start": 384.25,
+          "end": 392.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ đầu tiên mang tên Nguyễn Nhạc, người mà các tài liệu đặt ở vị trí dẫn dắt khi phong trào còn trong buổi đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 395.25,
+          "end": 402.75,
+          "speaker": "Ngọc Linh",
+          "text": "Quanh tên ông cũng có những câu chuyện truyền miệng; tập này sẽ nhắc tới chúng, nhưng tách riêng khỏi phần niên biểu.",
+          "label": "narration"
+        },
+        {
+          "start": 405.5,
+          "end": 416,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ thứ hai là Nguyễn Huệ. Người xem hôm nay thường nhớ ông qua những trận đánh lớn về sau, nhưng ở chặng này, ông mới là một trong ba anh em.",
+          "label": "narration"
+        },
+        {
+          "start": 418.75,
+          "end": 426.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo một bài tổng hợp, chính Nguyễn Huệ về sau đứng ra chống quân Xiêm; câu chuyện ấy thuộc về những tập kế tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 429.25,
+          "end": 439,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ thứ ba là Nguyễn Lữ. Nguồn được dùng cho tập này nói về ông ít hơn, nên phim cũng không vẽ thêm những việc sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 441.75,
+          "end": 450.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ba cái tên rồi cùng gắn với hai chữ Tây Sơn, cái tên vốn chỉ một vùng đất trước khi thành tên của cả một phong trào.",
+          "label": "narration"
+        },
+        {
           "start": 455,
-          "end": 475,
+          "end": 471,
           "speaker": "Ngọc Linh",
           "text": "Qua tài liệu, ta có thể theo dõi sự thay đổi của phong trào từ một vùng địa phương thành lực lượng có ảnh hưởng rộng. Những lời hứa, hình dáng và sắc áo trong tranh minh họa không phải là tài liệu trực tiếp về từng nhân vật.",
           "label": "narration"

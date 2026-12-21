@@ -21,7 +21,8 @@
   "pronunciation": "Lê Hoàn; Đinh Toàn, cũng ghi Đinh Tuệ; Đinh Điền; Nguyễn Bặc; Dương Thái hậu; Hoa Lư; năm chín trăm bảy mươi chín.",
   "issues": [
     "BC24 là bối cảnh ước lệ; nội cảnh và chuyển vai chưa có adapter.",
-    "QA cần thêm mục chính sử riêng về khủng hoảng 979."
+    "QA cần thêm mục chính sử riêng về khủng hoảng 979.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 31 câu, phủ 26% → 63%. Lấp đủ mười hai khe trong giới hạn số từ. Lời dẫn chỉ dùng context, outcome, lời dẫn sẵn có và phạm vi nguồn S30, S32; nói rõ sử không chép động cơ, lời bàn bạc và vị trí giao tranh. Thoại đời thường, không gán động cơ, không làm ai thành phản diện, không tả cái chết. Không dùng chữ số."
   ],
   "qa": {
     "history": {
@@ -98,9 +99,37 @@
       "lines": [
         {
           "start": 5,
-          "end": 40,
+          "end": 33.25,
           "speaker": "Ngọc Linh",
           "text": "Sau khi Đinh Bộ Lĩnh thống nhất đất nước và lập quốc hiệu Đại Cồ Việt, triều Đinh đứng trước một biến cố lớn năm chín trăm bảy mươi chín. Đinh Tiên Hoàng và người con Đinh Liễn bị sát hại. Đinh Toàn, còn được một số sách gọi là Đinh Tuệ, lên ngôi khi còn nhỏ. Những người từng góp sức dựng nên chính quyền nay phải giải quyết một câu hỏi không dễ: ai sẽ điều hành đất nước trong lúc vua chưa đủ tuổi?",
+          "label": "narration"
+        },
+        {
+          "start": 36.5,
+          "end": 46.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, Hoa Lư chỉ được gợi bằng dáng núi và một vòng thành cách điệu, vì ở đây chúng ta không dựng lại chính xác cung điện năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 49.25,
+          "end": 58.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ nhà Đinh vẫn treo, nhưng sân trống vắng. Vua mới còn nhỏ tuổi, nên việc điều hành triều chính phải dựa vào những người lớn đứng quanh ngai vàng.",
+          "label": "narration"
+        },
+        {
+          "start": 61.75,
+          "end": 72.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lúc ấy, Lê Hoàn giữ vai trò nhiếp chính. Đinh Điền và Nguyễn Bặc, những đại thần từng gắn bó với nhà Đinh, rồi sẽ đứng ở phía đối đầu với ông.",
+          "label": "narration"
+        },
+        {
+          "start": 75.25,
+          "end": 86,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa gỗ khép lại như một dấu hiệu tượng trưng. Sử chép kết cục của cuộc khủng hoảng này, còn những điều được bàn sau cánh cửa thì sử chưa ghi rõ.",
           "label": "narration"
         }
       ]
@@ -123,31 +152,101 @@
       "lines": [
         {
           "start": 95,
-          "end": 103,
+          "end": 100.5,
           "speaker": "NV062",
           "text": "Mẹ ơi, sao hôm nay mọi người nói chuyện nhỏ thế? Con muốn ra sân như trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 102.25,
+          "end": 106.5,
+          "speaker": "NV062",
+          "text": "Con thấy các quan đứng ngoài hiên lâu lắm, chẳng ai cười cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 108,
-          "end": 117,
+          "end": 114.25,
           "speaker": "NV060",
           "text": "Ở ngoài đang có nhiều việc mà người lớn phải bàn. Con cứ ngồi đây với mẹ một lát.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 115.75,
+          "end": 120.25,
+          "speaker": "NV060",
+          "text": "Mặc thêm áo này vào, gió sớm lạnh. Mẹ rót nước cho con nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 122,
-          "end": 126,
+          "end": 124,
           "speaker": "NV062",
           "text": "Khi nào con lại được chơi?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 125.75,
+          "end": 129.25,
+          "speaker": "NV062",
+          "text": "Con nhớ cái trống nhỏ với con quay gỗ của con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 131,
-          "end": 141,
+          "end": 138.25,
           "speaker": "NV060",
           "text": "Mẹ mong sớm được thấy con chơi như trước. Con uống nước đi, rồi kể mẹ nghe chuyện hôm qua con làm.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 139.5,
+          "end": 144.5,
+          "speaker": "NV062",
+          "text": "Hôm qua con xếp mấy viên sỏi thành hàng, giả làm quân lính đi qua núi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 145.25,
+          "end": 148.25,
+          "speaker": "NV060",
+          "text": "Thế sỏi của con có xếp ngay hàng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 149,
+          "end": 154,
+          "speaker": "NV062",
+          "text": "Có ạ, nhưng con mèo chạy qua làm đổ mất mấy viên. Con lại phải nhặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 154.75,
+          "end": 159.75,
+          "speaker": "NV060",
+          "text": "Đổ thì mình xếp lại. Con nhớ nhé, việc gì cũng làm chậm rãi thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 160.5,
+          "end": 163,
+          "speaker": "NV062",
+          "text": "Mẹ có ở đây với con mãi không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 163.75,
+          "end": 167.5,
+          "speaker": "NV060",
+          "text": "Mẹ ngồi ngay đây, cạnh con. Uống thêm ngụm nước nữa nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 168.25,
+          "end": 177.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách không chép những ngày thường của vua nhỏ trong cung. Điều sử ghi lại là việc của người lớn quanh ông, sắp đi đến xung đột.",
+          "label": "narration"
         }
       ]
     },
@@ -169,9 +268,37 @@
       "lines": [
         {
           "start": 185,
-          "end": 223,
+          "end": 215.5,
           "speaker": "Ngọc Linh",
           "text": "Lê Hoàn giữ vai trò quan trọng trong quân đội và việc điều hành triều đình. Đinh Điền và Nguyễn Bặc là những đại thần có công với Đinh Tiên Hoàng. Ban đầu các nhân vật đều liên quan tới việc tôn lập Đinh Toàn, nhưng sau đó bất đồng về quyền lực dẫn tới xung đột. Khi kể biến cố này, ta cần tránh coi một phía chỉ là người tốt và bên kia chỉ là người xấu. Sử sách cho biết hậu quả nhiều hơn những suy nghĩ riêng của từng người.",
+          "label": "narration"
+        },
+        {
+          "start": 218.75,
+          "end": 228.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, ba biểu tượng ban đầu cùng hướng về lá cờ nhà Đinh, vì cả ba người đều gắn với triều đại do Đinh Tiên Hoàng dựng nên.",
+          "label": "narration"
+        },
+        {
+          "start": 231,
+          "end": 240,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Hoàn giữ vai trò nhiếp chính bên cạnh vua nhỏ. Đinh Điền và Nguyễn Bặc là những người đã góp sức với Đinh Tiên Hoàng từ trước.",
+          "label": "narration"
+        },
+        {
+          "start": 243,
+          "end": 252.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi các hình tách dần ra. Bất đồng về quyền lực khiến những người từng đứng chung một triều đình trở thành hai phía đối đầu trong cuộc khủng hoảng.",
+          "label": "narration"
+        },
+        {
+          "start": 255.5,
+          "end": 266,
+          "speaker": "Ngọc Linh",
+          "text": "Những cuộn sổ cận cảnh nhắc chúng ta về cách đọc sử. Các bài tổng hợp nêu diễn biến chính của biến cố, nhưng không xác quyết động cơ của từng người.",
           "label": "narration"
         }
       ]
@@ -194,31 +321,87 @@
       "lines": [
         {
           "start": 275,
-          "end": 284,
+          "end": 281.25,
           "speaker": "NV063",
           "text": "Những năm trước đây, việc khó đến đâu chúng ta cũng bàn với tiên đế. Nay người không còn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 283,
+          "end": 287,
+          "speaker": "NV064",
+          "text": "Ta vẫn nhớ tiếng người gọi bàn việc lúc trời chưa sáng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 289,
-          "end": 297,
+          "end": 294.5,
           "speaker": "NV064",
           "text": "Triều đình vẫn còn nhà vua nhỏ tuổi, còn những người từng cùng gây dựng cơ nghiệp.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 296.25,
+          "end": 300.25,
+          "speaker": "NV063",
+          "text": "Phải, nhưng mỗi người lại nhìn việc nước theo một cách khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 302,
-          "end": 308,
+          "end": 305.75,
           "speaker": "NV063",
           "text": "Điều chúng ta làm sẽ ảnh hưởng đến rất nhiều người.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 307.25,
+          "end": 311.25,
+          "speaker": "NV064",
+          "text": "Cả lính tráng, cả dân ngoài ruộng đang chờ mùa gặt nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 313,
-          "end": 322,
+          "end": 319.5,
           "speaker": "NV064",
           "text": "Ta mong người đời sau hiểu rằng những việc của năm này không dễ được phân định bằng vài câu.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322,
+          "end": 326.25,
+          "speaker": "NV063",
+          "text": "Ông nói phải. Năm nay chẳng ai dám chắc điều gì sẽ đến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 328,
+          "end": 333,
+          "speaker": "NV064",
+          "text": "Trời sắp tối rồi. Về nhà, ông nhớ dặn con cháu giữ lửa bếp cho ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335,
+          "end": 338.5,
+          "speaker": "NV063",
+          "text": "Ông cũng vậy. Sáng mai ta lại gặp nhau ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 340.25,
+          "end": 343.5,
+          "speaker": "NV064",
+          "text": "Ừ. Mong trời yên, mong nhà vua được bình an.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.5,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Máy lùi xa, để lại khoảng sân trống giữa hai người. Sử sách không chép lời bàn bạc của hai ông, mà ghi lại cuộc đối đầu với Lê Hoàn và kết cục của nó.",
+          "label": "narration"
         }
       ]
     },
@@ -239,9 +422,23 @@
       "lines": [
         {
           "start": 365,
-          "end": 395,
+          "end": 389.25,
           "speaker": "Ngọc Linh",
           "text": "Lực lượng chống Lê Hoàn chịu thất bại. Đinh Điền và Nguyễn Bặc đều qua đời trong biến cố này. Sự kiện làm mất đi hai đại thần từng có công lớn thời nhà Đinh, đồng thời củng cố vai trò của Lê Hoàn. Chiến thắng trong cuộc xung đột nội bộ không tự nó đem lại yên bình, vì Đại Cồ Việt còn đứng trước một thử thách rất lớn từ phía nhà Tống.",
+          "label": "narration"
+        },
+        {
+          "start": 392,
+          "end": 404.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Đinh Điền và Nguyễn Bặc hiện lên cùng mốc năm chín trăm bảy mươi chín. Về diễn biến cụ thể và nơi giao tranh, các nguồn được dùng chưa ghi rõ, nên phim không dựng bố trí quân.",
+          "label": "narration"
+        },
+        {
+          "start": 407,
+          "end": 417,
+          "speaker": "Ngọc Linh",
+          "text": "Sân trống thay cho tiếng trống vừa dứt. Vắng hai đại thần kỳ cựu, triều đình nhà Đinh bước tiếp với vua nhỏ Đinh Toàn và người nhiếp chính Lê Hoàn.",
           "label": "narration"
         }
       ]
@@ -263,9 +460,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 453,
+          "end": 447.5,
           "speaker": "Ngọc Linh",
           "text": "Sang năm chín trăm tám mươi, Lê Hoàn được tôn lên ngôi trong hoàn cảnh đất nước đứng trước nguy cơ bị nhà Tống xâm lược. Đó là một bước chuyển triều đại, cần được phân biệt với cuộc tranh chấp vừa kể ở năm trước. Tiếp theo là câu chuyện về một trong những cuộc kháng chiến quan trọng nhất của những thập niên đầu thời độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 449.25,
+          "end": 458,
+          "speaker": "Ngọc Linh",
+          "text": "Bát nước trên bàn gợi lại những ngày thường trong cung, khi vua nhỏ còn hỏi mẹ chuyện ra sân. Phim không dựng lại lễ chuyển ngôi.",
+          "label": "narration"
+        },
+        {
+          "start": 459.25,
+          "end": 467.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm chín trăm bảy mươi chín khép lại, mở sang năm chín trăm tám mươi. Đại Cồ Việt bước vào một chặng đường mới.",
+          "label": "narration"
+        },
+        {
+          "start": 468.75,
+          "end": 477.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sách Việt Nam sử lược, sang năm chín trăm tám mươi mốt, cuộc kháng chiến chống quân Tống nổ ra dưới sự lãnh đạo của Lê Hoàn.",
           "label": "narration"
         }
       ]

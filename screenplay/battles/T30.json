@@ -18,7 +18,8 @@
   "pronunciation": "Lý Kế Nguyên; Dương Tùng Tiên; Đông Kênh; Vân Đồn; Như Nguyệt; năm một nghìn không trăm bảy mươi bảy.",
   "issues": [
     "Đã xác minh NV084 Dương Tùng Tiên, K13; không cần tạo ID.",
-    "BLOCK: Bible gán BC27 (Khâm Châu – bến biển) cho Đông Kênh; cần mã bối cảnh phù hợp, không tự thay bằng địa điểm khác."
+    "BLOCK: Bible gán BC27 (Khâm Châu – bến biển) cho Đông Kênh; cần mã bối cảnh phù hợp, không tự thay bằng địa điểm khác.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 33 câu, phủ 24% → 62%. Lấp đủ mười một khe. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn S38, S39, S40; nói rõ giới hạn nguồn, không dựng vị trí, đường tiến hay cách dùng thuyền. Không giao thoại cho Dương Tùng Tiên. Thoại quần chúng và Lý Kế Nguyên xoay quanh quê nhà, bữa ăn, canh gác, nỗi nhớ. Không thêm nhân vật hay địa danh mới; năm viết bằng chữ."
   ],
   "qa": {
     "history": {
@@ -89,9 +90,51 @@
       "lines": [
         {
           "start": 5,
-          "end": 39,
+          "end": 32.25,
           "speaker": "Ngọc Linh",
           "text": "Khi lực lượng nhà Tống tiến vào Đại Việt, vùng sông biển phía Đông Bắc cũng trở thành một phần quan trọng của cuộc kháng chiến. Đông Kênh là địa danh gắn với những nghiên cứu về vai trò thủy quân thời Lý. Tướng Lý Kế Nguyên được nhắc tới trong nhiệm vụ ngăn lực lượng thủy quân nhà Tống. Nếu chỉ nhìn vào những sự kiện trên đất liền, ta sẽ không hiểu đầy đủ công việc của những người ở vùng biển.",
+          "label": "narration"
+        },
+        {
+          "start": 34.25,
+          "end": 40.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là phong cảnh vùng biển Đông Bắc, với lớp nước nối tiếp lớp núi mờ trong sương sớm.",
+          "label": "narration"
+        },
+        {
+          "start": 42.5,
+          "end": 49.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Đông Kênh năm một nghìn không trăm bảy mươi bảy đánh dấu thời điểm quân Tống tiến vào Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 51.25,
+          "end": 58,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các nguồn được tổng hợp, Lý Kế Nguyên phụ trách lực lượng thủy quân Đại Việt ở vùng Đông Kênh.",
+          "label": "narration"
+        },
+        {
+          "start": 59.5,
+          "end": 67.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các tài liệu chỉ ghi lại ở mức tóm tắt, nên sử chưa ghi rõ thuyền đậu nơi nào hay quân đi theo đường nào.",
+          "label": "narration"
+        },
+        {
+          "start": 69.25,
+          "end": 77,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khung nước trên hình được giữ yên, không vẽ tuyến di chuyển, không đặt vị trí của bất kỳ đội thuyền nào.",
+          "label": "narration"
+        },
+        {
+          "start": 78.75,
+          "end": 86.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều ta biết chắc hơn là ý nghĩa của nhiệm vụ ấy, và đằng sau nhiệm vụ là những con người sống bằng sông nước.",
           "label": "narration"
         }
       ]
@@ -114,31 +157,94 @@
       "lines": [
         {
           "start": 95,
-          "end": 105,
+          "end": 102,
           "speaker": "Quân lính",
           "text": "Nhà tôi sống gần biển. Những ngày yên trời, cha tôi thường gọi mọi người dậy từ khi trời còn mát.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 103.5,
+          "end": 108.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi nấu cháo cá, cả nhà ăn xong là ra bãi kéo thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 110,
-          "end": 115,
+          "end": 112.75,
           "speaker": "NV075",
           "text": "Anh đã theo cha làm việc từ nhỏ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 114.25,
+          "end": 118.25,
+          "speaker": "NV075",
+          "text": "Nhìn cách anh buộc dây, ta đoán anh quen sóng gió lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 120,
-          "end": 127,
+          "end": 125,
           "speaker": "Quân lính",
           "text": "Vâng. Mỗi khi nhớ nhà, tôi nhớ nhất tiếng người gọi nhau khi thuyền về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 126.5,
+          "end": 130.25,
+          "speaker": "Quân lính",
+          "text": "Ngồi đây nghe sóng, tôi lại tưởng như mình đang ở nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 132,
-          "end": 140,
+          "end": 137.5,
           "speaker": "NV075",
           "text": "Ở vùng nước này, rất nhiều người cũng mong giữ được những ngày bình thường như vậy.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 139.5,
+          "end": 142.75,
+          "speaker": "Quân lính",
+          "text": "Tướng quân cũng có người nhà đang chờ chứ ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 144.25,
+          "end": 150,
+          "speaker": "NV075",
+          "text": "Ai cũng có. Vì thế ta mới dặn anh em giữ thuyền cho chắc, giữ lửa cho khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 151.25,
+          "end": 155.5,
+          "speaker": "Quân lính",
+          "text": "Gió đêm qua lạnh lắm, nhưng anh em vẫn thay nhau thức canh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 157,
+          "end": 160.75,
+          "speaker": "NV075",
+          "text": "Ăn uống cho đủ. Sóng còn dài, sức người phải giữ lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 162.25,
+          "end": 169,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép tên những người lính trên thuyền, cũng không chép họ đã nói gì với chủ tướng của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 170.5,
+          "end": 177,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng nhiệm vụ ở vùng Đông Kênh chỉ có thể làm được nhờ sức của rất nhiều người như thế.",
+          "label": "narration"
         }
       ]
     },
@@ -160,9 +266,44 @@
       "lines": [
         {
           "start": 185,
-          "end": 218,
+          "end": 211.25,
           "speaker": "Ngọc Linh",
           "text": "Tài liệu về chiến dịch nhắc đến Dương Tùng Tiên, người chỉ huy lực lượng thủy quân nhà Tống. Việc phối hợp của lực lượng này với cuộc tiến quân trên đất liền có vai trò quan trọng trong kế hoạch của triều Tống. Nhưng nhiệm vụ hỗ trợ ấy không đạt được. Những ghi chép về Đông Kênh giải thích một phần khó khăn của cuộc xâm lược và cho thấy vai trò của lực lượng thủy quân Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 214.25,
+          "end": 221.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, tên Dương Tùng Tiên được đặt trong thẻ nhà Tống, còn tên Lý Kế Nguyên nằm trong thẻ nhà Lý.",
+          "label": "narration"
+        },
+        {
+          "start": 224.25,
+          "end": 233.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên ấy đại diện cho hai lực lượng thủy quân, một bên được giao hỗ trợ cuộc xâm lược, một bên có nhiệm vụ ngăn lại.",
+          "label": "narration"
+        },
+        {
+          "start": 235.75,
+          "end": 244.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bài viết của Báo Quân đội nhân dân tổng hợp lại tên hai vị tướng, địa danh Đông Kênh và kết quả của nhiệm vụ trên vùng biển.",
+          "label": "narration"
+        },
+        {
+          "start": 247.25,
+          "end": 256.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ Lịch sử Việt Nam tập hai cũng nhắc Lý Kế Nguyên và Đông Kênh, trong một đoạn ngắn đặt cạnh những địa danh khác của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 259.25,
+          "end": 266,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt biển trên hình dần lặng xuống, như khoảng nghỉ trước khi ta nhìn vào kết quả của nhiệm vụ ấy.",
           "label": "narration"
         }
       ]
@@ -185,9 +326,44 @@
       "lines": [
         {
           "start": 275,
-          "end": 308,
+          "end": 301.25,
           "speaker": "Ngọc Linh",
           "text": "Sự chống cự ở vùng Đông Kênh góp phần làm cho thủy quân nhà Tống không hỗ trợ được lực lượng đang đối đầu với quân dân Đại Việt trên đất liền. Đó là kết quả cần ghi nhận. Các nguồn tóm tắt không phải căn cứ để tái hiện chính xác từng chiếc thuyền và từng hành động xảy ra tại biển. Tác phẩm chỉ minh họa vai trò của vùng biển trong kết quả chung của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 304.5,
+          "end": 313.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung cờ trên mặt biển chỉ là quy ước mỹ thuật, màu sắc của chúng không cho biết quân số hay đội hình của bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 315.75,
+          "end": 323.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng động xa dần lắng xuống, để lại một mặt nước vắng cùng dòng chữ: thủy quân Tống không thực hiện được nhiệm vụ.",
+          "label": "narration"
+        },
+        {
+          "start": 326.25,
+          "end": 336.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiệm vụ ấy là hỗ trợ lực lượng chính trên đất liền, và khi nó không thành, cuộc xâm lược mất đi một chỗ dựa mà triều Tống đã trông đợi.",
+          "label": "narration"
+        },
+        {
+          "start": 339,
+          "end": 346,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nói cho rõ: đây là một yếu tố trong thắng lợi chung, không đồng nhất với toàn bộ trận Như Nguyệt.",
+          "label": "narration"
+        },
+        {
+          "start": 348.75,
+          "end": 355.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh giờ chuyển về mặt nước ven bờ, nơi những người lính bình thường vẫn đang chờ ngày được trở về.",
           "label": "narration"
         }
       ]
@@ -209,24 +385,59 @@
       "lines": [
         {
           "start": 365,
-          "end": 373,
+          "end": 371,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, khi được trở về, tôi chỉ mong nghe cha gọi đi kéo thuyền lần nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 372.5,
+          "end": 376.25,
+          "speaker": "NV075",
+          "text": "Uống bát nước đi. Rồi sẽ có ngày anh nghe cha gọi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 378,
-          "end": 386,
+          "end": 383.25,
           "speaker": "NV075",
           "text": "Ta mong những người ven biển được tiếp tục công việc của họ trong yên bình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 384.75,
+          "end": 389.25,
+          "speaker": "NV075",
+          "text": "Ngày nào thuyền ra khơi yên ổn, đó là ngày anh em mình mong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 391,
-          "end": 397,
+          "end": 395.25,
           "speaker": "Quân lính",
           "text": "Vâng. Điều ấy có lẽ là tin vui lớn nhất ở quê tôi.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397.25,
+          "end": 401.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi chắc đang phơi lưới ngoài sân, mắt cứ ngó ra cửa biển.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 403.5,
+          "end": 408,
+          "speaker": "NV075",
+          "text": "Cất đồ cho khô, nghỉ một lát. Đêm nay còn phiên canh của anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 409.5,
+          "end": 417.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những mong ước nhỏ như thế giúp ta hình dung con người ở vùng biển, dù sử cũ chỉ ghi lại tên các vị tướng.",
+          "label": "narration"
         }
       ]
     },
@@ -247,9 +458,30 @@
       "lines": [
         {
           "start": 425,
-          "end": 455,
+          "end": 449.25,
           "speaker": "Ngọc Linh",
           "text": "Khi các nguồn tường thuật về Như Nguyệt, vai trò của Đông Kênh giúp giải thích vì sao những sự kiện trên sông và biển gắn với nhau. Công sức của những lực lượng giữ vùng biên, vùng ven biển và vùng trung du cùng tạo nên sức kháng cự của Đại Việt. Phần tiếp theo sẽ tập trung vào những diễn biến trên sông Như Nguyệt năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 451.75,
+          "end": 459.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sóng biển trên hình dần hòa vào dòng nước sông, nối vùng Đông Kênh với chiến tuyến Như Nguyệt trong cùng một câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 461.25,
+          "end": 470.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo tàng Lịch sử quốc gia giới thiệu bối cảnh cuộc tiến quân từ cuối năm một nghìn không trăm bảy mươi sáu và chiến tuyến Như Nguyệt.",
+          "label": "narration"
+        },
+        {
+          "start": 472,
+          "end": 477.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhớ những con người ở vùng biển khi ta cùng bước tới bờ sông ấy.",
           "label": "narration"
         }
       ]

@@ -22,7 +22,8 @@
   "pronunciation": "Khương Thượng; Đống Đa; Đô đốc Long; Đặng Tiến Đông; Sầm Nghi Đống.",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "NV172 Đô đốc Long, chưa giải tranh luận đồng nhất Đặng Tiến Đông/Đặng Văn Long; không đổi ID và không tạo ID mới. Cần chuyên gia duyệt."
+    "NV172 Đô đốc Long, chưa giải tranh luận đồng nhất Đặng Tiến Đông/Đặng Văn Long; không đổi ID và không tạo ID mới. Cần chuyên gia duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 42 câu, phủ 18% → 43%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -97,17 +98,73 @@
       "audio_direction": "Gió, âm tre trầm",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sương xuân phủ trên một làng được vẽ minh họa. Đây là Khương Thượng, nơi câu chuyện hôm nay bắt đầu.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 34,
+          "end": 29.75,
           "speaker": "Ngọc Linh",
           "text": "Cùng chặng chiến dịch đầu xuân Kỷ Dậu, một lực lượng Tây Sơn giành thắng lợi ở Khương Thượng, Đống Đa. Đây là một trong những địa danh nổi tiếng gắn với cuộc giải phóng Thăng Long năm một nghìn bảy trăm tám mươi chín.",
           "label": "narration"
         },
         {
+          "start": 33.25,
+          "end": 37.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là cái tên Đống Đa, thường được nhắc cùng Khương Thượng.",
+          "label": "narration"
+        },
+        {
+          "start": 40.5,
+          "end": 45,
+          "speaker": "Ngọc Linh",
+          "text": "Nó diễn ra song song với trận Ngọc Hồi ở cùng chặng chiến dịch.",
+          "label": "narration"
+        },
+        {
           "start": 49,
-          "end": 64,
+          "end": 60,
           "speaker": "Ngọc Linh",
           "text": "Trận Ngọc Hồi do Quang Trung trực tiếp chỉ huy. Còn ở Khương Thượng, câu hỏi về người tướng trực tiếp giữ vai trò chỉ huy đã được nhiều nhà nghiên cứu quan tâm.",
+          "label": "narration"
+        },
+        {
+          "start": 62.5,
+          "end": 72.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Tết Kỷ Dậu nhắc ta rằng chiến dịch chống quân Thanh diễn ra đúng vào những ngày đầu năm mới, khi nhiều làng lẽ ra đang đón xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 74.25,
+          "end": 84.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các tư liệu tổng hợp, như bài của Bảo tàng Lịch sử quốc gia, trình bày bối cảnh chiến dịch, các đồn tiền tiêu của quân Thanh và kết quả cuối cùng.",
+          "label": "narration"
+        },
+        {
+          "start": 86.75,
+          "end": 96.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí, ở hồi thứ mười bốn, kể về Tam Điệp, Hà Hồi, Ngọc Hồi; nhưng đây là tác phẩm chương hồi, cần phân biệt với chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 98.75,
+          "end": 107.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, khung Ngọc Hồi được đặt song song với Khương Thượng. Hai trận diễn ra trong cùng chặng, chứ không phải hai câu chuyện tách rời nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 109.75,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả chung là Thăng Long được giải phóng, nhưng trước hết hãy nhìn vào câu hỏi về người chỉ huy.",
           "label": "narration"
         }
       ],
@@ -151,17 +208,73 @@
       "audio_direction": "Dây nhẹ, tiếng giấy",
       "lines": [
         {
+          "start": 124,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bảng tên hiện lên dòng chữ Đô đốc Long, cái tên mà nhiều người đã quen nghe khi nhắc đến Đống Đa.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 160,
+          "end": 155,
           "speaker": "Ngọc Linh",
           "text": "Một số tài liệu gọi người chỉ huy là Đô đốc Long. Giáo sư Phan Huy Lê đã nghiên cứu tư liệu đời Tây Sơn và nêu nhận định về vai trò của Đô đốc Đặng Tiến Đông. Các công trình và bài viết khác còn bàn về lai lịch, tên gọi và việc có nên đồng nhất các nhân vật ấy.",
           "label": "narration"
         },
         {
+          "start": 158.25,
+          "end": 162,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Đặng Tiến Đông được đặt trong một khung riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 164.5,
+          "end": 171.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp trên báo Gia Lai cũng ghi lại nhiều nhận định khác nhau và chưa khép lại tranh luận.",
+          "label": "narration"
+        },
+        {
           "start": 175,
-          "end": 184,
+          "end": 181.25,
           "speaker": "Ngọc Linh",
           "text": "Ta sẽ không tự giải quyết một tranh luận sử học chỉ bằng cách chọn tên quen thuộc nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 183.75,
+          "end": 192.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trang giấy đang hiện trên hình chỉ là tài liệu minh họa, không phải bản gốc đời Tây Sơn, cũng không chép lại nguyên văn văn bản nào.",
+          "label": "narration"
+        },
+        {
+          "start": 194.75,
+          "end": 204.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu của Giáo sư Phan Huy Lê dựa trên tư liệu đời Tây Sơn để nêu vai trò của Đặng Tiến Đông như một tướng chỉ huy trận Đống Đa.",
+          "label": "narration"
+        },
+        {
+          "start": 206.75,
+          "end": 216.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi đó, nhiều bài viết khác vẫn nhắc tên Đô đốc Long, và câu hỏi liệu đây có phải cùng một người hay không vẫn còn được bàn.",
+          "label": "narration"
+        },
+        {
+          "start": 218,
+          "end": 226.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, hình người tướng Tây Sơn trong phim không mang khuôn mặt riêng của ai. Đó là cách giữ khoảng trống mà nguồn chưa lấp đầy.",
+          "label": "narration"
+        },
+        {
+          "start": 228.75,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nghe gọi Đô đốc Long trong phim, xin hiểu đó là tên gọi theo một số nguồn, không phải kết luận cuối cùng.",
           "label": "narration"
         }
       ],
@@ -205,38 +318,129 @@
       "audio_direction": "Gió, tiếng bát",
       "lines": [
         {
+          "start": 242.75,
+          "end": 249.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa những ngày Tết, hai quân sĩ Tây Sơn ngồi nghỉ dưới một mái nhà, tay ôm bát nước nóng.",
+          "label": "narration"
+        },
+        {
+          "start": 250.75,
+          "end": 252.5,
+          "speaker": "Quân lính",
+          "text": "Gió đầu năm lạnh thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 262,
+          "end": 260,
           "speaker": "Quân lính",
           "text": "Tôi nghe các làng bên này có người không dám mở cửa đón năm mới.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 261.25,
+          "end": 264.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, Tết mà ngõ nào cũng vắng, chẳng thấy khói bếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 266,
-          "end": 272,
+          "end": 269.75,
           "speaker": "Quân lính",
           "text": "Nhà tôi ở xa, chắc cũng đang có người chờ tin.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 271.25,
+          "end": 274.5,
+          "speaker": "Quân lính",
+          "text": "Cái khăn này mẹ tôi may cho trước lúc đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 276,
-          "end": 282,
+          "end": 279.75,
           "speaker": "Quân lính",
           "text": "Ta phải nghĩ đến người ở trong những mái nhà ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 281,
+          "end": 284.5,
+          "speaker": "Quân lính",
+          "text": "Đánh xong, phải để người ta còn được ăn Tết chứ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 286,
-          "end": 294,
+          "end": 291.25,
           "speaker": "Quân lính",
           "text": "Phải. Thắng trận mà dân vẫn không dám sống yên thì chuyện chưa thực sự xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 293,
+          "end": 296.25,
+          "speaker": "Quân lính",
+          "text": "Giữ khăn cho kỹ, mai còn mang về cho mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 298,
-          "end": 307,
+          "end": 304.25,
           "speaker": "Ngọc Linh",
           "text": "Hai người lính là nhân vật hư cấu, không dùng lời họ làm bằng chứng về cuộc giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 306.75,
+          "end": 316.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cảnh này gợi ra là bối cảnh chung: chiến dịch diễn ra đúng dịp Tết Kỷ Dậu, nên chiến tranh chạm vào cả những ngày lẽ ra để sum họp.",
+          "label": "narration"
+        },
+        {
+          "start": 319,
+          "end": 322.75,
+          "speaker": "Quân lính",
+          "text": "Anh nhìn kìa, mái nhà đằng xa đã có người ra ngõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 324.75,
+          "end": 327.75,
+          "speaker": "Quân lính",
+          "text": "Chắc họ đang ngó xem đường đã yên chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329.75,
+          "end": 333.75,
+          "speaker": "Quân lính",
+          "text": "Mong cho sớm yên, để họ còn ra đồng cày vụ mới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.75,
+          "end": 342.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay giữ chặt chiếc bát gợi cái lạnh đầu xuân và nỗi nhớ nhà của những người đi đánh trận xa.",
+          "label": "narration"
+        },
+        {
+          "start": 345,
+          "end": 347.5,
+          "speaker": "Quân lính",
+          "text": "Uống đi cho ấm, sắp có lệnh rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 349.5,
+          "end": 356,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo trở lại với những gì nguồn sử ghi về trận Khương Thượng và kết cục của nó.",
           "label": "narration"
         }
       ],
@@ -280,24 +484,101 @@
       "audio_direction": "Trống ngắn, gió, tiếng hô",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng trống ngắn vang lên. Cờ Tây Sơn và cờ quân Thanh hiện trên hai nền đối diện, mở đầu phần kể về trận đánh.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 387,
+          "end": 383.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc giao tranh ở Khương Thượng kết thúc với thắng lợi Tây Sơn. Sầm Nghi Đống, người tướng quân Thanh được nhắc trong các nguồn, đã chết.",
           "label": "narration"
         },
         {
+          "start": 385.75,
+          "end": 389,
+          "speaker": "NV172",
+          "text": "Anh em, giữ hàng cho chặt, theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 391,
-          "end": 394,
+          "end": 392.25,
           "speaker": "Quân lính",
           "text": "Vì non sông!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 394,
+          "end": 396.25,
+          "speaker": "Quân lính",
+          "text": "Đồn giặc ở phía trước, tiến lên!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 398,
-          "end": 416,
+          "end": 411.75,
           "speaker": "Ngọc Linh",
           "text": "Điều quan trọng là sự sụp đổ của một cứ điểm trong hệ thống quân Thanh, trong cùng chặng với Ngọc Hồi. Không cần dựng lại cái chết hoặc tự viết lời của một người khi nguồn không cho phép xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 414.5,
+          "end": 423,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn sử không cho phép ta dựng lại từng đợt xung phong ở Khương Thượng, nên những chuyển động trên hình chỉ mang tính tượng trưng.",
+          "label": "narration"
+        },
+        {
+          "start": 425.5,
+          "end": 428,
+          "speaker": "NV172",
+          "text": "Giữ nhịp trống! Không ai được tách hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 430.5,
+          "end": 432.25,
+          "speaker": "Quân lính",
+          "text": "Rõ! Theo cờ đô đốc!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 434.5,
+          "end": 443.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn cùng ghi nhận là kết quả: quân Tây Sơn thắng ở Khương Thượng, cứ điểm của quân Thanh tại đây không còn đứng vững.",
+          "label": "narration"
+        },
+        {
+          "start": 445.5,
+          "end": 447.75,
+          "speaker": "Quân lính",
+          "text": "Cờ ta lên rồi, anh em ơi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 450.25,
+          "end": 452.75,
+          "speaker": "NV172",
+          "text": "Anh em nghỉ tay, xem lại hàng ngũ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455.25,
+          "end": 465,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng lúc ấy, ở hướng Ngọc Hồi, cánh quân do Quang Trung chỉ huy cũng giành thắng lợi. Hai trận phối hợp với nhau trong cùng một chặng chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 467.25,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ Tây Sơn phủ dần khung hình, đánh dấu thắng lợi ở Khương Thượng, một mắt xích dẫn tới việc Thăng Long được giải phóng.",
           "label": "narration"
         }
       ],
@@ -341,15 +622,29 @@
       "audio_direction": "Dây mở, tiếng gió",
       "lines": [
         {
+          "start": 484,
+          "end": 491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai địa danh Ngọc Hồi và Đống Đa giờ đứng cạnh nhau trên màn hình, như hai phần của cùng một chặng đường.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 516,
+          "end": 511.25,
           "speaker": "Ngọc Linh",
           "text": "Hai thắng lợi Ngọc Hồi và Đống Đa phối hợp trong kết quả lớn của chiến dịch. Lực lượng Thanh không còn giữ được thế chiếm đóng Thăng Long. Toàn bộ cuộc chiến diễn ra trong một bối cảnh chính trị biến động, chứ không chỉ gồm riêng hai trận.",
           "label": "narration"
         },
         {
+          "start": 516.25,
+          "end": 526,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Tôn Sĩ Nghị đặt trên nền riêng, vì các nguồn nhắc ông ở phía quân Thanh tại Thăng Long, và việc ông rời đi gắn với cả chiến dịch.",
+          "label": "narration"
+        },
+        {
           "start": 531,
-          "end": 543,
+          "end": 539.75,
           "speaker": "Ngọc Linh",
           "text": "Kể các địa danh theo từng phần giúp nhớ lịch sử, nhưng cần luôn giữ quan hệ giữa chúng và kết quả chung của cuộc kháng chiến.",
           "label": "narration"

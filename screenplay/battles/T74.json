@@ -15,9 +15,10 @@
   "context": "Phong trào Tây Sơn nổi lên ở Đàng Trong từ đầu thập niên 1770; Nguyễn Nhạc chiếm phủ thành Quy Nhơn năm 1773.",
   "outcome": "Tây Sơn mở rộng ảnh hưởng ở Quy Nhơn, trở thành lực lượng lớn ở Đàng Trong.",
   "historical_limits": "Nguồn S72 phân biệt phủ thành đã dời Châu Thành năm 1744 với thành Đồ Bàn; sách kể Nguyễn Nhạc trong cũi là giai thoại ghi lại qua tài liệu sau này, không chắc từng chi tiết. Không dựng cách đột nhập hoặc trình tự chiếm thành.",
-  "pronunciation": "Quy Nhơn; Châu Thành; Nguyễn Nhạc; Đàng Trong; Trương Phúc Loan.",
+  "pronunciation": "Quy Nhơn; Châu Thành; Nguyễn Nhạc; Đàng Trong; Trương Phúc Loan.; Nguyễn Lữ; Xiêm",
   "issues": [
-    "Kiểm BC66 tránh nhầm Đồ Bàn với phủ thành Châu Thành; không có kit riêng quan quân chúa Nguyễn giai đoạn 1773, không thay bằng K27 quân Nguyễn Ánh."
+    "Kiểm BC66 tránh nhầm Đồ Bàn với phủ thành Châu Thành; không có kit riêng quan quân chúa Nguyễn giai đoạn 1773, không thay bằng K27 quân Nguyễn Ánh.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 43 câu, phủ 19% → 61%. Đã lấp đủ mười tám khe. Lời dẫn bám context, outcome và phạm vi S72, S73, S74. Không mô tả cách đột nhập hay trình tự chiếm thành. Cảnh tradition có chữ tương truyền hoặc truyền thuyết trong mọi câu dẫn mới. Thoại đời thường, hư cấu, không nêu sự kiện mới. Không gọi tên Gia Định, sông Tiền và Trương Phúc Loan trong lời dẫn vì các nguồn được cấp không có căn cứ. Ý chưa có trong tư liệu cấp (cần duyệt): Diễn giải phủ thành là nơi đặt bộ máy cai quản của chính quyền chúa Nguyễn ở vùng Quy Nhơn (suy từ khái niệm phủ thành, nguồn không nói thẳng).; Nhắc tên Nguyễn Lữ trong lời dẫn (chỉ có trong danh sách người nói, không có trong phạm vi nguồn), kèm lưu ý sử chưa ghi rõ vai trò."
   ],
   "qa": {
     "history": {
@@ -92,17 +93,73 @@
       "audio_direction": "Sáo, tiếng chợ xa",
       "lines": [
         {
+          "start": 4,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sáng sớm trên vùng duyên hải miền Trung, đồi thấp ôm lấy những xóm làng, ruộng lúa trải dài xuống tận bờ biển.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 39,
+          "end": 33.75,
           "speaker": "Ngọc Linh",
           "text": "Đất nước thế kỷ mười tám trải qua thời kỳ chia cắt giữa các tập đoàn quyền lực Trịnh và Nguyễn. Ở Đàng Trong, chính quyền chúa Nguyễn đứng trước những khó khăn và mâu thuẫn trong xã hội. Trong bối cảnh ấy, phong trào do anh em Tây Sơn lãnh đạo nổi lên tại vùng Quy Nhơn.",
           "label": "narration"
         },
         {
+          "start": 39.5,
+          "end": 48.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các bài tổng hợp, phong trào Tây Sơn bắt đầu nổi lên ở Đàng Trong từ đầu thập niên bảy mươi của thế kỷ mười tám.",
+          "label": "narration"
+        },
+        {
           "start": 54,
-          "end": 66,
+          "end": 63.25,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bảy trăm bảy mươi ba, Nguyễn Nhạc chiếm phủ thành Quy Nhơn, một bước quan trọng trong việc mở rộng ảnh hưởng của phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 74.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phiên chợ và cánh ruộng trên hình là cách bản phim gợi lại đời sống thường ngày của người dân Quy Nhơn, nơi phong trào Tây Sơn khởi lên.",
+          "label": "narration"
+        },
+        {
+          "start": 75.75,
+          "end": 84.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn chúng tôi dựa vào không ghi chi tiết từng phiên chợ hay từng mùa vụ, nên những hình ảnh này chỉ mang tính minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 85.75,
+          "end": 94.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói là những khó khăn và mâu thuẫn trong xã hội Đàng Trong đã tạo nên bối cảnh để anh em Tây Sơn đứng lên.",
+          "label": "narration"
+        },
+        {
+          "start": 96,
+          "end": 103.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ đang hiện lên là quy ước mỹ thuật của bản phim, không phải phục dựng chính xác lá cờ năm xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 104.75,
+          "end": 111.25,
+          "speaker": "Ngọc Linh",
+          "text": "Số người đứng dưới cờ trên hình cũng không tượng trưng cho quân số thật của Tây Sơn lúc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 112.5,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những làng ven đồi ấy, câu chuyện tiến dần về phía phủ thành.",
           "label": "narration"
         }
       ],
@@ -146,38 +203,122 @@
       "audio_direction": "Tiếng giỏ, mộc âm",
       "lines": [
         {
+          "start": 124.25,
+          "end": 131.25,
+          "speaker": "NV163",
+          "text": "Anh vừa từ dưới xóm lên phải không? Ngồi xuống uống ngụm nước đã. Ngoài chợ người ta bàn chuyện gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 145,
+          "end": 142.25,
           "speaker": "Quân lính",
           "text": "Tôi ở gần chợ, nghe người ta nói phong trào ngày càng đông. Họ hỏi Tây Sơn muốn thay đổi điều gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 143.5,
+          "end": 147.5,
+          "speaker": "Quân lính",
+          "text": "Bà bán cá hỏi thẳng: rồi các anh có khác gì không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 149,
-          "end": 157,
+          "end": 155,
           "speaker": "NV163",
           "text": "Người ở làng đã chịu nhiều điều bất công, không nên để họ chỉ nghe thêm lời hứa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 156.5,
+          "end": 159.25,
+          "speaker": "NV163",
+          "text": "Lời hứa không làm đầy giỏ gạo được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 161,
-          "end": 166,
+          "end": 164,
           "speaker": "Quân lính",
           "text": "Vậy ngày tới nếu thành về tay chúng ta?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 165.75,
+          "end": 168.25,
+          "speaker": "NV163",
+          "text": "Thì việc khó mới bắt đầu, anh ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 170,
-          "end": 177,
+          "end": 174.75,
           "speaker": "NV163",
           "text": "Càng phải để họ thấy cuộc sống không phải chỉ đổi người sai khiến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 176.25,
+          "end": 179.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi sẽ nói lại với bà con ngoài chợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 181,
-          "end": 189,
+          "end": 186.25,
           "speaker": "Ngọc Linh",
           "text": "Lời đối thoại tưởng tượng, không phải tuyên ngôn được lưu nguyên văn của phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 188.25,
+          "end": 196.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng chợ vắng trên hình được dựng theo lối tượng trưng, gợi những ngày người dân còn chờ xem phong trào sẽ đi về đâu.",
+          "label": "narration"
+        },
+        {
+          "start": 198,
+          "end": 201,
+          "speaker": "Quân lính",
+          "text": "Chợ vắng quá, mấy sạp rau cũng dọn sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 202.25,
+          "end": 205.25,
+          "speaker": "NV163",
+          "text": "Người ta còn e dè, chưa biết tin ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 206.75,
+          "end": 211.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi ở nhà cũng dặn, đi đâu cũng đừng làm khổ dân làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 212.75,
+          "end": 215.75,
+          "speaker": "NV163",
+          "text": "Mẹ anh dặn đúng. Nhớ lấy mà giữ mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217.25,
+          "end": 226.25,
+          "speaker": "Ngọc Linh",
+          "text": "Góc máy ngang khép lại cuộc trò chuyện, nhưng câu hỏi Tây Sơn muốn thay đổi điều gì sẽ còn theo phong trào suốt chặng đường phía trước.",
+          "label": "narration"
+        },
+        {
+          "start": 227.75,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện tiếp theo là một giai thoại nổi tiếng gắn với việc chiếm phủ thành, và ta sẽ nghe nó với sự thận trọng cần thiết.",
           "label": "narration"
         }
       ],
@@ -221,17 +362,66 @@
       "audio_direction": "Âm gỗ, nhạc nhẹ",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc cũi gỗ trống trên hình là biểu tượng mở đầu cho một câu chuyện tương truyền gắn với Nguyễn Nhạc.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 276,
+          "end": 271.5,
           "speaker": "Ngọc Linh",
           "text": "Có câu chuyện nổi tiếng về Nguyễn Nhạc và chiếc cũi, được nhiều sách kể lại khi nói đến việc chiếm Quy Nhơn. Nhưng ta cần phân biệt câu chuyện đã lưu truyền qua tài liệu sau này với những gì có thể xác nhận độc lập từ nguồn đương thời.",
           "label": "narration"
         },
         {
+          "start": 276.5,
+          "end": 286,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện tương truyền về Nguyễn Nhạc và chiếc cũi được ghi qua tài liệu đời sau, rồi sách Danh tướng Việt Nam kể lại cho người đọc hôm nay.",
+          "label": "narration"
+        },
+        {
           "start": 291,
-          "end": 307,
+          "end": 303,
           "speaker": "Ngọc Linh",
           "text": "Đó là hình ảnh có sức sống trong ký ức về Tây Sơn. Trong bản phim, chiếc cũi chỉ xuất hiện như biểu tượng câu chuyện, không coi toàn bộ tình tiết là phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 305.5,
+          "end": 313,
+          "speaker": "Ngọc Linh",
+          "text": "Cổng thành hiện ra ở xa dưới ánh sáng mờ, nơi câu chuyện tương truyền hướng tới nhưng không kể được trọn vẹn.",
+          "label": "narration"
+        },
+        {
+          "start": 315,
+          "end": 325,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng lưu ý là địa danh trong sách kể truyền thuyết này có chỗ khác với nghiên cứu của Bảo tàng Lịch sử quốc gia về phủ thành Quy Nhơn.",
+          "label": "narration"
+        },
+        {
+          "start": 326.75,
+          "end": 335.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi hình chuyển sang phần này, bản phim cố ý không tái dựng cách vào thành hay trình tự chiếm thành theo truyền thuyết.",
+          "label": "narration"
+        },
+        {
+          "start": 337.25,
+          "end": 347.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ta có thể giữ truyền thuyết như một phần ký ức văn hóa, nhưng không dùng từng chi tiết của nó làm chứng cứ chắc chắn về điều đã xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 349.25,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, ta rời câu chuyện tương truyền để trở lại với những gì nghiên cứu về phủ thành Quy Nhơn ghi lại.",
           "label": "narration"
         }
       ],
@@ -275,17 +465,80 @@
       "audio_direction": "Trống ngắn, tiếng gió",
       "lines": [
         {
+          "start": 364,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc tới một chi tiết địa lý nhỏ nhưng quan trọng: phủ thành Quy Nhơn đặt ở đâu.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 401,
+          "end": 395.75,
           "speaker": "Ngọc Linh",
           "text": "Nghiên cứu về các đơn vị hành chính Bình Định lưu ý rằng phủ thành Quy Nhơn từng đặt tại thành Đồ Bàn, rồi chuyển tới Châu Thành vào năm một nghìn bảy trăm bốn mươi bốn. Vì vậy, không nên tự động coi nơi Nguyễn Nhạc chiếm năm một nghìn bảy trăm bảy mươi ba chính là toàn bộ thành cổ Đồ Bàn.",
           "label": "narration"
         },
         {
+          "start": 400.75,
+          "end": 410.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lớp hình, khu thành phía trước và làng xóm phía sau, nhắc rằng phủ thành là nơi đặt bộ máy cai quản của chính quyền chúa Nguyễn ở vùng này.",
+          "label": "narration"
+        },
+        {
           "start": 416,
-          "end": 425,
+          "end": 422.25,
           "speaker": "Ngọc Linh",
           "text": "Kết quả sự kiện làm Tây Sơn phát triển thêm về thế lực và ảnh hưởng ở Đàng Trong.",
+          "label": "narration"
+        },
+        {
+          "start": 424.25,
+          "end": 433.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Tây Sơn trên hình chỉ mang ý nghĩa quy ước, đánh dấu rằng phủ thành đã đổi chủ, chứ không tả lại khoảnh khắc chiếm thành.",
+          "label": "narration"
+        },
+        {
+          "start": 435,
+          "end": 438.75,
+          "speaker": "NV165",
+          "text": "Anh cả, cờ đã dựng. Bà con ngoài cổng đang đứng nhìn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 440.5,
+          "end": 444.75,
+          "speaker": "NV163",
+          "text": "Bảo anh em giữ trật tự, không ai được quấy nhiễu nhà dân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 446.25,
+          "end": 450.5,
+          "speaker": "NV164",
+          "text": "Em sẽ cho người canh cửa thành, đêm nay thay phiên liên tục.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 452,
+          "end": 453.75,
+          "speaker": "Quân lính",
+          "text": "Rõ, canh giữ cửa thành!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455.25,
+          "end": 464.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn hiện có chỉ ghi Nguyễn Nhạc chiếm phủ thành, còn vai trò cụ thể của Nguyễn Huệ và Nguyễn Lữ lúc ấy thì sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 465.75,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cửa thành đứng lặng ở cuối cảnh. Với việc giữ được phủ thành, Tây Sơn mở rộng ảnh hưởng ở Quy Nhơn và dần trở thành một lực lượng lớn ở Đàng Trong.",
           "label": "narration"
         }
       ],
@@ -329,17 +582,66 @@
       "audio_direction": "Sáo chuyển âm nước",
       "lines": [
         {
+          "start": 483.75,
+          "end": 491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Quy Nhơn, câu chuyện của Tây Sơn chưa dừng lại ở bức tường phủ thành, mà còn kéo dài qua nhiều năm sau.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 516,
+          "end": 511.5,
           "speaker": "Ngọc Linh",
           "text": "Phong trào Tây Sơn còn trải qua nhiều biến động, trong đó có cuộc đối đầu lâu dài với lực lượng Nguyễn Ánh. Những mâu thuẫn trong nước dẫn đến việc có lực lượng nước ngoài tham gia. Năm một nghìn bảy trăm tám mươi bốn, Nguyễn Ánh cầu viện Xiêm.",
           "label": "narration"
         },
         {
+          "start": 516,
+          "end": 526.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mốc thời gian trên màn hình nối hai giai đoạn: từ lúc chiếm phủ thành Quy Nhơn đến khi quân Xiêm được Nguyễn Ánh cầu viện tiến vào cuộc xung đột.",
+          "label": "narration"
+        },
+        {
           "start": 531,
-          "end": 543,
+          "end": 539.5,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta sẽ chuyển tới vùng sông nước Nam Bộ, nơi Nguyễn Huệ giữ vai trò chính trong chiến thắng Rạch Gầm – Xoài Mút năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 542,
+          "end": 549,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ địa danh trên màn hình đưa ta về phương Nam, nơi chặng tiếp theo của câu chuyện sẽ diễn ra.",
+          "label": "narration"
+        },
+        {
+          "start": 551,
+          "end": 560.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại, bước chiếm phủ thành Quy Nhơn là một trong những nấc đầu tiên đưa phong trào từ vùng đồi làng miền Trung tới những vùng đất xa hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 562.75,
+          "end": 572.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những năm giữa hai mốc ấy còn nhiều sự việc mà tập phim này chưa kể, vì phạm vi nguồn của chúng ta chỉ tập trung vào việc chiếm phủ thành.",
+          "label": "narration"
+        },
+        {
+          "start": 574.75,
+          "end": 585,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh dòng sông đang hòa vào khung hình báo hiệu cảnh trí sẽ đổi khác: từ thành lũy và làng đồi, sang mặt nước rộng của miền sông nước Nam Bộ.",
+          "label": "narration"
+        },
+        {
+          "start": 587,
+          "end": 596.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã theo dõi, hẹn gặp lại ở chặng tiếp theo, khi câu chuyện Tây Sơn bước sang một trang mới bên những dòng sông phương Nam.",
           "label": "narration"
         }
       ],

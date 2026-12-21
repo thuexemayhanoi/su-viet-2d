@@ -28,7 +28,8 @@
   "historical_limits": "Thi Sách là cách gọi truyền thống; nghiên cứu S86 bàn dị biệt tên Thi/Sách. Việc Tô Định giết Thi Sách theo sử Việt, chưa thể coi là nguyên nhân duy nhất hoặc sự kiện thống nhất mọi nguồn. Mẫu thuế ngọc trai/ngà voi không gán cụ thể một lần thu; không khẳng định Tô Định cải trang theo Bible. Không mô tả hành vi giết/cách trốn hay đường tấn công. Bà Man Thiện và nữ tướng xuất hiện theo ký ức thần tích, cảnh gia đình hư cấu.",
   "pronunciation": "Mê Linh; Trưng Trắc; Trưng Nhị; Thi Sách; Chu Diên; Tô Định; Luy Lâu; Hát Môn. MC Ngọc Linh trang nghiêm nhưng gần gũi; đổi giọng khi chuyển từ tư liệu sang hồi tưởng.",
   "issues": [
-    "T03 chưa TEXT_QA_PASS; địa điểm Luy Lâu cụ thể và chi tiết Thi Sách cần nguồn bổ sung. BC04–06 minh họa, không khẳng định kiến trúc thế kỷ I. Không tạo ID dân làng riêng."
+    "T03 chưa TEXT_QA_PASS; địa điểm Luy Lâu cụ thể và chi tiết Thi Sách cần nguồn bổ sung. BC04–06 minh họa, không khẳng định kiến trúc thế kỷ I. Không tạo ID dân làng riêng.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 33 câu, phủ 26% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -89,24 +90,108 @@
       "audio_direction": "Tiếng chợ, nước, gánh tre, sáo êm",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.75,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi sáng trên vùng đồng nước Mê Linh, khói bếp bay mỏng trên mái nhà, những chiếc thuyền nhỏ lặng lẽ xuôi theo dòng sông.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 41,
+          "end": 35.75,
           "speaker": "Ngọc Linh",
           "text": "Khi mở một trang sử về Hai Bà Trưng, chúng ta thường nhớ ngay hình ảnh người phụ nữ cưỡi voi. Nhưng trước ngày dựng cờ nghĩa còn có những ngày rất đời thường. Những gia đình sống bằng ruộng, bằng nghề thủ công và những chuyến thuyền. Họ có những quan hệ làng xóm, phong tục và những người đứng đầu địa phương.",
           "label": "narration"
         },
         {
+          "start": 37.75,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Người gánh hàng ra chợ, đám trẻ chạy theo bờ ruộng, người lớn cúi cấy lúa dưới nắng sớm.",
+          "label": "narration"
+        },
+        {
+          "start": 45.5,
+          "end": 53.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đời sống thường ngày ấy ít được sử cũ ghi chép, nhưng chính nó làm nên nền tảng của mọi biến động lớn về sau.",
+          "label": "narration"
+        },
+        {
           "start": 56,
-          "end": 79,
+          "end": 73.75,
           "speaker": "Ngọc Linh",
           "text": "Trong thế kỷ thứ nhất, vùng đất ấy nằm dưới quyền cai trị của nhà Đông Hán. Chính quyền từ phương Bắc đặt quan lại ở các quận huyện. Người dân địa phương vẫn có cuộc sống riêng, nhưng quyền quyết định những việc lớn của đất nước không nằm hoàn toàn trong tay họ.",
           "label": "narration"
         },
         {
+          "start": 75.25,
+          "end": 79.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Giao Chỉ là cách gọi vùng đất này trong sử sách thời ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 80.5,
+          "end": 87.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng tôi không vẽ đường biên giới hiện đại, vì ranh giới xưa không thể đặt khít lên bản đồ ngày nay.",
+          "label": "narration"
+        },
+        {
+          "start": 88.5,
+          "end": 92,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng câu chuyện không chỉ nằm ở bộ máy cai trị.",
+          "label": "narration"
+        },
+        {
           "start": 94,
-          "end": 120,
+          "end": 114.75,
           "speaker": "Ngọc Linh",
           "text": "Ở Mê Linh có hai chị em được biết đến là Trưng Trắc và Trưng Nhị. Những nguồn sử còn lại lưu tên hai người vì cuộc khởi nghĩa lớn năm bốn mươi. Muốn hiểu vì sao cuộc khởi nghĩa có sức lan tỏa, ta không thể chỉ nhìn một buổi dựng cờ. Cần bắt đầu từ xã hội và đời sống trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 117,
+          "end": 126.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc chum gạo, cánh cửa tre, chiếc gùi treo bên vách là những vật dụng giúp ta hình dung nhịp sống của một gia đình nông nghiệp ven sông.",
+          "label": "narration"
+        },
+        {
+          "start": 128.25,
+          "end": 134.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một chum gạo đầy hay vơi có thể quyết định cả một mùa no hay đói của gia đình.",
+          "label": "narration"
+        },
+        {
+          "start": 136,
+          "end": 148.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các bộ sử để lại cho chúng ta hai góc nhìn khác nhau: Hậu Hán thư viết từ phía triều đình phương Bắc, còn Việt sử lược và Toàn thư là cách người Việt các đời sau ghi nhớ.",
+          "label": "narration"
+        },
+        {
+          "start": 150.5,
+          "end": 157.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thẻ sử liệu, ta chỉ thấy một cái tên: Tô Định, thái thú Giao Chỉ dưới thời nhà Đông Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 159,
+          "end": 167.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không dựng gương mặt ông, vì điều còn lại trong nguồn là chức vụ và vai trò trong câu chuyện, chứ không phải một chân dung.",
+          "label": "narration"
+        },
+        {
+          "start": 169.5,
+          "end": 176.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ hãy bước vào sân nhà ở Mê Linh, nơi câu chuyện bắt đầu từ những lời hỏi han rất bình thường.",
           "label": "narration"
         }
       ],
@@ -157,59 +242,171 @@
       "audio_direction": "Tiếng tre, gió, chim, tiếng chân",
       "lines": [
         {
+          "start": 182.25,
+          "end": 186.5,
+          "speaker": "NV008",
+          "text": "Nhị về rồi à? Gùi nhẹ thế, chợ sáng nay vắng lắm sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 187.5,
+          "end": 193,
+          "speaker": "NV009",
+          "text": "Vắng hơn mọi phiên, chị ạ. Em chỉ đổi được mấy bó rau với ít cá khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 195,
-          "end": 206,
+          "end": 203.25,
           "speaker": "NV009",
           "text": "Chị ơi, nhà người ở cuối làng hôm nay không đem hàng ra chợ. Em hỏi thì họ bảo còn nhiều việc chưa lo được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 204.75,
+          "end": 208.25,
+          "speaker": "NV008",
+          "text": "Nhà ấy năm nay cấy muộn, chị cũng có nghe qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 210,
-          "end": 215,
+          "end": 212.75,
           "speaker": "NV008",
           "text": "Em đã hỏi xem họ cần gì chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 214.25,
+          "end": 217.25,
+          "speaker": "NV009",
+          "text": "Em có hỏi, nhưng họ chỉ nói nhỏ thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 219,
-          "end": 229,
+          "end": 226,
           "speaker": "NV009",
           "text": "Thóc giống thì còn ít, người nhà lại phải đi làm việc theo lệnh quan. Họ ngại nói nhiều ở chợ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 227.25,
+          "end": 231.5,
+          "speaker": "NV008",
+          "text": "Ở chợ đông người, ai mà dám kể hết nỗi lo nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 233,
-          "end": 241,
+          "end": 239,
           "speaker": "NV008",
           "text": "Vậy lần sau em sang hỏi riêng. Đừng để họ phải đứng giữa chợ kể chuyện khó khăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 240.25,
+          "end": 243.75,
+          "speaker": "NV009",
+          "text": "Chị nhìn kìa, có người hàng xóm đang đứng ngoài cổng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 245,
-          "end": 256,
+          "end": 252.75,
           "speaker": "Quân lính",
           "text": "Thưa hai bà, nhà tôi cũng lo. Nếu mất thêm một ngày làm ruộng mà chưa ai giúp, mùa tới khó có đủ lương.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 254,
+          "end": 258.5,
+          "speaker": "Quân lính",
+          "text": "Tôi không dám xin nhiều, chỉ mong có người biết nhà tôi đang khó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 260,
-          "end": 268,
+          "end": 265.25,
           "speaker": "NV009",
           "text": "Chúng tôi không thể hứa thay tất cả mọi người. Nhưng sẽ hỏi thêm từng nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 267,
+          "end": 270.25,
+          "speaker": "Quân lính",
+          "text": "Thế là quý lắm rồi. Tôi cảm ơn hai bà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 272,
-          "end": 286,
+          "end": 282.5,
           "speaker": "NV008",
           "text": "Người ở cùng làng biết nhau thì có thể đỡ một phần khó khăn. Còn những việc không phải do làng tự quyết, ta cũng cần hiểu tại sao nó như thế.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 284,
+          "end": 288.5,
+          "speaker": "NV009",
+          "text": "Chị nói phải. Em sẽ hỏi cho rõ từ ruộng nương tới việc quan.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 290,
-          "end": 308,
+          "end": 304.25,
           "speaker": "Ngọc Linh",
           "text": "Cảnh đối thoại được sáng tác để hình dung đời sống, không gán một khoản thuế cụ thể hoặc một mệnh lệnh đã được ghi lại. Những câu chuyện về sự cai trị phải đặt trong bối cảnh chung của thời kỳ Bắc thuộc.",
+          "label": "narration"
+        },
+        {
+          "start": 306.25,
+          "end": 315.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại sân nhà, người khách đã về. Trưng Trắc hỏi em gái thêm về những gì nghe được, còn Trưng Nhị lặng lẽ để ý từng chi tiết.",
+          "label": "narration"
+        },
+        {
+          "start": 317,
+          "end": 320,
+          "speaker": "NV008",
+          "text": "Nhị, em thấy người ta lo nhất điều gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 321.5,
+          "end": 326.25,
+          "speaker": "NV009",
+          "text": "Lo mùa tới thiếu giống, lo người nhà bị gọi đi mà ruộng bỏ không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.75,
+          "end": 333.5,
+          "speaker": "NV008",
+          "text": "Chiều nay chị em mình sang thăm mấy nhà cuối làng. Mang theo ít thóc giống trong kho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335,
+          "end": 338.5,
+          "speaker": "NV009",
+          "text": "Mẹ dặn đi đường sông thì về trước khi trời tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 340,
+          "end": 344.25,
+          "speaker": "NV008",
+          "text": "Ừ, đi đến đâu thì nghe đến đó, đừng vội nói thay ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.75,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chị em đi dọc sân trong nhịp chiều bình thường. Những mối lo nhỏ như thế, cộng lại qua nhiều làng, sẽ trở thành nền cho câu chuyện lớn hơn ở phía trước.",
           "label": "narration"
         }
       ],
@@ -260,22 +457,57 @@
       "audio_direction": "Nhạc tre ít âm, tiếng giấy tượng trưng",
       "lines": [
         {
+          "start": 363.25,
+          "end": 372.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai địa danh Mê Linh và Chu Diên. Cả hai đều xuất hiện trong lời chép của sử Việt về gia đình Trưng Trắc.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 395,
+          "end": 391,
           "speaker": "Ngọc Linh",
           "text": "Việt sử lược chép Trưng Trắc là con gái của Lạc tướng ở Mê Linh, kết hôn với người ở Chu Diên mà truyền thống gọi là Thi Sách. Lạc tướng là danh xưng của những người đứng đầu địa phương được nhắc trong sử liệu về thời ấy.",
           "label": "narration"
         },
         {
+          "start": 392.25,
+          "end": 403,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn cổ nhắc đến Hai Bà chủ yếu qua gia thế và cuộc khởi nghĩa, với những dòng chép ngắn, ít khi dừng lại ở dáng người hay lời ăn tiếng nói.",
+          "label": "narration"
+        },
+        {
+          "start": 403.75,
+          "end": 408.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, từng chi tiết, kể cả tên người, cũng cần đọc thận trọng.",
+          "label": "narration"
+        },
+        {
           "start": 410,
-          "end": 432,
+          "end": 427.5,
           "speaker": "Ngọc Linh",
           "text": "Ngay cả cách gọi Thi Sách cũng từng được các nhà nghiên cứu bàn luận. Một số bản cổ và cách chấm câu có thể dẫn tới cách hiểu khác về tên người. Chúng ta dùng tên quen thuộc Thi Sách nhưng không coi đó là cách đọc duy nhất đã được xác định.",
           "label": "narration"
         },
         {
+          "start": 430,
+          "end": 434.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Lạc tướng trên màn hình được giữ đúng như cách sử liệu gọi.",
+          "label": "narration"
+        },
+        {
+          "start": 436.5,
+          "end": 448.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không gán cho những người này các chức tước của triều đại về sau, vì như thế sẽ khiến xã hội thế kỷ thứ nhất trông giống một mô hình quen thuộc nhưng sai lệch.",
+          "label": "narration"
+        },
+        {
           "start": 451,
-          "end": 470,
+          "end": 466,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta không có một bản ghi đầy đủ về những năm hai người sống trong gia đình. Những cảnh tiếp theo là tưởng tượng nghệ thuật, nhằm làm rõ mối quan hệ, trách nhiệm với quê hương và tình thế khó khăn ngày càng tăng.",
           "label": "narration"

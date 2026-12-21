@@ -31,7 +31,8 @@
     "Cần đối chiếu danh sách hội thề theo các bản, địa danh Lạc Thủy và nguồn S94 về Bình Ngô sách.",
     "BC53/BC54 cần góc dân sự 1416–1418, bàn gốm và cast hai anh em riêng; Nguyễn Trãi xuất hiện qua chân dung giới thiệu về toàn phong trào, không đặt ở ngày hội thề.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 84 câu, phủ 19% → 42%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -122,16 +123,93 @@
       "lines": [
         {
           "start": 5,
-          "end": 31,
+          "end": 26,
           "speaker": "Ngọc Linh",
           "text": "Có những câu chuyện bắt đầu không phải ở một cung điện mà ở những nơi người dân vẫn phải tìm cách duy trì cuộc sống. Sau sự sụp đổ của nhà Hồ và phong trào Hậu Trần, Đại Việt tiếp tục trải qua những năm bị nhà Minh cai trị. Các ghi chép thời ấy nhắc đến thuế khóa và lao dịch nặng nề.",
           "label": "narration"
         },
         {
+          "start": 28.75,
+          "end": 37.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngọn đồi trong tranh chỉ là cảnh minh họa, nhưng chúng gợi một miền quê nơi người dân vẫn cày ruộng, nấu cơm và chờ mùa.",
+          "label": "narration"
+        },
+        {
+          "start": 39.75,
+          "end": 48.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các thẻ năm hiện lên để nhắc rằng đây là một quãng thời gian dài, chứ không phải một biến cố chỉ diễn ra trong vài ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 50.75,
+          "end": 59.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đến năm một nghìn bốn trăm mười sáu, nhà Minh vẫn cai trị, và những phong trào phản kháng trước đó chưa giành lại được đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 61.5,
+          "end": 69.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cánh cửa mở của một ngôi nhà dân đưa ta lại gần hơn với những người phải gánh phần nặng nhất của thời cuộc.",
+          "label": "narration"
+        },
+        {
+          "start": 71.5,
+          "end": 81.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thuế khóa và lao dịch, như các ghi chép nhắc tới, không chỉ là những dòng chữ; chúng chạm vào bữa cơm, sức lực và thời gian của từng gia đình.",
+          "label": "narration"
+        },
+        {
+          "start": 83.75,
+          "end": 91,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không ghi tên từng nhà, nên phim chỉ gợi lại không khí chung, rồi hướng về một vùng đất cụ thể.",
+          "label": "narration"
+        },
+        {
           "start": 95,
-          "end": 123,
+          "end": 117.75,
           "speaker": "Ngọc Linh",
           "text": "Vùng Lam Sơn ở Thanh Hóa trở thành nơi gắn với một phong trào mới. Người đứng đầu là Lê Lợi. Tên đất ấy về sau cũng trở thành tên của cuộc khởi nghĩa kéo dài qua nhiều năm. Để hiểu hành trình ấy, Ngọc Linh xin mời các bạn bắt đầu bằng câu chuyện về đời sống, về mối liên hệ giữa những con người trong một cộng đồng.",
+          "label": "narration"
+        },
+        {
+          "start": 120.5,
+          "end": 131,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Lê Lợi trên màn hình là hình vẽ ước lệ, không phải bức họa chép từ người thật, nên xin các bạn xem nó như một dấu hiệu nhận biết.",
+          "label": "narration"
+        },
+        {
+          "start": 133.25,
+          "end": 144.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tập phim này đi theo hai lớp kể song song: lớp lịch sử bám vào các mốc năm và tên người được ghi chép, lớp hư cấu kể về hai anh em làm gốm.",
+          "label": "narration"
+        },
+        {
+          "start": 146.5,
+          "end": 153.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai anh em ấy không có tên trong sử sách, và cũng không được gán cho bất kỳ người có thật nào.",
+          "label": "narration"
+        },
+        {
+          "start": 156,
+          "end": 164.5,
+          "speaker": "Ngọc Linh",
+          "text": "Họ có mặt để giúp ta hình dung nỗi lo cơm áo, những lựa chọn nhỏ trong nhà, giữa lúc thời cuộc đổi thay ngoài kia.",
+          "label": "narration"
+        },
+        {
+          "start": 166.75,
+          "end": 176.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và bây giờ, dưới tựa đề Lam Sơn, câu chuyện bắt đầu từ một hiên nhà nhỏ, nơi những chiếc bát vừa ra lò đang chờ được mang đi.",
           "label": "narration"
         }
       ]
@@ -189,37 +267,156 @@
       "lines": [
         {
           "start": 185,
-          "end": 205,
+          "end": 201,
           "speaker": "Ngọc Linh",
           "text": "Ở lớp truyện hư cấu, một người em mang ra chiếc bát có vết sứt ở miệng. Những món đồ mới còn ít, trong khi mẹ đang đợi cơm. Anh trai nhìn chiếc bát rồi nhìn em, biết rằng nó vẫn có thể dùng đựng thứ khác trong nhà.",
           "label": "narration"
         },
         {
+          "start": 202.25,
+          "end": 207.75,
+          "speaker": "Quân lính",
+          "text": "Lau khô mặt bàn đi em, xếp bát lành ra phía ngoài cho người ta dễ thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 208.75,
+          "end": 213.25,
+          "speaker": "Quân lính",
+          "text": "Vâng. Mà anh xem này, miệng chiếc bát này có một vết sứt nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 214.25,
+          "end": 219,
+          "speaker": "Quân lính",
+          "text": "Đưa đây anh xem. Chắc lúc bê từ lò ra bị va vào thành giỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 221,
-          "end": 231,
+          "end": 228.5,
           "speaker": "Quân lính",
           "text": "Anh ạ, cái bát này không bán được nữa rồi. Nếu mai chẳng đổi được gì, lấy đâu ra phần gạo cho mẹ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 230.5,
+          "end": 235.75,
+          "speaker": "Quân lính",
+          "text": "Em đừng lo vội. Vết sứt ở miệng thôi, đáy vẫn chắc, nước không rỉ ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 237,
+          "end": 243.25,
+          "speaker": "Quân lính",
+          "text": "Nhưng người ta đổi gạo thì chỉ chọn bát lành. Em đã lau mãi mà vết ấy vẫn còn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 244.75,
+          "end": 250.5,
+          "speaker": "Quân lính",
+          "text": "Lau thì không liền được đâu. Đồ đất đã nứt thì mình phải tìm việc khác cho nó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 252,
+          "end": 254.25,
+          "speaker": "Quân lính",
+          "text": "Việc khác là việc gì hả anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 257,
-          "end": 268,
+          "end": 265.5,
           "speaker": "Quân lính",
           "text": "Bát sứt thì giữ để đựng hạt giống. Đừng xếp lẫn với bát dùng ăn. Còn những chiếc lành, mình sẽ đem đi hỏi từng nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 267.5,
+          "end": 273.25,
+          "speaker": "Quân lính",
+          "text": "Hỏi từng nhà thì xa lắm. Giỏ gạo trong bếp đã trống từ hôm qua rồi anh ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 274.5,
+          "end": 279,
+          "speaker": "Quân lính",
+          "text": "Anh biết. Sáng nay mẹ chỉ ăn mấy miếng khoai rồi bảo đã no.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280.5,
+          "end": 285.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ lúc nào cũng thế, cứ nhường phần mình rồi ngồi vá áo đến khuya.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 286.75,
+          "end": 290.25,
+          "speaker": "Quân lính",
+          "text": "Thế nên mai mình đi sớm, kịp lúc chợ còn đông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 293,
-          "end": 303,
+          "end": 301.25,
           "speaker": "Quân lính",
           "text": "Em muốn mẹ có một bữa đủ no, không phải lúc nào cũng bảo mình ăn trước. Em sẽ mang nốt cái giỏ nhỏ theo.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 303.25,
+          "end": 308.25,
+          "speaker": "Quân lính",
+          "text": "Giỏ nhỏ thì nhẹ, nhưng đường ra chợ trơn, em nhớ đi men theo bờ ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 309.75,
+          "end": 314.5,
+          "speaker": "Quân lính",
+          "text": "Em biết rồi. Còn chiếc bát sứt này, em vứt ra bãi sau nhà nhé?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 316,
+          "end": 320.25,
+          "speaker": "Quân lính",
+          "text": "Khoan đã. Anh vừa dặn rồi, nó còn đựng được hạt giống mà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 321.75,
+          "end": 326.25,
+          "speaker": "Quân lính",
+          "text": "Vâng, em quên mất. Thế anh cất giúp em, kẻo lẫn với bát lành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 329,
-          "end": 344,
+          "end": 340.75,
           "speaker": "Ngọc Linh",
           "text": "Người anh không trả lời ngay. Anh đưa chiếc giỏ cho em, còn chiếc bát sứt đặt lại góc bàn. Hai người là hư cấu, không đại diện cho một gia đình lịch sử xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 343,
+          "end": 351.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi bước ra cửa, người em còn ngoái lại nhìn chiếc bát sứt ở góc bàn, như để chắc rằng nó vẫn nằm yên đó.",
+          "label": "narration"
+        },
+        {
+          "start": 353.25,
+          "end": 357.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một đồ vật nhỏ, nhưng nó sẽ còn trở lại trong câu chuyện.",
           "label": "narration"
         }
       ]
@@ -277,16 +474,93 @@
       "lines": [
         {
           "start": 365,
-          "end": 388,
+          "end": 383.75,
           "speaker": "Ngọc Linh",
           "text": "Lê Lợi là người quê Lam Sơn. Sử sách triều Lê dành nhiều trang ghi về gia thế, phẩm chất và công lao của ông. Những đoạn ca ngợi ấy cũng phản ánh cách người biên soạn nhìn về người mở đầu triều đại. Đọc sử cần nhận ra cả sự kiện lẫn giọng điệu của văn bản.",
           "label": "narration"
         },
         {
+          "start": 386.75,
+          "end": 397.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi nhắc đến Lê Lợi, bộ phim cố gắng tách hai lớp: điều sử ghi như một sự kiện, và lời khen mà người biên soạn đời sau gửi vào trang viết.",
+          "label": "narration"
+        },
+        {
+          "start": 400.25,
+          "end": 407.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ chữ Lam Sơn, Thanh Hóa trên màn hình cho biết quê hương của ông, cũng là nơi phong trào sẽ mang tên.",
+          "label": "narration"
+        },
+        {
+          "start": 410.25,
+          "end": 421.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô chữ đặt cạnh nhau giúp ta hình dung bối cảnh: một bên là chính quyền đô hộ của nhà Minh, một bên là những người không chấp nhận sự cai trị ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 423.75,
+          "end": 431.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sự đối lập ấy được trình bày đơn giản cho dễ theo dõi, còn thực tế thời bấy giờ chắc chắn phức tạp hơn nhiều.",
+          "label": "narration"
+        },
+        {
+          "start": 434.25,
+          "end": 443,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách không cho ta biết hết mỗi người dân đã nghĩ gì, lựa chọn ra sao, nên phim không tự điền vào những khoảng trống đó.",
+          "label": "narration"
+        },
+        {
+          "start": 445.5,
+          "end": 450.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói chắc là một phong trào cần nhiều hơn một người đứng đầu.",
+          "label": "narration"
+        },
+        {
           "start": 455,
-          "end": 479,
+          "end": 474.25,
           "speaker": "Ngọc Linh",
           "text": "Điểm đáng chú ý là Lê Lợi đã tập hợp được những người có chung mục đích. Phong trào Lam Sơn không xuất hiện trong một khoảng trống. Trước đó nhiều người đã phản kháng sự cai trị của nhà Minh. Hội thề Lũng Nhai giúp đánh dấu một giai đoạn quan trọng của việc hình thành phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 478.25,
+          "end": 488.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đến với hội thề, hãy nhìn lại những mái nhà nơi phần đông người dân sinh sống, bởi mọi biến động lớn rồi cũng chạm tới đời sống của họ.",
+          "label": "narration"
+        },
+        {
+          "start": 492.25,
+          "end": 499,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh sinh hoạt trên màn hình là minh họa chung, không dựng lại một làng cụ thể nào quanh Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 502.75,
+          "end": 512.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những việc như nhóm bếp, phơi lúa hay sửa hàng rào không được chính sử chép lại, nhưng chúng là nền nếp thường ngày của bất cứ vùng quê nào.",
+          "label": "narration"
+        },
+        {
+          "start": 516,
+          "end": 522.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ, xin các bạn giữ trong đầu mốc năm một nghìn bốn trăm mười sáu đang hiện trên màn hình.",
+          "label": "narration"
+        },
+        {
+          "start": 526.25,
+          "end": 535,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là năm được ghi gắn với hội thề Lũng Nhai, sớm hơn mốc khởi nghĩa mà chúng ta sẽ gặp ở phần sau của tập phim.",
           "label": "narration"
         }
       ]
@@ -344,16 +618,86 @@
       "lines": [
         {
           "start": 545,
-          "end": 571,
+          "end": 566.5,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm mười sáu, theo các tài liệu về Lam Sơn, Lê Lợi cùng những người đồng chí hướng gắn với hội thề Lũng Nhai. Lê Lai là một trong những nhân vật được nhắc đến trong câu chuyện này. Hội thề được ghi nhớ như biểu tượng của sự đồng lòng, và đánh dấu quá trình quy tụ những người nòng cốt.",
           "label": "narration"
         },
         {
+          "start": 570.25,
+          "end": 580.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ chữ ghi hội thề cùng mốc năm được đặt trên nền núi rừng ước lệ, bởi phim không dựng lại chỗ ngồi, hướng đứng hay nghi thức cụ thể của buổi thề.",
+          "label": "narration"
+        },
+        {
+          "start": 584,
+          "end": 591.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lời thề nguyên văn cũng không được đọc lên ở đây, vì phim chưa có căn cứ đối chiếu đủ chắc chắn.",
+          "label": "narration"
+        },
+        {
+          "start": 594.5,
+          "end": 604.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ tên Lê Lợi và Lê Lai được đặt riêng, không xếp thành hàng lối, để tránh gợi ý về thứ bậc hay vị trí mà nguồn không mô tả.",
+          "label": "narration"
+        },
+        {
+          "start": 607.75,
+          "end": 620,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia viết về Lê Lai, tên ông gắn với hội thề Lũng Nhai, và về sau ông được tôn vinh trong hàng công thần khai quốc của triều Lê.",
+          "label": "narration"
+        },
+        {
+          "start": 623.25,
+          "end": 630,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những người khác cùng dự, phim chưa nêu đủ danh sách, và chỉ dùng những mảnh giấy tên tượng trưng.",
+          "label": "narration"
+        },
+        {
           "start": 635,
-          "end": 661,
+          "end": 655.75,
           "speaker": "Ngọc Linh",
           "text": "Không phải mọi bản chép danh sách hay mọi chi tiết về buổi thề đều giống nhau. Một bức tranh có thể gợi tinh thần của sự kiện, nhưng không thể tự nó chứng minh ai đứng ở đâu, nói từng lời nào. Ở đây, hình núi rừng nhường chỗ cho tên và mốc năm, để người xem ghi nhớ ý nghĩa lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 659.75,
+          "end": 669.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ đoàn kết hiện lên vì đó là điều hội thề được nhớ tới nhiều nhất: những người có chung ý nguyện cam kết cùng nhau gánh vác một việc lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 673.25,
+          "end": 680.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sự đồng lòng ấy chưa phải là chiến thắng, mà mới là điểm tựa để những bước sau có thể bắt đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 683.75,
+          "end": 693.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ hội thề đến lúc dựng cờ khởi nghĩa còn một quãng thời gian, và trong quãng ấy, sử không kể hết những gì đã diễn ra với từng người.",
+          "label": "narration"
+        },
+        {
+          "start": 697,
+          "end": 703.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong khi đó, những gia đình bình thường vẫn phải lo từng bữa ăn, từng món đồ để đổi lấy gạo.",
+          "label": "narration"
+        },
+        {
+          "start": 707.25,
+          "end": 715,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh lại chuyển về hiên gốm nhỏ của hai anh em hư cấu, nơi một ngày mưa đang kéo đến trên mái lá.",
           "label": "narration"
         }
       ]
@@ -411,38 +755,164 @@
       "lines": [
         {
           "start": 725,
-          "end": 740,
+          "end": 737.5,
           "speaker": "Ngọc Linh",
           "text": "Ngày mưa trong lớp truyện hư cấu, người em trở về sớm hơn thường lệ. Anh chưa kịp hỏi, em đã bày những chiếc bát còn nguyên lên bàn. Họ không thể đổi hết đồ như dự định.",
           "label": "narration"
         },
         {
+          "start": 739.75,
+          "end": 746.75,
+          "speaker": "Quân lính",
+          "text": "Mưa to thế mà em về một mình à? Đưa giỏ đây anh đỡ. Một, hai, ba... vẫn còn gần đủ cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 748.75,
+          "end": 753.75,
+          "speaker": "Quân lính",
+          "text": "Chợ vắng, anh ạ. Người ta giữ gạo trong nhà, ít ai muốn đổi lấy bát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 755.75,
+          "end": 758,
+          "speaker": "Quân lính",
+          "text": "Nhưng sao lại thiếu mất một chiếc?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 761,
-          "end": 772,
+          "end": 770.25,
           "speaker": "Quân lính",
           "text": "Em gặp một bà cụ. Bà muốn đổi bát mà trong nhà bà chẳng còn gì để đổi. Em để lại một chiếc. Anh mắng em cũng được.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 772,
+          "end": 775.5,
+          "speaker": "Quân lính",
+          "text": "Bà cụ nào? Sao em không về hỏi anh trước đã?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 777,
+          "end": 783.5,
+          "speaker": "Quân lính",
+          "text": "Bà đứng dưới mưa, tay cầm cái bát mẻ gần hết miệng. Em nhìn mà không đành lòng bỏ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 784.75,
+          "end": 788,
+          "speaker": "Quân lính",
+          "text": "Em ngồi xuống đây đã, áo ướt hết cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 789.5,
+          "end": 794.25,
+          "speaker": "Quân lính",
+          "text": "Em biết nhà mình cũng thiếu. Em chỉ sợ anh nghĩ em làm hỏng việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 797,
-          "end": 806,
+          "end": 804,
           "speaker": "Quân lính",
           "text": "Anh không mắng vì cái bát. Nhưng em phải nói cho anh biết. Mẹ đã chờ em về từ đầu buổi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 806,
+          "end": 811,
+          "speaker": "Quân lính",
+          "text": "Mẹ có hỏi gì không anh? Em đã định về sớm, nhưng mưa lớn quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 812.75,
+          "end": 817.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ chẳng hỏi, chỉ ngồi bên cửa nhìn ra ngõ mãi. Anh biết mẹ lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 819.25,
+          "end": 822.25,
+          "speaker": "Quân lính",
+          "text": "Anh đang làm gì với cái bát nứt ấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 823.75,
+          "end": 830,
+          "speaker": "Quân lính",
+          "text": "Để riêng ra, cạnh cái bát sứt hôm trước. Đồ nào còn dùng được thì mình không vứt đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 833,
-          "end": 844,
+          "end": 841.75,
           "speaker": "Quân lính",
           "text": "Em xin lỗi. Hôm khác em đi cùng anh. Bà ấy ở ngay gần nhà mình, em nghĩ mình có thể giúp một ít việc trong sân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 843.75,
+          "end": 848.5,
+          "speaker": "Quân lính",
+          "text": "Giúp việc trong sân thì được. Nhưng nhà mình cũng còn bao việc chưa xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 850,
+          "end": 855.75,
+          "speaker": "Quân lính",
+          "text": "Anh nhìn chiếc áo mẹ treo kia. Vai áo vá đến mấy lần rồi mà mẹ vẫn mặc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 857.25,
+          "end": 860,
+          "speaker": "Quân lính",
+          "text": "Ừ, áo ấy mẹ vá từ mùa trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 861.25,
+          "end": 866.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ vẫn dạy mình nhường nhau từng miếng. Em chỉ làm theo lời mẹ thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 869,
-          "end": 885,
+          "end": 882,
           "speaker": "Ngọc Linh",
           "text": "Người anh nghĩ một lát rồi chia lại số bát. Họ còn lo cho mẹ nhưng không muốn làm ngơ trước người hàng xóm. Đó là một câu chuyện tưởng tượng về sự tương trợ trong hoàn cảnh khó khăn.",
           "label": "narration"
+        },
+        {
+          "start": 883.5,
+          "end": 889.5,
+          "speaker": "Quân lính",
+          "text": "Mai mình mang hai chiếc bát sang nhà bà, rồi tiện tay sửa giúp bà cái hàng rào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 890.5,
+          "end": 895,
+          "speaker": "Quân lính",
+          "text": "Vâng! Em sẽ dậy sớm, nấu nồi nước cho mẹ trước rồi mới đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 896,
+          "end": 898,
+          "speaker": "Quân lính",
+          "text": "Nhớ mang theo áo tơi nhé.",
+          "label": "hư cấu nghệ thuật"
         }
       ]
     },
@@ -499,16 +969,93 @@
       "lines": [
         {
           "start": 905,
-          "end": 926,
+          "end": 922,
           "speaker": "Ngọc Linh",
           "text": "Trong mười năm Lam Sơn, Nguyễn Trãi là một nhân vật quan trọng. Nhiều câu chuyện nhắc tới việc ông đem Bình Ngô sách đến với Lê Lợi. Tuy vậy, thời điểm ông tham gia phong trào và thời điểm trình bày bản sách còn có những cách giải thích khác nhau.",
           "label": "narration"
         },
         {
+          "start": 924.75,
+          "end": 934.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các bạn hãy chú ý chiếc thẻ ngày đang để trống trên màn hình: đó là cách phim thừa nhận rằng nguồn tư liệu chưa cho một mốc thống nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 937,
+          "end": 946.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bình Ngô sách thường được hiểu là bản kế sách dâng lên Lê Lợi, nhưng thời điểm bản sách ấy được trình bày đến nay vẫn chưa thể xác quyết.",
+          "label": "narration"
+        },
+        {
+          "start": 949,
+          "end": 958.75,
+          "speaker": "Ngọc Linh",
+          "text": "Có ý kiến cho rằng ông đến với Lam Sơn muộn hơn so với nhiều câu chuyện quen thuộc, nhưng đó vẫn là một giả thuyết trong giới nghiên cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 961.25,
+          "end": 969.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim không đặt Nguyễn Trãi vào hội thề Lũng Nhai, cũng không khẳng định ông dâng kế sách trước ngày dựng cờ khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 972,
+          "end": 981,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ về thời điểm tham gia chưa thống nhất được giữ nguyên trên màn hình, để người xem tự thấy chỗ nào sử liệu còn bỏ ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 983.5,
+          "end": 990.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dù vậy, điều được nhắc đến nhiều là vai trò văn thư và tư tưởng của ông trong toàn cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
           "start": 995,
-          "end": 1027,
+          "end": 1021,
           "speaker": "Ngọc Linh",
           "text": "Xin phân biệt Bình Ngô sách với Bình Ngô đại cáo, văn kiện gắn với kết thúc cuộc kháng chiến ở chặng sau. Ở tập này, hình Nguyễn Trãi là phần giới thiệu nhìn trước về cả cuộc khởi nghĩa, không phải lời xác nhận ông có mặt ở một ngày nhất định của năm một nghìn bốn trăm mười sáu. Ta sẽ gặp lại ông trong những chương kế tiếp, khi câu chuyện lịch sử phát triển xa hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 1023.75,
+          "end": 1034.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ chữ được tách riêng trên màn hình chính là để tránh một sự nhầm lẫn dễ gặp: gộp một bản kế sách với một áng văn ra đời ở chặng sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1036.75,
+          "end": 1044.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai văn bản có tên gần giống nhau, nhưng gắn với những thời điểm và mục đích khác nhau của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1046.5,
+          "end": 1057,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn nhìn trước vẫn được giữ ở góc hình, như một lời nhắc rằng chân dung ông xuất hiện ở đây để giới thiệu, chứ không để đánh dấu một sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1059.25,
+          "end": 1068,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chưa có căn cứ chắc chắn, cách thận trọng nhất là để khoảng trống ấy hiện rõ thay vì lấp nó bằng một câu chuyện đẹp.",
+          "label": "narration"
+        },
+        {
+          "start": 1070.5,
+          "end": 1076.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ, chúng ta quay lại với mốc năm mà sử ghi rõ hơn: ngày Lam Sơn dựng cờ.",
           "label": "narration"
         }
       ]
@@ -566,14 +1113,56 @@
       "lines": [
         {
           "start": 1085,
-          "end": 1110,
+          "end": 1105,
           "speaker": "Ngọc Linh",
           "text": "Năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi chính thức khởi binh ở Lam Sơn và xưng Bình Định Vương. Đây là mốc mở đầu cuộc khởi nghĩa, khác với mốc hội thề hai năm trước. Phong trào còn gặp rất nhiều khó khăn. Những thắng lợi ban đầu không có nghĩa cuộc đấu tranh đã gần kết thúc.",
           "label": "narration"
         },
         {
+          "start": 1108,
+          "end": 1117.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ năm Mậu Tuất trên màn hình nhắc ta rằng người xưa ghi năm theo can chi, còn ngày nay ta quen đối chiếu sang cách tính năm phổ biến.",
+          "label": "narration"
+        },
+        {
+          "start": 1120.25,
+          "end": 1125.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cách gọi ấy cùng chỉ một mốc: năm cuộc khởi nghĩa Lam Sơn bùng nổ.",
+          "label": "narration"
+        },
+        {
+          "start": 1128,
+          "end": 1140,
+          "speaker": "Ngọc Linh",
+          "text": "Danh hiệu Bình Định Vương mà Lê Lợi xưng cho thấy phong trào không còn là một nhóm người thề ước với nhau, mà đã công khai đứng lên chống lại sự cai trị của nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 1142.5,
+          "end": 1152.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Lê Lợi lúc này vẫn được vẽ ước lệ trên nền trung tính, không gắn với cờ xí hay đội hình, vì phim không phục dựng buổi dựng cờ.",
+          "label": "narration"
+        },
+        {
+          "start": 1155,
+          "end": 1161.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cũng không đặt lời nói nào vào miệng ông trong buổi ấy, vì không muốn đoán thay người xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 1163.75,
+          "end": 1170.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều ta biết chắc là mốc năm, danh hiệu và nơi khởi đầu, còn con đường phía trước thì rất dài.",
+          "label": "narration"
+        },
+        {
           "start": 1175,
-          "end": 1201,
+          "end": 1196,
           "speaker": "Ngọc Linh",
           "text": "Chính khoảng cách giữa ý nguyện và hiện thực khiến những năm đầu ấy đáng tìm hiểu. Người xem sẽ gặp những cái tên như Lê Thạch và Lê Ngân trong các phần kể về sự kiện đầu tiên. Chúng ta theo dõi các mốc qua nguồn sử, với cảnh vật minh họa chứ không phải bản sao chính xác của nơi xảy ra việc.",
           "label": "narration"

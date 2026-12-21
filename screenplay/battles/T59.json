@@ -18,7 +18,8 @@
   "pronunciation": "Chí Linh (núi Pù Rinh theo chú giải S64); Lê Thạch; Ai Lao; Kính Lộng.",
   "status": "REVISION_REQUIRED",
   "issues": [
-    "Bible ghi trận Chí Linh 1420–1422; chính sử cho nhiều địa điểm, nên dùng chặng tổng hợp, không dựng như một sự kiện độc lập. BC55 là núi Chí Linh, không thay mã."
+    "Bible ghi trận Chí Linh 1420–1422; chính sử cho nhiều địa điểm, nên dùng chặng tổng hợp, không dựng như một sự kiện độc lập. BC55 là núi Chí Linh, không thay mã.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 35 câu, phủ 18% → 60%. Lấp đủ mười sáu khe. Cảnh S01 tách rõ các địa danh, không gộp thành một trận; S02 đối thoại đời thường giữa Lê Lợi và Lê Thạch quanh lửa, chén nước, áo vá; S03 dùng chén nước bỏ trống nói về sự vắng mặt, không tả cái chết, giữ cách kể trung tính về Ai Lao; S04 chuyển sang hướng Nghệ An và Đa Căng mà không thêm chi tiết ngoài nguồn. Không dùng Mã Kỳ, Trần Trí vì không đúng thời điểm."
   ],
   "qa": {
     "history": {
@@ -93,17 +94,73 @@
       "audio_direction": "Gió, đàn tre",
       "lines": [
         {
+          "start": 4.5,
+          "end": 11,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thời gian này đánh dấu những năm nghĩa quân Lam Sơn nhiều lần bị vây ép ở vùng núi.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 30,
+          "end": 26.5,
           "speaker": "Ngọc Linh",
           "text": "Lam Sơn đã có những chiến thắng nhỏ, nhưng trong những năm đầu vẫn nhiều lần ở thế bị dồn ép. Chuyện núi Chí Linh thường được nhắc như biểu tượng của lúc gian nan.",
           "label": "narration"
         },
         {
+          "start": 30.75,
+          "end": 40.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo chú giải trong bản dịch Toàn thư, núi Chí Linh được ghi là núi Pù Rinh. Trên hình, ngọn núi được vẽ như một biểu trưng cho giai đoạn.",
+          "label": "narration"
+        },
+        {
           "start": 45,
-          "end": 66,
+          "end": 61.25,
           "speaker": "Ngọc Linh",
           "text": "Không phải mọi cuộc giao tranh từ năm một nghìn bốn trăm hai mươi đến một nghìn bốn trăm hai mươi hai đều diễn ra trên ngọn núi này. Toàn thư còn nêu Kính Lộng, Sách Thủy và sách Khôi. Ta nhìn đây như một chặng của cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 63.25,
+          "end": 68.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi địa danh hiện lên ở một trang riêng: Kính Lộng, Sách Thủy, Quan Da, sách Khôi.",
+          "label": "narration"
+        },
+        {
+          "start": 70.25,
+          "end": 79.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là những nơi khác nhau, gắn với những lần giao tranh khác nhau, nên không thể gộp chung thành một trận duy nhất trên núi Chí Linh.",
+          "label": "narration"
+        },
+        {
+          "start": 81,
+          "end": 86,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Toàn thư, việc ở sách Khôi thuộc năm một nghìn bốn trăm hai mươi hai.",
+          "label": "narration"
+        },
+        {
+          "start": 87.5,
+          "end": 94.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không vẽ bản đồ vị trí cho từng nơi, để tránh đặt các trận vào chỗ mà nguồn chưa xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 96.25,
+          "end": 108.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những người lính nhỏ bé trước cánh rừng không phải quân số thật. Đó là hình ảnh quy ước, gợi một lực lượng phải xoay xở giữa núi rừng, lúc bị dồn ép, lúc tìm đường thoát.",
+          "label": "narration"
+        },
+        {
+          "start": 109.75,
+          "end": 116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều quan trọng với họ lúc ấy là giữ được lực lượng, để còn có ngày tìm hướng phát triển sau đó.",
           "label": "narration"
         }
       ],
@@ -147,45 +204,136 @@
       "audio_direction": "Lửa nhỏ, gió rì rào",
       "lines": [
         {
+          "start": 124,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên đống lửa nhỏ trong sương, phim dựng lại một buổi tối Lê Lợi ngồi cùng Lê Thạch, vị tướng của Lam Sơn.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 141,
+          "end": 138.75,
           "speaker": "NV146",
           "text": "Người mới đến hỏi ta ngày nào sẽ xuống được núi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 140.25,
+          "end": 143.5,
+          "speaker": "NV146",
+          "text": "Thần không biết trả lời họ thế nào cho phải.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 145,
-          "end": 151,
+          "end": 149,
           "speaker": "NV136",
           "text": "Ta cũng muốn cho họ một ngày chắc chắn, nhưng không thể.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 150.25,
+          "end": 153.75,
+          "speaker": "NV136",
+          "text": "Núi còn sương, giặc còn vây, ta không dám hứa suông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 155,
-          "end": 160,
+          "end": 158.25,
           "speaker": "NV146",
           "text": "Vậy phải nói sao để họ không mất lòng tin?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 159.75,
+          "end": 162.5,
+          "speaker": "NV136",
+          "text": "Đừng hứa điều ta chưa nắm trong tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 164,
-          "end": 173,
+          "end": 170.25,
           "speaker": "NV136",
           "text": "Nói rằng chúng ta còn ở cùng nhau. Còn ngày thắng, chính mọi người phải góp sức làm nên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 171.75,
+          "end": 175.25,
+          "speaker": "NV136",
+          "text": "Ngươi nói với họ bằng lời thật, đừng tô vẽ thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 177,
-          "end": 180,
+          "end": 178.25,
           "speaker": "NV146",
           "text": "Thần sẽ nhớ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 179.75,
+          "end": 182.5,
+          "speaker": "NV136",
+          "text": "Uống chén nước ấm đi, đêm núi lạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 184,
-          "end": 191,
+          "end": 188.75,
           "speaker": "Ngọc Linh",
           "text": "Lời đối thoại được sáng tác cho giai đoạn trước khi Lê Thạch mất.",
+          "label": "narration"
+        },
+        {
+          "start": 190.75,
+          "end": 195,
+          "speaker": "NV146",
+          "text": "Anh em ngoài kia xoa tay suốt, người mới chưa quen sương núi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 196.25,
+          "end": 199.5,
+          "speaker": "NV136",
+          "text": "Bảo họ ngồi sát vào nhau, chia nhau hơi lửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 201,
+          "end": 204.25,
+          "speaker": "NV146",
+          "text": "Củi ướt, lửa nhỏ, nhưng ngồi gần thì cũng đỡ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 205.75,
+          "end": 215.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh lửa nhỏ, chén nước ấm, đôi bàn tay lạnh: phim dùng những chi tiết đời thường ấy để gợi lại cuộc sống của nghĩa quân giữa núi rừng.",
+          "label": "narration"
+        },
+        {
+          "start": 216.75,
+          "end": 221,
+          "speaker": "NV146",
+          "text": "Vạt áo này thần vá lại mấy lần rồi, vẫn còn mặc được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 222.5,
+          "end": 226,
+          "speaker": "NV136",
+          "text": "Áo vá còn ấm, người còn đủ thì còn đi tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 227.5,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc áo vá nhiều lần gợi sự thiếu thốn, nhưng cũng gợi sự bền bỉ: còn giữ được người, nghĩa quân còn giữ được hy vọng đi tiếp.",
           "label": "narration"
         }
       ],
@@ -229,17 +377,66 @@
       "audio_direction": "Âm dây đơn",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ ánh lửa, câu chuyện trở về với trang sử: trên giấy chỉ còn tên Lê Thạch và một mốc năm.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 271,
+          "end": 267.5,
           "speaker": "Ngọc Linh",
           "text": "Lê Thạch mất trong cuộc chiến năm một nghìn bốn trăm hai mươi mốt, theo Toàn thư. Sử cũng ghi rằng lực lượng Ai Lao từng có lúc cứu giúp Lê Lợi, sau lại phát sinh xung đột.",
           "label": "narration"
         },
         {
+          "start": 271.75,
+          "end": 281.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Sách Thủy hiện lên không kèm bản đồ, vì phim không xác định vị trí nơi ấy. Câu chuyện Ai Lao cũng cần được kể thận trọng như vậy.",
+          "label": "narration"
+        },
+        {
           "start": 286,
-          "end": 306,
+          "end": 301.25,
           "speaker": "Ngọc Linh",
           "text": "Những quan hệ chính trị ấy biến đổi theo hoàn cảnh và không nên được kể thành mối thù cố định giữa các dân tộc. Năm sau, nghĩa quân vẫn phải đối diện với áp lực rất lớn và tiếp tục vượt qua nhiều cuộc giao tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 304,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Chén nước bên đống lửa giờ bỏ trống. Hình ảnh ấy nói thay về sự vắng mặt của một người từng sát cánh cùng Lê Lợi trong những ngày gian nan.",
+          "label": "narration"
+        },
+        {
+          "start": 316,
+          "end": 320.25,
+          "speaker": "NV136",
+          "text": "Chén này cứ để đó. Anh em còn ngồi đây là còn nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322.25,
+          "end": 333.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mất đi một vị tướng, nghĩa quân vẫn phải tiếp tục. Các ghi chép trong Toàn thư cho thấy những năm này là chuỗi khó khăn nối nhau, chứ không phải một trận quyết định.",
+          "label": "narration"
+        },
+        {
+          "start": 335.75,
+          "end": 345.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sang mốc năm một nghìn bốn trăm hai mươi hai, áp lực chưa hề vơi. Nghĩa quân vẫn ở vùng núi, vẫn phải đối mặt với những đợt vây ép mới.",
+          "label": "narration"
+        },
+        {
+          "start": 347.75,
+          "end": 356.5,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả của những năm ấy là nghĩa quân vượt qua được nhiều thử thách và giữ lại lực lượng đủ để tìm hướng đi sau đó.",
           "label": "narration"
         }
       ],
@@ -283,17 +480,66 @@
       "audio_direction": "Nhạc chuyển quyết tâm",
       "lines": [
         {
+          "start": 364.5,
+          "end": 371,
+          "speaker": "Ngọc Linh",
+          "text": "Con đường núi mờ sương dần sáng lên, như lúc nghĩa quân bắt đầu nhìn thấy một hướng đi khác.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 398,
+          "end": 392.75,
           "speaker": "Ngọc Linh",
           "text": "Qua những năm khốn khó, người Lam Sơn cần một bước chuyển không chỉ giúp thoát hiểm trước mắt mà mở ra điều kiện phát triển lâu dài. Tới năm một nghìn bốn trăm hai mươi bốn, đề xuất của Nguyễn Chích về hướng Nghệ An trở thành một bước ngoặt của cuộc khởi nghĩa.",
           "label": "narration"
         },
         {
+          "start": 397.75,
+          "end": 408,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn lại tung bay trong nắng, sau những năm gian khó. Hướng đi mới cho thấy nghĩa quân không chỉ chống đỡ, mà đã bắt đầu tính đường xa.",
+          "label": "narration"
+        },
+        {
           "start": 413,
-          "end": 423,
+          "end": 420,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện tiếp theo bắt đầu ở Đa Căng, một địa danh còn có vấn đề cần khảo cứu chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 422.5,
+          "end": 432.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là mốc năm một nghìn bốn trăm hai mươi bốn và tên Nghệ An. Phim dừng ở ngưỡng cửa ấy, chưa kể vội những gì xảy ra sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 435,
+          "end": 442,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại cả chặng đường, núi Chí Linh trong tập này là một biểu tượng hơn là một chiến trường duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 444.25,
+          "end": 452.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng nhớ không nằm ở một chiến công lớn, mà ở sự bền bỉ của những người vẫn ở lại cùng nhau qua mùa sương lạnh.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 465.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phía trước là núi sông rộng hơn. Từ những năm gian nan quanh vùng núi, cuộc khởi nghĩa chuẩn bị bước sang một chặng khác, với những thử thách và cơ hội mới.",
+          "label": "narration"
+        },
+        {
+          "start": 467.75,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì sao hướng Nghệ An lại quan trọng, và chuyện ở Đa Căng diễn ra thế nào, chúng ta sẽ cùng tìm hiểu ở phần tiếp theo.",
           "label": "narration"
         }
       ],

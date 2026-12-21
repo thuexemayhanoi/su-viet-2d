@@ -33,7 +33,8 @@
     "Bible đặt Diên Hồng trước duyệt binh; giữ T36 nhưng chuyển ref trước Diên Hồng trong timeline phim theo trật tự S49. Không sửa data.",
     "Cần đối chiếu bản văn Hịch tướng sĩ và tích quả cam; không dùng mẫu cờ chữ hoặc phục trang chưa duyệt. Chưa có cảnh điện và adapter nhiều người nói.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật."
+    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 10 câu, phủ 18% → 21%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
   ],
   "qa": {
     "history": {
@@ -124,21 +125,91 @@
       "lines": [
         {
           "start": 5,
-          "end": 30,
+          "end": 25.5,
           "speaker": "Ngọc Linh",
           "text": "Sau năm một nghìn hai trăm năm mươi tám, nhà Trần có thêm thời gian xây dựng đất nước. Một thế hệ mới lớn lên; những người từng trải qua cuộc chiến trước vẫn còn có thể kể lại những ngày ấy. Nhưng tại phương bắc, đế quốc Mông Cổ đã bước sang một giai đoạn mới với sự thành lập nhà Nguyên.",
           "label": "narration"
         },
         {
+          "start": 28,
+          "end": 40,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, mái Thăng Long ước lệ nối tiếp dòng niên biểu từ chương trước, như một sợi chỉ kéo từ năm một nghìn hai trăm năm mươi tám sang những năm tháng yên ổn hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 42,
+          "end": 50.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nay bên cạnh dòng niên biểu ấy hiện lên quốc hiệu Nguyên, cái tên mà người Đại Việt sẽ phải đối diện trong những năm tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 53,
+          "end": 61.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sự xuất hiện của nhà Nguyên không lập tức đem chiến tranh tới bờ cõi, nhưng nó làm thay đổi bầu không khí giữa hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 63.25,
+          "end": 71.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Thăng Long, đời sống vẫn tiếp diễn với tiếng chợ, tiếng chuông, với ruộng đồng và những công việc quen thuộc của triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 73.5,
+          "end": 81.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng những ai nhìn xa đều hiểu rằng khoảng yên ổn sau chiến thắng trước không phải điều có thể coi là mãi mãi.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 102,
+          "end": 98.75,
           "speaker": "Ngọc Linh",
           "text": "Trong thập niên một nghìn hai trăm tám mươi, quan hệ giữa Đại Việt và nhà Nguyên trở nên căng thẳng. Sức ép từ bên ngoài khiến việc chuẩn bị bảo vệ đất nước trở thành mối quan tâm của triều đình.",
           "label": "narration"
         },
         {
+          "start": 102.25,
+          "end": 112.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai bảng tên hiện lên: Trần Thánh Tông và Trần Nhân Tông, những người đứng ở vị trí cao nhất của triều Trần trong giai đoạn mà bộ phim đang kể.",
+          "label": "narration"
+        },
+        {
+          "start": 115.25,
+          "end": 124.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Nhân Tông là hoàng đế, còn Trần Thánh Tông giữ ngôi thái thượng hoàng, và sử về sau vẫn ghi dấu cả hai trong những việc lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 127.5,
+          "end": 137.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đường thời gian trên màn hình tiến dần tới năm một nghìn hai trăm tám mươi hai mà không có cảnh hành quân nào, bởi đây vẫn là thời kỳ chuẩn bị.",
+          "label": "narration"
+        },
+        {
+          "start": 140.75,
+          "end": 150.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ năm ấy cho tới cuối năm một nghìn hai trăm tám mươi tư, sử ghi lại nhiều bước đi nối nhau của triều đình trước nguy cơ bị xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 153.75,
+          "end": 160.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi bước có tính chất riêng, và gộp lại chúng cho thấy sự chuẩn bị không dồn vào một ngày.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 188,
+          "end": 183.5,
           "speaker": "Ngọc Linh",
           "text": "Bộ phim sẽ đi qua hai cái tên: Bình Than, nơi gắn với cuộc bàn việc của các vương hầu, và Diên Hồng, nơi ký ức lịch sử nhắc tới tiếng nói của các phụ lão. Hai không gian khác nhau ấy giúp ta thấy việc nước không chỉ là một chuyện của riêng người chỉ huy.",
           "label": "narration"

@@ -31,7 +31,8 @@
   "historical_limits": "Điển Triệt và Khuất Lão chưa xác định tọa độ. Sử Hán/Lương và sử Việt khác chi tiết cái chết Lý Nam Đế năm 548; không chọn diễn biến cụ thể. Dạ Trạch từ khoảng 547, dị bản OCR của Toàn thư đã ghi. Chử Đồng Tử và móng rồng là truyền thuyết. Dương Sàn tại T14 không phải Dương Phiêu; thiếu mã riêng. Không mô phỏng cuộc đánh đêm hay chỉ dẫn chiến thuật.",
   "pronunciation": "Tô Lịch; Gia Ninh; Điển Triệt; Khuất Lão (Khuất Lạo); Dạ Trạch; Triệu Quang Phục; Triệu Việt Vương; Trần Bá Tiên; Dương Phiêu; Dương Sàn; Hầu Cảnh; Chử Đồng Tử; Lý Phật Tử.",
   "issues": [
-    "T14 thiếu NV Dương Sàn; T13 cần nhãn truyền thuyết, Bible ghi thời gian khác. Cảnh Gia Ninh chưa có BC riêng, chỉ minh họa chữ. Cần đối chiếu địa điểm và bản đọc OCR; chưa tích hợp engine."
+    "T14 thiếu NV Dương Sàn; T13 cần nhãn truyền thuyết, Bible ghi thời gian khác. Cảnh Gia Ninh chưa có BC riêng, chỉ minh họa chữ. Cần đối chiếu địa điểm và bản đọc OCR; chưa tích hợp engine.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 99 câu, phủ 28% → 65%. Đã lấp đủ năm mươi hai khe theo dòng thời gian từng cảnh, giữ số từ trong khoảng quy định. Thoại xoay quanh đời thường: mưa, cháo, lúa giống, bắt cá, tin nhà. Lời dẫn chỉ dựa vào context, outcome, historical_limits và phạm vi nguồn: chuỗi thất bại năm năm trăm bốn mươi lăm đến năm năm trăm bốn mươi sáu, Điển Triệt và Khuất Lão chưa rõ vị trí, chú hiệu đính tên hồ trong Trần thư, khác biệt giữa Lương thư và sử Việt về năm năm trăm bốn mươi tám, Trần Bá Tiên rời Giao Châu, Dương Sàn, lỗi số hóa bốn trăm năm mươi và năm trăm năm mươi, nhà Lương mất Long Biên, Lý Phật Tử để sang chặng sau. Ở cảnh truyền thuyết, mọi câu dẫn đều có chữ truyền thuyết hoặc tương truyền. Phim không tả cái chết, không đưa chỉ dẫn chiến thuật."
   ],
   "status": "REVISION_REQUIRED",
   "qa": {
@@ -92,45 +93,150 @@
       "audio_direction": "Gió sông, chủ đề Vạn Xuân trầm",
       "lines": [
         {
+          "start": 2.25,
+          "end": 7.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng nước sớm vẫn chảy như ở tập trước, nhưng mặt sông hôm nay lạnh hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 8.5,
+          "end": 13,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngày đầu của nước Vạn Xuân sắp bước vào một mùa thử thách.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 41,
+          "end": 35.75,
           "speaker": "Ngọc Linh",
           "text": "Nước Vạn Xuân mới được thành lập năm năm trăm bốn mươi bốn. Năm sau, nhà Lương đưa lực lượng trở lại Giao Châu. Những tướng được ghi trong các nguồn gồm Dương Phiêu và Trần Bá Tiên. Trần Bá Tiên về sau sẽ trở thành người lập nhà Trần ở Trung Quốc, nhưng thời điểm này ông vẫn đang phục vụ nhà Lương.",
           "label": "narration"
         },
         {
+          "start": 37.75,
+          "end": 43,
+          "speaker": "NV026",
+          "text": "Thưa bệ hạ, tin dữ đã tới: lần này quân Lương lại kéo vào Giao Châu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 45,
-          "end": 55,
+          "end": 52.5,
           "speaker": "NV025",
           "text": "Một năm trước, chúng ta gọi tên Vạn Xuân. Ta từng mong công việc dựng nước sẽ có thêm nhiều năm để làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 53.5,
+          "end": 57.75,
+          "speaker": "NV026",
+          "text": "Sổ việc dở dang của thần còn chưa kịp ghi xong, bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 59,
-          "end": 70,
+          "end": 67.5,
           "speaker": "NV029",
           "text": "Thưa bệ hạ, những người đã theo từ Chu Diên vẫn còn nhớ buổi đầu. Họ muốn biết ta sẽ còn làm được những việc nào.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 69,
+          "end": 72.5,
+          "speaker": "NV025",
+          "text": "Phạm Tu, người ở các làng đã kịp gặt lúa chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 74,
-          "end": 83,
+          "end": 80.5,
           "speaker": "NV027",
           "text": "Điều kiện đã khác. Có những người vừa trở về chăm ruộng lại phải đối mặt với một cuộc chiến.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 81.5,
+          "end": 85.75,
+          "speaker": "NV026",
+          "text": "Dân vẫn nói tên nước nghe như mùa xuân không tàn, bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 87,
-          "end": 97,
+          "end": 94.5,
           "speaker": "NV025",
           "text": "Chúng ta đã gọi nước mình là Vạn Xuân. Điều ấy không cho ta quyền hứa rằng sẽ chẳng còn một mùa đông.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 95.75,
+          "end": 99.75,
+          "speaker": "NV029",
+          "text": "Vậy chúng con xin chuẩn bị áo ấm cho người đi đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 101,
-          "end": 113,
+          "end": 110.25,
           "speaker": "Ngọc Linh",
           "text": "Những câu vừa rồi là sáng tác. Chặng lịch sử tiếp theo được ghi lại qua các thất bại ở đồng bằng, trong đó có vùng Tô Lịch.",
+          "label": "narration"
+        },
+        {
+          "start": 112.25,
+          "end": 121.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là một nơi được vẽ để minh họa, không phải địa điểm sử ghi. Lý Nam Đế nghe tin trong lúc nước Vạn Xuân còn rất non trẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 123.25,
+          "end": 128.5,
+          "speaker": "NV025",
+          "text": "Người báo tin đã đi đường mấy ngày? Cho anh ấy bát nước ấm trước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 130,
+          "end": 134.5,
+          "speaker": "Quân lính",
+          "text": "Thưa bệ hạ, đường ướt lắm, thuyền bè ngoài bến cũng ít hẳn đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 136,
+          "end": 140.5,
+          "speaker": "NV026",
+          "text": "Thần sẽ ghi lại từng tin, tin nào đã rõ, tin nào còn chờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 142,
+          "end": 151.5,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược và Trần thư cùng đặt chuỗi thất bại của Vạn Xuân trong khoảng năm năm trăm bốn mươi lăm đến năm năm trăm bốn mươi sáu.",
+          "label": "narration"
+        },
+        {
+          "start": 153,
+          "end": 158,
+          "speaker": "NV025",
+          "text": "Phạm Tu, hãy cho người về các làng dặn dân giữ lúa giống cho kỹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 159.5,
+          "end": 164.25,
+          "speaker": "NV027",
+          "text": "Thần đi ngay. Trời sắp chuyển lạnh, người già và trẻ nhỏ cần chỗ trú.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 165.75,
+          "end": 176.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình lùi dần về khoảng trời xám. Nguồn không chép giờ khắc, quân số hay hình thức từng trận, nên phim chỉ giữ những mốc tên và năm mà sử đã ghi.",
           "label": "narration"
         }
       ],
@@ -199,45 +305,143 @@
       "audio_direction": "Mưa, âm vải, tiếng đàn trầm thưa",
       "lines": [
         {
+          "start": 783.5,
+          "end": 792,
+          "speaker": "Ngọc Linh",
+          "text": "Mưa phủ lên những dòng chữ trên màn hình. Ở chặng này, nhiều chi tiết còn chưa chắc chắn, và các nguồn không kể giống nhau.",
+          "label": "narration"
+        },
+        {
           "start": 795,
-          "end": 819,
+          "end": 814.25,
           "speaker": "Ngọc Linh",
           "text": "Sau những biến cố ở vùng Tô Lịch, Gia Ninh là một chặng quan trọng trước Điển Triệt. Lương thư ghi Gia Ninh thất thủ trong năm năm trăm bốn mươi sáu. Vì nguồn không cung cấp bản đồ đủ để dựng lại chính xác vị trí và kiến trúc, phim chỉ đưa tên địa danh và mốc năm.",
           "label": "narration"
         },
         {
+          "start": 816,
+          "end": 821,
+          "speaker": "NV025",
+          "text": "Quang Phục, cuộn vải này ướt cả rồi. Con giúp ta trải ra cho khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 823,
-          "end": 836,
+          "end": 832.5,
           "speaker": "NV029",
           "text": "Thưa bệ hạ, mỗi khi đổi nơi, chúng ta lại phải nghe nhiều tin khác nhau. Có người nói đã không còn gì, có người vẫn mong tiếp tục.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 834,
+          "end": 838.25,
+          "speaker": "NV029",
+          "text": "Tin nào mới đúng, thưa bệ hạ? Con sợ lòng người rối thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 840,
-          "end": 851,
+          "end": 848.25,
           "speaker": "NV025",
           "text": "Ta cũng chỉ biết từng phần. Con nghe tin từ người đã trực tiếp nhìn thấy; hãy phân biệt những điều còn là lời đồn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 849.5,
+          "end": 853.75,
+          "speaker": "NV029",
+          "text": "Con sẽ hỏi lại từng người, ghi riêng điều thấy và điều nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 855,
-          "end": 866,
+          "end": 863.25,
           "speaker": "NV029",
           "text": "Con nhớ khi Tinh Thiều nói những tờ báo phải giữ cả việc chưa làm được. Ta không còn những buổi ngồi viết như trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 864.5,
+          "end": 868.5,
+          "speaker": "NV029",
+          "text": "Vải mực đã ướt hết, giờ chỉ còn trí nhớ để giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 870,
-          "end": 878,
+          "end": 875.5,
           "speaker": "NV025",
           "text": "Nhưng vẫn cần điều ấy. Dù khung cảnh đổi khác, ta phải biết cái gì là thật.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 877,
+          "end": 880.5,
+          "speaker": "NV029",
+          "text": "Con hiểu. Mưa tạnh, con sẽ đi gặp người báo tin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 882,
-          "end": 896,
+          "end": 892.75,
           "speaker": "Ngọc Linh",
           "text": "Đây là hai nhân vật trong cảnh hư cấu giữa những biến cố được sử ghi. Điển Triệt trở thành một địa danh gắn với thất bại tiếp theo của Lý Nam Đế.",
+          "label": "narration"
+        },
+        {
+          "start": 894.5,
+          "end": 899.5,
+          "speaker": "NV025",
+          "text": "Mặt nước này lặng quá. Ta đã quên mất lần cuối được ngồi yên nhìn nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 900.75,
+          "end": 905,
+          "speaker": "NV029",
+          "text": "Bệ hạ nghỉ một lát. Con đã nhờ người nấu cháo, còn ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 906,
+          "end": 910.5,
+          "speaker": "NV025",
+          "text": "Cháo thì để anh em ăn trước. Họ đi trong mưa nhiều hơn ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 911.75,
+          "end": 917,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, mưa đã ngớt. Anh em hỏi sáng mai có phải dời chỗ nữa không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 918,
+          "end": 922,
+          "speaker": "NV029",
+          "text": "Bảo anh em cứ ngủ đi. Sáng mai ta sẽ nói rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 923,
+          "end": 932.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây phim dừng lại trước một câu hỏi chưa có lời đáp chắc chắn: Điển Triệt nằm ở đâu? Đến nay vị trí ấy vẫn chưa được xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 934,
+          "end": 945.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trần thư nhắc tới Điển Triệt trong cuộc phản công của nhà Lương. Bản hiệu đính còn có lời chú về chữ viết tên hồ, cho thấy ngay cả mặt chữ cũng từng phải đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 946.75,
+          "end": 956.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bản hiệu đính Trần thư nêu mốc thất bại năm năm trăm bốn mươi sáu và có đối chiếu với Lương thư. Phim chỉ giữ mốc ấy, không dựng lại trận.",
           "label": "narration"
         }
       ],
@@ -306,52 +510,150 @@
       "audio_direction": "Tiếng gió qua cửa hang, im nhạc ở câu trao trách nhiệm",
       "lines": [
         {
+          "start": 1443.25,
+          "end": 1452.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh sáng xanh của cửa hang trên hình chỉ là ước lệ. Khuất Lão, còn được đọc là Khuất Lạo, đến nay chưa xác định được vị trí.",
+          "label": "narration"
+        },
+        {
           "start": 1455,
-          "end": 1474,
+          "end": 1470,
           "speaker": "Ngọc Linh",
           "text": "Sau những thất bại, Lý Nam Đế lui về Khuất Lão. Sử Việt kể ông trao việc tiếp tục kháng chiến cho Triệu Quang Phục. Việc trao trọng trách là cốt lõi của đoạn này, còn hình ảnh cuộn sổ và lời dặn là sáng tác.",
           "label": "narration"
         },
         {
+          "start": 1471.5,
+          "end": 1476.25,
+          "speaker": "NV029",
+          "text": "Bệ hạ uống ngụm nước đã. Gió cửa hang lạnh, con đã che bớt rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1478,
-          "end": 1487,
+          "end": 1484.25,
           "speaker": "NV025",
           "text": "Quang Phục, điều ta muốn con nhớ không phải là ta đã đứng ở đâu vào ngày khai nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1485.5,
+          "end": 1489.75,
+          "speaker": "NV025",
+          "text": "Mà là những người đã nấu cơm, chèo thuyền, giữ làng cho ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1491,
-          "end": 1499,
+          "end": 1496.5,
           "speaker": "NV029",
           "text": "Thưa bệ hạ, con từng nghe người nói nước còn là những người đứng cùng chúng ta.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1497.75,
+          "end": 1501.75,
+          "speaker": "NV029",
+          "text": "Nhưng con sợ khi không có bệ hạ, họ sẽ tản đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1503,
-          "end": 1515,
+          "end": 1512.25,
           "speaker": "NV025",
           "text": "Ừ. Khi ta không thể có mặt, công việc ấy không nhất thiết phải mất đi. Con sẽ phải tự quyết định nhiều điều ta chưa từng gặp.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1513.5,
+          "end": 1517.75,
+          "speaker": "NV025",
+          "text": "Con xem cuộn sổ này. Mép đã sờn, nhưng chữ còn đọc được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1519,
-          "end": 1530,
+          "end": 1527.5,
           "speaker": "NV029",
           "text": "Con không dám nói sẽ luôn quyết định đúng. Con sẽ nghe người có kinh nghiệm và không coi những người còn sống là con số.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1529,
+          "end": 1532.5,
+          "speaker": "NV029",
+          "text": "Con cũng sẽ nhớ tên những người đã ở lại làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1534,
-          "end": 1541,
+          "end": 1538.75,
           "speaker": "NV025",
           "text": "Thế là đủ để con bắt đầu. Việc sau này con phải tự làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1540.25,
+          "end": 1543.5,
+          "speaker": "NV029",
+          "text": "Con xin nhận. Bệ hạ hãy nghỉ cho lại sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1545,
-          "end": 1560,
+          "end": 1556.5,
           "speaker": "Ngọc Linh",
           "text": "Không lời nào ở trên được ghi lại như một di chúc chính xác. Triệu Quang Phục, người đã tham gia khởi nghĩa Vạn Xuân, trở thành nhân vật trung tâm trong phần tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 1559,
+          "end": 1563.25,
+          "speaker": "NV025",
+          "text": "Vật này không quý. Nó chỉ nhắc con rằng việc chung chưa xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1565.5,
+          "end": 1569.75,
+          "speaker": "NV029",
+          "text": "Con xin giữ nó, và giữ cả những người đã tin bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1571.75,
+          "end": 1580.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vật trong tay hai người chỉ là biểu tượng do phim dựng nên, không khẳng định đó là một đồ vật có thật trong lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1582.25,
+          "end": 1593.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử Việt ghi lại là sự tiếp nối: người khởi xướng Vạn Xuân lui về, còn việc giữ ngọn cờ tự chủ được giao cho một người từng gắn bó với cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 1595.75,
+          "end": 1599.75,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, thuyền đã buộc sẵn dưới bến. Nước đầm đang lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1601.75,
+          "end": 1606.25,
+          "speaker": "NV029",
+          "text": "Mang theo gạo khô và lưới. Ở vùng nước, phải tự lo cái ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1608.5,
+          "end": 1616,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh sáng chuyển dần từ cửa hang ra mặt nước. Phần tiếp theo của câu chuyện diễn ra ở vùng đầm Dạ Trạch.",
           "label": "narration"
         }
       ],
@@ -402,46 +704,137 @@
       "audio_direction": "Vỗ nước, gió lau, tiếng chim",
       "lines": [
         {
+          "start": 1623.75,
+          "end": 1631.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông mở dần thành mặt đầm. Lau sậy mọc dày, nước nông lẫn với bãi bùn, và sương phủ kín những khoảng xa.",
+          "label": "narration"
+        },
+        {
           "start": 1635,
-          "end": 1667,
+          "end": 1661,
           "speaker": "Ngọc Linh",
           "text": "Dạ Trạch là địa danh gắn với sự kháng cự của Triệu Quang Phục. Sử Việt đặt chặng này từ khoảng năm năm trăm bốn mươi bảy, trước khi Lý Nam Đế mất. Một vùng đầm nước có điều kiện sinh sống khác vùng đồng bằng và thành thị. Trong phim, mặt nước, lau sậy và thuyền là biểu tượng của không gian ấy; không trình bày vị trí, lối đi hoặc cách tổ chức các cuộc đánh cụ thể.",
           "label": "narration"
         },
         {
+          "start": 1663.25,
+          "end": 1668.5,
+          "speaker": "NV029",
+          "text": "Anh em ngồi nghỉ đi. Áo ướt thì hong lên cành lau, nắng lên sẽ khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1671,
-          "end": 1681,
+          "end": 1678,
           "speaker": "Quân lính",
           "text": "Thưa ông, nơi này khác hẳn con đường đất tôi quen. Mỗi ngày nhìn nước, tôi vẫn nghĩ tới ruộng nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1679.75,
+          "end": 1683,
+          "speaker": "Quân lính",
+          "text": "Giờ này ở nhà chắc mẹ tôi đang phơi thóc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1685,
-          "end": 1699,
+          "end": 1695.5,
           "speaker": "NV029",
           "text": "Ta cũng nhớ những người ở nhà. Chúng ta đã mất nhiều điều từng coi như chắc chắn. Nhưng có thể tiếp tục nếu còn người sẵn lòng cùng gánh công việc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1697,
+          "end": 1701.25,
+          "speaker": "Quân lính",
+          "text": "Tôi biết khoét thuyền, ông ạ. Ở làng tôi từng làm với cha.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1703,
-          "end": 1710,
+          "end": 1708,
           "speaker": "Quân lính",
           "text": "Tôi chưa từng nghĩ có ngày mình sẽ phải sống xa làng lâu đến thế.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1709.25,
+          "end": 1712.5,
+          "speaker": "Quân lính",
+          "text": "Có hôm tôi mệt quá, chẳng dám nói với ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1714,
-          "end": 1721,
+          "end": 1719,
           "speaker": "NV029",
           "text": "Anh hãy nói khi có việc cần. Người mệt không phải người kém trung thành.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1720.5,
+          "end": 1723.5,
+          "speaker": "Quân lính",
+          "text": "Vâng. Tối nay tôi xin ngủ sớm một hôm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1725,
-          "end": 1741,
+          "end": 1737.5,
           "speaker": "Ngọc Linh",
           "text": "Thoại là hư cấu. Chặng tiếp theo kể về bối cảnh kháng chiến lâu dài ở đầm và sự dai dẳng của mục tiêu tự chủ, thay vì diễn lại chi tiết tác chiến không thể kiểm chứng.",
           "label": "narration"
+        },
+        {
+          "start": 1740.5,
+          "end": 1749.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người chèo trên hình không đi đánh trận. Anh chỉ nhìn mặt nước, như bao người sống nhờ đầm: biết nước lên xuống, biết chỗ nào có cá.",
+          "label": "narration"
+        },
+        {
+          "start": 1752,
+          "end": 1756.5,
+          "speaker": "Quân lính",
+          "text": "Sáng nay lưới được mấy con cá rô. Đủ nấu một nồi canh rau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1759,
+          "end": 1763,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt không chép đời thường của nghĩa binh ở Dạ Trạch.",
+          "label": "narration"
+        },
+        {
+          "start": 1765.5,
+          "end": 1773.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn cho biết là cuộc kháng cự ở vùng đầm kéo dài, cho tới khi tình thế bên phía nhà Lương đổi khác.",
+          "label": "narration"
+        },
+        {
+          "start": 1775.75,
+          "end": 1780.75,
+          "speaker": "NV029",
+          "text": "Anh em lại đây. Ai có tin nhà thì kể cho mọi người cùng nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1783.25,
+          "end": 1788.5,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, em gái tôi nhắn lúa năm nay trổ bông muộn, nhưng vẫn có hạt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1791,
+          "end": 1795.5,
+          "speaker": "NV029",
+          "text": "Còn có hạt là còn mùa sau. Chúng ta cũng thế, anh em ạ.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "act": 2,
@@ -509,52 +902,143 @@
       "audio_direction": "Một hồi sáo ngắn, sau đó chỉ gió",
       "lines": [
         {
+          "start": 2523.5,
+          "end": 2532,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình không có bóng người, chỉ còn mặt nước và tiếng sáo ngắn. Đây là một chặng mà các nguồn chưa thống nhất với nhau.",
+          "label": "narration"
+        },
+        {
           "start": 2535,
-          "end": 2558,
+          "end": 2552.75,
           "speaker": "Ngọc Linh",
           "text": "Năm năm trăm bốn mươi tám, Lý Nam Đế mất. Những nguồn khác nhau kể chi tiết cuối đời ông không giống nhau; Lương thư có cách ghi khác với lời kể trong sử Việt. Chúng ta chỉ giữ mốc chung, không tái hiện cái chết như một đoạn được xác định từng hành động.",
           "label": "narration"
         },
         {
+          "start": 2555,
+          "end": 2559.75,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, có người từ ngoài đầm về. Họ mang tin buồn về bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2562,
-          "end": 2572,
+          "end": 2569.5,
           "speaker": "NV029",
           "text": "Ta đã mang theo lời nhắc về nước Vạn Xuân từ buổi ở Khuất Lão. Hôm nay những việc ấy nặng hơn trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2570.75,
+          "end": 2574.75,
+          "speaker": "Quân lính",
+          "text": "Tôi không biết nói gì, thưa ông. Anh em đều lặng cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2576,
-          "end": 2586,
+          "end": 2583.25,
           "speaker": "Quân lính",
           "text": "Thưa ông, những người từng nghe Lý Nam Đế xưng đế có lẽ sẽ hỏi bây giờ ai là người tiếp tục.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2584.75,
+          "end": 2588.25,
+          "speaker": "Quân lính",
+          "text": "Có người còn bảo nên giải tán, ai về nhà nấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2590,
-          "end": 2599,
+          "end": 2596.25,
           "speaker": "NV029",
           "text": "Ta không thể thay ông trong những năm tháng đã qua. Ta chỉ có thể gánh việc còn lại.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2597.5,
+          "end": 2601.75,
+          "speaker": "NV029",
+          "text": "Ai muốn về nhà, ta không giữ. Ai ở lại, ta cảm ơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2603,
-          "end": 2609,
+          "end": 2606.75,
           "speaker": "Quân lính",
           "text": "Vậy tôi muốn tiếp tục cùng những người còn có mặt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2608.25,
+          "end": 2611.5,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ nhắn về nhà, để mẹ tôi khỏi trông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2613,
-          "end": 2621,
+          "end": 2619,
           "speaker": "NV029",
           "text": "Đừng để chúng ta chỉ nhớ tên một người lớn mà quên người nhà đã cùng chịu đựng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2620.25,
+          "end": 2623.5,
+          "speaker": "Quân lính",
+          "text": "Vâng. Tôi sẽ nhớ cả tên những người ở làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2625,
-          "end": 2640,
+          "end": 2636.75,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại này là sáng tác. Sự chuyển giao vai trò lãnh đạo sang Triệu Quang Phục là bước quan trọng: nền tự chủ không thể chỉ dựa vào sự tồn tại của người sáng lập.",
+          "label": "narration"
+        },
+        {
+          "start": 2639.5,
+          "end": 2649.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nghĩa binh ngồi lặng bên nhau. Ở đây phim để khoảng lặng thay cho lời, vì nỗi mất mát ấy không cần thêm chi tiết nào mà nguồn không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 2651.75,
+          "end": 2654.75,
+          "speaker": "Quân lính",
+          "text": "Nồi cháo nguội rồi mà chẳng ai đụng đũa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2657,
+          "end": 2660.75,
+          "speaker": "NV029",
+          "text": "Cứ hâm lại đi. Mai còn phải chèo thuyền đi lấy củi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2663.25,
+          "end": 2672.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trang sử Việt và trang Lương thư hiện lên cạnh nhau. Đại Việt sử ký toàn thư chép năm Lý Nam Đế mất trong các mục về Triệu Việt Vương.",
+          "label": "narration"
+        },
+        {
+          "start": 2675.25,
+          "end": 2684.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lương thư thì ghi kết cục của Lý Bí theo cách khác. Hai bên không khớp nhau, và hiện chưa có căn cứ để chọn hẳn một phía.",
+          "label": "narration"
+        },
+        {
+          "start": 2686.5,
+          "end": 2696,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy phim chỉ giữ một điều chắc chắn hơn cả: sau năm năm trăm bốn mươi tám, việc tiếp tục kháng chiến đặt lên vai Triệu Quang Phục.",
           "label": "narration"
         }
       ],
@@ -605,45 +1089,143 @@
       "audio_direction": "Gió đầm, nhạc chủ đề mở dần",
       "lines": [
         {
+          "start": 2703.25,
+          "end": 2712.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sương tan dần trên mặt đầm rộng. Sau những năm cầm cự, tình thế bắt đầu đổi khác, và lần này thay đổi đến từ phía nhà Lương.",
+          "label": "narration"
+        },
+        {
           "start": 2715,
-          "end": 2736,
+          "end": 2732,
           "speaker": "Ngọc Linh",
           "text": "Trong những năm cuối thập niên năm trăm bốn mươi, nhà Lương phải đối diện biến loạn Hầu Cảnh, một cuộc khủng hoảng lớn ở trung tâm quyền lực. Trần Bá Tiên trở về phương bắc. Tình thế đó tạo ra một bước ngoặt trong cuộc kháng chiến của Triệu Quang Phục.",
           "label": "narration"
         },
         {
+          "start": 2733.5,
+          "end": 2738.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên trục thời gian những năm ấy, có một cái tên cần đọc cho kỹ.",
+          "label": "narration"
+        },
+        {
           "start": 2740,
-          "end": 2757,
+          "end": 2753,
           "speaker": "Ngọc Linh",
           "text": "Sử Việt kể tới một viên tướng tên Dương Sàn trong chặng Long Biên về sau. Đó không phải tên Dương Phiêu trong những năm phản công ban đầu; ta cần phân biệt rõ hai tên này khi đọc sử.",
           "label": "narration"
         },
         {
+          "start": 2755.5,
+          "end": 2762.5,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, người buôn từ ngoài vào kể bên giặc đang rối ren lắm, có viên tướng đã kéo về phương bắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2765,
-          "end": 2778,
+          "end": 2775,
           "speaker": "NV029",
           "text": "Đã có nhiều thay đổi từ buổi ta bắt đầu ở vùng nước này. Chúng ta chưa biết hết những biến cố bên ngoài, nhưng có một điều vẫn giữ nguyên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2776.5,
+          "end": 2780.75,
+          "speaker": "NV029",
+          "text": "Anh thử nghĩ xem, vì sao ngày ấy anh rời làng mà đi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2782,
-          "end": 2788,
+          "end": 2785.75,
           "speaker": "Quân lính",
           "text": "Ông nói điều ta muốn khi đi theo Lý Nam Đế?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2787,
+          "end": 2790.5,
+          "speaker": "Quân lính",
+          "text": "Ngày ấy tôi chỉ mong được tự lo ruộng nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2792,
-          "end": 2799,
+          "end": 2796.75,
           "speaker": "NV029",
           "text": "Phải. Người ở đây có quyền muốn tự cai quản vùng đất của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2798.25,
+          "end": 2801.5,
+          "speaker": "Quân lính",
+          "text": "Vậy thì tôi vẫn còn ở lại đây cùng ông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2803,
-          "end": 2815,
+          "end": 2812.25,
           "speaker": "Ngọc Linh",
           "text": "Cuộc trò chuyện là hư cấu. Mốc tiếp theo trong chính sử là việc Triệu Quang Phục khôi phục quyền cai trị khoảng năm năm trăm năm mươi.",
+          "label": "narration"
+        },
+        {
+          "start": 2813.75,
+          "end": 2824.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phụ đề trên hình ghi việc Trần Bá Tiên rời Giao Châu. Khi viên tướng từng tham gia cuộc phản công trở về phương bắc, tình thế ở Giao Châu đổi khác.",
+          "label": "narration"
+        },
+        {
+          "start": 2825.5,
+          "end": 2830.25,
+          "speaker": "NV033",
+          "text": "Việc ở kinh đô gấp lắm. Ta phải về, chuyện phương nam đành để lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2831.5,
+          "end": 2835,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, hành lý đã buộc xong, chỉ chờ lệnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2836.25,
+          "end": 2847,
+          "speaker": "Ngọc Linh",
+          "text": "Sử Việt chép rằng chặng sau đó ở Long Biên gắn với tên Dương Sàn. Đến khoảng năm năm trăm năm mươi, nhà Lương không còn giữ được quyền lực tại Long Biên.",
+          "label": "narration"
+        },
+        {
+          "start": 2848,
+          "end": 2851.75,
+          "speaker": "NV029",
+          "text": "Anh em thu xếp đi. Đến lúc ra khỏi đầm rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2852.75,
+          "end": 2859,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đây, Triệu Quang Phục đứng ra nối tiếp chính quyền tự chủ mà Vạn Xuân đã gây dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 2860.25,
+          "end": 2870.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đọc bản số hóa Toàn thư, cần để ý một lỗi nhận dạng chữ khiến mốc năm năm trăm năm mươi có chỗ bị ghi thành năm bốn trăm năm mươi.",
+          "label": "narration"
+        },
+        {
+          "start": 2871.75,
+          "end": 2876.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình chuyển về Long Biên, nơi câu chuyện bước sang một giai đoạn mới.",
           "label": "narration"
         }
       ],
@@ -712,38 +1294,122 @@
       "audio_direction": "Nhạc nghi lễ giản dị, chuông nhỏ tách lớp truyền thuyết",
       "lines": [
         {
+          "start": 3363,
+          "end": 3372.5,
+          "speaker": "Ngọc Linh",
+          "text": "Long Biên trên hình được vẽ ước lệ, với người dân đi lại. Ở chặng này, sử chép xen với truyền thuyết, nên cần đọc từng lớp cho rõ.",
+          "label": "narration"
+        },
+        {
           "start": 3375,
-          "end": 3395,
+          "end": 3391,
           "speaker": "Ngọc Linh",
           "text": "Triệu Quang Phục xưng Triệu Việt Vương. Trong lịch sử và truyền thuyết, có một câu chuyện về Chử Đồng Tử hiển linh, trao vật thiêng gắn với chiến thắng. Đó là lớp ký ức văn hóa, không phải bằng chứng một vật thần đã quyết định kết quả.",
           "label": "narration"
         },
         {
+          "start": 3392.5,
+          "end": 3397.25,
+          "speaker": "NV029",
+          "text": "Chợ đã họp lại rồi. Ghi cho ta những làng nào đã có người về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3399,
-          "end": 3412,
+          "end": 3409,
           "speaker": "Quân lính",
           "text": "Người trong làng tôi kể rằng nơi đầm nước còn có câu chuyện về một vị thần đến giúp. Mỗi người kể một khác, nghe rất nhiều lần mà vẫn nhớ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3410.5,
+          "end": 3414.75,
+          "speaker": "Quân lính",
+          "text": "Có người còn nói vị thần ấy trao cho ông một vật thiêng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3416,
-          "end": 3434,
+          "end": 3429.75,
           "speaker": "NV029",
           "text": "Vậy hãy giữ những câu chuyện ấy như người làng từng kể. Nhưng việc đang ở trước mắt vẫn cần người làm. Ruộng phải được chăm, người về nhà phải tìm được chỗ sống, những việc chưa xong phải được nói ra.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3431.75,
+          "end": 3435.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, vị thần ở đầm đã trao một chiếc móng rồng.",
+          "label": "narration"
+        },
+        {
           "start": 3438,
-          "end": 3450,
+          "end": 3446.75,
           "speaker": "Quân lính",
           "text": "Tôi nghĩ khi kể về những năm ở đầm tôi sẽ nhớ cả lúc nhìn thấy ánh trăng trên nước chứ không chỉ những ngày khó khăn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3448.5,
+          "end": 3452,
+          "speaker": "NV029",
+          "text": "Ánh trăng ấy thì ai cũng nhớ. Cứ kể cả hai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3454,
-          "end": 3475,
+          "end": 3470.5,
           "speaker": "Ngọc Linh",
           "text": "Lời nói của Triệu Việt Vương trong cảnh này là hư cấu. Không đánh đồng việc khôi phục chính quyền với ổn định lâu dài. Những tranh chấp giữa các lực lượng tự chủ sẽ xuất hiện trong thời gian sau, gắn với Lý Phật Tử và hậu vận Vạn Xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 3473.5,
+          "end": 3482.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chú trên hình nhắc rằng chuyện Chử Đồng Tử và móng rồng thuộc về truyền thuyết, dù được chép ngay trong Đại Việt sử ký toàn thư.",
+          "label": "narration"
+        },
+        {
+          "start": 3484.75,
+          "end": 3494,
+          "speaker": "Ngọc Linh",
+          "text": "Có thể hiểu truyền thuyết ấy như cách người xưa gửi gắm niềm tin vào vùng đầm, nhưng ta không dùng nó để giải thích kết quả kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 3496.5,
+          "end": 3505.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền là vậy, còn đời thường thì nằm trong những bàn tay đặt bát: người dân trở lại với ruộng nương, chợ búa và mùa vụ.",
+          "label": "narration"
+        },
+        {
+          "start": 3507.5,
+          "end": 3511.75,
+          "speaker": "Quân lính",
+          "text": "Bát cơm này để cúng, bát kia để mời anh em đi đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3514,
+          "end": 3517.5,
+          "speaker": "NV029",
+          "text": "Cúng xong thì ăn cho ấm bụng. Mai còn ra đồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3519.75,
+          "end": 3523.5,
+          "speaker": "Quân lính",
+          "text": "Năm nay nước rút sớm, ruộng ven đầm cấy được rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3525.75,
+          "end": 3535.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngoài lớp truyền thuyết, sử còn ghi về những va chạm sau này với Lý Phật Tử; đó là chuyện của một chặng khác, không gộp vào hồi Long Biên này.",
           "label": "narration"
         }
       ],
@@ -792,10 +1458,38 @@
       "audio_direction": "Tiếng lau, chủ đề sáo cuối",
       "lines": [
         {
+          "start": 3541.75,
+          "end": 3545.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Vạn Xuân và Triệu Việt Vương hiện trên mặt đầm.",
+          "label": "narration"
+        },
+        {
           "start": 3547,
-          "end": 3576,
+          "end": 3570,
           "speaker": "Ngọc Linh",
           "text": "Từ cuộc khởi nghĩa Lý Bí đến sức bền của Triệu Quang Phục, câu chuyện Vạn Xuân đã cho thấy quyền tự chủ có thể được khôi phục sau thất bại. Nhưng về sau, những biến động nội bộ cùng sự bành trướng của nhà Tùy lại đưa vùng đất vào thời Bắc thuộc. Tập tiếp theo đến thế kỷ thứ tám, với Mai Hắc Đế và Bố Cái Đại Vương.",
+          "label": "narration"
+        },
+        {
+          "start": 3571.75,
+          "end": 3576.5,
+          "speaker": "NV029",
+          "text": "Còn người chèo thuyền, còn người cấy lúa, thì nước này còn có ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3577.75,
+          "end": 3586.5,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện của tập này khép lại ở đầm Dạ Trạch, nơi một nền tự chủ non trẻ đã đi qua thất bại mà chưa dừng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 3587.75,
+          "end": 3597.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những điều sử còn bỏ ngỏ, như vị trí Điển Triệt hay Khuất Lão, vẫn chờ thêm nghiên cứu. Hình tắt dần trên mặt nước, tiếng sáo cuối cùng lắng xuống.",
           "label": "narration"
         }
       ],

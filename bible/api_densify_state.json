@@ -19,7 +19,7 @@
           "stop": "max_tokens",
           "applied": false,
           "errors": [
-            "không đọc được kết quả: Expecting value: line 1 column 1 (char 0)"
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
           ]
         },
         "T02-12210208": {
@@ -31,7 +31,7 @@
           "stop": "max_tokens",
           "applied": false,
           "errors": [
-            "không đọc được kết quả: Expecting value: line 1 column 1 (char 0)"
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
           ]
         },
         "T01-12210208": {
@@ -43,7 +43,7 @@
           "stop": "max_tokens",
           "applied": false,
           "errors": [
-            "không đọc được kết quả: Expecting value: line 1 column 1 (char 0)"
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
           ]
         }
       }
@@ -222,7 +222,1588 @@
         "T80-12210227": 0.2772,
         "T81-12210227": 0.276
       },
-      "collected": {}
+      "collected": {
+        "T58-12210227": {
+          "item": "T58",
+          "type": "succeeded",
+          "cost": 0.1962,
+          "out_tokens": 18828,
+          "in_tokens": 3859,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.59
+        },
+        "T49-12210227": {
+          "item": "T49",
+          "type": "succeeded",
+          "cost": 0.1041,
+          "out_tokens": 9871,
+          "in_tokens": 2567,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.577
+        },
+        "T22-12210227": {
+          "item": "T22",
+          "type": "succeeded",
+          "cost": 0.1407,
+          "out_tokens": 13209,
+          "in_tokens": 4163,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.627
+        },
+        "P11-12210227": {
+          "item": "P11",
+          "type": "succeeded",
+          "cost": 0.4689,
+          "out_tokens": 44828,
+          "in_tokens": 10178,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.644
+        },
+        "P15-12210227": {
+          "item": "P15",
+          "type": "succeeded",
+          "cost": 0.4525,
+          "out_tokens": 42947,
+          "in_tokens": 11382,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.647
+        },
+        "P07-12210227": {
+          "item": "P07",
+          "type": "succeeded",
+          "cost": 0.4057,
+          "out_tokens": 38494,
+          "in_tokens": 10270,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.649
+        },
+        "P21-12210227": {
+          "item": "P21",
+          "type": "succeeded",
+          "cost": 0.4987,
+          "out_tokens": 48000,
+          "in_tokens": 9225,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P08-12210227": {
+          "item": "P08",
+          "type": "succeeded",
+          "cost": 0.5066,
+          "out_tokens": 48000,
+          "in_tokens": 13191,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P08-S10: phủ 43%, lặng dài nhất 65.1s — chưa đạt ngưỡng",
+            "P08-S11: phủ 29%, lặng dài nhất 69.8s — chưa đạt ngưỡng",
+            "P08-S12: phủ 29%, lặng dài nhất 63.4s — chưa đạt ngưỡng",
+            "P08-S13: phủ 32%, lặng dài nhất 43.3s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.547,
+          "salvaged": true
+        },
+        "T46-12210227": {
+          "item": "T46",
+          "type": "succeeded",
+          "cost": 0.2516,
+          "out_tokens": 24000,
+          "in_tokens": 5672,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T46-S05: phủ 27%, lặng dài nhất 66.1s — chưa đạt ngưỡng",
+            "T46-S06: phủ 17%, lặng dài nhất 56.2s — chưa đạt ngưỡng",
+            "T46-S07: phủ 18%, lặng dài nhất 61.6s — chưa đạt ngưỡng",
+            "T46-S08: phủ 18%, lặng dài nhất 61.0s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.403,
+          "salvaged": true
+        },
+        "T53-12210227": {
+          "item": "T53",
+          "type": "succeeded",
+          "cost": 0.2066,
+          "out_tokens": 19899,
+          "in_tokens": 3686,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.61
+        },
+        "P16-12210227": {
+          "item": "P16",
+          "type": "succeeded",
+          "cost": 0.3824,
+          "out_tokens": 35970,
+          "in_tokens": 11217,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.641
+        },
+        "T63-12210227": {
+          "item": "T63",
+          "type": "succeeded",
+          "cost": 0.1613,
+          "out_tokens": 15499,
+          "in_tokens": 3046,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.585
+        },
+        "T37-12210227": {
+          "item": "T37",
+          "type": "succeeded",
+          "cost": 0.2161,
+          "out_tokens": 20590,
+          "in_tokens": 4956,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.599
+        },
+        "P35-12210227": {
+          "item": "P35",
+          "type": "succeeded",
+          "cost": 0.494,
+          "out_tokens": 47733,
+          "in_tokens": 8189,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.631
+        },
+        "P04-12210227": {
+          "item": "P04",
+          "type": "succeeded",
+          "cost": 0.4439,
+          "out_tokens": 41595,
+          "in_tokens": 13860,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.652
+        },
+        "P23-12210227": {
+          "item": "P23",
+          "type": "succeeded",
+          "cost": 0.5014,
+          "out_tokens": 48000,
+          "in_tokens": 10585,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P23-S01: phủ 50%, lặng dài nhất 59.6s — chưa đạt ngưỡng",
+            "P23-S02: phủ 18%, lặng dài nhất 40.4s — chưa đạt ngưỡng",
+            "P23-S03: phủ 19%, lặng dài nhất 68.1s — chưa đạt ngưỡng",
+            "P23-S04: phủ 19%, lặng dài nhất 65.9s — chưa đạt ngưỡng",
+            "P23-S05: phủ 16%, lặng dài nhất 68.4s — chưa đạt ngưỡng",
+            "P23-S06: phủ 17%, lặng dài nhất 66.5s — chưa đạt ngưỡng",
+            "P23-S07: phủ 16%, lặng dài nhất 49.7s — chưa đạt ngưỡng",
+            "P23-S09: phủ 16%, lặng dài nhất 67.8s — chưa đạt ngưỡng",
+            "P23-S10: phủ 19%, lặng dài nhất 40.2s — chưa đạt ngưỡng",
+            "P23-S11: phủ 17%, lặng dài nhất 67.0s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.208,
+          "salvaged": true
+        },
+        "T10-12210227": {
+          "item": "T10",
+          "type": "succeeded",
+          "cost": 0.1728,
+          "out_tokens": 16232,
+          "in_tokens": 5126,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.593
+        },
+        "P46-12210227": {
+          "item": "P46",
+          "type": "succeeded",
+          "cost": 0.497,
+          "out_tokens": 48000,
+          "in_tokens": 8381,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P46-S03: phủ 39%, lặng dài nhất 71.8s — chưa đạt ngưỡng",
+            "P46-S04: phủ 14%, lặng dài nhất 33.0s — chưa đạt ngưỡng",
+            "P46-S05: phủ 16%, lặng dài nhất 73.9s — chưa đạt ngưỡng",
+            "P46-S07: phủ 14%, lặng dài nhất 40.9s — chưa đạt ngưỡng",
+            "P46-S08: phủ 15%, lặng dài nhất 76.5s — chưa đạt ngưỡng",
+            "P46-S09: phủ 14%, lặng dài nhất 33.0s — chưa đạt ngưỡng",
+            "P46-S10: phủ 14%, lặng dài nhất 76.1s — chưa đạt ngưỡng",
+            "P46-S11: phủ 10%, lặng dài nhất 79.9s — chưa đạt ngưỡng",
+            "P46-S12: phủ 8%, lặng dài nhất 138.4s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.235,
+          "salvaged": true
+        },
+        "P29-12210227": {
+          "item": "P29",
+          "type": "succeeded",
+          "cost": 0.4972,
+          "out_tokens": 48000,
+          "in_tokens": 8497,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P29-S07: phủ 49%, lặng dài nhất 31.4s — chưa đạt ngưỡng",
+            "P29-S08: phủ 15%, lặng dài nhất 67.3s — chưa đạt ngưỡng",
+            "P29-S10: phủ 15%, lặng dài nhất 68.1s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.491,
+          "salvaged": true
+        },
+        "P34-12210227": {
+          "item": "P34",
+          "type": "succeeded",
+          "cost": 0.4991,
+          "out_tokens": 48000,
+          "in_tokens": 9425,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P40-12210227": {
+          "item": "P40",
+          "type": "succeeded",
+          "cost": 0.3958,
+          "out_tokens": 37760,
+          "in_tokens": 8997,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.625
+        },
+        "T07-12210227": {
+          "item": "T07",
+          "type": "succeeded",
+          "cost": 0.1348,
+          "out_tokens": 12602,
+          "in_tokens": 4277,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.609
+        },
+        "T40-12210227": {
+          "item": "T40",
+          "type": "succeeded",
+          "cost": 0.086,
+          "out_tokens": 7948,
+          "in_tokens": 3148,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.578
+        },
+        "T57-12210227": {
+          "item": "T57",
+          "type": "succeeded",
+          "cost": 0.1518,
+          "out_tokens": 14539,
+          "in_tokens": 3092,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.601
+        },
+        "P30-12210227": {
+          "item": "P30",
+          "type": "succeeded",
+          "cost": 0.4975,
+          "out_tokens": 48000,
+          "in_tokens": 8647,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P30-S07: phủ 46%, lặng dài nhất 61.8s — chưa đạt ngưỡng",
+            "P30-S08: phủ 15%, lặng dài nhất 42.3s — chưa đạt ngưỡng",
+            "P30-S09: phủ 16%, lặng dài nhất 68.4s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.494,
+          "salvaged": true
+        },
+        "P02-12210227": {
+          "item": "P02",
+          "type": "succeeded",
+          "cost": 0.5092,
+          "out_tokens": 48000,
+          "in_tokens": 14466,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P02-S03: phủ 41%, lặng dài nhất 76.6s — chưa đạt ngưỡng",
+            "P02-S04: phủ 27%, lặng dài nhất 66.8s — chưa đạt ngưỡng",
+            "P02-S05: phủ 25%, lặng dài nhất 73.0s — chưa đạt ngưỡng",
+            "P02-S06: phủ 26%, lặng dài nhất 59.4s — chưa đạt ngưỡng",
+            "P02-S07: phủ 23%, lặng dài nhất 79.1s — chưa đạt ngưỡng",
+            "P02-S08: phủ 26%, lặng dài nhất 69.5s — chưa đạt ngưỡng",
+            "P02-S09: phủ 28%, lặng dài nhất 73.5s — chưa đạt ngưỡng",
+            "P02-S11: phủ 25%, lặng dài nhất 73.6s — chưa đạt ngưỡng",
+            "P02-S12: phủ 22%, lặng dài nhất 73.8s — chưa đạt ngưỡng",
+            "P02-S13: phủ 27%, lặng dài nhất 35.1s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.338,
+          "salvaged": true
+        },
+        "P28-12210227": {
+          "item": "P28",
+          "type": "succeeded",
+          "cost": 0.4995,
+          "out_tokens": 48000,
+          "in_tokens": 9622,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P28-S12: phủ 48%, lặng dài nhất 44.5s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.615,
+          "salvaged": true
+        },
+        "T45-12210227": {
+          "item": "T45",
+          "type": "succeeded",
+          "cost": 0.231,
+          "out_tokens": 22013,
+          "in_tokens": 5307,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.583
+        },
+        "T34-12210227": {
+          "item": "T34",
+          "type": "succeeded",
+          "cost": 0.2523,
+          "out_tokens": 24000,
+          "in_tokens": 6045,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T34-S06: phủ 33%, lặng dài nhất 50.1s — chưa đạt ngưỡng",
+            "T34-S07: phủ 24%, lặng dài nhất 52.6s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.507,
+          "salvaged": true
+        },
+        "P09-12210227": {
+          "item": "P09",
+          "type": "succeeded",
+          "cost": 0.3953,
+          "out_tokens": 37185,
+          "in_tokens": 11611,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.647
+        },
+        "P33-12210227": {
+          "item": "P33",
+          "type": "succeeded",
+          "cost": 0.3975,
+          "out_tokens": 38109,
+          "in_tokens": 8078,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.635
+        },
+        "T76-12210227": {
+          "item": "T76",
+          "type": "succeeded",
+          "cost": 0.0928,
+          "out_tokens": 8707,
+          "in_tokens": 2758,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.572
+        },
+        "T55-12210227": {
+          "item": "T55",
+          "type": "succeeded",
+          "cost": 0.2488,
+          "out_tokens": 24000,
+          "in_tokens": 4282,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T55-S04: phủ 26%, lặng dài nhất 72.5s — chưa đạt ngưỡng",
+            "T55-S05: phủ 16%, lặng dài nhất 62.9s — chưa đạt ngưỡng",
+            "T55-S06: phủ 20%, lặng dài nhất 59.6s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.402,
+          "salvaged": true
+        },
+        "T26-12210227": {
+          "item": "T26",
+          "type": "succeeded",
+          "cost": 0.119,
+          "out_tokens": 11170,
+          "in_tokens": 3549,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.62
+        },
+        "T81-12210227": {
+          "item": "T81",
+          "type": "succeeded",
+          "cost": 0.2232,
+          "out_tokens": 21306,
+          "in_tokens": 4943,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.593
+        },
+        "T33-12210227": {
+          "item": "T33",
+          "type": "succeeded",
+          "cost": 0.0697,
+          "out_tokens": 6398,
+          "in_tokens": 2722,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.574
+        },
+        "P32-12210227": {
+          "item": "P32",
+          "type": "succeeded",
+          "cost": 0.4141,
+          "out_tokens": 39792,
+          "in_tokens": 7984,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.624
+        },
+        "T20-12210227": {
+          "item": "T20",
+          "type": "succeeded",
+          "cost": 0.0873,
+          "out_tokens": 8042,
+          "in_tokens": 3325,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.593
+        },
+        "T69-12210227": {
+          "item": "T69",
+          "type": "succeeded",
+          "cost": 0.253,
+          "out_tokens": 24000,
+          "in_tokens": 6361,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T52-12210227": {
+          "item": "T52",
+          "type": "succeeded",
+          "cost": 0.252,
+          "out_tokens": 24000,
+          "in_tokens": 5865,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T52-S04: phủ 22%, lặng dài nhất 57.2s — chưa đạt ngưỡng",
+            "T52-S05: phủ 20%, lặng dài nhất 59.3s — chưa đạt ngưỡng",
+            "T52-S06: phủ 17%, lặng dài nhất 56.8s — chưa đạt ngưỡng",
+            "T52-S07: phủ 18%, lặng dài nhất 63.5s — chưa đạt ngưỡng",
+            "T52-S08: phủ 18%, lặng dài nhất 60.4s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.341,
+          "salvaged": true
+        },
+        "T62-12210227": {
+          "item": "T62",
+          "type": "succeeded",
+          "cost": 0.2502,
+          "out_tokens": 24000,
+          "in_tokens": 4983,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T62-S07: phủ 32%, lặng dài nhất 61.0s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.551,
+          "salvaged": true
+        },
+        "T03-12210227": {
+          "item": "T03",
+          "type": "succeeded",
+          "cost": 0.1483,
+          "out_tokens": 13761,
+          "in_tokens": 5237,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.595
+        },
+        "T44-12210227": {
+          "item": "T44",
+          "type": "succeeded",
+          "cost": 0.2517,
+          "out_tokens": 24000,
+          "in_tokens": 5718,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T44-S06: phủ 31%, lặng dài nhất 60.9s — chưa đạt ngưỡng",
+            "T44-S07: phủ 17%, lặng dài nhất 55.9s — chưa đạt ngưỡng",
+            "T44-S08: phủ 17%, lặng dài nhất 62.7s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.459,
+          "salvaged": true
+        },
+        "T67-12210227": {
+          "item": "T67",
+          "type": "succeeded",
+          "cost": 0.1679,
+          "out_tokens": 16139,
+          "in_tokens": 3140,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.588
+        },
+        "T16-12210227": {
+          "item": "T16",
+          "type": "succeeded",
+          "cost": 0.1091,
+          "out_tokens": 9953,
+          "in_tokens": 4669,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.615
+        },
+        "T74-12210227": {
+          "item": "T74",
+          "type": "succeeded",
+          "cost": 0.2308,
+          "out_tokens": 22254,
+          "in_tokens": 4005,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.611
+        },
+        "P05-12210227": {
+          "item": "P05",
+          "type": "succeeded",
+          "cost": 0.3912,
+          "out_tokens": 36911,
+          "in_tokens": 10942,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.647
+        },
+        "T27-12210227": {
+          "item": "T27",
+          "type": "succeeded",
+          "cost": 0.1711,
+          "out_tokens": 16279,
+          "in_tokens": 4056,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.643
+        },
+        "T68-12210227": {
+          "item": "T68",
+          "type": "succeeded",
+          "cost": 0.216,
+          "out_tokens": 20678,
+          "in_tokens": 4511,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.589
+        },
+        "P48-12210227": {
+          "item": "P48",
+          "type": "succeeded",
+          "cost": 0.4976,
+          "out_tokens": 48000,
+          "in_tokens": 8655,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T04-12210227": {
+          "item": "T04",
+          "type": "succeeded",
+          "cost": 0.0874,
+          "out_tokens": 7996,
+          "in_tokens": 3608,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.598
+        },
+        "T77-12210227": {
+          "item": "T77",
+          "type": "succeeded",
+          "cost": 0.1499,
+          "out_tokens": 14321,
+          "in_tokens": 3222,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.581
+        },
+        "T39-12210227": {
+          "item": "T39",
+          "type": "succeeded",
+          "cost": 0.1609,
+          "out_tokens": 15156,
+          "in_tokens": 4566,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.588
+        },
+        "T54-12210227": {
+          "item": "T54",
+          "type": "succeeded",
+          "cost": 0.2515,
+          "out_tokens": 24000,
+          "in_tokens": 5649,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T54-S02: phủ 30%, lặng dài nhất 56.9s — chưa đạt ngưỡng",
+            "T54-S03: phủ 18%, lặng dài nhất 62.8s — chưa đạt ngưỡng",
+            "T54-S04: phủ 17%, lặng dài nhất 69.3s — chưa đạt ngưỡng",
+            "T54-S05: phủ 18%, lặng dài nhất 53.7s — chưa đạt ngưỡng",
+            "T54-S06: phủ 18%, lặng dài nhất 62.1s — chưa đạt ngưỡng",
+            "T54-S07: phủ 18%, lặng dài nhất 63.4s — chưa đạt ngưỡng",
+            "T54-S08: phủ 18%, lặng dài nhất 69.7s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.245,
+          "salvaged": true
+        },
+        "P31-12210227": {
+          "item": "P31",
+          "type": "succeeded",
+          "cost": 0.5,
+          "out_tokens": 48000,
+          "in_tokens": 9869,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P31-S02: phủ 16%, lặng dài nhất 42.9s — chưa đạt ngưỡng",
+            "P31-S03: phủ 17%, lặng dài nhất 67.3s — chưa đạt ngưỡng",
+            "P31-S04: phủ 18%, lặng dài nhất 66.5s — chưa đạt ngưỡng",
+            "P31-S05: phủ 17%, lặng dài nhất 65.1s — chưa đạt ngưỡng",
+            "P31-S06: phủ 16%, lặng dài nhất 44.8s — chưa đạt ngưỡng",
+            "P31-S07: phủ 16%, lặng dài nhất 66.5s — chưa đạt ngưỡng",
+            "P31-S09: phủ 16%, lặng dài nhất 67.6s — chưa đạt ngưỡng",
+            "P31-S10: phủ 12%, lặng dài nhất 54.6s — chưa đạt ngưỡng",
+            "P31-S11: phủ 15%, lặng dài nhất 69.3s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.206,
+          "salvaged": true
+        },
+        "T41-12210227": {
+          "item": "T41",
+          "type": "succeeded",
+          "cost": 0.2405,
+          "out_tokens": 22961,
+          "in_tokens": 5308,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.573
+        },
+        "T50-12210227": {
+          "item": "T50",
+          "type": "succeeded",
+          "cost": 0.2579,
+          "out_tokens": 24000,
+          "in_tokens": 8838,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T59-12210227": {
+          "item": "T59",
+          "type": "succeeded",
+          "cost": 0.1769,
+          "out_tokens": 17035,
+          "in_tokens": 3127,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.604
+        },
+        "T18-12210227": {
+          "item": "T18",
+          "type": "succeeded",
+          "cost": 0.1503,
+          "out_tokens": 13910,
+          "in_tokens": 5495,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.629
+        },
+        "P03-12210227": {
+          "item": "P03",
+          "type": "succeeded",
+          "cost": 0.5067,
+          "out_tokens": 48000,
+          "in_tokens": 13213,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P41-12210227": {
+          "item": "P41",
+          "type": "succeeded",
+          "cost": 0.5008,
+          "out_tokens": 48000,
+          "in_tokens": 10295,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P41-S10: phủ 24%, lặng dài nhất 26.5s — chưa đạt ngưỡng",
+            "P41-S11: phủ 18%, lặng dài nhất 52.0s — chưa đạt ngưỡng",
+            "P41-S12: phủ 12%, lặng dài nhất 92.3s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.483,
+          "salvaged": true
+        },
+        "T61-12210227": {
+          "item": "T61",
+          "type": "succeeded",
+          "cost": 0.1841,
+          "out_tokens": 17615,
+          "in_tokens": 3835,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.615
+        },
+        "T73-12210227": {
+          "item": "T73",
+          "type": "succeeded",
+          "cost": 0.2542,
+          "out_tokens": 24000,
+          "in_tokens": 6975,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P44-12210227": {
+          "item": "P44",
+          "type": "succeeded",
+          "cost": 0.4398,
+          "out_tokens": 42261,
+          "in_tokens": 8493,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.624
+        },
+        "T19-12210227": {
+          "item": "T19",
+          "type": "succeeded",
+          "cost": 0.1163,
+          "out_tokens": 10707,
+          "in_tokens": 4506,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.633
+        },
+        "T17-12210227": {
+          "item": "T17",
+          "type": "succeeded",
+          "cost": 0.0954,
+          "out_tokens": 8770,
+          "in_tokens": 3749,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.634
+        },
+        "T80-12210227": {
+          "item": "T80",
+          "type": "succeeded",
+          "cost": 0.2507,
+          "out_tokens": 24000,
+          "in_tokens": 5245,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T80-S05: phủ 29%, lặng dài nhất 61.7s — chưa đạt ngưỡng",
+            "T80-S06: phủ 18%, lặng dài nhất 60.3s — chưa đạt ngưỡng",
+            "T80-S07: phủ 20%, lặng dài nhất 60.6s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.433,
+          "salvaged": true
+        },
+        "T30-12210227": {
+          "item": "T30",
+          "type": "succeeded",
+          "cost": 0.1236,
+          "out_tokens": 11549,
+          "in_tokens": 3925,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.619
+        },
+        "P42-12210227": {
+          "item": "P42",
+          "type": "succeeded",
+          "cost": 0.502,
+          "out_tokens": 48000,
+          "in_tokens": 10866,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P06-12210227": {
+          "item": "P06",
+          "type": "succeeded",
+          "cost": 0.5067,
+          "out_tokens": 47936,
+          "in_tokens": 13570,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.646
+        },
+        "T21-12210227": {
+          "item": "T21",
+          "type": "succeeded",
+          "cost": 0.2608,
+          "out_tokens": 24000,
+          "in_tokens": 10275,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P38-12210227": {
+          "item": "P38",
+          "type": "succeeded",
+          "cost": 0.5003,
+          "out_tokens": 48000,
+          "in_tokens": 10023,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P38-S11: phủ 50%, lặng dài nhất 63.9s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.616,
+          "salvaged": true
+        },
+        "T75-12210227": {
+          "item": "T75",
+          "type": "succeeded",
+          "cost": 0.2543,
+          "out_tokens": 24000,
+          "in_tokens": 7045,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T31-12210227": {
+          "item": "T31",
+          "type": "succeeded",
+          "cost": 0.2276,
+          "out_tokens": 21673,
+          "in_tokens": 5333,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.606
+        },
+        "P37-12210227": {
+          "item": "P37",
+          "type": "succeeded",
+          "cost": 0.4993,
+          "out_tokens": 48000,
+          "in_tokens": 9507,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P37-S10: phủ 54%, lặng dài nhất 25.9s — chưa đạt ngưỡng",
+            "P37-S11: phủ 17%, lặng dài nhất 74.9s — chưa đạt ngưỡng",
+            "P37-S12: phủ 14%, lặng dài nhất 86.8s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.512,
+          "salvaged": true
+        },
+        "T48-12210227": {
+          "item": "T48",
+          "type": "succeeded",
+          "cost": 0.1603,
+          "out_tokens": 15400,
+          "in_tokens": 3005,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.614
+        },
+        "T66-12210227": {
+          "item": "T66",
+          "type": "succeeded",
+          "cost": 0.2553,
+          "out_tokens": 24000,
+          "in_tokens": 7503,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T32-12210227": {
+          "item": "T32",
+          "type": "succeeded",
+          "cost": 0.2431,
+          "out_tokens": 23044,
+          "in_tokens": 6200,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.587
+        },
+        "P20-12210227": {
+          "item": "P20",
+          "type": "succeeded",
+          "cost": 0.5056,
+          "out_tokens": 48000,
+          "in_tokens": 12669,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P20-S10: phủ 23%, lặng dài nhất 47.0s — chưa đạt ngưỡng",
+            "P20-S11: phủ 25%, lặng dài nhất 35.5s — chưa đạt ngưỡng",
+            "P20-S12: phủ 30%, lặng dài nhất 31.6s — chưa đạt ngưỡng",
+            "P20-S13: phủ 24%, lặng dài nhất 46.5s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.503,
+          "salvaged": true
+        },
+        "T29-12210227": {
+          "item": "T29",
+          "type": "succeeded",
+          "cost": 0.12,
+          "out_tokens": 11172,
+          "in_tokens": 4007,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.617
+        },
+        "T79-12210227": {
+          "item": "T79",
+          "type": "succeeded",
+          "cost": 0.2554,
+          "out_tokens": 24000,
+          "in_tokens": 7587,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T60-12210227": {
+          "item": "T60",
+          "type": "succeeded",
+          "cost": 0.1289,
+          "out_tokens": 12325,
+          "in_tokens": 2726,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.609
+        },
+        "P10-12210227": {
+          "item": "P10",
+          "type": "succeeded",
+          "cost": 0.1429,
+          "out_tokens": 11238,
+          "in_tokens": 15145,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.602
+        },
+        "T65-12210227": {
+          "item": "T65",
+          "type": "succeeded",
+          "cost": 0.1832,
+          "out_tokens": 17565,
+          "in_tokens": 3661,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.589
+        },
+        "T78-12210227": {
+          "item": "T78",
+          "type": "succeeded",
+          "cost": 0.209,
+          "out_tokens": 20123,
+          "in_tokens": 3773,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.576
+        },
+        "P17-12210227": {
+          "item": "P17",
+          "type": "succeeded",
+          "cost": 0.4203,
+          "out_tokens": 39992,
+          "in_tokens": 10054,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.665
+        },
+        "T71-12210227": {
+          "item": "T71",
+          "type": "succeeded",
+          "cost": 0.1684,
+          "out_tokens": 16176,
+          "in_tokens": 3193,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.609
+        },
+        "P47-12210227": {
+          "item": "P47",
+          "type": "succeeded",
+          "cost": 0.4963,
+          "out_tokens": 48000,
+          "in_tokens": 8020,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "P18-12210227": {
+          "item": "P18",
+          "type": "succeeded",
+          "cost": 0.5042,
+          "out_tokens": 48000,
+          "in_tokens": 11978,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P18-S09#3: từ cấm 'chặt đầu': «Giữ chặt đầu dây này giúp tôi. Kéo nhẹ thôi, để tôi quấn thê»"
+          ],
+          "cov": 0.633,
+          "salvaged": true
+        },
+        "T36-12210227": {
+          "item": "T36",
+          "type": "succeeded",
+          "cost": 0.116,
+          "out_tokens": 10909,
+          "in_tokens": 3352,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.613
+        },
+        "T64-12210227": {
+          "item": "T64",
+          "type": "succeeded",
+          "cost": 0.214,
+          "out_tokens": 20628,
+          "in_tokens": 3712,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.58
+        },
+        "T05-12210227": {
+          "item": "T05",
+          "type": "succeeded",
+          "cost": 0.2473,
+          "out_tokens": 23342,
+          "in_tokens": 6804,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.595
+        },
+        "T09-12210227": {
+          "item": "T09",
+          "type": "succeeded",
+          "cost": 0.1124,
+          "out_tokens": 10314,
+          "in_tokens": 4509,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.61
+        },
+        "P45-12210227": {
+          "item": "P45",
+          "type": "succeeded",
+          "cost": 0.5014,
+          "out_tokens": 48000,
+          "in_tokens": 10597,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P45-S04: phủ 46%, lặng dài nhất 50.1s — chưa đạt ngưỡng",
+            "P45-S06: phủ 18%, lặng dài nhất 50.1s — chưa đạt ngưỡng",
+            "P45-S07: phủ 17%, lặng dài nhất 52.8s — chưa đạt ngưỡng",
+            "P45-S09: phủ 21%, lặng dài nhất 50.9s — chưa đạt ngưỡng",
+            "P45-S10: phủ 21%, lặng dài nhất 47.0s — chưa đạt ngưỡng",
+            "P45-S11: phủ 26%, lặng dài nhất 25.1s — chưa đạt ngưỡng",
+            "P45-S12: phủ 21%, lặng dài nhất 48.1s — chưa đạt ngưỡng",
+            "P45-S13: phủ 12%, lặng dài nhất 100.1s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.345,
+          "salvaged": true
+        },
+        "T23-12210227": {
+          "item": "T23",
+          "type": "succeeded",
+          "cost": 0.2223,
+          "out_tokens": 21140,
+          "in_tokens": 5318,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.637
+        },
+        "T28-12210227": {
+          "item": "T28",
+          "type": "succeeded",
+          "cost": 0.2526,
+          "out_tokens": 24000,
+          "in_tokens": 6156,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T28-S11: phủ 29%, lặng dài nhất 37.7s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.625,
+          "salvaged": true
+        },
+        "T25-12210227": {
+          "item": "T25",
+          "type": "succeeded",
+          "cost": 0.1207,
+          "out_tokens": 11265,
+          "in_tokens": 3910,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.627
+        },
+        "T47-12210227": {
+          "item": "T47",
+          "type": "succeeded",
+          "cost": 0.1542,
+          "out_tokens": 14739,
+          "in_tokens": 3265,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.596
+        },
+        "P27-12210227": {
+          "item": "P27",
+          "type": "succeeded",
+          "cost": 0.4256,
+          "out_tokens": 40910,
+          "in_tokens": 8118,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.624
+        },
+        "T56-12210227": {
+          "item": "T56",
+          "type": "succeeded",
+          "cost": 0.1452,
+          "out_tokens": 13860,
+          "in_tokens": 3194,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.609
+        },
+        "T51-12210227": {
+          "item": "T51",
+          "type": "succeeded",
+          "cost": 0.2088,
+          "out_tokens": 20064,
+          "in_tokens": 3949,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.601
+        },
+        "P14-12210227": {
+          "item": "P14",
+          "type": "succeeded",
+          "cost": 0.4737,
+          "out_tokens": 44813,
+          "in_tokens": 12654,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.631
+        },
+        "P24-12210227": {
+          "item": "P24",
+          "type": "succeeded",
+          "cost": 0.4984,
+          "out_tokens": 48000,
+          "in_tokens": 9078,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P24-S09: phủ 31%, lặng dài nhất 64.3s — chưa đạt ngưỡng",
+            "P24-S10: phủ 15%, lặng dài nhất 52.4s — chưa đạt ngưỡng",
+            "P24-S11: phủ 14%, lặng dài nhất 69.5s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.47,
+          "salvaged": true
+        },
+        "T42-12210227": {
+          "item": "T42",
+          "type": "succeeded",
+          "cost": 0.2502,
+          "out_tokens": 24000,
+          "in_tokens": 4963,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "T42-S06: phủ 31%, lặng dài nhất 60.1s — chưa đạt ngưỡng",
+            "T42-S07: phủ 16%, lặng dài nhất 71.8s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.488,
+          "salvaged": true
+        },
+        "P25-12210227": {
+          "item": "P25",
+          "type": "succeeded",
+          "cost": 0.4992,
+          "out_tokens": 48000,
+          "in_tokens": 9472,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P25-S02: phủ 17%, lặng dài nhất 42.9s — chưa đạt ngưỡng",
+            "P25-S03: phủ 18%, lặng dài nhất 65.9s — chưa đạt ngưỡng",
+            "P25-S04: phủ 16%, lặng dài nhất 66.9s — chưa đạt ngưỡng",
+            "P25-S05: phủ 19%, lặng dài nhất 65.0s — chưa đạt ngưỡng",
+            "P25-S06: phủ 18%, lặng dài nhất 38.8s — chưa đạt ngưỡng",
+            "P25-S08: phủ 16%, lặng dài nhất 68.1s — chưa đạt ngưỡng",
+            "P25-S10: phủ 16%, lặng dài nhất 68.6s — chưa đạt ngưỡng",
+            "P25-S11: phủ 17%, lặng dài nhất 54.1s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.223,
+          "salvaged": true
+        },
+        "P13-12210227": {
+          "item": "P13",
+          "type": "succeeded",
+          "cost": 0.5033,
+          "out_tokens": 48000,
+          "in_tokens": 11526,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T24-12210227": {
+          "item": "T24",
+          "type": "succeeded",
+          "cost": 0.2227,
+          "out_tokens": 21069,
+          "in_tokens": 5893,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.629
+        },
+        "T43-12210227": {
+          "item": "T43",
+          "type": "succeeded",
+          "cost": 0.1832,
+          "out_tokens": 17523,
+          "in_tokens": 3852,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.601
+        },
+        "P12-12210227": {
+          "item": "P12",
+          "type": "succeeded",
+          "cost": 0.5034,
+          "out_tokens": 48000,
+          "in_tokens": 11565,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P12-S03: phủ 36%, lặng dài nhất 126.0s — chưa đạt ngưỡng",
+            "P12-S04: phủ 20%, lặng dài nhất 135.6s — chưa đạt ngưỡng",
+            "P12-S05: phủ 23%, lặng dài nhất 122.8s — chưa đạt ngưỡng",
+            "P12-S06: phủ 18%, lặng dài nhất 134.6s — chưa đạt ngưỡng",
+            "P12-S07: phủ 21%, lặng dài nhất 131.8s — chưa đạt ngưỡng",
+            "P12-S09: phủ 20%, lặng dài nhất 134.6s — chưa đạt ngưỡng",
+            "P12-S10: phủ 21%, lặng dài nhất 126.7s — chưa đạt ngưỡng",
+            "P12-S11: phủ 20%, lặng dài nhất 128.3s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.307,
+          "salvaged": true
+        },
+        "P50-12210227": {
+          "item": "P50",
+          "type": "succeeded",
+          "cost": 0.4966,
+          "out_tokens": 48000,
+          "in_tokens": 8165,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P50-S03: phủ 12%, lặng dài nhất 77.3s — chưa đạt ngưỡng",
+            "P50-S05: phủ 11%, lặng dài nhất 80.0s — chưa đạt ngưỡng",
+            "P50-S06: phủ 10%, lặng dài nhất 80.9s — chưa đạt ngưỡng",
+            "P50-S08: phủ 9%, lặng dài nhất 80.7s — chưa đạt ngưỡng",
+            "P50-S09: phủ 13%, lặng dài nhất 34.1s — chưa đạt ngưỡng",
+            "P50-S10: phủ 11%, lặng dài nhất 79.2s — chưa đạt ngưỡng",
+            "P50-S11: phủ 9%, lặng dài nhất 80.1s — chưa đạt ngưỡng",
+            "P50-S12: phủ 10%, lặng dài nhất 41.8s — chưa đạt ngưỡng",
+            "P50-S13: phủ 12%, lặng dài nhất 104.9s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.193,
+          "salvaged": true
+        },
+        "T70-12210227": {
+          "item": "T70",
+          "type": "succeeded",
+          "cost": 0.1433,
+          "out_tokens": 13650,
+          "in_tokens": 3260,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.594
+        },
+        "T06-12210227": {
+          "item": "T06",
+          "type": "succeeded",
+          "cost": 0.1458,
+          "out_tokens": 13496,
+          "in_tokens": 5290,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.607
+        },
+        "P36-12210227": {
+          "item": "P36",
+          "type": "succeeded",
+          "cost": 0.5017,
+          "out_tokens": 48000,
+          "in_tokens": 10724,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P36-S07: phủ 42%, lặng dài nhất 67.4s — chưa đạt ngưỡng",
+            "P36-S08: phủ 18%, lặng dài nhất 71.6s — chưa đạt ngưỡng",
+            "P36-S10: phủ 18%, lặng dài nhất 72.4s — chưa đạt ngưỡng",
+            "P36-S11: phủ 23%, lặng dài nhất 30.9s — chưa đạt ngưỡng",
+            "P36-S12: phủ 16%, lặng dài nhất 75.4s — chưa đạt ngưỡng",
+            "P36-S13: phủ 14%, lặng dài nhất 103.8s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.415,
+          "salvaged": true
+        },
+        "P22-12210227": {
+          "item": "P22",
+          "type": "succeeded",
+          "cost": 0.5001,
+          "out_tokens": 48000,
+          "in_tokens": 9912,
+          "stop": "max_tokens",
+          "applied": false,
+          "errors": [
+            "không đọc được kết quả: không có khe nào (đầu ra rỗng hoặc chỉ có phần nghĩ)"
+          ]
+        },
+        "T08-12210227": {
+          "item": "T08",
+          "type": "succeeded",
+          "cost": 0.1799,
+          "out_tokens": 16860,
+          "in_tokens": 5524,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.597
+        },
+        "P49-12210227": {
+          "item": "P49",
+          "type": "succeeded",
+          "cost": 0.4138,
+          "out_tokens": 40416,
+          "in_tokens": 4676,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.611
+        },
+        "T72-12210227": {
+          "item": "T72",
+          "type": "succeeded",
+          "cost": 0.1681,
+          "out_tokens": 16127,
+          "in_tokens": 3312,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.602
+        },
+        "P19-12210227": {
+          "item": "P19",
+          "type": "succeeded",
+          "cost": 0.504,
+          "out_tokens": 48000,
+          "in_tokens": 11900,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P19-S08: phủ 42%, lặng dài nhất 47.0s — chưa đạt ngưỡng",
+            "P19-S09: phủ 24%, lặng dài nhất 34.7s — chưa đạt ngưỡng",
+            "P19-S10: phủ 21%, lặng dài nhất 48.9s — chưa đạt ngưỡng",
+            "P19-S11: phủ 23%, lặng dài nhất 34.5s — chưa đạt ngưỡng",
+            "P19-S12: phủ 22%, lặng dài nhất 47.6s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.469,
+          "salvaged": true
+        },
+        "T38-12210227": {
+          "item": "T38",
+          "type": "succeeded",
+          "cost": 0.1241,
+          "out_tokens": 11593,
+          "in_tokens": 3954,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.604
+        },
+        "P26-12210227": {
+          "item": "P26",
+          "type": "succeeded",
+          "cost": 0.503,
+          "out_tokens": 48000,
+          "in_tokens": 11381,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P26-S05: phủ 48%, lặng dài nhất 33.3s — chưa đạt ngưỡng",
+            "P26-S06: phủ 19%, lặng dài nhất 50.5s — chưa đạt ngưỡng",
+            "P26-S08: phủ 22%, lặng dài nhất 49.5s — chưa đạt ngưỡng",
+            "P26-S09: phủ 22%, lặng dài nhất 31.1s — chưa đạt ngưỡng",
+            "P26-S10: phủ 21%, lặng dài nhất 49.7s — chưa đạt ngưỡng",
+            "P26-S11: phủ 19%, lặng dài nhất 49.2s — chưa đạt ngưỡng",
+            "P26-S12: phủ 17%, lặng dài nhất 39.6s — chưa đạt ngưỡng",
+            "P26-S13: phủ 17%, lặng dài nhất 51.6s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.363,
+          "salvaged": true
+        },
+        "P43-12210227": {
+          "item": "P43",
+          "type": "succeeded",
+          "cost": 0.4988,
+          "out_tokens": 48000,
+          "in_tokens": 9293,
+          "stop": "max_tokens",
+          "applied": true,
+          "errors": [
+            "P43-S12: phủ 45%, lặng dài nhất 52.3s — chưa đạt ngưỡng"
+          ],
+          "cov": 0.609,
+          "salvaged": true
+        },
+        "P39-12210227": {
+          "item": "P39",
+          "type": "succeeded",
+          "cost": 0.4179,
+          "out_tokens": 40099,
+          "in_tokens": 8353,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.625
+        },
+        "T35-12210227": {
+          "item": "T35",
+          "type": "succeeded",
+          "cost": 0.2156,
+          "out_tokens": 20438,
+          "in_tokens": 5467,
+          "stop": "end_turn",
+          "applied": true,
+          "errors": [],
+          "cov": 0.602
+        }
+      }
     }
   ]
 }
