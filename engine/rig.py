@@ -70,6 +70,16 @@ def _circle(ctx, x, y, r, rgb, outline=True, lw=2.0):
         ctx.fill()
 
 
+def ear(ctx, x, y, r, skin):
+    """tai nhìn nghiêng: bầu dục dọc màu da sẫm nhẹ, viền nâu mảnh và một nét cong trong (21/12, báo cáo P26/P31:
+    tai vẽ vòng tròn viền đen đậm ngang tầm mắt trông như kính một mắt)."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(0.78, 1.0); ctx.arc(0, 0, r, 0, TAU); ctx.restore()
+    _c(ctx, shade(skin, 0.86)); ctx.fill_preserve()
+    ctx.set_line_width(max(0.3, 0.22 * r)); _c(ctx, shade(skin, 0.5)); ctx.stroke()
+    ctx.arc(x + 0.12 * r, y + 0.05 * r, 0.45 * r, -1.25, 1.75)
+    ctx.set_line_width(max(0.25, 0.18 * r)); _c(ctx, shade(skin, 0.55)); ctx.stroke()
+
+
 def _pt(o, ang_deg, length):
     """điểm cách o một đoạn length theo góc đo từ phương thẳng đứng hướng xuống (dương = về phía trước)."""
     a = math.radians(ang_deg)

@@ -3,7 +3,7 @@
 Cutout 2D bằng cairo. Gốc: điểm chạm đất (view full) hoặc giữa ngực (view bust).
 Ánh sáng chính: mặt trời buổi chiều từ phía trên-trái; mặt tối đổ về phải-dưới."""
 import math
-from engine.rig import (_seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
+from engine.rig import (ear, _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE,
                         pose, _weapon)
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
@@ -103,7 +103,7 @@ def _hat(ctx, kit):
 def _face(ctx, skin, expr, mouth, beard):
     ctx.save(); ctx.translate(-1.6, 0.6)
     dark_skin = shade(skin, 0.65)
-    _circle(ctx, -0.8, 1.2, 1.9, shade(skin, 0.85), lw=0.8)
+    ear(ctx, -1.6, 2.2, 2.0, skin)
     ctx.move_to(7.4, -1.0); ctx.line_to(9.0, 2.0); ctx.line_to(7.2, 2.5)
     ctx.set_line_width(0.9); _c_rgb(ctx, dark_skin); ctx.stroke()
     if beard:
@@ -111,13 +111,13 @@ def _face(ctx, skin, expr, mouth, beard):
         _poly(ctx, [(4.4, 8.0), (8.4, 7.6), (7.4, 13.4), (5.6, 14.2), (3.8, 11.2)], BEARD_C, lw=0.8)
     if expr in ("angry", "shout", "determined", "fear"):
         _seg(ctx, (3.4, -7.0), (6.6, -7.8), 0.7, dark_skin, outline=False)
-    for ex, ey in [(2.6, -1.6), (6.2, -1.4)]:
+    for ex, ey in [(2.4, -1.6), (6.6, -1.4)]:    # 21/12: hai mắt từng chạm nhau như đeo kính
         if expr == "smile":
             ctx.arc(ex, ey + 0.5, 1.7, math.pi, TAU)
             ctx.set_line_width(1.3); _c_rgb(ctx, HAIR); ctx.stroke()
         else:
-            r = {"fear": 2.3, "shout": 1.9, "determined": 1.8}.get(expr, 1.6)
-            _circle(ctx, ex, ey, r, (0.97, 0.95, 0.92), lw=0.7)
+            r = {"fear": 2.0, "shout": 1.8, "determined": 1.6}.get(expr, 1.5)
+            _circle(ctx, ex, ey, r, (0.97, 0.95, 0.92), lw=0.5)
             _circle(ctx, ex + 0.3, ey + (-0.3 if expr == "fear" else 0.1), r * 0.6, HAIR, outline=False)
             if expr == "sad":
                 _seg(ctx, (ex - 1.2, ey + 2.2), (ex + 1.2, ey + 2.3), 0.7, dark_skin, outline=False)

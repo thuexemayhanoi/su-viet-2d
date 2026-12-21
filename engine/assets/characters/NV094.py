@@ -7,7 +7,7 @@ Gốc (view="bust"): giữa ngực, đầu cao khoảng 60 đơn vị.
 Chỉ dùng math, cairo và các hàm tiện ích của engine.rig."""
 import math
 
-from engine.rig import _seg, _poly, _circle, _pt, _weapon, pose, hex2rgb, shade, mix, OUTLINE
+from engine.rig import ear, _seg, _poly, _circle, _pt, _weapon, pose, hex2rgb, shade, mix, OUTLINE
 
 _ARMED = [True]     # draw(..., armed=False): cảnh trong nhà / đời thường → cất vũ khí
 
@@ -79,7 +79,7 @@ def _eye(ctx, x, y, open_, cols):
     """Mắt phượng: lòng trắng ấm, con ngươi tối, mí trên đậm."""
     ctx.save()
     ctx.translate(x, y)
-    ctx.scale(1.0, max(0.18, open_ * 0.8))
+    ctx.scale(0.85, max(0.18, open_ * 0.72))     # 21/12 (P26): hai mắt từng chạm nhau, trông như đeo kính
     ctx.arc(0, 0, 1.8, 0, TAU)
     ctx.restore()
     _rgba(ctx, (0.97, 0.95, 0.90))
@@ -87,9 +87,9 @@ def _eye(ctx, x, y, open_, cols):
     ctx.set_line_width(0.5)
     _rgba(ctx, OUTLINE)
     ctx.stroke()
-    _circle(ctx, x + 0.6, y + 0.1, 0.9, cols["dark"], outline=False)
+    _circle(ctx, x + 0.5, y + 0.1, 0.8, cols["dark"], outline=False)
     if open_ < 1.0:   # mí trên
-        _seg(ctx, (x - 1.9, y - 1.0 * open_), (x + 1.9, y - 1.0 * open_), 1.0, OUTLINE, outline=False)
+        _seg(ctx, (x - 1.6, y - 1.0 * open_), (x + 1.6, y - 1.0 * open_), 1.0, OUTLINE, outline=False)
 
 
 def _mouth(ctx, mouth, expr):
@@ -150,15 +150,15 @@ def _head(ctx, expr, mouth, kit, cols):
     ctx.restore()
     ctx.arc(0, 0, HEAD_R, 0, TAU)
     _rgba(ctx, OUTLINE); ctx.set_line_width(2); ctx.stroke()
-    _circle(ctx, -1.8, 1.0, 1.8, mix(skin, (0.6, 0.3, 0.2), 0.2), lw=1)
+    ear(ctx, -4.8, 2.2, 1.9, skin)   # tai lùi về sau và thấp hơn mắt (21/12, P26)
     bronze = mix(cols["metal"], (0.8, 0.6, 0.2), 0.45)
     _poly(ctx, [(-8.6, -3.8), (8.6, -3.8), (5.0, -12.6), (-5.4, -12.6)], bronze)
     _poly(ctx, [(-8.6, -3.8), (-2.0, -3.8), (-3.4, -12.0), (-5.4, -12.6)], shade(bronze, 1.15), outline=False)
     _seg(ctx, (-8.6, -3.8), (8.6, -3.8), 2.0, cols["trim"], outline=False)
     _circle(ctx, -0.4, -13.2, 1.2, cols["trim"], outline=False)
     _seg(ctx, (0.6, bin_), (6.6, bout), 1.5, cols["dark"], outline=False)
-    _eye(ctx, 2.0, 0.3, open_, cols)
-    _eye(ctx, 5.4, 0.1, open_, cols)
+    _eye(ctx, 1.8, 0.3, open_, cols)
+    _eye(ctx, 5.6, 0.1, open_, cols)
     shadow_skin = mix(skin, (0.3, 0.15, 0.1), 0.35)
     _seg(ctx, (5.2, 1.4), (6.8, 4.0), 1.0, shadow_skin, outline=False)
     _seg(ctx, (6.2, 4.1), (7.0, 4.1), 0.8, shadow_skin, outline=False)

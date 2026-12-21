@@ -85,6 +85,7 @@ LIFE_VERSION = "life-1"
 LIFE_FOREIGN = {"BC07", "BC27", "BC28", "BC30", "BC32", "BC35", "BC52", "BC74", "BC75", "BC76"}
 LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pass"}
 LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
+LIFE_RIVERBANK = "bank1"  # sông có bờ gần dưới dải nước: thêm 1 người đứng + 1 người đi trên bờ (21/12, báo cáo P26 BC42 vắng)
 LIFE_SHORE = "shore1"    # sông/đầm không có dải nước ngang (bãi triều, nhìn từ trên): người đi lại trên bãi (21/12, P12)
 LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
 # bối cảnh phía bên kia có quân phục riêng: lính gác mặc quân phục phe đó; bến/biển phía bên kia: thuyền có người
@@ -1324,6 +1325,9 @@ class SceneRenderer:
                 self.ambient.boats.append(dict(
                     y=y0 + 0.58 * (y1 - y0), s=1.30, x0=rnd.uniform(0.0, 0.8) * self.W,
                     v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
+                if not (LIFE_RIVERBANK and y1 <= 0.86 * self.H and not foreign):
+                    return
+                self._life_people(guards=False, kit="K28", n_walk=0)
                 return
             if self.scene_sid in LIFE_FOREIGN or not LIFE_SHORE:
                 return
@@ -1345,13 +1349,16 @@ class SceneRenderer:
             return
         guards = st.preset in LIFE_GUARDS or bool(fkit)
         kit = fkit or (self._army_kit() if guards else "K28")
+        self._life_people(guards, kit, n_walk=2)
+
+    def _life_people(self, guards, kit, n_walk=2, walk_depth=None):
         used = [a.x for ids in self.beat_cast.values() for a in (self.actors[i] for i in ids)]
         spots = [0.14, 0.86, 0.30, 0.70]
         stand_x = next((x for x in spots if all(abs(x - u) >= 0.12 for u in used)), None)
         plan = []
         if stand_x is not None:
             plan.append(("stand", stand_x))
-        plan += [("walk", 0.0), ("walk", 0.5)]
+        plan += [("walk", 0.0), ("walk", 0.5)][:n_walk]
         rnd = random.Random(self.seed * 31 + 7)
         for i, (mode, x) in enumerate(plan):
             a = Actor(f"LIFE{i}", kit_id=kit, group=True, order=200 + i, unit="spear" if guards else "civilian",
@@ -1373,7 +1380,7 @@ class SceneRenderer:
                 a.x = x
                 a.facing = 1 if x < 0.5 else -1
             else:
-                a.depth = 2.2 + 0.4 * (i % 2)
+                a.depth = walk_depth if walk_depth else 2.2 + 0.4 * (i % 2)
                 a.vx = self.LIFE_WALK * (1 if (i + self.seed) % 2 else -1) * (0.85 + 0.3 * rnd.random())
                 a.x0 = (x + 0.37 * rnd.random()) % 1.0
                 a.x = a.x0

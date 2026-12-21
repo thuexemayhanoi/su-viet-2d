@@ -4,7 +4,7 @@ Cưỡi ngựa, cầm kiếm, không khiên; giáp đỏ cũ, mũ đồng chóp 
 Đầu vẽ lại trọn vẹn (tóc, đầu, mặt, mũ) cùng tỉ lệ. Ánh sáng từ trên-trái:
 mảng tối đổ về phải và xuống dưới."""
 import math
-from engine.rig import (UNIT_TYPES, draw_human, draw_horse, pose,
+from engine.rig import (ear, UNIT_TYPES, draw_human, draw_horse, pose,
                         _seg, _poly, _circle, _pt, hex2rgb, shade, mix)
 
 META = {"id": "NV030", "ten": "Lý Thiên Bảo", "height": 1.0,
@@ -106,7 +106,7 @@ def _mouth(ctx, cx, cy, vis, ex):
 def _face(ctx, hx, hy, kit, ex, mouth, anim):
     skin = hex2rgb(kit.get("mau_da", "#C68E5A"))
     dead = anim in ("dead", "die")
-    _circle(ctx, hx - 2.6, hy + 0.8, 2.2, shade(skin, 0.88), lw=0.9)
+    ear(ctx, hx - 3.4, hy + 1.8, 2.3, skin)
     _poly(ctx, [(hx + 8.8, hy + 0.2), (hx + 11.0, hy + 3.4), (hx + 8.2, hy + 3.7)],
           shade(skin, 0.9), lw=0.7)
     _seg(ctx, (hx + 8.6, hy + 2.0), (hx + 9.8, hy + 3.4), 1.0, shade(skin, 0.6), outline=False)
