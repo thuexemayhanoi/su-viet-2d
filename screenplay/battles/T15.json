@@ -19,7 +19,8 @@
   "issues": [
     "Niên đại còn tranh luận, giữ nhãn khoảng đầu thế kỷ VIII.",
     "Thiếu căn cứ phục dựng kiến trúc Vạn An; dùng cảnh ước lệ.",
-    "Engine chiến thắng mặc định không đúng kết cục, thiếu hội thoại."
+    "Engine chiến thắng mặc định không đúng kết cục, thiếu hội thoại.",
+    "DENSIFY 20/12/2026: làm dày lời theo docs/production/DENSIFY_SPEC.md. Trang S16, S17, S18 (baotanglichsu.vn) trả lỗi 503 khi thử đọc ngày 20/12/2026, nên lời dẫn mới chỉ dựa vào context/outcome/historical_limits và phạm vi (scope) ghi trong sources.json: mốc 713 và 722/723, thần tích, Vạn An, chuyện Dương Quý Phi lệch niên đại, nhiều cách giải thích hiệu Hắc Đế. Không thêm quân số, hình dáng thành, màu da hay chi tiết cái chết. Sửa câu cuối T15-S10 bỏ cách nói 'quyền quyết định vận mệnh'."
   ],
   "qa": {
     "history": {
@@ -93,10 +94,17 @@
       "audio_direction": "Tiếng chim và sáo, nhạc mở trang nghiêm",
       "lines": [
         {
-          "start": 5,
-          "end": 36,
+          "start": 3,
+          "end": 28.5,
           "speaker": "Ngọc Linh",
           "text": "Đầu thế kỷ thứ tám, vùng Hoan Châu trở thành một trung tâm quan trọng của phong trào chống chính quyền đô hộ nhà Đường. Tên gọi gắn với thời kỳ ấy là Mai Thúc Loan, còn được biết đến với hiệu Mai Hắc Đế. Vùng đất quanh Nam Đàn ngày nay giữ nhiều dấu tích tưởng niệm ông. Câu chuyện bắt đầu từ những con người sống trong một thời đại nhiều nghĩa vụ và bất an.",
+          "label": "narration"
+        },
+        {
+          "start": 30,
+          "end": 41,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì ta thấy trên màn hình là cảnh ước lệ: thành đất bên núi và người dân trong thung lũng. Nguồn hiện có không đủ để vẽ lại hình dáng thật của thành.",
           "label": "narration"
         }
       ]
@@ -117,31 +125,59 @@
       "audio_direction": "Tiếng gió, tiếng đồ vật đặt trên đất",
       "lines": [
         {
-          "start": 64,
-          "end": 73,
+          "start": 62,
+          "end": 67.5,
+          "speaker": "Quân lính",
+          "text": "Thưa ông, tôi vừa đi phu về, chưa kịp ra đồng thì lúa đã đổ rạp cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 68,
+          "end": 72,
+          "speaker": "NV036",
+          "text": "Ngồi xuống đây đã. Cái cuốc cứ để tạm bên cửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 72.5,
+          "end": 77.5,
+          "speaker": "Quân lính",
+          "text": "Mạ năm nay cấy muộn. Nhà tôi chỉ còn mẹ già với mấy đứa nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 78,
+          "end": 84.5,
           "speaker": "Quân lính",
           "text": "Một mùa mà không được yên làm ăn thì cả nhà khó lòng sống đủ qua những tháng sau.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 77,
-          "end": 87,
+          "start": 85.5,
+          "end": 92.5,
           "speaker": "NV036",
           "text": "Ta hiểu. Người từ nhiều nơi kể những chuyện khác nhau, nhưng ai cũng mong đời sống đỡ phần nặng nhọc.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 91,
+          "start": 93,
           "end": 96,
           "speaker": "Quân lính",
           "text": "Chúng tôi mong có người chịu nghe điều ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 100,
-          "end": 110,
+          "start": 96.5,
+          "end": 103.5,
           "speaker": "NV036",
           "text": "Vậy hãy nói để mọi người cùng hiểu, đừng để việc của một người bị coi là việc không quan trọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 104.5,
+          "end": 110,
+          "speaker": "NV036",
+          "text": "Mai ta cho người sang giúp nhà anh dựng lại lúa. Việc đồng không chờ được.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -162,10 +198,17 @@
       "audio_direction": "Sáo nhỏ ngắt đúng cuối câu",
       "lines": [
         {
-          "start": 125,
-          "end": 156,
+          "start": 122,
+          "end": 147,
           "speaker": "Ngọc Linh",
           "text": "Về niên đại khởi nghĩa, có nguồn đặt thời điểm bắt đầu vào năm bảy trăm mười ba, có cách ghi tập trung vào sự kiện năm bảy trăm hai mươi hai. Các nghiên cứu về sử liệu và thần tích tiếp tục bàn luận về thời gian tồn tại của chính quyền Mai Hắc Đế. Vì vậy không nên bắt người xem ghi nhớ một mốc duy nhất rồi coi mọi cách ghi khác là sai.",
+          "label": "narration"
+        },
+        {
+          "start": 148.5,
+          "end": 162,
+          "speaker": "Ngọc Linh",
+          "text": "Phần lớn hiểu biết về ông đến từ những dòng sử ghi ngắn và từ thần tích ở các nơi thờ. Thần tích quý cho việc tìm hiểu ký ức cộng đồng, nhưng không phải nguồn chắc chắn về năm tháng.",
           "label": "narration"
         }
       ]
@@ -186,10 +229,17 @@
       "audio_direction": "Nhạc trống đều nhưng nhỏ",
       "lines": [
         {
-          "start": 185,
-          "end": 214,
+          "start": 182,
+          "end": 205,
           "speaker": "Ngọc Linh",
           "text": "Mai Thúc Loan xây dựng thế lực kháng cự ở Hoan Châu, gắn với trung tâm Vạn An. Nhiều nguồn cũng nhắc đến sự liên kết với những lực lượng bên ngoài. Chi tiết quy mô và thời điểm của từng mối liên hệ còn khác nhau trong các tài liệu. Điều quan trọng là phong trào đã tạo ra một thách thức không nhỏ đối với chính quyền nhà Đường.",
+          "label": "narration"
+        },
+        {
+          "start": 206.5,
+          "end": 217.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Vạn An hiện trên màn hình như một dấu mốc. Hình người và cờ chỉ là quy ước mỹ thuật; không thể đếm chúng để suy ra quân số của Mai Thúc Loan.",
           "label": "narration"
         }
       ]
@@ -210,24 +260,59 @@
       "audio_direction": "Tiếng bát, tiếng trẻ ở xa",
       "lines": [
         {
-          "start": 245,
-          "end": 259,
+          "start": 242,
+          "end": 245.5,
+          "speaker": "NV036",
+          "text": "Mọi người ngồi cả xuống đi, đừng đứng giữa nắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 246,
+          "end": 250.5,
+          "speaker": "Quân lính",
+          "text": "Ông uống bát nước cho mát đã. Nước giếng đầu làng, trong lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 251.5,
+          "end": 262,
           "speaker": "NV036",
           "text": "Những người đứng trước ta hôm nay có người đã rời ruộng, có người đã rời nhà. Điều họ mong không giống nhau hết, nhưng ai cũng mong được sống bình yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 264,
-          "end": 268,
+          "start": 262.5,
+          "end": 264.5,
           "speaker": "Quân lính",
           "text": "Chúng tôi nhớ người ở quê.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 273,
-          "end": 281,
+          "start": 265,
+          "end": 270.5,
           "speaker": "NV036",
           "text": "Mong tất cả còn có ngày trở về và làm những việc vốn rất bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 271.5,
+          "end": 275.5,
+          "speaker": "Quân lính",
+          "text": "Thằng bé nhà ai cứ chạy theo đàn gà kia thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 280,
+          "speaker": "Quân lính",
+          "text": "Con tôi đấy. Nó đòi theo cha ra đây cho bằng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280.5,
+          "end": 285.5,
+          "speaker": "NV036",
+          "text": "Cứ để nó chơi. Có tiếng trẻ con, sân này mới giống một cái làng.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -248,10 +333,17 @@
       "audio_direction": "Nhạc dừng, lời kể rõ",
       "lines": [
         {
-          "start": 305,
-          "end": 335,
+          "start": 302,
+          "end": 326,
           "speaker": "Ngọc Linh",
           "text": "Trong một số câu chuyện phổ biến, người ta gắn khởi nghĩa Mai Thúc Loan với việc gánh vải cho Dương Quý Phi. Nhưng các mốc thời gian không phù hợp: bà chưa thể là nhân vật gây ra cuộc khởi nghĩa này. Những câu chuyện về lao dịch cần được phân biệt với một nguyên nhân cụ thể chưa có bằng chứng. Tác phẩm không dựng chuyện gánh vải ấy như sự thật.",
+          "label": "narration"
+        },
+        {
+          "start": 327.5,
+          "end": 339.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bài viết về những hiểu lầm quanh Mai Hắc Đế cũng nhắc rằng hiệu Hắc Đế có nhiều cách giải thích. Phim chỉ dùng tên gọi ấy, không chọn cách giải thích nào làm sự thật.",
           "label": "narration"
         }
       ]
@@ -272,10 +364,24 @@
       "audio_direction": "Trống thấp, không mô tả thao tác vũ khí",
       "lines": [
         {
-          "start": 365,
-          "end": 392,
+          "start": 362,
+          "end": 369.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lớp cờ ở xa chỉ cho biết hai bên đối đầu, không cho biết hướng tiến quân hay nơi đóng trại.",
+          "label": "narration"
+        },
+        {
+          "start": 370.5,
+          "end": 392.5,
           "speaker": "Ngọc Linh",
           "text": "Triều Đường phát động cuộc đàn áp do Dương Tư Húc tham gia chỉ huy. Vạn An và lực lượng của Mai Thúc Loan phải đối diện sức ép rất lớn. Những nguồn chép quân số khác nhau không đủ để khẳng định con số chính xác. Hình minh họa không sử dụng số lượng nhân vật trên màn hình như một phép đo quân lực thật.",
+          "label": "narration"
+        },
+        {
+          "start": 394,
+          "end": 401.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mây phủ lên thành, như những gì sử để lại về giai đoạn này: có kết quả, nhưng thiếu nhiều chi tiết.",
           "label": "narration"
         }
       ]
@@ -296,24 +402,59 @@
       "audio_direction": "Tiếng gió, khoảng lặng giữa lời",
       "lines": [
         {
-          "start": 425,
-          "end": 431,
+          "start": 422,
+          "end": 425,
+          "speaker": "NV036",
+          "text": "Sân vắng quá. Mọi người đi đâu cả rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 425.5,
+          "end": 430.5,
+          "speaker": "Quân lính",
+          "text": "Họ đưa người già với trẻ nhỏ lên phía núi từ chiều, thưa ông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 431,
+          "end": 435,
+          "speaker": "NV036",
+          "text": "Thế thì tốt. Trên ấy có người quen, sẽ có chỗ ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 436,
+          "end": 440.5,
           "speaker": "Quân lính",
           "text": "Người ở nhà tôi vẫn nghĩ sẽ có ngày cuộc sống khác đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 436,
-          "end": 447,
+          "start": 441,
+          "end": 449.5,
           "speaker": "NV036",
           "text": "Ta biết những người đã gửi niềm hy vọng vào việc này. Nếu ngày ấy chưa tới, điều họ mong vẫn đáng được ghi nhớ.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 452,
-          "end": 458,
+          "start": 450,
+          "end": 454,
           "speaker": "Quân lính",
           "text": "Vậy xin đừng để mọi người quên những ngày đã cố gắng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 455,
+          "end": 459,
+          "speaker": "Quân lính",
+          "text": "Ông khoác thêm áo vào. Gió núi về đêm lạnh lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 459.5,
+          "end": 463.5,
+          "speaker": "NV036",
+          "text": "Ừ. Anh cũng đi nghỉ đi, sáng mai còn nhiều việc.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -334,10 +475,17 @@
       "audio_direction": "Nhạc trầm, tiếng gió nhẹ",
       "lines": [
         {
-          "start": 485,
-          "end": 515,
+          "start": 482,
+          "end": 506,
           "speaker": "Ngọc Linh",
           "text": "Cuối cùng, lực lượng nhà Đường dập tắt cuộc khởi nghĩa của Mai Thúc Loan. Những cách chép về thời điểm và kết cục cụ thể có khác biệt, nên tác phẩm không dựng lời cuối hay cảnh cái chết của ông như một sự kiện đã xác minh. Tuy phong trào không duy trì được chính quyền tự chủ lâu dài, ý nghĩa của nó không vì thế mà bị xóa bỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 507.5,
+          "end": 521,
+          "speaker": "Ngọc Linh",
+          "text": "Những cách ghi về năm kết thúc vẫn còn dị biệt, nên mốc khoảng năm bảy trăm hai mươi hai trên màn hình chỉ là mốc thường được nhắc tới. Phim cũng không dựng hình ảnh thương vong sau biến động.",
           "label": "narration"
         }
       ]
@@ -358,10 +506,24 @@
       "audio_direction": "Sáo và đàn nhẹ, âm thanh làng quê",
       "lines": [
         {
-          "start": 545,
-          "end": 576,
+          "start": 542,
+          "end": 549.5,
           "speaker": "Ngọc Linh",
-          "text": "Mai Hắc Đế được tưởng nhớ vì đã đứng lên chống lại quyền đô hộ từ phương Bắc và xây dựng một chính quyền kháng cự. Câu chuyện của ông còn sống trong các di tích và ký ức cộng đồng. Nhiều thập niên sau, thời nhà Đường, một phong trào khác do Phùng Hưng lãnh đạo lại đặt ra câu hỏi về quyền quyết định vận mệnh của người dân trên chính quê hương mình.",
+          "text": "Phong cảnh trở lại bình lặng. Ở vùng Nam Đàn, những nơi tưởng niệm Mai Hắc Đế vẫn được người dân gìn giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 550.5,
+          "end": 572.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mai Hắc Đế được tưởng nhớ vì đã đứng lên chống lại quyền đô hộ từ phương Bắc và xây dựng một chính quyền kháng cự. Câu chuyện của ông còn sống trong các di tích và ký ức cộng đồng. Nhiều thập niên sau, thời nhà Đường, một phong trào khác do Phùng Hưng lãnh đạo lại nổi lên, mở ra chặng tiếp theo của câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 574,
+          "end": 582,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Mai Hắc Đế và Vạn An vì thế vẫn ở lại trên màn hình, trong khi hình ảnh chuyển sang thời kỳ sau.",
           "label": "narration"
         }
       ]

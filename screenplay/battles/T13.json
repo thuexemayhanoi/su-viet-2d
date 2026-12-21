@@ -21,7 +21,8 @@
   "issues": [
     "Cần xác nhận điều chỉnh khoảng năm trong Bible.",
     "BC15 và thuyền là hình ước lệ; không lấy cá sấu trong Bible làm dữ kiện lịch sử.",
-    "Adapter lời thoại và chuyển cảnh chưa có."
+    "Adapter lời thoại và chuyển cảnh chưa có.",
+    "DENSIFY 20/12/2026: làm dày lời theo docs/production/DENSIFY_SPEC.md. Lời dẫn mới theo trang S12 (Toàn thư, Đời Tiền Lý: tả đầm Dạ Trạch, thuyền độc mộc, ngày giấu khói lửa đêm ra đánh, lấy lương; chú thích tên chằm đêm) và S25 (Toàn thư, Đời Triệu Việt Vương: Lý Nam Đế mất ở động Khuất Lão; Triệu Quang Phục xưng vương; tên hiệu lấy theo Dã sử; truyền thuyết móng rồng; Trần Bá Tiên định vây lâu), đã đọc 20/12/2026. Không dựng lịch đột kích, số quân hay vị trí; móng rồng ghi rõ là truyền thuyết."
   ],
   "qa": {
     "history": {
@@ -95,10 +96,17 @@
       "audio_direction": "Tiếng côn trùng, sáo hơi, nước nhẹ",
       "lines": [
         {
-          "start": 5,
-          "end": 35,
+          "start": 3,
+          "end": 27,
           "speaker": "Ngọc Linh",
           "text": "Trong những năm nhà Lương tưởng rằng cuộc nổi dậy đã bị khuất phục, một câu chuyện khác lại diễn ra ở Dạ Trạch. Năm năm trăm bốn mươi bảy, sử ghi Triệu Quang Phục giữ vùng đầm này, thuộc địa bàn Chu Diên thời xưa. Cảnh sắc đầm lầy không chỉ là phông nền. Nó nhắc ta rằng thiên nhiên và đời sống của con người gắn bó chặt chẽ với lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 28.5,
+          "end": 38.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dạ Trạch nghĩa là chằm đêm. Chú thích trong Toàn thư giải thích rằng người ở trong đầm ban ngày ẩn mình, đêm mới ra, nên vùng này mang tên ấy.",
           "label": "narration"
         }
       ]
@@ -119,24 +127,52 @@
       "audio_direction": "Tiếng lau, tiếng vải, nền rất nhỏ",
       "lines": [
         {
-          "start": 65,
-          "end": 77,
-          "speaker": "Quân lính",
-          "text": "Thưa tướng quân, trước khi có chiến sự tôi chỉ biết ruộng đồng. Đến đây lâu ngày, nhìn nước với cỏ lại nhớ nơi mình từng sống.",
+          "start": 62,
+          "end": 64.5,
+          "speaker": "NV029",
+          "text": "Vá gì thế? Chỗ rách to quá.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 82,
-          "end": 96,
+          "start": 65,
+          "end": 70,
+          "speaker": "Quân lính",
+          "text": "Vạt áo mắc vào gốc lau, thưa tướng quân. Tôi lấy sợi gai khâu tạm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 70.5,
+          "end": 73.5,
+          "speaker": "NV029",
+          "text": "Mũi khâu đều tay đấy. Ai dạy anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 74,
+          "end": 83,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi ạ. Trước khi có chiến sự, tôi chỉ biết ruộng đồng. Đến đây lâu ngày, nhìn nước với cỏ lại nhớ nơi mình từng sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 84,
+          "end": 94.5,
           "speaker": "NV029",
           "text": "Quê hương không phải chỉ có những tên đất ghi trên giấy. Nó còn là điều khiến người ta nhớ bữa ăn, mái nhà và cả những tiếng gọi rất bình thường.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 101,
-          "end": 106,
+          "start": 95,
+          "end": 98,
           "speaker": "Quân lính",
           "text": "Vâng, tôi muốn được nghe lại những tiếng ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.5,
+          "end": 104,
+          "speaker": "NV029",
+          "text": "Khâu xong thì giơ tay ra ta xem. Tay chai thế này, về nhà vẫn cày tốt.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -157,24 +193,59 @@
       "audio_direction": "Tiếng bát gỗ, một câu sáo ngắn",
       "lines": [
         {
-          "start": 125,
-          "end": 131,
+          "start": 122,
+          "end": 125.5,
+          "speaker": "Quân lính",
+          "text": "Cháo hôm nay loãng quá. Chia thế nào cho đủ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 126,
+          "end": 130.5,
+          "speaker": "Quân lính",
+          "text": "Mỗi người một lưng bát. Còn bao nhiêu thì để phần người ốm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 131.5,
+          "end": 136,
           "speaker": "Quân lính",
           "text": "Phần của chúng tôi còn đủ. Tướng quân dùng một ít kẻo mệt.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 136,
-          "end": 146,
+          "start": 136.5,
+          "end": 144,
           "speaker": "NV029",
           "text": "Hãy đem cho người đang trong cơn bệnh trước. Ta mong đến một ngày không ai phải đong từng miếng ăn như vậy.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 151,
-          "end": 156,
+          "start": 144.5,
+          "end": 147.5,
           "speaker": "Quân lính",
           "text": "Được, chúng tôi sẽ lo cho người ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 148.5,
+          "end": 153,
+          "speaker": "Quân lính",
+          "text": "Thóc mang về đêm qua còn ẩm, phải phơi ngay, tướng quân ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 153.5,
+          "end": 158,
+          "speaker": "NV029",
+          "text": "Phơi trên gò, chỗ khuất. Ban ngày đừng để khói bếp bốc cao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 158.5,
+          "end": 160.5,
+          "speaker": "Quân lính",
+          "text": "Vâng, tối mới nhóm bếp.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -195,8 +266,22 @@
       "audio_direction": "Gió mùa, nhạc dây chậm",
       "lines": [
         {
-          "start": 185,
-          "end": 213,
+          "start": 182,
+          "end": 197,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư tả Dạ Trạch có nền đất ở bên trong, người có thể ở được. Bốn mặt là bùn lầy, người và ngựa khó đi. Chỉ thuyền độc mộc nhỏ chống trên cỏ nước mới vào được, người lạ không quen đường thì dễ lạc.",
+          "label": "narration"
+        },
+        {
+          "start": 198,
+          "end": 212,
+          "speaker": "Ngọc Linh",
+          "text": "Sách chép ban ngày người Dạ Trạch giấu khói lửa, ban đêm mới ra đánh vào doanh trại quân Lương, lấy lương thực để chống giữ lâu dài. Phim chỉ nhắc lại điều sử ghi, không dựng lại các cuộc đánh đêm.",
+          "label": "narration"
+        },
+        {
+          "start": 213,
+          "end": 235.5,
           "speaker": "Ngọc Linh",
           "text": "Dạ Trạch cho Triệu Quang Phục một môi trường mà lực lượng của ông hiểu rõ hơn đối phương. Sử kể cuộc chiến kéo dài, quân Lương không chấm dứt được sức kháng cự ở đây. Không thể từ một đoạn sử ngắn mà biết chính xác từng ngày có bao nhiêu người tham gia. Điều đáng nhớ là khả năng tồn tại trong điều kiện rất bất lợi.",
           "label": "narration"
@@ -219,24 +304,59 @@
       "audio_direction": "Tiếng nước, tiếng người rất xa",
       "lines": [
         {
-          "start": 245,
-          "end": 253,
+          "start": 242,
+          "end": 246,
+          "speaker": "Quân lính",
+          "text": "Năm ấy làng tôi được mùa, lúa phơi kín cả sân đình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 246.5,
+          "end": 251,
+          "speaker": "Quân lính",
+          "text": "Thế mà anh còn đánh rơi nón xuống ao, phải lội xuống vớt!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 251.5,
+          "end": 254.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, cả làng cười tôi suốt một mùa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 256,
+          "end": 260,
+          "speaker": "Quân lính",
+          "text": "Thôi, nói khẽ thôi. Tiếng cười vang xa trên mặt nước lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 261,
+          "end": 266.5,
           "speaker": "Quân lính",
           "text": "Con tôi khi ấy vừa biết chạy quanh sân. Không biết bây giờ đã cao đến đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 258,
-          "end": 266,
+          "start": 267,
+          "end": 272.5,
           "speaker": "NV029",
           "text": "Ta mong một ngày anh được trở lại sân nhà, được nghe con gọi như trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 271,
-          "end": 276,
+          "start": 273,
+          "end": 276.5,
           "speaker": "Quân lính",
           "text": "Chỉ vậy cũng đủ để tôi nghĩ đến ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 277,
+          "end": 282,
+          "speaker": "NV029",
+          "text": "Cứ ngồi đi, đừng đứng dậy. Kể tiếp chuyện cái nón cho ta nghe.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -257,10 +377,17 @@
       "audio_direction": "Nhạc dây thấp, sau đó lặng",
       "lines": [
         {
-          "start": 305,
-          "end": 335,
+          "start": 302,
+          "end": 326,
           "speaker": "Ngọc Linh",
           "text": "Năm năm trăm bốn mươi tám, Lý Nam Đế qua đời, khi việc giành lại những nơi đã mất vẫn chưa hoàn thành. Người lập nên quốc hiệu Vạn Xuân không được nhìn thấy thắng lợi sau cùng của giai đoạn kháng chiến này. Triệu Quang Phục tiếp nhận trách nhiệm lớn hơn. Việc một người lãnh đạo qua đời không làm mất đi những lý do khiến cuộc đấu tranh bắt đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 327.5,
+          "end": 340.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép Lý Nam Đế mất ở động Khuất Lão. Các nguồn không chép giống nhau về những ngày cuối của ông, nên phim không dựng lại cảnh ấy mà chỉ để một khoảng trống trên màn hình.",
           "label": "narration"
         }
       ]
@@ -281,24 +408,59 @@
       "audio_direction": "Im vài nhịp, sáo đơn rất nhẹ",
       "lines": [
         {
-          "start": 365,
-          "end": 375,
+          "start": 362,
+          "end": 366.5,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, có người từ động Khuất Lão về. Họ xin gặp riêng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 367,
+          "end": 370.5,
+          "speaker": "NV029",
+          "text": "Cứ để họ nói ở đây. Mọi người cùng nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 372.5,
+          "end": 375.5,
+          "speaker": "Quân lính",
+          "text": "Nhà vua đã đi rồi, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 377.5,
+          "end": 385,
           "speaker": "NV029",
           "text": "Những việc nhà vua từng mong làm vẫn còn dang dở. Ta không biết phải nói thế nào để mọi người bớt buồn.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 380,
-          "end": 385,
+          "start": 385.5,
+          "end": 389,
           "speaker": "Quân lính",
           "text": "Chúng tôi vẫn nhớ ngày có quốc hiệu Vạn Xuân.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 390,
-          "end": 400,
+          "start": 389.5,
+          "end": 396.5,
           "speaker": "NV029",
           "text": "Vậy hãy nhớ cả những người đã giúp dựng nên nó, dù tên của họ không được ghi trong sử sách.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397.5,
+          "end": 402,
+          "speaker": "Quân lính",
+          "text": "Tối nay ta có thắp hương cho nhà vua không, thưa tướng quân?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 402.5,
+          "end": 405.5,
+          "speaker": "NV029",
+          "text": "Có. Thắp trên gò cao, nhưng che kín lửa.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -319,8 +481,15 @@
       "audio_direction": "Đàn gảy nhẹ, không âm thanh kỳ ảo áp đảo",
       "lines": [
         {
-          "start": 425,
-          "end": 455,
+          "start": 422,
+          "end": 434,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép lại một truyền thuyết: khi nhà vua làm lễ cầu đảo giữa đầm, Chử Đồng Tử cưỡi rồng vàng hiện xuống, trao cho một chiếc móng rồng để cài lên mũ đâu mâu.",
+          "label": "narration"
+        },
+        {
+          "start": 436,
+          "end": 460,
           "speaker": "Ngọc Linh",
           "text": "Trong ký ức dân gian về Dạ Trạch còn có truyền thuyết Chử Đồng Tử, Tiên Dung và chuyện được thần trợ giúp. Đó là phần ký ức văn hóa đã được lưu truyền qua nhiều thế hệ. Ta trân trọng truyền thuyết nhưng không dùng nó làm bằng chứng về nguyên nhân thắng trận. Lịch sử kháng chiến có thể được kể mà không cần biến phép màu thành sự kiện có thật.",
           "label": "narration"
@@ -343,24 +512,66 @@
       "audio_direction": "Tiếng gió, tiếng người tự nhiên",
       "lines": [
         {
-          "start": 485,
-          "end": 491,
+          "start": 482,
+          "end": 487,
+          "speaker": "Quân lính",
+          "text": "Buộc chặt mấy bó lau này lại. Gió đêm qua thổi bay mất nửa mái.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 487.5,
+          "end": 490.5,
+          "speaker": "Quân lính",
+          "text": "Dây mây hết rồi. Lấy tạm dây gai vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 491,
+          "end": 494.5,
+          "speaker": "NV029",
+          "text": "Để ta giữ đầu này cho. Kéo căng tay vào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 495.5,
+          "end": 500,
           "speaker": "Quân lính",
           "text": "Người quanh đây nhắc đến tướng quân rồi gọi là vua Dạ Trạch.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 496,
-          "end": 507,
+          "start": 500.5,
+          "end": 504.5,
+          "speaker": "NV029",
+          "text": "Gọi thế nào cũng được, miễn là mái này đừng dột nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 505.5,
+          "end": 514,
           "speaker": "NV029",
           "text": "Ta nhớ những người đã cho chúng ta nơi ở trong lúc gian nan. Dù người ta gọi thế nào thì điều ấy vẫn không đổi.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 512,
-          "end": 515,
+          "start": 514.5,
+          "end": 516,
           "speaker": "Quân lính",
           "text": "Chúng tôi cũng vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 517,
+          "end": 519.5,
+          "speaker": "Quân lính",
+          "text": "Có thuyền về! Ra đỡ một tay!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 520,
+          "end": 523,
+          "speaker": "NV029",
+          "text": "Đi khẽ thôi, đừng để nước bắn ồn.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -381,10 +592,17 @@
       "audio_direction": "Trống thưa, nhạc mở rộng",
       "lines": [
         {
-          "start": 545,
-          "end": 574,
+          "start": 542,
+          "end": 565.5,
           "speaker": "Ngọc Linh",
           "text": "Sử sách gọi Triệu Quang Phục là Triệu Việt Vương và lưu lại tên gọi vua Dạ Trạch. Đây là thời kỳ kéo dài trong đó sức kháng cự không bị dập tắt. Khi đọc sử ta thấy tên người đứng đầu, nhưng trong cuộc sống thực còn có rất nhiều người đã phải giúp nhau tồn tại. Những con người vô danh ấy là phần không thể thiếu trong câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 567,
+          "end": 580,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư cho biết sau khi Lý Nam Đế mất, Triệu Quang Phục tự xưng vương. Các bộ chính sử cũ bỏ sót ông, nên tên hiệu Triệu Việt Vương được lấy theo Dã sử và các sách khác.",
           "label": "narration"
         }
       ]
@@ -405,17 +623,59 @@
       "audio_direction": "Tiếng nước, câu hô ngắn không lấn giọng",
       "lines": [
         {
-          "start": 605,
-          "end": 623,
+          "start": 602,
+          "end": 605.5,
+          "speaker": "Quân lính",
+          "text": "Uống đi, nước mưa hứng từ đêm qua, sạch lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 606,
+          "end": 611,
+          "speaker": "Quân lính",
+          "text": "Cảm ơn anh. Mấy hôm nay chỉ uống nước đầm, bụng cứ khó chịu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 612,
+          "end": 626,
           "speaker": "NV029",
           "text": "Đã có những ngày chúng ta nghĩ rằng chỉ cần vượt qua được một mùa giông là đủ. Hôm nay ta thấy những khuôn mặt vẫn còn ở đây. Mong anh em giữ lấy những điều tốt đẹp đã dành cho nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 628,
-          "end": 631,
+          "start": 626.5,
+          "end": 628,
           "speaker": "Quân lính",
           "text": "Cùng nhau vượt qua!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 629.5,
+          "end": 633,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, bao giờ ta mới về được Long Biên?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 633.5,
+          "end": 638.5,
+          "speaker": "NV029",
+          "text": "Ta không hứa được ngày nào. Nhưng chưa đêm nào ta thôi nghĩ tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 639,
+          "end": 641.5,
+          "speaker": "Quân lính",
+          "text": "Nhìn kìa, mây đang kéo đi rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 642,
+          "end": 646,
+          "speaker": "NV029",
+          "text": "Trời sắp đổi mùa. Lo thêm áo cho người già trước.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -437,9 +697,23 @@
       "lines": [
         {
           "start": 665,
-          "end": 692,
+          "end": 671,
           "speaker": "Ngọc Linh",
-          "text": "Đến khoảng năm năm trăm năm mươi, tình hình nhà Lương chuyển biến do biến cố ở chính triều đình của họ. Triệu Quang Phục có cơ hội giành lại quyền kiểm soát vùng đất cũ. Dạ Trạch đã đi vào lịch sử như một biểu tượng của cuộc kháng chiến không bị dập tắt. Chặng tiếp theo sẽ đưa câu chuyện trở về Long Biên.",
+          "text": "Theo Toàn thư, Trần Bá Tiên định đóng quân lâu dài, chờ cho phía Dạ Trạch cạn lương.",
+          "label": "narration"
+        },
+        {
+          "start": 672.5,
+          "end": 684.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đến khoảng năm năm trăm năm mươi, tình hình nhà Lương chuyển biến do biến cố ở chính triều đình của họ. Triệu Quang Phục có cơ hội giành lại quyền kiểm soát vùng đất cũ.",
+          "label": "narration"
+        },
+        {
+          "start": 687,
+          "end": 699,
+          "speaker": "Ngọc Linh",
+          "text": "Dạ Trạch đã đi vào lịch sử như một biểu tượng của cuộc kháng chiến không bị dập tắt, giữ được qua một thời gian dài. Chặng tiếp theo sẽ đưa câu chuyện trở về Long Biên.",
           "label": "narration"
         }
       ]

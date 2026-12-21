@@ -19,7 +19,8 @@
   "pronunciation": "Điển Triệt; Gia Ninh; Tân Xương; Triệu Quang Phục; Lý Thiên Bảo; năm năm trăm bốn mươi sáu.",
   "issues": [
     "BC14 chung với T11, cần nhãn hồ riêng.",
-    "Thiếu adapter cho chuyển giao vai trò và kết quả thất bại."
+    "Thiếu adapter cho chuyển giao vai trò và kết quả thất bại.",
+    "DENSIFY 20/12/2026: làm dày lời theo docs/production/DENSIFY_SPEC.md. Lời dẫn mới theo trang S12 (Toàn thư, Đời Tiền Lý: vào Tân Xương, đóng quân ở hồ Điển Triệt, đóng nhiều thuyền, nước sông dâng vào hồ, quân Lương theo dòng nước tiến vào, lui về động Khuất Lão, giao Triệu Quang Phục giữ nước và luyện quân; hai thuyết về vị trí hồ) và S13 (Việt Nam sử lược), đã đọc lại 20/12/2026. Thoại mới là hư cấu nghệ thuật; giữ một câu nhắc lời trao gửi là sáng tác ở T12-S06; không thêm quân số hay mực nước."
   ],
   "qa": {
     "history": {
@@ -88,10 +89,17 @@
       "audio_direction": "Tiếng nước nhẹ, dây trầm",
       "lines": [
         {
-          "start": 5,
-          "end": 34,
+          "start": 3,
+          "end": 26.5,
           "speaker": "Ngọc Linh",
           "text": "Năm năm trăm bốn mươi sáu, cuộc kháng chiến của Lý Nam Đế lại trải qua một bước ngoặt. Sau khi Gia Ninh không giữ được, nhà vua tập hợp lực lượng ở hồ Điển Triệt. Các sách sử có những chỉ dẫn khác nhau về nơi hồ từng tồn tại. Điều có thể kể chắc hơn là cuộc đụng độ tại đây khiến Vạn Xuân chịu một thất bại nặng nề.",
+          "label": "narration"
+        },
+        {
+          "start": 28,
+          "end": 46,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép rằng sau khi mất Gia Ninh, nhà vua vào vùng Tân Xương. Đến mùa thu, ông lại đem quân ra đóng ở hồ Điển Triệt và cho đóng nhiều thuyền. Có ý kiến đặt hồ ở phía tây Thái Nguyên, có ý kiến đặt ở Tân Xương, chưa rõ thuyết nào đúng.",
           "label": "narration"
         }
       ]
@@ -112,24 +120,66 @@
       "audio_direction": "Tiếng gió nhỏ, không nhạc trong đối thoại",
       "lines": [
         {
-          "start": 65,
-          "end": 75,
+          "start": 62,
+          "end": 67,
           "speaker": "NV030",
-          "text": "Những người đi theo em từ ngày trước vẫn còn nhớ lời hẹn được sống trên quê mình mà không chịu áp bức.",
+          "text": "Em ăn chút gì đi. Từ sáng tới giờ em mới uống có ngụm nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 80,
-          "end": 90,
+          "start": 67.5,
+          "end": 73,
           "speaker": "NV025",
-          "text": "Em cũng nhớ. Bởi vậy mỗi lần nhìn những người đã phải chịu gian khó, em không sao thấy lòng thanh thản.",
+          "text": "Anh nhìn kìa, họ vá áo cho nhau bằng sợi gai rút từ vạt áo mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 95,
-          "end": 103,
+          "start": 73.5,
+          "end": 79.5,
           "speaker": "NV030",
-          "text": "Đừng quên rằng dù chuyện đã diễn ra thế nào, vẫn còn nhiều người cần tới chúng ta.",
+          "text": "Ở quê, mùa này đàn bà ngồi se sợi bên hiên. Giờ đàn ông phải tự làm cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 80.5,
+          "end": 85.5,
+          "speaker": "NV025",
+          "text": "Lúc dựng nước, ta hẹn với họ được sống yên trên ruộng nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 86,
+          "end": 91,
+          "speaker": "NV030",
+          "text": "Họ vẫn nhớ lời hẹn ấy. Chính vì nhớ nên họ còn ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 92,
+          "end": 95,
+          "speaker": "NV025",
+          "text": "Thuyền mới đã hạ nước hết chưa anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 95.5,
+          "end": 99.5,
+          "speaker": "NV030",
+          "text": "Còn mấy chiếc đang trét dầu rái. Gỗ ướt, khô chậm lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 100,
+          "end": 105.5,
+          "speaker": "NV025",
+          "text": "Bảo thợ cứ làm cho kỹ. Thuyền rò mà chở người thì còn nguy hơn đi bộ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 106,
+          "end": 110.5,
+          "speaker": "NV030",
+          "text": "Anh biết rồi. Em chợp mắt một lát, để anh trông bờ hồ.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -150,8 +200,15 @@
       "audio_direction": "Âm nước tăng rồi hạ, tiếng trống xa",
       "lines": [
         {
-          "start": 125,
-          "end": 155,
+          "start": 122,
+          "end": 136,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Toàn thư, quân Lương dừng ở cửa hồ, chưa tiến vào. Đêm ấy nước sông bỗng dâng lên, tràn vào hồ. Trần Bá Tiên theo dòng nước đưa quân tiến vào, phía Vạn Xuân không kịp phòng bị nên tan vỡ.",
+          "label": "narration"
+        },
+        {
+          "start": 137,
+          "end": 161.5,
           "speaker": "Ngọc Linh",
           "text": "Sử sách Việt Nam gắn Điển Triệt với một biến động của mặt nước và sự thất bại của lực lượng do Lý Nam Đế chỉ huy. Ta không biết đủ để mô phỏng chính xác mực nước, số thuyền hay từng diễn biến tại hồ. Hình ảnh ở đây làm rõ sự bất ổn của hoàn cảnh, thay vì biến một bản ghi ngắn thành một bản tường thuật chắc chắn về trận đánh.",
           "label": "narration"
@@ -174,24 +231,73 @@
       "audio_direction": "Tiếng vải, giọt nước, khoảng lặng",
       "lines": [
         {
-          "start": 185,
-          "end": 193,
+          "start": 182,
+          "end": 185.5,
+          "speaker": "Quân lính",
+          "text": "Áo ướt từ đêm qua, vắt mãi vẫn không khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 186,
+          "end": 191,
+          "speaker": "NV029",
+          "text": "Hong lên cành tre gần bếp. Đừng mặc ướt mà ngủ, dễ cảm sốt lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 191.5,
+          "end": 196,
+          "speaker": "Quân lính",
+          "text": "Thuyền tôi lật ngay mép hồ. Tôi bám được mạn thuyền người khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 196.5,
+          "end": 198,
+          "speaker": "NV029",
+          "text": "Ai kéo anh lên?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198.5,
+          "end": 201.5,
+          "speaker": "Quân lính",
+          "text": "Một người làng bên. Tôi chưa kịp hỏi tên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 202,
+          "end": 207,
+          "speaker": "NV029",
+          "text": "Sáng mai đi tìm mà cảm ơn. Người ta cứu mình thì mình phải nhớ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 208,
+          "end": 213.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, chúng ta còn có thể trở lại như những ngày đầu được không?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 198,
-          "end": 208,
+          "start": 215.5,
+          "end": 221.5,
           "speaker": "NV029",
-          "text": "Không ai biết trước những năm sắp tới. Nhưng ta biết người còn sống hôm nay đang cần một người để nương tựa.",
+          "text": "Không ai biết trước những năm sắp tới. Nhưng người còn ở đây hôm nay đang cần nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 213,
-          "end": 218,
+          "start": 222,
+          "end": 225.5,
           "speaker": "Quân lính",
           "text": "Tôi chỉ mong tin tức về nhà được gửi đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 226,
+          "end": 230,
+          "speaker": "NV029",
+          "text": "Ta sẽ hỏi ai đi về phía ấy, nhờ họ nhắn giúp.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -212,24 +318,59 @@
       "audio_direction": "Nhạc dây mảnh, tiếng lửa rất nhẹ",
       "lines": [
         {
-          "start": 245,
-          "end": 258,
+          "start": 242,
+          "end": 246,
           "speaker": "NV025",
-          "text": "Quang Phục, ta đã không giữ được những nơi từng đặt nhiều hy vọng. Công việc chung không thể chỉ vì một người phải rời đi mà chấm dứt.",
+          "text": "Ngồi xuống đây, Quang Phục. Uống bát nước nóng cho ấm người.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 263,
-          "end": 271,
+          "start": 246.5,
+          "end": 250,
           "speaker": "NV029",
-          "text": "Thần hiểu việc này không thể dễ dàng. Thần xin nhận phần trách nhiệm còn có thể gánh.",
+          "text": "Bệ hạ dùng trước đi. Tay bệ hạ lạnh quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 251,
+          "end": 260.5,
+          "speaker": "NV025",
+          "text": "Quang Phục, ta đã không giữ được những nơi từng đặt nhiều hy vọng. Nhưng việc chung không thể vì một người phải rời đi mà dừng lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 261,
+          "end": 266.5,
+          "speaker": "NV029",
+          "text": "Thần hiểu việc này không dễ. Thần xin nhận phần trách nhiệm còn có thể gánh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 267.5,
+          "end": 272,
+          "speaker": "NV025",
+          "text": "Lá cờ này, ngươi giữ lấy. Gấp cho cẩn thận, đừng để ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 272.5,
+          "end": 275.5,
+          "speaker": "NV029",
+          "text": "Thần sẽ giữ nó như giữ lửa trong bếp.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 276,
-          "end": 281,
+          "end": 279.5,
           "speaker": "NV025",
           "text": "Hãy nhớ người dân đã phải chịu đựng những gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 280,
+          "end": 283,
+          "speaker": "NV029",
+          "text": "Thần nhớ. Bệ hạ cũng giữ gìn sức khỏe.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -250,8 +391,15 @@
       "audio_direction": "Sáo trầm, tiếng gió",
       "lines": [
         {
-          "start": 305,
-          "end": 335,
+          "start": 302,
+          "end": 313,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép nhà vua lui về động Khuất Lão, rồi giao cho đại tướng Triệu Quang Phục việc giữ nước và luyện quân. Động ấy ở đâu, đến nay chưa xác định được.",
+          "label": "narration"
+        },
+        {
+          "start": 317,
+          "end": 341,
           "speaker": "Ngọc Linh",
           "text": "Sau Điển Triệt, sử Việt ghi Lý Nam Đế giao trách nhiệm tiếp tục kháng chiến cho Triệu Quang Phục. Việc chuyển giao này là một bước chuyển quan trọng. Nhà vua vẫn còn sống lúc bấy giờ, nhưng Triệu Quang Phục trở thành người lãnh đạo trực tiếp một phần quan trọng của cuộc đấu tranh. Lời trao gửi vừa nghe là đối thoại sáng tác để diễn tả ý nghĩa ấy.",
           "label": "narration"
@@ -274,17 +422,59 @@
       "audio_direction": "Tiếng bước chân nhẹ, không hô hào lớn",
       "lines": [
         {
-          "start": 365,
-          "end": 381,
+          "start": 362,
+          "end": 374.5,
           "speaker": "NV029",
           "text": "Ta không có lời hứa nào khiến những gì đã mất trở lại ngay lập tức. Nhưng anh em đã cùng trải qua những ngày rất khó khăn. Hãy đối xử với nhau như người cùng quê hương.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 386,
-          "end": 390,
+          "start": 375,
+          "end": 377,
           "speaker": "Quân lính",
           "text": "Chúng tôi hiểu, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 378,
+          "end": 382,
+          "speaker": "Quân lính",
+          "text": "Tướng quân uống ngụm nước đã. Nói nhiều khô cổ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 382.5,
+          "end": 388,
+          "speaker": "NV029",
+          "text": "Cảm ơn. Ai còn lương khô thì góp lại một chỗ, chia đều cho cả nhóm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 388.5,
+          "end": 391.5,
+          "speaker": "Quân lính",
+          "text": "Tôi còn mấy nắm cơm trong ống tre.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 392,
+          "end": 396.5,
+          "speaker": "NV029",
+          "text": "Tốt. Đêm nay ta đi tiếp. Người khỏe đi sau, đỡ người yếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397,
+          "end": 399,
+          "speaker": "Quân lính",
+          "text": "Đi về đâu, thưa tướng quân?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 399.5,
+          "end": 403.5,
+          "speaker": "NV029",
+          "text": "Về phía lau sậy dày. Đến nơi ta sẽ nói rõ.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -305,10 +495,17 @@
       "audio_direction": "Tiếng chim nước, nhạc chuyển nhẹ",
       "lines": [
         {
-          "start": 425,
-          "end": 455,
+          "start": 422,
+          "end": 446,
           "speaker": "Ngọc Linh",
           "text": "Điển Triệt đánh dấu sự suy yếu nghiêm trọng của lực lượng Lý Nam Đế, nhưng cũng mở ra thời kỳ kháng chiến gắn liền với Triệu Quang Phục. Sử sách đặt Dạ Trạch vào câu chuyện những năm tiếp theo. Không phải mọi thắng lợi của lịch sử đều khởi đầu bằng một thế mạnh. Có những thắng lợi được chuẩn bị bằng việc cộng đồng vượt qua những tháng năm gian khó.",
+          "label": "narration"
+        },
+        {
+          "start": 448.5,
+          "end": 458.5,
+          "speaker": "Ngọc Linh",
+          "text": "Năm năm trăm bốn mươi bảy, sử chép Triệu Quang Phục đưa lực lượng vào đầm Dạ Trạch ở vùng Chu Diên. Đó là chặng tiếp theo của câu chuyện.",
           "label": "narration"
         }
       ]

@@ -21,7 +21,8 @@
   "pronunciation": "Lý Nam Đế; Lý Bí; Chu Diên; Tô Lịch; Gia Ninh; Trần Bá Tiên; Dương Phiêu; năm năm trăm bốn mươi lăm.",
   "issues": [
     "BC14 gộp hai địa điểm, cần tách nhãn cảnh bằng lớp tiêu đề.",
-    "Không dùng mẫu thắng mặc định; chưa có adapter hội thoại."
+    "Không dùng mẫu thắng mặc định; chưa có adapter hội thoại.",
+    "DENSIFY 20/12/2026: làm dày lời theo docs/production/DENSIFY_SPEC.md. Lời dẫn mới lấy từ context/outcome/historical_limits và trang S12 (Toàn thư, Đời Tiền Lý: Trần Bá Tiên đi tiên phong và thúc quân tiến; thua ở Chu Diên và cửa sông Tô Lịch; vây thành Gia Ninh) cùng S13 (Việt Nam sử lược: Lý Nam Đế thua, bỏ thành Long Biên), đã đọc lại 20/12/2026. Thoại mới là hư cấu nghệ thuật, đời thường; không thêm quân số, nhân vật hay lời nguyên văn."
   ],
   "qa": {
     "history": {
@@ -90,10 +91,17 @@
       "audio_direction": "Sáo trầm, mái chèo xa, tiếng chim",
       "lines": [
         {
-          "start": 5,
-          "end": 33,
+          "start": 3,
+          "end": 26,
           "speaker": "Ngọc Linh",
           "text": "Mới một năm trước, Lý Bí xưng đế và đặt quốc hiệu Vạn Xuân. Người dân đã có một chính quyền do người ở địa phương đứng đầu. Nhưng nhà Lương không chấp nhận sự thay đổi ấy. Năm năm trăm bốn mươi lăm, chiến sự lại bùng lên. Sự tồn tại của một quốc hiệu mới giờ đây đứng trước một thử thách lớn hơn việc thành lập nó.",
+          "label": "narration"
+        },
+        {
+          "start": 27,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép Trần Bá Tiên được giao đi trước. Khi quân Lương còn chần chừ ở phương bắc, chính ông thúc quân tiến sang, cho rằng để lâu chỉ có lợi cho phía Vạn Xuân. Vì vậy cuộc phản công đến nhanh hơn những gì người ở đây kịp chuẩn bị.",
           "label": "narration"
         }
       ]
@@ -114,24 +122,59 @@
       "audio_direction": "Tiếng giấy, dây trầm nhỏ, không lấn giọng",
       "lines": [
         {
-          "start": 65,
+          "start": 63,
+          "end": 70.5,
+          "speaker": "NV026",
+          "text": "Thưa bệ hạ, người ở chợ ven sông đã nghe tin quân Lương. Có nhà đang gánh thóc lên chỗ đất cao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 71,
           "end": 76,
-          "speaker": "NV026",
-          "text": "Thưa bệ hạ, mới đây dân còn hỏi những ngày sắp tới có yên ổn không. Nay tin về quân Lương lại khiến họ lo.",
-          "label": "hư cấu nghệ thuật"
-        },
-        {
-          "start": 81,
-          "end": 94,
           "speaker": "NV025",
-          "text": "Ta không muốn lời hứa về một mùa yên bình trở thành điều quá xa xôi. Dù triều đình gặp biến, những người dân thường vẫn cần được gìn giữ.",
+          "text": "Họ sợ mất thóc hơn sợ giáo mác. Lúa ngoài đồng đã gặt xong chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 99,
-          "end": 104,
+          "start": 76.5,
+          "end": 81,
           "speaker": "NV026",
-          "text": "Vậy thần xin lo những công việc còn dang dở.",
+          "text": "Ruộng gần sông thì xong rồi. Ruộng trong đồng còn đang chín dở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 81.5,
+          "end": 87,
+          "speaker": "NV025",
+          "text": "Bảo các làng gặt sớm, được bao nhiêu cất bấy nhiêu. Đừng để thóc nằm ngoài đồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 87.5,
+          "end": 92,
+          "speaker": "NV026",
+          "text": "Thần đã ghi. Còn thuyền đánh cá, có nên gọi về bến không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 92.5,
+          "end": 97,
+          "speaker": "NV025",
+          "text": "Gọi về. Ai chèo thạo con nước thì cho ở lại với quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 98.5,
+          "end": 102.5,
+          "speaker": "NV026",
+          "text": "Ngoài sân đang có người hỏi bao giờ được về nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 103,
+          "end": 109.5,
+          "speaker": "NV025",
+          "text": "Ta chưa trả lời được câu ấy. Ngươi cứ nói thật với họ, đừng hứa điều ta không giữ được.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -152,10 +195,17 @@
       "audio_direction": "Nhịp trống thấp, âm nền nước",
       "lines": [
         {
-          "start": 125,
-          "end": 156,
+          "start": 123,
+          "end": 148,
           "speaker": "Ngọc Linh",
           "text": "Sử Việt chép Dương Phiêu và Trần Bá Tiên tham gia cuộc phản công của nhà Lương. Lý Nam Đế giao tranh với quân Lương ở Chu Diên rồi tại vùng Tô Lịch. Những thất bại liên tiếp khiến chính quyền Vạn Xuân không còn giữ được chỗ đứng như lúc vừa thành lập. Địa danh được giữ theo sử sách, còn hình dáng cụ thể của vùng sông ở thế kỷ thứ sáu là phục dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 150,
+          "end": 168,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép rõ hai nơi thua là Chu Diên và cửa sông Tô Lịch. Việt Nam sử lược kể gọn hơn: quân Lương sang, Lý Nam Đế thua và phải bỏ thành Long Biên. Hai cách chép cùng cho thấy Vạn Xuân mất trung tâm của mình ngay trong năm đầu bị phản công.",
           "label": "narration"
         }
       ]
@@ -176,22 +226,71 @@
       "audio_direction": "Trống dừng, tiếng nước gần",
       "lines": [
         {
-          "start": 185,
-          "end": 192,
+          "start": 183,
+          "end": 186,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, ngoài sông đã thấy thuyền lạ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 186.5,
+          "end": 188.5,
           "speaker": "NV029",
-          "text": "Những người còn ở đây muốn biết mình sẽ phải đối mặt với điều gì.",
+          "text": "Bao nhiêu chiếc? Cờ màu gì?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 197,
-          "end": 209,
+          "start": 189,
+          "end": 193,
+          "speaker": "Quân lính",
+          "text": "Sương dày quá, chỉ thấy cờ sẫm, nối nhau dài lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 193.5,
+          "end": 198,
+          "speaker": "NV029",
+          "text": "Gọi người ở bãi dâu lui lên gò cao. Dắt cả trâu theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 198.5,
+          "end": 201.5,
+          "speaker": "Quân lính",
+          "text": "Còn mấy nhà bên kia sông chưa kịp sang!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 202,
+          "end": 206.5,
+          "speaker": "NV029",
+          "text": "Cho hai thuyền nhỏ sang đón. Đón người trước, đồ đạc để sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207.5,
+          "end": 212.5,
           "speaker": "NV025",
-          "text": "Ta không thể hứa rằng khó khăn sẽ hết. Chỉ có thể nói rằng nhà nước này không dựng lên để bỏ mặc người dân khi có biến.",
+          "text": "Quang Phục, giữ lấy bến này cho đến khi người cuối cùng qua sông.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 214,
-          "end": 217,
+          "start": 213,
+          "end": 216.5,
+          "speaker": "NV029",
+          "text": "Thần giữ được. Bệ hạ lui về phía sau đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217,
+          "end": 223.5,
+          "speaker": "NV025",
+          "text": "Ta đứng đây thêm một lúc. Cờ còn ở đây thì người đi lạc còn biết chỗ mà tìm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 224.5,
+          "end": 226.5,
           "speaker": "Quân lính",
           "text": "Chúng tôi còn ở đây!",
           "label": "hư cấu nghệ thuật"
@@ -214,10 +313,31 @@
       "audio_direction": "Tiếng gió, tiếng xung đột xa, không âm thanh ghê rợn",
       "lines": [
         {
-          "start": 245,
-          "end": 273,
+          "start": 243,
+          "end": 265.5,
           "speaker": "Ngọc Linh",
           "text": "Ở Tô Lịch, lực lượng Lý Nam Đế chịu thất bại. Sử liệu cho biết kết cục của cuộc đối đầu, song không cho ta một bản vẽ đủ rõ để phục dựng từng vị trí. Vì vậy, cảnh này giữ cuộc đối đầu ở mức khái quát và tập trung vào hệ quả: vị vua cùng lực lượng của mình không còn được ở lại vùng đất ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 267,
+          "end": 270,
+          "speaker": "NV029",
+          "text": "Lui về phía bến! Đỡ người ngã dậy!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 270.5,
+          "end": 272.5,
+          "speaker": "Quân lính",
+          "text": "Giữ cờ! Đi theo cờ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 277,
+          "end": 288,
+          "speaker": "Ngọc Linh",
+          "text": "Ở những trận như thế này, sử chỉ ghi được bên nào thua. Những gia đình ven sông phải bỏ nhà đi đâu, ai dắt ai qua sông, thì không sách nào chép lại.",
           "label": "narration"
         }
       ]
@@ -238,24 +358,66 @@
       "audio_direction": "Tiếng thở, bát gỗ, nhạc buồn nhẹ",
       "lines": [
         {
-          "start": 305,
-          "end": 312,
+          "start": 303,
+          "end": 308,
           "speaker": "Quân lính",
           "text": "Từ hôm rời nhà tới nay, tôi chỉ mong biết gia đình có bình an.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 317,
-          "end": 325,
+          "start": 308.5,
+          "end": 311.5,
           "speaker": "NV029",
-          "text": "Không ai ở đây không có điều để lo. Hãy để người mệt được ngồi xuống.",
+          "text": "Uống ngụm nước đã. Nhà anh ở làng nào?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 330,
-          "end": 340,
+          "start": 312,
+          "end": 315.5,
+          "speaker": "Quân lính",
+          "text": "Làng cạnh bến đò, nhà có cây gạo trước ngõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 316,
+          "end": 322,
+          "speaker": "NV029",
+          "text": "Thuyền đón người bên ấy đã sang rồi. Nếu nhà anh đi kịp, họ đang ở phía sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322.5,
+          "end": 326.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi chân yếu, không biết có ai cõng bà không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327,
+          "end": 332,
+          "speaker": "NV029",
+          "text": "Hàng xóm cùng làng sẽ không bỏ bà đâu. Anh nằm nghỉ một lát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 333,
+          "end": 337,
           "speaker": "NV025",
-          "text": "Những người gánh chịu biến động của thời cuộc không chỉ là các tướng lĩnh. Ta mong anh em nhớ điều đó.",
+          "text": "Ai còn bánh thì chia cho người chưa ăn. Ta ăn sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 337.5,
+          "end": 340.5,
+          "speaker": "Quân lính",
+          "text": "Bệ hạ, phần của bệ hạ đây ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 345.5,
+          "speaker": "NV025",
+          "text": "Đưa cho cậu bé kia trước. Nó chèo thuyền từ sáng đến giờ.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -276,10 +438,17 @@
       "audio_direction": "Dây trầm, tiếng lá",
       "lines": [
         {
-          "start": 365,
-          "end": 391,
+          "start": 363,
+          "end": 384,
           "speaker": "Ngọc Linh",
           "text": "Sau thất bại, Lý Nam Đế tiếp tục chống cự tại Gia Ninh. Đây là một chặng quan trọng thường bị bỏ qua nếu chỉ kể Tô Lịch rồi chuyển ngay tới Điển Triệt. Việc mất một nơi đứng chân không có nghĩa Vạn Xuân đã hoàn toàn biến mất. Cuộc kháng chiến vẫn tiếp tục trong những điều kiện ngày càng khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 387,
+          "end": 398,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép quân Lương đuổi theo và vây thành Gia Ninh. Sử không ghi cuộc vây kéo dài bao lâu. Mốc tiếp theo được chép là năm sau, khi thành này thất thủ.",
           "label": "narration"
         }
       ]
@@ -300,24 +469,59 @@
       "audio_direction": "Tiếng bếp nhỏ, nhạc thưa",
       "lines": [
         {
-          "start": 425,
-          "end": 433,
+          "start": 423,
+          "end": 428,
           "speaker": "NV026",
-          "text": "Những việc thần có thể làm lúc này không nhiều. Nhưng còn những người cần được giúp đỡ.",
+          "text": "Bệ hạ dùng cơm đi. Hôm nay bếp độn thêm khoai, chỉ còn chừng ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 438,
-          "end": 453,
+          "start": 428.5,
+          "end": 430.5,
           "speaker": "NV025",
-          "text": "Trước đây ta nghĩ ngày dựng được quốc hiệu là ngày vui nhất. Nay mới thấy phải làm sao để dân còn có thể sống những ngày bình thường, đó mới là điều quan trọng.",
+          "text": "Người ngoài kia đã ăn chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 458,
-          "end": 460,
+          "start": 431,
+          "end": 435,
           "speaker": "NV026",
-          "text": "Thần hiểu.",
+          "text": "Mỗi người được nửa bát. Trẻ con được thêm chút cháo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 435.5,
+          "end": 440.5,
+          "speaker": "NV025",
+          "text": "Vậy ta cũng nửa bát thôi. Phần còn lại để dành cho sáng mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 441,
+          "end": 445,
+          "speaker": "NV026",
+          "text": "Thần đã cho người đi các làng quanh đây hỏi mua thóc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 445.5,
+          "end": 450.5,
+          "speaker": "NV025",
+          "text": "Trả đủ cho họ. Đừng để ai nói quân Vạn Xuân lấy không của dân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 451,
+          "end": 456,
+          "speaker": "NV026",
+          "text": "Thần nhớ. Có làng còn gửi thêm mấy bó rau, không chịu lấy gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 456.5,
+          "end": 462,
+          "speaker": "NV025",
+          "text": "Ghi tên làng ấy lại. Ngày nào yên, ta phải đến tận nơi cảm ơn họ.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -338,17 +542,59 @@
       "audio_direction": "Tiếng vải phần phật rồi im",
       "lines": [
         {
-          "start": 485,
-          "end": 499,
+          "start": 483,
+          "end": 487,
           "speaker": "NV029",
-          "text": "Hôm nay không có lời nào làm mất được nỗi vất vả của mọi người. Song ta vẫn còn có việc để làm. Người mệt thì nghỉ, người khỏe đỡ người yếu.",
+          "text": "Dọn chỗ này cho phẳng. Trải rơm xuống, đêm nay sương nặng.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 504,
-          "end": 508,
+          "start": 487.5,
+          "end": 490,
+          "speaker": "Quân lính",
+          "text": "Rơm ướt cả rồi, tướng quân ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 490.5,
+          "end": 495,
+          "speaker": "NV029",
+          "text": "Thì chặt thêm lá chuối lót dưới. Người ốm nằm giữa cho ấm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 495.5,
+          "end": 497.5,
+          "speaker": "Quân lính",
+          "text": "Cờ để đâu bây giờ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 498,
+          "end": 502,
+          "speaker": "NV029",
+          "text": "Cắm ở đầu gò, chỗ ai đi lạc cũng nhìn thấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 503.5,
+          "end": 513,
+          "speaker": "NV029",
+          "text": "Hôm nay không lời nào làm vơi được nỗi vất vả của mọi người. Nhưng việc vẫn còn đó. Người mệt thì nghỉ, người khỏe đỡ người yếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 513.5,
+          "end": 515.5,
           "speaker": "Quân lính",
           "text": "Chúng tôi sẽ chăm nom nhau!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 516,
+          "end": 520.5,
+          "speaker": "NV029",
+          "text": "Ta canh phiên đầu. Các anh ngủ đi, sáng mai còn phải gánh.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -369,10 +615,17 @@
       "audio_direction": "Sáo đơn, nốt kết mở",
       "lines": [
         {
-          "start": 545,
-          "end": 573,
+          "start": 543,
+          "end": 566,
           "speaker": "Ngọc Linh",
           "text": "Nhìn lại năm năm trăm bốn mươi lăm, ta thấy Vạn Xuân đã bước vào cuộc đấu tranh để giữ nền tự chủ. Tô Lịch là một thất bại, không phải dấu chấm hết. Năm sau, tình hình tại Gia Ninh và Điển Triệt càng trở nên bất lợi. Câu chuyện còn tiếp tục, và một người khác sẽ dần gánh lấy trách nhiệm mà Lý Nam Đế đang mang.",
+          "label": "narration"
+        },
+        {
+          "start": 568,
+          "end": 578.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Tô Lịch, lực lượng Vạn Xuân phải rời vùng đồng bằng. Từ đây, mỗi chặng lui quân lại đưa họ xa thêm những làng ven sông nơi họ từng sinh sống.",
           "label": "narration"
         }
       ]

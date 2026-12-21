@@ -20,7 +20,8 @@
   "issues": [
     "Thiếu NV Dương Sàn; chưa được tự tạo ID.",
     "Cảnh công thành hiện có là khung mẫu, cần điều chỉnh về chuyển quyền.",
-    "Chưa có adapter lời thoại."
+    "Chưa có adapter lời thoại.",
+    "DENSIFY 20/12/2026: làm dày lời theo docs/production/DENSIFY_SPEC.md. Lời dẫn mới theo trang S25 (Toàn thư, Đời Triệu Việt Vương: Dương Sàn là tì tướng, chống lại bị thua và chết, quân Lương chạy về bắc, vua vào thành Long Biên, đóng đô Long Biên rồi dời sang Vũ Ninh), đã đọc 20/12/2026. Không tạo NV cho Dương Sàn, không dùng NV034, không vẽ sơ đồ thành. Việc chỉnh preset công thành sang chuyển quyền vẫn chờ (REVISION_REQUIRED)."
   ],
   "qa": {
     "history": {
@@ -92,10 +93,17 @@
       "audio_direction": "Tiếng nước, nhạc mở rộng nhẹ",
       "lines": [
         {
-          "start": 5,
-          "end": 35,
+          "start": 3,
+          "end": 27,
           "speaker": "Ngọc Linh",
           "text": "Đến khoảng năm năm trăm năm mươi, cuộc kháng chiến của Triệu Quang Phục đứng trước một cơ hội mới. Nhà Lương đang gặp biến loạn do Hầu Cảnh gây ra. Những biến động ở triều đình ấy ảnh hưởng tới khả năng duy trì lực lượng của nhà Lương ở phương Nam. Đây là lúc sức kháng cự đã tồn tại nhiều năm tại Dạ Trạch có thể phát huy tác dụng.",
+          "label": "narration"
+        },
+        {
+          "start": 28.5,
+          "end": 39.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh chuyển từ đầm nước sang dòng sông và bóng thành. Đó cũng là hướng câu chuyện sẽ đi trong những phút tới: từ nơi ẩn mình trở về trung tâm cũ.",
           "label": "narration"
         }
       ]
@@ -116,24 +124,59 @@
       "audio_direction": "Tiếng gió, nhạc thấp",
       "lines": [
         {
-          "start": 65,
-          "end": 73,
+          "start": 62,
+          "end": 67,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, người buôn muối từ phía bắc về, kể nhiều chuyện lạ lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 67.5,
+          "end": 70,
+          "speaker": "NV029",
+          "text": "Họ kể gì? Cứ nói chậm thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 70.5,
+          "end": 76.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, có tin triều Lương đang gặp biến lớn. Nhiều người mong ngày trở lại quê.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 78,
-          "end": 89,
+          "start": 77,
+          "end": 82,
+          "speaker": "Quân lính",
+          "text": "Họ còn bảo trong trại bên kia, người ta đang thu xếp hành lý.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 82.5,
+          "end": 86,
+          "speaker": "Quân lính",
+          "text": "Có thật không anh? Hay lại tin đồn ngoài chợ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 87,
+          "end": 95,
           "speaker": "NV029",
           "text": "Tin mới chưa có nghĩa mọi nỗi lo đã hết. Ta cũng mong được thấy người dân trở lại những công việc bình thường.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 94,
-          "end": 99,
+          "start": 95.5,
+          "end": 98.5,
           "speaker": "Quân lính",
           "text": "Ở đây ai cũng mong đến ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 99,
+          "end": 103.5,
+          "speaker": "NV029",
+          "text": "Cho người đi hỏi thêm. Chưa rõ thì chưa ai được rời đầm.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -154,10 +197,24 @@
       "audio_direction": "Nhạc dây chuyển giọng, tiếng gió",
       "lines": [
         {
-          "start": 125,
-          "end": 152,
+          "start": 122,
+          "end": 144,
           "speaker": "Ngọc Linh",
           "text": "Theo sử Việt, Trần Bá Tiên trở về khi nhà Lương gặp khó khăn. Phần quân còn lại do Dương Sàn phụ trách. Ông không phải là Dương Phiêu, người từng được nhắc tới trong đợt tiến quân năm năm trăm bốn mươi lăm. Những tên gọi gần nhau rất dễ dẫn đến nhầm nhân vật, nhất là trong một bộ phim dài có nhiều trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 145,
+          "end": 153,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi Dương Sàn là tì tướng, tức một viên tướng phụ, chứ không phải người đứng đầu cuộc tiến quân trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 154,
+          "end": 165,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không cho biết phần quân ở lại đông hay ít, cũng không vẽ lại doanh trại của họ. Phim chỉ dùng lá cờ nhỏ ở hậu cảnh để chỉ sự có mặt ấy.",
           "label": "narration"
         }
       ]
@@ -178,8 +235,15 @@
       "audio_direction": "Trống trầm, âm xung đột xa rồi hạ",
       "lines": [
         {
-          "start": 185,
-          "end": 215,
+          "start": 184,
+          "end": 194,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Toàn thư, Triệu Quang Phục đánh vào, Dương Sàn chống lại, bị thua và chết. Quân Lương chạy về phương bắc, nhà vua vào đóng ở thành Long Biên.",
+          "label": "narration"
+        },
+        {
+          "start": 196.5,
+          "end": 220.5,
           "speaker": "Ngọc Linh",
           "text": "Triệu Quang Phục đánh thắng lực lượng nhà Lương còn lại và giành lại Long Biên. Đây là kết quả được ghi trong các sách sử. Tác phẩm chỉ minh họa sự thay đổi quyền kiểm soát vùng đất, không vẽ lại một cuộc công thành theo từng đội quân khi tư liệu chưa cho phép. Sau những năm ở đầm nước, chính quyền tự chủ có được một nơi đứng chân mới.",
           "label": "narration"
@@ -202,24 +266,45 @@
       "audio_direction": "Tiếng chim, bát gỗ đặt nhẹ",
       "lines": [
         {
-          "start": 245,
-          "end": 255,
+          "start": 242,
+          "end": 248,
+          "speaker": "Quân lính",
+          "text": "Tướng quân nhìn xem, mái nhà kia vừa lợp rạ mới. Có người đã về trước chúng ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 248.5,
+          "end": 253.5,
+          "speaker": "NV029",
+          "text": "Khói bếp cũng bốc lên rồi. Lâu lắm mới thấy khói giữa ban ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 254.5,
+          "end": 262,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, nhìn mái nhà ấy tôi lại nghĩ đến căn nhà của mình. Không biết người thân còn chờ không.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 260,
-          "end": 271,
+          "start": 264.5,
+          "end": 273,
           "speaker": "NV029",
           "text": "Những ngày khó khăn không thể xóa đi trong một buổi. Nhưng hãy mong rằng từ đây nhiều gia đình được sống gần nhau hơn.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 276,
-          "end": 279,
+          "start": 273.5,
+          "end": 275.5,
           "speaker": "Quân lính",
           "text": "Tôi cũng mong như vậy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 276,
+          "end": 281.5,
+          "speaker": "NV029",
+          "text": "Mai anh xin phép về làng một chuyến. Đi đường cái, đừng lội qua đầm nữa.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -240,24 +325,59 @@
       "audio_direction": "Âm sân sinh hoạt, không nhạc dày",
       "lines": [
         {
-          "start": 305,
-          "end": 318,
+          "start": 302,
+          "end": 307,
+          "speaker": "Quân lính",
+          "text": "Khiêng cái chum này sang góc kia đi. Cẩn thận, nứt một đường rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 307.5,
+          "end": 311.5,
+          "speaker": "Quân lính",
+          "text": "Chum nứt thì trát đất sét vào, vẫn đựng nước được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 312.5,
+          "end": 316.5,
+          "speaker": "NV029",
+          "text": "Các anh dọn từ sáng à? Đã ai ăn gì chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317,
+          "end": 320,
+          "speaker": "Quân lính",
+          "text": "Dọn xong sân rồi mới ăn, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 321,
+          "end": 331,
           "speaker": "NV029",
           "text": "Việc trước mắt là để người ta sống yên ổn. Nếu chỉ đổi cờ trên thành mà đời sống không đổi, điều chúng ta theo đuổi vẫn còn dang dở.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 323,
-          "end": 329,
+          "start": 331.5,
+          "end": 335.5,
           "speaker": "Quân lính",
           "text": "Những người ở Dạ Trạch sẽ không quên những ngày đã qua.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 334,
-          "end": 337,
+          "start": 336,
+          "end": 337.5,
           "speaker": "NV029",
           "text": "Ta cũng không quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 338.5,
+          "end": 342,
+          "speaker": "NV029",
+          "text": "Thôi, nghỉ tay ăn đã. Sân để chiều dọn tiếp.",
           "label": "hư cấu nghệ thuật"
         }
       ]
@@ -278,8 +398,22 @@
       "audio_direction": "Sáo ấm, trống nhẹ",
       "lines": [
         {
-          "start": 365,
-          "end": 394,
+          "start": 364,
+          "end": 369.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép Triệu Việt Vương đóng đô ở Long Biên, về sau dời sang Vũ Ninh.",
+          "label": "narration"
+        },
+        {
+          "start": 371.5,
+          "end": 377,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ sử ấy dành cho Triệu Việt Vương một phần riêng, đặt ngay sau đời Tiền Lý.",
+          "label": "narration"
+        },
+        {
+          "start": 379,
+          "end": 402,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi này phục hồi chính quyền do người Việt đứng đầu sau thời kỳ mất những căn cứ quan trọng. Tuy nhiên, lịch sử tự chủ không tiến theo một đường thẳng. Về sau, quan hệ giữa Triệu Việt Vương và Lý Phật Tử dẫn đến xung đột. Cần kể câu chuyện ấy theo trình tự riêng, thay vì coi việc lấy lại Long Biên là đoạn kết vĩnh viễn.",
           "label": "narration"
@@ -302,8 +436,15 @@
       "audio_direction": "Nhạc chủ đề trở lại chậm",
       "lines": [
         {
-          "start": 425,
-          "end": 453,
+          "start": 424,
+          "end": 436.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ đứng yên trên cổng thành khép lại chặng kháng chiến bắt đầu từ năm năm trăm bốn mươi lăm. Những năm sau đó của Vạn Xuân còn nhiều đổi thay, phim không kể hết ở đây.",
+          "label": "narration"
+        },
+        {
+          "start": 438.5,
+          "end": 461.5,
           "speaker": "Ngọc Linh",
           "text": "Vạn Xuân là một dấu mốc trong lịch sử đấu tranh tự chủ của người Việt. Từ Lý Bí đến Triệu Quang Phục, những thay đổi về người lãnh đạo không xóa đi khát vọng ban đầu. Sau đó là một thời kỳ nhiều biến động khác. Sang thế kỷ thứ tám, cuộc đấu tranh chống chính quyền nhà Đường lại gắn với một tên tuổi lớn: Mai Thúc Loan.",
           "label": "narration"
