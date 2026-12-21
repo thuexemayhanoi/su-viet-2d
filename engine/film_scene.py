@@ -1995,7 +1995,9 @@ class SceneRenderer:
         k = max(H / 170.0, 0.66 * H / max(20.0, y1 - eye)) * push
         # tượng bán thân ngắn (dưới vai đã hết hình) → phóng lớn để phủ đáy khung có thể cắt đỉnh đầu:
         # hạ tầm mắt (tối đa 0,48H) cho trọn đầu tóc (bỏ qua mũ/lông cao quá 58 đơn vị trên mắt)
-        room = min(eye - y0, 58.0)
+        # tài sản có nón/mũ cao khai META["bust_room"] (đơn vị trên tầm mắt) để giữ trọn chóp nón trong khung
+        cap = float(((getattr(a.mod, "META", None) or {}) if a.mod else {}).get("bust_room", 58.0))
+        room = min(eye - y0, cap)
         ey = max(0.38 * H, 0.02 * H + room * k)
         if ey > 0.48 * H:
             k *= 0.46 * H / (room * k)

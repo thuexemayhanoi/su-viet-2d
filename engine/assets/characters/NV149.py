@@ -7,7 +7,7 @@ view="bust": cận cảnh nửa người, gốc giữa ngực (vẽ ở tỉ l�
 import math
 from engine.rig import pose, _weapon, _helmet, _pt, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "NV149", "ten": "Lưu Nhân Chú", "height": 1.0}
+META = {"id": "NV149", "ten": "Lưu Nhân Chú", "height": 1.0, "bust_room": 100}
 
 TAU = math.tau
 SKIN_DEF = "#B07A4F"
@@ -246,6 +246,48 @@ def _rider(ctx, kit, anim, ph, expr, mouth, ol):
 
 
 # ---------------------------------------------------------------- bán thân (bust)
+def _bust_torso(ctx, hip, sh, wh, ws, kit, ol):
+    """thân cận: vai tròn liền thân (không đĩa vai rời), giáp vai lục viền vàng ôm xuống bắp tay, cổ áo viền."""
+    cloth = hex2rgb(kit.get("mau_ao", "#1B5E20"))
+    strap = hex2rgb(kit.get("mau_giap", "#5D4037"))
+    trim = hex2rgb(kit.get("mau_vien", "#FFD54F"))
+    y0 = sh[1]
+    ctx.new_path()
+    ctx.move_to(hip[0] - wh, hip[1])
+    ctx.line_to(sh[0] - ws, y0 + 9)
+    ctx.curve_to(sh[0] - ws, y0 + 1, sh[0] - ws + 5, y0 - 2, sh[0] - ws + 11, y0 - 2)
+    ctx.line_to(sh[0] + ws - 11, y0 - 2)
+    ctx.curve_to(sh[0] + ws - 5, y0 - 2, sh[0] + ws, y0 + 1, sh[0] + ws, y0 + 9)
+    ctx.line_to(hip[0] + wh, hip[1])
+    ctx.close_path()
+    _c(ctx, cloth)
+    _fillpath(ctx, cloth, ol)
+    # bóng bên phải thân (nguồn sáng trái)
+    _poly(ctx, [(hip[0] + wh * 0.35, hip[1]), (hip[0] + wh, hip[1]), (sh[0] + ws, y0 + 9), (sh[0] + ws * 0.40, y0 - 2)],
+          shade(cloth, 0.72), 0)
+    # giáp ngực: các lá giáp ngang
+    for i in range(1, 6):
+        yy = y0 + 6 + i * 6.0
+        if yy > hip[1] - 2:
+            break
+        f = (yy - y0) / max(1.0, hip[1] - y0)
+        half = ws + (wh - ws) * f - 2
+        _line(ctx, [(-half, yy), (half, yy)], 0.8, shade(cloth, 0.58))
+    # giáp vai: nửa elip ôm mép vai, phủ xuống bắp tay
+    for sx in (-1, 1):
+        cx, cy = sh[0] + sx * (ws - 4), y0 + 6
+        ctx.save(); ctx.translate(cx, cy); ctx.scale(9.0, 8.0)
+        ctx.new_path(); ctx.arc(0, 0, 1, math.pi, TAU); ctx.line_to(1, 0.55)
+        ctx.curve_to(0.6, 0.85, -0.6, 0.85, -1, 0.55); ctx.close_path()
+        ctx.restore()
+        _c(ctx, shade(cloth, 0.85))
+        _fillpath(ctx, shade(cloth, 0.85), ol * 0.8)
+        _line(ctx, [(cx - 8.2, cy + 3.5), (cx + 8.2, cy + 3.5)], 1.1, trim)
+    # cổ áo viền vàng và dây giáp chéo
+    _line(ctx, [(-6.5, y0 - 1.5), (0, y0 + 4), (6.5, y0 - 1.5)], 1.6, trim)
+    _line(ctx, [(-ws * 0.55, y0 + 2), (wh * 0.5, hip[1] - 4)], 1.6, strap)
+
+
 def _bust(ctx, kit, expr, mouth, ph):
     skin = hex2rgb(kit.get("mau_da", SKIN_DEF))
     ctx.save()
@@ -253,14 +295,16 @@ def _bust(ctx, kit, expr, mouth, ph):
     ol = 0.7
     sway = 0.25 * math.sin(TAU * ph)
     R = 12.0
+    # cổ ngắn (tâm đầu cách vai ~1,4R), vai rộng, thân dài xuống dưới để khung cận phủ kín đáy khung
+    # mà không phải phóng to cắt mất chóp nón (bản trước: cổ 2R, thân ngắn → cận P41-S03 cắt nón)
     sh = (0.0, -2.0 + sway)
-    hip = (0.0, 24.0)
-    head = (0.0, -26.0 + sway * 0.5)
+    hip = (0.0, 40.0)
+    head = (0.0, -19.0 + sway * 0.5)
     # cổ trước, rồi thân (vai thấp hơn đầu, không che mặt)
     _poly(ctx, [(-5, head[1] + 8), (5, head[1] + 8), (6, sh[1] + 2), (-6, sh[1] + 2)], skin, ol)
     _poly(ctx, [(-5, head[1] + 8), (5, head[1] + 8), (6, head[1] + 14), (-5, head[1] + 14)],
           shade(skin, 0.65), 0)                      # bóng cằm đổ lên cổ
-    _torso(ctx, hip, sh, 15, 17, kit, ol)
+    _bust_torso(ctx, hip, sh, 19, 22, kit, ol)
     _circle(ctx, head[0], head[1], R, skin, ol)
     # bóng mũ đổ xuống trán
     _poly(ctx, [(-R * 0.9, head[1] - R * 0.52), (R * 0.9, head[1] - R * 0.52),
