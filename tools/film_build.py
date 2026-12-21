@@ -926,6 +926,9 @@ def task_hash(task, rver, names=None):
     tall = tallcast_version(task)
     if tall:            # khung cận cạnh người cưỡi ngựa/voi giữ đầu người cưỡi: chỉ cảnh trận có shot đó dựng lại
         obj["tall"] = tall
+    mcast = mountcast_version(task)
+    if mcast:           # tướng cưỡi ngựa trong cảnh trận thu về cỡ thật bên lính đứng: chỉ cảnh trận đó dựng lại
+        obj["mountcast"] = mcast
     crun = closerun_version(task)
     if crun:            # chuỗi cận thoại dài chen khung hai người: chỉ cảnh trận đó dựng lại
         obj["closerun"] = crun
@@ -977,6 +980,9 @@ def task_hash(task, rver, names=None):
     inlift = inlift_version(task)
     if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
         obj["inlift"] = inlift
+    mount = mount_version(task)
+    if mount:           # người cưỡi ngựa thu về cỡ thật / sinh vật không vẽ thế người: chỉ cảnh đó dựng lại
+        obj["mount"] = mount
     boatcam = boatcam_version(task)
     if boatcam:         # khung lời dẫn sông trống người → máy bám thuyền có người chèo
         obj["boatcam"] = boatcam
@@ -1114,6 +1120,16 @@ def inlift_version(task):
     return fs.inlift_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
+def mount_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "mount_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.mount_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
 def boatcam_version(task):
     if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
         return None
@@ -1216,6 +1232,16 @@ def tallcast_version(task):
     if not hasattr(ba, "tallcast_tag"):
         return None
     return ba.tallcast_tag(seg["battle_id"], seg["scene_id"])
+
+
+def mountcast_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "mountcast_tag"):
+        return None
+    return ba.mountcast_tag(seg["battle_id"], seg["scene_id"])
 
 
 def figmin_version(task):

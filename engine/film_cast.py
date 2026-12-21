@@ -31,6 +31,65 @@ _TONES = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323"}
 # và vua nhỏ trong điện). Nay SpriteBank tạm thay các hàm vũ khí cầm tay đó bằng hàm rỗng khi cảnh xin armed=False;
 # giữ nỏ (vật cốt truyện P01), gươm đeo hông, cung đeo lưng, khiên.
 DISARM_VERSION = "disarm-1"
+# người cưỡi ngựa: tài sản vẽ theo cỡ riêng, đầu người cưỡi 150–200 đơn vị (người đứng 100), ngựa lưng ngang đầu
+# người đứng → tướng cưỡi cao 1,5–1,9 lần lính đứng cạnh (21/12, #41 P25 T39 bến Thiên Mạc). Thu từng tài sản sao cho
+# đỉnh đầu người cưỡi (bỏ cán giáo, cờ rời) ở MOUNT_HEAD đơn vị (~1,3–1,4 người đứng), không phóng to, không dưới
+# MOUNT_MIN. Dùng cho cảnh thường (film_scene, Actor.height) và cảnh trận (sprites). mount-1 (hệ số chung 0,72) làm
+# người cưỡi thấp ngang lính đứng ở NV096 → bỏ, không phát hành.
+MOUNT_VERSION = "mount-2"
+MOUNT_HEAD = 140.0
+MOUNT_MIN = 0.66
+
+
+def _mount_probe(mod, kit, _cache={}):
+    """(cưỡi?, hệ số thu) của tài sản nhân vật, tính một lần: toàn thân là người cưỡi ngựa/voi khi khối thân rộng
+    > 80 đơn vị ở tầm 50–105 trên đất ít nhất 10 hàng (cùng luật SpriteBank.is_mounted); sinh vật (META creature)
+    không tính. Đỉnh người cưỡi: mặt nạ mở 9×9 (bỏ cán giáo/cột cờ mảnh), lấy mảng lớn nhất (người + ngựa)."""
+    if mod is None:
+        return False, 1.0
+    key = id(mod)
+    if key not in _cache:
+        meta = getattr(mod, "META", None) or {}
+        res = (False, 1.0)
+        if not meta.get("creature"):
+            import numpy as np
+            surf = cairo.ImageSurface(cairo.FORMAT_A8, 500, 400)
+            ctx = cairo.Context(surf)
+            ctx.translate(250, 330)
+            try:
+                mod.draw(ctx, kit or {}, "idle", 0.0, view="full")
+                surf.flush()
+                a = np.ndarray((400, surf.get_stride()), np.uint8, surf.get_data())[:, :500] > 20
+                band = a[330 - 105:330 - 50]
+                rows = 0
+                for r in band:
+                    d = np.diff(np.concatenate(([0], r.astype(np.int8), [0])))
+                    st, en = np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]
+                    rows += bool(len(st)) and int((en - st).max()) > 80
+                if rows >= 10:
+                    from scipy import ndimage as ndi
+                    e = ndi.binary_opening(a, structure=np.ones((9, 9), bool))
+                    lab, n = ndi.label(e)
+                    top = None
+                    if n:
+                        sizes = ndi.sum(e, lab, range(1, n + 1))
+                        ys = np.nonzero(lab == 1 + int(np.argmax(sizes)))[0]
+                        top = 330 - int(ys.min())
+                    k = 1.0 if not top else clamp(MOUNT_HEAD / top, MOUNT_MIN, 1.0)
+                    res = (True, round(k, 3))
+            except Exception:
+                res = (False, 1.0)
+        _cache[key] = res
+    return _cache[key]
+
+
+def asset_is_mounted(mod, kit=None):
+    return _mount_probe(mod, kit)[0]
+
+
+def mount_scale(mod, kit=None):
+    """hệ số thu toàn thân của tài sản người cưỡi (1.0 nếu không cưỡi)."""
+    return _mount_probe(mod, kit)[1]
 _HELD_WEAPON = re.compile(r"^_(sword|swords|saber|sabre|blade|dao|glaive|spear|halberd|kich|axe|riu|mace|club|pike|kiem|guom|giao)$")
 _DISARM_KEY = "__disarm__"
 
@@ -437,6 +496,10 @@ class SpriteBank:
         """toàn thân của tài sản là người cưỡi ngựa/voi (khối thân rộng > 80 đơn vị ở tầm 50–105 trên đất)."""
         if actor.mod is None:
             return False
+        # sinh vật truyền thuyết (rùa vàng Kim Quy NV006) không phải người cưỡi: không bao giờ vẽ thế bằng người đứng
+        # (21/12: P01-S03 rùa bị thay bằng người đứng theo kit)
+        if (getattr(actor.mod, "META", None) or {}).get("creature"):
+            return False
         key = ("mounted", actor.id, id(actor.mod))
         if key not in self.bbox:
             rows = self._mask(actor, "full", -200, -105, 200, -50, raw=True)
@@ -446,7 +509,8 @@ class SpriteBank:
     def head_top(self, actor):
         """đỉnh đầu (kể cả mũ) trong toàn thân, đơn vị tài sản (âm, gốc ở chân): dò cột giữa, bỏ cán
         giáo/cờ mảnh; kẹp trong [-160, -80]."""
-        key = ("head", actor.id, id(actor.mod), actor.look_key())
+        mounted = bool(getattr(actor, "mounted", False))
+        key = ("head", actor.id, id(actor.mod), actor.look_key(), mounted)
         if key not in self.bbox:
             y0 = -220
             rows = self._mask(actor, "full", -22, y0, 22, -40)
@@ -465,7 +529,8 @@ class SpriteBank:
                 top = ext
             # kẹp dưới −50 (trước là −80): tài sản trẻ con tự vẽ thấp (NV062 Đinh Toàn cao 62 đơn vị) bị coi như
             # cao 80 → máy ngắm trên đầu, đầu tụt xuống đáy khung (21/12, P14-S02 ~200 s)
-            self.bbox[key] = clamp(max(top, ext), -160.0, -50.0)
+            # người cưỡi ngựa (mount_scale): đầu cao tới ~200 đơn vị tài sản; kẹp −160 làm máy ngắm thấp hơn đầu
+            self.bbox[key] = clamp(max(top, ext), -210.0 if mounted else -160.0, -50.0)
         return self.bbox[key]
 
     def bust_eye(self, actor):

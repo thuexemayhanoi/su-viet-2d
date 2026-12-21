@@ -5,6 +5,7 @@ import json, math, os
 import cairo
 from .rig import draw_human, draw_elephant, draw_horse, draw_boat
 from . import assets
+from .film_cast import mount_scale
 
 FRAMES = {"idle": 4, "walk": 8, "run": 8, "attack": 8, "die": 8, "dead": 1, "row": 8, "carry": 8}
 
@@ -146,6 +147,10 @@ class SpriteCache:
         a_anim = anim if anim in _ANIM_OK else "walk"
         drawn = False
         if char is not None:
+            mk = mount_scale(char, kit)
+            if mk < 1.0:
+                # tướng cưỡi ngựa (tài sản nhân vật): thu về cỡ thật bên lính đứng, gốc chân giữ nguyên (mount-2)
+                ctx.scale(mk, mk)
             char.draw(ctx, kit, anim, phq, view="full")
             drawn = True
         elif asset is not None:

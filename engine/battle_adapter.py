@@ -2439,6 +2439,35 @@ def tallcast_tag(battle_id, scene_id):
     return None
 
 
+@functools.lru_cache(maxsize=None)
+def mountcast_tag(battle_id, scene_id):
+    """film_cast.MOUNT_VERSION nếu cảnh trận có vai diễn là tướng cưỡi ngựa (tài sản nhân vật) — sprites thu về cỡ
+    thật bên lính đứng (21/12, #41 P25 T39): chỉ dựng lại các đoạn đó."""
+    from .film_cast import MOUNT_VERSION, mount_scale
+    from . import assets as _assets
+    if not MOUNT_VERSION:
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    for g in script.get("groups", []):
+        unit = str(g.get("unit") or "")
+        if g.get("count", 0) > 0 and unit.startswith("NV"):
+            try:
+                mod = _assets.load("characters", unit)
+            except Exception:
+                mod = None
+            if mount_scale(mod) < 1.0:
+                return MOUNT_VERSION
+    return None
+
+
 CLOSERUN_VERSION = "closerun-1"
 
 

@@ -9,7 +9,7 @@ import random
 import cairo
 from engine.rig import _seg, _poly, _circle, _pt, hex2rgb, shade, mix, OUTLINE
 
-META = {"id": "NV006", "ten": "Rùa vàng Kim Quy", "height": 1.0}
+META = {"id": "NV006", "ten": "Rùa vàng Kim Quy", "height": 1.0, "creature": True}
 
 TAU = math.tau
 GOLD = hex2rgb("#FFD700")

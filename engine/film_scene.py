@@ -40,7 +40,7 @@ import cairo
 from .core import clamp, smooth, lerp, mix
 from . import hud
 from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur, day_exterior, moon_lift
-from .film_cast import Actor, Cue, SpriteBank
+from .film_cast import Actor, Cue, SpriteBank, MOUNT_VERSION, mount_scale
 from .film_props import props_for, draw_prop, is_letter, is_paper, PAPER_VERSION
 from . import film_props
 from . import film_map
@@ -606,6 +606,20 @@ def inlift_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return f"{INLIFT_VERSION}:{max(vals)}" if vals else None
 
 
+def mount_tag(film_plan, dscene, lscene):
+    """MOUNT_VERSION khi cảnh có người cưỡi ngựa được thu nhỏ, hoặc có sinh vật (rùa Kim Quy) trước bị vẽ thế bằng
+    người đứng."""
+    if not MOUNT_VERSION or not dscene:
+        return None
+    r = _tag_renderer(film_plan, dscene, lscene)
+    if r is None:
+        return None
+    for a in r.actors.values():
+        if getattr(a, "mount_k", 1.0) < 1.0 or (getattr(a.mod, "META", None) or {}).get("creature"):
+            return MOUNT_VERSION
+    return None
+
+
 def disarm_tag(film_plan, dscene, lscene):
     """film_cast.DISARM_VERSION khi cảnh trong nhà/đời thường có nhân vật mà tài sản chỉ cất vũ khí được bằng cách
     thay hàm vũ khí cầm tay (draw chưa nhận armed=), vd NV059 Lê Hoàn cầm trường đao trong điện (P14)."""
@@ -696,6 +710,7 @@ INLIFT_MAX = 0.72
 # không người ở cảnh sông/biển, lúc giữa shot không thấy người sinh hoạt nào và thuyền lớn có người chèo nằm
 # ngoài khung → máy bám thuyền đó (thuyền được đặt vào khung ở giữa shot), xen cỡ trung/toàn
 BOATCAM_VERSION = "boatcam-1"
+
 CARDSUBJ_VERSION = "cardsubj-1"     # thẻ tên gọi đúng người trong khung (P34-S05)
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
 
@@ -1787,6 +1802,11 @@ class SceneRenderer:
         ride = any(w in self.scene_text for w in RIDE_WORDS)
         for a in self.actors.values():
             if a.mod is None or not NV_RE.match(a.id):
+                continue
+            if ride and MOUNT_VERSION and self.bank.is_mounted(a):
+                a.mounted = True
+                a.mount_k = mount_scale(a.mod, a.kit)
+                a.height = a.height * a.mount_k
                 continue
             if not ride and self.bank.is_mounted(a):
                 a.standin = True
