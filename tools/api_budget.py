@@ -9,6 +9,7 @@ bởi tools/claude_build_assets.py). Tệp này thêm mức chặn cho từng l�
                                                           # gọi claude_build_assets.py qua đầu mối này
     python tools/api_budget.py densify-submit -- --pending   # gửi lô làm dày kịch bản (claude_densify.py)
     python tools/api_budget.py ost-submit -- --all           # gửi lô chữ trên màn hình (claude_ost.py)
+    python tools/api_budget.py seo-submit -- --films P01,P02 # gửi lô chữ SEO (seo_pack.py), chạy sau 50/50
 
 Lệnh build tự đặt --budget = mốc + mức dừng − đệm một lượt gọi xấu nhất, và --workers 1
 để không có hai lượt gọi chạy song song vượt mức. Hết hạn mức thì từ chối gọi, thoát mã 3.
@@ -36,7 +37,7 @@ def turn():
 def reserved():
     """tiền giữ chỗ của các lô (làm dày, chữ trên màn hình) đã gửi mà chưa thu kết quả (chưa vào sổ)."""
     tot = 0.0
-    for name in ("api_densify_state.json", "api_ost_state.json"):
+    for name in ("api_densify_state.json", "api_ost_state.json", "api_seo_state.json"):
         p = os.path.join(ROOT, "bible", name)
         if not os.path.exists(p):
             continue
@@ -69,6 +70,8 @@ def main():
     dz.add_argument("rest", nargs=argparse.REMAINDER)
     oz = sub.add_parser("ost-submit")
     oz.add_argument("rest", nargs=argparse.REMAINDER)
+    sz = sub.add_parser("seo-submit")
+    sz.add_argument("rest", nargs=argparse.REMAINDER)
     a = ap.parse_args()
 
     if a.cmd == "start":
@@ -81,6 +84,26 @@ def main():
         print(json.dumps(status(), ensure_ascii=False))
     elif a.cmd == "status":
         print(json.dumps(status(), ensure_ascii=False))
+    elif a.cmd == "seo-submit":
+        st = status()
+        rest = [x for x in a.rest if x != "--"]
+        if any(x.startswith("--budget") for x in rest):
+            sys.exit("Không tự đặt --budget-left: đầu mối này đặt thay")
+        left = round(st["baseline_usd"] + st["stop_usd"] - st["ledger_usd"] - st["reserved_pending"], 4)
+        if left <= 0.5:
+            print(json.dumps(st, ensure_ascii=False))
+            print("Hết hạn mức của lượt: không gọi API.", file=sys.stderr)
+            sys.exit(3)
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("seo_pack", os.path.join(ROOT, "tools", "seo_pack.py"))
+        sp = importlib.util.module_from_spec(spec); spec.loader.exec_module(sp)
+        left = round(left + sp.pending_reserve(), 4)      # seo_pack tự trừ phần giữ chỗ của chính nó
+        cmd = [sys.executable, os.path.join(ROOT, "tools", "seo_pack.py"), "submit", *rest,
+               "--budget-left", str(left), "--via-gate"]
+        print("gọi:", " ".join(cmd), file=sys.stderr)
+        rc = subprocess.call(cmd, cwd=ROOT)
+        print(json.dumps(status(), ensure_ascii=False))
+        sys.exit(rc)
     elif a.cmd == "ost-submit":
         st = status()
         rest = [x for x in a.rest if x != "--"]
