@@ -6,7 +6,7 @@ Cập nhật: 21/12/2026 04:45 UTC. Nhánh: `claude/exciting-faraday-oofhm1`.
 
 | Hạng mục | Trạng thái |
 |---|---|
-| MP4 đạt trong 50 phim | **0/50**. Lô đang chạy trên 5 máy (xem "Lệnh dựng lô"). P11 (máy 2) đã gửi một bản nhưng tự chấm FAIL (camera 6,5, ánh sáng 7): đã sửa, đang dựng lại. P01 (máy chính) đang dựng lại các đoạn trận theo battle-4. |
+| MP4 đạt trong 50 phim | **1/50**: P01 PASS 21/12 05:40 (45,00 phút = Matrix; −14,1 LUFS, −2,8 dBTP; 591 khối SRT, ASR lệch trung vị 0,17 s; xem: camera 8, ánh sáng 8, giọng 8, tiếng 8), đã gửi chủ dự án. Lô đang chạy trên 5 máy (xem "Lệnh dựng lô"); máy chính đang làm P02. Phim máy 2–5 đã gửi trước các bản sửa 21/12 sẽ được dựng lại phần cũ và gửi lại. |
 | Pilot P13 (2–3 phút, không tính vào 50) | **PASS** bản v3 2,83 phút (film_scene-12, battle-3, film_audio/2): −14,2 LUFS, −2,8 dBTP, 38 khối SRT; nghe lại bằng ASR CER 0,23, lệch đầu khối trung vị 0,17 s. Điểm xem: camera 8, ánh sáng 8 (hội thoại 7,5, trận 8,5), giọng 8, tiếng 8. Đã gửi chủ dự án. |
 | Cổng giọng Ngọc Linh | **PASS** 21/12/2026 theo chấp thuận của chủ dự án ("tương đối ổn… cứ dùng vậy được"); không có điểm số. Xem `VOICE_GATE.md`. |
 | Độ phủ lời thoại | **131/131 kịch bản đạt ngưỡng** (phim 55%, trận 45%; `DENSIFY_SPEC.md`), làm dày qua Claude API. |
@@ -71,6 +71,7 @@ Sửa ngày 21/12 sau khi máy 2 chấm P11 FAIL:
 8. `b7e743c` nhịp "Thẻ <tên nhân vật>" hiện thẻ tên ở shot đầu của nhịp, giữ cách gọi khác sau "/" (vd. "Lý Triện / Lê Triện"). Băm có `CARD_VERSION`: 27 cảnh, 87 phút, P32–P50.
 9. Cảnh đêm T19-S07 (P11) dựng lại 21/12 không còn tối (độ sáng trung bình 115–118/255); mục này đóng.
 
+10. `ae46a79` 39 tài sản NV nhận `draw(..., armed=False)`: cảnh trong nhà cất vũ khí (P01-S09 trước đó Trọng Thủy chĩa gươm về phía Mỵ Châu). Bản `armed=True` giống bản cũ từng điểm ảnh. `revisions.json`: 16 cảnh trong nhà, 48 phút (P01 P02 P03 P05 P06 P08 P09 P14 P15 P23).
 Thử nghiệm sửa engine làm trong worktree riêng `/home/user/dev-wt` (nhánh cục bộ `dev-life`), rồi cherry-pick sang nhánh sản xuất khi đã xong, để không đổi tệp dưới lô đang chạy.
 
 ## Ước lượng máy
