@@ -265,6 +265,10 @@ DEPICT_WORDS = ("ra đánh", "đánh vào", "đánh úp", "đánh tan", "tấn c
                 "mắc cọc", "vỡ mạn", "nghiêng", "phóng hỏa", "đốt thuyền", "bắn tên", "rút chạy", "tháo chạy",
                 "truy kích", "vây đánh", "công thành", "phá thành", "xung phong", "áp sát", "đâm", "chìm")
 SYMBOLIC_MARKS = ("tượng trưng", "biểu trưng", "mờ", "xa", "che", "bóng", "ẩn", "khói che")
+# Lời dẫn nói tới quân ta đang có mặt/hành tiến (cảnh cắm cờ, không dàn dựng) → đưa đạo quân phe A lên hình
+MARCH_VERSION = "march-1"
+MARCH_NARRATION = ("người lính", "nghĩa quân", "đạo quân", "đoàn quân", "hành quân", "tiến quân", "tiến ra",
+                   "binh lính", "quân lính", "quân lam sơn", "quân ta", "đại quân")
 ARMY_WORDS = ("đoàn thuyền", "chiến thuyền", "thuyền chiến", "lâu thuyền", "thuyền lớn", "thuyền nhẹ", "đội hình",
               "đạo quân", "binh", "quân đội", "đoàn quân", "hàng quân", "hai phía", "đối phương", "trại", "doanh",
               "đồn", "đội quân", "thủy quân", "quân thủy", "kỵ", "voi chiến", "thuyền việt", "thuyền nam hán")
@@ -461,7 +465,10 @@ def analyse_scene(battle_id, plan, lit):
     map_stakes = map_ok and mentions(map_text, "cọc")
     fire_ok = level >= 3 and mentions(act_text, "lửa", "cháy", "đốt", "phóng hỏa", "hỏa công")
     boat_near = staged and mentions(act_text, "thuyền", "mạn", "bến", "lên thuyền")
-    return dict(
+    narration = " / ".join(c["text"] for c in cues if c["speaker"] == NARRATOR).lower()
+    march = (not army and level == 1 and not staged and label in ("historical", "dramatization")
+             and mentions(narration, *MARCH_NARRATION))
+    return dict(march=march,
         battle_id=battle_id, scene_id=plan.get("id") or lit.get("id"), start_ms=s0, end_ms=s1,
         duration=dur, label=label, setting=plan.get("setting") or lit.get("setting"), visual=visual,
         act_text=act_text, light=light, audio=audio, limits=limits, cues=cues, shots=shots, cast=cast,
@@ -524,9 +531,12 @@ def build_layout(ana, base, preset):
     groups, spots = [], {}
     level = ana["level"]
     near_busy = []
-    if level >= 2 or (level >= 1 and ana["army"]):
+    march = ana.get("march") and level >= 1
+    if level >= 2 or (level >= 1 and ana["army"]) or march:
         for g in base.get("groups", []):
             g = copy.deepcopy(g)
+            if march and not ana["army"] and g["team"] != "A":
+                continue        # lời dẫn chỉ nói quân ta hành tiến: không dựng đạo quân đối phương
             if g["unit"].startswith("NV") and (ana["staged"] or level < 3):
                 continue
             if g["unit"] == "flag" and ana["flags_kits"]:
@@ -629,6 +639,8 @@ def build_layout(ana, base, preset):
             xf = width * (0.2 + 0.6 * i / (nf - 1))
             if abs(xf - x_set) < 18:
                 xf += 26
+        elif march and xs:
+            xf = sum(xs) / len(xs)      # cờ đi giữa đạo quân hành tiến, không đứng riêng một góc đồng
         else:
             xf = x_set + (9 if ana["staged"] else 0)
         team = "B" if k == kits.get("B") else "A"
@@ -1518,7 +1530,7 @@ def _director_class():
             if h is None:
                 import numpy as np
                 pxm = 1.06 ** round(math.log(16) / math.log(1.06))
-                img, ox, oy = self.sprites.get(u.kind, u.kit, "idle", 0.0, 16, False)
+                img, ox, oy = self.sprites.get(u.kind, u.kit, "idle", 0.0, 16, False, uid=u.id)
                 img.flush()
                 a = np.frombuffer(img.get_data(), np.uint8).reshape(img.get_height(), img.get_stride() // 4, 4)
                 rows = np.nonzero(a[:, : img.get_width(), 3].max(axis=1) > 40)[0]
@@ -1533,7 +1545,7 @@ def _director_class():
             if sx < -s * 4 or sx > cam.W + s * 4 or sy - s * 9 > cam.H:
                 return
             raster = 2 ** math.ceil(math.log2(clamp(s, 8, HI_RASTER)))
-            img, ox, oy = self.sprites.get(u.kind, u.kit, u.anim, u.ph, raster, u.face < 0)
+            img, ox, oy = self.sprites.get(u.kind, u.kit, u.anim, u.ph, raster, u.face < 0, uid=u.id)
             scale = s / (1.06 ** round(math.log(raster, 1.06)))
             light.ground_shadow(c, cam, u, wl)
             c.save()
@@ -1951,3 +1963,16 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+def march_tag(battle_id, scene_id):
+    """MARCH_VERSION nếu cảnh được thêm đạo quân hành tiến theo lời dẫn (để chỉ dựng lại các đoạn đó)."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        return MARCH_VERSION if analyse_scene(battle_id, sc, lit).get("march") else None
+    except Exception:
+        return None

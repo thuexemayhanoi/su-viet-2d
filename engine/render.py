@@ -241,7 +241,7 @@ class Director:
         fog = 2 if u.z > 55 else (1 if u.z > 30 else 0)
         flip = u.face < 0
         anim = u.anim if not u.boat else "row"
-        surf, ox, oy = self.sprites.get(u.kind, u.kit, anim, u.ph, s, flip, fog)
+        surf, ox, oy = self.sprites.get(u.kind, u.kit, anim, u.ph, s, flip, fog, uid=u.id)
         if self.light:
             self.light.ground_shadow(ctx, cam, u, wl)
         if u.boat and (u.tilt or u.sink):

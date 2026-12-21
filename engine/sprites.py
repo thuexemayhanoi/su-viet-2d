@@ -116,11 +116,12 @@ class SpriteCache:
                 bb = _union(bb, (-0.65 * L, -max(270, 0.55 * L), 0.65 * L + 40, 120))
         return bb
 
-    def get(self, unit, kit_id, anim, ph, px_per_m, flip, fog=0, extra=0):
+    def get(self, unit, kit_id, anim, ph, px_per_m, flip, fog=0, extra=0, uid=None):
         nf = FRAMES.get(anim, 8)
         fi = int(ph * nf) % nf
         q = round(math.log(max(px_per_m, 0.5)) / math.log(1.06))
-        key = (unit, kit_id, anim, fi, q, flip, fog, extra)
+        look = (int(uid) % 6) + 1 if (uid is not None and unit == "civilian") else 0
+        key = (unit, kit_id, anim, fi, q, flip, fog, extra, look)
         hit = self.cache.get(key)
         if hit is not None:
             return hit
@@ -161,7 +162,7 @@ class SpriteCache:
         if not drawn:
             if body == "human":
                 general = unit == "general"
-                draw_human(ctx, kit, unit, anim, phq, 1.15 if general else 1.0, cape=general, beard=general)
+                draw_human(ctx, kit, unit, anim, phq, 1.15 if general else 1.0, cape=general, beard=general, look=look)
             elif body == "elephant":
                 draw_elephant(ctx, kit, anim, phq, white=(unit == "elephant_white"))
             elif body == "horse":

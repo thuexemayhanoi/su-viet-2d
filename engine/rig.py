@@ -301,7 +301,22 @@ def _shield(ctx, style, hand, kit):
 
 
 # ---------------------------------------------------------------- người
-def draw_human(ctx, kit, unit="spear", anim="idle", ph=0.0, scale=1.0, cape=False, beard=False, seated=False):
+# Dân thường trong cảnh trận: màu áo và mũ khác nhau theo số thứ tự (look 1..6), để một nhóm không giống hệt nhau
+CIV_SHIRTS = ("#795548", "#3E4A61", "#8D6E63", "#5D6B4E", "#A1887F", "#4A3B32")
+
+
+def _civ_hat(ctx, kind, hx, hy):
+    if kind == 1:       # nón lá
+        _poly(ctx, [(hx - 17, hy - 3), (hx + 17, hy - 3), (hx, hy - 19)], (0.86, 0.76, 0.52))
+        _seg(ctx, (hx - 17, hy - 3), (hx + 17, hy - 3), 1.6, (0.62, 0.52, 0.32), outline=False)
+    elif kind == 2:     # khăn vấn
+        _poly(ctx, [(hx - 10, hy - 1), (hx + 9, hy - 2), (hx + 8, hy - 11), (hx - 9, hy - 11)], (0.20, 0.22, 0.30))
+        _seg(ctx, (hx - 9, hy - 6), (hx + 8, hy - 7), 1.4, (0.32, 0.34, 0.44), outline=False)
+
+
+def draw_human(ctx, kit, unit="spear", anim="idle", ph=0.0, scale=1.0, cape=False, beard=False, seated=False, look=0):
+    if look and unit == "civilian":
+        kit = dict(kit, mau_ao=CIV_SHIRTS[look % len(CIV_SHIRTS)])
     wpn, has_shield, atk = UNIT_TYPES.get(unit, UNIT_TYPES["spear"])
     if unit == "straw_shield" and anim in ("walk", "run", "idle"):
         anim = "carry"
@@ -374,6 +389,8 @@ def draw_human(ctx, kit, unit="spear", anim="idle", ph=0.0, scale=1.0, cape=Fals
     if beard:
         _poly(ctx, [(head[0] + 1, head[1] + 4), (head[0] + 8, head[1] + 3), (head[0] + 3, head[1] + 16)], (0.1, 0.08, 0.07), outline=False)
     _helmet(ctx, kit.get("mu", "none"), head[0], head[1], kit)
+    if look and unit == "civilian":
+        _civ_hat(ctx, look % 3, head[0], head[1])
     # cánh tay gần + khiên
     hF, aF = arm(p["armF"], cloth)
     if wpn == "flag":

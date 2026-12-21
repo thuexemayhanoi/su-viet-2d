@@ -71,7 +71,7 @@ class LightingV3(Landscape):
             return
         raster = 2 ** math.ceil(math.log2(clamp(s, 8, 64)))
         img, ox, oy = cache.get(
-            u.kind, u.kit, "row" if boat else u.anim, u.ph, raster, u.face < 0
+            u.kind, u.kit, "row" if boat else u.anim, u.ph, raster, u.face < 0, uid=u.id
         )
         scale = s / (1.06 ** round(math.log(raster, 1.06)))
         self.ground_shadow(c, cam, u, wl)

@@ -890,7 +890,20 @@ def task_hash(task, rver, names=None):
     card = card_version(task)
     if card:            # thẻ tên cho nhịp 'Thẻ <tên>': chỉ cảnh có nhịp đó dựng lại
         obj["card"] = card
+    march = march_version(task)
+    if march:           # đạo quân hành tiến theo lời dẫn: chỉ 28 cảnh trận đó dựng lại
+        obj["march"] = march
     return hobj(obj, 24)
+
+
+def march_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "march_tag"):
+        return None
+    return ba.march_tag(seg["battle_id"], seg["scene_id"])
 
 
 def card_version(task):
@@ -1205,11 +1218,22 @@ def _mix_seg_entry(args):
         return {"seg_id": seg["seg_id"], "error": f"{type(e).__name__}: {e}", "trace": traceback.format_exc()[-1500:]}
 
 
+# chữ viết theo cách đọc cho TTS → chữ hiển thị trên phụ đề (lời đọc giữ nguyên)
+SUB_DISPLAY = (("Sử Việt hai đê", "Sử Việt 2D"), ("sử Việt hai đê", "sử Việt 2D"))
+
+
+def sub_display(text):
+    from vi_numerals import subs_numerals    # niên đại bằng chữ → chữ số
+    text = subs_numerals(text)
+    for a, b in SUB_DISPLAY:
+        text = text.replace(a, b)
+    return text
+
+
 def srt_from_manifest(vman):
-    from vi_numerals import subs_numerals    # niên đại bằng chữ → chữ số (chỉ phụ đề; lời đọc giữ nguyên)
     timed = []
     for vid, c in vman["cues"].items():
-        timed.append({"pieces": [{"text": subs_numerals(p["text"]), "start": c["start_s"] + p["offset_s"],
+        timed.append({"pieces": [{"text": sub_display(p["text"]), "start": c["start_s"] + p["offset_s"],
                                   "end": c["start_s"] + p["offset_s"] + p["dur_s"]} for p in c["pieces"]]})
     return FS.build_srt(timed)
 
@@ -1258,6 +1282,9 @@ def cmd_fresh(fid):
             newer.append(s["seg_id"])
     why = ([f"{len(stale)} đoạn cũ so với mã dựng hiện hành: {stale[:4]}"] if stale else []) + \
           ([f"{len(newer)} đoạn dựng sau MP4: {newer[:4]}"] if newer else [])
+    srt_p = os.path.join(film_dir(fid), f"{fid}.srt")
+    if not os.path.exists(srt_p) or read_text(srt_p) != FS.to_srt(srt_from_manifest(vman)):
+        why.append("phụ đề khác bản sinh từ mã hiện hành (chạy lại mix)")
     return not why, why
 
 
