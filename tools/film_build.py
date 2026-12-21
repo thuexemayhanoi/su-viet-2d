@@ -968,6 +968,9 @@ def task_hash(task, rver, names=None):
     moon = moon_version(task)
     if moon:            # đêm ngoài trời không đèn nâng phơi sáng: chỉ các cảnh đó dựng lại
         obj["moon"] = moon
+    flagtext = flagtext_version(task)
+    if flagtext:        # chữ trên cờ không lật gương khi người cầm cờ quay trái; chỉ cảnh có cờ có chữ dựng lại
+        obj["flagtext"] = flagtext
     closevar = closevar_version(task)
     if closevar:        # trận: khung cận lặp cùng một người đổi xen cận chặt/cận rộng; chỉ các cảnh đó dựng lại
         obj["closevar"] = closevar
@@ -1062,6 +1065,20 @@ def banner_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.banner_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def flagtext_version(task):
+    seg = task["seg"]
+    if seg["renderer"] == "battle" and seg.get("battle_id"):
+        ba = importlib.import_module("engine.battle_adapter")
+        return ba.flagtext_tag(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "flagtext_tag") else None
+    if seg["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "flagtext_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.flagtext_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def closevar_version(task):

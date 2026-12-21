@@ -9,6 +9,7 @@ from .core import hex2rgb, shade, mix
 
 TAU = math.tau
 OUTLINE = (0.10, 0.07, 0.05)
+FLAGTEXT_VERSION = "flagtext-1"     # chữ trên cờ không lật gương khi hình lật ngang (21/12, P10 "南漢")
 
 # Loại lính -> (vũ khí, có khiên không, bộ động tác tấn công)
 UNIT_TYPES = {
@@ -281,8 +282,16 @@ def _weapon(ctx, wpn, hand, ang, kit, flash=0.0, ph=0.0):
             ctx.select_font_face("Noto Serif CJK SC", 0, 1)
             ctx.set_font_size(18 if len(txt) <= 2 else 11)
             ext = ctx.text_extents(txt)
-            ctx.move_to(top[0] - 29 - ext.width / 2, top[1] + 26)
+            cx = top[0] - 29
+            m = ctx.get_matrix()
+            ctx.save()
+            if FLAGTEXT_VERSION and m.xx * m.yy - m.xy * m.yx < 0:
+                # hình lật ngang (người quay trái): lật chữ lại quanh tâm lá cờ để chữ không thành ảnh gương
+                ctx.translate(cx, 0); ctx.scale(-1, 1); ctx.translate(-cx, 0)
+            ctx.move_to(cx - ext.width / 2 - ext.x_bearing, top[1] + 26) if FLAGTEXT_VERSION else \
+                ctx.move_to(cx - ext.width / 2, top[1] + 26)
             _c(ctx, (1, 0.92, 0.55)); ctx.show_text(txt)
+            ctx.restore()
     elif wpn == "oar":
         tip = (hand[0] + d[0] * 60, hand[1] + d[1] * 60)
         _seg(ctx, hand, tip, 2.5, wood)

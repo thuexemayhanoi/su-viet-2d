@@ -2299,6 +2299,28 @@ def cast_asset_ids(battle_id, scene_id):
     return set(re.findall(r'"([A-Z]{2}\d{2,3})"', json.dumps(script.get("groups", []), ensure_ascii=False)))
 
 
+def flagtext_tag(battle_id, scene_id):
+    """rig.FLAGTEXT_VERSION khi cảnh trận có người cầm cờ mặc kit có chữ trên cờ (chữ từng lật gương khi quay trái)."""
+    from .rig import FLAGTEXT_VERSION
+    if not FLAGTEXT_VERSION:
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    from .kit_patch import patch_kits
+    kits = patch_kits(_data("kits"), script.get("film"))
+    for g in script.get("groups", []):
+        if g.get("unit") == "flag" and g.get("count", 0) > 0 and (kits.get(g.get("kit")) or {}).get("chu_tren_co"):
+            return FLAGTEXT_VERSION
+    return None
+
+
 def closevar_tag(battle_id, scene_id):
     """CLOSEVAR_VERSION khi cảnh trận có khung cận lặp lại cùng một người (nay đổi xen cận chặt/cận rộng)."""
     global CLOSEVAR_VERSION

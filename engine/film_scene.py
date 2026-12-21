@@ -512,6 +512,21 @@ def cast_asset_ids(film_plan, dscene, lscene):
     return {a.asset_id for a in r.actors.values() if not getattr(a, "missing", False)}
 
 
+def flagtext_tag(film_plan, dscene, lscene):
+    """rig.FLAGTEXT_VERSION khi cảnh phim có người cầm cờ (dàn diễn hoặc đời sống) mặc kit có chữ trên cờ."""
+    from .rig import FLAGTEXT_VERSION
+    if not FLAGTEXT_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    for a in r.actors.values():
+        if getattr(a, "unit", None) == "flag" and (a.kit or {}).get("chu_tren_co"):
+            return FLAGTEXT_VERSION
+    return None
+
+
 def basket_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """film_props.BASKETHAND_VERSION khi đoạn [t0, t1] có khung chèn giỏ mà nhịp có việc tay (buộc, nối, trao…):
     bàn tay vào khung kiểm nút buộc, chữ 'buộc' vẽ nút buộc quai (21/12, báo cáo P19). film_build cộng vào băm."""
