@@ -45,9 +45,9 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 34 | P12-S09 ~33:00 | Vòng tối quanh "mắt phải" lính trẻ NV058 | Tai ở (−0,66R; 0,04) bán kính 0,17R nằm trọn trong mặt, viền + lõi tối thành vòng → NV058 rev 3: tai vẽ trước đầu ở mép sau, chỉ nửa ngoài lộ ra | máy 2 |
 | 35 | P32-S08__T51-S03 ~2880 s | Phạm Ngũ Lão: mảng tóc + dây đỏ che mắt trái (sau rev 3 vẫn còn) | NV098 rev 4: bỏ quai nón đỏ dọc má, tai ra mép đầu (−0,80R), tóc mai mảnh trước tai, tóc sau đầu chỉ tới ngang tai | máy 4 |
 | 36 | P14-S02 ~200 s (và các khung đơn vua nhỏ) | Cận Đinh Toàn: đầu tụt xuống đáy khung, nửa mặt bị cắt; trong khung rộng vua cao ~0,38 Thái hậu như búp bê | head_top kẹp dưới −80 trong khi tài sản trẻ em vẽ cao 62–68 → máy ngắm trên đầu; tài sản trẻ em tự nhân META height khi vẽ và sân khấu nhân lần hai. Kẹp dưới −50; META "self_scaled" cho NV062, P47_CON, BAC_HA_CON (vua ~0,62 Thái hậu) | máy 1 |
-| 37 | P32 khối phụ đề 296 @1503,75 s | Phụ đề sớm 4,07 s so với tiếng (nghe lại ASR) | Chờ máy 4 gửi chữ khối 295–297 và mục asr_sync để xác định do câu đọc chậm, khoảng lặng đầu câu hay ASR khớp nhầm | máy 4 |
-| 38 | P12-S09/S10, P14 (L47–57) | Nội cảnh cung/nhà đêm tối, bố cục cung lặp | Chưa sửa | máy 2 |
-| 39 | P13 (~8/53 khung), P20, P22 | Khung lời dẫn sông trống người, chèn cảnh tĩnh | Chưa sửa | máy 2, 3 |
+| 37 | P32 khối phụ đề 296 @1503,75 s | Phụ đề sớm 4,07 s so với tiếng (nghe lại ASR) | Không phải lỗi: đo silencedetect trên voice_qa.wav, tiếng bắt đầu 1503,79 s (phụ đề 1503,75 s). Whisper gộp "Cờ ở" của khối 297 vào 296 nên đặt mốc sai 4,07 s. Không sửa SRT | máy 4 |
+| 38 | P12-S09/S10, P14 (L47–57) | Nội cảnh cung/nhà đêm tối, bố cục cung lặp | inlift-1: đo độ sáng nền nội cảnh sau chỉnh màu (một lần mỗi bối cảnh); dưới chuẩn (ngày 92, đêm 74) thì phủ OVERLAY xám v≤0,72 (vùng tối ×2v, vùng sáng không cháy). P12-S09 48→~70, cung P14 55–65→77–96. Bố cục cung lặp: chưa sửa | máy 2 |
+| 39 | P13 (~8/53 khung), P20, P22, P23 | Khung lời dẫn sông trống người, chèn cảnh tĩnh | boatcam-1: shot sân khấu không người ở cảnh sông/biển, giữa shot không thấy người sinh hoạt và thuyền lớn ngoài khung → luân phiên: máy bám thuyền lớn có người chèo (cỡ trung), giữ một khung cảnh sông lập, máy bám thuyền nhỏ (gần hơn). Thuyền được đặt vào khung ở giữa shot | máy 2, 3 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
@@ -74,6 +74,8 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | bank2 | #33 | người đời sống không đứng trên nước; bỏ người bị mép khung cắt đầu/chân |
 | NV058 rev 3, NV098 rev 4 | #34, #35 | tai ra mép đầu; bỏ quai đỏ dọc má NV098 |
 | head_top −50 + self_scaled | #36 | vua nhỏ cao đúng tỉ lệ, khung đơn đặt đầu ở 1/3 trên |
+| inlift-1 | #38 | nâng sáng nội cảnh tối theo đo độ sáng nền |
+| boatcam-1 | #39 | khung lời dẫn sông trống người → bám thuyền có người chèo, xen cảnh lập |
 
 Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
 

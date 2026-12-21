@@ -718,6 +718,14 @@ class Grade:
             ctx.restore()
         ctx.set_source_surface(self.surf, 0, 0)
         ctx.paint_with_alpha(strength)
+        lv = getattr(self, "lift_v", 0.5)
+        if lv > 0.5:
+            # nội cảnh tối (inlift-1): OVERLAY xám — vùng tối ×2v, vùng sáng nén về trắng, không cháy
+            ctx.save()
+            ctx.set_operator(cairo.OPERATOR_OVERLAY)
+            ctx.set_source_rgb(lv, lv, lv)
+            ctx.paint_with_alpha(strength)
+            ctx.restore()
         if getattr(self, "moonlift", False):
             # phơi sáng thêm (color dodge xám = nhân ~1/(1−g)): đen giữ đen, trăng/nước/người sáng ra
             ctx.save()

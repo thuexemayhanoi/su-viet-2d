@@ -974,6 +974,12 @@ def task_hash(task, rver, names=None):
     disarm = disarm_version(task)
     if disarm:          # cất vũ khí cầm tay trong nhà cho tài sản chưa có armed=: chỉ cảnh đó dựng lại
         obj["disarm"] = disarm
+    inlift = inlift_version(task)
+    if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
+        obj["inlift"] = inlift
+    boatcam = boatcam_version(task)
+    if boatcam:         # khung lời dẫn sông trống người → máy bám thuyền có người chèo
+        obj["boatcam"] = boatcam
     bank = bank_version(task)
     if bank:            # người sinh hoạt đứng trên bờ (không trên mặt nước), bỏ người bị cắt đầu/chân
         obj["bank"] = bank
@@ -1095,6 +1101,28 @@ def disarm_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.disarm_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def inlift_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "inlift_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.inlift_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def boatcam_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "boatcam_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.boatcam_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def bank_version(task):

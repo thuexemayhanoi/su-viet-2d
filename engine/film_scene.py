@@ -85,11 +85,11 @@ LIFE_VERSION = "life-1"
 LIFE_FOREIGN = {"BC07", "BC27", "BC28", "BC30", "BC32", "BC35", "BC52", "BC74", "BC75", "BC76"}
 LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pass"}
 LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
-LIFE_RIVERBANK = "bank1"
+LIFE_RIVERBANK = "bank1"  # sông có bờ gần dưới dải nước: thêm 1 người đứng + 1 người đi trên bờ (21/12, báo cáo P26 BC42 vắng)
 # bank2 (21/12, báo cáo P23 BC38): người đứng trên bờ đặt depth 1,6 → chân y = sàn − 0,08H lọt vào dải nước
 # (người đứng giữa sông/hồ). Nay giới hạn depth để chân luôn dưới mép dưới dải nước; bờ quá mỏng thì không đặt.
 # Kèm: khung sân khấu cắt đầu/chân người sinh hoạt theo mép trên/dưới (người khổng lồ mất đầu) → bỏ người đó.
-LIFE_BANK_VERSION = "bank2"  # sông có bờ gần dưới dải nước: thêm 1 người đứng + 1 người đi trên bờ (21/12, báo cáo P26 BC42 vắng)
+LIFE_BANK_VERSION = "bank2"
 LIFE_SHORE = "shore1"    # sông/đầm không có dải nước ngang (bãi triều, nhìn từ trên): người đi lại trên bãi (21/12, P12)
 LIFE_TEMPLE = "temple1"  # đền/chùa (preset temple): một người dâng hương đứng ở sân (21/12, báo cáo P19-S08 BC33 đêm vắng)
 LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
@@ -557,6 +557,55 @@ def bank_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return ver if (la != lb or ha != hb) else None
 
 
+_TAG_R = {}
+
+
+def _tag_renderer(film_plan, dscene, lscene):
+    """SceneRenderer 1280×720 (cỡ dựng thật) dùng chung cho các thẻ băm tính theo kế hoạch shot; nhớ 4 cảnh gần nhất."""
+    key = (id(film_plan), dscene.get("id"), dscene.get("start_ms"), id(lscene))
+    if key not in _TAG_R:
+        try:
+            r = SceneRenderer(film_plan, dscene, lscene or {}, 1280, 720, 24, None, [])
+        except Exception:
+            r = None
+        if len(_TAG_R) >= 4:
+            _TAG_R.pop(next(iter(_TAG_R)))
+        _TAG_R[key] = r
+    return _TAG_R[key]
+
+
+def boatcam_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """BOATCAM_VERSION khi một shot trong đoạn được đổi sang máy bám thuyền."""
+    if not BOATCAM_VERSION or not dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    r = _tag_renderer(film_plan, dscene, lscene)
+    if r is None:
+        return None
+    return BOATCAM_VERSION if any(getattr(sh, "boatcut", False) and sh.t1 > lo and sh.t0 < hi
+                                  for sh in r.shots) else None
+
+
+def inlift_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """INLIFT_VERSION + mức nâng khi một shot trong đoạn dùng bối cảnh nội cảnh bị nâng sáng."""
+    if not INLIFT_VERSION or not dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    r = _tag_renderer(film_plan, dscene, lscene)
+    if r is None:
+        return None
+    vals = set()
+    for sh in r.shots:
+        if sh.t1 > lo and sh.t0 < hi and sh.mode not in ("map",):
+            r._use(sh.stage_key or r.main_key)
+            v = getattr(r.grade, "lift_v", 0.5)
+            if v > 0.5:
+                vals.add(v)
+    return f"{INLIFT_VERSION}:{max(vals)}" if vals else None
+
+
 def disarm_tag(film_plan, dscene, lscene):
     """film_cast.DISARM_VERSION khi cảnh trong nhà/đời thường có nhân vật mà tài sản chỉ cất vũ khí được bằng cách
     thay hàm vũ khí cầm tay (draw chưa nhận armed=), vd NV059 Lê Hoàn cầm trường đao trong điện (P14)."""
@@ -637,6 +686,16 @@ def moon_tag(film_plan, dscene, lscene):
 
 
 CARD_VERSION = "card-1"
+# inlift-1 (21/12, báo cáo máy 2: P12-S09/S10 nội cảnh đêm L≈48, cung P14 L≈47–57, ánh sáng 7–7,5/10): đo độ sáng
+# nền nội cảnh (sau chỉnh màu, chưa có người) một lần mỗi bối cảnh; tối hơn mức chuẩn thì nâng vùng tối bằng lớp
+# OVERLAY xám v>0,5 (tối ×2v, sáng nén về trắng không cháy). Mức chuẩn: ngày 92, đêm 74 (thang 0–255).
+INLIFT_VERSION = "inlift-1"
+INLIFT_TARGET = {"day": 92.0, "night": 74.0}
+INLIFT_MAX = 0.72
+# boatcam-1 (21/12, báo cáo P13 ~8/53 khung, P20, P22, P23: khung lời dẫn sông chỉ có nước và cò): shot sân khấu
+# không người ở cảnh sông/biển, lúc giữa shot không thấy người sinh hoạt nào và thuyền lớn có người chèo nằm
+# ngoài khung → máy bám thuyền đó (thuyền được đặt vào khung ở giữa shot), xen cỡ trung/toàn
+BOATCAM_VERSION = "boatcam-1"
 CARDSUBJ_VERSION = "cardsubj-1"     # thẻ tên gọi đúng người trong khung (P34-S05)
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
 
@@ -1180,11 +1239,34 @@ class SceneRenderer:
             st = Stage(sid, self.W, self.H, light, self.warn, self.seed, opts)
             meta = getattr(st.mod, "META", {}) if st.mod else {}
             grade = Grade(self.W, self.H, light, horizon=meta.get("horizon_ratio", 0.48), interior=st.interior)
+            grade.lift_v = self._interior_lift(st, light, grade)
             hit = (st, light, grade, Ambient(st, light, self.seed), info)
             self._sets[key] = hit
         self.stage, self.light, self.grade, self.ambient, self.setting_info = hit
         self._cur_key = key
         self._dof = None
+
+    def _interior_lift(self, st, light, grade):
+        """mức xám OVERLAY nâng nội cảnh tối (0,5 = không đổi): đo nền ở khung chuẩn (máy giữa, z=1, t=0)."""
+        if not INLIFT_VERSION or not st.interior:
+            return 0.5
+        import numpy as np
+        W, H = self.W, self.H
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        ctx = cairo.Context(surf)
+        cam = (W / 2, H / 2, 1.0)
+        for n in ("sky", "far", "mid", "near"):
+            if n in st.layers:
+                st.draw_layers(ctx, cam, 0.0, [n])
+        grade.apply(ctx, 0.0, 1.0, clouds=False)
+        surf.flush()
+        a = np.frombuffer(surf.get_data(), dtype=np.uint8).reshape(H, surf.get_stride())[:, :W * 4]
+        a = a.reshape(H, W, 4)[::4, ::4].astype(np.float32)
+        y = float((0.0722 * a[..., 0] + 0.7152 * a[..., 1] + 0.2126 * a[..., 2]).mean())   # BGRA
+        tgt = INLIFT_TARGET["night" if light.tod == "night" else "day"]
+        if y <= 1.0 or y >= 0.92 * tgt:
+            return 0.5
+        return round(min(INLIFT_MAX, 0.5 * tgt / y), 3)
 
     def _beat_keys(self):
         """khóa bối cảnh cho từng nhịp (đổi từ nhịp khớp BEAT_STAGE hoặc có trường 'setting')."""
@@ -1613,6 +1695,57 @@ class SceneRenderer:
                             break
         self._use(self.main_key)
 
+    def _boat_cut(self, shots):
+        """boatcam-1: khung lời dẫn sông/biển trống người → bám thuyền lớn có người chèo."""
+        W, H = self.W, self.H
+        n = 0
+        for s in shots:
+            if (s.mode != "stage" or s.subjects or s.follow or getattr(s, "walk", None) is not None
+                    or s.timeline or s.gfx or not s.cam0):
+                continue
+            self._use(s.stage_key or self.main_key)
+            st = self.stage
+            if st.interior or not st.watery or not st.water or not self.ambient.boats:
+                continue
+            big = max(self.ambient.boats, key=lambda b: b["s"])
+            if big["s"] < 1.0:
+                continue
+            tm = (s.t0 + s.t1) / 2
+            cam = self.cam_at(s, tm)
+            seen = False
+            for a in self.life:
+                if a.id in s.hide:
+                    continue
+                sx = W / 2 + (self._walk_x(a, tm) * W - cam[0]) * cam[2]
+                if 0.05 * W < sx < 0.95 * W:
+                    seen = True
+                    break
+            if seen:
+                continue
+            bx, by = self.ambient.boat_pos(big, tm)
+            sx, sy, _ = st.project(cam, bx, by, Stage.DEPTH["mid"])
+            if 0.12 * W < sx < 0.88 * W and 0 < sy < H:
+                continue
+            d = Stage.DEPTH["mid"]
+            k = n % 3
+            n += 1
+            if k == 1:
+                continue            # xen một khung cảnh sông giữ nguyên (cảnh lập), tránh chuỗi bám thuyền liền
+            boat, zm = big, 1.7
+            if k == 2:
+                small = sorted((b for b in self.ambient.boats if b is not big), key=lambda b: -b["s"])
+                if small and small[0]["s"] >= 0.45:
+                    boat, zm = small[0], 1.0 + 0.9 / small[0]["s"]       # thuyền nhỏ: máy gần hơn
+                else:
+                    zm = 1.35
+            s.follow = True
+            s.anchor = (boat, tm, W * (0.44 if boat["v"] > 0 else 0.56))
+            z = 1 + (min(zm, 3.0) - 1) / d
+            s.cam0, s.cam1 = (W / 2, boat["y"], z), (W / 2, boat["y"], z * 1.03)   # cam_at bám thuyền + đẩy 3 %
+            s.camvar = False
+            s.boatcut = True
+        self._use(self.main_key)
+
     def _frame_life(self, s, kind):
         """lifecam-1: khung người sinh hoạt trong cảnh lời dẫn — 'walk': máy lia theo một người đi trên bờ/đường
         (người ở 1/3 khung, chừa khoảng phía trước); 'stand': trung–toàn một người đứng gác/đứng làm việc."""
@@ -1699,6 +1832,8 @@ class SceneRenderer:
         self._use(self.main_key)
         if LIFECAM_VERSION and self.life:
             self._life_edges(shots)
+        if BOATCAM_VERSION:
+            self._boat_cut(shots)
         # thẻ tựa / chú thích địa danh (đầu cảnh và mỗi lần đổi bối cảnh giữa cảnh)
         self.title_card = None
         if self.scene_t0 < 1.0 and self.film.get("title"):
