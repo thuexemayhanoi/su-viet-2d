@@ -65,6 +65,10 @@ Sửa ngày 21/12 sau khi máy 2 chấm P11 FAIL:
 2. `396dea3` BC21: mây vẽ thành các đĩa rời nên lúc hoàng hôn trông như nhiều mặt trời; nay một khối liền (`revisions.json` BC21=2; chỉ P11–P13 bị ảnh hưởng).
 3. `745d34a` battle-4: cảnh phong cảnh mức 0–1 có cụm dân/thuyền gọn cạnh cờ, khung rộng nhắm vào người (zoom 2,2–2,6, bám người đi), chỉ một khung toàn cảnh mở. Dry-run 559/559 cảnh đạt.
 4. `679230e` lệnh `fresh` và tự dựng lại phim cũ trong lô.
+5. `4030f3d` mây một khối ở 10 bối cảnh khác (BC01 BC12 BC23 BC30 BC36 BC37 BC54 BC59 BC64 BC65); sprite NV chừa chỗ người cưỡi ngựa/voi (hết cụt đầu tướng trên ngựa); khung đôi không chủ thể giữ đầu người cao nhất trong khung.
+6. `797afb3` đời sống nền: 247 cảnh chỉ có lời dẫn MC (~805 phút) trước là phong cảnh trống. Nay có 1 người đứng + 2 người đi ngang chậm (lính gác ở thành/trại/đồn/ải, dân thường ở làng/đồng/rừng). Bỏ qua nội cảnh, bối cảnh nước ngoài (`LIFE_FOREIGN`), sông/biển và cảnh đã có người nói. Băm đoạn có thêm `LIFE_VERSION` (`engine/film_scene.py`), nên đổi số đó chỉ dựng lại các đoạn cảnh toàn lời dẫn.
+
+Thử nghiệm sửa engine làm trong worktree riêng `/home/user/dev-wt` (nhánh cục bộ `dev-life`), rồi cherry-pick sang nhánh sản xuất khi đã xong, để không đổi tệp dưới lô đang chạy.
 
 ## Ước lượng máy
 
