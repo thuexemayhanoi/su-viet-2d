@@ -71,6 +71,8 @@ Sửa ngày 21/12 sau khi máy 2 chấm P11 FAIL:
 8. `b7e743c` nhịp "Thẻ <tên nhân vật>" hiện thẻ tên ở shot đầu của nhịp, giữ cách gọi khác sau "/" (vd. "Lý Triện / Lê Triện"). Băm có `CARD_VERSION`: 27 cảnh, 87 phút, P32–P50.
 9. Cảnh đêm T19-S07 (P11) dựng lại 21/12 không còn tối (độ sáng trung bình 115–118/255); mục này đóng.
 10. `ae46a79` 39 tài sản NV nhận `draw(..., armed=False)`: cảnh trong nhà cất vũ khí (P01-S09 trước đó Trọng Thủy chĩa gươm về phía Mỵ Châu). Bản `armed=True` giống bản cũ từng điểm ảnh. `revisions.json`: 16 cảnh trong nhà, 48 phút (P01 P02 P03 P05 P06 P08 P09 P14 P15 P23).
+11. `6df7102` bản gộp theo báo cáo P11 (máy 2) và P31 (máy 4): mây BC47 một khối (`revisions.json` BC47=2); trục năm hết khung trống ~0,5 s đầu nhịp; cảnh toàn lời dẫn ở sông/biển có thuyền lớn có người chèo, ở cung điện có hai lính gác (nhãn băm `life-1+boat1` / `+guard1`, chỉ các đoạn đó dựng lại); trận phong cảnh: khung "thở" nhắm giữa các cụm thay cho toàn cảnh trống, khung rộng nhắm người zoom 2,6/2,8. Phần trận không đổi băm: chỉ áp cho đoạn dựng mới. P01 có 3 đoạn bị ảnh hưởng (T02-S10, S13, S14) → dựng lại rồi gửi lại.
+- Gộp sửa thành một bản rồi mới báo các máy dừng lô (máy 2 đề nghị: mỗi lần dừng mất ~10 phút).
 
 Thử nghiệm sửa engine làm trong worktree riêng `/home/user/dev-wt` (nhánh cục bộ `dev-life`), rồi cherry-pick sang nhánh sản xuất khi đã xong, để không đổi tệp dưới lô đang chạy.
 
