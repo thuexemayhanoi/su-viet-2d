@@ -537,6 +537,7 @@ def build_layout(ana, base, preset):
     groups, spots = [], {}
     level = ana["level"]
     near_busy = []
+    noboat = False
     march = ana.get("march") and level >= 1
     if level >= 2 or (level >= 1 and ana["army"]) or march:
         for g in base.get("groups", []):
@@ -546,6 +547,9 @@ def build_layout(ana, base, preset):
             if g["unit"].startswith("NV") and (ana["staged"] or level < 3):
                 continue
             if g["unit"] == "flag" and ana["flags_kits"]:
+                continue
+            if g["unit"].startswith("boat_") and not water:
+                noboat = True   # bối cảnh không có dải nước (vd. T35 ở BC36): không đặt thuyền trên cỏ
                 continue
             g["count"] = _cap(g["unit"], g["count"])
             if level < 3:
@@ -674,6 +678,8 @@ def build_layout(ana, base, preset):
         bank = min(water[0], spots["set"][1] + 3.2)
     elif water and water[0] > 3:
         bank = water[0]
+    if noboat:
+        ana["noboat"] = True
     return dict(groups=groups, spots=spots, width=width, water=water, flag_kits=flag_kits[:3],
                 bank=bank, kit_a=kit_a)
 
@@ -1423,6 +1429,8 @@ def build_engine_script(battle_id, scene_plan, literary_scene):
         "base_file": os.path.relpath(base_battle_path(battle_id), ROOT),
         "warnings": warnings,
     }
+    if ana.get("noboat"):
+        script["noboat"] = True
     validate_script(script)
     return script
 
@@ -2019,6 +2027,24 @@ def crowd_tag(battle_id, scene_id):
         return None
     ids = [g.get("id", "") for g in script.get("groups", [])]
     return CROWD_VERSION if any(i.startswith("crowd_") or i == "amb_dan1" for i in ids) else None
+
+
+NOBOAT_VERSION = "noboat-1"
+
+
+@functools.lru_cache(maxsize=None)
+def noboat_tag(battle_id, scene_id):
+    """NOBOAT_VERSION nếu cảnh bỏ thuyền của trận gốc vì bối cảnh không có nước (chỉ dựng lại các đoạn đó)."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    return NOBOAT_VERSION if script.get("noboat") else None
 
 
 # --------------------------------------------------------------------------- chữ trên màn hình (OST)

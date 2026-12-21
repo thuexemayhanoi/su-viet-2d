@@ -899,7 +899,32 @@ def task_hash(task, rver, names=None):
     crowd = crowd_version(task)
     if crowd:           # đám đông theo nhịp hình: chỉ các cảnh trận được thêm người dựng lại
         obj["crowd"] = crowd
+    noboat = noboat_version(task)
+    if noboat:          # trận gốc có thuyền nhưng bối cảnh cảnh không có nước: chỉ các cảnh đó dựng lại
+        obj["noboat"] = noboat
+    water = water_version(task)
+    if water:           # sông lúc hoàng hôn/đêm nay dò được dải nước (thuyền chèo, cò): chỉ các đoạn đó dựng lại
+        obj["water"] = water
     return hobj(obj, 24)
+
+
+def noboat_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "noboat_tag"):
+        return None
+    return ba.noboat_tag(seg["battle_id"], seg["scene_id"])
+
+
+def water_version(task):
+    if task["seg"]["renderer"] != "film_scene":
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "water_tag"):
+        return None
+    return fs.water_tag(task.get("lscene"), task.get("dscene"), task["seg"].get("setting"))
 
 
 def ost_version(task):

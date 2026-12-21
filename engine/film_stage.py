@@ -179,6 +179,17 @@ class Stage:
         self.animated = self._probe_animation()
         self.floor = self._detect_floor()
         self.water = self._detect_water() if self.watery else None
+        self.water_fallback = False
+        if self.watery and self.water is None and getattr(light, "tod", "morning") != "morning":
+            # hoàng hôn/đêm: chỉnh màu làm mặt nước ngả tím/cam nên không nhận ra dải nước → dò trên bản vẽ ban
+            # ngày của cùng bối cảnh (hình học không đổi theo giờ) để vẫn có thuyền chèo, cò (21/12, báo cáo P22)
+            tod = light.tod
+            try:
+                light.tod = "morning"
+                self.water = self._detect_water()
+            finally:
+                light.tod = tod
+            self.water_fallback = self.water is not None
 
     # ------------------------------------------------ vẽ lớp
     def _draw_layer(self, ctx, name, t):

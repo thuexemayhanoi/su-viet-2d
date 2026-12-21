@@ -128,6 +128,28 @@ def wants_life(lscene, dscene, cue_timing=None):
     return True
 
 
+WATER_VERSION = "water-1"
+_WATER_CACHE = {}
+
+
+def water_tag(lscene, dscene, sid):
+    """nhãn cho đoạn mà dải nước chỉ dò được nhờ bản vẽ ban ngày (hoàng hôn/đêm, Stage.water_fallback):
+    film_build cộng vào băm để chỉ dựng lại đúng các đoạn đó. None với cảnh không có nước."""
+    info = load_data("settings").get(sid or "", {})
+    if not setting_watery(sid):
+        return None
+    text = ((lscene or {}).get("light") or (dscene or {}).get("source_light") or "")
+    tod = LightProfile(text, info).tod
+    if tod == "morning":
+        return None
+    key = (sid, tod)
+    if key not in _WATER_CACHE:
+        light = LightProfile(text, info)
+        st = Stage(sid, 640, 360, light, [], 1, {})
+        _WATER_CACHE[key] = bool(getattr(st, "water_fallback", False))
+    return f"{WATER_VERSION}:{tod}" if _WATER_CACHE[key] else None
+
+
 CARD_VERSION = "card-1"
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
 
@@ -402,7 +424,9 @@ class Ambient:
                     x0=rng.uniform(-0.1, 0.9) * W, v=(1 if i == 0 else -1) * W * rng.uniform(0.008, 0.013),
                     ph=rng.random()))
             ye = stage.clean_line("near", 0.045) or (y1 - 0.04 * H)
-            for i in range(3):
+            # đêm (dải nước dò nhờ bản vẽ ban ngày): không đặt cò đứng kiếm ăn
+            n_egret = 0 if (getattr(stage, "water_fallback", False) and light.tod == "night") else 3
+            for i in range(n_egret):
                 ex = (0.12 + 0.3 * i + rng.uniform(-0.06, 0.06)) * W
                 top = stage.near_top_at(ex - 0.10 * W, ex + 0.10 * W)
                 ey = min(ye, top - 0.07 * H) - rng.uniform(0.0, 0.012) * H
