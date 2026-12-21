@@ -7,6 +7,7 @@ bởi tools/claude_build_assets.py). Tệp này thêm mức chặn cho từng l�
     python tools/api_budget.py status                     # đã chi trong lượt / còn lại tới mức dừng
     python tools/api_budget.py build -- --type characters --ids NV053,NV054
                                                           # gọi claude_build_assets.py qua đầu mối này
+    python tools/api_budget.py densify-submit -- --pending   # gửi lô làm dày kịch bản (claude_densify.py)
 
 Lệnh build tự đặt --budget = mốc + mức dừng − đệm một lượt gọi xấu nhất, và --workers 1
 để không có hai lượt gọi chạy song song vượt mức. Hết hạn mức thì từ chối gọi, thoát mã 3.
@@ -31,12 +32,22 @@ def turn():
     return json.load(open(TURN))
 
 
+def reserved():
+    """tiền giữ chỗ của các lô làm dày đã gửi mà chưa thu kết quả (chưa vào sổ)."""
+    p = os.path.join(ROOT, "bible", "api_densify_state.json")
+    if not os.path.exists(p):
+        return 0.0
+    st = json.load(open(p, encoding="utf-8"))
+    return round(sum(v for b in st["batches"] for cid, v in b["reserve"].items() if cid not in b["collected"]), 4)
+
+
 def status():
     t = turn()
     spent = round(ledger() - t["baseline_usd"], 4)
-    left = round(t["stop_usd"] - spent, 4)
+    res = reserved()
+    left = round(t["stop_usd"] - spent - res, 4)
     return {"baseline_usd": t["baseline_usd"], "ledger_usd": ledger(), "spent_this_turn": spent,
-            "stop_usd": t["stop_usd"], "max_usd": t["max_usd"], "left_to_stop": left,
+            "reserved_pending": res, "stop_usd": t["stop_usd"], "max_usd": t["max_usd"], "left_to_stop": left,
             "can_call": left > WORST_CALL_USD, "opened": t["opened"]}
 
 
@@ -50,6 +61,8 @@ def main():
     sub.add_parser("status")
     b = sub.add_parser("build")
     b.add_argument("rest", nargs=argparse.REMAINDER)
+    dz = sub.add_parser("densify-submit")
+    dz.add_argument("rest", nargs=argparse.REMAINDER)
     a = ap.parse_args()
 
     if a.cmd == "start":
@@ -62,6 +75,23 @@ def main():
         print(json.dumps(status(), ensure_ascii=False))
     elif a.cmd == "status":
         print(json.dumps(status(), ensure_ascii=False))
+    elif a.cmd == "densify-submit":
+        st = status()
+        rest = [x for x in a.rest if x != "--"]
+        if any(x.startswith("--budget") for x in rest):
+            sys.exit("Không tự đặt --budget-left: đầu mối này đặt thay")
+        # claude_densify tự trừ tiền giữ chỗ của lô đang chờ; ở đây chỉ chuyển phần còn lại theo sổ
+        left = round(st["baseline_usd"] + st["stop_usd"] - st["ledger_usd"], 4)
+        if left - st["reserved_pending"] <= 0.5:
+            print(json.dumps(st, ensure_ascii=False))
+            print("Hết hạn mức của lượt: không gọi API.", file=sys.stderr)
+            sys.exit(3)
+        cmd = [sys.executable, os.path.join(ROOT, "tools", "claude_densify.py"), "submit", *rest,
+               "--budget-left", str(left), "--via-gate"]
+        print("gọi:", " ".join(cmd), file=sys.stderr)
+        rc = subprocess.call(cmd, cwd=ROOT)
+        print(json.dumps(status(), ensure_ascii=False))
+        sys.exit(rc)
     else:
         st = status()
         if not st["can_call"]:
