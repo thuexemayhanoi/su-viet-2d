@@ -87,6 +87,7 @@ LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pas
 LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
 LIFE_RIVERBANK = "bank1"  # sông có bờ gần dưới dải nước: thêm 1 người đứng + 1 người đi trên bờ (21/12, báo cáo P26 BC42 vắng)
 LIFE_SHORE = "shore1"    # sông/đầm không có dải nước ngang (bãi triều, nhìn từ trên): người đi lại trên bãi (21/12, P12)
+LIFE_TEMPLE = "temple1"  # đền/chùa (preset temple): một người dâng hương đứng ở sân (21/12, báo cáo P19-S08 BC33 đêm vắng)
 LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
 # bối cảnh phía bên kia có quân phục riêng: lính gác mặc quân phục phe đó; bến/biển phía bên kia: thuyền có người
 # chèo (thuyền không mang trang phục phe nào). 21/12, báo cáo P16: bến Khâm Châu, thành Liêm Châu vắng người.
@@ -116,6 +117,10 @@ def _water_found(sid):
     return _WATER_FOUND[sid]
 
 
+def setting_temple(sid):
+    return _setting_info(sid).get("preset", "") == "temple"
+
+
 def setting_palace(sid):
     return _setting_info(sid).get("preset", "") == "palace"
 
@@ -136,6 +141,8 @@ def life_tag(lscene, dscene, sid):
                 tag += "+" + LIFE_RIVERBANK
         elif setting_palace(sid):
             tag += "+" + LIFE_PALACE
+        elif LIFE_TEMPLE and setting_temple(sid):
+            tag += "+" + LIFE_TEMPLE
     return tag
 
 
@@ -1375,15 +1382,19 @@ class SceneRenderer:
                 a.facing = 1 if x < 0.5 else -1
                 self.life.append(a)
             return
+        if (LIFE_TEMPLE and st.preset == "temple" and not self.stage_choice.get("borrowed") and not foreign
+                and not str(st.opts.get("variant", "")).startswith("noi")):
+            self._life_people(guards=False, kit="K28", n_walk=0, spots=[0.36, 0.64])   # sân đền, giữa khung
+            return
         if st.interior or self.domestic:
             return
         guards = st.preset in LIFE_GUARDS or bool(fkit)
         kit = fkit or (self._army_kit() if guards else "K28")
         self._life_people(guards, kit, n_walk=2)
 
-    def _life_people(self, guards, kit, n_walk=2, walk_depth=None):
+    def _life_people(self, guards, kit, n_walk=2, walk_depth=None, spots=None):
         used = [a.x for ids in self.beat_cast.values() for a in (self.actors[i] for i in ids)]
-        spots = [0.14, 0.86, 0.30, 0.70]
+        spots = spots or [0.14, 0.86, 0.30, 0.70]
         stand_x = next((x for x in spots if all(abs(x - u) >= 0.12 for u in used)), None)
         plan = []
         if stand_x is not None:
@@ -2649,7 +2660,7 @@ class SceneRenderer:
                     self._haze(ctx, cam, Stage.DEPTH["mid"], 0.22)
         if with_actors:
             # người bị "cheat" ra ngoài khung vẫn tính cho hướng nhìn/nghe, chỉ không vẽ
-            life = self.life if (self.life and (not self.stage.interior or self.stage.preset == "palace")) else []
+            life = self.life if (self.life and (not self.stage.interior or self.stage.preset in ("palace", "temple"))) else []
             for a in life:
                 self._life_at(a, t)
             allacts = sorted(self.visible_actors(t, s.bi) + self.troop + life, key=lambda a: -a.depth)

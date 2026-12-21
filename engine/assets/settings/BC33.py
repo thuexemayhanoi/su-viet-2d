@@ -202,13 +202,40 @@ def _pine(ctx, x, base_y, s, tod):
 
 
 def _smoke(ctx, ox, oy, W, H, t, tod):
+    """khói hương: làn mờ mềm loang dần lên cao (21/12, báo cáo P19-S08: bản cũ là chồng đĩa trắng đặc)."""
     cool = (0.92, 0.90, 0.94) if tod == "night" else (0.85, 0.85, 0.85)
-    n = 10
+    n = 14
     for i in range(n):
-        p = (t * 0.09 + i / n) % 1.0
-        x = ox + math.sin(p * 6 + i) * 0.02 * W * (0.5 + p)
-        y = oy - p * 0.42 * H
-        _dot(ctx, x, y, 0.008 * W + p * 0.05 * W, cool, 0.30 * (1 - p) + 0.02)
+        p = (t * 0.07 + i / n) % 1.0
+        x = ox + math.sin(p * 5 + i * 1.7 + t * 0.3) * 0.018 * W * (0.4 + p)
+        y = oy - p * 0.40 * H
+        _glow(ctx, x, y, 0.010 * W + p * 0.045 * W, cool, 0.20 * (1 - p) * min(1.0, p * 8.0))
+
+
+def _lantern(ctx, x, y, r, tod):
+    """đèn lồng giấy đỏ: thân bầu dục có nan, chóp và đế gỗ tối, tua dưới, lòng sáng ấm (bản cũ: đĩa đỏ phẳng)."""
+    glow = LANTERN_GLOW[tod]
+    rx, ry = 0.85 * r, 1.15 * r
+    ctx.save(); ctx.translate(x, y); ctx.scale(rx, ry); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
+    g = cairo.RadialGradient(x - 0.2 * rx, y - 0.1 * ry, 0, x, y, ry)
+    core = tuple(min(1.0, c + 0.35 * glow) for c in (0.95, 0.45, 0.25))
+    g.add_color_stop_rgb(0, *core)
+    g.add_color_stop_rgb(1, *_lit(RED, tod) if glow < 0.3 else RED)
+    ctx.set_source(g); ctx.fill_preserve()
+    ctx.set_line_width(max(1.0, 0.08 * r)); ctx.set_source_rgb(0.12, 0.05, 0.04); ctx.stroke()
+    for k in (-0.5, 0.0, 0.5):           # nan tre dọc
+        ctx.save(); ctx.translate(x, y); ctx.scale(max(0.05, abs(k)) * rx if k else 1, ry)
+        if k:
+            ctx.arc(0, 0, 1, -math.pi / 2, math.pi / 2) if k > 0 else ctx.arc_negative(0, 0, 1, -math.pi / 2, math.pi / 2 + math.pi)
+        else:
+            ctx.move_to(0, -1); ctx.line_to(0, 1)
+        ctx.restore()
+        ctx.set_line_width(max(0.6, 0.05 * r)); ctx.set_source_rgba(0.35, 0.08, 0.05, 0.6); ctx.stroke()
+    for yy, w in ((-ry, 0.55), (ry, 0.45)):   # chóp, đế
+        ctx.rectangle(x - w * rx, y + yy - 0.12 * r, 2 * w * rx, 0.24 * r)
+        ctx.set_source_rgb(0.14, 0.09, 0.06); ctx.fill()
+    ctx.move_to(x, y + ry + 0.1 * r); ctx.line_to(x, y + ry + 0.75 * r)
+    ctx.set_line_width(max(0.8, 0.09 * r)); ctx.set_source_rgb(0.75, 0.15, 0.10); ctx.stroke()
 
 
 def _interior(ctx, x0, x1, top, base, tod, center):
@@ -278,7 +305,7 @@ def _temple(ctx, W, H, t, tod):
         lamp_pts.append((lx, ly))
         _seg(ctx, (lx, eY), (lx, ly - 0.012 * H), 1.5, (0.1, 0.07, 0.05), outline=False)
         _glow(ctx, lx, ly, 0.07 * W, LANTERN_RGB, 0.25 + LANTERN_GLOW[tod])
-        _circle(ctx, lx, ly, 0.012 * W, RED, lw=1.5)
+        _lantern(ctx, lx, ly, 0.012 * W, tod)
     _seg(ctx, lamp_pts[0], lamp_pts[1], 1.0, (0.1, 0.07, 0.05), outline=False)
     # lư hương đồng giữa sân
     _block(ctx, cx - 0.02 * W, base - 0.07 * H, cx + 0.02 * W, base - 0.03 * H, (0.45, 0.36, 0.18), tod, lw=1.2)
@@ -302,7 +329,7 @@ def _near(ctx, W, H, tod, t):
     lx, ly = 0.16 * W, 0.16 * H
     _seg(ctx, (lx, 0.0), (lx, ly - 0.03 * H), 2, (0.1, 0.07, 0.05), outline=False)
     _glow(ctx, lx, ly, 0.12 * W, LANTERN_RGB, 0.3 + 0.4 * LANTERN_GLOW[tod])
-    _circle(ctx, lx, ly, 0.022 * W, RED, lw=2)
+    _lantern(ctx, lx, ly, 0.022 * W, tod)
     for u, s in GRASS:
         x = u * W
         if 0.20 * W < x < 0.80 * W:
