@@ -131,14 +131,20 @@ def _eye(ctx, R, ex, ey, eye, sad=0.0):
         ctx.stroke()
         return
     oh = max(0.35, eye)
-    _ellipse(ctx, ex, ey, rx, ry * oh, SCLERA, lw=0.9)
+    _ellipse(ctx, ex, ey, rx, ry * oh, SCLERA, lw=0.45)
     _circle(ctx, ex + 0.05 * R, ey + 0.02 * R, 0.085 * R * oh, IRIS, outline=False)
     _circle(ctx, ex + 0.08 * R, ey - 0.01 * R, 0.025 * R, (1, 1, 1), outline=False)
-    lid = ey - ry * oh - 0.01 * R
-    _seg(ctx, (ex - rx, lid + sad * 0.05 * R), (ex + rx, lid - sad * 0.04 * R),
-         max(1.8, 0.11 * R), DARK, outline=False)
-    _seg(ctx, (ex - rx * 0.8, ey + ry * oh * 0.8), (ex + rx * 0.8, ey + ry * oh * 0.8),
-         max(0.8, 0.04 * R), shade(SCLERA, 0.6), outline=False)
+    # mí trên: nét cong mảnh theo mép trên của mắt (rev 2, 21/12): bản cũ là thanh đậm 1,8 + viền 0,9 + vạch xám
+    # dưới mắt, hai mắt thành khung như đeo kính (GOM_LOI #28, P34 cận ~1120 s); nét theo NV130 (viền 0,45, mí 0,6)
+    ctx.save()
+    ctx.translate(ex, ey)
+    ctx.rotate(-0.12 * sad)
+    ctx.scale(rx * 1.04, ry * oh * 1.04)
+    ctx.arc(0, 0, 1, math.pi * 1.08, math.pi * 1.92)
+    ctx.restore()
+    ctx.set_line_width(0.6)
+    ctx.set_source_rgb(*DARK)
+    ctx.stroke()
 
 
 def _face(ctx, R, expr, mouth, skin):
@@ -162,7 +168,7 @@ def _face(ctx, R, expr, mouth, skin):
     _poly(ctx, [(0.02 * R, 0.26 * R), (0.42 * R, 0.18 * R), (0.40 * R, 0.25 * R), (0.10 * R, 0.32 * R)],
           BEARD_HI, lw=0.5)
     _mouth_backdrop(ctx, R, mouth, t, skin)
-    lw = max(1.8, 0.18 * R)
+    lw = max(1.6, 0.14 * R)
     _seg(ctx, (-0.36 * R, b_out * R), (0.04 * R, b_in * R), lw, DARK, outline=False)
     _seg(ctx, (0.28 * R, b_in * R), (0.58 * R, b_out * R), lw, DARK, outline=False)
     sad = 1.0 if expr in ("sad", "dead") else 0.0

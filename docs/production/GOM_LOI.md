@@ -36,8 +36,9 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 25 | P10 ~300 s | NV048 Dương Đình Nghệ cận, nét mặt sợ: mắt tròn viền đậm như kính | Giới hạn độ mở mắt, mí mảnh | phiên chính |
 | 26 | P20 (lời dẫn cảnh sông) | ~12/43 khung chỉ có thuyền xa, gần cùng bố cục | bank1 thêm người trên bến; cân nhắc xoay vòng khung sông | máy 2 |
 | 27 | P20 ~50:00 | Khung chèn chồng tấm ván trơ | Như baskethand: tay/động tác cho khung chèn đồ gỗ | máy 2 |
-| 28 | P34 ~1120 s, ~1140 s | Cận tướng Lã Nghị (nón chóp, giáp xanh): mày + mắt dính dải đen như kính | Sửa mắt/mày tài sản | máy 4 |
+| 28 | P34 ~1120 s, ~1140 s | Cận tướng Lã Nghị (nón chóp, giáp xanh): mày + mắt dính dải đen như kính | Sửa mắt/mày tài sản | máy 4 — **đã sửa NV131 rev 2**: người trong khung là Nguyễn Cảnh Chân, không phải Lữ Nghị; mí trên nét cong mảnh, bỏ vạch xám dưới mắt, viền mắt 0,9→0,45 |
 | 29 | P28-S02 ~180 s | Phòng trong nhà trống người dù nhãn "Cảnh tái dựng · lời thoại hư cấu" | Kiểm khung nội cảnh lời dẫn | máy 3 |
+| 30 | P34-S05 ~1120 s (và 21 đoạn khác ở 15 phim) | Thẻ tên "Lữ Nghị · Tướng" đặt trên cận tướng Hậu Trần: thẻ lấy tên đầu tiên trong nhịp, còn khung cận chọn người khác | cardsubj-1: thẻ gọi đúng người đang trong khung; người được nêu tên không có trong khung thì bỏ thẻ | máy 1 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
@@ -57,6 +58,8 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | flagtext-1 | #24 | chữ trên cờ không lật gương |
 | NV048 rev 2 | #25 | mắt mở to vẫn hạnh nhân |
 | deep_rev | (#6, #16, #17) | bản sửa mặt nhân vật tới cả cảnh dùng nhân vật theo dàn diễn đã phân giải |
+| cardsubj-1 | #30 | thẻ tên đúng người trong khung (22 đoạn) |
+| NV131 rev 2 | #28 | mắt không còn khung như kính (8 đoạn P34) |
 
 Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
 

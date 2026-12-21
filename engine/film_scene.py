@@ -527,6 +527,27 @@ def flagtext_tag(film_plan, dscene, lscene):
     return None
 
 
+def cardsubj_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """CARDSUBJ_VERSION khi trong đoạn [t0, t1] có thẻ tên đổi (gọi lại cho đúng người trong khung, hoặc bỏ)."""
+    global CARDSUBJ_VERSION
+    if not CARDSUBJ_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    ver = CARDSUBJ_VERSION
+    try:
+        a = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+        CARDSUBJ_VERSION = None
+        b = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        CARDSUBJ_VERSION = ver
+    ta = [(round(x.t0, 2), x.title and x.title[2]) for x in a.shots if x.t1 > lo and x.t0 < hi]
+    tb = [(round(x.t0, 2), x.title and x.title[2]) for x in b.shots if x.t1 > lo and x.t0 < hi]
+    return ver if ta != tb else None
+
+
 def basket_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """film_props.BASKETHAND_VERSION khi đoạn [t0, t1] có khung chèn giỏ mà nhịp có việc tay (buộc, nối, trao…):
     bàn tay vào khung kiểm nút buộc, chữ 'buộc' vẽ nút buộc quai (21/12, báo cáo P19). film_build cộng vào băm."""
@@ -568,6 +589,7 @@ def moon_tag(film_plan, dscene, lscene):
 
 
 CARD_VERSION = "card-1"
+CARDSUBJ_VERSION = "cardsubj-1"     # thẻ tên gọi đúng người trong khung (P34-S05)
 _TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
 
 
@@ -1880,8 +1902,33 @@ class SceneRenderer:
             for s in on:
                 s.gfx = (mod, kwargs, on[0].t0, on[-1].t1, False)
 
+    def _card_label(self, a, kind, beat_text):
+        return a.name + (f" · {a.role}" if a.role else "") if kind == "ten" else card_name(beat_text, a.name)
+
+    def _fix_card(self, s):
+        """thẻ tên phải gọi đúng người đang ở trong khung (21/12, P34-S05: 'Lữ Nghị · Tướng' trên cận tướng Hậu Trần):
+        người trong khung có tên trong nhịp → thẻ gọi người đó; khung có người nhưng không ai được nêu tên → bỏ thẻ."""
+        aid, named, kind = s.card
+        if s.mode == "close" and s.subject is not None:
+            on = [s.subject]
+        elif s.mode == "stage" and s.subjects:
+            on = [a for a in s.subjects if a.id not in s.hide]
+        else:
+            return
+        if any(a.id == aid for a in on):
+            return
+        low = s.beat_text.lower()
+        hit = [a for a in on if a.id in named]
+        if hit:
+            hit.sort(key=lambda a: min([low.find(v) for v in self._name_variants(a.id) if v and v in low] or [9999]))
+            s.title = (s.title[0], s.title[1], self._card_label(hit[0], kind, s.beat_text))
+        else:
+            s.title = None
+
     def _plan(self, s, idx):
         self._plan_inner(s, idx)
+        if CARDSUBJ_VERSION and s.title and getattr(s, "card", None):
+            self._fix_card(s)
         prev = self._prev_shot if idx > 0 else None
         # hai cận liền nhau cùng một người → cắt nhảy: shot sau đổi thành khung đơn trung cảnh
         if (prev is not None and s.mode == "close" and prev.mode == "close" and s.subject is not None
@@ -2177,10 +2224,12 @@ class SceneRenderer:
         if _TEN_RE.search(text) and named and s.si == 0 and s.sub == 0:
             a = self.actors[named[0]]
             s.title = (s.t0 + 0.8, min(6.5, s.dur - 1.0), a.name + (f" · {a.role}" if a.role else ""))
+            s.card = (a.id, named, "ten")
         elif is_name_card(s.beat_text) and named and s.si == 0 and s.sub == 0:
             # 'Thẻ Lưu Nhân Chú': thẻ tên nhân vật ở shot đầu của nhịp (CARD_VERSION)
             a = self.actors[named[0]]
             s.title = (s.t0 + 0.8, min(6.5, s.dur - 1.0), card_name(s.beat_text, a.name))
+            s.card = (a.id, named, "the")
         yrs = _years(s.beat_text)
         beat_t0 = (s.beat or {}).get("start_ms", s.t0 * 1000.0) / 1000.0
         beat_t1 = (s.beat or {}).get("end_ms", s.t1 * 1000.0) / 1000.0

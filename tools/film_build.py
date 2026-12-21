@@ -968,6 +968,9 @@ def task_hash(task, rver, names=None):
     moon = moon_version(task)
     if moon:            # đêm ngoài trời không đèn nâng phơi sáng: chỉ các cảnh đó dựng lại
         obj["moon"] = moon
+    cardsubj = cardsubj_version(task)
+    if cardsubj:        # thẻ tên gọi đúng người trong khung (hoặc bỏ): chỉ đoạn có thẻ đổi dựng lại
+        obj["cardsubj"] = cardsubj
     flagtext = flagtext_version(task)
     if flagtext:        # chữ trên cờ không lật gương khi người cầm cờ quay trái; chỉ cảnh có cờ có chữ dựng lại
         obj["flagtext"] = flagtext
@@ -1065,6 +1068,17 @@ def banner_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.banner_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def cardsubj_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "cardsubj_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.cardsubj_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def flagtext_version(task):
