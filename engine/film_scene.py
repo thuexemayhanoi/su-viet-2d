@@ -41,7 +41,7 @@ from .core import clamp, smooth, lerp, mix
 from . import hud
 from .film_stage import Stage, Grade, LightProfile, load_data, load_asset, ROOT, _box_blur, day_exterior, moon_lift
 from .film_cast import Actor, Cue, SpriteBank
-from .film_props import props_for, draw_prop
+from .film_props import props_for, draw_prop, is_letter
 from . import film_map
 from . import film_rules as rules
 
@@ -282,6 +282,33 @@ def day_tag(film_plan, dscene, lscene):
         if day_exterior(l3, key in r._borrowed or Stage.interior_of(sid, opts)):
             tags.add("day")
     return f"{DAY_VERSION}:{','.join(sorted(tags))}" if tags else None
+
+
+LETTER_VERSION = "letter-1"
+
+
+def paper_on_mat(prop, interior):
+    """giấy tờ (sổ, cuộn, thư) cận ngoài trời đặt trên chiếu cói thay vì đất trống."""
+    return prop == "scroll" and not interior
+
+
+def letter_tag(film_plan, dscene, lscene):
+    """LETTER_VERSION khi cảnh có khung chèn đạo cụ giấy tờ ngoài trời (nay trên chiếu cói) hoặc nhịp nói về một
+    bức thư (DC05 dạng 'thu'). film_build cộng vào băm, chỉ các cảnh đó dựng lại (21/12, báo cáo P24-S07)."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    for s in r.shots:
+        if s.mode != "insert" or s.prop != "scroll":
+            continue
+        key = s.stage_key or r.main_key
+        interior = key in r._borrowed or Stage.interior_of(key[0], dict(key[1]))
+        if paper_on_mat(s.prop, interior) or is_letter(s.beat_text):
+            return LETTER_VERSION
+    return None
 
 
 MOON_VERSION = "moon-1"
@@ -2399,7 +2426,7 @@ class SceneRenderer:
         self._dof_backdrop(ctx, s, t, bcam)
         ctx.set_source_rgba(0.02, 0.02, 0.04, 0.12); ctx.paint()
         if s.prop not in ("water", "stakes", "reeds"):
-            self._insert_surface(ctx, s.drift)
+            self._insert_surface(ctx, s.drift, s.prop)
         # biến thể: 0 = toàn đạo cụ đẩy chậm; 1 = cận hơn, lệch phía kia, trượt ngang
         if s.variant == 1:
             sc = 1.32 + 0.04 * _ease(u)
@@ -2413,11 +2440,15 @@ class SceneRenderer:
             cy = H * 0.58
         draw_prop(ctx, s.prop, W, H, t, self.light, cx=cx, cy=cy, scale=sc, stage=st, text=s.beat_text)
 
-    def _insert_surface(self, ctx, drift):
-        """mặt phẳng đặt đạo cụ: sàn gỗ (nội cảnh), bờ đất ẩm (sông), đất nện (nơi khác)."""
+    def _insert_surface(self, ctx, drift, prop=None):
+        """mặt phẳng đặt đạo cụ: sàn gỗ (nội cảnh), chiếu cói (giấy tờ ngoài trời), bờ đất ẩm (sông), đất nện."""
         W, H, L, st = self.W, self.H, self.light, self.stage
         y0 = H * 0.44
-        if st.interior:
+        mat = paper_on_mat(prop, st.interior)
+        if mat:
+            # 21/12, báo cáo P24-S07: bức thư/sổ nằm trên đất giữa đồng trống trông như rơi vãi
+            base = (0.70, 0.60, 0.40)
+        elif st.interior:
             base = (0.40, 0.25, 0.14)
         elif st.water:
             base = (0.40, 0.33, 0.24)
@@ -2432,10 +2463,25 @@ class SceneRenderer:
         ctx.rectangle(0, y0, W, H - y0)
         ctx.set_source(g)
         ctx.fill()
-        # vân ván gỗ / vệt đất theo phối cảnh
+        # vân ván gỗ / sợi cói / vệt đất theo phối cảnh
         rng = random.Random(77)
         vx = W * (0.5 + 0.1 * drift)
-        n = 14 if st.interior else 22
+        if mat:
+            # sợi cói ngang dày dần về phía máy + viền chiếu nhuộm đỏ sẫm ở mép xa
+            k = 0
+            y = y0 + H * 0.01
+            while y < H:
+                ctx.move_to(0, y)
+                ctx.line_to(W, y)
+                ctx.set_line_width(H * 0.0016 * (1 + 2.5 * (y - y0) / (H - y0)))
+                ctx.set_source_rgba(0.30, 0.20, 0.08, 0.22 if k % 2 else 0.12)
+                ctx.stroke()
+                y += H * (0.006 + 0.03 * ((y - y0) / (H - y0)) ** 1.3)
+                k += 1
+            ctx.rectangle(0, y0 + H * 0.02, W, H * 0.025)
+            ctx.set_source_rgba(0.45, 0.12, 0.08, 0.55)
+            ctx.fill()
+        n = 0 if mat else (14 if st.interior else 22)
         for i in range(n):
             xb = (i + 0.5) / n * W * 1.8 - 0.4 * W
             ctx.move_to(vx + (xb - vx) * 0.25, y0)

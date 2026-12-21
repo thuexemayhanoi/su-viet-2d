@@ -144,6 +144,30 @@ class MoonLiftTests(unittest.TestCase):
         self.assertGreater(mean(False), mean(True) * 1.2)
 
 
+class LetterPropTests(unittest.TestCase):
+    def test_letter_beats_pick_the_folded_letter(self):
+        from engine.film_props import is_letter, _dc_kwargs
+        self.assertTrue(is_letter("Cận bức thư chưa gửi, vết gấp vẫn cũ"))
+        self.assertTrue(is_letter("B xếp thư riêng bên khăn"))
+        self.assertFalse(is_letter("Binh thư đặt trên án"))
+        self.assertFalse(is_letter("Sổ văn thư mở trang trắng"))
+        self.assertEqual(_dc_kwargs("scroll", "Cận bức thư chưa gửi")["form"], "thu")
+        self.assertEqual(_dc_kwargs("scroll", "Cuộn giấy trắng")["form"], "cuon")
+
+    def test_folded_letter_draws_paper(self):
+        import cairo
+        import numpy as np
+        from engine.film_stage import load_asset
+        mod, err = load_asset("props", "DC05")
+        self.assertIsNone(err)
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 200, 120)
+        c = cairo.Context(s); c.translate(100, 100); c.scale(6, 6)
+        mod.draw(c, form="thu")
+        s.flush()
+        a = np.frombuffer(s.get_data(), np.uint8).reshape(120, -1, 4)[:, :200]
+        self.assertGreater(int((a[..., 3] > 200).sum()), 1200)   # ~14 × 4 units × 36 px² of opaque paper
+
+
 class SceneTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

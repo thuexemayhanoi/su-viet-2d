@@ -5,7 +5,8 @@
 CỐ Ý KHÔNG CÓ CHỮ: không vẽ chữ Hán/Nôm hay ký tự giả; chỉ mặt giấy, nếp và đường kẻ mờ.
 Chưa có mã trong Excel: chủ dự án cấp mã chính thức rồi đổi tên file. Vẽ hoàn toàn bằng code.
 Gốc tọa độ = tâm đáy chạm mặt bàn. Đơn vị: 100 = 1,8 m (sổ ~25 cm ≈ 14 đơn vị). Nguồn sáng trên-trái.
-form: "so" (sổ đóng, khâu chỉ gáy) | "so_mo" (sổ mở hai trang trắng) | "cuon" (cuộn giấy trục gỗ, mở một phần).
+form: "so" (sổ đóng, khâu chỉ gáy) | "so_mo" (sổ mở hai trang trắng) | "cuon" (cuộn giấy trục gỗ, mở một phần)
+      | "thu" (bức thư: tờ giấy dó gấp ba nằm phẳng, nếp gấp rõ, mép phải hơi vểnh; không chữ).
 state: normal | broken (mép rách, ố) | burning (mép cháy sém, lửa nhỏ ở góc — không dùng nếu không có trong kịch bản).
 anim: idle (trang khẽ lay), walk/run (nhấc lên), attack (đặt xuống).
 """
@@ -199,6 +200,45 @@ def _cuon(ctx, anim, ph, state):
         _burn(ctx, -10.8, -6.6, ph)
 
 
+def _thu(ctx, anim, ph, state):
+    """bức thư gấp ba nằm phẳng, nhìn 3/4 từ trên (21/12, báo cáo P24-S07: 'cận bức thư chưa gửi' từng vẽ
+    thành cuốn sổ dày). Ba ô giấy hơi lệch sáng tối theo nếp; ô phải hơi vểnh."""
+    _shadow(ctx, 8.4)
+    yb, yt = -0.4, -4.2
+    xb0, xb1 = -7.6, 6.4            # cạnh gần (dài hơn)
+    xt0, xt1 = -5.8, 4.8            # cạnh xa (ngắn hơn: phối cảnh)
+
+    def bot(u):
+        return (xb0 + (xb1 - xb0) * u, yb)
+
+    def top(u):
+        return (xt0 + (xt1 - xt0) * u, yt)
+
+    shades = (PAPER, (0.89, 0.83, 0.68), (0.95, 0.91, 0.79))
+    lift = 0.7 + (0.12 * math.sin(TAU * ph) if anim == "idle" else 0.0)
+    for i, col in enumerate(shades):
+        u0, u1 = i / 3, (i + 1) / 3
+        pts = [bot(u0), bot(u1), top(u1), top(u0)]
+        if i == 2:                   # ô phải vểnh theo nếp cũ: mép ngoài nhấc lên
+            pts = [bot(u0), (bot(u1)[0], yb - lift), (top(u1)[0], yt - lift * 0.7), top(u0)]
+        _fs(ctx, pts, col, lw=0.3)
+    # nếp gấp: vệt tối + chỉ sáng
+    for u in (1 / 3, 2 / 3):
+        a, b = top(u), bot(u)
+        ctx.move_to(*a); ctx.line_to(*b)
+        ctx.set_line_width(0.16)
+        _c(ctx, PAPER_D)
+        ctx.stroke()
+        ctx.move_to(a[0] + 0.15, a[1]); ctx.line_to(b[0] + 0.15, b[1])
+        ctx.set_line_width(0.07)
+        ctx.set_source_rgba(1, 1, 1, 0.55)
+        ctx.stroke()
+    if state == "broken":
+        _fs(ctx, [top(0), (top(0)[0] + 1.6, yt), (top(0)[0] + 0.5, yt + 1.1)], PAPER_D, lw=0.2)
+    if state == "burning":
+        _burn(ctx, xt0 + 0.8, yt + 0.5, ph)
+
+
 def draw(ctx, kit=None, anim="idle", ph=0.0, state="normal", form="so"):
     ph = ph % 1.0
     ctx.save()
@@ -207,5 +247,5 @@ def draw(ctx, kit=None, anim="idle", ph=0.0, state="normal", form="so"):
         ctx.rotate(math.radians(-4.0 * math.sin(TAU * ph)))
     elif anim == "attack":
         ctx.translate(0, -1.6 * max(0.0, 1.0 - ph * 2.0))
-    {"so_mo": _so_mo, "cuon": _cuon}.get(form, _so)(ctx, anim, ph, state)
+    {"so_mo": _so_mo, "cuon": _cuon, "thu": _thu}.get(form, _so)(ctx, anim, ph, state)
     ctx.restore()

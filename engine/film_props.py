@@ -6,6 +6,7 @@
 lần gọi); chỉ khi thiếu tài sản mới vẽ thủ tục bằng cairo ngay trong file này. Có chuyển động nhẹ theo t.
 """
 import math
+import re
 import random
 
 import cairo
@@ -43,11 +44,24 @@ DC_MAP = {"bowl": "DC01", "basket": "DC02", "oar": "DC03", "cloth": "DC04", "scr
           "furniture": "DC09", "sack": "DC10", "stele": "DC11", "pottery": "DC12", "candle": "DC13"}
 
 
+_LETTER_RE = re.compile(r"\b(bức|lá|phong|gấp|xếp|cất|giữ|đọc|viết|gửi|nhận|trao|cầm)\s+(?:\w+\s+)?thư\b|\bthư\s+(tay|riêng|nhà|chưa|cũ|gấp)\b")
+
+
+def is_letter(text):
+    """nhịp nói về một bức thư (không phải sổ, sách, văn thư, binh thư): đạo cụ DC05 dạng 'thu'."""
+    s = (text or "").lower()
+    if any(w in s for w in ("binh thư", "văn thư", "thư tịch", "sách", "sổ", "chiếu thư")):
+        return False
+    return bool(_LETTER_RE.search(s))
+
+
 def _dc_kwargs(name, text):
     s = (text or "").lower()
     if name == "cloth":
         return {"form": "tay_nai" if "tay nải" in s else "khan", "uot": "ướt" in s}
     if name == "scroll":
+        if is_letter(s):
+            return {"form": "thu"}
         return {"form": "cuon" if "cuộn" in s else ("so_mo" if any(w in s for w in ("văn tự", "mở", "trắng")) else "so")}
     if name == "tablet":
         return {"form": "the" if "thẻ" in s and "hốt" not in s else "hot"}
