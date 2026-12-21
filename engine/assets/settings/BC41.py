@@ -210,29 +210,55 @@ def _hut(ctx, W, H, P, sx, yb, sc, night=False):
         _circle(ctx, sx + 14 * sc, yb - 13 * sc, 4 * sc, (1.0, 0.8, 0.4), outline=False)
 
 
-# ---------------------------------------------------------------- sông: nhánh uốn
-def _branch_poly(C, B, phase, wmax, t, amp):
-    """Nhánh sông từ điểm hợp lưu C tới mép dưới B: uốn nhẹ, rộng dần về phía người xem."""
-    L, R = [], []
-    n = 14
-    dx, dy = B[0] - C[0], B[1] - C[1]
+# ---------------------------------------------------------------- sông: vùng hợp lưu và nhánh uốn
+# (21/12, báo cáo P24: sáu nhánh hội về một điểm ở chân trời kèm sáu đường kẻ thẳng trông như bản đồ.)
+# Nay: một vùng nước hợp lưu rộng giữa cảnh; ba nhánh lùi xa về chân trời, hẹp dần; ba nhánh tiến về
+# phía người xem, rộng dần. Viền tối chỉ ở mép ngoài của cả khối nước.
+# (đích: (x/W, y/H), bề rộng đầu/cuối theo W, biên độ uốn theo W)
+_BRANCHES = (((-0.06, 0.548), 0.009, 0.0025, 0.008),
+             ((0.64, 0.515), 0.007, 0.0018, 0.006),
+             ((1.08, 0.552), 0.009, 0.003, 0.008),
+             ((-0.08, 0.960), 0.030, 0.062, 0.020),
+             ((0.42, 0.990), 0.034, 0.072, 0.024),
+             ((1.06, 0.900), 0.028, 0.056, 0.020))
+
+
+def _pool(W, H, off):
+    return (0.52 * W - off * 0.2, 0.62 * H), 0.16 * W, 0.030 * H
+
+
+def _branch_pts(C, rx, ry, E, w0, w1, amp, phase, t):
+    """tâm và hai mép một nhánh từ mép vùng hợp lưu tới E."""
+    th = math.atan2((E[1] - C[1]) / ry, (E[0] - C[0]) / rx)
+    S = (C[0] + 0.80 * rx * math.cos(th), C[1] + 0.80 * ry * math.sin(th))
+    dx, dy = E[0] - S[0], E[1] - S[1]
     ln = math.hypot(dx, dy) or 1.0
     nx, ny = -dy / ln, dx / ln
+    mid, L, R = [], [], []
+    n = 16
     for i in range(n + 1):
         u = i / n
-        cx, cy = C[0] + dx * u, C[1] + dy * u
-        m = amp * u * math.sin(TAU * 1.5 * u + phase + 0.6 * t)
-        w = wmax * (0.08 + 0.92 * u ** 1.25)
-        L.append((cx + nx * (m + w), cy + ny * (m + w)))
-        R.append((cx + nx * (m - w), cy + ny * (m - w)))
-    return L + R[::-1], (cx + nx * m, cy + ny * m)
+        m = amp * math.sin(math.pi * u) * math.sin(TAU * 0.8 * u + phase + 0.4 * t)
+        w = w0 + (w1 - w0) * u ** 1.25
+        cx, cy = S[0] + dx * u + nx * m, S[1] + dy * u + ny * m
+        mid.append((cx, cy, w))
+        L.append((cx + nx * w, cy + ny * w))
+        R.append((cx - nx * w, cy - ny * w))
+    return mid, L + R[::-1]
+
+
+def _ellipse_path(ctx, C, rx, ry):
+    ctx.save()
+    ctx.translate(*C)
+    ctx.scale(rx, ry)
+    ctx.arc(0, 0, 1, 0, TAU)
+    ctx.restore()
 
 
 def _mid(ctx, W, H, P, t, off):
-    C = (0.5 * W - off * 0.2, 0.47 * H)
-    by = 0.95 * H
-    sand, sand_d = _lt(SAND, P), _lt(SAND_D, P)
+    sand = _lt(SAND, P)
     water = mix(_lt(WATER, P), P["hor"], 0.18)
+    by = 0.95 * H
     _poly(ctx, [(-0.2 * W, H * 0.5), (1.2 * W, H * 0.5), (1.2 * W, by), (-0.2 * W, by)], sand, outline=False)
     g = cairo.LinearGradient(0, H * 0.5, 0, H * 0.66)
     g.add_color_stop_rgba(0, *P["hor"], 0.45)
@@ -241,39 +267,68 @@ def _mid(ctx, W, H, P, t, off):
     ctx.set_source(g)
     ctx.fill()
 
-    for hx in _copies(0.30 * W, off, 2.0 * W, W, -0.2, 1.2):
-        _hut(ctx, W, H, P, hx, H * 0.60, 0.9, night=P is TOD["night"])
+    for hx in _copies(0.15 * W, off, 2.0 * W, W, -0.2, 1.2):
+        _hut(ctx, W, H, P, hx, H * 0.615, 0.85, night=P is TOD["night"])
 
-    # sáu nhánh sông đồng quy tại C, đầu mỗi nhánh trải ra mép dưới
-    bx = [W * (0.02 + 0.22 * k) - off * 0.3 for k in range(6)]
-    for k in range(6):
-        B = (bx[k], by)
-        poly, _ = _branch_poly(C, B, _BRANCH_PH[k], 0.012 * W, t, 0.03 * W)
-        _poly(ctx, poly, water, outline=True, lw=1.5)
-        # mép cát ven nhánh
-        _seg(ctx, C, B, 1.5, sand_d, outline=False)
+    C, rx, ry = _pool(W, H, off)
+    branches = []
+    for k, ((ex, ey), w0, w1, amp) in enumerate(_BRANCHES):
+        E = (ex * W - off * (0.08 if ey < 0.6 else 0.3), ey * H)
+        branches.append(_branch_pts(C, rx, ry, E, w0 * W, w1 * W, amp * W, _BRANCH_PH[k], t))
+    # viền: tô cả khối nước bằng màu viền nới rộng, rồi tô nước đè lên → viền chỉ ở mép ngoài
+    def shapes():
+        ctx.new_path()
+        _ellipse_path(ctx, C, rx, ry)
+        yield
+        for _, poly in branches:
+            ctx.new_path()
+            ctx.move_to(*poly[0])
+            for q in poly[1:]:
+                ctx.line_to(*q)
+            ctx.close_path()
+            yield
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    for _ in shapes():
+        ctx.set_line_width(3.0)
+        ctx.set_source_rgb(*OUTLINE)
+        ctx.stroke()
+    for _ in shapes():
+        ctx.set_source_rgb(*water)
+        ctx.fill()
+    # mặt nước vùng hợp lưu sáng hơn về phía trời
+    gp = cairo.LinearGradient(0, C[1] - ry, 0, C[1] + ry)
+    gp.add_color_stop_rgba(0, *P["hor"], 0.30)
+    gp.add_color_stop_rgba(1, *P["hor"], 0.0)
+    _ellipse_path(ctx, C, rx * 0.97, ry * 0.9)
+    ctx.set_source(gp)
+    ctx.fill()
 
-    # hai cù lao có cây bên giữa các nhánh
-    for isl_u, isl_x in ((0.55, 0.36), (0.45, 0.72)):
-        p = _lerp(C, (W * isl_x - off * 0.3, by), isl_u)
-        r = 12 + 14 * isl_u
-        _poly(ctx, [(p[0] - r, p[1]), (p[0] + r, p[1]), (p[0] + r * 0.6, p[1] + r * 0.4), (p[0] - r * 0.6, p[1] + r * 0.4)],
-              _lt(GRASS, P), lw=1.5)
-        _circle(ctx, p[0] - r * 0.3, p[1] - r * 0.7, r * 0.8, _lt(BANYAN, P))
-        _circle(ctx, p[0] + r * 0.4, p[1] - r * 0.5, r * 0.6, _lt(BANYAN_L, P))
+    # hai cù lao có cây giữa vùng hợp lưu
+    for dxr, dyr, r in ((-0.42, 0.10, 13), (0.45, -0.05, 10)):
+        p = (C[0] + dxr * rx, C[1] + dyr * ry)
+        _poly(ctx, [(p[0] - r * 1.6, p[1]), (p[0] + r * 1.6, p[1]), (p[0] + r * 1.1, p[1] + r * 0.45),
+                    (p[0] - r * 1.1, p[1] + r * 0.45)], _lt(GRASS, P), lw=1.5)
+        _circle(ctx, p[0] - r * 0.4, p[1] - r * 0.6, r * 0.8, _lt(BANYAN, P))
+        _circle(ctx, p[0] + r * 0.5, p[1] - r * 0.45, r * 0.6, _lt(BANYAN_L, P))
 
     sun_c = mix(water, P["sun"], 0.55)
     light = mix(water, (1, 1, 1), 0.45)
     for i, (a, b, c) in enumerate(_RIPPLE):
-        k = i % 6
-        u = 0.25 + 0.70 * ((a + t * 0.08 * (0.5 + b)) % 1.0)
-        p = _lerp(C, (bx[k], by), u)
-        p = (p[0] + (c - 0.5) * 0.028 * W * u, p[1])
-        _seg(ctx, (p[0] - 4 * u, p[1]), (p[0] + 6 * u, p[1]), 1.0 + 1.5 * u, light, outline=False)
+        mid, _ = branches[3 + i % 3]
+        u = 0.15 + 0.80 * ((a + t * 0.08 * (0.5 + b)) % 1.0)
+        cx, cy, w = mid[min(len(mid) - 1, int(u * (len(mid) - 1)))]
+        p = (cx + (c - 0.5) * 1.2 * w, cy)
+        _seg(ctx, (p[0] - 4 - 6 * u, p[1]), (p[0] + 6 + 6 * u, p[1]), 1.0 + 1.5 * u, light, outline=False)
         _seg(ctx, (p[0], p[1] + 2), (p[0] + 4, p[1] + 2), 1.0, sun_c, outline=False)
+    for k in range(5):
+        x = C[0] + (k / 4.0 - 0.5) * 1.3 * rx + 8 * math.sin(0.3 * t + k)
+        _seg(ctx, (x - 10, C[1] + (k % 2) * 0.3 * ry), (x + 12, C[1] + (k % 2) * 0.3 * ry), 1.2, light,
+             outline=False)
 
-    # bến đò: cọc gỗ và thuyền neo ở nhánh thứ tư
-    bp = _lerp(C, (bx[3], by), 0.70)
+    # bến đò: cọc gỗ và thuyền neo ở nhánh gần giữa
+    mid5, _ = branches[4]
+    bx_, by_, _w = mid5[int(0.62 * (len(mid5) - 1))]
+    bp = (bx_ - 0.2 * _w, by_)
     s = 0.5 + 0.9 * 0.70
     _cast(ctx, [(bp[0] - 26 * s, bp[1] + 4 * s), (bp[0] + 26 * s, bp[1] + 4 * s),
                 (bp[0] + 20 * s, bp[1] + 9 * s), (bp[0] - 20 * s, bp[1] + 9 * s)], P, 0.22)

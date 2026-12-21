@@ -443,6 +443,8 @@ def _draw_look(ctx, actor, view, anim, ph):
     hair = (0.70, 0.69, 0.66) if elder else (0.07, 0.05, 0.05)
     ink = (0.10, 0.07, 0.05)
     lw = max(0.6, R * 0.06)
+    # đội nón/mũ theo kit: khăn vấn, khăn quấn, búi tóc nằm dưới mũ, không vẽ đè lên (21/12, báo cáo P24)
+    covered = ((getattr(actor, "kit", None) or {}).get("mu") or "none") != "none"
     ctx.save()
     if lk.get("female"):
         # tóc dài buông sau gáy: vẽ phía sau hình đã có (DEST_OVER)
@@ -456,27 +458,28 @@ def _draw_look(ctx, actor, view, anim, ph):
         ctx.set_source_rgb(*hair)
         ctx.fill()
         ctx.restore()
-        # khăn vấn quanh đỉnh đầu
-        scarf = (0.32, 0.27, 0.22) if elder else (0.16, 0.10, 0.09)
-        ctx.new_path()
-        ctx.save()
-        ctx.translate(hx - 0.05 * R, hy - 0.42 * R)
-        ctx.scale(1.12 * R, 0.62 * R)
-        ctx.arc(0, 0, 1, math.pi * 1.02, math.pi * 1.98)
-        ctx.restore()
-        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-        ctx.set_line_width(0.46 * R)
-        ctx.set_source_rgb(*ink)
-        ctx.stroke_preserve()
-        ctx.set_line_width(0.36 * R)
-        ctx.set_source_rgb(*scarf)
-        ctx.stroke()
-        # đường quấn khăn
-        ctx.move_to(hx - 0.85 * R, hy - 0.55 * R)
-        ctx.curve_to(hx - 0.3 * R, hy - 1.05 * R, hx + 0.4 * R, hy - 1.0 * R, hx + 0.9 * R, hy - 0.62 * R)
-        ctx.set_line_width(max(0.5, 0.06 * R))
-        ctx.set_source_rgba(*mix(scarf, (1, 1, 1), 0.25), 0.8)
-        ctx.stroke()
+        if not covered:                  # có nón: khăn vấn khuất dưới nón → bỏ khăn, giữ váy
+            # khăn vấn quanh đỉnh đầu
+            scarf = (0.32, 0.27, 0.22) if elder else (0.16, 0.10, 0.09)
+            ctx.new_path()
+            ctx.save()
+            ctx.translate(hx - 0.05 * R, hy - 0.42 * R)
+            ctx.scale(1.12 * R, 0.62 * R)
+            ctx.arc(0, 0, 1, math.pi * 1.02, math.pi * 1.98)
+            ctx.restore()
+            ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.set_line_width(0.46 * R)
+            ctx.set_source_rgb(*ink)
+            ctx.stroke_preserve()
+            ctx.set_line_width(0.36 * R)
+            ctx.set_source_rgb(*scarf)
+            ctx.stroke()
+            # đường quấn khăn
+            ctx.move_to(hx - 0.85 * R, hy - 0.55 * R)
+            ctx.curve_to(hx - 0.3 * R, hy - 1.05 * R, hx + 0.4 * R, hy - 1.0 * R, hx + 0.9 * R, hy - 0.62 * R)
+            ctx.set_line_width(max(0.5, 0.06 * R))
+            ctx.set_source_rgba(*mix(scarf, (1, 1, 1), 0.25), 0.8)
+            ctx.stroke()
         if view == "full":
             # váy dài
             skirt = (0.15, 0.12, 0.12)
@@ -495,7 +498,7 @@ def _draw_look(ctx, actor, view, anim, ph):
             ctx.set_line_width(0.8)
             ctx.set_source_rgba(0.35, 0.28, 0.24, 0.8)
             ctx.stroke()
-    elif lk.get("khan"):
+    elif lk.get("khan") and not covered:
         # khăn quấn đầu (đàn ông thường dân): dải chàm quanh đỉnh đầu, chừa búi tóc
         scarf = (0.17, 0.20, 0.30)
         ctx.new_path()
@@ -516,7 +519,7 @@ def _draw_look(ctx, actor, view, anim, ph):
         ctx.set_line_width(max(0.5, 0.05 * R))
         ctx.set_source_rgba(*mix(scarf, (1, 1, 1), 0.3), 0.8)
         ctx.stroke()
-    elif elder:
+    elif elder and not covered:
         # búi tóc bạc
         ctx.arc(hx - 0.35 * R, hy - 1.08 * R, 0.38 * R, 0, math.tau)
         ctx.set_source_rgb(*hair)

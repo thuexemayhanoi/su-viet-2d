@@ -459,3 +459,36 @@ class SceneTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CrowdHeadTests(unittest.TestCase):
+    """21/12, báo cáo máy 3 (P24): khăn vấn vẽ đè lên nón; sông Lục Đầu vẽ như mạng nhện."""
+
+    def _look_pixels(self, kit_id):
+        import cairo
+        from engine import film_cast
+        a = film_cast.Actor("QX_TEST", kit_id=kit_id, asset_id="QC01", name="x")
+        a.look = {"female": True}
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 200, 200)
+        c = cairo.Context(s)
+        c.translate(100, 150)
+        film_cast._draw_look(c, a, "bust", "idle", 0.0)
+        s.flush()
+        buf, st = s.get_data(), s.get_stride()
+        return sum(1 for y in range(0, 72) for x in range(200) if buf[y * st + 4 * x + 3] > 20)
+
+    def test_scarf_hidden_under_hat(self):
+        self.assertGreater(self._look_pixels("K28"), 50)      # đầu trần: có khăn vấn
+        self.assertEqual(self._look_pixels("K06"), 0)         # nón: khăn khuất dưới nón
+
+    def test_luc_dau_confluence_is_water(self):
+        import cairo
+        import importlib
+        m = importlib.import_module("engine.assets.settings.BC41")
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 640, 360)
+        m.draw(cairo.Context(s), 640, 360, t=1.0, tod="morning")
+        s.flush()
+        buf, st = s.get_data(), s.get_stride()
+        x, y = int(0.52 * 640), int(0.62 * 360)
+        b, g, r = buf[y * st + 4 * x], buf[y * st + 4 * x + 1], buf[y * st + 4 * x + 2]
+        self.assertGreater(b, r, "giữa cảnh phải là vùng nước hợp lưu")

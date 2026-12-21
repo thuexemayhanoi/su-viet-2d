@@ -929,6 +929,9 @@ def task_hash(task, rver, names=None):
     tarmy = tallarmy_version(task)
     if tarmy:           # voi/kỵ binh/tướng ngựa trong khung cận, vừa, thấp giữ đầu: chỉ cảnh trận đó dựng lại
         obj["tallarmy"] = tarmy
+    qcear = qcear_version(task)
+    if qcear:           # vai quần chúng QC01 (tai đặt lại sau đầu): chỉ cảnh có vai đó dựng lại
+        obj["qcear"] = qcear
     letter = letter_version(task)
     if letter:          # giấy tờ ngoài trời trên chiếu, bức thư gấp: chỉ cảnh có khung chèn đó dựng lại
         obj["letter"] = letter
@@ -959,6 +962,16 @@ def tallarmy_version(task):
     if not hasattr(ba, "tallarmy_tag"):
         return None
     return ba.tallarmy_tag(seg["battle_id"], seg["scene_id"])
+
+
+def qcear_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "qcear_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.qcear_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def letter_version(task):

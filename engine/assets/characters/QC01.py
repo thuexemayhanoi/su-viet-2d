@@ -80,9 +80,10 @@ def _face(ctx, cx, cy, R, expr, mouth, skin, var, lw=1.0):
 
     lid = {"angry": 0.35, "determined": 0.28, "smile": 0.28, "sad": 0.12}.get(expr, 0.0)
     er = {"fear": 0.15, "shout": 0.13}.get(expr, 0.115)
-    # tai (phía sau, bên trái vì mặt quay phải)
-    _circle(ctx, *P(-0.14, 0.06), 0.19 * R, skin, lw=lw)
-    _circle(ctx, *P(-0.12, 0.06), 0.08 * R, shade(skin, 0.8), outline=False)
+    # tai (phía sau, bên trái vì mặt quay phải). 21/12, báo cáo máy 3 (P24, 2099,5 s): tai cũ ở (−0,14; 0,06),
+    # ngay dưới mắt phía sau, nên viền tai bao quanh mắt trông như kính một mắt
+    _circle(ctx, *P(-0.66, 0.04), 0.17 * R, skin, lw=lw)
+    _circle(ctx, *P(-0.64, 0.04), 0.07 * R, shade(skin, 0.8), outline=False)
     for ex, sc in ((0.22, 1.0), (-0.16, 0.8)):
         ec = P(ex, -0.1)
         r = er * R * sc

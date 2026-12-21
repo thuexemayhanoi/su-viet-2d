@@ -284,6 +284,30 @@ def day_tag(film_plan, dscene, lscene):
     return f"{DAY_VERSION}:{','.join(sorted(tags))}" if tags else None
 
 
+QCEAR_VERSION = "qcear-1"
+
+
+def qcear_tag(film_plan, dscene, lscene):
+    """QCEAR_VERSION khi cảnh có vai quần chúng vẽ bằng QC01 (tai cũ nằm dưới mắt sau, viền tai trông như kính
+    một mắt; 21/12, báo cáo máy 3 P24). film_build cộng vào băm, chỉ các cảnh đó dựng lại."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    def qc(a):
+        f = getattr(getattr(a, "mod", None), "__file__", "") or ""
+        return os.path.basename(f) == "QC01.py"
+    # chỉ khi mặt vai QC01 đủ lớn để thấy tai: cận một người, hoặc khung trung 1–3 người
+    for s in r.shots:
+        if s.mode == "close" and s.subject is not None and qc(s.subject):
+            return QCEAR_VERSION
+        if s.mode == "stage" and 0 < len(s.subjects) <= 3 and any(qc(a) for a in s.subjects):
+            return QCEAR_VERSION
+    return None
+
+
 LETTER_VERSION = "letter-1"
 
 
