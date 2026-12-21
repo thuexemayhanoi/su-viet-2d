@@ -314,6 +314,33 @@ def _civ_hat(ctx, kind, hx, hy):
         _seg(ctx, (hx - 9, hy - 6), (hx + 8, hy - 7), 1.4, (0.32, 0.34, 0.44), outline=False)
 
 
+RIGFACE_VERSION = "rigface-1"
+
+
+def _rig_face(ctx, hx, hy, skin):
+    """Mặt nghiêng của hình người chung (lính, dân): tai, mũi, mắt có lòng trắng, mày, miệng.
+
+    Đủ đọc được khi người lên khung trung/cận (lính nói thoại trong cảnh trận); ở khung rộng chỉ còn
+    một chấm như trước."""
+    ink = (0.05, 0.03, 0.02)
+    # tai (giữa đầu, lệch về sau)
+    ctx.arc(hx - 3.0, hy + 1.3, 1.7, 0, TAU); _c(ctx, shade(skin, 0.82)); ctx.fill_preserve()
+    ctx.set_line_width(0.5); _c(ctx, shade(skin, 0.6)); ctx.stroke()
+    # mũi: gờ nhỏ ở mép mặt
+    ctx.move_to(hx + 9.1, hy - 0.4); ctx.line_to(hx + 10.7, hy + 1.9); ctx.line_to(hx + 8.9, hy + 2.3); ctx.close_path()
+    _c(ctx, skin); ctx.fill_preserve(); ctx.set_line_width(0.7); _c(ctx, OUTLINE); ctx.stroke()
+    # mắt: lòng trắng + con ngươi
+    ctx.save(); ctx.translate(hx + 5.0, hy - 0.7); ctx.scale(1.3, 1.0); ctx.arc(0, 0, 1.45, 0, TAU); ctx.restore()
+    ctx.set_source_rgb(0.97, 0.95, 0.91); ctx.fill()
+    _circle(ctx, hx + 5.6, hy - 0.6, 1.0, ink, outline=False)
+    # mày
+    ctx.move_to(hx + 3.2, hy - 2.7); ctx.line_to(hx + 7.4, hy - 3.1)
+    ctx.set_line_width(0.9); ctx.set_source_rgb(0.12, 0.08, 0.06); ctx.stroke()
+    # miệng
+    ctx.move_to(hx + 5.3, hy + 4.8); ctx.curve_to(hx + 6.0, hy + 5.2, hx + 6.8, hy + 5.2, hx + 7.6, hy + 4.7)
+    ctx.set_line_width(0.85); ctx.set_source_rgb(0.34, 0.11, 0.08); ctx.stroke()
+
+
 def draw_human(ctx, kit, unit="spear", anim="idle", ph=0.0, scale=1.0, cape=False, beard=False, seated=False, look=0):
     if look and unit == "civilian":
         kit = dict(kit, mau_ao=CIV_SHIRTS[look % len(CIV_SHIRTS)])
@@ -385,7 +412,7 @@ def draw_human(ctx, kit, unit="spear", anim="idle", ph=0.0, scale=1.0, cape=Fals
     leg(p["legF"], pants)
     # đầu
     _circle(ctx, head[0], head[1], 9.5, skin)
-    _circle(ctx, head[0] + 5, head[1] - 1, 1.4, (0.05, 0.03, 0.02), outline=False)
+    _rig_face(ctx, head[0], head[1], skin)
     if beard:
         _poly(ctx, [(head[0] + 1, head[1] + 4), (head[0] + 8, head[1] + 3), (head[0] + 3, head[1] + 16)], (0.1, 0.08, 0.07), outline=False)
     _helmet(ctx, kit.get("mu", "none"), head[0], head[1], kit)

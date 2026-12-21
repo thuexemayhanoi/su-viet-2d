@@ -584,7 +584,7 @@ def _fallback_figure(ctx, actor, view, anim, ph, expr, mouth):
     draw_human(ctx, actor.kit, getattr(actor, "unit", "civilian"), a, ph, 1.0)
     # miệng phủ lên mặt (đầu rig: tâm ~ (0,-92), mặt quay phải)
     shapes = {"A": (3.2, 2.6), "E": (3.4, 1.4), "I": (3.0, 0.9), "O": (2.0, 2.4), "U": (1.4, 1.6), "F": (2.8, 0.8)}
-    mx, my = 5.6, -87.5
+    mx, my = 6.4, -87.1   # trùng miệng rig._rig_face (đầu tâm (0,-92))
     if mouth in shapes:
         rx, ry = shapes[mouth]
         ctx.save(); ctx.translate(mx, my); ctx.scale(rx / 2, ry / 2); ctx.arc(0, 0, 1, 0, math.tau); ctx.restore()

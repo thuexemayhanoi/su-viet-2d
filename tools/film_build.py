@@ -935,6 +935,9 @@ def task_hash(task, rver, names=None):
     mclone = milclone_version(task)
     if mclone:          # hai lính vô danh cùng quân phục nói: người thứ hai đeo cung, áo sẫm hơn
         obj["milclone"] = mclone
+    rface = rigface_version(task)
+    if rface:           # vai nói thoại vẽ bằng hình người chung (lính/dân): đầu nay có mặt, chỉ cảnh trận đó dựng lại
+        obj["rigface"] = rface
     mfloor = mapfloor_version(task)
     if mfloor:          # sơ đồ hợp đồng mới: nền + tên vùng có ngay từ đầu, chỉ cảnh có sơ đồ đó dựng lại
         obj["mapfloor"] = mfloor
@@ -1131,6 +1134,16 @@ def ost_version(task):
         return None
     fs = importlib.import_module("engine.film_scene")
     return fs.ost_tag(task.get("dscene")) if hasattr(fs, "ost_tag") else None
+
+
+def rigface_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "rigface_tag"):
+        return None
+    return ba.rigface_tag(seg["battle_id"], seg["scene_id"])
 
 
 def crowd_version(task):

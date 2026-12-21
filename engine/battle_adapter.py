@@ -2207,6 +2207,28 @@ def crowd_tag(battle_id, scene_id):
     return CROWD_VERSION if any(i.startswith("crowd_") or i == "amb_dan1" for i in ids) else None
 
 
+RIGFACE_VERSION = "rigface-1"
+
+
+@functools.lru_cache(maxsize=None)
+def rigface_tag(battle_id, scene_id):
+    """RIGFACE_VERSION nếu cảnh có vai nói thoại vẽ bằng hình người chung (lính/dân, hoặc nhân vật chưa có
+    tài sản): đầu hình chung nay có tai, mũi, mắt, mày, miệng (rig._rig_face), chỉ các cảnh đó dựng lại."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    for g in script.get("groups", []):
+        if str(g.get("id", "")).startswith("cast_") and not _char_asset_exists(str(g.get("unit", ""))):
+            return RIGFACE_VERSION
+    return None
+
+
 NOBOAT_VERSION = "noboat-1"
 
 
