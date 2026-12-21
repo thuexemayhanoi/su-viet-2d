@@ -938,6 +938,9 @@ def task_hash(task, rver, names=None):
     lcam = lifecam_version(task)
     if lcam:            # cảnh lời dẫn: khung người sinh hoạt (lia theo người đi, người đứng), bỏ người bị mép cắt/chồng nhau
         obj["lifecam"] = lcam
+    tspot = twospot_version(task)
+    if tspot:           # khung đôi một vai diễn + người dân gần nhất (không còn người bị mép khung cắt nửa)
+        obj["twospot"] = tspot
     rface = rigface_version(task)
     if rface:           # vai nói thoại vẽ bằng hình người chung (lính/dân): đầu nay có mặt, chỉ cảnh trận đó dựng lại
         obj["rigface"] = rface
@@ -1148,6 +1151,16 @@ def ost_version(task):
         return None
     fs = importlib.import_module("engine.film_scene")
     return fs.ost_tag(task.get("dscene")) if hasattr(fs, "ost_tag") else None
+
+
+def twospot_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "twospot_tag"):
+        return None
+    return ba.twospot_tag(seg["battle_id"], seg["scene_id"])
 
 
 def rigface_version(task):

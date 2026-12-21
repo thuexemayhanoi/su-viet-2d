@@ -651,6 +651,10 @@ def build_layout(ana, base, preset):
             groups.append(dict(id="cast_dan", team="A", kit=CIVIL_KIT, unit="civilian", count=ana["civilians"],
                                rows=1, area=[_r(x), _r(x - side * 3.5), _r(z_set + 2.2), _r(z_set + 3.2)],
                                facing=side, jitter=0.4))
+            if TWOSPOT_VERSION and n == 1 and "two" not in spots:
+                # khung đôi = vai diễn + người dân gần nhất; trước đây máy đặt ngay vai diễn, người dân
+                # gần nhất rơi ở mép khung, cắt nửa thân (21/12, báo cáo P22 T35-S05 ~2040 s)
+                spots["two"] = (_r((x_set + x) / 2), z_set)
         if ana.get("crowd"):
             # vòng người phía sau vai diễn và một cụm xa: cảnh tập hợp không còn trống
             groups.append(dict(id="crowd_sau", team="A", kit=CIVIL_KIT, unit="civilian", count=7, rows=2,
@@ -2205,6 +2209,32 @@ def crowd_tag(battle_id, scene_id):
         return None
     ids = [g.get("id", "") for g in script.get("groups", [])]
     return CROWD_VERSION if any(i.startswith("crowd_") or i == "amb_dan1" for i in ids) else None
+
+
+TWOSPOT_VERSION = "twospot-1"
+
+
+@functools.lru_cache(maxsize=None)
+def twospot_tag(battle_id, scene_id):
+    """TWOSPOT_VERSION nếu khung đôi của cảnh đổi tâm theo twospot-1 (một vai diễn + người dân gần nhất)."""
+    global TWOSPOT_VERSION
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None or not TWOSPOT_VERSION:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    saved = TWOSPOT_VERSION
+    try:
+        new = build_engine_script(battle_id, sc, lit)
+        TWOSPOT_VERSION = None
+        try:
+            old = build_engine_script(battle_id, sc, lit)
+        finally:
+            TWOSPOT_VERSION = saved
+    except Exception:
+        return None
+    sig = lambda x: json.dumps([x.get("camera"), x.get("cinematic")], sort_keys=True, default=str)  # noqa: E731
+    return saved if sig(new) != sig(old) else None
 
 
 RIGFACE_VERSION = "rigface-1"
