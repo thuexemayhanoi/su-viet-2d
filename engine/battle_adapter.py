@@ -820,6 +820,14 @@ def _beat(t, angle, **kw):
     return b
 
 
+# Wide/high registers over a sparse field (a few flag bearers, a squad, a rider) used to frame people at
+# 5-10 % of the frame height: an empty green screen.  The track zooms in until a standing figure is at least
+# this fraction of H (FIGMIN_VERSION scopes the re-render to segments whose plan carries such a beat).
+FIGMIN_VERSION = "figmin-1"
+FIGMIN = {"set": 0.22, "vista": 0.17, "army": 0.15}
+SPARSE_COUNT = 24
+
+
 class _Planner:
     def __init__(self, ana, layout, script):
         self.ana, self.layout, self.script = ana, layout, script
@@ -889,8 +897,46 @@ class _Planner:
             return g, self.groups[g]["count"] // 2
         return None, None
 
+    def _sparse(self, gid=None):
+        """few bodies on the field: a vista of them would leave the frame mostly empty grass."""
+        if gid:
+            return self.groups.get(gid, {}).get("count", 0) < SPARSE_COUNT
+        return sum(g["count"] for g in self.army) < 2 * SPARSE_COUNT
+
+    def _min(self, b, frac):
+        """minimum figure height (fraction of H) the track enforces on a wide/high register (FIGMIN)."""
+        b["minfig"] = frac
+        return b
+
     def shot(self, kind, t, subject=None, face=1, index=0):
         """(beat, ref) for a named shot kind."""
+        b, ref = self._shot(kind, t, subject, face, index)
+        k = kind
+        if k == "high_set":
+            self._min(b, FIGMIN["set"])
+        elif k == "high" and (not self.combat or self._sparse()) and "group" not in b:
+            # zoom in on the people/flags nearest the vista point instead of the grass; a group already
+            # framed high within the repeat window is skipped (same place, same size = a repeated shot)
+            used = self.__dict__.setdefault("_high_used", {})
+            g = getattr(self, "_vgid", None)
+            cand = [g] if g in self.groups else []
+            if ref:
+                near = [x for x in self.groups.values() if x["count"] > 0 and x.get("area")
+                        and not x["id"].startswith(("cast_", "set_"))]
+                near.sort(key=lambda x: abs(0.5 * (x["area"][0] + x["area"][1]) - ref[0]))
+                cand += [x["id"] for x in near if x["id"] != g]
+            g = next((c for c in cand if self.groups[c]["count"] > 0 and t - used.get(c, -1e9) >= REPEAT_WINDOW), None)
+            if g:
+                used[g] = t
+                b["group"], b["index"] = g, self.groups[g]["count"] // 2
+                self._min(b, FIGMIN["vista"])
+        elif k in ("army_wide", "group_high") and self._sparse(subject):
+            self._min(b, FIGMIN["army"])
+        elif k in ("wide", "reveal") and self.combat and self._sparse() and b.get("zoom", 1) < 1.5:
+            self._min(b, FIGMIN["army"])
+        return b, ref
+
+    def _shot(self, kind, t, subject=None, face=1, index=0):
         d = self.flip()
         if kind in ("wide", "reveal"):
             ref = self.ref_for(kind)
@@ -1469,6 +1515,7 @@ def validate_script(script):
 
 # --------------------------------------------------------------------------- render
 HI_RASTER = 512     # px per metre for staged close-ups (engine V3 caps sprites at 64)
+FIG_H = 1.7         # standing figure height (m) for FIGMIN
 HEADROOM = 0.07     # close shots: fraction of H kept above the tallest point of the subject's head
 
 
@@ -1490,6 +1537,16 @@ def _director_class():
             b = super().update(cam, world, t, dt)
             cu = b.get("cu")
             if not cu:
+                mf = b.get("minfig")
+                if mf:
+                    u = self.subject
+                    tz = u.z if (u is not None and u.visible) else self.z
+                    have = cam.scale(tz)
+                    need = mf * cam.H / FIG_H
+                    if have < need:
+                        z2 = min(7.0, cam.zoom * need / have)
+                        h = min(cam.cam_h, (cam.anchor - 0.105) * (cam.z + D0 + cam.travel) / (0.74 * z2))
+                        cam.set(cam.x, cam.z, z2, 0, t, cam_h=max(1.0, h), anchor=cam.anchor)
                 return b
             i = self._idx.get(id(b))
             if i is None:
@@ -2045,6 +2102,22 @@ def noboat_tag(battle_id, scene_id):
     except Exception:
         return None
     return NOBOAT_VERSION if script.get("noboat") else None
+
+
+@functools.lru_cache(maxsize=None)
+def figmin_tag(battle_id, scene_id):
+    """FIGMIN_VERSION nếu cảnh có khung rộng/cao trên bãi thưa được phóng cho người đủ lớn (chỉ dựng lại các đoạn đó)."""
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    beats = (script.get("cinematic") or {}).get("beats") or []
+    return FIGMIN_VERSION if any(b.get("minfig") for b in beats) else None
 
 
 # --------------------------------------------------------------------------- chữ trên màn hình (OST)

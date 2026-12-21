@@ -917,7 +917,20 @@ def task_hash(task, rver, names=None):
     water = water_version(task)
     if water:           # sông lúc hoàng hôn/đêm nay dò được dải nước (thuyền chèo, cò): chỉ các đoạn đó dựng lại
         obj["water"] = water
+    figmin = figmin_version(task)
+    if figmin:          # khung rộng/cao trên bãi thưa phóng cho người đủ lớn: chỉ cảnh trận có shot đó dựng lại
+        obj["figmin"] = figmin
     return hobj(obj, 24)
+
+
+def figmin_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "figmin_tag"):
+        return None
+    return ba.figmin_tag(seg["battle_id"], seg["scene_id"])
 
 
 def noboat_version(task):
