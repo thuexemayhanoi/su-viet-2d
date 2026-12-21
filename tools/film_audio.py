@@ -8,11 +8,13 @@ Phần đọc nhật ký trận (event log) chép theo logic engine/audio.cmd_mi
 Vì phim dài 35–60 phút, không giữ cả phim trong RAM: mỗi đoạn trộn ra một WAV float (có đuôi 0,5 s để hòa nền sang
 đoạn sau), rồi ghép tuần tự bằng soundfile; loudnorm hai lượt và đo đỉnh trên AAC cuối bằng ffmpeg.
 """
+import functools
 import json
 import os
 import re
 import subprocess
 import sys
+import unicodedata
 
 import numpy as np
 import soundfile as sf
@@ -22,11 +24,15 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 from engine import audio as EA  # noqa: E402
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+if TOOLS not in sys.path:
+    sys.path.insert(0, TOOLS)
+import film_foley as FF  # noqa: E402
 
 SR = EA.SR
 XF = 0.5                     # giây đuôi nền hòa sang đoạn sau
 QA_SR = 16000                # rãnh giọng riêng (mono) để QA phụ đề
-AUDIO_VERSION = "film_audio/1"
+AUDIO_VERSION = "film_audio/2"   # /2: foley + nền mới (film_foley), bảng từ khóa
 AI_LABEL = "Giọng đọc tạo bằng AI (VieNeu-TTS)"
 PRE_CHAIN = "acompressor=threshold=-20dB:ratio=3:attack=5:release=150:makeup=2,alimiter=limit=0.5:attack=1:release=60:level=false,"
 WATER = ("river", "river_estuary", "sea", "swamp")
@@ -59,25 +65,411 @@ def norm_to(x, target_db, gate=-60.0):
 
 
 # ======================================================================= hướng âm thanh cảnh
+# Bảng từ khóa: hướng âm thanh (audio_direction) -> lớp tiếng. Mỗi dòng:
+#   (mã âm thanh, khóa lớp, biến thể, từ/cụm có dấu, cụm không dấu an toàn)
+# Khớp nguyên từ (không khớp "sáo" khi tìm "áo"), không phân biệt hoa thường, chuẩn NFC.
+# Cụm không dấu chỉ khớp khi chính đoạn chữ đó viết không dấu (để "bắt"/"bát", "trẻ"/"tre" không lẫn); từ không dấu
+# mơ hồ (bat, tre, la, mua, vai, but, tho, go, dan…) chỉ khớp trong cụm dài hơn ("tieng bat", "hoi tho"…).
+# Phủ định theo vế câu (ngăn bởi , ; . ! ? : và "nhưng", "rồi"): "không/tránh/chưa/bỏ/đừng/chẳng" đứng trước từ khóa,
+# cách tối đa 3 từ -> bỏ lớp đó ("không tiếng chim", "tránh trống chiến trận"). "không gian/khí/lời" không tính là phủ định.
+# Khóa water/wind/fire/crowd/room/drum là các lớp cũ của film_audio (giữ nguyên ý nghĩa, nay khớp nguyên từ).
+SOUND_KEYWORDS = (
+    # --- lớp cũ (nền) ---
+    ("AMB:nuoc", "water", "nuoc", ("nước", "sông", "sóng", "mái chèo", "thủy triều", "biển", "triều", "suối", "thác",
+                                   "vỗ nước", "đầm", "vỗ mạn"),
+     ("tieng nuoc", "song nuoc", "nuoc chay", "thuy trieu", "song bien", "tieng song")),
+    ("AMB:gio", "wind", "gio", ("gió",), ("tieng gio", "gio thoi", "gio nhe", "gio nui", "gio song", "gio qua", "gio lon",
+                                         "gio dem", "gio bien")),
+    ("AMB:lua", "fire", "lua", ("lửa", "củi", "đuốc", "bếp lửa", "lò rèn", "than hồng", "bấc đèn", "bập bùng"),
+     ("tieng lua", "bep lua", "bap bung")),
+    ("AMB:dam_dong", "crowd", "nguoi", ("đám đông", "chợ", "dân làng", "reo", "hò", "quân reo", "ồn", "ồn ào", "phố",
+                                        "tiếng người", "tiếng dân", "dân xa", "sinh hoạt", "xì xào", "rì rầm",
+                                        "người qua lại"),
+     ("dam dong", "tieng cho", "tieng nguoi", "on ao", "tieng pho", "xi xao")),
+    ("AMB:phong", "room", "phong", ("âm phòng", "trong phòng", "gian phòng", "căn phòng", "trong nhà", "gian nhà",
+                                   "không gian gỗ", "điện thờ"), ("am phong", "trong nha")),
+    ("SFX:trong", "drum", "tran", ("trống", "tiếng trống", "trống trận", "trống mộc", "trống trầm"),
+     ("tieng trong", "trong tran", "trong da")),
+    # --- foley mới ---
+    ("SFX:bat", "bat", "cham", ("bát", "chén", "đĩa", "gốm", "sành", "chum", "bát sành", "chén sành", "đồ gốm",
+                                "bình gốm", "đồ đất", "bát Tràng", "tiếng bát", "tiếng chén", "chén trà", "ấm trà",
+                                "ấm đất", "ấm nước"),
+     ("tieng bat", "bat gom", "bat sanh", "tieng chen", "chen gom", "tieng gom", "am gom", "do gom", "dia gom",
+      "chen tra", "am tra")),
+    ("SFX:bat", "bat", "go", ("bát gỗ", "chén gỗ", "bát tre", "gáo dừa", "bát mộc"), ("bat go", "chen go")),
+    ("SFX:bat", "bat", "dong", ("đồng chạm", "tiếng đồng", "bát đồng", "mâm đồng", "kim loại chạm", "kim khí chạm"),
+     ("dong cham",)),
+    ("SFX:bat", "bat", "rot", ("rót", "rót nước", "nước rót", "bát nước", "chén nước", "bầu nước", "nước trong bát",
+                               "múc nước"), ("rot nuoc", "nuoc rot", "bat nuoc", "chen nuoc")),
+    ("SFX:bat", "bat", "dat", ("chén đặt", "bát đặt", "đặt bát", "đặt chén"), ("dat chen", "dat bat")),
+    ("SFX:but", "but", "viet", ("bút", "bút trên giấy", "nét bút trên giấy", "nét bút", "đầu bút", "ngòi bút", "bút lông", "mực", "nghiên mực", "tiếng viết",
+                                "viết chữ", "ngồi viết", "viết thư", "mài mực"),
+     ("tieng but", "net but", "but long", "but tren giay", "dau but", "ngoi but", "mai muc")),
+    ("SFX:but", "but", "giay", ("giấy", "tiếng giấy", "âm giấy", "giấy sột soạt", "lá thư", "tờ thư", "phong thư",
+                                "văn bản", "sổ sách", "thẻ giấy", "giấy tờ", "tờ sớ", "chiếu thư", "bản đồ giấy"),
+     ("tieng giay", "am giay", "to giay", "giay sot soat", "giay to", "the giay")),
+    ("SFX:but", "but", "lat", ("lật trang", "giấy lật", "lật giấy", "trang giấy", "trang sách", "lật sách", "lật sổ",
+                               "giở trang", "giở sách", "cuốn sách"), ("lat trang", "lat giay", "giay lat", "trang giay",
+                                                                       "trang sach", "lat sach")),
+    ("SFX:but", "but", "gap", ("giấy gấp", "gấp giấy", "gấp thư", "cuộn giấy", "mở cuộn", "cuộn thư", "trải giấy"),
+     ("giay gap", "gap giay", "cuon giay")),
+    ("SFX:chieng", "chieng", "chieng", ("chiêng", "cồng", "cồng chiêng", "tiếng chiêng", "tiếng cồng"),
+     ("tieng chieng", "cong chieng", "tieng cong")),
+    ("SFX:chieng", "chieng", "chuong", ("chuông", "chuông chùa", "chuông đồng", "chuông lớn", "hồng chung",
+                                        "tiếng chuông"), ("tieng chuong", "chuong chua")),
+    ("SFX:chieng", "chieng", "chuong_nho", ("chuông nhỏ", "chuông chợ", "chuông gió", "chuông mộc", "chuông nhẹ",
+                                            "chuông tay", "lục lạc", "chuông rất nhẹ"), ("chuong nho", "chuong gio")),
+    ("SFX:trong_le", "trong_le", "le", ("trống lễ", "trống nghi lễ", "trống tế", "trống đình", "trống chùa"),
+     ("trong nghi le",)),
+    ("SFX:trong_le", "trong_le", "dong", ("trống đồng",), ()),
+    ("SFX:chim", "chim", "ngay", ("chim", "tiếng chim", "chim hót", "chim chóc", "chim rừng", "chim sẻ", "chim non",
+                                  "đàn chim", "chim kêu", "chim ríu rít", "quạ", "tiếng quạ"),
+     ("tieng chim", "chim hot", "chim rung", "chim keu", "dan chim")),
+    ("SFX:chim", "chim", "sang", ("chim sáng", "bình minh", "rạng đông", "ban mai", "sáng sớm", "hừng đông",
+                                  "chim buổi sáng"), ("binh minh", "rang dong", "ban mai", "sang som")),
+    ("SFX:chim", "chim", "song", ("chim nước", "cò", "vạc", "le le", "bói cá", "chim sông", "diệc", "cò trắng",
+                                  "chim đầm", "đàn cò", "sếu"), ("chim nuoc", "chim song", "co trang", "le le",
+                                                                "boi ca")),
+    ("SFX:chim", "chim", "xa", ("chim xa", "vài tiếng chim", "một tiếng chim", "chim thưa", "chim lẻ"),
+     ("chim xa",)),
+    ("SFX:chim", "chim", "cu", ("cu gáy", "chim cu", "tiếng cu", "chim gáy"), ("cu gay", "chim cu")),
+    ("SFX:hoi_tho", "hoi_tho", "nhe", ("thở", "hơi thở", "tiếng thở", "thở nhẹ", "hít thở", "nhịp thở", "thở đều",
+                                       "lấy hơi"), ("hoi tho", "tieng tho", "tho nhe", "hit tho", "nhip tho")),
+    ("SFX:hoi_tho", "hoi_tho", "dai", ("thở dài", "tiếng thở dài", "thở ra", "buông hơi"), ("tho dai",)),
+    ("SFX:hoi_tho", "hoi_tho", "gap", ("thở gấp", "thở dốc", "hổn hển", "hơi thở gấp", "thở mạnh"),
+     ("tho gap", "tho doc", "hon hen")),
+    ("SFX:tre", "tre", "tre", ("tre", "tiếng tre", "âm tre", "cây tre", "lũy tre", "ống tre", "cành tre", "tre cọ",
+                               "dây tre", "dao chạm tre"),
+     ("tieng tre", "am tre", "cay tre", "luy tre", "ong tre", "canh tre")),
+    ("SFX:tre", "tre", "keo", ("tre kẽo kẹt", "đòn gánh", "gánh", "quang gánh", "gánh tre", "võng", "cầu tre",
+                               "chõng tre", "giường tre", "dây thừng", "thừng chão", "dây thừng cọ"),
+     ("tre keo ket", "don ganh", "quang ganh", "ganh tre", "cau tre")),
+    ("SFX:tre", "tre", "go", ("gõ tre", "thẻ tre", "phách", "sênh", "ống bương", "mõ tre"),
+     ("go tre", "the tre", "mo tre")),
+    ("SFX:tre", "tre", "dan", ("đan", "đan tre", "đan lát", "nan", "nan tre", "nan đan", "sợi đan", "giỏ", "giỏ tre",
+                               "thúng", "rổ", "rá", "gùi", "sọt", "nong", "nia", "quai giỏ", "chiếu cói", "nan chiếu",
+                               "tấm chiếu", "trải chiếu", "mành", "lồng tre", "sợi", "tiếng sợi", "kéo sợi",
+                               "khung cửi", "dệt", "đồ tre", "đồ dùng tre"),
+     ("dan tre", "dan lat", "nan tre", "nan dan", "gio tre", "soi dan", "quai gio", "chieu coi", "nan chieu")),
+    ("SFX:tre", "tre_nhac", "nhac", ("nhạc tre", "đàn tre", "âm tre mềm", "tre mềm", "đàn t'rưng", "đàn trưng",
+                                    "nhạc gõ tre"), ("nhac tre", "tre mem", "dan trung")),
+    ("SFX:vai", "vai", "vai", ("vải", "tiếng vải", "âm vải", "áo", "tà áo", "vạt áo", "khăn", "xiêm", "rèm", "lụa",
+                               "vải sột soạt", "áo tơi", "màn vải", "màn che", "áo giáp vải", "chăn", "vải vóc"),
+     ("tieng vai", "am vai", "vai sot soat", "ta ao", "vat ao", "tieng ao")),
+    ("SFX:vai", "vai", "co", ("cờ", "lá cờ", "vải cờ", "cờ bay", "phần phật", "cờ phướn", "phướn", "buồm", "cánh buồm",
+                              "lọng", "tàn lọng"), ("la co", "vai co", "co bay", "phan phat", "canh buom")),
+    ("SFX:go", "go", "go", ("gỗ", "tiếng gỗ", "gỗ chạm", "gõ", "gõ gỗ", "gõ bàn", "gõ cửa", "cột gỗ", "mâm gỗ",
+                            "bàn gỗ", "hòm gỗ", "rương", "gỗ chạm nhẹ", "âm mộc", "mộc âm", "chạm gỗ", "búa",
+                            "đóng cọc", "gỗ va", "chạm bàn"),
+     ("tieng go", "go cham", "go ban", "go cua", "cham go", "am moc")),
+    ("SFX:go", "go", "keo", ("kẽo kẹt", "cót két", "gỗ kẽo kẹt", "gỗ cọ", "mái gỗ", "sàn gỗ", "ván", "cọt kẹt",
+                             "thuyền gỗ"), ("keo ket", "cot ket", "san go", "thuyen go")),
+    ("SFX:go", "go", "cua", ("tiếng cửa", "cửa gỗ", "cánh cửa", "mở cửa", "đóng cửa", "cổng gỗ", "cổng", "then cửa",
+                             "cửa kẽo kẹt", "cửa thành"), ("tieng cua", "cua go", "mo cua", "canh cua", "cong go")),
+    ("SFX:go", "go", "cha", ("chà gỗ", "bào gỗ", "quét", "chổi", "cưa", "tiếng cưa", "đẽo"),
+     ("cha go", "bao go", "tieng cua go")),
+    ("SFX:go", "go", "mo", ("mõ", "mõ mộc", "tiếng mõ", "mõ gỗ"), ("tieng mo", "mo moc")),
+    ("SFX:buoc", "buoc", "dat", ("tiếng chân", "bước chân", "tiếng bước", "chân người", "bước đi", "chân trần",
+                                 "bước chân đất", "tiếng bước chân", "chân trên đất", "bước chậm", "bước nhẹ",
+                                 "giẫm đất", "chân", "chân ngoài sân", "bước chân ngoài sân"),
+     ("tieng chan", "buoc chan", "tieng buoc", "chan nguoi")),
+    ("SFX:buoc", "buoc", "go", ("guốc", "bước trên sàn", "chân trên gỗ", "bước trên gỗ", "dép gỗ", "tiếng guốc"),
+     ("tieng guoc",)),
+    ("SFX:buoc", "buoc", "soi", ("sỏi", "chân trên sỏi", "bước trên đá", "đá sỏi", "đường đá", "bậc đá"),
+     ("soi da", "bac da")),
+    ("SFX:buoc", "buoc", "la", ("chân trên lá", "bước trên lá", "giẫm lá", "giẫm cỏ"), ()),
+    ("SFX:mai_cheo", "mai_cheo", "gan", ("mái chèo", "chèo", "tiếng chèo", "chèo thuyền", "khua chèo", "bơi chèo",
+                                         "nhịp chèo", "sào"), ("mai cheo", "tieng cheo", "cheo thuyen", "nhip cheo")),
+    ("AMB:con_trung", "con_trung", "dem", ("côn trùng", "tiếng côn trùng", "dế", "ve", "ve sầu", "tiếng dế",
+                                           "cào cào", "châu chấu", "muỗi vo ve"),
+     ("con trung", "tieng de", "ve sau", "tieng con trung")),
+    ("AMB:con_trung", "con_trung", "ech", ("ếch", "nhái", "ếch nhái", "cóc", "tiếng ếch", "ễnh ương"),
+     ("ech nhai", "tieng ech")),
+    ("AMB:con_trung", "con_trung", "nhe", ("âm đêm", "tiếng đêm", "đêm khuya", "đêm yên", "về đêm", "ban đêm",
+                                           "đêm", "trời tối"), ("am dem", "ban dem", "dem khuya", "tieng dem")),
+    ("AMB:mua", "mua", "vua", ("mưa", "tiếng mưa", "trời mưa", "mưa rơi"), ("tieng mua", "troi mua", "mua roi")),
+    ("AMB:mua", "mua", "nho", ("mưa nhỏ", "mưa phùn", "mưa bụi", "mưa nhẹ", "mưa lất phất", "mưa thưa", "mưa xa"),
+     ("mua nho", "mua phun", "mua bui", "mua nhe")),
+    ("AMB:mua", "mua", "to", ("mưa to", "mưa lớn", "mưa rào", "mưa nặng hạt", "mưa xối", "giông", "bão", "mưa gió"),
+     ("mua to", "mua lon", "mua rao")),
+    ("AMB:mua", "mua", "giot", ("giọt", "giọt nước", "nhỏ giọt", "giọt mưa", "nước nhỏ giọt", "tí tách"),
+     ("giot nuoc", "nho giot", "ti tach")),
+    ("AMB:mua", "mua", "sam", ("sấm", "sấm xa", "tiếng sấm"), ("tieng sam", "sam xa")),
+    ("AMB:la", "la", "la", ("lá", "tiếng lá", "lá cây", "lá xào xạc", "xào xạc", "gió qua lá", "cành lá", "lá rơi",
+                            "cành cây", "rừng", "tán lá", "gió lá", "lá động"),
+     ("tieng la cay", "la xao xac", "xao xac", "gio qua la", "la cay", "canh la", "tan la")),
+    ("AMB:la", "la", "kho", ("lá khô", "lá giòn", "lá vụn", "lá mục"), ("la kho",)),
+    ("AMB:la", "la", "lau", ("lau", "sậy", "lau sậy", "gió lau", "tiếng lau", "bông lau", "cói", "lác"),
+     ("lau say", "gio lau", "tieng lau", "bong lau")),
+    ("AMB:la", "la", "tre", ("tre xào xạc", "lá tre", "rặng tre", "bụi tre"), ("tre xao xac", "la tre", "bui tre")),
+    ("AMB:la", "la", "co", ("cỏ", "gió thổi cỏ", "đồng cỏ", "cỏ may", "bãi cỏ"), ("gio thoi co", "dong co")),
+    ("MUS:dan_day", "dan", "day", ("đàn", "đàn dây", "dây đàn", "nhạc dây", "dây trầm", "trầm dây", "dây mộc",
+                                   "nền dây", "dây nhẹ", "tiếng đàn", "gảy", "nốt đàn", "nhịp dây", "dây đều",
+                                   "dây thấp", "dây mềm", "âm đàn", "âm dây", "nốt dây", "dây ngân", "đàn ngân"),
+     ("dan day", "nhac day", "day tram", "tieng dan", "day dan")),
+    ("MUS:dan_day", "dan", "bau", ("đàn bầu", "độc huyền"), ("dan bau",)),
+    ("MUS:dan_day", "dan", "tranh", ("đàn tranh", "đàn nguyệt", "đàn tỳ bà", "tỳ bà", "đàn đáy", "đàn tính",
+                                     "đàn thập lục"), ("dan tranh", "dan nguyet", "ty ba")),
+    ("MUS:sao_chu_de", "sao", "chu_de", ("chủ đề", "sáo chủ đề", "chủ đề sáo", "sáo mở chủ đề", "nhạc chủ đề",
+                                         "nốt sáo", "ba nốt sáo", "hai nốt sáo"),
+     ("chu de", "sao chu de", "nhac chu de")),
+)
+
+# cụm chặn theo khóa: khớp nằm trong các cụm này thì bỏ (nghĩa khác: "đất nước", "bát ngát", "đàn chim"…)
+SOUND_EXCLUDE = {
+    "water": ("đất nước", "nước ta", "nước nhà", "nhà nước", "việc nước", "mất nước", "cứu nước", "giữ nước",
+              "dựng nước", "nước mắt", "nước việt", "nước nam", "nước đại việt", "nước láng giềng", "nước lớn",
+              "nước nhỏ", "hai nước", "các nước", "nước ngoài", "nước cờ", "nước đi", "sông núi", "non sông"),
+    "fire": ("tên lửa", "lửa giận"),
+    "crowd": ("hò hẹn", "phố phường cũ"),
+    "drum": ("gió trống", "trống trải", "trống rỗng", "khoảng trống", "trống vắng", "bỏ trống", "trống không",
+             "trống dừng", "dừng trống", "trống tắt", "tắt trống", "trống im", "trống ngừng", "ngừng trống"),
+    "bat": ("bát ngát", "bát nháo", "bát quái", "bát nàn", "bát âm", "sành sỏi", "đĩa bay"),
+    "but": ("mực nước", "mực thước", "giấy phép"),
+    "chieng": (),
+    "chim": ("cò súng", "cò kè", "cò mồi", "cái vạc", "vạc dầu", "vạc đồng", "vạc lửa", "chim chuột"),
+    "hoi_tho": ("khoảng thở", "nhường hơi thở", "chừa nhịp thở", "có khoảng thở", "nhạc thở", "hơi thở của nhạc",
+                "thở than"),
+    "tre": ("đan xen", "đan cài", "đan chéo", "gánh vác", "gánh nặng", "gánh chịu", "gánh hát", "nan giải",
+            "tre già măng mọc", "võng lọng", "sợi dây liên kết", "sợi chỉ đỏ", "sợi dây"),
+    "vai": ("cờ tướng", "đánh cờ", "bàn cờ", "quân cờ", "nước cờ", "áo giáp sắt", "lọng che"),
+    "go": ("cổng trời", "gõ đầu", "cưa sừng", "quét sạch", "càn quét", "búa rìu dư luận"),
+    "buoc": ("bước đi lịch sử", "bước ngoặt", "bước đường", "lê chân", "chân thành", "chân dung", "chân trời",
+             "chân núi", "chân thật", "chân lý", "chân tướng", "chân thực", "chân chính", "chân thành", "chân tay",
+             "chân thành", "chân đê", "chân thành", "chân móng", "chân tường", "chân rết", "chân giá"),
+    "mai_cheo": ("hát chèo", "nhạc chèo", "điệu chèo", "chèo cổ", "chiếu chèo", "sân khấu chèo"),
+    "con_trung": ("ngày đêm", "đêm ngày", "đêm trước", "qua đêm", "đêm hôm trước", "ve vẩy", "ve vãn"),
+    "mua": ("mưa tên", "mưa đạn", "mưa giáo", "giọt nước mắt", "giọt máu", "bão táp", "mưa máu"),
+    "la": ("lá cờ", "lá thư", "lá chắn", "lá số", "lá đơn", "lá bùa", "lá phổi", "lá gan", "lá sớ", "lá bài",
+           "lá chắn thép", "rừng giáo", "rừng cờ", "rừng người", "rừng gươm", "lau nước mắt", "lau mồ hôi"),
+    "dan": ("đàn chim", "đàn cò", "đàn trâu", "đàn voi", "đàn ngựa", "đàn cá", "đàn ông", "đàn bà", "đàn áp",
+            "đàn tế", "đàn nam giao", "diễn đàn", "đàn em", "đàn anh", "đàn con", "đàn tre", "đàn trưng", "đàn t'rưng",
+            "đàn đá"),
+    "sao": (),
+}
+# khóa ngoài bị "nuốt" khi nằm trong cụm của khóa khác (bát gỗ không thêm lớp gỗ, trống đồng không thêm trống trận…)
+SOUND_ABSORB = {
+    "trong_le": ("drum",), "bat": ("water", "go", "tre"), "buoc": ("go", "la"), "chieng": ("crowd",),
+    "mua": ("water",), "la": ("tre",), "tre": ("go",), "tre_nhac": ("tre", "dan"), "vai": ("la",),
+    "but": ("la",), "chim": ("dan",), "go": ("tre",),
+}
+NEGATORS = ("không", "chẳng", "chưa", "tránh", "đừng", "bỏ", "khong")
+NEG_NOT = ("gian", "khí", "lời", "ngừng", "dứt", "chỉ", "những")   # "không gian", "không khí", "không lời"…
+CLAUSE_SPLIT = re.compile(r"[,;.!?:\n()\[\]–—]|(?<!\w)(?:nhưng|rồi|sau đó|nhung|roi)(?!\w)")
+GAIN_MODS = (("rất nhẹ", -8.0), ("rất nhỏ", -8.0), ("rất mỏng", -8.0), ("rất xa", -8.0), ("rất thấp", -8.0),
+             ("rất khẽ", -8.0), ("nhẹ", -4.0), ("nhỏ", -4.0), ("mỏng", -4.0), ("khẽ", -4.0), ("thấp", -3.0),
+             ("tiết chế", -4.0), ("xa", -4.0), ("mờ", -4.0), ("nhỏ dần", -4.0), ("rõ", 2.0), ("to", 3.0),
+             ("lớn", 3.0), ("mạnh", 3.0), ("dồn", 2.0), ("vang", 2.0))
+RATE_MODS = (("rất thưa", 0.3), ("thưa", 0.5), ("lác đác", 0.5), ("ít", 0.6), ("chậm", 0.7), ("dày", 1.6),
+             ("liên tục", 1.8), ("đều", 1.3), ("dồn", 1.5), ("ríu rít", 1.6), ("rộn", 1.5))
+COUNT_MODS = (("một tiếng", 1), ("một lần", 1), ("một nhịp", 1), ("một nốt", 1), ("hai tiếng", 2), ("hai nhịp", 2),
+              ("hai nốt", 2), ("ba tiếng", 3), ("ba nhịp", 3), ("ba nốt", 3), ("vài tiếng", 3), ("3 nốt", 3),
+              ("2 nốt", 2), ("vài nốt", 3))
+FAR_WORDS = ("xa", "rất xa", "vọng", "từ xa", "vọng lại")
+MUSIC_OFF = ("im nhạc", "không nhạc", "tắt nhạc", "lặng nhạc")
+# "không nhạc lúc/khi/trong/dưới… (lời)": nền nhạc vẫn tắt cả cảnh (luật cũ); riêng nốt sáo/đàn/tre được gọi đích danh
+# thì chỉ đặt vào khoảng lặng lời.
+MUSIC_OFF_QUALIFIED = re.compile(r"(?<!\w)(?:không|tắt|im|lặng) nhạc\s+(?:lúc|khi|trong|dưới|đè|lấp|sau)(?!\w)")
+MUSIC_DUCK_DIALOG = ("nhạc ngừng", "âm nhạc ngừng", "ngừng nhạc", "nhạc rút", "nhạc dừng", "dừng nhạc", "nhạc nghỉ",
+                     "nhạc lùi", "nhạc lui", "nhạc im", "nhạc sau thoại", "nhạc sau lời")
+BED_DUCK_DIALOG = ("tắt nền", "hạ nền", "nền lùi", "nền im", "nền tắt")
+
+
+def _nfc(text):
+    return unicodedata.normalize("NFC", text or "").lower()
+
+
+def _fold(s):
+    """bỏ dấu, giữ nguyên độ dài (mỗi chữ NFC một ký tự) để vị trí khớp trùng với chuỗi gốc."""
+    out = []
+    for ch in s:
+        if ch == "đ":
+            out.append("d")
+            continue
+        base = "".join(c for c in unicodedata.normalize("NFD", ch) if not unicodedata.combining(c))
+        out.append(base if len(base) == 1 else ch)
+    return "".join(out)
+
+
+def _wb(words):
+    return _wb_cached(tuple(words))
+
+
+@functools.lru_cache(maxsize=512)
+def _wb_cached(words):
+    ws = sorted({_nfc(w) for w in words if w}, key=len, reverse=True)
+    return re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w).replace(r"\ ", r"\s+") for w in ws) + r")(?!\w)") if ws else None
+
+
+_ROWS = [(code, key, var, _wb(acc), _wb(asc), tuple(acc)) for code, key, var, acc, asc in SOUND_KEYWORDS]
+_EXCL = {k: _wb(v) for k, v in SOUND_EXCLUDE.items()}
+_NEG = re.compile(r"(?<!\w)(?:" + "|".join(NEGATORS) + r")(?!\w)(?!\s+(?:" + "|".join(NEG_NOT) + r")(?!\w))"
+                  r"(?:\s+\S+){0,3}\s*$")
+
+
+def _has_words(t, words):
+    rx = _wb(words)
+    if rx and rx.search(t):
+        return True
+    if t == _fold(t):                 # câu không dấu: so với dạng bỏ dấu của cụm ("khong nhac", "nhac ngung"…)
+        rx = _wb([_fold(_nfc(w)) for w in words])
+        return bool(rx and rx.search(t))
+    return False
+
+
+def _clauses(t):
+    spans, a = [], 0
+    for m in CLAUSE_SPLIT.finditer(t):
+        spans.append((a, m.start()))
+        a = m.end()
+    spans.append((a, len(t)))
+    return spans
+
+
+def match_sounds(text):
+    """tìm mọi từ khóa âm thanh trong một hướng âm thanh. Trả về danh sách khớp (đã bỏ cụm chặn, khớp lồng):
+    {"code", "key", "variant", "kw", "start", "end", "clause": (a, b), "negated": bool}."""
+    t = _nfc(text)
+    f = _fold(t)
+    plain = t == f                    # cả câu viết không dấu: chỉ dùng cụm không dấu an toàn ("tre", "la"… mơ hồ)
+    found = []
+    for code, key, var, rx_acc, rx_asc, _ in _ROWS:
+        if rx_acc and not plain:
+            for m in rx_acc.finditer(t):
+                found.append({"code": code, "key": key, "variant": var, "kw": m.group(0), "start": m.start(),
+                              "end": m.end()})
+        if rx_asc:
+            for m in rx_asc.finditer(f):
+                if t[m.start():m.end()] == f[m.start():m.end()]:          # chính đoạn đó viết không dấu
+                    found.append({"code": code, "key": key, "variant": var, "kw": m.group(0), "start": m.start(),
+                                  "end": m.end()})
+    excl = {}
+    for k, rx in _EXCL.items():
+        if rx:
+            excl[k] = [(m.start(), m.end()) for m in rx.finditer(t)] + [(m.start(), m.end()) for m in rx.finditer(f)
+                                                                         if t[m.start():m.end()] == f[m.start():m.end()]]
+    found = [x for x in found if not any(a < x["end"] and x["start"] < b for a, b in excl.get(x["key"], ()))]
+    keep = []
+    for x in found:
+        inner = False
+        for y in found:
+            if y is x or not (y["start"] <= x["start"] and x["end"] <= y["end"]):
+                continue
+            longer = (y["end"] - y["start"]) > (x["end"] - x["start"])
+            if longer and (y["key"] == x["key"] or x["key"] in SOUND_ABSORB.get(y["key"], ())):
+                inner = True
+                break
+        if not inner:
+            keep.append(x)
+    uniq = {}
+    for x in keep:                                        # cùng khóa + biến thể + vị trí: giữ một
+        uniq.setdefault((x["key"], x["variant"], x["start"], x["end"]), x)
+    keep = sorted(uniq.values(), key=lambda x: (x["start"], x["key"], x["variant"]))
+    clauses = _clauses(t)
+    for x in keep:
+        a, b = next(((a, b) for a, b in clauses if a <= x["start"] < max(b, a + 1)), (0, len(t)))
+        x["clause"] = (a, b)
+        x["negated"] = bool(_NEG.search(t[a:x["start"]]))
+    return keep
+
+
+def _mods(clause):
+    """mức (dB), nhịp, số lần, xa/gần, trầm/thấp đọc từ vế câu chứa từ khóa."""
+    def hits(table):
+        out, used = [], []
+        for w, v in sorted(table, key=lambda kv: -len(kv[0])):
+            for m in re.finditer(r"(?<!\w)" + re.escape(w) + r"(?!\w)", clause):
+                if not any(a <= m.start() and m.end() <= b for a, b in used):
+                    used.append((m.start(), m.end()))
+                    out.append(v)
+        return out
+    g = hits(GAIN_MODS)
+    r = hits(RATE_MODS)
+    c = hits(COUNT_MODS)
+    return {"gain_db": float(np.clip(sum(g), -12.0, 4.0)), "rate": float(np.prod(r)) if r else 1.0,
+            "count": int(min(c)) if c else None, "far": _has_words(clause, FAR_WORDS),
+            "low": _has_words(clause, ("trầm", "thấp")), "dat": _has_words(clause, ("đặt", "đặt xuống")),
+            "new": _has_words(clause, ("mới", "đổi tông", "đổi")),
+            "small": _has_words(clause, ("nhỏ", "nhẹ", "mỏng", "khẽ", "chợ", "mộc", "tay"))}
+
+
+def sound_cues(text, battle=False):
+    """gom các khớp (không phủ định) thành lệnh cho từng lớp: {khóa: {"code", "variants", "gain_db", "rate",
+    "count", "far", "low", "kw"}}. Lệnh lấy bổ ngữ ở vế câu của lần nhắc đầu tiên."""
+    t = _nfc(text)
+    cues = {}
+    for x in match_sounds(text):
+        if x["negated"]:
+            continue
+        a, b = x["clause"]
+        c = cues.get(x["key"])
+        if c is None:
+            md = _mods(t[a:b])
+            c = cues[x["key"]] = {"code": x["code"], "variants": [], "gain_db": md["gain_db"], "rate": md["rate"],
+                                  "count": md["count"], "far": md["far"], "low": md["low"], "kw": [],
+                                  "_dat": md["dat"], "_new": md["new"], "_small": md["small"]}
+        if x["variant"] not in c["variants"]:
+            c["variants"].append(x["variant"])
+        if x["kw"] not in c["kw"]:
+            c["kw"].append(x["kw"])
+    for key, c in cues.items():                          # biến thể theo bổ ngữ
+        v = c["variants"]
+        if key == "chieng" and "chuong" in v and c.get("_small"):
+            v[v.index("chuong")] = "chuong_nho"
+        if key == "bat" and c.pop("_dat", False) and "dat" not in v:
+            v.append("dat")
+        if key == "tre" and "dan" in v and c.get("_dat"):
+            v.append("gio_dat")
+        if key == "chim" and c["far"] and "xa" not in v:
+            v.append("xa")
+        if key == "sao" and c.get("_new"):
+            c["variant_alt"] = True
+        c["variants"] = list(dict.fromkeys(v))
+        for k in ("_dat", "_new", "_small"):
+            c.pop(k, None)
+    if battle:
+        cues.pop("buoc", None)                           # bước chân trận đã có trong nhật ký sự kiện
+    return cues
+
+
 def ambience_spec(audio_direction, preset, battle=False):
-    t = (audio_direction or "").lower()
-    has = lambda *ws: any(w in t for w in ws)
+    """hướng âm thanh + preset cảnh -> spec trộn (JSON được, lưu vào marker đoạn)."""
+    t = _nfc(audio_direction)
+    has = lambda *ws: _has_words(t, ws)
+    cues = sound_cues(audio_direction, battle)
+    base = {k: cues.pop(k) for k in ("water", "wind", "fire", "crowd", "room") if k in cues}
     spec = {
-        "water": preset in WATER or has("nước", "sông", "sóng", "mái chèo", "thủy triều", "biển", "triều"),
-        "wind": has("gió") or preset in ("mountain_pass", "steppe", "plain", "fortress", "sea"),
-        "birds": has("chim") or preset in ("forest", "village"),
-        "fire": has("lửa", "củi", "đuốc") or preset == "camp",
-        "crowd": has("đám đông", "chợ", "dân làng", "reo", "hò", "quân reo", "ồn") or preset in ("city", "camp"),
-        "room": preset in ("palace", "temple"),
-        "drum": has("trống"),
-        "music": not has("im nhạc", "không nhạc", "tắt nhạc", "lặng nhạc"),
-        "music_duck_dialog": has("nhạc ngừng", "âm nhạc ngừng", "ngừng nhạc", "nhạc rút"),
+        "water": preset in WATER or "water" in base,
+        "wind": "wind" in base or preset in ("mountain_pass", "steppe", "plain", "fortress", "sea"),
+        "birds": "chim" in cues or preset in ("forest", "village"),
+        "fire": "fire" in base or preset == "camp",
+        "crowd": "crowd" in base or preset in ("city", "camp"),
+        "crowd_db": -47.0 if ("crowd" in base and (base["crowd"]["far"] or base["crowd"]["rate"] < 1)) else -43.0,
+        "room": preset in ("palace", "temple") or "room" in base,
+        "drum": "drum" in cues,
+        "music": not has(*MUSIC_OFF),
+        "music_gaps_only": has(*MUSIC_OFF) and bool(MUSIC_OFF_QUALIFIED.search(t)),
+        "music_duck_dialog": has(*MUSIC_DUCK_DIALOG),
+        "bed_duck_dialog": has(*BED_DUCK_DIALOG),
         "music_level": -34.0 if has("thưa", "tiết chế", "nhỏ", "thấp", "rất nhẹ", "lặng") else
                        (-27.0 if has("dâng", "mạnh", "hùng", "lên cao") else -30.5),
         "battle": battle,
     }
     if battle:
         spec["music_level"] = min(spec["music_level"], -32.0)
+    if "chim" not in cues and preset in ("forest", "village"):
+        cues["chim"] = {"code": "SFX:chim", "variants": ["ngay"] + (["cu"] if preset == "village" else []),
+                        "gain_db": -2.0, "rate": 1.0, "count": None, "far": False, "low": False,
+                        "kw": ["preset:" + preset]}
+    spec["foley"] = cues
+    codes = {c["code"] for c in cues.values()} | {c["code"] for c in base.values()}
+    for k, code in (("water", "AMB:nuoc"), ("wind", "AMB:gio"), ("fire", "AMB:lua"), ("crowd", "AMB:dam_dong"),
+                    ("room", "AMB:phong")):
+        if spec[k]:
+            codes.add(code)
+    if spec["music"]:
+        codes.add("MUS:nen")
+    spec["sounds"] = sorted(codes)
     return spec
 
 
@@ -86,10 +478,9 @@ def _rng(seed):
 
 
 def ambience_layers(spec, n, seed):
-    """nền không trận: nước, gió, chim, lửa, tiếng người, phòng; trả về mảng stereo (n, 2) float32."""
-    rng = _rng(seed)
+    """nền không trận: nước, gió, lửa, tiếng người, phòng; trả về mảng stereo (n, 2) float32.
+    Mỗi lớp một bộ sinh riêng (seed, tên lớp). Chim, mưa, lá, côn trùng: film_foley.render_foley."""
     tt = np.arange(n) / SR
-    noise = lambda: rng.standard_normal(n)
     L = np.zeros(n); R = np.zeros(n)
 
     def add(sig, level_db, width=311):
@@ -97,56 +488,40 @@ def ambience_layers(spec, n, seed):
         s = norm_to(sig, level_db, gate=-200)
         L += s; R += np.roll(s, width)
     if spec["water"]:
-        add(EA.lp(noise(), 700) * (1 + 0.4 * np.sin(2 * np.pi * 0.13 * tt + rng.uniform(0, 6))), -37)
-        lap = EA.bp(noise(), 300, 2200) * np.clip(np.sin(2 * np.pi * 0.21 * tt + rng.uniform(0, 6)), 0, 1) ** 3
+        rng = FF.layer_rng(seed, "water")
+        add(EA.lp(rng.standard_normal(n), 700) * (1 + 0.4 * np.sin(2 * np.pi * 0.13 * tt + rng.uniform(0, 6))), -37)
+        lap = EA.bp(rng.standard_normal(n), 300, 2200) * np.clip(np.sin(2 * np.pi * 0.21 * tt + rng.uniform(0, 6)), 0, 1) ** 3
         add(lap, -44, 97)
     if spec["wind"]:
-        add(EA.lp(noise(), 350) * (1 + 0.5 * np.sin(2 * np.pi * 0.07 * tt + rng.uniform(0, 6))), -39, 523)
+        rng = FF.layer_rng(seed, "wind")
+        add(EA.lp(rng.standard_normal(n), 350) * (1 + 0.5 * np.sin(2 * np.pi * 0.07 * tt + rng.uniform(0, 6))), -39, 523)
     if spec["room"]:
-        add(EA.lp(noise(), 180), -50)
+        rng = FF.layer_rng(seed, "room")
+        add(EA.lp(rng.standard_normal(n), 180), -50)
     if spec["crowd"]:
-        add(EA.bp(noise(), 250, 1400) * (1 + 0.3 * np.sin(2 * np.pi * 0.37 * tt)), -43, 701)
+        rng = FF.layer_rng(seed, "crowd")
+        add(EA.bp(rng.standard_normal(n), 250, 1400) * (1 + 0.3 * np.sin(2 * np.pi * 0.37 * tt)),
+            spec.get("crowd_db", -43.0), 701)
     if spec["fire"]:
+        rng = FF.layer_rng(seed, "fire")
         c = np.zeros(n)
         idx = rng.integers(0, n, max(1, int(n / SR * 160)))
         c[idx] = rng.uniform(-1, 1, len(idx))
-        add(EA.lp(EA.hp(c, 1500), 7000) + EA.lp(noise(), 500) * 0.3, -44, 151)
-    if spec["birds"]:
-        b = np.zeros(n)
-        t = rng.uniform(0.5, 4.0)
-        while t < n / SR - 1:
-            m = int(rng.uniform(0.08, 0.22) * SR)
-            f0 = rng.uniform(2600, 4800)
-            k = np.arange(m) / SR
-            chirp = np.sin(2 * np.pi * (f0 * k + rng.uniform(-1, 1) * 9000 * k ** 2)) * np.sin(np.pi * k / k[-1]) ** 2
-            for rep in range(int(rng.integers(1, 4))):
-                a = int((t + rep * 0.16) * SR)
-                b[a:a + m] += chirp[: max(0, min(m, n - a))] * rng.uniform(0.4, 1.0)
-            t += rng.exponential(3.5) + 0.8
-        add(b, -46, 41)
+        add(EA.lp(EA.hp(c, 1500), 7000) + EA.lp(rng.standard_normal(n), 500) * 0.3, -44, 151)
     return np.stack([L, R], 1).astype(np.float32)
 
 
 def music_layers(spec, n, seed, swell_in=1.5):
-    """nhạc nền ngũ cung (engine/audio.pentatonic_pad) và trống thấp nếu hướng âm thanh có 'trống'."""
-    if not spec["music"] and not spec["drum"]:
+    """nhạc nền ngũ cung (engine/audio.pentatonic_pad). Trống, đàn gảy, nhạc tre, motif sáo: film_foley."""
+    if not spec["music"]:
         return np.zeros((n, 2), np.float32)
     EA.rng = _rng(seed + 17)
     tt = np.arange(n) / SR
     out = np.zeros((n, 2), np.float32)
-    if spec["music"]:
-        sw = np.clip(tt / max(0.1, swell_in), 0, 1)
-        pad = EA.pentatonic_pad(n, swell=sw)
-        pad = norm_to(pad, spec["music_level"], gate=-200)
-        out[:, 0] += pad.astype(np.float32); out[:, 1] += np.roll(pad, 240).astype(np.float32)
-    if spec["drum"]:
-        bus = EA.Bus(n)
-        beat = 60 / 60.0
-        t, i = 2.0, 0
-        while t < n / SR - 1.5:
-            bus.add(EA.s_drum(1.2), t, 0.16 if i % 4 == 0 else 0.08, -0.1 if i % 2 else 0.1)
-            t += beat * 2; i += 1
-        out += bus.x
+    sw = np.clip(tt / max(0.1, swell_in), 0, 1)
+    pad = EA.pentatonic_pad(n, swell=sw)
+    pad = norm_to(pad, spec["music_level"], gate=-200)
+    out[:, 0] += pad.astype(np.float32); out[:, 1] += np.roll(pad, 240).astype(np.float32)
     return out
 
 
@@ -335,13 +710,22 @@ def mix_segment(seg, timed_cues, cue_wavs, spec, out_wav, out_voice, event_log=N
     mus = music_layers(spec, nt, seed + 2)
     speech = voice.x + dialog.x + shout.x
     gate = speech_gate(speech, nt)
+    # foley/nền/nhạc phụ theo bảng từ khóa: tiếng động ưu tiên rơi vào khoảng lặng lời (gate)
+    fol = FF.render_foley(spec.get("foley") or {}, nt, seed + 3, gate, battle=bool(event_log or spec.get("battle")),
+                          music=bool(spec.get("music", True) or spec.get("music_gaps_only")),
+                          music_gaps_only=bool(spec.get("music_gaps_only")),
+                          music_level=float(spec.get("music_level", -30.5)), water=bool(spec.get("water")))
     duck = db(-14.0 * gate)
     duck_amb = db(-10.0 * gate)
-    dgate = speech_gate(dialog.x + shout.x, nt) if spec.get("music_duck_dialog") else 0.0
+    dial = spec.get("music_duck_dialog") or spec.get("bed_duck_dialog")
+    dgate = speech_gate(dialog.x + shout.x, nt) if dial else 0.0
     mduck = duck * db(-16.0 * dgate) if spec.get("music_duck_dialog") else duck
+    if spec.get("bed_duck_dialog"):                  # "tắt nền khi nhân vật nói"
+        duck_amb = duck_amb * db(-10.0 * dgate)
     duck_sh = db(-4.0 * speech_gate(voice.x + dialog.x, nt))
-    beds = sfx * 0.8 * duck[:, None] + bed * 0.35 * duck[:, None] + amb * duck_amb[:, None] + \
-        (mus * mduck[:, None] + drums * 0.6 * duck[:, None])
+    beds = (sfx * 0.8 + fol["sfx"]) * duck[:, None] + bed * 0.35 * duck[:, None] + \
+        (amb + fol["amb"]) * duck_amb[:, None] + \
+        ((mus + fol["mus"] + fol["drums"] * 0.6) * mduck[:, None] + drums * 0.6 * duck[:, None])
     # nền vào/ra mềm ở hai đầu đoạn (giọng không bị ảnh hưởng); đuôi XF dùng để hòa sang đoạn sau
     env = np.ones(nt, np.float32)
     k = int(XF * SR)
@@ -361,7 +745,18 @@ def mix_segment(seg, timed_cues, cue_wavs, spec, out_wav, out_voice, event_log=N
     vq = (speech[:n, 0] + speech[:n, 1]) * 0.5
     sf.write(out_voice, resample_poly(vq, QA_SR, SR).astype(np.float32), QA_SR, subtype="FLOAT")
     return {"samples": n, "tail": nt - n, "cues": placed, "peak": float(np.abs(mix).max()),
-            "speech_rms_db": rms_db(speech[:n, 0]), "beds_rms_db": rms_db(beds[:n, 0], gate=-90)}
+            "speech_rms_db": rms_db(speech[:n, 0]), "beds_rms_db": rms_db(beds[:n, 0], gate=-90),
+            "foley_rms_db": rms_db((fol["sfx"] + fol["amb"])[:n, 0], gate=-90),
+            "beds_under_speech_db": _masked_rms(beds[:n, 0] * env[:n], gate[:n] > 0.5),
+            "beds_gap_db": _masked_rms(beds[:n, 0] * env[:n], gate[:n] < 0.1),
+            "speech_mix_db": rms_db(((voice.x + dialog.x) * 1.25 + shout.x * 0.9)[:n, 0]),
+            "sounds": list(spec.get("sounds", []))}
+
+
+def _masked_rms(x, mask):
+    """RMS (dBFS) của phần tín hiệu tại các mẫu mask=True (đo nền dưới lời / trong khoảng lặng)."""
+    x = np.asarray(x, np.float64)[np.asarray(mask, bool)]
+    return float(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)) if x.size > SR // 10 else None
 
 
 # ======================================================================= ghép cả phim
