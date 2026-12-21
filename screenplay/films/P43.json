@@ -31,7 +31,8 @@
     "BC61 không gắn trạng thái chiếm thành; BC62 variant hạ thành khác BC65 trận về sau; cần variant triển lãm khảo cổ, vai chép giấy và đạo cụ.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 127 câu, phủ 19% → 61%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 127 câu, phủ 19% → 61%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 5 câu, phủ 61% → 63%. Viết khe kết cảnh S12 (123 từ): nhắc giới hạn về Bồ Đề và khảo cổ Xương Giang theo historical_limits/S68, hai câu thoại ngắn hư cấu về trạng thái chờ đợi, câu dẫn hạ màn khớp âm thanh và mở sang chặng viện binh."
   ],
   "qa": {
     "history": {
@@ -1806,6 +1807,41 @@
           "end": 2948.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn gặp các bạn ở chương Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 2950.5,
+          "end": 2961.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi màn hạ, xin nhắc lại điều chương này đã cố giữ: Bồ Đề chỉ được nhắc như một cái tên gắn với công việc văn thư, không dựng lại công trình nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2963.25,
+          "end": 2974.5,
+          "speaker": "Ngọc Linh",
+          "text": "Về thành Xương Giang, cuộc khai quật năm hai nghìn không trăm mười hai tìm thấy vật liệu kiến trúc và đồ gốm, nhưng hiện vật không đủ để tái dựng toàn bộ trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 2976.25,
+          "end": 2980.5,
+          "speaker": "Quân lính",
+          "text": "Thành bên kia hạ rồi, nhưng Đông Quan vẫn đóng cửa im lìm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2982,
+          "end": 2986.25,
+          "speaker": "NV136",
+          "text": "Chưa phải lúc nghỉ tay. Canh sông, giữ đường, chờ tin phương Bắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2987.75,
+          "end": 2997,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiếng nhạc Lam Sơn lắng xuống cùng tiếng nước và gió xa, Đông Quan vẫn còn đó, và chặng đối phó viện binh đang chờ phía trước.",
           "label": "narration"
         }
       ]

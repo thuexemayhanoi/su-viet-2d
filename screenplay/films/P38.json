@@ -28,7 +28,8 @@
     "Giữ nhân vật Lê Thạch/Lê Sát đúng tên; binder A/B từ P36 chưa có. Bàn sửa mái và gốm cần variant dân sự BC54.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 135 câu, phủ 22% → 62%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 135 câu, phủ 22% → 62%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 5 câu, phủ 62% → 64%. Lấp khe hạ màn bằng lời dẫn tóm lại giới hạn nguồn: chặng tổng hợp, Lê Thạch mất năm 1421, Ai Lao, thiếu lương chỉ nêu hậu quả, hòa hoãn 1423 là khoảng chuyển. Khoảng 150 từ, không thoại vì là cảnh hạ màn."
   ],
   "qa": {
     "history": {
@@ -1873,6 +1874,41 @@
           "end": 2338.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin khép tập ở mốc hòa hoãn. Căn nhà, giỏ gốm và chiếc bát là lớp hư cấu nối tiếp từ tập đầu. Sử liệu và những nhân vật được xác nhận vẫn đứng ở phần niên biểu riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 2339.5,
+          "end": 2354,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi màn hạ hẳn, xin nhắc lại một điều: các sự kiện năm một nghìn bốn trăm hai mươi mốt và năm một nghìn bốn trăm hai mươi hai được kể gộp thành một chặng, không phải một trận ở một nơi, một lúc.",
+          "label": "narration"
+        },
+        {
+          "start": 2354.5,
+          "end": 2364.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi tướng Lê Thạch mất năm một nghìn bốn trăm hai mươi mốt; phim không dựng thêm chi tiết nào về khoảnh khắc ấy ngoài điều nguồn đã chép.",
+          "label": "narration"
+        },
+        {
+          "start": 2364.75,
+          "end": 2377.5,
+          "speaker": "Ngọc Linh",
+          "text": "Quan hệ với Ai Lao trong những năm này cũng biến động theo từng ghi chép, nên ta chỉ đọc nó như những việc cụ thể của một thời, không suy ra điều gì về cả một dân tộc.",
+          "label": "narration"
+        },
+        {
+          "start": 2378,
+          "end": 2385.5,
+          "speaker": "Ngọc Linh",
+          "text": "Còn chuyện thiếu lương, phim chỉ dừng ở hậu quả: những bữa ăn mỏng đi, những người phải nhường nhau từng bát cơm.",
+          "label": "narration"
+        },
+        {
+          "start": 2386,
+          "end": 2398,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng hòa hoãn năm một nghìn bốn trăm hai mươi ba không phải hòa bình kết thúc chiến tranh. Đó chỉ là một quãng chuyển ngắn, để Lam Sơn bước sang chương Nghệ An ở tập sau.",
           "label": "narration"
         }
       ]

@@ -18,9 +18,11 @@
   "context": "Chiến dịch 1427 đối phó viện binh nhà Minh, Liễu Thăng và Mộc Thạnh chỉ huy các lực lượng riêng. Chi Lăng là thắng lợi mở đầu quan trọng của chặng Chi Lăng–Xương Giang.",
   "outcome": "Quân Lam Sơn thắng tại Chi Lăng, Liễu Thăng tử trận ở núi Mã Yên; lực lượng còn lại tiếp tục bị đánh bại trong các trận sau.",
   "historical_limits": "Mã Yên thuộc trận Chi Lăng, T70 chỉ bổ sung ký ức và hậu quả; không lặp kết quả như trận độc lập. Không dựng đường vào hoặc thế phục kích chi tiết. Toàn thư có dạng Lê Lựu/Trần Lựu, Lê Nhân Chú/Lưu Nhân Chú.",
-  "pronunciation": "Chi Lăng; Mã Yên; Liễu Thăng; Lưu Nhân Chú; Trần Lựu.",
+  "pronunciation": "Chi Lăng; Mã Yên; Liễu Thăng; Lưu Nhân Chú; Trần Lựu.; Mộc Thạnh; Lương Minh; Xương Giang",
   "issues": [
-    "Giữ NV150 theo Bible, ghi dị dạng tên; tách T69/T70/T72."
+    "Giữ NV150 theo Bible, ghi dị dạng tên; tách T69/T70/T72.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 28 câu, phủ 18% → 31%. Lấp đủ mười hai khe: S07 dẫn chuyện về Mã Yên trong trận Chi Lăng, không tả cái chết; S08 đối thoại đời thường giữa Lưu Nhân Chú, Lê Sát và quân lính về niềm vui, nỗi nhớ nhà và việc còn dang dở; S09 phân biệt di tích tưởng niệm, truyền tích đá Liễu Thăng và sử chép.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 45 câu, phủ 31% → 61%. Lấp đủ hai mươi tư khe; lời dẫn bám context, outcome, historical_limits và phạm vi S64, S70; không dựng đường vào hay thế phục kích; thoại cảnh dramatization xoay quanh gia đình, ruộng nương, nước uống."
   ],
   "qa": {
     "history": {
@@ -96,17 +98,59 @@
       "audio_direction": "Gió, âm tre trầm",
       "lines": [
         {
+          "start": 3,
+          "end": 12.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mây vắt ngang những dãy núi đá, gió lùa qua thung lũng hẹp. Đây là Chi Lăng, nơi một chặng quan trọng của cuộc kháng chiến sắp mở ra.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 37,
+          "end": 32.25,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi bảy, Đông Quan còn bị vây ép. Nhà Minh cử các lực lượng viện binh sang, trong đó Liễu Thăng và Mộc Thạnh giữ hai trọng trách khác nhau. Lam Sơn phải đối diện với thử thách lớn trước khi chiến tranh có thể kết thúc.",
           "label": "narration"
         },
         {
+          "start": 36.25,
+          "end": 47.75,
+          "speaker": "Ngọc Linh",
+          "text": "Con số ấy đánh dấu năm quyết định của cuộc chiến Lam Sơn. Khi viện binh nhà Minh kéo sang, thắng lợi mở đầu của chặng này sẽ được ghi gắn liền với tên Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 52,
-          "end": 68,
+          "end": 64.75,
           "speaker": "Ngọc Linh",
           "text": "Chi Lăng thuộc vùng Lạng Sơn ngày nay, trở thành địa danh đầu tiên trong tên gọi chiến dịch Chi Lăng–Xương Giang. Đây không phải toàn bộ chiến dịch, mà là một bước ngoặt đặc biệt quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 66.75,
+          "end": 78,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhìn lại Đông Quan trong hồi cố. Thành ấy đang bị vây ép, và quân Minh bên trong trông chờ viện binh từ phương Bắc để cứu tình thế đang ngày càng bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 79.25,
+          "end": 92.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, chiến dịch năm một nghìn bốn trăm hai mươi bảy không chỉ là chuyện một trận đánh. Đó là cuộc đối phó với những lực lượng được phái sang để giải vây và giữ lại vùng đất này.",
+          "label": "narration"
+        },
+        {
+          "start": 93.75,
+          "end": 104.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai lực lượng viện binh. Một do Liễu Thăng chỉ huy, một do Mộc Thạnh chỉ huy. Hai đạo quân, hai trọng trách riêng, cùng hướng về một mục tiêu.",
+          "label": "narration"
+        },
+        {
+          "start": 106,
+          "end": 117.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với Lam Sơn, điều cần hiểu là thắng lợi ở Chi Lăng mới là bước mở đầu. Những trận sau trong chặng Chi Lăng–Xương Giang còn tiếp tục quyết định cục diện cuộc chiến.",
           "label": "narration"
         }
       ],
@@ -150,17 +194,59 @@
       "audio_direction": "Dây sẫm, gió",
       "lines": [
         {
+          "start": 123.25,
+          "end": 132.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là những cái tên phía viện binh nhà Minh. Sử chép họ ở mức danh tính và chức trách, không phải chân dung chi tiết.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 150,
+          "end": 146.5,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư ghi Liễu Thăng chỉ huy một lực lượng viện binh lớn, cùng các tướng như Lương Minh, Thôi Tụ và quan lại Lý Khánh, Hoàng Phúc. Mộc Thạnh chỉ huy lực lượng khác.",
           "label": "narration"
         },
         {
+          "start": 150.75,
+          "end": 160.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Minh trên hình chỉ là quy ước mỹ thuật của phim, không phải phục dựng chứng minh. Điều sử ghi rõ hơn là lý do họ được phái sang.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 185,
+          "end": 180.25,
           "speaker": "Ngọc Linh",
           "text": "Mục tiêu của cuộc viện binh là cứu tình thế đang bất lợi cho quân Minh. Sự xuất hiện của họ có thể thay đổi cục diện. Nhưng Lam Sơn đến năm ấy đã không còn là lực lượng nhỏ của buổi đầu núi rừng Thanh Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 182.5,
+          "end": 194.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các nhân vật hiện lên riêng biệt, và phim không gán cho họ lời thoại nào. Nguồn tư liệu chỉ cho ta biết tên và vai trò, không chép lại lời họ nói trong những ngày hành quân.",
+          "label": "narration"
+        },
+        {
+          "start": 196.75,
+          "end": 209,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, ta chỉ có thể nói điều chắc chắn: Liễu Thăng cầm một lực lượng viện binh lớn, Mộc Thạnh cầm lực lượng khác. Mỗi đạo quân có nhiệm vụ riêng trong ý đồ cứu Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 210.75,
+          "end": 224.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt núi rộng mở trước mắt nhắc ta rằng chiến dịch diễn ra trên vùng đất hiểm trở. Nhưng phim sẽ không dựng đường vào hay thế phục kích chi tiết, vì nguồn được dùng ở đây không đủ để làm việc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 226.25,
+          "end": 237,
+          "speaker": "Ngọc Linh",
+          "text": "Điều ta có thể kể là kết quả: quân Lam Sơn thắng ở Chi Lăng. Còn từng bước di chuyển của mỗi đạo quân, sử chưa ghi rõ để có thể vẽ lại.",
           "label": "narration"
         }
       ],
@@ -204,38 +290,108 @@
       "audio_direction": "Tiếng gùi tre, nước",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "NV149",
+          "text": "Anh ngồi xuống đây nghỉ chân. Đường núi dốc, gùi lại nặng thế kia. Quê anh ở quanh vùng này phải không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 265,
+          "end": 262,
           "speaker": "Quân lính",
           "text": "Tôi là người ở vùng núi này. Mấy hôm nghe tin có quân từ phương Bắc, các gia đình lo lắm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 263.75,
+          "end": 267,
+          "speaker": "NV140",
+          "text": "Nhà cửa, ruộng nương bên ấy giờ ra sao rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 269,
-          "end": 275,
+          "end": 273,
           "speaker": "NV149",
           "text": "Anh có tin những người nhà đã tìm được chỗ yên chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 274.75,
+          "end": 277.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ với vợ tôi đã lên bản trên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 279,
-          "end": 284,
+          "end": 281.75,
           "speaker": "Quân lính",
           "text": "Chưa biết hết. Tôi muốn ở lại giúp.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 283.5,
+          "end": 286,
+          "speaker": "Quân lính",
+          "text": "Tôi thuộc đường suối, biết chỗ lấy nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 288,
-          "end": 296,
+          "end": 294,
           "speaker": "NV140",
           "text": "Ta nhớ tình ấy. Nhưng đừng vì giúp quân mà khiến gia đình không còn ai chăm nom.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 295.5,
+          "end": 298.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi nhớ. Nước này dân bản gửi đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 300,
-          "end": 305,
+          "end": 303.25,
           "speaker": "Ngọc Linh",
           "text": "Thoại hư cấu, gợi vai trò người dân địa phương.",
+          "label": "narration"
+        },
+        {
+          "start": 305.5,
+          "end": 317,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc gùi tre được đặt xuống, chén nước truyền qua tay. Những chi tiết nhỏ ấy do phim tưởng tượng, để người xem nhớ rằng chiến dịch diễn ra trên vùng đất có người sinh sống.",
+          "label": "narration"
+        },
+        {
+          "start": 318.75,
+          "end": 331.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép tên tướng và kết quả trận, nhưng hiếm khi ghi lại nỗi lo của từng gia đình nơi núi rừng. Vì vậy, ta chỉ gợi ra cảm xúc, không gán cho họ việc làm cụ thể nào.",
+          "label": "narration"
+        },
+        {
+          "start": 332.75,
+          "end": 339,
+          "speaker": "Quân lính",
+          "text": "Mùa này lẽ ra tôi đang đi phát nương. Giờ chỉ mong trời thương, cho người nhà bình yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 340.5,
+          "end": 344.5,
+          "speaker": "NV149",
+          "text": "Ai cũng mong thế. Uống nước đi, rồi nghỉ cho lại sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 346,
+          "end": 357,
+          "speaker": "Ngọc Linh",
+          "text": "Phía sau họ, mặt núi vẫn lặng im. Với những người ở lại, thứ họ gìn giữ không chỉ là một trận thắng, mà là ngôi nhà, mảnh nương và những người thân yêu.",
           "label": "narration"
         }
       ],
@@ -279,17 +435,59 @@
       "audio_direction": "Nhạc mộc, bước chân xa",
       "lines": [
         {
+          "start": 364,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là tên Trần Lựu cùng dạng Lê Lựu trong nguồn. Một người có thể được ghi bằng hơn một cách gọi.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 388,
+          "end": 385,
           "speaker": "Ngọc Linh",
           "text": "Trong chặng chiến dịch này, Toàn thư nhắc Lê Sát, Lê Nhân Chú và những tướng khác, cùng người được chép là Lê Lựu, thường được nhắc dưới tên Trần Lựu.",
           "label": "narration"
         },
         {
+          "start": 389.25,
+          "end": 398.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tương tự, Lưu Nhân Chú trong Toàn thư có dạng Lê Nhân Chú. Đặt hai cách gọi cạnh nhau giúp người xem không nhầm thành hai người khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 403,
-          "end": 424,
+          "end": 419.5,
           "speaker": "Ngọc Linh",
           "text": "Ở phim, ta giữ các mã đã có của Trần Lựu và Lưu Nhân Chú nhưng lưu dạng tên khác trong tư liệu. Sự cẩn thận ấy giúp các thế hệ người xem nhận ra rằng bản dịch và cách gọi hiện đại không phải lúc nào cũng trùng từng chữ.",
+          "label": "narration"
+        },
+        {
+          "start": 423,
+          "end": 434.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn trên màn hình cũng chỉ là quy ước mỹ thuật, không phải hình cờ được phục dựng từ chứng cứ. Số người đứng dưới cờ cũng không quy đổi thành quân số.",
+          "label": "narration"
+        },
+        {
+          "start": 437.75,
+          "end": 448.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều ta biết từ sử là đến năm ấy, Lam Sơn đã trưởng thành rất nhiều so với buổi đầu ở núi rừng Thanh Hóa, đủ sức đối diện các lực lượng viện binh.",
+          "label": "narration"
+        },
+        {
+          "start": 451.5,
+          "end": 461.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng Toàn thư không kể tỉ mỉ ai đứng ở đâu, ai làm gì trong từng khoảnh khắc. Vì vậy, phim chỉ nhắc tên các tướng ở mức nguồn cho phép.",
+          "label": "narration"
+        },
+        {
+          "start": 464.5,
+          "end": 475.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bóng núi phủ xuống thung lũng. Phía trước là thắng lợi mở đầu của cả chặng Chi Lăng–Xương Giang, một thắng lợi được sử ghi bằng kết quả nhiều hơn là bằng chi tiết.",
           "label": "narration"
         }
       ],
@@ -333,38 +531,108 @@
       "audio_direction": "Gió, nhạc rất nhẹ",
       "lines": [
         {
+          "start": 484.75,
+          "end": 490.75,
+          "speaker": "NV140",
+          "text": "Anh vừa từ bản dưới lên à? Ngồi nghỉ đi. Dân trong ấy nói với anh những gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 504,
+          "end": 501.5,
           "speaker": "NV150",
           "text": "Người địa phương đã chịu nhiều lo lắng. Họ muốn biết cuộc viện binh này sẽ kéo dài tới đâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 503.25,
+          "end": 506.25,
+          "speaker": "NV150",
+          "text": "Họ hỏi mãi, tôi chẳng biết trả lời sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 508,
-          "end": 513,
+          "end": 511,
           "speaker": "NV140",
           "text": "Không ai có thể hứa chắc trước kết quả.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 512.75,
+          "end": 515.25,
+          "speaker": "NV140",
+          "text": "Nói thật thì họ còn biết đường lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 517,
-          "end": 523,
+          "end": 521,
           "speaker": "NV150",
           "text": "Vậy phải nói thật, đừng để người dân tưởng đã an toàn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 522.75,
+          "end": 525.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi chỉ dặn giữ lấy mảnh ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 527,
-          "end": 535,
+          "end": 533,
           "speaker": "NV140",
           "text": "Phải. Điều họ mong là được sống trên đất mình, không phải chỉ nghe tin tướng nào thắng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 534.5,
+          "end": 537.25,
+          "speaker": "NV150",
+          "text": "Ruộng còn thì người còn có chỗ về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 539,
-          "end": 545,
+          "end": 543,
           "speaker": "Ngọc Linh",
           "text": "Đây là cảnh tưởng tượng, không diễn lại mệnh lệnh lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 545.75,
+          "end": 557.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai vị tướng nhìn về phía vùng núi. Cuộc trò chuyện này do phim dựng nên, không phải lời được sử chép, chỉ để gợi những trăn trở có thể có trước một chặng chiến dịch lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 559.75,
+          "end": 563.25,
+          "speaker": "NV140",
+          "text": "Núi này đẹp, nhưng mùa này sương nhiều, đường trơn lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 565.5,
+          "end": 569.25,
+          "speaker": "NV150",
+          "text": "Anh em đi đường nhớ dìu nhau, đừng ai bỏ ai lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 571.5,
+          "end": 584,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi rõ là kết quả: quân Lam Sơn thắng ở Chi Lăng. Còn tâm trạng từng người trước giờ ấy, nguồn tư liệu để lại khoảng trống, và phim chỉ dám chạm nhẹ vào khoảng trống đó.",
+          "label": "narration"
+        },
+        {
+          "start": 586,
+          "end": 596.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận tà áo bạc màu sương gió, ta nhớ rằng đằng sau mỗi thắng lợi được chép là những con người bình thường, với gia đình, ruộng nương và nỗi nhớ nhà.",
           "label": "narration"
         }
       ],
@@ -408,24 +676,73 @@
       "audio_direction": "Trống ngắn, tiếng gió mạnh",
       "lines": [
         {
+          "start": 603.5,
+          "end": 612,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, núi và thung lũng hiện ra trong sương. Cờ hai phía ở xa chỉ là ký hiệu, không vẽ lại thế trận cụ thể.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 632,
+          "end": 628,
           "speaker": "Ngọc Linh",
           "text": "Trong chặng Chi Lăng, quân Lam Sơn giành thắng lợi trước lực lượng do Liễu Thăng chỉ huy. Sử ghi ông tử trận ở núi Mã Yên. Sự kiện ấy làm thay đổi tình thế của đạo quân viện binh.",
           "label": "narration"
         },
         {
+          "start": 631,
+          "end": 633,
+          "speaker": "NV140",
+          "text": "Giữ hàng! Đừng để ai lạc!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 636,
-          "end": 638,
+          "end": 637.25,
           "speaker": "Quân lính",
           "text": "Lam Sơn!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 642,
-          "end": 659,
+          "end": 655.25,
           "speaker": "Ngọc Linh",
           "text": "Những tên tuổi của các tướng có thể được ghi, nhưng không có đủ căn cứ về mọi hành động cá nhân trong trận. Ta không dựng cuộc chiến như bản ghi có thể xác định từng bước của từng người.",
+          "label": "narration"
+        },
+        {
+          "start": 657.75,
+          "end": 668,
+          "speaker": "Ngọc Linh",
+          "text": "Làn khói mờ trên hình mang tính biểu trưng. Phim không dựng diễn biến từng giờ, bởi nguồn được dùng ở đây chỉ cho biết kết quả chung của chặng Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 669.75,
+          "end": 681,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả ấy rất rõ: quân Lam Sơn thắng, và Liễu Thăng tử trận ở núi Mã Yên. Mã Yên vì thế là một phần của trận Chi Lăng, không phải một trận riêng lẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 682.75,
+          "end": 691.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mất chủ tướng, lực lượng còn lại của quân Minh rơi vào thế khó, và tiếp tục bị đánh bại trong các trận sau của chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 693.25,
+          "end": 706.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cỏ núi vẫn lay trong gió. Ngày nay, khu di tích Chi Lăng gìn giữ ký ức về chiến dịch, cùng truyền tích về hòn đá gắn tên Liễu Thăng và những tín ngưỡng tưởng niệm của người dân địa phương.",
+          "label": "narration"
+        },
+        {
+          "start": 708.5,
+          "end": 716.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh lắng lại. Chi Lăng là thắng lợi mở đầu quan trọng, mở đường cho những bước tiếp theo của chặng Chi Lăng–Xương Giang.",
           "label": "narration"
         }
       ],
@@ -469,17 +786,73 @@
       "audio_direction": "Dây trầm, không hiệu ứng sát thương",
       "lines": [
         {
+          "start": 723,
+          "end": 726.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là núi Mã Yên, vẽ theo lối minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 728.5,
+          "end": 732.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép Liễu Thăng tử trận tại đây, trong trận Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 755,
+          "end": 751,
           "speaker": "Ngọc Linh",
           "text": "Chi Lăng và Mã Yên được nhắc liền nhau vì cái chết của Liễu Thăng thuộc cuộc giao tranh tại Chi Lăng. Đó không phải hai trận thắng độc lập. Những người còn lại của lực lượng viện binh tiếp tục xuất hiện trong các cuộc giao chiến sau.",
           "label": "narration"
         },
         {
+          "start": 756,
+          "end": 765,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình ghi tên Liễu Thăng, tổng binh của đạo viện binh nhà Minh, cùng hai chữ tử trận, đúng mức sử chép, không hơn.",
+          "label": "narration"
+        },
+        {
           "start": 770,
-          "end": 785,
+          "end": 781,
           "speaker": "Ngọc Linh",
           "text": "Lương Minh, Lý Khánh, Thôi Tụ và Hoàng Phúc là những tên cần phân biệt để hiểu diễn biến tiếp theo. Sau Chi Lăng, kết cục của cả chiến dịch vẫn chưa hoàn thành.",
+          "label": "narration"
+        },
+        {
+          "start": 784,
+          "end": 793,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không dựng cảnh thân xác hay giây phút cuối của Liễu Thăng, vì nguồn chỉ cho biết kết quả, còn chi tiết thì sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 795.5,
+          "end": 803.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mất chủ tướng ngay ở trận mở đầu, đạo viện binh của Liễu Thăng rơi vào thế khó, nhưng lực lượng của họ chưa tan hết.",
+          "label": "narration"
+        },
+        {
+          "start": 806.25,
+          "end": 813.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần nhớ rằng Mộc Thạnh chỉ huy một lực lượng riêng, không đi cùng đạo quân vừa thua ở Chi Lăng.",
+          "label": "narration"
+        },
+        {
+          "start": 815.75,
+          "end": 824,
+          "speaker": "Ngọc Linh",
+          "text": "Với phía Lam Sơn, đây là thắng lợi mở đầu quan trọng của chặng Chi Lăng, Xương Giang, mở ra những cuộc giao chiến kế tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 826.5,
+          "end": 836.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình lúc này là tên Lương Minh, một tướng nhà Minh, người sẽ còn xuất hiện ở cảnh tiếp theo khi câu chuyện chuyển sang những trận sau.",
           "label": "narration"
         }
       ],
@@ -523,39 +896,130 @@
       "audio_direction": "Tiếng gió, vỗ áo",
       "lines": [
         {
+          "start": 844.75,
+          "end": 850.75,
+          "speaker": "NV149",
+          "text": "Anh em vất vả rồi. Tin thắng ở Chi Lăng, hãy báo cho dân các bản quanh đây biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 855,
-          "end": 861,
+          "end": 858.75,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, tin này dân bản nghe sẽ vui lắm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 860.25,
+          "end": 863.25,
+          "speaker": "Quân lính",
+          "text": "Mấy tháng nay, bà con ngóng tin từng ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 865,
-          "end": 870,
+          "end": 868.25,
           "speaker": "NV149",
           "text": "Họ vui vì hy vọng chiến tranh gần kết thúc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 869.75,
+          "end": 872.5,
+          "speaker": "Quân lính",
+          "text": "Vậy là sắp được về cày ruộng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 874,
-          "end": 884,
+          "end": 881,
           "speaker": "NV140",
           "text": "Nhưng còn những người chưa về nhà, còn các thành giữ quân Minh. Không nên sớm coi mọi chuyện đã xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 882.5,
+          "end": 886.25,
+          "speaker": "NV149",
+          "text": "Uống ngụm nước đi, rồi về bản dặn bà con cho rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 888,
-          "end": 893,
+          "end": 891.25,
           "speaker": "Quân lính",
           "text": "Tôi sẽ nói với họ là việc còn tiếp tục.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 893,
+          "end": 895.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, tôi nhớ rồi, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 897,
-          "end": 906,
+          "end": 903.25,
           "speaker": "Ngọc Linh",
           "text": "Đối thoại hư cấu, nhấn mạnh chiến thắng của một trận chưa phải toàn bộ kết cục chiến dịch.",
           "label": "narration"
+        },
+        {
+          "start": 905.75,
+          "end": 909.25,
+          "speaker": "NV140",
+          "text": "Mây kéo về núi rồi. Đêm nay chắc trời trở lạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 911.25,
+          "end": 915.25,
+          "speaker": "NV149",
+          "text": "Dặn anh em đắp chăn kỹ, canh gác thay phiên cho đều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 917.25,
+          "end": 922,
+          "speaker": "Quân lính",
+          "text": "Thưa tướng quân, nhà tôi còn mẹ già, không biết mùa này ai gặt lúa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 924.25,
+          "end": 928.5,
+          "speaker": "NV140",
+          "text": "Hàng xóm sẽ đỡ nhau. Cậu cứ giữ sức, ngày về còn dài.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 930.25,
+          "end": 934.5,
+          "speaker": "NV149",
+          "text": "Thắng một trận là mừng, nhưng đường còn xa. Đừng ai lơi tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 936.5,
+          "end": 945.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây, ta thấy tâm trạng người trong quân: vừa mừng vì thắng lợi mở đầu, vừa nhớ nhà, vừa biết phía trước còn những trận khác.",
+          "label": "narration"
+        },
+        {
+          "start": 947.25,
+          "end": 950.75,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi sẽ mài lại dao, vá lại áo, chờ lệnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 953,
+          "end": 956,
+          "speaker": "NV140",
+          "text": "Tốt. Ngủ sớm đi, sáng mai còn nhiều việc.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -598,17 +1062,66 @@
       "audio_direction": "Sáo buồn, khoảng lặng",
       "lines": [
         {
+          "start": 964.75,
+          "end": 970.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cảnh trước mắt là vùng Chi Lăng, nơi quân Lam Sơn đối đầu viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
           "start": 975,
-          "end": 994,
+          "end": 989.75,
           "speaker": "Ngọc Linh",
           "text": "Ngày nay, vùng Chi Lăng còn nhiều dấu tích và không gian tưởng niệm liên quan đến cuộc khởi nghĩa Lam Sơn. Có truyền kể gắn với núi Mã Yên và những tảng đá. Nhưng truyền kể không phải chứng cứ cho từng sự kiện.",
           "label": "narration"
         },
         {
+          "start": 995,
+          "end": 1003.5,
+          "speaker": "Ngọc Linh",
+          "text": "Núi Mã Yên được đặt trên một thẻ riêng, bởi tên núi gắn với Liễu Thăng, nhưng sự kiện ấy vẫn nằm trong trận Chi Lăng.",
+          "label": "narration"
+        },
+        {
           "start": 1009,
-          "end": 1023,
+          "end": 1019.5,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta sẽ dành một phần ngắn riêng để tìm hiểu núi Mã Yên và ý nghĩa của ký ức ấy, trước khi theo dõi các trận tiếp sau của chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 1022.25,
+          "end": 1031,
+          "speaker": "Ngọc Linh",
+          "text": "Hình đang hiện là di tích tưởng niệm thời nay, vẽ theo lối tượng trưng, không phải quang cảnh năm một nghìn bốn trăm hai mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 1033.25,
+          "end": 1043,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia, ở Khu di tích Chi Lăng đã có việc xây dựng không gian văn hóa, tâm linh để tưởng niệm.",
+          "label": "narration"
+        },
+        {
+          "start": 1045.5,
+          "end": 1054,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền có những tảng đá gắn với tên Liễu Thăng; đó là truyền tích dân gian, cho biết người đời sau nhớ trận đánh ra sao.",
+          "label": "narration"
+        },
+        {
+          "start": 1056.5,
+          "end": 1065.5,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những gì đã xảy ra trong trận, ta dựa vào sử chép như Đại Việt sử ký toàn thư, và chấp nhận chỗ nguồn còn để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 1067.75,
+          "end": 1076.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa ký ức tưởng niệm và ghi chép của sử, Chi Lăng vẫn là một điểm mốc để người hôm nay dừng lại và suy ngẫm.",
           "label": "narration"
         }
       ],

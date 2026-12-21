@@ -22,7 +22,8 @@
   "pronunciation": "Khả Lưu; Bồ Ải; Trần Trí; Sơn Thọ; Phương Chính.",
   "issues": [
     "Cần duyệt mốc lịch và kit chuyển tiếp K21/K22; không sửa dữ liệu gốc.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 66 câu, phủ 17% → 55%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 66 câu, phủ 17% → 55%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 6 câu, phủ 55% → 59%. Lấp khe T62-S07#1 khoảng một trăm ba mươi từ: lời dẫn bám hình Tây Đô ở xa và chữ Nghệ An, Thanh Hóa tách riêng; thoại ngắn của lính, Lê Ngân, Lê Lợi về việc canh thành. Chỉ dùng outcome và lời dẫn sẵn có, không thêm số liệu."
   ],
   "qa": {
     "history": {
@@ -937,6 +938,48 @@
           "end": 781.5,
           "speaker": "Ngọc Linh",
           "text": "Ở Thanh Hóa, thành Tây Đô là một cứ điểm của nhà Minh. Lam Sơn gây sức ép và vây thành, trong khi chiến dịch ở Nghệ An vẫn tiếp tục. Câu chuyện tiếp theo sẽ cho thấy ý nghĩa của một cuộc vây chưa kết thúc ngay.",
+          "label": "narration"
+        },
+        {
+          "start": 784.25,
+          "end": 792.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thành Tây Đô hiện mờ ở phía xa, như một dấu mốc nhắc rằng quân Minh vẫn còn giữ một cứ điểm vững trên đất Thanh Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 795,
+          "end": 798.75,
+          "speaker": "Quân lính",
+          "text": "Nhìn tường thành kia, anh em mình còn phải canh lâu đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 800.75,
+          "end": 805,
+          "speaker": "NV141",
+          "text": "Canh lâu cũng được. Giữ chặt đường ra, đừng để lương lọt vào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 807,
+          "end": 812,
+          "speaker": "NV136",
+          "text": "Đừng nóng vội. Đất nhà mình, mình biết từng con đường, cứ vững mà đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 814,
+          "end": 823.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, chữ Nghệ An và Thanh Hóa tách riêng thành hai vùng. Sau Khả Lưu, Bồ Ải, quân Minh thất thế, phải lui về giữ thành Nghệ An.",
+          "label": "narration"
+        },
+        {
+          "start": 825.75,
+          "end": 836.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai vùng, hai nhịp: ở Nghệ An chiến dịch tiếp diễn, ở Thanh Hóa sức ép quanh Tây Đô được duy trì. Đó là điều kiện để Lam Sơn mở rộng chiến dịch.",
           "label": "narration"
         }
       ],

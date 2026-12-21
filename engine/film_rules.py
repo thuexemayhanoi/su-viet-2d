@@ -193,7 +193,7 @@ def choose_stage(sid, scene_plan, literary_scene, battle=False):
 
 
 # ---------------------------------------------------------------- đồ họa của nhịp
-MAP_RE = re.compile(r"(bản đồ|sơ đồ|lược đồ)")
+MAP_RE = re.compile(r"(bản đồ|sơ đồ|lược đồ|họa đồ)")
 TL_WORDS = ("trục năm", "trục thời gian", "dòng thời gian", "niên biểu", "bảng năm", "sơ đồ thời gian",
             "thẻ mốc", "mốc năm", "mốc")
 _NEG = re.compile(r"(không|chẳng|chưa|tránh|bỏ)\s+(?:\S+\s+){0,2}$")
@@ -212,6 +212,23 @@ def beat_graphic(text):
             if not _NEG.search(s[:m.start()][-40:]):
                 return "timeline"
     return None
+
+
+def window_preset(mod, scene_id, t0, t1):
+    """META["scene_windows"] của tài sản đồ họa: {cảnh: [[đầu_s, cuối_s] hoặc [đầu_s, cuối_s, preset]]} theo giây
+    phim. Trả (True, preset|None) khi một cửa sổ phủ quá nửa nhịp [t0, t1], không thì (False, None)."""
+    if mod is None:
+        return False, None
+    wins = ((getattr(mod, "META", {}) or {}).get("scene_windows") or {}).get(scene_id) or []
+    dur = max(1e-6, t1 - t0)
+    for w in wins:
+        try:
+            a, b = float(w[0]), float(w[1])
+        except (TypeError, ValueError, IndexError):
+            continue
+        if min(b, t1) - max(a, t0) > 0.5 * dur:
+            return True, (w[2] if len(w) > 2 else None)
+    return False, None
 
 
 def pick_preset(mod, scene_id, text=""):

@@ -26,7 +26,7 @@
   "context": "Từ 1282 đến cuối 1284, nhà Trần chuẩn bị trước nguy cơ nhà Nguyên xâm lược. Bình Than và Diên Hồng thể hiện hai phạm vi khác nhau của sự tham gia việc nước; năm 1283 Trần Quốc Tuấn được tiến phong Quốc công Tiết chế, năm 1284 có cuộc duyệt binh lớn.",
   "outcome": "T36 là mốc duyệt binh, không phải trận độc lập. Sau đó là hội nghị Diên Hồng theo trật tự niên biểu của Toàn thư; phim kết trước cuộc xâm lược 1285.",
   "historical_limits": "S49/S51: Bình Than 1282, tiến phong 1283, duyệt binh Đông Bộ Đầu 1284, Diên Hồng cuối năm âm lịch 1284 (cần thống nhất lịch dương). Không nêu quy mô người dự, khẳng định thiết kế điện, vị trí cụ thể, nguyên văn lời đối đáp hoặc thời điểm Hịch tướng sĩ được đọc. Quả cam của Trần Quốc Toản trình bày như câu chuyện truyền lại, không tái diễn nội tâm. NV107 là vai tập thể vô danh, không đại diện danh sách bô lão thật.",
-  "pronunciation": "Đọc năm bằng chữ; Trần Thái Tông, Lê Tần, Ngột Lương Hợp Thai, Đông Bộ Đầu, Bình Than, Diên Hồng, Trần Quốc Tuấn, Nội Bàng, Thiên Mạc; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Thái Tông, Lê Tần, Ngột Lương Hợp Thai, Đông Bộ Đầu, Bình Than, Diên Hồng, Trần Quốc Tuấn, Nội Bàng, Thiên Mạc; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Hoài Văn hầu",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
@@ -34,7 +34,10 @@
     "Cần đối chiếu bản văn Hịch tướng sĩ và tích quả cam; không dùng mẫu cờ chữ hoặc phục trang chưa duyệt. Chưa có cảnh điện và adapter nhiều người nói.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 10 câu, phủ 18% → 21%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 10 câu, phủ 18% → 21%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 51 câu, phủ 21% → 34%. Lấp chín khe của ba cảnh S05–S07: lời dẫn bám hình, nhắc giới hạn nguồn (không nêu quy mô, ngày đọc hịch, lời nguyên văn); thoại hư cấu đời thường của vua quan và quân lính; không thêm số liệu, địa danh hay nhân vật mới.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 50 câu, phủ 34% → 49%. Lấp mười bốn khe phần một: S01 dẫn sang hiên nhà; S02 đối đáp hư cấu đời thường giữa NV107 và Quân lính quanh việc sửa chiếu; S03 bám niên biểu, nhấn giới hạn minh họa, nhắc tiến phong năm một nghìn hai trăm tám mươi ba theo context; S04 mọi câu dẫn có chữ truyền thuyết/tương truyền, không tái diễn nội tâm hay hành động bóp cam. Ý chưa có trong tư liệu cấp (cần duyệt): Chi tiết Trần Quốc Toản còn nhỏ tuổi, không được dự bàn việc nước (trình bày như truyền thuyết, không có trong phạm vi nguồn được cấp)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 50 câu, phủ 49% → 63%. Viết đủ mười một khe cho ba cảnh cuối: S09 lời dẫn giải thích hình ước lệ, giới hạn nguồn về Diên Hồng và lịch âm; S10 đối đáp đời thường giữa người trẻ và phụ lão hư cấu quanh tấm chiếu, chuyện đắp đê làng; S11 tóm bốn mốc theo niên biểu, nhắc giới hạn về quả cam và Hịch tướng sĩ, dẫn sang chương Nội Bàng – Vạn Kiếp. Không thêm số liệu, địa danh hay nhân vật mới. Ý chưa có trong tư liệu cấp (cần duyệt): Mô tả Trần Thánh Tông là người đã nhường ngôi nhưng vẫn cùng vua lo việc triều đình (suy từ danh hiệu Thái thượng hoàng trong danh sách nhân vật)."
   ],
   "qa": {
     "history": {
@@ -213,6 +216,34 @@
           "speaker": "Ngọc Linh",
           "text": "Bộ phim sẽ đi qua hai cái tên: Bình Than, nơi gắn với cuộc bàn việc của các vương hầu, và Diên Hồng, nơi ký ức lịch sử nhắc tới tiếng nói của các phụ lão. Hai không gian khác nhau ấy giúp ta thấy việc nước không chỉ là một chuyện của riêng người chỉ huy.",
           "label": "narration"
+        },
+        {
+          "start": 186.25,
+          "end": 196,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh giờ hạ xuống một tấm chiếu trải ở hiên nhà tượng trưng, nơi đời thường vẫn chậm rãi trôi giữa những năm tháng triều đình lo chuẩn bị.",
+          "label": "narration"
+        },
+        {
+          "start": 198,
+          "end": 209.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đây không phải một ngôi nhà có thật trong sử sách, mà là một không gian để ta nhớ rằng phía sau mọi quyết định lớn luôn có những gia đình, những làng xóm bình thường.",
+          "label": "narration"
+        },
+        {
+          "start": 211.75,
+          "end": 222.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những người đang làm việc trên hiên nhà không biết hết điều gì đang được bàn ở kinh thành, nhưng họ vẫn cảm nhận được tin tức đi qua từng câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 224.25,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi bước vào Bình Than và Diên Hồng, bộ phim dừng lại ở khung cảnh giản dị này, để hỏi một câu: trách nhiệm chung bắt đầu từ đâu, và ai là người góp phần giữ nó.",
+          "label": "narration"
         }
       ]
     },
@@ -269,37 +300,198 @@
       "lines": [
         {
           "start": 245,
-          "end": 261,
+          "end": 258,
           "speaker": "Ngọc Linh",
           "text": "Ở một hiên nhà tưởng tượng, một người lớn tuổi đang sửa mép tấm chiếu. Người trẻ ngồi bên, giữ nan cho thẳng. Nếp chiếu giản dị đối lập với những tên tuổi sẽ xuất hiện trong phần lịch sử.",
           "label": "narration"
         },
         {
+          "start": 260.75,
+          "end": 265.75,
+          "speaker": "Quân lính",
+          "text": "Bác ơi, chỗ mép này nan bị gập rồi, con kéo thẳng ra được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 268,
+          "end": 272.75,
+          "speaker": "NV107",
+          "text": "Đừng kéo mạnh. Nan gập lâu ngày giòn lắm, kéo là gãy luôn đấy con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275,
+          "end": 281,
+          "speaker": "Quân lính",
+          "text": "Vậy phải làm sao hả bác? Tấm chiếu này mẹ con nằm mấy mùa rồi, bỏ thì tiếc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 283.25,
+          "end": 289.25,
+          "speaker": "NV107",
+          "text": "Ai bảo bỏ. Rút cái nan hỏng ra, thay nan mới vào. Con ngồi sát lại đây mà xem.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 293,
-          "end": 307,
+          "end": 304,
           "speaker": "NV107",
           "text": "Cái nan này mỏng, con giữ nhẹ thôi. Đan chiếu phải biết chỗ nào chịu lực, chỗ nào chỉ để nối. Một nan hỏng thì sửa được; để cả mép bung ra mới khó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 306.25,
+          "end": 311,
+          "speaker": "Quân lính",
+          "text": "Con giữ thế này được chưa bác? Tay con cứ sợ làm lệch cả hàng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 312.75,
+          "end": 318.25,
+          "speaker": "NV107",
+          "text": "Được rồi. Giữ đều tay, đừng vội. Mỗi nan đỡ một chút, cả tấm chiếu mới êm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 319.75,
+          "end": 323,
+          "speaker": "Quân lính",
+          "text": "Ngày trước bác học đan chiếu với ai vậy bác?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 324.5,
+          "end": 330.75,
+          "speaker": "NV107",
+          "text": "Với bà nội con đấy. Hồi ấy trời mưa không ra đồng được, cả nhà ngồi hiên mà đan.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 332.25,
+          "end": 337.75,
+          "speaker": "Quân lính",
+          "text": "Hôm nay trời nắng, mà con lại thấy trong làng ai cũng như có chuyện phải lo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 341,
-          "end": 352,
+          "end": 350.25,
           "speaker": "Quân lính",
           "text": "Sáng nay con nghe nhiều người nói về việc nước. Người lớn trong làng cũng bàn, nhưng con mới nghe được câu này câu kia, chưa hiểu hết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 352.25,
+          "end": 358,
+          "speaker": "NV107",
+          "text": "Người ta bàn thì con cứ nghe, nhưng đừng vội tin hết. Con nghe được những gì rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 359.5,
+          "end": 365.75,
+          "speaker": "Quân lính",
+          "text": "Có người bảo phương bắc dạo này không yên. Có người lại bảo chẳng việc gì đến làng mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 367.25,
+          "end": 372.5,
+          "speaker": "NV107",
+          "text": "Chuyện xa hay gần, chưa biết được. Nhưng ruộng vẫn phải cấy, chiếu vẫn phải đan.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 374,
+          "end": 379,
+          "speaker": "Quân lính",
+          "text": "Con chỉ sợ mình hiểu sai rồi về kể với mẹ, mẹ lại lo mất ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 380.75,
+          "end": 385.75,
+          "speaker": "NV107",
+          "text": "Biết sợ hiểu sai là tốt rồi. Người vội kể thường là người nghe ít nhất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 389,
-          "end": 401,
+          "end": 398.75,
           "speaker": "NV107",
           "text": "Vậy thì nghe cho đủ trước khi kể lại. Tin đến qua miệng nhiều người, đôi khi đổi nghĩa. Điều gì liên quan đến nhiều nhà càng phải nghĩ kỹ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 400.25,
+          "end": 405.75,
+          "speaker": "Quân lính",
+          "text": "Con hiểu rồi bác. Nan mới con luồn vào đây, đè lên nan bên cạnh phải không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 406.75,
+          "end": 412,
+          "speaker": "NV107",
+          "text": "Phải. Một lên một xuống, như cũ. Đan theo nếp người trước thì chiếu mới liền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 412.75,
+          "end": 415.75,
+          "speaker": "Quân lính",
+          "text": "Nhìn thì dễ, mà làm cứ vướng tay mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 416.75,
+          "end": 421,
+          "speaker": "NV107",
+          "text": "Lần đầu ai chẳng vướng. Làm vài lần, tay tự nhớ đường đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 422,
+          "end": 426.5,
+          "speaker": "Quân lính",
+          "text": "Bác ơi, nếu việc lớn đến thật, người như con thì giúp được gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 427.5,
+          "end": 434.25,
+          "speaker": "NV107",
+          "text": "Trước hết giữ được việc nhà cho chu đáo. Rồi có việc chung, mình góp sức như nan góp vào chiếu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 437,
-          "end": 450,
+          "end": 447,
           "speaker": "Ngọc Linh",
           "text": "Tấm chiếu được trải ra, hai người ngồi nhìn phần mép vừa sửa. Cuộc đối thoại là phần hư cấu, chuẩn bị cho chủ đề trách nhiệm chung của chương phim.",
+          "label": "narration"
+        },
+        {
+          "start": 450,
+          "end": 454.75,
+          "speaker": "Quân lính",
+          "text": "Xong rồi bác ạ. Mép chiếu phẳng lại rồi, nhìn không ra chỗ sửa nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457.25,
+          "end": 462.75,
+          "speaker": "NV107",
+          "text": "Ừ, tối nay mẹ con lại có chỗ nằm êm. Cất nan thừa đi, mai còn dùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 465,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hiên nhà sáng yên trở lại. Từ hình ảnh những nan chiếu đan vào nhau, bộ phim chuyển sang một bến sông, nơi sử ghi lại cuộc bàn việc nước của các vương hầu nhà Trần.",
           "label": "narration"
         }
       ]
@@ -357,23 +549,107 @@
       "lines": [
         {
           "start": 485,
-          "end": 503,
+          "end": 499.25,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn hai trăm tám mươi hai, hội nghị Bình Than là một mốc trong quá trình chuẩn bị của nhà Trần. Các vương hầu được triệu tập để bàn việc nước giữa lúc nguy cơ từ nhà Nguyên trở nên rõ rệt.",
           "label": "narration"
         },
         {
+          "start": 503.5,
+          "end": 515.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là toàn cảnh một bến sông ước lệ. Khung hình này không mô phỏng vị trí thật của Bình Than, mà chỉ gợi ra không gian nước và trời để người xem dễ hình dung.",
+          "label": "narration"
+        },
+        {
+          "start": 519.5,
+          "end": 531.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các tư liệu được dùng trong phim, hội nghị này nằm trong quá trình chuẩn bị kéo dài từ năm một nghìn hai trăm tám mươi hai đến cuối năm một nghìn hai trăm tám mươi tư.",
+          "label": "narration"
+        },
+        {
+          "start": 535.5,
+          "end": 546.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng chú ý là triều đình không chờ đến khi nguy cơ ập tới mới tính chuyện ứng phó, mà đã gọi những người có trách nhiệm cùng ngồi lại từ sớm.",
+          "label": "narration"
+        },
+        {
+          "start": 550,
+          "end": 560,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Bình Than cùng năm một nghìn hai trăm tám mươi hai hiện lên, đánh dấu bước đầu tiên trong chuỗi việc mà bộ phim sẽ lần lượt đi qua.",
+          "label": "narration"
+        },
+        {
           "start": 565,
-          "end": 589,
+          "end": 584.25,
           "speaker": "Ngọc Linh",
           "text": "Bình Than có ý nghĩa không chỉ vì địa danh. Việc nhiều người cùng tham gia vào công việc chung cho thấy nhà Trần cần sự phối hợp trong cả một giai đoạn kéo dài. Những người như Trần Quốc Tuấn và Trần Khánh Dư gắn với mạch lịch sử thời ấy, mỗi người có một vị trí riêng.",
           "label": "narration"
         },
         {
+          "start": 588,
+          "end": 598.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các tấm thẻ trên màn hình ghi tên Trần Nhân Tông và các vương hầu, như cách gợi lại rằng việc nước khi ấy được bàn bởi nhiều người cùng gánh trách nhiệm.",
+          "label": "narration"
+        },
+        {
+          "start": 602.25,
+          "end": 614.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Trần Quốc Tuấn và Trần Khánh Dư ở đây chỉ là tranh minh họa. Màu áo, dáng người hay nét mặt đều là quy ước của phim, không phải hình dung chính xác về người thật.",
+          "label": "narration"
+        },
+        {
+          "start": 618,
+          "end": 627,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Bình Than, Trần Quốc Tuấn còn gắn với một mốc khác: năm một nghìn hai trăm tám mươi ba, ông được tiến phong Quốc công Tiết chế.",
+          "label": "narration"
+        },
+        {
+          "start": 630.5,
+          "end": 640.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những bước như vậy cho thấy sự phối hợp giữa triều đình và các vương hầu được xây dần qua từng năm, chứ không hình thành trong một buổi họp.",
+          "label": "narration"
+        },
+        {
           "start": 645,
-          "end": 671,
+          "end": 666.5,
           "speaker": "Ngọc Linh",
           "text": "Những câu chuyện về buổi hội nghị còn được kể bằng nhiều hình thức. Văn bản lịch sử giúp nhận biết tên người và sự kiện, còn hình ảnh bến sông trên màn hình chỉ là minh họa cho không gian. Chúng ta không có đủ căn cứ để biết mọi người đã ngồi ở đâu hay cuộc bàn bạc có từng lời như thế nào.",
+          "label": "narration"
+        },
+        {
+          "start": 669.75,
+          "end": 680,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phần đồ họa trên màn hình chỉ nói khái quát rằng các vương hầu cùng bàn việc bảo vệ đất nước, không dựng lại từng lời hay từng chỗ ngồi.",
+          "label": "narration"
+        },
+        {
+          "start": 682.75,
+          "end": 694,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa chính trị của Bình Than, như các bài viết của Bảo tàng Lịch sử quốc gia nhấn mạnh, nằm ở việc tập hợp những người cần đồng lòng trước một nguy cơ chung.",
+          "label": "narration"
+        },
+        {
+          "start": 696.75,
+          "end": 706.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh dừng lại ở mặt nước, cùng tiếng giấy khẽ lật. Bến sông lặng, nhưng những việc được bàn ở đây sẽ còn tiếp nối trong nhiều năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 709.25,
+          "end": 716,
+          "speaker": "Ngọc Linh",
+          "text": "Và cũng từ cái tên Bình Than, một câu chuyện khác đã được người đời truyền lại qua nhiều thế hệ.",
           "label": "narration"
         }
       ]
@@ -431,23 +707,100 @@
       "lines": [
         {
           "start": 725,
-          "end": 746,
+          "end": 742,
           "speaker": "Ngọc Linh",
           "text": "Nhắc tới Bình Than, nhiều người nhớ ngay câu chuyện Trần Quốc Toản và quả cam. Hình ảnh ấy đã đi qua sách, truyện và những lời kể về lịch sử. Nó trở thành một cách để người lớn nói với trẻ em về ý thức trách nhiệm đối với đất nước.",
           "label": "narration"
         },
         {
+          "start": 749.5,
+          "end": 760.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền, Trần Quốc Toản khi ấy còn nhỏ tuổi, không được dự vào cuộc bàn việc nước, và quả cam trở thành hình ảnh gắn với nỗi day dứt của người thiếu niên ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 767.75,
+          "end": 779,
+          "speaker": "Ngọc Linh",
+          "text": "Theo truyền thuyết, câu chuyện được kể để nói về lòng muốn góp sức cho đất nước, và chính vì thế nó được nhắc lại nhiều lần trong sách vở và lời kể dân gian.",
+          "label": "narration"
+        },
+        {
+          "start": 786.25,
+          "end": 796.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung minh họa Trần Quốc Toản hiện ra, với dáng vẻ trẻ tuổi theo cách truyền thuyết thường hình dung, nhưng phim không tái hiện tâm trạng hay lời nói của ông.",
+          "label": "narration"
+        },
+        {
           "start": 805,
-          "end": 832,
+          "end": 826.75,
           "speaker": "Ngọc Linh",
           "text": "Tuy nhiên một hình tượng quen thuộc không cho chúng ta biết chính xác mọi lời nói, cử chỉ hoặc suy nghĩ của người thật trong quá khứ. Quả cam trước mắt chỉ là hình ảnh tượng trưng cho câu chuyện được truyền lại. Tên Trần Quốc Toản thuộc về mạch lịch sử nhà Trần; những chi tiết của tích truyện cần được đọc cùng các nguồn.",
           "label": "narration"
         },
         {
+          "start": 830.5,
+          "end": 841.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa tên Trần Quốc Toản vẫn giữ trên màn hình. Tương truyền, cái tên ấy được nhớ nhiều qua hình ảnh quả cam hơn là qua những dòng ghi chép khô khan.",
+          "label": "narration"
+        },
+        {
+          "start": 844.5,
+          "end": 854.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, khi kể lại truyền thuyết này, ta nên phân biệt phần được ghi trong sử sách với phần được thêm vào qua lời kể của nhiều thế hệ.",
+          "label": "narration"
+        },
+        {
+          "start": 857.5,
+          "end": 867.25,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết có sức sống riêng: nó giúp một bài học dễ nhớ hơn, gần gũi hơn, nhưng không thay thế được việc đọc cẩn trọng các nguồn tư liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 870.5,
+          "end": 880.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ về tuổi trẻ và lòng tham gia việc nước hiện lên, như phần ý nghĩa mà câu chuyện tương truyền muốn để lại cho người nghe hôm nay.",
+          "label": "narration"
+        },
+        {
           "start": 885,
-          "end": 905,
+          "end": 901.5,
           "speaker": "Ngọc Linh",
           "text": "Ý nghĩa còn lại của hình ảnh ấy là việc tuổi tác không làm cho câu hỏi về trách nhiệm trở nên xa lạ. Người trẻ cũng có thể suy nghĩ về điều mình có thể đóng góp cho cộng đồng, trong phạm vi phù hợp với tuổi và khả năng.",
+          "label": "narration"
+        },
+        {
+          "start": 905,
+          "end": 915.5,
+          "speaker": "Ngọc Linh",
+          "text": "Quả cam giờ được đặt bên thước thời gian. Tương truyền câu chuyện gắn với Bình Than, còn thước thời gian nhắc ta rằng sau đó vẫn còn nhiều bước chuẩn bị khác.",
+          "label": "narration"
+        },
+        {
+          "start": 918.5,
+          "end": 928.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo mạch niên biểu, sau hình ảnh truyền thuyết này sẽ là việc tiến phong Trần Quốc Tuấn, cuộc duyệt binh ở Đông Bộ Đầu, rồi đến hội nghị Diên Hồng.",
+          "label": "narration"
+        },
+        {
+          "start": 931.5,
+          "end": 943,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mốc ấy có tính chất khác nhau, và truyền thuyết quả cam chỉ là một lời nhắc nhỏ đặt giữa chúng, không phải một sự kiện được kể như trận đánh hay buổi duyệt binh.",
+          "label": "narration"
+        },
+        {
+          "start": 946,
+          "end": 956,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ hạ xuống, bến sông trở lại tĩnh lặng. Câu chuyện tương truyền khép lại ở đây, để bộ phim tiếp tục theo dấu những việc mà sử sách đã ghi.",
           "label": "narration"
         }
       ]
@@ -505,23 +858,149 @@
       "lines": [
         {
           "start": 965,
-          "end": 982,
+          "end": 979,
           "speaker": "Ngọc Linh",
           "text": "Sau Bình Than, quá trình chuẩn bị của nhà Trần tiếp tục. Năm một nghìn hai trăm tám mươi ba, Trần Quốc Tuấn được tiến phong Quốc công Tiết chế. Chức vụ ấy gắn với trọng trách trong cuộc kháng chiến sắp tới.",
           "label": "narration"
         },
         {
+          "start": 981,
+          "end": 995.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên niên biểu, mốc một nghìn hai trăm tám mươi hai lùi lại phía sau, nhường chỗ cho năm một nghìn hai trăm tám mươi ba. Khoảng cách giữa hai mốc ấy nhắc ta rằng việc chuẩn bị không dừng ở một buổi họp.",
+          "label": "narration"
+        },
+        {
+          "start": 997,
+          "end": 1001.25,
+          "speaker": "NV090",
+          "text": "Việc lớn phía trước, phải có người đứng đầu việc quân cho vững.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1002.75,
+          "end": 1006.25,
+          "speaker": "NV091",
+          "text": "Thưa phụ hoàng, con tin Quốc công gánh được việc ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1008,
+          "end": 1011.75,
+          "speaker": "NV092",
+          "text": "Thần xin nhận trọng trách, chỉ mong trên dưới cùng một lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1013.5,
+          "end": 1028,
+          "speaker": "Ngọc Linh",
+          "text": "Tên gọi Quốc công Tiết chế hiện bên cạnh chân dung Trần Quốc Tuấn. Chức vụ ấy được sử ghi gắn với trọng trách trong cuộc kháng chiến sắp tới, còn các nghi thức cụ thể của lễ tiến phong thì phim không dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1029.5,
+          "end": 1041.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô trên màn hình là triều đình và các lực lượng vương hầu. Việc chuẩn bị trước nguy cơ nhà Nguyên xâm lược cần cả hai phía cùng chung sức, không chỉ trông vào một nơi.",
+          "label": "narration"
+        },
+        {
           "start": 1045,
-          "end": 1070,
+          "end": 1065.5,
           "speaker": "Ngọc Linh",
           "text": "Trong lịch sử thời Trần, ta cũng gặp những cái tên như Trần Quang Khải và Trần Nhật Duật. Không phải tất cả công việc của nhà Trần được thực hiện bởi một nhân vật duy nhất. Trật tự chính trị, sự phối hợp và sự tin cậy giữa nhiều người đều có ý nghĩa đối với khả năng bảo vệ đất nước.",
           "label": "narration"
         },
         {
+          "start": 1068,
+          "end": 1078,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung Trần Quang Khải và Trần Nhật Duật được tách thành từng lớp riêng. Cách trình bày ấy giúp ta thấy mỗi người có vị trí của mình trong triều.",
+          "label": "narration"
+        },
+        {
+          "start": 1080.25,
+          "end": 1085,
+          "speaker": "NV093",
+          "text": "Việc trong triều, ta lo cho chu toàn, Quốc công yên lòng lo việc quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1087.25,
+          "end": 1091,
+          "speaker": "NV094",
+          "text": "Đệ còn trẻ, nhưng sai việc gì cũng xin làm cho trọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1093.25,
+          "end": 1097.5,
+          "speaker": "NV092",
+          "text": "Anh em một nhà, chớ để lời ra tiếng vào chia lòng nhau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1099.5,
+          "end": 1111.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng ghi người chịu trọng trách đang hiện lên, nhưng không gán vào một buổi họp cụ thể nào. Nguồn được dùng không cho phép ta khẳng định ai ngồi ở đâu, nói gì, vào ngày nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1113.5,
+          "end": 1121,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, điều phim nhấn mạnh là sự phối hợp chung, chứ không dựng lại từng cuộc bàn bạc mà sử không chép.",
+          "label": "narration"
+        },
+        {
           "start": 1125,
-          "end": 1140,
+          "end": 1137,
           "speaker": "Ngọc Linh",
           "text": "Điều đáng nhớ ở giai đoạn chuẩn bị là các quyết định chưa chắc đã đem đến thắng lợi ngay. Chúng thuộc về một quá trình mà kết quả lịch sử chỉ được biết khi nhìn lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1139.75,
+          "end": 1148.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người đương thời không biết trước kết cục. Họ chỉ biết nguy cơ đang đến gần và phải làm điều cần làm cho từng ngày, từng mùa.",
+          "label": "narration"
+        },
+        {
+          "start": 1150.75,
+          "end": 1155,
+          "speaker": "NV091",
+          "text": "Trẫm chỉ mong năm nay mùa màng đủ, dân có gạo trong nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1157.25,
+          "end": 1161.25,
+          "speaker": "NV090",
+          "text": "Dân no thì lòng mới yên, việc nước mới có chỗ dựa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1163.5,
+          "end": 1174.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hòa dần về một trang văn học. Bên cạnh niên biểu và chức vụ, thời kỳ này còn để lại cho hậu thế những áng văn gắn với tên tuổi Trần Quốc Tuấn.",
+          "label": "narration"
+        },
+        {
+          "start": 1177,
+          "end": 1188,
+          "speaker": "Ngọc Linh",
+          "text": "Đọc những trang văn ấy, ta nên tách bạch điều sử ghi rõ với điều đời sau truyền lại và diễn giải. Đó là cách để tôn trọng cả văn chương lẫn lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1190.25,
+          "end": 1196,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng tiếp theo, chúng ta mở trang giấy mang tên một tác phẩm nổi tiếng: Hịch tướng sĩ.",
           "label": "narration"
         }
       ]
@@ -579,23 +1058,149 @@
       "lines": [
         {
           "start": 1205,
-          "end": 1227,
+          "end": 1222.75,
           "speaker": "Ngọc Linh",
           "text": "Hịch tướng sĩ là tác phẩm nổi tiếng gắn với Trần Quốc Tuấn. Qua nhiều thế hệ, người đọc nhận ra ở đó một lời nhắc về trách nhiệm, danh dự và vận mệnh của đất nước. Một tác phẩm văn chương có thể phản ánh cả bầu không khí chính trị của thời đại.",
           "label": "narration"
         },
         {
+          "start": 1225.5,
+          "end": 1235.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trang giấy trên màn hình chỉ là hình minh họa, không phải bản gốc. Nó giúp ta hình dung một tác phẩm đã đi qua nhiều thế hệ người đọc.",
+          "label": "narration"
+        },
+        {
+          "start": 1237.25,
+          "end": 1246.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ba chữ hiện lên lần lượt: trách nhiệm, danh dự, vận mệnh đất nước. Đó là cách người đọc đời sau thường tóm lại tinh thần của bài hịch.",
+          "label": "narration"
+        },
+        {
+          "start": 1248.75,
+          "end": 1253.25,
+          "speaker": "Quân lính",
+          "text": "Chữ thì tôi đọc chưa thông, nhưng nghe giảng lại thì thấy nóng ruột.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1255.5,
+          "end": 1259.75,
+          "speaker": "Quân lính",
+          "text": "Nhà ai cũng có ruộng, có mẹ già, ai mà chẳng muốn giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1261.75,
+          "end": 1271.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bài văn không đứng riêng. Nó có thể phản chiếu nỗi lo và mong muốn chung của cả một thời, khi nguy cơ từ phương bắc đã hiện rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 1273.5,
+          "end": 1281,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, khi đọc lại, ta cũng cần hỏi: văn bản ta cầm hôm nay đã đến tay ta bằng con đường nào?",
+          "label": "narration"
+        },
+        {
           "start": 1285,
-          "end": 1305,
+          "end": 1301.25,
           "speaker": "Ngọc Linh",
           "text": "Những bản văn mà chúng ta đọc ngày nay đã qua quá trình truyền lại, dịch và chú giải. Không nên dùng một cảnh đọc hịch trong phim để khẳng định ngày giờ, nơi chốn hay người nghe của lần đọc đầu tiên. Điều ấy cần có chứng cứ riêng.",
           "label": "narration"
         },
         {
+          "start": 1304,
+          "end": 1314,
+          "speaker": "Ngọc Linh",
+          "text": "Nét chữ trên màn hình là chữ hiện đại, có nhãn diễn giải. Đó là lời dịch và lời giảng của người đời sau, không phải dấu tay của người xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 1316,
+          "end": 1327.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bản dịch giúp ta hiểu, nhưng mỗi lần dịch là một lần chọn chữ. Vì vậy, người làm sử thường đặt bản dịch cạnh nguyên bản để so sánh, thay vì coi đó là một.",
+          "label": "narration"
+        },
+        {
+          "start": 1329.5,
+          "end": 1339.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở góc màn hình, chân dung Trần Quốc Tuấn được giữ nhỏ. Phim không đặt lời nào vào miệng ông ngoài những gì đã được truyền lại qua tác phẩm.",
+          "label": "narration"
+        },
+        {
+          "start": 1341.5,
+          "end": 1345,
+          "speaker": "Quân lính",
+          "text": "Ông đồ bảo, đọc chậm thôi, mỗi chữ có ý riêng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1347.25,
+          "end": 1350.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, chậm mà nhớ lâu, còn hơn đọc nhanh rồi quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1353,
+          "end": 1361,
+          "speaker": "Ngọc Linh",
+          "text": "Những gương mặt người nghe sắp hiện ra là nhân vật hư cấu, đại diện cho bao người đời sau từng lắng nghe bài hịch.",
+          "label": "narration"
+        },
+        {
           "start": 1365,
-          "end": 1383,
+          "end": 1379.75,
           "speaker": "Ngọc Linh",
           "text": "Trong chương này, ta nhớ tên tác phẩm và ý nghĩa của việc khơi dậy trách nhiệm chung. Câu chuyện chuyển tiếp đến mốc được ghi rõ trong niên biểu: cuộc duyệt binh ở Đông Bộ Đầu năm một nghìn hai trăm tám mươi bốn.",
+          "label": "narration"
+        },
+        {
+          "start": 1382.5,
+          "end": 1391,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh trở lại trang giấy. Ngày đọc bài hịch lần đầu vẫn để trống, vì nguồn chúng ta dùng chưa cho phép xác định điều ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1393.5,
+          "end": 1402.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng trống ấy không làm tác phẩm kém giá trị. Nó chỉ nhắc ta phân biệt điều được ghi rõ với điều còn phải tìm thêm chứng cứ.",
+          "label": "narration"
+        },
+        {
+          "start": 1404.75,
+          "end": 1408.25,
+          "speaker": "Quân lính",
+          "text": "Nghe nói sắp có duyệt binh, phải lau giáo cho sáng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1410.5,
+          "end": 1413.75,
+          "speaker": "Quân lính",
+          "text": "Áo cũng phải vá lại, kẻo người làng cười cho.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1416,
+          "end": 1426,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trang văn, ta bước sang một mốc mà niên biểu ghi rõ hơn. Đó là cuộc duyệt binh, nơi các lực lượng được tập hợp trong quá trình chuẩn bị.",
+          "label": "narration"
+        },
+        {
+          "start": 1428.25,
+          "end": 1436,
+          "speaker": "Ngọc Linh",
+          "text": "Địa danh ấy không xa lạ với người theo dõi lịch sử nhà Trần, bởi nó từng gắn với một chiến thắng trước đó.",
           "label": "narration"
         }
       ]
@@ -653,23 +1258,128 @@
       "lines": [
         {
           "start": 1445,
-          "end": 1460,
+          "end": 1457.5,
           "speaker": "Ngọc Linh",
           "text": "Đông Bộ Đầu từng xuất hiện trong câu chuyện thắng lợi năm một nghìn hai trăm năm mươi tám. Nhiều năm sau, sử lại nhắc nơi này trong quá trình chuẩn bị trước nguy cơ xâm lược mới.",
           "label": "narration"
         },
         {
+          "start": 1459.25,
+          "end": 1472,
+          "speaker": "Ngọc Linh",
+          "text": "Cột thời gian chạy từ năm một nghìn hai trăm tám mươi ba sang năm một nghìn hai trăm tám mươi tư. Sau việc tiến phong Quốc công Tiết chế, mốc tiếp theo được ghi là cuộc duyệt binh.",
+          "label": "narration"
+        },
+        {
+          "start": 1473.25,
+          "end": 1477.25,
+          "speaker": "Quân lính",
+          "text": "Bến sông này, ông tôi ngày trước vẫn kể chuyện năm xưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1478.75,
+          "end": 1482.25,
+          "speaker": "Quân lính",
+          "text": "Giờ đến lượt bọn mình đứng đây, nghe mà run tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1483.75,
+          "end": 1495.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Đông Bộ Đầu hiện lên trên cùng. Theo Toàn thư và các bài tổng hợp của Bảo tàng Lịch sử quốc gia, cuộc duyệt binh có sự tham gia của các lực lượng vương hầu.",
+          "label": "narration"
+        },
+        {
+          "start": 1496.75,
+          "end": 1502,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn không cho phép ta nêu quy mô cụ thể, nên hình chỉ dùng nhãn chung.",
+          "label": "narration"
+        },
+        {
           "start": 1505,
-          "end": 1523,
+          "end": 1519.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc duyệt binh năm một nghìn hai trăm tám mươi bốn thuộc về giai đoạn ấy, không phải một trận chiến thắng độc lập. Từ đây, câu chuyện sẽ đi tiếp đến những ghi nhận cuối năm về việc hỏi ý kiến các phụ lão.",
           "label": "narration"
         },
         {
+          "start": 1521.75,
+          "end": 1532.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa tách riêng từng vai trò: triều đình, các vương hầu, các đội quân. Không có con số nào được ghi, vì nguồn được dùng không nêu quy mô để phim dựa vào.",
+          "label": "narration"
+        },
+        {
+          "start": 1534.5,
+          "end": 1537.25,
+          "speaker": "NV092",
+          "text": "Quân các nhà, hàng ngũ cho ngay ngắn!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1538.75,
+          "end": 1541.75,
+          "speaker": "Quân lính",
+          "text": "Rõ! Hàng trước đứng thẳng, hàng sau giữ khoảng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1543.5,
+          "end": 1553.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một bài tổng hợp từng so sánh cách tổ chức này với quân đội La Mã. Đó chỉ là cách liên tưởng của người đời sau, không phải kết luận lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 1555.5,
+          "end": 1561.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn là việc tập hợp lực lượng thuộc chuỗi chuẩn bị trước nguy cơ xâm lược.",
+          "label": "narration"
+        },
+        {
           "start": 1565,
-          "end": 1574,
+          "end": 1572,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn theo dõi mốc Đông Bộ Đầu lần này trong đúng bối cảnh lịch sử của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 1574.25,
+          "end": 1583.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh hòa dần về mặt nước sông. Duyệt binh không phải trận đánh, nhưng nó cho thấy các lực lượng đã được tập hợp và sẵn sàng hơn trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1585.75,
+          "end": 1589,
+          "speaker": "Quân lính",
+          "text": "Gió sông lạnh quá, nhớ bát cháo nóng ở nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1590.75,
+          "end": 1594.25,
+          "speaker": "Quân lính",
+          "text": "Thôi, xong việc rồi về, mẹ lại nấu cho mà ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1596,
+          "end": 1605.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Đông Bộ Đầu, theo trật tự niên biểu của Toàn thư, là hội nghị Diên Hồng vào cuối năm âm lịch một nghìn hai trăm tám mươi tư.",
+          "label": "narration"
+        },
+        {
+          "start": 1607,
+          "end": 1616.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu Bình Than là nơi bàn việc của vương hầu, thì Diên Hồng mở rộng sang việc hỏi ý các phụ lão. Đó là chặng kế tiếp của chúng ta.",
           "label": "narration"
         }
       ]
@@ -762,23 +1472,114 @@
       "lines": [
         {
           "start": 1985,
-          "end": 2003,
+          "end": 1999.75,
           "speaker": "Ngọc Linh",
           "text": "Sử chép rằng cuối năm Giáp Thân, thượng hoàng Trần Thánh Tông triệu tập các phụ lão và hỏi ý kiến về việc chống quân xâm lược. Câu chuyện được nhớ đến qua tên Diên Hồng và sự đồng lòng của những người có mặt.",
           "label": "narration"
         },
         {
+          "start": 2002.5,
+          "end": 2013.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là một không gian điện được vẽ theo lối ước lệ, không dựa trên bản vẽ nào còn lại, nên chúng ta không khẳng định điện trông đúng như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 2015.75,
+          "end": 2027.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cách bố trí người ngồi, số người có mặt và vị trí cụ thể của buổi họp đều không được nguồn chép lại, vì vậy hình chỉ gợi không khí chứ không dựng lại sự thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2029.75,
+          "end": 2038.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi rõ là người triệu tập: thượng hoàng Trần Thánh Tông, người đã nhường ngôi nhưng vẫn cùng vua lo việc lớn của triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 2040.75,
+          "end": 2050.5,
+          "speaker": "Ngọc Linh",
+          "text": "Việc thượng hoàng hỏi ý các phụ lão cho thấy triều Trần muốn biết lòng người trước khi bước vào một cuộc chiến được dự liệu từ nhiều năm trước.",
+          "label": "narration"
+        },
+        {
+          "start": 2053,
+          "end": 2061,
+          "speaker": "Ngọc Linh",
+          "text": "Từ năm một nghìn hai trăm tám mươi hai, các bước chuẩn bị đã nối nhau, và Diên Hồng là một mốc trong chuỗi ấy.",
+          "label": "narration"
+        },
+        {
           "start": 2065,
-          "end": 2086,
+          "end": 2082,
           "speaker": "Ngọc Linh",
           "text": "Bình Than gắn với việc bàn bạc của các vương hầu; Diên Hồng đưa thêm một lớp ý nghĩa về sự tham gia và ủng hộ của dân chúng. Hai sự kiện không giống nhau, cũng không nhất thiết phải diễn thành hai cuộc đối thoại có lời nói được tái tạo.",
           "label": "narration"
         },
         {
+          "start": 2086.25,
+          "end": 2098,
+          "speaker": "Ngọc Linh",
+          "text": "Những bô lão đứng tĩnh trên hình là vai minh họa tập thể, không mang tên và không đại diện cho danh sách người dự thật, vì các nguồn ở đây không chép danh sách ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2101.75,
+          "end": 2111,
+          "speaker": "Ngọc Linh",
+          "text": "Có thể hình dung họ là những người từng trải trong làng xã, sống gần ruộng đồng, bến sông và những lo toan thường ngày của dân chúng.",
+          "label": "narration"
+        },
+        {
+          "start": 2114.75,
+          "end": 2125.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lời họ đáp thế nào, nguyên văn ra sao, các nguồn được dùng trong phim không cho phép chúng ta tái tạo, nên phim chỉ giữ lại tinh thần mà sử ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 2129.25,
+          "end": 2139.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tinh thần ấy hiện lên qua dòng chữ trên màn hình: đồng lòng bảo vệ đất nước, một ý nguyện chung vượt khỏi phạm vi của triều đình và các vương hầu.",
+          "label": "narration"
+        },
+        {
           "start": 2145,
-          "end": 2164,
+          "end": 2160,
           "speaker": "Ngọc Linh",
           "text": "Từ ghi chép về hội nghị, người đời sau đã nhìn thấy một biểu tượng của ý thức cộng đồng. Cần phân biệt biểu tượng ấy với những câu chuyện thêu dệt về số người, không gian điện hoặc âm thanh cụ thể trong buổi họp.",
+          "label": "narration"
+        },
+        {
+          "start": 2164.5,
+          "end": 2174,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi kể về Diên Hồng, phim chọn cách giữ hình thật yên, như bàn tay mở đang hiện trên màn hình, thay vì dựng một cảnh ồn ào.",
+          "label": "narration"
+        },
+        {
+          "start": 2178,
+          "end": 2186.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay mở gợi sự sẵn lòng góp sức, nhưng nó là hình ảnh của người làm phim, không phải một chi tiết được sử chép.",
+          "label": "narration"
+        },
+        {
+          "start": 2190.25,
+          "end": 2201,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần nhớ rằng sử ghi Diên Hồng vào cuối năm âm lịch Giáp Thân, nên khi quy đổi sang lịch dương, người đọc cần thống nhất cách tính để tránh nhầm mốc.",
+          "label": "narration"
+        },
+        {
+          "start": 2205,
+          "end": 2215,
+          "speaker": "Ngọc Linh",
+          "text": "Điều còn lại sau buổi họp ấy là một ký ức chung: việc giữ nước không chỉ thuộc về người cầm quân, mà còn cần sự ủng hộ của dân chúng.",
           "label": "narration"
         }
       ]
@@ -836,37 +1637,191 @@
       "lines": [
         {
           "start": 2225,
-          "end": 2241,
+          "end": 2238,
           "speaker": "Ngọc Linh",
           "text": "Ta trở lại ngôi nhà hư cấu. Tấm chiếu đã sửa xong, nhưng người trẻ vẫn còn câu hỏi từ buổi sáng. Anh muốn hiểu vì sao việc lớn lại cần tiếng nói của những người không có chức tước.",
           "label": "narration"
         },
         {
+          "start": 2240.75,
+          "end": 2246.25,
+          "speaker": "Quân lính",
+          "text": "Bác ơi, chiếu con đan lại mép rồi, bác ngồi thử xem có còn cấn chân không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2248.5,
+          "end": 2253.25,
+          "speaker": "NV107",
+          "text": "Ừ, để bác ngồi. Nan này phơi khô nắng, sờ vào thấy mát tay lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2255.5,
+          "end": 2262,
+          "speaker": "Quân lính",
+          "text": "Con trải ra đây, chỗ có gió. Mà sáng nay con hỏi bác dở dang, giờ con muốn hỏi tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2264.25,
+          "end": 2269.5,
+          "speaker": "NV107",
+          "text": "Thì cứ hỏi. Nhưng con nhớ lời bác dặn chứ, nghe cho đủ rồi hãy nói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2273,
-          "end": 2286,
+          "end": 2283,
           "speaker": "Quân lính",
           "text": "Bác bảo trước khi kể một chuyện phải nghe đủ. Việc của cả làng thì sao? Nếu ai cũng chỉ lo phần nhà mình, liệu chuyện riêng có yên được không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2285.5,
+          "end": 2291,
+          "speaker": "NV107",
+          "text": "Câu ấy hay. Con nhớ năm nước lên, bờ đê đầu làng bị lở một khúc không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2292.75,
+          "end": 2298.25,
+          "speaker": "Quân lính",
+          "text": "Con nhớ. Nhà nào cũng gánh đất ra đắp, cả mấy đêm liền không ai ngủ yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2300,
+          "end": 2305.75,
+          "speaker": "NV107",
+          "text": "Nhà ông Cả ở cuối xóm, nước chưa tới sân, mà ông vẫn vác thuổng ra đầu tiên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2307.5,
+          "end": 2311,
+          "speaker": "Quân lính",
+          "text": "Sao ông lại ra, trong khi nhà ông đâu có ngập?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2312.75,
+          "end": 2317.5,
+          "speaker": "NV107",
+          "text": "Bác cũng hỏi ông câu đó. Ông chỉ cười, rồi bảo bác tự nghĩ lấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2321,
-          "end": 2335,
+          "end": 2332.5,
           "speaker": "NV107",
           "text": "Nhà mình cũng nằm trong làng. Người bên cạnh gặp khó, mình đâu thể coi như không biết. Không phải ai cũng làm cùng một việc, nhưng ai cũng có thể nghĩ tới người khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2334.5,
+          "end": 2340,
+          "speaker": "Quân lính",
+          "text": "Vậy là ông Cả nghĩ cho cả xóm, chứ không chỉ nghĩ cho cái sân nhà mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2341.75,
+          "end": 2346.25,
+          "speaker": "NV107",
+          "text": "Con nhìn chỗ mép chiếu này xem. Nan mới con vừa đan vào đấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2348,
+          "end": 2352.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, nan ấy màu còn xanh, chưa giống mấy nan cũ bên trong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2353.75,
+          "end": 2360.5,
+          "speaker": "NV107",
+          "text": "Khác màu nhưng nó giữ cho cả tấm khỏi bung. Một nan đứt thì mép xổ, nan khác cũng lỏng theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2362.25,
+          "end": 2365.75,
+          "speaker": "NV107",
+          "text": "Mỗi nan nằm một chỗ, chẳng nan nào phải gánh hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2369,
-          "end": 2381,
+          "end": 2378.5,
           "speaker": "Quân lính",
           "text": "Con hiểu hơn rồi. Vậy việc con giữ lời, làm đúng phần việc của mình, cũng có ích chứ không cần đứng giữa đông người nói cho thật lớn.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2380.75,
+          "end": 2387.25,
+          "speaker": "NV107",
+          "text": "Đúng rồi. Giữ lời với hàng xóm, đong thóc cho đủ, đắp đê cho chắc, thế cũng là góp phần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2388.75,
+          "end": 2393.75,
+          "speaker": "Quân lính",
+          "text": "Còn những người già trong làng, sao người ta hay hỏi ý các bác thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2395.5,
+          "end": 2402.5,
+          "speaker": "NV107",
+          "text": "Vì bác sống lâu, thấy nhiều mùa được mùa mất. Nhưng hỏi là để nghe, còn làm thì cả làng cùng làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2404.25,
+          "end": 2409.25,
+          "speaker": "Quân lính",
+          "text": "Con hiểu rồi. Mai con đan nốt góc kia, cho tấm chiếu chắc cả bốn bề.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2411,
+          "end": 2413.75,
+          "speaker": "NV107",
+          "text": "Ừ, nhớ ngâm nan qua đêm cho mềm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2417,
-          "end": 2430,
+          "end": 2427.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc trò chuyện không giả định vị phụ lão đó đã dự Diên Hồng. Nó là một nhịp suy ngẫm của câu chuyện, đưa ý nghĩa cộng đồng về đời sống thường ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 2430.25,
+          "end": 2437,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng, hai người vẫn ngồi trên tấm chiếu, lắng nghe tiếng phố vọng vào hiên trong ánh chiều.",
+          "label": "narration"
+        },
+        {
+          "start": 2438.75,
+          "end": 2446.25,
+          "speaker": "Ngọc Linh",
+          "text": "Câu hỏi của người trẻ không cần một lời giải dứt khoát; nó chỉ cần được nghe và được nghĩ cùng người khác.",
+          "label": "narration"
+        },
+        {
+          "start": 2448.25,
+          "end": 2457.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ hiên nhà nhỏ này, chúng ta quay lại với dòng niên biểu, để nhìn các mốc chuẩn bị của nhà Trần trong một trật tự rõ ràng.",
           "label": "narration"
         }
       ]
@@ -924,23 +1879,128 @@
       "lines": [
         {
           "start": 2465,
-          "end": 2484,
+          "end": 2480.5,
           "speaker": "Ngọc Linh",
           "text": "Từ Bình Than đến Diên Hồng, nhà Trần đã trải qua một quá trình dài trước khi cuộc chiến mới bắt đầu. Chúng ta nhớ các mốc ấy không phải như những cảnh độc lập, mà như những bước chuẩn bị trong lịch sử của một vương triều.",
           "label": "narration"
         },
         {
+          "start": 2484.25,
+          "end": 2492.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bến nước trên màn hình chỉ là hình tượng trưng, không chỉ một địa điểm cụ thể, giúp ta nối các chặng của câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 2495.5,
+          "end": 2505.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thứ nhất là Bình Than năm một nghìn hai trăm tám mươi hai, nơi các vương hầu cùng bàn việc chuẩn bị trước nguy cơ nhà Nguyên xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 2508.25,
+          "end": 2515.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thứ hai là năm một nghìn hai trăm tám mươi ba, khi Trần Quốc Tuấn được tiến phong Quốc công Tiết chế.",
+          "label": "narration"
+        },
+        {
+          "start": 2519,
+          "end": 2528.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thứ ba là cuộc duyệt binh lớn ở Đông Bộ Đầu năm một nghìn hai trăm tám mươi tư, một mốc chuẩn bị chứ không phải một trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 2531.75,
+          "end": 2540.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc thứ tư là Diên Hồng vào cuối năm âm lịch Giáp Thân, đặt sau cuộc duyệt binh theo trật tự niên biểu của Toàn thư.",
+          "label": "narration"
+        },
+        {
           "start": 2545,
-          "end": 2567,
+          "end": 2562.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm sẽ đưa Đại Việt đến nhiều tình huống khó khăn. Những người đã được giới thiệu ở chương này còn tiếp tục xuất hiện. Kết quả chưa đến ngay sau các cuộc hội nghị, và những thử thách phía trước sẽ rất lớn.",
           "label": "narration"
         },
         {
+          "start": 2565.75,
+          "end": 2575.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn hai trăm tám mươi lăm và tên nhà Nguyên nhắc rằng mọi sự chuẩn bị kể trên đều hướng tới một thử thách đã đến gần.",
+          "label": "narration"
+        },
+        {
+          "start": 2578.25,
+          "end": 2587.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các chân dung hiện riêng lẻ: thượng hoàng Trần Thánh Tông, vua Trần Nhân Tông, Trần Quốc Tuấn, Trần Quang Khải và những vương hầu khác của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 2590.25,
+          "end": 2597,
+          "speaker": "Ngọc Linh",
+          "text": "Phim đặt họ tách biệt nhau vì không muốn dựng một cuộc gặp hay lời nói mà nguồn không ghi lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2599.75,
+          "end": 2609,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện Trần Quốc Toản với quả cam cũng chỉ được nhắc như một câu chuyện truyền lại, không phải cảnh diễn lại suy nghĩ của Hoài Văn hầu.",
+          "label": "narration"
+        },
+        {
+          "start": 2611.75,
+          "end": 2620.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn thời điểm Hịch tướng sĩ được đọc, các nguồn ở đây không xác định, nên phim không gắn bài hịch vào một buổi họp cụ thể nào.",
+          "label": "narration"
+        },
+        {
           "start": 2625,
-          "end": 2644,
+          "end": 2640.25,
           "speaker": "Ngọc Linh",
           "text": "Hình ảnh tấm chiếu với nhiều nan đan vào nhau khép lại phần kể về sự tham gia việc chung. Ngọc Linh hẹn các bạn ở chương Nội Bàng và Vạn Kiếp, nơi chúng ta sẽ nhìn lại một giai đoạn bất lợi của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2643.5,
+          "end": 2651.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm chiếu ở hiên nhà giúp ta nhìn các mốc lịch sử gần hơn với đời sống thường ngày của những người không có chức tước.",
+          "label": "narration"
+        },
+        {
+          "start": 2654.5,
+          "end": 2664.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chương sau, những người đã bàn việc ở Bình Than, đã dự cuộc duyệt binh hay đã đồng lòng ở Diên Hồng sẽ phải đối mặt với quân Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 2667,
+          "end": 2675,
+          "speaker": "Ngọc Linh",
+          "text": "Phim sẽ tiếp tục bám theo Toàn thư và các nguồn được dẫn, nói rõ chỗ nào sử chép và chỗ nào còn chưa chắc.",
+          "label": "narration"
+        },
+        {
+          "start": 2677.75,
+          "end": 2689,
+          "speaker": "Ngọc Linh",
+          "text": "Khi màn hình tối dần trên dòng tựa Nội Bàng và Vạn Kiếp, xin các bạn giữ lại hình ảnh những nan chiếu đan vào nhau, mỗi nan một chỗ mà cùng giữ cả tấm.",
+          "label": "narration"
+        },
+        {
+          "start": 2691.75,
+          "end": 2696,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã đồng hành cùng Ngọc Linh trong chương này.",
           "label": "narration"
         }
       ]

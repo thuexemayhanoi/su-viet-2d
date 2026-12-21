@@ -17,9 +17,11 @@
   "context": "Năm 1784, Nguyễn Ánh cầu viện Xiêm, lực lượng Xiêm vào Gia Định. Nguyễn Huệ chỉ huy Tây Sơn đánh bại họ tại Rạch Gầm–Xoài Mút năm 1785, vùng sông Tiền.",
   "outcome": "Quân Tây Sơn thắng lợi, chặn cuộc can thiệp quân sự Xiêm tại Gia Định; Nguyễn Ánh còn tiếp tục hoạt động về sau.",
   "historical_limits": "Không gọi Nguyễn Huệ là vua Quang Trung năm 1785. Di tích hiện đại là nơi tưởng niệm, không khẳng định mọi tàn tích ở đúng vị trí trận. Không nêu quân số, số thương vong, hướng tấn công, loại pháo hay điểm bố trí cụ thể.",
-  "pronunciation": "Rạch Gầm; Xoài Mút (cũng viết Soài Mút); Mỹ Tho; Nguyễn Huệ; Chiêu Tăng; Chiêu Sương.",
+  "pronunciation": "Rạch Gầm; Xoài Mút (cũng viết Soài Mút); Mỹ Tho; Nguyễn Huệ; Chiêu Tăng; Chiêu Sương.; Soài Mút",
   "issues": [
-    "Kiểm K27 đúng hệ quân Nguyễn Ánh 1784–1785; NV185/NV186 đối phương chỉ dùng bảng tên không lời. Cần đối chiếu sử liệu Tây Sơn, Xiêm."
+    "Kiểm K27 đúng hệ quân Nguyễn Ánh 1784–1785; NV185/NV186 đối phương chỉ dùng bảng tên không lời. Cần đối chiếu sử liệu Tây Sơn, Xiêm.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 49 câu, phủ 18% → 44%. Đã lấp đủ hai mươi bốn khe cho sáu cảnh. Lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn. Không nêu quân số, hướng đánh hay chi tiết tác chiến. Thoại hư cấu xoay quanh đời sống ven sông, không gọi Nguyễn Huệ là vua.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 33 câu, phủ 44% → 60%. Lấp đủ mười sáu khe của các cảnh S07 đến S10: lời dẫn bám hình, nhắc giới hạn nguồn, quy ước mỹ thuật và tính chất tưởng niệm của di tích; thoại đời thường cho quân lính và Nguyễn Huệ (gọi là tướng quân, không gọi là vua); không thêm con số, địa danh hay nhân vật mới, không dùng chữ số."
   ],
   "qa": {
     "history": {
@@ -90,17 +92,59 @@
       "audio_direction": "Chim, nước, sáo trầm",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bình minh trải vàng trên sông Tiền. Dòng nước rộng này từng nuôi bao xóm làng, và cũng từng chứng kiến những ngày binh lửa.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 33,
+          "end": 28.75,
           "speaker": "Ngọc Linh",
           "text": "Miền đất Gia Định cuối thế kỷ mười tám là vùng sông nước, ruộng đồng, xóm làng và nhiều hoạt động giao thương. Cuộc chiến giữa Tây Sơn và lực lượng chúa Nguyễn làm đời sống nơi đây nhiều lần đảo lộn.",
           "label": "narration"
         },
         {
+          "start": 32.5,
+          "end": 44,
+          "speaker": "Ngọc Linh",
+          "text": "Hàng cây và những cù lao xanh ở phía xa gợi một miền đất trù phú. Nhưng khi các thế lực tranh nhau, người dân ven sông thường là những người chịu thiệt trước tiên.",
+          "label": "narration"
+        },
+        {
           "start": 48,
-          "end": 66,
+          "end": 62,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bảy trăm tám mươi bốn, Nguyễn Ánh cầu viện Xiêm. Sự tham gia của lực lượng từ bên ngoài làm cuộc xung đột thêm phức tạp và đưa đến một trận chiến nổi tiếng trên sông Tiền đầu năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 64.5,
+          "end": 79,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là dòng chữ gọi tên miền Gia Định thế kỷ mười tám. Vùng đất này khi ấy không chỉ là nơi cày cấy, mà còn là chốn thuyền bè qua lại, buôn bán trên những con sông và kênh rạch chằng chịt.",
+          "label": "narration"
+        },
+        {
+          "start": 81.25,
+          "end": 90,
+          "speaker": "Ngọc Linh",
+          "text": "Chính vì sông nước giữ vai trò lớn trong đời sống, nên khi chiến sự nổ ra, đường thủy cũng trở thành nơi các bên tranh chấp.",
+          "label": "narration"
+        },
+        {
+          "start": 92,
+          "end": 103.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những chiếc thuyền dân ở xa kia là hình minh họa cho nhịp sống thường ngày, thứ nhịp sống mà cuộc xung đột giữa Tây Sơn và chúa Nguyễn đã nhiều lần làm gián đoạn.",
+          "label": "narration"
+        },
+        {
+          "start": 105.5,
+          "end": 116.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim kể lại câu chuyện ấy dựa trên các bài tổng hợp của bảo tàng và tư liệu về nhà Tây Sơn, không đi vào những chi tiết tác chiến mà nguồn không ghi rõ.",
           "label": "narration"
         }
       ],
@@ -144,17 +188,66 @@
       "audio_direction": "Dây trầm và nước",
       "lines": [
         {
+          "start": 123.75,
+          "end": 131.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Nguyễn Ánh hiện lên trên nền nhiệt đới. Ông là người đứng đầu lực lượng chúa Nguyễn trong cuộc tranh chấp với Tây Sơn.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 151,
+          "end": 147.75,
           "speaker": "Ngọc Linh",
           "text": "Nguyễn Ánh đang tìm cách khôi phục thế lực của mình. Việc cầu viện Xiêm là một bước trong cuộc xung đột ấy, nhưng nó khiến quân đội của một nước bên ngoài can thiệp vào vùng Gia Định.",
           "label": "narration"
         },
         {
+          "start": 151.25,
+          "end": 162.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ Nguyễn và Xiêm tách rõ trên nền, nhắc rằng đây là hai lực lượng khác nhau. Lá cờ trong phim là quy ước mỹ thuật, không phải phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
           "start": 166,
-          "end": 186,
+          "end": 182,
           "speaker": "Ngọc Linh",
           "text": "Các nguồn sử Việt nhắc Chiêu Tăng và Chiêu Sương trong lực lượng Xiêm. Câu chuyện cần được hiểu qua bối cảnh chính trị cụ thể, không biến cuộc chiến của các lực lượng thế kỷ mười tám thành định kiến đối với người dân Thái Lan ngày nay.",
+          "label": "narration"
+        },
+        {
+          "start": 184.25,
+          "end": 197.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên hai tướng Chiêu Tăng và Chiêu Sương xuất hiện trên màn hình. Các nguồn được dùng trong phim chỉ nhắc họ trong lực lượng Xiêm vào Gia Định, và sử chưa ghi rõ nhiều điều về cuộc đời họ.",
+          "label": "narration"
+        },
+        {
+          "start": 199,
+          "end": 204.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim không gán cho hai người những lời nói hay tính cách mà nguồn không chép.",
+          "label": "narration"
+        },
+        {
+          "start": 206.75,
+          "end": 217,
+          "speaker": "Ngọc Linh",
+          "text": "Những chiếc thuyền vận tải đang trôi trên sông chỉ là hình minh họa. Chúng gợi rằng một lực lượng muốn hoạt động ở vùng sông nước phải dựa vào đường thủy.",
+          "label": "narration"
+        },
+        {
+          "start": 218.75,
+          "end": 226.25,
+          "speaker": "Ngọc Linh",
+          "text": "Số thuyền trên hình không tương ứng với quân số thật, và phim không nêu quân số hay cách bố trí cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 228,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn khẳng định là sự can thiệp ấy đã khiến vùng Gia Định trở thành nơi đối đầu giữa Tây Sơn và lực lượng Xiêm.",
           "label": "narration"
         }
       ],
@@ -198,38 +291,122 @@
       "audio_direction": "Tiếng lá và vải",
       "lines": [
         {
+          "start": 242.5,
+          "end": 248.25,
+          "speaker": "Quân lính",
+          "text": "Thưa, giỏ này là trái cây vườn nhà, mẹ tôi hái sáng nay, dặn mang biếu tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249.5,
+          "end": 252.75,
+          "speaker": "NV164",
+          "text": "Cảm ơn anh. Vườn nhà anh còn giữ được à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 265,
+          "end": 262.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, nhà tôi ở phía sông. Trước kia có người chèo thuyền đến mua trái cây. Giờ ít ai dám đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 264.5,
+          "end": 267,
+          "speaker": "NV164",
+          "text": "Vậy người bán trái cây giờ ra sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 269,
-          "end": 279,
+          "end": 276.25,
           "speaker": "NV164",
           "text": "Dân ở vùng này sống nhờ sông. Chiến tranh kéo dài, đường sông cũng không còn là đường mưu sinh như trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 277.5,
+          "end": 281.5,
+          "speaker": "Quân lính",
+          "text": "Dạ đúng vậy. Trái chín rụng đầy gốc mà chẳng ai mua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 283,
-          "end": 288,
+          "end": 286.25,
           "speaker": "Quân lính",
           "text": "Chúng tôi chỉ mong được mở lại nhà và chợ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 287.75,
+          "end": 290.75,
+          "speaker": "NV164",
+          "text": "Ta hiểu. Ai cũng muốn yên ổn làm ăn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 292,
-          "end": 298,
+          "end": 295.75,
           "speaker": "NV164",
           "text": "Muốn thế thì cuộc can thiệp quân sự phải kết thúc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 297.5,
+          "end": 300,
+          "speaker": "Quân lính",
+          "text": "Vậy tôi xin theo tướng quân đến cùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 302,
-          "end": 308,
+          "end": 306,
           "speaker": "Ngọc Linh",
           "text": "Thoại hư cấu, không phải lời Nguyễn Huệ được chép nguyên văn.",
+          "label": "narration"
+        },
+        {
+          "start": 307.75,
+          "end": 319.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người lính đặt giỏ trái cây xuống thật khẽ. Chi tiết nhỏ ấy được dựng để gợi lại nỗi lo của người dân vùng sông khi chợ búa và đường thuyền bị gián đoạn.",
+          "label": "narration"
+        },
+        {
+          "start": 320.75,
+          "end": 325.5,
+          "speaker": "Quân lính",
+          "text": "Trái này ngọt lắm, tướng quân ăn thử. Năm nay nắng nhiều, vườn sai quả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 326.75,
+          "end": 331,
+          "speaker": "NV164",
+          "text": "Để dành cho anh em cùng ăn. Mai còn phải đi sông sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 332.25,
+          "end": 335.75,
+          "speaker": "Quân lính",
+          "text": "Dạ. Tôi sẽ dặn mẹ giữ vườn, chờ ngày tôi về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 337,
+          "end": 350,
+          "speaker": "Ngọc Linh",
+          "text": "Phía xa là khu vườn cây của vùng sông Tiền. Phim không biết tên những người dân thật đã sống ở đây, nhưng cảnh này nhắc rằng chiến tranh luôn chạm đến những mảnh vườn, mái nhà rất cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 351.25,
+          "end": 357,
+          "speaker": "Ngọc Linh",
+          "text": "Và từ những mái nhà ấy, câu chuyện dẫn chúng ta đến chính địa danh của trận đánh.",
           "label": "narration"
         }
       ],
@@ -273,17 +450,59 @@
       "audio_direction": "Nước, đàn dây",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cửa rạch và dải cây trên màn hình chỉ mang tính cảnh quan, giúp người xem hình dung một vùng sông nước nhiều nhánh.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 391,
+          "end": 387,
           "speaker": "Ngọc Linh",
           "text": "Đầu năm một nghìn bảy trăm tám mươi lăm, Nguyễn Huệ chỉ huy quân Tây Sơn đối đầu lực lượng Xiêm tại Rạch Gầm – Xoài Mút. Địa danh nằm ở vùng sông Tiền gần Mỹ Tho.",
           "label": "narration"
         },
         {
+          "start": 391,
+          "end": 402,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Rạch Gầm – Xoài Mút hiện lên. Tên địa danh này, có nơi viết là Soài Mút, gắn với một trong những chiến thắng được nhớ đến nhiều nhất của Tây Sơn.",
+          "label": "narration"
+        },
+        {
           "start": 406,
-          "end": 428,
+          "end": 423.25,
           "speaker": "Ngọc Linh",
           "text": "Ngày nay có công trình di tích tưởng niệm chiến thắng ở vùng ấy. Ta không lấy từng cảnh quan hiện tại để khẳng định mọi chi tiết của dòng sông thế kỷ mười tám. Mỗi phim cần cho thấy sự khác biệt giữa dấu tích, ký ức và phục dựng nghệ thuật.",
+          "label": "narration"
+        },
+        {
+          "start": 426.5,
+          "end": 441,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Mỹ Tho xuất hiện để giúp định hướng vùng sông Tiền nơi diễn ra trận đánh. Tuy vậy, phim không vẽ hướng tấn công hay điểm bố trí cụ thể, vì các nguồn được dùng không cho phép khẳng định những chi tiết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 443.75,
+          "end": 457.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình di tích được đặt riêng trong một thẻ hiện đại. Đó là nơi tưởng niệm, nơi người đời sau tìm về để nhớ trận đánh, chứ không phải bằng chứng rằng mọi dấu tích đều nằm đúng vị trí giao tranh năm xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 460.5,
+          "end": 469,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bảo tàng, ý nghĩa của trận nằm ở chỗ quân Tây Sơn đã chặn được cuộc can thiệp quân sự của Xiêm tại Gia Định.",
+          "label": "narration"
+        },
+        {
+          "start": 471.5,
+          "end": 476,
+          "speaker": "Ngọc Linh",
+          "text": "Còn diễn biến chi tiết trên sông, phim chỉ kể ở mức sử chép.",
           "label": "narration"
         }
       ],
@@ -327,38 +546,122 @@
       "audio_direction": "Tiếng gỗ và sóng",
       "lines": [
         {
+          "start": 483.25,
+          "end": 486.75,
+          "speaker": "NV164",
+          "text": "Chiếc chèo này cũ quá. Anh tìm thấy ở đâu vậy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 489,
+          "end": 492,
+          "speaker": "Quân lính",
+          "text": "Thưa, nó trôi dạt vào bãi lau sau nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 501,
+          "end": 499.25,
           "speaker": "Quân lính",
           "text": "Tôi đã vớt được chiếc chèo này ở gần nhà. Nó còn chắc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 501,
+          "end": 503.25,
+          "speaker": "NV164",
+          "text": "Gỗ tốt, tay cầm đã mòn nhẵn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 505,
-          "end": 510,
+          "end": 508,
           "speaker": "NV164",
           "text": "Anh đã quen với việc đi sông lâu chưa?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 509.75,
+          "end": 512,
+          "speaker": "Quân lính",
+          "text": "Dạ, chắc chủ nó chèo lâu năm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 514,
-          "end": 524,
+          "end": 521.25,
           "speaker": "Quân lính",
           "text": "Từ khi còn nhỏ. Chèo thuyền là giúp cha bán hàng. Nhưng những ngày này tôi muốn góp sức cho quê mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 523,
+          "end": 526.25,
+          "speaker": "Quân lính",
+          "text": "Tướng quân uống chén nước cho mát, trời nóng lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 528,
-          "end": 536,
+          "end": 533.25,
           "speaker": "NV164",
           "text": "Điều đáng nhớ là ngày nào cũng phải có người sống được nhờ dòng sông ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 535,
+          "end": 538,
+          "speaker": "NV164",
+          "text": "Nước sông Tiền đục mà nuôi người cả vùng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 540,
-          "end": 548,
+          "end": 545.5,
           "speaker": "Ngọc Linh",
           "text": "Câu chuyện chiếc chèo là hư cấu nghệ thuật, gợi người dân mưu sinh bằng đường nước.",
+          "label": "narration"
+        },
+        {
+          "start": 548.25,
+          "end": 559.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người cùng nhìn ra mặt sông. Trong cảnh dựng này, dòng nước không chỉ là nơi sắp diễn ra trận đánh, mà còn là con đường mưu sinh của biết bao gia đình ven bờ.",
+          "label": "narration"
+        },
+        {
+          "start": 561.75,
+          "end": 566.75,
+          "speaker": "Quân lính",
+          "text": "Cha tôi hay nói, sông hiền thì nhà no. Giờ sông chẳng còn hiền nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 568.75,
+          "end": 571.75,
+          "speaker": "NV164",
+          "text": "Rồi sẽ có ngày thuyền buôn lại đầy bến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 573.75,
+          "end": 578,
+          "speaker": "Quân lính",
+          "text": "Tôi buộc tấm vải mẹ cho lên mạn thuyền, mong được bình an.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 580,
+          "end": 582.25,
+          "speaker": "NV164",
+          "text": "Buộc chặt vào. Gió sông mạnh lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 584.25,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm vải buộc trên mạn thuyền là chi tiết hư cấu, gợi lời dặn của người ở nhà. Còn điều sử ghi lại là kết quả chung của trận đánh, sẽ được kể ở những phần sau.",
           "label": "narration"
         }
       ],
@@ -402,17 +705,59 @@
       "audio_direction": "Trống nhẹ, âm dây",
       "lines": [
         {
+          "start": 603.5,
+          "end": 612,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Nguyễn Huệ hiện trên màn hình. Năm một nghìn bảy trăm tám mươi lăm, ông là người cầm quân Tây Sơn ở vùng sông Tiền.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 637,
+          "end": 632.25,
           "speaker": "Ngọc Linh",
           "text": "Trong trận năm ấy, người chỉ huy Tây Sơn là Nguyễn Huệ. Tới năm một nghìn bảy trăm tám mươi tám ông mới lên ngôi hoàng đế với niên hiệu Quang Trung. Không nên dùng niên hiệu về sau làm danh xưng đương thời của năm một nghìn bảy trăm tám mươi lăm.",
           "label": "narration"
         },
         {
+          "start": 636,
+          "end": 648.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ Tây Sơn và cờ Xiêm được đặt ở hai thẻ riêng. Màu cờ và màu áo trong phim là quy ước mỹ thuật để người xem dễ phân biệt, không phải phục dựng đã được chứng minh.",
+          "label": "narration"
+        },
+        {
           "start": 652,
-          "end": 662,
+          "end": 659.25,
           "speaker": "Ngọc Linh",
           "text": "Đó là một lưu ý nhỏ nhưng quan trọng khi kể cả một đời nhân vật qua nhiều giai đoạn lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 663,
+          "end": 675.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những thớ gỗ thuyền và mảnh vải áo trên hình cũng là minh họa. Chúng giúp gợi không khí sông nước thế kỷ mười tám, nhưng không khẳng định kiểu thuyền hay trang phục cụ thể của từng bên.",
+          "label": "narration"
+        },
+        {
+          "start": 678.75,
+          "end": 688.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cũng không quy đổi số hình người trên màn hình thành quân số, và không nêu số thương vong, vì các nguồn được dùng không cho phép điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 691.75,
+          "end": 703,
+          "speaker": "Ngọc Linh",
+          "text": "Khung nước đổi sắc báo hiệu câu chuyện bước sang trận đánh. Điều các nguồn thống nhất là quân Tây Sơn giành thắng lợi, chặn cuộc can thiệp quân sự của Xiêm tại Gia Định.",
+          "label": "narration"
+        },
+        {
+          "start": 706.25,
+          "end": 715.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dẫu vậy, chiến thắng ấy chưa khép lại cuộc xung đột. Nguyễn Ánh vẫn tiếp tục hoạt động về sau, và những năm tiếp theo còn nhiều biến động.",
           "label": "narration"
         }
       ],
@@ -456,24 +801,87 @@
       "audio_direction": "Trống và tiếng hô, âm nước rồi dừng",
       "lines": [
         {
+          "start": 724,
+          "end": 731.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai lực lượng hiện ra từ xa giữa mặt sông Tiền, mây dày và sương nước phủ kín hai bờ.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 750,
+          "end": 746.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc thủy chiến Rạch Gầm – Xoài Mút kết thúc bằng thắng lợi lớn của quân Tây Sơn. Lực lượng Xiêm thất bại, cuộc can thiệp quân sự của họ tại Gia Định bị chặn lại.",
           "label": "narration"
         },
         {
+          "start": 748.75,
+          "end": 752,
+          "speaker": "Quân lính",
+          "text": "Trống đã giục rồi, anh em giữ chèo cho chắc!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 754,
-          "end": 757,
+          "end": 755.25,
           "speaker": "Quân lính",
           "text": "Vì quê hương!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 757.25,
+          "end": 759.25,
+          "speaker": "Quân lính",
+          "text": "Giữ thuyền, đừng để hàng rối!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 761,
-          "end": 781,
+          "end": 776.5,
           "speaker": "Ngọc Linh",
           "text": "Những nguồn kể trận có số quân và những chi tiết khác nhau. Từ hình vẽ hay số lượng người trên màn ảnh không thể suy ra một con số lịch sử. Ta tập trung vào điều chắc chắn hơn: kết quả và ý nghĩa của chiến thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 779,
+          "end": 792,
+          "speaker": "Ngọc Linh",
+          "text": "Khói mờ và mặt nước chao động trên hình chỉ gợi không khí trận đánh, không mô tả hướng tấn công hay nơi bố trí thuyền, vì những điều ấy các nguồn tổng hợp không cho phép ta khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 793.75,
+          "end": 797,
+          "speaker": "NV164",
+          "text": "Anh em vững tay chèo, nghe hiệu trống mà đi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 798.75,
+          "end": 801.75,
+          "speaker": "Quân lính",
+          "text": "Rõ! Cờ còn bay thì chúng tôi còn chèo!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 803.75,
+          "end": 813,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ trong gió là quy ước mỹ thuật của phim, màu áo và màu cờ giúp người xem phân biệt các bên, không phải phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 815,
+          "end": 826.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các nguồn của Bảo tàng Lịch sử quốc gia, thắng lợi năm một nghìn bảy trăm tám mươi lăm gắn với tên Nguyễn Huệ, người chỉ huy quân Tây Sơn trên vùng sông Tiền.",
+          "label": "narration"
+        },
+        {
+          "start": 828,
+          "end": 836.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi hình cắt sang mặt nước vắng. Tiếng trống lặng đi, chỉ còn dòng sông chảy như mọi ngày, chờ người dân hai bờ trở lại.",
           "label": "narration"
         }
       ],
@@ -517,39 +925,116 @@
       "audio_direction": "Nước nhẹ, nhạc không lời",
       "lines": [
         {
+          "start": 844.75,
+          "end": 850.75,
+          "speaker": "NV164",
+          "text": "Này, trận đã xong, anh ngồi nghỉ đi. Trước khi theo quân, anh làm nghề gì ở quê?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 855,
-          "end": 864,
+          "end": 861.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, nhiều hôm tôi vừa chèo vừa nghĩ không biết có ngày lại đi bán hàng với cha.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 862.75,
+          "end": 866.75,
+          "speaker": "Quân lính",
+          "text": "Cha tôi chở trái cây ra chợ, không biết giờ ra sao.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 868,
-          "end": 878,
+          "end": 875,
           "speaker": "NV164",
           "text": "Người ở quê anh đã chịu nhiều khốn khó. Đừng để việc chiến thắng thành lý do làm họ khổ thêm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 876.5,
+          "end": 880.25,
+          "speaker": "Quân lính",
+          "text": "Tôi giữ chiếc chèo này từ hôm rời bến, tay chai rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 882,
-          "end": 887,
+          "end": 885,
           "speaker": "Quân lính",
           "text": "Tôi mong sớm có tin là nhà đã yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 886.5,
+          "end": 889.5,
+          "speaker": "Quân lính",
+          "text": "Có yên rồi, tôi về cấy lúa, vá lưới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 891,
-          "end": 897,
+          "end": 895,
           "speaker": "NV164",
           "text": "Ta cũng mong người dân lại sống được nhờ việc của họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 896.5,
+          "end": 899.5,
+          "speaker": "NV164",
+          "text": "Còn sức thì cứ giữ lấy nhau mà về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 901,
-          "end": 906,
+          "end": 904,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại sáng tác, không gán thành sử kiện.",
           "label": "narration"
+        },
+        {
+          "start": 907,
+          "end": 918.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh Nguyễn Huệ nhìn về phía làng là một hình ảnh gợi tả. Phim muốn nhắc rằng chiến tranh ở Gia Định chạm đến đời sống của những người làm ruộng, chèo đò, buôn bán ven sông.",
+          "label": "narration"
+        },
+        {
+          "start": 921.25,
+          "end": 924.5,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, anh em mời ngài ngụm nước cho mát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 926.75,
+          "end": 930,
+          "speaker": "NV164",
+          "text": "Để anh em uống trước. Người chèo mệt hơn ta.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 932.5,
+          "end": 935,
+          "speaker": "Quân lính",
+          "text": "Dạ, vậy chia đều mỗi người một ngụm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 937.5,
+          "end": 950.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay trao nước trên hình không dựa vào một ghi chép cụ thể nào. Các nguồn được dùng chỉ cho biết kết quả trận đánh và ý nghĩa của nó, không chép những khoảnh khắc riêng tư như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 952.75,
+          "end": 956,
+          "speaker": "NV164",
+          "text": "Uống xong thì nghỉ, mai còn nhiều việc phải làm.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -592,17 +1077,66 @@
       "audio_direction": "Sáo, tiếng nước",
       "lines": [
         {
+          "start": 964,
+          "end": 971.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai tấm thẻ tên hiện lên: Nguyễn Ánh và Nguyễn Huệ, hai người đứng ở hai phía của cuộc nội chiến Đàng Trong.",
+          "label": "narration"
+        },
+        {
           "start": 975,
-          "end": 993,
+          "end": 988.75,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng này chặn cuộc tiến quân của lực lượng Xiêm trong hoàn cảnh nội chiến ở Đàng Trong. Nhưng xung đột giữa Tây Sơn và Nguyễn Ánh chưa chấm dứt ngay. Nguyễn Ánh tiếp tục hoạt động ở những năm sau.",
           "label": "narration"
         },
         {
+          "start": 993,
+          "end": 1003.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bảy trăm tám mươi lăm đánh dấu chiến thắng, còn năm trước đó là lúc Nguyễn Ánh cầu viện Xiêm, mở đường cho lực lượng Xiêm vào Gia Định.",
+          "label": "narration"
+        },
+        {
           "start": 1008,
-          "end": 1025,
+          "end": 1021,
           "speaker": "Ngọc Linh",
           "text": "Nhìn nhận điều ấy giúp phim không biến một trận thắng thành kết thúc của mọi cuộc tranh chấp. Điều nổi bật là Tây Sơn đã bảo vệ vùng Gia Định trước sự can thiệp quân sự từ bên ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 1024.75,
+          "end": 1036.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh chợ nối lại trên hình là hình ảnh tượng trưng, gợi mong muốn đời sống ven sông trở lại sau những ngày binh lửa. Sử không chép chi tiết phiên chợ nào cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 1039.5,
+          "end": 1042.75,
+          "speaker": "Quân lính",
+          "text": "Chợ họp lại rồi kìa, có cả mắm với bánh!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1046,
+          "end": 1048.5,
+          "speaker": "Quân lính",
+          "text": "Lâu lắm mới nghe tiếng rao trên bến.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1052,
+          "end": 1062.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngày nay, vùng sông Tiền có di tích Rạch Gầm – Xoài Mút. Đó là nơi tưởng niệm, không phải bằng chứng rằng mọi dấu tích đều nằm đúng vị trí trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 1066,
+          "end": 1075.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Tây Sơn mờ dần trên màn ảnh. Câu chuyện của Nguyễn Huệ chưa dừng ở Gia Định, và những biến động lớn hơn đang chờ phía trước.",
           "label": "narration"
         }
       ],
@@ -646,17 +1180,59 @@
       "audio_direction": "Dây kết chủ đề, đoạn chuyển",
       "lines": [
         {
+          "start": 1084.25,
+          "end": 1091.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt sông Tiền giờ đã tĩnh. Tiếng trống và tiếng hô lùi lại, chỉ còn ánh hoàng hôn trải trên nước.",
+          "label": "narration"
+        },
+        {
           "start": 1095,
-          "end": 1115,
+          "end": 1110.25,
           "speaker": "Ngọc Linh",
           "text": "Rạch Gầm – Xoài Mút đi vào lịch sử như một chiến thắng chống ngoại xâm. Vài năm sau, tình thế chính trị thay đổi mạnh ở Bắc Hà. Trong bối cảnh nhà Lê suy yếu và tranh chấp quyền lực, quân Thanh kéo sang Đại Việt.",
           "label": "narration"
         },
         {
+          "start": 1115.75,
+          "end": 1124.5,
+          "speaker": "Ngọc Linh",
+          "text": "Con chữ một nghìn bảy trăm tám mươi lăm khép lại chương Gia Định. Nhưng từ đây, câu chuyện của Nguyễn Huệ bước sang một chặng mới.",
+          "label": "narration"
+        },
+        {
           "start": 1130,
-          "end": 1147,
+          "end": 1143,
           "speaker": "Ngọc Linh",
           "text": "Nguyễn Huệ sẽ lại phải đối diện với một lực lượng nước ngoài, lần này ở miền Bắc. Trước khi ông lên ngôi và mở cuộc phản công, quân Tây Sơn ở Bắc Hà đã chọn rút về Tam Điệp.",
+          "label": "narration"
+        },
+        {
+          "start": 1146.75,
+          "end": 1156.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các mùa nước nối nhau trôi qua trên hình, rồi mốc năm một nghìn bảy trăm tám mươi tám hiện ra, gắn với những chuyển biến ở Bắc Hà.",
+          "label": "narration"
+        },
+        {
+          "start": 1159.5,
+          "end": 1168.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Thăng Long và Tam Điệp xuất hiện trên bản đồ, và Tam Điệp chính là nơi quân Tây Sơn ở Bắc Hà đã rút về.",
+          "label": "narration"
+        },
+        {
+          "start": 1171.75,
+          "end": 1183.5,
+          "speaker": "Ngọc Linh",
+          "text": "Diễn biến ở miền Bắc sẽ được kể trong những tập sau, với nguồn riêng của nó. Ở đây, ta chỉ ghi nhận mạch nối giữa hai lần Tây Sơn đối đầu lực lượng nước ngoài.",
+          "label": "narration"
+        },
+        {
+          "start": 1186.75,
+          "end": 1195.5,
+          "speaker": "Ngọc Linh",
+          "text": "Còn dòng sông Tiền vẫn chảy trong hoàng hôn, giữ lại ký ức về một chiến thắng mà hậu thế vẫn tưởng niệm cho đến hôm nay.",
           "label": "narration"
         }
       ],

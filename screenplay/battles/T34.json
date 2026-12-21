@@ -19,11 +19,12 @@
   "context": "Cuối 1257–đầu 1258, lực lượng Mông Cổ của Ngột Lương Hợp Thai tiến vào Đại Việt sau yêu cầu khuất phục. Trần Thái Tông trực tiếp chỉ huy tại Bình Lệ Nguyên; Lê Tần khuyên bảo toàn lực lượng.",
   "outcome": "Quân Trần gặp bất lợi và rời trận địa, cuộc kháng chiến tiếp diễn. Sau đó Thăng Long bị chiếm trong một thời gian ngắn.",
   "historical_limits": "Năm 1258 triều Nguyên chưa được lập (1271); gọi quân Mông Cổ, không gọi triều Nguyên lúc này. NV089 mang tên Lê Phụ Trần trong Bible nhưng thoại năm 1258 trước phong thưởng gọi Lê Tần. Không xác quyết quân số, thao tác hoặc địa điểm cụ thể của giao tranh. K16 có chữ Nguyên và K15 có quy ước Sát Thát: không hiển thị chi tiết ấy cho 1258.",
-  "pronunciation": "Bình Lệ Nguyên; Trần Thái Tông; Lê Tần; Ngột Lương Hợp Thai; một nghìn hai trăm năm mươi tám.",
+  "pronunciation": "Bình Lệ Nguyên; Trần Thái Tông; Lê Tần; Ngột Lương Hợp Thai; một nghìn hai trăm năm mươi tám.; A Truật",
   "issues": [
     "BLOCK: kiểm và tắt chữ 元 của K16, cũng như họa tiết Sát Thát chưa xác nhận ở 1258; không sửa asset gốc.",
     "Engine không có lớp thoại; khung Bình Lệ Nguyên không được đổi thành thắng lợi.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 54 câu, phủ 23% → 51%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 54 câu, phủ 23% → 51%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 13 câu, phủ 51% → 61%. Lấp bốn khe: S06 thêm đối đáp chăm lo lính mệt và lời dẫn nối ý bảo toàn lực lượng; S07 tóm tắt Bình Lệ Nguyên, thất thế nhưng kháng chiến tiếp tục, Thăng Long bị chiếm ngắn, kinh thành trống và phản công theo S45, lưu ý chưa có triều Nguyên, dẫn sang Đông Bộ Đầu."
   ],
   "qa": {
     "history": {
@@ -821,6 +822,55 @@
           "speaker": "NV089",
           "text": "Để họ nghỉ trước đã. Không ai bị buộc phải chứng minh sức mình trong giờ phút ấy.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 671.5,
+          "end": 677.75,
+          "speaker": "Quân lính",
+          "text": "Đa tạ tướng quân. Anh em bên kia bờ đất chân còn sưng, xin cho họ uống nước trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 677.75,
+          "end": 683,
+          "speaker": "NV089",
+          "text": "Được. Ai còn đi nổi thì dìu người yếu, đừng để ai ngồi lại một mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 683.25,
+          "end": 689,
+          "speaker": "NV087",
+          "text": "Nước còn, gạo còn, người còn thì việc còn làm được. Các ngươi cứ nghỉ cho lại sức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 689,
+          "end": 693.5,
+          "speaker": "Quân lính",
+          "text": "Thần nhớ mẹ ở quê, giờ này chắc bà đang ngóng ra bến sông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 693.75,
+          "end": 698.25,
+          "speaker": "NV089",
+          "text": "Giữ lấy mình cho lành, rồi có ngày anh về kể cho bà nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 698.5,
+          "end": 710,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình lùi xa, cánh đồng chiều hiện ra rộng và lặng. Cảnh trò chuyện này là phần dựng lại, nhưng ý giữ gìn lực lượng gắn với lời khuyên mà sử ghi về Lê Tần.",
+          "label": "narration"
+        },
+        {
+          "start": 710.25,
+          "end": 718,
+          "speaker": "Ngọc Linh",
+          "text": "Rời trận địa không phải là buông tay. Với quân Trần lúc ấy, còn người là còn khả năng tiếp tục cuộc kháng chiến.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -863,17 +913,59 @@
       "audio_direction": "Nhạc nối chậm, gió sang nước",
       "lines": [
         {
+          "start": 724.25,
+          "end": 731.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Bình Lệ Nguyên, Trần Thái Tông trực tiếp chỉ huy, còn Lê Tần khuyên nhà vua bảo toàn lực lượng.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 761,
+          "end": 755.5,
           "speaker": "Ngọc Linh",
           "text": "Trận Bình Lệ Nguyên là một bài học về sự khác biệt giữa kết quả của một cuộc giao tranh và kết quả của một cuộc kháng chiến. Sau những ngày gặp bất lợi, nhà Trần chưa từ bỏ việc giữ nền độc lập. Lê Tần về sau được nhớ đến với tên Lê Phụ Trần, gắn với công lao trong cuộc chiến.",
           "label": "narration"
         },
         {
+          "start": 760.5,
+          "end": 770.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai chữ thất thế, nhưng đi cùng là lời nhắc rằng kháng chiến vẫn tiếp tục. Quân Trần rời trận địa để còn giữ sức cho chặng sau.",
+          "label": "narration"
+        },
+        {
           "start": 776,
-          "end": 794,
+          "end": 789.75,
           "speaker": "Ngọc Linh",
           "text": "Trước khi về tới thắng lợi Đông Bộ Đầu, Đại Việt còn trải qua việc kinh thành bị quân Mông Cổ chiếm. Chặng tiếp theo kể sự đảo chiều của cuộc chiến và ý nghĩa của việc khôi phục lại Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 792.25,
+          "end": 802.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình kinh thành Thăng Long hiện lên theo lối ước lệ. Sử cho biết sau trận Bình Lệ Nguyên, Thăng Long bị quân Mông Cổ chiếm trong một thời gian ngắn.",
+          "label": "narration"
+        },
+        {
+          "start": 804.5,
+          "end": 813,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia, quân Mông Cổ vào một kinh thành trống, và từ đó nhà Trần chuẩn bị phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 815.25,
+          "end": 823,
+          "speaker": "Ngọc Linh",
+          "text": "Đời sống người dân quanh kinh thành vì thế cũng đổi khác, dù chi tiết cụ thể từng ngày thì sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 825,
+          "end": 836.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần nhớ rằng năm một nghìn hai trăm năm mươi tám, triều Nguyên chưa được lập, nên ta gọi đây là quân Mông Cổ. Tiêu đề tiếp theo đưa chúng ta tới Đông Bộ Đầu.",
           "label": "narration"
         }
       ],

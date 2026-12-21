@@ -23,7 +23,8 @@
   "status": "REVISION_REQUIRED",
   "issues": [
     "NV172 Đô đốc Long, chưa giải tranh luận đồng nhất Đặng Tiến Đông/Đặng Văn Long; không đổi ID và không tạo ID mới. Cần chuyên gia duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 42 câu, phủ 18% → 43%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 42 câu, phủ 18% → 43%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 25 câu, phủ 43% → 62%. Lấp bảy khe: dẫn về kết quả giải phóng Thăng Long, giới hạn nguồn, tranh luận Đô đốc Long và Đặng Tiến Đông; cảnh tradition mọi câu dẫn có 'tương truyền'/'truyền thuyết'; thoại đời thường, không tả cảnh chết."
   ],
   "qa": {
     "history": {
@@ -648,6 +649,48 @@
           "speaker": "Ngọc Linh",
           "text": "Kể các địa danh theo từng phần giúp nhớ lịch sử, nhưng cần luôn giữ quan hệ giữa chúng và kết quả chung của cuộc kháng chiến.",
           "label": "narration"
+        },
+        {
+          "start": 541.75,
+          "end": 551,
+          "speaker": "Ngọc Linh",
+          "text": "Khung thành Thăng Long hiện lên ở đây chỉ là hình tượng trưng, không phải bản vẽ phục dựng tường lũy hay cửa ô của kinh thành thời ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 552.25,
+          "end": 562.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn thống nhất là kết quả: sau Ngọc Hồi và Khương Thượng, Đống Đa, quân Thanh không còn giữ được thế chiếm đóng, và Thăng Long được giải phóng.",
+          "label": "narration"
+        },
+        {
+          "start": 563.75,
+          "end": 568.75,
+          "speaker": "Quân lính",
+          "text": "Ngõ bên kia có người ra rồi, chắc dân nghe tin nên mới dám mở cửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 570.25,
+          "end": 575.75,
+          "speaker": "Quân lính",
+          "text": "Đi nhẹ thôi, đừng làm các cụ sợ, người ta vừa qua mấy ngày Tết chẳng yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 577,
+          "end": 586.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những bóng người trên ngõ xa nhắc rằng chiến dịch Tết Kỷ Dậu không chỉ là chuyện của tướng sĩ, mà gắn với đời sống của người dân kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 588,
+          "end": 597,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chưa ghi rõ từng con ngõ, từng nhà dân đã đón tin ra sao, nên hình ảnh này chỉ gợi không khí chung, không kể chi tiết.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -690,17 +733,73 @@
       "audio_direction": "Sáo trang nghiêm",
       "lines": [
         {
+          "start": 604.5,
+          "end": 611,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền nơi gò Đống Đa này, người Thăng Long xưa vẫn nhắc về trận đánh mùa xuân năm ấy.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 639,
+          "end": 634.25,
           "speaker": "Ngọc Linh",
           "text": "Đống Đa ngày nay không chỉ là cái tên của một trận đánh. Việc tưởng niệm chiến thắng được lưu giữ trong sinh hoạt văn hóa Hà Nội. Những nơi tưởng niệm có thể hình thành sau sự kiện, vì thế không nên lấy từng công trình hiện nay làm bằng chứng về vị trí cụ thể trong trận.",
           "label": "narration"
         },
         {
+          "start": 638.5,
+          "end": 649.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những dòng chữ ký ức hằng năm trên màn hình gợi việc tưởng niệm lặp lại qua nhiều thế hệ, dù tương truyền và lễ hội không thay được việc đối chiếu sử liệu.",
+          "label": "narration"
+        },
+        {
           "start": 654,
-          "end": 664,
+          "end": 661,
           "speaker": "Ngọc Linh",
           "text": "Ý nghĩa của ký ức ấy là nhắc người đời sau về một cuộc kháng chiến bảo vệ nền độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 662.5,
+          "end": 673,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền dân gian gắn gò Đống Đa với trận đánh, nhưng như đã nói, không nên lấy từng công trình hiện nay làm bằng chứng cho vị trí cụ thể trong trận.",
+          "label": "narration"
+        },
+        {
+          "start": 674,
+          "end": 677.25,
+          "speaker": "Quân lính",
+          "text": "Bà ơi, hoa này cắm ở đâu cho đẹp ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 678.25,
+          "end": 683,
+          "speaker": "Quân lính",
+          "text": "Cứ đặt ngay ngắn đấy con, Tết nào nhà mình cũng ra thắp nén hương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 684,
+          "end": 694.5,
+          "speaker": "Ngọc Linh",
+          "text": "Truyền thuyết và lời kể dân gian cũng nhắc nhiều đến vị tướng đánh Đống Đa, có nguồn gọi là Đô đốc Long, có nghiên cứu nêu vai trò Đặng Tiến Đông.",
+          "label": "narration"
+        },
+        {
+          "start": 695.25,
+          "end": 707.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền là một chuyện, còn giới sử học vẫn đang tranh luận về lai lịch và vai trò của vị tướng này, chưa thể coi hai tên ấy là một người như điều đã thống nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 708.25,
+          "end": 717.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình cuối không dùng giả hiện vật nguyên bản; tương truyền được giữ đúng chỗ của tương truyền, bên cạnh những gì nguồn sử thực sự ghi.",
           "label": "narration"
         }
       ],
@@ -744,17 +843,94 @@
       "audio_direction": "Nhạc dây, âm nước tới dần",
       "lines": [
         {
+          "start": 723.75,
+          "end": 731.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khuôn hình mở rộng ra những mái làng và bóng thành xa, đưa ta trở lại kinh thành sau mấy trận đánh dồn dập.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 749,
+          "end": 745.75,
           "speaker": "Ngọc Linh",
           "text": "Sau các thắng lợi ở Ngọc Hồi và Khương Thượng, tình thế quân Thanh ở Thăng Long sụp đổ. Tôn Sĩ Nghị rời bỏ kinh thành, Lê Chiêu Thống cũng phải rời đi.",
           "label": "narration"
         },
         {
+          "start": 747.5,
+          "end": 750.5,
+          "speaker": "Quân lính",
+          "text": "Thành trống rồi, quân Thanh bỏ đi cả rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 751.75,
+          "end": 756.75,
+          "speaker": "Quân lính",
+          "text": "Mau báo về đội, giữ trật tự các ngả, đừng để ai làm loạn trong phố.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 758,
+          "end": 761.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Thăng Long hiện lên khi kinh thành được giải phóng.",
+          "label": "narration"
+        },
+        {
           "start": 764,
-          "end": 787,
+          "end": 782.5,
           "speaker": "Ngọc Linh",
           "text": "Hoàng Lê nhất thống chí còn kể về sự hỗn loạn ở cầu phao trên sông Hồng. Đó không nên được biến thành một trận chiến độc lập nếu không có đủ sử liệu. Chúng ta sẽ dùng phần cuối để tìm hiểu kết cục của chiến dịch và ý nghĩa của việc lập lại hòa bình.",
+          "label": "narration"
+        },
+        {
+          "start": 784,
+          "end": 795.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông Hồng hiện ra, gắn với những đoạn kể về cuộc rút chạy của phía Thanh, nhưng chi tiết cụ thể chủ yếu đến từ tác phẩm chương hồi, cần đọc như văn học lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 796.75,
+          "end": 799.75,
+          "speaker": "Quân lính",
+          "text": "Nước sông lạnh quá, gió thổi buốt cả tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 800.5,
+          "end": 805.25,
+          "speaker": "Quân lính",
+          "text": "Ráng chịu thêm chút, xong việc còn kịp về ăn nốt cái Tết với mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 806.25,
+          "end": 810.5,
+          "speaker": "NV164",
+          "text": "Truyền lệnh các đạo, giữ yên dân, không được quấy nhiễu phố phường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 811.25,
+          "end": 820,
+          "speaker": "Ngọc Linh",
+          "text": "Những lời thoại ấy là hình dung nghệ thuật; điều nguồn ghi chắc chắn là quân Tây Sơn giành thắng lợi và Thăng Long được giải phóng.",
+          "label": "narration"
+        },
+        {
+          "start": 820.75,
+          "end": 829.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình chờ chuyển giữ lại khoảng lặng giữa chiến thắng và những việc tiếp theo, trước khi ta bàn tới kết cục của chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 830,
+          "end": 837.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là lúc nhìn lại cả chặng đường, từ các đồn tiền tiêu tới kinh thành, như một chiến dịch thống nhất.",
           "label": "narration"
         }
       ],

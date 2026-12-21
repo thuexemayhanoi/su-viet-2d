@@ -18,10 +18,11 @@
   "context": "Nhà Hồ đổi quốc hiệu Đại Ngu năm 1400. Quân Minh tiến công năm 1406; thành Đa Bang thất thủ tháng 12 âm lịch Bính Tuất, thuộc đầu 1407 theo dương lịch.",
   "outcome": "Thành Đa Bang thất thủ, phòng tuyến nhà Hồ bị phá vỡ; chiến tranh tiếp diễn trong năm 1407.",
   "historical_limits": "Không coi niên đại 1406 theo lịch âm là lỗi tuyệt đối. Toàn thư và tường thuật phía Minh có khác biệt chi tiết; không xác nhận hướng tấn công hay mẫu vũ khí. Hồ Nguyên Trừng là nhân vật chủ chốt của nhà Hồ nhưng chưa xác định ở ngay thành trong cảnh thất thủ.",
-  "pronunciation": "Đa Bang; Hồ Nguyên Trừng; Đại Ngu; Mộc Thạnh; Trương Phụ.",
+  "pronunciation": "Đa Bang; Hồ Nguyên Trừng; Đại Ngu; Mộc Thạnh; Trương Phụ.; Hàm Tử; Bô Cô; Sái Già",
   "issues": [
     "Bible ghi 1406, cần chú thích âm lịch; Nguyễn Tông Đỗ và Hồ Xạ không có ID xác nhận, chỉ gọi trong MC.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 30 câu, phủ 18% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 30 câu, phủ 18% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 49 câu, phủ 34% → 60%. Lấp đủ hai mươi khe: thoại quần chúng đời thường cho các cảnh dramatization, cảnh trận có tiếng hô ngắn; lời dẫn bám context, outcome, historical_limits (niên đại âm lịch, khác biệt nguồn, không xác nhận hướng đánh, vũ khí, sự có mặt của Hồ Nguyên Trừng), quy ước mỹ thuật và phạm vi nguồn S60, S61, S62; không nêu kết quả trận Hàm Tử."
   ],
   "qa": {
     "history": {
@@ -498,10 +499,24 @@
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 382,
+          "end": 385.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ dặn kỹ lắm, tôi khâu vào trong áo rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 387,
           "end": 391,
           "speaker": "Quân lính",
           "text": "Tôi mang từ nhà cái túi nhỏ, trong túi có chút gạo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 392.5,
+          "end": 395.5,
+          "speaker": "Quân lính",
+          "text": "Mái nhà đằng xa kia, chẳng biết còn ai.",
           "label": "hư cấu nghệ thuật"
         },
         {
@@ -512,6 +527,13 @@
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 400.75,
+          "end": 403.75,
+          "speaker": "Quân lính",
+          "text": "Tôi không biết. Chỉ biết tường này phải giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 405,
           "end": 410,
           "speaker": "Quân lính",
@@ -519,10 +541,66 @@
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 411.5,
+          "end": 414.25,
+          "speaker": "Quân lính",
+          "text": "Thôi, ngồi xuống nghỉ chân một lát đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 416,
           "end": 424.25,
           "speaker": "Ngọc Linh",
           "text": "Không có tên người lính nào trong cảnh ghi lại từ sử. Đây là cách hình dung đời sống quân ngũ giữa thời biến động.",
+          "label": "narration"
+        },
+        {
+          "start": 426,
+          "end": 432.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, đội quân nhà Hồ nghỉ dưới chân thành, áo chồng áo, tựa lưng vào nhau cho đỡ gió.",
+          "label": "narration"
+        },
+        {
+          "start": 433.75,
+          "end": 442.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Hồ đổi quốc hiệu thành Đại Ngu từ năm một nghìn bốn trăm; đến năm một nghìn bốn trăm linh sáu, quân Minh tiến công.",
+          "label": "narration"
+        },
+        {
+          "start": 443.5,
+          "end": 447,
+          "speaker": "Quân lính",
+          "text": "Ngủ chút đi, đến lượt tôi canh, có gì tôi gọi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 448.5,
+          "end": 451.5,
+          "speaker": "Quân lính",
+          "text": "Nhớ gọi sớm. Tay tôi cứng đờ cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 452.75,
+          "end": 459.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thành Đa Bang là một mắt xích trong phòng tuyến mà nhà Hồ dựng lên để chặn bước tiến ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 460.5,
+          "end": 467.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép những người lính bình thường đã ăn gì, ngủ ở đâu, nghĩ gì trong những đêm gác ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 468.75,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đôi mắt người lính trên hình chỉ là cách ta hình dung, để nhớ rằng sau mỗi tòa thành có những con người cụ thể.",
           "label": "narration"
         }
       ],
@@ -566,17 +644,87 @@
       "audio_direction": "Trống và gió, ngắt đột ngột",
       "lines": [
         {
+          "start": 484,
+          "end": 491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai lá cờ đứng ở hai lớp không gian: một bên nhà Hồ giữ thành Đa Bang, một bên quân Minh tiến tới.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 513,
+          "end": 509,
           "speaker": "Ngọc Linh",
           "text": "Quân Minh do Trương Phụ, Mộc Thạnh giữ vai trò chỉ huy lớn. Cuộc giao tranh tại Đa Bang diễn ra dữ dội và cuối cùng thành thất thủ. Toàn thư mô tả sự đổ vỡ của lực lượng phòng thủ sau đó.",
           "label": "narration"
         },
         {
+          "start": 511.75,
+          "end": 515,
+          "speaker": "Quân lính",
+          "text": "Giặc lên sát chân thành rồi! Giữ chỗ, đừng lùi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 517.25,
+          "end": 519.75,
+          "speaker": "Quân lính",
+          "text": "Khói dày quá, không thấy gì cả!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 522,
+          "end": 524.5,
+          "speaker": "Quân lính",
+          "text": "Bám lấy nhau mà giữ, nghe tiếng trống!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 528,
-          "end": 548,
+          "end": 543.25,
           "speaker": "Ngọc Linh",
           "text": "Những tài liệu từ hai phía có thể khác biệt về chi tiết trận đánh. Ta không biến những mô tả ấy thành một hoạt cảnh xác quyết từng động tác. Kết quả là điểm rõ ràng: phòng tuyến quan trọng của nhà Hồ bị phá vỡ.",
+          "label": "narration"
+        },
+        {
+          "start": 545,
+          "end": 551.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bề mặt thành mờ đi trong khói bụi, cũng như những gì nguồn sử để lại cho ta về trận này.",
+          "label": "narration"
+        },
+        {
+          "start": 553,
+          "end": 560.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không khẳng định quân Minh đánh vào từ hướng nào, cũng không vẽ chắc một loại vũ khí cụ thể nào.",
+          "label": "narration"
+        },
+        {
+          "start": 561.5,
+          "end": 572,
+          "speaker": "Ngọc Linh",
+          "text": "Hồ Nguyên Trừng là nhân vật chủ chốt của nhà Hồ, nổi tiếng với việc chế súng thần cơ, nhưng sử chưa xác định ông có mặt ngay trong thành lúc thất thủ.",
+          "label": "narration"
+        },
+        {
+          "start": 573.25,
+          "end": 575.75,
+          "speaker": "Quân lính",
+          "text": "Cờ còn đó không? Ai thấy cờ không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 577,
+          "end": 585.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Hồ khuất dần trên hình là cách nói bằng hình ảnh cho kết quả mà sử ghi: thành Đa Bang thất thủ.",
+          "label": "narration"
+        },
+        {
+          "start": 586.5,
+          "end": 597,
+          "speaker": "Ngọc Linh",
+          "text": "Bài bình luận của Bảo tàng Lịch sử quốc gia nhắc rằng cần nhìn nhận lại nhà Hồ một cách đầy đủ hơn, kể cả những nỗ lực phòng thủ trước quân Minh.",
           "label": "narration"
         }
       ],
@@ -620,38 +768,122 @@
       "audio_direction": "Tiếng thở, gió trầm",
       "lines": [
         {
+          "start": 603.25,
+          "end": 606.75,
+          "speaker": "Quân lính",
+          "text": "Sáng rồi à? Tôi ngủ thiếp đi lúc nào chẳng hay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 609,
+          "end": 612,
+          "speaker": "Quân lính",
+          "text": "Ngồi yên đã. Chân anh còn run lắm kia.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 615,
-          "end": 621,
+          "end": 618.75,
           "speaker": "Quân lính",
           "text": "Túi gạo còn đấy mà tôi cứ tưởng đã đánh rơi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 620.25,
+          "end": 623.5,
+          "speaker": "Quân lính",
+          "text": "Tôi nắm chặt nó suốt, đến giờ tay mới buông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 625,
-          "end": 630,
+          "end": 627.75,
           "speaker": "Quân lính",
           "text": "Giữ lấy. Có khi ngày tới còn cần.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 629.25,
+          "end": 632.25,
+          "speaker": "Quân lính",
+          "text": "Ừ. Còn gạo là còn nấu được bữa cháo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 634,
-          "end": 639,
+          "end": 636.75,
           "speaker": "Quân lính",
           "text": "Chúng ta đã cố hết sức rồi chứ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 638.25,
+          "end": 641.5,
+          "speaker": "Quân lính",
+          "text": "Tôi không biết. Tôi chỉ thấy ai cũng mệt rã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 643,
-          "end": 650,
+          "end": 647.75,
           "speaker": "Quân lính",
           "text": "Chỉ biết còn việc phải làm; giữ cho nhau được sống đến ngày mai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 649.25,
+          "end": 652.5,
+          "speaker": "Quân lính",
+          "text": "Nghỉ đi. Tôi ngồi đây với anh, không đi đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 654,
-          "end": 669,
+          "end": 665,
           "speaker": "Ngọc Linh",
           "text": "Thất thủ không có nghĩa những người chống cự đã không hy sinh công sức. Nhìn lịch sử cần phân biệt nỗ lực con người và kết quả chính trị, quân sự cuối cùng.",
+          "label": "narration"
+        },
+        {
+          "start": 667.5,
+          "end": 676.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phía sau lưng họ, khoảng thành trống vắng gợi lại điều sử đã chép gọn trong mấy dòng: thành Đa Bang không còn trong tay nhà Hồ.",
+          "label": "narration"
+        },
+        {
+          "start": 678,
+          "end": 686.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư mô tả lực lượng phòng thủ tan vỡ sau đó, nhưng không kể số phận từng người lính như hai người ta đang thấy.",
+          "label": "narration"
+        },
+        {
+          "start": 688.25,
+          "end": 691.5,
+          "speaker": "Quân lính",
+          "text": "Trời sáng rồi. Mình đi đâu bây giờ hả anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 693.25,
+          "end": 696.5,
+          "speaker": "Quân lính",
+          "text": "Đi theo mọi người. Còn chân là còn đi được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 698.5,
+          "end": 707.25,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi sáng im lặng trên hình không phải dấu chấm hết, vì theo nguồn, chiến tranh còn tiếp diễn trong năm một nghìn bốn trăm linh bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 709,
+          "end": 716.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với những người như họ, việc trước mắt chỉ là giữ lấy nhau, giữ lấy chút gạo, và bước tiếp sang ngày mới.",
           "label": "narration"
         }
       ],
@@ -695,17 +927,73 @@
       "audio_direction": "Một âm mộc, nhạc dây",
       "lines": [
         {
+          "start": 723.75,
+          "end": 731.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình ghi Bính Tuất và tháng mười hai âm lịch, đúng cách Toàn thư đặt trận Đa Bang vào mạch năm.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 751,
+          "end": 748.25,
           "speaker": "Ngọc Linh",
           "text": "Đa Bang được gắn với năm Bính Tuất, một nghìn bốn trăm linh sáu theo cách ghi niên đại cũ. Chính sử xếp sự kiện vào tháng chạp; quy đổi sang dương lịch, thời điểm ấy nằm trong đầu năm sau.",
           "label": "narration"
         },
         {
+          "start": 752.5,
+          "end": 761.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ tiếp theo đặt cùng sự kiện vào đầu năm một nghìn bốn trăm linh bảy, vì tháng chạp âm lịch rơi sang năm dương lịch kế tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 766,
-          "end": 782,
+          "end": 778.75,
           "speaker": "Ngọc Linh",
           "text": "Đó là lý do các tài liệu có thể ghi hai năm liền nhau mà không nói về hai trận khác nhau. Thời lịch cũ cần được hiểu đúng trước khi kết luận một mốc thời gian sai lệch.",
+          "label": "narration"
+        },
+        {
+          "start": 781.5,
+          "end": 789.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, khi gặp con số một nghìn bốn trăm linh sáu gắn với Đa Bang, ta không nên vội coi đó là lỗi tuyệt đối.",
+          "label": "narration"
+        },
+        {
+          "start": 792.25,
+          "end": 798.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là năm âm lịch Bính Tuất, cách người xưa đếm thời gian theo trăng và theo can chi.",
+          "label": "narration"
+        },
+        {
+          "start": 800.5,
+          "end": 807,
+          "speaker": "Ngọc Linh",
+          "text": "Khung thành trên hình được vẽ cách điệu, không phải bản phục dựng chính xác thành Đa Bang ngày ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 809.25,
+          "end": 817.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màu áo, cờ hiệu và các nhóm quân trong phim là quy ước mỹ thuật; số hình người vẽ ra cũng không phải quân số thật.",
+          "label": "narration"
+        },
+        {
+          "start": 820,
+          "end": 828,
+          "speaker": "Ngọc Linh",
+          "text": "Bản dịch số hóa của Toàn thư còn kèm chú thích địa danh, giúp người đọc lần theo vị trí những nơi được nhắc đến.",
+          "label": "narration"
+        },
+        {
+          "start": 830.25,
+          "end": 836,
+          "speaker": "Ngọc Linh",
+          "text": "Khi cảnh hòa vào dòng sông, ta khép lại chuyện niên đại để quay về mạch chiến sự.",
           "label": "narration"
         }
       ],
@@ -749,17 +1037,73 @@
       "audio_direction": "Sông, dây trầm nối cảnh",
       "lines": [
         {
+          "start": 843.5,
+          "end": 852,
+          "speaker": "Ngọc Linh",
+          "text": "Thành Đa Bang lùi khỏi khuôn hình, nhưng việc phòng tuyến bị phá vỡ ở đây sẽ đè nặng lên những bước tiếp theo của nhà Hồ.",
+          "label": "narration"
+        },
+        {
           "start": 855,
-          "end": 876,
+          "end": 871.25,
           "speaker": "Ngọc Linh",
           "text": "Sau Đa Bang, nhà Hồ không chấm dứt chống cự ngay. Cuộc chiến tiếp tục qua các vùng sông và đồng bằng. Hàm Tử, địa danh từng gắn với chiến thắng nhà Trần năm một nghìn hai trăm tám mươi lăm, nay lại xuất hiện trong một hoàn cảnh khác.",
           "label": "narration"
         },
         {
+          "start": 876.5,
+          "end": 885.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sông và bãi bồi chiếm gần hết khung hình, nhắc rằng cuộc chiến giờ dời về những vùng nước rộng, nơi sông nước gắn với mọi bước đi.",
+          "label": "narration"
+        },
+        {
           "start": 891,
-          "end": 905,
+          "end": 901.5,
           "speaker": "Ngọc Linh",
           "text": "Không phải cứ trở lại nơi từng thắng trận là lịch sử lặp lại. Tình thế của nhà Hồ đầy khó khăn, và câu chuyện Hàm Tử sẽ cho thấy điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 903.5,
+          "end": 910.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Hàm Tử năm một nghìn bốn trăm linh bảy hiện lên, mở ra chặng tiếp theo của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 912,
+          "end": 920.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chương hai mươi lăm của Toàn thư chép tiếp về Hàm Tử, rồi những năm sau là Bô Cô, Sái Già, gắn với giai đoạn Hậu Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 922.25,
+          "end": 929.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nghĩa là Đa Bang không phải trang cuối, mà là một bước ngoặt trong chuỗi biến động kéo dài nhiều năm.",
+          "label": "narration"
+        },
+        {
+          "start": 930.75,
+          "end": 938,
+          "speaker": "Ngọc Linh",
+          "text": "Nhà Hồ, sau khi mất một phòng tuyến quan trọng, phải tìm cách chống cự trên sông nước trong thế bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 939.5,
+          "end": 948.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bài bình luận của Bảo tàng Lịch sử quốc gia cũng đặt Đa Bang và Hàm Tử cạnh nhau khi bàn về nỗ lực phòng thủ ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 950,
+          "end": 956.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi khung hình mở rộng, ta rời bức tường lạnh của Đa Bang để theo dòng sông đi tiếp câu chuyện.",
           "label": "narration"
         }
       ],

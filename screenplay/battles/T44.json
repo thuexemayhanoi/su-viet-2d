@@ -20,7 +20,8 @@
   "pronunciation": "Tây Kết; Toa Đô; Ô Mã Nhi; Thiên Mạc.",
   "issues": [
     "Duyệt phân vai chỉ huy với nguồn bổ sung; tránh gọi hai trận thành một.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 56 câu, phủ 17% → 46%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 56 câu, phủ 17% → 46%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 25 câu, phủ 46% → 61%. Lấp mười khe: S06 nêu kết cục theo outcome, nhắc không gộp hai lần giao chiến Tây Kết và không gán lời, tâm lý cho Toa Đô; S07 đối đáp đời thường giữa Thánh Tông, Hưng Đạo và quân lính, lời dẫn nối sang chặng sau; S08 tổng kết chuỗi phản công theo phạm vi S49, S56, nói rõ giới hạn bản dịch và không dùng số thương vong. Ý chưa có trong tư liệu cấp (cần duyệt): Lời dẫn S08 nhắc kinh đô từng phải bỏ lại: chỉ dựa trên câu thoại tái dựng có sẵn ở S07, không có trong context hay outcome.; Lời dẫn S07 nói mùa màng ven sông bị chiến tranh làm dang dở: diễn giải hình ảnh, không có nguồn cụ thể."
   ],
   "qa": {
     "history": {
@@ -813,6 +814,41 @@
           "speaker": "Ngọc Linh",
           "text": "Ta không cần dựng thành cảnh khoe chiến công trên thi thể. Thắng lợi có ý nghĩa khi nó chấm dứt cuộc xâm lược, và việc ghi nhận số phận con người không làm giảm ý nghĩa bảo vệ đất nước.",
           "label": "narration"
+        },
+        {
+          "start": 663.5,
+          "end": 673.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dải vải trắng trên hình chỉ là một dấu lặng, không mang ý nghĩa cờ hiệu của bên nào, để người xem dừng lại trước một kết cục chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 674.75,
+          "end": 684.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo sử chép, ở Tây Kết lần này Toa Đô tử trận, còn Ô Mã Nhi thoát được, và mối đe dọa lớn còn lại của quân Nguyên tan rã.",
+          "label": "narration"
+        },
+        {
+          "start": 686.25,
+          "end": 695.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nhớ rằng Tây Kết năm ấy có hơn một lần giao chiến được sử nhắc, nên không thể gộp trận trước với trận mà Toa Đô ngã xuống.",
+          "label": "narration"
+        },
+        {
+          "start": 697.25,
+          "end": 706.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử cũng không chép từng cánh quân của Toa Đô bày ra sao, ông nghĩ gì hay nói gì vào phút cuối, nên ta để trống những điều ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 708.25,
+          "end": 717,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình tối dần. Khoảng lặng này dành cho những con người ở cả hai phía, trước khi câu chuyện quay về với những người giữ nước.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -855,38 +891,122 @@
       "audio_direction": "Sáo thấp, gió",
       "lines": [
         {
+          "start": 723,
+          "end": 726,
+          "speaker": "Quân lính",
+          "text": "Hạ cờ chậm thôi, gió chiều đang thổi ngược.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 727.75,
+          "end": 732.25,
+          "speaker": "NV092",
+          "text": "Bẩm Thượng hoàng, các đội đã về đủ chỗ, thuyền neo cả dọc bờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 735,
-          "end": 741,
+          "end": 739,
           "speaker": "NV090",
           "text": "Chúng ta đã đi qua những ngày phải rời cả kinh đô.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 740.5,
+          "end": 743.5,
+          "speaker": "NV092",
+          "text": "Thần còn nhớ từng đêm lặng lẽ xuôi thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 745,
-          "end": 755,
+          "end": 752,
           "speaker": "NV092",
           "text": "Những ngày ấy còn trong lòng nhiều người. Không được nghĩ thắng một trận là mọi lo toan sẽ biến mất.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 753.5,
+          "end": 757.25,
+          "speaker": "NV090",
+          "text": "Khanh nói phải. Giặc còn ở phía bắc chưa rút hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 759,
-          "end": 766,
+          "end": 764,
           "speaker": "NV090",
           "text": "Rồi còn việc với phương Bắc, với trăm họ, với từng vùng bị tàn phá.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 765.5,
+          "end": 768.5,
+          "speaker": "NV092",
+          "text": "Ruộng hoang cần người cày, dân cần về làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 770,
-          "end": 776,
+          "end": 774.25,
           "speaker": "NV092",
           "text": "Phải cân nhắc mỗi việc cho đến khi bờ cõi thực sự yên.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 775.75,
+          "end": 778.75,
+          "speaker": "NV090",
+          "text": "Vậy hãy giữ quân, đừng để lòng người lơi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 780,
-          "end": 787,
+          "end": 785,
           "speaker": "Ngọc Linh",
           "text": "Đó là lời tái dựng, đặt trong bối cảnh một cuộc chiến sắp kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 786.75,
+          "end": 795.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép những lời trò chuyện ấy, nhưng chép rằng cuộc phản công đã lần lượt đi qua Hàm Tử, Chương Dương rồi đến Tây Kết.",
+          "label": "narration"
+        },
+        {
+          "start": 796.75,
+          "end": 805.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người đứng nhìn bãi ruộng ven sông, nơi mùa màng đã bị chiến tranh làm dang dở, và nơi người dân sẽ phải bắt đầu lại.",
+          "label": "narration"
+        },
+        {
+          "start": 806.75,
+          "end": 811.5,
+          "speaker": "Quân lính",
+          "text": "Tấm vải này để tôi gấp lại, mai mang về cho mẹ ở quê.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 812.75,
+          "end": 815.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, gấp cho phẳng, đường về còn xa lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 817,
+          "end": 826.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người quân sĩ thu lại tấm vải, một cử chỉ nhỏ khép lại ngày dài. Với nhiều người, thắng trận trước hết là được trở về với ruộng và nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 828,
+          "end": 837,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng như lời tái dựng vừa nhắc, chiến thắng ở Tây Kết chưa phải là dấu chấm hết, và cuộc kháng chiến còn những chặng đường tiếp theo.",
           "label": "narration"
         }
       ],
@@ -930,17 +1050,73 @@
       "audio_direction": "Dây mở nhẹ rồi trống đơn",
       "lines": [
         {
+          "start": 844.25,
+          "end": 851.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông trở lại yên. Từ đây, ta nhìn lại chặng phản công năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
           "start": 855,
-          "end": 875,
+          "end": 871,
           "speaker": "Ngọc Linh",
           "text": "Cuộc phản công năm ấy đã lật ngược tình thế. Những chiến thắng ở Hàm Tử, Chương Dương, Tây Kết góp phần đưa cuộc kháng chiến lần thứ hai đến thắng lợi. Phía bắc, việc quân Nguyên rời Đại Việt cũng diễn ra trong những cuộc giao tranh khác.",
           "label": "narration"
         },
         {
+          "start": 873.75,
+          "end": 881,
+          "speaker": "Ngọc Linh",
+          "text": "Ba địa danh Hàm Tử, Chương Dương, Tây Kết hiện riêng trên bản đồ, vì mỗi nơi là một trận khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 883.25,
+          "end": 886.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn ở phía bắc, cuộc rút quân có những trận riêng.",
+          "label": "narration"
+        },
+        {
           "start": 890,
-          "end": 902,
+          "end": 898.75,
           "speaker": "Ngọc Linh",
           "text": "Ta sẽ chuyển tới chặng ấy, không nhầm rằng tất cả các sự kiện đều diễn ra sau Tây Kết theo một đường thời gian duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 901.25,
+          "end": 909.75,
+          "speaker": "Ngọc Linh",
+          "text": "Xa xa, hình thành Thăng Long hiện lên, nhắc rằng kinh đô từng phải bỏ lại trong những ngày khó khăn nhất của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 911.75,
+          "end": 923.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các bản tổng kết về sau xếp Hàm Tử, Chương Dương, Tây Kết cùng với Vạn Kiếp và vùng Đông Bắc vào một chuỗi phản công, nhưng mỗi trận có không gian và diễn biến riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 925.5,
+          "end": 935,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư ghi các trận ấy khá ngắn, và bản ta đọc hôm nay là bản dịch, nên có chỗ cần đối chiếu với nguyên bản.",
+          "label": "narration"
+        },
+        {
+          "start": 937,
+          "end": 944,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim không đưa ra con số thương vong, cũng không thêm giai thoại ngoài những gì sử đã chép.",
+          "label": "narration"
+        },
+        {
+          "start": 946,
+          "end": 956.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dải đồi phương Bắc khép lại khung hình. Phía sau những ngọn đồi ấy là chặng cuối của cuộc kháng chiến, nơi quân Nguyên rời Đại Việt qua những cuộc giao tranh khác.",
           "label": "narration"
         }
       ],

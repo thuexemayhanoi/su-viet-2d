@@ -26,14 +26,16 @@
   "context": "Tại Như Nguyệt năm 1077, quân Tống không đạt mục tiêu đã đặt ra; việc chống giữ được ghi trong sử. Nam quốc sơn hà thuộc mạch ký ức văn học, còn tranh luận về tác giả và thời điểm.",
   "outcome": "Phần chống giữ kết thúc với phòng tuyến vẫn tồn tại. Tập phim hướng tới sự phản công ở P20, không gán thắng lợi cho một bài thơ hay diễn toàn bộ kết quả sớm.",
   "historical_limits": "S39–S43 hỗ trợ bối cảnh và truyền thống văn học. Không xác quyết tác giả bài thơ, nguyên văn duy nhất hay thời điểm đọc. BC33 là đền ước lệ; không dựng thần hiện hình hoặc lời có thật của nhân vật. Không mô tả cách đánh, vị trí, giờ hay số quân.",
-  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Lê Đại Hành; Lê Đại Hành",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "Cần đối chiếu nguyên văn chính sử hai phía; T31 chưa TEXT_QA_PASS.",
     "Cần duyệt biểu diễn bài thơ và nhãn truyền thuyết, asset đền chưa xác nhận niên đại. Phần T32 giữ ở P20, không đếm lặp.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 84 câu, phủ 22% → 47%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 84 câu, phủ 22% → 47%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 39 câu, phủ 47% → 57%. Lấp mười ba khe: lời dẫn giải thích giới hạn nguồn, dị bản, ba lớp kể; thoại đời thường của hai nhân vật vô danh. Không thêm số liệu, không xác quyết tác giả, không diễn kết quả phản công.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 8 câu, phủ 57% → 61%. Lấp ba khe cảnh kết P19-S12 bằng lời dẫn bám hình: sông vắng, tên bài thơ, chữ kháng chiến tiếp diễn, hai ô P20, nhãn tác giả chưa xác định. Không thêm số liệu, không xác quyết tác giả, không diễn kết quả phản công."
   ],
   "qa": {
     "history": {
@@ -1253,10 +1255,45 @@
           "label": "narration"
         },
         {
+          "start": 2184.25,
+          "end": 2196.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai chữ sông núi được đặt cận lại, như một lời nhắc rằng đất đai không chỉ là cảnh vật mà còn là nơi một cộng đồng sinh sống và tự quyết định đời mình.",
+          "label": "narration"
+        },
+        {
+          "start": 2200,
+          "end": 2207.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa ấy được nhiều thế hệ tìm thấy trong bài thơ, dù văn bản truyền lại không hoàn toàn giống nhau từng chữ.",
+          "label": "narration"
+        },
+        {
+          "start": 2211,
+          "end": 2220.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh ngôi đền hạ xuống chỉ là một khung ước lệ, nơi ký ức được gìn giữ, chứ không phải dấu tích của một lần đọc thơ cụ thể.",
+          "label": "narration"
+        },
+        {
           "start": 2225,
           "end": 2240.25,
           "speaker": "Ngọc Linh",
           "text": "Những bản thơ được truyền lại khác nhau đôi chút về từ ngữ. Điều đó cũng làm cho việc đọc và tìm hiểu tác phẩm thêm phong phú. Dù đọc bản nào, người đọc cũng nhận ra mối liên hệ giữa sông núi và quyền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 2245.75,
+          "end": 2258,
+          "speaker": "Ngọc Linh",
+          "text": "Câu hỏi về tác giả được nhấn lại ở cuối cảnh. Các nghiên cứu còn nhắc tới cả truyền thuyết gắn bài thơ với thời Lê Đại Hành, cho thấy nguồn gốc của nó chưa thể khép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2262.75,
+          "end": 2274.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thay vì chọn một đáp án cho gọn, phim để khán giả thấy cả những điều đã biết lẫn những điều còn bỏ ngỏ, rồi trở lại với dòng sông và những con người bình thường.",
           "label": "narration"
         }
       ]
@@ -1314,30 +1351,114 @@
       "lines": [
         {
           "start": 2285,
-          "end": 2304,
+          "end": 2300.5,
           "speaker": "Ngọc Linh",
           "text": "Một lớp hư cấu tiếp nối câu chuyện đồ dùng của hai nhân vật. Họ không phải người đọc bài thơ trong lịch sử. Cảnh này nói về cách những lời có ý nghĩa có thể được người bình thường nhớ, không tái dựng một lần đọc thật.",
           "label": "narration"
         },
         {
+          "start": 2303.25,
+          "end": 2308,
+          "speaker": "Quân lính",
+          "text": "Anh cầm đầu dây này giúp tôi. Nan tre khô quá, uốn mạnh là gãy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2310,
+          "end": 2313.75,
+          "speaker": "Quân lính",
+          "text": "Chậm thôi, nước còn lên xuống, ta chẳng vội đi đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2315.75,
+          "end": 2321,
+          "speaker": "Quân lính",
+          "text": "Hôm qua ở đầu bến, anh có nghe người ta kể chuyện về sông núi không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2323,
+          "end": 2326.5,
+          "speaker": "Quân lính",
+          "text": "Có nghe loáng thoáng, tiếng gió át mất nhiều chữ lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2330,
-          "end": 2345,
+          "end": 2342.5,
           "speaker": "Quân lính",
           "text": "Có những lời nghe xong không nhớ được từng chữ, nhưng mình nhớ cảm giác muốn giữ những điều quý giá ở nhà. Tôi nghĩ đó cũng là lý do người ta kể chuyện cho nhau rất lâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2346.25,
+          "end": 2353.5,
+          "speaker": "Quân lính",
+          "text": "Anh nói đúng. Mẹ tôi ngày trước cũng kể chuyện bên bếp lửa, tôi quên hết tên người, chỉ nhớ giọng bà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2357,
+          "end": 2363.75,
+          "speaker": "Quân lính",
+          "text": "Mảnh ruộng sau nhà, cây khế đầu ngõ, nghĩ tới là tay tôi lại muốn buộc cái giỏ này cho chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2367.25,
+          "end": 2370.5,
+          "speaker": "Quân lính",
+          "text": "Thế còn anh, nghe xong anh nhớ được gì nhất?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2375,
-          "end": 2392,
+          "end": 2388.25,
           "speaker": "Quân lính",
           "text": "Tôi thì nhớ cả tiếng người kể. Một ngày nào đó, nếu kể lại cho người khác, tôi sẽ nói rõ điều mình nghe được và điều mình chỉ tưởng tượng thêm. Như thế câu chuyện mới không đi lạc xa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2392.25,
+          "end": 2398.25,
+          "speaker": "Quân lính",
+          "text": "Phải đấy. Có người kể một câu thành mười câu, đến lúc chẳng ai biết đâu là chuyện thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2401.5,
+          "end": 2406.75,
+          "speaker": "Quân lính",
+          "text": "Ông tôi dặn, biết thì nói biết, không biết thì nói không biết, đừng xấu hổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2410,
+          "end": 2415.5,
+          "speaker": "Quân lính",
+          "text": "Ông anh nói hay. Thôi, buộc nốt mối này kẻo trời tối, nước lên lạnh tay lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2420,
-          "end": 2432,
+          "end": 2429.75,
           "speaker": "Ngọc Linh",
           "text": "Giữ lại ánh mắt của người nghe sau lời đáp. Cuộc đối thoại thuộc kịch bản hư cấu, không cho biết ai đã đọc thơ hoặc đọc vào lúc nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2433.25,
+          "end": 2442.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng, hai người nhỏ lại bên dòng nước. Tiếng lá và tiếng sóng được giữ lâu hơn, để khoảng lặng thay cho lời giải thích.",
+          "label": "narration"
+        },
+        {
+          "start": 2445.25,
+          "end": 2456.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cảnh này muốn chạm tới không phải một sự kiện, mà là cách những người bình thường mang theo ký ức, và cẩn trọng phân biệt điều mình nghe với điều mình nghĩ thêm.",
           "label": "narration"
         }
       ]
@@ -1395,23 +1516,79 @@
       "lines": [
         {
           "start": 2465,
-          "end": 2485,
+          "end": 2481.25,
           "speaker": "Ngọc Linh",
           "text": "Thử đặt ba lớp kể vừa qua cạnh nhau. Một lớp là những sự kiện được ghi trong sử; một lớp là các văn bản bài thơ; một lớp là truyền thống kể về nguồn gốc và ý nghĩa của chúng. Ba lớp có liên hệ, nhưng không đồng nhất.",
           "label": "narration"
         },
         {
+          "start": 2485.25,
+          "end": 2497.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cột thứ nhất là lịch sử: sử ghi rằng tại Như Nguyệt năm một nghìn không trăm bảy mươi bảy, quân Tống không đạt được mục tiêu đã đặt ra, và việc chống giữ được chép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2500.75,
+          "end": 2508,
+          "speaker": "Ngọc Linh",
+          "text": "Cột thứ hai là văn bản: bài thơ có nhiều dị bản, chưa thể nói bản nào là nguyên văn duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2511.5,
+          "end": 2520.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cột thứ ba là truyền thuyết: những câu chuyện gắn bài thơ với các thời điểm và nhân vật khác nhau, được trao truyền qua nhiều đời.",
+          "label": "narration"
+        },
+        {
           "start": 2525,
-          "end": 2542,
+          "end": 2538.25,
           "speaker": "Ngọc Linh",
           "text": "Khi một bộ phim phân biệt rõ các lớp đó, khán giả có thể hiểu thêm cả lịch sử lẫn văn học. Chúng ta không cần gắn nhãn một truyền thuyết là sự thật để nó trở nên có ý nghĩa.",
           "label": "narration"
         },
         {
+          "start": 2542,
+          "end": 2556.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ ghi nguồn được giữ trên màn hình đủ lâu để đọc. Phim tham khảo các bài của Bảo tàng Lịch sử quốc gia về chiến tuyến Như Nguyệt, và bài trên Báo Văn nghệ về tác giả cùng dị bản bài thơ.",
+          "label": "narration"
+        },
+        {
+          "start": 2559.5,
+          "end": 2569.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi nguồn có phạm vi riêng. Có bài tổng hợp diễn biến, có bài bàn chuyện văn bản, nên không thể dùng nguồn này để khẳng định điều thuộc về nguồn kia.",
+          "label": "narration"
+        },
+        {
+          "start": 2573,
+          "end": 2580.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh đèn từ ngôi đền ước lệ dần hòa vào mặt sông, đưa câu chuyện trở về nơi phòng tuyến vẫn đang được giữ.",
+          "label": "narration"
+        },
+        {
           "start": 2585,
-          "end": 2604,
+          "end": 2600,
           "speaker": "Ngọc Linh",
           "text": "Những câu thơ về sông núi trở thành ký ức chung, nhưng kết quả cuộc chiến còn gắn với rất nhiều người và rất nhiều điều kiện. Vì vậy phim không dùng sức mạnh của một lời thơ làm nguyên nhân duy nhất của thắng lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 2605.75,
+          "end": 2616.75,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các nguồn được tham khảo, phần chống giữ khép lại khi phòng tuyến bên sông vẫn còn đứng vững, còn những gì diễn ra sau đó sẽ được kể ở tập tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 2622,
+          "end": 2634,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng trên dòng nước. Lịch sử, văn bản và truyền thuyết nằm cạnh nhau, mỗi lớp được gọi đúng tên của nó, để người xem tự thấy chúng soi sáng cho nhau thế nào.",
           "label": "narration"
         }
       ]
@@ -1469,30 +1646,128 @@
       "lines": [
         {
           "start": 2645,
-          "end": 2666,
+          "end": 2662,
           "speaker": "Ngọc Linh",
           "text": "Ở đoạn cuối, hai nhân vật vô danh xếp lại đồ đạc. Những thay đổi nhỏ trong hành động, từ chiếc giỏ bị sút quai tới chiếc giỏ được giữ cẩn thận, tạo một mạch cảm xúc xuyên suốt các tập. Không cần thêm một biến cố để kết thúc một chương.",
           "label": "narration"
         },
         {
+          "start": 2664.25,
+          "end": 2669.25,
+          "speaker": "Quân lính",
+          "text": "Dây buộc vẫn còn nguyên đây này. Lần trước sút quai, tôi tưởng phải bỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2671.25,
+          "end": 2674.25,
+          "speaker": "Quân lính",
+          "text": "Anh khéo tay thật, nối lại chẳng thấy vết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2676,
+          "end": 2681.25,
+          "speaker": "Quân lính",
+          "text": "Đồ cũ mà còn dùng được thì tiếc lắm, nhà tôi nghèo, cái gì cũng giữ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2683,
+          "end": 2686.75,
+          "speaker": "Quân lính",
+          "text": "Vậy anh cầm lấy đi, đựng gạo đựng rau đều được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2690,
-          "end": 2706,
+          "end": 2702.75,
           "speaker": "Quân lính",
           "text": "Anh giữ giỏ đi. Tôi còn một mảnh vải, đủ gói những món nhỏ. Lần tới gặp nhau, tôi muốn mình có thể nói về những ngày bình thường, không phải chỉ chuyện phải rời một nơi nào đó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2705.75,
+          "end": 2712.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, lần tới ta kể chuyện mùa cấy, chuyện con cá to mắc lưới, chuyện bát canh rau nóng buổi tối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2715.25,
+          "end": 2718.25,
+          "speaker": "Quân lính",
+          "text": "Nghe anh nói mà tôi thèm cơm nhà quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2720.75,
+          "end": 2725,
+          "speaker": "Quân lính",
+          "text": "Kìa, nghe nước chảy đi, đêm nay sông êm hơn mấy hôm trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2727.75,
+          "end": 2731,
+          "speaker": "Quân lính",
+          "text": "Ngồi im thế này một lúc, lòng cũng nhẹ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2735,
-          "end": 2751,
+          "end": 2747.75,
           "speaker": "Quân lính",
           "text": "Tôi sẽ giữ. Chuyện mình kể cho người sau cũng vậy, phải giữ đủ điều thật và đừng tự thêm những điều không biết. Có những thứ trở về không dễ, nên còn giữ được thì hãy trân trọng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2750.5,
+          "end": 2755.75,
+          "speaker": "Quân lính",
+          "text": "Tôi đặt mấy tờ giấy này cạnh giỏ, ai cần ghi gì thì ghi cho đúng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2758,
+          "end": 2763.25,
+          "speaker": "Quân lính",
+          "text": "Anh xem đường may chỗ quai, mũi chỉ đều lắm, tay vợ anh khâu phải không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2765.5,
+          "end": 2769.75,
+          "speaker": "Quân lính",
+          "text": "Phải, nàng dặn đi đâu cũng mang theo, rách thì tự vá lấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2772,
+          "end": 2776.25,
+          "speaker": "Quân lính",
+          "text": "Thế thì càng phải giữ cho kỹ. Trời tối rồi, ta về thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2780,
-          "end": 2791,
+          "end": 2788.5,
           "speaker": "Ngọc Linh",
           "text": "Máy không bám thêm theo họ. Để chiếc giỏ rời khung, còn tiếng nước tiếp tục, rồi lời dẫn trở lại với đoạn kết lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 2792,
+          "end": 2802.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bóng hai người lùi xa bên dòng sông. Câu chuyện của họ là hư cấu, nhưng nó giúp ta nhớ rằng phía sau mỗi trang sử là rất nhiều đời sống bình thường.",
+          "label": "narration"
+        },
+        {
+          "start": 2806,
+          "end": 2816.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tại Như Nguyệt, phòng tuyến vẫn đứng đó khi chương này khép lại. Những gì xảy ra tiếp theo, phim sẽ kể ở phần sau, theo đúng những gì sử còn ghi.",
           "label": "narration"
         }
       ]
@@ -1550,23 +1825,79 @@
       "lines": [
         {
           "start": 2825,
-          "end": 2844,
+          "end": 2840,
           "speaker": "Ngọc Linh",
           "text": "Như Nguyệt năm 1077 là một sự kiện lịch sử còn được nhớ qua văn học. Tập này đã đi từ cuộc đối đầu đến cách một bài thơ được truyền lại, và quay về câu hỏi vì sao những lời ấy còn có sức sống.",
           "label": "narration"
         },
         {
+          "start": 2842.75,
+          "end": 2855.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông lúc này vắng người, chỉ còn lớp lau đứng trước mặt nước. Sử ghi rằng tại Như Nguyệt, quân Tống đã không đạt được mục tiêu đặt ra, và phòng tuyến bên này sông vẫn còn đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2857.5,
+          "end": 2868.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là điều nguồn sử cho phép nói. Còn bài thơ Nam quốc sơn hà thuộc về một mạch khác, mạch ký ức văn học được người đời sau gìn giữ và truyền lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2870.75,
+          "end": 2881.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi cái tên bài thơ thu về góc màn hình, chúng ta đặt nó đúng chỗ của nó: một lời còn vang, chứ không phải lời giải thích cho kết quả trận.",
+          "label": "narration"
+        },
+        {
           "start": 2885,
-          "end": 2904,
+          "end": 2900.25,
           "speaker": "Ngọc Linh",
           "text": "Tài liệu lịch sử không cho phép khép cuộc chiến chỉ bằng hình ảnh này. Đoạn phản công và việc giảng hòa được dành cho tập tiếp theo. Chúng ta sẽ không lấy kết quả ở đó để biến mọi khoảnh khắc trước thành điều chắc chắn.",
           "label": "narration"
         },
         {
+          "start": 2904,
+          "end": 2915,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc rằng cuộc kháng chiến còn tiếp diễn. Phần chống giữ khép lại khi phòng tuyến vẫn đứng vững, nhưng mọi chuyện chưa kết thúc ở bờ sông này.",
+          "label": "narration"
+        },
+        {
+          "start": 2918.25,
+          "end": 2929.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô tên hiện ra là hai chặng sẽ được kể tiếp: phản công và giảng hòa. Các bài tổng hợp của Bảo tàng Lịch sử quốc gia có nhắc tới cả hai chặng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2932.75,
+          "end": 2940.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng ở tập này, chúng ta dừng lại đúng nơi nguồn dừng lại, để mỗi điều được kể đều có chỗ dựa rõ ràng.",
+          "label": "narration"
+        },
+        {
           "start": 2945,
-          "end": 2967,
+          "end": 2962.5,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh sẽ kể tiếp chặng cuối, nơi câu chuyện không chỉ là kết quả trên chiến trường mà còn là việc làm thế nào để chiến tranh dừng lại. Đó là lúc ý nghĩa của những ngày bình thường mà hai nhân vật hư cấu luôn nhắc tới sẽ trở nên rõ hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 2966.25,
+          "end": 2979.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn với bài thơ, nhãn trên màn hình vẫn ghi tác giả chưa xác định. Báo Văn nghệ đã nêu những tranh luận về tác giả, về các dị bản và cả truyền thuyết gắn bài thơ với thời Lê Đại Hành.",
+          "label": "narration"
+        },
+        {
+          "start": 2983.25,
+          "end": 2996,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta không khép lại câu hỏi ấy bằng một câu trả lời vội vàng. Khi màn hình tối dần, điều còn ở lại là dòng sông, phòng tuyến chưa vỡ, và những lời được truyền qua nhiều thế hệ.",
           "label": "narration"
         }
       ]

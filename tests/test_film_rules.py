@@ -201,7 +201,7 @@ class GraphicLookupTests(unittest.TestCase):
             r.frame(t)
         progs = [p for _, p in mcalls]
         self.assertEqual(progs, sorted(progs))
-        self.assertLess(progs[0], 0.1)
+        self.assertLess(progs[0], 0.2)          # đầu nhịp đã thấy tựa + nền (sàn 0,15), chưa có thẻ/mũi tên
         self.assertGreater(progs[-1], 0.95)
         for t in (31.0, 40.0, 50.0, 59.0):
             r.frame(t)
@@ -298,3 +298,17 @@ class CastRuleTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WindowPresetTests(unittest.TestCase):
+    def test_scene_windows_cover_beat(self):
+        import types
+        mod = types.SimpleNamespace(META={"scene_windows": {"P99-S01": [[100, 140], [200, 240, "b"]]}})
+        self.assertEqual(rules.window_preset(mod, "P99-S01", 100, 136), (True, None))
+        self.assertEqual(rules.window_preset(mod, "P99-S01", 205, 245), (True, "b"))
+        self.assertEqual(rules.window_preset(mod, "P99-S01", 136, 170), (False, None))
+        self.assertEqual(rules.window_preset(mod, "P99-S02", 100, 136), (False, None))
+        self.assertEqual(rules.window_preset(None, "P99-S01", 100, 136), (False, None))
+
+    def test_hoa_do_is_map(self):
+        self.assertEqual(rules.beat_graphic("Chuyển sang họa đồ lịch sử khái quát"), "map")

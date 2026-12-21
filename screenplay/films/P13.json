@@ -24,13 +24,17 @@
   "context": "Cuộc chiến Bạch Đằng 938 giữa lực lượng Ngô Quyền và Nam Hán diễn ra sau biến cố 937–938 ở Đại La. Sử ghi thắng lợi, Lưu Hoằng Tháo mất và năm 939 Ngô Quyền xưng vương, định đô Cổ Loa.",
   "outcome": "Nam Hán thất bại; Ngô Quyền xưng vương, dựng chính quyền tự chủ năm 939; chiến thắng là mốc quan trọng kết thúc thời Bắc thuộc lâu dài và mở thời kỳ độc lập. Hậu vận nhà Ngô cần nhắc khái quát riêng, không biến thành nguyên nhân trận.",
   "historical_limits": "Trình tự kế cọc – nhử khi triều lên – đánh khi triều rút kể theo Toàn thư (S14) qua T21; không phục dựng vị trí, số lượng cọc, giờ triều, số quân, thương vong cụ thể hay cách Lưu Hoằng Tháo chết (Toàn thư: bị bắt và giết; Cương mục: chết đuối). Không xác nhận khu vực bãi cọc khảo cổ 1288 thuộc 938, không dựng ý nghĩ phía Nam Hán. Không xem câu nói nhân vật là trích lịch sử; NV057/NV058 hư cấu. Cổ Loa 939 dùng BC23 minh họa, không khẳng định kiến trúc nguyên trạng.",
-  "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Lưu Cung; Nam Hán; Cổ Loa; Dương hậu; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín; Hải Môn; Cương mục.",
+  "pronunciation": "Bạch Đằng; Ngô Quyền; Lưu Hoằng Tháo; Lưu Cung; Nam Hán; Cổ Loa; Dương hậu; năm chín trăm ba mươi tám; năm chín trăm ba mươi chín; Hải Môn; Cương mục.; Cao Quỳ; Kiều Công Tiễn; Dương Đình Nghệ; Ái Châu; Dương Đình Nghệ; Ngô Sĩ Liên; Trưng Vương; Vạn Xuân; Toàn thư; Đinh Bộ Lĩnh; Đại Cồ Việt; Hoa Lư; Kiều Công Tiễn; Giao Châu; Đại La",
   "issues": [
     "T21 có demo 52 giây nhưng văn học 22 phút; cần adapter, không thay thế. P13 38 phút cảnh bổ sung, cần kiểm nhịp và kiến trúc Cổ Loa. BC22/K10/K11 chỉ là ước lệ; không dùng lại tài sản sai niên đại.",
     "Sửa 20/12/2026 (pilot): trận kể theo Toàn thư (S14) bằng sơ đồ ước lệ và thuyền mắc cọc khung rộng (T21-S05/S07/S09, P13-S04); bỏ ý 'không tái dựng phương án'. Vẫn không phục dựng vị trí/số lượng cọc, quân số, thương vong. P13-S01/S04/S06 bớt lời MC giải thích kỹ thuật.",
     "Còn lại: năm lời MC tự nhận 'hư cấu' (S02, S03, S07, S08, S09) có thể thay bằng thẻ chữ trên màn khi duyệt nhịp; chưa có review độc lập nên giữ DRAFT_REVIEW.",
     "PROD 20/12/2026: viết lại 29 cue (thoại hư cấu cụ thể, đời thường; thay 5 câu đính chính lặp bằng lời dẫn theo Toàn thư: Kiều Công Tiễn cầu viện, nhận định của Ngô Quyền, Hải Môn, lập Dương hậu, lời bàn Ngô Sĩ Liên). Giữ mốc thời gian, nhãn và ID. Cần duyệt độc lập.",
-    "PROD 20/12/2026 (pilot): S02 thoại quá thưa (7 câu/240 s, khoảng lặng 6–8 s giữa câu khi đọc bằng VieNeu). Viết lại 254–328 thành 12 câu đối đáp hư cấu, giữ nội dung cũ; lời dẫn bản đồ S04 bắt đầu 763 s, bổ sung kế đóng cọc và nhử địch theo Toàn thư. 351–480 s của S02 vẫn chưa có lời: cần bổ sung ở lượt làm dày kịch bản toàn bộ."
+    "PROD 20/12/2026 (pilot): S02 thoại quá thưa (7 câu/240 s, khoảng lặng 6–8 s giữa câu khi đọc bằng VieNeu). Viết lại 254–328 thành 12 câu đối đáp hư cấu, giữ nội dung cũ; lời dẫn bản đồ S04 bắt đầu 763 s, bổ sung kế đóng cọc và nhử địch theo Toàn thư. 351–480 s của S02 vẫn chưa có lời: cần bổ sung ở lượt làm dày kịch bản toàn bộ.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 50 câu, phủ 20% → 33%. Lấp đủ mười bốn khe phần một: lời dẫn mở đầu bám hình, nêu giới hạn nguồn (không phục dựng vị trí, số cọc, giờ triều, quân số; bãi cọc Cao Quỳ thuộc năm một nghìn hai trăm tám mươi tám), thoại đời thường giữa lão ngư và trinh sát, đối đáp Ngô Quyền – Dương hậu, kể trình tự kế cọc theo Toàn thư, mốc năm và kết quả ở mức sử chép, nêu dị bản về cái chết của Lưu Hoằng Tháo mà không tả. Ý chưa có trong tư liệu cấp (cần duyệt): Việc Ngô Quyền trừ được Kiều Công Tiễn trước khi quân Nam Hán tới: suy từ câu dẫn có sẵn 'mất người nội ứng' và phạm vi S14, không ghi nguyên văn trong các trường được cấp.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 55 câu, phủ 33% → 47%. Đã lấp đủ mười lăm khe của ba cảnh P13-S08 đến P13-S10. Lời dẫn chỉ dùng các ý có trong lời dẫn sẵn có, context, outcome, historical_limits và phạm vi nguồn: xưng vương, định đô Cổ Loa, lập Dương hậu, đặt quan chức, định lễ nghi và y phục. Lời dẫn có nói rõ giới hạn nguồn về cọc, dị bản cái chết của Lưu Hoằng Tháo (không tả cách chết) và bãi cọc năm một nghìn hai trăm tám mươi tám. Hậu vận nhà Ngô chỉ nhắc khái quát và tách khỏi nguyên nhân trận. Thoại đời thường nói về thuyền, ruộng, thóc, khói bếp, người về quê. Tổng số từ mỗi khe nằm trong khoảng yêu cầu.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 6 câu, phủ 47% → 49%. Lấp ba khe cảnh kết P13-S11 bằng lời dẫn: mốc 939 Ngô Quyền xưng vương định đô Cổ Loa, hình Hoa Lư tượng trưng, tóm ý nghĩa 938 theo outcome và chuyển sang P14. Không thêm số liệu, nhân vật hay địa danh ngoài tư liệu và lời dẫn sẵn có.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 63 câu, phủ 49% → 63%. Lấp đủ mười bốn khe của các cảnh S04, S06, S07. Lời dẫn bám kết quả theo Toàn thư, nêu dị bản Toàn thư/Cương mục về Lưu Hoằng Tháo mà không tả cái chết, nhấn giới hạn nguồn (không quân số, không vị trí cọc), tách bãi cọc khảo cổ khỏi trận năm chín trăm ba mươi tám, nêu mốc năm chín trăm ba mươi chín với Cổ Loa là minh họa. Thoại lão ngư và người đưa tin đời thường, không giảng sử."
   ],
   "status": "DRAFT_REVIEW",
   "qa": {
@@ -92,24 +96,129 @@
       "audio_direction": "Gió sông, sáo chủ đề từ P12, nhạc nền thưa",
       "lines": [
         {
+          "start": 3.5,
+          "end": 12,
+          "speaker": "Ngọc Linh",
+          "text": "Gió sông thổi qua một cửa nước rộng. Khung cảnh này là hình ảnh tượng trưng, không phải bản đồ chính xác của vùng Bạch Đằng xưa.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 43,
+          "end": 37,
           "speaker": "Ngọc Linh",
           "text": "Hai tập trước đưa chúng ta từ biến cố Đại La tới vùng sông Bạch Đằng. Năm chín trăm ba mươi tám, lực lượng Ngô Quyền đối diện lực lượng Nam Hán do Lưu Hoằng Tháo chỉ huy. Đây là một cuộc đối đầu mà kết quả có ý nghĩa không chỉ với những người có mặt trên sông, mà với vận mệnh của chính quyền tự chủ.",
           "label": "narration"
         },
         {
+          "start": 39.25,
+          "end": 47.25,
+          "speaker": "Ngọc Linh",
+          "text": "Con số chín trăm ba mươi tám hiện lên giữa màn hình, nối tiếp những mốc năm khán giả đã gặp ở hai tập trước.",
+          "label": "narration"
+        },
+        {
+          "start": 49,
+          "end": 55.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một năm ngắn ngủi, nhưng chiến thắng năm ấy được xem là mốc khép lại thời Bắc thuộc lâu dài.",
+          "label": "narration"
+        },
+        {
           "start": 58,
-          "end": 78,
+          "end": 73.25,
           "speaker": "Ngọc Linh",
           "text": "Tập phim kể trận đánh theo những gì chính sử chép lại, cùng bản đồ ước lệ và các cảnh minh họa. Diễn biến, tên người và mốc năm được đối chiếu với sử liệu; những người dân ven sông trong phim là nhân vật sáng tác.",
           "label": "narration"
         },
         {
+          "start": 75,
+          "end": 85.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên mặt nước, vài chiếc thuyền dân thấp thoáng phía xa. Với người ven sông, con nước không phải chuyện chiến trận, mà là chuyện bữa cơm, chuyện đi về mỗi ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 86.5,
+          "end": 91,
+          "speaker": "Ngọc Linh",
+          "text": "Họ thuộc lúc nước lên, lúc nước xuống như thuộc nhịp thở của mình.",
+          "label": "narration"
+        },
+        {
           "start": 93,
-          "end": 126,
+          "end": 119.25,
           "speaker": "Ngọc Linh",
           "text": "Khán giả từng nghe người đưa tin và lão ngư nói chuyện ở tập trước. Họ là những nhân vật hư cấu, đại diện cho cộng đồng ven sông. Trước khi đi tới cuộc đối đầu, ta sẽ gặp lại họ, những người không biết ngày mai nhưng có điều muốn gìn giữ. Chính sử không biết tên họ, còn phim có thể dùng hình tượng ấy để nhắc rằng lịch sử có cả đời sống của những người bình thường.",
+          "label": "narration"
+        },
+        {
+          "start": 122,
+          "end": 132.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh một vạt lau ven bờ và chiếc bát nước đặt trên tấm phên. Đó là những hình ảnh nhỏ mà phim dùng để nói về đời sống quanh dòng sông.",
+          "label": "narration"
+        },
+        {
+          "start": 134.75,
+          "end": 143.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bát nước ấy từng xuất hiện ở các tập trước, như một lời nhắc rằng nước vừa nuôi người, vừa có thể trở thành nơi thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 145.75,
+          "end": 153.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây, tên hai bên hiện lên trên màn hình: một bên là Nam Hán, một bên là lực lượng của Ngô Quyền.",
+          "label": "narration"
+        },
+        {
+          "start": 155.5,
+          "end": 165.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bạn sẽ không thấy mũi tên hay đường tiến quân nào ở đây. Đó là chủ ý của phim, vì sử liệu không cho phép vẽ chính xác những đường ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 167.75,
+          "end": 178.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chính sử chép trình tự trận đánh khá ngắn gọn. Sử không cho biết cọc cắm ở đâu, bao nhiêu cọc, con nước lên vào giờ nào, hay mỗi bên có bao nhiêu quân.",
+          "label": "narration"
+        },
+        {
+          "start": 181.25,
+          "end": 190.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim sẽ không tự điền những con số ấy. Màu áo, màu cờ trên màn hình chỉ là quy ước mỹ thuật, không phải phép đếm quân.",
+          "label": "narration"
+        },
+        {
+          "start": 192.75,
+          "end": 199,
+          "speaker": "Ngọc Linh",
+          "text": "Có thể bạn từng nghe về những bãi cọc được khảo cổ học tìm thấy ở vùng Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 201.25,
+          "end": 210.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nghiên cứu ở Cao Quỳ năm hai nghìn không trăm mười chín gắn bãi cọc ấy với trận thủy chiến năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 212.75,
+          "end": 221.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một trận đánh muộn hơn nhiều. Hiện chưa có căn cứ để xem bãi cọc ấy là dấu vết của năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 224,
+          "end": 235,
+          "speaker": "Ngọc Linh",
+          "text": "Đường chân trời dần hòa vào gương mặt một người dân ven sông. Trước khi là trận đánh trong sử sách, Bạch Đằng là nơi người ta sống, đánh cá và chờ con nước.",
           "label": "narration"
         }
       ],
@@ -166,43 +275,57 @@
       "audio_direction": "Gió, tiếng vải, âm nhạc ngừng khi đối thoại",
       "lines": [
         {
-          "start": 254.0,
+          "start": 242.75,
+          "end": 245.75,
+          "speaker": "NV057",
+          "text": "Hôm nay cá ít quá, giỏ vẫn nhẹ tênh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 247,
+          "end": 251.5,
+          "speaker": "NV057",
+          "text": "Ai mà chạy vội dọc bờ thế kia? Mồ hôi ướt hết cả áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 254,
           "end": 259.5,
           "speaker": "NV058",
           "text": "Cụ ơi, cho cháu nghỉ chân một lát. Từ sáng đến giờ cháu chưa được ngụm nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 260.0,
+          "start": 260,
           "end": 263.5,
           "speaker": "NV057",
           "text": "Ngồi xuống đây. Nước trong ống tre ấy, cứ uống đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 264.0,
-          "end": 270.0,
+          "start": 264,
+          "end": 270,
           "speaker": "NV058",
           "text": "Mấy đêm nay trên rừng người ta chặt cây lớn suốt. Cụ có biết để làm gì không?",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 270.5,
-          "end": 276.0,
+          "end": 275.75,
           "speaker": "NV057",
           "text": "Không ai nói ra đâu. Nhưng tôi thấy thuyền chở cọc xuôi về phía cửa biển.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 276.5,
-          "end": 280.0,
+          "end": 279.75,
           "speaker": "NV058",
           "text": "Cọc ư? Cháu tưởng người ta lấy gỗ đóng thuyền.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 280.5,
-          "end": 284.0,
+          "end": 283.75,
           "speaker": "NV057",
           "text": "Đóng thuyền thì ai lại vót nhọn cả đầu cây.",
           "label": "hư cấu nghệ thuật"
@@ -215,45 +338,157 @@
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 292.0,
-          "end": 303.0,
+          "start": 292,
+          "end": 303,
           "speaker": "NV057",
           "text": "Thuyền lớn mà không thuộc con nước thì cũng như người mù đi đêm. Sông này lên xuống thất thường, nước rút nhanh như rút tay khỏi giỏ. Ai sống ở đây đều biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 303.5,
-          "end": 307.0,
+          "end": 307,
           "speaker": "NV058",
           "text": "Cụ nói như thể cụ biết tướng ta định làm gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 307.5,
-          "end": 316.5,
+          "end": 315.75,
           "speaker": "NV057",
           "text": "Tôi chỉ biết sông. Việc của các ông tướng, để các ông ấy lo. Cháu ăn bát cơm rồi lên đường cho kịp con nước.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 317.0,
-          "end": 321.5,
+          "start": 317,
+          "end": 321.25,
           "speaker": "NV058",
           "text": "Mẹ cháu gói cho nắm cơm trong khăn này. Cụ ăn cùng cháu.",
           "label": "hư cấu nghệ thuật"
         },
         {
-          "start": 322.0,
-          "end": 327.5,
+          "start": 322,
+          "end": 326,
           "speaker": "NV057",
           "text": "Thôi, cháu giữ lấy. Đường còn xa, mà nước sắp lên rồi.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.5,
+          "end": 334.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người ngồi nghỉ bên mặt nước phản sáng. Chuyện con nước của họ gắn với những biến động từ xa.",
+          "label": "narration"
         },
         {
           "start": 336,
           "end": 351,
           "speaker": "Ngọc Linh",
           "text": "Sử chép: năm chín trăm ba mươi bảy, Kiều Công Tiễn giết Dương Đình Nghệ. Ngô Quyền, người được Dương Đình Nghệ gả con gái và giao giữ Ái Châu, đem quân ra hỏi tội. Công Tiễn sai người mang của sang cầu cứu Nam Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 353.75,
+          "end": 362.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lời cầu cứu ấy mở đường cho thủy quân Nam Hán. Vua Nam Hán là Lưu Cung giao cho Lưu Hoằng Tháo cầm thủy quân tiến sang.",
+          "label": "narration"
+        },
+        {
+          "start": 364.75,
+          "end": 374,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Toàn thư, khi quân Nam Hán còn chưa tới, Ngô Quyền đã trừ được Kiều Công Tiễn. Người mà Nam Hán định dựa vào không còn nữa.",
+          "label": "narration"
+        },
+        {
+          "start": 376.25,
+          "end": 380.75,
+          "speaker": "NV058",
+          "text": "Cháu nghe người dưới thành kể, kẻ rước giặc đã bị trị tội rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 383,
+          "end": 386.75,
+          "speaker": "NV057",
+          "text": "Thế thì giặc sang mà chẳng còn ai mở cửa đón.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 395,
+          "speaker": "NV058",
+          "text": "Nhưng người ta không nói quân mình đóng ở đâu, đi lối nào. Hỏi thì ai cũng lắc đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 397.5,
+          "end": 403.25,
+          "speaker": "NV057",
+          "text": "Không nói là phải. Miệng kín thì thuyền mới yên. Cháu cũng đừng kể với ai ngoài chợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 405.5,
+          "end": 411,
+          "speaker": "NV058",
+          "text": "Cháu nhớ rồi. Cháu chỉ lo cho mẹ ở nhà, nghe tin thuyền giặc lại mất ngủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 413.5,
+          "end": 423.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lão ngư đưa mắt nhìn ra xa, nơi một đứa trẻ đang nghịch nước bên bờ. Phim dùng hình ảnh ấy để nhắc về những gia đình sống dọc con sông.",
+          "label": "narration"
+        },
+        {
+          "start": 425.75,
+          "end": 431,
+          "speaker": "NV057",
+          "text": "Thằng bé nhà bên đấy. Ngày nào nó cũng ra đây đợi bố đi lưới về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 433.25,
+          "end": 436.25,
+          "speaker": "NV058",
+          "text": "Nó còn bé quá, chưa biết sợ là gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 438.5,
+          "end": 444,
+          "speaker": "NV057",
+          "text": "Phải để nó lớn lên mà vẫn được ra bờ sông này như thế. Thế là đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 446.25,
+          "end": 450,
+          "speaker": "NV058",
+          "text": "Cháu đi đây. Cụ giữ sức, nước lên thì về sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 452.25,
+          "end": 455.25,
+          "speaker": "NV057",
+          "text": "Khoan, uống thêm bát nước đã rồi hẵng đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457.5,
+          "end": 466.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bát nước được chuyền qua tay, như ở những tập trước. Một cử chỉ nhỏ, nhưng là điều những người ven sông muốn giữ cho ngày mai.",
+          "label": "narration"
+        },
+        {
+          "start": 468.5,
+          "end": 473.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn ở phía những người cầm quân, sử sách lưu lại một cái tên: Ngô Quyền.",
           "label": "narration"
         }
       ],
@@ -310,38 +545,87 @@
       "audio_direction": "Nhạc chủ đề tự chủ, tiếng nước",
       "lines": [
         {
+          "start": 482.5,
+          "end": 493,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Ngô Quyền hiện lên trên nền chữ sử. Các nguồn sử và tư liệu bảo tàng đều nhắc ông gắn với chiến thắng Bạch Đằng năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 517,
+          "end": 512.5,
           "speaker": "Ngọc Linh",
           "text": "Trước Bạch Đằng, Ngô Quyền đã tiếp nối một sự nghiệp có nhiều thế hệ. Từ họ Khúc đến Dương Đình Nghệ, quyền tự quản từng được giành lấy, rồi bị đe dọa. Đó là bối cảnh của việc chống Nam Hán, không đơn thuần là câu chuyện một nhân vật giỏi chiến đấu.",
           "label": "narration"
         },
         {
+          "start": 514,
+          "end": 519.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh Ngô Quyền là Dương hậu, con gái Dương Đình Nghệ, trong một cảnh tượng trưng.",
+          "label": "narration"
+        },
+        {
           "start": 521,
-          "end": 532,
+          "end": 527.25,
           "speaker": "NV055",
           "text": "Từ ngày cha thiếp mất, đêm nào thiếp cũng chờ tin. Nay lại nghe thuyền Hán sắp vượt biển.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 528.5,
+          "end": 530.5,
+          "speaker": "NV054",
+          "text": "Nàng lại thức suốt đêm rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 531.25,
+          "end": 534.5,
+          "speaker": "NV055",
+          "text": "Thiếp không ngủ được. Thiếp sợ chuyện cũ lặp lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 536,
-          "end": 548,
+          "end": 543,
           "speaker": "NV054",
           "text": "Kẻ giết cha nàng đã rước người Hán vào. Ta đã trừ được hắn, nhưng thuyền Hán thì vẫn đang tới.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 545,
+          "end": 549.75,
+          "speaker": "NV054",
+          "text": "Ta biết. Nhưng lần này ta không để ai phải chờ tin dữ nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 552,
-          "end": 564,
+          "end": 557,
           "speaker": "NV055",
           "text": "Thuyền họ lớn, quân họ đông. Chàng định đánh họ trên bộ hay trên sông?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 559.25,
+          "end": 565.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền lặng đi. Cuốn sổ trên bàn tượng trưng cho những năm Dương Đình Nghệ giữ quyền tự quản.",
+          "label": "narration"
+        },
+        {
           "start": 568,
-          "end": 576,
+          "end": 573.5,
           "speaker": "NV054",
           "text": "Trên sông. Sông Bạch Đằng có con nước của nó, ta sẽ để con nước đánh trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 575,
+          "end": 578.5,
+          "speaker": "NV055",
+          "text": "Vậy thiếp ở nhà chờ chàng, lần này chờ tin vui.",
           "label": "hư cấu nghệ thuật"
         },
         {
@@ -349,6 +633,76 @@
           "end": 594,
           "speaker": "Ngọc Linh",
           "text": "Cảnh hai người trò chuyện là sáng tác. Theo Toàn thư, Ngô Quyền cho rằng Hoằng Tháo đem quân từ xa tới, binh lính mỏi mệt, lại mất người nội ứng; nhưng quân Hán mạnh về chiến thuyền, nên phải phòng bị trước.",
+          "label": "narration"
+        },
+        {
+          "start": 598.25,
+          "end": 609.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sự phòng bị ấy, theo Toàn thư, xoay quanh dòng sông. Trình tự được chép gồm ba bước: đặt cọc trên sông, nhử quân Nam Hán vào khi triều lên, rồi đánh khi triều rút.",
+          "label": "narration"
+        },
+        {
+          "start": 613,
+          "end": 622.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim kể đúng trình tự ấy, và chỉ đến đó. Cọc đặt ở khúc nào, nước lên vào giờ nào, sử không ghi, nên phim không phục dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 625.75,
+          "end": 634.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là gương mặt một người lính, không phải một đội quân. Với người ấy, trận đánh sắp tới trước hết là chuyện giữ quê nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 638.5,
+          "end": 643.25,
+          "speaker": "NV058",
+          "text": "Mẹ ơi, con chưa về được. Mùa này ruộng nhờ cả vào mẹ với em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 647,
+          "end": 651.5,
+          "speaker": "NV058",
+          "text": "Cụ già bến sông bảo, sông này rút nhanh lắm. Con tin lời cụ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 655.25,
+          "end": 665.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các mốc năm nối nhau trên màn hình. Năm chín trăm ba mươi mốt, Dương Đình Nghệ nắm quyền tự quản; năm chín trăm ba mươi bảy, biến cố Đại La xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 669.5,
+          "end": 680.5,
+          "speaker": "Ngọc Linh",
+          "text": "Năm chín trăm ba mươi tám, cuộc đối đầu trên sông Bạch Đằng. Ba mốc ấy cho thấy trận đánh là phần tiếp nối của một chặng dài giành và giữ quyền tự quản.",
+          "label": "narration"
+        },
+        {
+          "start": 684,
+          "end": 692.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi kết quả: quân Nam Hán thất bại, Lưu Hoằng Tháo mất. Còn ông mất thế nào thì các bộ sử chép khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 695.75,
+          "end": 703.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một năm sau, năm chín trăm ba mươi chín, Ngô Quyền xưng vương, định đô ở Cổ Loa, dựng nên chính quyền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 707.25,
+          "end": 713.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng đó là đoạn kết. Giờ hãy trở lại dòng sông rộng, nơi mọi thứ còn đang chờ con nước.",
           "label": "narration"
         }
       ],
@@ -405,24 +759,157 @@
       "audio_direction": "Gió lớn dần, trống rất thấp, không nhịp tấn công",
       "lines": [
         {
+          "start": 722.5,
+          "end": 726.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hiện lên tên Lưu Hoằng Tháo và triều Nam Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 727.75,
+          "end": 732.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là người chỉ huy đoàn thuyền Nam Hán, đến sau biến cố ở Đại La.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 756,
+          "end": 751.25,
           "speaker": "Ngọc Linh",
           "text": "Nam Hán cử Lưu Hoằng Tháo sang Giao Châu sau lời cầu viện. Triều đình này muốn tái lập quyền kiểm soát từng đã mất năm 931. Khi tới Bạch Đằng, lực lượng ấy phải đối diện Ngô Quyền. Sử ghi thắng lợi thuộc về lực lượng của Ngô Quyền.",
           "label": "narration"
         },
         {
+          "start": 753.25,
+          "end": 760.75,
+          "speaker": "Ngọc Linh",
+          "text": "Để đón đoàn thuyền ấy, Ngô Quyền dựa vào chính dòng sông và con nước ở cửa Bạch Đằng, nơi sông gặp biển.",
+          "label": "narration"
+        },
+        {
           "start": 763,
-          "end": 799,
+          "end": 792.5,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư chép kế của Ngô Quyền: sai người đem cọc lớn, vạt nhọn, đầu bịt sắt, đóng ngầm trước cửa biển. Đợi triều lên, cho thuyền nhẹ ra khiêu chiến rồi giả thua, nhử thuyền Nam Hán theo vào trong hàng cọc. Khi triều rút, cọc nhô lên, thuyền lớn mắc lại, khó bề thoát ra. Phim kể theo trình tự ấy. Nhưng sử không ghi số lượng hay vị trí từng hàng cọc, nên bản đồ trên màn chỉ là sơ đồ ước lệ, không có tọa độ thật.",
           "label": "narration"
         },
         {
+          "start": 793.75,
+          "end": 801.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng chú ý là kế ấy dựa vào sự lên xuống của con nước, thứ người sống ven sông quen thuộc hằng ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 802,
+          "end": 807.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thuyền nhẹ dễ xoay trở, còn thuyền lớn một khi đã vào sâu thì khó lui.",
+          "label": "narration"
+        },
+        {
+          "start": 808,
+          "end": 812.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước khi trận diễn ra, cục diện trên bờ đã đổi khác.",
+          "label": "narration"
+        },
+        {
           "start": 814,
-          "end": 835,
+          "end": 826.75,
           "speaker": "Ngọc Linh",
           "text": "Còn Kiều Công Tiễn, người đã gọi quân Nam Hán sang, không đợi được viện binh. Sử chép Ngô Quyền đã giết Công Tiễn trước khi đoàn thuyền Nam Hán tới, khiến Hoằng Tháo mất người làm nội ứng.",
+          "label": "narration"
+        },
+        {
+          "start": 830,
+          "end": 838,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn là kết quả theo nguồn: quân Nam Hán thất bại ở Bạch Đằng, chủ tướng Lưu Hoằng Tháo mất trong trận.",
+          "label": "narration"
+        },
+        {
+          "start": 841,
+          "end": 849.75,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình không ghi quân số, vì nguồn được dùng cho phim không cho phép ta khẳng định mỗi bên có bao nhiêu người, bao nhiêu thuyền.",
+          "label": "narration"
+        },
+        {
+          "start": 852.5,
+          "end": 861.25,
+          "speaker": "Ngọc Linh",
+          "text": "Về cái mất của Hoằng Tháo, các bộ sử cũng không chép giống nhau: Toàn thư ghi ông bị bắt, Cương mục lại ghi ông chết đuối.",
+          "label": "narration"
+        },
+        {
+          "start": 864,
+          "end": 869.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim giữ nguyên chỗ khác biệt ấy, không dựng lại khoảnh khắc cuối cùng của ông.",
+          "label": "narration"
+        },
+        {
+          "start": 872.25,
+          "end": 876,
+          "speaker": "Ngọc Linh",
+          "text": "Khung sông rộng lúc này cũng không chỉ vị trí trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 878.75,
+          "end": 885.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không ghi cụ thể từng khúc sông, nên ta chỉ nhìn dòng Bạch Đằng như một không gian chung.",
+          "label": "narration"
+        },
+        {
+          "start": 888.25,
+          "end": 897.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên sông Bạch Đằng, các nhà nghiên cứu từng phát hiện bãi cọc, nhưng báo cáo gắn bãi cọc ấy với trận năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 900.75,
+          "end": 907.25,
+          "speaker": "Ngọc Linh",
+          "text": "Niên đại và cảnh quan còn cần khảo cứu tiếp, nên phim không xem đó là cọc của Ngô Quyền.",
+          "label": "narration"
+        },
+        {
+          "start": 910,
+          "end": 914.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chú trên màn ghi chiến thắng Bạch Đằng năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 917.75,
+          "end": 923.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là mốc quan trọng khép lại thời Bắc thuộc kéo dài, mở ra thời kỳ độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 926.5,
+          "end": 934,
+          "speaker": "Ngọc Linh",
+          "text": "Một năm sau, năm chín trăm ba mươi chín, Ngô Quyền xưng vương, định đô ở Cổ Loa, dựng nên chính quyền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 937,
+          "end": 943.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chuyện nhà Ngô về sau ra sao, phim sẽ nhắc riêng, vì đó không phải điều quyết định trận đánh này.",
+          "label": "narration"
+        },
+        {
+          "start": 946.5,
+          "end": 953.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, ta hãy đi vào trình tự trận đánh theo lời Toàn thư, từng bước một, cùng con nước Bạch Đằng.",
           "label": "narration"
         }
       ],
@@ -497,25 +984,172 @@
       "audio_direction": "Nước nhẹ, im nhạc dài, sáo thấp",
       "lines": [
         {
+          "start": 2282.25,
+          "end": 2285.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi con nước rút hẳn, mặt sông trở lại lặng lẽ.",
+          "label": "narration"
+        },
+        {
+          "start": 2287,
+          "end": 2293,
+          "speaker": "Ngọc Linh",
+          "text": "Vạt vải ướt trôi trên mặt nước chỉ là hình ảnh tượng trưng cho một đoàn thuyền đã tan.",
+          "label": "narration"
+        },
+        {
           "start": 2295,
-          "end": 2321,
+          "end": 2312,
           "speaker": "Ngọc Linh",
           "text": "Hoằng Tháo bị bắt, không trở về. Vua Nam Hán Lưu Cung đang đóng quân ở Hải Môn để tiếp ứng, được tin thua trận thì thu nhặt quân còn lại, rút về nước. Ý định nhân lúc rối ren mà chiếm lại Giao Châu của Nam Hán đến đây chấm dứt.",
           "label": "narration"
         },
         {
+          "start": 2314,
+          "end": 2317.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn rất ngắn gọn: Nam Hán thất bại.",
+          "label": "narration"
+        },
+        {
+          "start": 2319.25,
+          "end": 2327.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đoàn thuyền đến theo lời cầu viện của Kiều Công Tiễn, mang theo mong muốn tái lập quyền kiểm soát Giao Châu, nay phải quay đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 2329.25,
+          "end": 2333.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đây không phải lần đầu Nam Hán phải rời khỏi đất này.",
+          "label": "narration"
+        },
+        {
           "start": 2336,
-          "end": 2354,
+          "end": 2349.25,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi mốt, Dương Đình Nghệ đã đuổi quân Nam Hán khỏi thành Đại La. Bảy năm sau, ở Bạch Đằng, mưu đồ quay lại của họ thất bại lần nữa, và lần này thất bại hoàn toàn.",
           "label": "narration"
         },
         {
+          "start": 2350.75,
+          "end": 2355.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Lưu Hoằng Tháo hiện trên màn cùng một dòng chữ về sự mất mát.",
+          "label": "narration"
+        },
+        {
+          "start": 2356.5,
+          "end": 2361.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chọn nói điều ấy bằng chữ, đúng mức sử chép, không dựng thành cảnh.",
+          "label": "narration"
+        },
+        {
+          "start": 2362.25,
+          "end": 2367,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng của một bên luôn đi cùng những người không về của bên kia.",
+          "label": "narration"
+        },
+        {
           "start": 2369,
-          "end": 2402,
+          "end": 2384.5,
           "speaker": "Ngọc Linh",
           "text": "Khi tiếng reo trên sông lắng xuống, cuộc sống ven sông dần trở lại với con nước và mùa cá. Phần tiếp theo là cảnh minh họa: ta gặp lại hai nhân vật hư cấu của phim, lão ngư và người đưa tin, trong buổi chiều sau trận.",
           "label": "narration"
+        },
+        {
+          "start": 2388.25,
+          "end": 2396.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh là giọt nước đọng trên mái chèo của một chiếc thuyền dân, thứ mái chèo ngày thường vẫn đưa người ra lưới cá.",
+          "label": "narration"
+        },
+        {
+          "start": 2399.25,
+          "end": 2408.25,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư chép kế lớn của Ngô Quyền, nhưng không chép tên những người đã đóng cọc, những người chèo thuyền nhẹ ra khiêu chiến rồi giả thua.",
+          "label": "narration"
+        },
+        {
+          "start": 2411.5,
+          "end": 2416.5,
+          "speaker": "Ngọc Linh",
+          "text": "Họ là ai, quê ở đâu, sau trận trở về làm gì, sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 2419.75,
+          "end": 2427.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là giới hạn của nguồn, và phim tôn trọng giới hạn ấy, không đặt tên, không gán công trạng cho bất kỳ ai.",
+          "label": "narration"
+        },
+        {
+          "start": 2430.5,
+          "end": 2438.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình chuyển sang dòng sông trống, không còn thuyền lớn, không còn cờ hiệu, chỉ còn nước chảy và gió qua hai bờ.",
+          "label": "narration"
+        },
+        {
+          "start": 2441.25,
+          "end": 2450,
+          "speaker": "Ngọc Linh",
+          "text": "Màu cờ, màu áo xuất hiện trong phim chỉ là quy ước mỹ thuật, giúp người xem phân biệt các bên, không phải phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 2453,
+          "end": 2459.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng vậy, số thuyền hay số người vẽ trên màn không nói lên quân số thật của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 2462.25,
+          "end": 2471.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử khẳng định là kết cục: lực lượng của Ngô Quyền thắng, quân Nam Hán phải rút, và Giao Châu không trở lại trong tay Nam Hán.",
+          "label": "narration"
+        },
+        {
+          "start": 2474.5,
+          "end": 2481.75,
+          "speaker": "Ngọc Linh",
+          "text": "Với những người sống bằng sông, con nước hôm ấy rồi cũng rút như mọi ngày, và ngày mai nó sẽ lại lên.",
+          "label": "narration"
+        },
+        {
+          "start": 2485,
+          "end": 2490.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ta hãy về lại bờ sông, nơi lão ngư của phim vẫn ngồi với chiếc giỏ cũ.",
+          "label": "narration"
+        },
+        {
+          "start": 2493.5,
+          "end": 2497,
+          "speaker": "NV057",
+          "text": "Nước rút rồi. Sông lại im như chưa có chuyện gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2500,
+          "end": 2505,
+          "speaker": "NV057",
+          "text": "Cái giỏ này rách từ hôm gió to, để mai vá kịp con nước sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2508,
+          "end": 2513.5,
+          "speaker": "NV057",
+          "text": "Thằng bé đi đưa tin từ sáng, giờ chưa thấy về. Trời đất phù hộ cho nó.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "act": 2,
@@ -571,45 +1205,206 @@
       "audio_direction": "Âm giỏ, nước, nền sáo trở lại mềm",
       "lines": [
         {
+          "start": 2522.75,
+          "end": 2527,
+          "speaker": "NV057",
+          "text": "Ai chạy ngoài bờ đấy? Chậm thôi, đất trơn lắm, ngã bây giờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2528.5,
+          "end": 2532.5,
+          "speaker": "NV058",
+          "text": "Cháu đây ạ! Cháu chạy một mạch từ bến trên về đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2535,
-          "end": 2548,
+          "end": 2542.25,
           "speaker": "NV058",
           "text": "Cụ ơi, thắng rồi! Thuyền Nam Hán mắc cọc cả, quân họ tan rồi. Người ta đang kéo nhau ra bến xem.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2543.25,
+          "end": 2547.5,
+          "speaker": "NV057",
+          "text": "Ngồi xuống đã, thở cho đều. Áo cháu ướt sũng cả rồi kìa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2548.25,
+          "end": 2550.5,
+          "speaker": "NV058",
+          "text": "Dạ, cháu đặt tấm vải xuống đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2552,
-          "end": 2559,
+          "end": 2558,
           "speaker": "NV057",
           "text": "Tôi nghe tiếng reo từ lúc nước rút. Cháu về báo cho nhà đi, kẻo mẹ cháu mong.",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 2563,
-          "end": 2567,
+          "end": 2565,
           "speaker": "NV058",
           "text": "Cụ vẫn ngồi vá giỏ sao?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2566.25,
+          "end": 2569.5,
+          "speaker": "NV058",
+          "text": "Cả làng đổ ra bến, chỉ mình cụ ngồi đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2571,
-          "end": 2589,
+          "end": 2582,
           "speaker": "NV057",
           "text": "Giặc đến rồi giặc đi, cá vẫn phải bắt, giỏ thủng vẫn phải vá. Mai nước lên, tôi lại thả lưới. Con sông này nuôi người ta, chứ đâu phải chỉ để đánh nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2583.5,
+          "end": 2587.25,
+          "speaker": "NV057",
+          "text": "Uống bát nước đi cháu. Nước giếng nhà tôi, mát lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2588.25,
+          "end": 2591.25,
+          "speaker": "NV058",
+          "text": "Cháu cảm ơn cụ. Hôm nay cháu nhớ mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2593,
-          "end": 2601,
+          "end": 2597.75,
           "speaker": "NV058",
           "text": "Cháu sẽ kể cho con cháu nghe về hôm nay, và về cụ nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2599,
+          "end": 2603.5,
+          "speaker": "NV057",
+          "text": "Kể thì kể, nhưng nhớ kể cả con nước với mùa cá nữa nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2605,
-          "end": 2628,
+          "end": 2622.75,
           "speaker": "Ngọc Linh",
           "text": "Với người dân hai bờ, chiến thắng trước hết là những chuyến thuyền chài lại ra sông. Với sử Việt, Bạch Đằng năm chín trăm ba mươi tám trở thành một mốc lớn; hơn ba trăm năm sau, năm một nghìn hai trăm tám mươi tám, cọc lại được đóng trên chính dòng sông này.",
+          "label": "narration"
+        },
+        {
+          "start": 2625.75,
+          "end": 2637.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dù vậy, bãi cọc được phát hiện trên sông Bạch Đằng hiện được nghiên cứu như dấu tích năm một nghìn hai trăm tám mươi tám, chưa thể xem là dấu vết trận của Ngô Quyền.",
+          "label": "narration"
+        },
+        {
+          "start": 2639.75,
+          "end": 2643,
+          "speaker": "NV058",
+          "text": "Cụ nhìn kìa, thuyền chài đã ra giữa sông rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2645.25,
+          "end": 2649.5,
+          "speaker": "NV057",
+          "text": "Ừ, thuyền nhà bên xóm dưới đấy. Họ chẳng bỏ con nước nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2651.75,
+          "end": 2655.25,
+          "speaker": "NV058",
+          "text": "Sáng nay cháu còn sợ chẳng ai dám ra sông nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2657.75,
+          "end": 2662,
+          "speaker": "NV057",
+          "text": "Sông yên thì người ra. Thôi, cháu về đi, trời sắp tối rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2664.25,
+          "end": 2667.75,
+          "speaker": "NV058",
+          "text": "Dạ, cháu về. Mai cháu ghé, cháu vá giỏ phụ cụ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2670,
+          "end": 2673.25,
+          "speaker": "NV057",
+          "text": "Đi cẩn thận. Bờ còn ướt, nhìn đường mà đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2675.75,
+          "end": 2685,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ đứng dậy, đi về phía xóm. Phim không gán cho anh một nguyên mẫu nào; anh đại diện cho những người mà sử không kịp ghi tên.",
+          "label": "narration"
+        },
+        {
+          "start": 2687.5,
+          "end": 2694.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng ấy, năm chín trăm ba mươi chín, Ngô Quyền xưng vương và chọn Cổ Loa làm nơi định đô.",
+          "label": "narration"
+        },
+        {
+          "start": 2696.75,
+          "end": 2704.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình Cổ Loa mà phim sẽ dùng chỉ là minh họa, không khẳng định đúng kiến trúc nguyên trạng của kinh đô thời ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2707,
+          "end": 2715.25,
+          "speaker": "Ngọc Linh",
+          "text": "Việc dựng một chính quyền tự chủ, có vua, có kinh đô riêng, cho thấy chiến thắng trên sông không dừng lại ở một trận thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 2717.75,
+          "end": 2725.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nó mở ra thời kỳ độc lập, sau một thời gian rất dài đất này chịu sự cai trị của các triều đại phương Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 2728,
+          "end": 2735.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chuyện nhà Ngô những năm về sau sẽ được nhắc khái quát ở phần riêng, tách khỏi câu chuyện của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 2737.5,
+          "end": 2746.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình cuối hòa vào mặt đất khô ráo bên bờ, nước đã rút, đất đã khô, và đời sống ven sông lại tiếp tục như bao mùa trước.",
+          "label": "narration"
+        },
+        {
+          "start": 2749.25,
+          "end": 2753.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ dòng sông ấy, một thời kỳ mới của sử Việt đã bắt đầu.",
           "label": "narration"
         }
       ],
@@ -666,31 +1461,157 @@
       "audio_direction": "Nhạc chủ đề mới, tiếng chim, trống nghi lễ rất nhỏ",
       "lines": [
         {
+          "start": 2763.25,
+          "end": 2772.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông Bạch Đằng lặng dần sau trận đánh, mặt nước chuyển thành những đồi lũy xanh dưới ánh bình minh, và câu chuyện bước sang chặng mới.",
+          "label": "narration"
+        },
+        {
           "start": 2775,
-          "end": 2802,
+          "end": 2796.5,
           "speaker": "Ngọc Linh",
           "text": "Năm chín trăm ba mươi chín, Ngô Quyền xưng vương và định đô ở Cổ Loa. Đây là biến cố chính trị tiếp nối chiến thắng Bạch Đằng, có mốc năm riêng. Cổ Loa từng gắn với Âu Lạc trong lịch sử và truyền thuyết nhiều thế kỷ trước; nay địa danh ấy lại xuất hiện trong câu chuyện xây dựng một chính quyền độc lập.",
           "label": "narration"
         },
         {
+          "start": 2798,
+          "end": 2804.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm chín trăm ba mươi chín hiện lên, đánh dấu lúc Ngô Quyền chính thức xưng vương.",
+          "label": "narration"
+        },
+        {
           "start": 2806,
-          "end": 2830,
+          "end": 2824.75,
           "speaker": "Ngọc Linh",
           "text": "Việc xưng vương thể hiện một bước tiến so với danh nghĩa Tiết độ sứ của các thời họ Khúc và Dương Đình Nghệ. Sử Việt còn ghi Ngô Quyền đặt quan chức và quy định lễ nghi, y phục. Tuy nhiên ta không có đủ tài liệu để tái tạo từng loại mũ, áo hoặc nghi lễ.",
           "label": "narration"
         },
         {
+          "start": 2827,
+          "end": 2831.75,
+          "speaker": "NV055",
+          "text": "Chàng đứng mãi ở sân này, nhìn ra lũy đất, chàng đang nghĩ gì vậy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2834,
-          "end": 2847,
+          "end": 2841.5,
           "speaker": "NV054",
           "text": "Từ nay việc trong nước do người nước này định. Ta đóng đô ở Cổ Loa, nơi thành cũ của An Dương Vương.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2843.25,
+          "end": 2849.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tòa thành trên hình chỉ là minh họa, không phải dáng vẻ nguyên trạng của Cổ Loa thời ấy.",
+          "label": "narration"
+        },
+        {
           "start": 2851,
-          "end": 2865,
+          "end": 2859.5,
           "speaker": "Ngọc Linh",
           "text": "Câu nói trên là sáng tác. Toàn thư chép cùng năm ấy, Ngô Quyền lập bà họ Dương, con gái Dương Đình Nghệ, làm hoàng hậu.",
+          "label": "narration"
+        },
+        {
+          "start": 2863,
+          "end": 2873,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, Ngô Quyền đứng giữa một khoảng sân tượng trưng, phía sau là mặt lũy được vẽ theo lối ước lệ, chứ không theo một bản vẽ khảo cổ nào.",
+          "label": "narration"
+        },
+        {
+          "start": 2875.75,
+          "end": 2879.75,
+          "speaker": "NV055",
+          "text": "Gió sớm còn lạnh, chàng khoác thêm áo rồi hãy ra sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2882.5,
+          "end": 2886.5,
+          "speaker": "NV054",
+          "text": "Không sao. Ta muốn nhìn thành này lúc mặt trời vừa lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2889.25,
+          "end": 2895.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bà là con gái Dương Đình Nghệ, người từng giữ danh nghĩa Tiết độ sứ trước Ngô Quyền.",
+          "label": "narration"
+        },
+        {
+          "start": 2898,
+          "end": 2907.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình cận vào những chiếc thẻ quan chức, vật minh họa cho việc sử chép Ngô Quyền đặt quan chức, không phải văn bản hay ấn tín có thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2910.5,
+          "end": 2920.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi việc đặt quan và định lễ nghi, nhưng không chép tên từng chức, số người hay cách thẻ được khắc, nên phim chỉ dựng ở mức gợi tả.",
+          "label": "narration"
+        },
+        {
+          "start": 2923.25,
+          "end": 2928,
+          "speaker": "NV054",
+          "text": "Người giữ việc phải biết việc. Đừng chọn ai chỉ vì người ấy nói hay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2931,
+          "end": 2935.5,
+          "speaker": "NV055",
+          "text": "Thiếp sẽ nhắc chàng câu ấy, khi trong sân đông người đến xin chức.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2938.25,
+          "end": 2949.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung rộng mở ra phía ngoài thành: ruộng, đường đất, mái nhà thấp và người đi chợ sớm, những hình ảnh dân sinh được vẽ để gợi không khí, không phải ghi chép của sử.",
+          "label": "narration"
+        },
+        {
+          "start": 2952.5,
+          "end": 2957,
+          "speaker": "NV057",
+          "text": "Nước sông Bạch Đằng giờ hiền rồi. Lão lại kéo lưới như mọi năm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2960,
+          "end": 2964.5,
+          "speaker": "NV058",
+          "text": "Con cũng xin về quê, bác ạ. Mẹ con nhắn lúa đã ngả vàng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2967.25,
+          "end": 2970.75,
+          "speaker": "NV057",
+          "text": "Về đi. Trận xong rồi, giờ đến lượt ruộng cần người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2973.75,
+          "end": 2981.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau thời Bắc thuộc lâu dài, việc có vua và kinh đô riêng được xem là mốc mở ra thời kỳ độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 2984,
+          "end": 2993.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng một kinh đô mới chỉ là chỗ bắt đầu; điều người ở trong thành phải lo tiếp theo là giữ cho cuộc sống ngoài kia được yên ổn.",
           "label": "narration"
         }
       ],
@@ -747,39 +1668,200 @@
       "audio_direction": "Bút, gió, sáo chủ đề trước quay lại",
       "lines": [
         {
+          "start": 3002.5,
+          "end": 3006.75,
+          "speaker": "NV054",
+          "text": "Nàng lật mãi cuốn sổ ấy, còn chỗ nào chưa yên lòng sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3008,
+          "end": 3012.75,
+          "speaker": "NV055",
+          "text": "Thiếp đếm lại tên người, tên việc. Đọc xong rồi mà lòng vẫn chưa nhẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3015,
-          "end": 3030,
+          "end": 3023.75,
           "speaker": "NV055",
           "text": "Trăm quan đã có, áo mũ đã định. Nhưng thiếp vẫn lo, chàng ạ. Đất này mới yên, lòng người còn chưa quen có vua của mình.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3026,
+          "end": 3031.5,
+          "speaker": "NV054",
+          "text": "Nàng lo đúng. Đóng cọc, nhử thuyền là việc mấy con nước. Còn việc này thì khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3034,
-          "end": 3046,
+          "end": 3039.25,
           "speaker": "NV054",
           "text": "Thắng một trận trên sông thì nhanh. Giữ cho dân yên mấy chục năm mới khó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3040.5,
+          "end": 3044.75,
+          "speaker": "NV055",
+          "text": "Bát nước này thiếp vẫn để bên cửa, từ hôm chàng ra sông.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3045.5,
+          "end": 3048.5,
+          "speaker": "NV054",
+          "text": "Cứ để đó, cho ta nhớ những ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3050,
-          "end": 3058,
+          "end": 3052.5,
           "speaker": "NV055",
           "text": "Vậy chàng định bắt đầu từ đâu?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3054.25,
+          "end": 3060,
+          "speaker": "NV054",
+          "text": "Ta nghĩ mấy đêm rồi, nàng ạ. Không bắt đầu từ cung điện, cũng không từ trăm quan.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3062,
-          "end": 3073,
+          "end": 3069,
           "speaker": "NV054",
           "text": "Từ những người đã đóng cọc, chèo thuyền ở Bạch Đằng. Họ phải được trở về ruộng, về thuyền của họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3070.25,
+          "end": 3075.5,
+          "speaker": "NV055",
+          "text": "Vậy thiếp sẽ dặn người ở sân, ai đến xin về quê thì đừng giữ lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3077,
-          "end": 3099,
+          "end": 3093,
           "speaker": "Ngọc Linh",
           "text": "Thoại trên là sáng tác. Hơn năm trăm năm sau, sử thần Ngô Sĩ Liên viết trong Đại Việt sử ký toàn thư rằng Ngô Quyền tuy chỉ xưng vương, chưa xưng đế hay đặt niên hiệu, nhưng nhờ ông mà chính thống nước Việt đã được nối lại.",
           "label": "narration"
+        },
+        {
+          "start": 3096,
+          "end": 3106,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại gian phòng, hai người tiếp tục bàn chuyện sau chiến tranh, những điều sử không chép lại nhưng giúp ta hình dung gánh nặng của buổi đầu dựng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 3108.5,
+          "end": 3113,
+          "speaker": "NV055",
+          "text": "Thuyền hỏng nhiều lắm. Dân ven sông hỏi bao giờ có gỗ sửa lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3115.5,
+          "end": 3120.75,
+          "speaker": "NV054",
+          "text": "Gỗ cứ lấy từ rừng gần. Trước mùa mưa, thuyền nào cũng phải xuống nước được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3123.25,
+          "end": 3127,
+          "speaker": "NV055",
+          "text": "Còn những nhà có người không trở về, chàng định thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3129.5,
+          "end": 3134.75,
+          "speaker": "NV054",
+          "text": "Thóc trong kho chia cho họ trước. Đừng để mẹ già, con nhỏ phải đi xin.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3137.25,
+          "end": 3147.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình cận vào một tờ văn tự để trắng. Phim không phục dựng chiếu thư nào, vì các nguồn được dùng không chép lời lẽ văn bản nào của triều Ngô.",
+          "label": "narration"
+        },
+        {
+          "start": 3150,
+          "end": 3158.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì sử ghi về buổi đầu ấy khá ngắn: xưng vương, định đô, lập hoàng hậu, đặt quan chức và quy định lễ nghi, y phục.",
+          "label": "narration"
+        },
+        {
+          "start": 3161.25,
+          "end": 3168.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngoài sân, có người đến hỏi việc, một cảnh dựng để gợi nhịp sống thường ngày quanh nơi làm việc của nhà vua.",
+          "label": "narration"
+        },
+        {
+          "start": 3171.25,
+          "end": 3175.75,
+          "speaker": "NV058",
+          "text": "Bẩm, anh em ở bến sông nhờ con hỏi: bao giờ được về cấy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3178.25,
+          "end": 3182.5,
+          "speaker": "NV054",
+          "text": "Về ngay. Ai còn sức thì giúp làng bên sửa bờ ruộng trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3185,
+          "end": 3190,
+          "speaker": "NV058",
+          "text": "Dạ. Anh em mừng lắm. Có người bảo mấy đêm liền vẫn mơ thấy nước triều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3192.5,
+          "end": 3197.5,
+          "speaker": "NV055",
+          "text": "Cậu nhắn họ mang theo cơm nắm mà ăn dọc đường, đường về còn xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3200,
+          "end": 3209,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Quyền nhìn ra ngoài thành, nơi đồng ruộng trải về phía xa, khi những người từng ở Bạch Đằng đang dần trở lại với việc thường ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 3211.5,
+          "end": 3220.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chính quyền mới về sau còn gặp nhiều biến động; đó là câu chuyện riêng của giai đoạn sau, không phải điều quyết định thắng bại ở Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 3223.5,
+          "end": 3227.25,
+          "speaker": "NV054",
+          "text": "Nàng xem, khói bếp đã lên ở các xóm ngoài kia rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3229.75,
+          "end": 3233.25,
+          "speaker": "NV055",
+          "text": "Khói bếp lên đều thì lòng người mới yên, chàng ạ.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "act": 3,
@@ -835,24 +1917,122 @@
       "audio_direction": "Nhạc chủ đề kết hợp P02/P06/P13, tiết chế",
       "lines": [
         {
+          "start": 3243.5,
+          "end": 3252,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện khép lại bằng một dòng thời gian dài, nơi các mốc tự chủ trước năm chín trăm ba mươi tám lần lượt hiện lên.",
+          "label": "narration"
+        },
+        {
           "start": 3255,
-          "end": 3282,
+          "end": 3276.5,
           "speaker": "Ngọc Linh",
           "text": "Khi nói chiến thắng Bạch Đằng năm 938 kết thúc hơn một nghìn năm Bắc thuộc, chúng ta nói về một bước ngoặt lâu dài trong lịch sử. Giai đoạn Bắc thuộc trước đó có những thời điểm giành được quyền tự chủ, chẳng hạn dưới Trưng Vương hoặc Vạn Xuân. Không phải suốt hơn một nghìn năm mọi năm đều có cùng một chế độ.",
           "label": "narration"
         },
         {
+          "start": 3277.75,
+          "end": 3290.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên dòng thời gian, mốc Bạch Đằng năm chín trăm ba mươi tám nối liền với Cổ Loa năm chín trăm ba mươi chín: một bên là thắng lợi trên sông, một bên là việc xưng vương, định đô.",
+          "label": "narration"
+        },
+        {
+          "start": 3291.25,
+          "end": 3295.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mốc này đứng gần nhau nhưng không thể gộp làm một.",
+          "label": "narration"
+        },
+        {
           "start": 3297,
-          "end": 3316,
+          "end": 3311.75,
           "speaker": "Ngọc Linh",
           "text": "Họ Khúc và Dương Đình Nghệ trước Ngô Quyền cũng đã có những bước quan trọng. Bởi vậy chiến thắng năm 938 nên được nhìn như một mốc quyết định trong tiến trình ấy, chứ không phải một sự kiện từ hư không xuất hiện.",
           "label": "narration"
         },
         {
+          "start": 3314,
+          "end": 3319,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc rằng thời Bắc thuộc kéo dài nhưng có gián đoạn.",
+          "label": "narration"
+        },
+        {
+          "start": 3321,
+          "end": 3328.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa của năm chín trăm ba mươi tám là mở ra thời kỳ độc lập, khép lại thời Bắc thuộc lâu dài.",
+          "label": "narration"
+        },
+        {
           "start": 3331,
-          "end": 3359,
+          "end": 3353.5,
           "speaker": "Ngọc Linh",
           "text": "Sau năm 939, chính quyền của Ngô Quyền còn phải trải qua nhiều vấn đề. Việc độc lập là bước mở; giữ ổn định, tổ chức người dân và giải quyết mâu thuẫn bên trong là trách nhiệm kéo dài của những thế hệ sau. Điều đó giải thích vì sao câu chuyện sử Việt không thể dừng lại ở hình ảnh một dòng sông hay một chiến thắng.",
+          "label": "narration"
+        },
+        {
+          "start": 3357.5,
+          "end": 3368,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Trưng Vương và Vạn Xuân hiện trên lớp chữ hồi tưởng, nhắc rằng ý chí tự chủ đã nhiều lần trỗi dậy trước khi Ngô Quyền ra sông Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 3371.75,
+          "end": 3380.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những lần ấy cho thấy người Việt từng giành lại quyền tự chủ, dù chưa giữ được lâu dài như sau mốc năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 3384.25,
+          "end": 3395.25,
+          "speaker": "Ngọc Linh",
+          "text": "Về chính trận đánh, Toàn thư kể trình tự đóng cọc, nhử quân Nam Hán khi triều lên và đánh khi triều rút, nhưng không cho ta biết vị trí hay số lượng cọc.",
+          "label": "narration"
+        },
+        {
+          "start": 3399,
+          "end": 3411.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các bãi cọc khảo cổ được Bảo tàng Lịch sử quốc gia giới thiệu gắn với trận năm một nghìn hai trăm tám mươi tám, và chưa thể xem là dấu tích của năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 3415,
+          "end": 3424,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay cả kết cục của chủ tướng Lưu Hoằng Tháo, các bộ sử cũng chép không giống nhau, nên phim chỉ nói ở mức ông mất trong trận.",
+          "label": "narration"
+        },
+        {
+          "start": 3427.75,
+          "end": 3436.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình Ngô Quyền tan dần vào mặt thành, như cách tên ông gắn với Cổ Loa trong ký ức về buổi đầu của thời kỳ độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 3440,
+          "end": 3448,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi lại thật ngắn gọn: một thắng lợi trên sông, rồi việc xưng vương, định đô và những bước tổ chức đầu tiên.",
+          "label": "narration"
+        },
+        {
+          "start": 3451.75,
+          "end": 3460,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm bản đồ khái quát hiện ra, không vẽ đường ranh hiện đại, chỉ gợi vùng đất nơi chính quyền tự chủ vừa được dựng lên.",
+          "label": "narration"
+        },
+        {
+          "start": 3463.75,
+          "end": 3474,
+          "speaker": "Ngọc Linh",
+          "text": "Từ dòng sông đến tòa thành, chặng đường của Ngô Quyền đã thành một mốc lớn, nhưng việc giữ gìn nền độc lập còn tiếp nối qua nhiều thế hệ về sau.",
           "label": "narration"
         }
       ],
@@ -907,17 +2087,59 @@
       "audio_direction": "Sáo cuối, trống nghi lễ thấp",
       "lines": [
         {
+          "start": 3483.25,
+          "end": 3492.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng Bạch Đằng, năm chín trăm ba mươi chín, Ngô Quyền xưng vương và định đô ở Cổ Loa, mở ra một chính quyền tự chủ.",
+          "label": "narration"
+        },
+        {
           "start": 3495,
-          "end": 3521,
+          "end": 3516,
           "speaker": "Ngọc Linh",
           "text": "Ngô Quyền mất năm 944. Những biến động sau đó dẫn tới thời cát cứ, thường được gọi là loạn mười hai sứ quân. Đinh Bộ Lĩnh thống nhất đất nước và lập Đại Cồ Việt năm 968, đặt kinh đô Hoa Lư. Những sự kiện này nối hai giai đoạn; không coi chúng là một hệ quả tức thì của trận đánh năm 938.",
           "label": "narration"
         },
         {
+          "start": 3517.5,
+          "end": 3523,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là núi và đồng tượng trưng cho Hoa Lư, nơi triều Đinh đặt kinh đô.",
+          "label": "narration"
+        },
+        {
+          "start": 3524,
+          "end": 3534.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Cổ Loa đến Hoa Lư, trung tâm quyền lực đã đổi chỗ, còn việc giữ vững một chính quyền tự chủ vẫn là mối lo của mỗi triều đại nối tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 3536,
-          "end": 3563,
+          "end": 3557.5,
           "speaker": "Ngọc Linh",
           "text": "Đến năm 979, triều Đinh đối diện một khủng hoảng lớn. Triều Tống ở phía bắc lại trở thành sức ép bên ngoài. Tập tiếp theo sẽ kể chặng chuyển giao từ nhà Đinh sang nhà Tiền Lê, với Dương thái hậu và Lê Hoàn. Câu hỏi về việc bảo vệ nền độc lập sẽ xuất hiện lần nữa, trong một hoàn cảnh chính trị khác.",
+          "label": "narration"
+        },
+        {
+          "start": 3560,
+          "end": 3571.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Đinh Bộ Lĩnh và quốc hiệu Đại Cồ Việt hiện lên như một dấu mốc, nhưng con đường từ Bạch Đằng đến đó dài và nhiều khúc quanh, không đi thẳng một mạch.",
+          "label": "narration"
+        },
+        {
+          "start": 3573.25,
+          "end": 3585,
+          "speaker": "Ngọc Linh",
+          "text": "Điều còn lại rõ nhất từ năm chín trăm ba mươi tám là mốc mà sử ghi: thắng lợi trên sông Bạch Đằng khép lại thời Bắc thuộc lâu dài và mở ra thời kỳ độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 3587,
+          "end": 3597,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiếng sáo lắng xuống, chiếc áo long cổn hiện ra, đưa chúng ta sang tập sau, nơi câu chuyện về ngai vàng và nền độc lập lại được kể tiếp.",
           "label": "narration"
         }
       ],

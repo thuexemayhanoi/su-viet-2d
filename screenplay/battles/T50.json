@@ -21,9 +21,11 @@
   "context": "Cuộc chiến Nguyên–Trần lần thứ ba kết thúc năm 1288. Trận thủy chiến Bạch Đằng được ghi trong Toàn thư; nghiên cứu khảo cổ các bãi cọc góp phần nhận diện cảnh quan lịch sử.",
   "outcome": "Quân Trần chiến thắng; Ô Mã Nhi, Phàn Tiếp, Tích Lệ Cơ Ngọc nằm trong số các tướng bị bắt theo Toàn thư. Cuộc chiến lần ba đi đến kết thúc, nền tự chủ được bảo vệ.",
   "historical_limits": "Không trộn với Bạch Đằng năm 938. Không dùng chi tiết sử kể về Văn Hổ đến Bạch Đằng để thay sự kiện Vân Đồn; ghi sự không đồng nhất của nguồn. Bãi cọc Cao Quỳ có kết luận nghiên cứu và vấn đề cần khảo cứu thêm, không đồng nhất toàn bộ cọc với một sơ đồ trận. Không tái dựng tuyến, trình tự tấn công, lời địch hoặc con số chưa đối chiếu.",
-  "pronunciation": "Bạch Đằng; Nguyễn Khoái; Đỗ Hành; Ô Mã Nhi; Phàn Tiếp; Tích Lệ Cơ Ngọc; Cao Quỳ.",
+  "pronunciation": "Bạch Đằng; Nguyễn Khoái; Đỗ Hành; Ô Mã Nhi; Phàn Tiếp; Tích Lệ Cơ Ngọc; Cao Quỳ.; Trương Văn Hổ; Vân Đồn; Vạn Kiếp; Văn Hổ; Vân Đồn; Vạn Kiếp",
   "issues": [
-    "Tên NV118 trong thư viện dạng Tích Lệ Cơ, Toàn thư ghi Tích Lệ Cơ Ngọc; giữ ID. Cần đối chiếu Nguyên sử và báo cáo khảo cổ gốc; không áp đặt vị trí cọc."
+    "Tên NV118 trong thư viện dạng Tích Lệ Cơ, Toàn thư ghi Tích Lệ Cơ Ngọc; giữ ID. Cần đối chiếu Nguyên sử và báo cáo khảo cổ gốc; không áp đặt vị trí cọc.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 67 câu, phủ 19% → 44%. Đã lấp đủ hai mươi bảy khe cho bảy cảnh: lời dẫn bám hình, nêu rõ giới hạn nguồn (chi tiết Văn Hổ không đồng nhất, bãi cọc Cao Quỳ còn cần khảo cứu, không vẽ sơ đồ trận); thoại đời thường cho cảnh dàn dựng; cảnh trận dùng lệnh ngắn, kết quả theo Toàn thư; không dùng chữ số, không thêm con số hay địa danh mới. Ý chưa có trong tư liệu cấp (cần duyệt): Đỗ Hành gắn với việc bắt Ô Mã Nhi: lấy từ mô tả nhân vật NV102 trong danh sách người nói, phạm vi S58 có nhắc Đỗ Hành nhưng không ghi cụ thể chi tiết này.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 52 câu, phủ 44% → 61%. Đã lấp đủ hai mươi mốt khe cho các cảnh S08 đến S12: thoại đời thường cho cảnh dramatization, lời dẫn bám hình và nguồn cho cảnh historical; tách trận năm chín trăm ba mươi tám, ghi sự chưa thống nhất về Văn Hổ, nêu giới hạn báo cáo bãi cọc Cao Quỳ; không thêm con số, nhân vật hay địa danh ngoài tư liệu (không nhắc mốc chín trăm tám mươi mốt và tên vùng đồi vì không có trong nguồn)."
   ],
   "qa": {
     "history": {
@@ -95,17 +97,66 @@
       "audio_direction": "Nước, sáo trầm, khoảng lặng",
       "lines": [
         {
+          "start": 4.25,
+          "end": 11.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sương còn phủ trên mặt sông. Nước chảy chậm về phía cửa biển, như mang theo nhiều lớp thời gian lên nhau.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 38,
+          "end": 33.5,
           "speaker": "Ngọc Linh",
           "text": "Trong lịch sử Đại Việt, Bạch Đằng là một địa danh gợi nhiều ký ức. Năm chín trăm ba mươi tám gắn với Ngô Quyền. Năm chín trăm tám mươi mốt thuộc cuộc kháng chiến thời Lê Đại Hành. Còn hôm nay, chúng ta kể chuyện của nhà Trần năm một nghìn hai trăm tám mươi tám.",
           "label": "narration"
         },
         {
+          "start": 38,
+          "end": 48.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vùng cửa biển hiện ra mờ trong sương. Cùng một tên sông, nhưng người xưa đã đứng ở đây trong những hoàn cảnh rất khác nhau, với những đối thủ khác nhau.",
+          "label": "narration"
+        },
+        {
           "start": 53,
-          "end": 66,
+          "end": 62.5,
           "speaker": "Ngọc Linh",
           "text": "Những sự kiện ấy không phải cùng một trận. Mỗi lần nhắc tên con sông này là mở ra một hoàn cảnh chính trị và một thời đại riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 74,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ một nghìn hai trăm tám mươi tám hiện lên cùng tên nhà Trần. Đó là năm cuộc chiến Nguyên Trần lần thứ ba đi đến hồi kết.",
+          "label": "narration"
+        },
+        {
+          "start": 76.25,
+          "end": 84.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trận thủy chiến trên sông Bạch Đằng được chép trong Đại Việt sử ký toàn thư, bộ sử là nguồn chính cho câu chuyện hôm nay.",
+          "label": "narration"
+        },
+        {
+          "start": 86.5,
+          "end": 95.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh trang sử, các nghiên cứu khảo cổ về những bãi cọc dưới lòng đất giúp ta nhận diện cảnh quan lịch sử của vùng sông này.",
+          "label": "narration"
+        },
+        {
+          "start": 97.75,
+          "end": 106.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng sử chép ngắn gọn, còn hiện vật thì cần được đọc thận trọng. Có những điều đã rõ, cũng có những điều sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 108.5,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước lúc này phản chiếu từng lớp mây, cũng như câu chuyện sẽ được kể theo từng lớp, từ bối cảnh đến kết quả.",
           "label": "narration"
         }
       ],
@@ -149,17 +200,66 @@
       "audio_direction": "Nhạc dây mộc, tiếng bến xa",
       "lines": [
         {
+          "start": 124,
+          "end": 131.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ mặt sông, hình ảnh chuyển dần về vùng Vân Đồn, nơi câu chuyện năm ấy bắt đầu rẽ sang một hướng khác.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 158,
+          "end": 153.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc xâm lược lần thứ ba của nhà Nguyên diễn ra sau hai lần thất bại trước đó. Thoát Hoan chỉ huy lực lượng lớn trên bộ, Ô Mã Nhi và các tướng khác giữ vai trò quan trọng trên biển. Đoàn tiếp tế do Trương Văn Hổ đảm nhiệm đã thất bại ở vùng Vân Đồn.",
           "label": "narration"
         },
         {
+          "start": 158,
+          "end": 168.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thăng Long hiện lên vắng lặng như một ký ức. Trong bối cảnh kháng chiến, thành ấy cùng Vạn Kiếp là những địa danh được nhắc nhiều trong các bài tổng hợp.",
+          "label": "narration"
+        },
+        {
           "start": 173,
-          "end": 188,
+          "end": 184,
           "speaker": "Ngọc Linh",
           "text": "Việc quân Nguyên chiếm được nhiều địa bàn không giải quyết được khó khăn duy trì chiến tranh. Đó là hoàn cảnh để hiểu trận Bạch Đằng, chứ không chỉ nhìn riêng mặt sông.",
+          "label": "narration"
+        },
+        {
+          "start": 186.25,
+          "end": 195.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từng tên địa danh hiện riêng trên khung hình: Vân Đồn, Vạn Kiếp, Thăng Long. Mỗi nơi là một mảnh của bức tranh kháng chiến những năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 197,
+          "end": 206.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nói thêm một điều về nguồn. Có chỗ sử kể Trương Văn Hổ gắn với vùng Bạch Đằng, khác với những gì thường được kể về Vân Đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 208.25,
+          "end": 218.75,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn không hoàn toàn đồng nhất ở chi tiết này, nên chúng tôi không dùng nó để thay cho sự kiện Vân Đồn, mà ghi lại như một điểm cần đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 220.5,
+          "end": 228.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chung của các nguồn là đoàn tiếp tế thất bại khiến việc duy trì chiến tranh của quân Nguyên thêm nhiều khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 230,
+          "end": 236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh trở lại dòng sông rộng, nơi những khó khăn ấy dẫn tới trận thủy chiến được sử chép lại.",
           "label": "narration"
         }
       ],
@@ -203,39 +303,144 @@
       "audio_direction": "Gỗ, tiếng vải, không nhạc",
       "lines": [
         {
+          "start": 242.75,
+          "end": 248,
+          "speaker": "NV101",
+          "text": "Buộc khăn cho chặt vào. Gió sông sáng nay lạnh, nước bắn lên là ướt vai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249.5,
+          "end": 252.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, tay tôi run quá, buộc mãi không xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 264,
+          "end": 261.25,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, cha tôi từng kể về một người quê nhà không trở về sau cuộc chiến trước.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 262.25,
+          "end": 264.25,
+          "speaker": "NV101",
+          "text": "Người cùng làng với cậu sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 265,
+          "end": 266.75,
+          "speaker": "Quân lính",
+          "text": "Dạ, sát vách nhà tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 268,
-          "end": 272,
+          "end": 270.5,
           "speaker": "NV101",
           "text": "Nhà người ấy còn ở đó không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 272,
+          "end": 274.25,
+          "speaker": "NV101",
+          "text": "Uống ngụm nước đã, rồi kể tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 276,
-          "end": 283,
+          "end": 280.75,
           "speaker": "Quân lính",
           "text": "Còn. Mẹ tôi thường mang rau sang. Tôi vẫn hay qua giúp chẻ củi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 282.25,
+          "end": 285.5,
+          "speaker": "NV101",
+          "text": "Cậu là đứa tốt. Bà ấy chắc quý cậu lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 287,
-          "end": 298,
+          "end": 294.75,
           "speaker": "NV101",
           "text": "Vậy khi nghĩ đến đất nước, hãy nhớ cả gian nhà ấy. Không phải chỉ có thành quách hay danh tiếng của tướng quân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 296.75,
+          "end": 300,
+          "speaker": "NV101",
+          "text": "Giữ lấy mình, mà cũng giữ lấy người bên cạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 302,
-          "end": 308,
+          "end": 305.75,
           "speaker": "Quân lính",
           "text": "Tôi hiểu. Nếu ngày yên tới, tôi lại qua thăm bà.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 307.25,
+          "end": 314,
+          "speaker": "Ngọc Linh",
+          "text": "Nguyễn Khoái là một trong những tướng được Đại Việt sử ký toàn thư nhắc tên trong cuộc chiến năm ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 315.25,
+          "end": 324.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép những bữa cơm, những gian nhà hay nỗi nhớ của người lính. Nhưng sau mỗi dòng ngắn gọn ấy là rất nhiều gia đình đang chờ tin.",
+          "label": "narration"
+        },
+        {
+          "start": 326,
+          "end": 329,
+          "speaker": "Quân lính",
+          "text": "Nước hôm nay đục quá, chẳng nhìn thấy đáy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 330,
+          "end": 334.5,
+          "speaker": "NV101",
+          "text": "Sông này vốn vậy. Người chèo đò ở đây quen mắt hơn ta nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335.5,
+          "end": 338.25,
+          "speaker": "Quân lính",
+          "text": "Tướng quân nghe kìa, gió đổi hướng rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 339.25,
+          "end": 342.5,
+          "speaker": "NV101",
+          "text": "Ừ. Về chỗ đi, ăn nắm cơm cho chắc bụng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 343.75,
+          "end": 346.25,
+          "speaker": "Quân lính",
+          "text": "Dạ. Tôi để phần tướng quân một nắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 347.25,
+          "end": 356.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai gương mặt cùng hướng ra phía gió. Trước một trận lớn, điều người ta mang theo đôi khi chỉ là lời dặn và một hình ảnh quê nhà.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -278,38 +483,122 @@
       "audio_direction": "Đàn dây, tiếng nước",
       "lines": [
         {
+          "start": 363,
+          "end": 366.75,
+          "speaker": "NV091",
+          "text": "Thưa phụ hoàng, gió sông lạnh, xin người khoác thêm áo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 368.5,
+          "end": 372.25,
+          "speaker": "NV090",
+          "text": "Ta không sao. Con ngồi xuống đây với ta một lúc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 385,
+          "end": 382.25,
           "speaker": "NV090",
           "text": "Ngày còn ở kinh thành, con đã nghe nhiều chuyện về những người chịu cực vì triều đình phải lo chống giặc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 384.25,
+          "end": 386.75,
+          "speaker": "NV090",
+          "text": "Con còn nhớ những gương mặt ấy chứ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 389,
-          "end": 396,
+          "end": 394,
           "speaker": "NV091",
           "text": "Con vẫn nhớ. Khi họ phải rời nhà, có người chẳng kịp mang theo gì.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 395.5,
+          "end": 398.5,
+          "speaker": "NV091",
+          "text": "Bờ bên kia, chắc cũng có nhà như thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 400,
-          "end": 405,
+          "end": 402.75,
           "speaker": "NV090",
           "text": "Đừng quên khi triều đình đã yên vị.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 404.5,
+          "end": 407,
+          "speaker": "NV091",
+          "text": "Con xin ghi nhớ lời phụ hoàng dặn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 409,
-          "end": 416,
+          "end": 413.75,
           "speaker": "NV091",
           "text": "Con mong ngày được nghe dân nói chuyện thu hoạch hơn là tin quân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 415.25,
+          "end": 418.5,
+          "speaker": "NV090",
+          "text": "Ta cũng mong thế. Uống chén trà đi, kẻo nguội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 420,
-          "end": 432,
+          "end": 428.75,
           "speaker": "Ngọc Linh",
           "text": "Đối thoại tưởng tượng, không phải lời ghi của hai vua. Cảnh họ xuất hiện giữ vai trò lịch sử được sử ghi nhận trong chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 431,
+          "end": 441.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay đặt chén trà xuống, một nhịp chậm giữa những ngày căng thẳng. Những dòng sử ngắn gọn không cho ta biết hai người đã nghĩ gì trong những phút như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 443.25,
+          "end": 447,
+          "speaker": "NV091",
+          "text": "Phụ hoàng, trà này là của người dân bến dưới mang lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 448.75,
+          "end": 452,
+          "speaker": "NV090",
+          "text": "Vậy thì càng phải uống cho hết, đừng để phí.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 453.5,
+          "end": 455.5,
+          "speaker": "NV091",
+          "text": "Con sẽ nhớ vị trà này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 457,
+          "end": 467.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc chiến lần thứ ba không chỉ đặt trên vai các tướng ngoài trận. Sự có mặt của Thượng hoàng và nhà vua cho thấy chiến dịch gắn với cả hoàng gia.",
+          "label": "narration"
+        },
+        {
+          "start": 469,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Góc thuyền lặng đi. Phía trước là mặt sông, và những gì sử chép về nơi ấy sẽ được kể tiếp bằng hiện vật.",
           "label": "narration"
         }
       ],
@@ -353,17 +642,66 @@
       "audio_direction": "Âm mộc sâu, im nhẹ",
       "lines": [
         {
+          "start": 484.25,
+          "end": 491.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, mặt nước và những đường rừng ven sông hiện ra trong sương, chia thành từng lớp gần xa.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 521,
+          "end": 515.75,
           "speaker": "Ngọc Linh",
           "text": "Sử sách liên hệ trận Bạch Đằng năm ấy với việc sử dụng cọc gỗ và đặc điểm của vùng sông. Ngày nay, các nhà khảo cổ đã tìm thấy những bãi cọc ở nhiều khu vực thuộc cảnh quan lịch sử Bạch Đằng. Năm hai nghìn không trăm mười chín, việc nghiên cứu ở Cao Quỳ bổ sung thêm tư liệu quan trọng.",
           "label": "narration"
         },
         {
+          "start": 520.5,
+          "end": 531.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là những dấu cọc gỗ được trình bày như hình hiện vật khảo cổ. Chúng tôi không dựng chúng thành một trận địa, vì nguồn không cho phép làm vậy.",
+          "label": "narration"
+        },
+        {
           "start": 536,
-          "end": 546,
+          "end": 543,
           "speaker": "Ngọc Linh",
           "text": "Những dấu tích có thể mở rộng câu hỏi, không phải tự động trả lời từng chi tiết của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 545.75,
+          "end": 556.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ di tích vùng Bạch Đằng hiện lên. Báo cáo nghiên cứu ở Cao Quỳ đưa ra những nhận định về niên đại của bãi cọc và về cảnh quan sông nước xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 558.75,
+          "end": 565,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng với những kết luận ấy, chính báo cáo cũng nêu những vấn đề cần tiếp tục khảo cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 567.25,
+          "end": 577.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, không nên coi mọi chiếc cọc tìm thấy là thuộc về cùng một sơ đồ trận đánh, hay vẽ ra đường đi của từng đoàn thuyền từ vị trí cọc.",
+          "label": "narration"
+        },
+        {
+          "start": 580,
+          "end": 586.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các bãi cọc góp phần làm rõ là cảnh quan nơi sử chép đã diễn ra trận thủy chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 588.75,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình cọc hòa dần vào nước, khép lại một lớp tư liệu, trước khi ta nhìn kỹ hơn vào chính những thớ gỗ.",
           "label": "narration"
         }
       ],
@@ -407,17 +745,66 @@
       "audio_direction": "Tiếng nước rất nhẹ, trầm mộc",
       "lines": [
         {
+          "start": 603.75,
+          "end": 611.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh là những thớ gỗ dựng minh họa, gợi hình dáng các hiện vật mà giới khảo cổ đưa lên từ lòng đất.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 633,
+          "end": 628.75,
           "speaker": "Ngọc Linh",
           "text": "Một đoạn gỗ vùi dưới đất có thể kể chuyện bằng tuổi của vật liệu, dấu gia công và lớp trầm tích quanh nó. Nhưng liên hệ vật chứng ấy với một sự kiện cụ thể còn cần nhiều bước nghiên cứu.",
           "label": "narration"
         },
         {
+          "start": 633.25,
+          "end": 643.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước đổi ánh theo giờ trong ngày. Cảnh quan sông cũng đổi theo thời gian, nên nơi tìm thấy cọc hôm nay chưa chắc giống hệt bờ nước năm xưa.",
+          "label": "narration"
+        },
+        {
           "start": 648,
-          "end": 669,
+          "end": 664.5,
           "speaker": "Ngọc Linh",
           "text": "Các học giả cũng phải xem lại cách hình dung về hệ thống sông cổ, về nơi từng là nước và nơi ngày nay thành đồng ruộng. Chúng ta không lấy hình chiếu một con sông hiện đại rồi khẳng định đó là toàn bộ không gian thế kỷ mười ba.",
+          "label": "narration"
+        },
+        {
+          "start": 666.5,
+          "end": 676.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên các khu vực khảo cổ được đặt trong khung riêng, tách khỏi hình sông. Cách trình bày ấy nhắc rằng mỗi nơi có hồ sơ nghiên cứu của riêng nó.",
+          "label": "narration"
+        },
+        {
+          "start": 678.25,
+          "end": 686.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cao Quỳ là khu vực được Bảo tàng Lịch sử quốc gia giới thiệu kết quả nghiên cứu năm hai nghìn không trăm mười chín.",
+          "label": "narration"
+        },
+        {
+          "start": 687.75,
+          "end": 697.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh không có mũi tên, không có ký hiệu thuyền hay vị trí đóng quân. Đó là chủ ý, vì tư liệu chưa đủ để vẽ những đường ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 699,
+          "end": 708.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử viết cho người đọc thời trước, khảo cổ đọc dấu vết trong đất. Hai nguồn ấy bổ sung cho nhau, nhưng không nguồn nào thay được nguồn nào.",
+          "label": "narration"
+        },
+        {
+          "start": 710,
+          "end": 717,
+          "speaker": "Ngọc Linh",
+          "text": "Với những hiểu biết ấy, chúng ta trở lại với trang Toàn thư, nơi trận Bạch Đằng được ghi bằng kết quả.",
           "label": "narration"
         }
       ],
@@ -461,24 +848,108 @@
       "audio_direction": "Trống dồn, nước, tiếng hô, ngắt",
       "lines": [
         {
+          "start": 723.75,
+          "end": 731.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía xa, cờ nhà Trần và cờ nhà Nguyên hiện lên trong mây. Màu cờ ở đây là quy ước mỹ thuật của phim.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 759,
+          "end": 754.25,
           "speaker": "Ngọc Linh",
           "text": "Đại Việt sử ký toàn thư ghi lại chiến thắng lớn của quân Trần tại Bạch Đằng. Trần Quốc Tuấn giữ vai trò chủ chốt. Sử nhắc Nguyễn Khoái trong cuộc chiến và việc hai vua nhà Trần tham gia. Những con người ấy hiện diện trong một sự kiện tập thể lớn hơn bất cứ cá nhân nào.",
           "label": "narration"
         },
         {
+          "start": 755.75,
+          "end": 757.5,
+          "speaker": "Quân lính",
+          "text": "Trống giục rồi, anh em!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 758.5,
+          "end": 761,
+          "speaker": "NV101",
+          "text": "Giữ chặt mái chèo! Theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 763,
-          "end": 765,
+          "end": 764.25,
           "speaker": "Quân lính",
           "text": "Đại Việt!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 769,
-          "end": 782,
+          "end": 779,
           "speaker": "Ngọc Linh",
           "text": "Không thể xác lập toàn bộ những khoảnh khắc giao chiến từ các dòng chép còn lại. Ta kể bằng hình ảnh khái quát về sự đối đầu và kết quả.",
+          "label": "narration"
+        },
+        {
+          "start": 780.25,
+          "end": 786.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh mạn thuyền gỗ mờ trong sương. Tiếng hô vang lên rồi ngắt, nhường chỗ cho tiếng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 787.25,
+          "end": 789.5,
+          "speaker": "Quân lính",
+          "text": "Bám sát vào! Đừng để lạc thuyền!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 790,
+          "end": 792.25,
+          "speaker": "NV102",
+          "text": "Giữ hàng! Nghe hiệu trống mà làm!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 793,
+          "end": 803,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Đại Việt sử ký toàn thư, quân Trần giành chiến thắng. Trong số các tướng nhà Nguyên bị bắt có Ô Mã Nhi, Phàn Tiếp và Tích Lệ Cơ Ngọc.",
+          "label": "narration"
+        },
+        {
+          "start": 803.75,
+          "end": 811.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Đỗ Hành được nhắc gắn với việc bắt Ô Mã Nhi, một chi tiết cho thấy sử chú ý đến từng người góp công.",
+          "label": "narration"
+        },
+        {
+          "start": 812.5,
+          "end": 814.75,
+          "speaker": "Quân lính",
+          "text": "Thắng rồi! Thắng rồi, anh em ơi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 815.5,
+          "end": 824.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với trận này, cuộc chiến lần thứ ba đi đến kết thúc. Nền tự chủ của Đại Việt được bảo vệ sau những năm tháng gian nan.",
+          "label": "narration"
+        },
+        {
+          "start": 825,
+          "end": 828,
+          "speaker": "NV101",
+          "text": "Báo về làng đi, nói mẹ cậu yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 828.5,
+          "end": 836.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Đại Việt hiện rõ dần trên mặt sông, khép lại phần kể về trận thủy chiến năm một nghìn hai trăm tám mươi tám.",
           "label": "narration"
         }
       ],
@@ -522,38 +993,129 @@
       "audio_direction": "Hơi thở, vỗ mạn, nhạc lặng",
       "lines": [
         {
+          "start": 842.5,
+          "end": 844.5,
+          "speaker": "Quân lính",
+          "text": "Thở chậm thôi, nước rút rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 846,
+          "end": 849.5,
+          "speaker": "Quân lính",
+          "text": "Thuyền mình còn nổi, tay mình còn cầm được mái chèo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 850.75,
+          "end": 852.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, tôi nghe rồi đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 855,
-          "end": 861,
+          "end": 858.75,
           "speaker": "Quân lính",
           "text": "Nghe tiếng nước như trước mà tôi vẫn chưa dám tin.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 860.5,
+          "end": 863,
+          "speaker": "Quân lính",
+          "text": "Tôi ngồi đây, cứ để tôi thở đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 865,
-          "end": 870,
+          "end": 868.25,
           "speaker": "NV102",
           "text": "Ngồi yên một lúc. Còn ai cần giúp thì gọi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 870,
+          "end": 872.25,
+          "speaker": "NV102",
+          "text": "Anh quê ở đâu, làm nghề gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 874,
-          "end": 884,
+          "end": 881,
           "speaker": "Quân lính",
           "text": "Thuyền nhà tôi ở làng từng chở hàng, nước cũng vỗ thế này. Tôi chỉ mong lại được nghe tiếng ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 883,
+          "end": 886,
+          "speaker": "Quân lính",
+          "text": "Tôi sợ về rồi không còn nghe được nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 888,
-          "end": 895,
+          "end": 893,
           "speaker": "NV102",
           "text": "Phải sống để nghe. Hãy nhìn xem quanh mình, người nào cũng mong trở về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 895,
+          "end": 897,
+          "speaker": "Quân lính",
+          "text": "Vâng, tôi sẽ cố mà sống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 899,
-          "end": 911,
+          "end": 907.75,
           "speaker": "Ngọc Linh",
           "text": "Chuyện người lính và ký ức chiếc thuyền là hư cấu; nó nhắc rằng hậu quả chiến tranh không chấm dứt ngay khi giao tranh kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 910.5,
+          "end": 922,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, lá cờ rũ nước nặng trĩu trên cột, không còn tung bay như lúc trống thúc. Sau giờ giao tranh, việc trước hết là đỡ nhau dậy, tìm người quen, chia nhau chỗ ngồi.",
+          "label": "narration"
+        },
+        {
+          "start": 924,
+          "end": 928,
+          "speaker": "Quân lính",
+          "text": "Anh ơi, đỡ giúp tôi một tay, chân tôi tê hết rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 930,
+          "end": 932.5,
+          "speaker": "NV102",
+          "text": "Từ từ, bám vai ta mà ngồi xuống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 934.75,
+          "end": 938.25,
+          "speaker": "Quân lính",
+          "text": "Cờ ướt sũng cả, phải vắt cho khô mới cuộn được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 940.25,
+          "end": 943.75,
+          "speaker": "NV102",
+          "text": "Để đó, lát nắng lên rồi phơi. Người trước, cờ sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 946,
+          "end": 956.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sử không chép những khoảnh khắc như thế, nhưng có thể hình dung rằng sau mỗi trận đánh, người lính cần nước uống, cần chỗ nghỉ và cần một lời hỏi han.",
           "label": "narration"
         }
       ],
@@ -597,17 +1159,80 @@
       "audio_direction": "Trống im, tiếng sóng",
       "lines": [
         {
+          "start": 964,
+          "end": 971.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau trận thủy chiến, sông Bạch Đằng lặng dần. Trên hình là những cái tên Toàn thư chép lại ở đoạn cuối trận.",
+          "label": "narration"
+        },
+        {
           "start": 975,
-          "end": 995,
+          "end": 990.25,
           "speaker": "Ngọc Linh",
           "text": "Kết quả Bạch Đằng là thất bại nặng nề của lực lượng thủy quân Nguyên. Toàn thư ghi Ô Mã Nhi, Phàn Tiếp, Tích Lệ Cơ Ngọc trong số các tướng bị bắt. Người được sử nhắc đến trong việc bắt Ô Mã Nhi có Đỗ Hành.",
           "label": "narration"
         },
         {
+          "start": 995,
+          "end": 1005,
+          "speaker": "Ngọc Linh",
+          "text": "Ở khoảng xa, các tướng bại trận chỉ hiện thành những dáng người, không cận mặt. Đó là lựa chọn có chủ ý, vì nguồn chỉ ghi việc họ bị bắt.",
+          "label": "narration"
+        },
+        {
           "start": 1010,
-          "end": 1025,
+          "end": 1021,
           "speaker": "Ngọc Linh",
           "text": "Những người ấy có tên trong văn bản. Nhưng ta không biết họ nghĩ gì từng khoảnh khắc, càng không nên đặt những lời cuối hoặc lời thú nhận tưởng tượng vào miệng họ.",
+          "label": "narration"
+        },
+        {
+          "start": 1023,
+          "end": 1035.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình là Đỗ Hành cùng những người quân Trần. Toàn thư nhắc tên ông trong việc bắt Ô Mã Nhi, nhưng sử không ghi rõ từng bước diễn ra thế nào, nên phim không dựng lại cảnh ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1037,
+          "end": 1040.25,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, thuyền bên kia đã buộc dây chắc rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1041.5,
+          "end": 1045.5,
+          "speaker": "NV102",
+          "text": "Tốt. Giữ cho yên, đừng ai làm khó người đã bị bắt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1046.75,
+          "end": 1050,
+          "speaker": "Quân lính",
+          "text": "Anh em mệt lắm rồi, có cho nghỉ không ạ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1051.25,
+          "end": 1055.25,
+          "speaker": "NV102",
+          "text": "Thay phiên nhau mà nghỉ. Ai bị thương thì đưa lên trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1056.5,
+          "end": 1069.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Toàn thư, Nguyễn Khoái và Đỗ Hành nằm trong số những người được nhắc đến ở trận này. Còn những chi tiết khác, như chuyện Văn Hổ, các bản chép chưa thống nhất và cần đối chiếu thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 1070.5,
+          "end": 1076.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khi khung hình lặng xuống, con thuyền đứng yên giữa sóng, như một khoảng nghỉ sau hồi trống dài.",
           "label": "narration"
         }
       ],
@@ -651,39 +1276,144 @@
       "audio_direction": "Sáo ngắn, tiếng nước",
       "lines": [
         {
+          "start": 1083.25,
+          "end": 1086.25,
+          "speaker": "NV092",
+          "text": "Cờ ướt cả rồi, nhưng vẫn còn trên cột.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1088.5,
+          "end": 1092,
+          "speaker": "NV101",
+          "text": "Thưa Quốc công, anh em đang gom thuyền, kiểm lại người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1095,
-          "end": 1101,
+          "end": 1098.75,
           "speaker": "NV101",
           "text": "Thưa Quốc công, tin thắng trận sẽ về tới các làng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1100.5,
+          "end": 1103,
+          "speaker": "NV092",
+          "text": "Ừ, tin lành thì đi nhanh hơn gió.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1105,
-          "end": 1114,
+          "end": 1111.25,
           "speaker": "NV092",
           "text": "Tin ấy sẽ làm nhiều người vui. Có người còn chờ tin về con mình, hãy nhớ tới họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1112.75,
+          "end": 1116.25,
+          "speaker": "NV101",
+          "text": "Cậu sao thế, tay còn run à? Uống ngụm nước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1118,
-          "end": 1125,
+          "end": 1122.75,
           "speaker": "Quân lính",
           "text": "Tôi từng nghĩ nghe hai tiếng thắng trận thì sẽ quên hết sợ hãi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1124.25,
+          "end": 1127.5,
+          "speaker": "Quân lính",
+          "text": "Vậy mà giờ nghe rồi, tim vẫn đập thình thịch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1129,
-          "end": 1139,
+          "end": 1136.25,
           "speaker": "NV092",
           "text": "Đừng trách mình nếu chưa quên được. Người được sống qua chiến tranh còn cần thời gian để trở lại cuộc sống.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1138,
+          "end": 1141.25,
+          "speaker": "NV101",
+          "text": "Chuyền bát nước này đi, mỗi người một ngụm thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1143,
-          "end": 1149,
+          "end": 1147,
           "speaker": "Ngọc Linh",
           "text": "Đối thoại tái dựng, không gán lời đã được ghi trong sử.",
           "label": "narration"
+        },
+        {
+          "start": 1148.75,
+          "end": 1152,
+          "speaker": "Quân lính",
+          "text": "Nước ngọt quá, mấy hôm nay chỉ toàn vị muối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1153.25,
+          "end": 1156.75,
+          "speaker": "Quân lính",
+          "text": "Để phần cho anh lái thuyền, anh ấy chưa uống gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1158,
+          "end": 1161,
+          "speaker": "NV101",
+          "text": "Cứ uống đi, trong khoang còn một vò nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1162.25,
+          "end": 1166,
+          "speaker": "NV092",
+          "text": "Lúc này, một bát nước chia đều còn quý hơn lời khen.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1167.25,
+          "end": 1173.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bát nước đi qua nhiều bàn tay là hình ảnh phim chọn để nói về tình đồng đội sau trận.",
+          "label": "narration"
+        },
+        {
+          "start": 1175,
+          "end": 1181.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những chuyện nhỏ ấy không nằm trong trang sử, nhưng chiến thắng nào cũng do rất nhiều người góp sức.",
+          "label": "narration"
+        },
+        {
+          "start": 1182.75,
+          "end": 1185.75,
+          "speaker": "Quân lính",
+          "text": "Gió lên rồi, mát quá. Mai chắc trời tạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1187,
+          "end": 1190.25,
+          "speaker": "NV101",
+          "text": "Tạnh thì phơi cờ, phơi áo, rồi tính đường về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1191.5,
+          "end": 1196.25,
+          "speaker": "NV092",
+          "text": "Về rồi, nhớ kể cho làng nghe về những người đã cùng chèo với mình.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -726,17 +1456,66 @@
       "audio_direction": "Nhạc trang nghiêm, tiết chế",
       "lines": [
         {
+          "start": 1203.75,
+          "end": 1211.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thuyền yên, hai vua Trần hiện trong ánh hoàng hôn. Toàn thư nhắc đến hai vua trong những ghi chép về năm này.",
+          "label": "narration"
+        },
+        {
           "start": 1215,
-          "end": 1240,
+          "end": 1234.75,
           "speaker": "Ngọc Linh",
           "text": "Sau thắng lợi trên sông, cuộc kháng chiến lần thứ ba đã tiến đến kết thúc. Toàn thư ghi việc báo công ở lăng nhà Trần và những người tướng Nguyên bị bắt. Các ghi chép còn có những chi tiết cần so sánh với nguồn khác, nhất là khi liên hệ đoàn vận tải và từng điểm của chiến trận.",
           "label": "narration"
         },
         {
+          "start": 1239.75,
+          "end": 1250,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ ghi năm một nghìn hai trăm tám mươi tám. Đây là trận Bạch Đằng của nhà Trần, cần tách bạch với trận Bạch Đằng năm chín trăm ba mươi tám.",
+          "label": "narration"
+        },
+        {
           "start": 1255,
-          "end": 1266,
+          "end": 1263.25,
           "speaker": "Ngọc Linh",
           "text": "Điều có căn cứ vững chắc là chiến thắng quân Trần, góp phần bảo vệ quyền tự chủ của Đại Việt trước cuộc xâm lược.",
+          "label": "narration"
+        },
+        {
+          "start": 1266,
+          "end": 1269.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình hồi cố đưa ta về kinh thành và vùng biển.",
+          "label": "narration"
+        },
+        {
+          "start": 1271.75,
+          "end": 1281.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia đặt Bạch Đằng trong cả cuộc kháng chiến, với những tên đất như Vân Đồn, Vạn Kiếp và Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 1283.75,
+          "end": 1291.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn như vậy, trận thủy chiến không đứng riêng, mà gắn với cả một quá trình chống đỡ trên bộ lẫn trên biển.",
+          "label": "narration"
+        },
+        {
+          "start": 1293.5,
+          "end": 1303.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đặt các nguồn cạnh nhau, người đọc nên nhớ mỗi văn bản có phạm vi riêng: Toàn thư là sử chép, còn bài của bảo tàng là phần tổng hợp.",
+          "label": "narration"
+        },
+        {
+          "start": 1306,
+          "end": 1316.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh, một bàn tay chậm rãi thu cờ lại. Cuộc chiến lần thứ ba khép lại, và lá cờ được cuộn như một lời tạm biệt với những ngày căng thẳng.",
           "label": "narration"
         }
       ],
@@ -780,17 +1559,73 @@
       "audio_direction": "Nhạc dây và gió kết",
       "lines": [
         {
+          "start": 1323.75,
+          "end": 1331.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ đây dòng sông rộng mở, không còn tiếng trống hay mái chèo dồn dập. Chỉ còn gió và nước chảy về phía biển.",
+          "label": "narration"
+        },
+        {
           "start": 1335,
-          "end": 1351,
+          "end": 1347.5,
           "speaker": "Ngọc Linh",
           "text": "Bạch Đằng không chỉ thuộc về một ngày trong sách. Nó còn thuộc về công việc tìm hiểu của nhiều thế hệ: người chép sử, người gìn giữ di tích, người nghiên cứu gỗ cổ và địa hình.",
           "label": "narration"
         },
         {
+          "start": 1351.75,
+          "end": 1361.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các mốc năm được đặt tách riêng. Sông Bạch Đằng gắn với hơn một trận đánh, nên câu chuyện năm một nghìn hai trăm tám mươi tám cần kể riêng.",
+          "label": "narration"
+        },
+        {
           "start": 1366,
-          "end": 1386,
+          "end": 1381.25,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng năm ấy là một dấu mốc của lịch sử nhà Trần. Nhưng ở vùng biên phía bắc, cuộc chiến còn có những diễn biến riêng khi quân Nguyên rời Đại Việt. Chúng ta sẽ khép lại câu chuyện kháng chiến lần ba bằng chặng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1384,
+          "end": 1388.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những cây cọc cổ hiện mờ trên hình chỉ mang tính tượng trưng.",
+          "label": "narration"
+        },
+        {
+          "start": 1390.5,
+          "end": 1398.25,
+          "speaker": "Ngọc Linh",
+          "text": "Báo cáo nghiên cứu bãi cọc Cao Quỳ năm hai nghìn không trăm mười chín đã đưa ra những nhận định về niên đại.",
+          "label": "narration"
+        },
+        {
+          "start": 1400.5,
+          "end": 1411.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng chính báo cáo ấy cũng nêu những vấn đề về cảnh quan cần khảo cứu thêm, nên không thể coi mọi cây cọc là một phần của cùng một sơ đồ trận.",
+          "label": "narration"
+        },
+        {
+          "start": 1413.5,
+          "end": 1420.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gỗ cổ, lớp đất và dòng chảy xưa vẫn đang được đọc dần, từng chút một, bằng những phương pháp cẩn trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 1422.75,
+          "end": 1427,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình hòa dần tới vùng đồi ven sông, nơi đêm buông xuống.",
+          "label": "narration"
+        },
+        {
+          "start": 1429.25,
+          "end": 1436,
+          "speaker": "Ngọc Linh",
+          "text": "Trận thủy chiến năm ấy để lại một chiến thắng được sử ghi và những câu hỏi còn chờ lời giải.",
           "label": "narration"
         }
       ],

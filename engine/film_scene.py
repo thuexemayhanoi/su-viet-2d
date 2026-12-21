@@ -51,7 +51,7 @@ NARRATOR = "Ngọc Linh"
 CROWD = "Quân lính"          # người nói quần chúng trong kịch bản (không có mã NV)
 
 # Tăng tay mỗi khi đổi cách dựng hình (bộ ráp phim dùng trong mã băm checkpoint từng đoạn).
-RENDERER_VERSION = "film_scene-2026.12.21-6"
+RENDERER_VERSION = "film_scene-2026.12.21-8"
 
 # Bối cảnh chọn theo luật chung (engine/film_rules.py: BC + chữ ánh sáng + chữ nhịp + tham số tài sản).
 # Bảng dưới chỉ là NGOẠI LỆ chỉ đạo sản xuất của phim mẫu P13 (giữ hình đã duyệt); kịch bản có trường
@@ -1021,7 +1021,10 @@ class SceneRenderer:
         sid = self.sp.get("id", "")
         for bi, group in sorted(beats.items()):
             text = group[0].beat_text or ""
-            if rules.beat_graphic(text) != "timeline":
+            bt0 = (group[0].beat or {}).get("start_ms", group[0].t0 * 1000.0) / 1000.0
+            bt1 = (group[0].beat or {}).get("end_ms", group[-1].t1 * 1000.0) / 1000.0
+            in_win, win_preset = rules.window_preset(mod, sid, bt0, bt1)
+            if rules.beat_graphic(text) != "timeline" and not in_win:
                 continue
             on = [s for s in group if not self._is_dialogue(s)]
             if not on:
@@ -1033,7 +1036,7 @@ class SceneRenderer:
                 for s in on:
                     s.tl_wanted = True
                 continue
-            preset, how = rules.pick_preset(mod, sid, text)
+            preset, how = (win_preset, "scene_windows") if win_preset else rules.pick_preset(mod, sid, text)
             kw = {"preset": preset} if preset else {}
             prog = rules.accepts(mod.draw, "progress")
             if how == "first":
@@ -1145,6 +1148,13 @@ class SceneRenderer:
                     s.hide.add(o.id)
                     break
 
+    def _map_window(self, t0, t1):
+        """(có, preset) theo META.scene_windows của MAP_<phim> cho nhịp [t0, t1] (giây phim)."""
+        if not hasattr(self, "_map_mod_cache"):
+            fid = self.film.get("id") or str(self.sp.get("id", "")).split("-")[0]
+            self._map_mod_cache = load_asset("maps", f"MAP_{fid}")[0]
+        return rules.window_preset(self._map_mod_cache, self.sp.get("id", ""), t0, t1)
+
     def _map_for(self, s):
         """tài sản bản đồ engine/assets/maps/MAP_<phim>.py (nạp lại mỗi lần gọi). Preset: META["scene_presets"]
         của cảnh → chú thích '"preset" (Pxx-Syy)' trong docstring (kiểu P13) → chữ trùng tựa preset → preset đầu."""
@@ -1157,6 +1167,11 @@ class SceneRenderer:
         sid = self.sp.get("id", "")
         meta = getattr(mod, "META", {}) or {}
         presets = list(meta.get("presets") or getattr(mod, "SPECS", {}).keys())
+        bt0 = (s.beat or {}).get("start_ms", s.t0 * 1000.0) / 1000.0
+        bt1 = (s.beat or {}).get("end_ms", s.t1 * 1000.0) / 1000.0
+        hit, wp = rules.window_preset(mod, sid, bt0, bt1)
+        if hit and wp and (not presets or wp in presets):
+            return mod, wp
         if not (meta.get("scene_presets") or {}).get(sid):
             for name, scene in re.findall(r'"(\w+)"\s*\((P\d+-S\d+)\)', mod.__doc__ or ""):
                 if scene == sid and (not presets or name in presets):
@@ -1232,14 +1247,26 @@ class SceneRenderer:
         t_end = s.map[3] if len(s.map) > 3 else s.t1
         rm = s.map_anim
         u = (t - s.t0) / s.dur
-        z, fx, fy = self._map_cam(s, u)
-        prog = self._progress(t, t_beat, t_end) if rules.accepts(mod.draw, "progress") else None
+        # tài sản theo hợp đồng mới (nhận progress, không có diễn tiến cọc/sông): tài sản tự vẽ tựa, thẻ và
+        # chú thích theo bố cục trọn khung, nên máy chỉ đẩy rất nhẹ quanh tâm, không cắt mép, không vẽ tựa chồng.
+        own = rm is None and rules.accepts(mod.draw, "progress")
+        if own:
+            z, fx, fy = 1.0 + 0.035 * _ease(u), 0.5, 0.5
+            x = clamp((t - t_beat - 0.3) / max(1.5, 0.6 * (t_end - t_beat)), 0.0, 1.0)
+            prog = 0.15 + 0.85 * _ease(x)      # không để giấy trống: thấy tựa + nền ngay từ đầu nhịp
+        else:
+            z, fx, fy = self._map_cam(s, u)
+            prog = self._progress(t, t_beat, t_end) if rules.accepts(mod.draw, "progress") else None
         ctx.save()
         ctx.set_source_rgb(0.80, 0.70, 0.50); ctx.paint()
         ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-fx * W, -fy * H)
         try:
-            film_map.draw_base(mod, ctx, W, H, max(0.0, t - t_beat), preset, strip_zones=rm is not None,
-                               progress=prog)
+            if own:
+                kw = {"preset": preset} if preset else {}
+                mod.draw(ctx, W, H, max(0.0, t - t_beat), a=1.0, progress=prog, **kw)
+            else:
+                film_map.draw_base(mod, ctx, W, H, max(0.0, t - t_beat), preset, strip_zones=rm is not None,
+                                   progress=prog)
             if rm is not None:
                 film_map.draw_overlay(ctx, W, H, t, rm)
         except Exception as e:  # noqa: BLE001 — tài sản bản đồ do tác nhân khác viết
@@ -1257,6 +1284,8 @@ class SceneRenderer:
         g.add_color_stop_rgba(0, 0, 0, 0, 0.0)
         g.add_color_stop_rgba(1, 0.05, 0.03, 0.01, 0.35)
         ctx.set_source(g); ctx.paint()
+        if own:
+            return
         spec = (getattr(mod, "SPECS", {}) or {}).get(preset) or {}
         title_rect = None
         if s.map_role in ("first", "last", "only"):
@@ -1339,6 +1368,8 @@ class SceneRenderer:
         beat_t0 = (s.beat or {}).get("start_ms", s.t0 * 1000.0) / 1000.0
         beat_t1 = (s.beat or {}).get("end_ms", s.t1 * 1000.0) / 1000.0
         gk = rules.beat_graphic(s.beat_text)
+        if gk is None and self._map_window(beat_t0, beat_t1)[0]:
+            gk = "map"          # tài sản bản đồ khai báo cửa sổ nhịp (META.scene_windows) dù chữ nhịp không nói "bản đồ"
         tl_wanted = getattr(s, "tl_wanted", False)
         if s.gfx:
             pass

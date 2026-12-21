@@ -21,9 +21,11 @@
   "context": "Trận Xương Giang cuối chiến dịch 1427, sau Chi Lăng, Cần Trạm, Phố Cát và việc thành Xương Giang đã bị hạ trước đó. Quân Minh do Thôi Tụ và Hoàng Phúc còn cầm cự ngoài thành.",
   "outcome": "Viện binh thất bại, Thôi Tụ và Hoàng Phúc bị bắt; Đông Quan đi tới hòa nghị, quân Minh rút khỏi Đại Việt; nhà Lê thành lập 1428.",
   "historical_limits": "Không gộp T68 với trận ngoài thành, hoặc tự đặt quân số/diễn biến cụ thể. Hội thề Đông Quan và rút quân là hậu quả chính trị về sau, không phải cùng ngày trận. Không gán nguyên văn lời Nguyễn Trãi hoặc lời địch.",
-  "pronunciation": "Xương Giang; Thôi Tụ; Hoàng Phúc; Đông Quan; Bình Ngô đại cáo.",
+  "pronunciation": "Xương Giang; Thôi Tụ; Hoàng Phúc; Đông Quan; Bình Ngô đại cáo.; Trần Trọng Kim",
   "issues": [
-    "Cần đối chiếu thư từ Nguyễn Trãi và bản Bình Ngô đại cáo trước viết phim đầy đủ; không trích dài."
+    "Cần đối chiếu thư từ Nguyễn Trãi và bản Bình Ngô đại cáo trước viết phim đầy đủ; không trích dài.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 34 câu, phủ 18% → 35%. Đã viết đủ mười lăm khe: cảnh hư cấu S07 bằng thoại đời thường về hồi hương, hạt giống, ruộng nương; các cảnh S08–S10 bằng lời dẫn bám context, outcome, phạm vi nguồn, tách hòa nghị và rút quân khỏi ngày trận, không đặt lời nguyên văn cho Vương Thông, Lê Lợi hay Nguyễn Trãi, không thêm con số mới. Ý chưa có trong tư liệu cấp (cần duyệt): Toàn thư chép theo năm tháng (mô tả thể biên niên của nguồn, không nằm trong trường phạm vi được cấp)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 52 câu, phủ 35% → 60%. Lấp hai mươi tư khe: lời dẫn bám context, outcome, giới hạn nguồn; tách việc hạ thành với trận ngoài thành; hòa nghị nêu là hệ quả về sau; thoại đời thường, không con số mới."
   ],
   "qa": {
     "history": {
@@ -101,17 +103,59 @@
       "audio_direction": "Gió đồng, dây trầm",
       "lines": [
         {
+          "start": 3.5,
+          "end": 12,
+          "speaker": "Ngọc Linh",
+          "text": "Sáng xám phủ trên vùng đồng ruộng ngoài thành Xương Giang. Đây là chặng cuối của chiến dịch năm một nghìn bốn trăm hai mươi bảy.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 35,
+          "end": 30.25,
           "speaker": "Ngọc Linh",
           "text": "Chi Lăng, Cần Trạm, Phố Cát là những chặng đã làm lực lượng viện binh nhà Minh suy yếu. Thành Xương Giang lại đã thuộc về Lam Sơn. Cuộc giao tranh cuối tại vùng đồng ruộng ngoài thành trở thành một bước quyết định của chiến dịch.",
           "label": "narration"
         },
         {
+          "start": 35,
+          "end": 45,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Xương Giang hiện lên trên nền đồng. Sau những chặng đánh trước đó, lực lượng nhà Minh còn lại không có thành để dựa, phải cầm cự ngoài thành.",
+          "label": "narration"
+        },
+        {
           "start": 50,
-          "end": 65,
+          "end": 61.75,
           "speaker": "Ngọc Linh",
           "text": "Người được sử nhắc đến trong lực lượng nhà Minh còn lại có Thôi Tụ và Hoàng Phúc. Phía Lam Sơn là một lực lượng đã tích lũy sức mạnh qua gần mười năm khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 64.75,
+          "end": 76.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tòa thành ở nền xa nhắc ta một điều cần phân biệt: việc hạ thành Xương Giang là một sự kiện đã xảy ra trước đó, còn trận ngoài thành là một cuộc giao tranh riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 78.75,
+          "end": 91.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn được dùng cho tập này, gồm Đại Việt sử ký toàn thư và Việt Nam sử lược, ghi kết quả chung mà không cho ta đủ chi tiết để dựng lại quân số hay từng đợt tiến lui.",
+          "label": "narration"
+        },
+        {
+          "start": 94,
+          "end": 101.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, những ô cờ và đội hình trên màn hình chỉ là quy ước mỹ thuật, không phải con số của từng bên.",
+          "label": "narration"
+        },
+        {
+          "start": 104.25,
+          "end": 116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chi Lăng, Cần Trạm, Phố Cát lần lượt hiện rồi tắt. Mỗi chặng ấy làm viện binh nhà Minh yếu thêm, để rồi tất cả dồn về cánh đồng này, nơi cuộc chiến đi tới bước quyết định.",
           "label": "narration"
         }
       ],
@@ -155,17 +199,59 @@
       "audio_direction": "Nhạc một nhịp thấp",
       "lines": [
         {
+          "start": 123.75,
+          "end": 131.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên hiện lên: Thôi Tụ và Hoàng Phúc. Họ là những người sử ghi lại trong lực lượng nhà Minh ở Xương Giang.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 153,
+          "end": 148.75,
           "speaker": "Ngọc Linh",
           "text": "Việt Nam sử lược và Toàn thư cùng kể về tình thế lực lượng quân Minh khi thành Xương Giang không còn trong tay họ. Cuộc chiến đã diễn biến trái với mục tiêu của nhà Minh khi đưa viện binh sang.",
           "label": "narration"
         },
         {
+          "start": 154,
+          "end": 162.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ Minh vẫn còn trên nền xa, nhưng chỗ dựa đã mất. Thành đã thuộc về Lam Sơn, còn viện binh phải đứng giữa đồng trống.",
+          "label": "narration"
+        },
+        {
           "start": 168,
-          "end": 186,
+          "end": 181.75,
           "speaker": "Ngọc Linh",
           "text": "Không thể biết lời nói riêng của Thôi Tụ và Hoàng Phúc, hoặc mọi quyết định trong doanh trại. Chúng ta giữ góc nhìn lịch sử vào hoàn cảnh chung, nhân vật được ghi tên và kết quả của cuộc đối đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 184.75,
+          "end": 194.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ hình riêng cho thấy thành Xương Giang đã mang cờ Lam Sơn. Thẻ ấy được tách riêng có chủ ý, để không gộp việc hạ thành với trận ngoài thành.",
+          "label": "narration"
+        },
+        {
+          "start": 197.5,
+          "end": 210,
+          "speaker": "Ngọc Linh",
+          "text": "Với nhà Minh, viện binh được đưa sang nhằm cứu vãn cuộc cai trị đang lung lay. Nhưng khi những chặng đường trước đã gây tổn thất và thành không còn, mục tiêu ấy trở nên rất khó đạt.",
+          "label": "narration"
+        },
+        {
+          "start": 212.75,
+          "end": 222.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ viện binh gặp bất lợi là cách tóm tắt mà các nguồn cho phép. Sử chưa ghi rõ từng mệnh lệnh hay từng lần dịch chuyển của hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 225.5,
+          "end": 236.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều ta biết chắc là kết quả: lực lượng viện binh thất bại. Để hiểu kết quả ấy, ta nhìn vào những con người ở phía Lam Sơn, trong một cảnh tái dựng.",
           "label": "narration"
         }
       ],
@@ -209,38 +295,136 @@
       "audio_direction": "Gió, tiếng bát",
       "lines": [
         {
+          "start": 242.5,
+          "end": 248,
+          "speaker": "NV142",
+          "text": "Đồng rộng thế này mà chẳng ai dám ra cấy. Cỏ mọc cao quá đầu gối rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 249.25,
+          "end": 252.75,
+          "speaker": "NV140",
+          "text": "Gió mấy hôm nay lạnh, anh em đứng gác suốt đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 263,
+          "end": 261,
           "speaker": "NV142",
           "text": "Thành Xương Giang đã không còn trong tay quân Minh. Nhưng bên ngoài thành vẫn còn việc nặng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 262.5,
+          "end": 265.25,
+          "speaker": "NV142",
+          "text": "Việc nặng ấy, ta phải làm cho trọn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 267,
-          "end": 274,
+          "end": 272,
           "speaker": "NV140",
           "text": "Anh em ở vùng này đã chịu đựng nhiều tháng. Họ mong việc kết thúc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 273.5,
+          "end": 276.5,
+          "speaker": "NV140",
+          "text": "Uống bát nước đi, rồi nghe anh em nói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 278,
-          "end": 285,
+          "end": 282.75,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, người nhà tôi hỏi khi nào còn có thể gieo hạt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 284.25,
+          "end": 287.25,
+          "speaker": "Quân lính",
+          "text": "Mạ để lâu thì hỏng mất, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 289,
-          "end": 299,
+          "end": 296,
           "speaker": "NV142",
           "text": "Ta không biết ngày chính xác. Nhưng điều họ hỏi là thước đo của sự yên bình mà ta phải giữ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 297.5,
+          "end": 301.25,
+          "speaker": "Quân lính",
+          "text": "Tôi giữ chiếc khăn mẹ tôi dệt, mong sớm mang về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 303,
-          "end": 306,
+          "end": 304.25,
           "speaker": "Ngọc Linh",
           "text": "Thoại tái dựng.",
+          "label": "narration"
+        },
+        {
+          "start": 305.25,
+          "end": 309.25,
+          "speaker": "NV140",
+          "text": "Cất khăn cho kỹ. Ngày về, mẹ cậu sẽ nhận ra ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 309.75,
+          "end": 314.25,
+          "speaker": "Quân lính",
+          "text": "Dạ. Nhà tôi còn mảnh ruộng ven sông, chẳng biết bờ có lở không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 314.75,
+          "end": 318,
+          "speaker": "NV142",
+          "text": "Bờ lở thì đắp lại. Người còn thì ruộng còn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 318.75,
+          "end": 330.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu chuyện về ruộng, về mùa gieo hạt trong cảnh này là tái dựng, nhưng chúng gợi lại điều mà một cuộc khởi nghĩa gần mười năm đã đè nặng lên đời sống người dân.",
+          "label": "narration"
+        },
+        {
+          "start": 330.75,
+          "end": 340.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Nguyên Hãn và Lê Sát là những tướng Lam Sơn. Còn lời họ nói ở đây không có trong sử, chỉ là cách hình dung tâm trạng trước chặng cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 341.25,
+          "end": 345.25,
+          "speaker": "Quân lính",
+          "text": "Tướng quân, đêm nay có cho anh em ăn cơm nóng không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 345.75,
+          "end": 349,
+          "speaker": "NV140",
+          "text": "Có. Ăn no mà giữ sức, đừng ai lơ là.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 349.5,
+          "end": 357.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khoảng lặng trở lại trên cánh đồng, trước khi câu chuyện chuyển sang nơi những người đứng đầu nghĩ về ngày sau chiến tranh.",
           "label": "narration"
         }
       ],
@@ -284,38 +468,122 @@
       "audio_direction": "Tiếng giấy, dây mộc",
       "lines": [
         {
+          "start": 362,
+          "end": 369.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong một nơi làm việc tượng trưng, Lê Lợi và Nguyễn Trãi được hình dung đang bàn về ngày chiến tranh kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 370.25,
+          "end": 373.25,
+          "speaker": "NV136",
+          "text": "Đèn sắp cạn dầu rồi, ông nghỉ chút đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 381,
+          "end": 378.75,
           "speaker": "NV136",
           "text": "Nếu thắng lợi tới, ông nghĩ điều gì phải làm trước?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 380.5,
+          "end": 383,
+          "speaker": "NV137",
+          "text": "Tôi đã nghĩ về điều ấy nhiều đêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 385,
-          "end": 397,
+          "end": 394.25,
           "speaker": "NV137",
           "text": "Phải làm cho chiến tranh thật sự chấm dứt. Người dân cần được yên, người bị thương cần được chăm nom, việc cai trị phải có trật tự.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 396,
+          "end": 399,
+          "speaker": "NV136",
+          "text": "Ông nói đúng. Ruộng bỏ hoang nhiều quá rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 401,
-          "end": 406,
+          "end": 404,
           "speaker": "NV136",
           "text": "Nhiều người mong đến ngày trở về đã lâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 406,
+          "end": 408,
+          "speaker": "NV137",
+          "text": "Họ đã chờ đợi quá lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 410,
-          "end": 416,
+          "end": 413.75,
           "speaker": "NV137",
           "text": "Vậy mỗi quyết định của chúng ta nên nghĩ tới họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 415.75,
+          "end": 418,
+          "speaker": "NV136",
+          "text": "Ta ghi nhớ điều ấy, ông ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 420,
-          "end": 426,
+          "end": 424.25,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại hư cấu, không phải văn bản chính thức của khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 426.75,
+          "end": 435.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giấy mực và chén nước trên bàn là chi tiết mỹ thuật. Các nguồn được dùng ở đây không chép lại cuộc trò chuyện nào như vậy.",
+          "label": "narration"
+        },
+        {
+          "start": 437.5,
+          "end": 448.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi là hệ quả về sau: Đông Quan đi tới hòa nghị, quân Minh rút khỏi Đại Việt, và nhà Lê được thành lập năm một nghìn bốn trăm hai mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 450.25,
+          "end": 458,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nhớ rằng hòa nghị và việc rút quân là hậu quả chính trị đến sau, không diễn ra cùng ngày với trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 460,
+          "end": 463.25,
+          "speaker": "NV137",
+          "text": "Trời sắp sáng. Ngoài kia anh em đã sẵn sàng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 465,
+          "end": 468.25,
+          "speaker": "NV136",
+          "text": "Vậy ta ra xem cờ. Mong đây là lần cuối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 470.25,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ phía cửa khép lại cảnh tái dựng, đưa ta trở về cánh đồng ngoài thành Xương Giang.",
           "label": "narration"
         }
       ],
@@ -359,24 +627,73 @@
       "audio_direction": "Trống tăng rồi tắt, gió",
       "lines": [
         {
+          "start": 483.75,
+          "end": 491.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, những cụm cờ xa trải trong không gian rộng. Đó là hình ảnh quy ước, không phải đội hình được phục dựng.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 513,
+          "end": 509.25,
           "speaker": "Ngọc Linh",
           "text": "Cuộc giao tranh cuối tại Xương Giang kết thúc với sự thất bại của lực lượng viện binh nhà Minh. Toàn thư ghi Thôi Tụ, Hoàng Phúc bị bắt. Việt Nam sử lược cũng đặt đây là kết quả quan trọng của chiến dịch.",
           "label": "narration"
         },
         {
+          "start": 512,
+          "end": 514,
+          "speaker": "Quân lính",
+          "text": "Giữ hàng! Đừng ai rời chỗ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 517,
-          "end": 520,
+          "end": 518.75,
           "speaker": "Quân lính",
           "text": "Lam Sơn! Vì non sông!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 524,
-          "end": 538,
+          "end": 534.75,
           "speaker": "Ngọc Linh",
           "text": "Ta không cần dựng lại từng khoảnh khắc đối đầu để nhận ra ý nghĩa lớn: quân Minh không còn điều kiện cứu vãn cuộc cai trị bằng lực lượng viện binh này.",
+          "label": "narration"
+        },
+        {
+          "start": 538,
+          "end": 549.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng trống lắng dần, mặt đồng trở lại tĩnh. Các nguồn không cho ta biết trận kéo dài bao lâu hay mỗi bên mất bao nhiêu người, nên phim không đặt ra những con số ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 552.25,
+          "end": 560.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều Toàn thư và Việt Nam sử lược cùng cho thấy là kết quả: viện binh nhà Minh thất bại, các tướng cầm đầu bị bắt.",
+          "label": "narration"
+        },
+        {
+          "start": 563.25,
+          "end": 575.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa của trận nằm ở chỗ nó khép lại chuỗi Chi Lăng, Cần Trạm, Phố Cát. Mỗi chặng làm viện binh suy yếu, và Xương Giang là nơi sức mạnh ấy không còn gượng lại được.",
+          "label": "narration"
+        },
+        {
+          "start": 577.75,
+          "end": 583,
+          "speaker": "Ngọc Linh",
+          "text": "Với quân Minh còn ở Đông Quan, hy vọng chờ cứu viện gần như không còn.",
+          "label": "narration"
+        },
+        {
+          "start": 585.5,
+          "end": 596,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn ở nền xa không phải dấu kết thúc của mọi việc. Phía trước còn con đường từ chiến thắng trên đồng tới một nền hòa bình thật sự.",
           "label": "narration"
         }
       ],
@@ -420,17 +737,66 @@
       "audio_direction": "Âm dây hạ thấp",
       "lines": [
         {
+          "start": 604,
+          "end": 611.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Thôi Tụ và Hoàng Phúc hiện lại, lần này gắn với kết quả mà sử chép: hai người bị bắt sau trận.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 628,
+          "end": 624.5,
           "speaker": "Ngọc Linh",
           "text": "Những tướng và người của bộ máy nhà Minh bị bắt được sử ghi tên. Kết quả được đưa tin đến Đông Quan, nơi Vương Thông còn cố giữ.",
           "label": "narration"
         },
         {
+          "start": 629.5,
+          "end": 637.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng chữ thắng lợi Xương Giang hiện cận cảnh. Với Vương Thông ở Đông Quan, tin này nghĩa là viện binh không còn đến được nữa.",
+          "label": "narration"
+        },
+        {
           "start": 643,
-          "end": 664,
+          "end": 659.25,
           "speaker": "Ngọc Linh",
           "text": "Chiến thắng không cần được kể bằng cách làm nhục người thua trận. Điều quan trọng hơn là một cuộc xâm lược lâu dài đã mất chỗ dựa quyết định. Việc phải làm tiếp theo là kết thúc sự hiện diện của quân Minh và lập lại nền tự chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 662.75,
+          "end": 668.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ đứng yên. Từ đây, câu chuyện chuyển từ chiến trường sang bàn hòa nghị.",
+          "label": "narration"
+        },
+        {
+          "start": 671.5,
+          "end": 680.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Quan đi tới hòa nghị, và quân Minh rút khỏi Đại Việt. Đó là hệ quả chính trị diễn ra về sau, không phải trong cùng ngày trận.",
+          "label": "narration"
+        },
+        {
+          "start": 683.75,
+          "end": 691.25,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm hai mươi tám, nhà Lê được thành lập, khép lại cuộc khởi nghĩa kéo dài gần mười năm.",
+          "label": "narration"
+        },
+        {
+          "start": 694.25,
+          "end": 704,
+          "speaker": "Ngọc Linh",
+          "text": "Phim chọn không minh họa cảnh tù binh. Sử ghi tên người bị bắt, còn cách đối xử cụ thể với họ nằm ngoài phạm vi các nguồn ta dùng.",
+          "label": "narration"
+        },
+        {
+          "start": 707,
+          "end": 715.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đọng lại là một cánh đồng có thể trở lại mùa gieo hạt, như mong ước mà người lính trong cảnh tái dựng từng hỏi.",
           "label": "narration"
         }
       ],
@@ -474,38 +840,122 @@
       "audio_direction": "Tiếng nước, bước chân",
       "lines": [
         {
+          "start": 723.25,
+          "end": 726.5,
+          "speaker": "NV145",
+          "text": "Anh ngồi xuống đây đã, nước vừa múc còn mát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 728.5,
+          "end": 732,
+          "speaker": "NV143",
+          "text": "Đường dài, chân sưng cả rồi. Nhà anh ở mạn nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 735,
-          "end": 742,
+          "end": 740,
           "speaker": "Quân lính",
           "text": "Tôi đã không nhớ lần cuối ngủ trong căn nhà của mình là năm nào.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 741.25,
+          "end": 744.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi chắc bạc tóc, chẳng biết còn nhận con.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 746,
-          "end": 754,
+          "end": 752,
           "speaker": "NV145",
           "text": "Khi tới lúc trở về, anh sẽ được nhìn lại quê. Có thể nhiều thứ đã thay đổi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 753.25,
+          "end": 756.5,
+          "speaker": "Quân lính",
+          "text": "Ruộng nhà chắc cỏ mọc kín, chẳng còn ai đón.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 758,
-          "end": 766,
+          "end": 763.25,
           "speaker": "NV143",
           "text": "Vậy đừng chỉ nghĩ ai sẽ đón mình; hãy nghĩ xem mình sẽ giúp được ai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 764.75,
+          "end": 768.25,
+          "speaker": "Quân lính",
+          "text": "Bó vải này là hạt giống tôi giữ suốt đường đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 770,
-          "end": 775,
+          "end": 772.75,
           "speaker": "Quân lính",
           "text": "Tôi còn đôi tay, còn sức để làm.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 774.25,
+          "end": 777.25,
+          "speaker": "NV145",
+          "text": "Thế thì mùa tới, ruộng nhà anh lại xanh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 779,
-          "end": 785,
+          "end": 783.25,
           "speaker": "Ngọc Linh",
           "text": "Cảnh hư cấu, mở chủ đề cuộc sống sau mười năm chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 785.75,
+          "end": 794.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hình người dân gánh nước bên bờ sông nhắc rằng phía sau những trận đánh là những gia đình chờ ngày được sống bình thường trở lại.",
+          "label": "narration"
+        },
+        {
+          "start": 796.5,
+          "end": 800.25,
+          "speaker": "Quân lính",
+          "text": "Nước sông năm nay trong quá, gánh về nấu cơm chắc thơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 802.25,
+          "end": 805.5,
+          "speaker": "NV145",
+          "text": "Ăn no rồi hẵng tính chuyện cày bừa, đừng vội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 807.5,
+          "end": 817.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những người lính như anh trong cảnh này không có tên trong sử sách, nhưng cuộc khởi nghĩa cần đến sức lực và sự bền bỉ của rất nhiều người như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 819.75,
+          "end": 824,
+          "speaker": "NV143",
+          "text": "Về làng, nhớ dặn trẻ con giữ đê, giữ ruộng cho cẩn thận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 826,
+          "end": 836.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhịp hình chậm lại ở đây, để chúng ta chuẩn bị bước sang phần sau trận Xương Giang, khi chiến tranh dần đi tới chỗ kết thúc bằng con đường hòa nghị.",
           "label": "narration"
         }
       ],
@@ -549,17 +999,66 @@
       "audio_direction": "Nhạc dây trang nghiêm",
       "lines": [
         {
+          "start": 843.75,
+          "end": 851.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngoài thành Xương Giang, viện binh quân Minh thất bại, Thôi Tụ và Hoàng Phúc bị bắt. Câu chuyện giờ chuyển về Đông Quan.",
+          "label": "narration"
+        },
+        {
           "start": 855,
-          "end": 875,
+          "end": 870.25,
           "speaker": "Ngọc Linh",
           "text": "Sau thất bại của viện binh, việc giảng hòa với Vương Thông tại Đông Quan tiến tới kết quả. Toàn thư ghi nhà Lê chấp nhận mở đường cho quân Minh về, rồi còn ghi những diễn biến sau đó trong hòa nghị và việc rút quân.",
           "label": "narration"
         },
         {
+          "start": 874.5,
+          "end": 885.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ hòa nghị trên màn hình nhắc rằng chiến tranh không khép lại chỉ bằng một trận. Sau thắng lợi ở Xương Giang còn cần thời gian để hai bên đi tới thỏa thuận.",
+          "label": "narration"
+        },
+        {
           "start": 890,
-          "end": 904,
+          "end": 900.5,
           "speaker": "Ngọc Linh",
           "text": "Không nên coi tất cả diễn ra cùng ngày với trận Xương Giang. Đó là những bước nối nhau để chuyển từ thắng lợi quân sự đến sự chấm dứt chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 902.75,
+          "end": 912.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên hiện trên màn hình là hai phía của cuộc giảng hòa: Vương Thông đang ở trong thành Đông Quan, và Lê Lợi, chủ tướng nghĩa quân Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 914.5,
+          "end": 923.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi viện binh không tới được, thế giữ thành của quân Minh ở Đông Quan càng khó kéo dài, và con đường hòa nghị trở nên rõ hơn.",
+          "label": "narration"
+        },
+        {
+          "start": 925.5,
+          "end": 936.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tờ thư trên hình cố ý để trống chữ. Các nguồn được dùng ở đây không chép nguyên văn những lời qua lại giữa hai bên, nên phim không đặt lời vào miệng ai.",
+          "label": "narration"
+        },
+        {
+          "start": 938.25,
+          "end": 945,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi rõ là kết quả: quân Minh rút khỏi Đại Việt, chấm dứt thời gian chiếm đóng kéo dài.",
+          "label": "narration"
+        },
+        {
+          "start": 946.75,
+          "end": 956.75,
+          "speaker": "Ngọc Linh",
+          "text": "Việt Nam sử lược của Trần Trọng Kim cũng kể nối từ Chi Lăng, Cần Trạm, Phố Cát đến Xương Giang, rồi tới kết quả của viện quân và hòa nghị.",
           "label": "narration"
         }
       ],
@@ -603,17 +1102,80 @@
       "audio_direction": "Đàn dây và tiếng gió",
       "lines": [
         {
+          "start": 964,
+          "end": 971.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khi tiếng binh đao lắng xuống, điều cần làm là dựng lại triều chính và nói rõ ý nghĩa của mười năm ấy.",
+          "label": "narration"
+        },
+        {
           "start": 975,
-          "end": 993,
+          "end": 989,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi, mở đầu nhà Lê sơ. Bình Ngô đại cáo do Nguyễn Trãi soạn là văn kiện nổi tiếng tổng kết thắng lợi và khẳng định nền độc lập của đất nước.",
           "label": "narration"
         },
         {
+          "start": 992.25,
+          "end": 996.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình Nguyễn Trãi gợi vai quân sư bên Lê Lợi suốt cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 999.75,
+          "end": 1004.25,
+          "speaker": "Ngọc Linh",
+          "text": "Áng văn của ông vượt khỏi khuôn khổ một bản báo tin thắng trận.",
+          "label": "narration"
+        },
+        {
           "start": 1008,
-          "end": 1028,
+          "end": 1023.25,
           "speaker": "Ngọc Linh",
           "text": "Nội dung ấy còn mang ý nghĩa chính trị và văn hóa, không chỉ quân sự. Khi kể câu chuyện Lam Sơn, đừng quên rằng cuộc khởi nghĩa kéo dài qua những năm rất khó khăn, từ buổi đầu đến khi có thể nói về thái bình.",
+          "label": "narration"
+        },
+        {
+          "start": 1025.75,
+          "end": 1035.25,
+          "speaker": "Ngọc Linh",
+          "text": "Con số một nghìn bốn trăm hai mươi tám trên màn hình đánh dấu lúc một triều đại mới bắt đầu, sau khi quân Minh đã rút khỏi Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 1037.25,
+          "end": 1045.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng với người dân, thái bình trước hết là được trở về ruộng vườn, cấy lúa, gánh nước, nuôi con mà không phải lo binh lửa.",
+          "label": "narration"
+        },
+        {
+          "start": 1047.5,
+          "end": 1051.75,
+          "speaker": "Quân lính",
+          "text": "Mạ đã lên xanh rồi, mai ra nhổ mạ sớm cho kịp nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1053.5,
+          "end": 1057.25,
+          "speaker": "Quân lính",
+          "text": "Ừ, năm nay không còn sợ phải bỏ ruộng chạy giặc nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1059.25,
+          "end": 1067.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình dân làng làm việc là cách phim nhắc rằng thắng lợi quân sự chỉ trọn vẹn khi đời sống hằng ngày được nối lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1069.5,
+          "end": 1076.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép về đời thường ấy trong sử cũ rất ít, nên ở đây chỉ dựng như hình ảnh biểu trưng.",
           "label": "narration"
         }
       ],
@@ -657,17 +1219,59 @@
       "audio_direction": "Nhạc kết chủ đề Lam Sơn, khoảng im chuyển thời đại",
       "lines": [
         {
+          "start": 1084.25,
+          "end": 1091.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bình minh trên cánh đồng là hình ảnh khép lại chặng đường từ những ngày đầu ở núi rừng Lam Sơn.",
+          "label": "narration"
+        },
+        {
           "start": 1095,
-          "end": 1111,
+          "end": 1107,
           "speaker": "Ngọc Linh",
           "text": "Cuộc khởi nghĩa Lam Sơn đã thành công sau một chặng dài đấu tranh. Những trang sử của nó gắn với Lê Lợi, Nguyễn Trãi, rất nhiều tướng lĩnh và những người dân không được ghi tên.",
           "label": "narration"
         },
         {
+          "start": 1111.75,
+          "end": 1121.25,
+          "speaker": "Ngọc Linh",
+          "text": "Ba mốc tóm lại chặng đường: từ những năm đầu khởi nghĩa, qua các trận cuối năm một nghìn bốn trăm hai mươi bảy, đến lúc nhà Lê thành lập.",
+          "label": "narration"
+        },
+        {
           "start": 1126,
-          "end": 1148,
+          "end": 1143.25,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta khép lại phần Lam Sơn tại đây. Hơn ba thế kỷ sau, một phong trào khác ở miền Trung sẽ xuất hiện trong bối cảnh đất nước bị chia cắt và quyền lực chính trị biến đổi. Đó là Tây Sơn, với những thử thách rất khác thời đại Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 1146.75,
+          "end": 1156.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cây lá đổi màu qua nhiều mùa, như thời gian trôi đi sau ngày thái bình. Những cánh đồng từng vắng người vì chiến tranh lại có người cày cấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1159.75,
+          "end": 1170,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhìn lại Lam Sơn, ta nên nhớ cách sử ghi: Toàn thư chép theo năm tháng, còn Việt Nam sử lược kể nối các trận thành một mạch dễ theo dõi.",
+          "label": "narration"
+        },
+        {
+          "start": 1173.25,
+          "end": 1180.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những chỗ nguồn không chép rõ, như lời qua lại hay con số cụ thể, phim để ngỏ chứ không tự điền vào.",
+          "label": "narration"
+        },
+        {
+          "start": 1183.75,
+          "end": 1195.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Tây Sơn hiện lên báo hiệu một chặng sử mới. Ở đó sẽ có những con người, những vùng đất và những câu hỏi khác, mà chúng ta sẽ cùng tìm hiểu trong phần tiếp theo.",
           "label": "narration"
         }
       ],

@@ -18,9 +18,11 @@
   "context": "Ngọc Hồi là trận then chốt đầu Tết Kỷ Dậu 1789, do Quang Trung trực tiếp chỉ huy; Hứa Thế Hanh giữ vai trò chỉ huy phía Thanh.",
   "outcome": "Quân Tây Sơn thắng lợi Ngọc Hồi; cùng thắng lợi Khương Thượng–Đống Đa làm quân Thanh thất bại, Thăng Long được giải phóng.",
   "historical_limits": "Thay nhu cầu văn học demo 51 giây, không thay file engine. Không dùng lời hiệu triệu đã sửa thành trích nguyên văn. S77 là tiểu thuyết chương hồi có giá trị lịch sử; không dựng chi tiết phương tiện/động tác tấn công, giờ trận, hướng, đội hình hay số quân và thương vong. Tránh gán tâm lý Hứa Thế Hanh/Tôn Sĩ Nghị.",
-  "pronunciation": "Ngọc Hồi; Kỷ Dậu; Hứa Thế Hanh; Quang Trung; Mãn Thanh.",
+  "pronunciation": "Ngọc Hồi; Kỷ Dậu; Hứa Thế Hanh; Quang Trung; Mãn Thanh.; Khương Thượng; Đống Đa; Hà Hồi; Tam Điệp; Ngô gia văn phái; Khương Thượng; Đống Đa; Hoàng Lê nhất thống chí",
   "issues": [
-    "T79 demo có cue MC quá nhanh và lời hô thiếu nhãn; bản văn học khắc phục ở cấp dữ liệu, chưa đọc thử. BC71, kit K23/K25/K26 cần đối chứng mỹ thuật."
+    "T79 demo có cue MC quá nhanh và lời hô thiếu nhãn; bản văn học khắc phục ở cấp dữ liệu, chưa đọc thử. BC71, kit K23/K25/K26 cần đối chứng mỹ thuật.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 58 câu, phủ 18% → 42%. Viết đủ hai mươi ba khe cho sáu cảnh; lời dẫn chỉ dùng context, outcome, phạm vi nguồn; không dựng giờ, hướng, đội hình, quân số, thương vong; không gán tâm lý Hứa Thế Hanh; thoại đời thường cho cảnh dramatization.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 49 câu, phủ 42% → 60%. Đã lấp đủ hai mươi mốt khe; lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi nguồn; không dựng giờ trận, hướng, đội hình, số quân; không gán tâm lý Hứa Thế Hanh; thoại quân sĩ đời thường về nhà, ruộng, nước, Tết."
   ],
   "qa": {
     "history": {
@@ -99,17 +101,66 @@
       "audio_direction": "Gió, sáo trầm",
       "lines": [
         {
+          "start": 3.25,
+          "end": 12.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sương xuân còn phủ trên những thửa ruộng phía nam Thăng Long. Vùng đất yên ả này sắp trở thành nơi diễn ra một trận đánh then chốt.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 30,
+          "end": 26.75,
           "speaker": "Ngọc Linh",
           "text": "Đầu xuân Kỷ Dậu năm một nghìn bảy trăm tám mươi chín, cuộc phản công của Tây Sơn đã tiến tới những vị trí quan trọng gần Thăng Long. Ngọc Hồi là một trong số ấy.",
           "label": "narration"
         },
         {
+          "start": 30.75,
+          "end": 41,
+          "speaker": "Ngọc Linh",
+          "text": "Xa xa là một đồn minh họa của quân Thanh. Muốn hiểu vì sao đồn ấy đứng giữa đất Việt, cần nhìn lại hoàn cảnh Bắc Hà những ngày cuối năm trước.",
+          "label": "narration"
+        },
+        {
           "start": 45,
-          "end": 64,
+          "end": 60,
           "speaker": "Ngọc Linh",
           "text": "Ở Bắc Hà, quân Thanh đã vào theo việc cầu viện của Lê Chiêu Thống. Nguyễn Huệ lên ngôi hoàng đế, niên hiệu Quang Trung, rồi chỉ huy cuộc phản công. Đây là một chặng có ý nghĩa đối với quyền tự chủ của Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 61.25,
+          "end": 72.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ Tết Kỷ Dậu hiện lên nhắc rằng trận Ngọc Hồi diễn ra đúng dịp đầu năm, khi lẽ thường người ta đang lo sum họp bên mâm cơm, bên bàn thờ tổ tiên.",
+          "label": "narration"
+        },
+        {
+          "start": 73.25,
+          "end": 84.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các tài liệu tổng hợp đều ghi Ngọc Hồi là trận then chốt của chiến dịch, do chính Quang Trung trực tiếp chỉ huy. Phía quân Thanh, Hứa Thế Hanh giữ vai trò chỉ huy.",
+          "label": "narration"
+        },
+        {
+          "start": 85.25,
+          "end": 96.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngôi làng phía sau chỉ là nền minh họa. Sử không chép đời sống từng nhà quanh Ngọc Hồi trong những ngày ấy, nên phim chỉ gợi lại khung cảnh nông thôn đồng bằng.",
+          "label": "narration"
+        },
+        {
+          "start": 97.25,
+          "end": 107.75,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả thì sử đã ghi rõ: quân Tây Sơn thắng lợi ở Ngọc Hồi. Cùng với thắng lợi Khương Thượng, Đống Đa, quân Thanh thất bại và Thăng Long được giải phóng.",
+          "label": "narration"
+        },
+        {
+          "start": 108.5,
+          "end": 117.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi đến kết quả ấy, ta hãy đi qua từng chặng, phân biệt điều sử chép với điều văn chương kể lại, và điều phim chỉ tưởng tượng.",
           "label": "narration"
         }
       ],
@@ -153,17 +204,66 @@
       "audio_direction": "Dây trầm, gió",
       "lines": [
         {
+          "start": 123.75,
+          "end": 131.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Hứa Thế Hanh hiện trên màn hình. Ông là một đề đốc nhà Thanh, có mặt ở Bắc Hà trong dịp Tết Kỷ Dậu.",
+          "label": "narration"
+        },
+        {
           "start": 135,
-          "end": 151,
+          "end": 147.75,
           "speaker": "Ngọc Linh",
           "text": "Các tài liệu tổng hợp xác định Hứa Thế Hanh là một trong những tướng giữ trọng trách quân Thanh ở Ngọc Hồi. Quân Thanh còn giữ được nhiều vị trí trước lúc chiến dịch Tây Sơn mở ra.",
           "label": "narration"
         },
         {
+          "start": 151.75,
+          "end": 161.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ nhà Thanh được đặt trên một nền riêng, như một quy ước mỹ thuật. Màu cờ và áo trong phim không nhằm phục dựng chính xác từng chi tiết.",
+          "label": "narration"
+        },
+        {
           "start": 166,
-          "end": 185,
+          "end": 181,
           "speaker": "Ngọc Linh",
           "text": "Không thể tái dựng chính xác hình dạng từng bức vách hay xác định ai đứng cạnh ai trong đồn từ nguồn còn lại. Đồn Ngọc Hồi trong phim là minh họa bối cảnh, cần được kiểm lại về kiến trúc và vật liệu thời đại.",
+          "label": "narration"
+        },
+        {
+          "start": 182.25,
+          "end": 194,
+          "speaker": "Ngọc Linh",
+          "text": "Cửa đồn tượng trưng mở ra trước mắt người xem. Đồn Ngọc Hồi nằm trên đường dẫn về Thăng Long, vì thế giữ được hay mất nơi này có ý nghĩa lớn với cả hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 194.75,
+          "end": 206.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nguồn tổng hợp cho biết quân Thanh còn giữ nhiều vị trí khi chiến dịch Tây Sơn mở ra. Bảo tàng Lịch sử quốc gia nhắc đến hệ thống các đồn tiền tiêu trong bối cảnh ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 207.5,
+          "end": 219,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, sử chưa ghi rõ cách bố trí bên trong đồn, nên phim không vẽ đội hình hay số người đứng gác. Những hình lính trên màn hình không quy đổi thành quân số.",
+          "label": "narration"
+        },
+        {
+          "start": 219.75,
+          "end": 228.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ta cũng không đoán Hứa Thế Hanh nghĩ gì hay lo gì. Nguồn chỉ cho biết vai trò chỉ huy của ông, chứ không chép tâm tư.",
+          "label": "narration"
+        },
+        {
+          "start": 229.25,
+          "end": 237.75,
+          "speaker": "Ngọc Linh",
+          "text": "Xa phía bắc, chữ Thăng Long hiện mờ. Đó là đích đến của cuộc phản công, và cũng là điều cả hai phía đều hướng tới.",
           "label": "narration"
         }
       ],
@@ -207,38 +307,129 @@
       "audio_direction": "Gió, tiếng giấy",
       "lines": [
         {
+          "start": 242.75,
+          "end": 248.25,
+          "speaker": "Quân lính",
+          "text": "Đêm lạnh quá, tay tôi run mà vẫn cố giữ mảnh giấy này cho khỏi ướt sương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 250,
+          "end": 252.25,
+          "speaker": "NV164",
+          "text": "Anh cầm gì mà giữ kỹ thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 255,
-          "end": 264,
+          "end": 261.5,
           "speaker": "Quân lính",
           "text": "Tâu bệ hạ, đây là mảnh giấy tôi viết tên con. Chẳng biết đến bao giờ được đưa cho nó.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 263,
+          "end": 266.5,
+          "speaker": "NV164",
+          "text": "Chữ viết còn nguệch ngoạc, nhưng nét nào cũng cẩn thận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 268,
-          "end": 272,
+          "end": 270.5,
           "speaker": "NV164",
           "text": "Anh viết tên con để nhớ nó?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 272.25,
+          "end": 274.25,
+          "speaker": "Quân lính",
+          "text": "Tôi sợ đi lâu, quên mất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 276,
-          "end": 283,
+          "end": 281,
           "speaker": "Quân lính",
           "text": "Vâng. Tết này nó thêm một tuổi. Tôi chưa được nghe nó nói chúc Tết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 283,
+          "end": 285,
+          "speaker": "NV164",
+          "text": "Nhà anh ở quê còn ai?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 287,
-          "end": 295,
+          "end": 292.5,
           "speaker": "NV164",
           "text": "Việc của chúng ta là để còn có những cái Tết mà người nhà được gặp nhau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 294.25,
+          "end": 297.25,
+          "speaker": "Quân lính",
+          "text": "Tôi hiểu rồi. Tôi sẽ giữ kỹ mảnh giấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 299,
-          "end": 307,
+          "end": 304.25,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại tưởng tượng, không phải ký ức đã được ghi của vua hay quân sĩ.",
+          "label": "narration"
+        },
+        {
+          "start": 305.75,
+          "end": 315.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay gấp mảnh giấy lại, nhét vào trong áo. Cảnh này được dựng để người xem hình dung những con người bình thường đứng sau một chiến dịch lớn.",
+          "label": "narration"
+        },
+        {
+          "start": 316.25,
+          "end": 321,
+          "speaker": "Quân lính",
+          "text": "Mẹ nó chắc đang gói bánh. Năm nay chẳng có ai giúp nàng giã gạo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322,
+          "end": 326.5,
+          "speaker": "NV164",
+          "text": "Giữ sức đi. Còn đường dài, anh phải về mà giã gạo cho nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.5,
+          "end": 331.75,
+          "speaker": "Quân lính",
+          "text": "Dạ. Tôi chỉ mong trời đừng mưa, ruộng nhà còn chưa kịp cày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 332.5,
+          "end": 336.25,
+          "speaker": "NV164",
+          "text": "Ruộng chờ được. Người nhà cũng chờ được. Anh cứ yên lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 337.25,
+          "end": 348.75,
+          "speaker": "Ngọc Linh",
+          "text": "Qua vạt áo, ta nhìn thấy khoảnh khắc nghỉ ngắn trước những ngày gấp gáp. Sử không chép những cuộc trò chuyện như thế, nhưng cái Tết xa nhà của người lính là điều dễ hiểu.",
+          "label": "narration"
+        },
+        {
+          "start": 349.75,
+          "end": 357.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ chỗ nghỉ tượng trưng này, phim quay lại với những gì nguồn đã ghi về chặng đường từ Tam Điệp tiến ra.",
           "label": "narration"
         }
       ],
@@ -282,17 +473,66 @@
       "audio_direction": "Trống chậm, gió",
       "lines": [
         {
+          "start": 364.25,
+          "end": 371.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình hồi tưởng đưa ta về Tam Điệp, nơi quân Tây Sơn đã lui về trước khi bắt đầu cuộc phản công.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 394,
+          "end": 390,
           "speaker": "Ngọc Linh",
           "text": "Từ Tam Điệp đến những thắng lợi đầu chiến dịch, lực lượng Tây Sơn có sự chuẩn bị trên nhiều phương diện. Hoàng Lê nhất thống chí kể việc Quang Trung gặp tướng ở Tam Điệp và hiệu triệu quân sĩ trong thời gian phản công.",
           "label": "narration"
         },
         {
+          "start": 394.75,
+          "end": 404,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Hà Hồi hiện lên. Hồi thứ mười bốn của Hoàng Lê nhất thống chí có kể về Hà Hồi, trước khi nói tới Ngọc Hồi và cầu phao.",
+          "label": "narration"
+        },
+        {
           "start": 409,
-          "end": 426,
+          "end": 422,
           "speaker": "Ngọc Linh",
           "text": "Đó là một tác phẩm chương hồi phản ánh lịch sử với thủ pháp văn học. Những lời nói nổi tiếng cần được dẫn đúng bản, không tự viết câu mới rồi đặt trong ngoặc kép như nguyên văn sử.",
+          "label": "narration"
+        },
+        {
+          "start": 424,
+          "end": 434.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hàng quân Tây Sơn trên màn hình là hình quy ước. Màu áo, màu cờ theo bộ mỹ thuật đã chọn, không phải bằng chứng phục dựng, cũng không cho biết quân số.",
+          "label": "narration"
+        },
+        {
+          "start": 436.25,
+          "end": 448.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí do Ngô gia văn phái soạn, có giá trị lịch sử, nhưng vẫn là tiểu thuyết chương hồi. Vì vậy phim không lấy từ đó giờ trận, hướng tiến hay cách bày quân.",
+          "label": "narration"
+        },
+        {
+          "start": 450,
+          "end": 460.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những bài viết tổng hợp hiện nay cũng thống nhất về điều cốt lõi: Quang Trung trực tiếp chỉ huy, và các thắng lợi nối tiếp nhau mở đường về Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 462,
+          "end": 471,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh tấm vải cờ khẽ lay trong gió. Phim dừng ở mức khái quát, để điều được ghi chép không bị lẫn với điều được tưởng tượng.",
+          "label": "narration"
+        },
+        {
+          "start": 472.5,
+          "end": 477,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo là một cảnh dựng, gợi không khí trước giờ ra trận.",
           "label": "narration"
         }
       ],
@@ -336,31 +576,129 @@
       "audio_direction": "Trống một nhịp rồi im",
       "lines": [
         {
+          "start": 483,
+          "end": 489,
+          "speaker": "NV164",
+          "text": "Anh em, Tết này ta không ở nhà. Ta hãy nghĩ đến những người đang đợi ta ở quê.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 491,
+          "end": 492.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, chúng tôi nghe.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 511,
+          "end": 507.5,
           "speaker": "NV164",
           "text": "Anh em đã đi qua nhiều vùng đất. Người ở mỗi vùng đều có nhà, có việc nuôi sống gia đình. Ta chiến đấu để quyền cai trị đất nước không ở trong tay quân từ bên ngoài.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 508.5,
+          "end": 511.5,
+          "speaker": "Quân lính",
+          "text": "Bệ hạ uống bát nước cho ấm người đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 512.25,
+          "end": 513.5,
+          "speaker": "NV164",
+          "text": "Anh em cùng uống.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 515,
-          "end": 518,
+          "end": 516.25,
           "speaker": "Quân lính",
           "text": "Vì đất nước!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 518.5,
+          "end": 519.75,
+          "speaker": "Quân lính",
+          "text": "Vì nhà mình nữa!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 522,
-          "end": 529,
+          "end": 527,
           "speaker": "NV164",
           "text": "Nhớ mục đích ấy. Không để người dân phải thêm khổ vì việc của quân.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 528.75,
+          "end": 531,
+          "speaker": "Quân lính",
+          "text": "Không lấy của dân một hạt gạo!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 533,
-          "end": 543,
+          "end": 540,
           "speaker": "Ngọc Linh",
           "text": "Đây là lời hiệu triệu sáng tác cho phim, không phải bài hịch hoặc câu nói nguyên văn của Quang Trung.",
+          "label": "narration"
+        },
+        {
+          "start": 542,
+          "end": 553.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Tây Sơn đứng ở trung cảnh. Hoàng Lê nhất thống chí có kể việc Quang Trung hiệu triệu quân sĩ, nhưng phim không đặt lại lời ấy như một câu trích nguyên văn.",
+          "label": "narration"
+        },
+        {
+          "start": 554.75,
+          "end": 556.5,
+          "speaker": "Quân lính",
+          "text": "Tay tôi hết run rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 558,
+          "end": 560.75,
+          "speaker": "Quân lính",
+          "text": "Buộc chặt dây giày vào, đường còn trơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 562.25,
+          "end": 565.75,
+          "speaker": "NV164",
+          "text": "Giữ hàng, giữ nhau. Không ai bỏ ai lại phía sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 567.25,
+          "end": 568.5,
+          "speaker": "Quân lính",
+          "text": "Tuân lệnh!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 570.25,
+          "end": 578.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cận nét mặt nhà vua là phần tưởng tượng của phim. Sử không tả ánh mắt hay cử chỉ của Quang Trung trong khoảnh khắc này.",
+          "label": "narration"
+        },
+        {
+          "start": 580.25,
+          "end": 587.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn ghi được là vai trò chỉ huy trực tiếp của ông trong trận then chốt sắp diễn ra ở Ngọc Hồi.",
+          "label": "narration"
+        },
+        {
+          "start": 589.25,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng trống vang lên một nhịp rồi lặng. Phim chuyển sang chặng quyết định, nhìn từ xa và ở mức khái quát.",
           "label": "narration"
         }
       ],
@@ -404,17 +742,87 @@
       "audio_direction": "Trống tăng, gió, tiếng bước chân",
       "lines": [
         {
+          "start": 604.25,
+          "end": 611.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ hiện lên từ xa trong hơi nước đầu xuân. Tiếng trống dồn dần, báo hiệu trận đánh sắp mở.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 632,
+          "end": 628.25,
           "speaker": "Ngọc Linh",
           "text": "Trận Ngọc Hồi diễn ra trong chặng quyết định của chiến dịch. Sử liệu và tài liệu tổng hợp cùng ghi vai trò chỉ huy trực tiếp của Quang Trung. Hứa Thế Hanh giữ vai trò chỉ huy phía quân Thanh.",
           "label": "narration"
         },
         {
+          "start": 632.5,
+          "end": 642.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đồn Ngọc Hồi mờ trong sương. Nguồn văn chương kể nhiều điều về trận này, nhưng các chi tiết về giờ khắc, hướng tiến hay cách đánh không được phim dựng lại.",
+          "label": "narration"
+        },
+        {
           "start": 647,
-          "end": 664,
+          "end": 660.25,
           "speaker": "Ngọc Linh",
           "text": "Có những chi tiết trận đánh được kể rất sinh động, nhưng chúng ta không biến chúng thành một bản mô phỏng đầy đủ. Khung cảnh chỉ cho thấy sự đối đầu và tính chất quyết liệt ở mức khái quát.",
+          "label": "narration"
+        },
+        {
+          "start": 663,
+          "end": 664.25,
+          "speaker": "Quân lính",
+          "text": "Tiến lên! Giữ hàng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 666.5,
+          "end": 668.75,
+          "speaker": "Quân lính",
+          "text": "Theo cờ mà đi, đừng tách ra!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 670.75,
+          "end": 672,
+          "speaker": "NV164",
+          "text": "Anh em, vững bước!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 674.25,
+          "end": 684.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người và vật trên hình chỉ làm dấu thời đại. Phim không cho thấy ai ngã xuống hay ai bị thương, vì nguồn cũng không cho phép dựng chi tiết thương vong.",
+          "label": "narration"
+        },
+        {
+          "start": 686.75,
+          "end": 688,
+          "speaker": "NV180",
+          "text": "Giữ chặt cửa đồn!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 690,
+          "end": 698.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi rõ là kết quả: quân Tây Sơn thắng lợi ở Ngọc Hồi. Đây là bước then chốt trên con đường về Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 700.75,
+          "end": 702.5,
+          "speaker": "Quân lính",
+          "text": "Đồn đã lấy được rồi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 704.5,
+          "end": 715.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đồng ruộng chuyển động theo bước chân. Thắng lợi này cùng thắng lợi Khương Thượng, Đống Đa khiến quân Thanh thất bại, và Thăng Long được giải phóng ngay trong dịp đầu xuân Kỷ Dậu.",
           "label": "narration"
         }
       ],
@@ -458,24 +866,80 @@
       "audio_direction": "Trống ngắn, âm gió dồn rồi ngắt",
       "lines": [
         {
+          "start": 724.25,
+          "end": 731.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ hai bên hiện trên khoảng đồng rộng, nhưng phim chỉ dùng biểu tượng, không dựng lại giờ trận hay đội hình.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 751,
+          "end": 747.5,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối đầu kết thúc bằng thắng lợi của Tây Sơn tại Ngọc Hồi. Hứa Thế Hanh tử trận. Kết quả ấy là một trong những đòn quyết định làm hệ thống giữ của quân Thanh đổ vỡ.",
           "label": "narration"
         },
         {
+          "start": 749.5,
+          "end": 752.75,
+          "speaker": "NV164",
+          "text": "Anh em giữ vững hàng, nghe trống mà tiến lên!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 755,
-          "end": 758,
+          "end": 756.75,
           "speaker": "Quân lính",
           "text": "Tây Sơn! Vì non sông!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 762,
-          "end": 778,
+          "end": 774,
           "speaker": "Ngọc Linh",
           "text": "Ta không cần mô tả cái chết hay những chi tiết bạo lực để hiểu ý nghĩa chiến thắng. Điều quan trọng là việc bảo vệ quyền tự chủ và mở điều kiện giải phóng Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 777.25,
+          "end": 786,
+          "speaker": "Ngọc Linh",
+          "text": "Khói và bụi phủ mờ khung hình, như cách sử để lại cho ta một bức tranh không trọn vẹn về từng khoảnh khắc của trận đánh.",
+          "label": "narration"
+        },
+        {
+          "start": 788.75,
+          "end": 798.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí, hồi thứ mười bốn, có kể về Ngọc Hồi, nhưng đó là tiểu thuyết chương hồi, cần đọc như văn học có giá trị lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 801.75,
+          "end": 804.75,
+          "speaker": "Quân lính",
+          "text": "Đất còn ẩm sương Tết, chân lún cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 807.25,
+          "end": 810,
+          "speaker": "Quân lính",
+          "text": "Cố lên, qua bãi này là khô ráo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 812.75,
+          "end": 823.25,
+          "speaker": "Ngọc Linh",
+          "text": "Các bài tổng hợp và tư liệu của Bảo tàng Lịch sử quốc gia đều ghi kết quả: quân Tây Sơn thắng lợi tại Ngọc Hồi, do Quang Trung trực tiếp chỉ huy.",
+          "label": "narration"
+        },
+        {
+          "start": 826.25,
+          "end": 835.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình cắt sang một đồn tĩnh lặng, sau Ngọc Hồi, việc giữ đất của quân Thanh không còn đứng vững, và đường về Thăng Long dần mở ra.",
           "label": "narration"
         }
       ],
@@ -519,39 +983,137 @@
       "audio_direction": "Tiếng nước, hơi thở",
       "lines": [
         {
+          "start": 843.5,
+          "end": 846.75,
+          "speaker": "Quân lính",
+          "text": "Ngồi xuống đây, tựa lưng vào gốc tre mà thở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 849,
+          "end": 852,
+          "speaker": "Quân lính",
+          "text": "Cảm ơn anh, uống ngụm nước cho tỉnh đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 855,
-          "end": 860,
+          "end": 857.75,
           "speaker": "Quân lính",
           "text": "Anh còn giữ được mảnh giấy ấy không?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 859.25,
+          "end": 862.25,
+          "speaker": "Quân lính",
+          "text": "Cái tờ có tên thằng cu nhà anh ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 864,
-          "end": 869,
+          "end": 867.25,
           "speaker": "Quân lính",
           "text": "Còn. Tôi gấp lại, không dám mở vì sợ ướt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 869,
+          "end": 871.25,
+          "speaker": "Quân lính",
+          "text": "Giữ kỹ vào, chữ ấy quý lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 873,
-          "end": 878,
+          "end": 876.25,
           "speaker": "Quân lính",
           "text": "Khi về, anh viết thêm cả ngày về tới nhà.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 878,
+          "end": 880.25,
+          "speaker": "Quân lính",
+          "text": "Tôi không biết chữ nhiều đâu anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 882,
-          "end": 888,
+          "end": 886.25,
           "speaker": "Quân lính",
           "text": "Tôi muốn viết rằng năm ấy con mong cha, cha cũng mong con.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 888,
+          "end": 890.25,
+          "speaker": "Quân lính",
+          "text": "Thằng bé đọc được, chắc nó cười.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 892,
-          "end": 905,
+          "end": 902,
           "speaker": "Ngọc Linh",
           "text": "Những người quân sĩ này không phải những nhân vật có tên trong sử. Câu chuyện của họ là hư cấu, cho thấy niềm mong mỏi bình thường giữa thử thách.",
           "label": "narration"
+        },
+        {
+          "start": 904.5,
+          "end": 913.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phía xa, bóng Quang Trung đi qua hàng quân như một nét nền, nhắc rằng người chỉ huy trận Ngọc Hồi cũng ở giữa những ngày Tết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 915.5,
+          "end": 918,
+          "speaker": "Quân lính",
+          "text": "Anh uống trước đi, tay anh run quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 920,
+          "end": 922.5,
+          "speaker": "Quân lính",
+          "text": "Chia đôi, mỗi người một ngụm cho đều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 924.5,
+          "end": 927.75,
+          "speaker": "Quân lính",
+          "text": "Nước sông mát thật, giống nước giếng đầu làng tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 929.5,
+          "end": 933,
+          "speaker": "Quân lính",
+          "text": "Về rồi, tôi mời anh sang ăn bánh chưng bù Tết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 935,
+          "end": 938.25,
+          "speaker": "Quân lính",
+          "text": "Nhớ đấy, tôi mang theo cả vò rượu nhà làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 940.25,
+          "end": 951.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bàn tay chuyền nước cho bàn tay khác, và phim dựng những khoảnh khắc nhỏ ấy để người xem nhớ rằng sau mỗi lá cờ là những con người có gia đình chờ đợi.",
+          "label": "narration"
+        },
+        {
+          "start": 953.25,
+          "end": 956,
+          "speaker": "Quân lính",
+          "text": "Ừ, uống xong rồi ta còn đi tiếp.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -594,17 +1156,59 @@
       "audio_direction": "Nhạc dây nghiêm",
       "lines": [
         {
+          "start": 963.75,
+          "end": 971.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ Ngọc Hồi hiện trên nền gỗ, gắn với trận then chốt đầu Tết Kỷ Dậu, năm một nghìn bảy trăm tám mươi chín.",
+          "label": "narration"
+        },
+        {
           "start": 975,
-          "end": 997,
+          "end": 992.5,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Hồi và Khương Thượng, Đống Đa là những thắng lợi lớn trong cùng chiến dịch. Tài liệu lịch sử đặt chúng trong mối liên hệ với nhau. Không nên kể rằng trận này phải kết thúc hoàn toàn rồi trận kia mới bắt đầu chỉ vì dựng thành hai đoạn phim liên tiếp.",
           "label": "narration"
         },
         {
+          "start": 997,
+          "end": 1007.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh, chữ Khương Thượng, Đống Đa được đặt song song, bởi các tư liệu tổng hợp đều kể hai thắng lợi này cùng nhau khi nói về kết quả chiến dịch.",
+          "label": "narration"
+        },
+        {
           "start": 1012,
-          "end": 1025,
+          "end": 1022,
           "speaker": "Ngọc Linh",
           "text": "Việc chia phim thành phần Ngọc Hồi và phần Đống Đa giúp người xem hiểu rõ hơn từng địa danh. Nó không sửa đổi thời gian lịch sử của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1025.5,
+          "end": 1035.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Quang Trung hiện lên chậm rãi, theo các nguồn được dùng, chính ông trực tiếp chỉ huy trận Ngọc Hồi, trận đánh then chốt của những ngày đầu xuân ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 1038.5,
+          "end": 1049,
+          "speaker": "Ngọc Linh",
+          "text": "Phía bên kia, các bài tổng hợp ghi Hứa Thế Hanh giữ vai trò chỉ huy quân Thanh tại đây. Sử không cho ta biết ông nghĩ gì, nên phim không đoán thay.",
+          "label": "narration"
+        },
+        {
+          "start": 1052,
+          "end": 1061.25,
+          "speaker": "Ngọc Linh",
+          "text": "Xa xa là bóng thành Thăng Long. Thắng lợi ở Ngọc Hồi, cùng với Khương Thượng, Đống Đa, khiến quân Thanh thất bại và kinh thành được giải phóng.",
+          "label": "narration"
+        },
+        {
+          "start": 1064.25,
+          "end": 1076,
+          "speaker": "Ngọc Linh",
+          "text": "Muốn hiểu sâu hơn, người xem có thể đọc hồi thứ mười bốn của Hoàng Lê nhất thống chí, nhưng nên nhớ đó là văn chương, cần đối chiếu với các tài liệu lịch sử khác.",
           "label": "narration"
         }
       ],
@@ -648,38 +1252,136 @@
       "audio_direction": "Gió, sáo ngắn",
       "lines": [
         {
+          "start": 1083.5,
+          "end": 1086.5,
+          "speaker": "NV164",
+          "text": "Cờ còn đứng vững, anh em vất vả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1088.5,
+          "end": 1091.75,
+          "speaker": "Quân lính",
+          "text": "Bẩm, cờ không rời tay thần từ lúc lên đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1095,
-          "end": 1100,
+          "end": 1098,
           "speaker": "Quân lính",
           "text": "Tâu bệ hạ, nhiều người đã nghe tin thắng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1099.75,
+          "end": 1102,
+          "speaker": "NV164",
+          "text": "Tốt, nhưng đừng vội mừng quá sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1104,
-          "end": 1110,
+          "end": 1107.75,
           "speaker": "NV164",
           "text": "Tin ấy còn phải đến được người dân ở kinh thành.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1109.25,
+          "end": 1112.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, thần hiểu. Chỉ là anh em nhớ nhà lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1114,
-          "end": 1119,
+          "end": 1117,
           "speaker": "Quân lính",
           "text": "Khi mọi việc yên, chúng thần được nghỉ chứ?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1118.5,
+          "end": 1121.5,
+          "speaker": "NV164",
+          "text": "Ta biết các ngươi đã xa nhà quá lâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1123,
-          "end": 1134,
+          "end": 1131.5,
           "speaker": "NV164",
           "text": "Ai cũng cần ngày trở về. Việc của triều đình cũng là để ngày trở về ấy không bị phá vỡ vì một cuộc chiến khác.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1133.25,
+          "end": 1136.25,
+          "speaker": "Quân lính",
+          "text": "Thần xin ghi nhớ, giữ cờ đến ngày ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1138,
-          "end": 1143,
+          "end": 1141.25,
           "speaker": "Ngọc Linh",
           "text": "Đối thoại nghệ thuật, không phải lời ghi sau trận.",
+          "label": "narration"
+        },
+        {
+          "start": 1143.5,
+          "end": 1152.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay người lính dần buông lỏng khỏi cán cờ, như phút được thở sau những ngày căng thẳng, còn làng quê thấp thoáng trong trí nhớ của anh.",
+          "label": "narration"
+        },
+        {
+          "start": 1154.5,
+          "end": 1157.5,
+          "speaker": "Quân lính",
+          "text": "Giờ này ở làng chắc mẹ đang thắp hương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1159,
+          "end": 1162,
+          "speaker": "Quân lính",
+          "text": "Ruộng nhà tôi chắc cỏ mọc kín bờ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1163.5,
+          "end": 1166.75,
+          "speaker": "Quân lính",
+          "text": "Về là cày ngay, kịp vụ chiêm còn hơn không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1168.5,
+          "end": 1173,
+          "speaker": "NV164",
+          "text": "Ruộng vườn cần người. Giữ được đất rồi, phải trả người về với đất.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1174.5,
+          "end": 1177.75,
+          "speaker": "Quân lính",
+          "text": "Nghe gió xuân thổi, thần lại thấy mùi rơm khô.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1179.5,
+          "end": 1189.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gió mùa xuân lướt qua hàng cờ, mang theo những ước mong giản dị về làng, về ruộng, về bữa cơm sum họp mà người lính nào cũng mang trong lòng.",
+          "label": "narration"
+        },
+        {
+          "start": 1191,
+          "end": 1196.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo trở lại với những điều sử đã ghi về kết cục chiến dịch.",
           "label": "narration"
         }
       ],
@@ -723,17 +1425,66 @@
       "audio_direction": "Nhạc mở chủ đề, chừa khoảng lặng",
       "lines": [
         {
+          "start": 1203,
+          "end": 1206.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ Tây Sơn hiện từ xa trên cánh đồng ấm dần.",
+          "label": "narration"
+        },
+        {
+          "start": 1208.5,
+          "end": 1212.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là hình ảnh khép lại phần kể về Ngọc Hồi.",
+          "label": "narration"
+        },
+        {
           "start": 1215,
-          "end": 1230,
+          "end": 1226.5,
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi tại Ngọc Hồi góp phần quyết định kết cục cuộc chiến đầu xuân Kỷ Dậu. Tôn Sĩ Nghị và lực lượng nhà Thanh không còn duy trì được việc chiếm giữ như trước.",
           "label": "narration"
         },
         {
+          "start": 1230.75,
+          "end": 1240.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ chiến thắng Ngọc Hồi hiện lên, như một dấu mốc mà các tư liệu lịch sử và bảo tàng vẫn nhắc lại khi kể về mùa xuân năm ấy.",
+          "label": "narration"
+        },
+        {
           "start": 1245,
-          "end": 1264,
+          "end": 1260,
           "speaker": "Ngọc Linh",
           "text": "Phần tiếp theo sẽ kể về Khương Thượng, Đống Đa, một địa danh còn được tưởng niệm hằng năm ở Hà Nội. Ta cũng sẽ xem xét câu hỏi về người chỉ huy trận Đống Đa mà giới sử học còn có ý kiến khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 1264.25,
+          "end": 1272.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình hòa dần sang Khương Thượng. Đây là địa danh thứ hai trong cặp thắng lợi mà các bài tổng hợp thường nêu cùng Ngọc Hồi.",
+          "label": "narration"
+        },
+        {
+          "start": 1276.5,
+          "end": 1287.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai khung thời gian chạy song song trên màn hình, nhắc người xem rằng phim tách đoạn để dễ theo dõi, còn trên thực tế các trận gắn với nhau trong cùng một chiến dịch.",
+          "label": "narration"
+        },
+        {
+          "start": 1291.5,
+          "end": 1302.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử cũ và các bài viết hôm nay đều cần được đọc cẩn trọng: chỗ nào nguồn ghi rõ, ta kể rõ; chỗ nào nguồn im lặng, ta để khoảng lặng ấy nguyên vẹn.",
+          "label": "narration"
+        },
+        {
+          "start": 1306,
+          "end": 1315.25,
+          "speaker": "Ngọc Linh",
+          "text": "Với Khương Thượng, Đống Đa, câu chuyện sẽ có thêm những người, những dấu tích khác, và cả những câu hỏi mà giới nghiên cứu vẫn đang bàn.",
           "label": "narration"
         }
       ],

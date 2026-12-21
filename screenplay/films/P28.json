@@ -32,7 +32,8 @@
     "T44 cần phân biệt các lần Tây Kết. Đạo cụ đèn, bối cảnh nhà ở và rig vai hư cấu cần binder riêng; không dùng preset chiến đấu cho hậu chiến.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 131 câu, phủ 19% → 61%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 131 câu, phủ 19% → 61%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 4 câu, phủ 61% → 63%. Lấp khe cuối P28-S12 bằng bốn câu dẫn của Ngọc Linh, khoảng chín mươi chín từ: tóm kết quả theo outcome, nhắc giới hạn nguồn về các chặng Tây Kết và chi tiết ống đồng theo historical_limits, rồi khép cảnh theo hình chuyển tối với tiếng sóng."
   ],
   "qa": {
     "history": {
@@ -1835,6 +1836,34 @@
           "end": 3557.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn các bạn ở Vân Đồn. Lần tới chúng ta sẽ trở về vùng biển và một địa danh có vai trò quan trọng đối với cuộc kháng chiến năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 3560,
+          "end": 3569.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi màn hình tối dần, hãy nhìn lại điều sử ghi nhận ở chương này: quân Nguyên thất bại và rời Đại Việt, nền tự chủ được bảo vệ.",
+          "label": "narration"
+        },
+        {
+          "start": 3571.25,
+          "end": 3580,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư ghi hơn một chặng Tây Kết, và việc Toa Đô tử trận gắn với chặng được ghi nhận, không nên nhập các lần với nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 3581.75,
+          "end": 3590.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn chi tiết ống đồng trong tựa chương chỉ là câu hỏi về cách sử chép và cách kể, chưa phải điều có thể khẳng định.",
+          "label": "narration"
+        },
+        {
+          "start": 3592,
+          "end": 3597,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng sóng nhẹ khép lại chương này, và câu chuyện sẽ tiếp tục ở phần sau.",
           "label": "narration"
         }
       ]

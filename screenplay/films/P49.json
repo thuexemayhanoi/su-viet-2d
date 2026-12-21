@@ -33,7 +33,8 @@
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
     "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1): thêm 94 câu, phủ 10% → 61%. Đã lấp đủ mười sáu khe. Các cảnh lịch sử dùng lời dẫn bám tên đất, kết quả và phạm vi nguồn S77, S78, S80, S81. Không có đội hình, thời điểm, tuyến hay trình tự trận, không có con số mới và không tả cảnh chết. Hai cảnh gia đình hư cấu dùng thoại đời thường quanh tờ lịch, mực, bánh Tết và tin đồn chưa rõ, gán cho vai Quân lính theo đúng danh sách người nói. Đống Đa chỉ được nhắc như tên riêng để dành cho tập sau. Ý chưa có trong tư liệu cấp (cần duyệt): Gọi các đồn tiền tiêu trong phạm vi S80 là đồn của quân Thanh: suy từ bối cảnh, phạm vi nguồn không ghi rõ bên nào.; Chức đề đốc của Hứa Thế Hanh lấy từ danh sách người nói, không lấy từ phạm vi nguồn.",
-    "DENSIFY 21/12/2026: bỏ 34 câu API thêm với speaker 'Quân lính' không gắn cast_role (tệp có vai hư cấu); lượt sau viết lại bằng mã vai."
+    "DENSIFY 21/12/2026: bỏ 34 câu API thêm với speaker 'Quân lính' không gắn cast_role (tệp có vai hư cấu); lượt sau viết lại bằng mã vai.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 42 câu, phủ 49% → 62%. Lấp mười bảy khe của hai cảnh gia đình hư cấu bằng thoại đời thường giữa BAC_HA_CHA và BAC_HA_CON cùng lời dẫn Ngọc Linh. Lời dẫn chỉ dùng context, outcome và historical_limits, không nêu đội hình, trình tự, thời điểm hay công cụ. Đống Đa được giữ cho chương sau."
   ],
   "qa": {
     "history": {
@@ -316,11 +317,42 @@
           "label": "narration"
         },
         {
+          "start": 257.75,
+          "end": 261,
+          "speaker": "Quân lính",
+          "text": "Vải còn khô, giấy bên trong không ẩm chút nào.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 262.25,
+          "end": 265.25,
+          "speaker": "Quân lính",
+          "text": "Cha gói kỹ quá, con tháo mãi mới ra.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 266.5,
+          "end": 273,
+          "speaker": "Ngọc Linh",
+          "text": "Tờ lịch cũ được cất cẩn thận như món đồ quý, ghi lại những ngày gia đình vừa đi qua.",
+          "label": "narration"
+        },
+        {
           "start": 275.25,
           "end": 284.5,
           "speaker": "Ngọc Linh",
           "text": "Người cha gấp tấm vải lại thật vuông, còn đứa con trải tờ lịch mới lên mặt bàn vừa lau sạch, lấy hai hòn sỏi chặn hai góc.",
           "label": "narration"
+        },
+        {
+          "start": 286.5,
+          "end": 290.75,
+          "speaker": "Quân lính",
+          "text": "Đặt ngay ngắn vào, con. Năm mới thì bắt đầu cho thẳng thớm.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
         },
         {
           "start": 293,
@@ -331,10 +363,57 @@
           "cast_role": "BAC_HA_CON"
         },
         {
+          "start": 298,
+          "end": 300.5,
+          "speaker": "Quân lính",
+          "text": "Chữ Kỷ hơi nghiêng, nhưng đọc rõ lắm.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 301.75,
+          "end": 305,
+          "speaker": "Quân lính",
+          "text": "Tay con còn lạnh, sáng nay sương xuống dày quá.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 306,
+          "end": 309,
+          "speaker": "Quân lính",
+          "text": "Ăn miếng bánh cho ấm bụng rồi viết tiếp.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
           "start": 311.25,
           "end": 320.25,
           "speaker": "Ngọc Linh",
           "text": "Người cha cầm lại chiếc khăn, lau thêm một lượt dọc mép bàn, chỗ những vệt mực cũ từ năm trước vẫn còn hằn mờ trên mặt gỗ.",
+          "label": "narration"
+        },
+        {
+          "start": 321.75,
+          "end": 326.25,
+          "speaker": "Quân lính",
+          "text": "Mấy vệt mực này là hồi năm ngoái con làm đổ phải không cha?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 327.25,
+          "end": 330.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, lau mãi không sạch. Thôi cứ để đó mà nhớ.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 331.5,
+          "end": 339,
+          "speaker": "Ngọc Linh",
+          "text": "Những vệt mực cũ nhắc lại năm trước của gia đình này, khi câu chuyện khép lại sau các sự kiện cuối năm.",
           "label": "narration"
         },
         {
@@ -346,10 +425,57 @@
           "cast_role": "BAC_HA_CHA"
         },
         {
+          "start": 347.5,
+          "end": 351.25,
+          "speaker": "Quân lính",
+          "text": "Rộng thì được, nhưng chuyện gì chưa chắc thì đừng ghi vội.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 352.25,
+          "end": 353.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, con nhớ rồi.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
           "start": 355.25,
           "end": 364,
           "speaker": "Ngọc Linh",
           "text": "Đứa con kéo tờ giấy nháp lại gần, viết thử hai chữ Kỷ Dậu thêm một lần nữa, môi mím chặt như sợ nét bút chạy mất.",
+          "label": "narration"
+        },
+        {
+          "start": 365.25,
+          "end": 368,
+          "speaker": "Quân lính",
+          "text": "Viết chậm thôi, nét ngang cho đều tay.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 368.75,
+          "end": 372.25,
+          "speaker": "Quân lính",
+          "text": "Cha ơi, ngoài chợ người ta bàn tán nhiều chuyện lắm.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 373,
+          "end": 377.75,
+          "speaker": "Quân lính",
+          "text": "Lời ngoài chợ mỗi người một kiểu. Nghe thì nghe, ghi thì phải cẩn thận.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 378.5,
+          "end": 387,
+          "speaker": "Ngọc Linh",
+          "text": "Lời dặn của người cha cũng là nguyên tắc của tập phim: chỉ kể điều các nguồn cho phép, tách bạch văn chương với chính sử.",
           "label": "narration"
         },
         {
@@ -361,6 +487,21 @@
           "cast_role": "BAC_HA_CON"
         },
         {
+          "start": 395.75,
+          "end": 399,
+          "speaker": "Quân lính",
+          "text": "Con nói phải. Nhà mình biết gì thì ghi nấy.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 400,
+          "end": 408.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện hư cấu này, người cha không đại diện cho mọi cư dân, chỉ là một gia đình nhỏ đón Tết theo cách của mình.",
+          "label": "narration"
+        },
+        {
           "start": 410.5,
           "end": 419.5,
           "speaker": "Ngọc Linh",
@@ -368,10 +509,49 @@
           "label": "narration"
         },
         {
+          "start": 421,
+          "end": 424.75,
+          "speaker": "Quân lính",
+          "text": "Chữ con viết năm nay đẹp hơn năm ngoái, phải không cha?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 425.5,
+          "end": 428.75,
+          "speaker": "Quân lính",
+          "text": "Đẹp hơn nhiều. Mẹ con mà thấy chắc vui lắm.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 429.5,
+          "end": 431.75,
+          "speaker": "Quân lính",
+          "text": "Để chiều con mang cho mẹ xem.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 432.5,
+          "end": 434.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, nhớ cầm cẩn thận kẻo nhòe.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
           "start": 437,
           "end": 442.5,
           "speaker": "Ngọc Linh",
           "text": "Cha mỉm cười đặt bút sang một bên. Cánh cửa vẫn mở, đón ánh sáng ngoài hiên.",
+          "label": "narration"
+        },
+        {
+          "start": 445.5,
+          "end": 454,
+          "speaker": "Ngọc Linh",
+          "text": "Ánh xuân dịu tràn qua hiên nhà, tiếng chổi tre ngoài sân đã ngừng, chỉ còn tiếng guốc khẽ khàng của người con đi quanh bàn.",
           "label": "narration"
         },
         {
@@ -898,6 +1078,30 @@
           "label": "narration"
         },
         {
+          "start": 3379.5,
+          "end": 3384,
+          "speaker": "Quân lính",
+          "text": "Cha ơi, người ta reo mừng khắp ngoài đường, nhà mình không ghi sao?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3384.75,
+          "end": 3388,
+          "speaker": "Quân lính",
+          "text": "Ghi chứ, nhưng phải biết đúng việc, đúng chỗ đã.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 3389,
+          "end": 3392.5,
+          "speaker": "Quân lính",
+          "text": "Con mới nghe loáng thoáng, họ nói nhanh quá cha ạ.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
           "start": 3394.5,
           "end": 3403.75,
           "speaker": "Ngọc Linh",
@@ -905,10 +1109,41 @@
           "label": "narration"
         },
         {
+          "start": 3406,
+          "end": 3410.75,
+          "speaker": "Quân lính",
+          "text": "Thở cho đều đã con. Ngồi xuống đây, kể từ từ cho cha nghe.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
           "start": 3413,
           "end": 3417,
           "speaker": "Quân lính",
           "text": "Con nghe họ nhắc Ngọc Hồi, còn có tên Đống Đa nữa.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3419,
+          "end": 3422.75,
+          "speaker": "Quân lính",
+          "text": "Hai cái tên ấy, con nhớ cho kỹ, đừng lẫn vào nhau.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 3424.25,
+          "end": 3434.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các nguồn tổng hợp, Gián Khẩu, Hà Hồi và Ngọc Hồi đều thuộc mạch chiến dịch Quang Trung dịp Tết Kỷ Dậu năm một nghìn bảy trăm tám mươi chín.",
+          "label": "narration"
+        },
+        {
+          "start": 3435.75,
+          "end": 3437.5,
+          "speaker": "Quân lính",
+          "text": "Dạ, con sẽ ghi riêng.",
           "label": "hư cấu nghệ thuật",
           "cast_role": "BAC_HA_CON"
         },
@@ -920,6 +1155,22 @@
           "label": "narration"
         },
         {
+          "start": 3451.75,
+          "end": 3454.75,
+          "speaker": "Quân lính",
+          "text": "Chấm này là ngày con nghe tin, cha nhé.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3455.5,
+          "end": 3459,
+          "speaker": "Quân lính",
+          "text": "Ừ, ghi rõ là nghe tin, chưa phải tận mắt thấy.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
           "start": 3461,
           "end": 3465,
           "speaker": "Quân lính",
@@ -928,11 +1179,49 @@
           "cast_role": "BAC_HA_CHA"
         },
         {
+          "start": 3465.75,
+          "end": 3468,
+          "speaker": "Quân lính",
+          "text": "Sao lại phải tách ra hả cha?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3468.25,
+          "end": 3472.75,
+          "speaker": "Quân lính",
+          "text": "Mỗi nơi một chuyện. Gộp lại vội thì người đọc sau dễ hiểu sai.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 3473,
+          "end": 3480,
+          "speaker": "Ngọc Linh",
+          "text": "Người cha hư cấu nói đúng điều tập phim giữ: Đống Đa thuộc chương sau, không kể thành một chiến dịch khác.",
+          "label": "narration"
+        },
+        {
           "start": 3481.5,
           "end": 3490.25,
           "speaker": "Ngọc Linh",
           "text": "Người cha đặt bàn tay lên mặt bàn, sát mép tờ giấy, như muốn giữ cho nó nằm yên trước cơn gió xuân lùa qua khung cửa.",
           "label": "narration"
+        },
+        {
+          "start": 3492,
+          "end": 3504,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép kết quả tại Hà Hồi và Ngọc Hồi là thắng lợi của quân Tây Sơn trước quân Thanh; còn những lời nói hùng hồn trong truyện chương hồi thì phim không coi là khẩu cung.",
+          "label": "narration"
+        },
+        {
+          "start": 3505.25,
+          "end": 3507,
+          "speaker": "Quân lính",
+          "text": "Thôi, cất bút đi con.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
         },
         {
           "start": 3509,
@@ -943,11 +1232,50 @@
           "cast_role": "BAC_HA_CON"
         },
         {
+          "start": 3514,
+          "end": 3517.75,
+          "speaker": "Quân lính",
+          "text": "Giữ cho cẩn thận. Mai nghe thêm, cha con mình ghi tiếp.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 3518.75,
+          "end": 3520.75,
+          "speaker": "Quân lính",
+          "text": "Con cất vào hộp gỗ ngay.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
           "start": 3522.25,
           "end": 3531,
           "speaker": "Ngọc Linh",
           "text": "Rồi cả hai cùng quay nhìn ra cửa. Ngoài sân, nắng đã lên cao, tiếng người qua lại vẫn vọng vào từng đợt, lúc gần lúc xa.",
           "label": "narration"
+        },
+        {
+          "start": 3533.5,
+          "end": 3544.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tiếng người ngoài sân vọng vào từng đợt, nhưng phim không gán cùng một phản ứng cho mọi cư dân; đây chỉ là một gia đình hư cấu đón tin trong ngày xuân.",
+          "label": "narration"
+        },
+        {
+          "start": 3546.25,
+          "end": 3549.25,
+          "speaker": "Quân lính",
+          "text": "Cha nghe kìa, có người hát ngoài đầu ngõ.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 3551,
+          "end": 3554,
+          "speaker": "Quân lính",
+          "text": "Ừ, xuân năm nay ấm hơn năm ngoái thật.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
         },
         {
           "start": 3557,

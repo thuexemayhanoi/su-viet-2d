@@ -26,14 +26,18 @@
   "context": "Sau Bình Lệ Nguyên (P21), cuộc kháng chiến 1258 tiếp tục. Đông Bộ Đầu gắn với phản công và việc lấy lại Thăng Long.",
   "outcome": "Quân Mông Cổ rời Đại Việt; nhà Trần giành thắng lợi trong kháng chiến lần thứ nhất. Sau chiến thắng, Lê Tần được ban tên Lê Phụ Trần; thái tử Hoảng kế vị trong cùng năm.",
   "historical_limits": "Không dùng hình chùa Hòe Nhai ngày nay như kiến trúc thật 1258. Lời Trần Thủ Độ chỉ diễn giải ý nghĩa theo sử chép, không tái tạo cuộc vấn đáp. K15/K16 cần bỏ chi tiết sai niên đại. Không kể vị trí, thời điểm trong ngày, đường đi hoặc phương thức tấn công.",
-  "pronunciation": "Đọc năm bằng chữ; Trần Thái Tông, Lê Tần, Ngột Lương Hợp Thai, Đông Bộ Đầu, Bình Than, Diên Hồng, Trần Quốc Tuấn, Nội Bàng, Thiên Mạc; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Thái Tông, Lê Tần, Ngột Lương Hợp Thai, Đông Bộ Đầu, Bình Than, Diên Hồng, Trần Quốc Tuấn, Nội Bàng, Thiên Mạc; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Hòe Nhai; Lê Phụ Trần; thái tử Hoảng; Hòe Nhai; Lê Phụ Trần; Hoảng; A Truật; Hòe Nhai",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "Cần duyệt dòng thời gian dương lịch và cách gọi thái tử Hoảng/Lê Tần; T35 còn DRAFT_REVIEW.",
     "Địa danh và bố cục BC36/BC37 chỉ ước lệ; chưa có variant kit 1258, rig thợ mộc, đạo cụ cửa, sân xưởng.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật."
+    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 50 câu, phủ 16% → 30%. Đã lấp đủ mười khe trong ba cảnh S04, S05, S06 theo khoảng số từ. Lời dẫn bám context, outcome và phạm vi nguồn S44 đến S48: kinh thành trống, lời khuyên Lê Tần, văn bia Hòe Nhai, thái tử Hoảng kế vị, ban tên Lê Phụ Trần. Không nêu vị trí, thời điểm, đường đi hay cách đánh, không dùng hình chùa làm kiến trúc thật. Cảnh S06 dùng thoại đời thường của vai Quân lính trong vai người thợ trẻ. Ý chưa có trong tư liệu cấp (cần duyệt): Diễn giải tên Lê Phụ Trần là phò giúp nhà Trần (đã nói ở mức có ý kiến).; Ngột Lương Hợp Thai là chủ tướng Mông Cổ lần thứ nhất: lấy từ danh sách người nói của tệp, không từ phạm vi nguồn.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 54 câu, phủ 30% → 44%. Viết đủ mười khe cho ba cảnh đầu: cảnh mở đầu nhắc Bình Lệ Nguyên, kinh thành trống và kết cục theo outcome; cảnh hai người thợ hư cấu đối đáp về nghề đo gỗ, nỗi lo kinh thành vắng; cảnh chân dung diễn giải ý chí Trần Thủ Độ theo sử chép không dựng vấn đáp, nêu Lê Tần được ban tên Lê Phụ Trần, thái tử Hoảng kế vị, và khảo cứu văn bia về Đông Bộ Đầu – Hòe Nhai mà không chỉ vị trí, đường đi hay cách đánh. Ý chưa có trong tư liệu cấp (cần duyệt): Diễn giải tên Lê Phụ Trần mang nghĩa phò giúp nhà Trần (diễn giải nghĩa chữ, nguồn không nêu rõ).",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 54 câu, phủ 44% → 58%. Lấp mười một khe: lời dẫn bám context, outcome và phạm vi nguồn S44–S48 (kinh thành trống, phản công, ban tên Lê Phụ Trần, thái tử Hoảng kế vị, văn bia năm một nghìn bảy trăm linh ba, nhà Nguyên lập năm một nghìn hai trăm bảy mươi mốt, tình hình năm một nghìn hai trăm tám mươi lăm); không tả vị trí, thời điểm hay cách đánh; thoại quần chúng đời thường; cảnh xưởng kết lời hẹn cánh cửa.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 16 câu, phủ 58% → 63%. Lấp ba khe cảnh kết P22-S11: tóm kết quả theo outcome (quân Mông Cổ rời đi, Lê Tần được ban tên Lê Phụ Trần, thái tử Hoảng kế vị), niên biểu không yên bình tuyệt đối, nhà Nguyên năm một nghìn hai trăm bảy mươi mốt, tình hình năm một nghìn hai trăm tám mươi lăm theo S45, dẫn sang tập Bình Than – Diên Hồng. Thoại chỉ dùng vai quần chúng, không đặt lời cho nhân vật lịch sử."
   ],
   "qa": {
     "history": {
@@ -124,23 +128,135 @@
       "lines": [
         {
           "start": 5,
-          "end": 32,
+          "end": 27,
           "speaker": "Ngọc Linh",
           "text": "Thăng Long vẫn đứng bên dòng sông, nhưng cuộc sống trong kinh thành đã thay đổi. Sau cuộc đối đầu ở Bình Lệ Nguyên, phía Đại Việt gặp bất lợi. Câu chuyện về quân Trần chưa dừng ở đó. Việc lấy lại kinh thành sẽ trở thành một trong những sự kiện được nhắc tới nhiều nhất khi nói về năm một nghìn hai trăm năm mươi tám.",
           "label": "narration"
         },
         {
+          "start": 29.75,
+          "end": 38.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung cửa từ tập trước vẫn còn đó, mở ra một dãy phố được vẽ theo lối ước lệ, không phải bản đồ thật của kinh thành xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 41,
+          "end": 49,
+          "speaker": "Ngọc Linh",
+          "text": "Màu mái, màu tường và dáng đường ở đây chỉ là quy ước của người làm phim, để người xem dễ theo dõi câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 51.25,
+          "end": 60,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy nhìn gần hơn vào thớ gỗ. Những đường vân chạy dài, xen giữa là vài dấu bút mực của người thợ đánh dấu chỗ cần cắt.",
+          "label": "narration"
+        },
+        {
+          "start": 62.25,
+          "end": 71.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dấu bút ấy nhỏ thôi, nhưng nó cho thấy một công việc đang dở dang, giống như số phận kinh thành lúc ấy cũng còn đang dở dang.",
+          "label": "narration"
+        },
+        {
+          "start": 73.5,
+          "end": 81.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ những chi tiết đời thường như thế, chúng ta bước vào câu chuyện của một năm đầy thử thách đối với nhà Trần.",
+          "label": "narration"
+        },
+        {
           "start": 85,
-          "end": 105,
+          "end": 101,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta trở lại thời điểm mà kết quả cuộc chiến còn chưa ngã ngũ. Tên kinh thành có ý nghĩa lớn trong sử sách, song đôi khi ý nghĩa của một nơi chốn cũng giản dị như chỗ người ta làm việc, chỗ để nhớ một người thân.",
           "label": "narration"
         },
         {
+          "start": 104.5,
+          "end": 114.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng tiêu đề hiện lên: Đông Bộ Đầu, năm một nghìn hai trăm năm mươi tám. Đó là cái tên gắn với cuộc phản công và việc lấy lại Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 117.5,
+          "end": 124,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước khi đến đó, ta cần nhớ lại điều đã xảy ra ở tập trước, tại Bình Lệ Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 127,
+          "end": 137.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia, sau trận ấy phía Đại Việt gặp bất lợi, và vua Trần Thái Tông phải cân nhắc lời khuyên của Lê Tần.",
+          "label": "narration"
+        },
+        {
+          "start": 140.25,
+          "end": 148.75,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả trên đồ họa vì thế chỉ là kết quả tạm thời. Lùi lại lúc ấy chưa có nghĩa là thua cả cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 151.75,
+          "end": 160.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một bài viết của bảo tàng về Lê Tần còn dùng cụm từ lùi để tiến, như một cách tóm lại tinh thần của giai đoạn này.",
+          "label": "narration"
+        },
+        {
           "start": 165,
-          "end": 179,
+          "end": 176,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp kể tưởng tượng, một chiếc cửa chưa được đóng xong. Trong lịch sử, cả một vương triều đang đối diện thử thách. Hai câu chuyện ấy sẽ gặp nhau ở phần kết.",
+          "label": "narration"
+        },
+        {
+          "start": 179,
+          "end": 188,
+          "speaker": "Ngọc Linh",
+          "text": "Phía xa, kinh thành hiện lên mờ trong sương. Hình ảnh này không mô phỏng địa thế thật, chỉ gợi nhắc một nơi đang chờ người trở về.",
+          "label": "narration"
+        },
+        {
+          "start": 190.5,
+          "end": 198.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu về các lần giải phóng Thủ đô, trong năm ấy kinh thành từng bị bỏ trống trước khi quân Trần phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 201,
+          "end": 209.25,
+          "speaker": "Ngọc Linh",
+          "text": "Kết cục được sử ghi lại là quân Mông Cổ rời Đại Việt, nhà Trần giành thắng lợi trong cuộc kháng chiến lần thứ nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 211.5,
+          "end": 217.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng từ chỗ bất lợi đến lúc lấy lại kinh thành là một quãng đường không dễ dàng.",
+          "label": "narration"
+        },
+        {
+          "start": 219.75,
+          "end": 228.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vậy điều gì đã giúp triều đình và quân dân vượt qua những ngày ấy? Những người ở lại, những người lên đường, họ đã nghĩ gì?",
+          "label": "narration"
+        },
+        {
+          "start": 231,
+          "end": 235.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ đi tìm câu trả lời, bắt đầu từ một bến nước nhỏ.",
           "label": "narration"
         }
       ]
@@ -198,30 +314,191 @@
       "lines": [
         {
           "start": 245,
-          "end": 262,
+          "end": 258.25,
           "speaker": "Ngọc Linh",
           "text": "Bên một bến nước tượng trưng, hai người thợ chưa có việc để làm. Người trẻ dùng chiếc thước kẻ vài đường lên một mẩu gỗ vụn. Người lớn bảo anh nhìn kỹ xem chúng có thực sự song song không.",
           "label": "narration"
         },
         {
+          "start": 260.75,
+          "end": 267.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cạnh gối là chiếc túi vải nhỏ, đựng mấy món đồ nghề mà người thợ trẻ mang theo từ nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 269.25,
+          "end": 273.75,
+          "speaker": "Quân lính",
+          "text": "Bác ơi, con nhìn mãi mà thấy đường dưới cứ lệch về một bên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275.75,
+          "end": 280.75,
+          "speaker": "Quân lính",
+          "text": "Lệch là phải. Gỗ vụn mặt không phẳng, con cứ kẻ vội thì sao thẳng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 282.75,
+          "end": 287.5,
+          "speaker": "Quân lính",
+          "text": "Con lấy thước ra đây. Đặt sát mép, giữ tay cho chắc, đừng thở mạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 289.5,
+          "end": 294.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ con dặn trước lúc đi, ra ngoài nhớ giữ cái thước này như giữ cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 296.75,
+          "end": 301.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ con nói đúng. Có nghề trong tay thì đi đâu cũng sống được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 305,
-          "end": 315,
+          "end": 313.25,
           "speaker": "Quân lính",
           "text": "Bác dạy con đo gỗ đã bao năm rồi. Hôm nay con chỉ có một mẩu bé thế này, mà vẫn muốn làm cho đúng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 315.5,
+          "end": 321.75,
+          "speaker": "Quân lính",
+          "text": "Mẩu bé thì càng phải cẩn thận. Sai một chút trên gỗ lớn còn sửa, trên gỗ nhỏ là hỏng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 323.5,
+          "end": 330,
+          "speaker": "Quân lính",
+          "text": "Nhưng bác ơi, nhà cửa trong kinh bỏ trống cả, biết bao giờ mới lại có người thuê mình dựng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 331.75,
+          "end": 341.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người ngồi cạnh nhau, cùng nhìn về một hướng. Câu hỏi của người trẻ cũng là nỗi lo của nhiều gia đình trong những ngày kinh thành vắng người.",
+          "label": "narration"
+        },
+        {
+          "start": 343.25,
+          "end": 347.75,
+          "speaker": "Quân lính",
+          "text": "Bác cũng chẳng biết. Nhưng nước sông vẫn chảy, rồi người ta sẽ về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 349.25,
+          "end": 354.5,
+          "speaker": "Quân lính",
+          "text": "Con dò lại vết mực đây. Chỗ này con kẻ đậm quá, có phải không bác?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 356.25,
+          "end": 361.5,
+          "speaker": "Quân lính",
+          "text": "Đậm một tí thì không sao. Miễn là con biết mình đang tập để làm gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 365,
-          "end": 378,
+          "end": 375,
           "speaker": "Quân lính",
           "text": "Tập tay thì không mất đâu. Hễ có việc làm trở lại, tay mình đỡ vụng. Con đừng bỏ mẩu gỗ ấy. Có khi nó lại thành đúng chỗ còn thiếu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 377,
+          "end": 381.5,
+          "speaker": "Quân lính",
+          "text": "Con nhớ rồi. Con sẽ cất nó vào túi, cạnh gối, không để rơi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 383,
+          "end": 388.5,
+          "speaker": "Quân lính",
+          "text": "Giờ bác nhắc lại cách đo. Đo hai lần, nhìn hai lần, rồi mới kẻ một lần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 390,
+          "end": 394.75,
+          "speaker": "Quân lính",
+          "text": "Đo đầu này trước, rồi đo đầu kia. Hai bên bằng nhau thì mới nối.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 396.25,
+          "end": 400.75,
+          "speaker": "Quân lính",
+          "text": "Đúng thế. Chậm mà chắc. Vội thì phải làm lại, tốn gỗ, tốn công.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 402.25,
+          "end": 411.5,
+          "speaker": "Ngọc Linh",
+          "text": "Lời dặn ấy đơn giản, như mọi bài học nghề được truyền từ người lớn sang người trẻ, bằng tay làm và mắt nhìn hơn là bằng sách vở.",
+          "label": "narration"
+        },
+        {
+          "start": 413,
+          "end": 416.25,
+          "speaker": "Quân lính",
+          "text": "Bác xem, lần này hai đường đã song song chưa?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 417.5,
+          "end": 421.5,
+          "speaker": "Quân lính",
+          "text": "Được rồi. Thế là con đã thành người thợ hơn hôm qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 425,
-          "end": 440,
+          "end": 436.75,
           "speaker": "Ngọc Linh",
           "text": "Đây là những người của câu chuyện hư cấu, không phải nhân chứng từng ghi chép. Họ đại diện cho sự bền bỉ của công việc đời thường trong một khoảng thời gian đầy biến động.",
+          "label": "narration"
+        },
+        {
+          "start": 439.25,
+          "end": 445.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người thợ trẻ cất thước vào túi vải. Bến nước lặng đi, chỉ còn tiếng nước vỗ và tiếng chim.",
+          "label": "narration"
+        },
+        {
+          "start": 447.75,
+          "end": 459,
+          "speaker": "Ngọc Linh",
+          "text": "Sự kiên nhẫn của họ là điều ta có thể hình dung được ở nhiều người dân thường trong năm một nghìn hai trăm năm mươi tám, dù sử sách hiếm khi ghi tên họ.",
+          "label": "narration"
+        },
+        {
+          "start": 461.25,
+          "end": 469.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những người được sử ghi lại, như vua Trần Thái Tông và các bậc trọng thần, lại phải gánh những quyết định của cả triều đình.",
+          "label": "narration"
+        },
+        {
+          "start": 472,
+          "end": 476.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ bến nước nhỏ, chúng ta cùng nhìn sang những gương mặt lịch sử ấy.",
           "label": "narration"
         }
       ]
@@ -279,23 +556,128 @@
       "lines": [
         {
           "start": 485,
-          "end": 506,
+          "end": 502,
           "speaker": "Ngọc Linh",
           "text": "Trong những câu chuyện về nhà Trần, Trần Thủ Độ thường xuất hiện như một người giữ vai trò quan trọng ở triều đình. Lời khẳng định quyết tâm không khuất phục được sử sách lưu truyền, và ý nghĩa của nó đi cùng hoàn cảnh khó khăn của cuộc kháng chiến.",
           "label": "narration"
         },
         {
+          "start": 505,
+          "end": 514,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là tên vua Trần Thái Tông, người đứng đầu triều đình Đại Việt trong cuộc kháng chiến năm một nghìn hai trăm năm mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 516.75,
+          "end": 527.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những ngày bất lợi, nhà vua phải lắng nghe ý kiến của những người quanh mình, và lời khuyên của Lê Tần là một trong những điều được tư liệu nhắc tới.",
+          "label": "narration"
+        },
+        {
+          "start": 530.25,
+          "end": 539.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh là chân dung Trần Thủ Độ, với vai trò thái sư. Đây là hình minh họa theo quy ước, không phải chân dung vẽ từ người thật.",
+          "label": "narration"
+        },
+        {
+          "start": 542.25,
+          "end": 551.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng ông bày tỏ ý chí không chịu khuất phục. Ý nghĩa của lời ấy là giữ vững lòng người khi triều đình đang ở thế khó.",
+          "label": "narration"
+        },
+        {
+          "start": 554.25,
+          "end": 560.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng tôi chỉ diễn giải ý nghĩa ấy, chứ không dựng lại cuộc trò chuyện giữa vua và thái sư.",
+          "label": "narration"
+        },
+        {
           "start": 565,
-          "end": 589,
+          "end": 584.5,
           "speaker": "Ngọc Linh",
           "text": "Không còn bản ghi nào cho chúng ta nghe được giọng nói của những người sống thế kỷ mười ba. Ta biết họ qua văn bản được truyền lại. Vì vậy, điều nên ghi nhớ là tinh thần quyết tâm trong những câu chuyện ấy, chứ không phải tưởng tượng ra từng nét mặt khi lời nói được cất lên.",
           "label": "narration"
         },
         {
+          "start": 588.25,
+          "end": 597.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng trên màn hình chia làm hai cột. Một bên là điều sử chép, bên kia là lời thoại hư cấu của những nhân vật không tên trong phim.",
+          "label": "narration"
+        },
+        {
+          "start": 600.75,
+          "end": 609.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người thợ ở bến nước thuộc cột thứ hai. Còn kết quả của cuộc kháng chiến, tên các vị vua và tướng, thuộc cột thứ nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 612.5,
+          "end": 620,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ là chân dung Lê Tần. Tư liệu của bảo tàng ghi nhận công lao của ông trong cuộc kháng chiến này.",
+          "label": "narration"
+        },
+        {
+          "start": 623.25,
+          "end": 630,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng, ông được ban tên Lê Phụ Trần, một cái tên gắn ông với việc phò giúp nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 633,
+          "end": 640.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh là thái tử Hoảng. Cũng trong năm ấy, thái tử kế vị, mở ra một chặng mới của vương triều.",
+          "label": "narration"
+        },
+        {
           "start": 645,
-          "end": 659,
+          "end": 656.5,
           "speaker": "Ngọc Linh",
           "text": "Vua Trần Thái Tông cùng những người giữ trọng trách, trong đó có thái tử Hoảng, tiếp tục gắn với những sự kiện dẫn tới thắng lợi năm một nghìn hai trăm năm mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 659.5,
+          "end": 669.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa dần thu lại, chỉ còn tên những người cùng thời. Mỗi cái tên là một phần của câu chuyện, nhưng sử không ghi lại hết suy nghĩ của từng người.",
+          "label": "narration"
+        },
+        {
+          "start": 672.25,
+          "end": 680.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc phản công gắn với Đông Bộ Đầu sẽ được kể ở phần sau, theo đúng mức mà sử sách và các tư liệu cho phép.",
+          "label": "narration"
+        },
+        {
+          "start": 683,
+          "end": 693.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay cả cái tên Đông Bộ Đầu cũng có câu chuyện riêng. Một khảo cứu dựa trên văn bia năm một nghìn bảy trăm linh ba liên hệ bến này với Hòe Nhai.",
+          "label": "narration"
+        },
+        {
+          "start": 696.25,
+          "end": 705,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, việc xác định địa danh này vẫn có những ý kiến khác nhau, nên chúng ta sẽ không khẳng định một vị trí cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 707.5,
+          "end": 716,
+          "speaker": "Ngọc Linh",
+          "text": "Máy lùi ra, trở về với những mái nhà của kinh thành, nơi người thợ trẻ và cả triều đình đều đang chờ một ngày trở lại.",
           "label": "narration"
         }
       ]
@@ -353,23 +735,100 @@
       "lines": [
         {
           "start": 725,
-          "end": 743,
+          "end": 739.25,
           "speaker": "Ngọc Linh",
           "text": "Đông Bộ Đầu là một tên gắn với sông Hồng và với lịch sử kinh thành. Qua nhiều thời đại, cảnh quan ven sông thay đổi, còn tên đất có thể được lưu lại trong văn bia, thư tịch và ký ức địa phương.",
           "label": "narration"
         },
         {
+          "start": 741.75,
+          "end": 748.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai cái tên Thăng Long và Đông Bộ Đầu hiện riêng, như hai điểm tựa của câu chuyện.",
+          "label": "narration"
+        },
+        {
+          "start": 750.5,
+          "end": 760.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bên là kinh thành, nơi triều Trần đặt trung tâm chính sự; một bên là tên bến ven sông, gắn với chiến thắng của cuộc kháng chiến lần thứ nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 762.25,
+          "end": 774.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông Hồng trên đồ họa được vẽ bằng nét mềm, không đánh dấu một bến cụ thể nào. Lựa chọn ấy có chủ ý, vì vị trí bến xưa vẫn còn là vấn đề khảo cứu.",
+          "label": "narration"
+        },
+        {
+          "start": 776.25,
+          "end": 781.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng nước đổi thay, bờ bãi bồi lở, nên dấu vết thực địa không dễ giữ nguyên.",
+          "label": "narration"
+        },
+        {
           "start": 785,
-          "end": 806,
+          "end": 802.25,
           "speaker": "Ngọc Linh",
           "text": "Bởi thế nghiên cứu về Đông Bộ Đầu không giống việc chỉ một điểm trên bản đồ hiện đại. Những tư liệu về khu vực Hòe Nhai giúp người nghiên cứu tiếp tục tìm hiểu địa danh, song không có nghĩa ta biết chính xác hình dáng bến sông thế kỷ mười ba.",
           "label": "narration"
         },
         {
+          "start": 805.25,
+          "end": 815.75,
+          "speaker": "Ngọc Linh",
+          "text": "Một văn bia năm một nghìn bảy trăm linh ba được các nhà khảo cứu đọc lại, trong đó có ý liên hệ bến Đông Bộ Đầu với khu vực Hòe Nhai.",
+          "label": "narration"
+        },
+        {
+          "start": 818.25,
+          "end": 827.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng văn bia ra đời muộn hơn nhiều so với cuộc kháng chiến, và trước đó việc xác định địa danh vẫn có những ý kiến khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 830,
+          "end": 841.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, hình bờ nước các bạn đang thấy chỉ là minh họa, không phải ảnh ngôi chùa ngày nay, càng không phải kiến trúc thật của năm một nghìn hai trăm năm mươi tám.",
+          "label": "narration"
+        },
+        {
           "start": 845,
-          "end": 855,
+          "end": 852.75,
           "speaker": "Ngọc Linh",
           "text": "Điều chắc chắn hơn trong câu chuyện là ý nghĩa của Đông Bộ Đầu đối với kết quả cuộc kháng chiến lần thứ nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 856,
+          "end": 866.25,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn hai trăm năm mươi tám, sau Bình Lệ Nguyên, cuộc kháng chiến không dừng lại. Đông Bộ Đầu gắn với cuộc phản công và việc lấy lại Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 868.75,
+          "end": 875.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sử chép rằng quân Mông Cổ rời Đại Việt, và nhà Trần giành thắng lợi trong lần kháng chiến thứ nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 878.25,
+          "end": 887.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không kể vị trí giao chiến, giờ khắc hay đường tiến quân, vì các tư liệu được dùng ở đây không cho phép dựng lại những chi tiết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 890.5,
+          "end": 896.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chữ hòa vào mặt nước, điều còn lại là kết quả mà người đời sau ghi nhớ.",
           "label": "narration"
         }
       ]
@@ -427,23 +886,156 @@
       "lines": [
         {
           "start": 905,
-          "end": 925,
+          "end": 921.25,
           "speaker": "Ngọc Linh",
           "text": "Chiến tranh làm gián đoạn đời sống, nhưng việc kinh thành chịu chiếm đóng không đồng nghĩa mọi khả năng kháng cự đã biến mất. Các ghi chép về cuộc kháng chiến lần thứ nhất cho thấy nhà Trần vẫn tiếp tục cuộc đấu tranh bảo vệ nền tự chủ.",
           "label": "narration"
         },
         {
+          "start": 924.5,
+          "end": 929.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhắc rằng việc kinh thành bị chiếm chỉ là tạm thời.",
+          "label": "narration"
+        },
+        {
+          "start": 932.5,
+          "end": 940.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tư liệu của Bảo tàng Lịch sử quốc gia cho biết, khi quân Mông Cổ tiến vào, Thăng Long là một kinh thành trống.",
+          "label": "narration"
+        },
+        {
+          "start": 943,
+          "end": 949.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một kinh thành trống cho thấy chiếm được nơi đóng đô chưa có nghĩa là khuất phục được Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 952.25,
+          "end": 961.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Bình Lệ Nguyên, sử có nhắc đến lời khuyên của Lê Tần dành cho Trần Thái Tông, một chi tiết được tư liệu bảo tàng nêu ra.",
+          "label": "narration"
+        },
+        {
+          "start": 964,
+          "end": 969.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tên một bài viết của bảo tàng tóm lại tinh thần ấy bằng mấy chữ: lùi để tiến.",
+          "label": "narration"
+        },
+        {
+          "start": 972.5,
+          "end": 980.25,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu đang chuyển dần sang phần phản công, khi nhà Trần chuyển từ thế giữ lực lượng sang thế giành lại kinh thành.",
+          "label": "narration"
+        },
+        {
           "start": 985,
-          "end": 1009,
+          "end": 1004.25,
           "speaker": "Ngọc Linh",
           "text": "Trong mạch kể này, dòng nước không chỉ là một hình ảnh địa lý; nó giúp nối các địa danh và những biến động trong ký ức. Người xem sẽ thấy tên vua, thái tử và những người có công được giới thiệu trong từng phần, không biến mọi sự kiện thành hành động của một người duy nhất.",
           "label": "narration"
         },
         {
+          "start": 1006.75,
+          "end": 1015.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ô chân dung đầu tiên là Trần Thái Tông, vị vua trực tiếp trải qua những ngày khó khăn từ Bình Lệ Nguyên đến Đông Bộ Đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 1017.75,
+          "end": 1025.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ô bên cạnh là thái tử Hoảng. Tư liệu về Đông Bộ Đầu có nhắc đến thái tử trong câu chuyện chiến thắng này.",
+          "label": "narration"
+        },
+        {
+          "start": 1027.75,
+          "end": 1033.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng trong năm ấy, thái tử Hoảng kế vị, mở ra một đời vua mới của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 1035.5,
+          "end": 1041,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh vua và thái tử, công lao của Lê Tần cũng được ghi nhận rõ ràng.",
+          "label": "narration"
+        },
+        {
+          "start": 1043.25,
+          "end": 1050,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng, ông được ban tên Lê Phụ Trần, cái tên mà nhiều người hiểu là phò giúp nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 1052.25,
+          "end": 1061,
+          "speaker": "Ngọc Linh",
+          "text": "Những ô chân dung đứng cạnh nhau nhắc rằng thắng lợi ấy là công sức của nhiều người. Giờ, hãy để mặt nước lặng đi một lúc.",
+          "label": "narration"
+        },
+        {
           "start": 1065,
-          "end": 1076,
+          "end": 1073.5,
           "speaker": "Ngọc Linh",
           "text": "Đông Bộ Đầu đã trở thành nơi gắn với sự đảo chiều của cuộc chiến. Đây là thời điểm của câu chuyện lịch sử tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 1075.25,
+          "end": 1082.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi bước vào câu chuyện ấy, cần nói rõ những gì sử liệu cho phép và chưa cho phép kể.",
+          "label": "narration"
+        },
+        {
+          "start": 1083.5,
+          "end": 1090,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn ghi nhận phản công, việc lấy lại Thăng Long và kết quả quân Mông Cổ rời Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 1091.25,
+          "end": 1097.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng diễn biến cụ thể, từ chỗ đóng quân đến cách đánh, không được dựng lại trong phim này.",
+          "label": "narration"
+        },
+        {
+          "start": 1098.75,
+          "end": 1108.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên của người chỉ huy phía Mông Cổ trong lần này là Ngột Lương Hợp Thai; người xem sẽ còn gặp lại tên ông ở các phần kể khác.",
+          "label": "narration"
+        },
+        {
+          "start": 1109.5,
+          "end": 1116.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cái tên Đông Bộ Đầu hiện lên trên mặt nước, ngắn gọn nhưng mang sức nặng của cả một cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1118,
+          "end": 1126.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ một kinh thành trống đến ngày giành lại, quãng đường ấy được người đời sau nhắc đến như một bài học về sự bền bỉ.",
+          "label": "narration"
+        },
+        {
+          "start": 1127.75,
+          "end": 1136.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng trước khi trở lại mốc lịch sử, câu chuyện sẽ ghé qua một căn xưởng nhỏ, nơi chiến tranh hiện ra qua những món đồ dở dang.",
           "label": "narration"
         }
       ]
@@ -501,30 +1093,170 @@
       "lines": [
         {
           "start": 1145,
-          "end": 1169,
+          "end": 1164.5,
           "speaker": "Ngọc Linh",
           "text": "Chiếc cửa chưa hoàn thiện đã trở thành một câu hỏi của câu chuyện hư cấu: khi nào công việc có thể được tiếp tục? Không ai biết một thợ mộc cụ thể đã từng trải qua những ngày ấy ra sao. Nhưng một món đồ dở dang có thể gợi sự gián đoạn lâu dài đối với đời sống.",
           "label": "narration"
         },
         {
+          "start": 1166.25,
+          "end": 1173.25,
+          "speaker": "Ngọc Linh",
+          "text": "Căn xưởng trong ký ức vắng tiếng đục, tiếng cưa. Chỉ còn gió lùa qua khe cửa và mùi gỗ cũ.",
+          "label": "narration"
+        },
+        {
+          "start": 1174.5,
+          "end": 1180,
+          "speaker": "Quân lính",
+          "text": "Hôm ấy thầy bảo con bào nốt tấm ván này, rồi cả nhà phải dọn đi gấp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1181.5,
+          "end": 1186,
+          "speaker": "Quân lính",
+          "text": "Con còn chưa kịp khoét mộng. Mẩu gỗ cứ nằm đó, chờ người về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1187.25,
+          "end": 1196,
+          "speaker": "Ngọc Linh",
+          "text": "Ống kính dừng lại trên mẩu gỗ chưa làm tiếp. Vết bào còn mới, đường mực còn rõ, như thể người thợ vừa đặt dụng cụ xuống.",
+          "label": "narration"
+        },
+        {
+          "start": 1197.5,
+          "end": 1202,
+          "speaker": "Quân lính",
+          "text": "Gỗ mít này thầy để dành lâu lắm. Bỏ lại, con tiếc đứt ruột.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1205,
-          "end": 1223,
+          "end": 1219.25,
           "speaker": "Ngọc Linh",
           "text": "Người trẻ vẫn giữ thước và mẩu gỗ vụn. Hình ảnh căn xưởng trở lại như một lớp ký ức, không phải tư liệu về một căn nhà thực tế. Anh còn nhớ cạnh ván bị lệch và những lời người lớn đã dạy.",
           "label": "narration"
         },
         {
+          "start": 1221.5,
+          "end": 1227.75,
+          "speaker": "Quân lính",
+          "text": "Lần ấy con cắt vội, cạnh ván lệch mất một đường. Thầy không mắng, chỉ gõ nhẹ vào khung.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1229.5,
+          "end": 1234,
+          "speaker": "Quân lính",
+          "text": "Thầy bảo: gỗ không biết nói dối, cửa hở thì mưa hắt vào nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1235.5,
+          "end": 1245,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm ván rung nhẹ trong khung tượng trưng, như một lời nhắc lặng lẽ. Những bài học nhỏ của nghề mộc theo anh đi qua những ngày xa nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 1246.75,
+          "end": 1251.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ con hay than cửa bếp kêu cót két, gió lạnh lùa vào lúc nấu cơm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1253.5,
+          "end": 1261.75,
+          "speaker": "Ngọc Linh",
+          "text": "Với người trẻ, sửa một cánh cửa cho lành không chỉ là việc của nghề, mà là cách giữ lại hơi ấm của gia đình.",
+          "label": "narration"
+        },
+        {
           "start": 1265,
-          "end": 1276,
+          "end": 1274.25,
           "speaker": "Quân lính",
           "text": "Con sẽ không cắt vội nữa. Đo cả hai bên cho chắc. Mai này trở về, con muốn làm một cái cửa không còn hở lúc trời mưa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1277.5,
+          "end": 1284.5,
+          "speaker": "Ngọc Linh",
+          "text": "Người thợ trẻ hiện ra trong một không gian không xác định, nửa như xưởng cũ, nửa như một nơi xa lạ.",
+          "label": "narration"
+        },
+        {
+          "start": 1287.25,
+          "end": 1291.5,
+          "speaker": "Quân lính",
+          "text": "Thầy ơi, cây thước này con vẫn giữ. Vạch nào cũng còn nguyên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1294.25,
+          "end": 1300.75,
+          "speaker": "Quân lính",
+          "text": "Ngoài kia người ta lo đắp lại bờ, lo cấy lại ruộng. Con chỉ mong về đóng lại cái cửa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1303.5,
+          "end": 1313,
+          "speaker": "Ngọc Linh",
+          "text": "Anh chìa cây thước về phía khoảng trống, như đang đo một khung cửa chưa có. Khoảng trống ấy là phần đời sống còn đang chờ được dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1315.75,
+          "end": 1320.5,
+          "speaker": "Quân lính",
+          "text": "Một tấc, hai tấc… vừa khít. Lần này cửa nhà mình sẽ không hở nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1325,
-          "end": 1333,
+          "end": 1331.5,
           "speaker": "Ngọc Linh",
           "text": "Niềm mong mỏi bình thường ấy nối phần đời sống với mốc lịch sử mà chúng ta sắp tìm hiểu.",
+          "label": "narration"
+        },
+        {
+          "start": 1334,
+          "end": 1340.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình người thợ trẻ mờ dần, nhường chỗ cho đồ họa lịch sử với tên Thăng Long và Đông Bộ Đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 1342.5,
+          "end": 1346.75,
+          "speaker": "Quân lính",
+          "text": "Về thôi. Kinh thành còn đó, nhà mình rồi cũng dựng lại được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1348.75,
+          "end": 1355.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta không biết những người thợ thật đã trở về ra sao, vì sử không chép đời từng gia đình.",
+          "label": "narration"
+        },
+        {
+          "start": 1357.25,
+          "end": 1365,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi là kinh thành được lấy lại, và cuộc kháng chiến lần thứ nhất khép lại bằng thắng lợi của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 1367,
+          "end": 1376.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ một cánh cửa dở dang, câu chuyện trở về với những con người có tên trong sử: vua, thái tử và người tướng hộ giá được ban tên mới.",
           "label": "narration"
         }
       ]
@@ -582,23 +1314,107 @@
       "lines": [
         {
           "start": 1385,
-          "end": 1402,
+          "end": 1398.75,
           "speaker": "Ngọc Linh",
           "text": "Các ghi chép lịch sử gắn Trần Thái Tông và thái tử Trần Hoảng với cuộc phản công lấy lại kinh thành. Điều này khiến tên Đông Bộ Đầu đứng ở một vị trí đặc biệt trong ký ức về nhà Trần.",
           "label": "narration"
         },
         {
+          "start": 1399.25,
+          "end": 1411.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là ba ô khép lại cuộc chiến: những ngày khó khăn, cuộc phản công, và kết quả cuối cùng. Ba ô ấy giúp chúng ta nhìn cả chặng đường thay vì chỉ một khoảnh khắc.",
+          "label": "narration"
+        },
+        {
+          "start": 1411.75,
+          "end": 1424.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trước đó, sau Bình Lệ Nguyên, triều đình đã phải lui, và kinh thành Thăng Long rơi vào cảnh trống vắng. Nguồn của Bảo tàng Lịch sử quốc gia ghi lại bối cảnh ấy như một thời khắc thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 1424.75,
+          "end": 1436.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên đang hiện lên là Trần Thái Tông và thái tử Trần Hoảng. Sử chép họ gắn với cuộc phản công, nhưng các nguồn được dẫn không kể chi tiết từng bước đi của trận.",
+          "label": "narration"
+        },
+        {
+          "start": 1436.75,
+          "end": 1443.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phim chỉ giữ những điều sử ghi, và để ô phản công nằm ở trung tâm của câu chuyện.",
+          "label": "narration"
+        },
+        {
           "start": 1445,
-          "end": 1463,
+          "end": 1459.75,
           "speaker": "Ngọc Linh",
           "text": "Chặng ấy không nên được hiểu như một phép màu riêng lẻ; nó là một phần của cuộc kháng chiến đã trải qua nhiều khó khăn. Sau đoạn này, chúng ta sẽ trở lại kết quả và những tên người được ghi nhận công lao.",
           "label": "narration"
         },
         {
+          "start": 1461.75,
+          "end": 1472.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tiêu đề Đông Bộ Đầu hiện gần hơn. Đây là tên bến gắn với cuộc phản công lấy lại Thăng Long trong cuộc kháng chiến năm một nghìn hai trăm năm mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 1474,
+          "end": 1487,
+          "speaker": "Ngọc Linh",
+          "text": "Việc xác định chính xác bến ấy ở đâu vẫn có những ý kiến khác nhau. Một khảo cứu về văn bia năm một nghìn bảy trăm linh ba đã liên hệ bến Đông Bộ Đầu với khu Hòe Nhai.",
+          "label": "narration"
+        },
+        {
+          "start": 1488.75,
+          "end": 1502.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khảo cứu ấy, các nhà nghiên cứu từng có dị biệt khi xác định địa danh. Vì thế, phim không vẽ một vị trí cụ thể, cũng không dùng hình chùa Hòe Nhai ngày nay làm kiến trúc thật thời đó.",
+          "label": "narration"
+        },
+        {
           "start": 1505,
-          "end": 1515,
+          "end": 1512.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh mời các bạn tiếp tục theo dõi Đông Bộ Đầu trong mạch lịch sử năm một nghìn hai trăm năm mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 1515.25,
+          "end": 1524.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng chữ hạ dần xuống lớp nước. Dòng sông trong khung hình chỉ là minh họa, không chỉ hướng đi hay cách đánh của bất kỳ bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 1526,
+          "end": 1534.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn khẳng định là kết cục: quân Mông Cổ rời Đại Việt, và nhà Trần giành thắng lợi trong cuộc kháng chiến lần thứ nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 1536.5,
+          "end": 1541.75,
+          "speaker": "Quân lính",
+          "text": "Nước lặng rồi. Mấy hôm trước còn chẳng dám nghĩ có ngày về lại kinh thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1543.5,
+          "end": 1547.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, về được là mừng. Mẹ tôi chắc đang ngóng ở đầu làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1549.75,
+          "end": 1556.75,
+          "speaker": "Ngọc Linh",
+          "text": "Giờ chúng ta bước vào cảnh trận, với những gì sử đã ghi và cả những khoảng mà sử còn để ngỏ.",
           "label": "narration"
         }
       ]
@@ -691,23 +1507,156 @@
       "lines": [
         {
           "start": 2285,
-          "end": 2301,
+          "end": 2298,
           "speaker": "Ngọc Linh",
           "text": "Cuộc kháng chiến lần thứ nhất kết thúc với việc quân Mông Cổ rời Đại Việt và kinh thành được lấy lại. Thắng lợi ấy có ý nghĩa đối với khả năng tồn tại và phát triển của triều Trần.",
           "label": "narration"
         },
         {
+          "start": 2299.5,
+          "end": 2309.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình Thăng Long trên màn hình là ước lệ. Các nguồn không mô tả kinh thành trông ra sao sau trận, nên phim không khẳng định hiện trạng phố phường lúc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2310.75,
+          "end": 2320,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói là kinh thành từng bị bỏ trống trong những ngày khó khăn, rồi được lấy lại sau cuộc phản công gắn với Đông Bộ Đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 2321,
+          "end": 2326,
+          "speaker": "Quân lính",
+          "text": "Phố còn vắng quá. Nhưng có khói bếp bên kia rồi, chắc nhà ai đã về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2327,
+          "end": 2332.5,
+          "speaker": "Quân lính",
+          "text": "Về là tốt. Rồi chợ sẽ đông lại, người ta lại gánh rau gánh cá vào thành.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2333.5,
+          "end": 2344,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ đang hiện lên ghi nhận cuộc kháng chiến lần thứ nhất kết thúc thắng lợi. Đó là kết quả được các nguồn của Bảo tàng Lịch sử quốc gia nêu rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 2345,
+          "end": 2355.5,
+          "speaker": "Ngọc Linh",
+          "text": "Với một triều đại còn non trẻ như nhà Trần, giữ được kinh thành và đất nước sau thử thách ấy là điều có ý nghĩa lâu dài, như lời dẫn vừa nhắc.",
+          "label": "narration"
+        },
+        {
+          "start": 2356.5,
+          "end": 2362,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng, sử cũng ghi lại công lao của những người đã đứng bên nhà vua.",
+          "label": "narration"
+        },
+        {
           "start": 2365,
-          "end": 2387,
+          "end": 2383.25,
           "speaker": "Ngọc Linh",
           "text": "Trong những ghi chép về công lao của các nhân vật, Lê Tần được ban tên Lê Phụ Trần sau chiến thắng. Thái tử Trần Hoảng về sau lên ngôi, được biết đến là vua Trần Thánh Tông. Hai cách gọi ở mỗi giai đoạn giúp người xem nhận biết mạch thời gian của câu chuyện.",
           "label": "narration"
         },
         {
+          "start": 2385.5,
+          "end": 2396.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng tên trên màn hình đổi từ Lê Tần sang Lê Phụ Trần, kèm chú thích thời điểm. Nguồn ghi việc ban tên diễn ra sau chiến thắng, gắn với công lao của ông.",
+          "label": "narration"
+        },
+        {
+          "start": 2398.25,
+          "end": 2409.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở Bình Lệ Nguyên, các ghi chép nhắc tới lời khuyên của Lê Tần đối với Trần Thái Tông. Một bài viết của bảo tàng tóm lại tinh thần ấy bằng mấy chữ: lùi để tiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2411.5,
+          "end": 2416.5,
+          "speaker": "Quân lính",
+          "text": "Ông ấy hộ giá suốt những ngày gian nan. Được ban tên là đáng lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2418.25,
+          "end": 2421.75,
+          "speaker": "Quân lính",
+          "text": "Tên mới nghe cũng vững. Như cái cọc đóng giữa dòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2423.5,
+          "end": 2433.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chân dung tiếp theo là thái tử Hoảng. Theo nguồn được cấp, thái tử kế vị trong cùng năm, và về sau được biết đến với miếu hiệu Trần Thánh Tông.",
+          "label": "narration"
+        },
+        {
+          "start": 2435.25,
+          "end": 2441.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy trong phim, cùng một người có thể mang hai cách gọi, tùy chặng thời gian đang kể.",
+          "label": "narration"
+        },
+        {
           "start": 2445,
-          "end": 2463,
+          "end": 2459.25,
           "speaker": "Ngọc Linh",
           "text": "Kết quả này cũng không có nghĩa mọi nguy cơ từ bên ngoài biến mất. Những năm tháng sau đó sẽ mang tới những thách thức mới. Trước khi tới chặng lịch sử ấy, hãy quay lại căn xưởng nhỏ của hai người thợ.",
+          "label": "narration"
+        },
+        {
+          "start": 2462.5,
+          "end": 2471,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa niên biểu chuyển sang thời hậu chiến. Theo nguồn của bảo tàng, năm một nghìn hai trăm bảy mươi mốt, nhà Nguyên được lập ra.",
+          "label": "narration"
+        },
+        {
+          "start": 2473.75,
+          "end": 2482.5,
+          "speaker": "Ngọc Linh",
+          "text": "Và đến năm một nghìn hai trăm tám mươi lăm, tình hình lại trở nên căng thẳng. Đó là chặng sẽ được kể ở những phần sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2485,
+          "end": 2489.5,
+          "speaker": "Quân lính",
+          "text": "Đánh xong rồi, giờ tôi chỉ mong về cày lại thửa ruộng bỏ hoang.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2492.25,
+          "end": 2497,
+          "speaker": "Quân lính",
+          "text": "Tôi thì về sửa mái nhà. Mưa xuống mà dột thì vợ con lại khổ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2499.5,
+          "end": 2503.5,
+          "speaker": "Quân lính",
+          "text": "Còn tôi nợ người ta một cánh cửa. Hẹn mãi chưa xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2506,
+          "end": 2515.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những việc nhỏ ấy, ruộng, mái nhà, cánh cửa, cũng là một phần của đời sống trở lại sau chiến tranh. Hình đang hòa dần vào chiếc cửa trong xưởng.",
           "label": "narration"
         }
       ]
@@ -765,37 +1714,198 @@
       "lines": [
         {
           "start": 2525,
-          "end": 2543,
+          "end": 2539.25,
           "speaker": "Ngọc Linh",
           "text": "Một ngày trở lại, căn xưởng tưởng tượng có ánh sáng qua cửa. Người thợ trẻ đặt chiếc thước lên tấm ván; vết mực cũ vẫn còn. Anh không vội bắt đầu từ đầu. Trước hết, anh xem phần việc nào đã làm được.",
           "label": "narration"
         },
         {
+          "start": 2542,
+          "end": 2550.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay rút chiếc thước quen thuộc từ túi. Đó vẫn là chiếc thước ở những cảnh trước, mép gỗ đã mòn vì dùng nhiều.",
+          "label": "narration"
+        },
+        {
+          "start": 2552.5,
+          "end": 2556,
+          "speaker": "Quân lính",
+          "text": "Thước vẫn còn đây à? Tưởng con để quên đâu rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2558.25,
+          "end": 2563.25,
+          "speaker": "Quân lính",
+          "text": "Không quên được, bác ạ. Con giắt trong túi suốt, đêm nằm còn sờ thử.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2565.5,
+          "end": 2569.25,
+          "speaker": "Quân lính",
+          "text": "Vậy thì đặt xuống đi. Xem lại vết mực cũ trước đã.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2573,
-          "end": 2584,
+          "end": 2581.75,
           "speaker": "Quân lính",
           "text": "Đây, vừa rồi bác nhắc con đo lại. Chỗ này mà nghiêng thì cái cửa không khép. Con đã nhớ suốt những ngày mình chưa về xưởng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2584.75,
+          "end": 2590,
+          "speaker": "Quân lính",
+          "text": "Ừ, nhớ là tốt. Giờ so vết mực với chỗ đo mới xem có lệch không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2592.5,
+          "end": 2597.5,
+          "speaker": "Quân lính",
+          "text": "Lệch chừng một chút ở góc dưới. Chắc gỗ co lại vì mấy hôm trời hanh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2600,
+          "end": 2604.25,
+          "speaker": "Quân lính",
+          "text": "Gỗ cũng như người, bỏ đó lâu thì đổi tính. Bào nhẹ thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2606.75,
+          "end": 2611,
+          "speaker": "Quân lính",
+          "text": "Con bào từng chút một. Bác giữ giùm con tấm ván cho chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2613.25,
+          "end": 2617,
+          "speaker": "Quân lính",
+          "text": "Được, bác giữ đây. Con thử lắp khung vào xem nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2621,
-          "end": 2631,
+          "end": 2629.25,
           "speaker": "Quân lính",
           "text": "Tốt. Giữ tay ở đó. Vừa khít rồi thì thử khép nhẹ một lần. Đừng gắng sức; nếu sai lại làm hỏng chỗ mới sửa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2631.75,
+          "end": 2634.5,
+          "speaker": "Quân lính",
+          "text": "Con khép đây. Nhẹ thôi phải không bác?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2636.5,
+          "end": 2640.5,
+          "speaker": "Quân lính",
+          "text": "Nhẹ thôi. Nghe tiếng gỗ chạm gỗ là biết khít hay chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2642.75,
+          "end": 2645.25,
+          "speaker": "Quân lính",
+          "text": "Nghe êm quá. Không kẹt chỗ nào cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2647.5,
+          "end": 2652,
+          "speaker": "Quân lính",
+          "text": "Bên trên còn hở một sợi chỉ. Đóng thêm cái chốt gỗ là xong.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2654,
+          "end": 2658.25,
+          "speaker": "Quân lính",
+          "text": "Để con lấy chốt. Bác ngồi nghỉ một lát, uống ngụm nước chè.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2660.5,
+          "end": 2665,
+          "speaker": "Quân lính",
+          "text": "Nghỉ gì, làm nốt đi. Người ta chờ cái cửa này lâu lắm rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2669,
-          "end": 2675,
+          "end": 2673.25,
           "speaker": "Quân lính",
           "text": "Được rồi. Lần này con không quên trả cửa cho người ta nữa.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2676,
+          "end": 2680,
+          "speaker": "Quân lính",
+          "text": "Khép lại thử lần cuối. Con xem khe cửa có còn không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2682.25,
+          "end": 2686.75,
+          "speaker": "Quân lính",
+          "text": "Khe nhỏ dần rồi, giờ chỉ còn ánh nắng lọt qua một vệt mảnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2689,
+          "end": 2693,
+          "speaker": "Quân lính",
+          "text": "Thế là được. Cửa gỗ phải chừa chút ấy cho gỗ thở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2695.25,
+          "end": 2699.25,
+          "speaker": "Quân lính",
+          "text": "Mai con mang sang nhà người ta. Bà cụ chắc mừng lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2701.5,
+          "end": 2706.25,
+          "speaker": "Quân lính",
+          "text": "Nhớ dặn bà đừng đóng mạnh. Mùa mưa gỗ nở thì bảo con sang chỉnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2708.5,
+          "end": 2712.75,
+          "speaker": "Quân lính",
+          "text": "Vâng. Con sẽ ghé lại, không để bà chờ như lần trước nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2717,
-          "end": 2732,
+          "end": 2729.5,
           "speaker": "Ngọc Linh",
           "text": "Chiếc cửa không phải hiện vật của thế kỷ mười ba. Nó là kết thúc của một lời hẹn trong câu chuyện, và gợi cho người xem những công việc người dân muốn trở lại sau chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 2734,
+          "end": 2741.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người thợ nhìn nhau và cười nhẹ. Lời hẹn bị bỏ dở giữa những ngày chiến tranh cuối cùng đã được làm trọn.",
+          "label": "narration"
+        },
+        {
+          "start": 2746,
+          "end": 2755,
+          "speaker": "Ngọc Linh",
+          "text": "Xưởng gỗ lại có tiếng thước, tiếng bào. Sau những biến động lớn, đời thường quay về từ những việc nhỏ như thế, chậm rãi và bền bỉ.",
           "label": "narration"
         }
       ]
@@ -853,23 +1963,135 @@
       "lines": [
         {
           "start": 2765,
-          "end": 2784,
+          "end": 2780.5,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn hai trăm năm mươi tám không phải chương cuối của cuộc đối đầu giữa Đại Việt và đế quốc ở phương bắc. Sau đó, những thay đổi chính trị còn tiếp diễn; nhà Nguyên được thành lập năm một nghìn hai trăm bảy mươi mốt.",
           "label": "narration"
         },
         {
+          "start": 2783,
+          "end": 2792.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, khung cửa khép dần, và cái tên năm một nghìn hai trăm năm mươi tám hòa vào ánh chiều, như khép lại một chương đầy thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 2794.25,
+          "end": 2804.5,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả mà sử ghi lại khá rõ: quân Mông Cổ rời Đại Việt, nhà Trần giành thắng lợi trong cuộc kháng chiến lần thứ nhất, nền tự chủ được giữ vững.",
+          "label": "narration"
+        },
+        {
+          "start": 2806.25,
+          "end": 2811.25,
+          "speaker": "Quân lính",
+          "text": "Về được làng rồi, mẹ ơi, mùa cấy năm nay con sẽ ra đồng sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2813,
+          "end": 2818.75,
+          "speaker": "Quân lính",
+          "text": "Ừ, nhà dột thì lợp lại, bờ ruộng lở thì đắp lại, người còn là còn tất cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2820.75,
+          "end": 2830,
+          "speaker": "Ngọc Linh",
+          "text": "Sau chiến thắng, Lê Tần được ban tên Lê Phụ Trần, ghi nhận công lao người tướng hộ giá; cũng trong năm ấy, thái tử Hoảng lên kế vị.",
+          "label": "narration"
+        },
+        {
+          "start": 2832,
+          "end": 2841.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sự ghi nhận ấy cho thấy triều đình nhìn lại cuộc chiến không chỉ ở chiến thắng, mà cả ở những lời khuyên đúng lúc trong ngày khó khăn.",
+          "label": "narration"
+        },
+        {
           "start": 2845,
-          "end": 2864,
+          "end": 2860.25,
           "speaker": "Ngọc Linh",
           "text": "Từ thắng lợi đầu tiên đến thử thách mới, triều Trần có một quãng thời gian để phát triển và chuẩn bị. Những tên tuổi nổi bật của thế hệ sau sẽ xuất hiện trong câu chuyện: Trần Nhân Tông, Trần Quốc Tuấn và nhiều người khác.",
           "label": "narration"
         },
         {
+          "start": 2863.75,
+          "end": 2876,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng niên biểu trên màn hình nhắc chúng ta một điều: những thập niên sau năm một nghìn hai trăm năm mươi tám không phải là quãng yên bình tuyệt đối, như đôi khi người ta vẫn tưởng.",
+          "label": "narration"
+        },
+        {
+          "start": 2879,
+          "end": 2883.5,
+          "speaker": "Quân lính",
+          "text": "Giặc đi rồi, sao trên trấn vẫn tập bắn, vẫn rèn giáo suốt thế?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2886.5,
+          "end": 2891,
+          "speaker": "Quân lính",
+          "text": "Các ông dặn: giặc đi được thì giặc về được. Lo trước vẫn hơn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2894,
+          "end": 2905.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phương bắc, việc lập nhà Nguyên năm một nghìn hai trăm bảy mươi mốt cho thấy thế lực ấy đã đổi thay, nhưng mối lo với các nước xung quanh chưa hề mất đi.",
+          "label": "narration"
+        },
+        {
+          "start": 2908.5,
+          "end": 2920.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tư liệu của Bảo tàng Lịch sử quốc gia, đến năm một nghìn hai trăm tám mươi lăm, tình hình lại trở nên căng thẳng, và Đại Việt một lần nữa đứng trước lựa chọn lớn.",
+          "label": "narration"
+        },
+        {
           "start": 2925,
-          "end": 2944,
+          "end": 2940.5,
           "speaker": "Ngọc Linh",
           "text": "Trong tập kế tiếp, Bình Than và Diên Hồng sẽ giúp chúng ta hiểu hơn về vai trò của sự đồng thuận khi đất nước đối diện nguy cơ xâm lược. Chiếc cửa đã khép lại lời hẹn hôm nay; câu chuyện lịch sử vẫn đang mở ra.",
+          "label": "narration"
+        },
+        {
+          "start": 2943.75,
+          "end": 2954.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh dừng lại ở tấm bảng năm một nghìn hai trăm tám mươi hai, nơi tập sau sẽ bắt đầu, khi thế hệ mới của nhà Trần bước ra giữa dòng lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 2957.25,
+          "end": 2962,
+          "speaker": "Quân lính",
+          "text": "Cha ơi, chuyện đánh giặc ngày trước, cha kể lại cho con nghe nữa đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2964.75,
+          "end": 2969.5,
+          "speaker": "Quân lính",
+          "text": "Kể mãi chẳng hết đâu con. Nhớ lấy: giữ làng, giữ ruộng, là giữ nước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2972,
+          "end": 2985,
+          "speaker": "Ngọc Linh",
+          "text": "Bài học của năm một nghìn hai trăm năm mươi tám không nằm ở một trận đánh riêng lẻ, mà ở việc biết lùi khi cần, biết đứng lại khi thời cơ đến, và cùng nhau giữ lấy đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 2987.5,
+          "end": 2996,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn quý vị đã đồng hành cùng chúng tôi qua chặng đầu của cuộc kháng chiến; hẹn gặp lại quý vị trong tập tiếp theo.",
           "label": "narration"
         }
       ]

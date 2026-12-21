@@ -31,7 +31,8 @@
     "Cảnh mái nhà, bát nước, hai vai dân thường chưa có asset phù hợp; cast fallback không sử dụng để dựng.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 103 câu, phủ 17% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 103 câu, phủ 17% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 46 câu, phủ 49% → 62%. Lấp chín khe: S07 lời dẫn chuyển bảng niên biểu sang cảnh nhà; S08 đối đáp đời thường của hai người lính quanh bát, khăn, cửa, có lời dẫn nối; S09 lời dẫn tổng kết theo context/outcome/limits, nhắc giới hạn nguồn, không phác thảo trận, dẫn sang chương Bạch Đằng."
   ],
   "qa": {
     "history": {
@@ -1280,6 +1281,48 @@
           "speaker": "Ngọc Linh",
           "text": "Một mốc lịch sử có thể giúp người xem hiểu điều đã xảy ra, nhưng không nhất thiết cho ta biết từng quyết định qua từng thời điểm. Ở đây câu chuyện sẽ chuyển tiếp bằng niên biểu, không bằng cuộc đối thoại tưởng tượng của các chủ tướng.",
           "label": "narration"
+        },
+        {
+          "start": 1863.25,
+          "end": 1871.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bảng, chữ Bạch Đằng hiện lên như tên của chương tiếp theo, không kèm sơ đồ, không kèm mũi tên hay hình thuyền bè.",
+          "label": "narration"
+        },
+        {
+          "start": 1873,
+          "end": 1881.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim cố ý để tên ấy đứng một mình, vì những gì diễn ra ở đó cần được kể bằng các nguồn riêng của chương sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1883,
+          "end": 1892,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chương này, điều chúng ta giữ lại là một tình thế: quân Nguyên chiếm được kinh thành, nhưng việc duy trì chiến tranh ngày càng khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 1893.75,
+          "end": 1898.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn Đại Việt, dù không giữ được kinh thành, vẫn không buông việc kháng cự.",
+          "label": "narration"
+        },
+        {
+          "start": 1900.25,
+          "end": 1906.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng chữ dừng thêm một nhịp, để người xem kịp đọc lại từng dòng trước khi hình ảnh chuyển đi.",
+          "label": "narration"
+        },
+        {
+          "start": 1908.5,
+          "end": 1916.5,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi khung hình hòa dần sang một gian nhà nhỏ, nơi câu chuyện tưởng tượng của hai người lính vẫn đang chờ được kể tiếp.",
+          "label": "narration"
         }
       ]
     },
@@ -1336,37 +1379,212 @@
       "lines": [
         {
           "start": 1925,
-          "end": 1941,
+          "end": 1938,
           "speaker": "Ngọc Linh",
           "text": "Trong căn nhà tưởng tượng, chiếc bát vẫn còn ở đó. Hai người đã lau sạch phần bàn cạnh cửa. Công việc chưa kết thúc, và những việc họ muốn làm cũng chưa thể thực hiện hết trong một lúc.",
           "label": "narration"
         },
         {
+          "start": 1941,
+          "end": 1945.25,
+          "speaker": "Quân lính",
+          "text": "Vết này trên khung cửa vẫn còn đây. Lau mãi không mờ hết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1947.5,
+          "end": 1952.25,
+          "speaker": "Quân lính",
+          "text": "Để đấy. Gỗ cũ thì giữ vết cũ, mình nhớ mà làm lại cho chắc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1954.75,
+          "end": 1963.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người không nói vết ấy từ đâu mà có. Phim cũng không kể thay, chỉ để khung cửa giữ lại dấu của những ngày xáo trộn.",
+          "label": "narration"
+        },
+        {
+          "start": 1965.75,
+          "end": 1969.25,
+          "speaker": "Quân lính",
+          "text": "Cầm lấy cái bát này đi, nãy giờ tôi giữ mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1973,
-          "end": 1982,
+          "end": 1980,
           "speaker": "Quân lính",
           "text": "Để bát ở giữa bàn đi, lúc nào có người cần thì lấy được. Chỗ mép này để tôi sửa sau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1982,
+          "end": 1986.5,
+          "speaker": "Quân lính",
+          "text": "Ừ, để giữa bàn. Mà bàn này lau sạch rồi, nhìn sáng hẳn ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1988.25,
+          "end": 1993,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi ngày trước cũng lau bàn thế này mỗi sáng, trước khi ra đồng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1994.75,
+          "end": 1996.75,
+          "speaker": "Quân lính",
+          "text": "Ruộng nhà anh giờ ai trông?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1998.25,
+          "end": 2002.5,
+          "speaker": "Quân lính",
+          "text": "Chưa biết. Nước lên xuống thất thường, mạ chắc chưa ai cấy kịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2004.25,
+          "end": 2013.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai vai cùng nhìn xuống phần gỗ đã sạch. Với họ, một mặt bàn gọn gàng là dấu hiệu nhỏ rằng đời sống có thể bắt đầu lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2015,
+          "end": 2017.5,
+          "speaker": "Quân lính",
+          "text": "Còn cái khăn này, để đâu cho gọn?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2021,
-          "end": 2030,
+          "end": 2028.25,
           "speaker": "Quân lính",
           "text": "Ừ. Tôi sẽ gấp cái khăn này lại. Khi có thể trở về sinh hoạt bình thường, mình làm tiếp từng việc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2030,
+          "end": 2035.25,
+          "speaker": "Quân lính",
+          "text": "Gấp xong thì để cạnh bát. Tôi thử xem cánh cửa này còn đẩy được không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2036.5,
+          "end": 2043.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bàn tay chạm nhẹ vào cánh cửa, như thử xem căn nhà có còn đón người ra vào như trước hay chưa.",
+          "label": "narration"
+        },
+        {
+          "start": 2045,
+          "end": 2047.25,
+          "speaker": "Quân lính",
+          "text": "Kẽo kẹt quá. Gỗ khô hết rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2048.5,
+          "end": 2052.5,
+          "speaker": "Quân lính",
+          "text": "Mưa vài trận nó lại nở ra thôi. Anh đừng đẩy mạnh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2053.75,
+          "end": 2058.25,
+          "speaker": "Quân lính",
+          "text": "Ngày xưa sáng nào mở cửa cũng nghe tiếng gánh hàng rau đi qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2059.75,
+          "end": 2062.25,
+          "speaker": "Quân lính",
+          "text": "Bây giờ thì chỉ nghe tiếng nước xa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2063.5,
+          "end": 2065.5,
+          "speaker": "Quân lính",
+          "text": "Anh còn nhớ tiếng ấy à?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2069,
-          "end": 2079,
+          "end": 2076.5,
           "speaker": "Quân lính",
           "text": "Tôi muốn lúc mở cửa nghe tiếng phố đông như trước. Không phải chuyện gì lớn đâu, chỉ một ngày bình thường thôi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2079.25,
+          "end": 2085,
+          "speaker": "Quân lính",
+          "text": "Rồi sẽ nghe lại thôi. Tôi cũng chỉ mong được ngồi ăn bát cơm nóng, không phải vội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2087,
+          "end": 2091,
+          "speaker": "Quân lính",
+          "text": "Cơm với rau luộc thôi cũng được, miễn cả nhà ngồi đủ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2093,
+          "end": 2101.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc khăn được gấp lại đặt bên bát. Những mong muốn của hai người rất nhỏ, nhưng đó là điều mà chiến tranh đã làm gián đoạn.",
+          "label": "narration"
+        },
+        {
+          "start": 2103.75,
+          "end": 2107,
+          "speaker": "Quân lính",
+          "text": "Khăn để đây nhé. Mai có nước sạch thì giặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2109,
+          "end": 2113.25,
+          "speaker": "Quân lính",
+          "text": "Ừ. Việc nào làm được hôm nay thì làm, còn lại để dần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2117,
-          "end": 2130,
+          "end": 2127,
           "speaker": "Ngọc Linh",
           "text": "Nhịp kết hư cấu không gán cho một gia đình có thật. Nó kể mong muốn khôi phục đời sống, điều mà một niên biểu quân sự không thể kể thay.",
+          "label": "narration"
+        },
+        {
+          "start": 2130.25,
+          "end": 2139.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng ra cả gian nhà. Ánh trời lọt qua cửa, nằm yên trên mặt bàn, nơi chiếc bát và chiếc khăn đã trở về đúng chỗ.",
+          "label": "narration"
+        },
+        {
+          "start": 2142.25,
+          "end": 2148.25,
+          "speaker": "Ngọc Linh",
+          "text": "Không có lời hứa nào về ngày mai, chỉ có những việc nhỏ được làm lại từng chút một.",
+          "label": "narration"
+        },
+        {
+          "start": 2151,
+          "end": 2156.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ gian nhà ấy, chúng ta trở lại với niên biểu và mái thành của chương này.",
           "label": "narration"
         }
       ]
@@ -1424,23 +1642,128 @@
       "lines": [
         {
           "start": 2165,
-          "end": 2182,
+          "end": 2179,
           "speaker": "Ngọc Linh",
           "text": "Từ Vân Đồn đến Thăng Long, chúng ta đã nhìn thấy nhiều giai đoạn khác nhau của cuộc kháng chiến lần thứ ba. Chương này khép lại khi tình thế cuộc chiến thay đổi nhưng những sự kiện cuối chưa được kể hết.",
           "label": "narration"
         },
         {
+          "start": 2182.25,
+          "end": 2193.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, mái thành ước lệ hiện lên trong sắc trời nhạt. Đây không phải bản vẽ phục dựng kinh thành, mà chỉ là hình ảnh gợi nhớ nơi quân Nguyên từng chiếm giữ.",
+          "label": "narration"
+        },
+        {
+          "start": 2196.25,
+          "end": 2204.5,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu lần thứ ba nhắc lại hai mốc năm một nghìn hai trăm tám mươi bảy và năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 2207.25,
+          "end": 2217.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo bài tổng hợp của Bảo tàng Lịch sử quốc gia, cuộc kháng chiến lần thứ ba gắn với nhiều nơi, trong đó có Vân Đồn, Vạn Kiếp và Thăng Long.",
+          "label": "narration"
+        },
+        {
+          "start": 2220,
+          "end": 2230.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chương này không mô phỏng việc hậu cần, tuyến hành quân hay thời điểm cụ thể của từng diễn biến, vì nguồn đã đọc không cho phép tái dựng đến mức ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2233,
+          "end": 2240.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói là một mạch chung: kinh thành bị chiếm, nhưng việc kéo dài cuộc chiến ngày càng khó với phía Nguyên.",
+          "label": "narration"
+        },
+        {
           "start": 2245,
-          "end": 2267,
+          "end": 2263.25,
           "speaker": "Ngọc Linh",
           "text": "Nhiều thế hệ sau nhớ đến Bạch Đằng như một địa danh nổi bật của năm một nghìn hai trăm tám mươi tám. Để hiểu ý nghĩa của nó, cần nhớ bối cảnh dài hơn đã đi qua: những biến cố cuối năm trước, tình hình kinh thành và sự tiếp tục của cuộc kháng chiến.",
           "label": "narration"
         },
         {
+          "start": 2266.5,
+          "end": 2274.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cái tên Vân Đồn và Thăng Long đứng cạnh nhau trên màn hình, như hai điểm mốc của cuộc kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 2277.25,
+          "end": 2285.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi tên gợi một phần khác nhau của câu chuyện mà các chương trước đã kể, và phim không gộp chúng thành một trận duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2288.5,
+          "end": 2298.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những hình ảnh phục kích trong đoạn montage trước đó cũng chỉ mang tính khái quát, không phải một trận có địa điểm, người chỉ huy và thời khắc được xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 2301.75,
+          "end": 2307.75,
+          "speaker": "Ngọc Linh",
+          "text": "Rồi dòng chữ cuộc chiến chưa kết thúc hiện lên chậm rãi, không kèm hình người hay mũi tên.",
+          "label": "narration"
+        },
+        {
+          "start": 2310.5,
+          "end": 2320.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ ấy nhắc rằng việc rút quân chỉ là một chặng, còn những diễn biến cuối vẫn đang chờ phía trước, gắn với dòng sông mà chương sau sẽ kể.",
+          "label": "narration"
+        },
+        {
           "start": 2325,
-          "end": 2344,
+          "end": 2340,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn các bạn ở chương Bạch Đằng. Đó sẽ là một phần quan trọng để khép câu chuyện của cuộc kháng chiến lần thứ ba, trước khi chúng ta nhìn về những việc còn cần làm để gìn giữ cuộc sống trong thời bình.",
+          "label": "narration"
+        },
+        {
+          "start": 2343.5,
+          "end": 2351.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình mặt nước hiện dần, và tên Bạch Đằng nằm yên trên đó, không có thuyền bè, không có hình phác thảo chiến trận.",
+          "label": "narration"
+        },
+        {
+          "start": 2354.25,
+          "end": 2362.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim để mặt nước ấy lặng lại một nhịp, vì những gì xảy ra ở đó cần được kể cẩn thận theo nguồn riêng của chương sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2365.75,
+          "end": 2373.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại cả chương, chúng ta học được một cách đọc sử: phân biệt điều nguồn ghi rõ với điều phim chỉ minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 2376.5,
+          "end": 2385,
+          "speaker": "Ngọc Linh",
+          "text": "Gian nhà nhỏ với chiếc bát và chiếc khăn nhắc chúng ta rằng sau mỗi mốc niên biểu là những người mong được sống bình yên.",
+          "label": "narration"
+        },
+        {
+          "start": 2387.75,
+          "end": 2395.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ chương sau hiện lên, rồi màn hình tối dần trong tiếng gió và nước. Hẹn gặp lại các bạn ở Bạch Đằng.",
           "label": "narration"
         }
       ]

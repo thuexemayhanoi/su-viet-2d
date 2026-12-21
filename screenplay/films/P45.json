@@ -40,7 +40,9 @@
     "S95/S96 đã bổ sung trong registry; kiểm mốc hội thề/việc rút quân theo lịch, dùng nguyên tác/bản dịch có quyền khi thu giọng. Chưa có cast A/B, variant đời sống hậu chiến.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 39 câu, phủ 20% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 39 câu, phủ 20% → 34%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 31 câu, phủ 34% → 46%. Lấp mười khe: lời dẫn bám hình, tách hạ thành và trận Xương Giang, tách hòa nghị một nghìn bốn trăm hai mươi bảy với lên ngôi năm sau; thoại đời thường, không tả bạo lực, không tái dựng nghi lễ hay lời thật.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 51 câu, phủ 46% → 61%. Lấp đủ mười ba khe: lời dẫn về Bình Ngô đại cáo (tác giả, năm, thể cáo, nhân nghĩa, tranh luận nhan đề, phân biệt với Bình Ngô sách), tách hòa nghị năm một nghìn bốn trăm hai mươi bảy với lên ngôi năm sau; thoại đời thường của hai anh em gốm hư cấu (dùng nhãn Quân lính); lời kết mười phim, nêu giới hạn nguồn, không dựng nghi lễ hay lời nói lịch sử. Ý chưa có trong tư liệu cấp (cần duyệt): Diễn giải thể cáo là loại văn bản dùng để công bố việc lớn (suy từ mô tả văn kiện công bố thời kỳ mới).; Chi tiết hư cấu ghế gỗ mít do cha đóng, hạt giống cất trong hũ (thuộc lớp hư cấu, không phải sử liệu)."
   ],
   "qa": {
     "history": {
@@ -665,6 +667,34 @@
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi đoạn Cần Trạm và Phố Cát trước khi bước đến trận Xương Giang.",
           "label": "narration"
+        },
+        {
+          "start": 674,
+          "end": 686.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên nền đồng, nhãn không phục dựng chi tiết hiện ra. Phim không vẽ đường hành quân, không dựng thời điểm tấn công, cũng không tả vũ khí hay cảnh giao tranh, vì nguồn chỉ cho biết kết quả chung.",
+          "label": "narration"
+        },
+        {
+          "start": 689.25,
+          "end": 693.75,
+          "speaker": "Quân lính",
+          "text": "Gió đồng chiều nay lạnh quá, mẹ ở nhà chắc lại nhóm bếp sớm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 696.5,
+          "end": 700.25,
+          "speaker": "Quân lính",
+          "text": "Ráng giữ áo cho ấm, xong việc ta về kịp mùa cấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 702.75,
+          "end": 716.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều Việt Nam sử lược ghi rõ là Cần Trạm và Phố Cát nằm trong chuỗi diễn biến sau Chi Lăng, khiến viện binh nhà Minh ngày càng khó xoay chuyển. Giờ chúng ta chuyển sang chặng kế tiếp của câu chuyện.",
+          "label": "narration"
         }
       ]
     },
@@ -756,23 +786,100 @@
       "lines": [
         {
           "start": 1205,
-          "end": 1228,
+          "end": 1223.75,
           "speaker": "Ngọc Linh",
           "text": "Hãy nhìn hai ô trên màn hình: một ô là việc thành Xương Giang đã bị hạ, chúng ta đã gặp ở chương trước; ô còn lại là trận Xương Giang ở chặng cuối của chiến dịch. Cùng một địa danh có thể gắn với hai sự kiện khác nhau, do đó phải giữ riêng trong niên biểu.",
           "label": "narration"
         },
         {
+          "start": 1227.25,
+          "end": 1236.75,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ thứ hai ghi rõ: thành Xương Giang đã bị hạ trước đó. Đó là việc đã xảy ra, không phải phần mở đầu của trận đánh sau này.",
+          "label": "narration"
+        },
+        {
+          "start": 1239.5,
+          "end": 1248,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu gộp hai việc làm một, người xem dễ hiểu sai thứ tự, tưởng rằng mọi chuyện ở Xương Giang chỉ diễn ra trong một lúc.",
+          "label": "narration"
+        },
+        {
+          "start": 1251,
+          "end": 1261,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy phim tách hai ô, đặt mỗi việc vào đúng chỗ của nó trong niên biểu năm một nghìn bốn trăm hai mươi bảy, rồi mới bước sang chặng sau.",
+          "label": "narration"
+        },
+        {
           "start": 1265,
-          "end": 1284,
+          "end": 1280.25,
           "speaker": "Ngọc Linh",
           "text": "Thôi Tụ và Hoàng Phúc xuất hiện trong các diễn biến cuối của viện binh. Trận Xương Giang góp phần quyết định kết quả chung. Chúng ta chỉ chuyển sang phần sự kiện này một lần, không kể lại việc hạ thành như một chiến thắng mới.",
           "label": "narration"
         },
         {
+          "start": 1284,
+          "end": 1292.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ tên Thôi Tụ và Hoàng Phúc hiện lên cạnh nhau. Họ thuộc phía viện binh nhà Minh trong những ngày cuối của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 1295.5,
+          "end": 1306.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không đặt lời nói thật vào miệng họ và không tái dựng cách họ bị bắt hay số người theo họ, vì nguồn được dùng không cho phép kể chi tiết như vậy.",
+          "label": "narration"
+        },
+        {
+          "start": 1309.75,
+          "end": 1320.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói chắc là kết cục của nhóm viện binh này gắn với trận Xương Giang, và kết cục ấy góp phần đưa Đông Quan đến chỗ phải tính chuyện hòa nghị.",
+          "label": "narration"
+        },
+        {
           "start": 1325,
-          "end": 1333,
+          "end": 1331,
           "speaker": "Ngọc Linh",
           "text": "Sau phần Xương Giang, câu chuyện sẽ trở về Đông Quan và quá trình đi tới hòa nghị.",
+          "label": "narration"
+        },
+        {
+          "start": 1333.5,
+          "end": 1345,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm được đọc lại một lần nữa: tất cả vẫn trong năm một nghìn bốn trăm hai mươi bảy. Việc lên ngôi của Lê Lợi thuộc về năm sau, nên không gộp vào đây.",
+          "label": "narration"
+        },
+        {
+          "start": 1347,
+          "end": 1350.25,
+          "speaker": "Quân lính",
+          "text": "Nghe nói sắp thôi đánh rồi, có thật không anh?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1352.5,
+          "end": 1356,
+          "speaker": "Quân lính",
+          "text": "Chưa biết đâu, cứ giữ chỗ cho chắc, đợi lệnh trên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1358.25,
+          "end": 1362,
+          "speaker": "Quân lính",
+          "text": "Em chỉ mong về nhà, sửa lại cái lò gốm bỏ dở.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1364.25,
+          "end": 1376.5,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình rời nền giấy, mở ra cảnh ngoài thành ước lệ. Đó không phải vị trí thật, chỉ là nơi để câu chuyện chuyển từ niên biểu sang không khí của những ngày chờ đợi kết quả.",
           "label": "narration"
         }
       ]
@@ -830,23 +937,72 @@
       "lines": [
         {
           "start": 1385,
-          "end": 1409,
+          "end": 1404.25,
           "speaker": "Ngọc Linh",
           "text": "Ở chặng này, lực lượng viện binh nhà Minh không còn có thể làm thay đổi tình thế như mong đợi. Trận Xương Giang là một dấu mốc quan trọng dẫn đến kết quả cuối cuộc chiến. Các nguồn cần được đọc cùng nhau để phân biệt những điều đã xác định với các chi tiết còn khác nhau.",
           "label": "narration"
         },
         {
+          "start": 1412.5,
+          "end": 1420.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trận Xương Giang hiện trên đồng trống. Phim không vẽ địa hình chiến thuật, không đánh dấu nơi quân hai bên đứng.",
+          "label": "narration"
+        },
+        {
+          "start": 1428,
+          "end": 1436.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo Việt Nam sử lược, chặng Xương Giang nối tiếp Chi Lăng, Cần Trạm và Phố Cát, khép lại hy vọng của viện binh nhà Minh.",
+          "label": "narration"
+        },
+        {
           "start": 1445,
-          "end": 1464,
+          "end": 1460.5,
           "speaker": "Ngọc Linh",
           "text": "Phần dưới đây kể sự kiện và hậu quả ở mức khái quát. Tập phim không lấy cảnh tiêu diệt hoặc bắt giữ làm điểm nhấn thị giác. Điều cần ghi nhớ là ý nghĩa của kết quả đối với Đông Quan và việc kết thúc chiến tranh.",
           "label": "narration"
         },
         {
+          "start": 1468.25,
+          "end": 1477.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ kết cuối năm một nghìn bốn trăm hai mươi bảy ghi điều chung nhất: viện binh nhà Minh không đến được để giải nguy cho Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 1484.5,
+          "end": 1497,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ nhân vật Thôi Tụ và Hoàng Phúc xuất hiện. Nguồn chép họ trong kết cục của viện binh, nhưng phim không mô tả cảnh bắt giữ, chỉ nêu rằng kết cục ấy làm Đông Quan mất chỗ dựa.",
+          "label": "narration"
+        },
+        {
           "start": 1505,
-          "end": 1510,
+          "end": 1507.75,
           "speaker": "Ngọc Linh",
           "text": "Mời các bạn theo dõi phần Xương Giang.",
+          "label": "narration"
+        },
+        {
+          "start": 1514.5,
+          "end": 1525,
+          "speaker": "Ngọc Linh",
+          "text": "Nhãn trên màn hình nhắc lại: trận Xương Giang khác việc hạ thành Xương Giang trước đó. Một là thành đã hạ, một là cuộc giao tranh với viện binh ở chặng cuối.",
+          "label": "narration"
+        },
+        {
+          "start": 1531.25,
+          "end": 1535,
+          "speaker": "Quân lính",
+          "text": "Trời hửng rồi, chắc mai ta được nghỉ một bữa cơm nóng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1541.25,
+          "end": 1553,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa phần trận hiện lên. Những gì kể tiếp đây chỉ ở mức các nguồn cho phép: kết quả chung và ý nghĩa của nó, không có con số thương vong hay diễn biến từng giờ.",
           "label": "narration"
         }
       ]
@@ -939,23 +1095,86 @@
       "lines": [
         {
           "start": 2765,
-          "end": 2789,
+          "end": 2784.75,
           "speaker": "Ngọc Linh",
           "text": "Sau những kết quả cuối năm một nghìn bốn trăm hai mươi bảy, Đông Quan đi tới hòa nghị. Hội thề Đông Quan là mốc nổi bật trong quá trình ấy. Tư liệu giới thiệu của Bảo tàng Lịch sử quốc gia ghi tháng mười một âm lịch năm Đinh Mùi, tương ứng tháng mười hai theo cách ghi dương lịch.",
           "label": "narration"
         },
         {
+          "start": 2792.5,
+          "end": 2803,
+          "speaker": "Ngọc Linh",
+          "text": "Thẻ kết quả viện binh khép lại, nhường chỗ cho dòng chữ Đông Quan đi đến hòa nghị. Khi viện binh không còn, phía nhà Minh trong thành buộc phải tính đường khác.",
+          "label": "narration"
+        },
+        {
+          "start": 2810.25,
+          "end": 2817,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Lê Lợi và Vương Thông hiện ra ở hai phía, đại diện cho hai bên trong quá trình hòa nghị.",
+          "label": "narration"
+        },
+        {
           "start": 2825,
-          "end": 2851,
+          "end": 2845.75,
           "speaker": "Ngọc Linh",
           "text": "Hội thề gắn với cam kết rút quân của phía nhà Minh. Thay vì kết thúc bằng một cảnh bạo lực, mạch phim chuyển tới những việc liên quan đến chấm dứt xung đột và điều kiện để cuộc sống trở lại. Quá trình rút quân và những diễn biến sau hội thề cần được phân biệt với chính ngày diễn ra hội thề.",
           "label": "narration"
         },
         {
+          "start": 2850.25,
+          "end": 2862.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai dạng ghi: tháng mười một âm lịch và tháng mười hai dương lịch, cùng năm một nghìn bốn trăm hai mươi bảy. Đó là hai cách tính lịch, không phải hai sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 2866.5,
+          "end": 2880,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không mô phỏng nghi thức hội thề và không đặt lời thề vào miệng ai, vì tư liệu không chép nguyên văn những điều ấy. Chúng ta chỉ ghi nhận cam kết rút quân, giải vây và kết thúc xung đột.",
+          "label": "narration"
+        },
+        {
           "start": 2885,
-          "end": 2891,
+          "end": 2890,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi tám sẽ xuất hiện ở phần kế tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 2892.75,
+          "end": 2902.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ cam kết rút quân hiện rõ. Sau hội thề, lực lượng nhà Minh rút khỏi Đại Việt; việc rút quân là một quá trình, khác với ngày hội thề.",
+          "label": "narration"
+        },
+        {
+          "start": 2905,
+          "end": 2908.75,
+          "speaker": "Quân lính",
+          "text": "Thôi đánh thật rồi! Em về nhà kịp ăn tết với mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2911.25,
+          "end": 2915,
+          "speaker": "Quân lính",
+          "text": "Về nhớ đắp lại bờ ruộng, mùa tới phải gieo cho kịp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2917.25,
+          "end": 2920.75,
+          "speaker": "Quân lính",
+          "text": "Anh em gốm nhà em chắc đã nhóm lò lại rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2923,
+          "end": 2936.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh chuyển sang thời bình. Hòa nghị năm một nghìn bốn trăm hai mươi bảy chấm dứt chiến tranh, còn việc Lê Lợi lên ngôi và Bình Ngô đại cáo của Nguyễn Trãi thuộc năm sau, sẽ được kể riêng.",
           "label": "narration"
         }
       ]
@@ -1013,23 +1232,100 @@
       "lines": [
         {
           "start": 2945,
-          "end": 2969,
+          "end": 2964.5,
           "speaker": "Ngọc Linh",
           "text": "Bình Ngô đại cáo, do Nguyễn Trãi soạn vào năm một nghìn bốn trăm hai mươi tám thay lời Lê Lợi, là một văn kiện nổi tiếng của lịch sử và văn học Việt Nam. Bản cáo khẳng định nền tự chủ của Đại Việt, trình bày cuộc đấu tranh vừa trải qua và công bố một thời kỳ mới.",
           "label": "narration"
         },
         {
+          "start": 2967.75,
+          "end": 2978.75,
+          "speaker": "Ngọc Linh",
+          "text": "Người chấp bút là Nguyễn Trãi, quân sư đã theo Lê Lợi qua nhiều năm khởi nghĩa, nên văn kiện mang dấu ấn của người từng sống giữa những biến cố được kể lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2981.25,
+          "end": 2991,
+          "speaker": "Ngọc Linh",
+          "text": "Tiêu đề trên màn hình gắn với năm một nghìn bốn trăm hai mươi tám, tức sau hội thề Đông Quan, và không nên gộp hai mốc này làm một.",
+          "label": "narration"
+        },
+        {
+          "start": 2993.75,
+          "end": 3001.25,
+          "speaker": "Ngọc Linh",
+          "text": "Văn kiện được viết theo thể cáo bằng chữ Hán, một loại văn bản dùng để công bố việc lớn với mọi người.",
+          "label": "narration"
+        },
+        {
           "start": 3005,
-          "end": 3024,
+          "end": 3020.5,
           "speaker": "Ngọc Linh",
           "text": "Nhân nghĩa là chủ đề quan trọng khi tìm hiểu tác phẩm. Nó đặt vấn đề đời sống của người dân, lẽ phải và mục đích của việc chấm dứt chiến tranh. Cách diễn giải hôm nay không thay thế nguyên tác hay một bản dịch cụ thể.",
           "label": "narration"
         },
         {
+          "start": 3023,
+          "end": 3032.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, hai cụm chữ nền tự chủ và nhân nghĩa được đặt cạnh nhau, vì bản cáo gắn việc giữ nước với lẽ phải và đời sống của dân.",
+          "label": "narration"
+        },
+        {
+          "start": 3034.25,
+          "end": 3043,
+          "speaker": "Ngọc Linh",
+          "text": "Theo cách hiểu phổ biến, chấm dứt chiến tranh không chỉ là thắng một bên, mà là để người dân trở lại ruộng đồng và làng xóm.",
+          "label": "narration"
+        },
+        {
+          "start": 3044.75,
+          "end": 3052.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay cả nhan đề cũng có nhiều cách hiểu, và giới nghiên cứu vẫn còn bàn luận về ý nghĩa của chữ Bình Ngô.",
+          "label": "narration"
+        },
+        {
+          "start": 3054.5,
+          "end": 3061.75,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi gặp một tên gọi gần giống, người xem cần xem kỹ văn bản ấy ra đời trong hoàn cảnh nào.",
+          "label": "narration"
+        },
+        {
           "start": 3065,
-          "end": 3077,
+          "end": 3074.75,
           "speaker": "Ngọc Linh",
           "text": "Đừng nhầm văn kiện này với Bình Ngô sách, đã được nhắc ở phần đầu Lam Sơn. Hai tên gọi thuộc những hoàn cảnh và loại văn bản khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 3077,
+          "end": 3086.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một tên gắn với chặng đầu của cuộc khởi nghĩa, còn Bình Ngô đại cáo ra đời khi chiến sự đã khép lại và quân Minh đã rút về.",
+          "label": "narration"
+        },
+        {
+          "start": 3088,
+          "end": 3098.25,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu trên hình hòa lại các mốc: hội thề Đông Quan vào tháng mười một âm lịch năm một nghìn bốn trăm hai mươi bảy, tức tháng mười hai dương lịch.",
+          "label": "narration"
+        },
+        {
+          "start": 3100,
+          "end": 3107.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sau đó, sang năm một nghìn bốn trăm hai mươi tám, mới có việc lên ngôi và bản cáo công bố thời kỳ mới.",
+          "label": "narration"
+        },
+        {
+          "start": 3109.5,
+          "end": 3117.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giữa những mốc lớn ấy, ta quay lại với hai anh em làm gốm, những nhân vật hư cấu đi cùng chương Lam Sơn.",
           "label": "narration"
         }
       ]
@@ -1087,44 +1383,177 @@
       "lines": [
         {
           "start": 3122,
-          "end": 3144,
+          "end": 3139.75,
           "speaker": "Ngọc Linh",
           "text": "Trong lớp hư cấu, người em kéo chiếc ghế ra nơi có nắng. Những hạt đã giữ từ trước được gợi bằng mấy mầm cây trên khoảng đất nhỏ. Cả hai nhìn lại căn nhà với nhiều việc còn phải làm. Họ không biết bao lâu mới sửa xong mái và làm lại đủ đồ.",
           "label": "narration"
         },
         {
+          "start": 3142.25,
+          "end": 3146.5,
+          "speaker": "Quân lính",
+          "text": "Anh ơi, tấm vải phơi từ sáng khô rồi, thơm mùi nắng lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3148.5,
+          "end": 3152,
+          "speaker": "Quân lính",
+          "text": "Ừ, đặt rồi, cái bát sứt về góc cũ của mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3155,
-          "end": 3164,
+          "end": 3162,
           "speaker": "Quân lính",
           "text": "Anh ơi, em muốn làm một cái bát mới cho mẹ. Không cần đẹp nhất, chỉ cần mẹ dùng được lâu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3163,
+          "end": 3168.5,
+          "speaker": "Quân lính",
+          "text": "Làm bát thì phải có đất tốt. Bãi đất ven sông chắc còn, mai anh ra xem.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3169.25,
+          "end": 3172.75,
+          "speaker": "Quân lính",
+          "text": "Lò thì sao anh? Lò nhà mình nứt mấy chỗ rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3173.5,
+          "end": 3178,
+          "speaker": "Quân lính",
+          "text": "Trát lại được. Trước làm cả dãy bát, giờ làm vài cái cũng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3178.75,
+          "end": 3183,
+          "speaker": "Quân lính",
+          "text": "Làm một cái cho mẹ trước, rồi làm thêm để dùng trong nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3185,
-          "end": 3193,
+          "end": 3191,
           "speaker": "Quân lính",
           "text": "Ừ. Mình cũng sửa lại cái kệ, và sang hỏi nhà bên có cần phụ một tay không.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3192.75,
+          "end": 3196.5,
+          "speaker": "Quân lính",
+          "text": "Anh đỡ đầu kia đi, ghế của mẹ nặng hơn em tưởng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3197.75,
+          "end": 3201,
+          "speaker": "Quân lính",
+          "text": "Gỗ mít đấy, cha đóng từ hồi anh còn bé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3202.25,
+          "end": 3206,
+          "speaker": "Quân lính",
+          "text": "Đặt chỗ này nhé, nắng vừa, mẹ ngồi nhìn ra sân được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3207.25,
+          "end": 3212.5,
+          "speaker": "Quân lính",
+          "text": "Ừ. Lâu lắm rồi hiên nhà mới yên thế này, chẳng còn ai chạy ngang qua.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3215,
-          "end": 3224,
+          "end": 3222,
           "speaker": "Quân lính",
           "text": "Em cứ nghĩ khi nghe tin yên ổn, mọi thứ sẽ trở về như trước. Nhưng có những thứ khác rồi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3223.5,
+          "end": 3227.75,
+          "speaker": "Quân lính",
+          "text": "Khác thật. Mái dột, kệ đổ, mấy nhà quanh đây cũng vắng người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3228.5,
+          "end": 3232.5,
+          "speaker": "Quân lính",
+          "text": "Nhưng anh nhìn kìa, mấy hạt mẹ giữ lại đã lên mầm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3233.5,
+          "end": 3236.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ cất kỹ trong hũ, cứ sợ ẩm, sợ chuột.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3237.75,
+          "end": 3242.5,
+          "speaker": "Quân lính",
+          "text": "Vậy mà vẫn mọc. Em không dám mong nhiều, chỉ mong nó lớn kịp mùa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3245,
-          "end": 3256,
+          "end": 3253.5,
           "speaker": "Quân lính",
           "text": "Ngày mai là một ngày mới, không phải ngày cũ quay lại. Việc mình làm được thì cứ làm. Những người đã mất thì vẫn nhớ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 3255,
+          "end": 3259.25,
+          "speaker": "Quân lính",
+          "text": "Anh nói đúng. Em sẽ nhớ, mà vẫn làm việc của ngày mai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3260.25,
+          "end": 3263.5,
+          "speaker": "Quân lính",
+          "text": "Phủi bàn sạch đi, mai mình nhào đất ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3264.75,
+          "end": 3268,
+          "speaker": "Quân lính",
+          "text": "Cái bát đầu tiên chắc méo một chút anh nhỉ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3269,
+          "end": 3272.5,
+          "speaker": "Quân lính",
+          "text": "Méo cũng được, miễn đựng được cơm, mẹ cầm vừa tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 3275,
-          "end": 3288,
+          "end": 3285.75,
           "speaker": "Ngọc Linh",
           "text": "Người em đặt chiếc bát lên giá và ngồi cạnh anh. Phần nhạc vào sau câu cuối; không dùng lễ hội giả định để khẳng định mọi nơi ngay lập tức phục hồi.",
+          "label": "narration"
+        },
+        {
+          "start": 3288.5,
+          "end": 3297.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc bát sứt và mấy mầm xanh chỉ là hình ảnh của một gia đình hư cấu, không đại diện cho mọi gia đình sau chiến tranh.",
           "label": "narration"
         }
       ]
@@ -1182,23 +1611,107 @@
       "lines": [
         {
           "start": 3305,
-          "end": 3326,
+          "end": 3322,
           "speaker": "Ngọc Linh",
           "text": "Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi, mở đầu triều Hậu Lê. Chương Lam Sơn kết thúc ở mốc khôi phục nền tự chủ, nhưng lịch sử của việc xây dựng lại xã hội, tổ chức chính quyền và đời sống sau chiến tranh còn rất dài.",
           "label": "narration"
         },
         {
+          "start": 3324.25,
+          "end": 3332,
+          "speaker": "Ngọc Linh",
+          "text": "Tấm thẻ trên hình chỉ ghi mốc lên ngôi, vì chương này không dựng lại nghi lễ khi chưa có tư liệu đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 3334,
+          "end": 3342.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần tách bạch: hòa nghị ở Đông Quan diễn ra cuối năm một nghìn bốn trăm hai mươi bảy, còn việc lên ngôi thuộc năm sau.",
+          "label": "narration"
+        },
+        {
+          "start": 3344.5,
+          "end": 3353,
+          "speaker": "Ngọc Linh",
+          "text": "Trước hòa nghị là trận Cần Trạm, Phố Cát và Xương Giang, những sự kiện khiến viện binh nhà Minh không còn cứu được tình thế.",
+          "label": "narration"
+        },
+        {
+          "start": 3355,
+          "end": 3361.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ triều Hậu Lê hiện lên, đánh dấu một triều đại mới gắn với người từng đứng đầu cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
           "start": 3365,
-          "end": 3383,
+          "end": 3379.25,
           "speaker": "Ngọc Linh",
           "text": "Nhìn lại từ hội thề Lũng Nhai và khởi nghĩa năm một nghìn bốn trăm mười tám, những năm gian nan, chặng Nghệ An rồi những sự kiện cuối ở phía Bắc, chúng ta thấy một hành trình kéo dài qua nhiều bước ngoặt.",
           "label": "narration"
         },
         {
+          "start": 3382,
+          "end": 3390.5,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đất Lam Sơn, nghĩa quân đã qua những lần thua thiệt, những lúc phải lui về, rồi mới có những thắng lợi ở phía Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 3392.5,
+          "end": 3399.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bình Ngô đại cáo trên hình là cách người đương thời tổng kết chặng đường ấy, bằng lời văn của Nguyễn Trãi.",
+          "label": "narration"
+        },
+        {
+          "start": 3401.75,
+          "end": 3410,
+          "speaker": "Ngọc Linh",
+          "text": "Khi đọc lại, ta nên nhớ đây là văn kiện của bên chiến thắng, viết để công bố, nên cần đặt cạnh sử sách khác.",
+          "label": "narration"
+        },
+        {
+          "start": 3412,
+          "end": 3421.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư và Việt Nam sử lược là hai nguồn được dùng nhiều trong các tập, mỗi bộ có cách chép và giới hạn riêng.",
+          "label": "narration"
+        },
+        {
           "start": 3425,
-          "end": 3443,
+          "end": 3439.25,
           "speaker": "Ngọc Linh",
           "text": "Các tập đã chia hành trình thành nhiều chương để giữ tên đất, tên người và thời gian. Không phải mọi câu chuyện đã được xác minh đến từng chi tiết; phần cần nghiên cứu vẫn được ghi riêng để tiếp tục hoàn thiện.",
+          "label": "narration"
+        },
+        {
+          "start": 3442.25,
+          "end": 3447,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ thời kỳ mới không có nghĩa mọi khó khăn biến mất trong một ngày.",
+          "label": "narration"
+        },
+        {
+          "start": 3449.5,
+          "end": 3457.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ruộng đồng cần cày lại, làng xóm cần dựng lại, và người dân cần thời gian để quen với cuộc sống không còn chiến sự.",
+          "label": "narration"
+        },
+        {
+          "start": 3459.75,
+          "end": 3466,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn cảnh thành trên hình chỉ là hình ước lệ, không mô tả đúng kinh thành lúc bấy giờ.",
+          "label": "narration"
+        },
+        {
+          "start": 3468.25,
+          "end": 3476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều sử ghi chắc chắn là nền tự chủ được khôi phục, và từ đó một triều đại mới bắt đầu công việc dựng nước.",
           "label": "narration"
         }
       ]
@@ -1250,9 +1763,72 @@
       "lines": [
         {
           "start": 3485,
-          "end": 3507,
+          "end": 3502.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin khép lại mười chương của khởi nghĩa Lam Sơn. Mong người xem ghi nhớ những mốc lịch sử, đồng thời trân trọng giá trị của hòa bình và công việc xây dựng cuộc sống sau chiến tranh. Câu chuyện tiếp theo sẽ chuyển sang một thời đại khác, với niên biểu mới.",
+          "label": "narration"
+        },
+        {
+          "start": 3505.25,
+          "end": 3513.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mười phim Lam Sơn đã đi qua nhiều tên đất quen thuộc, từ Lam Sơn, Chi Lăng, Mã Yên đến Xương Giang và Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 3515,
+          "end": 3522.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi tên đất gắn với một chặng, và các tập đã cố giữ chúng tách bạch, để trận này không lẫn với trận kia.",
+          "label": "narration"
+        },
+        {
+          "start": 3524.5,
+          "end": 3534.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc bát sứt trên hình thuộc về câu chuyện hư cấu của hai anh em làm gốm, được dựng để người xem hình dung đời thường quanh những năm chiến sự.",
+          "label": "narration"
+        },
+        {
+          "start": 3536.5,
+          "end": 3545.75,
+          "speaker": "Ngọc Linh",
+          "text": "Đó không phải lời kể của sử sách, nhưng nó nhắc ta rằng sau mỗi mốc lớn là những bữa cơm, mái nhà và mùa vụ của người thường.",
+          "label": "narration"
+        },
+        {
+          "start": 3547.5,
+          "end": 3555.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm hai mươi tám hiện lên lần cuối, khép lại chương kháng chiến và mở ra chương dựng nước.",
+          "label": "narration"
+        },
+        {
+          "start": 3557,
+          "end": 3565.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những gì xảy ra sau đó, cách triều mới tổ chức chính quyền và chăm lo đời sống, cần được kể bằng những nguồn riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 3567,
+          "end": 3575.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây, phần lịch sử xin dừng tại những điều sử sách đã ghi, còn những chỗ chưa rõ vẫn được để ngỏ cho nghiên cứu tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 3577.5,
+          "end": 3586.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nếu muốn tìm hiểu sâu hơn, người xem có thể tự đọc sử sách và văn kiện gốc, đối chiếu nhiều bản để có cái nhìn đầy đủ.",
+          "label": "narration"
+        },
+        {
+          "start": 3588.25,
+          "end": 3595.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn quý vị đã đồng hành cùng Ngọc Linh suốt chặng đường Lam Sơn. Hẹn gặp lại ở thời đại tiếp theo.",
           "label": "narration"
         }
       ]

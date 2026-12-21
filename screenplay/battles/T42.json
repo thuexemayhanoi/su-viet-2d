@@ -17,7 +17,8 @@
   "pronunciation": "Chương Dương; Quang Khải; Khả Lạp; Nguyễn Truyền.",
   "issues": [
     "Bible ghi Phạm Ngũ Lão nhưng chưa có đối chứng tại trận này; bổ sung Quốc Toản đúng Toàn thư, chưa sửa dữ liệu gốc.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 67 câu, phủ 17% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 67 câu, phủ 17% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 18 câu, phủ 49% → 59%. Lấp năm khe: lời dẫn bám context, outcome, giới hạn danh sách tướng; thoại đời thường quanh giỏ gạo, không thêm số liệu, địa danh hay nhân vật mới."
   ],
   "qa": {
     "history": {
@@ -889,6 +890,48 @@
           "speaker": "Ngọc Linh",
           "text": "Nhưng về ý nghĩa lịch sử, thắng lợi này là một bước ngoặt. Kinh thành không còn là biểu tượng của thất bại. Nó lại trở thành đích đến của người trở về.",
           "label": "narration"
+        },
+        {
+          "start": 664.5,
+          "end": 674,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình, hai cái tên Thăng Long và Chương Dương hiện lên cạnh nhau, vì sử chép thắng lợi ở bến sông gắn liền với vùng kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 676.25,
+          "end": 683.75,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư nêu tên Quang Khải, Quốc Toản, Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền cùng dân binh trong cuộc phản công này.",
+          "label": "narration"
+        },
+        {
+          "start": 686,
+          "end": 693.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng một danh sách tướng trong sử không có nghĩa tất cả họ cùng đứng một chỗ, cùng một lúc trên bến Chương Dương.",
+          "label": "narration"
+        },
+        {
+          "start": 696,
+          "end": 703.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn cho thấy rõ hơn cả là hệ quả: sau Chương Dương, thế chiếm đóng Thăng Long của quân Nguyên sụp đổ.",
+          "label": "narration"
+        },
+        {
+          "start": 705.75,
+          "end": 710.25,
+          "speaker": "Quân lính",
+          "text": "Bến lặng rồi anh em ơi, nghe được cả tiếng nước vỗ mạn thuyền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 712.5,
+          "end": 716,
+          "speaker": "Quân lính",
+          "text": "Mai này thuyền buôn, thuyền chài lại ghé bến này thôi.",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -931,24 +974,108 @@
       "audio_direction": "Tiếng nước, hai nét đàn, ngừng nhẹ",
       "lines": [
         {
+          "start": 724.5,
+          "end": 731,
+          "speaker": "NV093",
+          "text": "Cái giỏ này rách cả quai, vậy mà vẫn giữ được nắm gạo dân làng gửi theo thuyền ra trận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 735,
-          "end": 739,
+          "end": 737,
           "speaker": "NV095",
           "text": "Con sẽ nhớ nắm gạo ấy.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 738.75,
+          "end": 741,
+          "speaker": "NV093",
+          "text": "Nhớ là phải, nhưng chưa đủ đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 743,
-          "end": 752,
+          "end": 749.5,
           "speaker": "NV093",
           "text": "Nhớ cả người gieo. Binh đao qua rồi, đồng ruộng mới thật sự cho ta biết đất nước còn sống.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 751.5,
+          "end": 754,
+          "speaker": "NV095",
+          "text": "Con xin đặt giỏ ở bậc bến này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 756,
-          "end": 775,
+          "end": 770.75,
           "speaker": "Ngọc Linh",
           "text": "Sau chiến thắng, Quang Khải để lại một bài thơ nổi tiếng nhắc Chương Dương và Hàm Tử, gắn niềm vui với bổn phận gìn giữ thái bình. Chúng ta sẽ gặp lại ý thơ ấy khi hai vua nhà Trần trở về kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 773.25,
+          "end": 776.75,
+          "speaker": "Quân lính",
+          "text": "Bẩm thượng tướng, gió chiều đã đổi, nước đang lên dần.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 778.75,
+          "end": 783.5,
+          "speaker": "NV093",
+          "text": "Để thuyền nghỉ đó. Anh em ăn bát cơm nóng, rồi hẵng tính đường về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 785.5,
+          "end": 788.75,
+          "speaker": "NV095",
+          "text": "Mẹ con ở quê chắc đang ngóng tin từng ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 790.75,
+          "end": 795.25,
+          "speaker": "NV093",
+          "text": "Tin lành rồi sẽ về tới. Cứ viết vài chữ, gửi theo thuyền gạo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 797.25,
+          "end": 804.75,
+          "speaker": "Ngọc Linh",
+          "text": "Quang Khải nhìn về phía kinh thành, nơi quân Nguyên không còn giữ được thế chiếm đóng sau thắng lợi ở Chương Dương.",
+          "label": "narration"
+        },
+        {
+          "start": 806.75,
+          "end": 810.25,
+          "speaker": "Quân lính",
+          "text": "Mái nhà phố thành kia kìa, khói bếp lại lên rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 812.25,
+          "end": 814.75,
+          "speaker": "NV095",
+          "text": "Nhìn khói bếp mà thấy lòng ấm hẳn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 816.75,
+          "end": 826.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc trò chuyện bên giỏ gạo là cảnh dựng lại, nhưng nó gợi về những dân binh mà Toàn thư có nhắc đến bên cạnh các tướng nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 828.25,
+          "end": 835.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng hôn phủ xuống mái nhà Thăng Long, và từ bến sông này, con đường trở về kinh thành đã được mở ra.",
           "label": "narration"
         }
       ],

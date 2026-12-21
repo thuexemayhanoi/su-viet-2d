@@ -20,7 +20,8 @@
   "pronunciation": "Bô Cô, cũng viết Bồ Cô; Đặng Tất; Trần Ngỗi; Nguyễn Cảnh Chân; Mộc Thạnh.",
   "issues": [
     "Cần bản đồ bến cổ và đối chiếu lịch dương; dùng BC50 theo Bible.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 14 câu, phủ 18% → 24%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 14 câu, phủ 18% → 24%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 63 câu, phủ 24% → 59%. Đã lấp đủ hai mươi bốn khe; lời dẫn chỉ dựa trên context, outcome, lời dẫn sẵn có và phạm vi nguồn; không thêm quân số, không mô tả biện pháp quân sự hay cảnh chết; thoại đời thường cho vai quần chúng và nhân vật được phép."
   ],
   "qa": {
     "history": {
@@ -282,6 +283,55 @@
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối thoại tái dựng đặt trong một phong trào khôi phục quyền tự chủ.",
           "label": "narration"
+        },
+        {
+          "start": 186,
+          "end": 194.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hậu Trần do Giản Định Đế Trần Ngỗi đứng đầu, còn Đặng Tất là người tập hợp lực lượng chống Minh từ nhiều nơi kéo về.",
+          "label": "narration"
+        },
+        {
+          "start": 196,
+          "end": 199.25,
+          "speaker": "NV129",
+          "text": "Nước sông hôm nay chảy xiết quá, khanh nhìn kìa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 200.75,
+          "end": 205.75,
+          "speaker": "NV130",
+          "text": "Nước xiết thì thuyền khó neo, bệ hạ. Người cũng vậy, phải có chỗ dựa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 207.25,
+          "end": 212,
+          "speaker": "NV131",
+          "text": "Anh em ở bến đã nấu xong nồi cháo, nhiều người chưa ăn từ sáng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 213.75,
+          "end": 217.25,
+          "speaker": "NV129",
+          "text": "Hãy chia cho đủ, đừng để ai đói mà đứng gác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 218.75,
+          "end": 227.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phim, khoảnh khắc nhìn bến là lặng lẽ. Sử không chép hai người đã nói gì, chỉ cho biết họ cùng đứng chung một phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 229,
+          "end": 236.5,
+          "speaker": "Ngọc Linh",
+          "text": "Gương mặt trầm ngâm ấy gợi một điều: niềm hy vọng khôi phục nhà Trần luôn đi cùng gánh nặng giữ lòng người.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -324,17 +374,80 @@
       "audio_direction": "Trống thưa tăng, gió",
       "lines": [
         {
+          "start": 244,
+          "end": 251.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cờ các lộ trên hình là biểu trưng mỹ thuật, giúp người xem hình dung một phong trào hợp sức từ nhiều miền.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 273,
+          "end": 269.25,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư chép Đặng Tất tập hợp lực lượng từ nhiều lộ, được những người có chí hưởng ứng. Nhà Minh cử Mộc Thạnh đem quân đến đối đầu. Sử ghi cuộc giao tranh ở Bô Cô và vai trò Giản Định trong trận.",
           "label": "narration"
         },
         {
+          "start": 273.75,
+          "end": 283.5,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Bô Cô được sử đặt vào tháng mười hai năm Mậu Tý, tức năm một nghìn bốn trăm linh tám theo âm lịch, dưới danh nghĩa Hậu Trần.",
+          "label": "narration"
+        },
+        {
           "start": 288,
-          "end": 303,
+          "end": 299,
           "speaker": "Ngọc Linh",
           "text": "Những nguồn cổ có thể ghi các con số rất lớn. Khi chưa đối chiếu chúng với nguồn khác, không nên kể các con số ấy như một phép đếm đã được xác nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 301.25,
+          "end": 310,
+          "speaker": "Ngọc Linh",
+          "text": "Bên phía quân Minh, hình ảnh Mộc Thạnh và Lữ Nghị được đặt trên nền riêng, như hai người cầm quân đối diện phong trào Hậu Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 311.75,
+          "end": 315.25,
+          "speaker": "NV126",
+          "text": "Bọn họ tụ từ nhiều nơi, chưa chắc đã đồng lòng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 317,
+          "end": 320.5,
+          "speaker": "NV127",
+          "text": "Đất này sông nhiều, đường lầy, lính ta đi chậm lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 322.25,
+          "end": 325.75,
+          "speaker": "NV126",
+          "text": "Cứ giữ hàng ngũ cho chặt, đừng để ai tách lẻ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 327.5,
+          "end": 338.5,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư không cho ta biết hai viên tướng ấy đã bàn với nhau những gì. Những gì sử chép là kết cục của cuộc giao tranh, chứ không phải từng bước dàn quân.",
+          "label": "narration"
+        },
+        {
+          "start": 340.25,
+          "end": 347,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước trên hình là khung cảnh phim chọn cho Bô Cô. Tên đất này cũng được viết là Bồ Cô.",
+          "label": "narration"
+        },
+        {
+          "start": 348.5,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy, phần tiếp theo sẽ chỉ kể những gì sử ghi được: ai thắng, ai thoát, và điều gì xảy ra sau đó.",
           "label": "narration"
         }
       ],
@@ -378,24 +491,94 @@
       "audio_direction": "Trống, tiếng hô, nước",
       "lines": [
         {
+          "start": 363.75,
+          "end": 371.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ trên cao, hai lực lượng hiện ra trên vùng bãi, sông nước ở phía xa. Sử chỉ ghi lại kết quả cuộc giao tranh.",
+          "label": "narration"
+        },
+        {
           "start": 375,
-          "end": 390,
+          "end": 386.75,
           "speaker": "Ngọc Linh",
           "text": "Quân Hậu Trần giành thắng lợi tại Bô Cô. Tướng Minh Lữ Nghị tử trận và Mộc Thạnh thoát được. Kết quả ấy làm cho phong trào chống Minh có cơ hội phát triển mạnh hơn.",
           "label": "narration"
         },
         {
+          "start": 389,
+          "end": 391.5,
+          "speaker": "Quân lính",
+          "text": "Trống thúc rồi, anh em giữ chặt cờ!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 394,
-          "end": 397,
+          "end": 395.5,
           "speaker": "Quân lính",
           "text": "Giữ vững non sông!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 397.25,
+          "end": 399.25,
+          "speaker": "NV130",
+          "text": "Tiến lên, không ai được lùi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 401,
-          "end": 416,
+          "end": 412.75,
           "speaker": "Ngọc Linh",
           "text": "Nhưng điều xảy ra sau chiến thắng lại trở thành một trong những bi kịch của phong trào. Không phải vì đã thắng mà mọi người tự nhiên đồng ý với nhau về việc tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 415.75,
+          "end": 425.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khói bụi tan dần, cờ Hậu Trần hiện rõ trên khung hình. Với những người đã theo Đặng Tất từ các lộ, đây là lúc niềm tin được đền đáp.",
+          "label": "narration"
+        },
+        {
+          "start": 427.75,
+          "end": 431.5,
+          "speaker": "Quân lính",
+          "text": "Thắng rồi! Báo tin về làng cho mẹ tôi yên lòng!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 433.75,
+          "end": 436.75,
+          "speaker": "Quân lính",
+          "text": "Còn gạo không? Anh em đói lả cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 439.25,
+          "end": 443,
+          "speaker": "NV131",
+          "text": "Chia nhau mà ăn, rồi lo băng bó cho người bị thương.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 445.5,
+          "end": 450,
+          "speaker": "NV130",
+          "text": "Đừng vội mừng quá. Giặc còn ở phía trước, ta còn phải tính tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 452.5,
+          "end": 462.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mộc Thạnh thoát được, nghĩa là quân Minh chưa bị đánh bật khỏi đất nước. Thắng lợi mở ra cơ hội, nhưng cũng đặt ra câu hỏi phải đi tiếp thế nào.",
+          "label": "narration"
+        },
+        {
+          "start": 465.25,
+          "end": 475.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bến nước lắng xuống trên hình, như khoảng nghỉ ngắn sau trận. Chính trong khoảng ấy, những ý kiến khác nhau giữa người đứng đầu và các tướng bắt đầu lộ ra.",
           "label": "narration"
         }
       ],
@@ -439,38 +622,115 @@
       "audio_direction": "Âm mộc ngắt, tiếng gió",
       "lines": [
         {
+          "start": 484.25,
+          "end": 491.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim tái dựng một buổi bàn việc sau chiến thắng. Giản Định đứng cạnh bàn, ánh chiều chia đôi gương mặt.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 502,
+          "end": 500,
           "speaker": "NV129",
           "text": "Tin thắng đã đi xa. Trẫm muốn việc lớn phải thành từ cơ hội này.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 502,
+          "end": 504,
+          "speaker": "NV129",
+          "text": "Quốc công, khanh nghĩ thế nào?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 506,
-          "end": 518,
+          "end": 514.75,
           "speaker": "NV130",
           "text": "Thần hiểu lòng bệ hạ. Nhưng quân sĩ đã mệt và việc lương thực còn khó. Muốn giữ được thành quả phải cân nhắc cả ngày mai.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 516.75,
+          "end": 520,
+          "speaker": "NV129",
+          "text": "Mệt thì nghỉ, nhưng cơ hội không chờ ai cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 522,
-          "end": 526,
+          "end": 524.5,
           "speaker": "NV129",
           "text": "Quốc công lo rằng trẫm nóng vội?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 525.75,
+          "end": 528.75,
+          "speaker": "NV130",
+          "text": "Thần chỉ lo cho quân sĩ, thưa bệ hạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 530,
-          "end": 538,
+          "end": 535.25,
           "speaker": "NV131",
           "text": "Điều đáng lo là ta không còn nghe nhau khi cùng theo đuổi một mục đích.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 537,
+          "end": 540,
+          "speaker": "NV130",
+          "text": "Lời ấy đúng. Thần xin bệ hạ nghĩ thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 542,
-          "end": 550,
+          "end": 547.25,
           "speaker": "Ngọc Linh",
           "text": "Lời thoại tái dựng từ sự bất đồng sử ghi, không phải biên bản triều nghị.",
+          "label": "narration"
+        },
+        {
+          "start": 549.5,
+          "end": 560.75,
+          "speaker": "Ngọc Linh",
+          "text": "Sử ghi rằng sau Bô Cô, Giản Định và Đặng Tất không cùng ý kiến về bước đi tiếp theo. Sử thần đời sau đánh giá sự bất đồng ấy theo những cách khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 562.5,
+          "end": 565.75,
+          "speaker": "NV129",
+          "text": "Trẫm sẽ suy nghĩ. Các khanh lui về nghỉ đi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 567.25,
+          "end": 571,
+          "speaker": "NV130",
+          "text": "Tạ ơn bệ hạ. Chén nước này, thần xin để lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 572.5,
+          "end": 575.25,
+          "speaker": "NV131",
+          "text": "Quốc công, trời tối rồi, ta về thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 577,
+          "end": 586.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nguyễn Cảnh Chân im lặng phần lớn buổi bàn. Chén nước chưa ai chạm tới trên hình là hình ảnh phim chọn để nói về khoảng cách đang lớn dần.",
+          "label": "narration"
+        },
+        {
+          "start": 588.25,
+          "end": 596.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng một mục đích, nhưng mỗi người nhìn ngày mai từ một chỗ đứng riêng: người lo cơ nghiệp, người lo sức quân và lương thực.",
           "label": "narration"
         }
       ],
@@ -514,17 +774,73 @@
       "audio_direction": "Nhạc nhẹ, không dựng lời nguyên văn",
       "lines": [
         {
+          "start": 604.25,
+          "end": 611.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Bô Cô, các sử thần không viết cùng một giọng. Hai trang sử trên hình tượng trưng cho điều ấy.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 634,
+          "end": 629.75,
           "speaker": "Ngọc Linh",
           "text": "Phan Phu Tiên phê phán quyết định của Đặng Tất sau chiến thắng. Ngô Sĩ Liên, khi bình luận, lại nêu khả năng Đặng Tất có những lo lắng thực tế về lực lượng và lương thực. Hai nhận xét không hoàn toàn giống nhau.",
           "label": "narration"
         },
         {
+          "start": 634,
+          "end": 644.5,
+          "speaker": "Ngọc Linh",
+          "text": "Một bên nhìn vào cơ hội có thể đã bị bỏ lỡ. Một bên nhìn vào sức người và hạt gạo, những thứ quyết định quân có đi tiếp được hay không.",
+          "label": "narration"
+        },
+        {
           "start": 649,
-          "end": 663,
+          "end": 659.75,
           "speaker": "Ngọc Linh",
           "text": "Đọc lịch sử, ta nên nhìn cả hai để hiểu vấn đề không đơn giản. Không thể quả quyết cách nào chắc chắn thắng nếu một lựa chọn khác đã không xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 662.5,
+          "end": 674.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chữ bất đồng và đánh giá hiện trên hình để nhắc rằng lịch sử không chỉ là kết quả của một trận đánh. Nó còn là những lựa chọn khó, của những con người cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 676.5,
+          "end": 684.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lời phê của sử thần được viết khi mọi chuyện đã qua. Người đứng trong cuộc thì không biết trước điều gì sẽ đến.",
+          "label": "narration"
+        },
+        {
+          "start": 686.5,
+          "end": 690.25,
+          "speaker": "Quân lính",
+          "text": "Nghỉ được chút nào hay chút ấy, chân tôi sưng cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 692.5,
+          "end": 695.75,
+          "speaker": "Quân lính",
+          "text": "Ở nhà chắc lúa đã chín, chẳng biết ai gặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 698,
+          "end": 707,
+          "speaker": "Ngọc Linh",
+          "text": "Những người lính nghỉ chân trên hình nhắc ta rằng mọi bàn luận về đi hay dừng đều chạm đến họ: bữa cơm, đôi chân và đường về.",
+          "label": "narration"
+        },
+        {
+          "start": 709.25,
+          "end": 716,
+          "speaker": "Ngọc Linh",
+          "text": "Còn sự bất đồng ấy sẽ dẫn đến đâu, phần tiếp theo sẽ kể theo những gì Toàn thư ghi lại.",
           "label": "narration"
         }
       ],
@@ -568,17 +884,66 @@
       "audio_direction": "Dây thấp, không hiệu ứng bạo lực",
       "lines": [
         {
+          "start": 724.5,
+          "end": 731,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc ghế trống trên nền tối là hình ảnh phim chọn cho những người sắp vắng mặt khỏi phong trào.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 750,
+          "end": 746.75,
           "speaker": "Ngọc Linh",
           "text": "Đầu năm sau, Giản Định nghe lời gièm pha và giết Đặng Tất, Nguyễn Cảnh Chân. Hai người đã góp công lớn cho phong trào. Biến cố ấy làm nội bộ Hậu Trần thêm rạn nứt.",
           "label": "narration"
         },
         {
+          "start": 751.25,
+          "end": 760.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đặng Tất là người tập hợp lực lượng, làm nên thắng lợi Bô Cô. Nguyễn Cảnh Chân cũng là một tướng của Hậu Trần trong những năm ấy.",
+          "label": "narration"
+        },
+        {
           "start": 765,
-          "end": 783,
+          "end": 779,
           "speaker": "Ngọc Linh",
           "text": "Con của Đặng Tất là Đặng Dung, con Nguyễn Cảnh Chân là Nguyễn Cảnh Dị, về sau theo phò Trần Quý Khoáng, tức Trùng Quang Đế. Một lực lượng vừa có thắng lợi nay phải đối mặt với sự chia rẽ nghiêm trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 782.25,
+          "end": 791,
+          "speaker": "Ngọc Linh",
+          "text": "Mốc năm một nghìn bốn trăm linh chín hiện trên hình. Chỉ ít lâu sau Bô Cô, phong trào mất đi hai người cầm quân quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 793.75,
+          "end": 801.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dù đánh giá thế nào về chuyện trước đó, hệ quả thì rõ: nội bộ yếu đi đúng lúc cần đồng lòng nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 804,
+          "end": 812.75,
+          "speaker": "Ngọc Linh",
+          "text": "Những người đã theo hai vị tướng từ các lộ giờ đứng trước một câu hỏi khó: tiếp tục tin vào ai, và đi tiếp thế nào.",
+          "label": "narration"
+        },
+        {
+          "start": 815.5,
+          "end": 823.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bến sông phủ sương khép lại cảnh này. Con cháu của họ chưa buông tay, nhưng con đường phía trước sẽ khắc nghiệt hơn nhiều.",
+          "label": "narration"
+        },
+        {
+          "start": 826.5,
+          "end": 835.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bài học từ biến cố này không nằm ở một người đúng hay sai, mà ở cái giá của sự nghi kỵ giữa những người cùng chung mục đích.",
           "label": "narration"
         }
       ],
@@ -622,24 +987,101 @@
       "audio_direction": "Sóng nhỏ, nhạc buồn",
       "lines": [
         {
+          "start": 844.75,
+          "end": 850.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phim khép lại bằng hình ảnh những người lính ngồi bên bến, khi chiều chuyển dần sang đêm.",
+          "label": "narration"
+        },
+        {
           "start": 855,
-          "end": 861,
+          "end": 858.75,
           "speaker": "Quân lính",
           "text": "Hôm thắng trận, chúng tôi nghĩ tất cả đã gần xong.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 860,
+          "end": 863.5,
+          "speaker": "Quân lính",
+          "text": "Ai ngờ chưa được bao lâu mà mọi chuyện đổi khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 865,
-          "end": 869,
+          "end": 867.5,
           "speaker": "Quân lính",
           "text": "Đến giờ vẫn chưa có ngày về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 869.25,
+          "end": 871.25,
+          "speaker": "Quân lính",
+          "text": "Áo của ai còn sót đây?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 873,
-          "end": 899,
+          "end": 893.75,
           "speaker": "Ngọc Linh",
           "text": "Người lính trong cảnh là hư cấu, nhưng câu chuyện của Bô Cô nhắc đến một sự thật của lịch sử: thắng lợi quân sự không tự nó giải quyết được mâu thuẫn chính trị. Phong trào Hậu Trần tiếp tục trong hoàn cảnh khắc nghiệt. Đặng Dung, người con của vị tướng thắng trận Bô Cô, sẽ là nhân vật chính tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 895.75,
+          "end": 899.75,
+          "speaker": "Quân lính",
+          "text": "Giữ lấy, biết đâu sau này gặp lại người nhà anh ấy.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 901.25,
+          "end": 904.5,
+          "speaker": "Quân lính",
+          "text": "Tôi sẽ gấp lại cẩn thận, mang theo bên mình.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 906,
+          "end": 915.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng nước trôi trên hình gợi những gì không thể giữ lại: một chiến thắng, một niềm tin, và những người đã cùng nhau đứng dưới một lá cờ.",
+          "label": "narration"
+        },
+        {
+          "start": 917,
+          "end": 919.5,
+          "speaker": "Quân lính",
+          "text": "Mai mình đi đâu, anh có biết không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 921.25,
+          "end": 924.75,
+          "speaker": "Quân lính",
+          "text": "Chưa biết. Nhưng còn người cầm cờ thì mình còn theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 926.25,
+          "end": 935,
+          "speaker": "Ngọc Linh",
+          "text": "Sau biến cố năm một nghìn bốn trăm linh chín, Đặng Dung và Nguyễn Cảnh Dị không rời phong trào, mà về theo phò Trần Quý Khoáng.",
+          "label": "narration"
+        },
+        {
+          "start": 936.5,
+          "end": 945,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư còn chép những diễn biến về sau của phong trào, kéo dài đến nhiều năm tiếp theo trong hoàn cảnh ngày càng khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 946.5,
+          "end": 956.25,
+          "speaker": "Ngọc Linh",
+          "text": "Khi bóng tối hòa vào tên Đặng Dung, câu chuyện chuyển sang thế hệ tiếp nối, mang theo cả chiến thắng Bô Cô lẫn nỗi đau của sự chia rẽ.",
           "label": "narration"
         }
       ],

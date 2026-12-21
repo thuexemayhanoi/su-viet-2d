@@ -30,14 +30,15 @@
   "context": "Năm 1077, cuộc kháng chiến đi tới chặng phản công ở Như Nguyệt, rồi giảng hòa. Phim nối với P19, tập trung vào hậu quả của chiến tranh, vai trò của nhiều người và ý nghĩa của việc khôi phục bang giao.",
   "outcome": "Quân Tống rút, Đại Việt giữ được nền tự chủ. Các vấn đề lãnh thổ hậu chiến còn tiếp tục được xử lý; không coi mọi tranh chấp đã kết thúc trong năm 1077.",
   "historical_limits": "S35–S36, S39–S43 cung cấp bối cảnh chung; cần đối chiếu thêm chính sử hai bên. Không dựng điều khoản hiệp định, cuộc gặp, lời nói, chi tiết tấn công, số quân, thời điểm trong ngày hay cách các nhân vật lịch sử tử trận. Đồ họa là minh họa không gian. Các vai vô danh là hư cấu nghệ thuật.",
-  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "pronunciation": "Đọc năm bằng chữ; Lý Thường Kiệt, Tông Đản, Khâm Châu, Liêm Châu, Ung Châu, Như Nguyệt, Quách Quỳ; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.; Lê Đại Hành; Sử Việt hai đê",
   "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
   "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
   "issues": [
     "Cần độc lập kiểm chứng vai trò và kết cục của Hoằng Chân, Chiêu Văn theo nhiều nguồn; không khẳng định chi tiết còn tranh luận.",
     "Cần xác nhận adapter cho hậu chiến, đạo cụ sinh hoạt và phần đồ họa bang giao; T32/T33 vẫn cần duyệt nội dung.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 105 câu, phủ 25% → 50%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 105 câu, phủ 25% → 50%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 43 câu, phủ 50% → 64%. Viết lời dẫn cho cảnh tổng kết và kết phần, bám context, outcome, historical_limits và phạm vi nguồn; thoại đời thường cho hai vai quân lính hư cấu; không thêm số liệu, điều khoản, cuộc gặp hay ngày tháng."
   ],
   "qa": {
     "history": {
@@ -1500,30 +1501,114 @@
       "lines": [
         {
           "start": 2525,
-          "end": 2547,
+          "end": 2542.5,
           "speaker": "Ngọc Linh",
           "text": "Chặng giảng hòa trong lịch sử thường được hiểu cùng với kết quả thắng lợi của cuộc kháng chiến chống Tống. Việc giữ vững nền tự chủ tạo điều kiện để Đại Việt bước vào một giai đoạn khác, không chỉ đối phó với chiến sự mà còn khôi phục quan hệ bang giao.",
           "label": "narration"
         },
         {
+          "start": 2545.5,
+          "end": 2556.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên nền giấy, dòng chữ năm một nghìn không trăm bảy mươi bảy hiện lên. Đó là năm cuộc kháng chiến đi tới chặng phản công ở Như Nguyệt, rồi khép lại bằng giảng hòa.",
+          "label": "narration"
+        },
+        {
+          "start": 2559.25,
+          "end": 2568.5,
+          "speaker": "Ngọc Linh",
+          "text": "Theo các bài tổng hợp được liệt kê, sau những đợt vượt sông không thành, quân Tống rút về, còn Đại Việt giữ được nền tự chủ của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 2571,
+          "end": 2581.5,
+          "speaker": "Ngọc Linh",
+          "text": "Giảng hòa trên thế thắng không có nghĩa là mọi việc đã xong. Nó mở ra một chặng mới, nơi việc nối lại bang giao cũng quan trọng như việc giữ sông.",
+          "label": "narration"
+        },
+        {
           "start": 2585,
-          "end": 2604,
+          "end": 2600.5,
           "speaker": "Ngọc Linh",
           "text": "Các vấn đề liên quan tới vùng đất biên giới trong những năm về sau không nên được đưa hết vào một cảnh năm một nghìn không trăm bảy mươi bảy. Để hiểu trọn vẹn chúng, phải đọc tiếp các nguồn về quá trình ngoại giao hậu chiến.",
           "label": "narration"
         },
         {
+          "start": 2603.25,
+          "end": 2615.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ô thứ hai trên dòng thời gian ghi hai chữ hậu chiến. Phim cố ý không gán cho ô này một ngày tháng cụ thể, vì các nguồn được dùng ở đây không cho phép làm điều đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2617.75,
+          "end": 2630.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn cho thấy là các vấn đề lãnh thổ còn tiếp tục được xử lý sau chiến tranh. Không nên coi mọi tranh chấp đã kết thúc ngay trong năm một nghìn không trăm bảy mươi bảy.",
+          "label": "narration"
+        },
+        {
+          "start": 2632.5,
+          "end": 2641.75,
+          "speaker": "Ngọc Linh",
+          "text": "Muốn biết rõ hơn, người xem cần đối chiếu thêm chính sử của cả hai bên, chứ không dừng ở một bài tổng hợp hay một đoạn phim.",
+          "label": "narration"
+        },
+        {
           "start": 2645,
-          "end": 2671,
+          "end": 2665.75,
           "speaker": "Ngọc Linh",
           "text": "Đôi khi phim lịch sử dùng một cảnh trao văn thư như hình ảnh kết thúc. Với chương này, lựa chọn tốt hơn là lời dẫn và dòng thời gian. Chúng ta không có lý do để chế một bản hiệp định, một ấn tín hay một cuộc đối đáp rồi để người xem tưởng đó là hình ảnh dựa trên văn bản thật.",
           "label": "narration"
         },
         {
+          "start": 2668.5,
+          "end": 2678,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, thứ hiện trên màn hình lúc này chỉ là minh họa một trang tư liệu, không phải chiếu thư hay văn bản hiệp định nào được dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2680.25,
+          "end": 2689.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn được liệt kê không chép điều khoản giảng hòa, cũng không tả một cuộc gặp cụ thể nào giữa hai bên. Phim tôn trọng khoảng trống ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2691.75,
+          "end": 2701.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai chữ ngoại giao và lãnh thổ được đặt cạnh nhau để nhắc rằng sau tiếng gươm giáo, việc giữ nước còn tiếp tục bằng con đường bang giao kéo dài.",
+          "label": "narration"
+        },
+        {
           "start": 2705,
-          "end": 2722,
+          "end": 2718.25,
           "speaker": "Ngọc Linh",
           "text": "Điều có thể nói chắc ở mức khái quát là cuộc kháng chiến đã bảo vệ được nền tự chủ. Ý nghĩa đó vẫn có thể được diễn đạt rõ ràng mà không cần lấp những khoảng trống trong tư liệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2721.75,
+          "end": 2731.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh trang giấy dần hòa vào mặt nước bình lặng. Sau những ngày căng thẳng bên chiến tuyến, dòng sông lại trở về với nhịp chảy quen thuộc của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 2734.5,
+          "end": 2745.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến không chỉ là việc của chủ tướng. Có các hoàng tử chỉ huy thủy quân, có những người giữ vùng biên, và có rất nhiều người lính không để lại tên.",
+          "label": "narration"
+        },
+        {
+          "start": 2748.5,
+          "end": 2756.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trước khi khép chương, phim quay lại với hai người lính vô danh, những người đã theo chúng ta suốt mấy tập vừa qua.",
           "label": "narration"
         }
       ]
@@ -1581,30 +1666,135 @@
       "lines": [
         {
           "start": 2765,
-          "end": 2783,
+          "end": 2779.25,
           "speaker": "Ngọc Linh",
           "text": "Trong đoạn hư cấu cuối, hai người chỉ còn một việc với chiếc giỏ: buộc lại đồ dùng. Họ không biết hết những gì sử sách sẽ ghi, nhưng những mong muốn nhỏ mà họ đã nhắc tới từ các tập trước vẫn còn.",
           "label": "narration"
         },
         {
+          "start": 2781.5,
+          "end": 2787.75,
+          "speaker": "Quân lính",
+          "text": "Mảnh vải này gấp gọn rồi đấy. Mẹ tôi khâu cho từ hồi mới đi, giờ sờn hết mép.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2789.5,
+          "end": 2794.25,
+          "speaker": "Quân lính",
+          "text": "Sờn thì vá lại. Về nhà còn dùng làm khăn gói cơm ra đồng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2796,
+          "end": 2801,
+          "speaker": "Quân lính",
+          "text": "Ừ, anh nói phải. Đoạn dây này dài quá, anh buộc giúp tôi một đầu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2802.75,
+          "end": 2807,
+          "speaker": "Quân lính",
+          "text": "Đưa đây. Tay tôi quen buộc giỏ cá ngoài bến rồi, chặt lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2810,
-          "end": 2824,
+          "end": 2821.5,
           "speaker": "Quân lính",
           "text": "Anh cầm phần dây còn lại đi. Nếu về nhà được, nhớ sửa cái mái trước khi mùa mưa tới. Đừng để chiếc giỏ này chỉ nằm một góc; còn dùng được thì cứ dùng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2822.75,
+          "end": 2828.75,
+          "speaker": "Quân lính",
+          "text": "Mái nhà tôi dột từ trước khi đi. Không biết vợ tôi có nhờ được ai lợp lại không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2829.5,
+          "end": 2834.75,
+          "speaker": "Quân lính",
+          "text": "Hàng xóm quê mình tốt bụng, chắc có người đỡ một tay. Anh đừng lo quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2835.5,
+          "end": 2841,
+          "speaker": "Quân lính",
+          "text": "Về đến nơi, việc đầu tiên tôi làm là cắt rơm, lợp lại cho kín trước mưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2841.75,
+          "end": 2848,
+          "speaker": "Quân lính",
+          "text": "Còn tôi chỉ mong ra đồng, xem mạ có lên không. Ruộng bỏ lâu, cỏ chắc mọc kín bờ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2848.75,
+          "end": 2852.5,
+          "speaker": "Quân lính",
+          "text": "Cỏ thì nhổ được. Người còn về là còn cấy lại được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2855,
-          "end": 2873,
+          "end": 2869.25,
           "speaker": "Quân lính",
           "text": "Tôi sẽ giữ nó. Tôi muốn một ngày nào đó kể cho đứa nhỏ nghe chuyện có lúc người ta mong nhất chỉ là trở về và ngồi ăn một bữa cơm yên ổn. Chuyện ấy không cần có người thắng trong lời kể.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 2870.75,
+          "end": 2876.75,
+          "speaker": "Quân lính",
+          "text": "Kể thế là đúng. Bữa cơm có rau luộc, có bát canh cua, thế là đủ vui rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2877.75,
+          "end": 2883.5,
+          "speaker": "Quân lính",
+          "text": "Nhìn mặt nước kia xem, lặng quá. Mấy hôm trước tôi chẳng dám đứng gần bờ thế này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2884.5,
+          "end": 2890.75,
+          "speaker": "Quân lính",
+          "text": "Gió đã dịu rồi. Lau ven sông cũng đứng yên, không còn xào xạc như mấy đêm thức canh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2891.75,
+          "end": 2897.5,
+          "speaker": "Quân lính",
+          "text": "Mai đi đường xa, anh nhớ giữ chân cho khỏe. Mình còn phải đi bộ về tới làng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 2900,
-          "end": 2918,
+          "end": 2914.75,
           "speaker": "Ngọc Linh",
           "text": "Máy giữ lại khoảng lặng khi họ xếp xong đồ. Một đoạn phim về cuộc chiến không nhất thiết kết bằng hành động lớn. Tiếng nước, một món đồ quen và ý nghĩ về đời sống bình thường đủ để mở đường cho lời kết.",
+          "label": "narration"
+        },
+        {
+          "start": 2916.75,
+          "end": 2927.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc giỏ được giữ trong khung hình thêm một nhịp. Nó không phải hiện vật lịch sử, chỉ là món đồ ước lệ đi cùng hai vai hư cấu qua mấy tập.",
+          "label": "narration"
+        },
+        {
+          "start": 2929,
+          "end": 2937.5,
+          "speaker": "Ngọc Linh",
+          "text": "Nhưng qua nó, ta hình dung được mong muốn rất thường của những người phải rời nhà ra trận: một mái nhà kín, một thửa ruộng xanh.",
           "label": "narration"
         }
       ]
@@ -1662,30 +1852,86 @@
       "lines": [
         {
           "start": 2945,
-          "end": 2966,
+          "end": 2962,
           "speaker": "Ngọc Linh",
           "text": "Qua năm chương của phần nhà Lý chống Tống, người xem đã gặp những địa danh từ Khâm, Liêm và Ung đến Như Nguyệt. Mạch kể chung là cuộc chiến diễn ra trong nhiều hoàn cảnh khác nhau, rồi khép lại bằng kết quả bảo vệ nền tự chủ của Đại Việt.",
           "label": "narration"
         },
         {
+          "start": 2964.25,
+          "end": 2975.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bảng, các tên Khâm, Liêm, Ung và Như Nguyệt được nối bằng niên biểu, không vẽ thành tuyến hành quân, vì phim không muốn tạo cảm giác chính xác hơn mức nguồn cho phép.",
+          "label": "narration"
+        },
+        {
+          "start": 2977.25,
+          "end": 2987.25,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến dịch năm một nghìn không trăm bảy mươi lăm và chiến tuyến sông Như Nguyệt là hai chặng khác nhau, nhưng thuộc cùng một mạch căng thẳng Lý và Tống.",
+          "label": "narration"
+        },
+        {
           "start": 2990,
-          "end": 3013,
+          "end": 3008.75,
           "speaker": "Ngọc Linh",
           "text": "Nam quốc sơn hà là một phần ký ức văn học gắn với lịch sử. Việc phân biệt các dị bản, tác giả chưa chắc chắn và câu chuyện truyền tụng không làm giảm giá trị của tác phẩm. Ngược lại, nó giúp người xem hiểu vì sao văn học và lịch sử có quan hệ đặc biệt.",
           "label": "narration"
         },
         {
+          "start": 3011.5,
+          "end": 3022.75,
+          "speaker": "Ngọc Linh",
+          "text": "Có ý kiến gắn bài thơ với truyền thuyết thời Lê Đại Hành, có ý kiến gắn với Lý Thường Kiệt. Nhiều nhà nghiên cứu cho rằng chưa thể xác quyết ai là tác giả.",
+          "label": "narration"
+        },
+        {
+          "start": 3025,
+          "end": 3032,
+          "speaker": "Ngọc Linh",
+          "text": "Ô kết quả bên cạnh ghi rõ một điều: cuộc kháng chiến đã bảo vệ được nền tự chủ của Đại Việt.",
+          "label": "narration"
+        },
+        {
           "start": 3035,
-          "end": 3057,
+          "end": 3053.25,
           "speaker": "Ngọc Linh",
           "text": "Những hình ảnh về bối cảnh, quần áo và đồ vật trong phim được xây dựng theo quy ước mỹ thuật. Mỗi vai hư cấu không phải người lịch sử có tên. Đó là hai lớp kể riêng biệt, giúp ta vừa theo dõi câu chuyện vừa nhận ra giới hạn của kiến thức hiện nay.",
           "label": "narration"
         },
         {
+          "start": 3055.5,
+          "end": 3065.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ô cuối cùng ghi hậu chiến và việc tiếp tục khảo cứu bang giao. Đây không phải dấu chấm hết, mà là lời nhắc rằng nhiều câu hỏi vẫn đang để ngỏ.",
+          "label": "narration"
+        },
+        {
+          "start": 3067.75,
+          "end": 3077.25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau năm một nghìn không trăm bảy mươi bảy, quan hệ hai bên được khôi phục dần, còn các vấn đề lãnh thổ vẫn cần được đọc qua chính sử.",
+          "label": "narration"
+        },
+        {
           "start": 3080,
-          "end": 3093,
+          "end": 3090,
           "speaker": "Ngọc Linh",
           "text": "Khi xem lại phần này, hãy giữ trong trí nhớ cả kết quả của cuộc kháng chiến lẫn ý nghĩa của hòa bình và việc tiếp tục xây dựng đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 3093.75,
+          "end": 3102.25,
+          "speaker": "Ngọc Linh",
+          "text": "Đồ họa thu nhỏ lại, nhường chỗ cho dòng sông. Những dòng chữ vừa rồi chỉ là khung sườn để người xem nhớ thứ tự các chặng.",
+          "label": "narration"
+        },
+        {
+          "start": 3105.25,
+          "end": 3116.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phía sau khung sườn ấy là công sức của nhiều người: chủ tướng, các hoàng tử với thủy quân, những người giữ vùng biên và biết bao người lính mà sử không ghi tên.",
           "label": "narration"
         }
       ]
@@ -1743,23 +1989,79 @@
       "lines": [
         {
           "start": 3125,
-          "end": 3146,
+          "end": 3142.25,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta khép lại chương Như Nguyệt ở dòng sông đã trở thành hình ảnh xuyên suốt ba tập phim. Dòng nước vẫn trôi. Những sự kiện có thể lùi xa hàng thế kỷ, nhưng câu hỏi về việc gìn giữ đất nước, cuộc sống và sự bình yên vẫn có ý nghĩa.",
           "label": "narration"
         },
         {
+          "start": 3146,
+          "end": 3154.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lớp lau gần bờ lay nhẹ, mặt sông tĩnh. Ở nơi từng là chiến tuyến, hôm nay chỉ còn lại tiếng nước và khoảng trời rộng.",
+          "label": "narration"
+        },
+        {
+          "start": 3157.5,
+          "end": 3168.75,
+          "speaker": "Ngọc Linh",
+          "text": "Phần nhà Lý chống Tống được kể qua năm tập, từ tập mười sáu đến tập hai mươi, đi từ căng thẳng hai bên tới chiến dịch nơi biên viễn, rồi đến sông Như Nguyệt.",
+          "label": "narration"
+        },
+        {
+          "start": 3172,
+          "end": 3180.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi tập là một lát cắt, và mỗi lát cắt đều dựa trên những nguồn có phạm vi riêng, mà người xem có thể tìm đọc tiếp.",
+          "label": "narration"
+        },
+        {
           "start": 3185,
-          "end": 3205,
+          "end": 3201.25,
           "speaker": "Ngọc Linh",
           "text": "Không có một bộ phim nào thay thế được tất cả sử liệu. Những phần chưa chắc chắn cần được tiếp tục khảo cứu, những cảnh hư cấu cần được nhận biết là hư cấu. Sự cẩn trọng ấy giúp việc kể chuyện lịch sử trở nên đáng tin hơn.",
           "label": "narration"
         },
         {
+          "start": 3204.5,
+          "end": 3216.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng ghi nguồn trên màn hình nhắc lại phạm vi từng tài liệu: bài của bảo tàng, bản chép Việt Nam sử lược, bài báo tổng hợp và bài bàn về tác giả Nam quốc sơn hà.",
+          "label": "narration"
+        },
+        {
+          "start": 3219.5,
+          "end": 3230.5,
+          "speaker": "Ngọc Linh",
+          "text": "Có nguồn chỉ cho bối cảnh chung, có nguồn là bài tổng hợp, có nguồn đặt ra tranh luận. Phim chỉ dùng chúng trong phạm vi ấy, không thêm số liệu chưa đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 3233.25,
+          "end": 3241,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc giỏ ước lệ hiện lên lần cuối rồi tan vào nền nước, như lời chào của những vai hư cấu đã đồng hành.",
+          "label": "narration"
+        },
+        {
           "start": 3245,
-          "end": 3269,
+          "end": 3264.25,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin khép lại phần nhà Lý chống Tống tại đây. Những chương tiếp theo sẽ mở ra thời đại khác với bối cảnh và con người khác. Hãy nhớ điều giản dị của chiếc giỏ: những thứ người bình thường muốn giữ lại đôi khi chính là điều lịch sử lớn lao có ý nghĩa bảo vệ.",
+          "label": "narration"
+        },
+        {
+          "start": 3268.75,
+          "end": 3278.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình giờ không còn nhân vật nào, chỉ còn sông và trời. Cảm ơn quý vị đã cùng Sử Việt hai đê đi qua chặng đường nhà Lý chống Tống.",
+          "label": "narration"
+        },
+        {
+          "start": 3282.75,
+          "end": 3295.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lịch sử không chỉ nằm trong những trận lớn, mà còn trong mong ước trở về, trong một bữa cơm yên ổn và mái nhà được lợp kín trước mùa mưa. Hẹn gặp lại quý vị ở chương sau.",
           "label": "narration"
         }
       ]

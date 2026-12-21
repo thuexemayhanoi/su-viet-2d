@@ -20,7 +20,9 @@
   "historical_limits": "S64 ghi Lê Lễ, Lê Xí, Lê Triện; chú thích thừa nhận đoạn diễn biến khó hiểu, nguồn khác có dị biệt. Không minh họa chi tiết hỏa lực, vị trí đội hình hoặc số thương vong.",
   "pronunciation": "Tốt Động; Chúc Động; Đinh Lễ; Nguyễn Xí; Lý Triện; Vương Thông; Cao Bộ.",
   "issues": [
-    "Cần thêm đối chứng Minh sử và các dạng tên, xác định âm/dương lịch; không dùng ảnh đội hình như chứng cứ."
+    "Cần thêm đối chứng Minh sử và các dạng tên, xác định âm/dương lịch; không dùng ảnh đội hình như chứng cứ.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 59 câu, phủ 18% → 41%. Lấp đủ hai mươi lăm khe cho sáu cảnh đầu; lời dẫn chỉ dùng context, outcome, historical_limits và phạm vi S64, S67; thoại đời thường, không thêm số liệu, địa danh hay nhân vật mới.",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 48 câu, phủ 41% → 59%. Đã lấp đủ mười chín khe cho các cảnh S07 đến S11: lời dẫn bám context, outcome, historical_limits (không tả đội hình, hỏa lực, thương vong; nêu chú thích Toàn thư thừa nhận đoạn khó hiểu và dị biệt nguồn; nhắc bài tổng hợp cần đối chiếu chính sử); thoại đời thường, tiếng hô ngắn trong trận; không thêm số liệu, nhân vật hay địa danh mới ngoài tệp."
   ],
   "qa": {
     "history": {
@@ -97,17 +99,66 @@
       "audio_direction": "Gió, âm tre",
       "lines": [
         {
+          "start": 3.75,
+          "end": 11.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mùa thu, mây trôi chậm trên những cánh đồng nước. Câu chuyện hôm nay bắt đầu từ chính những thửa ruộng bình lặng này.",
+          "label": "narration"
+        },
+        {
           "start": 15,
-          "end": 37,
+          "end": 32.5,
           "speaker": "Ngọc Linh",
           "text": "Từ Lam Sơn đến Nghệ An, rồi ra miền Bắc, cuộc khởi nghĩa đã trải qua tám năm phát triển. Năm một nghìn bốn trăm hai mươi sáu, quân Minh giữ Đông Quan đang phải đối diện với sức ép ngày càng lớn. Vương Thông đến giữ trọng trách chỉ huy lực lượng mới.",
           "label": "narration"
         },
         {
+          "start": 36.75,
+          "end": 47.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trên bản đồ tượng trưng, hai cái tên Tốt Động và Chúc Động hiện lên. Đó là nơi viện quân của Vương Thông chạm trán nghĩa quân Lam Sơn trong chặng giao chiến này.",
+          "label": "narration"
+        },
+        {
           "start": 52,
-          "end": 67,
+          "end": 63.5,
           "speaker": "Ngọc Linh",
           "text": "Tốt Động và Chúc Động, hai vùng đất bên đồng ruộng, sẽ gắn với một thắng lợi lớn của nghĩa quân. Nhưng trước khi thắng lợi đến, quân Lam Sơn cũng từng gặp bất lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 65.5,
+          "end": 74.75,
+          "speaker": "Ngọc Linh",
+          "text": "Xa phía sau là tên Đông Quan, thành lớn mà quân Minh còn giữ. Mọi bước tiến của nghĩa quân ở vùng này đều hướng về tòa thành ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 76.5,
+          "end": 86.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chặng giao chiến này, sử nhắc đến các tướng Đinh Lễ, Nguyễn Xí và Lý Triện. Toàn thư chép tên họ theo quốc tính là Lê Lễ, Lê Xí, Lê Triện.",
+          "label": "narration"
+        },
+        {
+          "start": 88.25,
+          "end": 97.75,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả được sử ghi rõ: quân Minh thất bại nặng, Vương Thông phải rút vào Đông Quan. Nhưng diễn biến từng bước thì nguồn chép không thống nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 99.25,
+          "end": 108.75,
+          "speaker": "Ngọc Linh",
+          "text": "Còn những người dân trên bờ ruộng kia, sử hầu như không ghi tên. Họ sống giữa hai làn quân, lo mùa màng, lo nhà cửa, lo người thân.",
+          "label": "narration"
+        },
+        {
+          "start": 110.25,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Ta sẽ đi qua câu chuyện bằng những gì nguồn còn giữ, và nói rõ chỗ nào sử chưa ghi rõ.",
           "label": "narration"
         }
       ],
@@ -151,32 +202,123 @@
       "audio_direction": "Gió, tiếng bước chân",
       "lines": [
         {
+          "start": 123.5,
+          "end": 127.75,
+          "speaker": "NV147",
+          "text": "Có tin gì thì nói ngay đi, đừng đứng ngoài gió mãi thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 130,
+          "end": 132,
+          "speaker": "Quân lính",
+          "text": "Dạ, tin từ trong xóm ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 135,
-          "end": 145,
+          "end": 142.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, người trong xóm đã nghe tin có thêm quân Minh. Họ hỏi liệu có phải bỏ nhà đi nữa không.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 144,
+          "end": 147.25,
+          "speaker": "Quân lính",
+          "text": "Tôi nên trả lời họ thế nào, thưa tướng quân?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 149,
-          "end": 159,
+          "end": 156.25,
           "speaker": "NV147",
           "text": "Đừng hứa điều ta chưa biết. Hãy nói rằng nghĩa quân còn ở đây và sẽ cố hết sức bảo vệ họ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 158,
+          "end": 161.25,
+          "speaker": "Quân lính",
+          "text": "Áo này bùn ngập tới ngực, giặt mãi chẳng sạch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 163,
-          "end": 169,
+          "end": 167,
           "speaker": "Quân lính",
           "text": "Chúng tôi vừa qua Ninh Kiều, ai cũng mong sớm được về.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 168.75,
+          "end": 171,
+          "speaker": "Quân lính",
+          "text": "Tướng quân không mong về nhà sao?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 173,
-          "end": 180,
+          "end": 178,
           "speaker": "NV147",
           "text": "Ta cũng mong vậy. Nhưng cuộc chiến chưa vì một lần thắng mà kết thúc.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 180.25,
+          "end": 184,
+          "speaker": "Quân lính",
+          "text": "Đúng thế. Giặc lại có thêm người, đường về còn xa lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 185.75,
+          "end": 190,
+          "speaker": "Quân lính",
+          "text": "Uống chút nước đi, ông. Nước giếng xóm bên mới múc, còn mát.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 191.75,
+          "end": 195.25,
+          "speaker": "Quân lính",
+          "text": "Cảm ơn bà. Cả ngày nay tôi chưa được ngụm nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 197,
+          "end": 202.5,
+          "speaker": "NV147",
+          "text": "Người trong xóm còn ít gạo, đừng nhận quá phần. Họ cũng phải lo cho con nhỏ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 204.25,
+          "end": 208.75,
+          "speaker": "Quân lính",
+          "text": "Bà ấy bảo chỉ có ít rau luộc, mang cho anh em đỡ đói.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 210.5,
+          "end": 216,
+          "speaker": "NV147",
+          "text": "Nhận lấy, và nhớ cảm ơn cho tử tế. Đây là lòng người, không phải của nợ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 217.5,
+          "end": 227,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh trao nước và chiếc giỏ đặt xuống là hình ảnh dựng lại để gợi đời sống quanh nghĩa quân. Sử không chép những cuộc gặp nhỏ như thế.",
+          "label": "narration"
+        },
+        {
+          "start": 228.75,
+          "end": 236,
+          "speaker": "Ngọc Linh",
+          "text": "Điều có thể nói là viện quân Minh đã tới, và vùng quanh Đông Quan bước vào một chặng căng thẳng hơn trước.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -219,17 +361,66 @@
       "audio_direction": "Âm dây thấp",
       "lines": [
         {
+          "start": 244.25,
+          "end": 251.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là tên Vương Thông, viên tổng binh nhà Minh, người đứng đầu đạo viện quân sang Đại Việt.",
+          "label": "narration"
+        },
+        {
           "start": 255,
-          "end": 270,
+          "end": 266.75,
           "speaker": "Ngọc Linh",
           "text": "Vương Thông được nhà Minh đưa sang trong tình hình những thành giữ đã gặp nhiều sức ép. Sự xuất hiện của viện quân khiến cuộc chiến ở vùng Đông Quan trở nên quyết liệt hơn.",
           "label": "narration"
         },
         {
+          "start": 270.75,
+          "end": 281,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ viện quân năm một nghìn bốn trăm hai mươi sáu nhắc rằng, khi Lam Sơn tiến ra Bắc, nhà Minh đã gửi thêm lực lượng để giữ vùng đất này.",
+          "label": "narration"
+        },
+        {
           "start": 285,
-          "end": 306,
+          "end": 301.5,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư chép một số cuộc đụng độ trước Tốt Động, Chúc Động, trong đó có những lúc lực lượng của Lý Triện gặp bất lợi. Những thất lợi ấy là một phần của câu chuyện, không phải điều cần bỏ đi để làm cuộc phản công có vẻ dễ dàng.",
+          "label": "narration"
+        },
+        {
+          "start": 304.5,
+          "end": 314.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những lá cờ Minh ở xa chỉ là quy ước mỹ thuật. Ta không minh họa mệnh lệnh hay đội hình, vì nguồn không cho phép dựng lại chi tiết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 316.75,
+          "end": 324.75,
+          "speaker": "Ngọc Linh",
+          "text": "Ngay chính bản dịch Toàn thư cũng chú thích rằng đoạn kể diễn biến có chỗ khó hiểu, và các nguồn khác có dị biệt.",
+          "label": "narration"
+        },
+        {
+          "start": 327,
+          "end": 335.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia kể lại trận này cùng cuộc vây Đông Quan, nhưng vẫn cần đối chiếu với chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 338,
+          "end": 345.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều chắc chắn hơn là kết cục. Quân Minh thất bại nặng, Vương Thông rút vào thành Đông Quan đang hiện trên hình.",
+          "label": "narration"
+        },
+        {
+          "start": 347.75,
+          "end": 356.25,
+          "speaker": "Ngọc Linh",
+          "text": "Từ đó, nghĩa quân Lam Sơn có thêm điều kiện để vây ép thành và chuẩn bị đối phó với những đạo viện binh tiếp theo.",
           "label": "narration"
         }
       ],
@@ -273,38 +464,122 @@
       "audio_direction": "Tiếng bùn, gỗ, âm im",
       "lines": [
         {
+          "start": 363,
+          "end": 367.25,
+          "speaker": "NV147",
+          "text": "Anh em ngồi xuống cả đi. Ai bị thương thì nói, đừng giấu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 369.25,
+          "end": 372.25,
+          "speaker": "Quân lính",
+          "text": "Dạ, phần nhiều chỉ mệt và rét thôi ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 375,
-          "end": 381,
+          "end": 379.25,
           "speaker": "NV147",
           "text": "Lời báo trước đây không phải tin thắng. Anh em vừa chịu thiệt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 380.75,
+          "end": 383.5,
+          "speaker": "NV144",
+          "text": "Ta nghe rồi. Đừng tự trách mình quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 385,
-          "end": 395,
+          "end": 392.25,
           "speaker": "NV144",
           "text": "Vậy ta phải cùng nhau giữ được người. Không thể lấy sự nóng lòng của mình làm sức mạnh cho quân sĩ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 393.75,
+          "end": 397.25,
+          "speaker": "Quân lính",
+          "text": "Bùn ngập đầu gối, chạy mãi mà chân không nhấc lên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 399,
-          "end": 403,
+          "end": 401.5,
           "speaker": "Quân lính",
           "text": "Tôi còn nghe tiếng trống trong đầu.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 402.75,
+          "end": 405.75,
+          "speaker": "Quân lính",
+          "text": "Đêm qua tôi chẳng chợp mắt được chút nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 407,
-          "end": 414,
+          "end": 411.75,
           "speaker": "NV147",
           "text": "Ngồi nghỉ đi. Khi có thể nói được, hãy kể lại điều cần biết.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 413.25,
+          "end": 416.25,
+          "speaker": "NV144",
+          "text": "Đưa chén nước đây. Uống chậm thôi, anh em.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 418,
-          "end": 426,
+          "end": 423.5,
           "speaker": "Ngọc Linh",
           "text": "Cảnh hư cấu không xác nhận họ đã gặp nhau và trao đổi từng câu như vậy.",
+          "label": "narration"
+        },
+        {
+          "start": 425.75,
+          "end": 436.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh hội hợp này chỉ mang tính tượng trưng. Nó gợi lại việc Đinh Lễ và Lý Triện cùng có mặt trong chặng giao chiến, như context của câu chuyện đã nêu.",
+          "label": "narration"
+        },
+        {
+          "start": 438,
+          "end": 448,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư có ghi lực lượng của Lý Triện từng gặp bất lợi trước Tốt Động, Chúc Động. Nhưng cảm xúc của từng người lúc ấy thì sử chưa ghi rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 449.75,
+          "end": 453,
+          "speaker": "Quân lính",
+          "text": "Nước ấm quá. Mấy hôm nay toàn uống nước ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 454.75,
+          "end": 458.25,
+          "speaker": "NV144",
+          "text": "Nghỉ cho lại sức. Người còn thì việc còn làm được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 460,
+          "end": 464.25,
+          "speaker": "NV147",
+          "text": "Kiểm lại người, gom lại giáo, rồi chờ lệnh. Không ai đi lẻ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 466,
+          "end": 476.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chén nước cận cảnh là chi tiết dựng thêm. Nó nhắc rằng sau những con chữ khô khan về thắng bại, có những người lính cần nghỉ, cần ăn và cần được tin.",
           "label": "narration"
         }
       ],
@@ -348,17 +623,66 @@
       "audio_direction": "Trống thấp, gió rít nhẹ",
       "lines": [
         {
+          "start": 483.5,
+          "end": 492,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn từ trên cao, đồng bằng hiện ra với ruộng ẩm và những lạch nước. Đây là cảnh tượng trưng, không phải bản đồ trận đánh.",
+          "label": "narration"
+        },
+        {
           "start": 495,
-          "end": 512,
+          "end": 508.25,
           "speaker": "Ngọc Linh",
           "text": "Những trang sử mô tả sự giao tranh ở vùng đồng ruộng có nhiều sông và đất thấp. Bản dịch Toàn thư cũng chú thích rằng đoạn kể trận đánh này có chỗ khó hiểu, cần đối chiếu với nguồn khác.",
           "label": "narration"
         },
         {
+          "start": 512,
+          "end": 523.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Tốt Động và Chúc Động hiện tách biệt trên khung hình. Sử nêu hai địa danh này, nhưng ranh giới cụ thể của từng nơi trong trận thì nguồn được cấp không mô tả.",
+          "label": "narration"
+        },
+        {
           "start": 527,
-          "end": 547,
+          "end": 542.5,
           "speaker": "Ngọc Linh",
           "text": "Địa hình là một phần của lịch sử, nhưng không có nghĩa mỗi con đường hay bờ ruộng trong khung hình là dấu tích đúng nguyên trạng thế kỷ mười lăm. Ta dùng cảnh đồng nước để gợi không gian, không biến hình thành sơ đồ chiến thuật.",
+          "label": "narration"
+        },
+        {
+          "start": 545.5,
+          "end": 554.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những cụm cờ phía xa dùng màu sắc theo quy ước mỹ thuật. Chúng không cho biết quân số, cũng không chỉ vị trí thật của bên nào.",
+          "label": "narration"
+        },
+        {
+          "start": 556.75,
+          "end": 563.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì nguồn còn dị biệt, ta không minh họa hỏa lực, không dựng đội hình và không nêu số thương vong.",
+          "label": "narration"
+        },
+        {
+          "start": 565.75,
+          "end": 573,
+          "speaker": "Ngọc Linh",
+          "text": "Điều các nguồn cùng hướng tới là kết quả: quân Minh thất bại nặng, và Vương Thông phải lui về Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 575.25,
+          "end": 583.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trận thắng ấy không đến từ một bước đi suôn sẻ. Nó đến sau những lần bất lợi mà chính Toàn thư đã chép lại.",
+          "label": "narration"
+        },
+        {
+          "start": 585.5,
+          "end": 596.25,
+          "speaker": "Ngọc Linh",
+          "text": "Giọt nước đọng trên lá kia gợi một vùng đất thấp, ẩm và nặng nề. Còn mọi điều cụ thể hơn, người xem nên đọc cùng chú thích và các nguồn đối chiếu.",
           "label": "narration"
         }
       ],
@@ -402,32 +726,123 @@
       "audio_direction": "Mưa nhẹ, tiếng vải",
       "lines": [
         {
+          "start": 603.25,
+          "end": 607.75,
+          "speaker": "NV143",
+          "text": "Chân anh lội bùn vững lắm. Ở quê anh làm ruộng mấy đời rồi?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 609.75,
+          "end": 612,
+          "speaker": "Quân lính",
+          "text": "Dạ, từ đời ông nội tôi ạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 615,
-          "end": 624,
+          "end": 621.25,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, tôi quen chân trên ruộng hơn trên đường lớn. Bùn dính mà cứ nhớ ruộng quê.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 622.5,
+          "end": 626.5,
+          "speaker": "Quân lính",
+          "text": "Tôi chỉ biết cày cấy, chẳng biết gì nhiều, thưa tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 628,
-          "end": 638,
+          "end": 635.25,
           "speaker": "NV143",
           "text": "Người đi khởi nghĩa có xuất thân khác nhau. Việc từng làm không vì khoác áo quân mà trở thành vô ích.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 637,
+          "end": 640.25,
+          "speaker": "NV143",
+          "text": "Thế anh mong điều gì nhất, khi việc này xong?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 642,
-          "end": 647,
+          "end": 644.75,
           "speaker": "Quân lính",
           "text": "Ngày yên, tôi muốn trở lại cày ruộng.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 646.25,
+          "end": 649.5,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi già rồi, ruộng nhà chắc cỏ mọc kín.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 651,
-          "end": 660,
+          "end": 657.25,
           "speaker": "NV143",
           "text": "Phải mong tới ngày ấy. Đừng để việc có thể cầm quân khiến ta quên việc vốn nuôi mình.",
           "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 659.75,
+          "end": 662.25,
+          "speaker": "Quân lính",
+          "text": "Mưa lại rồi. Áo vừa khô lại ướt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 664.25,
+          "end": 668,
+          "speaker": "Quân lính",
+          "text": "Bát nước đây, chuyền nhau mỗi người một ngụm thôi nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 670,
+          "end": 674.25,
+          "speaker": "Quân lính",
+          "text": "Để phần cho cậu bé đứng cuối, nó run cả người kia kìa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 676.25,
+          "end": 680.5,
+          "speaker": "NV143",
+          "text": "Đúng đấy. Có ít thì chia ít, không ai được bỏ quên ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 682.25,
+          "end": 685.25,
+          "speaker": "Quân lính",
+          "text": "Cờ ướt hết, nhìn chẳng rõ chữ gì nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 687.25,
+          "end": 691.5,
+          "speaker": "NV143",
+          "text": "Không rõ chữ cũng được. Đứng cạnh nhau thì biết mình là ai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 693.5,
+          "end": 703.25,
+          "speaker": "Ngọc Linh",
+          "text": "Những đoạn đối thoại này là phần dựng lại. Sử chép tên Nguyễn Xí trong chặng giao chiến, nhưng không ghi ông đã trò chuyện với quân sĩ ra sao.",
+          "label": "narration"
+        },
+        {
+          "start": 705.25,
+          "end": 715.75,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ không rõ chữ là chủ ý của hình. Nó nhắc rằng nhiều chi tiết của trận Tốt Động, Chúc Động vẫn còn mờ trong nguồn, và cần được đọc thận trọng.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -470,17 +885,66 @@
       "audio_direction": "Dây trầm, trống một nhịp",
       "lines": [
         {
+          "start": 724,
+          "end": 731.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chặng giao chiến này, sử không xoay quanh một người duy nhất mà nhắc tới nhiều tướng Lam Sơn cùng gánh việc.",
+          "label": "narration"
+        },
+        {
           "start": 735,
-          "end": 755,
+          "end": 751,
           "speaker": "Ngọc Linh",
           "text": "Sử ghi việc lực lượng do Lý Triện và các tướng khác chỉ huy nhận được hỗ trợ của Đinh Lễ, Nguyễn Xí trong chặng đối đầu này. Các tên có thể được chép theo cách khác nhau: bản dịch Toàn thư dùng Lê Lễ, Lê Xí, Lê Triện.",
           "label": "narration"
         },
         {
+          "start": 755.5,
+          "end": 765.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên hình, mỗi vị tướng đứng trong một khung riêng. Đó là lựa chọn có chủ ý, vì nguồn không cho biết họ đứng ở đâu, lúc nào trên trận địa.",
+          "label": "narration"
+        },
+        {
           "start": 770,
-          "end": 784,
+          "end": 780.75,
           "speaker": "Ngọc Linh",
           "text": "Những tên ấy trong câu chuyện của chúng ta tương ứng với các nhân vật thường được biết đến ngày nay. Thắng lợi là kết quả của sự phối hợp giữa nhiều người.",
+          "label": "narration"
+        },
+        {
+          "start": 784,
+          "end": 793.25,
+          "speaker": "Ngọc Linh",
+          "text": "Lá cờ Lam Sơn trên màn hình là quy ước mỹ thuật của phim, màu sắc và hình dáng không phải bản phục dựng được chứng minh tại chỗ.",
+          "label": "narration"
+        },
+        {
+          "start": 796,
+          "end": 806.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần nói thẳng một điều: chính chú thích của bản dịch Toàn thư thừa nhận đoạn chép diễn biến trận này khó hiểu, và các nguồn khác có chỗ dị biệt.",
+          "label": "narration"
+        },
+        {
+          "start": 809,
+          "end": 815.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, phim không vẽ vị trí đội hình, không dựng cảnh hỏa lực, cũng không nêu số thương vong.",
+          "label": "narration"
+        },
+        {
+          "start": 818.25,
+          "end": 825.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phía xa, Đông Quan hiện lên như điểm đến của chặng sau, nơi câu chuyện sẽ còn quay lại nhiều lần.",
+          "label": "narration"
+        },
+        {
+          "start": 828,
+          "end": 835.75,
+          "speaker": "Ngọc Linh",
+          "text": "Muốn hiểu vì sao trận này được nhớ, ta hãy nhìn vào những gì các nguồn còn giữ được về kết cục của nó.",
           "label": "narration"
         }
       ],
@@ -524,32 +988,102 @@
       "audio_direction": "Trống tăng, tiếng hô, gió",
       "lines": [
         {
+          "start": 843.75,
+          "end": 851.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình mở rộng, các lá cờ đứng cách xa nhau trên cánh đồng, gợi một vùng giao chiến rộng chứ không phải một điểm.",
+          "label": "narration"
+        },
+        {
           "start": 855,
-          "end": 872,
+          "end": 868,
           "speaker": "Ngọc Linh",
           "text": "Cuộc đối đầu tại Tốt Động và Chúc Động kết thúc với thắng lợi lớn của quân Lam Sơn. Quân Minh thất bại, Vương Thông về Đông Quan. Những quan lại và tướng lĩnh nhà Minh cũng chịu thiệt hại.",
           "label": "narration"
         },
         {
+          "start": 870.25,
+          "end": 873.75,
+          "speaker": "NV147",
+          "text": "Giữ hàng! Bùn sâu, bước chắc, đừng để ai tụt lại!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 876,
-          "end": 878,
+          "end": 877.25,
           "speaker": "Quân lính",
           "text": "Lam Sơn!",
           "label": "hư cấu nghệ thuật"
         },
         {
           "start": 882,
-          "end": 885,
+          "end": 883.25,
           "speaker": "Quân lính",
           "text": "Vì đất nước!",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 885.25,
+          "end": 887.25,
+          "speaker": "NV144",
+          "text": "Anh em, theo cờ mà tiến!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 889,
-          "end": 904,
+          "end": 900.5,
           "speaker": "Ngọc Linh",
           "text": "Sự kiện được các nguồn ghi nhận với những cách kể và con số khác nhau. Kết quả thắng lợi là trọng tâm vững chắc hơn việc xác nhận từng chi tiết hay số người.",
           "label": "narration"
+        },
+        {
+          "start": 902.75,
+          "end": 911.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những vệt bùn và nước bắn lên chỉ là hình ảnh biểu trưng; phim không tả chi tiết giao tranh mà nguồn không cho phép xác minh.",
+          "label": "narration"
+        },
+        {
+          "start": 913.25,
+          "end": 916.25,
+          "speaker": "NV143",
+          "text": "Hàng mình vẫn vững, báo cho anh em biết!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 917.75,
+          "end": 919.25,
+          "speaker": "Quân lính",
+          "text": "Rõ! Không ai lùi!",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 921,
+          "end": 929,
+          "speaker": "Ngọc Linh",
+          "text": "Ở nền xa, những chuyển động mờ nhòe được giữ có chủ ý, vì sử không chép rõ từng cánh quân đã đi đường nào.",
+          "label": "narration"
+        },
+        {
+          "start": 930.75,
+          "end": 942.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia kể trận này như một đòn khiến quân tướng phương Bắc rúng động, nhưng chính bài viết ấy cũng cần được đối chiếu với chính sử.",
+          "label": "narration"
+        },
+        {
+          "start": 944.25,
+          "end": 953,
+          "speaker": "Ngọc Linh",
+          "text": "Hệ quả rõ nhất là bước chuyển ở miền Bắc: quân Minh phải co về giữ thành, còn Lam Sơn có thời cơ vây ép Đông Quan.",
+          "label": "narration"
+        },
+        {
+          "start": 954.75,
+          "end": 956.5,
+          "speaker": "Quân lính",
+          "text": "Cờ ta vẫn đứng đó!",
+          "label": "hư cấu nghệ thuật"
         }
       ],
       "beat_timeline": [
@@ -592,38 +1126,143 @@
       "audio_direction": "Nước, thở, nhạc nhẹ",
       "lines": [
         {
+          "start": 962.5,
+          "end": 965,
+          "speaker": "NV143",
+          "text": "Ngồi xuống đây, chân cậu run cả rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 966.25,
+          "end": 969.5,
+          "speaker": "Quân lính",
+          "text": "Tôi không sao, chỉ lạc mất dép trong bùn thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 971,
+          "end": 972.75,
+          "speaker": "NV143",
+          "text": "Thở đều đã, đừng vội.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 975,
-          "end": 980,
+          "end": 978.25,
           "speaker": "Quân lính",
           "text": "Tôi tìm thấy chiếc dép rồi. Chỉ còn một chiếc.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 979.75,
+          "end": 982.5,
+          "speaker": "Quân lính",
+          "text": "Một chiếc thì đi sao được, tướng quân?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 984,
-          "end": 989,
+          "end": 987,
           "speaker": "NV143",
           "text": "Vậy giữ nó lại, cái còn thiếu tìm sau.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 988.75,
+          "end": 991,
+          "speaker": "NV144",
+          "text": "Bên kia có nồi nước vừa đun.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 993,
-          "end": 1001,
+          "end": 999,
           "speaker": "NV144",
           "text": "Ai cần nước thì nhận trước. Chớ vì đã qua việc nặng mà bỏ qua người còn mệt.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1000.5,
+          "end": 1003.25,
+          "speaker": "Quân lính",
+          "text": "Nước ấm quá, cảm ơn tướng quân nhiều.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1005,
-          "end": 1011,
+          "end": 1008.75,
           "speaker": "Quân lính",
           "text": "Khi về nhà tôi sẽ kể rằng đã được giúp đỡ.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 1010.75,
+          "end": 1013,
+          "speaker": "NV144",
+          "text": "Ừ, kể cả chuyện chiếc dép nữa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 1015,
-          "end": 1027,
+          "end": 1024.25,
           "speaker": "Ngọc Linh",
           "text": "Những chi tiết đời thường là hư cấu nghệ thuật, nhằm để chiến thắng không biến thành một chuỗi hình ảnh xa lạ với thân phận người lính.",
+          "label": "narration"
+        },
+        {
+          "start": 1026.25,
+          "end": 1029,
+          "speaker": "Quân lính",
+          "text": "Bùn bám chặt quá, rửa mãi không sạch.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1030.5,
+          "end": 1033.5,
+          "speaker": "Quân lính",
+          "text": "Rửa tay thôi, rồi ra ăn chút cơm nắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1035.25,
+          "end": 1037.75,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi chắc đang ngóng ngoài bờ ruộng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1039.5,
+          "end": 1042,
+          "speaker": "Quân lính",
+          "text": "Mùa cấy tới, ai giúp bà ấy đây?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1043.75,
+          "end": 1046.75,
+          "speaker": "NV143",
+          "text": "Rồi sẽ có ngày cậu về cấy cùng mẹ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1048.25,
+          "end": 1057.5,
+          "speaker": "Ngọc Linh",
+          "text": "Sau mỗi trận, sử thường chỉ để lại kết quả và tên tướng; những người lính cụ thể như ở đây hầu như không có tên trong trang sách.",
+          "label": "narration"
+        },
+        {
+          "start": 1059.25,
+          "end": 1069,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc dép lẻ đặt bên cạnh là một hình ảnh nhỏ, nhắc rằng đằng sau thắng lợi lớn là bàn chân của rất nhiều người đã lội qua bùn nước.",
+          "label": "narration"
+        },
+        {
+          "start": 1070.75,
+          "end": 1076.25,
+          "speaker": "Ngọc Linh",
+          "text": "Và trong khi những người lính nghỉ chân, tin thắng trận đã bắt đầu được đưa đi.",
           "label": "narration"
         }
       ],
@@ -667,17 +1306,73 @@
       "audio_direction": "Nhạc mở rồi trầm",
       "lines": [
         {
+          "start": 1084.75,
+          "end": 1090.75,
+          "speaker": "Ngọc Linh",
+          "text": "Từ cánh đồng bùn, câu chuyện chuyển sang những dòng chữ báo tin thắng trận được gửi đi.",
+          "label": "narration"
+        },
+        {
           "start": 1095,
-          "end": 1115,
+          "end": 1111,
           "speaker": "Ngọc Linh",
           "text": "Toàn thư ghi tin thắng trận được báo về nơi Lê Lợi đang đóng quân. Điều đó cũng cho thấy không nên dựng ông là người đứng ngay giữa trận Tốt Động, Chúc Động. Lực lượng Lam Sơn có nhiều tướng chỉ huy ở các địa bàn khác nhau.",
           "label": "narration"
         },
         {
+          "start": 1116,
+          "end": 1125,
+          "speaker": "Ngọc Linh",
+          "text": "Không gian ở Thanh Hóa hiện lên như một hồi cảnh. Phim đặt Lê Lợi ở đây để nhắc rằng chủ tướng vẫn là người nắm việc chung.",
+          "label": "narration"
+        },
+        {
           "start": 1130,
-          "end": 1141,
+          "end": 1138.25,
           "speaker": "Ngọc Linh",
           "text": "Sau chiến thắng, cuộc đấu tranh chuyển mạnh sang vây ép Đông Quan, đồng thời tìm cách giải quyết chiến tranh về mặt chính trị.",
+          "label": "narration"
+        },
+        {
+          "start": 1140.75,
+          "end": 1150.75,
+          "speaker": "Ngọc Linh",
+          "text": "Nguyễn Trãi xuất hiện ở đây trong vai trò chung của một quân sư Lam Sơn; nguồn được dẫn không cho biết ông nhận tin này lúc nào hay ở đâu.",
+          "label": "narration"
+        },
+        {
+          "start": 1152.75,
+          "end": 1161.5,
+          "speaker": "Ngọc Linh",
+          "text": "Vì vậy phim không dựng cảnh ông cầm thư báo thắng, mà chỉ đặt ông bên cạnh câu chuyện lớn hơn: làm sao kết thúc chiến tranh.",
+          "label": "narration"
+        },
+        {
+          "start": 1163.5,
+          "end": 1166,
+          "speaker": "NV137",
+          "text": "Thắng một trận chưa phải là xong việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1168,
+          "end": 1170.25,
+          "speaker": "NV136",
+          "text": "Phải tính đường cho dân được yên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1172.25,
+          "end": 1182.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hình chuyển sang thành Đông Quan. Sau khi Vương Thông rút vào đây, thành trở thành nơi quân Minh co giữ, và cũng là nơi Lam Sơn dồn sức vây ép.",
+          "label": "narration"
+        },
+        {
+          "start": 1184.25,
+          "end": 1196.25,
+          "speaker": "Ngọc Linh",
+          "text": "Bên cạnh tiếng trống vây thành là những nỗ lực tìm lời giải bằng chính trị; còn diễn biến cụ thể của từng cuộc thương lượng sẽ được kể ở chặng sau, theo những gì nguồn ghi.",
           "label": "narration"
         }
       ],
@@ -721,17 +1416,73 @@
       "audio_direction": "Nhạc dây trầm, kết nối",
       "lines": [
         {
+          "start": 1204.25,
+          "end": 1211.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng hôn xuống trên những thửa ruộng vắng tiếng trống. Sau trận đánh, đồng nước tạm lặng, nhưng câu chuyện chưa dừng.",
+          "label": "narration"
+        },
+        {
           "start": 1215,
-          "end": 1233,
+          "end": 1228.75,
           "speaker": "Ngọc Linh",
           "text": "Tốt Động, Chúc Động ghi dấu bước chuyển lớn của Lam Sơn ở miền Bắc. Nhưng chiến tranh chưa kết thúc. Quân Minh còn giữ Đông Quan và các thành khác; nhà Minh còn có khả năng đưa thêm lực lượng sang.",
           "label": "narration"
         },
         {
+          "start": 1233.5,
+          "end": 1243,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ năm một nghìn bốn trăm hai mươi sáu khép lại một năm Lam Sơn tiến ra Bắc, đối đầu viện quân Minh và giành thắng lợi lớn.",
+          "label": "narration"
+        },
+        {
           "start": 1248,
-          "end": 1264,
+          "end": 1260.5,
           "speaker": "Ngọc Linh",
           "text": "Chặng tiếp theo không chỉ nói về đánh thành. Nó còn nói về thời gian chờ đợi, sự thương lượng và một vấn đề có thể quyết định kết cục: các đạo quân viện binh từ phương Bắc.",
+          "label": "narration"
+        },
+        {
+          "start": 1263,
+          "end": 1273.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hình thành Đông Quan đóng cửa nói lên tình thế mới: sau thất bại, quân Minh co về giữ thành, còn bên ngoài là vòng vây của Lam Sơn đang dần siết lại.",
+          "label": "narration"
+        },
+        {
+          "start": 1275.75,
+          "end": 1278,
+          "speaker": "NV154",
+          "text": "Đóng chặt cổng, chờ viện binh tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1280.25,
+          "end": 1282.75,
+          "speaker": "Quân lính",
+          "text": "Ngày nào cũng canh, chưa thấy họ ra.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1284.75,
+          "end": 1295.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Vương Thông hiện lên cùng chặng năm một nghìn bốn trăm hai mươi bảy. Người tổng binh từng dẫn viện quân sang giờ ở trong thành, giữa thế bị vây ép.",
+          "label": "narration"
+        },
+        {
+          "start": 1297.25,
+          "end": 1307.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ kể chặng ấy: vây thành, thương lượng, và cách Lam Sơn đối phó với viện binh nhà Minh, vẫn theo nguyên tắc chỉ nói điều nguồn ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 1309.5,
+          "end": 1316.25,
+          "speaker": "Ngọc Linh",
+          "text": "Còn Tốt Động, Chúc Động ở lại như một mốc chuyển, nơi nhiều người cùng góp sức làm nên thắng lợi.",
           "label": "narration"
         }
       ],

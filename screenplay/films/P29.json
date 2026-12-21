@@ -33,7 +33,8 @@
     "Cần biến thể cảng dân sự, giỏ hàng/đồ gốm minh họa không giả đồ khảo cổ; binder hai vai chủ quán và người mua.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 86 câu, phủ 16% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 86 câu, phủ 16% → 49%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 32 câu, phủ 49% → 63%. Lấp bảy khe: khe quầy hàng kết bằng lời hẹn của người bán và lời dẫn chuyển sang niên biểu; ba khe hồi cố Vạn Kiếp tách rõ hai mốc năm, không xếp trước sau với Vân Đồn, không tả trại hay địa thế, không gán lời cho nhân vật lịch sử; ba khe kết chương tóm hai chặng theo context và outcome, dẫn sang phần Thành không, quân đói."
   ],
   "qa": {
     "history": {
@@ -1170,6 +1171,27 @@
           "speaker": "Ngọc Linh",
           "text": "Đoạn kể hư cấu chỉ nói về một công việc đời sống bị thay đổi. Nó không khẳng định mọi người ở Vân Đồn đã trải qua một hoàn cảnh giống nhau.",
           "label": "narration"
+        },
+        {
+          "start": 2312,
+          "end": 2317,
+          "speaker": "Quân lính",
+          "text": "Ừ, anh cứ yên tâm. Tôi để hai chiếc cạnh nhau, chờ ngày anh quay lại.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2318,
+          "end": 2330.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt gốm mờ dần thành khung niên biểu. Từ quầy hàng nhỏ, chúng ta quay về những gì sử liệu thật sự ghi lại về cuộc kháng chiến lần thứ ba, với các mốc năm được đặt rõ ràng.",
+          "label": "narration"
+        },
+        {
+          "start": 2331.75,
+          "end": 2338,
+          "speaker": "Ngọc Linh",
+          "text": "Những câu chuyện đời thường giúp ta hình dung, còn mốc thời gian và sự kiện phải dựa vào nguồn.",
+          "label": "narration"
         }
       ]
     },
@@ -1226,23 +1248,121 @@
       "lines": [
         {
           "start": 2345,
-          "end": 2366,
+          "end": 2362.25,
           "speaker": "Ngọc Linh",
           "text": "Chúng ta tạm quay lại cuối năm một nghìn hai trăm tám mươi bảy. Vạn Kiếp đã xuất hiện trong một chương về cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Lần này là bối cảnh của cuộc xâm lược thứ ba, không phải trận đánh đã kể trước đó.",
           "label": "narration"
         },
         {
+          "start": 2365,
+          "end": 2377.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là thẻ hồi cố ghi cuối năm một nghìn hai trăm tám mươi bảy. Đây là một bước lùi ngắn trong dòng kể, để nhìn lại một địa danh mà người xem đã từng gặp.",
+          "label": "narration"
+        },
+        {
+          "start": 2379.25,
+          "end": 2393.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai cột hiện lên cạnh nhau. Cột bên trái là Vạn Kiếp năm một nghìn hai trăm tám mươi lăm, gắn với cuộc phản công mà các nguồn đã tổng kết. Cột bên phải là Vạn Kiếp trong cuộc kháng chiến lần thứ ba.",
+          "label": "narration"
+        },
+        {
+          "start": 2395.75,
+          "end": 2405.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cùng một tên đất, nhưng hai thời điểm khác nhau, hai cuộc chiến khác nhau. Gộp hai cột làm một sẽ khiến người xem nhầm lẫn diễn biến của từng lần.",
+          "label": "narration"
+        },
+        {
+          "start": 2408,
+          "end": 2421.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bài tổng hợp của Bảo tàng Lịch sử quốc gia đặt Vạn Kiếp trong bối cảnh kháng chiến những năm một nghìn hai trăm tám mươi bảy đến một nghìn hai trăm tám mươi tám, bên cạnh Vân Đồn và Thăng Long.",
+          "label": "narration"
+        },
+        {
           "start": 2425,
-          "end": 2444,
+          "end": 2440.25,
           "speaker": "Ngọc Linh",
           "text": "Các sự kiện trên đất liền và trên biển có thể diễn ra trong những khoảng thời gian gần nhau. Vì vậy đoạn Vạn Kiếp được đặt ở đây như một hồi cố, không có nghĩa mọi diễn biến của nó xảy ra sau trận Vân Đồn.",
           "label": "narration"
         },
         {
+          "start": 2443.5,
+          "end": 2451.75,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng chữ trên màn hình nhấn mạnh điều đó: Vạn Kiếp có thể diễn ra cùng lúc, hoặc trước một số diễn biến ở Vân Đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 2454.5,
+          "end": 2461,
+          "speaker": "Ngọc Linh",
+          "text": "Sử liệu được cấp cho tập này không cho phép xếp hai chặng thành một chuỗi trước sau rạch ròi.",
+          "label": "narration"
+        },
+        {
+          "start": 2463.5,
+          "end": 2472,
+          "speaker": "Ngọc Linh",
+          "text": "Vì thế, khi nghe về Vạn Kiếp, xin hãy hiểu đó là một mảnh ghép song song, chứ không phải chương tiếp theo của Vân Đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 2474.5,
+          "end": 2486.25,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ tên hiện lên riêng rẽ. Một bên là Thoát Hoan, Trấn Nam vương, chủ tướng phía Nguyên. Một bên là Trần Quốc Tuấn, tức Trần Hưng Đạo, Quốc công tiết chế của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 2488.75,
+          "end": 2500.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hai thẻ được tách ra để người xem dễ phân biệt hai phía. Chúng ta sẽ không đoán xem mỗi người nghĩ gì hay đã nói gì, vì các nguồn ở đây không chép lại điều ấy.",
+          "label": "narration"
+        },
+        {
           "start": 2505,
-          "end": 2520,
+          "end": 2517,
           "speaker": "Ngọc Linh",
           "text": "Người xem hãy lưu ý mốc năm trên màn hình. Phần kế tiếp kể về tình hình trước mắt của nhà Trần tại Vạn Kiếp trong cuộc chiến lần này, trước khi quay lại câu chuyện chính.",
+          "label": "narration"
+        },
+        {
+          "start": 2520,
+          "end": 2529.5,
+          "speaker": "Ngọc Linh",
+          "text": "Dòng sông trên hình chỉ là nét vẽ ước lệ. Không có trại quân, không có bến bãi, cũng không có địa thế nào được dựng theo hiện trường thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2532,
+          "end": 2543,
+          "speaker": "Ngọc Linh",
+          "text": "Lý do rất đơn giản: các nguồn được dùng cho tập này nói về Vạn Kiếp ở mức tổng hợp, không mô tả chi tiết nơi đóng quân hay cách bố trí hai bên.",
+          "label": "narration"
+        },
+        {
+          "start": 2545.25,
+          "end": 2555.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thay vì vẽ thêm những điều sử chưa ghi rõ, chúng ta giữ khung hình giản dị, để tiếng nước nhẹ và màu giấy nhắc rằng đây là phần nhìn lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2557.75,
+          "end": 2568.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến lần thứ ba diễn ra sau hai lần quân Nguyên thất bại. Bối cảnh ấy khiến mỗi địa danh quen thuộc như Vạn Kiếp lại mang một sức nặng khác.",
+          "label": "narration"
+        },
+        {
+          "start": 2570.75,
+          "end": 2576.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa chương mới đang hiện lên. Mời các bạn cùng bước vào hồi cố về Vạn Kiếp.",
           "label": "narration"
         }
       ]
@@ -1335,23 +1455,128 @@
       "lines": [
         {
           "start": 3065,
-          "end": 3085,
+          "end": 3081.5,
           "speaker": "Ngọc Linh",
           "text": "Trở lại mạch lịch sử chính, cuộc kháng chiến lần thứ ba vẫn còn nhiều thử thách. Vân Đồn giúp thay đổi tình hình nhưng không thay thế mọi sự kiện khác. Vạn Kiếp cho thấy những khó khăn trước mắt của Đại Việt vẫn tồn tại trong cuộc chiến ấy.",
           "label": "narration"
         },
         {
+          "start": 3085,
+          "end": 3095.25,
+          "speaker": "Ngọc Linh",
+          "text": "Niên biểu khép lại hai chặng vừa kể. Chặng thứ nhất là Vân Đồn, nơi lực lượng của Trần Khánh Dư thắng đoàn vận tải của quân Nguyên ở vùng thương cảng.",
+          "label": "narration"
+        },
+        {
+          "start": 3098,
+          "end": 3106.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ấy ảnh hưởng tới khả năng duy trì cuộc chiến của đối phương, góp phần tạo tình thế khó khăn cho quân Nguyên.",
+          "label": "narration"
+        },
+        {
+          "start": 3109,
+          "end": 3120,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng thứ hai là Vạn Kiếp, được đặt như một hồi cố về cuối năm một nghìn hai trăm tám mươi bảy, nhắc rằng Đại Việt khi ấy cũng có những khó khăn riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 3122.75,
+          "end": 3132.5,
+          "speaker": "Ngọc Linh",
+          "text": "Đặt hai chặng cạnh nhau giúp ta tránh một cách hiểu quá đơn giản: không có sự kiện nào một mình quyết định toàn bộ kết quả cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 3135.25,
+          "end": 3140.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ở cuối khung hình, những mái nhà Thăng Long ước lệ đã bắt đầu hiện ra.",
+          "label": "narration"
+        },
+        {
           "start": 3145,
-          "end": 3163,
+          "end": 3159.25,
           "speaker": "Ngọc Linh",
           "text": "Ở chương sau, câu chuyện chuyển tới Thăng Long năm một nghìn hai trăm tám mươi tám. Khi kinh thành chịu chiếm đóng, câu hỏi về sự khác biệt giữa chiếm một nơi và duy trì quyền kiểm soát sẽ trở nên quan trọng.",
           "label": "narration"
         },
         {
+          "start": 3162.5,
+          "end": 3171.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai ô chữ đặt cạnh nhau. Ô thứ nhất ghi những khó khăn, ô thứ hai ghi cuộc kháng chiến vẫn tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 3174,
+          "end": 3184.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hai ô ấy không loại trừ nhau. Một bên có thể chiếm được kinh thành mà vẫn gặp khó khăn, còn bên kia mất kinh thành mà vẫn chưa thôi kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 3187.25,
+          "end": 3197.25,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ở Vân Đồn đã góp phần đẩy quân Nguyên vào thế khó, nhưng chương sau sẽ cho thấy khó khăn ấy bộc lộ ra sao tại chính kinh thành.",
+          "label": "narration"
+        },
+        {
+          "start": 3200,
+          "end": 3211,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần nói rõ, các nguồn tổng hợp được dùng ở đây không đi vào từng chi tiết. Những gì sử chưa ghi rõ, chúng ta sẽ để ngỏ thay vì tự lấp đầy.",
+          "label": "narration"
+        },
+        {
+          "start": 3213.75,
+          "end": 3220.5,
+          "speaker": "Ngọc Linh",
+          "text": "Ống kính tiến sát dòng chữ năm một nghìn hai trăm tám mươi tám, mốc thời gian của chặng tiếp theo.",
+          "label": "narration"
+        },
+        {
           "start": 3225,
-          "end": 3241,
+          "end": 3237.75,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh hẹn các bạn trong phần Thành không, quân đói. Chúng ta sẽ nhìn những biến động ấy qua sử liệu và qua một câu chuyện hư cấu về đời sống, trước khi chuyển đến chặng Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 3241.25,
+          "end": 3253,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn hai trăm tám mươi tám khép lại chương Vân Đồn nhưng mở ra những thử thách mới. Cuộc chiến chưa kết thúc, và mỗi bên đều phải đối mặt với giới hạn của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 3256,
+          "end": 3264.75,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chương này, chúng ta đã đi qua một quầy hàng tưởng tượng, một trận thắng ở vùng thương cảng, và một hồi cố về Vạn Kiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 3267.75,
+          "end": 3275.5,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mảnh ghép có cách kể riêng: phần đời sống giúp ta hình dung, phần lịch sử bám theo những gì nguồn đã ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 3278.5,
+          "end": 3285.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa chương mới đã hiện lên: Thành không, quân đói. Cảm ơn các bạn đã đồng hành trong chặng đường này.",
+          "label": "narration"
+        },
+        {
+          "start": 3288.25,
+          "end": 3295.5,
+          "speaker": "Ngọc Linh",
+          "text": "Hẹn gặp lại ở Thăng Long, nơi câu chuyện về cuộc kháng chiến lần thứ ba tiếp tục được kể qua sử liệu.",
           "label": "narration"
         }
       ]

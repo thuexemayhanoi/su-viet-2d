@@ -15,12 +15,13 @@
   "context": "Năm 1076, chiến dịch của nhà Lý đi tới Ung Châu. Viên quan nhà Tống Tô Giám giữ thành trong thời kỳ bị vây kéo dài. Sau khi viện quân thất bại, Ung Châu cuối cùng bị chiếm.",
   "outcome": "Ung Châu thất thủ, Tô Giám chết; chiến sự gây tổn thất nặng nề cho dân cư. Đại Việt trở về, chiến tranh với nhà Tống chưa kết thúc.",
   "historical_limits": "Không mô tả chi tiết vây hãm, công phá, số người chết, thủ đoạn sát hại hoặc phương thức tử vong. Không tô hồng tổn thất dân thường hay quy kết dân cư là kẻ thù. Nguồn về thời lượng vây hãm và quân số có sự khác nhau; không xác quyết số ngày. Không tưởng tượng suy nghĩ hoặc lời cuối Tô Giám.",
-  "pronunciation": "Ung Châu; Tô Giám (có bản chép Tô Dam); Lý Thường Kiệt; Tông Đản (Tôn Đản); năm một nghìn không trăm bảy mươi sáu.",
+  "pronunciation": "Ung Châu; Tô Giám (có bản chép Tô Dam); Lý Thường Kiệt; Tông Đản (Tôn Đản); năm một nghìn không trăm bảy mươi sáu.; Thân Cảnh Phúc",
   "issues": [
     "BC30 và công trình thành chỉ ước lệ; cần khảo cứu thêm tư liệu Tống.",
     "Không dùng các pha mặc định miêu tả chi tiết công phá/thiệt hại.",
     "Thiếu dữ liệu nhân vật dân thường đúng bối cảnh, không xin tạo ID mới.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 60 câu, phủ 23% → 62%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 60 câu, phủ 23% → 62%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 3 câu, phủ 62% → 65%. Lấp khe cuối cảnh T28-S11 bằng ba câu dẫn, tổng khoảng tám mươi sáu từ. Nội dung tóm kết quả Ung Châu theo outcome, nêu giới hạn nguồn về thời gian vây và quân số, rồi nối sang vùng núi Đại Việt và phần sau theo hình đang chiếu. Không mô tả cảnh vây hãm hay cách Tô Giám mất."
   ],
   "qa": {
     "history": {
@@ -827,9 +828,30 @@
       "lines": [
         {
           "start": 905,
-          "end": 931,
+          "end": 925.75,
           "speaker": "Ngọc Linh",
           "text": "Cuối năm một nghìn không trăm bảy mươi sáu, cuộc chiến chuyển sang giai đoạn mới, với lực lượng nhà Tống tiến vào Đại Việt. Những người giữ vùng biên giới, trong đó có Thân Cảnh Phúc, giữ vai trò quan trọng. Phần tiếp theo sẽ kể về chặng thử thách đầu tiên trước khi cuộc đối đầu chính diễn ra ở Như Nguyệt.",
+          "label": "narration"
+        },
+        {
+          "start": 927.25,
+          "end": 936.25,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại Ung Châu, sử chép thành cuối cùng thất thủ, viên quan giữ thành Tô Giám mất, và dân cư nơi ấy chịu tổn thất nặng nề.",
+          "label": "narration"
+        },
+        {
+          "start": 937.25,
+          "end": 945.5,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn còn khác nhau về thời gian bị vây và quân số hai bên, nên câu chuyện chỉ dừng ở những điều sử đã ghi.",
+          "label": "narration"
+        },
+        {
+          "start": 946.5,
+          "end": 958.25,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Đại Việt trở về, nhưng chiến tranh với nhà Tống chưa kết thúc. Phía trước là vùng núi biên giới, nơi tên Thân Cảnh Phúc và Lý Thường Kiệt sẽ mở ra phần tiếp theo.",
           "label": "narration"
         }
       ]

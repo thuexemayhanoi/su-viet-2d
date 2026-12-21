@@ -16,10 +16,11 @@
   "context": "Khoảng 1413, phong trào Trùng Quang suy yếu; trận Sái Già (công trình khác ghi Thái Đà) gắn với Đặng Dung, Nguyễn Súy và Trương Phụ.",
   "outcome": "Đặng Dung gây khó khăn cho quân Minh nhưng không giành được thắng lợi quyết định; quân Hậu Trần chịu thất bại.",
   "historical_limits": "Dị biệt Sái Già/Thái Đà và mốc bắt giữ 1413; không xác nhận chi tiết từ giai thoại hay lời trăn trối. Không dựng hành động tấn công trại chi tiết.",
-  "pronunciation": "Đặng Dung; Nguyễn Súy (có bản Nguyễn Xúy); Sái Già; Trùng Quang.",
+  "pronunciation": "Đặng Dung; Nguyễn Súy (có bản Nguyễn Xúy); Sái Già; Trùng Quang.; Nguyễn Xúy; Thái Đà; Bô Cô",
   "issues": [
     "BC52 kiểm địa danh; Nguyễn Súy thiếu NV riêng, dùng tên MC không tạo ID.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 31 câu, phủ 18% → 40%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 31 câu, phủ 18% → 40%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 25 câu, phủ 40% → 61%. Lấp chín khe: cảnh trận sương mù với lời dẫn về dị biệt tên trận, kết quả theo outcome; cảnh dramatization đời thường nơi ẩn náu; cảnh kết về Cảm hoài, mốc bắt giữ chưa thống nhất, không dựng giai thoại."
   ],
   "qa": {
     "history": {
@@ -506,6 +507,48 @@
           "speaker": "Ngọc Linh",
           "text": "Thắng lợi nhất thời trong một đoạn giao chiến không thay đổi tương quan lâu dài nếu lực lượng không duy trì được sức kháng cự. Phong trào Hậu Trần đang đi tới những tháng ngày khốn khó nhất.",
           "label": "narration"
+        },
+        {
+          "start": 412.75,
+          "end": 422.25,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước gợn dữ dưới làn sương, như chính tình thế của những người theo Trùng Quang lúc ấy: không còn chỗ nào thật sự yên ổn để dừng chân.",
+          "label": "narration"
+        },
+        {
+          "start": 424.75,
+          "end": 428,
+          "speaker": "Quân lính",
+          "text": "Thuyền bên kia đâu rồi? Có ai thấy thuyền không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 430.5,
+          "end": 434.75,
+          "speaker": "NV133",
+          "text": "Đừng gọi to nữa. Cứ theo bờ mà đi, giữ nhau cho chặt.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437.25,
+          "end": 449.25,
+          "speaker": "Ngọc Linh",
+          "text": "Về tên trận, các bản ghi không hoàn toàn giống nhau. Toàn thư chép là Sái Già, còn có công trình nghiên cứu ghi là Thái Đà. Tên Nguyễn Súy cũng có bản chép là Nguyễn Xúy.",
+          "label": "narration"
+        },
+        {
+          "start": 451.75,
+          "end": 462.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều nguồn cho phép nói chắc là Đặng Dung đã gây khó khăn cho quân Minh của Trương Phụ, nhưng không giành được thắng lợi quyết định, và quân Hậu Trần chịu thất bại.",
+          "label": "narration"
+        },
+        {
+          "start": 465.25,
+          "end": 475.75,
+          "speaker": "Ngọc Linh",
+          "text": "Khung hình giờ cắt sang một bờ vắng, khói mỏng tan dần. Sau trận, câu hỏi không còn là thắng hay thua, mà là những người còn lại sẽ giữ nhau ra sao.",
+          "label": "narration"
         }
       ],
       "beat_timeline": [
@@ -548,31 +591,115 @@
       "audio_direction": "Tiếng gốm, gió",
       "lines": [
         {
+          "start": 484.75,
+          "end": 490.75,
+          "speaker": "NV133",
+          "text": "Chén vỡ rồi, nhưng còn đựng được chút nước. Ai khát thì uống trước, đừng nhường mãi nhau thế.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 495,
-          "end": 505,
+          "end": 502.5,
           "speaker": "Quân lính",
           "text": "Thưa tướng quân, người nhà tôi không biết còn chờ ở đâu. Tôi sợ đến lúc có tin thì họ đã đi mất.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 504,
+          "end": 507.25,
+          "speaker": "NV133",
+          "text": "Ta hiểu. Nỗi lo ấy ai ở đây cũng có.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 509,
-          "end": 520,
+          "end": 517.25,
           "speaker": "NV133",
           "text": "Ta cũng đã từng nhận tin dữ về người nhà. Không có cách nào chỉ nói một câu mà làm nỗi đau ấy nhẹ đi.",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 518.75,
+          "end": 522.25,
+          "speaker": "Quân lính",
+          "text": "Mẹ tôi già rồi, đi đường xa sao nổi, tướng quân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 524,
-          "end": 528,
+          "end": 526,
           "speaker": "Quân lính",
           "text": "Tôi còn nên hy vọng chăng?",
           "label": "hư cấu nghệ thuật"
         },
         {
+          "start": 527.5,
+          "end": 530.5,
+          "speaker": "NV133",
+          "text": "Đường xa thật, nhưng người già thường bền lắm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
           "start": 532,
-          "end": 541,
+          "end": 538.25,
           "speaker": "NV133",
           "text": "Chừng nào còn có thể sống và giúp người khác sống, chừng ấy chưa nên bỏ hết hy vọng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 540,
+          "end": 543.5,
+          "speaker": "Quân lính",
+          "text": "Tướng quân nói vậy, tôi nghe cũng thấy lòng đỡ nặng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 544.5,
+          "end": 549.5,
+          "speaker": "NV133",
+          "text": "Đêm nay chia nhau canh. Ai mệt thì ngủ trước, sáng mai còn tìm đường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 550.5,
+          "end": 555,
+          "speaker": "Quân lính",
+          "text": "Rừng ngoài kia mờ quá, chẳng biết còn ai đang trốn trong ấy không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 556.25,
+          "end": 560.75,
+          "speaker": "NV133",
+          "text": "Nếu có anh em lạc, sáng ra ta đi tìm. Không bỏ ai cả.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 562,
+          "end": 574.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cảnh này là một hình dung về đời sống ẩn náu sau trận. Sử chỉ cho biết Đặng Dung phải sống trong điều kiện khó khăn ấy; những lời trò chuyện bên chén vỡ không có trong ghi chép.",
+          "label": "narration"
+        },
+        {
+          "start": 575.75,
+          "end": 585.25,
+          "speaker": "Ngọc Linh",
+          "text": "Dải rừng mờ phía ngoài nhắc rằng phong trào Hậu Trần lúc này đã suy yếu, lực lượng tản mát và không duy trì được sức kháng cự như trước.",
+          "label": "narration"
+        },
+        {
+          "start": 586.5,
+          "end": 591.25,
+          "speaker": "Quân lính",
+          "text": "Khăn này của vợ tôi khâu. Tôi gấp lại cất kỹ, mai còn mang theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 592.5,
+          "end": 596.75,
+          "speaker": "NV133",
+          "text": "Cất đi. Giữ được nó là còn giữ được người nhà trong lòng.",
           "label": "hư cấu nghệ thuật"
         }
       ],
@@ -616,17 +743,66 @@
       "audio_direction": "Dây đơn, khoảng lặng",
       "lines": [
         {
+          "start": 604.25,
+          "end": 611.25,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai chữ Cảm hoài bên hình Đặng Dung, người tướng gắn với trận Sái Già của Hậu Trần.",
+          "label": "narration"
+        },
+        {
           "start": 615,
-          "end": 634,
+          "end": 630,
           "speaker": "Ngọc Linh",
           "text": "Đặng Dung còn được nhớ tới bởi bài thơ Cảm hoài, một tác phẩm thể hiện nỗi lo trước thời thế. Các nhà nghiên cứu bàn về thời điểm ông viết bài thơ; không nên gắn chắc từng câu với một khoảnh khắc của trận này.",
           "label": "narration"
         },
         {
+          "start": 634,
+          "end": 644.75,
+          "speaker": "Ngọc Linh",
+          "text": "Mặt nước tối như mực gợi lại những tháng ngày khốn khó. Các nguồn còn khác nhau về mốc Đặng Dung bị bắt, nên ta chỉ nói đến mức tư liệu cho phép.",
+          "label": "narration"
+        },
+        {
           "start": 649,
-          "end": 667,
+          "end": 662.75,
           "speaker": "Ngọc Linh",
           "text": "Trong lịch sử, cuộc chống Minh của Trùng Quang đi tới thất bại. Nhưng việc hiểu cuộc đấu tranh ấy giúp ta nhận ra vì sao phong trào chống ngoại xâm tiếp tục xuất hiện sau đó, trong một hình thức khác.",
+          "label": "narration"
+        },
+        {
+          "start": 664.5,
+          "end": 674.5,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Trùng Quang hiện lên cùng mốc năm một nghìn bốn trăm mười bốn. Toàn thư chép các sự việc năm ấy như phần cuối của cuộc kháng chiến Hậu Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 676,
+          "end": 686.75,
+          "speaker": "Ngọc Linh",
+          "text": "Có nghiên cứu xếp việc bắt giữ vào năm một nghìn bốn trăm mười ba, có nguồn đặt ở mốc khác. Vì vậy, chúng ta không khẳng định một thời điểm duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 688.25,
+          "end": 696.5,
+          "speaker": "Ngọc Linh",
+          "text": "Những giai thoại hay lời trăn trối gắn với Đặng Dung lưu truyền về sau cũng chưa được nguồn xác nhận, nên phim không dựng lại.",
+          "label": "narration"
+        },
+        {
+          "start": 698,
+          "end": 707.25,
+          "speaker": "Ngọc Linh",
+          "text": "Điều còn lại rõ ràng là một phong trào đã đi qua thắng lợi ở Bô Cô, qua biến cố nội bộ, rồi suy yếu dần trước quân Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 708.75,
+          "end": 717.25,
+          "speaker": "Ngọc Linh",
+          "text": "Màn hình hạ chậm. Cuộc kháng chiến Hậu Trần khép lại, nhưng câu chuyện về những người không chịu buông tay vẫn còn được kể tiếp.",
           "label": "narration"
         }
       ],

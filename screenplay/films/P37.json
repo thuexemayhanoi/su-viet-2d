@@ -26,7 +26,8 @@
     "BC55 chỉ minh họa núi, cần variant không gian tưởng niệm và cast A/B; cảnh dân sự tách với người thật. Chưa có đạo cụ bàn lễ riêng.",
     "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
     "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt.",
-    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 116 câu, phủ 18% → 51%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)"
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01TsDyw3hP8i8VHLkkaaXBc1 (cứu)): thêm 116 câu, phủ 18% → 51%. (đầu ra bị cắt cụt; chỉ dùng các khe trọn vẹn)",
+    "DENSIFY API 21/12/2026 (claude-opus-5-5, lô msgbatch_01Jvon8MsK5Fnc5opZVKffTX): thêm 36 câu, phủ 51% → 63%. Lấp sáu khe: kết cảnh hồi tưởng bằng đối đáp ngắn; cảnh truyền thống mọi câu dẫn đều có chữ tương truyền hoặc truyền thuyết; cảnh lịch sử nêu mốc chưa thống nhất, ba điều ghi nhớ, mục năm một nghìn bốn trăm hai mươi bảy chưa đồng nhất, và dẫn sang chặng một nghìn bốn trăm hai mươi đến một nghìn bốn trăm hai mươi ba chỉ trong phạm vi nguồn. Không tả phương thức, số quân, vị trí, không gán lời cho Lê Lai, Lê Lợi."
   ],
   "qa": {
     "history": {
@@ -1581,6 +1582,27 @@
           "speaker": "Ngọc Linh",
           "text": "Hai người khép cuốn sổ. Trên màn hình, nhãn hồi tưởng vẫn còn cho tới khi cảnh kết thúc.",
           "label": "narration"
+        },
+        {
+          "start": 2197,
+          "end": 2201.25,
+          "speaker": "Quân lính",
+          "text": "Chị ơi, cái khăn này mình để cạnh tờ ghi chú luôn nhé.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2202.25,
+          "end": 2206,
+          "speaker": "Quân lính",
+          "text": "Ừ, để cùng một chỗ, năm sau mở ra là thấy ngay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2207.25,
+          "end": 2218,
+          "speaker": "Ngọc Linh",
+          "text": "Ống kính dừng lại trên chiếc khăn gấp gọn và tờ ghi chú, hai vật nhỏ giữ lại lời nhắc của gia đình về một tên người được nhiều thế hệ nhớ ơn.",
+          "label": "narration"
         }
       ]
     },
@@ -1637,16 +1659,93 @@
       "lines": [
         {
           "start": 2225,
-          "end": 2247,
+          "end": 2243.25,
           "speaker": "Ngọc Linh",
           "text": "Dân gian còn truyền câu “Hăm mốt Lê Lai, hăm hai Lê Lợi”. Cách nhắc ấy gắn với lệ tưởng niệm công lao Lê Lai trước ngày giỗ Lê Lợi. Điều đáng nhớ là sự ghi ơn, chứ không phải biến một câu truyền khẩu thành bằng chứng cho toàn bộ diễn biến của sự kiện.",
           "label": "narration"
         },
         {
+          "start": 2245.75,
+          "end": 2253.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên màn hình là hai thẻ ngày hăm mốt và hăm hai tháng tám âm lịch, đúng như câu tương truyền trong dân gian.",
+          "label": "narration"
+        },
+        {
+          "start": 2255.5,
+          "end": 2265,
+          "speaker": "Ngọc Linh",
+          "text": "Theo lời tương truyền, người đời sau đặt ngày nhớ Lê Lai liền trước ngày giỗ Lê Lợi, như một cách khắc ghi công lao của người tướng ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2267,
+          "end": 2277.75,
+          "speaker": "Ngọc Linh",
+          "text": "Bảo tàng Lịch sử quốc gia giới thiệu truyền thuyết cứu chúa của Lê Lai gắn với mốc năm một nghìn bốn trăm mười tám, khi Lam Sơn còn rất nhiều khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 2279.75,
+          "end": 2289,
+          "speaker": "Ngọc Linh",
+          "text": "Có tư liệu khác ghi khoảng năm một nghìn bốn trăm mười tám đến một nghìn bốn trăm mười chín, nên mốc của truyền thuyết này chưa thống nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2291.25,
+          "end": 2300,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh tên Lê Lai đứng trước tên Lê Lợi không nói về thứ bậc, mà theo lời tương truyền là thứ tự của lòng biết ơn.",
+          "label": "narration"
+        },
+        {
+          "start": 2302,
+          "end": 2311,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không tái hiện truyền thuyết ấy bằng hình ảnh trận mạc, chỉ giữ lại điều cốt lõi là một sự hy sinh được cộng đồng ghi nhớ.",
+          "label": "narration"
+        },
+        {
           "start": 2315,
-          "end": 2337,
+          "end": 2332.5,
           "speaker": "Ngọc Linh",
           "text": "Những đền thờ và việc tưởng niệm của hậu thế cho thấy câu chuyện tiếp tục có ý nghĩa vượt qua thời đại của cuộc khởi nghĩa. Phim giữ lớp truyền thống ở vị trí riêng, tránh đưa các nghi thức được biết ngày nay vào một cảnh ở đầu thế kỷ mười lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 2336,
+          "end": 2346.25,
+          "speaker": "Ngọc Linh",
+          "text": "Theo tiểu sử bảo tàng giới thiệu, Lê Lai có mặt từ hội thề Lũng Nhai, và tương truyền ông được người sau tôn là bậc khai quốc công thần hàng đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 2349,
+          "end": 2358.75,
+          "speaker": "Ngọc Linh",
+          "text": "Cận cảnh họ tên trên giấy nhắc rằng đằng sau mỗi lời tương truyền là một con người có thật, có gia đình và có công với cuộc khởi nghĩa.",
+          "label": "narration"
+        },
+        {
+          "start": 2361.5,
+          "end": 2373.25,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng cần lưu ý, sử cũ có một mục năm một nghìn bốn trăm hai mươi bảy nhắc một người tên Lê Lai, nhưng chưa thể đồng nhất người ấy với nhân vật trong truyền thuyết.",
+          "label": "narration"
+        },
+        {
+          "start": 2376,
+          "end": 2385,
+          "speaker": "Ngọc Linh",
+          "text": "Khi khung hình hòa dần sang những ngọn đồi, lời tương truyền lại trở về với miền núi nơi Lam Sơn từng trải qua những ngày gian khó.",
+          "label": "narration"
+        },
+        {
+          "start": 2388,
+          "end": 2395.75,
+          "speaker": "Ngọc Linh",
+          "text": "Tương truyền là vậy, còn điều chắc chắn nhất là lòng biết ơn của nhiều thế hệ dành cho Lê Lai vẫn còn nguyên.",
           "label": "narration"
         }
       ]
@@ -1704,23 +1803,177 @@
       "lines": [
         {
           "start": 2405,
-          "end": 2425,
+          "end": 2421,
           "speaker": "Ngọc Linh",
           "text": "Lê Lai vẫn là một cái tên đặc biệt trong lịch sử Lam Sơn. Qua sự kiện được tưởng niệm và những truyền thống về sau, chúng ta nhìn thấy một cách cộng đồng gìn giữ công lao của những người không chứng kiến ngày thắng lợi cuối cùng.",
           "label": "narration"
         },
         {
+          "start": 2423.25,
+          "end": 2432,
+          "speaker": "Ngọc Linh",
+          "text": "Những dãy núi trên màn hình là hình ảnh tượng trưng cho vùng Chí Linh, nơi nghĩa quân Lam Sơn trải qua buổi đầu nhiều khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 2433.75,
+          "end": 2442.25,
+          "speaker": "Ngọc Linh",
+          "text": "Phim không vẽ lại đường đi hay vị trí cụ thể, vì nguồn được dùng ở đây không cho phép khẳng định những chi tiết ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2444,
+          "end": 2453,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt sử ký toàn thư có chép mốc năm một nghìn bốn trăm mười tám ở Lạc Thủy, cho thấy đó là quãng thời gian thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 2455,
+          "end": 2463.25,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Lê Lai hiện lên cùng mốc tham chiếu: bảo tàng giới thiệu sự hy sinh của ông ở năm một nghìn bốn trăm mười tám.",
+          "label": "narration"
+        },
+        {
+          "start": 2465.25,
+          "end": 2470.25,
+          "speaker": "Ngọc Linh",
+          "text": "Một tài liệu khác ghi rộng hơn, sang cả năm một nghìn bốn trăm mười chín.",
+          "label": "narration"
+        },
+        {
+          "start": 2472.25,
+          "end": 2480.5,
+          "speaker": "Ngọc Linh",
+          "text": "Bảng ba điều ghi nhớ hiện ra, và điều thứ nhất là Lê Lai có công lớn với Lam Sơn từ những ngày gian khó nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 2482.5,
+          "end": 2491.5,
+          "speaker": "Ngọc Linh",
+          "text": "Điều thứ hai, mốc năm của sự kiện chưa thống nhất giữa các tài liệu, nên ta nói rõ chỗ chưa chắc thay vì chọn một con số.",
+          "label": "narration"
+        },
+        {
+          "start": 2493.25,
+          "end": 2500.75,
+          "speaker": "Ngọc Linh",
+          "text": "Điều thứ ba, lệ giỗ và câu truyền khẩu là truyền thống về sau, được trân trọng nhưng đặt riêng khỏi trang sử.",
+          "label": "narration"
+        },
+        {
           "start": 2505,
-          "end": 2533,
+          "end": 2527.75,
           "speaker": "Ngọc Linh",
           "text": "Cuộc khởi nghĩa còn phải vượt qua nhiều năm khó khăn. Tập tiếp theo sẽ theo dõi chặng một nghìn bốn trăm hai mươi đến một nghìn bốn trăm hai mươi ba, với những vấn đề về thiếu thốn, sự mất mát và một thời kỳ hòa hoãn. Hãy nhớ rằng các mốc ấy là một chặng tổng hợp nhiều sự kiện, không nên kể thành một trận duy nhất.",
           "label": "narration"
         },
         {
+          "start": 2530.5,
+          "end": 2537.5,
+          "speaker": "Ngọc Linh",
+          "text": "Trên thẻ câu hỏi là một thắc mắc quen thuộc: vậy rốt cuộc sự hy sinh ấy diễn ra vào năm nào?",
+          "label": "narration"
+        },
+        {
+          "start": 2540,
+          "end": 2548.75,
+          "speaker": "Ngọc Linh",
+          "text": "Câu trả lời trung thực là các tài liệu chưa thống nhất, và phim chọn giữ nguyên khoảng chênh ấy thay vì tự quyết thay người xem.",
+          "label": "narration"
+        },
+        {
+          "start": 2551,
+          "end": 2560,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng như vậy, mục năm một nghìn bốn trăm hai mươi bảy chép tên Tư mã Lê Lai chưa đủ căn cứ để coi là cùng một người.",
+          "label": "narration"
+        },
+        {
+          "start": 2562.25,
+          "end": 2570,
+          "speaker": "Ngọc Linh",
+          "text": "Giữ đúng chỗ chưa chắc cũng là một cách tôn trọng người xưa, vì công lao không cần thêm thắt mới đáng ghi nhớ.",
+          "label": "narration"
+        },
+        {
+          "start": 2572.25,
+          "end": 2580,
+          "speaker": "Ngọc Linh",
+          "text": "Khi chữ năm trên màn hình chuyển dần, câu chuyện bước sang chặng kế tiếp, nơi sử cũ chép nhiều việc nối tiếp nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2582.5,
+          "end": 2592,
+          "speaker": "Ngọc Linh",
+          "text": "Trong phạm vi sử cũ, có mốc năm một nghìn bốn trăm hai mươi mốt gắn với Lê Thạch, có những việc liên quan đến quan hệ với Ai Lao.",
+          "label": "narration"
+        },
+        {
+          "start": 2594.5,
+          "end": 2600.5,
+          "speaker": "Ngọc Linh",
+          "text": "Phim sẽ kể chúng từng phần, chậm rãi, để không gộp nhiều năm thành một câu chuyện đơn giản.",
+          "label": "narration"
+        },
+        {
           "start": 2605,
-          "end": 2621,
+          "end": 2618,
           "speaker": "Ngọc Linh",
           "text": "Ngọc Linh xin hẹn các bạn ở tập sau. Chiếc khăn và cuốn sổ trong hồi tưởng là hư cấu nghệ thuật, còn cái tên Lê Lai được giữ trong lịch sử và sự tưởng nhớ của nhiều thế hệ.",
+          "label": "narration"
+        },
+        {
+          "start": 2621.25,
+          "end": 2628.75,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy để những ngọn núi Chí Linh trên màn hình nhắc ta rằng con đường của Lam Sơn chưa bao giờ bằng phẳng.",
+          "label": "narration"
+        },
+        {
+          "start": 2631.25,
+          "end": 2639.5,
+          "speaker": "Ngọc Linh",
+          "text": "Có những người như Lê Lai đã góp phần mình từ rất sớm, khi kết cục của cuộc khởi nghĩa còn chưa ai biết trước.",
+          "label": "narration"
+        },
+        {
+          "start": 2642,
+          "end": 2650.5,
+          "speaker": "Ngọc Linh",
+          "text": "Chính vì thế, sự ghi nhớ dành cho ông không chỉ là chuyện của một dòng họ hay một làng, mà trở thành ký ức chung.",
+          "label": "narration"
+        },
+        {
+          "start": 2653.25,
+          "end": 2661.75,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng sắp tới mở ra với tựa đề Những ngày Chí Linh, nói về thiếu thốn, mất mát và những lúc nghĩa quân phải tạm hòa hoãn.",
+          "label": "narration"
+        },
+        {
+          "start": 2664.5,
+          "end": 2674,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chặng ấy, sử cũ có nhắc đến sách Khôi ở năm một nghìn bốn trăm hai mươi hai, và phim sẽ đọc kỹ từng dòng trước khi kể.",
+          "label": "narration"
+        },
+        {
+          "start": 2676.5,
+          "end": 2684,
+          "speaker": "Ngọc Linh",
+          "text": "Mỗi mốc sẽ được đặt cạnh nguồn của nó, để người xem phân biệt điều sử chép với điều người sau truyền lại.",
+          "label": "narration"
+        },
+        {
+          "start": 2686.75,
+          "end": 2695.5,
+          "speaker": "Ngọc Linh",
+          "text": "Cảm ơn các bạn đã cùng Ngọc Linh đi qua câu chuyện về Lê Lai, một cái tên nhỏ trên trang sách nhưng lớn trong lòng người.",
           "label": "narration"
         }
       ]
