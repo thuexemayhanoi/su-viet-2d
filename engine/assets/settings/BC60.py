@@ -351,16 +351,8 @@ def _near(ctx, W, H, S, t, cam_x, tod):
             cx = ox + (k * 0.33 + 0.1) * P
             if 0.16 * W < cx < 0.84 * W:
                 _seg(ctx, (cx, 0.95 * H), (cx + 2 * S, 0.88 * H), 4 * S, wood, ol=True)
-    fx0 = W * 0.93
-    top = 0.10 * H
-    _seg(ctx, (fx0, 0.92 * H), (fx0, top), 4 * S, _lit((0.35, 0.25, 0.15), tod), ol=True)
-    w = math.sin(t * TAU * 0.5) * 6 * S
-    fl = _lit(FLAG_RED, tod)
-    _poly(ctx, [(fx0, top), (fx0 - 70 * S, top + w), (fx0 - 66 * S, top + 42 * S + w),
-                (fx0, top + 44 * S)], fl, S)
-    _poly(ctx, [(fx0, top + 22 * S), (fx0 - 68 * S, top + 21 * S + w), (fx0 - 66 * S, top + 42 * S + w),
-                (fx0, top + 44 * S)], _sh(fl, 0.8), S, ol=False, a=0.5)
-    _seg(ctx, (fx0 - 2 * S, top + 2 * S), (fx0 - 2 * S, top + 42 * S), 2.5 * S, _lit(FLAG_GOLD, tod))
+    # (21/12, báo cáo P42-S06) bỏ cột cờ cố định theo khung ở mép phải: khi sân khấu cận/lia, cờ ra khỏi khung
+    # trên còn cán cờ chắn dọc suốt chiều cao khung. Cờ trận do cảnh/đạo cụ đặt khi cần.
     _c(ctx, (0.85, 0.90, 0.95), 0.35)
     ctx.set_line_width(1.2 * S)
     for fx, fy, sp, fl_ in RAIN:

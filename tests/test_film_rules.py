@@ -201,7 +201,9 @@ class GraphicLookupTests(unittest.TestCase):
             r.frame(t)
         progs = [p for _, p in mcalls]
         self.assertEqual(progs, sorted(progs))
-        self.assertLess(progs[0], 0.2)          # đầu nhịp đã thấy tựa + nền (sàn 0,15), chưa có thẻ/mũi tên
+        # đầu nhịp đã thấy tựa + nền + tên vùng (sàn MAP_FLOOR), nhãn/mũi tên còn chờ hiện dần
+        self.assertGreaterEqual(progs[0], film_scene.MAP_FLOOR)
+        self.assertLess(progs[0], film_scene.MAP_FLOOR + 0.05)
         self.assertGreater(progs[-1], 0.95)
         for t in (31.0, 40.0, 50.0, 59.0):
             r.frame(t)

@@ -567,10 +567,18 @@ def build_layout(ana, base, preset):
     # quiet life: a few dugouts on the water or walkers on land
     if quiet:
         boats = bool(water and water[1] - water[0] > 6)
+        amb_dir = 1
         if ana["staged"]:       # background life behind a staged set: spread thin, as before
             if boats:
                 zc = water[0] + min(10.0, (water[1] - water[0]) * 0.35)
                 area = [_r(width * 0.18), _r(width * 0.62), _r(zc), _r(zc + 9)]
+            elif STAGEAMB_VERSION:
+                # dân đi lại đứng lệch một bên dàn cảnh và đi ra xa, không cắt ngang sau lưng vai đang nói
+                # (21/12, báo cáo P42 T66-S10: người nhỏ chồng lên thân tướng áo xanh)
+                if x_set + 52.0 <= width - 6.0:
+                    area = [_r(x_set + 16.0), _r(x_set + 34.0), 18, 24]
+                else:
+                    area, amb_dir = [_r(max(6.0, x_set - 34.0)), _r(max(8.0, x_set - 16.0)), 18, 24], -1
             else:
                 area = [_r(width * 0.3), _r(width * 0.62), 18, 24]
         else:                   # landscape: one readable cluster beside the set, so a wide shot has a subject
@@ -593,9 +601,12 @@ def build_layout(ana, base, preset):
                                    rows=1 if j else 2, area=[_r(x0 + dx0), _r(x0 + dx1), z0, z1],
                                    facing=1 if j % 2 == 0 else -1, jitter=1.4))
         else:
-            groups.append(dict(id="amb_dan", team="A", kit=CIVIL_KIT, unit="civilian",
-                               count=4 if ana["staged"] else 5, rows=1, area=area, facing=1,
-                               jitter=3 if ana["staged"] else 1.2))
+            g_amb = dict(id="amb_dan", team="A", kit=CIVIL_KIT, unit="civilian",
+                         count=4 if ana["staged"] else 5, rows=1, area=area, facing=amb_dir,
+                         jitter=3 if ana["staged"] else 1.2)
+            if ana["staged"] and STAGEAMB_VERSION:
+                g_amb["dir"] = amb_dir
+            groups.append(g_amb)
     z_set = 2.2
     spots["set"] = (x_set, z_set)
     if ana["staged"]:
@@ -708,8 +719,8 @@ def _ambient_events(layout, dur, level):
             to = [_r(min(width - 10, max(10, cx + drift * max(1.0, dur / 30)))), _r(cz)]
             ev.append(dict(t=0.01, type="order", group=gid, order="move", to=to, speed=0.12))
         elif gid.startswith("amb_"):
-            ev.append(dict(t=0.01, type="order", group=gid, order="move", to=[_r(cx + 0.27 * dur), _r(cz)],
-                           speed=0.45))
+            ev.append(dict(t=0.01, type="order", group=gid, order="move",
+                           to=[_r(cx + 0.27 * dur * g.get("dir", 1)), _r(cz)], speed=0.45))
         else:
             ev.append(dict(t=0.01, type="order", group=gid, order="hold", shoot=False, accuracy=0))
     if level == 2:
@@ -2291,6 +2302,11 @@ def closerun_tag(battle_id, scene_id):
         return None
     beats = (script.get("cinematic") or {}).get("beats") or []
     return CLOSERUN_VERSION if any(b.get("_closerun") for b in beats) else None
+
+
+# dân đi lại hậu cảnh dàn cảnh đứng lệch một bên và đi ra xa (21/12, P42 T66-S10). Không cộng vào băm: chỉ áp
+# dụng cho các đoạn dựng mới/dựng lại vì lý do khác (147 đoạn đã dựng không bị buộc dựng lại).
+STAGEAMB_VERSION = "stageamb-1"
 
 
 TALLARMY_VERSION = "tallarmy-1"

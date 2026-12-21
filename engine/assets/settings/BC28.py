@@ -104,11 +104,15 @@ def _flame(ctx, x, yb, t, s, seed):
 
 
 def _smoke(ctx, x, y, t, s, L):
-    col = _lit((0.30, 0.30, 0.33), L, 0.3)
-    for i in range(2):
-        k = (t * 0.15 + i * 0.5) % 1.0
-        _circle(ctx, x + math.sin(t * 0.7 + i) * 10 + k * 20, y - k * 140 * s,
-                (10 + i * 6) * s * (0.6 + k), col, outline=False)
+    """khói bếp: chuỗi cụm mờ dần theo độ cao (không vẽ hình tròn đặc)."""
+    col = _lit((0.80, 0.79, 0.78), L, 0.0)
+    n = 7
+    for i in range(n):
+        k = (t * 0.12 + i / n) % 1.0
+        cx = x + math.sin(t * 0.6 + i * 1.3) * 6 * s + k * 34 * s
+        cy = y + 40 * s - k * 150 * s
+        r = (9 + 30 * k) * s
+        _glow(ctx, cx, cy, r, col, 0.30 * (1.0 - k) * min(1.0, k * 6.0))
 
 
 def _tiles(ctx, x0, x1, ytop, ybot, col, n):

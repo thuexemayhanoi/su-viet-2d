@@ -86,6 +86,10 @@ LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pas
 LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
 LIFE_SHORE = "shore1"    # sông/đầm không có dải nước ngang (bãi triều, nhìn từ trên): người đi lại trên bãi (21/12, P12)
 LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
+# bối cảnh phía bên kia có quân phục riêng: lính gác mặc quân phục phe đó; bến/biển phía bên kia: thuyền có người
+# chèo (thuyền không mang trang phục phe nào). 21/12, báo cáo P16: bến Khâm Châu, thành Liêm Châu vắng người.
+LIFE_FOREIGN_V = "foreign1"
+LIFE_FOREIGN_KIT = {"BC28": "K13", "BC30": "K13", "BC32": "K13", "BC52": "K20"}
 
 
 def _setting_info(sid):
@@ -120,7 +124,10 @@ def life_tag(lscene, dscene, sid):
     if not wants_life(lscene, dscene):
         return None
     tag = LIFE_VERSION
-    if sid not in LIFE_FOREIGN:
+    if sid in LIFE_FOREIGN:
+        if LIFE_FOREIGN_V and (sid in LIFE_FOREIGN_KIT or (setting_watery(sid) and _water_found(sid))):
+            tag += "+" + LIFE_FOREIGN_V
+    else:
         if setting_watery(sid):
             tag += "+" + (LIFE_WATER if _water_found(sid) else LIFE_SHORE)
         elif setting_palace(sid):
@@ -178,6 +185,27 @@ def mapwin_tag(dscene):
         span = rules.window_span(mod, sid, t0, t1)
         if span and (span[0] < t0 - 0.5 or span[1] > t1 + 0.5):
             return MAPWIN_VERSION
+    return None
+
+
+MAPFLOOR_VERSION = "mapfloor-1"
+MAP_FLOOR = 0.30
+MAP_RAMP_MAX = 45.0
+
+
+def mapfloor_tag(film_plan, dscene, lscene):
+    """MAPFLOOR_VERSION khi cảnh có khung sơ đồ theo hợp đồng mới (tài sản nhận progress, tự vẽ tựa/thẻ): nền và
+    tên vùng nay có ngay từ đầu, nhãn hiện dần trong ≤45 s. film_build cộng vào băm, chỉ các cảnh đó dựng lại."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    for s in r.shots:
+        if s.mode == "map" and getattr(s, "map", None) and getattr(s, "map_anim", None) is None \
+                and rules.accepts(s.map[0].draw, "progress"):
+            return MAPFLOOR_VERSION
     return None
 
 
@@ -1154,7 +1182,11 @@ class SceneRenderer:
         phía bên kia/nước ngoài, hay khi cảnh đã có người nói/tốp lính."""
         self.life = []
         st = self.stage
-        if self.scene_cast or self.troop or self.scene_sid in LIFE_FOREIGN:
+        foreign = self.scene_sid in LIFE_FOREIGN
+        fkit = LIFE_FOREIGN_KIT.get(self.scene_sid) if (foreign and LIFE_FOREIGN_V) else None
+        if self.scene_cast or self.troop:
+            return
+        if foreign and not (LIFE_FOREIGN_V and (fkit or (st.watery and st.water and not st.interior))):
             return
         if not wants_life(self.ls, self.sp):
             return
@@ -1171,7 +1203,9 @@ class SceneRenderer:
             if self.scene_sid in LIFE_FOREIGN or not LIFE_SHORE:
                 return
             # không có dải nước ngang (bãi cọc triều rút, sông nhìn từ trên): người đi lại trên bãi như đất liền
-        if st.preset == "palace" and not self.stage_choice.get("borrowed"):
+        if foreign and not fkit:
+            return
+        if st.preset == "palace" and not self.stage_choice.get("borrowed") and not foreign:
             # cung điện toàn lời dẫn: hai lính gác đứng hai bên điện (không đi lại trong điện)
             kit = self._army_kit()
             for i, x in enumerate((0.11, 0.89)):
@@ -1184,8 +1218,8 @@ class SceneRenderer:
             return
         if st.interior or self.domestic:
             return
-        guards = st.preset in LIFE_GUARDS
-        kit = self._army_kit() if guards else "K28"
+        guards = st.preset in LIFE_GUARDS or bool(fkit)
+        kit = fkit or (self._army_kit() if guards else "K28")
         used = [a.x for ids in self.beat_cast.values() for a in (self.actors[i] for i in ids)]
         spots = [0.14, 0.86, 0.30, 0.70]
         stand_x = next((x for x in spots if all(abs(x - u) >= 0.12 for u in used)), None)
@@ -1711,8 +1745,14 @@ class SceneRenderer:
             z, fx, fy = 1.0 + 0.035 * _ease(u), 0.5, 0.5
             # cửa sổ nhiều nhịp: hiện dần suốt ~3/4 cửa sổ để mỗi nhịp có thêm chi tiết mới
             kspan = 0.75 if (len(s.map) > 4 and s.map[4]) else 0.6
-            x = clamp((t - t_beat - 0.3) / max(1.5, kspan * (t_end - t_beat)), 0.0, 1.0)
-            prog = 0.15 + 0.85 * _ease(x)      # không để giấy trống: thấy tựa + nền ngay từ đầu nhịp
+            ramp = kspan * (t_end - t_beat)
+            floor = 0.15
+            if MAPFLOOR_VERSION:
+                # 21/12, báo cáo P16-S04/S10: cửa sổ 2 phút hiện dần suốt 90 s → 15 s đầu gần như giấy trắng.
+                # Nay nền, sông và tên vùng (≈0–0,3 theo quy ước tài sản) có ngay; nhãn hiện dần trong ≤45 s.
+                ramp, floor = min(ramp, MAP_RAMP_MAX), MAP_FLOOR
+            x = clamp((t - t_beat - 0.3) / max(1.5, ramp), 0.0, 1.0)
+            prog = floor + (1.0 - floor) * _ease(x)      # không để giấy trống: thấy tựa + nền ngay từ đầu nhịp
         else:
             z, fx, fy = self._map_cam(s, u)
             prog = self._progress(t, t_beat, t_end) if rules.accepts(mod.draw, "progress") else None
