@@ -606,6 +606,23 @@ def inlift_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return f"{INLIFT_VERSION}:{max(vals)}" if vals else None
 
 
+def bowgrip_tag(film_plan, dscene, lscene):
+    """rig.BOWGRIP_VERSION khi cảnh có người cầm cung vẽ bằng rig (QC01/quần chúng/người sinh hoạt đơn vị archer):
+    cung trước lơ lửng ~0,5 m trước tay (21/12 #40)."""
+    from . import rig as _rig
+    ver = getattr(_rig, "BOWGRIP_VERSION", None)
+    if not ver or not dscene:
+        return None
+    r = _tag_renderer(film_plan, dscene, lscene)
+    if r is None:
+        return None
+    for a in list(r.actors.values()) + list(getattr(r, "life", []) or []):
+        unit = (getattr(a, "base_opts", None) or {}).get("unit") or getattr(a, "unit", None)
+        if unit == "archer" and (a.mod is None or getattr(a, "asset_id", "") == "QC01" or getattr(a, "group", False)):
+            return ver
+    return None
+
+
 def castcut_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """CASTCUT_VERSION khi một shot trong đoạn được dời máy cho người vào khung (toàn cảnh trống người)."""
     if not CASTCUT_VERSION or not dscene:

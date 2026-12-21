@@ -10,6 +10,9 @@ from .core import hex2rgb, shade, mix
 TAU = math.tau
 OUTLINE = (0.10, 0.07, 0.05)
 FLAGTEXT_VERSION = "flagtext-1"     # chữ trên cờ không lật gương khi hình lật ngang (21/12, P10 "南漢")
+# cung: trước vẽ cung tròn bán kính 30 có TÂM ở bàn tay → thân cung cách tay ~0,5 m, cung lơ lửng trước người
+# (21/12 #40, P21-S07, P25). Nay giữa thân cung nằm trong bàn tay, dây cung phía người bắn.
+BOWGRIP_VERSION = "bowgrip-1"
 
 # Loại lính -> (vũ khí, có khiên không, bộ động tác tấn công)
 UNIT_TYPES = {
@@ -242,6 +245,8 @@ def _weapon(ctx, wpn, hand, ang, kit, flash=0.0, ph=0.0):
                     (tip[0] + d[0] * 6 + n[0] * 12, tip[1] + d[1] * 6 + n[1] * 12)], iron, lw=1.5)
     elif wpn == "bow":
         ctx.save(); ctx.translate(*hand); ctx.rotate(-a + math.pi / 2)
+        if BOWGRIP_VERSION:
+            ctx.translate(-30, 0)       # giữa thân cung (góc 0, bán kính 30) đặt vào bàn tay
         ctx.arc(0, 0, 30, -1.1, 1.1)
         ctx.set_line_width(5); _c(ctx, OUTLINE); ctx.stroke_preserve()
         ctx.set_line_width(3); _c(ctx, wood); ctx.stroke()

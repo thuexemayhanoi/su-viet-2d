@@ -980,6 +980,9 @@ def task_hash(task, rver, names=None):
     inlift = inlift_version(task)
     if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
         obj["inlift"] = inlift
+    bgrip = bowgrip_version(task)
+    if bgrip:           # cung cầm trong tay (không còn lơ lửng trước người): chỉ cảnh có lính cầm cung dựng lại
+        obj["bowgrip"] = bgrip
     ccut = castcut_version(task)
     if ccut:            # toàn cảnh trống người ở cảnh có vai diễn → dời máy cho người vào khung: chỉ đoạn đó dựng lại
         obj["castcut"] = ccut
@@ -1124,6 +1127,16 @@ def inlift_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.inlift_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def bowgrip_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "bowgrip_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.bowgrip_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def castcut_version(task):
