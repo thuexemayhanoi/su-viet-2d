@@ -1225,6 +1225,8 @@ def _cards(ana):
     for sh in ana["shots"]:
         if not _is_graphic(sh) or sh["beat_id"] in seen or _is_map_text(sh["beat_text"]):
             continue
+        if sh["beat_id"] in _ost_data():    # nhịp đã có bảng chữ soạn sẵn (OST): không vẽ thẻ trùng
+            continue
         seen.add(sh["beat_id"])
         if re.search(r"\bK\d\d\b", sh["beat_text"]) and "cờ" in sh["beat_text"].lower():
             continue
@@ -1390,6 +1392,7 @@ def build_engine_script(battle_id, scene_plan, literary_scene):
         m["t0"] = round(m["t0"] + offset, 3)
         m["t1"] = round(m["t1"] + offset, 3)
     script["maps"] = maps
+    script["ost"] = _ost(ana, scene_plan, offset, maps)
     tag = LABEL_TAGS.get(ana["label"])
     if not tag and ana["level"] >= 3:
         tag = DEPICT_TAG
@@ -2016,3 +2019,47 @@ def crowd_tag(battle_id, scene_id):
         return None
     ids = [g.get("id", "") for g in script.get("groups", [])]
     return CROWD_VERSION if any(i.startswith("crowd_") or i == "amb_dan1" for i in ids) else None
+
+
+# --------------------------------------------------------------------------- chữ trên màn hình (OST)
+OST_VERSION = "ost-1"
+OST_FILE = os.path.join(ROOT, "screenplay", "onscreen_text.json")
+_OST = {}
+
+
+def _ost_data():
+    try:
+        mt = os.path.getmtime(OST_FILE)
+    except OSError:
+        return {}
+    if _OST.get("mt") != mt:
+        with open(OST_FILE, encoding="utf-8") as f:
+            _OST.update(mt=mt, data=json.load(f))
+    return _OST["data"]
+
+
+def _ost(ana, plan, offset, maps):
+    """bảng chữ theo nhịp hình của cảnh trận (do tools/claude_ost.py soạn); không đè bản đồ."""
+    data, out = _ost_data(), []
+    for b in (plan or {}).get("beats") or []:
+        v = data.get(b.get("id"))
+        if not v or b.get("start_ms") is None:
+            continue
+        o0 = (b["start_ms"] - ana["start_ms"]) / 1000.0 + 0.6
+        o1 = min((b["end_ms"] - ana["start_ms"]) / 1000.0 - 0.4,
+                 o0 + {"label": 14.0, "title": 6.5}.get(v["kind"], 9.0))
+        if o1 - o0 < 2.0:
+            continue
+        if any(m["t0"] < o1 + offset and m["t1"] > o0 + offset for m in maps):
+            continue
+        out.append({"t": round(o0 + offset, 3), "dur": round(o1 - o0, 3), "kind": v["kind"], "lines": v["lines"]})
+    return out
+
+
+def ost_tag(battle_id, scene_id):
+    """OST_VERSION + băm chữ của cảnh trận, hoặc None: chỉ cảnh có chữ dựng lại khi chữ đổi."""
+    e = sorted((k, v["kind"], v["lines"]) for k, v in _ost_data().items() if v.get("scene") == scene_id)
+    if not e:
+        return None
+    import zlib
+    return f"{OST_VERSION}:{zlib.crc32(json.dumps(e, ensure_ascii=False).encode()):08x}"

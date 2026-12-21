@@ -903,7 +903,11 @@ def task_hash(task, rver, names=None):
 
 
 def ost_version(task):
-    if task["seg"]["renderer"] != "film_scene":
+    seg = task["seg"]
+    if seg["renderer"] == "battle" and seg.get("battle_id"):
+        ba = importlib.import_module("engine.battle_adapter")
+        return ba.ost_tag(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "ost_tag") else None
+    if seg["renderer"] != "film_scene":
         return None
     fs = importlib.import_module("engine.film_scene")
     return fs.ost_tag(task.get("dscene")) if hasattr(fs, "ost_tag") else None

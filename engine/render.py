@@ -188,6 +188,10 @@ class Director:
             hud.caption(ctx, W, H, c["text"], hud._alpha(t, c["t"], c.get("dur", 4)))
         for c in s.get("titles", []):
             hud.title_card(ctx, W, H, c["text"], c.get("sub", ""), hud._alpha(t, c["t"], c.get("dur", 4), 0.8))
+        for c in s.get("ost", []):
+            a = hud._alpha(t, c["t"], c["dur"], 0.5)
+            if a > 0:
+                hud.ost_card(ctx, W, H, c["kind"], c["lines"], a)
         for c in s.get("subs", []):
             subtitle = hud.mobile_subtitle if self.v3 else hud.subtitle
             subtitle(ctx, W, H, c["text"], hud._alpha(t,c["t"],c.get("dur",4),.14 if self.v3 else .3))
