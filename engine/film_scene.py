@@ -98,6 +98,63 @@ def wants_life(lscene, dscene, cue_timing=None):
     return True
 
 
+CARD_VERSION = "card-1"
+_TEN_RE = re.compile(r"(^|\s)(màn\s+)?tên\b")
+
+
+def name_variants(nid):
+    """các cách gọi một nhân vật (chữ thường) theo data/characters.json: phần trong/ngoài ngoặc, hai chữ đầu."""
+    info = load_data("characters").get(nid, {})
+    name = info.get("ten", "")
+    vs = []
+    for part in re.split(r"[()]", name):
+        part = part.strip()
+        if len(part) >= 4:
+            vs.append(part)
+            ws = part.split()
+            if len(ws) >= 3:
+                vs.append(" ".join(ws[:2]))
+    return [v.lower() for v in vs]
+
+
+def is_name_card(beat_text):
+    """nhịp 'Thẻ <tên>' của kịch bản (thẻ tên nhân vật) — trước 21/12 chỉ nhịp có chữ 'tên' mới hiện thẻ."""
+    t = (beat_text or "").strip().lower()
+    return t.startswith("thẻ ") and not _TEN_RE.search(t)
+
+
+def card_scene(dscene, nids):
+    """cảnh có nhịp 'Thẻ <tên nhân vật>' (nhân vật trong nids) → film_build tính CARD_VERSION vào băm đoạn."""
+    for b in (dscene or {}).get("beats") or []:
+        t = b.get("source_beat") or ""
+        if is_name_card(t):
+            low = t.lower()
+            if any(v in low for n in nids for v in name_variants(n)):
+                return True
+    return False
+
+
+def card_name(beat_text, name):
+    """tên hiện trên thẻ: 'Lý Triện/Lê Triện …' → 'Lý Triện / Lê Triện' (giữ cách gọi khác kịch bản ghi kèm)."""
+    t = beat_text or ""
+    i = t.lower().find(name.lower())
+    if i < 0:
+        return name
+    rest = t[i + len(name):]
+    m = re.match(r"\s*/\s*", rest)
+    if not m:
+        return name
+    alt = []
+    for w in rest[m.end():].split():
+        w = w.strip(",.;:")
+        if not w or not w[0].isupper():
+            break
+        alt.append(w)
+        if len(alt) >= 3:
+            break
+    return f"{name} / {' '.join(alt)}" if alt else name
+
+
 def _ease(u):
     u = clamp(u, 0.0, 1.0)
     return u * u * (3 - 2 * u)
@@ -614,17 +671,7 @@ class SceneRenderer:
 
     # ------------------------------------------------ diễn viên và chặn vị trí
     def _name_variants(self, nid):
-        info = load_data("characters").get(nid, {})
-        name = info.get("ten", "")
-        vs = []
-        for part in re.split(r"[()]", name):
-            part = part.strip()
-            if len(part) >= 4:
-                vs.append(part)
-                ws = part.split()
-                if len(ws) >= 3:
-                    vs.append(" ".join(ws[:2]))
-        return [v.lower() for v in vs]
+        return name_variants(nid)
 
     def _mentions(self, text, pool):
         s = (text or "").lower()
@@ -1456,9 +1503,13 @@ class SceneRenderer:
             and props and not speaking
         # thẻ tên khi nhịp là "Tên …"/"Màn tên …"
         named = self._mentions(s.beat_text, list(self.actors.keys()))
-        if re.search(r"(^|\s)(màn\s+)?tên\b", text) and named and s.si == 0 and s.sub == 0:
+        if _TEN_RE.search(text) and named and s.si == 0 and s.sub == 0:
             a = self.actors[named[0]]
             s.title = (s.t0 + 0.8, min(6.5, s.dur - 1.0), a.name + (f" · {a.role}" if a.role else ""))
+        elif is_name_card(s.beat_text) and named and s.si == 0 and s.sub == 0:
+            # 'Thẻ Lưu Nhân Chú': thẻ tên nhân vật ở shot đầu của nhịp (CARD_VERSION)
+            a = self.actors[named[0]]
+            s.title = (s.t0 + 0.8, min(6.5, s.dur - 1.0), card_name(s.beat_text, a.name))
         yrs = _years(s.beat_text)
         beat_t0 = (s.beat or {}).get("start_ms", s.t0 * 1000.0) / 1000.0
         beat_t1 = (s.beat or {}).get("end_ms", s.t1 * 1000.0) / 1000.0

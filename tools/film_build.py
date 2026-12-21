@@ -887,7 +887,21 @@ def task_hash(task, rver, names=None):
     life = life_version(task)
     if life:            # đời sống nền chỉ ở cảnh toàn lời dẫn: đổi LIFE_VERSION chỉ dựng lại các đoạn đó
         obj["life"] = life
+    card = card_version(task)
+    if card:            # thẻ tên cho nhịp 'Thẻ <tên>': chỉ cảnh có nhịp đó dựng lại
+        obj["card"] = card
     return hobj(obj, 24)
+
+
+def card_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "card_scene"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    nids = [a for a in (plan.get("asset_ids") or []) if re.match(r"^NV\d+$", a)]
+    return fs.CARD_VERSION if fs.card_scene(task.get("dscene"), nids) else None
 
 
 def life_version(task):
