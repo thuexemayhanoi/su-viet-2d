@@ -1777,11 +1777,8 @@ def _director_class():
                 c.set_source_rgba(*_mix(light.pal[0], light.pal[1], 0.44), fog)
                 c.mask_surface(img, -ox, -oy)
             if light.lamps:
-                d = min((x - u.x) ** 2 + (z - u.z) ** 2 for x, z, _ in light.lamps)
-                if d < 90:
-                    k = (0.24 + 0.03 * math.sin(t * 12 + u.id)) * (1 - d / 90) * light.strength
-                    c.set_source_rgba(1, 0.38, 0.04, k)
-                    c.mask_surface(img, -ox, -oy)
+                from .lighting_v3 import lamp_light
+                lamp_light(c, img, ox, oy, u, light.lamps, t, light.strength, light.tod == "night")
             c.restore()
 
         def _draw_world(self, ctx, t):
@@ -2242,6 +2239,7 @@ def twospot_tag(battle_id, scene_id):
 
 
 RIGFACE_VERSION = "rigface-1"
+LAMPDIR_VERSION = "lampdir-1"
 
 
 @functools.lru_cache(maxsize=None)
@@ -2253,6 +2251,24 @@ def banner_tag(battle_id, scene_id=None):
         return None
     blob = json.dumps(literary_doc(battle_id), ensure_ascii=False) + json.dumps(director_doc(battle_id), ensure_ascii=False)
     return BANNER_VERSION if any(k in blob for k in FILM_KIT_PATCH[film]) else None
+
+
+def lampdir_tag(battle_id, scene_id):
+    """LAMPDIR_VERSION cho cảnh trận ban đêm (luôn có đuốc): ánh đuốc nay chiếu một phía người
+    (lighting_v3.lamp_light) thay vì phủ cam đều cả thân; chỉ các cảnh đêm dựng lại."""
+    from .lighting_v3 import LAMPDIR
+    if not LAMPDIR:
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    return LAMPDIR_VERSION if script.get("time_of_day") == "night" else None
 
 
 def rigface_tag(battle_id, scene_id):

@@ -10,6 +10,31 @@ from .core import clamp, mix
 from .landscape_v3 import Landscape, glow, line, wash
 
 
+LAMPDIR = True      # đêm: ánh đuốc chiếu một phía người (không phủ cam đều cả thân thành tượng nâu)
+
+
+def lamp_light(c, img, ox, oy, u, lamps, t, strength, night):
+    """Warm bounce from the nearest practical light (torch, burning hull) on a sprite drawn at (-ox, -oy).
+    At night the bounce falls off across the body away from the lamp, so clothes keep their colours."""
+    lx, lz, _ = min(lamps, key=lambda L: (L[0] - u.x) ** 2 + (L[1] - u.z) ** 2)
+    d = (lx - u.x) ** 2 + (lz - u.z) ** 2
+    if d >= 90:
+        return
+    k = (0.24 + 0.03 * math.sin(t * 12 + u.id)) * (1 - d / 90) * strength
+    if LAMPDIR and night:
+        w = img.get_width()
+        side = 1 if lx >= u.x else -1
+        x0 = -ox + (w if side > 0 else 0)
+        g = cairo.LinearGradient(x0, 0, x0 - side * w, 0)
+        g.add_color_stop_rgba(0.0, 1, 0.46, 0.12, k * 0.85)
+        g.add_color_stop_rgba(0.5, 1, 0.42, 0.10, k * 0.30)
+        g.add_color_stop_rgba(1.0, 1, 0.40, 0.08, k * 0.06)
+        c.set_source(g)
+    else:
+        c.set_source_rgba(1, 0.38, 0.04, k)
+    c.mask_surface(img, -ox, -oy)
+
+
 def shade_sprite(surface, light, body, oy):
     """Shade premultiplied pixels, preserving alpha. A mask gradient catches rims."""
     h, w = surface.get_height(), surface.get_width()
@@ -107,15 +132,7 @@ class LightingV3(Landscape):
             c.set_source_rgba(*mix(self.pal[0], self.pal[1], 0.44), fog)
             c.mask_surface(img, -ox, -oy)
         if self.lamps:
-            d = min((x - u.x) ** 2 + (z - u.z) ** 2 for x, z, _ in self.lamps)
-            if d < 90:
-                k = (
-                    (0.24 + 0.03 * math.sin(t * 12 + u.id))
-                    * (1 - d / 90)
-                    * self.strength
-                )
-                c.set_source_rgba(1, 0.38, 0.04, k)
-                c.mask_surface(img, -ox, -oy)
+            lamp_light(c, img, ox, oy, u, self.lamps, t, self.strength, self.tod == "night")
         c.restore()
         if boat and self.bounds and self.bounds[0] <= wy < self.bounds[1]:
             self.wake(c, sx, wy, s, t, u)
