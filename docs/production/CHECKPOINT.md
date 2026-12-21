@@ -1,18 +1,18 @@
 # Checkpoint sản xuất — nối tiếp phiên sau
 
-Cập nhật: 21/12/2026 (chiều). Nhánh: `claude/exciting-faraday-oofhm1`.
+Cập nhật: 21/12/2026 (tối). Nhánh: `claude/exciting-faraday-oofhm1`.
 
 ## Trạng thái chung
 
 | Hạng mục | Trạng thái |
 |---|---|
-| MP4 đạt trong 50 phim | **0/50**. Chưa dựng hàng loạt. |
-| Pilot P13 (2–3 phút, không tính vào 50) | Bản nháp 2,79 phút đã ráp: QA tự động đạt (−14,3 LUFS, đỉnh −2,9 dBTP, 37 khối SRT, giải mã sạch). Điểm người xem chưa đạt: ánh sáng cảnh hội thoại X1 khoảng 7–7,5/10. Đang chờ bản `film_scene` tổng quát có chỉnh ánh sáng để dựng lại X1. |
+| MP4 đạt trong 50 phim | **0/50**. Lô P01→P50 đang chạy (`tools/film_batch.py`, bắt đầu 21/12 03:23), trạng thái ở `out/films/batch_state.json` và `out/films/batch.log`. |
+| Pilot P13 (2–3 phút, không tính vào 50) | **PASS** bản v3 2,83 phút (film_scene-12, battle-3, film_audio/2): −14,2 LUFS, −2,8 dBTP, 38 khối SRT; nghe lại bằng ASR CER 0,23, lệch đầu khối trung vị 0,17 s. Điểm xem: camera 8, ánh sáng 8 (hội thoại 7,5, trận 8,5), giọng 8, tiếng 8. Đã gửi chủ dự án. |
 | Cổng giọng Ngọc Linh | **PASS** 21/12/2026 theo chấp thuận của chủ dự án ("tương đối ổn… cứ dùng vậy được"); không có điểm số. Xem `VOICE_GATE.md`. |
-| Độ phủ lời thoại | Cả series khoảng 21%. Ngưỡng: phim 55%, trận 45% (`DENSIFY_SPEC.md`). Đã đạt: P13 (một phần), T11–T15. P10 đạt 54%. Phần còn lại làm dày qua Claude API. |
+| Độ phủ lời thoại | **131/131 kịch bản đạt ngưỡng** (phim 55%, trận 45%; `DENSIFY_SPEC.md`), làm dày qua Claude API. |
 | Matrix ↔ kịch bản | Khớp 50 phim / 2.500 phút (`MATRIX_DIFF.md`). |
 | Trận còn chặn | T10, T14, T24, T29, T30, T34, T35, T59, T65, T80, T81 (cần quyết định Excel/tài sản; `SCREENPLAY_FIXES.md`). |
-| Claude API lượt này | Trần duyệt 100 USD, dừng gọi ở 95 USD, mốc tính từ sổ 146,2825 USD (`bible/api_budget_turn.json`). Chỉ gọi qua `tools/api_budget.py build` hoặc `densify-submit`. |
+| Claude API lượt này | Đã chi 46,92 USD; trần duyệt 100 USD, dừng gọi ở 95 USD, mốc tính từ sổ 146,2825 USD (`bible/api_budget_turn.json`). Chỉ gọi qua `tools/api_budget.py build` hoặc `densify-submit`. |
 
 ## Lưu trữ thành phẩm
 
@@ -40,17 +40,19 @@ python3 tools/speech_coverage.py --check <ID…>              # kiểm ngưỡng
 
 Sau mỗi lần áp: sinh lại `screenplay_director.py`, `screenplay_matrix.py`, `screenplay_inventory.py --write screenplay/QA_INVENTORY.csv`, `production_manifest.py`, chạy test rồi commit.
 
-## Lệnh nối tiếp pilot
+## Lệnh dựng lô (nối tiếp)
 
 ```bash
-python3 tools/film_build.py plan PILOT_P13
-python3 tools/film_build.py voice PILOT_P13 --allow-pending-gate   # đã có, cache theo chữ
-python3 tools/film_build.py render PILOT_P13 --jobs 2              # chỉ dựng đoạn chưa có .done.json
-python3 tools/film_build.py mix PILOT_P13 --allow-pending-gate     # cổng giọng còn PENDING_LISTEN
-python3 tools/film_build.py qa PILOT_P13
+setsid nohup nice -n 5 python3 tools/film_batch.py --from P01 --to P50 --jobs 3 > out/films/batch_stdout.log 2>&1 < /dev/null &
+python3 tools/film_batch.py --status          # phim nào xong / lỗi ở bước nào
+tail -f out/films/batch.log
 ```
 
-Đoạn nào đã có `out/films/<phim>/seg/<id>.done.json` với băm khớp (gồm `RENDERER_VERSION`) thì được giữ. Đổi cách dựng thì tăng `RENDERER_VERSION` trong `engine/film_scene.py` hoặc `engine/battle_adapter.py`.
+Mỗi phim: plan → voice (VieNeu-TTS + nhận dạng kiểm) → render (checkpoint theo đoạn) → mix → qa (`--phone-video`) → nghe lại bằng ASR (`tools/asr_sync_check.py`). Phim đã QA tự động đạt thì lô bỏ qua. Phim lỗi được ghi lại rồi lô làm phim sau; chạy lại lô là thử lại.
+
+Sau khi phim xong: xem khung đầu/giữa/cuối, điểm cắt, khung điện thoại (`out/films/<P>/qa/`), đọc `qa/asr_sync.json`, ghi điểm bằng `film_build.py review <P> --camera … --light … --voice … --audio …`, gửi MP4 + SRT cho chủ dự án, cập nhật `MANIFEST.csv` và file này.
+
+Đoạn nào đã có `out/films/<phim>/seg/<id>.done.json` với băm khớp (gồm `RENDERER_VERSION`) thì được giữ. Đổi cách dựng hoặc sửa tài sản thì tăng `RENDERER_VERSION` trong `engine/film_scene.py` hoặc `engine/battle_adapter.py` (băm không theo dõi file tài sản).
 
 ## Ước lượng máy
 
@@ -58,8 +60,7 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 
 ## Việc tiếp theo, theo thứ tự
 
-1. Gộp kết quả các tác nhân: `film_scene` tổng quát + ánh sáng; bản đồ MAP_P/MAP_T và trục thời gian GFX_TL; đạo cụ, vai hư cấu, sửa 5 tài sản lỗi; âm thanh còn thiếu.
-2. Dựng lại X1 của pilot, xem lại; đạt ≥8 thì ghi `film_build.py review`.
-3. Làm dày kịch bản P01–P50, T01–T81 tới ngưỡng phủ lời.
-4. Dựng P01→P50 theo Matrix, mỗi lô 1–3 phim, cập nhật `MANIFEST.csv` và file này sau mỗi lô.
-5. Sau 50/50: gói SEO (SRT, JPG thumbnail, JSON metadata) cho từng phim.
+1. Theo dõi lô P01→P50; xem và chấm từng phim xong, gửi chủ dự án, cập nhật MANIFEST.
+2. Cải thiện còn mở (không chặn lô): ánh sáng cảnh hội thoại ban ngày; hai biến thể khung đôi còn giống nhau; phụ đề viết số bằng chữ ("năm chín trăm ba mươi tám") nên đổi sang chữ số; tên "Hoằng" đọc gần "Hoàng".
+3. 11 trận còn chặn vì dữ liệu Excel (xem trên): cần chủ dự án quyết; lô vẫn dựng theo kịch bản hiện có.
+4. Sau 50/50: gói SEO (SRT, JPG thumbnail, JSON metadata) cho từng phim; hỏi nơi lưu.

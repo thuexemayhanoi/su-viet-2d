@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Chạy lô phim theo thứ tự Matrix: plan → voice → render → mix → qa → nghe lại bằng ASR.
+
+  python tools/film_batch.py P01 P02 P03          # các phim chỉ định
+  python tools/film_batch.py --from P01 --to P50  # một khoảng theo thứ tự Matrix
+  python tools/film_batch.py --status             # in trạng thái lô
+
+Mỗi bước là một lệnh `tools/film_build.py` có checkpoint theo đoạn, nên chạy lại sau khi ngắt chỉ làm
+phần còn thiếu. Phim đã QA tự động đạt (qa.json auto_ok, MP4 không đổi) thì bỏ qua. Phim lỗi thì ghi
+nguyên nhân vào out/films/batch_state.json rồi làm phim sau (không dừng cả lô); lần chạy sau thử lại.
+
+Không gọi API trả phí: TTS là VieNeu-TTS offline, dựng hình cairo/ffmpeg trên CPU. Không đăng YouTube.
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATE = os.path.join(ROOT, "out", "films", "batch_state.json")
+LOG = os.path.join(ROOT, "out", "films", "batch.log")
+VENV_PY = os.path.expanduser("~/.vieneu-tts/venv/bin/python")
+
+
+def now():
+    return dt.datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def log(msg):
+    os.makedirs(os.path.dirname(LOG), exist_ok=True)
+    line = f"[{now()}] {msg}"
+    print(line, flush=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def load_state():
+    try:
+        return json.load(open(STATE, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"films": {}}
+
+
+def save_state(st):
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    tmp = STATE + ".tmp"
+    json.dump(st, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.replace(tmp, STATE)
+
+
+def matrix_order():
+    films = json.load(open(os.path.join(ROOT, "data", "films.json"), encoding="utf-8"))
+    rows = films if isinstance(films, list) else list(films.values())
+    ids = [r.get("id") or r.get("ma") for r in rows]
+    return [i for i in ids if i and i.startswith("P")]
+
+
+def qa_done(fid):
+    p = os.path.join(ROOT, "out", "films", fid, "qa.json")
+    try:
+        d = json.load(open(p, encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    mp4 = os.path.join(ROOT, "out", "films", fid, f"{fid}.mp4")
+    return bool(d.get("auto_ok")) and os.path.exists(mp4) and os.path.getmtime(mp4) <= os.path.getmtime(p) + 5
+
+
+def run(cmd, fid, step, st):
+    t0 = time.time()
+    log(f"{fid} ▶ {step}: {' '.join(cmd[1:])}")
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    dt_s = round(time.time() - t0, 1)
+    tail = (r.stdout + "\n" + r.stderr).strip().splitlines()[-12:]
+    rec = st["films"].setdefault(fid, {})
+    rec.setdefault("steps", {})[step] = {"rc": r.returncode, "seconds": dt_s, "at": now(), "tail": tail[-4:]}
+    save_state(st)
+    if r.returncode != 0:
+        log(f"{fid} ✗ {step} (mã {r.returncode}, {dt_s}s)\n    " + "\n    ".join(tail))
+    else:
+        log(f"{fid} ✓ {step} ({dt_s}s)")
+    return r.returncode
+
+
+def build(fid, jobs, st):
+    py = sys.executable
+    fb = os.path.join("tools", "film_build.py")
+    rec = st["films"].setdefault(fid, {})
+    rec.update({"status": "running", "started": rec.get("started") or now()})
+    save_state(st)
+    steps = [
+        ("plan", [py, fb, "plan", fid]),
+        ("voice", [py, fb, "voice", fid]),
+        ("render", [py, fb, "render", fid, "--jobs", str(jobs)]),
+        ("mix", [py, fb, "mix", fid, "--jobs", str(jobs)]),
+        ("qa", [py, fb, "qa", fid, "--phone-video"]),
+    ]
+    for step, cmd in steps:
+        rc = run(cmd, fid, step, st)
+        if rc != 0:
+            rec.update({"status": "blocked" if rc == 4 else "failed", "failed_step": step, "at": now()})
+            save_state(st)
+            return False
+    if os.path.exists(VENV_PY):
+        mp4 = os.path.join("out", "films", fid, f"{fid}.mp4")
+        srt = os.path.join("out", "films", fid, f"{fid}.srt")
+        rep = os.path.join("out", "films", fid, "qa", "asr_sync.json")
+        run([VENV_PY, os.path.join("tools", "asr_sync_check.py"), mp4, srt, "--out", rep], fid, "asr_listen", st)
+    rec.update({"status": "auto_pass_pending_review", "finished": now(), "failed_step": None})
+    save_state(st)
+    return True
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("films", nargs="*")
+    ap.add_argument("--from", dest="frm")
+    ap.add_argument("--to")
+    ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--status", action="store_true")
+    args = ap.parse_args()
+    st = load_state()
+    if args.status:
+        for fid, rec in sorted(st["films"].items()):
+            print(fid, rec.get("status"), rec.get("failed_step") or "", rec.get("finished") or rec.get("started"))
+        return 0
+    order = matrix_order()
+    films = args.films or order
+    if args.frm or args.to:
+        a = order.index(args.frm) if args.frm else 0
+        b = order.index(args.to) + 1 if args.to else len(order)
+        films = order[a:b]
+    log(f"lô bắt đầu: {' '.join(films)} (jobs={args.jobs})")
+    for fid in films:
+        if qa_done(fid):
+            log(f"{fid} = đã QA tự động đạt, bỏ qua")
+            st["films"].setdefault(fid, {})["status"] = st["films"][fid].get("status") or "auto_pass_pending_review"
+            save_state(st)
+            continue
+        build(fid, args.jobs, st)
+    log("lô kết thúc")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
