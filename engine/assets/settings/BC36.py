@@ -5,6 +5,38 @@ near (tre và lá mép trên, nền đất đáy; 100%). Khoảng 40–90% chi�
 import math
 import cairo
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC36", "ten": "Kinh thành Thăng Long thời Trần", "layers": ["sky", "far", "mid", "near"]}
 
 PX_PER_M = 12.0
@@ -305,8 +337,8 @@ def _sky(ctx, W, H, t, E):
     for i in range(4):
         cx = ((i * 0.31 * W + t * 12 * (0.6 + 0.2 * i)) % (W + 300)) - 150
         cy = H * (0.16 + 0.07 * (i % 2))
-        for dx, r in ((-30, 26), (0, 36), (34, 26)):
-            _circle(ctx, cx + dx * H / 720, cy, r * H / 720, _lit(cloud, E), 0.85)
+        _cumulus(ctx, cx + 2 * H / 720, cy + 26 * H / 720, 118 * H / 720, _lit(cloud, E),
+                 _lit(_mix(cloud, E["top"], 0.3), E), a=0.85)
     if E["stars"] < 0.5:
         for i in range(3):
             bx = (i * 0.2 * W + t * 25) % W

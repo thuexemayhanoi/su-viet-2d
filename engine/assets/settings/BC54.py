@@ -6,6 +6,38 @@ import math
 import random
 import cairo
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC54", "ten": "Rừng Lam Sơn", "layers": ["sky", "far", "mid", "near"]}
 
 TAU = math.tau
@@ -182,9 +214,8 @@ def _sky(ctx, W, H, t, tp, w):
     for c in w["clouds"]:
         for cxx in _objs((c["x"] + t * 8) % W, 0, W, W, pad=0):
             r = c["r"] * 0.07 * H
-            _ell(ctx, cxx + r * 0.2, c["y"] * H + r * 0.2, r * 2.2, r * 0.7, _mul(cl, 0.82), a=0.92)
-            _ell(ctx, cxx - r * 0.3, c["y"] * H - r * 0.2, r * 1.5, r * 0.6, cl, a=0.95)
-            _ell(ctx, cxx + r, c["y"] * H, r * 1.0, r * 0.45, _mix(cl, tp["scol"], 0.2), a=0.95)
+            _cumulus(ctx, cxx + r * 0.2, c["y"] * H + r * 0.8, r * 4.2, _mix(cl, tp["scol"], 0.15),
+                     _mul(cl, 0.82), a=0.94, outline=OUTLINE, lw=1.0)
 
 
 def _far(ctx, W, H, tp, w, off):

@@ -5,6 +5,38 @@ Chỉ dùng math và cairo. Không đọc file, không mạng, không random to�
 import math
 import cairo
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC30", "ten": "Thành Ung Châu", "layers": ["sky", "far", "mid", "near"]}
 
 OUTLINE = (0.10, 0.07, 0.05)
@@ -249,10 +281,7 @@ def _sky(ctx, W, H, t, P, off):
                           (0.82, 0.10, 1.2, 0.003), (0.35, 0.13, 0.6, 0.008)):
         x = ((bx * W + t * sp * W * 60) % (W + 600)) - 300
         y = by * H
-        _disk(ctx, x, y + 6 * s, 24 * s, shade_cl, 0.9)
-        _disk(ctx, x - 30 * s, y - 2 * s, 24 * s, shade_cl, 0.9)
-        _disk(ctx, x + 6 * s, y - 6 * s, 30 * s, cl, 0.95)
-        _disk(ctx, x - 32 * s, y, 22 * s, cl, 0.95)
+        _cumulus(ctx, x - 9 * s, y + 28 * s, 92 * s, cl, shade_cl, a=0.95)
 
 
 def _far(ctx, W, H, t, P, off):

@@ -1458,6 +1458,14 @@ def _director_class():
                 above = max(0.3, hgt - eye_h)
                 if eye > HEADROOM + 0.05:
                     spx = min(spx, (eye - HEADROOM) * H / above)
+            elif u is None and self._height and eye > HEADROOM + 0.05:
+                # shot without a subject (two-shot, set): the tallest performer in view (a rider) keeps his head
+                half = 0.5 * W / max(1.0, spx)
+                tall = [self._height(v) for g in world.groups.values() if g.id.startswith("cast_")
+                        for v in g.units if v.visible and abs(v.x - self.x) < half + 2.0]
+                hgt = max(tall, default=0.0)
+                if hgt > eye_h + 0.3:
+                    spx = min(spx, (eye - HEADROOM) * H / (hgt - eye_h))
             zoom = spx * (tz + D0) / (0.74 * H)
             anchor = eye + eye_h * spx / H
             x = self.x + cu.get("side", 0.0) * W / spx + cu.get("drift", 0.0) * (f - 0.5)

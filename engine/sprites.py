@@ -102,8 +102,9 @@ class SpriteCache:
                 return tuple(m["bbox"])
             h = float(m.get("height", 1.0) or 1.0)
             bb = (bb[0] * h, bb[1] * h, bb[2] * h, bb[3])
-            if m.get("mounted") or h > 1.3:
-                bb = _union(bb, BBOX["horse"])
+            # Mọi nhân vật đều chừa chỗ một người cưỡi ngựa: 58 tài sản tướng cưỡi ngựa không khai "mounted",
+            # khung người đứng (cao 3,15 m) cắt mất đầu người trên lưng ngựa trong cận cảnh (máy 3, máy 5 báo 21/12).
+            bb = _union(bb, _union(BBOX["horse"], BBOX["elephant"]))
             return bb
         if asset is not None:
             m = getattr(asset[1], "META", {})

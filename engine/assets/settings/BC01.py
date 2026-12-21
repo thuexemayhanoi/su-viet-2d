@@ -5,6 +5,38 @@ import math
 import random
 import cairo
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC01", "ten": "Thành Cổ Loa (vòng xoắn)", "layers": ["sky", "far", "mid", "near"]}
 
 PXM = 8.0
@@ -135,8 +167,8 @@ def _sky(ctx, W, H, t, cam_x, P):
     for fx, fy, s in ((0.12, 0.14, 1.0), (0.46, 0.09, 0.7), (0.80, 0.19, 1.2)):
         cx = ((fx * W + off * 0.5 + t * 6.0 * s) % (W * 1.3)) - W * 0.15
         cy = fy * H
-        for dx, dy, rr in ((0, 0, 1.0), (0.9, -0.3, 0.8), (1.7, 0, 0.9)):
-            _circle(ctx, cx + dx * 30 * s, cy + dy * 30 * s, rr * 22 * s, cloud, a=0.9)
+        _cumulus(ctx, cx + 26 * s, cy + 20 * s, 100 * s, cloud,
+                 _mix(cloud, P["bot"] if not P["night"] else (0.10, 0.12, 0.22), 0.35), a=0.9)
 
 
 def _far(ctx, W, H, t, cam_x, P):

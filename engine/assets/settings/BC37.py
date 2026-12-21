@@ -9,6 +9,38 @@ import math
 import random
 import cairo
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC37", "ten": "Bến Thiên Mạc", "layers": ["sky", "far", "mid", "near"]}
 
 PX_PER_M = 24.0
@@ -163,14 +195,12 @@ def _sky(ctx, W, H, pal, t, tod, s):
         return
 
     cloud_col = _mix(_rgb(pal["sky_bot"]), (1, 1, 1), 0.72)
-    _set(ctx, cloud_col, 0.85)
+    cloud_bot = _mix(cloud_col, _rgb(pal["sky_bot"]), 0.35)
     for u, v, sc in CLOUDS:
         x = ((u * W * 1.6 + t * 18.0 * sc) % (1.6 * W)) - 0.3 * W
         y = v * H
         k = s * sc
-        for dx, rr in ((-50, 14), (0, 19), (50, 12), (22, 13)):
-            ctx.arc(x + dx * k, y - (4 * k if dx == 22 else 0), rr * k, 0, TAU)
-        ctx.fill()
+        _cumulus(ctx, x, y + 14 * k, 120 * k, cloud_col, cloud_bot, a=0.85)
 
 
 # ---------------------------------------------------------------- xa (far)
@@ -225,8 +255,15 @@ def _far(ctx, W, H, pal, off, s):
         if x is None:
             continue
         r = 14 * s * k
-        yc = yh - 6 * s
-        _blob(ctx, x, yc - r * 0.6, r, _shade(base, 0.8), pal, dark=0.7)
+        # cây xa đứng trên đường chân trời: thân ngắn + tán hai khối (trước đây là đĩa tròn lơ lửng)
+        col = _shade(base, 0.8)
+        ctx.set_source_rgb(*_shade(col, 0.75))
+        ctx.set_line_width(max(1.0, 0.22 * r))
+        ctx.move_to(x, yh + 1)
+        ctx.line_to(x, yh - 0.9 * r)
+        ctx.stroke()
+        _blob(ctx, x - 0.35 * r, yh - 1.25 * r, 0.75 * r, col, pal, dark=0.7)
+        _blob(ctx, x + 0.2 * r, yh - 1.55 * r, 0.85 * r, col, pal, dark=0.7)
 
 
 # ---------------------------------------------------------------- giữa (mid)

@@ -7,6 +7,38 @@ import random
 import cairo
 from engine.rig import _seg, _poly, _circle, OUTLINE, mix, shade
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC65", "ten": "Cánh đồng Xương Giang", "layers": ["sky", "far", "mid", "near"]}
 
 TAU = math.tau
@@ -266,11 +298,7 @@ def _sky(ctx, W, H, t, cam, S):
         cx = ((fx * W + t * sz * 6.0) % (W + 400)) - 200
         cy = fy * H
         r = 0.035 * H * sz
-        _circle(ctx, cx, cy + r * 0.2, r * 1.2, under, lw=1.5)
-        _circle(ctx, cx - r * 0.9, cy + r * 0.25, r * 0.8, under, lw=1.5)
-        _circle(ctx, cx + r * 0.9, cy + r * 0.25, r * 0.9, under, lw=1.5)
-        _circle(ctx, cx, cy - r * 0.2, r, cl, lw=1.5)
-        _circle(ctx, cx + r * 0.7, cy - r * 0.1, r * 0.75, cl, lw=1.5)
+        _cumulus(ctx, cx, cy + r * 1.3, r * 4.0, cl, under, a=0.95, outline=OUTLINE, lw=1.2)
     if not night:
         for i in range(3):
             bx = (0.25 * W + i * 0.09 * W + t * 10.0) % W

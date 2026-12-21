@@ -7,6 +7,38 @@ import math
 import random
 import cairo
 
+
+def _cumulus(ctx, cx, base_y, w, top, bot, a=0.9, outline=None, lw=1.2):
+    """Mây một khối: đế dẹt + 3 bướu chồng, tô đặc trong nhóm rồi phủ một lần
+    (không lộ các đĩa tròn rời; trước đây lúc hoàng hôn trông như nhiều mặt trời)."""
+    def path():
+        ctx.new_path()
+        ctx.save()
+        ctx.translate(cx, base_y - 0.06 * w)
+        ctx.scale(0.5 * w, 0.13 * w)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        for fx, fr in ((-0.27, 0.20), (-0.02, 0.29), (0.25, 0.21)):
+            ctx.new_sub_path()
+            ctx.arc(cx + fx * w, base_y - 0.95 * fr * w, fr * w, 0, 2 * math.pi)
+    ctx.save()
+    ctx.push_group()
+    if outline is not None:
+        path()
+        ctx.set_source_rgb(*outline[:3])
+        ctx.set_line_width(2 * lw)
+        ctx.stroke()
+    path()
+    g = cairo.LinearGradient(0, base_y - 0.6 * w, 0, base_y + 0.07 * w)
+    g.add_color_stop_rgb(0, *top[:3])
+    g.add_color_stop_rgb(1, *bot[:3])
+    ctx.set_source(g)
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    ctx.fill()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+
 META = {"id": "BC64", "ten": "Lê Hoa (biên giới Vân Nam)", "layers": ["sky", "far", "mid", "near"]}
 
 TAU = math.tau
@@ -159,11 +191,7 @@ def _sky(ctx, W, H, t, cam_x, cfg):
             cx = base_x + k * per
             if cx < -W * 0.4 or cx > W * 1.4:
                 continue
-            _poly(ctx, [(cx - 90 * sc, y * H + 12 * sc), (cx + 90 * sc, y * H + 12 * sc),
-                        (cx + 60 * sc, y * H + 2), (cx - 60 * sc, y * H + 2)], shade_c, alpha=0.7)
-            for j in range(n):
-                bx = cx + (j - n / 2) * 30 * sc
-                _circ(ctx, bx, y * H - (j % 2) * 8 * sc, (26 + (j * 7) % 11) * sc, cloud_c, 0.85)
+            _cumulus(ctx, cx - 15 * sc, y * H + 14 * sc, (60 + n * 30) * sc, cloud_c, shade_c, a=0.88)
     # nền đất xa: nhiệt độ bầu trời lan xuống chân trời
     _poly(ctx, [(0, hz), (W, hz), (W, H), (0, H)], cfg["bot"], alpha=0.0)
 
