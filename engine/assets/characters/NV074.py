@@ -124,7 +124,7 @@ def _brow(ctx, ox, ix, by, tilt, R, lw):
     mx, my = (ox + ix) / 2, by - 0.09 * R
     ctx.move_to(ox, oy)
     ctx.curve_to(mx, my, mx, my, ix, iy)
-    _stroke(ctx, HAIR, max(1.8, lw * 1.2))
+    _stroke(ctx, HAIR, max(1.0, lw * 0.62))   # 21/12: mày mảnh (bản cũ đậm như mày nam)
 
 
 def _mouth(ctx, cx, cy, R, shape, e, lw):
