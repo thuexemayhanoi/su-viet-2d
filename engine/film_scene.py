@@ -1918,8 +1918,9 @@ class SceneRenderer:
             ey = 0.48 * H
         # thân phải phủ kín đáy khung (pilot P13 v2: tượng bán thân ngắn lơ lửng, lộ mép dưới thân):
         # chấp nhận cắt đỉnh mũ/nón hơn là để thân trôi giữa khung
-        if ey + (y1 - eye) * k < 1.04 * H:
-            k = (1.04 * H - ey) / max(20.0, y1 - eye)
+        ink_bottom = y1 - 0.06 / 1.12 * max(x1 - x0, y1 - y0)     # extents có đệm 6% → mép mực thật
+        if ey + (ink_bottom - eye) * k < 1.04 * H:
+            k = (1.04 * H - ey) / max(20.0, ink_bottom - eye)
         spr, ox, oy, kr = self.bank.get(a, "bust", "idle", 0.0, expr, mouth, k, facing < 0, self._draw_opts(a))
         dk = k / kr
         sx = W * (0.40 if facing > 0 else 0.60) + (W * 0.010 * math.sin(t * 0.23 + a.phase * 5))

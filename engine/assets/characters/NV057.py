@@ -287,8 +287,8 @@ def _full(ctx, cols, anim, ph, expr, vis):
 def _bust(ctx, cols, expr, vis, ph):
     cloth, skin = cols["cloth"], cols["skin"]
     bob = 1.2 * math.sin(TAU * ph)
-    _arm(ctx, (-46, -6), (-36, 44 + bob), shade(cloth, 0.78), skin, bend=-4)
-    _arm(ctx, (46, -6), (40, 44 + bob), cloth, skin, bend=-4)
+    # cổ nối đầu với thân (bản cũ thiếu cổ: đầu lơ lửng trên thân khi quay cận)
+    _poly(ctx, [(-9, -36 + bob), (9, -36 + bob), (11, -10), (-11, -10)], shade(skin, 0.88), lw=1.4)
     _poly(ctx, [(-52, -14), (52, -14), (62, 60), (-62, 60)], cloth, lw=2.0)
     _poly(ctx, [(30, -14), (52, -14), (62, 60), (38, 60)], shade(cloth, 0.76), outline=False)
     _poly(ctx, [(-50, -12), (-30, -12), (-36, 30), (-52, 20)], mix(cloth, (1, 1, 1), 0.16), outline=False)
@@ -296,6 +296,9 @@ def _bust(ctx, cols, expr, vis, ph):
     _poly(ctx, [(-10, -14), (10, -14), (0, 4)], shade(skin, 0.95), lw=1.0)
     _seg(ctx, (-50, 26), (50, 40), 7, cols["sash"], outline=False)
     _seg(ctx, (-48, 14), (-20, 40), 0.7, shade(cloth, 0.6), outline=False)
+    # tay áo hai bên thân, vẽ sau thân để còn thấy (bản cũ bị thân che mất)
+    _arm(ctx, (-50, -8), (-58, 52 + bob), shade(cloth, 0.80), skin, bend=-3)
+    _arm(ctx, (50, -8), (58, 52 + bob), shade(cloth, 0.70), skin, bend=3)
     _head(ctx, (0, -50 + bob), 2.3, 4 * math.sin(TAU * ph) + 2, expr, vis, cols)
 
 
