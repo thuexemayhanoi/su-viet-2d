@@ -256,6 +256,222 @@
       "P29-S10"
     ]
   },
+  "MAP_P36": {
+    "kind": "maps",
+    "ten": "Bảng chữ Lạc Thủy 1418 cho P36 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='lac_thuy',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P36-S08": "lac_thuy"
+    },
+    "scenes": [
+      "P36-S08"
+    ]
+  },
+  "MAP_P37": {
+    "kind": "maps",
+    "ten": "Bảng chữ Chí Linh – hai mốc niên đại cho P37 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='chi_linh',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P37-S04": "chi_linh"
+    },
+    "scenes": [
+      "P37-S04"
+    ]
+  },
+  "MAP_P38": {
+    "kind": "maps",
+    "ten": "Bảng năm 1421 · 1422 – chặng tổng hợp cho P38 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='chi_linh_1421',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P38-S05": "chi_linh_1421"
+    },
+    "scenes": [
+      "P38-S05"
+    ]
+  },
+  "MAP_P39": {
+    "kind": "maps",
+    "ten": "Niên biểu chữ 1423 → 1424 – kế Nghệ An cho P39 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='nam_1424',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P39-S01": "nam_1424"
+    },
+    "scenes": [
+      "P39-S01"
+    ]
+  },
+  "MAP_P40": {
+    "kind": "maps",
+    "ten": "Bảng hai trạng thái Tây Đô 1425 cho P40 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='tay_do',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P40-S05": "tay_do"
+    },
+    "scenes": [
+      "P40-S05"
+    ]
+  },
+  "MAP_P41": {
+    "kind": "maps",
+    "ten": "Bảng tên đất Ninh Kiều 1426 cho P41 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='ninh_kieu',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P41-S05": "ninh_kieu"
+    },
+    "scenes": [
+      "P41-S05"
+    ]
+  },
+  "MAP_P44": {
+    "kind": "maps",
+    "ten": "Thẻ Chi Lăng – Mã Yên và hai dòng niên biểu 1427 cho P44 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='chi_lang_ma_yen'|'hai_dong',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P44-S06": "chi_lang_ma_yen",
+      "P44-S11": "hai_dong"
+    },
+    "scenes": [
+      "P44-S06",
+      "P44-S11"
+    ]
+  },
+  "MAP_P45": {
+    "kind": "maps",
+    "ten": "Bảng niên biểu sau Chi Lăng – cuối 1427 cho P45 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='sau_chi_lang',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P45-S02": "sau_chi_lang"
+    },
+    "scenes": [
+      "P45-S02"
+    ]
+  },
+  "MAP_P47": {
+    "kind": "maps",
+    "ten": "Bản đồ khái quát Gia Định – sông Tiền cho P47 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='gia_dinh'|'vung_song',a,progress=0..1) hoặc spec(preset) cho hud.tactical_map; bản đồ khái quát, không tuyến",
+    "scene_presets": {
+      "P47-S03": "gia_dinh",
+      "P47-S09": "vung_song"
+    },
+    "scenes": [
+      "P47-S03",
+      "P47-S09"
+    ]
+  },
+  "MAP_P48": {
+    "kind": "maps",
+    "ten": "Bản đồ khái quát Bắc Hà và dải năm 1785–1788 cho P48 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='bac_ha',a,progress=0..1) hoặc spec(preset) cho hud.tactical_map; bản đồ khái quát, không tuyến",
+    "scene_presets": {
+      "P48-S01": "bac_ha"
+    },
+    "scenes": [
+      "P48-S01"
+    ]
+  },
+  "MAP_P49": {
+    "kind": "maps",
+    "ten": "Thẻ Tết Kỷ Dậu 1789 và tên đất cho P49 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='tet_ky_dau',a,progress=0..1); thẻ chữ trên nền ước lệ, không địa hình, không vị trí",
+    "scene_presets": {
+      "P49-S01": "tet_ky_dau"
+    },
+    "scenes": [
+      "P49-S01"
+    ]
+  },
+  "GFX_TL_P39": {
+    "kind": "graphics",
+    "ten": "Trục năm P39 – kế Nghệ An (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S03'|'S11',a,progress=0..1) hoặc events=[(năm, nhãn)], highlight=năm; chỉ mốc có trong lời dẫn",
+    "scene_presets": {
+      "P39-S03": "S03",
+      "P39-S11": "S11"
+    },
+    "scenes": [
+      "P39-S03",
+      "P39-S11"
+    ]
+  },
+  "GFX_TL_P43": {
+    "kind": "graphics",
+    "ten": "Trục năm P43 – văn thư Bồ Đề 1427 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S03',a,progress=0..1) hoặc events=[(năm, nhãn)], highlight=năm; chỉ mốc có trong lời dẫn",
+    "scene_presets": {
+      "P43-S03": "S03"
+    },
+    "scenes": [
+      "P43-S03"
+    ]
+  },
+  "GFX_TL_P44": {
+    "kind": "graphics",
+    "ten": "Hai dòng niên biểu P44 – năm 1427 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S11',a,progress=0..1) hoặc events=[(năm, nhãn)], highlight=năm; chỉ mốc có trong lời dẫn",
+    "scene_presets": {
+      "P44-S11": "S11"
+    },
+    "scenes": [
+      "P44-S11"
+    ]
+  },
+  "GFX_TL_P45": {
+    "kind": "graphics",
+    "ten": "Trục năm P45 – cuối 1427 và niên biểu Lam Sơn (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S04'|'S12',a,progress=0..1) hoặc events=[(năm, nhãn)], highlight=năm; chỉ mốc có trong lời dẫn",
+    "scene_presets": {
+      "P45-S04": "S04",
+      "P45-S12": "S12"
+    },
+    "scenes": [
+      "P45-S04",
+      "P45-S12"
+    ]
+  },
+  "GFX_TL_P50": {
+    "kind": "graphics",
+    "ten": "Dòng thời gian tổng kết 50 phim – dừng 1789 (mã tạm)",
+    "needs_excel_id": true,
+    "licence": "code trong repo",
+    "dung": "draw(ctx,W,H,t,preset='S13',a,progress=0..1) hoặc events=[(năm, nhãn)], highlight=năm; chỉ mốc có trong lời dẫn",
+    "scene_presets": {
+      "P50-S13": "S13"
+    },
+    "scenes": [
+      "P50-S13"
+    ]
+  },
   "_setting_variants": {
     "BC21": {
       "lau": "bờ bãi lau, không cọc, không bóng cọc; cho cảnh dân sinh P13-S02, P13-S07"
