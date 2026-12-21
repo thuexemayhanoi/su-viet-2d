@@ -39,6 +39,7 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 28 | P34 ~1120 s, ~1140 s | Cận tướng Lã Nghị (nón chóp, giáp xanh): mày + mắt dính dải đen như kính | Sửa mắt/mày tài sản | máy 4 — **đã sửa NV131 rev 2**: người trong khung là Nguyễn Cảnh Chân, không phải Lữ Nghị; mí trên nét cong mảnh, bỏ vạch xám dưới mắt, viền mắt 0,9→0,45 |
 | 29 | P28-S02 ~180 s | Phòng trong nhà trống người dù nhãn "Cảnh tái dựng · lời thoại hư cấu" | Kiểm khung nội cảnh lời dẫn | máy 3 |
 | 30 | P34-S05 ~1120 s (và 21 đoạn khác ở 15 phim) | Thẻ tên "Lữ Nghị · Tướng" đặt trên cận tướng Hậu Trần: thẻ lấy tên đầu tiên trong nhịp, còn khung cận chọn người khác | cardsubj-1: thẻ gọi đúng người đang trong khung; người được nêu tên không có trong khung thì bỏ thẻ | máy 1 |
+| 31 | P01 37:53, P15 46:54, P26 40:42, P27 39:48, P31 15:42, P37 27:48, P46 24:48 + 36:42 + 39:48, P48 23:48 | Lời chào kết ("Hẹn gặp lại…", "Cảm ơn các bạn đã theo dõi…", "Tập phim dừng ở đây…") đặt giữa phim, còn 7–29 phút nữa mới hết: kịch bản trận viết như phim độc lập, ghép vào phim dài thì thành kết sớm | Viết lại 12 câu thành câu chuyển cảnh cùng độ dài, giữ lời chào ở cảnh kết thật; dựng lại director bằng tools/screenplay_director.py | máy 1 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
@@ -60,6 +61,7 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | deep_rev | (#6, #16, #17) | bản sửa mặt nhân vật tới cả cảnh dùng nhân vật theo dàn diễn đã phân giải |
 | cardsubj-1 | #30 | thẻ tên đúng người trong khung (22 đoạn) |
 | NV131 rev 2 | #28 | mắt không còn khung như kính (8 đoạn P34) |
+| lời kết giữa phim | #31 | 12 câu ở 9 kịch bản; 10 đoạn hình + giọng + phối 8 phim |
 
 Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
 
