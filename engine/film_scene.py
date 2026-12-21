@@ -206,6 +206,38 @@ def _short_place(name):
 FICTION_TEXT = "Cảnh tái dựng · lời thoại hư cấu"
 
 
+# ---------------------------------------------------------------- chữ trên màn hình (OST)
+OST_VERSION = "ost-1"
+OST_FILE = os.path.join(ROOT, "screenplay", "onscreen_text.json")
+_OST = {}
+
+
+def ost_data():
+    """{beat_id: {kind, lines, beat, scene}} do tools/claude_ost.py soạn (chỉ chữ có trong nhịp/lời dẫn)."""
+    try:
+        mt = os.path.getmtime(OST_FILE)
+    except OSError:
+        return {}
+    if _OST.get("mt") != mt:
+        with open(OST_FILE, encoding="utf-8") as f:
+            _OST.update(mt=mt, data=json.load(f))
+    return _OST["data"]
+
+
+def ost_entries(dscene):
+    data = ost_data()
+    return [(b, data[b["id"]]) for b in (dscene or {}).get("beats") or [] if b.get("id") in data]
+
+
+def ost_tag(dscene):
+    """OST_VERSION + băm chữ của cảnh, hoặc None: chỉ cảnh có chữ trên màn hình dựng lại khi chữ đổi."""
+    e = ost_entries(dscene)
+    if not e:
+        return None
+    h = zlib.crc32(json.dumps([[b["id"], v["kind"], v["lines"]] for b, v in e], ensure_ascii=False).encode())
+    return f"{OST_VERSION}:{h:08x}"
+
+
 def fiction_tag(ctx, W, H, text, a):
     """nhãn hư cấu nhỏ góc trên phải, đọc được ở 360p, không che mặt (khung cận đặt đầu ≥ 0,10H)."""
     if a <= 0:
@@ -1013,6 +1045,13 @@ class SceneRenderer:
         self.title_card = None
         if self.scene_t0 < 1.0 and self.film.get("title"):
             self.title_card = (self.scene_t0 + 1.0, 6.5, self.film["title"], "Sử Việt 2D")
+        # chữ trên màn hình theo nhịp hình (bảng, tựa, nhãn): từ đầu nhịp, giữ tối đa 9 s (nhãn 14 s, tựa 6,5 s)
+        self.ost_windows = []
+        for b, v in ost_entries(self.sp):
+            o0 = b["start_ms"] / 1000.0 + 0.6
+            o1 = min(b["end_ms"] / 1000.0 - 0.4, o0 + {"label": 14.0, "title": 6.5}.get(v["kind"], 9.0))
+            if o1 - o0 >= 2.0:
+                self.ost_windows.append((o0, o1 - o0, v["kind"], v["lines"]))
         settings = load_data("settings")
         self.place_captions = []
         prev_sid = None
@@ -2283,6 +2322,14 @@ class SceneRenderer:
         for (a0, a1) in self.fiction_windows:
             if a0 - 0.4 <= t <= a1 + 0.4:
                 fa = max(fa, min(1.0, (t - a0 + 0.4) / 0.4, (a1 + 0.4 - t) / 0.4))
+        # chữ trên màn hình: không đè bản đồ/trục năm, tạm ẩn ở khung cận mặt; nhãn "hư cấu" nhường nhãn hư cấu góc phải
+        if s.mode not in ("map", "close") and not s.timeline and not s.gfx:
+            for (o0, odur, kind, lines) in self.ost_windows:
+                if kind == "label" and fa > 0 and "hư cấu" in lines[0].lower():
+                    continue
+                oa = alpha(o0, odur, 0.5)
+                if oa > 0:
+                    hud.ost_card(ctx, W, H, kind, lines, oa)
         if fa > 0:
             fiction_tag(ctx, W, H, FICTION_TEXT, fa)
 

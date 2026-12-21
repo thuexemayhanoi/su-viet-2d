@@ -890,6 +890,9 @@ def task_hash(task, rver, names=None):
     card = card_version(task)
     if card:            # thẻ tên cho nhịp 'Thẻ <tên>': chỉ cảnh có nhịp đó dựng lại
         obj["card"] = card
+    ost = ost_version(task)
+    if ost:             # chữ trên màn hình theo nhịp hình: chỉ cảnh có chữ (và khi chữ đổi) dựng lại
+        obj["ost"] = ost
     march = march_version(task)
     if march:           # đạo quân hành tiến theo lời dẫn: chỉ 28 cảnh trận đó dựng lại
         obj["march"] = march
@@ -897,6 +900,13 @@ def task_hash(task, rver, names=None):
     if crowd:           # đám đông theo nhịp hình: chỉ các cảnh trận được thêm người dựng lại
         obj["crowd"] = crowd
     return hobj(obj, 24)
+
+
+def ost_version(task):
+    if task["seg"]["renderer"] != "film_scene":
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    return fs.ost_tag(task.get("dscene")) if hasattr(fs, "ost_tag") else None
 
 
 def crowd_version(task):

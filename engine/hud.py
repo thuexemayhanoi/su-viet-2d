@@ -243,3 +243,50 @@ def mobile_subtitle(ctx,W,H,text,a):
         ctx.set_source_rgba(1,.976,.90,a)
         ctx.fill()
     ctx.restore()
+
+
+def ost_card(ctx, W, H, kind, lines, a):
+    """chữ trên màn hình theo nhịp hình (OST): bảng giấy góc trên trái, dưới chú thích địa danh,
+    trên vùng phụ đề. kind: board (1–3 dòng), title (tựa chương, chữ lớn), label (nhãn ngắn)."""
+    if a <= 0 or not lines:
+        return
+    ctx.save()
+    if kind == "label":
+        ctx.select_font_face(FONT, 1, 1)
+        fs = H * 0.032
+        ctx.set_font_size(fs)
+        e = ctx.text_extents(lines[0])
+        x, y, pad = W * 0.03, H * 0.135, fs * 0.55
+        ctx.set_source_rgba(0, 0, 0, 0.5 * a)
+        ctx.rectangle(x, y, e.x_advance + 2 * pad, fs * 1.7); ctx.fill()
+        ctx.move_to(x + pad, y + fs * 1.18)
+        ctx.set_source_rgba(0.98, 0.86, 0.55, a); ctx.show_text(lines[0])
+        ctx.restore()
+        return
+    fs = H * (0.052 if kind == "title" else 0.040)
+    ctx.select_font_face(FONT, 0, 1)
+    ctx.set_font_size(fs)
+    widths = [ctx.text_extents(t).x_advance for t in lines]
+    maxw = W * 0.46
+    k = min(1.0, maxw / max(widths)) if widths else 1.0
+    if k < 1.0:
+        fs *= k
+        ctx.set_font_size(fs)
+        widths = [w * k for w in widths]
+    pad, lh = fs * 0.75, fs * 1.32
+    w = max(widths) + 2 * pad
+    h = lh * len(lines) + pad * 1.1
+    x, y = W * 0.03, H * 0.135
+    # giấy dó: nền ngà, viền mực nâu, đường chỉ trong
+    ctx.set_source_rgba(0.95, 0.90, 0.78, 0.94 * a)
+    ctx.rectangle(x, y, w, h); ctx.fill()
+    ctx.set_line_width(max(1.5, H * 0.003))
+    ctx.set_source_rgba(0.42, 0.29, 0.16, 0.95 * a)
+    ctx.rectangle(x, y, w, h); ctx.stroke()
+    ctx.set_line_width(max(1.0, H * 0.0012))
+    ctx.rectangle(x + fs * 0.22, y + fs * 0.22, w - fs * 0.44, h - fs * 0.44); ctx.stroke()
+    ctx.set_source_rgba(0.20, 0.12, 0.06, a)
+    for i, t in enumerate(lines):
+        ctx.move_to(x + pad, y + pad * 0.55 + lh * (i + 0.78))
+        ctx.show_text(t)
+    ctx.restore()
