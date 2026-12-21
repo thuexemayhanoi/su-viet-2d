@@ -25,6 +25,40 @@ from .film_stage import load_asset, load_data
 
 # ---------------------------------------------------------------- khẩu hình
 _TONES = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323"}
+
+# disarm-1 (21/12, báo cáo P14): tài sản vẽ vũ khí cầm tay qua hàm riêng (_glaive, _sword, _spear…) mà draw()
+# chưa nhận armed= thì cảnh trong nhà/đời thường không cất được vũ khí (Lê Hoàn chĩa trường đao về Dương Vân Nga
+# và vua nhỏ trong điện). Nay SpriteBank tạm thay các hàm vũ khí cầm tay đó bằng hàm rỗng khi cảnh xin armed=False;
+# giữ nỏ (vật cốt truyện P01), gươm đeo hông, cung đeo lưng, khiên.
+DISARM_VERSION = "disarm-1"
+_HELD_WEAPON = re.compile(r"^_(sword|swords|saber|sabre|blade|dao|glaive|spear|halberd|kich|axe|riu|mace|club|pike|kiem|guom|giao)$")
+_DISARM_KEY = "__disarm__"
+
+
+def _noop(*_a, **_k):
+    return None
+
+
+def held_weapon_helpers(mod):
+    """tên các hàm vẽ vũ khí cầm tay của mô-đun tài sản (không tính nỏ, gươm đeo hông, cung đeo lưng, khiên)."""
+    if mod is None or not DISARM_VERSION:
+        return ()
+    return tuple(sorted(n for n, v in vars(mod).items() if callable(v) and _HELD_WEAPON.match(n)))
+
+
+def stub_disarm(mod):
+    """True khi tài sản chỉ cất được vũ khí bằng cách thay hàm vũ khí (draw không nhận armed=)."""
+    if mod is None or not DISARM_VERSION:
+        return False
+    try:
+        ps = inspect.signature(mod.draw).parameters
+    except (TypeError, ValueError, AttributeError):
+        return False
+    if "armed" in ps or any(p.kind == p.VAR_KEYWORD for p in ps.values()):
+        return False
+    return bool(held_weapon_helpers(mod))
+
+
 _WORD = re.compile(r"[^\W\d_]+|[,.;:!?…]+", re.UNICODE)
 
 
@@ -192,7 +226,11 @@ class Actor:
                     warnings.append(f"thiếu tài sản nhân vật {self.asset_id} ({self.name}); dùng hình người trung tính")
             elif err and warnings is not None:
                 warnings.append(f"nhân vật {self.asset_id}: {err}")
-        self.height = float(getattr(self.mod, "META", {}).get("height", 1.0) or 1.0) if self.mod else 1.0
+        meta = (getattr(self.mod, "META", None) or {}) if self.mod else {}
+        # tài sản trẻ em tự nhân META height khi vẽ (ctx.scale) → khai "self_scaled": sân khấu không nhân lần hai
+        # (21/12, P14-S02: Đinh Toàn 0,62 bị nhân hai lần, cao ~0,38 Thái hậu như búp bê)
+        self.stature = float(meta.get("height", 1.0) or 1.0)     # tầm vóc thật (so người lớn), cho logic/kiểm thử
+        self.height = 1.0 if meta.get("self_scaled") else self.stature
 
     def refresh(self):
         if self.mod is not None:
@@ -215,7 +253,8 @@ class Actor:
                 src = inspect.getsource(mod)
             except (OSError, TypeError):
                 src = ""
-            hit = (id(mod), "_weapon(" in src or "_ARMED" in src)     # _ARMED: tài sản vẽ qua rig.draw_human
+            hit = (id(mod), "_weapon(" in src or "_ARMED" in src      # _ARMED: tài sản vẽ qua rig.draw_human
+                   or stub_disarm(mod))                              # disarm-1: hàm vũ khí cầm tay riêng
             self._armed = hit
         return hit[1]
 
@@ -252,7 +291,11 @@ class SpriteBank:
         if any(p.kind == p.VAR_KEYWORD for p in ps.values()):
             return dict(opts)
         out = {k: v for k, v in opts.items() if k in ps}
+        if opts.get("armed") is False and "armed" not in ps and stub_disarm(actor.mod):
+            out[_DISARM_KEY] = True          # disarm-1: _draw_asset thay hàm vũ khí cầm tay bằng hàm rỗng
         for k in opts:
+            if k == "armed" and out.get(_DISARM_KEY):
+                continue
             if k not in ps and (actor.id, k) not in self._noopt:
                 self._noopt.add((actor.id, k))
                 if self.warn is not None:
@@ -275,6 +318,20 @@ class SpriteBank:
             _draw_look(ctx, actor, view, anim, ph)
 
     def _draw_asset(self, ctx, actor, view, anim, ph, expr, mouth, opts=None):
+        mod = actor.mod
+        opts = dict(opts or {})
+        stubs = {}
+        if opts.pop(_DISARM_KEY, False) and mod is not None:
+            for n in held_weapon_helpers(mod):
+                stubs[n] = getattr(mod, n)
+                setattr(mod, n, _noop)
+        try:
+            self._draw_asset_inner(ctx, actor, view, anim, ph, expr, mouth, opts)
+        finally:
+            for n, f in stubs.items():
+                setattr(mod, n, f)
+
+    def _draw_asset_inner(self, ctx, actor, view, anim, ph, expr, mouth, opts):
         mod = actor.mod
         if mod is not None and (actor.id, view) not in self.errors:
             try:
@@ -406,7 +463,9 @@ class SpriteBank:
             ext = self.extents(actor, "full")[1]
             if top is None:
                 top = ext
-            self.bbox[key] = clamp(max(top, ext), -160.0, -80.0)
+            # kẹp dưới −50 (trước là −80): tài sản trẻ con tự vẽ thấp (NV062 Đinh Toàn cao 62 đơn vị) bị coi như
+            # cao 80 → máy ngắm trên đầu, đầu tụt xuống đáy khung (21/12, P14-S02 ~200 s)
+            self.bbox[key] = clamp(max(top, ext), -160.0, -50.0)
         return self.bbox[key]
 
     def bust_eye(self, actor):

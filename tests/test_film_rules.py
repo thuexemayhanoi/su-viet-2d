@@ -250,7 +250,8 @@ class CastRuleTests(unittest.TestCase):
         # vai có tài sản riêng engine/assets/characters/<cast_role>.py thì dựng bằng tài sản đó
         self.assertEqual(roles["BAC_HA_CON"].asset_id, "BAC_HA_CON")
         self.assertEqual(roles["BAC_HA_CHA"].asset_id, "BAC_HA_CHA")
-        self.assertLess(roles["BAC_HA_CON"].height, roles["BAC_HA_CHA"].height)
+        # stature: tầm vóc thật; height là hệ số sân khấu (=1 với tài sản trẻ em tự nhân height khi vẽ)
+        self.assertLess(roles["BAC_HA_CON"].stature, roles["BAC_HA_CHA"].stature)
         spk = {c.speaker for c in r.cues}
         self.assertFalse({"Quân lính"} & spk, "lời 'Quân lính' phải gán cho vai cụ thể")
 

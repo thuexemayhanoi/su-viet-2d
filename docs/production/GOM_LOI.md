@@ -40,6 +40,14 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 29 | P28-S02 ~180 s | Phòng trong nhà trống người dù nhãn "Cảnh tái dựng · lời thoại hư cấu" | Kiểm khung nội cảnh lời dẫn | máy 3 |
 | 30 | P34-S05 ~1120 s (và 21 đoạn khác ở 15 phim) | Thẻ tên "Lữ Nghị · Tướng" đặt trên cận tướng Hậu Trần: thẻ lấy tên đầu tiên trong nhịp, còn khung cận chọn người khác | cardsubj-1: thẻ gọi đúng người đang trong khung; người được nêu tên không có trong khung thì bỏ thẻ | máy 1 |
 | 31 | P01 37:53, P15 46:54, P26 40:42, P27 39:48, P31 15:42, P37 27:48, P46 24:48 + 36:42 + 39:48, P48 23:48 | Lời chào kết ("Hẹn gặp lại…", "Cảm ơn các bạn đã theo dõi…", "Tập phim dừng ở đây…") đặt giữa phim, còn 7–29 phút nữa mới hết: kịch bản trận viết như phim độc lập, ghép vào phim dài thì thành kết sớm | Viết lại 12 câu thành câu chuyển cảnh cùng độ dài, giữ lời chào ở cảnh kết thật; dựng lại director bằng tools/screenplay_director.py | máy 1 |
+| 32 | P14-S02, S06, S09 (máy 2, ~20:53) | Lê Hoàn cầm kích chĩa về Thái hậu/vua nhỏ trong cung | disarm-1: tài sản có hàm vũ khí cầm tay (_sword, _glaive, _spear…) mà draw() chưa nhận armed= → trong nhà/cảnh đời thường tạm thay các hàm đó bằng hàm rỗng; giữ nỏ (vật cốt truyện P01), kiếm đeo hông, cung sau lưng, khiên | máy 2 |
+| 33 | P23 (BC38) ~236 s, ~239,5 s | Người dân đứng trên mặt nước (chân nằm trong dải nước) | bank2: người đời sống ở cảnh có nước đứng sâu tối đa tới mép bờ; người bị mép trên/dưới khung cắt đầu hoặc chân thì không vẽ trong shot đó | máy 3 |
+| 34 | P12-S09 ~33:00 | Vòng tối quanh "mắt phải" lính trẻ NV058 | Tai ở (−0,66R; 0,04) bán kính 0,17R nằm trọn trong mặt, viền + lõi tối thành vòng → NV058 rev 3: tai vẽ trước đầu ở mép sau, chỉ nửa ngoài lộ ra | máy 2 |
+| 35 | P32-S08__T51-S03 ~2880 s | Phạm Ngũ Lão: mảng tóc + dây đỏ che mắt trái (sau rev 3 vẫn còn) | NV098 rev 4: bỏ quai nón đỏ dọc má, tai ra mép đầu (−0,80R), tóc mai mảnh trước tai, tóc sau đầu chỉ tới ngang tai | máy 4 |
+| 36 | P14-S02 ~200 s (và các khung đơn vua nhỏ) | Cận Đinh Toàn: đầu tụt xuống đáy khung, nửa mặt bị cắt; trong khung rộng vua cao ~0,38 Thái hậu như búp bê | head_top kẹp dưới −80 trong khi tài sản trẻ em vẽ cao 62–68 → máy ngắm trên đầu; tài sản trẻ em tự nhân META height khi vẽ và sân khấu nhân lần hai. Kẹp dưới −50; META "self_scaled" cho NV062, P47_CON, BAC_HA_CON (vua ~0,62 Thái hậu) | máy 1 |
+| 37 | P32 khối phụ đề 296 @1503,75 s | Phụ đề sớm 4,07 s so với tiếng (nghe lại ASR) | Chờ máy 4 gửi chữ khối 295–297 và mục asr_sync để xác định do câu đọc chậm, khoảng lặng đầu câu hay ASR khớp nhầm | máy 4 |
+| 38 | P12-S09/S10, P14 (L47–57) | Nội cảnh cung/nhà đêm tối, bố cục cung lặp | Chưa sửa | máy 2 |
+| 39 | P13 (~8/53 khung), P20, P22 | Khung lời dẫn sông trống người, chèn cảnh tĩnh | Chưa sửa | máy 2, 3 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
 
@@ -62,6 +70,10 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | cardsubj-1 | #30 | thẻ tên đúng người trong khung (22 đoạn) |
 | NV131 rev 2 | #28 | mắt không còn khung như kính (8 đoạn P34) |
 | lời kết giữa phim | #31 | 12 câu ở 9 kịch bản; 10 đoạn hình + giọng + phối 8 phim |
+| disarm-1 | #32 | cất vũ khí cầm tay trong nhà cho tài sản chưa có armed= (giữ nỏ, kiếm đeo, cung lưng, khiên) |
+| bank2 | #33 | người đời sống không đứng trên nước; bỏ người bị mép khung cắt đầu/chân |
+| NV058 rev 3, NV098 rev 4 | #34, #35 | tai ra mép đầu; bỏ quai đỏ dọc má NV098 |
+| head_top −50 + self_scaled | #36 | vua nhỏ cao đúng tỉ lệ, khung đơn đặt đầu ở 1/3 trên |
 
 Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
 

@@ -85,7 +85,11 @@ LIFE_VERSION = "life-1"
 LIFE_FOREIGN = {"BC07", "BC27", "BC28", "BC30", "BC32", "BC35", "BC52", "BC74", "BC75", "BC76"}
 LIFE_GUARDS = {"fortress", "fortress_stone", "camp", "fort_small", "mountain_pass"}
 LIFE_WATER = "boat1"     # sông/biển: thêm một thuyền lớn có người chèo ở giữa dòng (21/12, báo cáo P31)
-LIFE_RIVERBANK = "bank1"  # sông có bờ gần dưới dải nước: thêm 1 người đứng + 1 người đi trên bờ (21/12, báo cáo P26 BC42 vắng)
+LIFE_RIVERBANK = "bank1"
+# bank2 (21/12, báo cáo P23 BC38): người đứng trên bờ đặt depth 1,6 → chân y = sàn − 0,08H lọt vào dải nước
+# (người đứng giữa sông/hồ). Nay giới hạn depth để chân luôn dưới mép dưới dải nước; bờ quá mỏng thì không đặt.
+# Kèm: khung sân khấu cắt đầu/chân người sinh hoạt theo mép trên/dưới (người khổng lồ mất đầu) → bỏ người đó.
+LIFE_BANK_VERSION = "bank2"  # sông có bờ gần dưới dải nước: thêm 1 người đứng + 1 người đi trên bờ (21/12, báo cáo P26 BC42 vắng)
 LIFE_SHORE = "shore1"    # sông/đầm không có dải nước ngang (bãi triều, nhìn từ trên): người đi lại trên bãi (21/12, P12)
 LIFE_TEMPLE = "temple1"  # đền/chùa (preset temple): một người dâng hương đứng ở sân (21/12, báo cáo P19-S08 BC33 đêm vắng)
 LIFE_PALACE = "guard1"   # cung điện: hai lính gác đứng hai bên (21/12, báo cáo P11: sân cung vắng)
@@ -524,6 +528,50 @@ def flagtext_tag(film_plan, dscene, lscene):
     for a in r.actors.values():
         if getattr(a, "unit", None) == "flag" and (a.kit or {}).get("chu_tren_co"):
             return FLAGTEXT_VERSION
+    return None
+
+
+def bank_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """LIFE_BANK_VERSION khi trong đoạn [t0, t1] người sinh hoạt đổi chỗ đứng (bờ sông) hoặc bị bỏ vì khung cắt
+    đầu/chân (bank2). So sánh dàn người sinh hoạt và tập người ẩn từng shot khi bật/tắt phiên bản."""
+    global LIFE_BANK_VERSION
+    if not LIFE_BANK_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    ver = LIFE_BANK_VERSION
+    try:
+        a = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+        LIFE_BANK_VERSION = None
+        b = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        LIFE_BANK_VERSION = ver
+    if not a.life and not b.life:
+        return None
+    la = sorted((x.id, round(x.depth, 3)) for x in a.life)
+    lb = sorted((x.id, round(x.depth, 3)) for x in b.life)
+    ha = [(round(x.t0, 2), sorted(x.hide)) for x in a.shots if x.t1 > lo and x.t0 < hi]
+    hb = [(round(x.t0, 2), sorted(x.hide)) for x in b.shots if x.t1 > lo and x.t0 < hi]
+    return ver if (la != lb or ha != hb) else None
+
+
+def disarm_tag(film_plan, dscene, lscene):
+    """film_cast.DISARM_VERSION khi cảnh trong nhà/đời thường có nhân vật mà tài sản chỉ cất vũ khí được bằng cách
+    thay hàm vũ khí cầm tay (draw chưa nhận armed=), vd NV059 Lê Hoàn cầm trường đao trong điện (P14)."""
+    from .film_cast import DISARM_VERSION, stub_disarm
+    if not DISARM_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    if not (r.stage.interior or r.domestic):
+        return None
+    for a in r.actors.values():
+        if stub_disarm(getattr(a, "mod", None)):
+            return DISARM_VERSION
     return None
 
 
@@ -1431,6 +1479,12 @@ class SceneRenderer:
                     v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
                 if not (LIFE_RIVERBANK and y1 <= 0.86 * self.H and not foreign):
                     return
+                if LIFE_BANK_VERSION:
+                    dmax = (st.floor - (y1 + 0.012 * self.H)) / (0.05 * self.H)
+                    if dmax < 0:
+                        return
+                    self._life_people(guards=False, kit="K28", n_walk=0, stand_depth=min(1.6, dmax))
+                    return
                 self._life_people(guards=False, kit="K28", n_walk=0)
                 return
             if self.scene_sid in LIFE_FOREIGN or not LIFE_SHORE:
@@ -1459,7 +1513,7 @@ class SceneRenderer:
         kit = fkit or (self._army_kit() if guards else "K28")
         self._life_people(guards, kit, n_walk=2)
 
-    def _life_people(self, guards, kit, n_walk=2, walk_depth=None, spots=None):
+    def _life_people(self, guards, kit, n_walk=2, walk_depth=None, spots=None, stand_depth=None):
         used = [a.x for ids in self.beat_cast.values() for a in (self.actors[i] for i in ids)]
         spots = spots or [0.14, 0.86, 0.30, 0.70]
         stand_x = next((x for x in spots if all(abs(x - u) >= 0.12 for u in used)), None)
@@ -1484,7 +1538,7 @@ class SceneRenderer:
             a.cues = []
             a.life = mode
             if mode == "stand":
-                a.depth = 1.6
+                a.depth = 1.6 if stand_depth is None else stand_depth
                 a.x = x
                 a.facing = 1 if x < 0.5 else -1
             else:
@@ -1530,6 +1584,16 @@ class SceneRenderer:
                         s.hide.add(a.id)
                         s.lifecam = True
                         break
+                    if LIFE_BANK_VERSION and inside:
+                        # bank2: mép trên/dưới khung cắt đầu hoặc chân người sinh hoạt → bỏ người đó trong shot
+                        _, fy, top, _ = self._body(a)
+                        cam = self.cam_at(s, t)
+                        _, y_top, _ = self.stage.project(cam, 0.0, top, 1.0)
+                        _, y_foot, _ = self.stage.project(cam, 0.0, fy, 1.0)
+                        if y_top < 0 or y_foot > self.H:
+                            s.hide.add(a.id)
+                            s.lifecam = True
+                            break
             # hai người sinh hoạt chồng gần trùng nhau (người đi đuổi kịp người kia): bỏ người ở xa hơn
             vis = [a for a in self.life if a.id not in s.hide]
             for i, a in enumerate(vis):

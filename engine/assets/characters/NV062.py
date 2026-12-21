@@ -2,7 +2,7 @@
 """NV062 - Đinh Toàn, vua nhỏ 6 tuổi (979-980), mặc long bào. Cutout bằng pycairo."""
 import math
 
-META = {"id": "NV062", "ten": "Đinh Toàn", "height": 0.62}
+META = {"id": "NV062", "ten": "Đinh Toàn", "height": 0.62, "self_scaled": True}   # draw() tự nhân height
 TAU = math.tau
 OUTLINE = (0.10, 0.07, 0.05)
 GOLD = (0.961, 0.690, 0.318)

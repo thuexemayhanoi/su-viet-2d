@@ -128,9 +128,6 @@ def _face(ctx, cx, cy, R, expr, mouth, skin):
 
     lid = {"angry": 0.35, "determined": 0.30, "smile": 0.25, "sad": 0.10}.get(expr, 0.0)
     er = {"fear": 0.15, "shout": 0.13}.get(expr, 0.12)
-    # tai: sau đầu (vòng tai cũ ở -0,12 ôm mắt xa, trông như kính một mắt — 21/12, như QC01)
-    _circle(ctx, *P(-0.66, 0.04), 0.17 * R, skin)
-    _circle(ctx, *P(-0.64, 0.04), 0.07 * R, shade(skin, 0.8), outline=False)
     # mắt (gần và xa)
     for ex, sc in ((0.2, 1.0), (-0.2, 0.8)):
         ec = P(ex, -0.1)
@@ -213,6 +210,11 @@ def _hat(ctx, cx, cy, R, style, K):
 
 
 def _head(ctx, hc, R, K, expr, mouth):
+    # tai: vẽ trước đầu, ở mép sau, chỉ nửa ngoài lộ ra. 21/12 lần 2, báo cáo máy 2 (P12 ~33:00): tai ở
+    # (−0,66; 0,04) bán kính 0,17R nằm trọn trong mặt (đầu bán kính R), viền tai và lõi tối thành vòng quanh mắt
+    _ell(ctx, hc[0] - 0.96 * R, hc[1] + 0.08 * R, 0.15 * R, 0.21 * R, K["da"], lw=1.2)
+    _seg(ctx, (hc[0] - 1.02 * R, hc[1] + 0.0 * R), (hc[0] - 1.0 * R, hc[1] + 0.16 * R), 1.0,
+         shade(K["da"], 0.72), outline=False)
     _circle(ctx, hc[0], hc[1], R, shade(K["da"], 0.8))              # nửa tối
     _circle(ctx, hc[0] - 0.5, hc[1] - 0.5, R - 0.9, K["da"], outline=False)  # nửa sáng
     # búi tóc nối với tóc gáy (sau đầu, dưới nón)

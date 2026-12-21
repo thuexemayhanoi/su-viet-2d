@@ -8,7 +8,7 @@ cam = vật cầm tay ("giay"|"but"|"vai"|"tui"|"nan"|"goi"|None), gio = xách g
 """
 from engine.assets.characters._dan_thuong import draw_role
 
-META = {"id": "P47_CON", "ten": "Con ở bến (vai hư cấu P47)", "height": 0.68, "provisional": True, "fictional": True}
+META = {"id": "P47_CON", "ten": "Con ở bến (vai hư cấu P47)", "height": 0.68, "self_scaled": True, "provisional": True, "fictional": True}
 CFG = dict(sex="nam", age="tre", hair="chom", top="canh", top_col=(0.68, 0.51, 0.33), pants=(0.32, 0.26, 0.21),
            quan_ngan=True, chan="tran", cam="goi", skin="#BE8656")
 CFG["height"] = META["height"]

@@ -61,10 +61,7 @@ def _hat(ctx, cx, cy, R, kit):
     L = (cx - 1.22 * R, by + 0.14 * R)
     Rr = (cx + 1.18 * R, by - 0.04 * R)
     ap = (cx - 0.05 * R, by - 1.0 * R)
-    # quai nón bên má trái (sau tai)
-    # 21/12 (P32 T51-S03 lần 2): quai chạy chéo qua má trông như che mắt → men theo quai hàm phía sau tai
-    _seg(ctx, (cx - 0.86 * R, by + 0.12 * R), (cx - 0.66 * R, cy + 0.74 * R),
-         max(1.0, 0.07 * R), (0.55, 0.12, 0.10), outline=False)
+    # quai nón: bỏ (21/12 lần 3, P32 T51-S03 ~2880 s: dây đỏ dọc má trái vẫn đọc như dây che mắt)
     _poly(ctx, [L, Rr, ap], col, lw=max(1.4, 0.12 * R))
     _poly(ctx, [(cx + 0.05 * R, by - 0.02 * R), Rr, ap], shade(col, 0.68), outline=False)
     _seg(ctx, (cx - 0.9 * R, by - 0.05 * R), (cx - 0.12 * R, by - 0.82 * R),
@@ -126,12 +123,13 @@ def _face(ctx, cx, cy, R, skin, expr, mouth):
     ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
     ctx.restore()
     # tai sau má (21/12, báo cáo P32 T51-S03: tai ở -0,14R sát mắt trông như kính một mắt) → dời ra sau, nhỏ lại
-    ear(ctx, cx - 0.56 * R, cy + 0.12 * R, 0.18 * R, skin)
-    # tóc mai sát tai (bản cũ ở -0,10R…-0,24R: dải đen giữa má, trông như che mắt)
-    _seg(ctx, (cx - 0.36 * R, cy - 0.52 * R), (cx - 0.42 * R, cy - 0.02 * R),
-         max(1.4, 0.13 * R), HAIR, outline=False)
+    # 21/12 lần 3 (P32 T51-S03 ~2880 s): tai ở −0,56R vẫn nằm trong mặt, tóc sau đầu xuống tới +0,46R phủ nửa
+    # má trái → tai ra sát mép đầu, tóc mai mảnh ngay trước tai, tóc sau đầu chỉ tới ngang tai
+    ear(ctx, cx - 0.80 * R, cy + 0.10 * R, 0.17 * R, skin)
+    _seg(ctx, (cx - 0.62 * R, cy - 0.46 * R), (cx - 0.66 * R, cy - 0.14 * R),
+         max(1.0, 0.08 * R), HAIR, outline=False)
     # tóc: phần sau đầu và mái mỏng, chân tóc cao để lộ mày
-    ctx.new_path(); ctx.arc(cx, cy, R * 1.02, math.pi * 0.85, math.pi * 1.62)
+    ctx.new_path(); ctx.arc(cx, cy, R * 1.02, math.pi * 1.02, math.pi * 1.62)
     ctx.line_to(cx + 0.20 * R, cy - 0.66 * R)
     ctx.line_to(cx - 0.30 * R, cy - 0.40 * R)
     ctx.close_path()

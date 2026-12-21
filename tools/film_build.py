@@ -971,6 +971,12 @@ def task_hash(task, rver, names=None):
     cardsubj = cardsubj_version(task)
     if cardsubj:        # thẻ tên gọi đúng người trong khung (hoặc bỏ): chỉ đoạn có thẻ đổi dựng lại
         obj["cardsubj"] = cardsubj
+    disarm = disarm_version(task)
+    if disarm:          # cất vũ khí cầm tay trong nhà cho tài sản chưa có armed=: chỉ cảnh đó dựng lại
+        obj["disarm"] = disarm
+    bank = bank_version(task)
+    if bank:            # người sinh hoạt đứng trên bờ (không trên mặt nước), bỏ người bị cắt đầu/chân
+        obj["bank"] = bank
     flagtext = flagtext_version(task)
     if flagtext:        # chữ trên cờ không lật gương khi người cầm cờ quay trái; chỉ cảnh có cờ có chữ dựng lại
         obj["flagtext"] = flagtext
@@ -1079,6 +1085,27 @@ def cardsubj_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.cardsubj_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def disarm_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "disarm_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.disarm_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def bank_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "bank_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.bank_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def flagtext_version(task):
