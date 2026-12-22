@@ -1,0 +1,144 @@
+{
+ "film_id": "P12",
+ "series": "Sử Việt 2D",
+ "part": "Phần 2 – Giành lại độc lập",
+ "title": "Ngô Quyền II – Rừng cọc dưới sông | Phần 2 – Giành lại độc lập | Sử Việt 2D",
+ "title_len": 75,
+ "description": "Ngô Quyền II – Rừng cọc dưới sông. Năm 938, sau khi Ngô Quyền làm chủ Đại La, nguy cơ Nam Hán can thiệp chưa được giải quyết. Sử ghi sự chuẩn bị ở Bạch Đằng và bãi cọc; người dân sông nước, môi trường thủy triều là nền tảng kể chuyện. “Khiêu chiến nhử địch” mở “Bạch Đằng 938”, không phải một trận thắng độc lập.\n\nChương:\n0:00 Buổi sớm trên dòng sông rộng, sương còn đọng trên mặt nước\n4:00 Hư cấu: Cả hai nhân vật đều là sáng tác\n8:00 Lại gần mặt nước, bầu trời in xuống rồi vỡ ra theo từng gợn sóng\n12:00 Câu chuyện dòng sông không độc lập với tình hình chính trị đã …\n16:00 Bãi cọc Bạch Đằng là hình tượng nổi tiếng trong lịch sử\n20:00 Hư cấu: Chiều xuống bên bờ sông, một người kéo chiếc giỏ lên bờ\n24:00 Hoàng hôn buông xuống trên dòng sông rộng\n28:00 Khiêu chiến nhử địch\n33:00 Cảnh chờ đợi hoàn toàn hư cấu\n37:00 Sương sáng phủ một mặt sông trống\n41:00 Chạng vạng buông xuống bờ sông\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #NgôQuyền #Năm938",
+ "keywords": [
+  "Ngô Quyền",
+  "Lưu Hoằng Tháo",
+  "Ngô Quyền II – Rừng cọc dưới sông",
+  "năm 938",
+  "Phần 2 – Giành lại độc lập",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Ngô Quyền II",
+  "Rừng cọc dưới sông"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#NgôQuyền",
+  "#Năm938"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P12-S01",
+   "title": "Buổi sớm trên dòng sông rộng, sương còn đọng trên mặt nước"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P12-S02",
+   "title": "Hư cấu: Cả hai nhân vật đều là sáng tác"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P12-S03",
+   "title": "Lại gần mặt nước, bầu trời in xuống rồi vỡ ra theo từng gợn sóng"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P12-S04",
+   "title": "Câu chuyện dòng sông không độc lập với tình hình chính trị đã …"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P12-S05",
+   "title": "Bãi cọc Bạch Đằng là hình tượng nổi tiếng trong lịch sử"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P12-S06",
+   "title": "Hư cấu: Chiều xuống bên bờ sông, một người kéo chiếc giỏ lên bờ"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P12-S07",
+   "title": "Hoàng hôn buông xuống trên dòng sông rộng"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P12-S08",
+   "title": "Khiêu chiến nhử địch"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P12-S09",
+   "title": "Cảnh chờ đợi hoàn toàn hư cấu"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P12-S10",
+   "title": "Sương sáng phủ một mặt sông trống"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P12-S11",
+   "title": "Chạng vạng buông xuống bờ sông"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P12.srt",
+ "caption_language": "vi",
+ "thumbnail": "P12_thumbnail.jpg",
+ "thumbnail_bytes": 182087,
+ "thumbnail_frame_s": 1770.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư/Tập II/Cuốn thứ năm/Đời Nam Bắc phân tranh",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_n%C4%83m/%C4%90%E1%BB%9Di_Nam_B%E1%BA%AFc_ph%C3%A2n_tranh"
+  },
+  {
+   "title": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+  },
+  {
+   "title": "10 trận thủy chiến kinh điển trong sử Việt (1)",
+   "publisher": "Bảo tàng Lịch sử quốc gia (tổng hợp)",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/14277/10-tran-thuy-chien-kinh-djien-trong-su-viet-1.html"
+  },
+  {
+   "title": "Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S14",
+   "S15",
+   "S24",
+   "S59"
+  ],
+  "historical_limits": "Không tái dựng vị trí/cấu tạo bãi cọc, trình tự hành động, giờ nước, đường đi tàu hay bố trí cụ thể; cảnh sông chỉ minh họa. NV057/NV058 hư cấu. Không lấy di vật Cao Quỳ (1288 theo nghiên cứu) làm vật chứng 938. Tên phim Rừng cọc là hình tượng văn học, không thống kê cọc.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

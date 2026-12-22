@@ -1,0 +1,140 @@
+{
+ "film_id": "P16",
+ "series": "Sử Việt 2D",
+ "part": "Phần 3 – Nhà Lý chống Tống",
+ "title": "Lý Thường Kiệt I – Tiên phát chế nhân | Phần 3 – Nhà Lý chống Tống | Sử Việt 2D",
+ "title_len": 79,
+ "description": "Lý Thường Kiệt I – Tiên phát chế nhân. Tình hình Lý–Tống trở nên căng thẳng trong thập niên 1070. Năm 1075, dưới triều Lý Nhân Tông, Lý Thường Kiệt và các thủ lĩnh tham gia chiến dịch Khâm–Liêm–Ung.\n\nChương:\n0:00 Nhìn từ một bến nước yên tĩnh\n3:00 Triều vua Lý Nhân Tông có nhiều người giữ trọng trách\n6:00 Hư cấu: Trong một đoạn tái dựng, hai người đi qua bến nước …\n9:00 Trong những ghi chép về năm 1075\n12:00 Trận Khâm Châu\n20:00 Sau chặng Khâm Châu, tài liệu cho biết địa danh này rơi vào tay …\n23:00 Tên Liêm Châu xuất hiện như một chặng tiếp theo trong các ghi …\n26:00 Trận Liêm Châu\n34:00 Hư cấu: Một cảnh tái dựng khác đưa ta trở lại những đồ vật bình …\n37:00 Khi xếp các ghi chép theo thời gian\n40:00 Hư cấu: Trong nhịp kết, hình ảnh chiếc giỏ trở lại\n43:00 Chúng ta vừa đi qua các sự kiện đầu của chiến dịch năm 1075\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Việt sử lược; Toàn thư; Tục tư trị thông giám trường biên.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LýThườngKiệt #TôngĐản #Năm1075",
+ "keywords": [
+  "Lý Thường Kiệt",
+  "Tông Đản",
+  "Nhà Tống (thời Vương An Thạch cải cách)",
+  "Lý Thường Kiệt I – Tiên phát chế nhân",
+  "năm 1075",
+  "Phần 3 – Nhà Lý chống Tống",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lý Thường Kiệt I",
+  "Tiên phát chế nhân"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LýThườngKiệt",
+  "#TôngĐản",
+  "#Năm1075"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P16-S01",
+   "title": "Nhìn từ một bến nước yên tĩnh"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P16-S02",
+   "title": "Triều vua Lý Nhân Tông có nhiều người giữ trọng trách"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P16-S03",
+   "title": "Hư cấu: Trong một đoạn tái dựng, hai người đi qua bến nước …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P16-S04",
+   "title": "Trong những ghi chép về năm 1075"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P16-S05",
+   "title": "Trận Khâm Châu"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P16-S06",
+   "title": "Sau chặng Khâm Châu, tài liệu cho biết địa danh này rơi vào tay …"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P16-S07",
+   "title": "Tên Liêm Châu xuất hiện như một chặng tiếp theo trong các ghi …"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P16-S08",
+   "title": "Trận Liêm Châu"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P16-S09",
+   "title": "Hư cấu: Một cảnh tái dựng khác đưa ta trở lại những đồ vật bình …"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P16-S10",
+   "title": "Khi xếp các ghi chép theo thời gian"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P16-S11",
+   "title": "Hư cấu: Trong nhịp kết, hình ảnh chiếc giỏ trở lại"
+  },
+  {
+   "t": 2580.0,
+   "time": "43:00",
+   "scene": "P16-S12",
+   "title": "Chúng ta vừa đi qua các sự kiện đầu của chiến dịch năm 1075"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P16.srt",
+ "caption_language": "vi",
+ "thumbnail": "P16_thumbnail.jpg",
+ "thumbnail_bytes": 137892,
+ "thumbnail_frame_s": 855.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Kỷ niệm 937 năm cuộc kháng chiến chống quân Tống lần thứ hai thắng lợi",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3097/16211/ky-niem-937-nam-cuoc-khang-chien-chong-quan-tong-lan-thu-hai-thang-loi-1077-2014.html"
+  },
+  {
+   "title": "Việt Nam sử lược, nhà Lý",
+   "publisher": "Wikisource (bản chép số hóa)",
+   "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_IV"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S35",
+   "S36"
+  ],
+  "historical_limits": "S35 và S36 cho bối cảnh và diễn biến khái quát; không khẳng định chính xác động cơ của từng người, đường đi, trận địa, số quân hoặc chi tiết hành động. Các cảnh sinh hoạt là tái dựng có nhãn, không xác quyết kiến trúc/biển lịch sử.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}
