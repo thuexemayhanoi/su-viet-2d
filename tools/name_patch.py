@@ -41,7 +41,7 @@ MAP_FILE = os.path.join(ROOT, "screenplay", "name_patch_sv.json")
 MAX_STRETCH = 1.08            # nén tối đa khi câu mới dài hơn khe (atempo giữ cao độ)
 RESID_MAX_DB = -30.0          # vùng không đổi: sai khác sau khi bù gain phải dưới ngưỡng này
 STATE_FILE = "name_patch.json"
-ALT_SEEDS = (11, 23, 37, 41, 53, 67, 79, 97)   # thu thêm bản cho câu có tên khi máy nghe chưa ra "Sử Việt"
+ALT_SEEDS = (11, 23, 37, 41, 53, 67, 79, 97, 101, 113, 127, 131, 149, 163)   # thu thêm bản khi máy nghe chưa ra "Sử Việt"
 ISO_CER_MAX = 0.15            # bản chọn phải đúng cả phần còn lại của câu (giọng tách riêng)
 ASR_HELPER = os.path.join(HERE, "name_patch_asr.py")
 
