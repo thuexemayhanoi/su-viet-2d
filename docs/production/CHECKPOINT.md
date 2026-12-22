@@ -129,3 +129,4 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 52. baece32: film_build qa không tính lượt duyệt của bản MP4 cũ (mp4_sha256 khác) — trạng thái AUTO_PASS_PENDING_REVIEW đến khi chạy review trên bản mới. P08 dựng lại 02:06 trước đó hiện PASS theo duyệt cũ; đã sửa hàng MANIFEST.
 53. Máy chính khởi động lại lần 4 lúc ~03:18. Chạy lại: scratchpad chain2.sh (P07 qa + nghe → P08, P09 nghe v2 → redo_full P06) và lô `film_batch.py P10 P01 P02 P03 --jobs 3 --no-asr --overlap`.
 54. Phát hành palacelife-1 (#55) 22/12 ~03:45 UTC, báo trước máy 2, 3 lúc 03:27. Cảnh đổi: P11-S03, P11-S05, P23-S09 (scratchpad ch_plife.json).
+55. #54 đã sửa 22/12 04:20: 117 câu MC tả máy quay ở 21 phim chưa PASS (danh sách ở GOM_LOI #54). Phát hành ngay (chỉ đổi dữ liệu kịch bản, máy kéo ở ranh giới phim; phim đang dựng dở giữ bản cũ). Máy 1: P07 bản sửa PASS, đã gửi 04:05.
