@@ -950,6 +950,9 @@ def task_hash(task, rver, names=None):
     nlife = nightlife_version(task)
     if nlife:           # cảnh lời dẫn tối: khung người sinh hoạt thay khung phong cảnh không người (chỉ phim chưa PASS)
         obj["nightlife"] = nlife
+    bclose = boatclose_version(task)
+    if bclose:          # ven sông không người sinh hoạt: khung bám/cận thuyền thay khung sông rộng (chỉ phim chưa PASS)
+        obj["boatclose"] = bclose
     irun = insrun_version(task)
     if irun:            # hai cận đạo cụ liền nhau → shot sau thành khung người/bối cảnh (chỉ phim chưa PASS)
         obj["insrun"] = irun
@@ -1412,6 +1415,17 @@ def nightlife_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.nightlife_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def boatclose_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "boatclose_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.boatclose_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def insrun_version(task):

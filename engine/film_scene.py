@@ -402,6 +402,39 @@ def nightlife_on(film_plan, dscene):
     return bool(NIGHTLIFE_VERSION) and fid in NIGHTLIFE_FILMS
 
 
+BOATCLOSE_VERSION = "boatclose-1"
+BOATCLOSE_FILMS = NIGHTLIFE_FILMS - frozenset("P30 P38 P50".split())     # P30, P38, P50 PASS trước bản này
+# boatclose-1 (22/12, máy 2 P13 camera 7,5: "mặt sông chỉ có thuyền tí hon", "làng ven sông không người"): cảnh lời
+# dẫn ven sông không có người sinh hoạt — khung thuyền nhắm thuyền lớn nhất và đủ gần để thấy người chèo; khung
+# chân trời/mặt đất không người thành khung thuyền, chỉ giữ 1/4 làm khung thở. Cùng danh sách phim với nightlife-1.
+
+
+def boatclose_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(BOATCLOSE_VERSION) and fid in BOATCLOSE_FILMS
+
+
+def boatclose_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """BOATCLOSE_VERSION khi khung thuyền gần đổi ít nhất một shot trong [t0, t1]."""
+    global BOATCLOSE_VERSION
+    if not boatclose_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = BOATCLOSE_VERSION
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        BOATCLOSE_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        BOATCLOSE_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
+        return BOATCLOSE_VERSION
+    return None
+
+
 def nightlife_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """NIGHTLIFE_VERSION khi khung người sinh hoạt thay khung phong cảnh tối đổi ít nhất một shot trong [t0, t1]."""
     global NIGHTLIFE_VERSION
@@ -1930,6 +1963,9 @@ class SceneRenderer:
         """boatcam-1: khung lời dẫn sông/biển trống người → bám thuyền lớn có người chèo."""
         W, H = self.W, self.H
         n = 0
+        # boatclose-1: phim chưa PASS, ven sông không người sinh hoạt — khung rộng thấy thuyền nhỏ xíu cũng bám thuyền,
+        # và lượt "giữ khung sông rộng" chỉ còn 1/6 (còn lại cận người chèo)
+        bcl = bool(not self.life and boatclose_on(self.film, self.sp))
         for s in shots:
             if (s.mode != "stage" or s.subjects or s.follow or getattr(s, "walk", None) is not None
                     or s.timeline or s.gfx or not s.cam0):
@@ -1955,14 +1991,16 @@ class SceneRenderer:
                 continue
             bx, by = self.ambient.boat_pos(big, tm)
             sx, sy, _ = st.project(cam, bx, by, Stage.DEPTH["mid"])
-            if 0.12 * W < sx < 0.88 * W and 0 < sy < H:
+            if 0.12 * W < sx < 0.88 * W and 0 < sy < H and not (bcl and cam[2] < 1.6):
                 continue
             d = Stage.DEPTH["mid"]
             k = n % 3
             n += 1
-            if k == 1:
+            if k == 1 and not (bcl and (n // 3) % 2 == 1):
                 continue            # xen một khung cảnh sông giữ nguyên (cảnh lập), tránh chuỗi bám thuyền liền
             boat, zm = big, 1.7
+            if k == 1:
+                zm = 2.6            # boatclose-1: cận người chèo thay khung sông rộng
             if k == 2:
                 small = sorted((b for b in self.ambient.boats if b is not big), key=lambda b: -b["s"])
                 if small and small[0]["s"] >= 0.45:
@@ -2547,7 +2585,7 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION)
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
@@ -3240,6 +3278,9 @@ class SceneRenderer:
             c = "egret"
         else:
             c = comps[idx % len(comps)]
+        bclose = bool(amb.boats and not self.life and boatclose_on(self.film, self.sp))
+        if bclose and not self.scene_cast and c in ("horizon", "ground") and idx % 4 != 3:
+            c = "boat"
         d = Stage.DEPTH["mid"]
         tm = (s.t0 + s.t1) / 2
 
@@ -3256,10 +3297,15 @@ class SceneRenderer:
         tight = not self.scene_cast and (idx // 4) % 2 == 1
         if c == "boat":
             b = amb.boats[idx % len(amb.boats)]
+            if bclose:
+                big = sorted(amb.boats, key=lambda q: -q["s"])
+                b = big[1] if len(big) > 1 and idx % 3 == 2 else big[0]
             dirn = 1 if b["v"] > 0 else -1
             xm = W * (0.5 + 0.12 * s.drift)
             s.anchor = (b, tm, xm)
             zm = 1.55 if b["s"] < 0.8 else 1.3
+            if bclose:
+                zm = 1 + (clamp(2.6 / max(b["s"], 0.4) ** 0.5, 2.0, 2.7) - 1) * d
             p0 = cam_for(xm + dirn * 0.04 * W, b["y"] - 0.05 * H, zm)
             s.cam0, s.cam1 = p0, (p0[0] + dirn * 0.02 * W, p0[1], p0[2] * 1.03)
         elif c == "horizon":
