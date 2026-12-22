@@ -41,6 +41,7 @@ MAP_FILE = os.path.join(ROOT, "screenplay", "name_patch_sv.json")
 MAX_STRETCH = 1.08            # nén tối đa khi câu mới dài hơn khe (atempo giữ cao độ)
 RESID_MAX_DB = -30.0          # vùng không đổi: sai khác sau khi bù gain phải dưới ngưỡng này
 STATE_FILE = "name_patch.json"
+ALT_SEEDS = (11, 23, 37)      # câu có tên mà máy nghe không ra "Sử Việt" (giọng tách riêng): thu lại với seed khác
 ASR_HELPER = os.path.join(HERE, "name_patch_asr.py")
 
 
@@ -293,6 +294,44 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
         if any(i.get("level") == "fail" for i in q.get("issues", [])):
             raise PatchError(f"BLOCKED_VOICE_QA: {L['id']} không qua QA VieNeu: {q.get('issues')}", 2)
 
+    # câu có tên: nghe lại trên giọng tách riêng (không nhạc nền); sai thì thu lại với seed khác
+    iso_rows = []
+    name_lines = [L for L in tts_lines if norm_words(NEW) in norm_words(L["text"])]
+    heard = run_asr([{"id": L["id"], "wav": os.path.join(tdir, f"{L['id']}.wav")} for L in name_lines], wdir)
+    if heard is None:
+        raise PatchError("ASR không chạy được (cần faster-whisper trong venv VieNeu)", 2)
+    for L in name_lines:
+        h, seed_used, pid = heard.get(L["id"], ""), FB.VOICE_SETTINGS["seed"], L["id"]
+        good = norm_words(NEW) in norm_words(h) and norm_words(OLD) not in norm_words(h)
+        for seed in ([] if good else ALT_SEEDS):
+            alt = {**L, "id": f"{L['id']}_s{seed}"}
+            keep = dict(FB.VOICE_SETTINGS)
+            FB.VOICE_SETTINGS["seed"] = seed
+            try:
+                rc2, rep2 = tts.synth([alt], tdir, asr=False)
+            finally:
+                FB.VOICE_SETTINGS.clear()
+                FB.VOICE_SETTINGS.update(keep)
+            if rep2 is None or rc2 not in (0, 2):
+                continue
+            h2 = (run_asr([{"id": alt["id"], "wav": os.path.join(tdir, f"{alt['id']}.wav")}], wdir) or {}).get(alt["id"], "")
+            log(f"{fid}: {L['id']} seed {seed}: nghe {h2[:60]!r}")
+            if norm_words(NEW) in norm_words(h2) and norm_words(OLD) not in norm_words(h2):
+                q2 = {r["id"]: r for r in rep2.get("lines", [])}.get(alt["id"], {})
+                if any(i.get("level") == "fail" for i in q2.get("issues", [])):
+                    continue
+                qa_by[alt["id"]] = q2
+                for lst in pieces_plan.values():
+                    for pc in lst:
+                        if pc.get("id") == L["id"]:
+                            pc["id"], pc["wav"] = alt["id"], os.path.join(tdir, f"{alt['id']}.wav")
+                h, seed_used, pid, good = h2, seed, alt["id"], True
+                break
+        iso_rows.append({"id": pid, "text": L["text"], "heard": h, "seed": seed_used, "ok": good})
+        if not good:
+            raise PatchError(f"{L['id']}: máy nghe không ra '{NEW}' trên giọng tách riêng ({h!r})", 2)
+    log(f"{fid}: {len(iso_rows)} câu có tên nghe đúng '{NEW}' trên giọng tách riêng")
+
     # ghép cue, khớp khe, cập nhật manifest
     nv = copy.deepcopy(vman)
     cdir = FB.film_dir(fid, "voice", "cues_sv")
@@ -422,7 +461,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
                "changes": report_cues, "plan_consistent": plan_consistent, "master": mst.get("final"), "qa": qa,
                "work": {"mp4": tmp_mp4, "srt": tmp_srt, "m4a": m4a, "premix": premix, "voice_qa": voice_qa,
                         "segs": {k: {"wav": v["wav"], "voice": v["voice"]} for k, v in seg_out.items()}},
-               "keep_orig": keep_orig, "prepare_seconds": round(time.time() - t_start, 1)})
+               "keep_orig": keep_orig, "iso_asr": iso_rows, "prepare_seconds": round(time.time() - t_start, 1)})
     FB.jsave(os.path.join(wdir, "voice_manifest.json"), nv)
     FB.jsave(os.path.join(wdir, "plan.json"), np_)
     for sid, v in seg_out.items():
@@ -504,16 +543,18 @@ def qa_film(fid, orig_mp4, new_mp4, orig_srt, new_srt, nv, changes, aff, segs, w
         ff(["-ss", f"{max(0.0, t0):.3f}", "-t", f"{t1 - max(0.0, t0):.3f}", "-i", new_mp4, "-map", "0:a:0",
             "-ac", "1", "-ar", "16000", w])
         items.append({"id": ch["vid"], "wav": w, "ref": c["text"]})
-    heard = asr(items, wdir)
+    heard = run_asr(items, wdir)
     asr_rows = []
+    if heard is None:
+        failed.append("asr_unavailable")
     for it in items:
-        h = heard.get(it["id"], "")
+        h = (heard or {}).get(it["id"], "")
         nh = norm_words(h)
         row = {"vid": it["id"], "heard": h, "cer": round(cer(it["ref"], h), 3),
                "new_name": norm_words(NEW) in nh, "old_name": norm_words(OLD) in nh}
         asr_rows.append(row)
         os.remove(it["wav"])
-    asr_ok = heard is not None and all(r_["new_name"] and not r_["old_name"] and r_["cer"] <= 0.35 for r_ in asr_rows)
+    asr_ok = heard is not None and all(not r_["old_name"] and r_["cer"] <= 0.35 for r_ in asr_rows)
     ok("asr_new_lines", asr_ok, rows=asr_rows)
     # phụ đề
     old_b = FS.parse_srt(FB.read_text(orig_srt))
@@ -534,7 +575,7 @@ def qa_film(fid, orig_mp4, new_mp4, orig_srt, new_srt, nv, changes, aff, segs, w
     return {"ok": not failed, "failed": failed, "checks": chk}
 
 
-def asr(items, wdir):
+def run_asr(items, wdir):
     if not items:
         return {}
     py = FB.VieNeu().py
@@ -605,6 +646,26 @@ def _note_qa_json(fid, st):
     FB.jsave(p, q)
 
 
+_GIT_OLD = {}
+
+
+def _git_old_doc(rel):
+    """kịch bản trước commit đổi tên (cha của commit thêm screenplay/name_patch_sv.json)."""
+    if rel in _GIT_OLD:
+        return _GIT_OLD[rel]
+    doc = None
+    try:
+        c = subprocess.run(["git", "-C", ROOT, "log", "--diff-filter=A", "--format=%H", "--",
+                            os.path.relpath(MAP_FILE, ROOT)], capture_output=True, text=True).stdout.split()
+        if c:
+            r = subprocess.run(["git", "-C", ROOT, "show", f"{c[-1]}~1:{rel}"], capture_output=True, text=True)
+            doc = json.loads(r.stdout) if r.returncode == 0 else None
+    except (OSError, ValueError):
+        doc = None
+    _GIT_OLD[rel] = doc
+    return doc
+
+
 def rehash_video_markers(fid):
     """đoạn hình đúng với kịch bản cũ (chỉ khác tên MC đọc) được ghi nhận đúng với kịch bản mới."""
     fdir = FB.film_dir(fid)
@@ -625,16 +686,26 @@ def rehash_video_markers(fid):
         if FB._seg_done_ok(P, h_new):
             out["fresh"] += 1
             continue
-        task = FB.seg_task(oplan, obys.get(s["seg_id"], s), ovman)
-        task["dscene"] = deep_replace(task["dscene"], pairs)
-        task["lscene"] = deep_replace(task["lscene"], pairs)
+        os_ = obys.get(s["seg_id"], s)
         _, _, rver, names = FB.load_renderer(s["renderer"])
-        h_old = FB.task_hash(task, rver, names)
         m = FB.jload(P["done"])
+        cands = []
+        task = FB.seg_task(oplan, os_, ovman)               # 1) kịch bản hiện hành, đổi ngược câu mới → câu cũ
+        t1 = dict(task, dscene=deep_replace(task["dscene"], pairs), lscene=deep_replace(task["lscene"], pairs))
+        cands.append(FB.task_hash(t1, rver, names))
+        D, L = _git_old_doc(os_["director_file"]), _git_old_doc(os_["literary_file"]) if os_["literary_file"] else None
+        if D is not None:                                    # 2) kịch bản trước commit đổi tên (câu viết lại đổi cả nhịp đọc)
+            t2 = dict(task, dscene=FB.scene_by_id(D, os_["scene_id"]),
+                      lscene=next((x for x in (L or {}).get("scenes", []) if x["id"] == os_["scene_id"]), None)
+                      if L is not None else task["lscene"])
+            cands.append(FB.task_hash(t2, rver, names))
+        h_old = next((h for h in cands if h == m.get("params_hash")), cands[0])
         if m.get("params_hash") == h_old and m.get("size") == os.path.getsize(P["mp4"]):
             m["name_patch"] = {"version": PATCH_VERSION, "params_hash_before": h_old}
             m["params_hash"] = h_new
+            t_keep = os.stat(P["done"])
             FB.jsave(P["done"], m)
+            os.utime(P["done"], (t_keep.st_atime, t_keep.st_mtime))   # hình không dựng lại: giữ mốc thời gian
             out["updated"] += 1
         else:
             out["stale_other"].append(s["seg_id"])
