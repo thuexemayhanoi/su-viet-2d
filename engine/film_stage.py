@@ -414,6 +414,33 @@ class Stage:
         aa = np.maximum(a, 1e-3)
         return float(((b / aa > r / aa + 0.05) & (b / aa > 0.25) & (a > 0.6)).mean()) > 0.5
 
+    def dry_top(self):
+        """harborlife-1: mép trên (px sân khấu) của dải khô dưới chân người ở lớp gần (cầu tàu, bến gỗ) trước mặt
+        nước; None khi chân người là nước. Dò dưới ánh sáng ban ngày như sea_underfoot."""
+        if not self.watery or self.interior or "near" not in self.layers:
+            return None
+        tod = getattr(self.light, "tod", "morning")
+        try:
+            self.light.tod = "morning"
+            R = 0.25
+            arr = _surf_array(self.render_layer("near", 0.0, R)).astype(np.float32) / 255.0
+        finally:
+            self.light.tod = tod
+        h, w = arr.shape[:2]
+        row = min(h - 1, max(0, int((self.floor - 0.01 * self.H) * R)))
+
+        def wet(i):
+            b, g, r, a = (arr[i, int(w * 0.2):int(w * 0.8), k] for k in range(4))
+            aa = np.maximum(a, 1e-3)
+            dry = (a > 0.6) & ~((b / aa > r / aa + 0.05) & (b / aa > 0.25))
+            return float(dry.mean()) < 0.5
+        if wet(row):
+            return None
+        i = row
+        while i > 0 and not wet(i - 1):
+            i -= 1
+        return i / R
+
     def apply_shore(self):
         """seafloor-1: dải bờ gần từ shore (px sân khấu) xuống đáy; dải nước cho thuyền/cò dừng phía trên bờ."""
         self.shore = self.floor - 0.12 * self.H

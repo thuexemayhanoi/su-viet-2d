@@ -498,6 +498,17 @@ CASTLIFE_VERSION = "castlife-1"  # sân cung đêm có vai diễn: khung không 
 FIX65_FILMS = (SEAFLOOR_FILMS - frozenset({"P19"})       # phim chưa PASS lúc phát hành docins-1/castlife-1
                # cảnh trận dựng bằng film_scene mang mã trận (T19…), không mang mã phim: các trận chỉ thuộc phim chưa PASS
                | frozenset("T19 T21 T22 T23 T24 T25 T26 T27 T28 T29 T30 T32 T33 T46 T47 T75 T77 T78 T79".split()))
+HARBORLIFE_VERSION = "harborlife-1"   # bến có cầu tàu: người dân trên cầu tàu (P16 BC27, máy 2: bến lặp 12/45 khung)
+HARBOR_FOREIGN_KIT = {"BC27": "K13"}  # bến nước ngoài có cầu tàu: kit của người trên bến
+HARBOR_FILMS = frozenset({"P16", "T25", "T26"})   # harborlife-1/harborins-1: chỉ P16 (máy 2 báo); phim khác khi bị báo
+HARBOR_BATTLES = frozenset({"T25", "T26"})   # cảnh lời dẫn của trận P16 dựng bằng film_scene: khung thuyền gần (boatclose)
+# cảnh sau khi thành bị chiếm / cảnh cố ý để trống: không thêm người đi tuần trên bến
+HARBORINS_VERSION = "harborins-1"   # bến bỏ trống (sau khi thành bị chiếm): xen khung cận đồ vật bỏ lại trên bến
+HARBOR_PROPS = ("basket", "oar", "pottery", "net", "sack")
+HARBOR_AFTER_FALL = frozenset({"T25-S05", "T25-S06"})   # sau T25-S04 "Khâm Châu bị chiếm": không lính Tống tuần bến
+HARBOR_EMPTY_WORDS = ("bị chiếm", "đã chiếm", "vắng", "khung trống", "bỏ lại", "sau trận", "bỏ dấu hiệu")
+NIGHTGLOW_VERSION = "nightglow-1"     # đêm ngoài trời: quầng sáng ấm sau lưng người (P16 S10–S12 người lẫn vào nền)
+NIGHTGLOW_FILMS = frozenset({"P16", "T25", "T26"})
 _DOC_WORDS = ("văn thư", "bức thư", "lá thư", "phong thư", "tờ chiếu", "chiếu thư", "cuộn giấy")
 
 
@@ -507,24 +518,34 @@ def fix65_on(film_plan, dscene):
 
 
 def fix65_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
-    """"docins-1+castlife-1" khi hai luật này đổi ít nhất một shot trong [t0, t1]."""
-    global DOCINS_VERSION, CASTLIFE_VERSION
+    """phiên bản các luật gói #65–#66 (docins/castlife/harborlife/harborins, nightglow) khi chúng đổi đoạn [t0, t1]."""
+    global DOCINS_VERSION, CASTLIFE_VERSION, HARBORLIFE_VERSION, HARBORINS_VERSION
     if not fix65_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
         return None
     lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
     hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
-    keep = (DOCINS_VERSION, CASTLIFE_VERSION)
+    keep = (DOCINS_VERSION, CASTLIFE_VERSION, HARBORLIFE_VERSION, HARBORINS_VERSION)
     try:
         r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
-        DOCINS_VERSION = CASTLIFE_VERSION = None
+        DOCINS_VERSION = CASTLIFE_VERSION = HARBORLIFE_VERSION = HARBORINS_VERSION = None
         r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
     except Exception:
         return None
     finally:
-        DOCINS_VERSION, CASTLIFE_VERSION = keep
-    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
-        return f"{DOCINS_VERSION}+{CASTLIFE_VERSION}"
-    return None
+        DOCINS_VERSION, CASTLIFE_VERSION, HARBORLIFE_VERSION, HARBORINS_VERSION = keep
+    parts = []
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi) or [a.id for a in r.life] != [a.id for a in r0.life]:
+        parts.append(f"{DOCINS_VERSION}+{CASTLIFE_VERSION}")
+        if HARBORLIFE_VERSION and r._fid() in HARBOR_FILMS:
+            parts.append(f"{HARBORLIFE_VERSION}+{HARBORINS_VERSION}")
+    if NIGHTGLOW_VERSION:
+        for sh in r.shots:
+            if sh.t1 > lo and sh.t0 < hi and sh.mode == "stage":
+                r._use(sh.stage_key or r.main_key)
+                if r._glow_on():
+                    parts.append(NIGHTGLOW_VERSION)
+                    break
+    return "+".join(parts) or None
 
 
 OSTSIDE_VERSION = "ostside-1"
@@ -598,7 +619,7 @@ def _boatmix_nonear(r, s):
 
 def boatclose_on(film_plan, dscene):
     fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
-    return bool(BOATCLOSE_VERSION) and fid in BOATCLOSE_FILMS
+    return bool(BOATCLOSE_VERSION) and (fid in BOATCLOSE_FILMS or (bool(HARBORLIFE_VERSION) and fid in HARBOR_BATTLES))
 
 
 def boatclose_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
@@ -2007,6 +2028,20 @@ class SceneRenderer:
                     y=y0 + 0.58 * (y1 - y0), s=1.30, x0=rnd.uniform(0.0, 0.8) * self.W,
                     v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
                 if not (LIFE_RIVERBANK and y1 <= 0.86 * self.H and not foreign):
+                    hkit = HARBOR_FOREIGN_KIT.get(self.scene_sid) if foreign else "K28"
+                    top = (st.dry_top() if (HARBORLIFE_VERSION and hkit and self._fid() in HARBOR_FILMS
+                                            and not any(w in self.scene_text for w in HARBOR_EMPTY_WORDS)
+                                            and str((self.sp or {}).get("id", "")) not in HARBOR_AFTER_FALL)
+                           else None)
+                    if top is not None:
+                        # harborlife-1: bến có cầu tàu/bờ gỗ ở lớp gần: người đứng, đi lại trên cầu tàu (Khâm Châu
+                        # 1075 là thành Tống: lính Tống đi tuần bến; bến Việt: dân)
+                        dmax = (st.floor - (top + 0.012 * self.H)) / (0.05 * self.H)
+                        if dmax >= 0:
+                            self._life_people(guards=foreign, kit=hkit, n_walk=2, stand_depth=min(1.2, dmax),
+                                              walk_depth=max(0.01, min(1.0, dmax)))
+                            for a in self.life:
+                                a.harbor = True
                     return
                 if LIFE_BANK_VERSION:
                     dmax = (st.floor - (y1 + 0.012 * self.H)) / (0.05 * self.H)
@@ -2361,7 +2396,9 @@ class SceneRenderer:
             k = self._castlife_k = getattr(self, "_castlife_k", -1) + 1     # luân phiên người gác giữa các khung
         a = st[k % len(st)]
         ax, _, top, body = self._body(a)
-        z = clamp(self._cut_z(body, self.CUT_FULL if (len(self.shots_planned) // 3) % 2 else self.CUT_MEDIUM), 1.3, 2.6)
+        full = (len(self.shots_planned) // 3) % 2 or getattr(a, "harbor", False)   # người trên cầu tàu: thấy chân
+        z = clamp(self._cut_z(body, self.CUT_FULL if full else self.CUT_MEDIUM),
+                  1.05 if getattr(a, "harbor", False) else 1.3, 2.6)
         cy = top - self.HEADROOM * body + H / (2 * z)
         # người ở 1/3 khung, khoảng nhìn về phía mặt
         cx = ax + a.facing * 0.16 * W / z
@@ -2821,7 +2858,7 @@ class SceneRenderer:
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
         key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION, BOATMIX_VERSION,
-               DOCINS_VERSION, CASTLIFE_VERSION)
+               DOCINS_VERSION, CASTLIFE_VERSION, HARBORLIFE_VERSION, HARBORINS_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
@@ -3487,6 +3524,16 @@ class SceneRenderer:
         W, H, st, amb = self.W, self.H, self.stage, self.ambient
         text = s.beat_text.lower()
         # castlife-1: sân cung/đền đêm (P11 T19-S03, ~30 s sân trống): mọi khung phong cảnh là khung người sinh hoạt
+        if (HARBORINS_VERSION and st.preset == "sea" and not self.life and not self.scene_cast and not s.subjects
+                and self._fid() in HARBOR_FILMS
+                and (any(w in self.scene_text for w in HARBOR_EMPTY_WORDS)
+                     or str((self.sp or {}).get("id", "")) in HARBOR_AFTER_FALL)):
+            k = self._harborins_n = getattr(self, "_harborins_n", 0) + 1
+            if k % 2 == 0:
+                # harborins-1 (P16-S06, T25-S04/S06: 16 khung bến trống liền nhau): xen kẽ cận đồ dùng bỏ lại trên bến
+                s.mode, s.prop = "insert", HARBOR_PROPS[(k // 2 - 1) % len(HARBOR_PROPS)]
+                s.variant = (k // 2) % 3
+                return
         castlife = bool(CASTLIFE_VERSION and not s.subjects and fix65_on(self.film, self.sp)
                         and st.preset == "palace" and getattr(amb.L, "tod", "") in ("night", "dusk"))
         if castlife:
@@ -3766,14 +3813,45 @@ class SceneRenderer:
             ids = {a.id for a in allacts}
             talk = any(c.speaker in ids and c.t1 > s.t0 and c.t0 < s.t1 for c in self.cues)
             solo = s.subjects[0] if len(s.subjects) == 1 else None
+            glow = out_scale == 1.0 and self._glow_on()
             for a in allacts:
                 if a.id in s.hide:
                     continue
                 if solo is not None and (a in self.troop or a in life) and abs(a.x - solo.x) * self.W < \
                         0.9 * (self._half_w(a) + self._half_w(solo)):
                     continue
+                if glow:
+                    self._night_glow(ctx, a, cam)
                 self.draw_actor_full(ctx, a, cam, t, [o for o in allacts if o is not a],
                                      glance=not talk and len(s.subjects) != 1, look_far=s.look_far)
+
+    def _fid(self):
+        return (self.film or {}).get("id") or str((self.sp or {}).get("id", "")).split("-")[0]
+
+    def _glow_on(self):
+        return bool(NIGHTGLOW_VERSION and self._fid() in NIGHTGLOW_FILMS and not self.stage.interior
+                    and getattr(self.light, "tod", "") == "night")
+
+    def _night_glow(self, ctx, a, cam):
+        """nightglow-1: quầng sáng ấm, mờ sau lưng người (như đuốc/ánh trăng hắt) để áo lam/tím không chìm vào nền
+        đêm cùng tông; vẽ trước người, chỉnh màu của khung áp sau."""
+        x, y, h = self._actor_stage(a)
+        sx, sy, z = self.stage.project(cam, x, y, 1.0)
+        hh = h * z
+        if hh <= 4 or sx + hh < 0 or sx - hh > self.W:
+            return
+        ctx.save()
+        ctx.translate(sx, sy - 0.52 * hh)
+        ctx.scale(0.62 * hh, 0.78 * hh)
+        g = cairo.RadialGradient(0, 0, 0, 0, 0, 1)
+        g.add_color_stop_rgba(0.0, 1.0, 0.84, 0.58, 0.30)
+        g.add_color_stop_rgba(0.55, 1.0, 0.80, 0.52, 0.14)
+        g.add_color_stop_rgba(1.0, 1.0, 0.78, 0.50, 0.0)
+        ctx.set_operator(cairo.OPERATOR_SCREEN)
+        ctx.set_source(g)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.fill()
+        ctx.restore()
 
     def _draw_shore(self, ctx, cam, out_scale=1.0):
         """seafloor-1: bờ đá gần (lớp gần, cùng thị sai lớp near) dưới chân người ở bối cảnh biển không vẽ bờ:
