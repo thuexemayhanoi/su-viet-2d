@@ -72,6 +72,10 @@ def load_asset(kind, iid):
 
 
 # ---------------------------------------------------------------- ánh sáng
+MOAT_VERSION = "moat-1"     # bối cảnh không xếp loại sông mà có hào/sông vẽ sẵn sát chỗ đứng (BC30 Ung Châu, BC13 Long
+                            # Biên): người đứng lùi sâu hiện ngay trên mặt nước → giữ chân người trên bờ gần (22/12, P17)
+
+
 class LightProfile:
     """Đọc chữ ánh sáng của cảnh (tiếng Việt) thành tham số dựng."""
 
@@ -210,6 +214,7 @@ class Stage:
         self.animated = self._probe_animation()
         self.floor = self._detect_floor()
         self.water = self._detect_water() if self.watery else None
+        self.moat = self._detect_moat() if (MOAT_VERSION and not self.watery and not self.interior) else None
         self.water_fallback = False
         if self.watery and self.water is None and getattr(light, "tod", "morning") != "morning":
             # hoàng hôn/đêm: chỉnh màu làm mặt nước ngả tím/cam nên không nhận ra dải nước → dò trên bản vẽ ban
@@ -388,6 +393,33 @@ class Stage:
         self._clutter = (1.0 - frac, h)
         y0, y1 = best[0] / h * self.H, (best[1] + 1) / h * self.H
         return (y0, min(y1, self.floor - 0.02 * self.H))
+
+    def _detect_moat(self):
+        """(y0, y1) dải nước (hào, sông) trong lớp giữa của bối cảnh không xếp loại sông, hoặc None. Dò dưới ánh sáng
+        ban ngày (hình học không đổi theo giờ; ban đêm cả lớp ngả lam) và chỉ nhận màu nước rõ: lam hơn lục ≥ 0,06,
+        lam hơn đỏ ≥ 0,18 (sườn đồi xám lục BC64, sương trại BC52 không tính)."""
+        tod = getattr(self.light, "tod", "morning")
+        clut = getattr(self, "_clutter", None)
+        try:
+            self.light.tod = "morning"
+            w = self._detect_water()
+            if not w:
+                return None
+            arr = _surf_array(self.render_layer("mid", 0.0, 0.25)).astype(np.float32) / 255.0
+            h, wd = arr.shape[:2]
+            y0, y1 = int(w[0] / self.H * h), max(int(w[0] / self.H * h) + 1, int(w[1] / self.H * h))
+            band = arr[y0:y1, int(wd * 0.2):int(wd * 0.8)]
+            aa = np.maximum(band[..., 3], 1e-3)
+            b, g, r = (band[..., 0] / aa).mean(), (band[..., 1] / aa).mean(), (band[..., 2] / aa).mean()
+            return w if (b - g >= 0.06 and b - r >= 0.18) else None
+        except Exception:
+            return None
+        finally:
+            self.light.tod = tod
+            if clut is None:
+                self.__dict__.pop("_clutter", None)
+            else:
+                self._clutter = clut
 
     def near_top_at(self, x0, x1=None):
         """mép trên (nhỏ nhất) của lớp tiền cảnh trong khoảng x sân khấu [x0, x1]."""

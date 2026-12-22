@@ -980,6 +980,9 @@ def task_hash(task, rver, names=None):
     inlift = inlift_version(task)
     if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
         obj["inlift"] = inlift
+    moat = moat_version(task)
+    if moat:            # người đứng lùi sâu hiện trên mặt hào/sông vẽ sẵn → giữ chân trên bờ gần: chỉ cảnh đó dựng lại
+        obj["moat"] = moat
     tflip = textflip_version(task)
     if tflip:           # chữ cờ/biển tài sản tự vẽ không lật gương khi quay trái: chỉ cảnh có các tài sản đó dựng lại
         obj["textflip"] = tflip
@@ -1140,6 +1143,16 @@ def bowgrip_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.bowgrip_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def moat_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "moat_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.moat_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def textflip_version(task):

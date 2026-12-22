@@ -540,6 +540,29 @@ def textflip_tag(film_plan, dscene, lscene):
     return TEXTFLIP_VERSION if cast_asset_ids(film_plan, dscene, lscene) & TEXT_ASSETS else None
 
 
+def moat_tag(film_plan, dscene, lscene):
+    """film_stage.MOAT_VERSION khi cảnh phim có bối cảnh hào/sông vẽ sẵn sát chỗ đứng và có người (diễn viên hoặc đời
+    sống) đứng sâu hơn bờ gần — nay giữ chân trên bờ (22/12, P17 BC30)."""
+    from .film_stage import MOAT_VERSION
+    if not MOAT_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return None
+    keys = {s.stage_key or r.main_key for s in r.shots if s.mode != "insert"} or {r.main_key}
+    for k in keys:
+        try:
+            r._use(k)
+        except Exception:
+            continue
+        people = list(r.actors.values()) + list(getattr(r, "life", []) or [])
+        dm = r._moat_dmax()
+        if dm is not None and any(getattr(a, "depth", 0) > dm + 1e-6 for a in people):
+            return MOAT_VERSION
+    return None
+
+
 def bank_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """LIFE_BANK_VERSION khi trong đoạn [t0, t1] người sinh hoạt đổi chỗ đứng (bờ sông) hoặc bị bỏ vì khung cắt
     đầu/chân (bank2). So sánh dàn người sinh hoạt và tập người ẩn từng shot khi bật/tắt phiên bản."""
@@ -2788,9 +2811,20 @@ class SceneRenderer:
                     best, bt = self.actors.get(c.speaker), ov
         return best
 
+    def _moat_dmax(self):
+        """độ sâu đứng tối đa để chân người còn trên bờ gần, khi bối cảnh có hào/sông sát chỗ đứng (film_stage.MOAT)."""
+        mo = getattr(self.stage, "moat", None)
+        if not mo:
+            return None
+        return max(0.0, (self.stage.floor - (mo[1] + 0.012 * self.H)) / (0.05 * self.H))
+
     def _actor_stage(self, a):
-        y = self.stage.floor - a.depth * 0.05 * self.H
-        h = self.char_h * (1 - 0.16 * a.depth) * a.height
+        d = a.depth
+        dm = self._moat_dmax()
+        if dm is not None:
+            d = min(d, dm)
+        y = self.stage.floor - d * 0.05 * self.H
+        h = self.char_h * (1 - 0.16 * d) * a.height
         return a.x * self.W, y, h
 
     # khung người theo "đường cắt": mép dưới khung không cắt ngang ống chân/đầu gối (0,74–1,04 thân),
