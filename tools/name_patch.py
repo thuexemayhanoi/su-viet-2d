@@ -85,6 +85,20 @@ def new_text_for(text):
     return t.replace(OLD, NEW), "generic"
 
 
+def fold(s):
+    """bỏ dấu, chữ thường, gộp khoảng trắng: bắt cả dạng không dấu / tổ hợp Unicode / khoảng trắng lạ."""
+    s = unicodedata.normalize("NFD", s or "")
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn").replace("đ", "d").replace("Đ", "D")
+    return re.sub(r"\s+", " ", s).lower()
+
+
+_OLD_RE = re.compile(r"ngoc\W*linh")
+
+
+def has_old(text):
+    return bool(_OLD_RE.search(fold(text)))
+
+
 def norm_words(s):
     s = nfc(s).lower()
     s = re.sub(r"[^\w\s]", " ", s)
@@ -201,7 +215,7 @@ def delta_patch(stored, mix_old, mix_new, out_p, two_d):
 
 
 # ------------------------------------------------------------------ một phim
-def patch_film(fid, *, asr=True, keep_orig=False, force=False):
+def patch_film(fid, *, asr=True, keep_orig=False, force=False, run_film_qa=False):
     t_start = time.time()
     fdir = FB.film_dir(fid)
     mp4 = os.path.join(fdir, f"{fid}.mp4")
@@ -216,14 +230,15 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
         commit(fid, st)
         return st
     vman = FB.jload(vman_p)
-    hits = [vid for vid, c in vman["cues"].items() if OLD in c["text"]]
-    srt_hit = OLD in FB.read_text(srt_p) if os.path.exists(srt_p) else False
+    hits = [vid for vid, c in vman["cues"].items() if has_old(c["text"])]
+    srt_hit = has_old(FB.read_text(srt_p)) if os.path.exists(srt_p) else False
     if not hits:
         if st.get("status") == "PASS" and not force:
             return st
         status = "ERROR_SRT_HAS_NAME" if srt_hit else "NO_NAME"
-        st = {"film_id": fid, "status": status, "version": PATCH_VERSION, "cues": 0,
-              "seconds": round(time.time() - t_start, 1)}
+        st = {"film_id": fid, "status": status, "version": PATCH_VERSION, "cues": 0, "brand_tts": "PASS" if not srt_hit else "FAIL",
+              "mp4_sha256": FB.sha_file(mp4), "srt_sha256": FB.sha_file(srt_p) if os.path.exists(srt_p) else None,
+              "commit": _git_head(), "seconds": round(time.time() - t_start, 1)}
         save_state(fid, st)
         return st
 
@@ -271,7 +286,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
         lst = []
         for k, t in enumerate(FS.tts_pieces(new)):
             p = old_by.get(nfc(t))
-            if p is not None and OLD not in p["text"]:
+            if p is not None and not has_old(p["text"]):
                 lst.append({"id": p["id"], "text": p["text"], "wav": os.path.join(ROOT, p["wav"]), "new": False,
                             "qa": p.get("qa")})
             else:
@@ -302,7 +317,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
         raise PatchError("ASR không chạy được (cần faster-whisper trong venv VieNeu)", 2)
     for L in name_lines:
         h, seed_used, pid = heard.get(L["id"], ""), FB.VOICE_SETTINGS["seed"], L["id"]
-        good = norm_words(NEW) in norm_words(h) and norm_words(OLD) not in norm_words(h)
+        good = norm_words(NEW) in norm_words(h) and not has_old(h)
         for seed in ([] if good else ALT_SEEDS):
             alt = {**L, "id": f"{L['id']}_s{seed}"}
             keep = dict(FB.VOICE_SETTINGS)
@@ -316,7 +331,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
                 continue
             h2 = (run_asr([{"id": alt["id"], "wav": os.path.join(tdir, f"{alt['id']}.wav")}], wdir) or {}).get(alt["id"], "")
             log(f"{fid}: {L['id']} seed {seed}: nghe {h2[:60]!r}")
-            if norm_words(NEW) in norm_words(h2) and norm_words(OLD) not in norm_words(h2):
+            if norm_words(NEW) in norm_words(h2) and not has_old(h2):
                 q2 = {r["id"]: r for r in rep2.get("lines", [])}.get(alt["id"], {})
                 if any(i.get("level") == "fail" for i in q2.get("issues", [])):
                     continue
@@ -471,6 +486,9 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False):
         log(f"{fid}: QA KHÔNG ĐẠT — giữ bản cũ: {qa['failed']}")
         return st
     commit(fid, st)
+    if run_film_qa:
+        log(f"{fid}: QA chuẩn film_build trên MP4 mới")
+        st["film_qa"] = film_qa(fid)
     st["seconds"] = round(time.time() - t_start, 1)
     save_state(fid, st)
     return st
@@ -535,7 +553,7 @@ def qa_film(fid, orig_mp4, new_mp4, orig_srt, new_srt, nv, changes, aff, segs, w
        gain_db=round(float(gain_db), 3), unchanged_share=round(float(mask.mean()), 4))
     del a, b
     # nghe lại câu mới trên bản cuối
-    items = []
+    items, ctx_items = [], []
     for ch in changes:
         c = nv["cues"][ch["vid"]]
         t0, t1 = c["start_s"] - 0.4, c["end_s"] + 0.4
@@ -543,17 +561,29 @@ def qa_film(fid, orig_mp4, new_mp4, orig_srt, new_srt, nv, changes, aff, segs, w
         ff(["-ss", f"{max(0.0, t0):.3f}", "-t", f"{t1 - max(0.0, t0):.3f}", "-i", new_mp4, "-map", "0:a:0",
             "-ac", "1", "-ar", "16000", w])
         items.append({"id": ch["vid"], "wav": w, "ref": c["text"]})
-    heard = run_asr(items, wdir)
+        seq = sorted(nv["cues"].values(), key=lambda x: x["start_s"])
+        k = next(i for i, x in enumerate(seq) if x is c)
+        c0 = seq[k - 1]["start_s"] if k > 0 else max(0.0, c["start_s"] - 5.0)
+        c1 = seq[k + 1]["end_s"] if k + 1 < len(seq) else c["end_s"] + 5.0
+        c0, c1 = max(c0, c["start_s"] - 25.0), min(c1, c["end_s"] + 25.0)
+        wc = os.path.join(wdir, f"asr_ctx_{ch['vid'].replace('::', '--')}.wav")
+        ff(["-ss", f"{c0:.3f}", "-t", f"{c1 - c0:.3f}", "-i", new_mp4, "-map", "0:a:0", "-ac", "1", "-ar", "16000", wc])
+        ctx_items.append({"id": "ctx:" + ch["vid"], "wav": wc, "ref": "", "span": [round(c0, 2), round(c1, 2)]})
+    heard = run_asr(items + ctx_items, wdir)
     asr_rows = []
     if heard is None:
         failed.append("asr_unavailable")
     for it in items:
         h = (heard or {}).get(it["id"], "")
         nh = norm_words(h)
+        hc = (heard or {}).get("ctx:" + it["id"], "")
+        ci = next(x for x in ctx_items if x["id"] == "ctx:" + it["id"])
         row = {"vid": it["id"], "heard": h, "cer": round(cer(it["ref"], h), 3),
-               "new_name": norm_words(NEW) in nh, "old_name": norm_words(OLD) in nh}
+               "new_name": norm_words(NEW) in nh, "old_name": has_old(h) or has_old(hc),
+               "context_span_s": ci["span"], "context_heard": hc}
         asr_rows.append(row)
         os.remove(it["wav"])
+        os.remove(ci["wav"])
     asr_ok = heard is not None and all(not r_["old_name"] and r_["cer"] <= 0.35 for r_ in asr_rows)
     ok("asr_new_lines", asr_ok, rows=asr_rows)
     # phụ đề
@@ -565,10 +595,10 @@ def qa_film(fid, orig_mp4, new_mp4, orig_srt, new_srt, nv, changes, aff, segs, w
     key = lambda x: (round(x["start"], 3), round(x["end"], 3), "\n".join(x["lines"]))  # noqa: E731
     changed_blocks = len({key(x) for x in new_b} - {key(x) for x in old_b})
     new_errs = [e for e in sc["errors"] if e not in set(sc_old["errors"])] if len(sc["errors"]) > len(sc_old["errors"]) else []
-    ok("srt", OLD not in new_txt and not new_errs and changed_blocks <= 6 * max(1, len(changes)),
+    ok("srt", not has_old(new_txt) and not new_errs and changed_blocks <= 6 * max(1, len(changes)),
        blocks_old=len(old_b), blocks_new=len(new_b), changed_blocks=changed_blocks, errors=sc["errors"][:5],
        errors_before=len(sc_old["errors"]))
-    left = [v for v, c in nv["cues"].items() if OLD in c["text"]]
+    left = [v for v, c in nv["cues"].items() if has_old(c["text"])]
     ok("manifest_clean", not left, left=left[:5])
     for p in (ro, rn):
         os.remove(p)
@@ -629,10 +659,27 @@ def commit(fid, st):
         if name.startswith("asr_"):
             os.remove(os.path.join(wdir, name))
     st["status"] = "PASS"
+    st["brand_tts"] = "PASS"
+    st["mp4_sha256"] = FB.sha_file(os.path.join(fdir, f"{fid}.mp4"))
+    st["srt_sha256"] = FB.sha_file(os.path.join(fdir, f"{fid}.srt"))
+    st["commit"] = _git_head()
     st["committed"] = time.strftime("%Y-%m-%dT%H:%M:%S")
     st["orig_sig"] = [os.path.getsize(os.path.join(fdir, f"{fid}.mp4")), int(os.path.getmtime(os.path.join(fdir, f"{fid}.mp4")))]
     save_state(fid, st)
     log(f"{fid}: ĐẠT — đã thay MP4 + SRT (hình stream copy)")
+
+
+def _git_head():
+    r = subprocess.run(["git", "-C", ROOT, "rev-parse", "--short", "HEAD"], capture_output=True, text=True)
+    return r.stdout.strip() or None
+
+
+def film_qa(fid):
+    """QA chuẩn của film_build trên MP4 mới (qa.json mới, không dùng QA của bản cũ)."""
+    r = subprocess.run([sys.executable, os.path.join(HERE, "film_build.py"), "qa", fid], capture_output=True, text=True)
+    q = FB.jload(os.path.join(FB.film_dir(fid), "qa.json")) if os.path.exists(os.path.join(FB.film_dir(fid), "qa.json")) else {}
+    return {"rc": r.returncode, "auto_ok": q.get("auto_ok"), "failed_checks": q.get("failed_checks"),
+            "qa_status": q.get("qa_status"), "tail": r.stdout[-300:] + r.stderr[-300:] if r.returncode else ""}
 
 
 def _note_qa_json(fid, st):
@@ -713,7 +760,7 @@ def rehash_video_markers(fid):
 
 
 # ------------------------------------------------------------------ lô
-def batch(fids, lot=5, asr_on=True, keep_orig=False):
+def batch(fids, lot=5, asr_on=True, keep_orig=False, run_film_qa=False):
     root = FB.out_root()
     ck_p = os.path.join(root, "name_patch_state.json")
     ck = FB.jload(ck_p) if os.path.exists(ck_p) else {"films": {}}
@@ -729,7 +776,7 @@ def batch(fids, lot=5, asr_on=True, keep_orig=False):
                 continue
             t = time.time()
             try:
-                st = patch_film(fid, asr=asr_on, keep_orig=keep_orig)
+                st = patch_film(fid, asr=asr_on, keep_orig=keep_orig, run_film_qa=run_film_qa)
                 status = st.get("status")
             except PatchError as e:
                 status, st = f"ERROR: {e}", {}
@@ -740,6 +787,7 @@ def batch(fids, lot=5, asr_on=True, keep_orig=False):
                 log(traceback.format_exc()[-1500:])
             ck["films"][fid] = {"status": status if not status.startswith("ERROR") else "ERROR", "detail": status,
                                 "cues": st.get("cues", 0), "seconds": round(time.time() - t, 1), "lot": li,
+                                "film_qa": (st.get("film_qa") or {}).get("auto_ok"), "mp4_sha256": st.get("mp4_sha256"),
                                 "at": time.strftime("%Y-%m-%dT%H:%M:%S")}
             FB.jsave(ck_p, ck)
         ck["lots_done"] = li
@@ -771,24 +819,27 @@ def main():
     a.add_argument("--no-asr", action="store_true")
     a.add_argument("--keep-orig", action="store_true")
     a.add_argument("--force", action="store_true")
+    a.add_argument("--film-qa", action="store_true", help="sau khi thay bản, chạy film_build qa trên MP4 mới")
     b = sub.add_parser("batch")
     b.add_argument("fids", nargs="+")
     b.add_argument("--lot", type=int, default=5)
     b.add_argument("--no-asr", action="store_true")
     b.add_argument("--keep-orig", action="store_true")
+    b.add_argument("--film-qa", action="store_true", help="sau khi thay bản, chạy film_build qa trên MP4 mới")
     c = sub.add_parser("status")
     c.add_argument("fids", nargs="*")
     args = ap.parse_args()
     if args.cmd == "film":
         try:
-            st = patch_film(args.fid, asr=not args.no_asr, keep_orig=args.keep_orig, force=args.force)
+            st = patch_film(args.fid, asr=not args.no_asr, keep_orig=args.keep_orig, force=args.force,
+                            run_film_qa=args.film_qa)
         except PatchError as e:
             log(f"{args.fid}: LỖI {e}")
             sys.exit(e.code)
         print(json.dumps({k: st.get(k) for k in ("film_id", "status", "cues", "seconds")}, ensure_ascii=False))
         sys.exit(0 if st.get("status") in ("PASS", "NO_NAME") else 2)
     if args.cmd == "batch":
-        ck = batch(args.fids, lot=args.lot, asr_on=not args.no_asr, keep_orig=args.keep_orig)
+        ck = batch(args.fids, lot=args.lot, asr_on=not args.no_asr, keep_orig=args.keep_orig, run_film_qa=args.film_qa)
         bad = [f for f in args.fids if ck["films"].get(f, {}).get("status") not in ("PASS", "NO_NAME")]
         print(json.dumps({"films": {f: ck["films"].get(f) for f in args.fids}, "bad": bad}, ensure_ascii=False))
         sys.exit(0 if not bad else 2)
