@@ -132,3 +132,4 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 55. #54 đã sửa 22/12 04:10: 117 câu MC tả máy quay ở 21 phim chưa PASS (danh sách ở GOM_LOI #54). Phát hành ngay (chỉ đổi dữ liệu kịch bản, máy kéo ở ranh giới phim; phim đang dựng dở giữ bản cũ). Máy 1: P07 bản sửa PASS, đã gửi 04:05.
 56. Phát hành stagecast-1 + nightlife-1 (#56) 22/12 ~05:00, báo trước 4 máy 04:45. Công cụ asr 842fd2e (nghe lại khối rỗng). Máy 1: P08, P09 bản dựng lại PASS, đã gửi 04:1x–04:2x; đang P06 làm lại đầy đủ, lô P10→P01→P02→P03.
 57. Phát hành boatclose-1 (#58) 22/12 ~06:35, báo trước 06:17. Máy chính: P06, P01 bản dựng lại PASS, đã gửi 06:1x; P02 (qa + nghe), P03 (dựng) đang chạy. Máy chính khởi động lại 05:29 và 06:03: chạy lại từng bước, không chạy lô cho phim đã trộn (lô trộn lại → mất khúc ASR đã lưu).
+58. Phát hành walkground-1 (#59) 22/12 ~07:05, báo trước 06:48. Hỏi máy 3 về việc gửi P23 bản FAIL (chỉ gửi phim PASS).
