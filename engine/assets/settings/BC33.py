@@ -128,10 +128,22 @@ def _sky(ctx, W, H, t, tod):
             _dot(ctx, x * W, y * H, r, (1.0, 1.0, 0.95), 0.45 + 0.35 * math.sin(t * 1.7 + ph))
     sx, sy, sc = SUN[tod]
     cx, cy = sx * W, sy * H
-    _glow(ctx, cx, cy, 0.20 * H, sc, 0.45)
-    _dot(ctx, cx, cy, 0.035 * H, sc, 1.0)
-    if tod == "night":  # trăng khuyết
-        _dot(ctx, cx + 0.012 * H, cy - 0.006 * H, 0.033 * H, top, 1.0)
+    _glow(ctx, cx, cy, 0.20 * H, sc, 0.45 if tod != "night" else 0.22)
+    if tod == "night":
+        # trăng khuyết vẽ bằng vùng cắt (trăng tròn trừ đĩa lệch), không phủ đĩa màu trời lên trăng: đĩa phủ lộ thành
+        # "trăng đen" khi Grade đêm đổi màu trời (22/12, báo cáo P19 BC33)
+        r = 0.035 * H
+        ctx.save()
+        ctx.arc(cx, cy, r, 0, TAU)
+        ctx.clip()
+        ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        ctx.rectangle(cx - r - 2, cy - r - 2, 2 * r + 4, 2 * r + 4)
+        ctx.arc(cx + 0.014 * H, cy - 0.007 * H, 0.032 * H, 0, TAU)
+        ctx.set_source_rgb(*sc)
+        ctx.fill()
+        ctx.restore()
+    else:
+        _dot(ctx, cx, cy, 0.035 * H, sc, 1.0)
     cc = (0.25, 0.27, 0.40) if tod == "night" else mix(bot, (1, 1, 1), 0.6)
     ca = 0.35 if tod == "night" else 0.7
     for x, y, w in CLOUDS:
@@ -204,12 +216,15 @@ def _pine(ctx, x, base_y, s, tod):
 def _smoke(ctx, ox, oy, W, H, t, tod):
     """khói hương: làn mờ mềm loang dần lên cao (21/12, báo cáo P19-S08: bản cũ là chồng đĩa trắng đặc)."""
     cool = (0.92, 0.90, 0.94) if tod == "night" else (0.85, 0.85, 0.85)
-    n = 14
-    for i in range(n):
-        p = (t * 0.07 + i / n) % 1.0
-        x = ox + math.sin(p * 5 + i * 1.7 + t * 0.3) * 0.018 * W * (0.4 + p)
-        y = oy - p * 0.40 * H
-        _glow(ctx, x, y, 0.010 * W + p * 0.045 * W, cool, 0.20 * (1 - p) * min(1.0, p * 8.0))
+    # rev 3: vài làn mảnh uốn lượn, tan sớm (bản 2 là một cột tròn mờ to lên đến mái — báo cáo P19 22/12)
+    for w in range(3):
+        ph = w * 2.1
+        n = 10
+        for i in range(n):
+            p = (t * 0.06 + i / n + w * 0.33) % 1.0
+            x = ox + (w - 1) * 0.006 * W + math.sin(p * 7 + ph + t * 0.4) * 0.022 * W * p
+            y = oy - p * 0.26 * H
+            _glow(ctx, x, y, 0.004 * W + p * 0.014 * W, cool, 0.16 * (1 - p) * min(1.0, p * 8.0))
 
 
 def _lantern(ctx, x, y, r, tod):
@@ -280,7 +295,7 @@ def _temple(ctx, W, H, t, tod):
     for i, ox in enumerate((-0.12, 0.0, 0.12)):
         x0, x1 = cx + (ox - 0.035) * W, cx + (ox + 0.035) * W
         _poly(ctx, [(x0, 0.58 * H), (x1, 0.58 * H), (x1, base - 0.03 * H), (x0, base - 0.03 * H)], (0.10, 0.06, 0.05))
-        _glow(ctx, (x0 + x1) / 2, 0.66 * H, 0.09 * W, (1.0, 0.62, 0.25), 0.25 + 0.35 * LANTERN_GLOW[tod])
+        _glow(ctx, (x0 + x1) / 2, 0.66 * H, 0.05 * W, (1.0, 0.62, 0.25), 0.6 * (0.25 + 0.35 * LANTERN_GLOW[tod]))
         _interior(ctx, x0, x1, 0.58 * H, base - 0.03 * H, tod, center=(i == 1))
     # cột đỏ
     for ox in (-0.19, -0.065, 0.065, 0.19):
@@ -304,7 +319,7 @@ def _temple(ctx, W, H, t, tod):
         lx, ly = cx + ox * W, eY + 0.05 * H
         lamp_pts.append((lx, ly))
         _seg(ctx, (lx, eY), (lx, ly - 0.012 * H), 1.5, (0.1, 0.07, 0.05), outline=False)
-        _glow(ctx, lx, ly, 0.07 * W, LANTERN_RGB, 0.25 + LANTERN_GLOW[tod])
+        _glow(ctx, lx, ly, 0.04 * W, LANTERN_RGB, 0.8 * (0.25 + LANTERN_GLOW[tod]))
         _lantern(ctx, lx, ly, 0.012 * W, tod)
     _seg(ctx, lamp_pts[0], lamp_pts[1], 1.0, (0.1, 0.07, 0.05), outline=False)
     # lư hương đồng giữa sân
@@ -328,7 +343,7 @@ def _near(ctx, W, H, tod, t):
         _block(ctx, x0 - 0.02 * W, 0.08 * H, x1 + 0.02 * W, 0.10 * H, (0.22, 0.18, 0.18), tod, lw=2)
     lx, ly = 0.16 * W, 0.16 * H
     _seg(ctx, (lx, 0.0), (lx, ly - 0.03 * H), 2, (0.1, 0.07, 0.05), outline=False)
-    _glow(ctx, lx, ly, 0.12 * W, LANTERN_RGB, 0.3 + 0.4 * LANTERN_GLOW[tod])
+    _glow(ctx, lx, ly, 0.065 * W, LANTERN_RGB, 0.8 * (0.3 + 0.4 * LANTERN_GLOW[tod]))
     _lantern(ctx, lx, ly, 0.022 * W, tod)
     for u, s in GRASS:
         x = u * W
