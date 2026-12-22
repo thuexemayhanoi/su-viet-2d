@@ -61,9 +61,9 @@ def parse_srt(path):
 _HALLU = ("subscribe", "đăng ký kênh", "video hấp dẫn", "bỏ lỡ những video", "ghiền mì gõ", "cảm ơn các bạn đã theo dõi")
 
 
-def _chunk_words(model, audio, a0, a1, lo, hi, sr, prompt):
+def _chunk_words(model, audio, a0, a1, lo, hi, sr, prompt, cond=True):
     segs, _ = model.transcribe(audio[a0:a1], language="vi", word_timestamps=True, vad_filter=True, beam_size=5,
-                               initial_prompt=prompt or None)
+                               initial_prompt=prompt or None, condition_on_previous_text=cond)
     got = []
     for sg in segs:
         if any(h in sg.text.lower() for h in _HALLU):
@@ -108,7 +108,10 @@ def _chunked(model, audio, args, blocks, sr=16000, pad=10.0):
         cv = _cover(got, blocks, lo, hi)
         if cv < 0.7:
             b0 = max(0, c0 - int((pad + 30.0) * sr))
-            alt = _chunk_words(model, audio, b0, a1, lo, hi, sr, "")
+            # lượt nghe lại không lấy câu trước làm điều kiện (một câu ảo giác không lan sang cả khúc: máy 2 P20 khúc 8).
+            # Chỉ dùng khi khúc nghe thiếu: thử trên 11 phút đầu P08/P09, tắt điều kiện cho mọi khúc làm CER xấu đi
+            # (0,21 → 0,25 và 0,50)
+            alt = _chunk_words(model, audio, b0, a1, lo, hi, sr, "", cond=False)
             cv2 = _cover(alt, blocks, lo, hi)
             print(f"  khúc {k} ({lo:.0f}–{hi:.0f} s) phủ {cv:.2f} → nghe lại {cv2:.2f}", file=sys.stderr)
             if cv2 > cv:
