@@ -136,3 +136,4 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 59. Phát hành NV064/NV065 rev 2 (#60, P14) cùng lampfit-1 + BC33 rev 4 (#61, P19) 22/12 ~07:25, báo trước máy 2 lúc 07:11. P02, P03 bản dựng lại PASS, đã gửi; dải P01–P10 xong. Máy chính đề nghị nhận P19, P20 của máy 2.
 60. Chia lại dải 22/12 07:3x: máy chính P19, P20 (dựng từ 07:12, đã xem trước bảng khung P19-S01/S07/S11/S12, P20-S03/S08); máy 3 thêm P13 sau P23, P29; máy 4 thêm P11 sau P37, P40; máy 2 giữ P14–P18; máy 5 P46, P47, P49 rồi P41–P44 dựng lại cuối dải. 34/50 PASS (1.705 phút).
 61. Phát hành lời chào kết P47/P42 + boatmix-1 (#62) 22/12 ~08:10, báo trước máy 5. P40 PASS (máy 4). P19 máy chính render từ 07:31.
+62. Phát hành ostside-1 (#63) 22/12 ~08:55, báo trước 4 máy. Máy chính khởi động lại 07:39: P19 dựng lại từ 07:53 (giọng lấy bộ nhớ đệm), P19-S03 dựng lại sau phát hành rồi trộn lại; P20 nối tiếp; máy chính nhận thêm P18 (báo máy 2). P23 PASS (máy 3).
