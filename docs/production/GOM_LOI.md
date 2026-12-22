@@ -55,6 +55,8 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | 45 | P34 ~1137–1150 s (P34-S05) | Cận người giáp xanh nón chóp không thẻ tên (không phải NV131): mày + mắt đen dày như đeo kính | Chưa sửa (ghi nhận) | máy 4 |
 | 46 | P34 ~3128 s | Cận Giản Định Đế: nón che gần hết mặt (khung thấp) | Chưa sửa (ghi nhận) | máy 4 |
 | 47 | P17 (BC Ung Châu, T27/T28) | Tường thành + hào + 1–2 lính lặp cùng bố cục ~18/55 khung; lifecam/closevar chưa phá được | Chưa sửa (ghi nhận) | máy 2 |
+| 48 | P17-S06/S07 và BC30 nói chung | Người đứng lùi sâu hiện ngay trên mặt hào nước trước thành Ung Châu (lính Tống đi trên nước) | moat-1: bối cảnh không xếp loại sông vẫn dò dải nước lớp giữa (ánh sáng ban ngày, chỉ nhận màu nước rõ: lam hơn lục ≥ 0,06, lam hơn đỏ ≥ 0,18 — chỉ BC30 và BC13 đạt; dải giả ở BC64/BC52 bị loại). Độ sâu đứng bị giới hạn để chân còn trên bờ gần. Đã xem P17-S06/S07 | máy chính |
+| 49 | P46 18:37 khối 227 (T74-S02) và 44 câu khác ở 30 kịch bản | MC đọc chú thích máy quay: "Góc máy ngang khép lại cuộc trò chuyện", "Máy lùi dần…", "Máy quay không cắt ngay…" — hình không nhất thiết làm đúng động tác đó | Viết lại 45 câu (giữ ý và nhãn minh họa, không dài hơn câu cũ, speech_coverage --check đạt), sinh lại kịch bản đạo diễn + master_matrix bằng công cụ. Lời dẫn "Khung hình…" kiểu phim tài liệu (giải thích hình là minh họa) giữ nguyên. Phim có câu đổi: thu lại câu, dựng lại đoạn chứa câu, trộn và QA lại | máy 5 |
 | 42 | P43 (và P07–P10, các phim khác: 28 đoạn niên biểu, 154 đoạn khung trống) | Bảng niên biểu 1427 phủ mờ trên cảnh cổng hai lần; một khung toàn cảnh thành trống người | tlfirst-1: GFX_TL_P43 chỉ có preset S03, các cảnh S07/S08/S10 lấy "preset đầu" nên cùng bảng "Văn thư và thương lượng · cuối 1426 → 1427" phủ ba lần → cảnh không có preset dùng trục năm/chú thích năm theo chính chữ nhịp (như khi thiếu tài sản), không lấy niên biểu cảnh khác. castcut-1: khung sân khấu không chủ thể ngoài trời trên cạn mà suốt shot không thấy trọn người nào (người sinh hoạt chạm mép bị ẩn cả shot) → dời máy ngang cho trọn đường đi của một người (ưu tiên vai diễn) nằm trong khung gần 1/3; không chọn người có chân trên dải nước vẽ trong bối cảnh (hào, suối: lấy mẫu màu nền dưới chân); giữ khung mở cảnh, sông/biển, nội cảnh | máy 5 |
 
 Đã làm trên nhánh cục bộ `dev-life`, phát hành f6cce7e (139 kiểm thử đạt):
@@ -89,6 +91,7 @@ Phim đã gửi nhưng **chưa đạt** chấm duyệt vì các lỗi này phả
 | castcut-1 | #42 | toàn cảnh trống người ở cảnh có người: dời máy cho trọn một người vào khung, tránh người đứng trên nước (154 đoạn) |
 | bowgrip-1 | #40 | cung cầm trong tay (rig), không còn lơ lửng trước người (172 đoạn cảnh thường, 52 ngoài các gói trước) |
 | textflip-1 | #44 | chữ cờ/biển do tài sản tự vẽ (NV095, NV096, NV097, NV100, NV106, NV151, NV187, CV15, CV16, CV22, V25, V27, V29, V35) không lật gương khi quay trái (61 đoạn, 55 ngoài các gói trước) |
+| moat-1 + lời dẫn | #48, #49 | người không đứng trên mặt hào (11 đoạn P17); 45 câu lời dẫn bỏ chú thích máy quay (43 đoạn ở 26 phim). Đo băm trước/sau: đúng 53 đoạn đổi |
 
 Chưa sửa (ghi nhận, không chặn): #5 khung lập cảnh rộng ít người (thiết kế khung lập cảnh), #7 người nhỏ khung trận rộng, #8 khóm tre BC60, #10, #11, #13 khẩu hình cảnh trận, #18 mũi giáo trước mặt lính (P32 T50-S07), #22 lề khung. #9 đã xử lý ở gói 10.
 
