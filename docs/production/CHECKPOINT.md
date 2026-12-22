@@ -135,3 +135,4 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 58. Phát hành walkground-1 (#59) 22/12 ~07:05, báo trước 06:48. Hỏi máy 3 về việc gửi P23 bản FAIL (chỉ gửi phim PASS).
 59. Phát hành NV064/NV065 rev 2 (#60, P14) cùng lampfit-1 + BC33 rev 4 (#61, P19) 22/12 ~07:25, báo trước máy 2 lúc 07:11. P02, P03 bản dựng lại PASS, đã gửi; dải P01–P10 xong. Máy chính đề nghị nhận P19, P20 của máy 2.
 60. Chia lại dải 22/12 07:3x: máy chính P19, P20 (dựng từ 07:12, đã xem trước bảng khung P19-S01/S07/S11/S12, P20-S03/S08); máy 3 thêm P13 sau P23, P29; máy 4 thêm P11 sau P37, P40; máy 2 giữ P14–P18; máy 5 P46, P47, P49 rồi P41–P44 dựng lại cuối dải. 34/50 PASS (1.705 phút).
+61. Phát hành lời chào kết P47/P42 + boatmix-1 (#62) 22/12 ~08:10, báo trước máy 5. P40 PASS (máy 4). P19 máy chính render từ 07:31.
