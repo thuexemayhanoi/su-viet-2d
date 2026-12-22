@@ -956,6 +956,12 @@ def task_hash(task, rver, names=None):
     wground = walkground_version(task)
     if wground:         # người sinh hoạt đi xa: giới hạn máy lia để không lơ lửng (chỉ phim chưa PASS)
         obj["walkground"] = wground
+    hf = hatfit_version(task)
+    if hf:
+        obj["hatfit"] = hf
+    wg = wallguard_version(task)
+    if wg:              # mặt thành Ung Châu: hàng lính gác sau lỗ châu mai; bờ hào lúc vây là quân Lý (chỉ P17)
+        obj["wallguard"] = wg
     f65 = fix65_version(task)
     if f65:             # "Hình … văn thư" thành khung chèn giấy; sân cung đêm có vai: khung người sinh hoạt (chỉ phim chưa PASS)
         obj["fix65"] = f65
@@ -1466,6 +1472,26 @@ def fix65_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.fix65_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def hatfit_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "hatfit_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.hatfit_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def wallguard_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "wallguard_tag"):
+        return None
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.wallguard_tag(plan, task.get("dscene"), task.get("lscene"))
 
 
 def seafloor_version(task):

@@ -515,6 +515,60 @@ NIGHTGLOW_FILMS = frozenset({"P16", "T25", "T26"})
 _DOC_WORDS = ("văn thư", "bức thư", "lá thư", "phong thư", "tờ chiếu", "chiếu thư", "cuộn giấy")
 
 
+# wallguard-1 (P17, máy 2 22/12 10:07): tường thành Ung Châu (BC30) + hào trống người ở các khung rộng, "tường + hào +
+# một lính" lặp. Mặt thành có một hàng lính gác đứng sau lỗ châu mai (vẽ cùng lớp giữa, bị lỗ châu mai/tháp che):
+# trước khi thành mất là lính Tống (K13), sau khi thành mất (P17-S09…S11) là quân Lý (K14). Bờ hào: trước khi vây
+# (P17-S01…S03) lính Tống đi tuần; khi vây và sau đó là quân Lý (K14). Chỉ P17 và bản trận T28 của nó.
+WALLGUARD_VERSION = "wallguard-1"
+WALLGUARD_FILMS = frozenset({"P17", "T28"})
+# tọa độ theo lớp giữa: walk = đường chân lỗ châu mai (phần chiều cao H), towers = khoảng có tháp (phần bề ngang lớp SW)
+WALLGUARD_SETS = {"BC30": dict(walk=0.4597, towers=((0.045, 0.120), (0.428, 0.572), (0.878, 0.960)))}
+WALLGUARD_PRESIEGE = frozenset({"P17-S01", "P17-S02", "P17-S03"})
+WALLGUARD_FALLEN = frozenset({"P17-S09", "P17-S10", "P17-S11"})
+WALLGUARD_H = 0.07           # chiều cao người trên mặt thành (phần H): đầu, vai nhô trên lỗ châu mai
+# gourd-1 (P17-S03 06:00, máy 2): "Cận bầu nước trên đá" khớp chữ "nước" → khung chèn mặt nước gợn sóng phủ nửa khung
+# (máy 2 thấy "sương tím chỉ thấy mái thành"). Bầu nước là vật đựng: vẽ bình nước (DC12 dạng bình). Chỉ P17.
+GOURD_VERSION = "gourd-1"
+GOURD_FILMS = frozenset({"P17"})
+
+
+def wallguard_tag(film_plan, dscene, lscene):
+    """WALLGUARD_VERSION khi cảnh phim (hoặc cảnh trận dựng bằng film_scene) của P17/T28 dùng bối cảnh có mặt thành."""
+    if not WALLGUARD_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    if fid not in WALLGUARD_FILMS:
+        return None
+    parts = []
+    if GOURD_VERSION and fid in GOURD_FILMS and any(
+            "bầu nước" in str(b.get("source_beat", "")).lower() for b in dscene.get("beats") or []):
+        parts.append(GOURD_VERSION)
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 320, 180, 24, None, [])
+    except Exception:
+        return "+".join(parts) or None
+    if r._wg_spec():
+        parts.insert(0, WALLGUARD_VERSION)
+    return "+".join(parts) or None
+
+
+# hatfit-1 (P13, máy 3 22/12 09:43): nón lá NV057 Lão ngư vành nằm trên đỉnh đầu → cận cảnh trông như nón lơ lửng.
+# Tài sản nhận draw(..., hatfit=True) hạ nón ngang trán; chỉ bật cho phim chưa PASS có NV057 (P12/T20 đã giao giữ hình cũ).
+HATFIT_VERSION = "hatfit-1"
+HATFIT_FILMS = frozenset({"P11", "P13", "T21"})
+HATFIT_ASSETS = frozenset({"NV057"})
+
+
+def hatfit_tag(film_plan, dscene, lscene):
+    """HATFIT_VERSION khi cảnh phim (hoặc cảnh trận dựng bằng film_scene) của phim trong HATFIT_FILMS có vai NV057."""
+    if not HATFIT_VERSION or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    if fid not in HATFIT_FILMS:
+        return None
+    return HATFIT_VERSION if cast_asset_ids(film_plan, dscene, lscene) & HATFIT_ASSETS else None
+
+
 def fix65_on(film_plan, dscene):
     fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
     return fid in FIX65_FILMS
@@ -1950,6 +2004,10 @@ class SceneRenderer:
             for nid in ids:
                 if nid not in self.actors:
                     self.actors[nid] = Actor(nid, warnings=self.warn, order=len(self.actors))
+        if HATFIT_VERSION and self._fid() in HATFIT_FILMS:
+            for a in self.actors.values():
+                if getattr(a, "asset_id", None) in HATFIT_ASSETS:
+                    a.base_opts = dict(a.base_opts, hatfit=True)
         # tốp lính hô (chỉ khi mọi lời 'Quân lính' là lời hô ngắn): đứng hàng sau, nhỏ hơn, không che vai chính
         self.troop = []
         if self.crowd_shout:
@@ -2015,6 +2073,8 @@ class SceneRenderer:
         st = self.stage
         foreign = self.scene_sid in LIFE_FOREIGN
         fkit = LIFE_FOREIGN_KIT.get(self.scene_sid) if (foreign and LIFE_FOREIGN_V) else None
+        if fkit and self._wg_phase() in ("siege", "fallen"):
+            fkit = "K14"        # wallguard-1: bờ hào Ung Châu lúc vây và sau khi thành mất là quân Lý
         if self.troop:
             return
         if self.scene_cast and not (HARBORLIFE_VERSION and self._fid() in HARBOR_FILMS and st.watery
@@ -2177,6 +2237,9 @@ class SceneRenderer:
                         _, y_top, _ = self.stage.project(cam, 0.0, top, 1.0)
                         _, y_foot, _ = self.stage.project(cam, 0.0, fy, 1.0)
                         if y_top < 0 or y_foot > self.H:
+                            if (y_top >= 0 and s.comp == "stand" and a is getattr(s, "standlife", None)
+                                    and self._wg_spec()):
+                                continue    # wallguard-1: trung cảnh người gác là chủ thể khung, chân ngoài khung là cỡ cảnh
                             s.hide.add(a.id)
                             s.lifecam = True
                             break
@@ -2419,6 +2482,7 @@ class SceneRenderer:
         # người ở 1/3 khung, khoảng nhìn về phía mặt
         cx = ax + a.facing * 0.16 * W / z
         s.mode, s.comp, s.lifecam = "stage", "stand", True
+        s.standlife = a
         s.cam0, s.cam1 = (cx - s.drift * 0.02 * W / z, cy, z), (cx + s.drift * 0.02 * W / z, cy, z * 1.04)
         return True
 
@@ -2874,7 +2938,7 @@ class SceneRenderer:
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
         key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION, BOATMIX_VERSION,
-               DOCINS_VERSION, CASTLIFE_VERSION, HARBORLIFE_VERSION, HARBORINS_VERSION)
+               DOCINS_VERSION, CASTLIFE_VERSION, HARBORLIFE_VERSION, HARBORINS_VERSION, WALLGUARD_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
@@ -3222,6 +3286,9 @@ class SceneRenderer:
         cands = [c for c in s.cands if c in self.actors]
         text = s.beat_text.lower()
         props = props_for(s.beat_text)
+        if GOURD_VERSION and "bầu nước" in text and "water" in props and self._fid() in GOURD_FILMS:
+            props = ["pottery" if p == "water" else p for p in props]     # gourd-1: bầu nước là vật đựng
+            s.doctext = "bình nước"                                       # DC12 dạng bình cổ cao
         if len(props) > 1 and "water" in props:
             props = [p for p in props if p != "water"]
         shot_cues = [self.cue_by_id[c] for c in s.cue_ids if c in self.cue_by_id]
@@ -3808,6 +3875,8 @@ class SceneRenderer:
             order.remove("near")
         for n in order:
             st.draw_layers(ctx, cam, t, [n], out_scale)
+            if n == "mid" and self._wg_spec():
+                self._wallguard_paint(ctx, cam, t, out_scale)
             if out_scale == 1.0:
                 if n == "sky":
                     self.ambient.draw_sky(ctx, cam, t)
@@ -3844,6 +3913,92 @@ class SceneRenderer:
 
     def _fid(self):
         return (self.film or {}).get("id") or str((self.sp or {}).get("id", "")).split("-")[0]
+
+    def _wg_spec(self):
+        """wallguard-1: thông số mặt thành của bối cảnh nếu luật bật cho cảnh này, ngược lại None."""
+        if "_wg" not in self.__dict__:
+            st = self.stage
+            ok = (WALLGUARD_VERSION and self._fid() in WALLGUARD_FILMS and self.scene_sid in WALLGUARD_SETS
+                  and not st.interior and "mid" in st.layers)
+            self._wg = WALLGUARD_SETS[self.scene_sid] if ok else None
+        return self._wg
+
+    def _wg_phase(self):
+        if not self._wg_spec():
+            return None
+        sid = str((self.sp or {}).get("id", ""))
+        if sid in WALLGUARD_PRESIEGE:
+            return "pre"
+        return "fallen" if sid in WALLGUARD_FALLEN else "siege"
+
+    def _wg_actors(self):
+        """(diễn viên, x sân khấu) của hàng lính trên mặt thành, rải đều ngoài các khoảng có tháp."""
+        if "_wg_cast" not in self.__dict__:
+            spec, st = self._wg_spec(), self.stage
+            kit = "K14" if self._wg_phase() == "fallen" else "K13"
+            rnd = random.Random(self.seed * 17 + 3)
+            units = ("spear", "spear", "archer", "spear", "sword_shield", "archer")
+            out, u, i = [], 0.03 + 0.03 * rnd.random(), 0
+            while u < 0.975:
+                if not any(a - 0.012 <= u <= b + 0.012 for a, b in spec["towers"]):
+                    unit = units[i % len(units)]
+                    a = Actor(f"WALL{i}", kit_id=kit, group=True, order=300 + i, unit=unit,
+                              warnings=self.warn, asset_id="QC01", name="")
+                    a.base_opts = {"unit": unit, "variant": (i + self.seed) % 6}
+                    a.facing = 1 if rnd.random() < 0.5 else -1
+                    a.wg_ph = rnd.random()
+                    a.wg_h = WALLGUARD_H * rnd.uniform(0.94, 1.04)
+                    out.append((a, u * st.SW - st.m))
+                    i += 1
+                u += rnd.uniform(0.036, 0.058)
+            self._wg_cast = out
+        return self._wg_cast
+
+    def _wallguard_overlay(self, R):
+        """lớp người trên mặt thành cùng khổ lớp giữa ở tỉ lệ R; phần nằm sau lỗ châu mai/tháp bị xóa theo độ phủ của
+        lớp giữa phía trên đường chân lỗ châu mai."""
+        cache = self.__dict__.setdefault("_wg_ov", {})
+        if R in cache:
+            return cache[R]
+        st, spec = self.stage, self._wg_spec()
+        base = st.render_layer("mid", 0.0, R)
+        w, h = base.get_width(), base.get_height()
+        ov = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
+        c = cairo.Context(ov)
+        Y = spec["walk"] * st.H
+        for a, X in self._wg_actors():
+            kl = R * a.wg_h * st.H / 100.0
+            spr, ox, oy, kr = self.bank.get(a, "full", "idle", a.wg_ph, "neutral", "X", kl, a.facing < 0)
+            dk = kl / kr
+            c.save()
+            c.translate(R * (X + st.m), R * Y)
+            c.scale(dk, dk)
+            c.set_source_surface(spr, -ox, -oy)
+            c.get_source().set_filter(cairo.FILTER_BILINEAR)
+            c.paint()
+            c.restore()
+        c.save()
+        c.rectangle(0, 0, w, R * Y - 0.5 * R)
+        c.clip()
+        c.set_operator(cairo.OPERATOR_DEST_OUT)
+        c.set_source_surface(base, 0, 0)
+        c.paint()
+        c.restore()
+        ov.flush()
+        cache[R] = ov
+        return ov
+
+    def _wallguard_paint(self, ctx, cam, t, out_scale=1.0):
+        st = self.stage
+        lcx, lcy, zd = st.plane(cam, Stage.DEPTH["mid"])
+        _, R = st.layer("mid", t, zd * out_scale)
+        ov = self._wallguard_overlay(R)
+        k = R / (zd * out_scale)
+        pat = cairo.SurfacePattern(ov)
+        pat.set_filter(cairo.FILTER_BILINEAR)
+        pat.set_matrix(cairo.Matrix(xx=k, yy=k, x0=R * (lcx + st.m - st.W / (2 * zd)), y0=R * (lcy - st.H / (2 * zd))))
+        ctx.set_source(pat)
+        ctx.paint()
 
     def _glow_on(self):
         return bool(NIGHTGLOW_VERSION and self._fid() in NIGHTGLOW_FILMS and not self.stage.interior

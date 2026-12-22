@@ -70,8 +70,9 @@ def _kit_colors(kit):
 
 
 # ---------------------------------------------------------------- đầu
-def _head(ctx, c, S, lean, expr, vis, cols):
-    """Đầu + nón lá + khuôn mặt. Toạ độ cục bộ: R = 10, tâm (0,0), mặt hướng phải."""
+def _head(ctx, c, S, lean, expr, vis, cols, hatfit=False):
+    """Đầu + nón lá + khuôn mặt. Toạ độ cục bộ: R = 10, tâm (0,0), mặt hướng phải.
+    hatfit: nón đội ngập đầu, vành ngang trán (bản cũ: vành nằm trên đỉnh đầu, cận cảnh trông như nón lơ lửng)."""
     e = EXPR.get(expr, EXPR["neutral"])
     skin, cloth = cols["skin"], cols["cloth"]
     skin_dk = shade(skin, 0.74)
@@ -159,13 +160,15 @@ def _head(ctx, c, S, lean, expr, vis, cols):
         seg((mx - 2.4, my - 0.6 * k), (mx - 2.6, my - 0.6 * k + 0.5 - 0.8 * k), 0.5, DARK)
 
     # nón lá: vành rộng, đỉnh nhọn; mặt trên có vùng sáng, mặt dưới tối
-    poly([(-27, -14), (-14, -23), (-3, -30), (8, -23), (23, -14), (-3, -10)], HAT, outline=True, lw=1.4)
-    poly([(-26, -15), (-14, -23), (-6, -26), (-10, -16)], mix(HAT, (1, 1, 1), 0.25), outline=False)
+    d = 3.6 if hatfit else 0.0      # hatfit: hạ cả nón để vành nằm ngang trán, đỉnh đầu khuất trong lòng nón
+    poly([(-27, -14 + d), (-14, -23 + d), (-3, -30 + d), (8, -23 + d), (23, -14 + d), (-3, -10 + d)], HAT,
+         outline=True, lw=1.4)
+    poly([(-26, -15 + d), (-14, -23 + d), (-6, -26 + d), (-10, -16 + d)], mix(HAT, (1, 1, 1), 0.25), outline=False)
     for tx, ty in ((-20, -14), (-9, -12), (3, -12), (14, -14)):
-        seg((-3, -30), (tx, ty), 0.55, shade(HAT, 0.78))
-    _ell(ctx, *T(-2, -13.5), 25 * S, 4.8 * S, HAT, outline=True, lw=1.2 * S)
-    _ell(ctx, *T(-2, -11.8), 19 * S, 2.8 * S, shade(HAT, 0.62), a=0.9)
-    seg((-21, -10), (-9, 5), 0.5, DARK)  # dây quai nón
+        seg((-3, -30 + d), (tx, ty + d), 0.55, shade(HAT, 0.78))
+    _ell(ctx, *T(-2, -13.5 + d), 25 * S, 4.8 * S, HAT, outline=True, lw=1.2 * S)
+    _ell(ctx, *T(-2, -11.8 + d), 19 * S, 2.8 * S, shade(HAT, 0.62), a=0.9)
+    seg((-21, -10 + d), (-9, 5), 0.5, DARK)  # dây quai nón
 
 
 # ---------------------------------------------------------------- thân & chi
@@ -209,7 +212,7 @@ def _shadow(ctx, cx, cy, rx):
 
 
 # ---------------------------------------------------------------- toàn thân
-def _full(ctx, cols, anim, ph, expr, vis):
+def _full(ctx, cols, anim, ph, expr, vis, hatfit=False):
     s = math.sin(TAU * ph)
     c = math.cos(TAU * ph)
     rot = 0.0
@@ -279,12 +282,12 @@ def _full(ctx, cols, anim, ph, expr, vis):
         _pole(ctx, back, front)
         _basket(ctx, back)
 
-    _head(ctx, hc, 1.0, lean * 0.6, expr, vis, cols)
+    _head(ctx, hc, 1.0, lean * 0.6, expr, vis, cols, hatfit)
     ctx.restore()
 
 
 # ---------------------------------------------------------------- cận cảnh
-def _bust(ctx, cols, expr, vis, ph):
+def _bust(ctx, cols, expr, vis, ph, hatfit=False):
     cloth, skin = cols["cloth"], cols["skin"]
     bob = 1.2 * math.sin(TAU * ph)
     # cổ nối đầu với thân (bản cũ thiếu cổ: đầu lơ lửng trên thân khi quay cận)
@@ -299,21 +302,22 @@ def _bust(ctx, cols, expr, vis, ph):
     # tay áo hai bên thân, vẽ sau thân để còn thấy (bản cũ bị thân che mất)
     _arm(ctx, (-50, -8), (-58, 52 + bob), shade(cloth, 0.80), skin, bend=-3)
     _arm(ctx, (50, -8), (58, 52 + bob), shade(cloth, 0.70), skin, bend=3)
-    _head(ctx, (0, -50 + bob), 2.3, 4 * math.sin(TAU * ph) + 2, expr, vis, cols)
+    _head(ctx, (0, -50 + bob), 2.3, 4 * math.sin(TAU * ph) + 2, expr, vis, cols, hatfit)
 
 
-def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X"):
+def draw(ctx, kit, anim="idle", ph=0.0, view="full", expr="neutral", mouth="X", hatfit=False):
     """view="full": toàn thân, gốc ở điểm chạm đất, mặt hướng phải, 100 đơn vị = 1,8 m.
     view="bust": cận cảnh nửa người, gốc giữa ngực.
     anim: idle | walk | run | attack | die | dead ; expr: neutral | angry | determined | sad | shout | smile | fear
-    mouth: X | A | E | I | O | U | F (khẩu hình tiếng Việt)."""
+    mouth: X | A | E | I | O | U | F (khẩu hình tiếng Việt).
+    hatfit: nón đội ngập đầu (hatfit-1, phim chưa PASS; mặc định giữ hình cũ cho phim đã giao)."""
     kit = kit or {}
     cols = _kit_colors(kit)
     expr = expr if expr in EXPR else "neutral"
     vis = mouth if (mouth in VISEME or mouth == "F") else "X"
     ctx.save()
     if view == "bust":
-        _bust(ctx, cols, expr, vis, ph % 1.0)
+        _bust(ctx, cols, expr, vis, ph % 1.0, hatfit)
     else:
-        _full(ctx, cols, anim, ph % 1.0, expr, vis)
+        _full(ctx, cols, anim, ph % 1.0, expr, vis, hatfit)
     ctx.restore()
