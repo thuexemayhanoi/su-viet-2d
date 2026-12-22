@@ -41,7 +41,8 @@ MAP_FILE = os.path.join(ROOT, "screenplay", "name_patch_sv.json")
 MAX_STRETCH = 1.08            # nén tối đa khi câu mới dài hơn khe (atempo giữ cao độ)
 RESID_MAX_DB = -30.0          # vùng không đổi: sai khác sau khi bù gain phải dưới ngưỡng này
 STATE_FILE = "name_patch.json"
-ALT_SEEDS = (11, 23, 37)      # câu có tên mà máy nghe không ra "Sử Việt" (giọng tách riêng): thu lại với seed khác
+ALT_SEEDS = (11, 23, 37, 41, 53, 67, 79, 97)   # thu thêm bản cho câu có tên khi máy nghe chưa ra "Sử Việt"
+ISO_CER_MAX = 0.15            # bản chọn phải đúng cả phần còn lại của câu (giọng tách riêng)
 ASR_HELPER = os.path.join(HERE, "name_patch_asr.py")
 
 
@@ -174,6 +175,10 @@ def deep_replace(obj, pairs):
     if isinstance(obj, dict):
         return {k: deep_replace(v, pairs) for k, v in obj.items()}
     return obj
+
+
+def starts_with_new(text):
+    return fold(text).lstrip(" \"'“”‘’([-–—…,.").startswith(fold(NEW))
 
 
 # ------------------------------------------------------------------ trộn một đoạn (không cache)
@@ -309,42 +314,70 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False, run_film_qa=False
         if any(i.get("level") == "fail" for i in q.get("issues", [])):
             raise PatchError(f"BLOCKED_VOICE_QA: {L['id']} không qua QA VieNeu: {q.get('issues')}", 2)
 
-    # câu có tên: nghe lại trên giọng tách riêng (không nhạc nền); sai thì thu lại với seed khác
-    iso_rows = []
+    # câu có tên: nghe lại trên giọng tách riêng (không nhạc nền). Mô hình hay đọc "Sử Việt" đầu câu chưa rõ
+    # (máy nghe thành "Sửa/Sự/Tử Việt", "sự việc"…): thu thêm bản khác (seed khác, có/không "…" mở đầu — mỗi seed
+    # một thư mục để cache của VieNeu không trả lại bản cũ), chọn bản đầu tiên máy nghe đúng tên và đúng phần còn lại.
     name_lines = [L for L in tts_lines if norm_words(NEW) in norm_words(L["text"])]
+    iso_rows, chosen = [], {}
+
+    def judge(text, heard_):
+        return (heard_ is not None and norm_words(NEW) in norm_words(heard_) and not has_old(heard_)
+                and cer(text, heard_) <= ISO_CER_MAX)
+
     heard = run_asr([{"id": L["id"], "wav": os.path.join(tdir, f"{L['id']}.wav")} for L in name_lines], wdir)
     if heard is None:
         raise PatchError("ASR không chạy được (cần faster-whisper trong venv VieNeu)", 2)
+    tries = {L["id"]: [{"seed": FB.VOICE_SETTINGS["seed"], "variant": "plain", "heard": heard.get(L["id"], "")}]
+             for L in name_lines}
     for L in name_lines:
-        h, seed_used, pid = heard.get(L["id"], ""), FB.VOICE_SETTINGS["seed"], L["id"]
-        good = norm_words(NEW) in norm_words(h) and not has_old(h)
-        for seed in ([] if good else ALT_SEEDS):
-            alt = {**L, "id": f"{L['id']}_s{seed}"}
-            keep = dict(FB.VOICE_SETTINGS)
-            FB.VOICE_SETTINGS["seed"] = seed
-            try:
-                rc2, rep2 = tts.synth([alt], tdir, asr=False)
-            finally:
-                FB.VOICE_SETTINGS.clear()
-                FB.VOICE_SETTINGS.update(keep)
-            if rep2 is None or rc2 not in (0, 2):
+        if judge(L["text"], heard.get(L["id"])):
+            chosen[L["id"]] = (os.path.join(tdir, f"{L['id']}.wav"), FB.VOICE_SETTINGS["seed"], "plain")
+    for seed in ALT_SEEDS:
+        todo = [L for L in name_lines if L["id"] not in chosen]
+        if not todo:
+            break
+        cdir = os.path.join(tdir, f"cand_s{seed}")
+        cand = []
+        for L in todo:
+            cand.append({"id": f"{L['id']}__p", "text": L["text"], "voice": L["voice"], "_of": L, "_v": "plain"})
+            if starts_with_new(L["text"]):
+                cand.append({"id": f"{L['id']}__e", "text": "… " + L["text"], "voice": L["voice"], "_of": L,
+                             "_v": "ellipsis"})
+        keep = dict(FB.VOICE_SETTINGS)
+        FB.VOICE_SETTINGS["seed"] = seed
+        try:
+            rc2, rep2 = tts.synth([{k: v for k, v in c.items() if not k.startswith("_")} for c in cand], cdir, asr=False)
+        finally:
+            FB.VOICE_SETTINGS.clear()
+            FB.VOICE_SETTINGS.update(keep)
+        if rep2 is None or rc2 not in (0, 2):
+            continue
+        q2 = {r["id"]: r for r in rep2.get("lines", [])}
+        h2 = run_asr([{"id": c["id"], "wav": os.path.join(cdir, f"{c['id']}.wav")} for c in cand], wdir) or {}
+        for c in cand:
+            L = c["_of"]
+            tries[L["id"]].append({"seed": seed, "variant": c["_v"], "heard": h2.get(c["id"], "")})
+            if L["id"] in chosen or any(i.get("level") == "fail" for i in q2.get(c["id"], {}).get("issues", [])):
                 continue
-            h2 = (run_asr([{"id": alt["id"], "wav": os.path.join(tdir, f"{alt['id']}.wav")}], wdir) or {}).get(alt["id"], "")
-            log(f"{fid}: {L['id']} seed {seed}: nghe {h2[:60]!r}")
-            if norm_words(NEW) in norm_words(h2) and not has_old(h2):
-                q2 = {r["id"]: r for r in rep2.get("lines", [])}.get(alt["id"], {})
-                if any(i.get("level") == "fail" for i in q2.get("issues", [])):
-                    continue
-                qa_by[alt["id"]] = q2
-                for lst in pieces_plan.values():
-                    for pc in lst:
-                        if pc.get("id") == L["id"]:
-                            pc["id"], pc["wav"] = alt["id"], os.path.join(tdir, f"{alt['id']}.wav")
-                h, seed_used, pid, good = h2, seed, alt["id"], True
-                break
-        iso_rows.append({"id": pid, "text": L["text"], "heard": h, "seed": seed_used, "ok": good})
-        if not good:
-            raise PatchError(f"{L['id']}: máy nghe không ra '{NEW}' trên giọng tách riêng ({h!r})", 2)
+            if judge(L["text"], h2.get(c["id"])):
+                chosen[L["id"]] = (os.path.join(cdir, f"{c['id']}.wav"), seed, c["_v"])
+                qa_by[L["id"]] = {**q2.get(c["id"], {}), "voice": L["voice"]}
+        log(f"{fid}: seed {seed}: {sum(1 for L in name_lines if L['id'] in chosen)}/{len(name_lines)} câu có tên nghe đúng")
+    for L in name_lines:
+        if L["id"] in chosen:
+            src, seed_used, variant = chosen[L["id"]]
+            dst = os.path.join(tdir, f"{L['id']}.wav")
+            if os.path.abspath(src) != os.path.abspath(dst):
+                shutil.copy2(src, dst)
+        iso_rows.append({"id": L["id"], "text": L["text"], "ok": L["id"] in chosen,
+                         "seed": chosen.get(L["id"], (None, None, None))[1],
+                         "variant": chosen.get(L["id"], (None, None, None))[2], "tries": tries[L["id"]]})
+    bad = [r for r in iso_rows if not r["ok"]]
+    if bad:
+        st.update({"status": "VOICE_NAME_FAIL", "iso_asr": iso_rows})
+        save_state(fid, st)
+        raise PatchError(f"{len(bad)} câu chưa thu được bản máy nghe rõ '{NEW}': "
+                         + "; ".join(f"{r['id']}: {r['tries'][-1]['heard'][:50]!r}" for r in bad[:3]), 2)
     log(f"{fid}: {len(iso_rows)} câu có tên nghe đúng '{NEW}' trên giọng tách riêng")
 
     # ghép cue, khớp khe, cập nhật manifest
