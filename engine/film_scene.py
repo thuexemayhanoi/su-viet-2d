@@ -500,7 +500,10 @@ FIX65_FILMS = (SEAFLOOR_FILMS - frozenset({"P19"})       # phim chưa PASS lúc 
                | frozenset("T19 T21 T22 T23 T24 T25 T26 T27 T28 T29 T30 T32 T33 T46 T47 T75 T77 T78 T79".split()))
 HARBORLIFE_VERSION = "harborlife-1"   # bến có cầu tàu: người dân trên cầu tàu (P16 BC27, máy 2: bến lặp 12/45 khung)
 HARBOR_FOREIGN_KIT = {"BC27": "K13"}  # bến nước ngoài có cầu tàu: kit của người trên bến
-HARBOR_FILMS = frozenset({"P16", "T25", "T26"})   # harborlife-1/harborins-1: chỉ P16 (máy 2 báo); phim khác khi bị báo
+HARBOR_FILMS = frozenset({"P16", "T25", "T26",   # harborlife-1/harborins-1: P16 (máy 2 báo)
+                          "P20", "T32", "T33"})   # P20: bờ nam Như Nguyệt (máy chính, 12/43 khung sông trống)
+# bờ sông phe mình có dải bờ gần: lính gác/đi tuần thay dân (BC31: phòng tuyến nhà Lý bờ nam sông Như Nguyệt 1077)
+RIVER_GUARD_KIT = {"BC31": "K14"}
 HARBOR_BATTLES = frozenset({"T25", "T26"})   # cảnh lời dẫn của trận P16 dựng bằng film_scene: khung thuyền gần (boatclose)
 # cảnh sau khi thành bị chiếm / cảnh cố ý để trống: không thêm người đi tuần trên bến
 HARBORINS_VERSION = "harborins-1"   # bến bỏ trống (sau khi thành bị chiếm): xen khung cận đồ vật bỏ lại trên bến
@@ -2012,8 +2015,11 @@ class SceneRenderer:
         st = self.stage
         foreign = self.scene_sid in LIFE_FOREIGN
         fkit = LIFE_FOREIGN_KIT.get(self.scene_sid) if (foreign and LIFE_FOREIGN_V) else None
-        if self.scene_cast or self.troop:
+        if self.troop:
             return
+        if self.scene_cast and not (HARBORLIFE_VERSION and self._fid() in HARBOR_FILMS and st.watery
+                                    and self.scene_sid in RIVER_GUARD_KIT):
+            return          # bờ sông phe mình (BC31): lính gác vẫn có ở khung phong cảnh, ẩn ở khung có vai
         if foreign and not (LIFE_FOREIGN_V and (fkit or (st.watery and st.water and not st.interior))):
             return
         if not wants_life(self.ls, self.sp):
@@ -2028,7 +2034,9 @@ class SceneRenderer:
                     y=y0 + 0.58 * (y1 - y0), s=1.30, x0=rnd.uniform(0.0, 0.8) * self.W,
                     v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
                 if not (LIFE_RIVERBANK and y1 <= 0.86 * self.H and not foreign):
-                    hkit = HARBOR_FOREIGN_KIT.get(self.scene_sid) if foreign else "K28"
+                    hkit = (HARBOR_FOREIGN_KIT.get(self.scene_sid) if foreign
+                            else RIVER_GUARD_KIT.get(self.scene_sid, "K28"))
+                    hguard = foreign or self.scene_sid in RIVER_GUARD_KIT
                     top = (st.dry_top() if (HARBORLIFE_VERSION and hkit and self._fid() in HARBOR_FILMS
                                             and not any(w in self.scene_text for w in HARBOR_EMPTY_WORDS)
                                             and str((self.sp or {}).get("id", "")) not in HARBOR_AFTER_FALL)
@@ -2038,7 +2046,7 @@ class SceneRenderer:
                         # 1075 là thành Tống: lính Tống đi tuần bến; bến Việt: dân)
                         dmax = (st.floor - (top + 0.012 * self.H)) / (0.05 * self.H)
                         if dmax >= 0:
-                            self._life_people(guards=foreign, kit=hkit, n_walk=2, stand_depth=min(1.2, dmax),
+                            self._life_people(guards=hguard, kit=hkit, n_walk=2, stand_depth=min(1.2, dmax),
                                               walk_depth=max(0.01, min(1.0, dmax)))
                             for a in self.life:
                                 a.harbor = True
@@ -2135,6 +2143,14 @@ class SceneRenderer:
         W = self.W
         m = 0.01 * W
         for s in shots:
+            w = getattr(s, "walk", None)
+            if w is not None and s.comp != "walk" and getattr(w, "harbor", False):
+                s.walk = None       # shot đổi bố cục sau khi chọn (shotvar): người bờ gần không còn là chủ thể
+            if s.subjects:      # khung có vai (tướng ở P20-S04 B03): người bờ gần không chen vào
+                s.hide.update(a.id for a in self.life if getattr(a, "harbor", False))
+            if s.mode == "stage" and s.follow:
+                # máy bám thuyền không đo người sinh hoạt: người trên bờ gần (harborlife) quá to, bị mép trên cắt đầu
+                s.hide.update(a.id for a in self.life if getattr(a, "harbor", False))
             if s.mode != "stage" or s.follow:
                 continue
             self._use(s.stage_key or self.main_key)
@@ -2381,7 +2397,7 @@ class SceneRenderer:
                 if not (0.0 <= u1 < 1.3) or min(u0, u1) - 0.15 < 0.14 or max(u0, u1) - 0.15 > 0.86:
                     continue
                 _, _, top, body = self._body(a)
-                z = clamp(self._cut_z(body, self.CUT_FULL), 1.25, 2.3)
+                z = clamp(self._cut_z(body, self.CUT_FULL), 1.0 if getattr(a, "harbor", False) else 1.25, 2.3)
                 cy = top - self.HEADROOM * body + H / (2 * z)
                 x0 = self._walk_x(a, s.t0) * W
                 s.mode, s.walk, s.comp, s.lifecam = "stage", a, "walk", True
@@ -3542,7 +3558,8 @@ class SceneRenderer:
             self._castlife_n2 = self._castlife_n + 1
             castlife = self._castlife_n % 2 == 0
         self._castlife_ok = castlife
-        if LIFECAM_VERSION and self.life and (not self.scene_cast or castlife):
+        bank = bool(self.scene_cast and any(getattr(a, "harbor", False) for a in self.life))
+        if LIFECAM_VERSION and self.life and (not self.scene_cast or castlife or bank):
             # lifecam-1: chuỗi lời dẫn dài xen khung người sinh hoạt (lia theo người đi, người đứng gác/làm việc)
             # để không lặp một bố cục phong cảnh suốt nhiều phút (báo cáo P42 BC60, P17 Ung Châu)
             n = len(self.shots_planned)
