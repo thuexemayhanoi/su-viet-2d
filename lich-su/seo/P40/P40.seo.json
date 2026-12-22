@@ -1,0 +1,132 @@
+{
+ "film_id": "P40",
+ "series": "Sử Việt 2D",
+ "part": "Phần 6 – Khởi nghĩa Lam Sơn",
+ "title": "Lam Sơn V – Tân Bình, Thuận Hóa | Phần 6 – Khởi nghĩa Lam Sơn | Sử Việt 2D",
+ "title_len": 74,
+ "description": "Lam Sơn V – Tân Bình, Thuận Hóa. Năm 1425, Lam Sơn tiếp tục phát triển sau chặng Nghệ An. Tây Đô bị vây nhưng thành chưa thất thủ; tại Tân Bình–Thuận Hóa nhiều vùng quy thuận trong khi lực lượng nhà Minh còn cố thủ.\n\nChương:\n0:00 Chúng ta từng gặp Tây Đô trong tập phim về nhà Hồ\n3:00 Ở lớp truyện hư cấu tại một vùng dân cư phía nam\n6:00 Sử liệu về Tây Đô năm 1425 nhắc đến một số tướng lĩnh\n9:00 Vây Tây Đô\n17:00 Sau phần vừa rồi, hãy giữ hai trạng thái tách biệt: một vùng có …\n20:00 Hư cấu: Người con mải mời người khách xem đồ\n23:00 Tân Bình và Thuận Hóa là hai tên vùng lịch sử xuất hiện ở chặng …\n26:00 Trận Tân Bình – Thuận Hóa\n36:00 Qua những diễn biến ở Tân Bình và Thuận Hóa\n39:00 Hư cấu: Cuối buổi, hai người thu gọn sạp\n42:00 Chúng ta vừa theo dõi năm 1425\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Lam Sơn thực lục; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnNguyênHãn #LêNgân #LêLợi #Năm1425",
+ "keywords": [
+  "Trần Nguyên Hãn",
+  "Lê Ngân",
+  "Lê Lợi",
+  "Quân Minh ở Tây Đô",
+  "Tân Bình",
+  "Thuận Hóa",
+  "Lam Sơn V – Tân Bình, Thuận Hóa",
+  "năm 1425",
+  "Phần 6 – Khởi nghĩa Lam Sơn",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lam Sơn V",
+  "Tân Bình, Thuận Hóa"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnNguyênHãn",
+  "#LêNgân",
+  "#LêLợi",
+  "#Năm1425"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P40-S01",
+   "title": "Chúng ta từng gặp Tây Đô trong tập phim về nhà Hồ"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P40-S02",
+   "title": "Ở lớp truyện hư cấu tại một vùng dân cư phía nam"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P40-S03",
+   "title": "Sử liệu về Tây Đô năm 1425 nhắc đến một số tướng lĩnh"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P40-S04",
+   "title": "Vây Tây Đô"
+  },
+  {
+   "t": 1020.0,
+   "time": "17:00",
+   "scene": "P40-S05",
+   "title": "Sau phần vừa rồi, hãy giữ hai trạng thái tách biệt: một vùng có …"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P40-S06",
+   "title": "Hư cấu: Người con mải mời người khách xem đồ"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P40-S07",
+   "title": "Tân Bình và Thuận Hóa là hai tên vùng lịch sử xuất hiện ở chặng …"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P40-S08",
+   "title": "Trận Tân Bình – Thuận Hóa"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P40-S09",
+   "title": "Qua những diễn biến ở Tân Bình và Thuận Hóa"
+  },
+  {
+   "t": 2340.0,
+   "time": "39:00",
+   "scene": "P40-S10",
+   "title": "Hư cấu: Cuối buổi, hai người thu gọn sạp"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P40-S11",
+   "title": "Chúng ta vừa theo dõi năm 1425"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P40.srt",
+ "caption_language": "vi",
+ "thumbnail": "P40_thumbnail.jpg",
+ "thumbnail_bytes": 141549,
+ "thumbnail_frame_s": 600.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 26 Lê Thái Tổ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-26"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S64"
+  ],
+  "historical_limits": "Phân biệt thành Tây Đô năm 1425 với Tây Đô thời nhà Hồ; S64 còn ghi thành chưa hạ cuối cuộc chiến. Trong T64, sử ghi Trần Hãn (Trần Nguyên Hãn) và Lê Nỗ, tiếp theo có Lê Ngân, Lê Bôi, Lê Văn An. Không tái hiện hành quân, đoàn thuyền quân sự, tuyến, số quân hay trang bị. Tân Bình và Thuận Hóa là địa danh lịch sử, không áp ranh hiện đại; không tuyên bố mọi thành đều đã được chiếm trong 1425. Hai vai nhà dân là hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

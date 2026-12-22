@@ -1,0 +1,130 @@
+{
+ "film_id": "P35",
+ "series": "Sử Việt 2D",
+ "part": "Phần 5 – Nhà Hồ và Hậu Trần chống Minh",
+ "title": "Trùng Quang Đế – Đặng Dung mài gươm | Phần 5 – Nhà Hồ và Hậu Trần chống Minh | Sử Việt 2D",
+ "title_len": 89,
+ "description": "Trùng Quang Đế – Đặng Dung mài gươm. Sau biến động 1409, Trần Quý Khoáng (Trùng Quang Đế) cùng các lực lượng Hậu Trần tiếp tục kháng cự nhà Minh. Giai đoạn cuối 1413–1414 và ký ức văn học về Đặng Dung là trọng tâm.\n\nChương:\n0:00 Từ sau biến động nội bộ năm 1409\n4:00 Trong lớp hư cấu của bộ phim\n8:00 Nguyễn Biểu là một tên tuổi được ghi nhớ trong câu chuyện về …\n12:00 Những ghi chép về chặng cuối thời Trùng Quang nhắc đến một sự …\n16:00 Đặng Dung đánh úp trại Trương Phụ\n28:00 Sự kiện vừa được giới thiệu không đưa phong trào Hậu Trần tới …\n31:00 Người học trò trong câu chuyện hư cấu lật đến một tờ mới\n34:00 Đặng Dung còn được nhớ đến qua bài thơ Cảm hoài\n38:00 Trận Hậu Trần thất bại\n46:00 Những thất bại trong năm 1413 và các sự kiện năm 1414 đánh dấu …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Minh thực lục.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrùngQuangĐế #ĐặngDung #NguyễnCảnhDị #Năm1409",
+ "keywords": [
+  "Trùng Quang Đế",
+  "Đặng Dung",
+  "Nguyễn Cảnh Dị",
+  "Nguyễn Biểu",
+  "Trương Phụ",
+  "Trùng Quang Đế – Đặng Dung mài gươm",
+  "năm 1409–1414",
+  "Phần 5 – Nhà Hồ và Hậu Trần chống Minh",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Đặng Dung mài gươm"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrùngQuangĐế",
+  "#ĐặngDung",
+  "#NguyễnCảnhDị",
+  "#Năm1409"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P35-S01",
+   "title": "Từ sau biến động nội bộ năm 1409"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P35-S02",
+   "title": "Trong lớp hư cấu của bộ phim"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P35-S03",
+   "title": "Nguyễn Biểu là một tên tuổi được ghi nhớ trong câu chuyện về …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P35-S04",
+   "title": "Những ghi chép về chặng cuối thời Trùng Quang nhắc đến một sự …"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P35-S05",
+   "title": "Đặng Dung đánh úp trại Trương Phụ"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P35-S06",
+   "title": "Sự kiện vừa được giới thiệu không đưa phong trào Hậu Trần tới …"
+  },
+  {
+   "t": 1860.0,
+   "time": "31:00",
+   "scene": "P35-S07",
+   "title": "Người học trò trong câu chuyện hư cấu lật đến một tờ mới"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P35-S08",
+   "title": "Đặng Dung còn được nhớ đến qua bài thơ Cảm hoài"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P35-S09",
+   "title": "Trận Hậu Trần thất bại"
+  },
+  {
+   "t": 2760.0,
+   "time": "46:00",
+   "scene": "P35-S10",
+   "title": "Những thất bại trong năm 1413 và các sự kiện năm 1414 đánh dấu …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P35.srt",
+ "caption_language": "vi",
+ "thumbnail": "P35_thumbnail.jpg",
+ "thumbnail_bytes": 114821,
+ "thumbnail_frame_s": 1140.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 25 nhà Hồ và Hậu Trần",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-25"
+  },
+  {
+   "title": "Thời điểm Đặng Dung viết Cảm hoài",
+   "publisher": "Khoa Ngữ văn, Đại học Sư phạm Hà Nội",
+   "url": "https://nguvan.hnue.edu.vn/DesktopModules/News.Display/Print.aspx?bai-viet=thoi-diem-dang-dung-viet-cam-hoai--317"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S62",
+   "S63"
+  ],
+  "historical_limits": "Cảm hoài là tên bài thơ trong tài liệu S63, Bible gọi Thuật hoài cần biên tập. Giữ tựa phim theo Bible nhưng không diễn hành động mài gươm như sự kiện đã kiểm. Không thể hiện trận theo hành động, thời điểm, vị trí, vũ khí hay phương thức. Địa danh Sái Già/Thái Đà và niên biểu 1413–1414 cần kiểm thêm. Chuyện Nguyễn Biểu có lớp truyền tụng, chỉ nhắc sự tồn tại của truyền tụng và không tái hiện bạo lực. Không gán những lời/vần thơ cho khoảnh khắc lịch sử cụ thể. Phân biệt Hậu Trần chấm dứt với mọi phong trào chống Minh.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "film_id": "P11",
+ "series": "Sử Việt 2D",
+ "part": "Phần 2 – Giành lại độc lập",
+ "title": "Ngô Quyền I – Báo thù | Phần 2 – Giành lại độc lập | Sử Việt 2D",
+ "title_len": 63,
+ "description": "Ngô Quyền I – Báo thù. Sau biến cố Kiều Công Tiễn đoạt quyền năm 937, Ngô Quyền từ Ái Châu khôi phục chính quyền tại Đại La. Kiều Công Tiễn cầu viện Nam Hán; nhà Nam Hán cử Lưu Hoằng Tháo sang, tạo bối cảnh Bạch Đằng 938.\n\nChương:\n0:00 Hư cấu: Mưa rơi nhẹ trên mái nhà ở Ái Châu\n3:00 Hư cấu: Trời tạnh, sân đất còn ướt\n6:00 Trên nền chữ trung tính là tên Kiều Công Tiễn\n9:00 Cuộc trao đổi hư cấu\n12:00 Phim nhắc tới họ qua chức vị và việc làm được sử chép\n15:00 Hư cấu: Nắng trong rọi lên tấm vải\n18:00 Từ xa, ngoại thành Đại La chỉ còn là những đường nét tối trong …\n21:00 Trận Ngô Quyền hạ Đại La\n29:00 Sân phủ đã sáng dịu trở lại\n32:00 Gió sông thổi qua bãi lau\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #NgôQuyền #DươngHậu #Năm937",
+ "keywords": [
+  "Ngô Quyền",
+  "Dương hậu",
+  "Kiều Công Tiễn",
+  "Nam Hán",
+  "Ngô Quyền I – Báo thù",
+  "năm 937–938",
+  "Phần 2 – Giành lại độc lập",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Ngô Quyền I",
+  "Báo thù"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#NgôQuyền",
+  "#DươngHậu",
+  "#Năm937"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P11-S01",
+   "title": "Hư cấu: Mưa rơi nhẹ trên mái nhà ở Ái Châu"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P11-S02",
+   "title": "Hư cấu: Trời tạnh, sân đất còn ướt"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P11-S03",
+   "title": "Trên nền chữ trung tính là tên Kiều Công Tiễn"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P11-S04",
+   "title": "Cuộc trao đổi hư cấu"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P11-S05",
+   "title": "Phim nhắc tới họ qua chức vị và việc làm được sử chép"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P11-S06",
+   "title": "Hư cấu: Nắng trong rọi lên tấm vải"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P11-S07",
+   "title": "Từ xa, ngoại thành Đại La chỉ còn là những đường nét tối trong …"
+  },
+  {
+   "t": 1260.0,
+   "time": "21:00",
+   "scene": "P11-S08",
+   "title": "Trận Ngô Quyền hạ Đại La"
+  },
+  {
+   "t": 1740.0,
+   "time": "29:00",
+   "scene": "P11-S09",
+   "title": "Sân phủ đã sáng dịu trở lại"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P11-S10",
+   "title": "Gió sông thổi qua bãi lau"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P11.srt",
+ "caption_language": "vi",
+ "thumbnail": "P11_thumbnail.jpg",
+ "thumbnail_bytes": 115644,
+ "thumbnail_frame_s": 1470.0,
+ "duration_s": 2100.0,
+ "matrix_minutes": 35,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư/Tập II/Cuốn thứ năm/Đời Nam Bắc phân tranh",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_n%C4%83m/%C4%90%E1%BB%9Di_Nam_B%E1%BA%AFc_ph%C3%A2n_tranh"
+  },
+  {
+   "title": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+  },
+  {
+   "title": "Họ Khúc dấy nghiệp (905–938): Thời kỳ tự chủ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/11647/ho-khuc-day-nghiep-905-938-thoi-ky-tu-chu.html"
+  },
+  {
+   "title": "Võ tướng Dương Đình Nghệ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/15781/vo-tuong-duong-djinh-nghe-nguoi-khoi-binh-djanh-duoi-quan-nam-han-giai-phong-thanh-djai-la-gianh-quyen-tu-chu-cho-nuoc-viet.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Tân Mão 931 (trang số hóa 129)",
+   "publisher": "Wikisource tiếng Việt",
+   "url": "https://vi.wikisource.org/wiki/Trang:DaiVietsukytoanthu2.pdf/129"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S14",
+   "S15",
+   "S21",
+   "S22",
+   "S93"
+  ],
+  "historical_limits": "Không mô tả sát hại Kiều Công Tiễn, nội tâm hoặc lời thú nhận. Lưu Cung/Lưu Nghiễm là các tên của vua Nam Hán; cách gọi Dương hậu dùng theo thư viện, cuộc trao đổi hư cấu. Không xác định giờ, vị trí cụ thể, hành trình quân hay cảnh công thành. Không biến cuộc khủng hoảng thành câu chuyện trả thù cá nhân đơn thuần.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

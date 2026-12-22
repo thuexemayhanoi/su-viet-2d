@@ -1,0 +1,137 @@
+{
+ "film_id": "P39",
+ "series": "Sử Việt 2D",
+ "part": "Phần 6 – Khởi nghĩa Lam Sơn",
+ "title": "Lam Sơn IV – Kế Nghệ An | Phần 6 – Khởi nghĩa Lam Sơn | Sử Việt 2D",
+ "title_len": 66,
+ "description": "Lam Sơn IV – Kế Nghệ An. Năm 1424 là bước chuyển của Lam Sơn sang chặng Nghệ An, gắn với đề xuất của Nguyễn Chích. Các sự kiện Đa Căng, Trà Lân, Khả Lưu–Bồ Ải nối tiếp trong giai đoạn 1424–1425.\n\nChương:\n0:00 Khi năm 1424 mở ra, Lam Sơn đã đi qua một thời kỳ rất gian nan\n3:00 Trong lớp truyện hư cấu, một người làm chiếu đang dạy …\n6:00 Những nghiên cứu về chặng Nghệ An xem đề xuất của Nguyễn Chích …\n9:00 Trận Thành Đa Căng\n15:00 Hư cấu: Người trẻ trở về với tin rằng một người đã hỏi mua …\n18:00 Sau Đa Căng, Trà Lân trở thành một sự kiện quan trọng trong …\n21:00 Trận Trà Lân\n31:00 Những thắng lợi tiếp theo ở Khả Lưu và Bồ Ải thuộc chặng mở …\n34:00 Trận Khả Lưu – Bồ Ải\n48:00 Trong câu chuyện hư cấu, chiếc chiếu đã hoàn thành và …\n51:00 Kết thúc tập, chúng ta có thể nhìn thấy một thay đổi lớn so với …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Lam Sơn thực lục; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LêLợi #NguyễnChích #ĐinhLễ #Năm1424",
+ "keywords": [
+  "Lê Lợi",
+  "Nguyễn Chích",
+  "Đinh Lễ",
+  "Phương Chính",
+  "Sơn Thọ",
+  "Lam Sơn IV – Kế Nghệ An",
+  "năm 1424",
+  "Phần 6 – Khởi nghĩa Lam Sơn",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lam Sơn IV",
+  "Kế Nghệ An"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LêLợi",
+  "#NguyễnChích",
+  "#ĐinhLễ",
+  "#Năm1424"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P39-S01",
+   "title": "Khi năm 1424 mở ra, Lam Sơn đã đi qua một thời kỳ rất gian nan"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P39-S02",
+   "title": "Trong lớp truyện hư cấu, một người làm chiếu đang dạy …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P39-S03",
+   "title": "Những nghiên cứu về chặng Nghệ An xem đề xuất của Nguyễn Chích …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P39-S04",
+   "title": "Trận Thành Đa Căng"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P39-S05",
+   "title": "Hư cấu: Người trẻ trở về với tin rằng một người đã hỏi mua …"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P39-S06",
+   "title": "Sau Đa Căng, Trà Lân trở thành một sự kiện quan trọng trong …"
+  },
+  {
+   "t": 1260.0,
+   "time": "21:00",
+   "scene": "P39-S07",
+   "title": "Trận Trà Lân"
+  },
+  {
+   "t": 1860.0,
+   "time": "31:00",
+   "scene": "P39-S08",
+   "title": "Những thắng lợi tiếp theo ở Khả Lưu và Bồ Ải thuộc chặng mở …"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P39-S09",
+   "title": "Trận Khả Lưu – Bồ Ải"
+  },
+  {
+   "t": 2880.0,
+   "time": "48:00",
+   "scene": "P39-S10",
+   "title": "Trong câu chuyện hư cấu, chiếc chiếu đã hoàn thành và …"
+  },
+  {
+   "t": 3060.0,
+   "time": "51:00",
+   "scene": "P39-S11",
+   "title": "Kết thúc tập, chúng ta có thể nhìn thấy một thay đổi lớn so với …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P39.srt",
+ "caption_language": "vi",
+ "thumbnail": "P39_thumbnail.jpg",
+ "thumbnail_bytes": 123214,
+ "thumbnail_frame_s": 600.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 26 Lê Thái Tổ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-26"
+  },
+  {
+   "title": "Từ kế hoạch của Nguyễn Chích đến sự chuyển biến về mặt thế trận của nghĩa quân Lam Sơn",
+   "publisher": "Viện Sử học, Viện Hàn lâm KHXH Việt Nam",
+   "url": "https://viensuhoc.vass.gov.vn/bao-ve-nen-tang-tu-tuong-cua-dang/tu-ke-hoach-cua-nguyen-chich-den-su-chuyen-bien-ve-mat-the-tran-cua-nghia-quan-lam-son-582191"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S64",
+   "S66"
+  ],
+  "historical_limits": "Đa Căng được chính sử và nghiên cứu gọi đồn; chưa xác định vị trí cuối cùng, không dựng thành lớn. Trà Lân gắn với Cầm Bành, còn thiếu mã diễn viên. Khả Lưu–Bồ Ải cần duyệt mốc lịch, không tái hiện mưu kế, đốt lửa, bẫy, đường đi hay trang bị. Không gán lời hội nghị cho Nguyễn Chích. Cảnh người đan chiếu hư cấu dùng bối cảnh vùng Nghệ An ước lệ.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

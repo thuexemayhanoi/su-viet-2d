@@ -1,0 +1,137 @@
+{
+ "film_id": "P33",
+ "series": "Sử Việt 2D",
+ "part": "Phần 5 – Nhà Hồ và Hậu Trần chống Minh",
+ "title": "Nhà Hồ – Thành Đa Bang | Phần 5 – Nhà Hồ và Hậu Trần chống Minh | Sử Việt 2D",
+ "title_len": 76,
+ "description": "Nhà Hồ – Thành Đa Bang. Nhà Hồ thành lập năm 1400, quốc hiệu Đại Ngu. Thành Tây Đô đã được xây từ cuối thời Trần. Cuộc xâm lược của nhà Minh năm 1406–1407 đặt dấu chấm hết cho triều Hồ.\n\nChương:\n0:00 Những công trình bằng đá có thể tồn tại lâu hơn triều đại đặt …\n4:00 Trong lớp hư cấu của phim, hai người thợ đá ngồi bên …\n8:00 Triều Hồ gắn với những cải cách đã bắt đầu từ cuối thời Trần\n12:00 Cuộc xâm lược của nhà Minh bắt đầu năm 1406\n15:00 Trận Thành Đa Bang\n31:00 Hư cấu: Cuốn sổ của hai người thợ vẫn nằm trên bàn\n34:00 Sau khi Đa Bang thất thủ, cuộc chiến còn tiếp tục trong năm 1407\n38:00 Trận Hàm Tử 1407\n48:00 Trong mạch hư cấu, người trẻ trở lại với cuốn sổ\n52:00 Năm 1407, nhà Hồ sụp đổ, các thành viên chủ chốt của triều đại …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Minh thực lục.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #HồQuýLy #HồNguyênTrừng #HồHánThương #Năm1406",
+ "keywords": [
+  "Hồ Quý Ly",
+  "Hồ Nguyên Trừng",
+  "Hồ Hán Thương",
+  "Trương Phụ",
+  "Mộc Thạnh (nhà Minh)",
+  "Nhà Hồ – Thành Đa Bang",
+  "năm 1406–1407",
+  "Phần 5 – Nhà Hồ và Hậu Trần chống Minh",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nhà Hồ",
+  "Thành Đa Bang"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#HồQuýLy",
+  "#HồNguyênTrừng",
+  "#HồHánThương",
+  "#Năm1406"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P33-S01",
+   "title": "Những công trình bằng đá có thể tồn tại lâu hơn triều đại đặt …"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P33-S02",
+   "title": "Trong lớp hư cấu của phim, hai người thợ đá ngồi bên …"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P33-S03",
+   "title": "Triều Hồ gắn với những cải cách đã bắt đầu từ cuối thời Trần"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P33-S04",
+   "title": "Cuộc xâm lược của nhà Minh bắt đầu năm 1406"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P33-S05",
+   "title": "Trận Thành Đa Bang"
+  },
+  {
+   "t": 1860.0,
+   "time": "31:00",
+   "scene": "P33-S06",
+   "title": "Hư cấu: Cuốn sổ của hai người thợ vẫn nằm trên bàn"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P33-S07",
+   "title": "Sau khi Đa Bang thất thủ, cuộc chiến còn tiếp tục trong năm 1407"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P33-S08",
+   "title": "Trận Hàm Tử 1407"
+  },
+  {
+   "t": 2880.0,
+   "time": "48:00",
+   "scene": "P33-S09",
+   "title": "Trong mạch hư cấu, người trẻ trở lại với cuốn sổ"
+  },
+  {
+   "t": 3120.0,
+   "time": "52:00",
+   "scene": "P33-S10",
+   "title": "Năm 1407, nhà Hồ sụp đổ, các thành viên chủ chốt của triều đại …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P33.srt",
+ "caption_language": "vi",
+ "thumbnail": "P33_thumbnail.jpg",
+ "thumbnail_bytes": 92275,
+ "thumbnail_frame_s": 1080.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Nhìn nhận lại môn lịch sử - Một nửa sự thật về nhà Hồ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3091/12975/nhin-nhan-lai-mon-lich-su-mot-nua-su-that-ve-nha-ho.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 24 cuối Trần và nhà Hồ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-24"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 25 nhà Hồ và Hậu Trần",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-25"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S60",
+   "S61",
+   "S62"
+  ],
+  "historical_limits": "Không đồng nhất công cuộc cải cách, sự xây thành Tây Đô và chiến sự Đa Bang. Đa Bang thất thủ tháng 12 Bính Tuất (âm lịch 1406), đầu 1407 theo dương lịch. Không tái dựng hoạt động tấn công, vị trí, kỹ thuật, vũ khí hay cách thành thất thủ. Hàm Tử 1407 khác 1285 và 1409. Câu nói về lòng dân thuộc văn bản sử, không tái tạo hoàn cảnh đối thoại. Hai thợ đá là nhân vật hư cấu; không diễn lại đời thật của gia đình họ Hồ.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

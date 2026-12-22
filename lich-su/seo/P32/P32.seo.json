@@ -1,0 +1,138 @@
+{
+ "film_id": "P32",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 3 – Bạch Đằng 1288 | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 92,
+ "description": "Nguyên Mông lần 3 – Bạch Đằng 1288. Năm 1288, thắng lợi Bạch Đằng và thất bại chung của cuộc xâm lược nhà Nguyên đánh dấu chặng kết thúc ba cuộc kháng chiến của nhà Trần.\n\nChương:\n0:00 Hôm nay chúng ta sẽ kể phần kết quả của trận Bạch Đằng năm 1288\n4:00 Hai người hư cấu từ chương trước mở chiếc hộp đựng thẻ\n7:00 Các ghi nhận về Bạch Đằng năm 1288 có nhiều tên người\n10:00 Bạch Đằng là một sự kiện lịch sử được nghiên cứu qua nhiều loại …\n13:00 Trận Bạch Đằng 1288\n37:00 Chiến thắng Bạch Đằng đánh dấu một bước ngoặt lớn trong chặng …\n40:00 Nội Bàng trong câu chuyện này khác với chặng đầu cuộc kháng …\n44:00 Phục kích Nội Bàng 1288\n54:00 Hư cấu: Người trẻ xếp ba tờ ghi các năm 1258\n57:00 Ba cuộc kháng chiến chống quân Mông Cổ và nhà Nguyên đã trở …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Nguyên sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnHưngĐạo #TrầnNhânTông #PhạmNgũLão #Năm1288",
+ "keywords": [
+  "Trần Hưng Đạo",
+  "Trần Nhân Tông",
+  "Phạm Ngũ Lão",
+  "Nguyễn Khoái",
+  "Ô Mã Nhi",
+  "Phàn Tiếp",
+  "Tích Lệ Cơ",
+  "Thoát Hoan",
+  "Nguyên Mông lần 3 – Bạch Đằng 1288",
+  "năm 1288",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnHưngĐạo",
+  "#TrầnNhânTông",
+  "#PhạmNgũLão",
+  "#Năm1288"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P32-S01",
+   "title": "Hôm nay chúng ta sẽ kể phần kết quả của trận Bạch Đằng năm 1288"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P32-S02",
+   "title": "Hai người hư cấu từ chương trước mở chiếc hộp đựng thẻ"
+  },
+  {
+   "t": 420.0,
+   "time": "7:00",
+   "scene": "P32-S03",
+   "title": "Các ghi nhận về Bạch Đằng năm 1288 có nhiều tên người"
+  },
+  {
+   "t": 600.0,
+   "time": "10:00",
+   "scene": "P32-S04",
+   "title": "Bạch Đằng là một sự kiện lịch sử được nghiên cứu qua nhiều loại …"
+  },
+  {
+   "t": 780.0,
+   "time": "13:00",
+   "scene": "P32-S05",
+   "title": "Trận Bạch Đằng 1288"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P32-S06",
+   "title": "Chiến thắng Bạch Đằng đánh dấu một bước ngoặt lớn trong chặng …"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P32-S07",
+   "title": "Nội Bàng trong câu chuyện này khác với chặng đầu cuộc kháng …"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P32-S08",
+   "title": "Phục kích Nội Bàng 1288"
+  },
+  {
+   "t": 3240.0,
+   "time": "54:00",
+   "scene": "P32-S09",
+   "title": "Hư cấu: Người trẻ xếp ba tờ ghi các năm 1258"
+  },
+  {
+   "t": 3420.0,
+   "time": "57:00",
+   "scene": "P32-S10",
+   "title": "Ba cuộc kháng chiến chống quân Mông Cổ và nhà Nguyên đã trở …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P32.srt",
+ "caption_language": "vi",
+ "thumbnail": "P32_thumbnail.jpg",
+ "thumbnail_bytes": 127657,
+ "thumbnail_frame_s": 960.0,
+ "duration_s": 3600.0,
+ "matrix_minutes": 60,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Kỷ niệm chiến thắng quân Nguyên-Mông lần thứ ba",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3097/15641/ky-niem-726-nam-1288-2014-chien-thang-quan-nguyen-mong-lan-thu-3.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, chương tiếp mục Trùng Hưng năm thứ 4",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-20"
+  },
+  {
+   "title": "Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S57",
+   "S58",
+   "S59"
+  ],
+  "historical_limits": "Không mô tả cách đánh, giờ, tọa độ, hành động, trình tự, phương thức vũ khí hay số thương vong. T50 và T51 là hai chặng theo Bible, T49 là dẫn nhập, không tính trùng. Nguồn S58 nêu các tướng bị bắt, không dựng cảnh bắt giữ đối thoại. Nguyễn Khoái/Đỗ Hành gắn với ghi chép Bạch Đằng; không tự gán Nguyễn Khoái hay Phạm Ngũ Lão vai trực tiếp ở Nội Bàng. Không đồng nhất bãi cọc khảo cổ với một sơ đồ duy nhất. S58 có chi tiết Văn Hổ cần tiếp tục so sánh với Vân Đồn.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

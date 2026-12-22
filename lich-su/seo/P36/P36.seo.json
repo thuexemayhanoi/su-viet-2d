@@ -1,0 +1,158 @@
+{
+ "film_id": "P36",
+ "series": "Sử Việt 2D",
+ "part": "Phần 6 – Khởi nghĩa Lam Sơn",
+ "title": "Lam Sơn I – Dựng cờ | Phần 6 – Khởi nghĩa Lam Sơn | Sử Việt 2D",
+ "title_len": 62,
+ "description": "Lam Sơn I – Dựng cờ. 1416–1418: Sau thất bại Hậu Trần, nhà Minh tiếp tục cai trị. Hội thề Lũng Nhai được ghi năm 1416; khởi nghĩa Lam Sơn bùng nổ năm 1418, Lê Lợi xưng Bình Định Vương.\n\nChương:\n0:00 Có những câu chuyện bắt đầu không phải ở một cung điện mà ở …\n3:00 Ở lớp truyện hư cấu, một người em mang ra chiếc bát có …\n6:00 Lê Lợi là người quê Lam Sơn\n9:00 Năm 1416, theo các tài liệu về Lam Sơn\n12:00 Ngày mưa trong lớp truyện hư cấu\n15:00 Trong mười năm Lam Sơn, Nguyễn Trãi là một nhân vật quan trọng\n18:00 Năm Mậu Tuất, một nghìn bốn trăm mười tám\n21:00 Lạc Thủy xuất hiện trong ghi chép về cuộc khởi nghĩa ngay buổi …\n24:00 Phục kích đầu tiên của Lam Sơn\n32:00 Cuộc giao tranh ở Lạc Thủy được ghi lại như một thắng lợi ban …\n35:00 Chiếc bát sứt xuất hiện lần nữa trong lớp hư cấu\n38:00 Nhớ lại hai mốc năm, chúng ta có thể phân biệt sự hình thành …\n41:00 Lam Sơn mới bắt đầu\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Lam Sơn thực lục; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LêLợi #NguyễnTrãi #Năm1416",
+ "keywords": [
+  "Lê Lợi",
+  "Nguyễn Trãi",
+  "Quan quân Minh ở Thanh Hóa",
+  "Lam Sơn I – Dựng cờ",
+  "năm 1416–1418",
+  "Phần 6 – Khởi nghĩa Lam Sơn",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lam Sơn I",
+  "Dựng cờ"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LêLợi",
+  "#NguyễnTrãi",
+  "#Năm1416"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P36-S01",
+   "title": "Có những câu chuyện bắt đầu không phải ở một cung điện mà ở …"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P36-S02",
+   "title": "Ở lớp truyện hư cấu, một người em mang ra chiếc bát có …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P36-S03",
+   "title": "Lê Lợi là người quê Lam Sơn"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P36-S04",
+   "title": "Năm 1416, theo các tài liệu về Lam Sơn"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P36-S05",
+   "title": "Ngày mưa trong lớp truyện hư cấu"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P36-S06",
+   "title": "Trong mười năm Lam Sơn, Nguyễn Trãi là một nhân vật quan trọng"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P36-S07",
+   "title": "Năm Mậu Tuất, một nghìn bốn trăm mười tám"
+  },
+  {
+   "t": 1260.0,
+   "time": "21:00",
+   "scene": "P36-S08",
+   "title": "Lạc Thủy xuất hiện trong ghi chép về cuộc khởi nghĩa ngay buổi …"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P36-S09",
+   "title": "Phục kích đầu tiên của Lam Sơn"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P36-S10",
+   "title": "Cuộc giao tranh ở Lạc Thủy được ghi lại như một thắng lợi ban …"
+  },
+  {
+   "t": 2100.0,
+   "time": "35:00",
+   "scene": "P36-S11",
+   "title": "Chiếc bát sứt xuất hiện lần nữa trong lớp hư cấu"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P36-S12",
+   "title": "Nhớ lại hai mốc năm, chúng ta có thể phân biệt sự hình thành …"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P36-S13",
+   "title": "Lam Sơn mới bắt đầu"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P36.srt",
+ "caption_language": "vi",
+ "thumbnail": "P36_thumbnail.jpg",
+ "thumbnail_bytes": 114823,
+ "thumbnail_frame_s": 1500.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 26 Lê Thái Tổ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-26"
+  },
+  {
+   "title": "Thái úy Phúc Quốc công Lê Lai - Đệ nhất Khai quốc công thần triều Lê",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/14509/thai-uy-phuc-quoc-cong-le-lai-dje-nhat-khai-quoc-cong-than-trieu-le.html"
+  },
+  {
+   "title": "Từ kế hoạch của Nguyễn Chích đến sự chuyển biến về mặt thế trận của nghĩa quân Lam Sơn",
+   "publisher": "Viện Sử học, Viện Hàn lâm KHXH Việt Nam",
+   "url": "https://viensuhoc.vass.gov.vn/bao-ve-nen-tang-tu-tuong-cua-dang/tu-ke-hoach-cua-nguyen-chich-den-su-chuyen-bien-ve-mat-the-tran-cua-nghia-quan-lam-son-582191"
+  },
+  {
+   "title": "Đời làm quan của Nguyễn Trãi",
+   "publisher": "Báo Đại biểu Nhân dân",
+   "url": "https://daibieunhandan.vn/doi-lam-quan-cua-nguyen-trai-10110705.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S64",
+   "S65",
+   "S66",
+   "S94"
+  ],
+  "historical_limits": "Không xác quyết Nguyễn Trãi góp mặt tại hội thề hoặc dâng Bình Ngô sách trước ngày khởi nghĩa; thời điểm tham gia còn tranh luận (S94). Hội thề không dựng nguyên văn lời thề hay danh sách đủ người khi chưa kiểm. Lạc Thủy chỉ minh họa địa danh; không phục dựng cách đánh, số quân, vũ khí, vị trí. Lớp văn học hai anh em người làm gốm là hư cấu, không gán cho người có thật.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

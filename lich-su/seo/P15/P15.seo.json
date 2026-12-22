@@ -1,0 +1,158 @@
+{
+ "film_id": "P15",
+ "series": "Sử Việt 2D",
+ "part": "Phần 2 – Giành lại độc lập",
+ "title": "Lê Hoàn II – Phá Tống năm 981 | Phần 2 – Giành lại độc lập | Sử Việt 2D",
+ "title_len": 71,
+ "description": "Lê Hoàn II – Phá Tống năm 981. Sau chuyển giao 980, Lê Hoàn đứng đầu Đại Cồ Việt đối mặt cuộc đánh của Tống năm 981. Sử ghi các địa danh Bạch Đằng, Lạng Sơn và Tây Kết với những khác biệt cách đọc và xác định địa điểm; chiến tranh kết thúc với thất bại của Tống.\n\nChương:\n0:00 Sương sớm phủ những vách đá quanh Hoa Lư\n3:00 Hư cấu: Trong cảnh dựng lại, Lê Hoàn nhận một tập văn thư; …\n6:00 Sử về cuộc chiến 981 ghi các tướng Tống như Hầu Nhân Bảo\n9:00 Cảnh chuyển về một cửa sông tượng trưng, mặt nước rộng và lặng\n12:00 Trận Bạch Đằng 981\n24:00 Mặt sông trở lại lặng lẽ trong nắng xám; hình ảnh này là ước lệ\n27:00 Hai cái tên hiện lên song song trên nền mây xám\n30:00 Cảnh hư cấu, không phải buổi họp được ghi lại\n33:00 Trận Chi Lăng 981\n47:00 Cuộc chiến 981 kết thúc với thất bại của lực lượng nhà Tống\n50:00 Sau chiến tranh, quan hệ Đại Cồ Việt và nhà Tống chuyển dần …\n53:00 Những mốc năm lần lượt hiện lên và nối vào nhau\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Tống sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LêĐạiHành #Năm981",
+ "keywords": [
+  "Lê Đại Hành",
+  "Hầu Nhân Bảo",
+  "Tôn Toàn Hưng",
+  "Lưu Trừng",
+  "Lê Hoàn II – Phá Tống năm 981",
+  "năm 981",
+  "Phần 2 – Giành lại độc lập",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lê Hoàn II",
+  "Phá Tống năm 981"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LêĐạiHành",
+  "#Năm981"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P15-S01",
+   "title": "Sương sớm phủ những vách đá quanh Hoa Lư"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P15-S02",
+   "title": "Hư cấu: Trong cảnh dựng lại, Lê Hoàn nhận một tập văn thư; …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P15-S03",
+   "title": "Sử về cuộc chiến 981 ghi các tướng Tống như Hầu Nhân Bảo"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P15-S04",
+   "title": "Cảnh chuyển về một cửa sông tượng trưng, mặt nước rộng và lặng"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P15-S05",
+   "title": "Trận Bạch Đằng 981"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P15-S06",
+   "title": "Mặt sông trở lại lặng lẽ trong nắng xám; hình ảnh này là ước lệ"
+  },
+  {
+   "t": 1620.0,
+   "time": "27:00",
+   "scene": "P15-S07",
+   "title": "Hai cái tên hiện lên song song trên nền mây xám"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P15-S08",
+   "title": "Cảnh hư cấu, không phải buổi họp được ghi lại"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P15-S09",
+   "title": "Trận Chi Lăng 981"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P15-S10",
+   "title": "Cuộc chiến 981 kết thúc với thất bại của lực lượng nhà Tống"
+  },
+  {
+   "t": 3000.0,
+   "time": "50:00",
+   "scene": "P15-S11",
+   "title": "Sau chiến tranh, quan hệ Đại Cồ Việt và nhà Tống chuyển dần …"
+  },
+  {
+   "t": 3180.0,
+   "time": "53:00",
+   "scene": "P15-S12",
+   "title": "Những mốc năm lần lượt hiện lên và nối vào nhau"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P15.srt",
+ "caption_language": "vi",
+ "thumbnail": "P15_thumbnail.jpg",
+ "thumbnail_bytes": 132447,
+ "thumbnail_frame_s": 765.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Án xưa: Cái chết của Đinh Điền và Nguyễn Bặc",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/65339/an-xua-cai-chet-cua-djinh-djien-va-nguyen-bac.html"
+  },
+  {
+   "title": "Việt Nam sử lược, nhà Tiền Lê",
+   "publisher": "Wikisource (bản chép số hóa)",
+   "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_III"
+  },
+  {
+   "title": "Lịch sử tư tưởng quân sự Việt Nam, tập 1",
+   "publisher": "Cổng thông tin tư liệu văn kiện Đảng (bản điện tử)",
+   "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+  },
+  {
+   "title": "Kỷ yếu hội thảo Khu di tích lịch sử Chi Lăng – Giá trị lịch sử, bảo tồn và phát huy",
+   "publisher": "Cổng thông tin Chi Lăng (PDF)",
+   "url": "https://chilang.langson.gov.vn/upload/105418/20240513/LUOC_SU_b2c04.pdf#page=55"
+  },
+  {
+   "title": "Việt sử lược, quyển thượng",
+   "publisher": "Wikisource tiếng Việt (bản biên dịch)",
+   "url": "https://vi.wikisource.org/wiki/Bi%C3%AAn_d%E1%BB%8Bch:Vi%E1%BB%87t_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_th%C6%B0%E1%BB%A3ng"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S30",
+   "S32",
+   "S33",
+   "S34",
+   "S85"
+  ],
+  "historical_limits": "T23/T24 có thể lặp sự kiện tùy cách giải thích. S33 lập luận khác S34 về sông Chi Lăng/Bạch Đằng; không xác quyết địa điểm Chi Lăng (Lạng Sơn) năm 981. Việt sử lược bản dịch ghi Lưu Thăng (chữ 劉澄), thư viện Lưu Trừng; Hầu Nhân Bảo/Trần Khâm Tộ/Tôn Toàn Hưng theo Bible. Không tái diễn kế đánh, vị trí quân, cái chết Hầu Nhân Bảo, số quân hoặc trình tự tác chiến; không bê mô tả 938 sang 981.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

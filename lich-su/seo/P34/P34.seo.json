@@ -1,0 +1,137 @@
+{
+ "film_id": "P34",
+ "series": "Sử Việt 2D",
+ "part": "Phần 5 – Nhà Hồ và Hậu Trần chống Minh",
+ "title": "Hậu Trần – Đại thắng Bô Cô | Phần 5 – Nhà Hồ và Hậu Trần chống Minh | Sử Việt 2D",
+ "title_len": 80,
+ "description": "Hậu Trần – Đại thắng Bô Cô. Nhà Hồ sụp đổ năm 1407, Trần Ngỗi xưng Giản Định Đế. Hình thành phong trào Hậu Trần trong bối cảnh nhà Minh cai trị; chiến thắng Bô Cô cuối năm Mậu Tý 1408.\n\nChương:\n0:00 Sau khi nhà Hồ sụp đổ, Đại Việt bước vào một thời kỳ khó khăn\n4:00 Trong một câu chuyện hư cấu\n8:00 Trần Ngỗi xưng đế, lấy danh hiệu Giản Định\n12:00 Hư cấu: Trong câu chuyện của những người làm đèn\n16:00 Bô Cô là sự kiện nổi bật trong lịch sử phong trào Giản Định\n20:00 Trận Bô Cô\n36:00 Thắng lợi Bô Cô cho thấy phong trào Hậu Trần đã tạo nên sức ép …\n40:00 Trong lớp hư cấu, người trẻ vừa nghe một tin tốt\n43:00 Năm 1409, Giản Định cho giết Đặng Tất và Nguyễn Cảnh Chân\n47:00 Hư cấu: Trong câu chuyện của hai người làm đèn\n51:00 Bô Cô vẫn là một thắng lợi quan trọng\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Minh thực lục.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #GiảnĐịnhĐế #ĐặngTất #NguyễnCảnhChân #Năm1407",
+ "keywords": [
+  "Giản Định Đế",
+  "Đặng Tất",
+  "Nguyễn Cảnh Chân",
+  "Mộc Thạnh",
+  "Lữ Nghị",
+  "Hậu Trần – Đại thắng Bô Cô",
+  "năm 1407–1409",
+  "Phần 5 – Nhà Hồ và Hậu Trần chống Minh",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Hậu Trần",
+  "Đại thắng Bô Cô"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#GiảnĐịnhĐế",
+  "#ĐặngTất",
+  "#NguyễnCảnhChân",
+  "#Năm1407"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P34-S01",
+   "title": "Sau khi nhà Hồ sụp đổ, Đại Việt bước vào một thời kỳ khó khăn"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P34-S02",
+   "title": "Trong một câu chuyện hư cấu"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P34-S03",
+   "title": "Trần Ngỗi xưng đế, lấy danh hiệu Giản Định"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P34-S04",
+   "title": "Hư cấu: Trong câu chuyện của những người làm đèn"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P34-S05",
+   "title": "Bô Cô là sự kiện nổi bật trong lịch sử phong trào Giản Định"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P34-S06",
+   "title": "Trận Bô Cô"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P34-S07",
+   "title": "Thắng lợi Bô Cô cho thấy phong trào Hậu Trần đã tạo nên sức ép …"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P34-S08",
+   "title": "Trong lớp hư cấu, người trẻ vừa nghe một tin tốt"
+  },
+  {
+   "t": 2580.0,
+   "time": "43:00",
+   "scene": "P34-S09",
+   "title": "Năm 1409, Giản Định cho giết Đặng Tất và Nguyễn Cảnh Chân"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P34-S10",
+   "title": "Hư cấu: Trong câu chuyện của hai người làm đèn"
+  },
+  {
+   "t": 3060.0,
+   "time": "51:00",
+   "scene": "P34-S11",
+   "title": "Bô Cô vẫn là một thắng lợi quan trọng"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P34.srt",
+ "caption_language": "vi",
+ "thumbnail": "P34_thumbnail.jpg",
+ "thumbnail_bytes": 168160,
+ "thumbnail_frame_s": 1260.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 25 nhà Hồ và Hậu Trần",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-25"
+  },
+  {
+   "title": "Thời điểm Đặng Dung viết Cảm hoài",
+   "publisher": "Khoa Ngữ văn, Đại học Sư phạm Hà Nội",
+   "url": "https://nguvan.hnue.edu.vn/DesktopModules/News.Display/Print.aspx?bai-viet=thoi-diem-dang-dung-viet-cam-hoai--317"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S62",
+   "S63"
+  ],
+  "historical_limits": "Trần Ngỗi khác Trần Quý Khoáng. Mốc Bô Cô dùng năm âm lịch, không tự quy đổi ngày. Không tái dựng hành vi tấn công hay mô phỏng tử vong, không dựng lời gièm pha cụ thể hoặc gán động cơ/tâm trạng cho nhân vật lịch sử. Phân biệt ghi chép sử với nhận định hậu thế; hai người làm đèn vô danh là hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}
