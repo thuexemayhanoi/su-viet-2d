@@ -560,8 +560,8 @@
    "speaker": "Ngọc Linh",
    "start": 3577,
    "old": "Nhãn năm một nghìn bốn trăm hai mươi bảy đã hiện lên, mở ra những trang mà các bạn sẽ cùng Ngọc Linh lật tiếp.",
-   "new": "Nhãn năm một nghìn bốn trăm hai mươi bảy đã hiện lên, mở ra những trang mà các bạn sẽ cùng Sử Việt lật tiếp.",
-   "rewrite": false
+   "new": "Nhãn năm một nghìn bốn trăm hai mươi bảy đã hiện lên, mở ra những trang mà các bạn sẽ cùng kênh Sử Việt lật tiếp.",
+   "rewrite": "22/12 17:40: thêm \"kênh\" trước tên — \"cùng Sử Việt\" máy nghe luôn thành \"xử việc\" (0/8 seed ở máy chính, 14 seed máy 5); \"kênh Sử Việt\" 8/8"
   },
   {
    "src": "films/P43.json",
