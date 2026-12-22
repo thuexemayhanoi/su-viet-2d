@@ -120,7 +120,41 @@ def _chunked(model, audio, args, blocks, sr=16000, pad=10.0):
         json.dump(got, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
         os.replace(tmp, cp)
         words += got
-    return words
+    return _gapfill(model, audio, words, blocks, cdir, sr)
+
+
+def _heard(words, b):
+    return any(w["e"] > b["start"] - 0.4 and w["s"] < b["end"] + 0.4 for w in words)
+
+
+def _gapfill(model, audio, words, blocks, cdir, sr=16000):
+    """nghe lại riêng những chỗ có khối phụ đề không nghe được chữ nào (gộp các khối rỗng cách nhau < 10 s thành
+    một cửa sổ, đệm 15 s, rồi 30 s nếu vẫn rỗng; không ngữ cảnh, có VAD). 22/12: khúc 300 s bỏ sót lời ở P07
+    3507–3520 s, P09 1931–1937 s, P26 1479–1516 s (máy 3); nghe riêng cửa sổ quanh đó thì đủ lời."""
+    empty = [b for b in blocks if not _heard(words, b)]
+    runs = []
+    for b in empty:
+        if runs and b["start"] - runs[-1][1] < 10.0:
+            runs[-1][1] = b["end"]
+        else:
+            runs.append([b["start"], b["end"]])
+    n = len(audio)
+    for r0, r1 in runs:
+        gp = os.path.join(cdir, f"gap_{r0:.2f}_{r1:.2f}.json")
+        if os.path.exists(gp):
+            got = json.load(open(gp, encoding="utf-8"))
+        else:
+            got = []
+            for pad in (15.0, 30.0):
+                a0, a1 = max(0, int((r0 - pad) * sr)), min(n, int((r1 + pad) * sr))
+                got = _chunk_words(model, audio, a0, a1, r0 - 0.5, r1 + 0.5, sr, "", cond=False)
+                if got:
+                    break
+            json.dump(got, open(gp, "w", encoding="utf-8"), ensure_ascii=False)
+        print(f"  nghe lại chỗ rỗng {r0:.1f}–{r1:.1f} s: {len(got)} từ", file=sys.stderr)
+        if got:
+            words = [w for w in words if not (r0 - 0.5 <= (w["s"] + w["e"]) / 2 < r1 + 0.5)] + got
+    return sorted(words, key=lambda w: w["s"])
 
 
 def main():
