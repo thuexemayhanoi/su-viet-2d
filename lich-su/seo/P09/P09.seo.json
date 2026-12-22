@@ -1,0 +1,152 @@
+{
+ "film_id": "P09",
+ "series": "Sử Việt 2D",
+ "part": "Phần 2 – Giành lại độc lập",
+ "title": "Họ Khúc dựng quyền tự chủ | Phần 2 – Giành lại độc lập | Sử Việt 2D",
+ "title_len": 67,
+ "description": "Họ Khúc dựng quyền tự chủ. Cuối Đường, Khúc Thừa Dụ nắm quyền tại Tống Bình/Đại La khoảng 905, được công nhận chức Tiết độ sứ. Khúc Hạo kế nghiệp 907, cải cách quản trị; Khúc Thừa Mỹ kế nghiệp 917, đối mặt Nam Hán.\n\nChương:\n0:00 Trên dòng thời gian, chúng ta dừng ở những năm cuối thời Đường\n3:00 Hư cấu: Một buổi trưa trong công sở\n6:00 Việc nhà Đường công nhận chức Tiết độ sứ của Khúc Thừa Dụ vào …\n9:00 Hư cấu: Ánh chiều dịu xuống\n12:00 Từng lớp chữ lần lượt hiện lên trên nền giấy sáng\n15:00 Hư cấu: Khung cảnh chuyển sang những cánh đồng trong nắng ấm\n18:00 Hai cái tên hiện lên trên nền giấy: Khúc Thừa Mỹ\n21:00 Hư cấu: Trong ánh chiều lạnh, Khúc Thừa Mỹ đứng trước cuộn sổ …\n24:00 Nam Hán đánh Đại La\n30:00 Thành Đại La hiện lên trong nắng xám, cửa thành chìm trong bóng\n33:00 Bình minh lên trên vùng đất Ái Châu, được vẽ khái quát\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Cựu Ngũ Đại sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #KhúcThừaDụ #KhúcHạo #KhúcThừaMỹ #Năm905",
+ "keywords": [
+  "Khúc Thừa Dụ",
+  "Khúc Hạo",
+  "Khúc Thừa Mỹ",
+  "Nam Hán: Lý Khắc Chính",
+  "Họ Khúc dựng quyền tự chủ",
+  "năm 905–930",
+  "Phần 2 – Giành lại độc lập",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#KhúcThừaDụ",
+  "#KhúcHạo",
+  "#KhúcThừaMỹ",
+  "#Năm905"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P09-S01",
+   "title": "Trên dòng thời gian, chúng ta dừng ở những năm cuối thời Đường"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P09-S02",
+   "title": "Hư cấu: Một buổi trưa trong công sở"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P09-S03",
+   "title": "Việc nhà Đường công nhận chức Tiết độ sứ của Khúc Thừa Dụ vào …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P09-S04",
+   "title": "Hư cấu: Ánh chiều dịu xuống"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P09-S05",
+   "title": "Từng lớp chữ lần lượt hiện lên trên nền giấy sáng"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P09-S06",
+   "title": "Hư cấu: Khung cảnh chuyển sang những cánh đồng trong nắng ấm"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P09-S07",
+   "title": "Hai cái tên hiện lên trên nền giấy: Khúc Thừa Mỹ"
+  },
+  {
+   "t": 1260.0,
+   "time": "21:00",
+   "scene": "P09-S08",
+   "title": "Hư cấu: Trong ánh chiều lạnh, Khúc Thừa Mỹ đứng trước cuộn sổ …"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P09-S09",
+   "title": "Nam Hán đánh Đại La"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P09-S10",
+   "title": "Thành Đại La hiện lên trong nắng xám, cửa thành chìm trong bóng"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P09-S11",
+   "title": "Bình minh lên trên vùng đất Ái Châu, được vẽ khái quát"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P09.srt",
+ "caption_language": "vi",
+ "thumbnail": "P09_thumbnail.jpg",
+ "thumbnail_bytes": 148250,
+ "thumbnail_frame_s": 1530.0,
+ "duration_s": 2100.0,
+ "matrix_minutes": 35,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Họ Khúc dấy nghiệp (905–938): Thời kỳ tự chủ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/11647/ho-khuc-day-nghiep-905-938-thoi-ky-tu-chu.html"
+  },
+  {
+   "title": "Võ tướng Dương Đình Nghệ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/15781/vo-tuong-duong-djinh-nghe-nguoi-khoi-binh-djanh-duoi-quan-nam-han-giai-phong-thanh-djai-la-gianh-quyen-tu-chu-cho-nuoc-viet.html"
+  },
+  {
+   "title": "Lịch sử Việt Nam - Tập 2",
+   "publisher": "Thư viện tỉnh Quảng Ngãi (PDF số hóa)",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=35"
+  },
+  {
+   "title": "Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+  },
+  {
+   "title": "Việt Nam sử lược, quyển I, phần II, chương V",
+   "publisher": "Wikisource tiếng Việt (bản số hóa)",
+   "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_I/Ph%E1%BA%A7n_II/Ch%C6%B0%C6%A1ng_V"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S21",
+   "S22",
+   "S23",
+   "S91",
+   "S92"
+  ],
+  "historical_limits": "Không đồng nhất tự chủ dưới chức Tiết độ sứ với tuyên bố một đế quốc độc lập theo quốc hiệu mới. Mốc 923/930 và tên tướng Nam Hán có dị bản; không xác quyết Lý Khắc Chính là cách gọi duy nhất. Không giả văn bản thuế, biểu mẫu, lời khuyên thực, hay hình dạng chính xác thành. Không dùng K10 cờ chữ Ngô để khẳng định cờ họ Khúc.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

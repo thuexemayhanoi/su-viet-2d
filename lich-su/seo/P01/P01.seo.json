@@ -1,0 +1,168 @@
+{
+ "film_id": "P01",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Nỏ thần Cổ Loa | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 76,
+ "description": "Nỏ thần Cổ Loa. Cổ Loa cuối thời Đông Sơn; sự hình thành Âu Lạc, quan hệ với Nam Việt trong niên đại còn tranh luận. Bộ phim kể song song chứng cứ khảo cổ và truyền thuyết An Dương Vương–Mỵ Châu–Trọng Thủy.\n\nChương:\n0:00 Bình minh trên Cổ Loa\n2:00 Hư cấu: Đoạn đối thoại là sáng tác để hình dung thời dựng nước\n4:00 Từ đây, chúng ta bước sang lớp truyền thuyết\n6:00 Hư cấu: Những dấu tích đồ đồng và thành Cổ Loa là đối tượng …\n8:00 Giờ hãy rời lớp chuyện kể, trở lại với những gì đất và hiện vật …\n10:00 Hư cấu: Trong truyền thuyết, cuộc đối đầu với Triệu Đà mở đầu …\n12:00 Triệu Đà đánh Cổ Loa lần đầu\n20:00 Theo truyền thuyết, sau cuộc giao tranh\n22:00 Truyền thuyết kể rằng Mỵ Châu được gả cho Trọng Thủy\n24:00 Đây là cảnh hư cấu gợi chủ đề của truyền thuyết: lời …\n26:00 Truyền thuyết bước vào đoạn buồn nhất\n28:00 Trận Cổ Loa thất thủ\n38:00 Theo truyền thuyết, câu chuyện khép lại bên bờ biển\n40:00 Sóng đã lặng, nhưng truyền thuyết chưa khép hẳn\n42:00 Rời bờ biển của truyền thuyết\n44:00 Mỗi lớp đất ở Cổ Loa giữ lại một quãng thời gian\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Sử ký (Triệu Đà), Đại Việt sử ký toàn thư; phần nỏ thần là truyền thuyết.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #AnDươngVương #CaoLỗ #Năm208",
+ "keywords": [
+  "An Dương Vương",
+  "Cao Lỗ",
+  "Triệu Đà (Nam Việt)",
+  "Nỏ thần Cổ Loa",
+  "khoảng 208–179 TCN",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#AnDươngVương",
+  "#CaoLỗ",
+  "#Năm208"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P01-S01",
+   "title": "Bình minh trên Cổ Loa"
+  },
+  {
+   "t": 120.0,
+   "time": "2:00",
+   "scene": "P01-S02",
+   "title": "Hư cấu: Đoạn đối thoại là sáng tác để hình dung thời dựng nước"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P01-S03",
+   "title": "Từ đây, chúng ta bước sang lớp truyền thuyết"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P01-S04",
+   "title": "Hư cấu: Những dấu tích đồ đồng và thành Cổ Loa là đối tượng …"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P01-S05",
+   "title": "Giờ hãy rời lớp chuyện kể, trở lại với những gì đất và hiện vật …"
+  },
+  {
+   "t": 600.0,
+   "time": "10:00",
+   "scene": "P01-S06",
+   "title": "Hư cấu: Trong truyền thuyết, cuộc đối đầu với Triệu Đà mở đầu …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P01-S07",
+   "title": "Triệu Đà đánh Cổ Loa lần đầu"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P01-S08",
+   "title": "Theo truyền thuyết, sau cuộc giao tranh"
+  },
+  {
+   "t": 1320.0,
+   "time": "22:00",
+   "scene": "P01-S09",
+   "title": "Truyền thuyết kể rằng Mỵ Châu được gả cho Trọng Thủy"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P01-S10",
+   "title": "Đây là cảnh hư cấu gợi chủ đề của truyền thuyết: lời …"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P01-S11",
+   "title": "Truyền thuyết bước vào đoạn buồn nhất"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P01-S12",
+   "title": "Trận Cổ Loa thất thủ"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P01-S13",
+   "title": "Theo truyền thuyết, câu chuyện khép lại bên bờ biển"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P01-S14",
+   "title": "Sóng đã lặng, nhưng truyền thuyết chưa khép hẳn"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P01-S15",
+   "title": "Rời bờ biển của truyền thuyết"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P01-S16",
+   "title": "Mỗi lớp đất ở Cổ Loa giữ lại một quãng thời gian"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P01.srt",
+ "caption_language": "vi",
+ "thumbnail": "P01_thumbnail.jpg",
+ "thumbnail_bytes": 132361,
+ "thumbnail_frame_s": 750.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Những phát hiện khảo cổ 2012: Tường thành Cổ Loa kể chuyện",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/62925/nhung-phat-hien-khao-co-2012-tuong-thanh-co-loa-ke-chuyen.html"
+  },
+  {
+   "title": "Nỏ thần An Dương Vương - Từ huyền thoại đến sự thật lịch sử",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/17444/no-than-an-duong-vuong-tu-huyen-thoai-djen-su-that-lich-su.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, bản số hóa trang 75, chú thích 16",
+   "publisher": "Wikisource, bản hiệu đính chưa phê chuẩn",
+   "url": "https://vi.wikisource.org/wiki/Trang:DaiVietsukytoanthu1.pdf/73"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S01",
+   "S02",
+   "S11"
+  ],
+  "historical_limits": "Bible chọn khoảng 208–179 TCN; mốc và trình tự chính trị còn tranh luận. Rùa vàng, nỏ thần, lông ngỗng, ngọc trai giếng nước là truyền thuyết, phải hiện nhãn xuyên suốt. Không mô tả hành vi tấn công, tự hại hoặc cái chết bạo lực. Không gán tâm lý lịch sử của Triệu Đà/Trọng Thủy; tình tiết và đối thoại gia đình là sáng tác trong khung truyền thuyết.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "film_id": "P06",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Lý Nam Đế – Nước Vạn Xuân | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 87,
+ "description": "Lý Nam Đế – Nước Vạn Xuân. Nhà Lương cai trị Giao Châu. Lý Bí cùng các hào kiệt khởi nghĩa khoảng 541–542, đánh đuổi Tiêu Tư; năm 543 Phạm Tu thắng Lâm Ấp ở Cửu Đức; năm 544 Lý Bí xưng đế, quốc hiệu Vạn Xuân.\n\nChương:\n0:00 Ba thế kỷ sau Bà Triệu, những triều đại ở phương bắc tiếp tục …\n3:00 Hư cấu: Trong một gian phòng nhỏ, ánh cửa sổ hắt lên những thẻ …\n6:00 Hư cấu: Sử Việt ghi những hào kiệt như Triệu Túc, Tinh Thiều\n9:00 Trời chuyển dần từ xám sang sáng trên Long Biên\n12:00 Đánh Long Biên\n20:00 Hư cấu: Sau khi Tiêu Tư rời đi, Lý Bí không chỉ đối diện một …\n23:00 Từ Long Biên, câu chuyện hướng về phía nam\n26:00 Phạm Tu đánh quân Lương\n36:00 Ánh bình minh vàng nhạt trải lên những dòng chữ\n39:00 Hư cấu: Sử Việt nhắc tới vai trò văn\n42:00 Trên mặt sông hiện lên bóng một kiến trúc Phật giáo\n45:00 Chiều xuống, mây xám kéo đến sau thành\n48:00 Tên Vạn Xuân hiện trên nền sông, khi nhạc chủ đề trầm dần\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Lương thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LýBí #TinhThiều #TriệuTúc #Năm542",
+ "keywords": [
+  "Lý Bí",
+  "Tinh Thiều",
+  "Triệu Túc",
+  "Phạm Tu",
+  "Thứ sử Tiêu Tư (nhà Lương)",
+  "Lý Nam Đế – Nước Vạn Xuân",
+  "năm 542–544",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lý Nam Đế",
+  "Nước Vạn Xuân"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LýBí",
+  "#TinhThiều",
+  "#TriệuTúc",
+  "#Năm542"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P06-S01",
+   "title": "Ba thế kỷ sau Bà Triệu, những triều đại ở phương bắc tiếp tục …"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P06-S02",
+   "title": "Hư cấu: Trong một gian phòng nhỏ, ánh cửa sổ hắt lên những thẻ …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P06-S03",
+   "title": "Hư cấu: Sử Việt ghi những hào kiệt như Triệu Túc, Tinh Thiều"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P06-S04",
+   "title": "Trời chuyển dần từ xám sang sáng trên Long Biên"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P06-S05",
+   "title": "Đánh Long Biên"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P06-S06",
+   "title": "Hư cấu: Sau khi Tiêu Tư rời đi, Lý Bí không chỉ đối diện một …"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P06-S07",
+   "title": "Từ Long Biên, câu chuyện hướng về phía nam"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P06-S08",
+   "title": "Phạm Tu đánh quân Lương"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P06-S09",
+   "title": "Ánh bình minh vàng nhạt trải lên những dòng chữ"
+  },
+  {
+   "t": 2340.0,
+   "time": "39:00",
+   "scene": "P06-S10",
+   "title": "Hư cấu: Sử Việt nhắc tới vai trò văn"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P06-S11",
+   "title": "Trên mặt sông hiện lên bóng một kiến trúc Phật giáo"
+  },
+  {
+   "t": 2700.0,
+   "time": "45:00",
+   "scene": "P06-S12",
+   "title": "Chiều xuống, mây xám kéo đến sau thành"
+  },
+  {
+   "t": 2880.0,
+   "time": "48:00",
+   "scene": "P06-S13",
+   "title": "Tên Vạn Xuân hiện trên nền sông, khi nhạc chủ đề trầm dần"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P06.srt",
+ "caption_language": "vi",
+ "thumbnail": "P06_thumbnail.jpg",
+ "thumbnail_bytes": 161489,
+ "thumbnail_frame_s": 810.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Quê hương Lý Bí ở đâu?",
+   "publisher": "Bảo tàng Lịch sử quốc gia (đăng lại)",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/66640/que-huong-ly-bi-o-djau.html"
+  },
+  {
+   "title": "Những vua chúa đánh trận siêu đẳng trong sử Việt (1)",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/14188/nhung-vua-chua-djanh-tran-sieu-djang-trong-su-viet-1.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư/Tập II/Cuốn thứ tư/Đời Tiền Lý",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_t%C6%B0/%C4%90%E1%BB%9Di_Ti%E1%BB%81n_L%C3%BD"
+  },
+  {
+   "title": "Việt Nam sử lược/Quyển I/Phần II/Chương IV",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_I/Ph%E1%BA%A7n_II/Ch%C6%B0%C6%A1ng_IV"
+  },
+  {
+   "title": "Lương thư, quyển 3, Vũ đế bản kỷ",
+   "publisher": "Wikisource tiếng Trung (bản số hóa nguyên văn)",
+   "url": "https://zh.wikisource.org/wiki/%E6%A2%81%E6%9B%B8/%E5%8D%B703"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S06",
+   "S07",
+   "S12",
+   "S13",
+   "S89"
+  ],
+  "historical_limits": "Không quyết định quê Lý Bí giữa các giả thuyết; Lương thư và Toàn thư xác nhận đối phương Cửu Đức là Lâm Ấp, không phải Lương như T10 Bible. Không xác định cung điện, nơi định đô hay kiến trúc chùa Khai Quốc hiện tồn là nguyên trạng 544. Các câu nói, cuộc họp và hình ảnh triều đình là tái dựng.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "film_id": "P03",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Hai Bà Trưng II – Trưng Vương | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 91,
+ "description": "Hai Bà Trưng II – Trưng Vương. Sau thắng lợi năm 40, Trưng Trắc xưng vương tại Mê Linh. Nhà Đông Hán chuẩn bị phản công, Mã Viện được giao trọng trách với Lưu Long và Đoàn Chí, chiến tranh trở lại năm 42.\n\nChương:\n0:00 Nắng xuân trải trên Mê Linh\n3:00 Đây là hội thoại hư cấu, không xác nhận quy trình hành …\n6:00 Trên bảng chữ là hai cách ghi khác nhau\n9:00 Tương truyền, quanh Hai Bà có nhiều người phụ nữ cùng đứng lên\n12:00 Chữ nhà Đông Hán và năm 41 hiện lên\n15:00 Hư cấu: Nắng yếu trên hiên nhà ở Mê Linh\n18:00 Đây là những dòng chữ trong Hậu Hán thư, phần truyện về Mã Viện\n21:00 Hư cấu: Ánh chiều ấm phủ lên người và vải\n24:00 Hư cấu: Hoàng hôn buông xuống sân\n27:00 Chữ năm 42 hiện lên giữa màn mưa\n30:00 Trận Chặn quân Hán ở biên giới\n36:00 Hư cấu: Ngoài cửa, người dân đứng lặng trông tin dưới màn mưa\n39:00 Chữ Lãng Bạc và năm 42 hiện lên trên mặt nước mờ\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Hậu Hán thư (Mã Viện truyện); thần tích nữ tướng.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrưngVương #LêChân #ThánhThiên",
+ "keywords": [
+  "Trưng Vương",
+  "Lê Chân",
+  "Thánh Thiên",
+  "Bát Nàn",
+  "Nhà Đông Hán (Hán Quang Vũ Đế)",
+  "Hai Bà Trưng II – Trưng Vương",
+  "năm 40–41",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Hai Bà Trưng II"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrưngVương",
+  "#LêChân",
+  "#ThánhThiên"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P03-S01",
+   "title": "Nắng xuân trải trên Mê Linh"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P03-S02",
+   "title": "Đây là hội thoại hư cấu, không xác nhận quy trình hành …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P03-S03",
+   "title": "Trên bảng chữ là hai cách ghi khác nhau"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P03-S04",
+   "title": "Tương truyền, quanh Hai Bà có nhiều người phụ nữ cùng đứng lên"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P03-S05",
+   "title": "Chữ nhà Đông Hán và năm 41 hiện lên"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P03-S06",
+   "title": "Hư cấu: Nắng yếu trên hiên nhà ở Mê Linh"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P03-S07",
+   "title": "Đây là những dòng chữ trong Hậu Hán thư, phần truyện về Mã Viện"
+  },
+  {
+   "t": 1260.0,
+   "time": "21:00",
+   "scene": "P03-S08",
+   "title": "Hư cấu: Ánh chiều ấm phủ lên người và vải"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P03-S09",
+   "title": "Hư cấu: Hoàng hôn buông xuống sân"
+  },
+  {
+   "t": 1620.0,
+   "time": "27:00",
+   "scene": "P03-S10",
+   "title": "Chữ năm 42 hiện lên giữa màn mưa"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P03-S11",
+   "title": "Trận Chặn quân Hán ở biên giới"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P03-S12",
+   "title": "Hư cấu: Ngoài cửa, người dân đứng lặng trông tin dưới màn mưa"
+  },
+  {
+   "t": 2340.0,
+   "time": "39:00",
+   "scene": "P03-S13",
+   "title": "Chữ Lãng Bạc và năm 42 hiện lên trên mặt nước mờ"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P03.srt",
+ "caption_language": "vi",
+ "thumbnail": "P03_thumbnail.jpg",
+ "thumbnail_bytes": 118408,
+ "thumbnail_frame_s": 1830.0,
+ "duration_s": 2400.0,
+ "matrix_minutes": 40,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Di tích lịch sử Đền Hai Bà Trưng",
+   "publisher": "Cục Di sản văn hóa",
+   "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hai-ba-trung-2970"
+  },
+  {
+   "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Ngoại kỷ, quyển 3, Triều Trưng Nữ Vương",
+   "publisher": "Bản chép số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_I/Ngo%E1%BA%A1i_k%E1%BB%B7/Cu%E1%BB%91n_th%E1%BB%A9_ba/Tri%E1%BB%81u_Tr%C6%B0ng_N%E1%BB%AF_V%C6%B0%C6%A1ng"
+  },
+  {
+   "title": "Việt sử lược, quyển thượng",
+   "publisher": "Wikisource tiếng Việt (bản biên dịch)",
+   "url": "https://vi.wikisource.org/wiki/Bi%C3%AAn_d%E1%BB%8Bch:Vi%E1%BB%87t_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_th%C6%B0%E1%BB%A3ng"
+  },
+  {
+   "title": "Hậu Hán thư, quyển 24, Mã Viện truyện",
+   "publisher": "Wikisource tiếng Trung (bản số hóa nguyên văn)",
+   "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B724"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S03",
+   "S04",
+   "S08",
+   "S85",
+   "S87"
+  ],
+  "historical_limits": "Nguồn ghi hơn sáu mươi thành/65 thành; không coi số ấy đã kiểm kê độc lập. Việc tha thuế và các nữ tướng chủ yếu trong nguồn truyền thống, không xác nhận chính sách chi tiết. S87 ghi con số hơn hai nghìn thuyền và hơn hai vạn quân trong chặng đánh Cửu Chân sau, không lấy làm số lúc chuẩn bị. Không tái dựng tâm lý, lời nói hay đường tiến của phía Hán.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

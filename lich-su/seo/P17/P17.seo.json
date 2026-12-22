@@ -1,0 +1,135 @@
+{
+ "film_id": "P17",
+ "series": "Sử Việt 2D",
+ "part": "Phần 3 – Nhà Lý chống Tống",
+ "title": "Lý Thường Kiệt II – Vây Ung Châu 42 ngày | Phần 3 – Nhà Lý chống Tống | Sử Việt 2D",
+ "title_len": 82,
+ "description": "Lý Thường Kiệt II – Vây Ung Châu 42 ngày. Chiến dịch năm 1075–1076 tiếp diễn ở vùng Ung Châu. Tô Giám giữ thành, còn Trương Thủ Tiết là người được sử liệu nhắc trong lực lượng ứng cứu.\n\nChương:\n0:00 Khi Khâm Châu và Liêm Châu đã đi qua trong mạch kể\n3:00 Trước khi kể kết quả tại Ung Châu\n6:00 Hư cấu: Trước phần sự kiện, một đoạn tái dựng cho thấy hai con …\n9:00 Trận Côn Lôn quan\n19:00 Các ghi chép về Ung Châu mô tả một cuộc vây thành kéo dài\n23:00 Hư cấu: Ở một lớp minh họa tượng trưng\n26:00 Các ghi chép về Ung Châu nhắc tới Tô Giám\n29:00 Vây Ung Châu\n45:00 Sau khi Ung Châu thất thủ, các nguồn ghi nhận Tô Giám chết\n48:00 Hư cấu: Ở đoạn nối cuối tập, hai nhân vật vô danh trở lại qua …\n51:00 Giai đoạn 1075–1076 là một phần của cuộc đối đầu dài hơn giữa …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Tống sử; Việt sử lược.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LýThườngKiệt #TôngĐản #Năm1075",
+ "keywords": [
+  "Lý Thường Kiệt",
+  "Tông Đản",
+  "Tô Giám",
+  "Trương Thủ Tiết",
+  "Lý Thường Kiệt II – Vây Ung Châu 42 ngày",
+  "năm 1075–1076",
+  "Phần 3 – Nhà Lý chống Tống",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lý Thường Kiệt II",
+  "Vây Ung Châu 42 ngày"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LýThườngKiệt",
+  "#TôngĐản",
+  "#Năm1075"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P17-S01",
+   "title": "Khi Khâm Châu và Liêm Châu đã đi qua trong mạch kể"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P17-S02",
+   "title": "Trước khi kể kết quả tại Ung Châu"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P17-S03",
+   "title": "Hư cấu: Trước phần sự kiện, một đoạn tái dựng cho thấy hai con …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P17-S04",
+   "title": "Trận Côn Lôn quan"
+  },
+  {
+   "t": 1140.0,
+   "time": "19:00",
+   "scene": "P17-S05",
+   "title": "Các ghi chép về Ung Châu mô tả một cuộc vây thành kéo dài"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P17-S06",
+   "title": "Hư cấu: Ở một lớp minh họa tượng trưng"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P17-S07",
+   "title": "Các ghi chép về Ung Châu nhắc tới Tô Giám"
+  },
+  {
+   "t": 1740.0,
+   "time": "29:00",
+   "scene": "P17-S08",
+   "title": "Vây Ung Châu"
+  },
+  {
+   "t": 2700.0,
+   "time": "45:00",
+   "scene": "P17-S09",
+   "title": "Sau khi Ung Châu thất thủ, các nguồn ghi nhận Tô Giám chết"
+  },
+  {
+   "t": 2880.0,
+   "time": "48:00",
+   "scene": "P17-S10",
+   "title": "Hư cấu: Ở đoạn nối cuối tập, hai nhân vật vô danh trở lại qua …"
+  },
+  {
+   "t": 3060.0,
+   "time": "51:00",
+   "scene": "P17-S11",
+   "title": "Giai đoạn 1075–1076 là một phần của cuộc đối đầu dài hơn giữa …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P17.srt",
+ "caption_language": "vi",
+ "thumbnail": "P17_thumbnail.jpg",
+ "thumbnail_bytes": 120882,
+ "thumbnail_frame_s": 675.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Kỷ niệm 937 năm cuộc kháng chiến chống quân Tống lần thứ hai thắng lợi",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3097/16211/ky-niem-937-nam-cuoc-khang-chien-chong-quan-tong-lan-thu-hai-thang-loi-1077-2014.html"
+  },
+  {
+   "title": "Việt Nam sử lược, nhà Lý",
+   "publisher": "Wikisource (bản chép số hóa)",
+   "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_IV"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S35",
+   "S36"
+  ],
+  "historical_limits": "S35 kể thời gian 42 ngày theo một cách ghi; tên phim giữ Bible nhưng lời dẫn quy nguồn, không dựng lịch hằng ngày. Không mô tả công phá, tàn sát, cách chết hay lời cuối; các cảnh dân thường chỉ tượng trưng và chờ asset đúng.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

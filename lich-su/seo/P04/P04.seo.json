@@ -1,0 +1,170 @@
+{
+ "film_id": "P04",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Hai Bà Trưng III – Lãng Bạc, Cấm Khê | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 98,
+ "description": "Hai Bà Trưng III – Lãng Bạc, Cấm Khê. Năm 42–43, quân Đông Hán do Mã Viện chỉ huy phản công quyền tự chủ của Trưng Vương. Lãng Bạc và Cấm Khê được chính sử ghi, những chi tiết địa hình và cuộc chiến ít xác định.\n\nChương:\n0:00 Hư cấu: Một bát nước đặt trên bàn gỗ\n3:00 Những rặng núi mờ được vẽ theo quy ước\n6:00 Đồng nước dưới làn hơi mỏng chỉ là khung cảnh ước lệ\n9:00 Hư cấu: Trở lại Mê Linh trong một buổi tối tái dựng\n12:00 Trận Lãng Bạc\n26:00 Hư cấu: Chiều muộn, mặt nước xám lại sau những gì đã diễn ra\n29:00 Cấm Khê là tên một địa điểm khác được sử cổ nhắc tới trong …\n32:00 Đêm trong rừng yên tĩnh\n35:00 Trận Cấm Khê\n45:00 Mặt nước trống trải trong ánh sáng mờ\n48:00 Hư cấu: Nắng lọt qua phên, rọi xuống chiếc chiếu cũ trong một …\n51:00 Ánh đèn thờ được vẽ cách điệu\n54:00 Sóng sông Hát lặng dần, nhường chỗ cho những rặng núi xa\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Hậu Hán thư; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrưngTrắc #TrưngNhị",
+ "keywords": [
+  "Trưng Trắc",
+  "Trưng Nhị",
+  "Mã Viện",
+  "Lưu Long",
+  "Hai Bà Trưng III – Lãng Bạc, Cấm Khê",
+  "năm 42–43",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Hai Bà Trưng III",
+  "Lãng Bạc, Cấm Khê"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrưngTrắc",
+  "#TrưngNhị"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P04-S01",
+   "title": "Hư cấu: Một bát nước đặt trên bàn gỗ"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P04-S02",
+   "title": "Những rặng núi mờ được vẽ theo quy ước"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P04-S03",
+   "title": "Đồng nước dưới làn hơi mỏng chỉ là khung cảnh ước lệ"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P04-S04",
+   "title": "Hư cấu: Trở lại Mê Linh trong một buổi tối tái dựng"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P04-S05",
+   "title": "Trận Lãng Bạc"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P04-S06",
+   "title": "Hư cấu: Chiều muộn, mặt nước xám lại sau những gì đã diễn ra"
+  },
+  {
+   "t": 1740.0,
+   "time": "29:00",
+   "scene": "P04-S07",
+   "title": "Cấm Khê là tên một địa điểm khác được sử cổ nhắc tới trong …"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P04-S08",
+   "title": "Đêm trong rừng yên tĩnh"
+  },
+  {
+   "t": 2100.0,
+   "time": "35:00",
+   "scene": "P04-S09",
+   "title": "Trận Cấm Khê"
+  },
+  {
+   "t": 2700.0,
+   "time": "45:00",
+   "scene": "P04-S10",
+   "title": "Mặt nước trống trải trong ánh sáng mờ"
+  },
+  {
+   "t": 2880.0,
+   "time": "48:00",
+   "scene": "P04-S11",
+   "title": "Hư cấu: Nắng lọt qua phên, rọi xuống chiếc chiếu cũ trong một …"
+  },
+  {
+   "t": 3060.0,
+   "time": "51:00",
+   "scene": "P04-S12",
+   "title": "Ánh đèn thờ được vẽ cách điệu"
+  },
+  {
+   "t": 3240.0,
+   "time": "54:00",
+   "scene": "P04-S13",
+   "title": "Sóng sông Hát lặng dần, nhường chỗ cho những rặng núi xa"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P04.srt",
+ "caption_language": "vi",
+ "thumbnail": "P04_thumbnail.jpg",
+ "thumbnail_bytes": 121105,
+ "thumbnail_frame_s": 750.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Di tích lịch sử Đền Hai Bà Trưng",
+   "publisher": "Cục Di sản văn hóa",
+   "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hai-ba-trung-2970"
+  },
+  {
+   "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Ngoại kỷ, quyển 3, Triều Trưng Nữ Vương",
+   "publisher": "Bản chép số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_I/Ngo%E1%BA%A1i_k%E1%BB%B7/Cu%E1%BB%91n_th%E1%BB%A9_ba/Tri%E1%BB%81u_Tr%C6%B0ng_N%E1%BB%AF_V%C6%B0%C6%A1ng"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Ngoại kỷ, quyển 3, Đời thuộc Đông Hán",
+   "publisher": "Bản chép số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_I/Ngo%E1%BA%A1i_k%E1%BB%B7/Cu%E1%BB%91n_th%E1%BB%A9_ba/%C4%90%E1%BB%9Di_thu%E1%BB%99c_%C4%90%C3%B4ng_H%C3%A1n"
+  },
+  {
+   "title": "Việt sử lược, quyển thượng",
+   "publisher": "Wikisource tiếng Việt (bản biên dịch)",
+   "url": "https://vi.wikisource.org/wiki/Bi%C3%AAn_d%E1%BB%8Bch:Vi%E1%BB%87t_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_th%C6%B0%E1%BB%A3ng"
+  },
+  {
+   "title": "Hậu Hán thư, quyển 24, Mã Viện truyện",
+   "publisher": "Wikisource tiếng Trung (bản số hóa nguyên văn)",
+   "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B724"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S03",
+   "S04",
+   "S08",
+   "S09",
+   "S85",
+   "S87"
+  ],
+  "historical_limits": "Đối chiếu Hậu Hán thư, Việt sử lược, Toàn thư và nguồn di sản. Không xác quyết địa điểm hiện đại Lãng Bạc/Cấm Khê, quân số, đội hình, thời gian từng trận hoặc lời nói. Hát Môn là truyền thống tưởng niệm; nguồn khác nhau về kết cục. Thiều Hoa và các nữ tướng theo thần tích, Đô Dương gắn với chặng Cửu Chân sau. Không dựng cái chết hoặc cột đồng như sự thật đã khảo cổ. Không lấy con số 1.400 sprite Bible làm quân số.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

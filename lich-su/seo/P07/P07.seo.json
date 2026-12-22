@@ -1,0 +1,165 @@
+{
+ "film_id": "P07",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Dạ Trạch Vương – Đầm lầy nghìn mũi tên | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 100,
+ "description": "Dạ Trạch Vương – Đầm lầy nghìn mũi tên. Nhà Lương phản công Vạn Xuân từ 545; thất bại ở Tô Lịch, Gia Ninh và Điển Triệt đưa Lý Nam Đế vào chặng cuối. Triệu Quang Phục tiếp tục kháng chiến ở Dạ Trạch, khôi phục tự chủ khoảng 550.\n\nChương:\n0:00 Những ngày đầu của nước Vạn Xuân sắp bước vào một mùa thử thách\n3:00 Trận Cửa sông Tô Lịch\n13:00 Ở chặng này, nhiều chi tiết còn chưa chắc chắn\n16:00 Trận Hồ Điển Triệt\n24:00 Hư cấu: Ánh sáng xanh của cửa hang trên hình chỉ là ước lệ\n27:00 Dòng sông mở dần thành mặt đầm\n30:00 Du kích đầm Dạ Trạch\n42:00 Đây là một chặng mà các nguồn chưa thống nhất với nhau\n45:00 Sương tan dần trên mặt đầm rộng\n48:00 Trận Lấy lại Long Biên\n56:00 Long Biên trên hình được vẽ ước lệ, với người dân đi lại\n59:00 Dòng chữ Vạn Xuân và Triệu Việt Vương hiện trên mặt đầm\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Trần thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LýNamĐế #TriệuQuangPhục #Năm545",
+ "keywords": [
+  "Lý Nam Đế",
+  "Triệu Quang Phục",
+  "Trần Bá Tiên",
+  "Dương Phiêu (nhà Lương)",
+  "Dạ Trạch Vương – Đầm lầy nghìn mũi tên",
+  "năm 545–550",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Dạ Trạch Vương",
+  "Đầm lầy nghìn mũi tên"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LýNamĐế",
+  "#TriệuQuangPhục",
+  "#Năm545"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P07-S01",
+   "title": "Những ngày đầu của nước Vạn Xuân sắp bước vào một mùa thử thách"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P07-S02",
+   "title": "Trận Cửa sông Tô Lịch"
+  },
+  {
+   "t": 780.0,
+   "time": "13:00",
+   "scene": "P07-S03",
+   "title": "Ở chặng này, nhiều chi tiết còn chưa chắc chắn"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P07-S04",
+   "title": "Trận Hồ Điển Triệt"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P07-S05",
+   "title": "Hư cấu: Ánh sáng xanh của cửa hang trên hình chỉ là ước lệ"
+  },
+  {
+   "t": 1620.0,
+   "time": "27:00",
+   "scene": "P07-S06",
+   "title": "Dòng sông mở dần thành mặt đầm"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P07-S07",
+   "title": "Du kích đầm Dạ Trạch"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P07-S08",
+   "title": "Đây là một chặng mà các nguồn chưa thống nhất với nhau"
+  },
+  {
+   "t": 2700.0,
+   "time": "45:00",
+   "scene": "P07-S09",
+   "title": "Sương tan dần trên mặt đầm rộng"
+  },
+  {
+   "t": 2880.0,
+   "time": "48:00",
+   "scene": "P07-S10",
+   "title": "Trận Lấy lại Long Biên"
+  },
+  {
+   "t": 3360.0,
+   "time": "56:00",
+   "scene": "P07-S11",
+   "title": "Long Biên trên hình được vẽ ước lệ, với người dân đi lại"
+  },
+  {
+   "t": 3540.0,
+   "time": "59:00",
+   "scene": "P07-S12",
+   "title": "Dòng chữ Vạn Xuân và Triệu Việt Vương hiện trên mặt đầm"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P07.srt",
+ "caption_language": "vi",
+ "thumbnail": "P07_thumbnail.jpg",
+ "thumbnail_bytes": 143509,
+ "thumbnail_frame_s": 210.0,
+ "duration_s": 3600.0,
+ "matrix_minutes": 60,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Quê hương Lý Bí ở đâu?",
+   "publisher": "Bảo tàng Lịch sử quốc gia (đăng lại)",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/66640/que-huong-ly-bi-o-djau.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư/Tập II/Cuốn thứ tư/Đời Tiền Lý",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_t%C6%B0/%C4%90%E1%BB%9Di_Ti%E1%BB%81n_L%C3%BD"
+  },
+  {
+   "title": "Việt Nam sử lược/Quyển I/Phần II/Chương IV",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_I/Ph%E1%BA%A7n_II/Ch%C6%B0%C6%A1ng_IV"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Đời Triệu Việt Vương",
+   "publisher": "Bản chép số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/Đại_Việt_sử_ký_toàn_thư/Tập_II/Cuốn_thứ_tư/Đời_Triệu_Việt_Vương"
+  },
+  {
+   "title": "Lương thư, quyển 3, Vũ đế bản kỷ",
+   "publisher": "Wikisource tiếng Trung (bản số hóa nguyên văn)",
+   "url": "https://zh.wikisource.org/wiki/%E6%A2%81%E6%9B%B8/%E5%8D%B703"
+  },
+  {
+   "title": "Trần thư, quyển 1, Cao tổ bản kỷ",
+   "publisher": "Wikisource tiếng Trung (bản số hóa bản hiệu đính)",
+   "url": "https://zh.wikisource.org/zh/%E9%99%B3%E6%9B%B8/%E5%8D%B71"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S06",
+   "S12",
+   "S13",
+   "S25",
+   "S89",
+   "S90"
+  ],
+  "historical_limits": "Điển Triệt và Khuất Lão chưa xác định tọa độ. Sử Hán/Lương và sử Việt khác chi tiết cái chết Lý Nam Đế năm 548; không chọn diễn biến cụ thể. Dạ Trạch từ khoảng 547, dị bản OCR của Toàn thư đã ghi. Chử Đồng Tử và móng rồng là truyền thuyết. Dương Sàn tại T14 không phải Dương Phiêu; thiếu mã riêng. Không mô phỏng cuộc đánh đêm hay chỉ dẫn chiến thuật.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

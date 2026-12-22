@@ -1,0 +1,160 @@
+{
+ "film_id": "P10",
+ "series": "Sử Việt 2D",
+ "part": "Phần 2 – Giành lại độc lập",
+ "title": "Dương Đình Nghệ – Ba nghìn giả tử | Phần 2 – Giành lại độc lập | Sử Việt 2D",
+ "title_len": 75,
+ "description": "Dương Đình Nghệ – Ba nghìn giả tử. Sau khi Nam Hán chiếm Đại La, Dương Đình Nghệ (từng theo họ Khúc) tập hợp lực lượng ở Ái Châu; năm 931 khôi phục quyền tự chủ và xưng Tiết độ sứ. Năm 937 Kiều Công Tiễn giết ông, đoạt quyền.\n\nChương:\n0:00 Đầu thế kỷ thứ mười, họ Khúc từng giữ quyền tự chủ ở Đại La\n3:00 Hư cấu: Ngô Quyền người làng Đường Lâm\n6:00 Hư cấu: Đinh Công Trứ được các nguồn tổng hợp nhắc là một nha …\n9:00 Bài viết của Bảo tàng Lịch sử quốc gia cho rằng Khúc Thừa Mỹ đã …\n12:00 Dương Đình Nghệ đánh Đại La\n22:00 Toàn thư chép: quân cứu viện chưa tới thì thành đã bị hạ\n25:00 Hư cấu: Sau năm 931, sử chép rất ít về những năm Dương Đình …\n28:00 Hư cấu: Phim không đặt đây là buổi làm việc cuối cùng của Dương …\n31:00 Năm 937, Toàn thư chép: nha tướng Kiều Công Tiễn giết Dương …\n34:00 Hư cấu: Ở Ái Châu, Ngô Quyền là con rể và là tướng của Dương …\n37:00 Nhìn lại cả chặng đường: năm 905, Khúc Thừa Dụ dấy nghiệp\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #DươngĐìnhNghệ #ĐinhCôngTrứ #NgôQuyền #Năm931",
+ "keywords": [
+  "Dương Đình Nghệ",
+  "Đinh Công Trứ",
+  "Ngô Quyền",
+  "Nam Hán: Lý Tiến",
+  "Trình Bảo",
+  "Dương Đình Nghệ – Ba nghìn giả tử",
+  "năm 931–937",
+  "Phần 2 – Giành lại độc lập",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Ba nghìn giả tử"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#DươngĐìnhNghệ",
+  "#ĐinhCôngTrứ",
+  "#NgôQuyền",
+  "#Năm931"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P10-S01",
+   "title": "Đầu thế kỷ thứ mười, họ Khúc từng giữ quyền tự chủ ở Đại La"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P10-S02",
+   "title": "Hư cấu: Ngô Quyền người làng Đường Lâm"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P10-S03",
+   "title": "Hư cấu: Đinh Công Trứ được các nguồn tổng hợp nhắc là một nha …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P10-S04",
+   "title": "Bài viết của Bảo tàng Lịch sử quốc gia cho rằng Khúc Thừa Mỹ đã …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P10-S05",
+   "title": "Dương Đình Nghệ đánh Đại La"
+  },
+  {
+   "t": 1320.0,
+   "time": "22:00",
+   "scene": "P10-S06",
+   "title": "Toàn thư chép: quân cứu viện chưa tới thì thành đã bị hạ"
+  },
+  {
+   "t": 1500.0,
+   "time": "25:00",
+   "scene": "P10-S07",
+   "title": "Hư cấu: Sau năm 931, sử chép rất ít về những năm Dương Đình …"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P10-S08",
+   "title": "Hư cấu: Phim không đặt đây là buổi làm việc cuối cùng của Dương …"
+  },
+  {
+   "t": 1860.0,
+   "time": "31:00",
+   "scene": "P10-S09",
+   "title": "Năm 937, Toàn thư chép: nha tướng Kiều Công Tiễn giết Dương …"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P10-S10",
+   "title": "Hư cấu: Ở Ái Châu, Ngô Quyền là con rể và là tướng của Dương …"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P10-S11",
+   "title": "Nhìn lại cả chặng đường: năm 905, Khúc Thừa Dụ dấy nghiệp"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P10.srt",
+ "caption_language": "vi",
+ "thumbnail": "P10_thumbnail.jpg",
+ "thumbnail_bytes": 130926,
+ "thumbnail_frame_s": 750.0,
+ "duration_s": 2400.0,
+ "matrix_minutes": 40,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư/Tập II/Cuốn thứ năm/Đời Nam Bắc phân tranh",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_n%C4%83m/%C4%90%E1%BB%9Di_Nam_B%E1%BA%AFc_ph%C3%A2n_tranh"
+  },
+  {
+   "title": "Họ Khúc dấy nghiệp (905–938): Thời kỳ tự chủ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/11647/ho-khuc-day-nghiep-905-938-thoi-ky-tu-chu.html"
+  },
+  {
+   "title": "Võ tướng Dương Đình Nghệ",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/15781/vo-tuong-duong-djinh-nghe-nguoi-khoi-binh-djanh-duoi-quan-nam-han-giai-phong-thanh-djai-la-gianh-quyen-tu-chu-cho-nuoc-viet.html"
+  },
+  {
+   "title": "Lịch sử Việt Nam - Tập 2",
+   "publisher": "Thư viện tỉnh Quảng Ngãi (PDF số hóa)",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=35"
+  },
+  {
+   "title": "Việt Nam sử lược, quyển I, phần II, chương V",
+   "publisher": "Wikisource tiếng Việt (bản số hóa)",
+   "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_I/Ph%E1%BA%A7n_II/Ch%C6%B0%C6%A1ng_V"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Tân Mão 931 (trang số hóa 129)",
+   "publisher": "Wikisource tiếng Việt",
+   "url": "https://vi.wikisource.org/wiki/Trang:DaiVietsukytoanthu2.pdf/129"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S14",
+   "S21",
+   "S22",
+   "S23",
+   "S92",
+   "S93"
+  ],
+  "historical_limits": "Ba nghìn nghĩa tử/con nuôi là con số trong Toàn thư, không phải kiểm kê độc lập hay số sprite. Tên Trình Bảo/Trần Bảo khác giữa bản nguồn và Bible, giữ NV052, không dùng tên duy nhất chắc chắn. Đinh Công Trứ và Ngô Quyền có vai trò theo nguồn tổng hợp; không xác định có mặt ở từng cảnh/trận. Không dựng hành động giết người hoặc giả nội tâm Kiều Công Tiễn. Không xác nhận cờ K10 chữ Ngô dùng dưới Dương.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

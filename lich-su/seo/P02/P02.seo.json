@@ -1,0 +1,169 @@
+{
+ "film_id": "P02",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Hai Bà Trưng I – Thù nhà nợ nước | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 94,
+ "description": "Hai Bà Trưng I – Thù nhà nợ nước. Giao Chỉ dưới chính quyền Đông Hán; năm 40 Trưng Trắc, Trưng Nhị lãnh đạo khởi nghĩa. Hậu Hán thư, Việt sử lược và Toàn thư phản ánh từ góc nhìn và thời kỳ khác nhau.\n\nChương:\n0:00 Buổi sáng trên vùng đồng nước Mê Linh\n3:00 Hư cấu: Cảnh đối thoại được sáng tác để hình dung đời sống\n6:00 Cả hai đều xuất hiện trong lời chép của sử Việt về gia đình …\n9:00 Hư cấu: Hình tượng người mẹ và cuộc trò chuyện gia đình thuộc …\n12:00 Căn nhà giờ vắng lặng, chỉ còn tấm khăn đặt trên bàn\n15:00 Hư cấu: Trưng Trắc ngồi ở sân với chiếc khăn\n18:00 Từ khung cảnh gia đình, phim chuyển ra vùng sông nước\n21:00 Hư cấu: Trong lớp dựng lại này, người tụ nghĩa kéo về bên bến …\n24:00 Hư cấu: Buổi chiều, người từ nhiều làng tiếp tục kéo về\n28:00 Trận Hạ thành Luy Lâu\n38:00 Trên hình là Luy Lâu ở mức minh họa\n41:00 Hư cấu: Trong lớp dựng lại này, Trưng Nhị đi cùng chị qua những …\n44:00 Năm 40, Trưng Trắc xưng vương, dựng chính quyền tại Mê Linh\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Hậu Hán thư; Toàn thư; thần tích các đền thờ.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrưngTrắc #TrưngNhị",
+ "keywords": [
+  "Trưng Trắc",
+  "Trưng Nhị",
+  "Thái thú Tô Định (Đông Hán)",
+  "Hai Bà Trưng I – Thù nhà nợ nước",
+  "năm 34–40",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Hai Bà Trưng I",
+  "Thù nhà nợ nước"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrưngTrắc",
+  "#TrưngNhị"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P02-S01",
+   "title": "Buổi sáng trên vùng đồng nước Mê Linh"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P02-S02",
+   "title": "Hư cấu: Cảnh đối thoại được sáng tác để hình dung đời sống"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P02-S03",
+   "title": "Cả hai đều xuất hiện trong lời chép của sử Việt về gia đình …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P02-S04",
+   "title": "Hư cấu: Hình tượng người mẹ và cuộc trò chuyện gia đình thuộc …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P02-S05",
+   "title": "Căn nhà giờ vắng lặng, chỉ còn tấm khăn đặt trên bàn"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P02-S06",
+   "title": "Hư cấu: Trưng Trắc ngồi ở sân với chiếc khăn"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P02-S07",
+   "title": "Từ khung cảnh gia đình, phim chuyển ra vùng sông nước"
+  },
+  {
+   "t": 1260.0,
+   "time": "21:00",
+   "scene": "P02-S08",
+   "title": "Hư cấu: Trong lớp dựng lại này, người tụ nghĩa kéo về bên bến …"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P02-S09",
+   "title": "Hư cấu: Buổi chiều, người từ nhiều làng tiếp tục kéo về"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P02-S10",
+   "title": "Trận Hạ thành Luy Lâu"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P02-S11",
+   "title": "Trên hình là Luy Lâu ở mức minh họa"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P02-S12",
+   "title": "Hư cấu: Trong lớp dựng lại này, Trưng Nhị đi cùng chị qua những …"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P02-S13",
+   "title": "Năm 40, Trưng Trắc xưng vương, dựng chính quyền tại Mê Linh"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P02.srt",
+ "caption_language": "vi",
+ "thumbnail": "P02_thumbnail.jpg",
+ "thumbnail_bytes": 144442,
+ "thumbnail_frame_s": 1710.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Di tích lịch sử Đền Hai Bà Trưng",
+   "publisher": "Cục Di sản văn hóa",
+   "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hai-ba-trung-2970"
+  },
+  {
+   "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Ngoại kỷ, quyển 3, Triều Trưng Nữ Vương",
+   "publisher": "Bản chép số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_I/Ngo%E1%BA%A1i_k%E1%BB%B7/Cu%E1%BB%91n_th%E1%BB%A9_ba/Tri%E1%BB%81u_Tr%C6%B0ng_N%E1%BB%AF_V%C6%B0%C6%A1ng"
+  },
+  {
+   "title": "Việt sử lược, quyển thượng",
+   "publisher": "Wikisource tiếng Việt (bản biên dịch)",
+   "url": "https://vi.wikisource.org/wiki/Bi%C3%AAn_d%E1%BB%8Bch:Vi%E1%BB%87t_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_th%C6%B0%E1%BB%A3ng"
+  },
+  {
+   "title": "Về tên chồng bà Trưng Trắc",
+   "publisher": "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+   "url": "https://vusta.vn/ve-ten-chong-ba-trung-trac-p71093.html"
+  },
+  {
+   "title": "Hậu Hán thư, quyển 24, Mã Viện truyện",
+   "publisher": "Wikisource tiếng Trung (bản số hóa nguyên văn)",
+   "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B724"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S03",
+   "S04",
+   "S08",
+   "S85",
+   "S86",
+   "S87"
+  ],
+  "historical_limits": "Thi Sách là cách gọi truyền thống; nghiên cứu S86 bàn dị biệt tên Thi/Sách. Việc Tô Định giết Thi Sách theo sử Việt, chưa thể coi là nguyên nhân duy nhất hoặc sự kiện thống nhất mọi nguồn. Mẫu thuế ngọc trai/ngà voi không gán cụ thể một lần thu; không khẳng định Tô Định cải trang theo Bible. Không mô tả hành vi giết/cách trốn hay đường tấn công. Bà Man Thiện và nữ tướng xuất hiện theo ký ức thần tích, cảnh gia đình hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

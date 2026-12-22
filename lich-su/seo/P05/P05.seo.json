@@ -1,0 +1,140 @@
+{
+ "film_id": "P05",
+ "series": "Sử Việt 2D",
+ "part": "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+ "title": "Bà Triệu – Cưỡi voi đánh giặc | Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa | Sử Việt 2D",
+ "title_len": 91,
+ "description": "Bà Triệu – Cưỡi voi đánh giặc. Năm 248, dưới quyền Đông Ngô, người dân ở Cửu Chân nổi dậy. Truyền thống sử Việt gắn cuộc khởi nghĩa với Triệu Thị Trinh, Triệu Quốc Đạt và núi Nưa; Tam quốc chí xác nhận Giao Chỉ, Cửu Chân nổi dậy và Lục Dận được cử đến, nhưng không nêu Bà Triệu đích danh.\n\nChương:\n0:00 Bình minh trên đồng Cửu Chân\n3:00 Hư cấu: Truyền thống Việt Nam kể rằng Bà Triệu có người anh là …\n6:00 Tương truyền, Bà Triệu gắn với hình ảnh con voi\n9:00 Từ góc cao, xóm làng hiện ra cùng dòng người tụ lại\n12:00 Đánh chiếm Cửu Chân\n20:00 Hư cấu: Mưa rừng rơi trên mái lá\n23:00 Dòng phụ đề giới thiệu một nhân vật ở phía bên kia: Lục Dận\n26:00 Tương truyền, người nữ tướng cưỡi voi ra trận\n29:00 Trận Núi Tùng\n41:00 Núi Tùng hiện lên ở phía xa, vẽ theo lối ước lệ\n44:00 Rặng núi lặng im, trang sử khép lại nhưng ký ức còn mở\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Tam quốc chí (Ngô thư, Lục Dận).\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TriệuThịTrinh #TriệuQuốcĐạt #Năm248",
+ "keywords": [
+  "Triệu Thị Trinh",
+  "Triệu Quốc Đạt",
+  "Lục Dận (Đông Ngô)",
+  "Bà Triệu – Cưỡi voi đánh giặc",
+  "năm 248",
+  "Phần 1 – Thời Bắc thuộc và các cuộc khởi nghĩa",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Bà Triệu",
+  "Cưỡi voi đánh giặc"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TriệuThịTrinh",
+  "#TriệuQuốcĐạt",
+  "#Năm248"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P05-S01",
+   "title": "Bình minh trên đồng Cửu Chân"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P05-S02",
+   "title": "Hư cấu: Truyền thống Việt Nam kể rằng Bà Triệu có người anh là …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P05-S03",
+   "title": "Tương truyền, Bà Triệu gắn với hình ảnh con voi"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P05-S04",
+   "title": "Từ góc cao, xóm làng hiện ra cùng dòng người tụ lại"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P05-S05",
+   "title": "Đánh chiếm Cửu Chân"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P05-S06",
+   "title": "Hư cấu: Mưa rừng rơi trên mái lá"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P05-S07",
+   "title": "Dòng phụ đề giới thiệu một nhân vật ở phía bên kia: Lục Dận"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P05-S08",
+   "title": "Tương truyền, người nữ tướng cưỡi voi ra trận"
+  },
+  {
+   "t": 1740.0,
+   "time": "29:00",
+   "scene": "P05-S09",
+   "title": "Trận Núi Tùng"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P05-S10",
+   "title": "Núi Tùng hiện lên ở phía xa, vẽ theo lối ước lệ"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P05-S11",
+   "title": "Rặng núi lặng im, trang sử khép lại nhưng ký ức còn mở"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P05.srt",
+ "caption_language": "vi",
+ "thumbnail": "P05_thumbnail.jpg",
+ "thumbnail_bytes": 141277,
+ "thumbnail_frame_s": 810.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Cuộc khởi nghĩa của Triệu Thị Trinh",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html"
+  },
+  {
+   "title": "Di tích lịch sử và kiến trúc nghệ thuật Khu di tích Bà Triệu",
+   "publisher": "Cục Di sản văn hóa",
+   "url": "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-ba-trieu-1237"
+  },
+  {
+   "title": "Tam quốc chí, quyển 61, truyện Lục Khải – Lục Dận",
+   "publisher": "Wikisource tiếng Trung (bản số hóa nguyên văn)",
+   "url": "https://zh.wikisource.org/zh-hant/%E6%BD%98%E6%B5%9A%E9%99%B8%E5%87%B1%E5%82%B3"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S05",
+   "S10",
+   "S88"
+  ],
+  "historical_limits": "S05 và S10 khác nhau về cái chết Triệu Quốc Đạt và tháng Bà Triệu mất; không chọn một dị bản. Voi trắng, áo giáp vàng, lời hiệu triệu nổi tiếng là hình tượng truyền thống; không khẳng định màu, lời nói nguyên văn hoặc quân số. S88 chép từ phía Ngô, không đồng nhất số gia đình quy thuận hoặc số quân của chặng khác với quân số trận. Không tái hiện hành động tự hại. NV024 là hư cấu nghệ thuật.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "film_id": "P19",
+ "series": "Sử Việt 2D",
+ "part": "Phần 3 – Nhà Lý chống Tống",
+ "title": "Như Nguyệt II – Nam quốc sơn hà | Phần 3 – Nhà Lý chống Tống | Sử Việt 2D",
+ "title_len": 73,
+ "description": "Như Nguyệt II – Nam quốc sơn hà. Tại Như Nguyệt năm 1077, quân Tống không đạt mục tiêu đã đặt ra; việc chống giữ được ghi trong sử. Nam quốc sơn hà thuộc mạch ký ức văn học, còn tranh luận về tác giả và thời điểm.\n\nChương:\n0:00 Một dòng sông có thể mang rất nhiều câu chuyện\n4:00 Hư cấu: Chiếc giỏ cũ trở lại bên dòng sông\n8:00 Sử liệu đặt Lý Thường Kiệt ở vai trò nổi bật trong cuộc kháng …\n11:00 Khi đọc về Như Nguyệt, nhiều người nhớ ngay tới bài thơ nổi …\n14:00 Tống vượt sông Như Nguyệt\n26:00 Phần vừa qua kể một giai đoạn của cuộc kháng chiến\n30:00 Truyền thuyết gắn bài thơ với hai vị thần Trương Hống và Trương …\n34:00 Các nghiên cứu lưu ý rằng Nam quốc sơn hà có nhiều dị bản và …\n38:00 Một lớp hư cấu tiếp nối câu chuyện đồ dùng của hai nhân …\n41:00 Thử đặt ba lớp kể vừa qua cạnh nhau\n44:00 Hư cấu: Ở đoạn cuối, hai nhân vật vô danh xếp lại đồ đạc\n47:00 Như Nguyệt năm 1077 là một sự kiện lịch sử còn được nhớ qua văn …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Việt sử lược; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LýThườngKiệt #Năm1077",
+ "keywords": [
+  "Lý Thường Kiệt",
+  "Quách Quỳ",
+  "Như Nguyệt II – Nam quốc sơn hà",
+  "năm 1077",
+  "Phần 3 – Nhà Lý chống Tống",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Như Nguyệt II",
+  "Nam quốc sơn hà"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LýThườngKiệt",
+  "#Năm1077"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P19-S01",
+   "title": "Một dòng sông có thể mang rất nhiều câu chuyện"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P19-S02",
+   "title": "Hư cấu: Chiếc giỏ cũ trở lại bên dòng sông"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P19-S03",
+   "title": "Sử liệu đặt Lý Thường Kiệt ở vai trò nổi bật trong cuộc kháng …"
+  },
+  {
+   "t": 660.0,
+   "time": "11:00",
+   "scene": "P19-S04",
+   "title": "Khi đọc về Như Nguyệt, nhiều người nhớ ngay tới bài thơ nổi …"
+  },
+  {
+   "t": 840.0,
+   "time": "14:00",
+   "scene": "P19-S05",
+   "title": "Tống vượt sông Như Nguyệt"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P19-S06",
+   "title": "Phần vừa qua kể một giai đoạn của cuộc kháng chiến"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P19-S07",
+   "title": "Truyền thuyết gắn bài thơ với hai vị thần Trương Hống và Trương …"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P19-S08",
+   "title": "Các nghiên cứu lưu ý rằng Nam quốc sơn hà có nhiều dị bản và …"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P19-S09",
+   "title": "Một lớp hư cấu tiếp nối câu chuyện đồ dùng của hai nhân …"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P19-S10",
+   "title": "Thử đặt ba lớp kể vừa qua cạnh nhau"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P19-S11",
+   "title": "Hư cấu: Ở đoạn cuối, hai nhân vật vô danh xếp lại đồ đạc"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P19-S12",
+   "title": "Như Nguyệt năm 1077 là một sự kiện lịch sử còn được nhớ qua văn …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P19.srt",
+ "caption_language": "vi",
+ "thumbnail": "P19_thumbnail.jpg",
+ "thumbnail_bytes": 159722,
+ "thumbnail_frame_s": 900.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Kỷ niệm 937 năm cuộc kháng chiến chống quân Tống lần thứ hai thắng lợi",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3097/16211/ky-niem-937-nam-cuoc-khang-chien-chong-quan-tong-lan-thu-hai-thang-loi-1077-2014.html"
+  },
+  {
+   "title": "Việt Nam sử lược, nhà Lý",
+   "publisher": "Wikisource (bản chép số hóa)",
+   "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_IV"
+  },
+  {
+   "title": "Như Nguyệt - nơi gắn liền những chiến công hiển hách",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/66084/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html"
+  },
+  {
+   "title": "940 năm phòng tuyến sông Cầu",
+   "publisher": "Báo Quân đội nhân dân",
+   "url": "https://sknc.qdnd.vn/chuyen-xua-nay/940-nam-phong-tuyen-song-cau-500573"
+  },
+  {
+   "title": "Lý Thường Kiệt - nỗi kinh hoàng của quân Tống",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/8270/ly-thuong-kiet-noi-kinh-hoang-cua-quan-tong.html"
+  },
+  {
+   "title": "Sức mạnh thủy quân qua các vương triều Đại Việt (kỳ 2)",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/65748/suc-manh-thuy-quan-qua-cac-vuong-trieu-djai-viet-ky-2.html"
+  },
+  {
+   "title": "Về tác giả và nguồn gốc bài thơ Nam quốc sơn hà",
+   "publisher": "Báo Văn nghệ",
+   "url": "https://baovannghe.vn/ve-tac-gia-va-nguon-goc-bai-tho-nam-quoc-son-ha-26455.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S35",
+   "S36",
+   "S39",
+   "S40",
+   "S41",
+   "S42",
+   "S43"
+  ],
+  "historical_limits": "S39–S43 hỗ trợ bối cảnh và truyền thống văn học. Không xác quyết tác giả bài thơ, nguyên văn duy nhất hay thời điểm đọc. BC33 là đền ước lệ; không dựng thần hiện hình hoặc lời có thật của nhân vật. Không mô tả cách đánh, vị trí, giờ hay số quân.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}
