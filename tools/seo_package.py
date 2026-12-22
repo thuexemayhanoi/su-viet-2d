@@ -234,10 +234,18 @@ def main():
         "thumbnail": os.path.basename(jpg), "thumbnail_bytes": size, "thumbnail_frame_s": round(t, 2),
         "duration_s": round(dur, 2), "matrix_minutes": f.get("phut"),
         "category": "Education", "made_for_kids": False,
-        "ai_generated": {"voice": "VieNeu-TTS v3 Turbo (Ngọc Linh)", "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+        "ai_generated": {"voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt", "visuals": "dựng bằng code (cairo), cảnh tái dựng",
                          "disclosure": "Nội dung có giọng đọc tạo bằng AI"},
         "sources": sp.get("sources", []), "historical_limits": sp.get("historical_limits", ""),
+        # provenance kỹ thuật nội bộ (CLAUDE.md: giữ preset, không đăng công khai)
+        "internal": {"tts_preset": "Ngọc Linh", "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"},
     }
+    public = json.dumps({k: meta[k] for k in ("title", "description", "keywords", "hashtags", "chapters", "ai_generated")},
+                        ensure_ascii=False)
+    import unicodedata
+    folded = "".join(c for c in unicodedata.normalize("NFD", public.lower()) if unicodedata.category(c) != "Mn")
+    if re.search(r"ngoc\W*linh", folded):
+        sys.exit(f"{fid}: BRAND_TTS — phần công khai của gói SEO còn tên preset 'Ngọc Linh'")
     json.dump(meta, open(os.path.join(od, f"{fid}.seo.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"dir": od, "title": title, "thumbnail_bytes": size, "chapters": len(chs)}, ensure_ascii=False))
 
