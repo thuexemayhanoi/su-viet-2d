@@ -542,7 +542,11 @@ HARBORQUIET_FILMS = frozenset({"P18", "T30", "P15", "T23", "T24"})
 # boatquiet-1 (P15 Bạch Đằng 981): khung toàn cảnh không vai (thẻ chữ năm, tên chiến dịch) xen khung lính gác bờ;
 # khung phong cảnh (chân trời, mặt đất, cò) đổi thành khung thuyền gần có người chèo.
 BOATQUIET_VERSION = "boatquiet-1"
-BOATQUIET_FILMS = frozenset({"P15", "T23", "T24"})
+BOATQUIET_FILMS = frozenset({"P15", "T23", "T24", "P16", "T25"})
+# harborfall-1 (P16, máy 2 22/12 12:46: 7 khung bến Khâm Châu trống 11:59–22:59): bến sau khi thành bị chiếm (T25-S04,
+# T25-S06, P16-S06) không để trống mà có quân Lý (K14) giữ bến, đi tuần cầu tàu.
+HARBORFALL_VERSION = "harborfall-1"
+HARBORFALL_FILMS = frozenset({"P16", "T25"})
 # gourd-1 (P17-S03 06:00, máy 2): "Cận bầu nước trên đá" khớp chữ "nước" → khung chèn mặt nước gợn sóng phủ nửa khung
 # (máy 2 thấy "sương tím chỉ thấy mái thành"). Bầu nước là vật đựng: vẽ bình nước (DC12 dạng bình). Chỉ P17.
 GOURD_VERSION = "gourd-1"
@@ -561,6 +565,8 @@ def clothonce_tag(film_plan, dscene, lscene):
         parts.append(HARBORQUIET_VERSION)
     if BOATQUIET_VERSION and sid.split("-")[0] in BOATQUIET_FILMS:
         parts.append(BOATQUIET_VERSION + "+riverguard-2")
+    if HARBORFALL_VERSION and sid.split("-")[0] in HARBORFALL_FILMS:
+        parts.append(HARBORFALL_VERSION)
     return "+".join(parts) or None
 
 
@@ -2151,9 +2157,12 @@ class SceneRenderer:
                     hkit = (HARBOR_FOREIGN_KIT.get(self.scene_sid) if foreign
                             else (self._river_guard_kit() or "K28"))
                     hguard = foreign or bool(self._river_guard_kit())
+                    fallen = (any(w in self.scene_text for w in HARBOR_EMPTY_WORDS)
+                              or str((self.sp or {}).get("id", "")) in HARBOR_AFTER_FALL)
+                    if fallen and HARBORFALL_VERSION and foreign and hkit and self._fid() in HARBORFALL_FILMS:
+                        hkit, fallen = "K14", False     # harborfall-1: bến đã mất có quân Lý giữ
                     top = (st.dry_top() if (HARBORLIFE_VERSION and hkit and self._fid() in HARBOR_FILMS
-                                            and not any(w in self.scene_text for w in HARBOR_EMPTY_WORDS)
-                                            and str((self.sp or {}).get("id", "")) not in HARBOR_AFTER_FALL)
+                                            and not fallen)
                            else None)
                     if top is not None:
                         # harborlife-1: bến có cầu tàu/bờ gỗ ở lớp gần: người đứng, đi lại trên cầu tàu (Khâm Châu
