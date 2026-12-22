@@ -106,8 +106,50 @@ def norm_words(s):
     return " ".join(s.split())
 
 
+_DIG = ["không", "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín"]
+
+
+def _vi_lt1000(n, full):
+    """n < 1000 bằng chữ; full=True: đọc đủ hàng trăm ("không trăm …") khi đứng sau hàng nghìn."""
+    h, t, u = n // 100, n // 10 % 10, n % 10
+    out = []
+    if h or full:
+        out += [_DIG[h], "trăm"]
+    if t == 0:
+        if u:
+            out += (["linh"] if (h or full) else []) + [_DIG[u]]
+    elif t == 1:
+        out += ["mười"] + ([{5: "lăm"}.get(u, _DIG[u])] if u else [])
+    else:
+        out += [_DIG[t], "mươi"] + ([{1: "mốt", 5: "lăm"}.get(u, _DIG[u])] if u else [])
+    return out
+
+
+def vi_number(n):
+    """số nguyên ≥ 0 → chữ tiếng Việt, cách đọc năm trong kịch bản (1075 → một nghìn không trăm bảy mươi lăm)."""
+    if n == 0:
+        return "không"
+    groups, words = [], []
+    while n:
+        groups.append(n % 1000)
+        n //= 1000
+    units = ["", "nghìn", "triệu", "tỷ"]
+    for i in range(len(groups) - 1, -1, -1):
+        g = groups[i]
+        if g == 0 and len(groups) > 1:
+            continue
+        words += _vi_lt1000(g, full=i < len(groups) - 1) + ([units[i]] if units[i] else [])
+    return " ".join(words)
+
+
+def spell_numbers(s):
+    """chữ số (ASR hay viết năm bằng số: "năm 1409", "1.075") → chữ, để so với kịch bản viết bằng chữ."""
+    s = re.sub(r"(?<=\d)[.,](?=\d{3}\b)", "", s)
+    return re.sub(r"\d+", lambda m: f" {vi_number(int(m.group()))} " if len(m.group()) <= 12 else m.group(), s)
+
+
 def cer(ref, hyp):
-    a, b = norm_words(ref).replace(" ", ""), norm_words(hyp).replace(" ", "")
+    a, b = norm_words(spell_numbers(ref)).replace(" ", ""), norm_words(spell_numbers(hyp)).replace(" ", "")
     if not a:
         return 0.0 if not b else 1.0
     prev = list(range(len(b) + 1))

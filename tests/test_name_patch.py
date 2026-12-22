@@ -42,3 +42,14 @@ class SpokenName(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_cer_spells_years_written_as_digits():
+    import name_patch as NP
+    assert NP.vi_number(1075) == "một nghìn không trăm bảy mươi lăm"
+    assert NP.vi_number(1409) == "một nghìn bốn trăm linh chín"
+    assert NP.vi_number(981) == "chín trăm tám mươi mốt"
+    assert NP.vi_number(2000) == "hai nghìn"
+    ref = "Sử Việt xin dừng ở năm một nghìn bốn trăm linh chín."
+    assert NP.cer(ref, "Sử Việt xin dừng ở năm 1409.") == 0.0
+    assert NP.cer(ref, "Sử Việt xin dừng ở năm 1.409") == 0.0
