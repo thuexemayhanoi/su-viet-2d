@@ -465,6 +465,30 @@ def walkground_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+OSTSIDE_VERSION = "ostside-1"
+OSTSIDE_FILMS = WALKGROUND_FILMS - frozenset({"P23", "P40"})    # phim chưa PASS lúc phát hành ostside-1
+
+
+def ostside_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None, cue_timing=None):
+    """OSTSIDE_VERSION khi một bảng chữ OST hiện trong [t0, t1] được dời sang góc phải (góc trái đè đầu người)."""
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    if not OSTSIDE_VERSION or fid not in OSTSIDE_FILMS or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    if not ost_entries(dscene):
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    try:
+        # cùng mốc giọng như khi dựng: khung (và người trong khung) theo mốc thoại thật
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, cue_timing, [])
+        for i, (o0, odur, kind, lines) in enumerate(r.ost_windows):
+            if o0 < hi and o0 + odur > lo and r._ost_side(i) == "right":
+                return OSTSIDE_VERSION
+    except Exception:
+        return None
+    return None
+
+
 BOATMIX_VERSION = "boatmix-1"
 BOATMIX_FILMS = frozenset({"P47"})
 # boatmix-1 (22/12, máy 5 P47 camera 7,5: "bố cục bờ sông dứa nước + cau + thuyền giữa sông lặp ~15 khung"): khung
@@ -3906,6 +3930,61 @@ class SceneRenderer:
             self.ambient.draw_front(ctx, cam, t)
         self.grade.apply(ctx, t, 1.0, clouds=s.mode != "insert")
 
+    def _head_boxes(self, s, t):
+        """khung đầu (x0, y0, x1, y1, px) của người đứng trong khung sân khấu ở thời điểm t (ostside-1)."""
+        if s.mode != "stage" or s.cam0 is None:
+            return []
+        self._use(s.stage_key or self.main_key)
+        keep = self.ambient.anchor
+        self.ambient.anchor = s.anchor          # như _draw_shot: máy bám thuyền theo thuyền neo của shot
+        cam = self.cam_at(s, t)
+        self.ambient.anchor = keep
+        out = []
+        for a in self.visible_actors(t, s.bi):
+            if a.id in s.hide:
+                continue
+            x, y, h = self._actor_stage(a)
+            sx, sy, z = self.stage.project(cam, x, y, 1.0)
+            hh = h * z
+            if sx + 0.2 * hh < 0 or sx - 0.2 * hh > self.W:
+                continue
+            out.append((sx - 0.15 * hh, sy - 1.08 * hh, sx + 0.15 * hh, sy - 0.74 * hh))
+        self._use(self.main_key)
+        return out
+
+    def _ost_side(self, i):
+        """góc đặt bảng chữ OST thứ i: "right" khi góc trái đè đầu người nhiều hơn góc phải (quyết một lần cho
+        cả lần hiện để bảng không nhảy góc giữa chừng)."""
+        memo = self.__dict__.setdefault("_ost_sides", {})
+        if i in memo:
+            return memo[i]
+        side = "left"
+        fid = (self.film or {}).get("id") or str((self.sp or {}).get("id", "")).split("-")[0]
+        if OSTSIDE_VERSION and fid in OSTSIDE_FILMS:
+            o0, odur, kind, lines = self.ost_windows[i]
+            m = cairo.Context(cairo.ImageSurface(cairo.FORMAT_ARGB32, 4, 4))
+            rl, rr = (hud.ost_rect(m, self.W, self.H, kind, lines, sd) for sd in ("left", "right"))
+
+            def cover(rc, b):
+                x0, y0 = max(rc[0], b[0]), max(rc[1], b[1])
+                x1, y1 = min(rc[0] + rc[2], b[2]), min(rc[1] + rc[3], b[3])
+                return max(0.0, x1 - x0) * max(0.0, y1 - y0) / max(1.0, (b[2] - b[0]) * (b[3] - b[1]))
+
+            sl = sr = 0.0
+            n = max(2, int(odur / 0.25))
+            for k in range(n + 1):
+                tt = o0 + odur * k / n
+                sh = self.shot_at(tt)
+                if sh is None or sh.mode in ("map", "close", "insert") or sh.timeline or sh.gfx:
+                    continue
+                for b in self._head_boxes(sh, tt):
+                    sl += cover(rl, b)
+                    sr += cover(rr, b)
+            if sl > 0.15 * (n + 1) * 0.05 and sr < 0.5 * sl:
+                side = "right"
+        memo[i] = side
+        return side
+
     def _draw_text(self, ctx, s, t):
         W, H = self.W, self.H
 
@@ -3924,16 +4003,16 @@ class SceneRenderer:
                 fa = max(fa, min(1.0, (t - a0 + 0.4) / 0.4, (a1 + 0.4 - t) / 0.4))
         ost_now = []
         if s.mode not in ("map", "close") and not s.timeline and not s.gfx:
-            for (o0, odur, kind, lines) in self.ost_windows:
+            for i, (o0, odur, kind, lines) in enumerate(self.ost_windows):
                 if kind == "label" and fa > 0 and "hư cấu" in lines[0].lower():
                     continue
                 oa = alpha(o0, odur, 0.5)
                 if oa > 0:
-                    ost_now.append((kind, lines, oa))
+                    ost_now.append((kind, lines, oa, self._ost_side(i)))
         # bảng chữ đang hiện thay chỗ nhãn góc cũ (địa danh, tên, năm): nhãn cũ mờ đi, không chồng hai lớp
         # cùng nội dung (21/12, báo cáo P41-S03 "Đinh Lễ / Lê Lễ" dưới bảng "Đinh Lễ · Lê Lễ", P11 "Năm 938")
         def ck(txt):
-            return 1.0 - max([oa for _, lines, oa in ost_now if ost_dup(txt, lines)] or [0.0])
+            return 1.0 - max([oa for _, lines, oa, _ in ost_now if ost_dup(txt, lines)] or [0.0])
         place_on = False
         for (t0, dur, txt) in self.place_captions:
             a = alpha(t0, dur)
@@ -3962,8 +4041,8 @@ class SceneRenderer:
             end = max(sh.t1 for sh in self.shots if sh.timeline == s.timeline)
             timeline(ctx, W, H, yrs, t - t_beat, alpha(t_beat + 0.3, end - t_beat - 0.3))
         # chữ trên màn hình: không đè bản đồ/trục năm, tạm ẩn ở khung cận mặt; nhãn "hư cấu" nhường nhãn hư cấu góc phải
-        for kind, lines, oa in ost_now:
-            hud.ost_card(ctx, W, H, kind, lines, oa)
+        for kind, lines, oa, side in ost_now:
+            hud.ost_card(ctx, W, H, kind, lines, oa, side)
         if fa > 0:
             fiction_tag(ctx, W, H, FICTION_TEXT, fa)
 

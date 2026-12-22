@@ -245,9 +245,32 @@ def mobile_subtitle(ctx,W,H,text,a):
     ctx.restore()
 
 
-def ost_card(ctx, W, H, kind, lines, a):
+def ost_rect(ctx, W, H, kind, lines, side="left"):
+    """(x, y, w, h) của bảng chữ OST trên khung (cùng phép đo với ost_card)."""
+    ctx.save()
+    if kind == "label":
+        ctx.select_font_face(FONT, 1, 1)
+        fs = H * 0.032
+        ctx.set_font_size(fs)
+        w, h = ctx.text_extents(lines[0]).x_advance + 2 * fs * 0.55, fs * 1.7
+    else:
+        fs = H * (0.052 if kind == "title" else 0.040)
+        ctx.select_font_face(FONT, 0, 1)
+        ctx.set_font_size(fs)
+        widths = [ctx.text_extents(t).x_advance for t in lines]
+        k = min(1.0, W * 0.46 / max(widths)) if widths else 1.0
+        fs *= k
+        w = max(widths) * k + 2 * fs * 0.75
+        h = fs * 1.32 * len(lines) + fs * 0.75 * 1.1
+    ctx.restore()
+    x = W * 0.03 if side != "right" else W - W * 0.03 - w
+    return x, H * 0.135, w, h
+
+
+def ost_card(ctx, W, H, kind, lines, a, side="left"):
     """chữ trên màn hình theo nhịp hình (OST): bảng giấy góc trên trái, dưới chú thích địa danh,
-    trên vùng phụ đề. kind: board (1–3 dòng), title (tựa chương, chữ lớn), label (nhãn ngắn)."""
+    trên vùng phụ đề. kind: board (1–3 dòng), title (tựa chương, chữ lớn), label (nhãn ngắn).
+    side="right" (ostside-1): bảng sang góc trên phải khi góc trái đè đầu nhân vật."""
     if a <= 0 or not lines:
         return
     ctx.save()
@@ -257,6 +280,8 @@ def ost_card(ctx, W, H, kind, lines, a):
         ctx.set_font_size(fs)
         e = ctx.text_extents(lines[0])
         x, y, pad = W * 0.03, H * 0.135, fs * 0.55
+        if side == "right":
+            x = W - W * 0.03 - (e.x_advance + 2 * pad)
         ctx.set_source_rgba(0, 0, 0, 0.5 * a)
         ctx.rectangle(x, y, e.x_advance + 2 * pad, fs * 1.7); ctx.fill()
         ctx.move_to(x + pad, y + fs * 1.18)
@@ -277,6 +302,8 @@ def ost_card(ctx, W, H, kind, lines, a):
     w = max(widths) + 2 * pad
     h = lh * len(lines) + pad * 1.1
     x, y = W * 0.03, H * 0.135
+    if side == "right":
+        x = W - W * 0.03 - w
     # giấy dó: nền ngà, viền mực nâu, đường chỉ trong
     ctx.set_source_rgba(0.95, 0.90, 0.78, 0.94 * a)
     ctx.rectangle(x, y, w, h); ctx.fill()

@@ -956,6 +956,9 @@ def task_hash(task, rver, names=None):
     wground = walkground_version(task)
     if wground:         # người sinh hoạt đi xa: giới hạn máy lia để không lơ lửng (chỉ phim chưa PASS)
         obj["walkground"] = wground
+    oside = ostside_version(task)
+    if oside:           # bảng chữ OST đè đầu người ở góc trái → sang góc phải (chỉ phim chưa PASS)
+        obj["ostside"] = oside
     bmix = boatmix_version(task)
     if bmix:            # bờ sông có người ngồi thuyền: xen khung cận thuyền chiến (P47)
         obj["boatmix"] = bmix
@@ -1446,6 +1449,23 @@ def walkground_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.walkground_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def ostside_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "ostside_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    ct = None
+    if task.get("timing_source") == "voice" and task.get("cue_timing"):
+        ct = {c["vid"]: ({"start_ms": c["start_ms"], "end_ms": c["end_ms"], "pieces": c["pieces"]}
+                         if c.get("pieces") else {"start_ms": c["start_ms"], "end_ms": c["end_ms"]})
+              for c in task["cue_timing"]}
+    return fs.ostside_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"),
+                          cue_timing=ct)
 
 
 def boatmix_version(task):
