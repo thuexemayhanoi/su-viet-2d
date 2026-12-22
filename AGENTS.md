@@ -6,12 +6,14 @@
 - Giữ giọng nữ Ngọc Linh, nhạc và âm thanh theo sự kiện. Đo AAC cuối ở −14 LUFS, đỉnh ≤ −1,5 dBTP. Ghi rõ nếu thiếu giọng. Không tự cộng điểm để qua ngưỡng camera và ánh sáng 8/10.
 - Sau mỗi chặng cập nhật docs/CINEMATIC_V3.md với lệnh, bằng chứng, hạn chế và bước tiếp theo. Dùng nhánh riêng cho thay đổi tiếp theo.
 
-## Quy định bắt buộc — MC Ngọc Linh
+## Quy định bắt buộc — Giọng TTS nội bộ và thương hiệu Sử Việt
 
-- MC duy nhất của series: **Ngọc Linh**, giọng nữ Việt Nam, dùng VieNeu-TTS v3 Turbo offline với đúng preset/voice reference đã được cấp quyền trong bộ VieNeu-TTS hoặc repo `video-youtube`. Không tự ý thay bằng MiniMax, Edge TTS, gTTS, giọng mặc định của hệ điều hành hay một giọng AI khác. Không gọi API TTS trả phí.
+- **QA thương hiệu (22/12/2026):** không được đọc tên “Ngọc Linh” trong lời thuyết minh công khai, kể cả intro, outro hoặc chuyển cảnh; dùng **“Sử Việt”**. Giữ nguyên preset, nhãn vai chọn giọng và provenance kỹ thuật nội bộ. Quét toàn bộ cue TTS và phụ đề, nghe kiểm trên MP4 cuối; còn tên cũ hoặc chưa xác minh thì không duyệt/giao phim hoàn chỉnh (lỗi `BRAND_TTS`). Đọc và làm theo mục 5 trong `docs/MC_VOICE_GUIDE.md` khi tạo mới hoặc sửa 50 phim; chỉ sửa câu bị ảnh hưởng, không render lại cả phim.
+- Công cụ: `tools/name_patch.py` vá phim đã dựng theo đúng quy định này (chỉ thu lại câu đổi bằng cùng preset/seed, trộn lại đoạn tiếng bị ảnh hưởng, ghép hình stream copy, QA md5 luồng hình/LUFS/ASR/SRT, giữ bản gốc tới khi đạt); `film_build plan` từ chối kịch bản còn câu đọc tên preset; bảng câu cũ → mới: `screenplay/name_patch_sv.json`.
+
+- Preset giọng TTS nội bộ duy nhất của MC: **Ngọc Linh**, giọng nữ Việt Nam, dùng VieNeu-TTS v3 Turbo offline với đúng preset/voice reference đã được cấp quyền trong bộ VieNeu-TTS hoặc repo `video-youtube`. Không tự ý thay bằng MiniMax, Edge TTS, gTTS, giọng mặc định của hệ điều hành hay một giọng AI khác. Không gọi API TTS trả phí.
 - Phải đọc và thực hiện `docs/MC_VOICE_GUIDE.md` trước mọi tác vụ sinh giọng, phối âm hoặc xuất bản. Thiếu model, preset, tệp reference hợp lệ, QA hoặc bằng chứng nguồn giọng: **BLOCKED_VOICE**, dừng xuất bản phim hoàn chỉnh; báo lỗi và khắc phục. Không trộn giọng thay thế và không đổi tên file/metadata để giả danh Ngọc Linh.
-- Chỉ dựng hàng loạt sau khi mẫu 20–30 giây bằng đúng Ngọc Linh đạt QA giọng ≥ 8/10. Giữ nguyên một nhận diện MC cho 81 kịch bản; nhân vật/tiếng hô riêng không thay MC. Chỉ đổi MC khi chủ dự án yêu cầu rõ ràng.
-- Lời dẫn **không đọc tên "Ngọc Linh"**: đó là tên preset giọng (speaker/narrator trong dữ liệu). Khi MC tự xưng hoặc nhắc người kể, chữ được đọc và phụ đề dùng **"Sử Việt"** (chủ dự án yêu cầu 22/12). `film_build plan` từ chối kịch bản còn câu đọc tên này; phim đã dựng được vá bằng `tools/name_patch.py` (chỉ thu lại câu đổi, hình stream copy).
+- Chỉ dựng hàng loạt sau khi mẫu 20–30 giây bằng đúng Ngọc Linh đạt QA giọng ≥ 8/10. Giữ nguyên một giọng TTS cho 81 kịch bản; nhận diện công khai là Sử Việt; nhân vật/tiếng hô riêng không thay MC. Chỉ đổi preset giọng khi chủ dự án yêu cầu rõ ràng.
 
 ## Bàn giao sau QA T21 • 20/12/2026
 
