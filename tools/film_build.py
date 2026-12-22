@@ -2056,6 +2056,8 @@ def qa_status_of(fid, auto_ok, gate, review):
         return "BLOCKED_VOICE_GATE"
     if fid == PILOT_ID and gate.get("status") != "PASS":     # pilot được dựng nhưng giọng chưa có điểm nghe
         return f"AUTO_PASS_VOICE_{gate.get('status', 'UNKNOWN')}"
+    if review and review.get("stale"):
+        return "AUTO_PASS_PENDING_REVIEW"
     if review and review.get("pass"):
         return "PASS"
     if review and not review.get("pass"):
@@ -2173,6 +2175,11 @@ def _write_qa(fid, plan, checks, fails, dur):
     gate = voice_gate()
     rp = film_dir(fid, "review.json")
     review = jload(rp) if os.path.exists(rp) else None
+    mp4 = os.path.join(film_dir(fid), f"{fid}.mp4")
+    if review and review.get("mp4_sha256") and dur and os.path.exists(mp4) \
+            and review["mp4_sha256"] != sha_file(mp4):
+        # 22/12: lượt duyệt của bản MP4 trước không tính cho bản dựng lại (P08 dựng lại 02:06 hiện PASS theo duyệt 16:45)
+        review = dict(review, stale=True, pass_old=review.get("pass"), **{"pass": None})
     status = qa_status_of(fid, not fails, gate, review)
     qa = {"schema": VERSION, "film_id": fid, "checked": time.strftime("%Y-%m-%dT%H:%M:%S"), "qa_status": status,
           "auto_ok": not fails, "failed_checks": fails, "matrix_minutes": plan["matrix_minutes"],
@@ -2185,7 +2192,6 @@ def _write_qa(fid, plan, checks, fails, dur):
           "note": "Tự động không thay cho xem/nghe: chỉ đạt PASS khi có review.json (camera, ánh sáng, giọng, âm thanh ≥ 8/10)."}
     jsave(film_dir(fid, "qa.json"), qa)
     if fid != PILOT_ID:
-        mp4 = os.path.join(film_dir(fid), f"{fid}.mp4")
         update_manifest(fid, round(dur / 60.0, 2) if dur else "", rel(mp4) if dur else "", status)
     log(f"· {fid}: QA {status}" + (f" — lỗi: {', '.join(fails)}" if fails else ""))
     return qa
