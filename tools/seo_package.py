@@ -52,7 +52,8 @@ def _clean(s):
     return re.sub(r"\s+", " ", s).strip(" .–-")
 
 
-_META = ("màn hình", "khung hình", "cận cảnh", "đoạn phim", "ống kính", "máy quay", "tập trước", "tập sau")
+_META = ("màn hình", "khung hình", "cận cảnh", "đoạn phim", "ống kính", "máy quay", "tập trước", "tập sau",
+         "tập này", "ngọc linh", "trong phim", "xin hẹn", "xin khép", "các bạn")   # máy 5: câu chào kết, câu về tập phim
 
 
 def _lead(sc, narrator, budget=64):
