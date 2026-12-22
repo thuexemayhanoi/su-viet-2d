@@ -944,6 +944,9 @@ def task_hash(task, rver, names=None):
     lcam = lifecam_version(task)
     if lcam:            # cảnh lời dẫn: khung người sinh hoạt (lia theo người đi, người đứng), bỏ người bị mép cắt/chồng nhau
         obj["lifecam"] = lcam
+    svar = shotvar_version(task)
+    if svar:            # bố cục lặp lần thứ ba trong phim → đổi điểm nhìn/cỡ khung (chỉ phim chưa PASS)
+        obj["shotvar"] = svar
     tspot = twospot_version(task)
     if tspot:           # khung đôi một vai diễn + người dân gần nhất (không còn người bị mép khung cắt nửa)
         obj["twospot"] = tspot
@@ -1364,6 +1367,17 @@ def camvar_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.camvar_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def shotvar_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "shotvar_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.shotvar_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def lifecam_version(task):

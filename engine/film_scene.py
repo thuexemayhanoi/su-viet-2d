@@ -336,6 +336,45 @@ def camvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+SHOTVAR_VERSION = "shotvar-1"
+# shotvar-1: một bố cục (cùng bối cảnh, cùng người trong khung, cùng cỡ) lặp lần thứ ba trong một cảnh → đổi sang
+# bố cục ít dùng nhất: khung đôi → khung đơn người nói/người nghe hoặc cận; khung đơn → cận hoặc khung nhóm;
+# phong cảnh không người → điểm nhìn khác (thuyền/chân trời/cò/mặt đất/người sinh hoạt). (22/12, bảng khung P14 cung
+# điện, P17 Ung Châu, P18 sông BC31, P35 BC51: 20–25 khung gần trùng mỗi phim, camera 7–7,5)
+
+
+_SIGC_CACHE = {}
+# chỉ phim chưa qua duyệt hình (REVIEW_FAIL) hoặc chưa dựng lúc phát hành (22/12 ~01:40 UTC); phim đã PASS giữ bản đã duyệt
+SHOTVAR_FILMS = frozenset("P11 P12 P13 P14 P15 P16 P17 P18 P20 P23 P27 P45 P46 "
+                          "P19 P26 P29 P30 P33 P36 P37 P38 P39 P40 P47 P48 P49 P50".split())
+
+
+def shotvar_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(SHOTVAR_VERSION) and fid in SHOTVAR_FILMS
+
+
+def shotvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """SHOTVAR_VERSION khi lượt chống lặp bố cục đổi ít nhất một shot trong đoạn [t0, t1]."""
+    global SHOTVAR_VERSION
+    if not shotvar_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = SHOTVAR_VERSION
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        SHOTVAR_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        SHOTVAR_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
+        return SHOTVAR_VERSION
+    return None
+
+
 LIFECAM_VERSION = "lifecam-1"
 # lifecam-2: bối cảnh đất liền không thuyền/cò (cổng thành, trại, ruộng): 3/4 khung lời dẫn là người sinh hoạt thay
 # vì 2/6 (21/12, báo cáo P43 BC62 cổng thành trống nhiều khung, P42 BC60 ruộng lặp bố cục)
@@ -2021,11 +2060,14 @@ class SceneRenderer:
             s.stage_key = bkeys[s.bi] if 0 <= s.bi < len(bkeys) else self.main_key
         self._mark_timelines(shots)
         self._single_n = {}
+        self._shotvar_on = shotvar_on(self.film, self.sp)
+        self._sigc = self._prior_sigc() if self._shotvar_on else {}
         self.shots_planned = []
         for i, s in enumerate(shots):
             self._use(s.stage_key)
             self._plan(s, i)
         self._use(self.main_key)
+        self._sigc_final = dict(self._sigc)
         if LIFECAM_VERSION and self.life:
             self._life_edges(shots)
         if BOATCAM_VERSION:
@@ -2373,11 +2415,130 @@ class SceneRenderer:
                 f = 1.3 if pe[2] < 1.7 else 0.78
                 s.cam0 = (s.cam0[0], s.cam0[1], s.cam0[2] * f)
                 s.cam1 = (s.cam1[0], s.cam1[1], s.cam1[2] * f)
+        if SHOTVAR_VERSION and getattr(self, "_shotvar_on", False):
+            self._shotvar(s, idx, prev)
         if s.mode == "stage" and not s.follow and s.cam0 is not None:
             self._clear_cast(s)
             if not s.subjects:
                 self._hide_cut(s)
         self._prev_shot = s
+
+    def _prior_sigc(self):
+        """bộ đếm bố cục sau cảnh (không phải trận) liền trước của phim: bố cục lặp qua nhiều cảnh cùng bối cảnh
+        (P18 sông BC31 ở 6 cảnh) cũng được đổi. Tính lại cảnh trước khi cần (đệm theo tiến trình)."""
+        sc = [x for x in self.film.get("scenes", []) if not x.get("battle_ref") and "beats" in x]
+        ids = [x.get("id") for x in sc]
+        me = self.sp.get("id")
+        if me not in ids or ids.index(me) == 0:
+            return {}
+        prev = sc[ids.index(me) - 1]
+        fid = str(prev.get("id", "")).split("-")[0]
+        key = (fid, prev.get("id"), id(self.film))
+        if key not in _SIGC_CACHE:
+            try:
+                lit = load_film(fid)[1]
+                pl = next((x for x in lit.get("scenes", []) if x.get("id") == prev.get("id")), {})
+                r = SceneRenderer(self.film, prev, pl, 320, 180, 24, None, [])
+                _SIGC_CACHE[key] = dict(getattr(r, "_sigc_final", {}))
+            except Exception:
+                _SIGC_CACHE[key] = {}
+        return dict(_SIGC_CACHE[key])
+
+    def _comp_sig(self, s):
+        """chữ ký bố cục để đếm lặp trong cảnh; None = shot không tính (bản đồ, trục năm, chèn đạo cụ, máy bám)."""
+        if s.mode == "close" and s.subject is not None:
+            return (s.stage_key[0] if s.stage_key else None, "close", s.subject.id)
+        if s.mode != "stage" or s.cam0 is None or s.follow or s.timeline or s.gfx or s.map:
+            return None
+        z = max(1e-3, s.cam0[2])
+        if s.subjects:
+            return (s.stage_key[0] if s.stage_key else None, "sub", tuple(sorted(a.id for a in s.subjects)),
+                    round(math.log(z) / 0.2))
+        # phong cảnh không người: khung rộng (thuyền/chân trời/đất nhìn xa đều như nhau) là một bố cục; khung chặt
+        # theo điểm nhìn; khung người sinh hoạt theo người
+        who = getattr(getattr(s, "walk", None), "id", None)
+        if z < 1.45 and s.comp not in ("stand", "walk"):
+            return (s.stage_key[0] if s.stage_key else None, "land", "loose")
+        return (s.stage_key[0] if s.stage_key else None, "land", s.comp, who, z >= 1.45)
+
+    def _shotvar(self, s, idx, prev):
+        if s.title or getattr(s, "card", None) or s.caption:
+            sig = self._comp_sig(s)
+            if sig is not None:
+                self._sigc[sig] = self._sigc.get(sig, 0) + 1
+            return
+        sig = self._comp_sig(s)
+        if sig is None:
+            return
+        n = self._sigc.get(sig, 0)
+        if n < 2 or sig[1] == "close":
+            self._sigc[sig] = n + 1
+            return
+        psig = self._comp_sig(prev) if prev is not None else None
+        import copy as _copy
+
+        def snap():
+            return ({k: (_copy.copy(v) if isinstance(v, (list, set, dict)) else v) for k, v in s.__dict__.items()},
+                    dict(self._single_n), len(self.shots_planned))
+
+        def restore(st):
+            s.__dict__.clear()
+            s.__dict__.update({k: (_copy.copy(v) if isinstance(v, (list, set, dict)) else v) for k, v in st[0].items()})
+            self._single_n = dict(st[1])
+            del self.shots_planned[st[2]:]
+
+        base = snap()
+        alts = []
+        cast = self.visible_actors(s.t0, s.bi)
+        if s.subjects:
+            subs = list(s.subjects)
+            # khung đơn chỉ cho người đang nói trong shot (người nói phải luôn trong khung); hai người cùng nói → giữ đôi
+            talk = {c.speaker for c in self.cues if c.t1 > s.t0 and c.t0 < s.t1 and c.speaker in self.actors}
+            on = [a for a in subs if a.id in talk]
+            for a in subs:
+                if len(subs) >= 2 and len(on) <= 1 and (not on or a is on[0]):
+                    alts.append(("one", a))
+            if len(cast) > len(subs):
+                alts.append(("group", None))
+        else:
+            for k in range(1, 6):
+                alts.append(("poit", idx + k))
+                alts.append(("poi", idx + k))
+        best, best_n, best_st = None, n, None
+        for kind, arg in alts:
+            restore(base)
+            if kind == "one":
+                self._frame_group(s, [arg], 2.5)
+            elif kind == "close":
+                s.mode, s.subject, s.subjects = "close", arg, []
+                s.cam0 = s.cam1 = None
+            elif kind == "group":
+                self._frame_group(s, cast, 1.9)
+            else:
+                s.comp, s.cam0, s.cam1, s.anchor, s.camvar = None, None, None, None, False
+                self._frame_poi(s, arg, z=1.7)
+                if kind == "poit":
+                    # khung chặt: đẩy vào điểm nhìn (thuyền, cò, mặt đất, người) cho bố cục khác hẳn khung rộng
+                    if s.comp in ("horizon", None) or s.cam0 is None or s.cam0[2] >= 1.45:
+                        continue
+                    f = max(1.9, s.cam0[2] * 1.6) / s.cam0[2]
+                    s.cam0 = (s.cam0[0], s.cam0[1], s.cam0[2] * f)
+                    s.cam1 = (s.cam1[0], s.cam1[1], s.cam1[2] * f) if s.cam1 else s.cam0
+            a_sig = self._comp_sig(s)
+            if a_sig is None or a_sig == psig or a_sig == sig:
+                continue
+            c = self._sigc.get(a_sig, 0)
+            if c < best_n:
+                best, best_n, best_st = a_sig, c, snap()
+                if c == 0:
+                    break
+        if best is None:
+            restore(base)
+            self._sigc[sig] = n + 1
+            return
+        restore(best_st)
+        s.shotvar = True
+        self._sigc[best] = best_n + 1
 
     def _hide_cut(self, s):
         """shot không chọn người (phong cảnh/cò/thuyền/chân trời): ai bị mép khung cắt ngang đầu hoặc nửa
