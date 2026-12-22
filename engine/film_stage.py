@@ -330,6 +330,33 @@ class Stage:
             else:
                 ctx.paint_with_alpha(alpha)
 
+    def solid_bottom(self, name="mid"):
+        """hàng y (tọa độ lớp) mà từ đó lên trên lớp `name` còn phủ kín ≥ 98 % bề ngang; None nếu không có lớp.
+        Dùng khi bỏ lớp near: đáy khung không được thấp hơn hàng này (nếu không sẽ hở dải nền)."""
+        cache = self.__dict__.setdefault("_solid_bottom", {})
+        if name in cache:
+            return cache[name]
+        if name not in self.layers:
+            cache[name] = None
+            return None
+        R = 0.25
+        img = _surf_array(self.render_layer(name, 0.0, R)).astype(np.float32)
+        a = img[..., 3] / 255.0
+        cov = (a > 0.5).mean(axis=1)
+        ok = np.nonzero(cov >= 0.98)[0]
+        cache[name] = float(ok.max() + 1) / R if ok.size else None
+        if ok.size:
+            # màu (đã khử alpha) của vài hàng cuối phủ kín: dùng làm dải bờ khi đáy khung vượt quá lớp
+            rows = img[max(0, ok.max() - 7):max(1, ok.max() - 3)]      # trên mép viền cuối lớp vài hàng
+            al = np.clip(rows[..., 3:4], 1, 255)
+            rgb = (rows[..., :3] / al).reshape(-1, 3).mean(axis=0)
+            self.__dict__.setdefault("_bottom_rgb", {})[name] = tuple(float(v) for v in rgb[::-1])  # BGRA → RGB
+        return cache[name]
+
+    def bottom_rgb(self, name="mid"):
+        self.solid_bottom(name)
+        return self.__dict__.get("_bottom_rgb", {}).get(name)
+
     # ------------------------------------------------ dò mặt đất, mặt nước
     def _detect_floor(self):
         H = self.H

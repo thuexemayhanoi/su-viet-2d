@@ -465,6 +465,51 @@ def walkground_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+BOATMIX_VERSION = "boatmix-1"
+BOATMIX_FILMS = frozenset({"P47"})
+# boatmix-1 (22/12, máy 5 P47 camera 7,5: "bố cục bờ sông dứa nước + cau + thuyền giữa sông lặp ~15 khung"): khung
+# cận thuyền (boatclose-1) và khung chặt mặt nước có máy ≥ 2 nhưng lớp tiền cảnh BC67 (dứa nước, thân cau) phóng
+# theo máy 2–3,7 lần, che giữa khung nên khung nào cũng thành "bụi dứa + cau". Khung phong cảnh không người có
+# máy ≥ 2 bỏ lớp near (tiền cảnh); khung rộng vẫn giữ tiền cảnh.
+
+
+def boatmix_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(BOATMIX_VERSION) and fid in BOATMIX_FILMS
+
+
+def boatmix_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """BOATMIX_VERSION khi khung cận thuyền xen bờ sông có người sinh hoạt đổi ít nhất một shot trong [t0, t1]."""
+    global BOATMIX_VERSION
+    if not boatmix_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = BOATMIX_VERSION
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        BOATMIX_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        BOATMIX_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi) or any(
+            _boatmix_nonear(r, sh) for sh in r.shots if sh.t1 > lo and sh.t0 < hi):
+        return BOATMIX_VERSION
+    return None
+
+
+def _boatmix_nonear(r, s):
+    """khung phong cảnh không người, máy ≥ 2, phim boatmix: không vẽ lớp tiền cảnh (near)."""
+    if not (BOATMIX_VERSION and boatmix_on(r.film, r.sp) and s.mode == "stage" and not s.subjects
+            and getattr(s, "comp", None) in ("boat", "ground", "egret", "horizon")
+            and s.cam0 is not None and s.cam0[2] >= 2.0):
+        return False
+    # đáy khung phải nằm trong phần lớp giữa phủ kín (bỏ tiền cảnh mà đáy khung hở → dải nền sáng ở mép dưới)
+    return r.stage.solid_bottom("mid") is not None
+
+
 def boatclose_on(film_plan, dscene):
     fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
     return bool(BOATCLOSE_VERSION) and fid in BOATCLOSE_FILMS
@@ -2015,6 +2060,36 @@ class SceneRenderer:
                             break
         self._use(self.main_key)
 
+    def _boatmix_cover(self, s, yb):
+        dm = Stage.DEPTH["mid"]
+        return all(self.stage.project(self.cam_at(s, tt), self.W / 2, yb, dm)[1] >= self.H + 1
+                   for tt in (s.t0, 0.5 * (s.t0 + s.t1), s.t1 - 1e-3))
+
+    def _boatmix_lift(self, shots):
+        """boatmix-1: khung phong cảnh chặt (máy ≥ 2) sẽ bỏ lớp tiền cảnh → nâng máy (≤ 0,16 H) để đáy khung
+        nằm trong phần lớp giữa phủ kín (không hở dải nền ở mép dưới); không đủ thì giữ nguyên khung và tiền cảnh."""
+        for s in shots:
+            if not (s.mode == "stage" and not s.subjects and s.cam0 is not None and s.cam0[2] >= 2.0
+                    and getattr(s, "comp", None) in ("boat", "ground", "egret", "horizon")):
+                continue
+            self._use(s.stage_key or self.main_key)
+            yb = self.stage.solid_bottom("mid")
+            if yb is None:
+                continue
+            keep = (s.cam0, s.cam1, getattr(s, "ylift", 0.0))
+            for _ in range(17):
+                if self._boatmix_cover(s, yb):
+                    break
+                if s.follow and self.ambient.boats:
+                    s.ylift = getattr(s, "ylift", 0.0) - 0.01 * self.H
+                else:
+                    c1 = s.cam1 or s.cam0
+                    s.cam0 = (s.cam0[0], s.cam0[1] - 0.01 * self.H, s.cam0[2])
+                    s.cam1 = (c1[0], c1[1] - 0.01 * self.H, c1[2])
+            else:
+                s.cam0, s.cam1, s.ylift = keep
+        self._use(self.main_key)
+
     def _boat_cut(self, shots):
         """boatcam-1: khung lời dẫn sông/biển trống người → bám thuyền lớn có người chèo."""
         W, H = self.W, self.H
@@ -2263,6 +2338,8 @@ class SceneRenderer:
             self._life_edges(shots)
         if BOATCAM_VERSION:
             self._boat_cut(shots)
+        if BOATMIX_VERSION and boatmix_on(self.film, self.sp):
+            self._boatmix_lift(shots)
         if CASTCUT_VERSION:
             self._cast_cut(shots)
         # thẻ tựa / chú thích địa danh (đầu cảnh và mỗi lần đổi bối cảnh giữa cảnh)
@@ -2651,7 +2728,7 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION)
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION, BOATMIX_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
@@ -3430,7 +3507,7 @@ class SceneRenderer:
             # dẫn trước thuyền một chút theo hướng đi
             lead = (1 if b["v"] > 0 else -1) * 0.08 * W / z
             cx = W / 2 + (bx + lead - W / 2) / d
-            cy = H / 2 + (by - 0.03 * H - H / 2) / d
+            cy = H / 2 + (by - 0.03 * H - H / 2) / d + getattr(s, "ylift", 0.0)   # ylift: boatmix-1
             return self.stage.clamp_cam(cx, cy, z)
         cx = lerp(s.cam0[0], s.cam1[0], e)
         cy = lerp(s.cam0[1], s.cam1[1], e)
@@ -3550,6 +3627,9 @@ class SceneRenderer:
         st = self.stage
         names = st.layers
         order = [n for n in ("sky", "far", "mid", "near") if n in names]
+        nonear = "near" in order and _boatmix_nonear(self, s)
+        if nonear:
+            order.remove("near")
         for n in order:
             st.draw_layers(ctx, cam, t, [n], out_scale)
             if out_scale == 1.0:
@@ -3561,6 +3641,8 @@ class SceneRenderer:
                 elif n == "mid":
                     self.ambient.draw_mid(ctx, cam, t)
                     self._haze(ctx, cam, Stage.DEPTH["mid"], 0.22)
+            if n == "mid" and nonear:
+                self._bank_fill(ctx, cam, out_scale)
         if with_actors:
             # người bị "cheat" ra ngoài khung vẫn tính cho hướng nhìn/nghe, chỉ không vẽ
             life = self.life if (self.life and (not self.stage.interior or self.stage.preset in ("palace", "temple"))) else []
@@ -3578,6 +3660,27 @@ class SceneRenderer:
                     continue
                 self.draw_actor_full(ctx, a, cam, t, [o for o in allacts if o is not a],
                                      glance=not talk and len(s.subjects) != 1, look_far=s.look_far)
+
+    def _bank_fill(self, ctx, cam, out_scale=1.0):
+        """boatmix-1: bỏ lớp tiền cảnh mà đáy khung vượt quá phần lớp giữa phủ kín → kéo dài dải bờ cuối lớp giữa
+        (cùng màu, tối dần về mép dưới) thay cho dải nền sáng bị hở."""
+        st = self.stage
+        yb, rgb = st.solid_bottom("mid"), st.bottom_rgb("mid")
+        if yb is None or rgb is None:
+            return
+        y = st.project(cam, self.W / 2, yb - 8.0, Stage.DEPTH["mid"])[1]     # phủ cả viền cuối lớp
+        H = self.H
+        if y >= H:
+            return
+        k = out_scale
+        g = cairo.LinearGradient(0, y * k, 0, H * k)
+        g.add_color_stop_rgb(0, *rgb)
+        g.add_color_stop_rgb(1, *mix(rgb, (0.03, 0.02, 0.02), 0.25))
+        ctx.save()
+        ctx.rectangle(0, y * k, self.W * k, (H - y) * k + 1)
+        ctx.set_source(g)
+        ctx.fill()
+        ctx.restore()
 
     def _haze(self, ctx, cam, d, k):
         """phối cảnh không khí: phủ sương nhạt quanh đường chân trời lên các lớp xa."""
