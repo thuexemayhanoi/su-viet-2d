@@ -409,6 +409,42 @@ BOATCLOSE_FILMS = NIGHTLIFE_FILMS - frozenset("P30 P38 P50".split())     # P30, 
 # chân trời/mặt đất không người thành khung thuyền, chỉ giữ 1/4 làm khung thở. Cùng danh sách phim với nightlife-1.
 
 
+WALKGROUND_VERSION = "walkground-1"
+# walkground-1 (22/12, máy 3 P23 ~239,5 s, camera 7): khung lia theo người sinh hoạt đi xa (độ sâu ≥ 2) ở máy 2,3
+# làm người lơ lửng — người vẽ trên mặt phẳng gần còn sân/nhà/tường ở lớp giữa có thị sai, càng phóng càng lệch
+# (2,3: chân trên mái nhà; 1,5: vẫn lệch ở rừng đêm P37; 1,15–1,2: chạm nền). Nay giới hạn 1,2 cho người đi xa.
+# Cùng danh sách phim với boatclose-1 (phim chưa PASS).
+
+
+WALKGROUND_FILMS = BOATCLOSE_FILMS - frozenset("P26 P39 P45".split())    # P26, P39, P45 PASS trước bản này
+
+
+def walkground_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(WALKGROUND_VERSION) and fid in WALKGROUND_FILMS
+
+
+def walkground_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """WALKGROUND_VERSION khi giới hạn máy cho người đi xa đổi ít nhất một shot trong [t0, t1]."""
+    global WALKGROUND_VERSION
+    if not walkground_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = WALKGROUND_VERSION
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        WALKGROUND_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        WALKGROUND_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
+        return WALKGROUND_VERSION
+    return None
+
+
 def boatclose_on(film_plan, dscene):
     fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
     return bool(BOATCLOSE_VERSION) and fid in BOATCLOSE_FILMS
@@ -2555,6 +2591,16 @@ class SceneRenderer:
             self._insrun(s, idx)
         if SHOTVAR_VERSION and getattr(self, "_shotvar_on", False):
             self._shotvar(s, idx, prev)
+        wa = getattr(s, "walk", None)
+        if (WALKGROUND_VERSION and wa is not None and wa.depth >= 2.0 and s.cam0 is not None and s.cam0[2] > 1.2
+                and walkground_on(self.film, self.sp)):
+            # walkground-1: sau mọi lượt đổi cỡ khung (nhảy cắt, shotvar), người đi xa giữ máy ≤ 1,2; nếu thành
+            # gần trùng khung shot trước thì lùi về toàn (1,0)
+            _, _, top, body = self._body(wa)
+            pe = self.cam_at(prev, prev.t1 - 1e-3) if prev is not None and prev.cam0 is not None else None
+            zc = 1.2 if pe is None else max((1.2, 1.0), key=lambda z: abs(math.log(z / pe[2])))
+            cy = top - self.HEADROOM * body + self.H / (2 * zc) if zc > 1.0 else self.H / 2
+            s.cam0, s.cam1 = (s.cam0[0], cy, zc), (s.cam1[0], cy, zc)
         if s.mode == "stage" and not s.follow and s.cam0 is not None:
             self._clear_cast(s)
             if not s.subjects:
@@ -2585,7 +2631,7 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION)
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
