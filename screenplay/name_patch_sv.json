@@ -570,8 +570,8 @@
    "speaker": "Ngọc Linh",
    "start": 485,
    "old": "Ở đây, Ngọc Linh sẽ kể vai trò của văn thư, còn những lời nhân vật trong lớp truyện hư cấu vẫn được ghi nhãn riêng.",
-   "new": "Ở đây, Sử Việt sẽ kể vai trò của văn thư, còn những lời nhân vật trong lớp truyện hư cấu vẫn được ghi nhãn riêng.",
-   "rewrite": false
+   "new": "Ở đây, kênh Sử Việt sẽ kể vai trò của văn thư, còn những lời nhân vật trong lớp truyện hư cấu vẫn được ghi nhãn riêng.",
+   "rewrite": "22/12 16:55: thêm \"kênh\" trước tên — mô hình đọc \"Sử Việt\" giữa câu ở đây máy nghe luôn thành \"sự/xử việc\" (14+ seed, 5 cách viết); \"kênh Sử Việt\" máy nghe đúng 6–7/8 seed"
   },
   {
    "src": "films/P43.json",
@@ -650,8 +650,8 @@
    "speaker": "Ngọc Linh",
    "start": 3285.5,
    "old": "Cảm ơn quý vị đã cùng Ngọc Linh đi qua những mùa nước sông Tiền. Hẹn gặp lại quý vị ở chương Bắc Hà.",
-   "new": "Cảm ơn quý vị đã cùng Sử Việt đi qua những mùa nước sông Tiền. Hẹn gặp lại quý vị ở chương Bắc Hà.",
-   "rewrite": false
+   "new": "Cảm ơn quý vị đã cùng kênh Sử Việt đi qua những mùa nước sông Tiền. Hẹn gặp lại quý vị ở chương Bắc Hà.",
+   "rewrite": "22/12 16:55: thêm \"kênh\" trước tên — mô hình đọc \"Sử Việt\" giữa câu ở đây máy nghe luôn thành \"sự/xử việc\" (14+ seed, 5 cách viết); \"kênh Sử Việt\" máy nghe đúng 6–7/8 seed"
   },
   {
    "src": "films/P48.json",
