@@ -127,3 +127,4 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 3. 11 trận còn chặn vì dữ liệu Excel (xem trên): cần chủ dự án quyết; lô vẫn dựng theo kịch bản hiện có.
 4. Sau 50/50: gói SEO (SRT, JPG thumbnail, JSON metadata) cho từng phim; hỏi nơi lưu.
 52. baece32: film_build qa không tính lượt duyệt của bản MP4 cũ (mp4_sha256 khác) — trạng thái AUTO_PASS_PENDING_REVIEW đến khi chạy review trên bản mới. P08 dựng lại 02:06 trước đó hiện PASS theo duyệt cũ; đã sửa hàng MANIFEST.
+53. Máy chính khởi động lại lần 4 lúc ~03:18. Chạy lại: scratchpad chain2.sh (P07 qa + nghe → P08, P09 nghe v2 → redo_full P06) và lô `film_batch.py P10 P01 P02 P03 --jobs 3 --no-asr --overlap`.
