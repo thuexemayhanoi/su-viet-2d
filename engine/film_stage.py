@@ -72,6 +72,8 @@ def load_asset(kind, iid):
 
 
 # ---------------------------------------------------------------- ánh sáng
+SEAFLOOR_VERSION = "seafloor-1"   # lớp gần là nước tới tận chân người (BC45 vịnh đảo đá): người đứng giữa biển → dải bờ
+                                  # đá gần cho người đứng; thuyền/cò giữ trên mặt nước phía sau (22/12, P29 máy 3)
 MOAT_VERSION = "moat-1"     # bối cảnh không xếp loại sông mà có hào/sông vẽ sẵn sát chỗ đứng (BC30 Ung Châu, BC13 Long
                             # Biên): người đứng lùi sâu hiện ngay trên mặt nước → giữ chân người trên bờ gần (22/12, P17)
 
@@ -215,6 +217,7 @@ class Stage:
         self.floor = self._detect_floor()
         self.water = self._detect_water() if self.watery else None
         self.moat = self._detect_moat() if (MOAT_VERSION and not self.watery and not self.interior) else None
+        self.shore = None
         self.water_fallback = False
         if self.watery and self.water is None and getattr(light, "tod", "morning") != "morning":
             # hoàng hôn/đêm: chỉnh màu làm mặt nước ngả tím/cam nên không nhận ra dải nước → dò trên bản vẽ ban
@@ -392,6 +395,30 @@ class Stage:
                 if 0.70 <= f <= 0.97:
                     return f * H
         return 0.92 * H
+
+    def sea_underfoot(self):
+        """lớp gần ở hàng chân người là nước (bối cảnh biển/sông không vẽ bờ gần). Dò dưới ánh sáng ban ngày: hình
+        học không đổi theo giờ, ban đêm cả lớp ngả lam/tím."""
+        if not self.watery or self.interior or "near" not in self.layers:
+            return False
+        tod = getattr(self.light, "tod", "morning")
+        try:
+            self.light.tod = "morning"
+            R = 0.25
+            arr = _surf_array(self.render_layer("near", 0.0, R)).astype(np.float32) / 255.0
+        finally:
+            self.light.tod = tod
+        h, w = arr.shape[:2]
+        row = min(h - 1, max(0, int((self.floor - 0.01 * self.H) * R)))
+        b, g, r, a = (arr[row, int(w * 0.2):int(w * 0.8), i] for i in range(4))
+        aa = np.maximum(a, 1e-3)
+        return float(((b / aa > r / aa + 0.05) & (b / aa > 0.25) & (a > 0.6)).mean()) > 0.5
+
+    def apply_shore(self):
+        """seafloor-1: dải bờ gần từ shore (px sân khấu) xuống đáy; dải nước cho thuyền/cò dừng phía trên bờ."""
+        self.shore = self.floor - 0.12 * self.H
+        if self.water:
+            self.water = (self.water[0], min(self.water[1], self.shore - 0.015 * self.H))
 
     def _detect_water(self):
         if "mid" not in self.layers:

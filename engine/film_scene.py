@@ -465,8 +465,36 @@ def walkground_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+SEAFLOOR_FILMS = WALKGROUND_FILMS - frozenset({"P23", "P37", "P40", "P46"})   # phim chưa PASS lúc phát hành seafloor-1
+
+
+def seafloor_on(film_plan, dscene):
+    from .film_stage import SEAFLOOR_VERSION
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(SEAFLOOR_VERSION) and fid in SEAFLOOR_FILMS
+
+
+def seafloor_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """film_stage.SEAFLOOR_VERSION khi đoạn dùng bối cảnh biển không bờ gần (thêm dải bờ đá, thuyền lùi lên trên)."""
+    from .film_stage import SEAFLOOR_VERSION
+    if not seafloor_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        for s in r.shots:
+            if s.t1 > lo and s.t0 < hi and s.mode != "map":
+                r._use(s.stage_key or r.main_key)
+                if getattr(r.stage, "shore", None) is not None:
+                    return SEAFLOOR_VERSION
+    except Exception:
+        return None
+    return None
+
+
 OSTSIDE_VERSION = "ostside-1"
-OSTSIDE_FILMS = WALKGROUND_FILMS - frozenset({"P23", "P40"})    # phim chưa PASS lúc phát hành ostside-1
+OSTSIDE_FILMS = WALKGROUND_FILMS - frozenset({"P23", "P37", "P40", "P46"})    # chưa PASS lúc phát hành (P37, P46 PASS trước)
 
 
 def ostside_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None, cue_timing=None):
@@ -1620,6 +1648,8 @@ class SceneRenderer:
             info = {} if key in self._borrowed else load_data("settings").get(sid, {})
             light = LightProfile(self.light_text, info)
             st = Stage(sid, self.W, self.H, light, self.warn, self.seed, opts)
+            if seafloor_on(self.film, self.sp) and st.sea_underfoot():
+                st.apply_shore()            # trước Ambient: làn thuyền/cò dừng phía trên bờ
             meta = getattr(st.mod, "META", {}) if st.mod else {}
             grade = Grade(self.W, self.H, light, horizon=meta.get("horizon_ratio", 0.48), interior=st.interior)
             grade.lift_v = self._interior_lift(st, light, grade)
@@ -3303,6 +3333,9 @@ class SceneRenderer:
         dm = self._moat_dmax()
         if dm is not None:
             d = min(d, dm)
+        sh = getattr(self.stage, "shore", None)
+        if sh is not None:      # seafloor-1: chân người trên dải bờ gần
+            d = min(d, max(0.0, (self.stage.floor - (sh + 0.03 * self.H)) / (0.05 * self.H)))
         y = self.stage.floor - d * 0.05 * self.H
         h = self.char_h * (1 - 0.16 * d) * a.height
         return a.x * self.W, y, h
@@ -3667,6 +3700,8 @@ class SceneRenderer:
                     self._haze(ctx, cam, Stage.DEPTH["mid"], 0.22)
             if n == "mid" and nonear:
                 self._bank_fill(ctx, cam, out_scale)
+        if getattr(st, "shore", None) is not None:
+            self._draw_shore(ctx, cam, out_scale)
         if with_actors:
             # người bị "cheat" ra ngoài khung vẫn tính cho hướng nhìn/nghe, chỉ không vẽ
             life = self.life if (self.life and (not self.stage.interior or self.stage.preset in ("palace", "temple"))) else []
@@ -3684,6 +3719,76 @@ class SceneRenderer:
                     continue
                 self.draw_actor_full(ctx, a, cam, t, [o for o in allacts if o is not a],
                                      glance=not talk and len(s.subjects) != 1, look_far=s.look_far)
+
+    def _draw_shore(self, ctx, cam, out_scale=1.0):
+        """seafloor-1: bờ đá gần (lớp gần, cùng thị sai lớp near) dưới chân người ở bối cảnh biển không vẽ bờ:
+        mép trên lởm chởm theo x sân khấu (đi theo máy), đá, viền bọt sóng; màu theo chỉnh màu của khung."""
+        st = self.stage
+        W, H = self.W, self.H
+        lcx, lcy, zd = st.plane(cam, 1.0)
+        ytop = st.project(cam, 0.0, st.shore, 1.0)[1]
+        if ytop >= H:
+            return
+        k = out_scale
+        x0 = lcx - (W / 2) / zd - 60.0
+        x1 = lcx + (W / 2) / zd + 60.0
+        step = 0.045 * H
+        i0, i1 = int(math.floor(x0 / step)), int(math.ceil(x1 / step))
+
+        def jag(i):
+            return ((math.sin(i * 12.9898) * 43758.5453) % 1.0)
+
+        pts = []
+        for i in range(i0, i1 + 1):
+            xs = i * step
+            ys = st.shore - (0.004 + 0.016 * jag(i)) * H
+            sx, sy, _ = st.project(cam, xs, ys, 1.0)
+            pts.append((sx, sy))
+        ctx.save()
+        ctx.scale(k, k)
+        # bọt sóng vỗ mép bờ
+        ctx.set_line_width(max(1.5, 0.006 * H * zd))
+        ctx.set_source_rgba(0.93, 0.96, 0.97, 0.55)
+        ctx.move_to(*pts[0])
+        for p in pts[1:]:
+            ctx.line_to(p[0], p[1] - 0.004 * H * zd)
+        ctx.stroke()
+        # thân bờ: đá cát sáng ở mép, sẫm dần xuống đáy khung
+        ctx.move_to(pts[0][0], H + 2)
+        for p in pts:
+            ctx.line_to(*p)
+        ctx.line_to(pts[-1][0], H + 2)
+        ctx.close_path()
+        g = cairo.LinearGradient(0, ytop, 0, H)
+        g.add_color_stop_rgb(0, 0.64, 0.58, 0.47)
+        g.add_color_stop_rgb(0.35, 0.53, 0.47, 0.38)
+        g.add_color_stop_rgb(1, 0.33, 0.29, 0.24)
+        ctx.set_source(g)
+        ctx.fill_preserve()
+        ctx.set_source_rgb(0.10, 0.07, 0.05)
+        ctx.set_line_width(max(1.0, 0.0035 * H * zd))
+        ctx.stroke()
+        # đá rải trên bờ (theo x sân khấu)
+        for i in range(i0, i1 + 1):
+            u = jag(i * 7 + 3)
+            if u < 0.55:
+                continue
+            xs = (i + jag(i * 3 + 1)) * step
+            ys = st.shore + (0.02 + 0.08 * jag(i * 5 + 2)) * H
+            sx, sy, _ = st.project(cam, xs, ys, 1.0)
+            rw, rh = (0.022 + 0.03 * u) * H * zd, (0.012 + 0.016 * u) * H * zd
+            ctx.save()
+            ctx.translate(sx, sy)
+            ctx.scale(rw, rh)
+            ctx.arc(0, 0, 1.0, math.pi, 2 * math.pi)
+            ctx.close_path()
+            ctx.restore()
+            ctx.set_source_rgb(0.46, 0.45, 0.43)
+            ctx.fill_preserve()
+            ctx.set_source_rgb(0.10, 0.07, 0.05)
+            ctx.set_line_width(max(1.0, 0.0025 * H * zd))
+            ctx.stroke()
+        ctx.restore()
 
     def _bank_fill(self, ctx, cam, out_scale=1.0):
         """boatmix-1: bỏ lớp tiền cảnh mà đáy khung vượt quá phần lớp giữa phủ kín → kéo dài dải bờ cuối lớp giữa
