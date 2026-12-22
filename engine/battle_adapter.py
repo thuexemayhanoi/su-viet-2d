@@ -2333,7 +2333,8 @@ STAGECAST_VERSION = "stagecast-1"
 # có tên) — khung đôi nhắm vào điểm bối cảnh, hai người lính đứng lệch 3–6 m nên khung trống (chỉ đồn và đuốc); mỗi
 # đoạn mở bằng cận cùng một người lính, cận nối cận qua ranh giới đoạn. Nay: khung đôi nhắm giữa nhóm lính (hoặc dân);
 # đoạn dàn dựng mở bằng khung đôi; các câu "Quân lính" liền nhau cận luân phiên hai người lính. Chỉ phim chưa PASS.
-STAGECAST_FILMS = frozenset("P11 P12 P13 P14 P15 P16 P17 P18 P19 P20 P23 P26 P27 P29 P30 P37 P38 P39 P40 "
+# P12, P27 rút ra 22/12 05:10: đã PASS trên bản dựng trước 85b341a (giữ bản đã chấm, mã băm khớp lại)
+STAGECAST_FILMS = frozenset("P11 P13 P14 P15 P16 P17 P18 P19 P20 P23 P26 P29 P30 P37 P38 P39 P40 "
                             "P45 P46 P47 P49 P50".split())
 
 

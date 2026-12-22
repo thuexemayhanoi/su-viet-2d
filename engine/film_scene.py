@@ -392,7 +392,8 @@ NIGHTLIFE_VERSION = "nightlife-1"
 # nightlife-1 (22/12, máy 5 P49-S01 đèo đêm ~108 s, camera 7,5): lifecam-2 để 1/4 khung lời dẫn là phong cảnh không
 # người; ban đêm/hoàng hôn không thuyền, không cò thì khung ấy chỉ còn trời tối và bóng cây. Nay cảnh tối dùng khung
 # người sinh hoạt cả ở lượt ấy. Chỉ phim chưa PASS.
-NIGHTLIFE_FILMS = frozenset("P11 P12 P13 P14 P15 P16 P17 P18 P19 P20 P23 P26 P27 P29 P30 P37 P38 P39 P40 "
+# P12, P27 rút ra 22/12 05:10: đã PASS trên bản dựng trước 85b341a (giữ bản đã chấm, mã băm khớp lại)
+NIGHTLIFE_FILMS = frozenset("P11 P13 P14 P15 P16 P17 P18 P19 P20 P23 P26 P29 P30 P37 P38 P39 P40 "
                             "P45 P46 P47 P49 P50".split())
 
 
