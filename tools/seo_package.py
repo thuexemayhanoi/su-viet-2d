@@ -52,15 +52,37 @@ def _clean(s):
     return re.sub(r"\s+", " ", s).strip(" .–-")
 
 
+_META = ("màn hình", "khung hình", "cận cảnh", "đoạn phim", "ống kính", "máy quay", "tập trước", "tập sau")
+
+
+def _lead(sc, narrator, budget=64):
+    """câu đầu (không nói về máy quay/tập phim) trong lời dẫn của cảnh, gọn ≤ budget ký tự: cắt ở dấu phẩy hoặc
+    ranh giới từ, thêm " …"."""
+    for ln in sc.get("lines") or []:
+        if ln.get("speaker") != narrator:
+            continue
+        for sent in re.split(r"(?<=[.!?…])\s+", (ln.get("text") or "").strip()):
+            sent = subs_numerals(re.sub(r"\s+", " ", sent)).strip().rstrip(".!?…")
+            if not sent or any(w in sent.lower() for w in _META):
+                continue
+            if len(sent) > budget:
+                cut = sent[:budget]
+                k = cut.rfind(",")
+                sent = cut[:k] if k >= budget * 0.45 else cut[:cut.rfind(" ")] + " …"
+            return sent
+    return ""
+
+
 def chapters(fid, plan):
     """mốc chương theo cảnh của kịch bản (YouTube: mốc đầu 0:00, mỗi chương ≥ 10 s).
 
-    Tên chương lấy tên trận (cảnh có battle_ref) hoặc tên bối cảnh trong Bible, không lấy ghi chú đạo diễn
-    của nhịp (có mã nội bộ, chỉ dẫn máy quay — máy 3 báo 22/12). Cảnh dàn dựng hư cấu ghi rõ "cảnh hư cấu";
-    hai chương liền nhau trùng tên thì gộp."""
+    Tên chương: cảnh trận → tên trận; cảnh khác → câu đầu lời dẫn của cảnh (người xem phân biệt được từng chương;
+    máy 3, máy 5 báo 22/12: tên bối cảnh lặp xen kẽ khó dùng), cảnh dàn dựng ghi "Hư cấu:"; không có lời dẫn dùng
+    được thì tên bối cảnh trong Bible. Không lấy ghi chú đạo diễn của nhịp (mã nội bộ, chỉ dẫn máy quay)."""
     sp = jload(os.path.join(ROOT, "screenplay", "films", f"{fid}.json"))
     settings = jload(os.path.join(ROOT, "data", "settings.json"))
     battles = jload(os.path.join(ROOT, "data", "battles.json"))
+    narrator = sp.get("narrator") or "Ngọc Linh"
     out = []
     for sc in sp["scenes"]:
         t = float(sc["start"])
@@ -68,13 +90,15 @@ def chapters(fid, plan):
         if br and br in battles:
             title = _clean(battles[br].get("ten"))
             if (battles[br].get("loai") != "Không giao chiến"     # "Giảng hòa" không phải một trận
-                    and not re.search(r"(?i)trận|đánh|chiến|vây|công|phá|tiến|rút|khởi nghĩa|truy", title)):
-                title = "Trận " + title                  # "Hàm Tử" → "Trận Hàm Tử", phân biệt với bối cảnh "Bến Hàm Tử"
+                    and not re.search(r"(?i)trận|đánh|chiến|chiếm|vây|công|phá|tiến|rút|khởi nghĩa|truy|kích|vượt", title)):
+                title = "Trận " + title                  # "Hàm Tử" → "Trận Hàm Tử"
         else:
-            title = _clean((settings.get(sc.get("setting") or "") or {}).get("ten")) or "Bối cảnh"
-            if sc.get("label") == "dramatization":
-                title += " · cảnh hư cấu"
-        title = subs_numerals(title)[:70]
+            pre = "Hư cấu: " if sc.get("label") == "dramatization" else ""
+            title = (_lead(sc, narrator, 64 - len(pre))
+                     or _clean((settings.get(sc.get("setting") or "") or {}).get("ten")) or "Bối cảnh")
+            if pre and "hư cấu" not in title.lower() and "tưởng tượng" not in title.lower():
+                title = pre + title
+        title = subs_numerals(title)[:72]
         if out and (out[-1]["title"] == title or t - out[-1]["t"] < 10):
             continue
         out.append({"t": t, "time": hms(t), "scene": sc["id"], "title": title})
