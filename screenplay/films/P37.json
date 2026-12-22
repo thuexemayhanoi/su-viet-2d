@@ -15,7 +15,7 @@
     "S64",
     "S65"
   ],
-  "context": "Buổi đầu Lam Sơn gặp nhiều khó khăn ở vùng núi Chí Linh. Truyền thuật về sự hy sinh của Lê Lai được Bảo tàng Lịch sử quốc gia giới thiệu ở mốc 1418, trong khi Bible ghi khoảng 1418–1419.",
+  "context": "Buổi đầu Lam Sơn gặp nhiều khó khăn ở vùng núi Chí Linh. Truyền thuyết về sự hy sinh của Lê Lai được Bảo tàng Lịch sử quốc gia giới thiệu ở mốc 1418; có tài liệu ghi khoảng 1418–1419.",
   "outcome": "Giới thiệu công lao Lê Lai, truyền thống tưởng niệm và giá trị của sự hy sinh, giữ mốc chưa thống nhất; dẫn sang các năm 1420–1423.",
   "historical_limits": "Không tái hiện phương thức đánh lạc hướng, hành vi bắt giữ và xử tử, số quân, phương tiện hoặc vị trí. Không tự gán lời nói hoặc suy nghĩ cho Lê Lai và Lê Lợi. S64 có một mục năm 1427 về người mang tên Lê Lai, chưa đồng nhất với nhân vật được tưởng niệm năm 1418. Lệ giỗ nhắc theo S65 và truyền thống, phần hiện đại có nhãn hồi tưởng; không đặt nghi thức hậu thế ngay năm 1418.",
   "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
@@ -32,7 +32,7 @@
   "qa": {
     "history": {
       "score": 8.0,
-      "evidence": "S64/S65; phân biệt truyền thuật, niên biểu và ký ức của hậu thế."
+      "evidence": "S64/S65; phân biệt truyền thuyết, niên biểu và ký ức của hậu thế."
     },
     "story": {
       "score": 7.5,
@@ -987,7 +987,7 @@
           "start": 936.25,
           "end": 945.75,
           "speaker": "Ngọc Linh",
-          "text": "Chữ chúa ở đây chỉ người đứng đầu phong trào, tức Lê Lợi, người mà theo truyền thuật đã được bảo toàn nhờ sự hy sinh của Lê Lai.",
+          "text": "Chữ chúa ở đây chỉ người đứng đầu phong trào, tức Lê Lợi, người mà theo truyền thuyết đã được bảo toàn nhờ sự hy sinh của Lê Lai.",
           "label": "narration"
         },
         {
@@ -1015,7 +1015,7 @@
           "start": 983,
           "end": 990.5,
           "speaker": "Ngọc Linh",
-          "text": "Đó là phần mà truyền thuật nhấn mạnh nhất, và cũng là lý do tên ông thường được đặt cạnh tên Lê Lợi.",
+          "text": "Đó là phần mà truyền thuyết nhấn mạnh nhất, và cũng là lý do tên ông thường được đặt cạnh tên Lê Lợi.",
           "label": "narration"
         },
         {
@@ -1159,7 +1159,7 @@
           "start": 1685,
           "end": 1704.5,
           "speaker": "Ngọc Linh",
-          "text": "Trong truyền thuật vừa kể, công lao của Lê Lai gắn với việc giúp phong trào giữ được người lãnh đạo và cơ hội tiếp tục. Không nên xem sự hy sinh ấy như chi tiết kịch tính để lặp nhiều lần, cũng không nên đánh giá giá trị của nó bằng cảnh giao tranh hay số lượng hình ảnh.",
+          "text": "Trong truyền thuyết vừa kể, công lao của Lê Lai gắn với việc giúp phong trào giữ được người lãnh đạo và cơ hội tiếp tục. Không nên xem sự hy sinh ấy như chi tiết kịch tính để lặp nhiều lần, cũng không nên đánh giá giá trị của nó bằng cảnh giao tranh hay số lượng hình ảnh.",
           "label": "narration"
         },
         {

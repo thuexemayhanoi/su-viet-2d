@@ -16,6 +16,7 @@ Mỗi phim:
   python3 tools/name_patch.py film P01                 # một phim (pilot)
   python3 tools/name_patch.py batch P01 P08 ... --lot 5   # theo lô, checkpoint sau mỗi phim; chạy lại để nối tiếp
   python3 tools/name_patch.py status [P01 ...]
+  python3 tools/name_patch.py --profile tt film P37      # hồ sơ khác: "truyền thuật" → "truyền thuyết"
 Mã thoát: 0 đạt/không có tên, 2 QA không đạt (giữ bản cũ), 1 lỗi khác.
 """
 import argparse
@@ -35,9 +36,21 @@ sys.path.insert(0, HERE)
 import film_build as FB  # noqa: E402
 import film_srt as FS  # noqa: E402
 
+# Hồ sơ vá: cùng quy trình cho mọi lần đổi chữ trong lời dẫn đã dựng (mỗi hồ sơ có bảng câu, trạng thái,
+# thư mục sao lưu và khóa ghi chú riêng nên các lần vá không đè nhau).
+PROFILES = {
+    "sv": {"old": "Ngọc Linh", "new": "Sử Việt", "version": "name-sv-1", "map": "name_patch_sv.json",
+           "state": "name_patch.json", "orig": "name_patch_orig", "work": "name_patch_work", "key": "name_patch"},
+    # QA 22/12 (máy 4): nhãn truyền thuyết bị viết/đọc thành "truyền thuật" (CLAUDE.md: giữ nhãn "truyền thuyết")
+    "tt": {"old": "truyền thuật", "new": "truyền thuyết", "version": "legend-tt-1", "map": "text_patch_tt.json",
+           "state": "text_patch_tt.json", "orig": "text_patch_tt_orig", "work": "text_patch_tt_work",
+           "key": "text_patch_tt"},
+}
+PROFILE = "sv"
 OLD, NEW = "Ngọc Linh", "Sử Việt"
 PATCH_VERSION = "name-sv-1"
 MAP_FILE = os.path.join(ROOT, "screenplay", "name_patch_sv.json")
+ORIG_DIR, WORK_DIR, KEY = "name_patch_orig", "name_patch_work", "name_patch"
 MAX_STRETCH = 1.08            # nén tối đa khi câu mới dài hơn khe (atempo giữ cao độ)
 RESID_MAX_DB = -30.0          # vùng không đổi: sai khác sau khi bù gain phải dưới ngưỡng này
 STATE_FILE = "name_patch.json"
@@ -94,6 +107,18 @@ def fold(s):
 
 
 _OLD_RE = re.compile(r"ngoc\W*linh")
+
+
+def set_profile(name):
+    """chọn hồ sơ vá (mặc định "sv": tên MC)."""
+    global PROFILE, OLD, NEW, PATCH_VERSION, MAP_FILE, STATE_FILE, ORIG_DIR, WORK_DIR, KEY, _OLD_RE, _MAP
+    pr = PROFILES[name]
+    PROFILE, OLD, NEW, PATCH_VERSION = name, pr["old"], pr["new"], pr["version"]
+    MAP_FILE = os.path.join(ROOT, "screenplay", pr["map"])
+    STATE_FILE, ORIG_DIR, WORK_DIR, KEY = pr["state"], pr["orig"], pr["work"], pr["key"]
+    _OLD_RE = re.compile(r"\W*".join(re.escape(w) for w in fold(OLD).split()))
+    _MAP = None
+    _GIT_OLD.clear()
 
 
 def has_old(text):
@@ -290,8 +315,8 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False, run_film_qa=False
         return st
 
     log(f"{fid}: {len(hits)} cue có tên {OLD!r}")
-    bdir = os.path.join(fdir, "name_patch_orig")
-    wdir = os.path.join(fdir, "name_patch_work")
+    bdir = os.path.join(fdir, ORIG_DIR)
+    wdir = os.path.join(fdir, WORK_DIR)
     os.makedirs(bdir, exist_ok=True)
     os.makedirs(wdir, exist_ok=True)
     sig = [os.path.getsize(mp4), int(os.path.getmtime(mp4))]
@@ -458,7 +483,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False, run_film_qa=False
         c["end_s"] = round(c["start_s"] + dur, 4)
         c["scene_end_ms"] = int(round(c["scene_start_ms"] + dur * 1000))
         c["slot_over_s"] = round(max(0.0, c["seg_end_s"] - (c["plan_end_ms"] - seg["t0_ms"]) / 1000.0), 4)
-        c["name_patch"] = {"version": PATCH_VERSION, "old_text": changes[vid]["old"], "how": changes[vid]["how"],
+        c[KEY] = {"version": PATCH_VERSION, "old_text": changes[vid]["old"], "how": changes[vid]["how"],
                            "old_dur_s": old_dur, "stretch": round(factor, 4)}
         for e in nv["cue_timing"][c["seg_id"]]:
             if e["vid"] == vid:
@@ -473,7 +498,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False, run_film_qa=False
     cues_all = nv["cues"].values()
     nv["stats"]["speech_s"] = round(sum(c["dur_s"] for c in cues_all), 1)
     nv["stats"]["narration_s"] = round(sum(c["dur_s"] for c in cues_all if c["role"] == "narrator"), 1)
-    nv["name_patch"] = {"version": PATCH_VERSION, "from": OLD, "to": NEW, "cues": sorted(changes),
+    nv[KEY] = {"version": PATCH_VERSION, "from": OLD, "to": NEW, "cues": sorted(changes),
                         "at": time.strftime("%Y-%m-%dT%H:%M:%S")}
 
     # plan: chỉ đổi chữ cue; nếu dựng lại plan từ kịch bản hiện hành cho kết quả y hệt thì dùng plan đó
@@ -514,7 +539,7 @@ def patch_film(fid, *, asr=True, keep_orig=False, force=False, run_film_qa=False
                          "last": last, "v": FA.AUDIO_VERSION})
         seg_out[sid] = {"wav": po["out"], "voice": po["outv"],
                         "marker": {**mk_old, "hash": h_new, "cues": r_new["cues"],
-                                   "name_patch": {"version": PATCH_VERSION, "delta_from": mk_old.get("hash"),
+                                   KEY: {"version": PATCH_VERSION, "delta_from": mk_old.get("hash"),
                                                   "old_mix_vs_stored_db": a["old_mix_vs_stored_db"]}}}
         for k in ("old", "oldv", "new", "newv"):
             os.remove(po[k])
@@ -696,8 +721,8 @@ def run_asr(items, wdir):
 # ------------------------------------------------------------------ thay bản (nối tiếp được)
 def commit(fid, st):
     fdir = FB.film_dir(fid)
-    wdir = os.path.join(fdir, "name_patch_work")
-    bdir = os.path.join(fdir, "name_patch_orig")
+    wdir = os.path.join(fdir, WORK_DIR)
+    bdir = os.path.join(fdir, ORIG_DIR)
     adir = FB.film_dir(fid, "audio", "seg")
     st["status"] = "COMMITTING"
     save_state(fid, st)
@@ -762,7 +787,7 @@ def _note_qa_json(fid, st):
     if not os.path.exists(p):
         return
     q = FB.jload(p)
-    q["name_patch"] = {"version": PATCH_VERSION, "from": OLD, "to": NEW, "cues": st.get("cues"),
+    q[KEY] = {"version": PATCH_VERSION, "from": OLD, "to": NEW, "cues": st.get("cues"),
                        "qa_ok": st["qa"]["ok"], "loudness": st["qa"]["checks"].get("loudness"),
                        "at": time.strftime("%Y-%m-%dT%H:%M:%S")}
     FB.jsave(p, q)
@@ -791,7 +816,7 @@ def _git_old_doc(rel):
 def rehash_video_markers(fid):
     """đoạn hình đúng với kịch bản cũ (chỉ khác tên MC đọc) được ghi nhận đúng với kịch bản mới."""
     fdir = FB.film_dir(fid)
-    bdir = os.path.join(fdir, "name_patch_orig")
+    bdir = os.path.join(fdir, ORIG_DIR)
     plan = FB.jload(FB.plan_path(fid))
     vman = FB.jload(FB.voice_manifest_path(fid))
     oplan = FB.jload(os.path.join(bdir, "plan.json"))
@@ -823,7 +848,7 @@ def rehash_video_markers(fid):
             cands.append(FB.task_hash(t2, rver, names))
         h_old = next((h for h in cands if h == m.get("params_hash")), cands[0])
         if m.get("params_hash") == h_old and m.get("size") == os.path.getsize(P["mp4"]):
-            m["name_patch"] = {"version": PATCH_VERSION, "params_hash_before": h_old}
+            m[KEY] = {"version": PATCH_VERSION, "params_hash_before": h_old}
             m["params_hash"] = h_new
             t_keep = os.stat(P["done"])
             FB.jsave(P["done"], m)
@@ -888,6 +913,8 @@ def status(fids):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--profile", default="sv", choices=sorted(PROFILES),
+                    help='hồ sơ vá: sv = "Ngọc Linh"→"Sử Việt" (mặc định), tt = "truyền thuật"→"truyền thuyết"')
     sub = ap.add_subparsers(dest="cmd", required=True)
     a = sub.add_parser("film")
     a.add_argument("fid")
@@ -904,6 +931,7 @@ def main():
     c = sub.add_parser("status")
     c.add_argument("fids", nargs="*")
     args = ap.parse_args()
+    set_profile(args.profile)
     if args.cmd == "film":
         try:
             st = patch_film(args.fid, asr=not args.no_asr, keep_orig=args.keep_orig, force=args.force,

@@ -74,6 +74,39 @@ def _lead(sc, narrator, budget=64):
     return ""
 
 
+_CODE_RE = re.compile(r"\bBible\b|\b(?:BC|NV|CV|QC|K|T|P|S|V)\d{2,3}\b|truyền thuật|\bsprite\b", re.I)
+
+
+def public_text(s):
+    """chữ công khai (mô tả): mã nội bộ của dự án đổi thành tên người xem đọc được.
+    "(P21)" sau một tên đã nói → bỏ; P19 → tên phim; T21 → tên trận (QA 22/12: máy 4 báo lộ "Bible", mã BC/T)."""
+    films = jload(os.path.join(ROOT, "data", "films.json"))
+    battles = jload(os.path.join(ROOT, "data", "battles.json"))
+    s = re.sub(r"\s*\((?:P|T)\d\d\)", "", s or "")
+
+    def name(m):
+        k = m.group(0)
+        src = films if k[0] == "P" else battles
+        return f"“{subs_numerals(_clean(src[k]['ten']))}”" if k in src else k
+    return re.sub(r"\b[PT]\d\d\b", name, s)
+
+
+def public_sources(sp, f):
+    """nguồn công khai: tên tài liệu, nơi xuất bản, đường dẫn (không dùng mã S.. nội bộ)."""
+    lib = jload(os.path.join(ROOT, "screenplay", "sources.json"))
+    out = []
+    for sid in sp.get("sources", []):
+        e = lib.get(sid) or {}
+        if e.get("title"):
+            out.append({k: e[k] for k in ("title", "publisher", "url") if e.get(k)})
+    return out
+
+
+def leaks(obj):
+    """các mã nội bộ còn trong phần công khai (rỗng = sạch)."""
+    return sorted(set(m.group(0) for m in _CODE_RE.finditer(json.dumps(obj, ensure_ascii=False))))
+
+
 def chapters(fid, plan):
     """mốc chương theo cảnh của kịch bản (YouTube: mốc đầu 0:00, mỗi chương ≥ 10 s).
 
@@ -213,8 +246,9 @@ def main():
     size = thumbnail(fid, mp4, short, f"{who} · {subs_numerals(f.get('nam') or '')}".strip(" ·"), jpg, t)
     chs = chapters(base, plan) if not fid.startswith("PILOT_") else []
     dur = plan["total_ms"] / 1000.0
+    srcs = public_sources(sp, f)
     desc = [
-        f"{ten}. {sp.get('context', '').strip()}",
+        f"{ten}. {public_text(sp.get('context', '').strip())}",
         # trường "outcome"/"historical_limits" của kịch bản có ghi chú nội bộ cho người viết → không đưa
         # vào mô tả công khai; bản mô tả hoàn chỉnh viết sau khi đủ 50 phim (có thể qua Claude API).
         "",
@@ -222,7 +256,7 @@ def main():
         "Lưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. "
         "Chi tiết truyền thuyết được nói rõ là truyền thuyết.",
         "Giọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).",
-        f"Nguồn tham khảo chính: {f.get('nguon') or ', '.join(sp.get('sources', []))}.",
+        f"Nguồn tham khảo chính: {f.get('nguon') or '; '.join(x['title'] for x in srcs)}.",
         "",
         " ".join(hashtags(f)),
     ]
@@ -236,12 +270,18 @@ def main():
         "category": "Education", "made_for_kids": False,
         "ai_generated": {"voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt", "visuals": "dựng bằng code (cairo), cảnh tái dựng",
                          "disclosure": "Nội dung có giọng đọc tạo bằng AI"},
-        "sources": sp.get("sources", []), "historical_limits": sp.get("historical_limits", ""),
-        # provenance kỹ thuật nội bộ (CLAUDE.md: giữ preset, không đăng công khai)
-        "internal": {"tts_preset": "Ngọc Linh", "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"},
+        "sources": srcs,
+        # provenance kỹ thuật và ghi chú người viết: nội bộ (CLAUDE.md: giữ preset, không đăng công khai)
+        "internal": {"tts_preset": "Ngọc Linh", "source_ids": sp.get("sources", []),
+                     "historical_limits": sp.get("historical_limits", ""),
+                     "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"},
     }
-    public = json.dumps({k: meta[k] for k in ("title", "description", "keywords", "hashtags", "chapters", "ai_generated")},
-                        ensure_ascii=False)
+    pub = {k: meta[k] for k in ("title", "description", "keywords", "hashtags", "chapters", "ai_generated", "sources")}
+    public = json.dumps(pub, ensure_ascii=False)
+    bad = leaks({k: v for k, v in pub.items() if k not in ("sources", "chapters")}) + leaks([c["title"] for c in chs]) \
+        + leaks([x.get("title") for x in srcs])      # "scene" của chương là mã tham chiếu, không hiện công khai
+    if bad:
+        sys.exit(f"{fid}: SEO_LEAK — phần công khai của gói SEO còn mã/ghi chú nội bộ: {', '.join(bad)}")
     import unicodedata
     folded = "".join(c for c in unicodedata.normalize("NFD", public.lower()) if unicodedata.category(c) != "Mn")
     if re.search(r"ngoc\W*linh", folded):

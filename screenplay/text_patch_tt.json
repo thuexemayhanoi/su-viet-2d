@@ -1,0 +1,61 @@
+{
+ "from": "truyền thuật",
+ "to": "truyền thuyết",
+ "requested": "QA 22/12 (máy 4 phát hiện khi làm gói SEO): nhãn truyền thuyết bị viết và đọc thành \"truyền thuật\"; CLAUDE.md yêu cầu giữ nhãn \"truyền thuyết\" trong lời dẫn. Vá như BRAND_TTS: chỉ thu lại câu đổi, cùng preset/seed, ghép hình stream copy.",
+ "lines": [
+  {
+   "src": "films/P36.json",
+   "scene": "P36-S10",
+   "line": 11,
+   "speaker": "Ngọc Linh",
+   "start": 2067,
+   "old": "Những khó khăn ấy cũng là nền cho câu chuyện về Lê Lai mà phim sẽ kể ở phần sau, với sự thận trọng giữa chính sử và lời truyền thuật.",
+   "new": "Những khó khăn ấy cũng là nền cho câu chuyện về Lê Lai mà phim sẽ kể ở phần sau, với sự thận trọng giữa chính sử và lời truyền thuyết."
+  },
+  {
+   "src": "films/P36.json",
+   "scene": "P36-S13",
+   "line": 14,
+   "speaker": "Ngọc Linh",
+   "start": 2621,
+   "old": "Tư liệu của Bảo tàng Lịch sử quốc gia có nhắc tới gia đình Lê Lai và truyền thuật cứu chúa năm một nghìn bốn trăm mười tám, nhưng niên đại và chi tiết vẫn cần được đọc thận trọng.",
+   "new": "Tư liệu của Bảo tàng Lịch sử quốc gia có nhắc tới gia đình Lê Lai và truyền thuyết cứu chúa năm một nghìn bốn trăm mười tám, nhưng niên đại và chi tiết vẫn cần được đọc thận trọng."
+  },
+  {
+   "src": "films/P37.json",
+   "scene": "P37-S06",
+   "line": 2,
+   "speaker": "Ngọc Linh",
+   "start": 936.25,
+   "old": "Chữ chúa ở đây chỉ người đứng đầu phong trào, tức Lê Lợi, người mà theo truyền thuật đã được bảo toàn nhờ sự hy sinh của Lê Lai.",
+   "new": "Chữ chúa ở đây chỉ người đứng đầu phong trào, tức Lê Lợi, người mà theo truyền thuyết đã được bảo toàn nhờ sự hy sinh của Lê Lai."
+  },
+  {
+   "src": "films/P37.json",
+   "scene": "P37-S06",
+   "line": 6,
+   "speaker": "Ngọc Linh",
+   "start": 983,
+   "old": "Đó là phần mà truyền thuật nhấn mạnh nhất, và cũng là lý do tên ông thường được đặt cạnh tên Lê Lợi.",
+   "new": "Đó là phần mà truyền thuyết nhấn mạnh nhất, và cũng là lý do tên ông thường được đặt cạnh tên Lê Lợi."
+  },
+  {
+   "src": "films/P37.json",
+   "scene": "P37-S08",
+   "line": 0,
+   "speaker": "Ngọc Linh",
+   "start": 1685,
+   "old": "Trong truyền thuật vừa kể, công lao của Lê Lai gắn với việc giúp phong trào giữ được người lãnh đạo và cơ hội tiếp tục. Không nên xem sự hy sinh ấy như chi tiết kịch tính để lặp nhiều lần, cũng không nên đánh giá giá trị của nó bằng cảnh giao tranh hay số lượng hình ảnh.",
+   "new": "Trong truyền thuyết vừa kể, công lao của Lê Lai gắn với việc giúp phong trào giữ được người lãnh đạo và cơ hội tiếp tục. Không nên xem sự hy sinh ấy như chi tiết kịch tính để lặp nhiều lần, cũng không nên đánh giá giá trị của nó bằng cảnh giao tranh hay số lượng hình ảnh."
+  },
+  {
+   "src": "battles/T58.json",
+   "scene": "T58-S03",
+   "line": 2,
+   "speaker": "Ngọc Linh",
+   "start": 270.75,
+   "old": "Tư liệu Bảo tàng Lịch sử quốc gia xếp chuyện này vào phần truyền thuật cứu chúa. Cách gọi ấy cho thấy câu chuyện sống bền trong lời kể.",
+   "new": "Tư liệu Bảo tàng Lịch sử quốc gia xếp chuyện này vào phần truyền thuyết cứu chúa. Cách gọi ấy cho thấy câu chuyện sống bền trong lời kể."
+  }
+ ]
+}
