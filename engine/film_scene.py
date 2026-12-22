@@ -355,6 +355,28 @@ def shotvar_on(film_plan, dscene):
     return bool(SHOTVAR_VERSION) and fid in SHOTVAR_FILMS
 
 
+PALACELIFE_VERSION = "palacelife-1"
+# palacelife-1: sân cung toàn lời dẫn chỉ có hai lính gác đứng sát hai mép → phần lớn khung lời dẫn là bia đá/lư hương
+# không người (22/12, máy 2 P11-S03/S05 sân Đại La đêm, camera 7,5). Thêm một văn quan đứng giữa–trái sân và một người
+# đi chậm qua sân (K28). Cùng danh sách phim với shotvar-1 (phim chưa PASS).
+
+
+def palacelife_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(PALACELIFE_VERSION) and fid in SHOTVAR_FILMS
+
+
+def palacelife_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """PALACELIFE_VERSION cho mọi đoạn của cảnh sân cung toàn lời dẫn có thêm người sinh hoạt (người vẽ ở mọi khung)."""
+    if not palacelife_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    return PALACELIFE_VERSION if any(getattr(a, "palacelife", False) for a in r.life) else None
+
+
 INSRUN_VERSION = "insrun-1"
 # insrun-1: hai cận đạo cụ liền nhau (cùng nhịp "Cận giỏ…", "Cận mép vải…") → shot sau thành khung người đang có
 # mặt hoặc bối cảnh có sự sống; đạo cụ đứng yên không còn chiếm 20–40 s liền (22/12, báo cáo P47 ~2840 s, P19 ~43:00
@@ -1752,6 +1774,12 @@ class SceneRenderer:
                 a.cues, a.life, a.depth, a.x = [], "stand", 1.6, x
                 a.facing = 1 if x < 0.5 else -1
                 self.life.append(a)
+            if PALACELIFE_VERSION and palacelife_on(self.film, self.sp):
+                n0 = len(self.life)
+                self._life_people(guards=False, kit="K28", n_walk=1, spots=[0.36, 0.64], stand_depth=1.9,
+                                  walk_depth=2.4, id0=2)
+                for a in self.life[n0:]:
+                    a.palacelife = True
             return
         if (LIFE_TEMPLE and st.preset == "temple" and not self.stage_choice.get("borrowed") and not foreign
                 and not str(st.opts.get("variant", "")).startswith("noi")):
@@ -1763,7 +1791,7 @@ class SceneRenderer:
         kit = fkit or (self._army_kit() if guards else "K28")
         self._life_people(guards, kit, n_walk=2)
 
-    def _life_people(self, guards, kit, n_walk=2, walk_depth=None, spots=None, stand_depth=None):
+    def _life_people(self, guards, kit, n_walk=2, walk_depth=None, spots=None, stand_depth=None, id0=0):
         used = [a.x for ids in self.beat_cast.values() for a in (self.actors[i] for i in ids)]
         spots = spots or [0.14, 0.86, 0.30, 0.70]
         stand_x = next((x for x in spots if all(abs(x - u) >= 0.12 for u in used)), None)
@@ -1773,7 +1801,7 @@ class SceneRenderer:
         plan += [("walk", 0.0), ("walk", 0.5)][:n_walk]
         rnd = random.Random(self.seed * 31 + 7)
         for i, (mode, x) in enumerate(plan):
-            a = Actor(f"LIFE{i}", kit_id=kit, group=True, order=200 + i, unit="spear" if guards else "civilian",
+            a = Actor(f"LIFE{i + id0}", kit_id=kit, group=True, order=200 + i + id0, unit="spear" if guards else "civilian",
                       warnings=self.warn, asset_id="QC01", name="")
             if guards:
                 # lính đứng gác mang cung, lính tuần mang khiên (giáo của rig cầm ngang, chĩa vào người bên cạnh)
@@ -2014,7 +2042,7 @@ class SceneRenderer:
         """lifecam-1: khung người sinh hoạt trong cảnh lời dẫn — 'walk': máy lia theo một người đi trên bờ/đường
         (người ở 1/3 khung, chừa khoảng phía trước); 'stand': trung–toàn một người đứng gác/đứng làm việc."""
         W, H = self.W, self.H
-        if self.stage.interior:
+        if self.stage.interior and not any(getattr(a, "palacelife", False) for a in self.life):
             return False
         lo, hi = s.t0 - 0.3, s.t1 + 0.3
         if kind == "walk":
@@ -2484,7 +2512,7 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION)
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]

@@ -944,6 +944,9 @@ def task_hash(task, rver, names=None):
     lcam = lifecam_version(task)
     if lcam:            # cảnh lời dẫn: khung người sinh hoạt (lia theo người đi, người đứng), bỏ người bị mép cắt/chồng nhau
         obj["lifecam"] = lcam
+    plife = palacelife_version(task)
+    if plife:           # sân cung toàn lời dẫn: thêm văn quan đứng + người đi qua sân (chỉ phim chưa PASS)
+        obj["palacelife"] = plife
     irun = insrun_version(task)
     if irun:            # hai cận đạo cụ liền nhau → shot sau thành khung người/bối cảnh (chỉ phim chưa PASS)
         obj["insrun"] = irun
@@ -1381,6 +1384,17 @@ def shotvar_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.shotvar_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def palacelife_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "palacelife_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.palacelife_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def insrun_version(task):
