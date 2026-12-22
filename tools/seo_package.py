@@ -36,33 +36,55 @@ def hms(sec):
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
 
 
-def chapters(fid, plan):
-    """mốc chương theo cảnh của kịch bản (YouTube: mốc đầu 0:00, mỗi chương ≥ 10 s)."""
-    sp = jload(os.path.join(ROOT, "screenplay", "films", f"{fid}.json"))
+def _names(*fields):
+    """tách danh sách tên trong một trường ("Trần Bình Trọng, Trần Nhân Tông") thành từng tên."""
     out = []
-    for sc in sp["scenes"]:
-        t = float(sc["start"])
-        beats = sc.get("beat_timeline") or sc.get("beats") or []
-        if isinstance(beats, str):
-            try:
-                beats = json.loads(beats.replace("'", '"'))
-            except ValueError:
-                beats = []
-        first = ""
-        if beats:
-            b = beats[0]
-            first = b.get("description", "") if isinstance(b, dict) else str(b)
-        title = re.sub(r"\s+", " ", first).strip().rstrip(".") or sc["id"]
-        if out and t - out[-1]["t"] < 10:
-            continue
-        out.append({"t": t, "time": hms(t), "scene": sc["id"], "title": subs_numerals(title)[:70]})
-    if out:
-        out[0]["t"], out[0]["time"] = 0.0, "0:00"
+    for v in fields:
+        for n in re.split(r"\s*(?:,|;|/|\bvà\b)\s*", v or ""):
+            n = n.strip(" .")
+            if n and n not in out:
+                out.append(n)
     return out
 
 
+def _clean(s):
+    s = re.sub(r"\s*\([^)]*\)", "", s or "")          # "Thành Cổ Loa (vòng xoắn)" → "Thành Cổ Loa"
+    return re.sub(r"\s+", " ", s).strip(" .–-")
+
+
+def chapters(fid, plan):
+    """mốc chương theo cảnh của kịch bản (YouTube: mốc đầu 0:00, mỗi chương ≥ 10 s).
+
+    Tên chương lấy tên trận (cảnh có battle_ref) hoặc tên bối cảnh trong Bible, không lấy ghi chú đạo diễn
+    của nhịp (có mã nội bộ, chỉ dẫn máy quay — máy 3 báo 22/12). Cảnh dàn dựng hư cấu ghi rõ "cảnh hư cấu";
+    hai chương liền nhau trùng tên thì gộp."""
+    sp = jload(os.path.join(ROOT, "screenplay", "films", f"{fid}.json"))
+    settings = jload(os.path.join(ROOT, "data", "settings.json"))
+    battles = jload(os.path.join(ROOT, "data", "battles.json"))
+    out = []
+    for sc in sp["scenes"]:
+        t = float(sc["start"])
+        br = sc.get("battle_ref")
+        if br and br in battles:
+            title = _clean(battles[br].get("ten"))
+            if (battles[br].get("loai") != "Không giao chiến"     # "Giảng hòa" không phải một trận
+                    and not re.search(r"(?i)trận|đánh|chiến|vây|công|phá|tiến|rút|khởi nghĩa|truy", title)):
+                title = "Trận " + title                  # "Hàm Tử" → "Trận Hàm Tử", phân biệt với bối cảnh "Bến Hàm Tử"
+        else:
+            title = _clean((settings.get(sc.get("setting") or "") or {}).get("ten")) or "Bối cảnh"
+            if sc.get("label") == "dramatization":
+                title += " · cảnh hư cấu"
+        title = subs_numerals(title)[:70]
+        if out and (out[-1]["title"] == title or t - out[-1]["t"] < 10):
+            continue
+        out.append({"t": t, "time": hms(t), "scene": sc["id"], "title": title})
+    if out:
+        out[0]["t"], out[0]["time"] = 0.0, "0:00"
+    return out if len(out) >= 3 else []        # YouTube cần ít nhất 3 chương
+
+
 def keywords(f, sp):
-    kw = [f.get("chu_tuong"), f.get("doi_thu"), f.get("ten"), f.get("nam"), f.get("phan"),
+    kw = [*_names(f.get("chu_tuong"), f.get("doi_thu")), f.get("ten"), f.get("nam"), f.get("phan"),
           "lịch sử Việt Nam", "phim hoạt hình lịch sử", "sử Việt", "chiến tranh Việt Nam cổ trung đại"]
     for part in re.split(r"[–\-:]", f.get("ten", "")):
         kw.append(part.strip())
@@ -77,13 +99,12 @@ def keywords(f, sp):
 
 def hashtags(f):
     tags = ["#LịchSửViệtNam", "#SửViệt", "#PhimHoạtHìnhLịchSử"]
-    for name in (f.get("chu_tuong"),):
-        if name:
-            tags.append("#" + re.sub(r"\W+", "", name.title().replace(" ", "")))
+    for name in _names(f.get("chu_tuong"))[:3]:          # mỗi người một hashtag, không gộp tên
+        tags.append("#" + re.sub(r"\W+", "", name.title().replace(" ", "")))
     m = re.search(r"(\d{3,4})", subs_numerals(f.get("ten", "") + " " + (f.get("nam") or "")))
     if m:
         tags.append("#Năm" + m.group(1))
-    return tags[:6]
+    return tags[:8]
 
 
 def thumbnail(fid, mp4, title, sub, out_jpg, t):
@@ -155,13 +176,16 @@ def main():
     shutil.copyfile(srt, os.path.join(od, f"{fid}.srt"))
     ten = subs_numerals(f["ten"])
     title = f"{ten} | {f['phan']} | {SERIES}"
+    if len(title) > 100:                       # giữ "Phần N" như mẫu chung, bỏ tên phần dài
+        title = f"{ten} | {f['phan'].split('–')[0].strip()} | {SERIES}"
     if len(title) > 100:
         title = f"{ten} | {SERIES}"
     short = ten.split("–")[-1].strip()
     jpg = os.path.join(od, f"{fid}_thumbnail.jpg")
     t = args.frame if args.frame is not None else pick_frame(plan)
-    size = thumbnail(fid, mp4, short, f"{f.get('chu_tuong') or ''} · {subs_numerals(f.get('nam') or '')}".strip(" ·"),
-                     jpg, t)
+    lead = _names(f.get("chu_tuong"))
+    who = ", ".join(lead[:2]) + (" …" if len(lead) > 2 else "")      # dòng phụ ngắn, đọc được cỡ điện thoại
+    size = thumbnail(fid, mp4, short, f"{who} · {subs_numerals(f.get('nam') or '')}".strip(" ·"), jpg, t)
     chs = chapters(base, plan) if not fid.startswith("PILOT_") else []
     dur = plan["total_ms"] / 1000.0
     desc = [
