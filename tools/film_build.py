@@ -959,6 +959,11 @@ def task_hash(task, rver, names=None):
     hf = hatfit_version(task)
     if hf:
         obj["hatfit"] = hf
+    if task["seg"]["renderer"] == "film_scene" and task.get("film_plan_file"):
+        _fs = importlib.import_module("engine.film_scene")
+        co = _fs.clothonce_tag(None, task.get("dscene"), task.get("lscene")) if hasattr(_fs, "clothonce_tag") else None
+        if co:          # mô-típ tấm vải lặp: chỉ khung chèn lần đầu (P18)
+            obj["clothonce"] = co
     wg = wallguard_version(task)
     if wg:              # mặt thành Ung Châu: hàng lính gác sau lỗ châu mai; bờ hào lúc vây là quân Lý (chỉ P17)
         obj["wallguard"] = wg

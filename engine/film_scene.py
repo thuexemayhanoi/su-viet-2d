@@ -501,10 +501,11 @@ FIX65_FILMS = (SEAFLOOR_FILMS - frozenset({"P19"})       # phim chưa PASS lúc 
 HARBORLIFE_VERSION = "harborlife-1"   # bến có cầu tàu: người dân trên cầu tàu (P16 BC27, máy 2: bến lặp 12/45 khung)
 HARBOR_FOREIGN_KIT = {"BC27": "K13"}  # bến nước ngoài có cầu tàu: kit của người trên bến
 HARBOR_FILMS = frozenset({"P16", "T25", "T26",   # harborlife-1/harborins-1: P16 (máy 2 báo)
-                          "P20", "T32", "T33"})   # P20: bờ nam Như Nguyệt (máy chính, 12/43 khung sông trống)
+                          "P20", "T32", "T33",    # P20: bờ nam Như Nguyệt (máy chính, 12/43 khung sông trống)
+                          "P18", "T30"})          # P18: phòng tuyến sông Cầu ~12/47 khung sông trống; bến T30 (máy 4)
 # bờ sông phe mình có dải bờ gần: lính gác/đi tuần thay dân (BC31: phòng tuyến nhà Lý bờ nam sông Như Nguyệt 1077)
 RIVER_GUARD_KIT = {"BC31": "K14"}
-HARBOR_BATTLES = frozenset({"T25", "T26"})   # cảnh lời dẫn của trận P16 dựng bằng film_scene: khung thuyền gần (boatclose)
+HARBOR_BATTLES = frozenset({"T25", "T26", "T30"})   # cảnh lời dẫn của trận P16 dựng bằng film_scene: khung thuyền gần (boatclose)
 # cảnh sau khi thành bị chiếm / cảnh cố ý để trống: không thêm người đi tuần trên bến
 HARBORINS_VERSION = "harborins-1"   # bến bỏ trống (sau khi thành bị chiếm): xen khung cận đồ vật bỏ lại trên bến
 HARBOR_PROPS = ("basket", "oar", "pottery", "net", "sack")
@@ -526,10 +527,31 @@ WALLGUARD_SETS = {"BC30": dict(walk=0.4597, towers=((0.045, 0.120), (0.428, 0.57
 WALLGUARD_PRESIEGE = frozenset({"P17-S01", "P17-S02", "P17-S03"})
 WALLGUARD_FALLEN = frozenset({"P17-S09", "P17-S10", "P17-S11"})
 WALLGUARD_H = 0.07           # chiều cao người trên mặt thành (phần H): đầu, vai nhô trên lỗ châu mai
+# clothonce-1 (P18, máy 4 22/12 10:30): mô-típ "tay vô danh giũ/vắt tấm vải" lặp ở S03, S09, S12 thành ba khung chèn
+# chồng vải xanh đứng yên. Giữ khung chèn ở lần đầu (S03); hai lần sau dựng khung sân khấu (người, bờ sông).
+CLOTHONCE_VERSION = "clothonce-1"
+CLOTHONCE_SCENES = frozenset({"P18-S09", "P18-S12"})
+# harborquiet-1 (P18 T30-S03 ~1860–1884 s, máy 4): nhịp "mặt nước tĩnh" ở bến có cò thành chuỗi khung cò + thùng hàng
+# không người ~25 s. Ở phim chưa PASS này, khung lẻ trong chuỗi lời dẫn có người sinh hoạt dựng khung người đứng/đi.
+HARBORQUIET_VERSION = "harborquiet-1"
+HARBORQUIET_FILMS = frozenset({"P18", "T30"})
 # gourd-1 (P17-S03 06:00, máy 2): "Cận bầu nước trên đá" khớp chữ "nước" → khung chèn mặt nước gợn sóng phủ nửa khung
 # (máy 2 thấy "sương tím chỉ thấy mái thành"). Bầu nước là vật đựng: vẽ bình nước (DC12 dạng bình). Chỉ P17.
 GOURD_VERSION = "gourd-1"
 GOURD_FILMS = frozenset({"P17"})
+
+
+def clothonce_tag(film_plan, dscene, lscene):
+    """clothonce-1 / harborquiet-1: các luật riêng cho P18 (máy 4 22/12) — mọi cảnh lời dẫn của P18 và T30."""
+    if not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    sid = str(dscene.get("id", ""))
+    parts = []
+    if CLOTHONCE_VERSION and sid in CLOTHONCE_SCENES:
+        parts.append(CLOTHONCE_VERSION)
+    if HARBORQUIET_VERSION and sid.split("-")[0] in HARBORQUIET_FILMS:
+        parts.append(HARBORQUIET_VERSION)
+    return "+".join(parts) or None
 
 
 def wallguard_tag(film_plan, dscene, lscene):
@@ -3289,6 +3311,8 @@ class SceneRenderer:
         if GOURD_VERSION and "bầu nước" in text and "water" in props and self._fid() in GOURD_FILMS:
             props = ["pottery" if p == "water" else p for p in props]     # gourd-1: bầu nước là vật đựng
             s.doctext = "bình nước"                                       # DC12 dạng bình cổ cao
+        if CLOTHONCE_VERSION and props == ["cloth"] and str((self.sp or {}).get("id", "")) in CLOTHONCE_SCENES:
+            props = []                                                    # clothonce-1: không lặp khung chèn tấm vải
         if len(props) > 1 and "water" in props:
             props = [p for p in props if p != "water"]
         shot_cues = [self.cue_by_id[c] for c in s.cue_ids if c in self.cue_by_id]
@@ -3646,6 +3670,10 @@ class SceneRenderer:
                     return
                 if n % 6 == 4 and self._frame_life(s, "stand"):
                     self.shots_planned.append(s)
+                    return
+                if (HARBORQUIET_VERSION and n % 2 == 1 and self._fid() in HARBORQUIET_FILMS
+                        and (self._frame_life(s, "stand") or self._frame_life(s, "walk"))):
+                    self.shots_planned.append(s)          # harborquiet-1: khung lẻ có người
                     return
                 self.shots_planned.append(s)
         self._castlife_ok = False
