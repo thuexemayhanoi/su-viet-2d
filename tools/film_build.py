@@ -980,6 +980,9 @@ def task_hash(task, rver, names=None):
     inlift = inlift_version(task)
     if inlift:          # nội cảnh tối được nâng sáng (mức nâng trong thẻ): chỉ cảnh đó dựng lại
         obj["inlift"] = inlift
+    sbank = seabank_version(task)
+    if sbank:           # cảnh trận: người đi bộ đứng trên mặt biển → bờ gần/bờ xa; chỉ các cảnh đó dựng lại
+        obj["seabank"] = sbank
     moat = moat_version(task)
     if moat:            # người đứng lùi sâu hiện trên mặt hào/sông vẽ sẵn → giữ chân trên bờ gần: chỉ cảnh đó dựng lại
         obj["moat"] = moat
@@ -1143,6 +1146,14 @@ def bowgrip_version(task):
         return None
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.bowgrip_tag(plan, task.get("dscene"), task.get("lscene"))
+
+
+def seabank_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    return ba.seabank_tag(seg["battle_id"], seg["scene_id"]) if hasattr(ba, "seabank_tag") else None
 
 
 def moat_version(task):

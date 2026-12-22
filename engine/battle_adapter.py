@@ -529,6 +529,46 @@ def _r(v):
     return round(v, 2)
 
 
+SEABANK_VERSION = "seabank-1"    # biển/sông phủ từ mép trước: người đi bộ đứng trên mặt nước → mở bờ gần/bờ xa (22/12, P18 T30)
+
+
+def _seabank(groups, water):
+    """Dải nước bắt đầu sát máy (vd. biển BC27 [0, 400]) mà có nhóm đi bộ (vai diễn, lính, cờ) đứng trong dải đó:
+    nhóm gần → bờ gần (mép nước lùi ra sau họ, vẽ bờ đất); nhóm sau hàng thuyền → bờ xa (nước dừng trước họ);
+    nhóm lẫn giữa thuyền → về bờ gần. Thuyền bị lấn bờ được đẩy ra nước. Trả về (water, bank|None, đã_đổi)."""
+    if not SEABANK_VERSION or not water or water[0] >= 3:
+        return water, None, False
+    z0, z1 = water
+    boats = [g for g in groups if str(g["unit"]).startswith("boat_") and g.get("count", 0) > 0]
+    foot = [g for g in groups if not str(g["unit"]).startswith("boat_") and g.get("count", 0) > 0]
+    wet = [g for g in foot if g["area"][3] > z0 + 0.2 and g["area"][2] < z1 - 0.2]
+    if not wet:
+        return water, None, False
+    bz1 = max([g["area"][3] for g in boats], default=None)
+    far = [g for g in wet if bz1 is not None and g["area"][2] >= bz1 + 2.0]
+    near = [g for g in wet if g not in far]
+    shore, fz = None, None
+    if near:
+        close = [g["area"][3] for g in near if g["area"][2] < 8.0]
+        shore = max(4.0, (max(close) if close else 3.4) + 1.2)
+        for g in near:
+            if g["area"][2] >= 8.0:          # đứng giữa hàng thuyền: đưa về dải bờ gần
+                g["area"] = [g["area"][0], g["area"][1], _r(max(1.0, shore - 3.0)), _r(shore - 0.6)]
+        for g in boats:
+            if g["area"][2] < shore + 1.5:
+                d = shore + 1.5 - g["area"][2]
+                g["area"] = [g["area"][0], g["area"][1], _r(g["area"][2] + d), _r(g["area"][3] + d)]
+    if far:
+        fz = min(g["area"][2] for g in far) - 1.5
+        lo = max([g["area"][3] for g in boats] + [shore or z0]) + 2.0
+        if fz < lo:                          # bờ xa quá sát thuyền: lùi cả nhóm ra sau
+            d = lo - fz
+            for g in far:
+                g["area"] = [g["area"][0], g["area"][1], _r(g["area"][2] + d), _r(g["area"][3] + d)]
+            fz = lo
+    return [_r(shore if shore is not None else z0), _r(fz if fz is not None else z1)], shore, True
+
+
 def build_layout(ana, base, preset):
     """World groups, props and named spots for the scene."""
     width = base.get("width", 400)
@@ -696,6 +736,11 @@ def build_layout(ana, base, preset):
         bank = water[0]
     if noboat:
         ana["noboat"] = True
+    water, sb, changed = _seabank(groups, water)
+    if changed:
+        ana["seabank"] = True
+        if sb is not None:
+            bank = sb
     return dict(groups=groups, spots=spots, width=width, water=water, flag_kits=flag_kits[:3],
                 bank=bank, kit_a=kit_a)
 
@@ -1540,6 +1585,8 @@ def build_engine_script(battle_id, scene_plan, literary_scene):
     }
     if ana.get("noboat"):
         script["noboat"] = True
+    if ana.get("seabank"):
+        script["seabank"] = SEABANK_VERSION
     validate_script(script)
     return script
 
@@ -2360,6 +2407,22 @@ def textflip_tag(battle_id, scene_id):
         if best in TEXT_ASSETS:
             return TEXTFLIP_VERSION
     return None
+
+
+def seabank_tag(battle_id, scene_id):
+    """SEABANK_VERSION khi cảnh trận có người đi bộ đứng trong dải nước phủ từ mép trước (nay đứng trên bờ)."""
+    if not SEABANK_VERSION:
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    try:
+        script = build_engine_script(battle_id, sc, lit)
+    except Exception:
+        return None
+    return script.get("seabank")
 
 
 def closevar_tag(battle_id, scene_id):
