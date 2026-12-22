@@ -133,3 +133,4 @@ Trên container 4 nhân này: giọng (TTS fp32 + nhận dạng kiểm) khoảng
 56. Phát hành stagecast-1 + nightlife-1 (#56) 22/12 ~05:00, báo trước 4 máy 04:45. Công cụ asr 842fd2e (nghe lại khối rỗng). Máy 1: P08, P09 bản dựng lại PASS, đã gửi 04:1x–04:2x; đang P06 làm lại đầy đủ, lô P10→P01→P02→P03.
 57. Phát hành boatclose-1 (#58) 22/12 ~06:35, báo trước 06:17. Máy chính: P06, P01 bản dựng lại PASS, đã gửi 06:1x; P02 (qa + nghe), P03 (dựng) đang chạy. Máy chính khởi động lại 05:29 và 06:03: chạy lại từng bước, không chạy lô cho phim đã trộn (lô trộn lại → mất khúc ASR đã lưu).
 58. Phát hành walkground-1 (#59) 22/12 ~07:05, báo trước 06:48. Hỏi máy 3 về việc gửi P23 bản FAIL (chỉ gửi phim PASS).
+59. Phát hành NV064/NV065 rev 2 (#60, P14) cùng lampfit-1 + BC33 rev 4 (#61, P19) 22/12 ~07:25, báo trước máy 2 lúc 07:11. P02, P03 bản dựng lại PASS, đã gửi; dải P01–P10 xong. Máy chính đề nghị nhận P19, P20 của máy 2.
