@@ -258,8 +258,10 @@ def _layout():
         "ripples": [(r.uniform(0, PERIOD_U), r.uniform(0.05, 0.95), r.uniform(0.02, 0.07)) for _ in range(10)],
         "glitter": [(r.uniform(-0.06, 0.06), r.uniform(0.0, 1.0), r.uniform(0.01, 0.03)) for _ in range(8)],
         "mid_nipa": [(r.uniform(0, PERIOD_U), r.uniform(0.10, 0.16), r.randint(4, 6)) for _ in range(5)],
-        "near_nipa": [(0.05, 0.30, 6), (1.2, 0.36, 5), (2.1, 0.32, 7), (2.7, 0.40, 5)],
-        "near_palm": [(0.12, 0.40, 0.2), (1.05, 0.34, -0.25), (2.0, 0.44, 0.15)],
+        # rev 2 (22/12, báo cáo P47 máy 5): dứa nước/cau tiền cảnh cao 0,30–0,44 H, máy cận 1,6–2,5 lần phóng thành
+        # một bụi lá che giữa mọi khung (18/18 khung P47-S11) → thấp còn ~0,6 lần, mép bờ vẫn có cây
+        "near_nipa": [(0.05, 0.17, 6), (1.2, 0.21, 5), (2.1, 0.18, 7), (2.7, 0.22, 5)],
+        "near_palm": [(0.12, 0.25, 0.2), (1.05, 0.21, -0.25), (2.0, 0.27, 0.15)],
         "clouds": [(r.uniform(0, PERIOD_U), r.uniform(0.08, 0.26), r.uniform(0.05, 0.09)) for _ in range(6)],
         "stars": [(r.uniform(0, PERIOD_U), r.uniform(0.02, 0.40), r.uniform(0.6, 1.6)) for _ in range(24)],
         "props": [(0.62, "sampan", 0.70, 1.3), (2.05, "dang", 0.78, 1.4), (1.55, "sampan", 0.86, 1.1),

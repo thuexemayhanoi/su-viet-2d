@@ -355,6 +355,39 @@ def shotvar_on(film_plan, dscene):
     return bool(SHOTVAR_VERSION) and fid in SHOTVAR_FILMS
 
 
+INSRUN_VERSION = "insrun-1"
+# insrun-1: hai cận đạo cụ liền nhau (cùng nhịp "Cận giỏ…", "Cận mép vải…") → shot sau thành khung người đang có
+# mặt hoặc bối cảnh có sự sống; đạo cụ đứng yên không còn chiếm 20–40 s liền (22/12, báo cáo P47 ~2840 s, P19 ~43:00
+# giỏ tre không người; P18 tấm vải lặp ba lần). Cùng danh sách phim với shotvar-1 (phim chưa PASS).
+
+
+def insrun_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(INSRUN_VERSION) and fid in SHOTVAR_FILMS
+
+
+def insrun_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """INSRUN_VERSION khi lượt bỏ cận đạo cụ liền nhau đổi ít nhất một shot trong đoạn [t0, t1] (kể cả shot đổi theo
+    vì bộ đếm bố cục shotvar thay đổi)."""
+    global INSRUN_VERSION
+    if not insrun_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = INSRUN_VERSION
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        INSRUN_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        INSRUN_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
+        return INSRUN_VERSION
+    return None
+
+
 def shotvar_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """SHOTVAR_VERSION khi lượt chống lặp bố cục đổi ít nhất một shot trong đoạn [t0, t1]."""
     global SHOTVAR_VERSION
@@ -2416,6 +2449,9 @@ class SceneRenderer:
                 f = 1.3 if pe[2] < 1.7 else 0.78
                 s.cam0 = (s.cam0[0], s.cam0[1], s.cam0[2] * f)
                 s.cam1 = (s.cam1[0], s.cam1[1], s.cam1[2] * f)
+        if (INSRUN_VERSION and prev is not None and s.mode == "insert" and prev.mode == "insert"
+                and insrun_on(self.film, self.sp)):
+            self._insrun(s, idx)
         if SHOTVAR_VERSION and getattr(self, "_shotvar_on", False):
             self._shotvar(s, idx, prev)
         if s.mode == "stage" and not s.follow and s.cam0 is not None:
@@ -2423,6 +2459,20 @@ class SceneRenderer:
             if not s.subjects:
                 self._hide_cut(s)
         self._prev_shot = s
+
+    def _insrun(self, s, idx):
+        """cận đạo cụ thứ hai liền nhau → khung người đang có mặt (người nói/người gần nhất) hoặc bối cảnh có sự sống."""
+        cast = self.visible_actors(s.t0, s.bi)
+        s.mode, s.prop, s.variant = "stage", None, 0
+        s.insrun = True
+        if cast:
+            sub = self._active_of([a.id for a in cast], s)
+            if sub is not None:
+                self._frame_group(s, [sub], 2.3)
+            else:
+                self._frame_group(s, cast, 1.9 if len(cast) > 1 else 2.3)
+        else:
+            self._frame_poi(s, idx, z=1.6)
 
     def _prior_sigc(self):
         """bộ đếm bố cục sau cảnh (không phải trận) liền trước của phim: bố cục lặp qua nhiều cảnh cùng bối cảnh
@@ -2434,7 +2484,7 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film))
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
