@@ -344,9 +344,10 @@ SHOTVAR_VERSION = "shotvar-1"
 
 
 _SIGC_CACHE = {}
-# chỉ phim chưa qua duyệt hình (REVIEW_FAIL) hoặc chưa dựng lúc phát hành (22/12 ~01:40 UTC); phim đã PASS giữ bản đã duyệt
+# chỉ phim chưa qua duyệt hình (REVIEW_FAIL) hoặc chưa dựng lúc phát hành (22/12 01:23 UTC); phim đã PASS giữ bản đã duyệt.
+# Rút ra khi PASS trên mã cũ: P36 (máy 4, 01:18).
 SHOTVAR_FILMS = frozenset("P11 P12 P13 P14 P15 P16 P17 P18 P20 P23 P27 P45 P46 "
-                          "P19 P26 P29 P30 P33 P36 P37 P38 P39 P40 P47 P48 P49 P50".split())
+                          "P19 P26 P29 P30 P33 P37 P38 P39 P40 P47 P48 P49 P50".split())
 
 
 def shotvar_on(film_plan, dscene):
