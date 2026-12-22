@@ -41,6 +41,9 @@ FPS = 24
 NARRATOR = FC.NARRATOR
 CROWD_SPEAKERS = {"Quân lính"}
 AI_LABEL = "Giọng đọc tạo bằng AI (VieNeu-TTS)"
+# chủ dự án 22/12: lời dẫn không đọc tên preset giọng; MC tự xưng / nhắc người kể là "Sử Việt"
+SPOKEN_NAME_BANNED = "Ngọc Linh"
+SPOKEN_NAME_SELF = "Sử Việt"
 PILOT_ID = "PILOT_P13"
 PILOT_RANGE_S = (120.0, 180.0)
 
@@ -359,6 +362,10 @@ def build_plan(fid):
     if total != want or t != want:
         raise BuildError(f"{fid}: tổng {total / 60000:.3f} phút ≠ Matrix {minutes} phút — không dựng", EXIT_PLAN)
     _uniq_vids(cues)
+    spoken = [c["vid"] for c in cues if SPOKEN_NAME_BANNED in (c.get("text") or "")]
+    if spoken:
+        raise BuildError(f"{fid}: lời đọc còn tên '{SPOKEN_NAME_BANNED}' ({spoken[:4]}) — MC tự xưng/nhắc kênh là "
+                         f"'{SPOKEN_NAME_SELF}' (preset giọng vẫn là Ngọc Linh); sửa kịch bản", EXIT_PLAN)
     return _plan_doc(fid, D.get("title", ""), minutes, segs, cues, {"literary": lit_p, "director": dir_p})
 
 

@@ -1,0 +1,687 @@
+{
+ "from": "Ngọc Linh",
+ "to": "Sử Việt",
+ "requested": "chủ dự án 22/12: thay tên Ngọc Linh trong lời thuyết minh bằng Sử Việt; giọng TTS giữ preset Ngọc Linh",
+ "lines": [
+  {
+   "src": "films/P01.json",
+   "scene": "P01-S01",
+   "line": 7,
+   "speaker": "Ngọc Linh",
+   "start": 91,
+   "old": "Hôm nay, Ngọc Linh mời các bạn bước vào hai lớp của câu chuyện: một lớp là dấu tích lịch sử, một lớp là truyền thuyết. Chúng sẽ đi bên nhau, nhưng không thay thế nhau.",
+   "new": "Hôm nay, Sử Việt mời các bạn bước vào hai lớp của câu chuyện: một lớp là dấu tích lịch sử, một lớp là truyền thuyết. Chúng sẽ đi bên nhau, nhưng không thay thế nhau.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P01.json",
+   "scene": "P01-S15",
+   "line": 7,
+   "speaker": "Ngọc Linh",
+   "start": 2599,
+   "old": "Khi kể lịch sử Sử Việt, Ngọc Linh sẽ nhắc rõ nơi nào là sử liệu, nơi nào là truyền thuyết, nơi nào là hình ảnh và lời thoại được sáng tác để giúp khán giả hình dung. Lịch sử còn nhiều vấn đề chưa giải được; tôn trọng điều chưa biết cũng là một cách gìn giữ lịch sử.",
+   "new": "Khi kể lịch sử, Sử Việt sẽ nhắc rõ nơi nào là sử liệu, nơi nào là truyền thuyết, nơi nào là hình ảnh và lời thoại được sáng tác để giúp khán giả hình dung. Lịch sử còn nhiều vấn đề chưa giải được; tôn trọng điều chưa biết cũng là một cách gìn giữ lịch sử.",
+   "rewrite": true
+  },
+  {
+   "src": "films/P08.json",
+   "scene": "P08-S01",
+   "line": 0,
+   "speaker": "Ngọc Linh",
+   "start": 3.5,
+   "old": "Xin chào quý vị, tôi là Ngọc Linh. Trước mắt chúng ta là Hoan Châu, nơi núi, đồng và sông Lam nối nhau trong sương sớm.",
+   "new": "Xin chào quý vị, đây là Sử Việt. Trước mắt chúng ta là Hoan Châu, nơi núi, đồng và sông Lam nối nhau trong sương sớm.",
+   "rewrite": true
+  },
+  {
+   "src": "films/P16.json",
+   "scene": "P16-S01",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 140,
+   "old": "Qua từng chặng, Ngọc Linh sẽ cùng các bạn phân biệt điều sử sách ghi nhận với cảnh đời được nghệ thuật tái dựng. Lịch sử cần sự chính xác; một bộ phim còn cần cho thấy con người trong khoảng thời gian ấy sống ra sao.",
+   "new": "Qua từng chặng, Sử Việt sẽ cùng các bạn phân biệt điều sử sách ghi nhận với cảnh đời được nghệ thuật tái dựng. Lịch sử cần sự chính xác; một bộ phim còn cần cho thấy con người trong khoảng thời gian ấy sống ra sao.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P16.json",
+   "scene": "P16-S04",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 680,
+   "old": "Bây giờ câu chuyện đi vào chặng Khâm Châu. Ngọc Linh sẽ dùng một nhịp kể riêng cho phần này, sau đó mới trở lại đời sống và kết quả chung của chiến dịch.",
+   "new": "Bây giờ câu chuyện đi vào chặng Khâm Châu. Sử Việt sẽ dùng một nhịp kể riêng cho phần này, sau đó mới trở lại đời sống và kết quả chung của chiến dịch.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P16.json",
+   "scene": "P16-S04",
+   "line": 11,
+   "speaker": "Ngọc Linh",
+   "start": 708.5,
+   "old": "Sử liệu chỉ trả lời được một phần. Phần còn lại, Ngọc Linh sẽ nói rõ đâu là điều đã biết và đâu là khoảng trống.",
+   "new": "Sử liệu chỉ trả lời được một phần. Phần còn lại, Sử Việt sẽ nói rõ đâu là điều đã biết và đâu là khoảng trống.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P16.json",
+   "scene": "P16-S07",
+   "line": 6,
+   "speaker": "Ngọc Linh",
+   "start": 1475,
+   "old": "Ngọc Linh nhắc lại rằng hai địa danh Khâm và Liêm có liên hệ với chặng Ung Châu phía sau. Các mốc được kể theo trật tự nội dung của bộ phim, không giả vờ dựng lại mỗi giờ mỗi ngày tại thực địa.",
+   "new": "Sử Việt nhắc lại rằng hai địa danh Khâm và Liêm có liên hệ với chặng Ung Châu phía sau. Các mốc được kể theo trật tự nội dung của bộ phim, không giả vờ dựng lại mỗi giờ mỗi ngày tại thực địa.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P16.json",
+   "scene": "P16-S12",
+   "line": 3,
+   "speaker": "Ngọc Linh",
+   "start": 2625,
+   "old": "Tập tiếp theo dành cho Ung Châu. Ngọc Linh sẽ tựa vào những gì sử liệu cho biết, đồng thời để rõ các chi tiết chưa thể xác định. Nếu mốc thời gian hoặc kiến trúc chưa chắc chắn, bộ phim sẽ không biến hình minh họa thành kết luận.",
+   "new": "Tập tiếp theo dành cho Ung Châu. Sử Việt sẽ tựa vào những gì sử liệu cho biết, đồng thời để rõ các chi tiết chưa thể xác định. Nếu mốc thời gian hoặc kiến trúc chưa chắc chắn, bộ phim sẽ không biến hình minh họa thành kết luận.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P16.json",
+   "scene": "P16-S12",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 2686.75,
+   "old": "Cảm ơn các bạn đã cùng Ngọc Linh đi qua chặng đầu của chiến dịch năm một nghìn không trăm bảy mươi lăm. Hẹn gặp lại ở Ung Châu, trong tập tiếp theo.",
+   "new": "Cảm ơn các bạn đã cùng Sử Việt đi qua chặng đầu của chiến dịch năm một nghìn không trăm bảy mươi lăm. Hẹn gặp lại ở Ung Châu, trong tập tiếp theo.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P18.json",
+   "scene": "P18-S01",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 185,
+   "old": "Ngọc Linh sẽ lần lượt dẫn qua những địa danh được nhắc trong sử, chỉ dừng ở điều nguồn có thể hỗ trợ. Những người bình thường trong phần tái dựng sẽ có nhãn riêng; không phải ai xuất hiện trên màn hình cũng là một nhân chứng lịch sử.",
+   "new": "Sử Việt sẽ lần lượt dẫn qua những địa danh được nhắc trong sử, chỉ dừng ở điều nguồn có thể hỗ trợ. Những người bình thường trong phần tái dựng sẽ có nhãn riêng; không phải ai xuất hiện trên màn hình cũng là một nhân chứng lịch sử.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P18.json",
+   "scene": "P18-S13",
+   "line": 6,
+   "speaker": "Ngọc Linh",
+   "start": 2965,
+   "old": "Ngọc Linh hẹn các bạn ở chương kế tiếp, với câu chuyện được kể chậm, giữ đúng những gì đã biết và để những điều chưa chắc ở vị trí của chúng.",
+   "new": "Sử Việt hẹn các bạn ở chương kế tiếp, với câu chuyện được kể chậm, giữ đúng những gì đã biết và để những điều chưa chắc ở vị trí của chúng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P19.json",
+   "scene": "P19-S04",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 785,
+   "old": "Từ Như Nguyệt, câu chuyện cũng dẫn tới một phần ký ức văn học của dân tộc. Sau chặng lịch sử ấy, Ngọc Linh sẽ cùng các bạn tìm hiểu những câu thơ đã được truyền lại.",
+   "new": "Từ Như Nguyệt, câu chuyện cũng dẫn tới một phần ký ức văn học của dân tộc. Sau chặng lịch sử ấy, Sử Việt sẽ cùng các bạn tìm hiểu những câu thơ đã được truyền lại.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P19.json",
+   "scene": "P19-S12",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 2945,
+   "old": "Ngọc Linh sẽ kể tiếp chặng cuối, nơi câu chuyện không chỉ là kết quả trên chiến trường mà còn là việc làm thế nào để chiến tranh dừng lại. Đó là lúc ý nghĩa của những ngày bình thường mà hai nhân vật hư cấu luôn nhắc tới sẽ trở nên rõ hơn.",
+   "new": "Sử Việt sẽ kể tiếp chặng cuối, nơi câu chuyện không chỉ là kết quả trên chiến trường mà còn là việc làm thế nào để chiến tranh dừng lại. Đó là lúc ý nghĩa của những ngày bình thường mà hai nhân vật hư cấu luôn nhắc tới sẽ trở nên rõ hơn.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P20.json",
+   "scene": "P20-S01",
+   "line": 14,
+   "speaker": "Ngọc Linh",
+   "start": 185,
+   "old": "Ngọc Linh sẽ cùng các bạn nhìn lại cả kết quả ấy và ý nghĩa của việc chiến tranh chấm dứt. Một bản tóm lược lịch sử cần nói ai giành được mục tiêu, nhưng một bộ phim cũng cần hỏi đời sống con người được trả lại như thế nào.",
+   "new": "Sử Việt sẽ cùng các bạn nhìn lại cả kết quả ấy và ý nghĩa của việc chiến tranh chấm dứt. Một bản tóm lược lịch sử cần nói ai giành được mục tiêu, nhưng một bộ phim cũng cần hỏi đời sống con người được trả lại như thế nào.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P20.json",
+   "scene": "P20-S13",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 3245,
+   "old": "Ngọc Linh xin khép lại phần nhà Lý chống Tống tại đây. Những chương tiếp theo sẽ mở ra thời đại khác với bối cảnh và con người khác. Hãy nhớ điều giản dị của chiếc giỏ: những thứ người bình thường muốn giữ lại đôi khi chính là điều lịch sử lớn lao có ý nghĩa bảo vệ.",
+   "new": "Sử Việt xin khép lại phần nhà Lý chống Tống tại đây. Những chương tiếp theo sẽ mở ra thời đại khác với bối cảnh và con người khác. Hãy nhớ điều giản dị của chiếc giỏ: những thứ người bình thường muốn giữ lại đôi khi chính là điều lịch sử lớn lao có ý nghĩa bảo vệ.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P21.json",
+   "scene": "P21-S10",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2925,
+   "old": "Để hiểu ý nghĩa của thắng lợi ấy, hãy nhớ hình ảnh mở đầu: chiếc thước, tấm ván và lời hẹn. Ngọc Linh sẽ cùng các bạn tiếp tục câu chuyện Đông Bộ Đầu, nơi những ngày tưởng như mất đi cơ hội trở lại bình thường đi dần đến một kết quả khác.",
+   "new": "Để hiểu ý nghĩa của thắng lợi ấy, hãy nhớ hình ảnh mở đầu: chiếc thước, tấm ván và lời hẹn. Sử Việt sẽ cùng các bạn tiếp tục câu chuyện Đông Bộ Đầu, nơi những ngày tưởng như mất đi cơ hội trở lại bình thường đi dần đến một kết quả khác.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P22.json",
+   "scene": "P22-S07",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 1505,
+   "old": "Ngọc Linh mời các bạn tiếp tục theo dõi Đông Bộ Đầu trong mạch lịch sử năm một nghìn hai trăm năm mươi tám.",
+   "new": "Sử Việt mời các bạn tiếp tục theo dõi Đông Bộ Đầu trong mạch lịch sử năm một nghìn hai trăm năm mươi tám.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P23.json",
+   "scene": "P23-S07",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 1565,
+   "old": "Ngọc Linh mời các bạn theo dõi mốc Đông Bộ Đầu lần này trong đúng bối cảnh lịch sử của nó.",
+   "new": "Sử Việt mời các bạn theo dõi mốc Đông Bộ Đầu lần này trong đúng bối cảnh lịch sử của nó.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P23.json",
+   "scene": "P23-S11",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2625,
+   "old": "Hình ảnh tấm chiếu với nhiều nan đan vào nhau khép lại phần kể về sự tham gia việc chung. Ngọc Linh hẹn các bạn ở chương Nội Bàng và Vạn Kiếp, nơi chúng ta sẽ nhìn lại một giai đoạn bất lợi của cuộc kháng chiến.",
+   "new": "Hình ảnh tấm chiếu với nhiều nan đan vào nhau khép lại phần kể về sự tham gia việc chung. Sử Việt hẹn các bạn ở chương Nội Bàng và Vạn Kiếp, nơi chúng ta sẽ nhìn lại một giai đoạn bất lợi của cuộc kháng chiến.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P23.json",
+   "scene": "P23-S11",
+   "line": 17,
+   "speaker": "Ngọc Linh",
+   "start": 2691.75,
+   "old": "Cảm ơn các bạn đã đồng hành cùng Ngọc Linh trong chương này.",
+   "new": "Cảm ơn các bạn đã đồng hành cùng Sử Việt trong chương này.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P24.json",
+   "scene": "P24-S04",
+   "line": 14,
+   "speaker": "Ngọc Linh",
+   "start": 885,
+   "old": "Ngọc Linh mời các bạn theo dõi phần Nội Bàng, rồi chúng ta trở lại với bức tranh rộng hơn.",
+   "new": "Sử Việt mời các bạn theo dõi phần Nội Bàng, rồi chúng ta trở lại với bức tranh rộng hơn.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P24.json",
+   "scene": "P24-S11",
+   "line": 15,
+   "speaker": "Ngọc Linh",
+   "start": 3225,
+   "old": "Chương này kết thúc khi cục diện chưa ngã ngũ. Ngọc Linh hẹn các bạn ở Thiên Mạc, nơi câu chuyện về lòng trung nghĩa sẽ được đặt bên cạnh những biến động của thời đại.",
+   "new": "Chương này kết thúc khi cục diện chưa ngã ngũ. Sử Việt hẹn các bạn ở Thiên Mạc, nơi câu chuyện về lòng trung nghĩa sẽ được đặt bên cạnh những biến động của thời đại.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P25.json",
+   "scene": "P25-S11",
+   "line": 24,
+   "speaker": "Ngọc Linh",
+   "start": 2945,
+   "old": "Cuộc đối thoại thuộc về hai vai hư cấu. Còn trong lịch sử, năm một nghìn hai trăm tám mươi lăm chưa khép lại ở những biến động vừa qua. Những sự kiện tiếp theo sẽ dẫn đến giai đoạn phản công của nhà Trần. Ngọc Linh hẹn các bạn ở chương sau, khi cục diện của cuộc kháng chiến dần chuyển biến.",
+   "new": "Cuộc đối thoại thuộc về hai vai hư cấu. Còn trong lịch sử, năm một nghìn hai trăm tám mươi lăm chưa khép lại ở những biến động vừa qua. Những sự kiện tiếp theo sẽ dẫn đến giai đoạn phản công của nhà Trần. Sử Việt hẹn các bạn ở chương sau, khi cục diện của cuộc kháng chiến dần chuyển biến.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P26.json",
+   "scene": "P26-S13",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 2934.5,
+   "old": "Phim sẽ tiếp tục giữ nguyên tắc cũ: điều gì sử chưa ghi rõ, Ngọc Linh sẽ nói rõ là chưa rõ.",
+   "new": "Phim sẽ tiếp tục giữ nguyên tắc cũ: điều gì sử chưa ghi rõ, Sử Việt sẽ nói rõ là chưa rõ.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P26.json",
+   "scene": "P26-S13",
+   "line": 10,
+   "speaker": "Ngọc Linh",
+   "start": 2945,
+   "old": "Ngọc Linh hẹn các bạn ở Chương Dương, khi câu chuyện về cuộc kháng chiến còn gắn với kinh thành Thăng Long và những điều phải làm để giữ được thái bình.",
+   "new": "Sử Việt hẹn các bạn ở Chương Dương, khi câu chuyện về cuộc kháng chiến còn gắn với kinh thành Thăng Long và những điều phải làm để giữ được thái bình.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P27.json",
+   "scene": "P27-S10",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 2945,
+   "old": "Ngọc Linh hẹn các bạn ở Tây Kết, nơi những mốc còn lại của năm ấy sẽ dẫn tới đoạn kết của cuộc chiến.",
+   "new": "Sử Việt hẹn các bạn ở Tây Kết, nơi những mốc còn lại của năm ấy sẽ dẫn tới đoạn kết của cuộc chiến.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P27.json",
+   "scene": "P27-S10",
+   "line": 13,
+   "speaker": "Ngọc Linh",
+   "start": 2989.5,
+   "old": "Cảm ơn các bạn đã cùng Ngọc Linh đi qua chương Chương Dương và câu chuyện lấy lại kinh thành.",
+   "new": "Cảm ơn các bạn đã cùng Sử Việt đi qua chương Chương Dương và câu chuyện lấy lại kinh thành.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P28.json",
+   "scene": "P28-S12",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 3545,
+   "old": "Ngọc Linh hẹn các bạn ở Vân Đồn. Lần tới chúng ta sẽ trở về vùng biển và một địa danh có vai trò quan trọng đối với cuộc kháng chiến năm một nghìn hai trăm tám mươi tám.",
+   "new": "Sử Việt hẹn các bạn ở Vân Đồn. Lần tới chúng ta sẽ trở về vùng biển và một địa danh có vai trò quan trọng đối với cuộc kháng chiến năm một nghìn hai trăm tám mươi tám.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P29.json",
+   "scene": "P29-S04",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 885,
+   "old": "Ở phần tiếp theo, Ngọc Linh sẽ kể mạch lịch sử Vân Đồn với trọng tâm là kết quả và tác động của sự kiện. Hình ảnh vùng biển vẫn chỉ là minh họa, không phải một mô phỏng địa điểm thật.",
+   "new": "Ở phần tiếp theo, Sử Việt sẽ kể mạch lịch sử Vân Đồn với trọng tâm là kết quả và tác động của sự kiện. Hình ảnh vùng biển vẫn chỉ là minh họa, không phải một mô phỏng địa điểm thật.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P29.json",
+   "scene": "P29-S10",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 3225,
+   "old": "Ngọc Linh hẹn các bạn trong phần Thành không, quân đói. Chúng ta sẽ nhìn những biến động ấy qua sử liệu và qua một câu chuyện hư cấu về đời sống, trước khi chuyển đến chặng Bạch Đằng.",
+   "new": "Sử Việt hẹn các bạn trong phần Thành không, quân đói. Chúng ta sẽ nhìn những biến động ấy qua sử liệu và qua một câu chuyện hư cấu về đời sống, trước khi chuyển đến chặng Bạch Đằng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P30.json",
+   "scene": "P30-S09",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2325,
+   "old": "Ngọc Linh hẹn các bạn ở chương Bạch Đằng. Đó sẽ là một phần quan trọng để khép câu chuyện của cuộc kháng chiến lần thứ ba, trước khi chúng ta nhìn về những việc còn cần làm để gìn giữ cuộc sống trong thời bình.",
+   "new": "Sử Việt hẹn các bạn ở chương Bạch Đằng. Đó sẽ là một phần quan trọng để khép câu chuyện của cuộc kháng chiến lần thứ ba, trước khi chúng ta nhìn về những việc còn cần làm để gìn giữ cuộc sống trong thời bình.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P31.json",
+   "scene": "P31-S01",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 165,
+   "old": "Ngọc Linh mời các bạn bắt đầu bằng mặt nước, thay vì mở ngay một cảnh giao tranh. Dòng sông còn thuộc về đời sống của những người ở bên bờ.",
+   "new": "Sử Việt mời các bạn bắt đầu bằng mặt nước, thay vì mở ngay một cảnh giao tranh. Dòng sông còn thuộc về đời sống của những người ở bên bờ.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P31.json",
+   "scene": "P31-S11",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2625,
+   "old": "Ngọc Linh hẹn các bạn ở chương Bạch Đằng, để khép lại mạch nhà Trần ba lần chống quân xâm lược.",
+   "new": "Sử Việt hẹn các bạn ở chương Bạch Đằng, để khép lại mạch nhà Trần ba lần chống quân xâm lược.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P32.json",
+   "scene": "P32-S04",
+   "line": 10,
+   "speaker": "Ngọc Linh",
+   "start": 725,
+   "old": "Ngọc Linh mời các bạn theo dõi phần trận chính Bạch Đằng trong mạch kháng chiến lần thứ ba.",
+   "new": "Sử Việt mời các bạn theo dõi phần trận chính Bạch Đằng trong mạch kháng chiến lần thứ ba.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P32.json",
+   "scene": "P32-S10",
+   "line": 10,
+   "speaker": "Ngọc Linh",
+   "start": 3545,
+   "old": "Chúng ta sẽ chuyển qua nhiều thế hệ để tới nhà Hồ, năm một nghìn bốn trăm. Đây không phải sự kiện xảy ra ngay sau Bạch Đằng. Ngọc Linh hẹn các bạn ở một thời đại mới.",
+   "new": "Chúng ta sẽ chuyển qua nhiều thế hệ để tới nhà Hồ, năm một nghìn bốn trăm. Đây không phải sự kiện xảy ra ngay sau Bạch Đằng. Sử Việt hẹn các bạn ở một thời đại mới.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P33.json",
+   "scene": "P33-S01",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 165,
+   "old": "Hôm nay Ngọc Linh sẽ kể về nhà Hồ qua những biến động triều chính, cuộc xâm lược của nhà Minh và số phận của một thời đại. Hình thành đá ở đây là cách gợi không gian, không phải sự phục dựng đầy đủ của Tây Đô xưa.",
+   "new": "Hôm nay Sử Việt sẽ kể về nhà Hồ qua những biến động triều chính, cuộc xâm lược của nhà Minh và số phận của một thời đại. Hình thành đá ở đây là cách gợi không gian, không phải sự phục dựng đầy đủ của Tây Đô xưa.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P33.json",
+   "scene": "P33-S10",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 3245,
+   "old": "Ngọc Linh xin khép tập phim bằng hình thành đá và năm một nghìn bốn trăm linh bảy. Tập sau chúng ta sẽ tìm hiểu sự hình thành của Hậu Trần và chiến thắng Bô Cô.",
+   "new": "Sử Việt xin khép tập phim bằng hình thành đá và năm một nghìn bốn trăm linh bảy. Tập sau chúng ta sẽ tìm hiểu sự hình thành của Hậu Trần và chiến thắng Bô Cô.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P33.json",
+   "scene": "P33-S10",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 3287.25,
+   "old": "Cảm ơn các bạn đã đồng hành cùng Ngọc Linh trong tập phim này, và hẹn gặp lại ở chương tiếp theo của lịch sử dân tộc.",
+   "new": "Cảm ơn các bạn đã đồng hành cùng Sử Việt trong tập phim này, và hẹn gặp lại ở chương tiếp theo của lịch sử dân tộc.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P34.json",
+   "scene": "P34-S01",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 165,
+   "old": "Ngọc Linh sẽ cùng các bạn đi từ bối cảnh năm một nghìn bốn trăm linh bảy đến Bô Cô, rồi tìm hiểu những vấn đề chính trị sau thắng lợi.",
+   "new": "Sử Việt sẽ cùng các bạn đi từ bối cảnh năm một nghìn bốn trăm linh bảy đến Bô Cô, rồi tìm hiểu những vấn đề chính trị sau thắng lợi.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P34.json",
+   "scene": "P34-S11",
+   "line": 14,
+   "speaker": "Ngọc Linh",
+   "start": 3225,
+   "old": "Ngọc Linh xin dừng ở năm một nghìn bốn trăm linh chín. Bên cạnh niềm tự hào về Bô Cô, chúng ta còn có điều cần suy ngẫm về sự gắn kết của một phong trào trong hoàn cảnh đầy biến động.",
+   "new": "Sử Việt xin dừng ở năm một nghìn bốn trăm linh chín. Bên cạnh niềm tự hào về Bô Cô, chúng ta còn có điều cần suy ngẫm về sự gắn kết của một phong trào trong hoàn cảnh đầy biến động.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P35.json",
+   "scene": "P35-S10",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2925,
+   "old": "Các tập tới sẽ chuyển sang một thời kỳ mới, với khởi nghĩa Lam Sơn từ năm một nghìn bốn trăm mười tám. Đó là câu chuyện tiếp nối trong lịch sử chống Minh, không phải kết quả xảy ra ngay trong năm Trùng Quang. Ngọc Linh xin hẹn các bạn ở phần tiếp theo.",
+   "new": "Các tập tới sẽ chuyển sang một thời kỳ mới, với khởi nghĩa Lam Sơn từ năm một nghìn bốn trăm mười tám. Đó là câu chuyện tiếp nối trong lịch sử chống Minh, không phải kết quả xảy ra ngay trong năm Trùng Quang. Sử Việt xin hẹn các bạn ở phần tiếp theo.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P35.json",
+   "scene": "P35-S10",
+   "line": 17,
+   "speaker": "Ngọc Linh",
+   "start": 2991,
+   "old": "Cảm ơn các bạn đã kiên nhẫn cùng Ngọc Linh đọc chậm từng trang của chặng đường này.",
+   "new": "Cảm ơn các bạn đã kiên nhẫn cùng Sử Việt đọc chậm từng trang của chặng đường này.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P36.json",
+   "scene": "P36-S01",
+   "line": 7,
+   "speaker": "Ngọc Linh",
+   "start": 95,
+   "old": "Vùng Lam Sơn ở Thanh Hóa trở thành nơi gắn với một phong trào mới. Người đứng đầu là Lê Lợi. Tên đất ấy về sau cũng trở thành tên của cuộc khởi nghĩa kéo dài qua nhiều năm. Để hiểu hành trình ấy, Ngọc Linh xin mời các bạn bắt đầu bằng câu chuyện về đời sống, về mối liên hệ giữa những con người trong một cộng đồng.",
+   "new": "Vùng Lam Sơn ở Thanh Hóa trở thành nơi gắn với một phong trào mới. Người đứng đầu là Lê Lợi. Tên đất ấy về sau cũng trở thành tên của cuộc khởi nghĩa kéo dài qua nhiều năm. Để hiểu hành trình ấy, Sử Việt xin mời các bạn bắt đầu bằng câu chuyện về đời sống, về mối liên hệ giữa những con người trong một cộng đồng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P36.json",
+   "scene": "P36-S13",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2585,
+   "old": "Những ngày tiếp theo còn khó khăn hơn. Tập sau, Ngọc Linh xin mời các bạn trở lại cùng một thời kỳ, để nghe câu chuyện Lê Lai và những ký ức được nhiều thế hệ gìn giữ. Hãy nhớ, mốc năm là điểm tựa của lịch sử; còn mỗi cảnh đời tưởng tượng giúp ta cảm nhận mà không thay thế nguồn tư liệu.",
+   "new": "Những ngày tiếp theo còn khó khăn hơn. Tập sau, Sử Việt xin mời các bạn trở lại cùng một thời kỳ, để nghe câu chuyện Lê Lai và những ký ức được nhiều thế hệ gìn giữ. Hãy nhớ, mốc năm là điểm tựa của lịch sử; còn mỗi cảnh đời tưởng tượng giúp ta cảm nhận mà không thay thế nguồn tư liệu.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P37.json",
+   "scene": "P37-S01",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 95,
+   "old": "Tập hôm nay mang tên Lê Lai. Trong ký ức lịch sử, ông gắn với sự hy sinh đã giúp bảo toàn phong trào. Nhưng để hiểu vì sao tên ông được nhiều thế hệ tưởng nhớ, chúng ta cần trở về hoàn cảnh của buổi đầu, phân biệt câu chuyện được truyền lại với những chi tiết đã có nguồn rõ ràng. Ngọc Linh sẽ vừa theo dõi phần sự kiện, vừa mở một lớp hồi tưởng hư cấu ở thời gian về sau.",
+   "new": "Tập hôm nay mang tên Lê Lai. Trong ký ức lịch sử, ông gắn với sự hy sinh đã giúp bảo toàn phong trào. Nhưng để hiểu vì sao tên ông được nhiều thế hệ tưởng nhớ, chúng ta cần trở về hoàn cảnh của buổi đầu, phân biệt câu chuyện được truyền lại với những chi tiết đã có nguồn rõ ràng. Sử Việt sẽ vừa theo dõi phần sự kiện, vừa mở một lớp hồi tưởng hư cấu ở thời gian về sau.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P37.json",
+   "scene": "P37-S12",
+   "line": 17,
+   "speaker": "Ngọc Linh",
+   "start": 2605,
+   "old": "Ngọc Linh xin hẹn các bạn ở tập sau. Chiếc khăn và cuốn sổ trong hồi tưởng là hư cấu nghệ thuật, còn cái tên Lê Lai được giữ trong lịch sử và sự tưởng nhớ của nhiều thế hệ.",
+   "new": "Sử Việt xin hẹn các bạn ở tập sau. Chiếc khăn và cuốn sổ trong hồi tưởng là hư cấu nghệ thuật, còn cái tên Lê Lai được giữ trong lịch sử và sự tưởng nhớ của nhiều thế hệ.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P37.json",
+   "scene": "P37-S12",
+   "line": 24,
+   "speaker": "Ngọc Linh",
+   "start": 2686.75,
+   "old": "Cảm ơn các bạn đã cùng Ngọc Linh đi qua câu chuyện về Lê Lai, một cái tên nhỏ trên trang sách nhưng lớn trong lòng người.",
+   "new": "Cảm ơn các bạn đã cùng Sử Việt đi qua câu chuyện về Lê Lai, một cái tên nhỏ trên trang sách nhưng lớn trong lòng người.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P38.json",
+   "scene": "P38-S11",
+   "line": 12,
+   "speaker": "Ngọc Linh",
+   "start": 2325,
+   "old": "Ngọc Linh xin khép tập ở mốc hòa hoãn. Căn nhà, giỏ gốm và chiếc bát là lớp hư cấu nối tiếp từ tập đầu. Sử liệu và những nhân vật được xác nhận vẫn đứng ở phần niên biểu riêng.",
+   "new": "Sử Việt xin khép tập ở mốc hòa hoãn. Căn nhà, giỏ gốm và chiếc bát là lớp hư cấu nối tiếp từ tập đầu. Sử liệu và những nhân vật được xác nhận vẫn đứng ở phần niên biểu riêng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P39.json",
+   "scene": "P39-S11",
+   "line": 13,
+   "speaker": "Ngọc Linh",
+   "start": 3225,
+   "old": "Ngọc Linh hẹn các bạn ở chương năm một nghìn bốn trăm hai mươi lăm. Tập phim hôm nay đã nối ba phần sự kiện vào một mạch, không đếm lặp thời lượng hoặc kết quả. Những nhân vật làm chiếu là hư cấu, còn các địa danh được giữ theo tư liệu và ghi chú khảo chứng.",
+   "new": "Sử Việt hẹn các bạn ở chương năm một nghìn bốn trăm hai mươi lăm. Tập phim hôm nay đã nối ba phần sự kiện vào một mạch, không đếm lặp thời lượng hoặc kết quả. Những nhân vật làm chiếu là hư cấu, còn các địa danh được giữ theo tư liệu và ghi chú khảo chứng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P40.json",
+   "scene": "P40-S01",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 125,
+   "old": "Ngọc Linh mời các bạn theo dõi câu chuyện Tây Đô, rồi chuyển đến Tân Bình và Thuận Hóa trong cùng năm một nghìn bốn trăm hai mươi lăm.",
+   "new": "Sử Việt mời các bạn theo dõi câu chuyện Tây Đô, rồi chuyển đến Tân Bình và Thuận Hóa trong cùng năm một nghìn bốn trăm hai mươi lăm.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P40.json",
+   "scene": "P40-S11",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 2645,
+   "old": "Ngọc Linh xin hẹn gặp lại. Chiếc sạp và hai nhân vật vừa xuất hiện là hư cấu; các tên địa danh và nhân vật lịch sử được đặt riêng trong niên biểu. Cảm ơn các bạn đã cùng theo dõi chặng đầu của khởi nghĩa Lam Sơn.",
+   "new": "Sử Việt xin hẹn gặp lại. Chiếc sạp và hai nhân vật vừa xuất hiện là hư cấu; các tên địa danh và nhân vật lịch sử được đặt riêng trong niên biểu. Cảm ơn các bạn đã cùng theo dõi chặng đầu của khởi nghĩa Lam Sơn.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P41.json",
+   "scene": "P41-S01",
+   "line": 6,
+   "speaker": "Ngọc Linh",
+   "start": 95,
+   "old": "Tựa đề ba đạo Bắc tiến là cách nhận diện một bước chuyển của cuộc khởi nghĩa. Tập này không cần dựng một bản đồ bố trí quân cụ thể để người xem hiểu ý nghĩa lịch sử của sự kiện. Ngọc Linh mời các bạn nhìn vào sự thay đổi của thời đại qua những ghi chép, và qua một câu chuyện hư cấu về hai người ở một làng nhỏ.",
+   "new": "Tựa đề ba đạo Bắc tiến là cách nhận diện một bước chuyển của cuộc khởi nghĩa. Tập này không cần dựng một bản đồ bố trí quân cụ thể để người xem hiểu ý nghĩa lịch sử của sự kiện. Sử Việt mời các bạn nhìn vào sự thay đổi của thời đại qua những ghi chép, và qua một câu chuyện hư cấu về hai người ở một làng nhỏ.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P41.json",
+   "scene": "P41-S11",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 2345,
+   "old": "Ngọc Linh xin mời các bạn theo dõi phần tiếp theo.",
+   "new": "Sử Việt xin mời các bạn theo dõi phần tiếp theo.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P41.json",
+   "scene": "P41-S12",
+   "line": 27,
+   "speaker": "Ngọc Linh",
+   "start": 2688.5,
+   "old": "Cảm ơn các bạn đã đồng hành cùng Ngọc Linh và Sử Việt hai đê trong tập Lam Sơn, ba đạo Bắc tiến.",
+   "new": "Cảm ơn các bạn đã đồng hành cùng Sử Việt hai đê trong tập Lam Sơn, ba đạo Bắc tiến.",
+   "rewrite": true
+  },
+  {
+   "src": "films/P42.json",
+   "scene": "P42-S06",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 1025,
+   "old": "Ngọc Linh xin mời các bạn theo dõi phần Tốt Động–Chúc Động.",
+   "new": "Sử Việt xin mời các bạn theo dõi phần Tốt Động–Chúc Động.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P42.json",
+   "scene": "P42-S14",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 3577,
+   "old": "Nhãn năm một nghìn bốn trăm hai mươi bảy đã hiện lên, mở ra những trang mà các bạn sẽ cùng Ngọc Linh lật tiếp.",
+   "new": "Nhãn năm một nghìn bốn trăm hai mươi bảy đã hiện lên, mở ra những trang mà các bạn sẽ cùng Sử Việt lật tiếp.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P43.json",
+   "scene": "P43-S03",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 485,
+   "old": "Ở đây, Ngọc Linh sẽ kể vai trò của văn thư, còn những lời nhân vật trong lớp truyện hư cấu vẫn được ghi nhãn riêng.",
+   "new": "Ở đây, Sử Việt sẽ kể vai trò của văn thư, còn những lời nhân vật trong lớp truyện hư cấu vẫn được ghi nhãn riêng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P43.json",
+   "scene": "P43-S12",
+   "line": 10,
+   "speaker": "Ngọc Linh",
+   "start": 2945,
+   "old": "Ngọc Linh hẹn gặp các bạn ở chương Chi Lăng.",
+   "new": "Sử Việt hẹn gặp các bạn ở chương Chi Lăng.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P44.json",
+   "scene": "P44-S12",
+   "line": 0,
+   "speaker": "Ngọc Linh",
+   "start": 3485,
+   "old": "Ngọc Linh xin hẹn các bạn ở chương kết của phần Lam Sơn. Hãy giữ đúng tên đất, đúng mốc năm và nhớ rằng một địa danh có thể được kể nhiều lần mà không trở thành nhiều sự kiện lịch sử.",
+   "new": "Sử Việt xin hẹn các bạn ở chương kết của phần Lam Sơn. Hãy giữ đúng tên đất, đúng mốc năm và nhớ rằng một địa danh có thể được kể nhiều lần mà không trở thành nhiều sự kiện lịch sử.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P44.json",
+   "scene": "P44-S12",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 3588,
+   "old": "Cảm ơn các bạn đã đồng hành cùng Ngọc Linh qua những dãy núi của Chi Lăng, và hẹn gặp lại.",
+   "new": "Cảm ơn các bạn đã đồng hành cùng Sử Việt qua những dãy núi của Chi Lăng, và hẹn gặp lại.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P45.json",
+   "scene": "P45-S01",
+   "line": 8,
+   "speaker": "Ngọc Linh",
+   "start": 125,
+   "old": "Ngọc Linh mời các bạn theo dõi chương kết của cuộc khởi nghĩa Lam Sơn.",
+   "new": "Sử Việt mời các bạn theo dõi chương kết của cuộc khởi nghĩa Lam Sơn.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P45.json",
+   "scene": "P45-S13",
+   "line": 0,
+   "speaker": "Ngọc Linh",
+   "start": 3485,
+   "old": "Ngọc Linh xin khép lại mười chương của khởi nghĩa Lam Sơn. Mong người xem ghi nhớ những mốc lịch sử, đồng thời trân trọng giá trị của hòa bình và công việc xây dựng cuộc sống sau chiến tranh. Câu chuyện tiếp theo sẽ chuyển sang một thời đại khác, với niên biểu mới.",
+   "new": "Sử Việt xin khép lại mười chương của khởi nghĩa Lam Sơn. Mong người xem ghi nhớ những mốc lịch sử, đồng thời trân trọng giá trị của hòa bình và công việc xây dựng cuộc sống sau chiến tranh. Câu chuyện tiếp theo sẽ chuyển sang một thời đại khác, với niên biểu mới.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P45.json",
+   "scene": "P45-S13",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 3588.25,
+   "old": "Cảm ơn quý vị đã đồng hành cùng Ngọc Linh suốt chặng đường Lam Sơn. Hẹn gặp lại ở thời đại tiếp theo.",
+   "new": "Cảm ơn quý vị đã đồng hành cùng Sử Việt suốt chặng đường Lam Sơn. Hẹn gặp lại ở thời đại tiếp theo.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P46.json",
+   "scene": "P46-S12",
+   "line": 15,
+   "speaker": "Ngọc Linh",
+   "start": 2555,
+   "old": "Ngọc Linh xin khép lại chương đầu của Tây Sơn ở đây. Chương tiếp theo chuyển tới những biến động tại Gia Định trong hai năm một nghìn bảy trăm tám mươi bốn và một nghìn bảy trăm tám mươi lăm.",
+   "new": "Sử Việt xin khép lại chương đầu của Tây Sơn ở đây. Chương tiếp theo chuyển tới những biến động tại Gia Định trong hai năm một nghìn bảy trăm tám mươi bốn và một nghìn bảy trăm tám mươi lăm.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P47.json",
+   "scene": "P47-S12",
+   "line": 28,
+   "speaker": "Ngọc Linh",
+   "start": 3285.5,
+   "old": "Cảm ơn quý vị đã cùng Ngọc Linh đi qua những mùa nước sông Tiền. Hẹn gặp lại quý vị ở chương Bắc Hà.",
+   "new": "Cảm ơn quý vị đã cùng Sử Việt đi qua những mùa nước sông Tiền. Hẹn gặp lại quý vị ở chương Bắc Hà.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P48.json",
+   "scene": "P48-S13",
+   "line": 0,
+   "speaker": "Ngọc Linh",
+   "start": 2825,
+   "old": "Những biến động cuối Mậu Thân dẫn tới Tết Kỷ Dậu. Đây là điểm chuyển giữa hai chương, không phải cùng một sự kiện. Ngọc Linh mời các bạn theo dõi phần Hà Hồi, Ngọc Hồi.",
+   "new": "Những biến động cuối Mậu Thân dẫn tới Tết Kỷ Dậu. Đây là điểm chuyển giữa hai chương, không phải cùng một sự kiện. Sử Việt mời các bạn theo dõi phần Hà Hồi, Ngọc Hồi.",
+   "rewrite": false
+  },
+  {
+   "src": "films/P50.json",
+   "scene": "P50-S13",
+   "line": 9,
+   "speaker": "Ngọc Linh",
+   "start": 3485,
+   "old": "Trong chương cuối, chúng ta biết thêm một thắng lợi lớn, nhưng cũng gặp những câu hỏi còn cần nghiên cứu. Xin giữ sự tò mò đó khi đọc sách và nghe những câu chuyện khác. Ngọc Linh xin khép lại bộ phim ở năm một nghìn bảy trăm tám mươi chín.",
+   "new": "Trong chương cuối, chúng ta biết thêm một thắng lợi lớn, nhưng cũng gặp những câu hỏi còn cần nghiên cứu. Xin giữ sự tò mò đó khi đọc sách và nghe những câu chuyện khác. Sử Việt xin khép lại bộ phim ở năm một nghìn bảy trăm tám mươi chín.",
+   "rewrite": false
+  },
+  {
+   "src": "battles/T81.json",
+   "scene": "T81-S06",
+   "line": 4,
+   "speaker": "Ngọc Linh",
+   "start": 658,
+   "old": "Ngọc Linh xin khép lại phần chiến trường của câu chuyện Sử Việt bằng hình ảnh con sông chảy qua những làng quê. Điều quý giá nhất của việc giữ nước là để người dân được sống và xây dựng quê hương trong hòa bình.",
+   "new": "Sử Việt xin khép lại phần chiến trường của câu chuyện bằng hình ảnh con sông chảy qua những làng quê. Điều quý giá nhất của việc giữ nước là để người dân được sống và xây dựng quê hương trong hòa bình.",
+   "rewrite": true
+  }
+ ]
+}

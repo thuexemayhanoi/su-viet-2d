@@ -87,7 +87,8 @@ CÁCH LÀM
 - Không cần trả mọi khe nếu khe đó không hợp có lời (ví dụ khoảnh khắc lặng có chủ ý), nhưng cảnh vẫn phải đủ lời.
 
 NGƯỜI NÓI VÀ NHÃN
-- Lời dẫn: speaker "Ngọc Linh". Ngọc Linh là MC duy nhất.
+- Lời dẫn: speaker "Ngọc Linh" (tên preset giọng, MC duy nhất). Trong chữ được ĐỌC, không bao giờ viết "Ngọc Linh";
+  khi người kể tự xưng hay nhắc chính mình, dùng "Sử Việt" (ví dụ "Sử Việt mời các bạn…", "cùng Sử Việt").
 - Thoại: speaker chỉ được lấy trong danh sách "người nói được phép" của tệp (ghi đúng mã). Không tạo người nói mới.
   Thoại là hư cấu nghệ thuật; máy tự gắn nhãn.
 

@@ -221,7 +221,7 @@ def main():
         *(["Chương:"] + [f"{c['time']} {c['title']}" for c in chs] + [""] if chs else []),
         "Lưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. "
         "Chi tiết truyền thuyết được nói rõ là truyền thuyết.",
-        "Giọng dẫn chuyện được tạo bằng AI (VieNeu-TTS, giọng Ngọc Linh).",
+        "Giọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).",
         f"Nguồn tham khảo chính: {f.get('nguon') or ', '.join(sp.get('sources', []))}.",
         "",
         " ".join(hashtags(f)),

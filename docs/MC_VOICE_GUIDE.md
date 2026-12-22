@@ -4,7 +4,9 @@ Quy định sản xuất bắt buộc, cập nhật 20/12/2026 theo yêu cầu c
 
 ## 1. Danh tính giọng MC
 
-- Tên hiển thị và cấu hình `narrator`: `Ngọc Linh`.
+- Tên hiển thị và cấu hình `narrator`: `Ngọc Linh` (preset giọng).
+- Chữ được đọc (lời dẫn, phụ đề) không nhắc tên `Ngọc Linh`; MC tự xưng / nhắc người kể là `Sử Việt` (chủ dự án 22/12).
+  `film_build plan` chặn câu đọc tên preset; phim đã dựng vá bằng `tools/name_patch.py`.
 - Engine: VieNeu-TTS v3 Turbo, chạy offline trên CPU. Dùng đúng preset hoặc bản tham chiếu Ngọc Linh của bộ VieNeu-TTS/repo `video-youtube` đã được phép sử dụng; kiểm tra thực tế preset có tồn tại, không tự đặt tên giả.
 - Phong cách nữ thuyết minh lịch sử: tự nhiên, trang nghiêm nhưng gần gũi, có nhịp ngắt, nhấn đúng trọng âm, không đọc đều như robot. Giữ cùng giọng, tông và nhịp qua toàn series; tốc độ mặc định 1.0, chỉnh nhẹ theo câu, không ép tốc độ làm méo phát âm.
 - Tiếng hô/nhân vật và hiệu ứng âm thanh có thể dùng giọng riêng theo kịch bản, nhưng không thay MC. Không dùng MiniMax/Edge TTS/gTTS/giọng hệ điều hành hoặc fallback giọng mặc định. Không TTS trả phí.

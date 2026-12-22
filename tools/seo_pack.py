@@ -33,7 +33,7 @@ MODEL = CD.MODEL
 MAX_TOKENS = 4000
 SERIES = "Sử Việt 2D"
 NARRATOR = "Ngọc Linh"
-AI_NOTE = ("Phim hoạt hình 2D minh họa lịch sử. Giọng dẫn chuyện MC Ngọc Linh được tạo bằng công nghệ "
+AI_NOTE = ("Phim hoạt hình 2D minh họa lịch sử. Giọng dẫn chuyện Sử Việt được tạo bằng công nghệ "
            "trí tuệ nhân tạo (VieNeu-TTS); hình ảnh là tái hiện ước lệ, lời thoại nhân vật là hư cấu nghệ thuật.")
 LEGEND_NOTE = "Các chi tiết truyền thuyết được ghi rõ nhãn \"truyền thuyết\" trong phim."
 
