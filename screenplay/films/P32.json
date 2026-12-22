@@ -1,0 +1,755 @@
+{
+  "id": "P32",
+  "title": "Nguyên Mông lần 3 – Bạch Đằng 1288",
+  "minutes": 60,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC22",
+    "BC36",
+    "BC40",
+    "BC47",
+    "K15",
+    "K16",
+    "NV090",
+    "NV091",
+    "NV092",
+    "NV098",
+    "NV101",
+    "NV102",
+    "NV112",
+    "NV114",
+    "NV117",
+    "NV118"
+  ],
+  "sources": [
+    "S57",
+    "S58",
+    "S59"
+  ],
+  "context": "Năm 1288, thắng lợi Bạch Đằng và thất bại chung của cuộc xâm lược nhà Nguyên đánh dấu chặng kết thúc ba cuộc kháng chiến của nhà Trần.",
+  "outcome": "Quân Nguyên phải rút, cuộc kháng chiến lần thứ ba kết thúc. Giữ kết quả độc lập và ý nghĩa hậu chiến; không nói mọi căng thẳng, bang giao chấm dứt ngay.",
+  "historical_limits": "Không mô tả cách đánh, giờ, tọa độ, hành động, trình tự, phương thức vũ khí hay số thương vong. T50 và T51 là hai chặng theo Bible, T49 là dẫn nhập, không tính trùng. Nguồn S58 nêu các tướng bị bắt, không dựng cảnh bắt giữ đối thoại. Nguyễn Khoái/Đỗ Hành gắn với ghi chép Bạch Đằng; không tự gán Nguyễn Khoái hay Phạm Ngũ Lão vai trực tiếp ở Nội Bàng. Không đồng nhất bãi cọc khảo cổ với một sơ đồ duy nhất. S58 có chi tiết Văn Hổ cần tiếp tục so sánh với Vân Đồn.",
+  "pronunciation": "Đọc năm bằng chữ; Bạch Đằng, Cao Quỳ, Trần Quốc Tuấn, Hồ Quý Ly, Đa Bang, Hồ Nguyên Trừng, Bô Cô, Đặng Tất, Nguyễn Cảnh Chân, Trùng Quang; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần duyệt nguồn Nguyên và niên biểu trước khi nghiệm thu T50/T51. Không render mô hình Bạch Đằng 938 thành 1288; chưa xác nhận variant BC22 và T51.",
+    "Kiểm chính tả Tích Lệ Cơ Ngọc, tên phiên âm Phàn Tiếp; không khẳng định tình tiết bắt giữ ngoài nguồn. Cần cảnh dân sự/hậu chiến và casting A/B.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S57/S58/S59; dùng kết quả và nhân vật, không chiến thuật."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Ba hồi bối cảnh, thắng lợi và hậu chiến; chiếc hộp thẻ lịch sử từ P31."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh chốt ba cuộc kháng chiến và chuyển nhà Hồ."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai vai hư cấu, lời không phải lời thật của vua tướng."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Dòng nước, niên biểu, thẻ nguồn; tránh cảnh trùng lặp."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T50/T51 mỗi lần 1, P31 dẫn nhập; phân 938/1288."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Variant asset, voice, lịch sử cần kiểm."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "60 phút = 34 phút trận +26 phút riêng, cần duyệt nhịp."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng tản trên nước lặng, tông 1288 riêng dự kiến",
+      "audio_direction": "Nước, gió và nhạc chủ đề nối P31",
+      "beats": [
+        "Mở mảnh giấy ghi 1288 rồi hòa hình mặt sông",
+        "Thẻ tiếp nối đoạn dẫn P31",
+        "Niên biểu kháng chiến lần thứ ba",
+        "Chân dung Trần Quốc Tuấn tĩnh",
+        "Chữ Bạch Đằng – năm Mậu Tý",
+        "Toàn cảnh sông ước lệ không bố trí trận"
+      ],
+      "id": "P32-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Mở mảnh giấy ghi 1288 rồi hòa hình mặt sông"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Thẻ tiếp nối đoạn dẫn P31"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Niên biểu kháng chiến lần thứ ba"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Chân dung Trần Quốc Tuấn tĩnh"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Chữ Bạch Đằng – năm Mậu Tý"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Toàn cảnh sông ước lệ không bố trí trận"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Tập trước đã dừng lại ở chủ đề Bạch Đằng, với hai niên đại cần phân biệt và những câu hỏi từ khảo cổ học. Hôm nay chúng ta sẽ kể phần kết quả của trận Bạch Đằng năm một nghìn hai trăm tám mươi tám, thuộc cuộc kháng chiến lần thứ ba nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 105,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một mốc trong câu chuyện kéo dài từ những biến động cuối năm một nghìn hai trăm tám mươi bảy. Vân Đồn, Thăng Long và các chặng khác đã tạo nên bối cảnh. Không phải chỉ một sự kiện duy nhất giải thích toàn bộ cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 181,
+          "speaker": "Ngọc Linh",
+          "text": "Người xem sẽ gặp lại những tên tuổi được ghi nhận trong sử liệu. Tập phim dành phần kết cho ý nghĩa của việc cuộc xâm lược chấm dứt, chứ không kết thúc bằng một hình ảnh bạo lực.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC47",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh qua hiên, hộp thẻ và bàn giống P31",
+      "audio_direction": "Tiếng hộp gỗ mở, giấy; bỏ nhạc khi đối thoại",
+      "beats": [
+        "A mở hộp thẻ của P31",
+        "B lấy tờ 1288 đặt ra riêng",
+        "Cận tờ 938 được cất ở ô khác",
+        "Hai người đọc tên đất và tên nhân vật",
+        "A kiểm lại chữ năm, B chờ",
+        "Cắt theo thẻ sang chân dung"
+      ],
+      "id": "P32-S02",
+      "start": 240,
+      "end": 420,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 270,
+          "description": "A mở hộp thẻ của P31"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "B lấy tờ 1288 đặt ra riêng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Cận tờ 938 được cất ở ô khác"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hai người đọc tên đất và tên nhân vật"
+        },
+        {
+          "start": 360,
+          "end": 390,
+          "description": "A kiểm lại chữ năm, B chờ"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Cắt theo thẻ sang chân dung"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 261,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người hư cấu từ chương trước mở chiếc hộp đựng thẻ. Tờ ghi năm một nghìn hai trăm tám mươi tám được đặt riêng. Người trẻ còn nhớ câu hỏi về cùng một địa danh nhưng nhiều thời đại.",
+          "label": "narration"
+        },
+        {
+          "start": 290,
+          "end": 297,
+          "speaker": "Quân lính",
+          "text": "Cháu để tờ năm trước ở ngăn kia. Hôm nay kể nhà Trần thôi, phải không bác?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335,
+          "end": 348,
+          "speaker": "Quân lính",
+          "text": "Ừ. Nhưng nếu nhắc đến người nào, cháu ghi rõ điều đã đọc được. Một cái tên xuất hiện trong sách không có nghĩa mình biết tất cả việc họ làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 380,
+          "end": 393,
+          "speaker": "Ngọc Linh",
+          "text": "Họ mở thêm trang giấy dành cho những chặng cuối cuộc kháng chiến. Chiếc hộp vẫn là một đạo cụ hư cấu để việc học lịch sử có mạch liên tục.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng tên trên nền nước mờ, từng thẻ chân dung rõ",
+      "audio_direction": "Âm giấy và dây đàn nhỏ",
+      "beats": [
+        "Chân dung Trần Quốc Tuấn, hai vua nhà Trần tách ô",
+        "Thẻ Nguyễn Khoái, Đỗ Hành theo nguồn",
+        "Thẻ Ô Mã Nhi, Phàn Tiếp, Tích Lệ Cơ Ngọc",
+        "Ghi chú cách phiên âm cần thống nhất",
+        "Chữ kết quả sẽ kể ở phần trận",
+        "Chuyển cảnh"
+      ],
+      "id": "P32-S03",
+      "start": 420,
+      "end": 600,
+      "beat_timeline": [
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Chân dung Trần Quốc Tuấn, hai vua nhà Trần tách ô"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Thẻ Nguyễn Khoái, Đỗ Hành theo nguồn"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Thẻ Ô Mã Nhi, Phàn Tiếp, Tích Lệ Cơ Ngọc"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Ghi chú cách phiên âm cần thống nhất"
+        },
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Chữ kết quả sẽ kể ở phần trận"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Chuyển cảnh"
+        }
+      ],
+      "lines": [
+        {
+          "start": 425,
+          "end": 447,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi nhận về Bạch Đằng năm một nghìn hai trăm tám mươi tám có nhiều tên người. Phía Đại Việt gắn với Trần Quốc Tuấn, các vua nhà Trần và những người tham gia cuộc kháng chiến. Những tên như Nguyễn Khoái và Đỗ Hành cũng xuất hiện trong nguồn sử về chặng này.",
+          "label": "narration"
+        },
+        {
+          "start": 485,
+          "end": 499,
+          "speaker": "Ngọc Linh",
+          "text": "Phía nhà Nguyên có Ô Mã Nhi cùng các tướng khác. Tên phiên âm có thể khác nhau giữa những bản văn và công trình nghiên cứu, nên cần giữ rõ nguồn khi trình bày.",
+          "label": "narration"
+        },
+        {
+          "start": 545,
+          "end": 556,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim không đặt các chân dung trong một cuộc gặp tưởng tượng. Những gì chúng ta biết về kết quả sẽ được kể ở phần Bạch Đằng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "historical",
+      "light": "Màu nước trung tính, chữ nguồn không lẫn nền",
+      "audio_direction": "Nước, nhạc dây lùi; nghỉ trước tựa",
+      "beats": [
+        "Nhắc Cao Quỳ và nghiên cứu cảnh quan bằng nhãn chữ",
+        "Hình sông ước lệ không mô phỏng trận",
+        "Bảng phân biệt văn bản các nguồn và khảo cổ",
+        "Chữ trận Bạch Đằng 1288",
+        "Thẻ T50 là trận chính, T49 là dẫn nhập",
+        "Chuyển tựa T50"
+      ],
+      "id": "P32-S04",
+      "start": 600,
+      "end": 780,
+      "beat_timeline": [
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Nhắc Cao Quỳ và nghiên cứu cảnh quan bằng nhãn chữ"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Hình sông ước lệ không mô phỏng trận"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Bảng phân biệt văn bản các nguồn và khảo cổ"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chữ trận Bạch Đằng 1288"
+        },
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Thẻ T50 là trận chính, T49 là dẫn nhập"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chuyển tựa T50"
+        }
+      ],
+      "lines": [
+        {
+          "start": 605,
+          "end": 625,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng là một sự kiện lịch sử được nghiên cứu qua nhiều loại nguồn. Các văn bản cho biết những diễn biến và kết quả; khảo cổ học bổ sung những câu hỏi về dấu vết và cảnh quan. Mỗi loại tư liệu có phạm vi của nó.",
+          "label": "narration"
+        },
+        {
+          "start": 665,
+          "end": 682,
+          "speaker": "Ngọc Linh",
+          "text": "Không thể từ một hình phục dựng xác nhận mọi chi tiết của thời điểm giao tranh. Phần tiếp theo giữ nguyên tên trận, năm và kết quả, đồng thời để những vấn đề chưa thống nhất ở chỗ của chúng.",
+          "label": "narration"
+        },
+        {
+          "start": 725,
+          "end": 733,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh mời các bạn theo dõi phần trận chính Bạch Đằng trong mạch kháng chiến lần thứ ba.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T50",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T50",
+      "id": "P32-S05",
+      "start": 780,
+      "end": 2220,
+      "beat_timeline": [
+        {
+          "start": 780,
+          "end": 1260,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T50"
+        },
+        {
+          "start": 1260,
+          "end": 1740,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1740,
+          "end": 2220,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng dịu hơn ở mặt nước, không hình thi thể hay bắt giữ",
+      "audio_direction": "Nước, một nốt dây dài; khoảng lặng nhỏ",
+      "beats": [
+        "Toàn sông yên tượng trưng",
+        "Chữ chiến thắng Bạch Đằng",
+        "Thẻ tên một số tướng bị bắt theo sử, không hình hành vi",
+        "Hai ô kết quả tại Bạch Đằng và cuộc kháng chiến chung",
+        "Cận năm 1288",
+        "Hạ bảng sang niên biểu tiếp"
+      ],
+      "id": "P32-S06",
+      "start": 2220,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Toàn sông yên tượng trưng"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Chữ chiến thắng Bạch Đằng"
+        },
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Thẻ tên một số tướng bị bắt theo sử, không hình hành vi"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Hai ô kết quả tại Bạch Đằng và cuộc kháng chiến chung"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Cận năm 1288"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Hạ bảng sang niên biểu tiếp"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2225,
+          "end": 2244,
+          "speaker": "Ngọc Linh",
+          "text": "Chiến thắng Bạch Đằng đánh dấu một bước ngoặt lớn trong chặng kết thúc cuộc xâm lược năm một nghìn hai trăm tám mươi tám. Sử liệu ghi nhận việc nhiều tướng nhà Nguyên bị bắt, trong đó có những cái tên vừa được giới thiệu.",
+          "label": "narration"
+        },
+        {
+          "start": 2285,
+          "end": 2306,
+          "speaker": "Ngọc Linh",
+          "text": "Kết quả ấy cần nhìn trong mạch rộng hơn của cả cuộc chiến. Câu chuyện còn có những biến động trên đất liền và việc quân Nguyên phải rút khỏi Đại Việt. Những sự kiện ấy không phải nội dung có thể thay thế bằng việc kể lại Bạch Đằng lần nữa.",
+          "label": "narration"
+        },
+        {
+          "start": 2345,
+          "end": 2358,
+          "speaker": "Ngọc Linh",
+          "text": "Hãy giữ tên năm trên màn hình, bởi Nội Bàng đã xuất hiện trong cuộc kháng chiến trước đó. Chúng ta sẽ trở lại tên đất ấy ở bối cảnh khác.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC40",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng năm 1285/1288 riêng; núi chỉ là nền minh họa",
+      "audio_direction": "Gió, giấy, nhạc chuyển ngắn",
+      "beats": [
+        "Toàn núi ước lệ không điểm bố trí",
+        "Hai cột Nội Bàng 1285 và 1288",
+        "Nhãn chặng kết thúc cuộc xâm lược thứ ba",
+        "Thẻ không xác định tướng trực tiếp ngoài nguồn",
+        "Tựa Nội Bàng – năm 1288",
+        "Chuyển T51"
+      ],
+      "id": "P32-S07",
+      "start": 2400,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2440,
+          "description": "Toàn núi ước lệ không điểm bố trí"
+        },
+        {
+          "start": 2440,
+          "end": 2480,
+          "description": "Hai cột Nội Bàng 1285 và 1288"
+        },
+        {
+          "start": 2480,
+          "end": 2520,
+          "description": "Nhãn chặng kết thúc cuộc xâm lược thứ ba"
+        },
+        {
+          "start": 2520,
+          "end": 2560,
+          "description": "Thẻ không xác định tướng trực tiếp ngoài nguồn"
+        },
+        {
+          "start": 2560,
+          "end": 2600,
+          "description": "Tựa Nội Bàng – năm 1288"
+        },
+        {
+          "start": 2600,
+          "end": 2640,
+          "description": "Chuyển T51"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2424,
+          "speaker": "Ngọc Linh",
+          "text": "Nội Bàng trong câu chuyện này khác với chặng đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Một tên đất có thể xuất hiện trong nhiều sự kiện, giống như Bạch Đằng đã xuất hiện trong hai thời đại rất xa nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 2485,
+          "end": 2506,
+          "speaker": "Ngọc Linh",
+          "text": "Các tài liệu tổng hợp về cuộc kháng chiến lần ba nhắc Nội Bàng trong những diễn biến ở giai đoạn cuối. Tuy nhiên việc xác định người trực tiếp chỉ huy tại từng nơi cần thêm chứng cứ, không thể chỉ dựa vào danh sách các tướng nổi tiếng thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 2565,
+          "end": 2578,
+          "speaker": "Ngọc Linh",
+          "text": "Phần sau kể chặng kết thúc của lực lượng xâm lược ở bối cảnh năm một nghìn hai trăm tám mươi tám, nối với kết quả Bạch Đằng vừa được giới thiệu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T51",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T51",
+      "id": "P32-S08",
+      "start": 2640,
+      "end": 3240,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2840,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T51"
+        },
+        {
+          "start": 2840,
+          "end": 3040,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 3040,
+          "end": 3240,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC47",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh ấm qua hiên, hộp giấy không đổi",
+      "audio_direction": "Tiếng thẻ giấy, bút, gió; nhạc sau thoại",
+      "beats": [
+        "Hai vai đặt thêm thẻ kết thúc lần ba vào hộp",
+        "A nhìn cả ba mốc 1258,1285,1288",
+        "B giúp sắp thứ tự",
+        "Cận tay chỉnh tờ giấy cuối",
+        "A dừng trước ô hậu chiến, để trống",
+        "Toàn hiên có ánh trời"
+      ],
+      "id": "P32-S09",
+      "start": 3240,
+      "end": 3420,
+      "beat_timeline": [
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Hai vai đặt thêm thẻ kết thúc lần ba vào hộp"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "A nhìn cả ba mốc 1258,1285,1288"
+        },
+        {
+          "start": 3300,
+          "end": 3330,
+          "description": "B giúp sắp thứ tự"
+        },
+        {
+          "start": 3330,
+          "end": 3360,
+          "description": "Cận tay chỉnh tờ giấy cuối"
+        },
+        {
+          "start": 3360,
+          "end": 3390,
+          "description": "A dừng trước ô hậu chiến, để trống"
+        },
+        {
+          "start": 3390,
+          "end": 3420,
+          "description": "Toàn hiên có ánh trời"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3245,
+          "end": 3262,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ xếp ba tờ ghi các năm một nghìn hai trăm năm mươi tám, một nghìn hai trăm tám mươi lăm và một nghìn hai trăm tám mươi tám. Ba tờ nằm cạnh nhau nhưng đều có ô sự kiện riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 3290,
+          "end": 3298,
+          "speaker": "Quân lính",
+          "text": "Cháu tưởng tờ cuối chỉ cần ghi thắng lợi là đủ. Còn chỗ trống dưới này để làm gì?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3335,
+          "end": 3347,
+          "speaker": "Quân lính",
+          "text": "Để ghi điều xảy ra sau đó. Hết chiến tranh đâu có nghĩa mọi việc đã xong. Còn đời sống, bang giao và công việc của rất nhiều người.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3380,
+          "end": 3390,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ không viết vội. Anh giữ khoảng trống cho phần hậu chiến, như một lời nhắc rằng lịch sử còn tiếp diễn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh thành ước lệ trung tính, niên biểu rõ",
+      "audio_direction": "Nhạc chủ đề dần ấm, tiếng phố xa",
+      "beats": [
+        "Toàn kinh thành minh họa",
+        "Bảng tổng kết ba lần kháng chiến",
+        "Chữ bảo vệ nền tự chủ",
+        "Ô hậu chiến phục hồi và bang giao không cụ thể hóa",
+        "Thẻ chuyển nhiều thế hệ về sau, năm 1400",
+        "Tựa Nhà Hồ"
+      ],
+      "id": "P32-S10",
+      "start": 3420,
+      "end": 3600,
+      "beat_timeline": [
+        {
+          "start": 3420,
+          "end": 3450,
+          "description": "Toàn kinh thành minh họa"
+        },
+        {
+          "start": 3450,
+          "end": 3480,
+          "description": "Bảng tổng kết ba lần kháng chiến"
+        },
+        {
+          "start": 3480,
+          "end": 3510,
+          "description": "Chữ bảo vệ nền tự chủ"
+        },
+        {
+          "start": 3510,
+          "end": 3540,
+          "description": "Ô hậu chiến phục hồi và bang giao không cụ thể hóa"
+        },
+        {
+          "start": 3540,
+          "end": 3570,
+          "description": "Thẻ chuyển nhiều thế hệ về sau, năm 1400"
+        },
+        {
+          "start": 3570,
+          "end": 3600,
+          "description": "Tựa Nhà Hồ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3425,
+          "end": 3444,
+          "speaker": "Ngọc Linh",
+          "text": "Ba cuộc kháng chiến chống quân Mông Cổ và nhà Nguyên đã trở thành những chương nổi bật của lịch sử nhà Trần. Qua từng chặng, Đại Việt gặp nhiều khó khăn và cuối cùng bảo vệ được nền tự chủ trước các cuộc xâm lược ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 3485,
+          "end": 3506,
+          "speaker": "Ngọc Linh",
+          "text": "Ý nghĩa của chiến thắng còn nằm ở khả năng tiếp tục cuộc sống sau chiến tranh. Những năm hòa bình, quan hệ với các nước khác và những biến động bên trong triều đình đều thuộc phần lịch sử tiếp theo, dù bộ phim này không thể kể hết mọi sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 3545,
+          "end": 3560,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ chuyển qua nhiều thế hệ để tới nhà Hồ, năm một nghìn bốn trăm. Đây không phải sự kiện xảy ra ngay sau Bạch Đằng. Ngọc Linh hẹn các bạn ở một thời đại mới.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai người dân sắp thẻ niên biểu (tiếp motif P31) trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

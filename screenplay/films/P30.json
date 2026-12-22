@@ -1,0 +1,728 @@
+{
+  "id": "P30",
+  "title": "Nguyên Mông lần 3 – Thành không, quân đói",
+  "minutes": 40,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC36",
+    "BC46",
+    "K15",
+    "K16",
+    "NV087",
+    "NV090",
+    "NV091",
+    "NV092",
+    "NV112"
+  ],
+  "sources": [
+    "S45",
+    "S49",
+    "S56",
+    "S57"
+  ],
+  "context": "Đầu 1288, quân Nguyên chiếm Thăng Long nhưng gặp khó khăn trong việc duy trì chiến tranh. Sự kháng cự của Đại Việt và tác động từ các sự kiện trước góp phần dẫn tới việc nhà Nguyên phải rút quân.",
+  "outcome": "Cuộc chiến chuyển sang những diễn biến cuối; P31 tiếp nối mạch Bạch Đằng. T48 là montage khái quát, không phải trận phục kích duy nhất có địa điểm, người chỉ huy, thời khắc được xác nhận.",
+  "historical_limits": "S57 hỗ trợ việc chiếm kinh thành và tình thế khó khăn, không mô phỏng phương thức hậu cần/chiến thuật, tuyến đi, thời điểm, vị trí hoặc hành vi bạo lực cụ thể. Chiêu Lăng là địa danh an táng Trần Thái Tông theo S49; chưa xác thực đủ chi tiết phá lăng trong phạm vi nguồn đã đọc, không tái dựng. Không đặt lời lựa chọn chiến trường vào miệng Trần Quốc Tuấn. Không gán nội tâm cho Thoát Hoan.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Nhật Duật, Triệu Trung, Hàm Tử, Chương Dương, Tây Kết, Trần Khánh Dư, Vân Đồn, Trương Văn Hổ, Vạn Kiếp; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "T48 montage cần adapter phi chiến thuật; không dùng engine trận dàn hàng làm chứng cứ. Cần đối chiếu thêm chính sử về Chiêu Lăng trong 1288, trước khi dùng bất kỳ chi tiết hư hại nào.",
+    "Cảnh mái nhà, bát nước, hai vai dân thường chưa có asset phù hợp; cast fallback không sử dụng để dựng.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S45/S56/S57 và S49 về Chiêu Lăng; tách điều xác nhận và chưa kiểm chứng."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Bát nước, vết dấu trên cửa và nhịp đời sống; dịch chuyển từ thành phố tới tổng kết tình thế."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh diễn giải nghĩa tên tập và điều kiện chiến tranh, không hướng dẫn chiến thuật."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai vai hư cấu, lời thoại không thay nhân vật lịch sử."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Máy giữ mặt phố tĩnh, chữ và cận vật; hậu cảnh lăng chỉ mang tính tưởng niệm."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "Giữ mốc 1288, không lẫn 1258/1285, T48 một lần."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần bối cảnh dân sự và binder, không có tọa độ camera nghiệm thu."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "40 phút = 8 phút montage + 32 phút cảnh riêng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mái thành và trời xám dịu, không dựng dấu hiệu bị tàn phá cụ thể",
+      "audio_direction": "Gió, tiếng mái gỗ, nước xa; nhạc nền lặng",
+      "beats": [
+        "Toàn cảnh phố minh họa, ít bóng người",
+        "Chữ Thăng Long 1288",
+        "Bảng so sánh ba mốc 1258, 1285, 1288 với chữ riêng",
+        "Nhãn cuộc kháng chiến lần thứ ba",
+        "Cận cửa gỗ đóng tượng trưng",
+        "Giữ cảnh tĩnh trước tiếng giọng MC"
+      ],
+      "id": "P30-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Toàn cảnh phố minh họa, ít bóng người"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Chữ Thăng Long 1288"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Bảng so sánh ba mốc 1258, 1285, 1288 với chữ riêng"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Nhãn cuộc kháng chiến lần thứ ba"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Cận cửa gỗ đóng tượng trưng"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Giữ cảnh tĩnh trước tiếng giọng MC"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Thăng Long đã xuất hiện trong nhiều chương của bộ phim. Năm một nghìn hai trăm năm mươi tám, kinh thành chịu chiếm đóng trong cuộc xâm lược đầu tiên. Năm một nghìn hai trăm tám mươi lăm, câu chuyện lại đi qua một thử thách tương tự. Năm một nghìn hai trăm tám mươi tám là một giai đoạn khác.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 108,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những diễn biến tại Vân Đồn và Vạn Kiếp, cuộc kháng chiến lần thứ ba tiếp tục. Các nguồn ghi nhận quân Nguyên vào kinh thành, nhưng việc có mặt ở một nơi không tự nó quyết định kết cục của cuộc chiến. Khả năng duy trì chiến tranh còn phụ thuộc vào nhiều điều khác.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 181,
+          "speaker": "Ngọc Linh",
+          "text": "Thăng Long trên phim là một hình ảnh gợi tên địa danh. Qua một cánh cửa của lớp kể tưởng tượng, chúng ta sẽ trở lại đời sống của con người trong khoảng thời gian đầy biến động ấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh tản nhẹ qua khe cửa, bát nước và vải đủ sáng",
+      "audio_direction": "Nước trong bát, tiếng vải, gỗ; không nhạc khi lời thoại",
+      "beats": [
+        "Cận bát nước trên bàn, vết sứt nhỏ",
+        "Hai người vô danh nhìn một dấu cũ trên khung cửa",
+        "Người A lấy vải lau bụi, B giữ bát",
+        "Trung cảnh đối thoại ở cùng trục",
+        "Cận bàn tay đặt bát lên chỗ phẳng",
+        "Toàn gian nhà ước lệ, nhãn hư cấu"
+      ],
+      "id": "P30-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Cận bát nước trên bàn, vết sứt nhỏ"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Hai người vô danh nhìn một dấu cũ trên khung cửa"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Người A lấy vải lau bụi, B giữ bát"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Trung cảnh đối thoại ở cùng trục"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Cận bàn tay đặt bát lên chỗ phẳng"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Toàn gian nhà ước lệ, nhãn hư cấu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 267,
+          "speaker": "Ngọc Linh",
+          "text": "Ở một căn nhà tưởng tượng, hai người nhìn một chiếc bát nước đặt cạnh cửa. Một vết nhỏ trên khung gỗ nhắc họ rằng đã lâu căn nhà không được sửa. Không có nguồn cho biết hai người ấy thực sự tồn tại; họ thuộc phần đời sống hư cấu của chương phim.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 305,
+          "speaker": "Quân lính",
+          "text": "Cái mép này trước kia đã lệch. Tôi muốn sửa mà cứ có việc khác phải làm. Bây giờ chỉ cần đặt đồ xuống đúng chỗ cũng đỡ vướng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 351,
+          "speaker": "Quân lính",
+          "text": "Để tôi giữ bát. Anh lau nốt phần bụi trên bàn đi. Hễ có dịp trở lại, mình sẽ biết còn phải sửa những gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 395,
+          "speaker": "Quân lính",
+          "text": "Tôi mong có lúc việc khó nhất trong ngày chỉ là sửa cái cửa này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 448,
+          "speaker": "Ngọc Linh",
+          "text": "Họ tiếp tục công việc nhỏ. Câu chuyện của một căn nhà không phải lời khẳng định rằng mọi người trong kinh thành đều có cùng cảnh ngộ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "high",
+      "label": "historical",
+      "light": "Đồ họa nền ngà, không dùng biểu đồ quân số hoặc phương thức quân sự",
+      "audio_direction": "Âm giấy, gió, nhạc thấp; dừng khi hiện câu hỏi",
+      "beats": [
+        "Hai ô chiếm một nơi và duy trì chiến tranh",
+        "Chữ Vân Đồn, Vạn Kiếp, Thăng Long trên niên biểu",
+        "Đồ họa khái quát sức ép của chiến tranh và thiếu tiếp tế",
+        "Cận nhãn điều kiện thời chiến",
+        "Chân dung Trần Nhân Tông và Trần Quốc Tuấn riêng",
+        "Hạ bảng, trả về phố"
+      ],
+      "id": "P30-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Hai ô chiếm một nơi và duy trì chiến tranh"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Chữ Vân Đồn, Vạn Kiếp, Thăng Long trên niên biểu"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Đồ họa khái quát sức ép của chiến tranh và thiếu tiếp tế"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Cận nhãn điều kiện thời chiến"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Chân dung Trần Nhân Tông và Trần Quốc Tuấn riêng"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Hạ bảng, trả về phố"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 509,
+          "speaker": "Ngọc Linh",
+          "text": "Tựa chương Thành không, quân đói gợi đến tình hình khó khăn của quân Nguyên trong cuộc chiến năm một nghìn hai trăm tám mươi tám. Các ghi chép và công trình nghiên cứu cho thấy việc chiếm kinh thành không đem lại một kết quả quyết định ngay, trong khi cuộc kháng chiến của Đại Việt vẫn tiếp diễn.",
+          "label": "narration"
+        },
+        {
+          "start": 565,
+          "end": 584,
+          "speaker": "Ngọc Linh",
+          "text": "Thiếu tiếp tế và sức ép của cuộc chiến là những yếu tố được nhắc tới trong việc giải thích tình hình ấy. Chúng không phải lý do duy nhất, và cũng không nên biến một cách diễn giải lịch sử thành sơ đồ chỉ dẫn hành động.",
+          "label": "narration"
+        },
+        {
+          "start": 645,
+          "end": 663,
+          "speaker": "Ngọc Linh",
+          "text": "Một thành phố trong thời chiến còn là nơi liên quan tới sinh kế, gia đình, ký ức và nhiều trách nhiệm khác của con người. Vì vậy chương phim giữ cả bức tranh lịch sử lẫn một lớp kể về những việc đời thường.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC46",
+      "camera": "wide",
+      "label": "uncertain",
+      "light": "Cây và đá tông trung tính, ánh sáng trang trọng; không hình lăng bị phá",
+      "audio_direction": "Gió lá, âm lòng đất rất nhẹ không hiệu ứng phá hủy; nhạc dây tối giản",
+      "beats": [
+        "Tấm thẻ Chiêu Lăng – địa danh cần đối chiếu",
+        "Toàn cảnh tưởng niệm ước lệ, không phục dựng kiến trúc",
+        "Chân dung Trần Thái Tông trên nền giấy",
+        "Chữ ghi nhận việc an táng trong chính sử",
+        "Ô riêng chi tiết 1288 chưa kiểm chứng, không hình minh họa hành vi",
+        "Hòa hình cành cây thành bảng năm"
+      ],
+      "id": "P30-S04",
+      "start": 720,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Tấm thẻ Chiêu Lăng – địa danh cần đối chiếu"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Toàn cảnh tưởng niệm ước lệ, không phục dựng kiến trúc"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Chân dung Trần Thái Tông trên nền giấy"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "Chữ ghi nhận việc an táng trong chính sử"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Ô riêng chi tiết 1288 chưa kiểm chứng, không hình minh họa hành vi"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Hòa hình cành cây thành bảng năm"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 743,
+          "speaker": "Ngọc Linh",
+          "text": "Chiêu Lăng là tên gắn với việc an táng vua Trần Thái Tông, người đã xuất hiện trong những chương về cuộc kháng chiến đầu tiên. Nhắc tới địa danh này cũng là nhắc tới ký ức về một thế hệ trước của nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 805,
+          "end": 825,
+          "speaker": "Ngọc Linh",
+          "text": "Một số cách kể về cuộc kháng chiến lần thứ ba còn liên hệ Chiêu Lăng với những sự việc xảy ra trong thời chiến. Nhưng các chi tiết ấy cần đối chiếu thêm với nguồn thích hợp, trước khi có thể kể bằng hình ảnh tái dựng cụ thể.",
+          "label": "narration"
+        },
+        {
+          "start": 885,
+          "end": 905,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đây chỉ có một không gian tưởng niệm ước lệ. Cảnh không khẳng định hình dáng của lăng thời Trần, cũng không khẳng định một hành vi hư hại chưa được xác nhận đủ. Nó giúp người xem dừng lại ở ý nghĩa của ký ức lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Bối cảnh thành ước lệ, cảnh không nhân vật chiến đấu; chữ rõ ở vùng trung",
+      "audio_direction": "Gió, âm phố thưa, nhạc nền chậm; không tiếng giao chiến giả",
+      "beats": [
+        "Thẻ trở lại mạch chính 1288",
+        "Toàn cảnh thành chỉ là minh họa",
+        "Bảng chữ cuộc kháng chiến của quân dân Đại Việt",
+        "Chân dung Trần Quốc Tuấn tách riêng",
+        "Hai ô tình trạng chiếm đóng và khó duy trì",
+        "Chuyển tựa montage T48"
+      ],
+      "id": "P30-S05",
+      "start": 960,
+      "end": 1200,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1000,
+          "description": "Thẻ trở lại mạch chính 1288"
+        },
+        {
+          "start": 1000,
+          "end": 1040,
+          "description": "Toàn cảnh thành chỉ là minh họa"
+        },
+        {
+          "start": 1040,
+          "end": 1080,
+          "description": "Bảng chữ cuộc kháng chiến của quân dân Đại Việt"
+        },
+        {
+          "start": 1080,
+          "end": 1120,
+          "description": "Chân dung Trần Quốc Tuấn tách riêng"
+        },
+        {
+          "start": 1120,
+          "end": 1160,
+          "description": "Hai ô tình trạng chiếm đóng và khó duy trì"
+        },
+        {
+          "start": 1160,
+          "end": 1200,
+          "description": "Chuyển tựa montage T48"
+        }
+      ],
+      "lines": [
+        {
+          "start": 965,
+          "end": 991,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến của Đại Việt năm một nghìn hai trăm tám mươi tám không thể được hiểu chỉ qua những trang ghi chép về kinh thành. Sự kháng cự còn diễn ra trong một bối cảnh xã hội rộng lớn. Sử liệu và các nghiên cứu về sau nhắc tới nhiều yếu tố làm cuộc xâm lược của nhà Nguyên ngày càng gặp khó khăn.",
+          "label": "narration"
+        },
+        {
+          "start": 1045,
+          "end": 1067,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi nhận này không phải một trận riêng có đầy đủ tên người, địa điểm và diễn biến được xác nhận. Phần tiếp theo vì thế là đoạn tổng hợp lịch sử: đưa ra bối cảnh và kết quả chung, không phục dựng chi tiết một cuộc đối đầu chưa được xác định.",
+          "label": "narration"
+        },
+        {
+          "start": 1125,
+          "end": 1135,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đoạn kết, chúng ta sẽ nối tình hình ấy với việc nhà Nguyên rút quân và những chặng cuối của cuộc kháng chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T48",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T48",
+      "id": "P30-S06",
+      "start": 1200,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1360,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T48"
+        },
+        {
+          "start": 1360,
+          "end": 1520,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1520,
+          "end": 1680,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng niên biểu trung tính, không bản đồ đường rút",
+      "audio_direction": "Nền nước xa, âm giấy và đàn nhẹ",
+      "beats": [
+        "Chữ tình thế khó khăn của quân Nguyên",
+        "Hai ô 1288: chiếm kinh thành và tiếp tục kháng chiến",
+        "Chữ chặng cuối: quyết định rút quân",
+        "Tên Thoát Hoan không kèm lời tưởng tượng",
+        "Chữ Bạch Đằng như tên chương tiếp, không sơ đồ",
+        "Giữ bảng chữ một nhịp rồi hòa sang cảnh nhà"
+      ],
+      "id": "P30-S07",
+      "start": 1680,
+      "end": 1920,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1720,
+          "description": "Chữ tình thế khó khăn của quân Nguyên"
+        },
+        {
+          "start": 1720,
+          "end": 1760,
+          "description": "Hai ô 1288: chiếm kinh thành và tiếp tục kháng chiến"
+        },
+        {
+          "start": 1760,
+          "end": 1800,
+          "description": "Chữ chặng cuối: quyết định rút quân"
+        },
+        {
+          "start": 1800,
+          "end": 1840,
+          "description": "Tên Thoát Hoan không kèm lời tưởng tượng"
+        },
+        {
+          "start": 1840,
+          "end": 1880,
+          "description": "Chữ Bạch Đằng như tên chương tiếp, không sơ đồ"
+        },
+        {
+          "start": 1880,
+          "end": 1920,
+          "description": "Giữ bảng chữ một nhịp rồi hòa sang cảnh nhà"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1685,
+          "end": 1708,
+          "speaker": "Ngọc Linh",
+          "text": "Qua những diễn biến của năm một nghìn hai trăm tám mươi tám, nhà Nguyên gặp khó khăn trong việc tiếp tục cuộc chiến. Các ghi chép về sau cho biết cuộc xâm lược đi tới giai đoạn rút quân. Đó là kết quả hình thành qua nhiều sự kiện, không chỉ một nguyên nhân duy nhất.",
+          "label": "narration"
+        },
+        {
+          "start": 1765,
+          "end": 1784,
+          "speaker": "Ngọc Linh",
+          "text": "Đại Việt lúc này vẫn còn những thử thách phải trải qua. Phần Bạch Đằng sẽ kể một chặng quan trọng khác trong mạch kết thúc cuộc kháng chiến. Chúng ta chưa nên lấy thắng lợi của chặng đó để kết thúc mọi sự kiện trong chương này.",
+          "label": "narration"
+        },
+        {
+          "start": 1845,
+          "end": 1865,
+          "speaker": "Ngọc Linh",
+          "text": "Một mốc lịch sử có thể giúp người xem hiểu điều đã xảy ra, nhưng không nhất thiết cho ta biết từng quyết định qua từng thời điểm. Ở đây câu chuyện sẽ chuyển tiếp bằng niên biểu, không bằng cuộc đối thoại tưởng tượng của các chủ tướng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh trời lọt qua cửa, bát và vải đúng vị trí cảnh đầu",
+      "audio_direction": "Tiếng nước, vải, tiếng gỗ rất nhẹ; nhạc sau lời thoại",
+      "beats": [
+        "Cận vết cũ trên khung cửa",
+        "A đặt bát vào tay B, B đặt lại bàn",
+        "Hai vai nhìn phần gỗ đã lau sạch",
+        "A thử chạm cửa nhẹ, không mô tả khóa hoặc biện pháp an ninh",
+        "B gấp khăn bên bát",
+        "Khung rộng gian nhà, ánh sáng trên mặt bàn"
+      ],
+      "id": "P30-S08",
+      "start": 1920,
+      "end": 2160,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1960,
+          "description": "Cận vết cũ trên khung cửa"
+        },
+        {
+          "start": 1960,
+          "end": 2000,
+          "description": "A đặt bát vào tay B, B đặt lại bàn"
+        },
+        {
+          "start": 2000,
+          "end": 2040,
+          "description": "Hai vai nhìn phần gỗ đã lau sạch"
+        },
+        {
+          "start": 2040,
+          "end": 2080,
+          "description": "A thử chạm cửa nhẹ, không mô tả khóa hoặc biện pháp an ninh"
+        },
+        {
+          "start": 2080,
+          "end": 2120,
+          "description": "B gấp khăn bên bát"
+        },
+        {
+          "start": 2120,
+          "end": 2160,
+          "description": "Khung rộng gian nhà, ánh sáng trên mặt bàn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1925,
+          "end": 1941,
+          "speaker": "Ngọc Linh",
+          "text": "Trong căn nhà tưởng tượng, chiếc bát vẫn còn ở đó. Hai người đã lau sạch phần bàn cạnh cửa. Công việc chưa kết thúc, và những việc họ muốn làm cũng chưa thể thực hiện hết trong một lúc.",
+          "label": "narration"
+        },
+        {
+          "start": 1973,
+          "end": 1982,
+          "speaker": "Quân lính",
+          "text": "Để bát ở giữa bàn đi, lúc nào có người cần thì lấy được. Chỗ mép này để tôi sửa sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2021,
+          "end": 2030,
+          "speaker": "Quân lính",
+          "text": "Ừ. Tôi sẽ gấp cái khăn này lại. Khi có thể trở về sinh hoạt bình thường, mình làm tiếp từng việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2069,
+          "end": 2079,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn lúc mở cửa nghe tiếng phố đông như trước. Không phải chuyện gì lớn đâu, chỉ một ngày bình thường thôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2117,
+          "end": 2130,
+          "speaker": "Ngọc Linh",
+          "text": "Nhịp kết hư cấu không gán cho một gia đình có thật. Nó kể mong muốn khôi phục đời sống, điều mà một niên biểu quân sự không thể kể thay.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời thành nhạt, chuyển sang mặt nước minh họa, chữ không chói",
+      "audio_direction": "Nhạc chủ đề chuyển sang Bạch Đằng, gió và nước; dừng nhẹ",
+      "beats": [
+        "Toàn mái thành ước lệ",
+        "Niên biểu lần ba nhắc 1287–1288",
+        "Hai tên Vân Đồn và Thăng Long",
+        "Chữ cuộc chiến chưa kết thúc",
+        "Hòa hình mặt nước và tên Bạch Đằng, không hình phác thảo chiến trận",
+        "Chữ chương sau, kết tối"
+      ],
+      "id": "P30-S09",
+      "start": 2160,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 2160,
+          "end": 2200,
+          "description": "Toàn mái thành ước lệ"
+        },
+        {
+          "start": 2200,
+          "end": 2240,
+          "description": "Niên biểu lần ba nhắc 1287–1288"
+        },
+        {
+          "start": 2240,
+          "end": 2280,
+          "description": "Hai tên Vân Đồn và Thăng Long"
+        },
+        {
+          "start": 2280,
+          "end": 2320,
+          "description": "Chữ cuộc chiến chưa kết thúc"
+        },
+        {
+          "start": 2320,
+          "end": 2360,
+          "description": "Hòa hình mặt nước và tên Bạch Đằng, không hình phác thảo chiến trận"
+        },
+        {
+          "start": 2360,
+          "end": 2400,
+          "description": "Chữ chương sau, kết tối"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2165,
+          "end": 2182,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Vân Đồn đến Thăng Long, chúng ta đã nhìn thấy nhiều giai đoạn khác nhau của cuộc kháng chiến lần thứ ba. Chương này khép lại khi tình thế cuộc chiến thay đổi nhưng những sự kiện cuối chưa được kể hết.",
+          "label": "narration"
+        },
+        {
+          "start": 2245,
+          "end": 2267,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều thế hệ sau nhớ đến Bạch Đằng như một địa danh nổi bật của năm một nghìn hai trăm tám mươi tám. Để hiểu ý nghĩa của nó, cần nhớ bối cảnh dài hơn đã đi qua: những biến cố cuối năm trước, tình hình kinh thành và sự tiếp tục của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2325,
+          "end": 2344,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh hẹn các bạn ở chương Bạch Đằng. Đó sẽ là một phần quan trọng để khép câu chuyện của cuộc kháng chiến lần thứ ba, trước khi chúng ta nhìn về những việc còn cần làm để gìn giữ cuộc sống trong thời bình.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai vai dân thường vô danh tại gian nhà tưởng tượng. Speaker Quân lính chỉ là fallback của schema cho các lượt thoại; không quyết định thân phận, diện mạo hay giọng. Cần bind ID diễn viên, triển khai giọng phân biệt A/B, và QA nhân vật/đạo cụ."
+}

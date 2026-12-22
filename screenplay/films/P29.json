@@ -1,0 +1,758 @@
+{
+  "id": "P29",
+  "title": "Nguyên Mông lần 3 – Vân Đồn",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC36",
+    "BC40",
+    "BC41",
+    "BC45",
+    "K15",
+    "K16",
+    "NV092",
+    "NV097",
+    "NV111",
+    "NV112",
+    "NV114",
+    "NV119"
+  ],
+  "sources": [
+    "S49",
+    "S56",
+    "S57"
+  ],
+  "context": "Cuộc xâm lược lần thứ ba của nhà Nguyên (1287–1288) diễn ra trong bối cảnh sau hai lần thất bại. Vân Đồn là vùng thương cảng, nơi thắng lợi của lực lượng Trần Khánh Dư đối với đoàn vận tải góp phần tạo tình thế khó khăn cho quân Nguyên.",
+  "outcome": "Thắng lợi Vân Đồn ảnh hưởng tới khả năng duy trì cuộc chiến của đối phương; không quy kết toàn bộ kết quả cuộc kháng chiến cho một sự kiện. P30 tiếp nối tình trạng chiếm đóng kinh thành và khó khăn.",
+  "historical_limits": "Không gán nội tâm Hốt Tất Liệt/Ô Mã Nhi hoặc dựng lời đối đáp của Trần Khánh Dư. Không kể lịch trình, đường biển, cách đánh, vị trí phục kích, số thuyền, thành phần chi tiết. Không khẳng định Trương Văn Hổ chết. T47 giữ thứ tự Bible sau T46 nhưng là hồi cố cuối 1287, không khẳng định Vạn Kiếp xảy ra sau toàn bộ Vân Đồn. Vịnh/đảo chỉ minh họa, không công bố địa điểm trận.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Nhật Duật, Triệu Trung, Hàm Tử, Chương Dương, Tây Kết, Trần Khánh Dư, Vân Đồn, Trương Văn Hổ, Vạn Kiếp; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "S57 và S49 phải đối chiếu kỹ lịch âm/dương và thứ tự Vân Đồn/Vạn Kiếp, không lấy preset làm bản đồ. T47 được giữ mã nhưng không diễn như trận độc lập.",
+    "Cần biến thể cảng dân sự, giỏ hàng/đồ gốm minh họa không giả đồ khảo cổ; binder hai vai chủ quán và người mua.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S49/S56/S57 hỗ trợ bối cảnh và hệ quả; không mô tả lịch trình."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Biển và việc mua bán, sự thay đổi vì chiến tranh, hiểu hậu quả và chuyển tiếp."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh phân biệt Vân Đồn và Vạn Kiếp, không gán suy nghĩ cho người thật."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Đối thoại hư cấu về chợ và đồ gốm, không mô phỏng vận tải quân sự."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn biển, cận gốm, bảng ý nghĩa thương cảng; thẻ hồi cố trước T47."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "Không trộn Vạn Kiếp 1285, giữ 2 ref đúng thứ tự và không đếm lặp."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần tin cậy variant cảng dân sự và binder, QA nhịp."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "55 phút gồm 24 phút ref + 31 phút riêng; chưa nghe TTS."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC45",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương mỏng đủ thấy lớp đảo, trời xám xanh; không lộ tọa độ địa hình",
+      "audio_direction": "Sóng nhẹ, tiếng gió, chim xa; nhạc dây ít nốt",
+      "beats": [
+        "Toàn biển và đảo ước lệ",
+        "Cận vân nước và đường chân trời",
+        "Tựa Vân Đồn 1287–1288",
+        "Niên biểu sau kết thúc lần hai 1285",
+        "Đồ họa Vân Đồn là vùng thương cảng",
+        "Hòa hình sang hàng gốm ở bến minh họa"
+      ],
+      "id": "P29-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Toàn biển và đảo ước lệ"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Cận vân nước và đường chân trời"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Tựa Vân Đồn 1287–1288"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Niên biểu sau kết thúc lần hai 1285"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Đồ họa Vân Đồn là vùng thương cảng"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Hòa hình sang hàng gốm ở bến minh họa"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Biển ở Đông Bắc Đại Việt nối các vùng đất với nhau. Qua nhiều thế kỷ, tên Vân Đồn gắn với giao thương và với lịch sử bảo vệ đất nước. Những đảo đá trước mắt chỉ gợi cảnh quan rộng, không chỉ chính xác nơi một sự kiện quân sự từng xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 105,
+          "speaker": "Ngọc Linh",
+          "text": "Sau cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm, Đại Việt lại đối diện một cuộc xâm lược mới của nhà Nguyên. Lần này, những diễn biến liên quan đến vùng biển và việc duy trì cuộc chiến giữ vai trò quan trọng trong mạch lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 186,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu Vân Đồn, hãy nhớ nó không chỉ có tên trong những câu chuyện chiến tranh. Nó còn là một không gian sinh hoạt và trao đổi hàng hóa lâu đời. Một trận thắng gắn với vùng biển ấy tác động đến nhiều điều hơn cảnh tượng xảy ra trên mặt nước.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC45",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh qua mái che ước lệ, đồ gốm có bề mặt nhám và viền mềm",
+      "audio_direction": "Tiếng gốm chạm vải, tiếng chợ xa, không nhạc khi thoại",
+      "beats": [
+        "Cận chiếc bát gốm đặt trên tấm vải",
+        "Người bán A quay bát kiểm viền, người mua B quan sát",
+        "Trung cảnh hai vai trao đổi, không giả tiếng lịch sử",
+        "A bọc bát bằng vải, B kiểm lại",
+        "Cận bàn tay nhấc đồ không xuyên",
+        "Khung rộng quầy hàng ước lệ, không bố trí cảng thật"
+      ],
+      "id": "P29-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Cận chiếc bát gốm đặt trên tấm vải"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Người bán A quay bát kiểm viền, người mua B quan sát"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Trung cảnh hai vai trao đổi, không giả tiếng lịch sử"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "A bọc bát bằng vải, B kiểm lại"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Cận bàn tay nhấc đồ không xuyên"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Khung rộng quầy hàng ước lệ, không bố trí cảng thật"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 264,
+          "speaker": "Ngọc Linh",
+          "text": "Bên một quầy hàng tưởng tượng, người bán đặt một chiếc bát xuống. Người mua xoay bát, nhìn phần men rồi hỏi về một vết nhỏ ở vành. Cuộc trò chuyện không có trong tài liệu lịch sử; nó thuộc lớp đời sống hư cấu của bộ phim.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 302,
+          "speaker": "Quân lính",
+          "text": "Cái này có một vết hơi gợn. Tôi sợ dùng lâu sẽ nứt. Anh cho tôi xem chiếc bên cạnh được không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 351,
+          "speaker": "Quân lính",
+          "text": "Được. Chiếc này còn nguyên. Tôi bọc vải cho anh, lúc mang về đỡ chạm vào đồ khác. Đừng để sát mép bàn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 396,
+          "speaker": "Quân lính",
+          "text": "Tôi lấy chiếc ấy. Lần sau nếu còn hàng, tôi muốn mua thêm vài cái cho nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 456,
+          "speaker": "Ngọc Linh",
+          "text": "Người bán giữ lại mảnh vải thừa, xếp các vật lên mặt bàn. Một ngày bình thường của việc trao đổi hàng hóa chỉ cần những cử chỉ nhỏ như vậy. Chiến tranh sẽ làm thay đổi nhịp sống ấy theo những cách không giống nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC45",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Chân dung trên giấy ngà, ánh màu trung tính đối với các bên",
+      "audio_direction": "Âm giấy, nước xa và nhạc thấp",
+      "beats": [
+        "Chân dung Trần Khánh Dư và tên Nhân Huệ Vương",
+        "Chân dung Trần Quốc Tuấn ở thẻ khác",
+        "Hốt Tất Liệt, Thoát Hoan, Ô Mã Nhi và Trương Văn Hổ trên các ô riêng",
+        "Chữ cuộc xâm lược lần ba",
+        "Đồ họa kinh tế và việc duy trì cuộc chiến, không mô hình hậu cần",
+        "Hạ bảng về sóng biển"
+      ],
+      "id": "P29-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Chân dung Trần Khánh Dư và tên Nhân Huệ Vương"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Chân dung Trần Quốc Tuấn ở thẻ khác"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Hốt Tất Liệt, Thoát Hoan, Ô Mã Nhi và Trương Văn Hổ trên các ô riêng"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Chữ cuộc xâm lược lần ba"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Đồ họa kinh tế và việc duy trì cuộc chiến, không mô hình hậu cần"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Hạ bảng về sóng biển"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 511,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những ghi chép về cuộc kháng chiến lần thứ ba, nhà Nguyên và Đại Việt lại xuất hiện với nhiều nhân vật từng được giới thiệu. Trần Khánh Dư là một tên nổi bật trong câu chuyện Vân Đồn. Phía nhà Nguyên có các tên như Thoát Hoan, Ô Mã Nhi và Trương Văn Hổ liên quan đến những chặng khác nhau của cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 565,
+          "end": 581,
+          "speaker": "Ngọc Linh",
+          "text": "Không thể biết mọi suy nghĩ của từng người chỉ từ một đoạn sử liệu. Điều được ghi lại rõ hơn là những sự kiện, vai trò và kết quả của một cuộc xâm lược kéo dài qua hai năm.",
+          "label": "narration"
+        },
+        {
+          "start": 645,
+          "end": 665,
+          "speaker": "Ngọc Linh",
+          "text": "Với một cuộc chiến ở quy mô lớn, việc duy trì hoạt động trong thời gian dài có ý nghĩa quan trọng. Trận Vân Đồn được nhắc đến trong mối liên hệ đó, nhưng không phải một công thức có thể suy ra từ mô phỏng hình ảnh trên màn hình.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC45",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng chữ Vân Đồn trên nền biển nhạt, giữ phần nguồn rõ",
+      "audio_direction": "Tiếng nước, nhạc dây trầm; khoảng nghỉ trước tiêu đề",
+      "beats": [
+        "Đồ họa hai vế giai đoạn thất lợi và thắng lợi của Trần Khánh Dư",
+        "Chữ đoàn vận tải của Trương Văn Hổ",
+        "Hai chân dung minh họa riêng, không đối đầu giả",
+        "Niên biểu 1287–1288 không ngày giờ",
+        "Nhãn không khẳng định số lượng/kết cục riêng",
+        "Chuyển tựa T46"
+      ],
+      "id": "P29-S04",
+      "start": 720,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Đồ họa hai vế giai đoạn thất lợi và thắng lợi của Trần Khánh Dư"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Chữ đoàn vận tải của Trương Văn Hổ"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Hai chân dung minh họa riêng, không đối đầu giả"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "Niên biểu 1287–1288 không ngày giờ"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Nhãn không khẳng định số lượng/kết cục riêng"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Chuyển tựa T46"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 744,
+          "speaker": "Ngọc Linh",
+          "text": "Các tài liệu về Vân Đồn cho biết giai đoạn đầu không thuận lợi đối với lực lượng dưới quyền Trần Khánh Dư. Sau đó, thắng lợi đối với đoàn vận tải của nhà Nguyên trở thành một sự kiện nổi bật của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 805,
+          "end": 824,
+          "speaker": "Ngọc Linh",
+          "text": "Cần nhìn sự kiện ấy trong một quá trình, thay vì dựng một khoảnh khắc quyết định chỉ dựa vào vài câu kể. Ngay cả khi đã biết kết quả, ta vẫn còn nhiều câu hỏi về các chi tiết được ghi khác nhau trong nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 885,
+          "end": 902,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phần tiếp theo, Ngọc Linh sẽ kể mạch lịch sử Vân Đồn với trọng tâm là kết quả và tác động của sự kiện. Hình ảnh vùng biển vẫn chỉ là minh họa, không phải một mô phỏng địa điểm thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC45",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T46",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T46",
+      "id": "P29-S05",
+      "start": 960,
+      "end": 1920,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1280,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T46"
+        },
+        {
+          "start": 1280,
+          "end": 1600,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1600,
+          "end": 1920,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC45",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương giảm, nước sáng vừa, không dựng hậu quả cụ thể trên biển",
+      "audio_direction": "Nước biển, gió, nhạc nền hạ xuống",
+      "beats": [
+        "Toàn vịnh đảo tượng trưng",
+        "Chữ thắng lợi Vân Đồn",
+        "Bảng tác động chặng biển đối với cuộc chiến chung",
+        "Tên Trần Khánh Dư trên thẻ nhỏ",
+        "Hình hàng gốm ước lệ trở lại trong nhịp liên kết",
+        "Giữ mặt nước, không thêm sự kiện"
+      ],
+      "id": "P29-S06",
+      "start": 1920,
+      "end": 2160,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1960,
+          "description": "Toàn vịnh đảo tượng trưng"
+        },
+        {
+          "start": 1960,
+          "end": 2000,
+          "description": "Chữ thắng lợi Vân Đồn"
+        },
+        {
+          "start": 2000,
+          "end": 2040,
+          "description": "Bảng tác động chặng biển đối với cuộc chiến chung"
+        },
+        {
+          "start": 2040,
+          "end": 2080,
+          "description": "Tên Trần Khánh Dư trên thẻ nhỏ"
+        },
+        {
+          "start": 2080,
+          "end": 2120,
+          "description": "Hình hàng gốm ước lệ trở lại trong nhịp liên kết"
+        },
+        {
+          "start": 2120,
+          "end": 2160,
+          "description": "Giữ mặt nước, không thêm sự kiện"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1925,
+          "end": 1944,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi ở Vân Đồn làm tăng khó khăn cho lực lượng xâm lược trong việc duy trì cuộc chiến. Ý nghĩa của nó gắn với bức tranh rộng hơn của cuộc kháng chiến lần thứ ba, không chỉ với một khoảnh khắc giao tranh trên biển.",
+          "label": "narration"
+        },
+        {
+          "start": 2005,
+          "end": 2023,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhớ đến Trần Khánh Dư, ta cũng cần nhớ mạch sự kiện có cả thời điểm bất lợi trước khi có thắng lợi. Điều đó giúp người xem hiểu lịch sử như một quá trình không phải lúc nào cũng đi theo đường thẳng.",
+          "label": "narration"
+        },
+        {
+          "start": 2085,
+          "end": 2106,
+          "speaker": "Ngọc Linh",
+          "text": "Tuy vậy, câu chuyện chưa thể kết thúc ở đây. Những diễn biến tại Vạn Kiếp, kinh thành và các địa danh khác còn cần được đặt đúng niên biểu. Trong một bộ phim kể theo chủ đề, đôi khi cần trở lại một thời điểm trước để làm sáng rõ bối cảnh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC45",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh sáng mềm trên quầy hàng, giữ đúng bát gốm và vải cảnh trước",
+      "audio_direction": "Tiếng vải xếp, gốm, âm gió; không nhạc khi thoại",
+      "beats": [
+        "Cận chiếc bát còn lại trên bàn",
+        "Người bán A đếm vật theo việc buôn bán dân sự, không hiện số",
+        "B hỏi có thể sửa vết nhỏ hay không",
+        "Trung hai người nhìn món đồ, không nhìn ra trận",
+        "A bọc lại một chiếc chưa bán",
+        "Hòa mặt gốm sang khung niên biểu"
+      ],
+      "id": "P29-S07",
+      "start": 2160,
+      "end": 2340,
+      "beat_timeline": [
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "Cận chiếc bát còn lại trên bàn"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "Người bán A đếm vật theo việc buôn bán dân sự, không hiện số"
+        },
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "B hỏi có thể sửa vết nhỏ hay không"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Trung hai người nhìn món đồ, không nhìn ra trận"
+        },
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "A bọc lại một chiếc chưa bán"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Hòa mặt gốm sang khung niên biểu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2165,
+          "end": 2180,
+          "speaker": "Ngọc Linh",
+          "text": "Quầy hàng tưởng tượng hiện lại. Người mua hôm trước còn nhớ chiếc bát, người bán vẫn giữ chiếc còn lại. Họ hỏi nhau về việc khi nào có thể tiếp tục trao đổi bình thường.",
+          "label": "narration"
+        },
+        {
+          "start": 2210,
+          "end": 2221,
+          "speaker": "Quân lính",
+          "text": "Hôm trước tôi nói sẽ mua thêm, nhưng bây giờ chưa chắc được. Anh giữ lại cái bát này nhé, tôi không muốn mua rồi bỏ phí.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2255,
+          "end": 2263,
+          "speaker": "Quân lính",
+          "text": "Không sao. Khi nào có việc cần thì quay lại. Vết trên vành vẫn còn dùng được nếu cẩn thận.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2300,
+          "end": 2313,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn kể hư cấu chỉ nói về một công việc đời sống bị thay đổi. Nó không khẳng định mọi người ở Vân Đồn đã trải qua một hoàn cảnh giống nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC41",
+      "camera": "high",
+      "label": "historical",
+      "light": "Thẻ hồi cố trắng ngà, chữ CUỐI 1287 rõ không lẫn mốc 1285",
+      "audio_direction": "Âm giấy, nước sông nhẹ thay sóng biển; nhạc nghỉ",
+      "beats": [
+        "Thẻ Hồi cố: Vạn Kiếp cuối 1287",
+        "Hai cột Vạn Kiếp 1285 và 1287, không gộp",
+        "Chữ cùng hoặc trước một số diễn biến Vân Đồn",
+        "Tên Thoát Hoan và Trần Quốc Tuấn thẻ riêng",
+        "Toàn sông ước lệ không trại/địa thế xác thực",
+        "Chuyển tựa T47"
+      ],
+      "id": "P29-S08",
+      "start": 2340,
+      "end": 2580,
+      "beat_timeline": [
+        {
+          "start": 2340,
+          "end": 2380,
+          "description": "Thẻ Hồi cố: Vạn Kiếp cuối 1287"
+        },
+        {
+          "start": 2380,
+          "end": 2420,
+          "description": "Hai cột Vạn Kiếp 1285 và 1287, không gộp"
+        },
+        {
+          "start": 2420,
+          "end": 2460,
+          "description": "Chữ cùng hoặc trước một số diễn biến Vân Đồn"
+        },
+        {
+          "start": 2460,
+          "end": 2500,
+          "description": "Tên Thoát Hoan và Trần Quốc Tuấn thẻ riêng"
+        },
+        {
+          "start": 2500,
+          "end": 2540,
+          "description": "Toàn sông ước lệ không trại/địa thế xác thực"
+        },
+        {
+          "start": 2540,
+          "end": 2580,
+          "description": "Chuyển tựa T47"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2345,
+          "end": 2366,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta tạm quay lại cuối năm một nghìn hai trăm tám mươi bảy. Vạn Kiếp đã xuất hiện trong một chương về cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Lần này là bối cảnh của cuộc xâm lược thứ ba, không phải trận đánh đã kể trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2425,
+          "end": 2444,
+          "speaker": "Ngọc Linh",
+          "text": "Các sự kiện trên đất liền và trên biển có thể diễn ra trong những khoảng thời gian gần nhau. Vì vậy đoạn Vạn Kiếp được đặt ở đây như một hồi cố, không có nghĩa mọi diễn biến của nó xảy ra sau trận Vân Đồn.",
+          "label": "narration"
+        },
+        {
+          "start": 2505,
+          "end": 2520,
+          "speaker": "Ngọc Linh",
+          "text": "Người xem hãy lưu ý mốc năm trên màn hình. Phần kế tiếp kể về tình hình trước mắt của nhà Trần tại Vạn Kiếp trong cuộc chiến lần này, trước khi quay lại câu chuyện chính.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T47",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T47",
+      "id": "P29-S09",
+      "start": 2580,
+      "end": 3060,
+      "beat_timeline": [
+        {
+          "start": 2580,
+          "end": 2740,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T47"
+        },
+        {
+          "start": 2740,
+          "end": 2900,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2900,
+          "end": 3060,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Thẻ kết thúc hồi cố, mái thành xám sáng, không cảnh chiếm đóng chi tiết",
+      "audio_direction": "Tiếng gió, nước xa, nhạc chủ đề tiếp P30",
+      "beats": [
+        "Chữ Trở lại dòng thời gian 1288",
+        "Niên biểu chốt hai chặng Vân Đồn và Vạn Kiếp",
+        "Toàn mái Thăng Long ước lệ ở cuối khung",
+        "Hai ô khó khăn và cuộc kháng chiến tiếp tục",
+        "Cận chữ năm 1288",
+        "Tựa Thành không, quân đói"
+      ],
+      "id": "P29-S10",
+      "start": 3060,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3060,
+          "end": 3100,
+          "description": "Chữ Trở lại dòng thời gian 1288"
+        },
+        {
+          "start": 3100,
+          "end": 3140,
+          "description": "Niên biểu chốt hai chặng Vân Đồn và Vạn Kiếp"
+        },
+        {
+          "start": 3140,
+          "end": 3180,
+          "description": "Toàn mái Thăng Long ước lệ ở cuối khung"
+        },
+        {
+          "start": 3180,
+          "end": 3220,
+          "description": "Hai ô khó khăn và cuộc kháng chiến tiếp tục"
+        },
+        {
+          "start": 3220,
+          "end": 3260,
+          "description": "Cận chữ năm 1288"
+        },
+        {
+          "start": 3260,
+          "end": 3300,
+          "description": "Tựa Thành không, quân đói"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3065,
+          "end": 3085,
+          "speaker": "Ngọc Linh",
+          "text": "Trở lại mạch lịch sử chính, cuộc kháng chiến lần thứ ba vẫn còn nhiều thử thách. Vân Đồn giúp thay đổi tình hình nhưng không thay thế mọi sự kiện khác. Vạn Kiếp cho thấy những khó khăn trước mắt của Đại Việt vẫn tồn tại trong cuộc chiến ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 3145,
+          "end": 3163,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chương sau, câu chuyện chuyển tới Thăng Long năm một nghìn hai trăm tám mươi tám. Khi kinh thành chịu chiếm đóng, câu hỏi về sự khác biệt giữa chiếm một nơi và duy trì quyền kiểm soát sẽ trở nên quan trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 3225,
+          "end": 3241,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh hẹn các bạn trong phần Thành không, quân đói. Chúng ta sẽ nhìn những biến động ấy qua sử liệu và qua một câu chuyện hư cấu về đời sống, trước khi chuyển đến chặng Bạch Đằng.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "A chủ quầy hàng, B người mua; cả hai hư cấu, không phải người của đoàn vận tải. Speaker Quân lính chỉ là fallback của schema cho các lượt thoại; không quyết định thân phận, diện mạo hay giọng. Cần bind ID diễn viên, triển khai giọng phân biệt A/B, và QA nhân vật/đạo cụ."
+}

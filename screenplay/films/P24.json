@@ -1,0 +1,840 @@
+{
+  "id": "P24",
+  "title": "Nguyên Mông lần 2 – Vạn Kiếp rút lui",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC36",
+    "BC37",
+    "BC40",
+    "BC41",
+    "K15",
+    "K16",
+    "K17",
+    "NV090",
+    "NV091",
+    "NV092",
+    "NV112",
+    "NV113",
+    "NV114"
+  ],
+  "sources": [
+    "S49",
+    "S52",
+    "S53"
+  ],
+  "context": "Đầu 1285, quân Nguyên xâm lược Đại Việt. Nội Bàng và Vạn Kiếp gắn với giai đoạn quân Trần gặp bất lợi, nhưng vẫn duy trì cuộc kháng chiến.",
+  "outcome": "Đại Việt chưa giữ được một số địa điểm, kinh thành đứng trước nguy cơ bị chiếm. P25 tiếp nối câu chuyện về Trần Bình Trọng và kinh thành.",
+  "historical_limits": "Không tái hiện giờ, cửa ải chính xác, đường đi, thế bố trí, chiến thuật hay thương vong. Không đặt lời sử chép của Trần Quốc Tuấn vào cuộc hội thoại giả; không gán Thoát Hoan trực tiếp mọi diễn biến khi Toàn thư phân biệt vai trò Ô Mã Nhi. BC40/BC41 chỉ minh họa địa danh; không dùng kiến trúc địa phương hiện đại như phục dựng thật.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Thái Tông, Lê Tần, Ngột Lương Hợp Thai, Đông Bộ Đầu, Bình Than, Diên Hồng, Trần Quốc Tuấn, Nội Bàng, Thiên Mạc; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần đối chiếu nguồn Nguyên, S49/S52/S53 về Nội Bàng và Vạn Kiếp, tách 1285 khỏi 1287–1288. T37/T38 cần QA lịch sử.",
+    "Cảnh lặng và thư hư cấu chưa bind rig; cần bố trí bối cảnh dân sự, không mặc định kit quân là áo dân.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Cần gắn cast A/B và giọng riêng vào các cue hư cấu; speaker chung hiện chỉ là fallback schema. Chưa QA thời lượng thật."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S49, S52, S53 dẫn mạch hai chặng; không trộn nhân vật hay năm."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Từ kỳ vọng chuẩn bị sang bất lợi rồi khả năng tiếp tục; thư hư cấu là sợi chỉ riêng."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC gọi đúng các địa danh và tên người, không đọc mã nội bộ."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai lính vô danh trao đổi thư, không giả lời vua/tướng."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Trời núi và mặt nước tương phản; nhiều cảnh cận chữ và phản ứng."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T37/T38 đúng thứ tự, không đếm lại trận trong phần hậu quả."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần kit/đạo cụ thư, kiểm cảnh sông/ải và actor binding."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "55 phút gồm 20 phút trận và 35 phút cảnh riêng; chưa nghe giọng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mây phủ núi, sương mờ vừa phải; không xác định thời tiết sự kiện",
+      "audio_direction": "Gió, lá rừng, đàn dây âm thấp, không nhịp hành quân",
+      "beats": [
+        "Mở núi trùng lớp ước lệ, có tiền cảnh lá",
+        "Tựa Nội Bàng – Vạn Kiếp, năm 1285",
+        "Niên biểu nối từ hội nghị và cuộc chuẩn bị",
+        "Chân dung Trần Nhân Tông và Trần Quốc Tuấn tách riêng",
+        "Hai bảng tên Đại Việt – nhà Nguyên, không sơ đồ quân",
+        "Cắt về lá cây giữ nhịp"
+      ],
+      "id": "P24-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Mở núi trùng lớp ước lệ, có tiền cảnh lá"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Tựa Nội Bàng – Vạn Kiếp, năm 1285"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Niên biểu nối từ hội nghị và cuộc chuẩn bị"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Chân dung Trần Nhân Tông và Trần Quốc Tuấn tách riêng"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Hai bảng tên Đại Việt – nhà Nguyên, không sơ đồ quân"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Cắt về lá cây giữ nhịp"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 24,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn hai trăm tám mươi lăm mở ra một cuộc thử thách mới đối với nhà Trần. Những cuộc hội nghị và quá trình chuẩn bị ở chương trước chưa thể xóa đi những khó khăn khi cuộc xâm lược thực sự xảy ra.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 108,
+          "speaker": "Ngọc Linh",
+          "text": "Quân Nguyên đặt Đại Việt trước sức ép lớn. Những tên tuổi đã gặp ở phần trước, từ vua Trần Nhân Tông tới Trần Quốc Tuấn, sẽ còn gắn với các chặng của cuộc kháng chiến. Lịch sử không khẳng định chỉ vì một triều đình đã chuẩn bị mà mọi cuộc đối đầu đều thuận lợi.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 182,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng này kể về Nội Bàng và Vạn Kiếp. Đây là hai địa danh giúp người xem hiểu rằng một cuộc kháng chiến có thể đi qua những thời điểm bất lợi trước khi hoàn thành mục tiêu rộng lớn hơn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC40",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Ánh giấy xám bạc, chân dung có độ tương phản tương đương",
+      "audio_direction": "Tiếng gió mờ, chuyển sang giấy lật; tránh âm thanh gợi hành quân",
+      "beats": [
+        "Đồ họa thời điểm 1285, không mũi tên",
+        "Tên Thoát Hoan, Toa Đô, Ô Mã Nhi hiện riêng",
+        "Chân dung từng người, không tạo cuộc họp",
+        "Chú thích các nguồn ghi chép vai trò khác nhau",
+        "Tên Trần Quốc Tuấn đặt dưới nhãn Quốc công Tiết chế",
+        "Hòa bảng chữ vào núi mờ"
+      ],
+      "id": "P24-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Đồ họa thời điểm 1285, không mũi tên"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Tên Thoát Hoan, Toa Đô, Ô Mã Nhi hiện riêng"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Chân dung từng người, không tạo cuộc họp"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Chú thích các nguồn ghi chép vai trò khác nhau"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Tên Trần Quốc Tuấn đặt dưới nhãn Quốc công Tiết chế"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Hòa bảng chữ vào núi mờ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 264,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi chép về cuộc xâm lược lần thứ hai nhắc đến Thoát Hoan, Toa Đô và Ô Mã Nhi. Cần nhớ những tên này theo vai trò ở từng nguồn. Không phải mọi sự kiện của cuộc chiến đều do một người thực hiện trực tiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 325,
+          "end": 349,
+          "speaker": "Ngọc Linh",
+          "text": "Phía Đại Việt có Trần Quốc Tuấn, giữ trọng trách lớn trong quân đội nhà Trần. Cùng với các vua và nhiều người khác, ông gắn với cuộc kháng chiến trong nhiều giai đoạn. Khi đọc sử, ta có thể lần theo những mốc chính mà không cần giả định biết hết quyết định chi tiết của từng nhân vật.",
+          "label": "narration"
+        },
+        {
+          "start": 405,
+          "end": 420,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc đối đầu sẽ làm thay đổi tình hình trong nước. Kết quả của chặng đầu đặt ra thử thách đối với khả năng tiếp tục kháng chiến và đối với những người đang sống trong thời chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC41",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh trời lọt qua tấm vải, giấy nhạt đủ đọc phần minh họa",
+      "audio_direction": "Nước, vải, đầu bút sột soạt; không nhạc khi thoại",
+      "beats": [
+        "Cận một mảnh giấy viết chữ chưa xong, nhãn hư cấu",
+        "Người lính A ngừng viết và đưa bút cho B",
+        "Trung cảnh hai người đổi lượt nói, chú ý nhịp thở",
+        "B tập viết nét đơn trên mẩu giấy khác",
+        "A gấp bức thư, cất cùng vải",
+        "Toàn cảnh ven sông tượng trưng"
+      ],
+      "id": "P24-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Cận một mảnh giấy viết chữ chưa xong, nhãn hư cấu"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Người lính A ngừng viết và đưa bút cho B"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Trung cảnh hai người đổi lượt nói, chú ý nhịp thở"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "B tập viết nét đơn trên mẩu giấy khác"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "A gấp bức thư, cất cùng vải"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Toàn cảnh ven sông tượng trưng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 503,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người lính không tên ngồi bên một mảnh giấy nhỏ. Một người biết chữ, người còn lại nhờ anh viết giúp những lời bình thường gửi về nhà. Câu chuyện không xác định lá thư ấy có người nhận hay được gửi đi.",
+          "label": "narration"
+        },
+        {
+          "start": 533,
+          "end": 546,
+          "speaker": "Quân lính",
+          "text": "Anh viết giúp tôi một câu thôi. Rằng tôi vẫn giữ cái khăn mẹ đưa. Tôi không biết nói gì cho phải. Nếu viết dài quá, người nhà đọc lại lo thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 581,
+          "end": 591,
+          "speaker": "Quân lính",
+          "text": "Thế tôi viết rằng anh vẫn nhớ việc ở nhà. Còn câu về cái khăn, anh đọc lại xem có đúng ý chưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 629,
+          "end": 639,
+          "speaker": "Quân lính",
+          "text": "Được rồi. Để tôi tập viết tên mình ở cuối. Sau này nếu có dịp, tôi muốn tự viết chứ không phải nhờ anh mãi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 677,
+          "end": 692,
+          "speaker": "Ngọc Linh",
+          "text": "Việc học một nét chữ trở thành mạch hư cấu của chương phim. Sự kiện lịch sử vẫn được dẫn theo sử liệu, còn lá thư kể một câu chuyện về đời sống giữa những biến động.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC40",
+      "camera": "high",
+      "label": "historical",
+      "light": "Nhãn Nội Bàng rõ trên nền núi xanh xám",
+      "audio_direction": "Gió giảm, âm nền trầm; không hiệu ứng giao tranh ngoài bản trận",
+      "beats": [
+        "Toàn cảnh ải ước lệ, không vị trí cụ thể",
+        "Chữ Nội Bàng và 1285",
+        "Trần Quốc Tuấn trên thẻ nhận diện",
+        "Hai ô tình thế bất lợi và cuộc chiến tiếp tục",
+        "Cận chú thích địa danh minh họa",
+        "Chuyển tựa T37"
+      ],
+      "id": "P24-S04",
+      "start": 720,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Toàn cảnh ải ước lệ, không vị trí cụ thể"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Chữ Nội Bàng và 1285"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Trần Quốc Tuấn trên thẻ nhận diện"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "Hai ô tình thế bất lợi và cuộc chiến tiếp tục"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Cận chú thích địa danh minh họa"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Chuyển tựa T37"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 746,
+          "speaker": "Ngọc Linh",
+          "text": "Nội Bàng xuất hiện trong những ghi chép về giai đoạn đầu cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Tình hình ở đây không thuận lợi cho quân Trần. Trong mạch kể tiếp theo, ta sẽ thấy sự bất lợi ấy dẫn tới những biến động ở Vạn Kiếp.",
+          "label": "narration"
+        },
+        {
+          "start": 805,
+          "end": 823,
+          "speaker": "Ngọc Linh",
+          "text": "Đối với một địa danh thuộc về lịch sử xa xưa, cảnh núi trên màn hình không thể thay thế khảo cứu địa lý. Điều đáng nhớ trong phần này là kết quả chung của chặng đối đầu và việc cuộc kháng chiến tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 885,
+          "end": 893,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh mời các bạn theo dõi phần Nội Bàng, rồi chúng ta trở lại với bức tranh rộng hơn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC40",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T37",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T37",
+      "id": "P24-S05",
+      "start": 960,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1200,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T37"
+        },
+        {
+          "start": 1200,
+          "end": 1440,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1440,
+          "end": 1680,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC41",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Mặt nước xám sáng, bóng núi giữ chi tiết",
+      "audio_direction": "Nước, gió, chuyển nền trầm sang một nốt yên",
+      "beats": [
+        "Mở bằng mặt nước khác cảnh núi trước",
+        "Chữ Vạn Kiếp trên phông trung tính",
+        "Bảng nối Nội Bàng với Vạn Kiếp theo niên biểu",
+        "Chân dung Trần Quốc Tuấn riêng, không mô phỏng cuộc họp",
+        "Tên Ô Mã Nhi xuất hiện theo nguồn",
+        "Giữ cảnh nước và chữ cuộc kháng chiến tiếp tục"
+      ],
+      "id": "P24-S06",
+      "start": 1680,
+      "end": 1920,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1720,
+          "description": "Mở bằng mặt nước khác cảnh núi trước"
+        },
+        {
+          "start": 1720,
+          "end": 1760,
+          "description": "Chữ Vạn Kiếp trên phông trung tính"
+        },
+        {
+          "start": 1760,
+          "end": 1800,
+          "description": "Bảng nối Nội Bàng với Vạn Kiếp theo niên biểu"
+        },
+        {
+          "start": 1800,
+          "end": 1840,
+          "description": "Chân dung Trần Quốc Tuấn riêng, không mô phỏng cuộc họp"
+        },
+        {
+          "start": 1840,
+          "end": 1880,
+          "description": "Tên Ô Mã Nhi xuất hiện theo nguồn"
+        },
+        {
+          "start": 1880,
+          "end": 1920,
+          "description": "Giữ cảnh nước và chữ cuộc kháng chiến tiếp tục"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1685,
+          "end": 1704,
+          "speaker": "Ngọc Linh",
+          "text": "Sau Nội Bàng, Vạn Kiếp trở thành một địa danh nổi bật trong giai đoạn khó khăn của nhà Trần. Những ghi chép về năm một nghìn hai trăm tám mươi lăm còn nhắc tới Ô Mã Nhi trong các biến động liên quan đến vùng này.",
+          "label": "narration"
+        },
+        {
+          "start": 1765,
+          "end": 1787,
+          "speaker": "Ngọc Linh",
+          "text": "Việc nhắc một địa danh không có nghĩa chúng ta biết được mọi cảnh tượng tại đó. Hình ảnh sông nước ở đây chỉ là cách giúp người xem chuyển sang chặng lịch sử mới. Nội Bàng và Vạn Kiếp cần được phân biệt cả về tên, thời điểm và kết quả được ghi nhận.",
+          "label": "narration"
+        },
+        {
+          "start": 1845,
+          "end": 1864,
+          "speaker": "Ngọc Linh",
+          "text": "Các nghiên cứu lịch sử nhìn lại đây như một giai đoạn mà phía Đại Việt phải duy trì khả năng tiếp tục kháng chiến trong tình thế rất khó khăn. Không nên lấy kết quả tạm thời đó thay cho kết cục của cả cuộc chiến.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC41",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh phản trên giấy, không để letter che mặt",
+      "audio_direction": "Tiếng gấp giấy, nước xa; một nhịp đàn rất ngắn",
+      "beats": [
+        "Cận bức thư chưa gửi, vết gấp vẫn cũ",
+        "Người lính B tập viết tiếp tên mình",
+        "A nhìn chữ, đưa ngón tay chỉ một nét",
+        "B viết lại trên phần giấy nháp",
+        "Cận khăn gấp cạnh thư, giữ vật xuyên cảnh",
+        "Hòa hình bức thư thành tựa chặng Vạn Kiếp"
+      ],
+      "id": "P24-S07",
+      "start": 1920,
+      "end": 2100,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1950,
+          "description": "Cận bức thư chưa gửi, vết gấp vẫn cũ"
+        },
+        {
+          "start": 1950,
+          "end": 1980,
+          "description": "Người lính B tập viết tiếp tên mình"
+        },
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "A nhìn chữ, đưa ngón tay chỉ một nét"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "B viết lại trên phần giấy nháp"
+        },
+        {
+          "start": 2040,
+          "end": 2070,
+          "description": "Cận khăn gấp cạnh thư, giữ vật xuyên cảnh"
+        },
+        {
+          "start": 2070,
+          "end": 2100,
+          "description": "Hòa hình bức thư thành tựa chặng Vạn Kiếp"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1925,
+          "end": 1938,
+          "speaker": "Ngọc Linh",
+          "text": "Người lính trẻ tiếp tục tập viết. Anh không nói với bạn về cách cuộc chiến sẽ kết thúc. Anh chỉ muốn chữ ký trong bức thư được ngay ngắn hơn lần trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1970,
+          "end": 1976,
+          "speaker": "Quân lính",
+          "text": "Cái nét này tôi viết ngược rồi phải không? Chữ nhỏ mà khó thật.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2015,
+          "end": 2023,
+          "speaker": "Quân lính",
+          "text": "Ừ, thử lại trên giấy nháp. Anh đừng vội lấy bức thư ra viết ngay, còn chỗ trống mà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2060,
+          "end": 2077,
+          "speaker": "Ngọc Linh",
+          "text": "Động tác nhỏ lặp lại nhưng mỗi lần nét chữ thay đổi một chút. Trong phần hư cấu, sự kiên trì của hai người giúp ta nhìn thời gian bằng một cách khác, không chỉ bằng các địa danh và niên biểu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T38",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T38",
+      "id": "P24-S08",
+      "start": 2100,
+      "end": 2580,
+      "beat_timeline": [
+        {
+          "start": 2100,
+          "end": 2260,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T38"
+        },
+        {
+          "start": 2260,
+          "end": 2420,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2420,
+          "end": 2580,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC41",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời sông đục nhạt, ánh trung tính; không tạo cảnh hậu quả cụ thể",
+      "audio_direction": "Nước liên tục, nền dây lùi, để khoảng nghỉ",
+      "beats": [
+        "Toàn cảnh Vạn Kiếp tượng trưng, không lực lượng",
+        "Bảng chữ quân Trần gặp bất lợi",
+        "Cận tên 1285, không lẫn 1288",
+        "Hai ô kết quả tạm thời và cuộc kháng chiến tiếp diễn",
+        "Chân dung các vua nhà Trần ở hậu cảnh giấy",
+        "Hòa hình tới tên Thăng Long"
+      ],
+      "id": "P24-S09",
+      "start": 2580,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2580,
+          "end": 2620,
+          "description": "Toàn cảnh Vạn Kiếp tượng trưng, không lực lượng"
+        },
+        {
+          "start": 2620,
+          "end": 2660,
+          "description": "Bảng chữ quân Trần gặp bất lợi"
+        },
+        {
+          "start": 2660,
+          "end": 2700,
+          "description": "Cận tên 1285, không lẫn 1288"
+        },
+        {
+          "start": 2700,
+          "end": 2740,
+          "description": "Hai ô kết quả tạm thời và cuộc kháng chiến tiếp diễn"
+        },
+        {
+          "start": 2740,
+          "end": 2780,
+          "description": "Chân dung các vua nhà Trần ở hậu cảnh giấy"
+        },
+        {
+          "start": 2780,
+          "end": 2820,
+          "description": "Hòa hình tới tên Thăng Long"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2585,
+          "end": 2604,
+          "speaker": "Ngọc Linh",
+          "text": "Vạn Kiếp năm một nghìn hai trăm tám mươi lăm là một chặng khó khăn của Đại Việt. Sự bất lợi ở đó chưa khép lại cuộc chiến. Những sự kiện sau đó tại kinh thành và các vùng khác sẽ tiếp tục làm thay đổi cục diện.",
+          "label": "narration"
+        },
+        {
+          "start": 2665,
+          "end": 2688,
+          "speaker": "Ngọc Linh",
+          "text": "Khi viết hoặc đọc một niên biểu, ta thường dễ nhớ các tên của những trận đánh kết thúc bằng chiến thắng. Nhưng lịch sử còn có nhiều chặng mà kết quả trước mắt không như mong đợi. Nhìn lại những chặng ấy giúp hiểu rõ hơn ý nghĩa của sự bền bỉ trong một cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2745,
+          "end": 2762,
+          "speaker": "Ngọc Linh",
+          "text": "Nội Bàng và Vạn Kiếp cần được đặt đúng năm. Cũng tại một vùng đất có thể xảy ra nhiều sự kiện trong những cuộc chiến khác nhau. Việc có cùng tên không làm chúng trở thành một sự kiện duy nhất.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC37",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Màu chiều trên sông, giữ vị trí khăn và thư như cảnh trước",
+      "audio_direction": "Tiếng giấy, thở, nước; không nhạc khi đối thoại",
+      "beats": [
+        "Hai người mở giấy ở bến nước ước lệ, không định tuyến",
+        "B đọc chậm nét chữ của mình",
+        "A giữ mép giấy và lắng nghe, không che camera",
+        "B xếp thư riêng bên khăn",
+        "Người nói ngừng lại, nhìn người nghe",
+        "Máy lùi nhẹ rồi chuyển chữ"
+      ],
+      "id": "P24-S10",
+      "start": 2820,
+      "end": 3060,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2860,
+          "description": "Hai người mở giấy ở bến nước ước lệ, không định tuyến"
+        },
+        {
+          "start": 2860,
+          "end": 2900,
+          "description": "B đọc chậm nét chữ của mình"
+        },
+        {
+          "start": 2900,
+          "end": 2940,
+          "description": "A giữ mép giấy và lắng nghe, không che camera"
+        },
+        {
+          "start": 2940,
+          "end": 2980,
+          "description": "B xếp thư riêng bên khăn"
+        },
+        {
+          "start": 2980,
+          "end": 3020,
+          "description": "Người nói ngừng lại, nhìn người nghe"
+        },
+        {
+          "start": 3020,
+          "end": 3060,
+          "description": "Máy lùi nhẹ rồi chuyển chữ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2841,
+          "speaker": "Ngọc Linh",
+          "text": "Bức thư vẫn chưa được gửi. Người trẻ nhận ra tên mình đã dễ đọc hơn. Anh thử đọc từng nét, và người bạn lắng nghe. Không ai có thể nói ngày nào lá thư ấy sẽ tới nơi.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2897,
+          "speaker": "Quân lính",
+          "text": "Nếu sau này được về nhà, tôi muốn đem cái giấy này ra cho mẹ xem. Để mẹ biết tôi đi xa mà vẫn tập được thêm một việc.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2945,
+          "end": 2956,
+          "speaker": "Quân lính",
+          "text": "Thế thì giữ nó. Chữ của anh viết đã rõ hơn rồi. Còn chuyện lúc nào về, chúng ta không biết, cứ để ngày mai đến rồi tính.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3005,
+          "end": 3020,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ gấp lại giấy. Ở phần văn học, lá thư chưa có kết thúc. Câu chuyện lớn của cuộc kháng chiến cũng vậy: sau những ngày bất lợi, còn nhiều biến cố chưa được kể.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng niên biểu đen trên nền ngà, không dựng cảnh chiếm thành chi tiết",
+      "audio_direction": "Nhạc chủ đề trầm, tiếng gió nối tập",
+      "beats": [
+        "Niên biểu đặt Nội Bàng và Vạn Kiếp cạnh năm 1285",
+        "Đồ họa tình hình chuyển tới kinh thành",
+        "Tên Trần Nhân Tông, Trần Quốc Tuấn trên thẻ riêng",
+        "Hiện tên Trần Bình Trọng, chưa dựng lời nói",
+        "Hòa hình bức thư gấp rồi sang mặt nước",
+        "Tựa Thiên Mạc và lời từ chối khuất phục"
+      ],
+      "id": "P24-S11",
+      "start": 3060,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3060,
+          "end": 3100,
+          "description": "Niên biểu đặt Nội Bàng và Vạn Kiếp cạnh năm 1285"
+        },
+        {
+          "start": 3100,
+          "end": 3140,
+          "description": "Đồ họa tình hình chuyển tới kinh thành"
+        },
+        {
+          "start": 3140,
+          "end": 3180,
+          "description": "Tên Trần Nhân Tông, Trần Quốc Tuấn trên thẻ riêng"
+        },
+        {
+          "start": 3180,
+          "end": 3220,
+          "description": "Hiện tên Trần Bình Trọng, chưa dựng lời nói"
+        },
+        {
+          "start": 3220,
+          "end": 3260,
+          "description": "Hòa hình bức thư gấp rồi sang mặt nước"
+        },
+        {
+          "start": 3260,
+          "end": 3300,
+          "description": "Tựa Thiên Mạc và lời từ chối khuất phục"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3065,
+          "end": 3085,
+          "speaker": "Ngọc Linh",
+          "text": "Trong các sự kiện tiếp theo, kinh thành Thăng Long sẽ trở lại như một dấu mốc của giai đoạn khó khăn. Câu chuyện nhà Trần năm một nghìn hai trăm tám mươi lăm còn gắn với một nhân vật được nhiều thế hệ nhắc tới: Trần Bình Trọng.",
+          "label": "narration"
+        },
+        {
+          "start": 3145,
+          "end": 3161,
+          "speaker": "Ngọc Linh",
+          "text": "Không nên bắt đầu việc tìm hiểu ông bằng cách nhớ một câu nói tách khỏi hoàn cảnh. Tên ông gắn với thời điểm mà cuộc kháng chiến của Đại Việt còn phải đi qua rất nhiều thử thách.",
+          "label": "narration"
+        },
+        {
+          "start": 3225,
+          "end": 3240,
+          "speaker": "Ngọc Linh",
+          "text": "Chương này kết thúc khi cục diện chưa ngã ngũ. Ngọc Linh hẹn các bạn ở Thiên Mạc, nơi câu chuyện về lòng trung nghĩa sẽ được đặt bên cạnh những biến động của thời đại.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai lính vô danh A/B là vai hư cấu; cần actor ID riêng, mapping giọng và động tác theo từng lượt nói; không chia sẻ giọng mặc định."
+}

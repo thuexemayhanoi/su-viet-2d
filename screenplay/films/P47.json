@@ -1,0 +1,943 @@
+{
+  "id": "P47",
+  "title": "Rạch Gầm – Xoài Mút",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC67",
+    "K23",
+    "K24",
+    "K27",
+    "NV164",
+    "NV185",
+    "NV186",
+    "NV187"
+  ],
+  "sources": [
+    "S73",
+    "S75",
+    "S76"
+  ],
+  "context": "1784–1785: Nguyễn Ánh cầu viện Xiêm trong cuộc xung đột với Tây Sơn; Gia Định trở thành vùng chịu tác động. Nguyễn Huệ gắn với thắng lợi Rạch Gầm–Xoài Mút năm 1785.",
+  "outcome": "Thắng lợi của Tây Sơn trước quân Xiêm; xung đột với Nguyễn Ánh chưa kết thúc. Chuyển sang Bắc Hà 1788 ở P48.",
+  "historical_limits": "S73/S75/S76: dùng kết quả, bối cảnh, địa lý sông Tiền ở mức khái quát; không cung cấp sơ đồ tác chiến, vị trí, phương tiện, số lượng hay thời điểm. Không quy kết cả dân tộc; hai mẹ con vá giỏ là hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Tây Sơn, Quy Nhơn, Rạch Gầm, Xoài Mút, Bắc Hà, Tam Điệp, Biện Sơn, Núi Bân, Kỷ Dậu, Hà Hồi, Ngọc Hồi, Đống Đa, Khương Thượng, Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ, Nguyễn Ánh, Ngô Thì Nhậm, Tôn Sĩ Nghị; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần đối chứng sử Xiêm và cách phiên âm Chiêu Tăng, Chiêu Sương; không dùng số liệu chưa đối chứng.",
+    "BC67 cần variant bến dân sự, thuyền chợ tĩnh, đồ đựng bằng tre; kiểm thời tiết, cast.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S73/S75/S76; ngắt 1777→1784 rõ ràng."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Cặp mẹ con giữ giỏ tre, hàng bị ế, rồi mở lại bến."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh nhấn tên sông Tiền, Rạch Gầm, Xoài Mút."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Vai A/B hư cấu, diễn bằng tay và đồ vật."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn sông, cận giỏ, thẻ mốc và chân dung."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T75 đúng một lần; không kết thúc cuộc xung đột Nguyễn Ánh."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Thiếu binder dân sự, variant bến."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "55 = 35+20 phút, cần đọc thử."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC67",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mặt nước xám xanh và dải chữ năm rõ",
+      "audio_direction": "Nước vỗ bờ, sáo tre trầm",
+      "beats": [
+        "Toàn sông Tiền",
+        "Thẻ 1777 lùi",
+        "Thẻ 1784",
+        "Chân dung Nguyễn Ánh",
+        "Chân dung Nguyễn Huệ",
+        "Tựa Rạch Gầm–Xoài Mút"
+      ],
+      "id": "P47-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn sông Tiền"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ 1777 lùi"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Thẻ 1784"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chân dung Nguyễn Ánh"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Chân dung Nguyễn Huệ"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tựa Rạch Gầm–Xoài Mút"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 21,
+          "speaker": "Ngọc Linh",
+          "text": "Bảy năm sau điểm dừng của tập trước, tình thế ở Đàng Trong đã khác. Trong cuộc xung đột với Tây Sơn, Nguyễn Ánh tìm sự giúp đỡ từ Xiêm. Vùng Gia Định đi vào một chặng biến động mới.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 114,
+          "speaker": "Ngọc Linh",
+          "text": "Rạch Gầm và Xoài Mút là những địa danh gắn với một thắng lợi quan trọng của Nguyễn Huệ. Trước khi kể tới kết quả của năm một nghìn bảy trăm tám mươi lăm, hãy nhìn miền sông nước như một nơi con người đang sinh sống.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC67",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Bến có mái che ước lệ; giỏ đặt cạnh mẹ",
+      "audio_direction": "Tiếng tre cọ, nước vỗ, dừng nhạc khi thoại",
+      "beats": [
+        "Mẹ xếp giỏ",
+        "Con nhặt nan bật",
+        "Mẹ trao dây buộc",
+        "Con thử gài lại quai",
+        "Hai vai nghe chợ vắng",
+        "Cận chiếc giỏ chưa xong"
+      ],
+      "id": "P47-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Mẹ xếp giỏ"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Con nhặt nan bật"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Mẹ trao dây buộc"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Con thử gài lại quai"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hai vai nghe chợ vắng"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Cận chiếc giỏ chưa xong"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 198,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mẹ con hư cấu sống bằng việc chở hàng ở bến. Chiếc giỏ đã bật quai. Người con cứ muốn thay nó, nhưng mẹ còn phải dành tiền mua thức ăn.",
+          "label": "narration"
+        },
+        {
+          "start": 221,
+          "end": 227,
+          "speaker": "Quân lính",
+          "text": "Mẹ, nếu giỏ bung nữa thì hàng lại rơi. Con muốn mua cái mới.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 257,
+          "end": 262,
+          "speaker": "Quân lính",
+          "text": "Ta còn mấy nan tre khô. Con đưa mẹ thử xem.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_ME"
+        },
+        {
+          "start": 293,
+          "end": 298,
+          "speaker": "Quân lính",
+          "text": "Mẹ buộc ở đây à? Con giữ bên kia cho mẹ nhé.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 329,
+          "end": 336,
+          "speaker": "Ngọc Linh",
+          "text": "Người mẹ kéo nhẹ quai giỏ rồi gật đầu. Cả hai đặt giỏ vào chỗ ít ẩm.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC67",
+      "camera": "close",
+      "label": "historical",
+      "light": "Thẻ danh xưng rõ, không biếm họa nhân vật",
+      "audio_direction": "Âm giấy, nhạc nền nhịp thấp",
+      "beats": [
+        "Thẻ Tây Sơn",
+        "Thẻ Nguyễn Ánh",
+        "Thẻ Xiêm",
+        "Thẻ 1784",
+        "Vùng Gia Định trên bản đồ khái quát",
+        "Giữ hình sông"
+      ],
+      "id": "P47-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thẻ Tây Sơn"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Thẻ Nguyễn Ánh"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Thẻ Xiêm"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Thẻ 1784"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Vùng Gia Định trên bản đồ khái quát"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Giữ hình sông"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 386,
+          "speaker": "Ngọc Linh",
+          "text": "Các tài liệu Việt Nam ghi nhận sự tham gia của lực lượng Xiêm vào cuộc xung đột theo việc Nguyễn Ánh cầu viện. Những tên gọi như Chiêu Tăng và Chiêu Sương xuất hiện trong các bản kể. Cách phiên âm và chức tước nên được đối chiếu từ nhiều nguồn.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 470,
+          "speaker": "Ngọc Linh",
+          "text": "Trong tập này, tên một triều đình hay một lực lượng không đại diện cho tất cả con người của một nước. Cần phân biệt người có vai trò trong sự kiện với cư dân bình thường.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC67",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Trưa nhiều mây, cùng giỏ đã vá một quai",
+      "audio_direction": "Tiếng gió, tiếng chèo dân sự xa",
+      "beats": [
+        "Con đặt hai gói vào giỏ",
+        "Mẹ nhấc thử",
+        "Con nhìn bến ít khách",
+        "Mẹ chuyển giỏ vào bóng mát",
+        "Con muốn ngồi chờ",
+        "Mẹ lấy nước"
+      ],
+      "id": "P47-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Con đặt hai gói vào giỏ"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Mẹ nhấc thử"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Con nhìn bến ít khách"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Mẹ chuyển giỏ vào bóng mát"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Con muốn ngồi chờ"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Mẹ lấy nước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 555,
+          "speaker": "Ngọc Linh",
+          "text": "Bến ít khách. Người con ngồi nhìn hai gói hàng, tưởng mẹ sẽ bảo bỏ về. Mẹ lấy nước chia cho con rồi cùng chờ.",
+          "label": "narration"
+        },
+        {
+          "start": 581,
+          "end": 587,
+          "speaker": "Quân lính",
+          "text": "Nếu hôm nay không bán được, mai mình lại mang ra đây sao?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 617,
+          "end": 624,
+          "speaker": "Quân lính",
+          "text": "Hàng này còn giữ được. Con đừng tháo gói ra, về đến nhà mẹ xem lại.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_ME"
+        },
+        {
+          "start": 653,
+          "end": 658,
+          "speaker": "Quân lính",
+          "text": "Mẹ ngồi đi. Khi có người tới, con sẽ gọi.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 689,
+          "end": 696,
+          "speaker": "Ngọc Linh",
+          "text": "Hai mẹ con ngồi cạnh nhau. Chiếc giỏ cũ còn đủ chắc để đỡ hai gói hàng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC67",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sông rộng ước lệ, không bố trí lực lượng",
+      "audio_direction": "Nước, nhạc dây nhấn thấp",
+      "beats": [
+        "Hình sông Tiền",
+        "Tên Mỹ Tho",
+        "Tên Rạch Gầm và Xoài Mút",
+        "Thẻ 1785",
+        "Chân dung Nguyễn Huệ",
+        "Chuyển phần lịch sử"
+      ],
+      "id": "P47-S05",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Hình sông Tiền"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Tên Mỹ Tho"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Tên Rạch Gầm và Xoài Mút"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Thẻ 1785"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Chân dung Nguyễn Huệ"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Chuyển phần lịch sử"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 745,
+          "speaker": "Ngọc Linh",
+          "text": "Vùng sông Tiền là bối cảnh của sự kiện năm một nghìn bảy trăm tám mươi lăm. Di tích Rạch Gầm, Xoài Mút ngày nay giúp người xem nhận biết tên đất gắn với ký ức lịch sử, nhưng cảnh phim không phải hiện trường được phục dựng chính xác.",
+          "label": "narration"
+        },
+        {
+          "start": 815,
+          "end": 828,
+          "speaker": "Ngọc Linh",
+          "text": "Nguyễn Huệ giữ vai trò chủ chốt của phía Tây Sơn. Chương sau dành cho kết quả của sự kiện và ý nghĩa đối với cuộc xung đột lúc bấy giờ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC67",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T75",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T75",
+      "id": "P47-S06",
+      "start": 900,
+      "end": 2100,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 1300,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T75"
+        },
+        {
+          "start": 1300,
+          "end": 1700,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1700,
+          "end": 2100,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC67",
+      "camera": "close",
+      "label": "historical",
+      "light": "Chữ thắng lợi 1785, nền nước sáng hơn",
+      "audio_direction": "Nước nhẹ, nhạc lắng",
+      "beats": [
+        "Thẻ năm 1785",
+        "Thẻ thắng lợi Tây Sơn",
+        "Thẻ can thiệp của Xiêm bị đẩy lùi",
+        "Chữ Nguyễn Ánh vẫn còn",
+        "Thẻ xung đột tiếp diễn",
+        "Phong cảnh dân sự"
+      ],
+      "id": "P47-S07",
+      "start": 2100,
+      "end": 2280,
+      "beat_timeline": [
+        {
+          "start": 2100,
+          "end": 2130,
+          "description": "Thẻ năm 1785"
+        },
+        {
+          "start": 2130,
+          "end": 2160,
+          "description": "Thẻ thắng lợi Tây Sơn"
+        },
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "Thẻ can thiệp của Xiêm bị đẩy lùi"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "Chữ Nguyễn Ánh vẫn còn"
+        },
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Thẻ xung đột tiếp diễn"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Phong cảnh dân sự"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2105,
+          "end": 2124,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Rạch Gầm, Xoài Mút làm thay đổi tình thế ở Gia Định và đánh bại cuộc can thiệp quân sự của Xiêm lúc ấy. Kết quả không đồng nghĩa cuộc xung đột với Nguyễn Ánh kết thúc. Cần giữ rõ phạm vi của sự kiện này.",
+          "label": "narration"
+        },
+        {
+          "start": 2195,
+          "end": 2211,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều thế hệ sau ghi nhớ tên Nguyễn Huệ gắn với chiến thắng trên sông Tiền. Chúng ta có thể hiểu tầm vóc của thắng lợi mà không cần tái dựng chi tiết cách diễn ra cuộc giao tranh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC67",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều, giỏ không đổi màu hoặc dáng",
+      "audio_direction": "Nước, tiếng nan tre, nhạc ngắt",
+      "beats": [
+        "Mẹ mở gói hàng",
+        "Con nhặt một quả dập",
+        "Mẹ phân hàng bán được",
+        "Con đặt gói riêng",
+        "Mẹ kéo giỏ lại",
+        "Cận đôi bàn tay"
+      ],
+      "id": "P47-S08",
+      "start": 2280,
+      "end": 2460,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Mẹ mở gói hàng"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Con nhặt một quả dập"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Mẹ phân hàng bán được"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Con đặt gói riêng"
+        },
+        {
+          "start": 2400,
+          "end": 2430,
+          "description": "Mẹ kéo giỏ lại"
+        },
+        {
+          "start": 2430,
+          "end": 2460,
+          "description": "Cận đôi bàn tay"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2285,
+          "end": 2298,
+          "speaker": "Ngọc Linh",
+          "text": "Sau những ngày biến động, hai mẹ con tìm cách tiếp tục công việc. Có một gói hàng không còn nguyên vẹn. Mẹ để riêng phần ấy thay vì đưa lên giỏ bán.",
+          "label": "narration"
+        },
+        {
+          "start": 2321,
+          "end": 2326,
+          "speaker": "Quân lính",
+          "text": "Mẹ để con lựa lại. Cái còn tốt vẫn bán được.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 2357,
+          "end": 2362,
+          "speaker": "Quân lính",
+          "text": "Được. Cái đã hỏng thì bỏ riêng, đừng để lẫn.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_ME"
+        },
+        {
+          "start": 2393,
+          "end": 2400,
+          "speaker": "Quân lính",
+          "text": "Hôm nay có người hỏi hàng rồi. Mai con sẽ mang cái giỏ này ra nữa.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 2429,
+          "end": 2436,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc giỏ được đặt ngay cạnh mái bến. Người con tự tay sửa sợi dây đã lỏng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC67",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bản đồ vùng sông khái quát, không mũi tên trận",
+      "audio_direction": "Sáo, nước, tiếng giấy",
+      "beats": [
+        "Thẻ Gia Định 1784",
+        "Thẻ Rạch Gầm–Xoài Mút 1785",
+        "Hai chân dung có tên",
+        "Khung trống 1786–1788",
+        "Chữ Bắc Hà",
+        "Hòa sang phong cảnh"
+      ],
+      "id": "P47-S09",
+      "start": 2460,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2490,
+          "description": "Thẻ Gia Định 1784"
+        },
+        {
+          "start": 2490,
+          "end": 2520,
+          "description": "Thẻ Rạch Gầm–Xoài Mút 1785"
+        },
+        {
+          "start": 2520,
+          "end": 2550,
+          "description": "Hai chân dung có tên"
+        },
+        {
+          "start": 2550,
+          "end": 2580,
+          "description": "Khung trống 1786–1788"
+        },
+        {
+          "start": 2580,
+          "end": 2610,
+          "description": "Chữ Bắc Hà"
+        },
+        {
+          "start": 2610,
+          "end": 2640,
+          "description": "Hòa sang phong cảnh"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2465,
+          "end": 2484,
+          "speaker": "Ngọc Linh",
+          "text": "Chặng lịch sử phía nam không tách rời những biến động đang diễn ra ở những vùng khác. Năm một nghìn bảy trăm tám mươi lăm, Nguyễn Huệ đã có một thắng lợi lớn, nhưng còn nhiều thay đổi trước khi ông trở thành Quang Trung.",
+          "label": "narration"
+        },
+        {
+          "start": 2555,
+          "end": 2569,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ chuyển về Bắc Hà và tình thế cuối năm một nghìn bảy trăm tám mươi tám. Những năm nằm giữa sẽ được tóm tắt trước khi kể tới lễ lên ngôi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC67",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng mới, ánh phản chiếu nước nhẹ",
+      "audio_direction": "Chợ dân sự, nước, không nhạc thoại",
+      "beats": [
+        "Con nhấc giỏ nhẹ",
+        "Mẹ đưa tay kiểm quai",
+        "Con đặt giỏ lên bàn",
+        "Mẹ lấy sợi dây dự phòng",
+        "Cả hai chia vị trí làm",
+        "Cận quai giỏ chắc"
+      ],
+      "id": "P47-S10",
+      "start": 2640,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Con nhấc giỏ nhẹ"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Mẹ đưa tay kiểm quai"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Con đặt giỏ lên bàn"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Mẹ lấy sợi dây dự phòng"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Cả hai chia vị trí làm"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Cận quai giỏ chắc"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2645,
+          "end": 2657,
+          "speaker": "Ngọc Linh",
+          "text": "Ngày mở hàng tiếp theo, chiếc giỏ đã được buộc chắc. Người con muốn tự mang ra bến. Mẹ chỉ kiểm lại quai một lần rồi trao giỏ cho con.",
+          "label": "narration"
+        },
+        {
+          "start": 2690,
+          "end": 2695,
+          "speaker": "Quân lính",
+          "text": "Mẹ để con đem hàng đi. Con nhớ cách buộc rồi.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_CON"
+        },
+        {
+          "start": 2735,
+          "end": 2743,
+          "speaker": "Quân lính",
+          "text": "Nhớ giữ giỏ ngay ngắn. Gặp người mua nào, cứ nói hàng hôm nay là hàng hôm nay.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P47_ME"
+        },
+        {
+          "start": 2780,
+          "end": 2789,
+          "speaker": "Ngọc Linh",
+          "text": "Người con bước khỏi khung hình, còn mẹ dọn chỗ. Một ngày bình thường bắt đầu trong lớp truyện hư cấu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC67",
+      "camera": "close",
+      "label": "historical",
+      "light": "Tấm ảnh minh họa bến nước ngả giấy",
+      "audio_direction": "Nước, nhạc kết chủ đề sông",
+      "beats": [
+        "Cận giỏ có nhãn hư cấu",
+        "Tên sông Tiền",
+        "Thẻ Rạch Gầm",
+        "Thẻ Xoài Mút",
+        "Năm 1785",
+        "Niên biểu chuyển 1788"
+      ],
+      "id": "P47-S11",
+      "start": 2820,
+      "end": 3000,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Cận giỏ có nhãn hư cấu"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Tên sông Tiền"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Thẻ Rạch Gầm"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Thẻ Xoài Mút"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Năm 1785"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Niên biểu chuyển 1788"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2841,
+          "speaker": "Ngọc Linh",
+          "text": "Ngày nay Rạch Gầm và Xoài Mút đã trở thành tên gọi thường gặp khi học về Tây Sơn. Hãy nhớ ý nghĩa lịch sử cùng với địa danh và năm, thay vì chỉ nhớ một hình ảnh minh họa.",
+          "label": "narration"
+        },
+        {
+          "start": 2915,
+          "end": 2928,
+          "speaker": "Ngọc Linh",
+          "text": "Người mẹ và đứa con trong phim không phải hai người đã được ghi tên. Họ là một cách kể về những điều bình dị mà lịch sử lớn thường không kể hết.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC67",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Toàn sông sáng, chữ kết chương tách rõ",
+      "audio_direction": "Nước, sáo, đàn bầu tan dần",
+      "beats": [
+        "Dòng sông",
+        "Bến vắng",
+        "Tên Nguyễn Huệ",
+        "Thắng lợi 1785",
+        "Niên biểu 1788",
+        "Hết phim"
+      ],
+      "id": "P47-S12",
+      "start": 3000,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3000,
+          "end": 3050,
+          "description": "Dòng sông"
+        },
+        {
+          "start": 3050,
+          "end": 3100,
+          "description": "Bến vắng"
+        },
+        {
+          "start": 3100,
+          "end": 3150,
+          "description": "Tên Nguyễn Huệ"
+        },
+        {
+          "start": 3150,
+          "end": 3200,
+          "description": "Thắng lợi 1785"
+        },
+        {
+          "start": 3200,
+          "end": 3250,
+          "description": "Niên biểu 1788"
+        },
+        {
+          "start": 3250,
+          "end": 3300,
+          "description": "Hết phim"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3005,
+          "end": 3023,
+          "speaker": "Ngọc Linh",
+          "text": "Rạch Gầm, Xoài Mút là một chương lớn của Tây Sơn. Những biến động của cuộc xung đột vẫn còn tiếp tục. Chúng ta tạm rời vùng sông Tiền và chuẩn bị nhìn tới Bắc Hà, nơi một cuộc khủng hoảng khác đang hình thành.",
+          "label": "narration"
+        },
+        {
+          "start": 3155,
+          "end": 3160,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin hẹn gặp lại trong tập Quang Trung lên ngôi.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Mẹ con ở bến sông; giữ giỏ tre và quai vá trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng. Mỗi câu thoại đã gắn cast_role phân biệt hai vai, không phải rig/giọng đã bind; vai cha con dùng cùng ID P48–P50.",
+  "fictional_roles": {
+    "P47_CON": {
+      "name": "Con ở bến",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    },
+    "P47_ME": {
+      "name": "Mẹ ở bến",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    }
+  }
+}

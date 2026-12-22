@@ -1,0 +1,976 @@
+{
+  "id": "P36",
+  "title": "Lam Sơn I – Dựng cờ",
+  "minutes": 45,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC53",
+    "BC54",
+    "K20",
+    "K21",
+    "NV136",
+    "NV137",
+    "NV138",
+    "NV141",
+    "NV146",
+    "NV160"
+  ],
+  "sources": [
+    "S64",
+    "S65",
+    "S66",
+    "S94"
+  ],
+  "context": "1416–1418: Sau thất bại Hậu Trần, nhà Minh tiếp tục cai trị. Hội thề Lũng Nhai được ghi năm 1416; khởi nghĩa Lam Sơn bùng nổ năm 1418, Lê Lợi xưng Bình Định Vương.",
+  "outcome": "Đặt nền lịch sử và con người Lam Sơn, giới thiệu thắng lợi Lạc Thủy trong T57 và những khó khăn sau đó; chuyển sang câu chuyện Lê Lai.",
+  "historical_limits": "Không xác quyết Nguyễn Trãi góp mặt tại hội thề hoặc dâng Bình Ngô sách trước ngày khởi nghĩa; thời điểm tham gia còn tranh luận (S94). Hội thề không dựng nguyên văn lời thề hay danh sách đủ người khi chưa kiểm. Lạc Thủy chỉ minh họa địa danh; không phục dựng cách đánh, số quân, vũ khí, vị trí. Lớp văn học hai anh em người làm gốm là hư cấu, không gán cho người có thật.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Lũng Nhai, Lạc Thủy, Chí Linh, Lê Lai, Lê Thạch, Nguyễn Chích, Đa Căng, Trà Lân, Khả Lưu, Bồ Ải, Tân Bình, Thuận Hóa; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần đối chiếu danh sách hội thề theo các bản, địa danh Lạc Thủy và nguồn S94 về Bình Ngô sách.",
+    "BC53/BC54 cần góc dân sự 1416–1418, bàn gốm và cast hai anh em riêng; Nguyễn Trãi xuất hiện qua chân dung giới thiệu về toàn phong trào, không đặt ở ngày hội thề.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S64–S66, S94; phân biệt bản chép về Lũng Nhai với mốc khởi nghĩa."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Hai anh em làm gốm, chiếc bát sứt và trách nhiệm với gia đình tạo mạch kể cùng thời đại."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh, không giả lời thề nguyên văn; giọng bình dị."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Vai anh/em hư cấu, câu thoại riêng; không gán cảm xúc lịch sử."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Chân dung, toàn làng, cận tay, đồ họa thời gian; không mô phỏng hoạt động trận."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T57 một lần, giữ kết quả không phóng đại chiến thắng cuối cùng."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Thiếu cast, vật dụng và variant dân sự; cần kiểm binder."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "45 phút = 37 phút cảnh riêng + 8 phút trận; chưa đo giọng/nhịp."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương nhẹ trên đồi; chữ năm 1407–1416 tương phản",
+      "audio_direction": "Gió qua lá, tiếng gốm rất xa, đàn tranh tiết chế",
+      "beats": [
+        "Toàn vùng đồi minh họa",
+        "Thẻ năm 1407 và 1416",
+        "Chuyển cận nhà dân với cửa mở",
+        "Chữ áp lực tô thuế và lao dịch",
+        "Chân dung Lê Lợi",
+        "Tựa Lam Sơn"
+      ],
+      "id": "P36-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn vùng đồi minh họa"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Thẻ năm 1407 và 1416"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chuyển cận nhà dân với cửa mở"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chữ áp lực tô thuế và lao dịch"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Chân dung Lê Lợi"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tựa Lam Sơn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 31,
+          "speaker": "Ngọc Linh",
+          "text": "Có những câu chuyện bắt đầu không phải ở một cung điện mà ở những nơi người dân vẫn phải tìm cách duy trì cuộc sống. Sau sự sụp đổ của nhà Hồ và phong trào Hậu Trần, Đại Việt tiếp tục trải qua những năm bị nhà Minh cai trị. Các ghi chép thời ấy nhắc đến thuế khóa và lao dịch nặng nề.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 123,
+          "speaker": "Ngọc Linh",
+          "text": "Vùng Lam Sơn ở Thanh Hóa trở thành nơi gắn với một phong trào mới. Người đứng đầu là Lê Lợi. Tên đất ấy về sau cũng trở thành tên của cuộc khởi nghĩa kéo dài qua nhiều năm. Để hiểu hành trình ấy, Ngọc Linh xin mời các bạn bắt đầu bằng câu chuyện về đời sống, về mối liên hệ giữa những con người trong một cộng đồng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC54",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng hiên nghiêng; men gốm nhám, không dùng đồ hiện đại",
+      "audio_direction": "Tiếng đồ đất chạm gỗ, chim, tiếng thở; dừng nhạc dưới thoại",
+      "beats": [
+        "Hai anh em vô danh dọn bàn gốm",
+        "Em phát hiện miệng bát nứt",
+        "Anh cầm bát xem và đặt xuống",
+        "Cận mắt em nhìn giỏ trống",
+        "Đổi trung cùng trục, hai vai nói",
+        "Em giữ bát thay vì vứt"
+      ],
+      "id": "P36-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Hai anh em vô danh dọn bàn gốm"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Em phát hiện miệng bát nứt"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Anh cầm bát xem và đặt xuống"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Cận mắt em nhìn giỏ trống"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Đổi trung cùng trục, hai vai nói"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Em giữ bát thay vì vứt"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 205,
+          "speaker": "Ngọc Linh",
+          "text": "Ở lớp truyện hư cấu, một người em mang ra chiếc bát có vết sứt ở miệng. Những món đồ mới còn ít, trong khi mẹ đang đợi cơm. Anh trai nhìn chiếc bát rồi nhìn em, biết rằng nó vẫn có thể dùng đựng thứ khác trong nhà.",
+          "label": "narration"
+        },
+        {
+          "start": 221,
+          "end": 231,
+          "speaker": "Quân lính",
+          "text": "Anh ạ, cái bát này không bán được nữa rồi. Nếu mai chẳng đổi được gì, lấy đâu ra phần gạo cho mẹ?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 257,
+          "end": 268,
+          "speaker": "Quân lính",
+          "text": "Bát sứt thì giữ để đựng hạt giống. Đừng xếp lẫn với bát dùng ăn. Còn những chiếc lành, mình sẽ đem đi hỏi từng nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 303,
+          "speaker": "Quân lính",
+          "text": "Em muốn mẹ có một bữa đủ no, không phải lúc nào cũng bảo mình ăn trước. Em sẽ mang nốt cái giỏ nhỏ theo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329,
+          "end": 344,
+          "speaker": "Ngọc Linh",
+          "text": "Người anh không trả lời ngay. Anh đưa chiếc giỏ cho em, còn chiếc bát sứt đặt lại góc bàn. Hai người là hư cấu, không đại diện cho một gia đình lịch sử xác định.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC54",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy ngà, chân dung ước lệ, tránh hào quang thần thánh hóa",
+      "audio_direction": "Nhạc dây mỏng, tiếng gió thấp dưới lời",
+      "beats": [
+        "Cận tên Lê Lợi",
+        "Thẻ Lam Sơn Thanh Hóa",
+        "Hai ô chính quyền đô hộ và phong trào kháng cự",
+        "Cận chữ cộng đồng địa phương",
+        "Hòa tới cảnh dân sự",
+        "Giữ năm 1416 đủ đọc"
+      ],
+      "id": "P36-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Cận tên Lê Lợi"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Thẻ Lam Sơn Thanh Hóa"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hai ô chính quyền đô hộ và phong trào kháng cự"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Cận chữ cộng đồng địa phương"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Hòa tới cảnh dân sự"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Giữ năm 1416 đủ đọc"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 388,
+          "speaker": "Ngọc Linh",
+          "text": "Lê Lợi là người quê Lam Sơn. Sử sách triều Lê dành nhiều trang ghi về gia thế, phẩm chất và công lao của ông. Những đoạn ca ngợi ấy cũng phản ánh cách người biên soạn nhìn về người mở đầu triều đại. Đọc sử cần nhận ra cả sự kiện lẫn giọng điệu của văn bản.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 479,
+          "speaker": "Ngọc Linh",
+          "text": "Điểm đáng chú ý là Lê Lợi đã tập hợp được những người có chung mục đích. Phong trào Lam Sơn không xuất hiện trong một khoảng trống. Trước đó nhiều người đã phản kháng sự cai trị của nhà Minh. Hội thề Lũng Nhai giúp đánh dấu một giai đoạn quan trọng của việc hình thành phong trào.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC53",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu núi tĩnh, thẻ chữ nổi; không dựng chỗ ngồi hay vị trí thực",
+      "audio_direction": "Tiếng lá, đàn dây ấm, nghỉ trước thẻ năm",
+      "beats": [
+        "Toàn phong cảnh Lũng Nhai ước lệ",
+        "Chữ hội thề 1416",
+        "Thẻ Lê Lợi và Lê Lai riêng",
+        "Hình giấy tên tượng trưng không danh sách đủ",
+        "Cận chữ đoàn kết",
+        "Chuyển về hiên gốm"
+      ],
+      "id": "P36-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Toàn phong cảnh Lũng Nhai ước lệ"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Chữ hội thề 1416"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Thẻ Lê Lợi và Lê Lai riêng"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Hình giấy tên tượng trưng không danh sách đủ"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cận chữ đoàn kết"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển về hiên gốm"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 571,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm mười sáu, theo các tài liệu về Lam Sơn, Lê Lợi cùng những người đồng chí hướng gắn với hội thề Lũng Nhai. Lê Lai là một trong những nhân vật được nhắc đến trong câu chuyện này. Hội thề được ghi nhớ như biểu tượng của sự đồng lòng, và đánh dấu quá trình quy tụ những người nòng cốt.",
+          "label": "narration"
+        },
+        {
+          "start": 635,
+          "end": 661,
+          "speaker": "Ngọc Linh",
+          "text": "Không phải mọi bản chép danh sách hay mọi chi tiết về buổi thề đều giống nhau. Một bức tranh có thể gợi tinh thần của sự kiện, nhưng không thể tự nó chứng minh ai đứng ở đâu, nói từng lời nào. Ở đây, hình núi rừng nhường chỗ cho tên và mốc năm, để người xem ghi nhớ ý nghĩa lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC54",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hiên trong màu xanh xám vì mưa; giữ vị trí bát sứt",
+      "audio_direction": "Mưa rơi trên mái, tiếng giấy bọc đồ, không nhạc lúc cãi",
+      "beats": [
+        "Em về với giỏ còn đồ",
+        "Anh đỡ giỏ và đếm bát không bán",
+        "Em ngồi xuống, vai buông",
+        "Anh giữ một bát nứt đặt riêng",
+        "Em chỉ chiếc áo mẹ vá",
+        "Hai người quyết định đi thăm nhà bên"
+      ],
+      "id": "P36-S05",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Em về với giỏ còn đồ"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Anh đỡ giỏ và đếm bát không bán"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Em ngồi xuống, vai buông"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Anh giữ một bát nứt đặt riêng"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Em chỉ chiếc áo mẹ vá"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Hai người quyết định đi thăm nhà bên"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 740,
+          "speaker": "Ngọc Linh",
+          "text": "Ngày mưa trong lớp truyện hư cấu, người em trở về sớm hơn thường lệ. Anh chưa kịp hỏi, em đã bày những chiếc bát còn nguyên lên bàn. Họ không thể đổi hết đồ như dự định.",
+          "label": "narration"
+        },
+        {
+          "start": 761,
+          "end": 772,
+          "speaker": "Quân lính",
+          "text": "Em gặp một bà cụ. Bà muốn đổi bát mà trong nhà bà chẳng còn gì để đổi. Em để lại một chiếc. Anh mắng em cũng được.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 797,
+          "end": 806,
+          "speaker": "Quân lính",
+          "text": "Anh không mắng vì cái bát. Nhưng em phải nói cho anh biết. Mẹ đã chờ em về từ đầu buổi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 833,
+          "end": 844,
+          "speaker": "Quân lính",
+          "text": "Em xin lỗi. Hôm khác em đi cùng anh. Bà ấy ở ngay gần nhà mình, em nghĩ mình có thể giúp một ít việc trong sân.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 869,
+          "end": 885,
+          "speaker": "Ngọc Linh",
+          "text": "Người anh nghĩ một lát rồi chia lại số bát. Họ còn lo cho mẹ nhưng không muốn làm ngơ trước người hàng xóm. Đó là một câu chuyện tưởng tượng về sự tương trợ trong hoàn cảnh khó khăn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC53",
+      "camera": "close",
+      "label": "uncertain",
+      "light": "Bảng chân dung Nguyễn Trãi, thẻ ngày để trống; ánh giấy mềm",
+      "audio_direction": "Tiếng lật giấy, đàn bầu nhẹ; không hiệu ứng huyền thoại",
+      "beats": [
+        "Chữ Nguyễn Trãi, Ức Trai",
+        "Thẻ Bình Ngô sách",
+        "Dòng thời điểm tham gia chưa thống nhất",
+        "Chữ vai trò văn thư và tư tưởng trong toàn cuộc khởi nghĩa",
+        "Cận hai thẻ Bình Ngô sách và Bình Ngô đại cáo tách riêng",
+        "Giữ nhãn nhìn trước"
+      ],
+      "id": "P36-S06",
+      "start": 900,
+      "end": 1080,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Chữ Nguyễn Trãi, Ức Trai"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Thẻ Bình Ngô sách"
+        },
+        {
+          "start": 960,
+          "end": 990,
+          "description": "Dòng thời điểm tham gia chưa thống nhất"
+        },
+        {
+          "start": 990,
+          "end": 1020,
+          "description": "Chữ vai trò văn thư và tư tưởng trong toàn cuộc khởi nghĩa"
+        },
+        {
+          "start": 1020,
+          "end": 1050,
+          "description": "Cận hai thẻ Bình Ngô sách và Bình Ngô đại cáo tách riêng"
+        },
+        {
+          "start": 1050,
+          "end": 1080,
+          "description": "Giữ nhãn nhìn trước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 905,
+          "end": 926,
+          "speaker": "Ngọc Linh",
+          "text": "Trong mười năm Lam Sơn, Nguyễn Trãi là một nhân vật quan trọng. Nhiều câu chuyện nhắc tới việc ông đem Bình Ngô sách đến với Lê Lợi. Tuy vậy, thời điểm ông tham gia phong trào và thời điểm trình bày bản sách còn có những cách giải thích khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 995,
+          "end": 1027,
+          "speaker": "Ngọc Linh",
+          "text": "Xin phân biệt Bình Ngô sách với Bình Ngô đại cáo, văn kiện gắn với kết thúc cuộc kháng chiến ở chặng sau. Ở tập này, hình Nguyễn Trãi là phần giới thiệu nhìn trước về cả cuộc khởi nghĩa, không phải lời xác nhận ông có mặt ở một ngày nhất định của năm một nghìn bốn trăm mười sáu. Ta sẽ gặp lại ông trong những chương kế tiếp, khi câu chuyện lịch sử phát triển xa hơn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Tông sáng dần, thẻ năm 1418 rõ; không đặt chân dung theo đội hình",
+      "audio_direction": "Gió, chủ đề Lam Sơn lần đầu đầy hơn; không trống mô phỏng trận",
+      "beats": [
+        "Mở đồi Lam Sơn",
+        "Thẻ Mậu Tuất 1418",
+        "Chân dung Lê Lợi",
+        "Chữ Bình Định Vương",
+        "Một vòng tên người tham gia dạng thẻ độc lập",
+        "Tựa cuộc khởi nghĩa"
+      ],
+      "id": "P36-S07",
+      "start": 1080,
+      "end": 1260,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1110,
+          "description": "Mở đồi Lam Sơn"
+        },
+        {
+          "start": 1110,
+          "end": 1140,
+          "description": "Thẻ Mậu Tuất 1418"
+        },
+        {
+          "start": 1140,
+          "end": 1170,
+          "description": "Chân dung Lê Lợi"
+        },
+        {
+          "start": 1170,
+          "end": 1200,
+          "description": "Chữ Bình Định Vương"
+        },
+        {
+          "start": 1200,
+          "end": 1230,
+          "description": "Một vòng tên người tham gia dạng thẻ độc lập"
+        },
+        {
+          "start": 1230,
+          "end": 1260,
+          "description": "Tựa cuộc khởi nghĩa"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1085,
+          "end": 1110,
+          "speaker": "Ngọc Linh",
+          "text": "Năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi chính thức khởi binh ở Lam Sơn và xưng Bình Định Vương. Đây là mốc mở đầu cuộc khởi nghĩa, khác với mốc hội thề hai năm trước. Phong trào còn gặp rất nhiều khó khăn. Những thắng lợi ban đầu không có nghĩa cuộc đấu tranh đã gần kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 1175,
+          "end": 1201,
+          "speaker": "Ngọc Linh",
+          "text": "Chính khoảng cách giữa ý nguyện và hiện thực khiến những năm đầu ấy đáng tìm hiểu. Người xem sẽ gặp những cái tên như Lê Thạch và Lê Ngân trong các phần kể về sự kiện đầu tiên. Chúng ta theo dõi các mốc qua nguồn sử, với cảnh vật minh họa chứ không phải bản sao chính xác của nơi xảy ra việc.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC54",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền chữ trên mặt đồi ước lệ, không bản đồ địa hình",
+      "audio_direction": "Nhạc chuyển một nốt, tiếng lá, nghỉ trước tựa Lạc Thủy",
+      "beats": [
+        "Bảng tên Lạc Thủy",
+        "Chữ 1418",
+        "Thẻ Lê Thạch, Lê Ngân",
+        "Thẻ kết quả bước đầu",
+        "Ghi chú địa danh cần đối chiếu",
+        "Hòa vào phần trận"
+      ],
+      "id": "P36-S08",
+      "start": 1260,
+      "end": 1440,
+      "beat_timeline": [
+        {
+          "start": 1260,
+          "end": 1290,
+          "description": "Bảng tên Lạc Thủy"
+        },
+        {
+          "start": 1290,
+          "end": 1320,
+          "description": "Chữ 1418"
+        },
+        {
+          "start": 1320,
+          "end": 1350,
+          "description": "Thẻ Lê Thạch, Lê Ngân"
+        },
+        {
+          "start": 1350,
+          "end": 1380,
+          "description": "Thẻ kết quả bước đầu"
+        },
+        {
+          "start": 1380,
+          "end": 1410,
+          "description": "Ghi chú địa danh cần đối chiếu"
+        },
+        {
+          "start": 1410,
+          "end": 1440,
+          "description": "Hòa vào phần trận"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1265,
+          "end": 1292,
+          "speaker": "Ngọc Linh",
+          "text": "Lạc Thủy xuất hiện trong ghi chép về cuộc khởi nghĩa ngay buổi đầu năm một nghìn bốn trăm mười tám. Một số tướng lĩnh được nhắc tên trong chính sử. Bộ phim giữ địa danh và kết quả ở phạm vi những điều có cơ sở, không coi tên một khu vực ngày nay là đầy đủ chứng cứ để nhận diện địa hình của trận xưa.",
+          "label": "narration"
+        },
+        {
+          "start": 1355,
+          "end": 1376,
+          "speaker": "Ngọc Linh",
+          "text": "Trong những câu chuyện khởi đầu, điều có ý nghĩa không chỉ là một trận thắng; còn là khả năng duy trì một phong trào dù hoàn cảnh thay đổi nhanh chóng. Mời các bạn theo dõi phần về Lạc Thủy, rồi trở lại những khó khăn của buổi đầu Lam Sơn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T57",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T57",
+      "id": "P36-S09",
+      "start": 1440,
+      "end": 1920,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1600,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T57"
+        },
+        {
+          "start": 1600,
+          "end": 1760,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1760,
+          "end": 1920,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nền rừng xám xanh, chữ rõ; không thể hiện đường đi",
+      "audio_direction": "Tiếng gió, nhạc nhỏ thấp rồi dừng",
+      "beats": [
+        "Thẻ thắng lợi Lạc Thủy",
+        "Chữ còn gian nan",
+        "Chân dung Lê Lợi trên nền trung tính",
+        "Thẻ đói thiếu và biến động",
+        "Hai mốc 1418 tách trước/sau trận",
+        "Trở về hiên gốm"
+      ],
+      "id": "P36-S10",
+      "start": 1920,
+      "end": 2100,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1950,
+          "description": "Thẻ thắng lợi Lạc Thủy"
+        },
+        {
+          "start": 1950,
+          "end": 1980,
+          "description": "Chữ còn gian nan"
+        },
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "Chân dung Lê Lợi trên nền trung tính"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "Thẻ đói thiếu và biến động"
+        },
+        {
+          "start": 2040,
+          "end": 2070,
+          "description": "Hai mốc 1418 tách trước/sau trận"
+        },
+        {
+          "start": 2070,
+          "end": 2100,
+          "description": "Trở về hiên gốm"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1925,
+          "end": 1951,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc giao tranh ở Lạc Thủy được ghi lại như một thắng lợi ban đầu. Nhưng sử liệu cũng kể những khó khăn xảy ra sau đó. Các năm đầu của khởi nghĩa Lam Sơn không thể được kể chỉ bằng các tờ ghi thắng lợi. Thiếu nguồn lực, sự bất ổn và những tổn thất đã đặt phong trào trước thử thách lâu dài.",
+          "label": "narration"
+        },
+        {
+          "start": 2015,
+          "end": 2037,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhìn lại cả mười năm, người xem biết cuộc khởi nghĩa cuối cùng sẽ thành công. Nhưng trong phần niên biểu đang theo dõi, câu chuyện mới đi qua những sự kiện đầu năm một nghìn bốn trăm mười tám. Chúng ta chưa chuyển ngay sang giai đoạn phát triển mạnh hơn của phong trào.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC54",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng đã nhạt, bếp xa sáng vừa; mắt nhân vật không tối",
+      "audio_direction": "Tiếng bát, vải, âm phòng; nhạc nghỉ dưới thoại",
+      "beats": [
+        "Em lấy bát sứt đã đặt ở góc",
+        "Anh mở túi hạt giống tượng trưng",
+        "Hai người chia phần dân sự",
+        "Em nhìn vào buồng mẹ, không giả bệnh",
+        "Anh khép cửa nhẹ",
+        "Hai tay đặt bát lên giá"
+      ],
+      "id": "P36-S11",
+      "start": 2100,
+      "end": 2280,
+      "beat_timeline": [
+        {
+          "start": 2100,
+          "end": 2130,
+          "description": "Em lấy bát sứt đã đặt ở góc"
+        },
+        {
+          "start": 2130,
+          "end": 2160,
+          "description": "Anh mở túi hạt giống tượng trưng"
+        },
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "Hai người chia phần dân sự"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "Em nhìn vào buồng mẹ, không giả bệnh"
+        },
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Anh khép cửa nhẹ"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Hai tay đặt bát lên giá"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2105,
+          "end": 2126,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc bát sứt xuất hiện lần nữa trong lớp hư cấu. Người em đã thôi nghĩ rằng một đồ vật hỏng là vô ích. Anh trai mang ra ít hạt giống để cất cho mùa sau. Cả hai nhìn chiếc bát và hiểu rằng có những thứ cần giữ lại vì ngày mai.",
+          "label": "narration"
+        },
+        {
+          "start": 2141,
+          "end": 2150,
+          "speaker": "Quân lính",
+          "text": "Hôm trước em định bỏ chiếc bát này. Nếu cất hạt vào đây thì mai mình còn nhớ phải đem gieo.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2177,
+          "end": 2188,
+          "speaker": "Quân lính",
+          "text": "Đúng. Đừng để mẹ phải tìm. Anh đặt nó trên giá, hôm nào trời khá hơn thì hai anh em sửa lại khoảng đất nhỏ sau nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2213,
+          "end": 2221,
+          "speaker": "Quân lính",
+          "text": "Em sẽ sang giúp bà cụ trước. Xong việc, em về sớm. Anh đừng chờ em ở ngoài mưa.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2249,
+          "end": 2262,
+          "speaker": "Ngọc Linh",
+          "text": "Người anh gật đầu. Hành động nhỏ của họ khép lại mạch dân sự trong tập đầu, không gắn hoạt động ấy với một hành động cụ thể của nghĩa quân.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC53",
+      "camera": "close",
+      "label": "historical",
+      "light": "Ánh vàng nhẹ phía sau chữ, không làm tối phụ đề",
+      "audio_direction": "Âm giấy lật, chủ đề dây thưa",
+      "beats": [
+        "Niên biểu 1416–1418",
+        "Thẻ hội thề",
+        "Thẻ khởi nghĩa",
+        "Tên Lê Lai",
+        "Ghi chữ buổi đầu còn nhiều thử thách",
+        "Hòa cảnh núi Chí Linh tượng trưng"
+      ],
+      "id": "P36-S12",
+      "start": 2280,
+      "end": 2460,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Niên biểu 1416–1418"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Thẻ hội thề"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Thẻ khởi nghĩa"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Tên Lê Lai"
+        },
+        {
+          "start": 2400,
+          "end": 2430,
+          "description": "Ghi chữ buổi đầu còn nhiều thử thách"
+        },
+        {
+          "start": 2430,
+          "end": 2460,
+          "description": "Hòa cảnh núi Chí Linh tượng trưng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2285,
+          "end": 2307,
+          "speaker": "Ngọc Linh",
+          "text": "Nhớ lại hai mốc năm, chúng ta có thể phân biệt sự hình thành hạt nhân phong trào và thời điểm cuộc khởi nghĩa thực sự bắt đầu. Câu chuyện về Lê Lai thuộc chặng đầu đầy thử thách ấy. Ông được tưởng nhớ như một người đã có công lớn với Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 2375,
+          "end": 2397,
+          "speaker": "Ngọc Linh",
+          "text": "Phim sau dành riêng một chương để nhìn lại nhân vật này, từ những điều sử liệu và truyền thống tưởng niệm còn lưu giữ cho tới những câu hỏi về niên đại. Một người có thể được tưởng nhớ sâu sắc dù chúng ta không biết chính xác mọi chi tiết trong đời ông.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC54",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Toàn đồi hoàng hôn sáng mềm, chữ kết rõ",
+      "audio_direction": "Chủ đề Lam Sơn trở lại, nền gió, nhạc tắt sau câu",
+      "beats": [
+        "Góc rộng núi rừng ước lệ",
+        "Cận chiếc bát dân sự có nhãn hư cấu",
+        "Chữ Lũng Nhai 1416 và Lam Sơn 1418",
+        "Chân dung Lê Lợi và Lê Lai tách nền",
+        "Tựa Những ngày đầu khởi nghĩa",
+        "Kết chuyển P37"
+      ],
+      "id": "P36-S13",
+      "start": 2460,
+      "end": 2700,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2500,
+          "description": "Góc rộng núi rừng ước lệ"
+        },
+        {
+          "start": 2500,
+          "end": 2540,
+          "description": "Cận chiếc bát dân sự có nhãn hư cấu"
+        },
+        {
+          "start": 2540,
+          "end": 2580,
+          "description": "Chữ Lũng Nhai 1416 và Lam Sơn 1418"
+        },
+        {
+          "start": 2580,
+          "end": 2620,
+          "description": "Chân dung Lê Lợi và Lê Lai tách nền"
+        },
+        {
+          "start": 2620,
+          "end": 2660,
+          "description": "Tựa Những ngày đầu khởi nghĩa"
+        },
+        {
+          "start": 2660,
+          "end": 2700,
+          "description": "Kết chuyển P37"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2465,
+          "end": 2489,
+          "speaker": "Ngọc Linh",
+          "text": "Lam Sơn mới bắt đầu. Chúng ta đã gặp Lê Lợi, nghe về Lũng Nhai, được giới thiệu Nguyễn Trãi trong mạch chung và tìm hiểu bước đầu của khởi nghĩa. Bên cạnh những tên tuổi được ghi trong sử, lớp truyện hai anh em đặt ra câu hỏi về đời sống của những người bình thường trong thời loạn.",
+          "label": "narration"
+        },
+        {
+          "start": 2585,
+          "end": 2611,
+          "speaker": "Ngọc Linh",
+          "text": "Những ngày tiếp theo còn khó khăn hơn. Tập sau, Ngọc Linh xin mời các bạn trở lại cùng một thời kỳ, để nghe câu chuyện Lê Lai và những ký ức được nhiều thế hệ gìn giữ. Hãy nhớ, mốc năm là điểm tựa của lịch sử; còn mỗi cảnh đời tưởng tượng giúp ta cảm nhận mà không thay thế nguồn tư liệu.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai anh em làm gốm vô danh trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

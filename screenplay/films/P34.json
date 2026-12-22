@@ -1,0 +1,884 @@
+{
+  "id": "P34",
+  "title": "Hậu Trần – Đại thắng Bô Cô",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC50",
+    "BC51",
+    "K19",
+    "K20",
+    "NV126",
+    "NV127",
+    "NV129",
+    "NV130",
+    "NV131",
+    "NV132",
+    "NV133",
+    "NV134"
+  ],
+  "sources": [
+    "S62",
+    "S63"
+  ],
+  "context": "Nhà Hồ sụp đổ năm 1407, Trần Ngỗi xưng Giản Định Đế. Hình thành phong trào Hậu Trần trong bối cảnh nhà Minh cai trị; chiến thắng Bô Cô cuối năm Mậu Tý 1408.",
+  "outcome": "Thắng lợi Bô Cô nhưng mâu thuẫn nội bộ dẫn tới việc Đặng Tất và Nguyễn Cảnh Chân bị giết năm 1409; chuyển sang phong trào Trùng Quang.",
+  "historical_limits": "Trần Ngỗi khác Trần Quý Khoáng. Mốc Bô Cô dùng năm âm lịch, không tự quy đổi ngày. Không tái dựng hành vi tấn công hay mô phỏng tử vong, không dựng lời gièm pha cụ thể hoặc gán động cơ/tâm trạng cho nhân vật lịch sử. Phân biệt ghi chép sử với nhận định hậu thế; hai người làm đèn vô danh là hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Bạch Đằng, Cao Quỳ, Trần Quốc Tuấn, Hồ Quý Ly, Đa Bang, Hồ Nguyên Trừng, Bô Cô, Đặng Tất, Nguyễn Cảnh Chân, Trùng Quang; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần kiểm S62/S63, địa danh BC50 và niên đại khi trình chiếu; BC51 là không gian dân sự ước lệ không khẳng định vị trí.",
+    "Cần giữ nhân vật Đặng Tất, Nguyễn Cảnh Chân tách khỏi con họ; vai hai người làm đèn cần binder riêng.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S62/S63; diễn biến chung từ 1407 tới 1409 và niên đại âm lịch."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Hai người làm đèn và tin tức biến động, từ hy vọng trở về đời thường đến sự đứt gãy."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh đọc Mậu Tý, Giản Định, Bô Cô và họ tên đầy đủ."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Vai hư cấu dân sự không nói thay nhân vật thật."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Cận đèn, trung cảnh đối thoại, rộng bối cảnh nước, chân dung có nhãn."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T54 một lần, hậu cảnh 1409 chỉ bổ sung lý giải không kể trùng."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần variant dân sự, gắn cast/rig và địa danh đã kiểm."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "55 phút gồm 16 phút trận và 39 phút cảnh riêng; chưa kiểm nhịp."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC51",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh mây mỏng trên không gian làng ước lệ, không xác định vị trí",
+      "audio_direction": "Tiếng gió và chim, đàn dây trầm nhẹ",
+      "beats": [
+        "Mở thẻ năm 1407",
+        "Cảnh nhà và cây minh họa",
+        "Chữ nhà Hồ kết thúc",
+        "Chữ thời Minh đô hộ",
+        "Chân dung Trần Ngỗi tách nền",
+        "Tựa Hậu Trần hiện dần"
+      ],
+      "id": "P34-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Mở thẻ năm 1407"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Cảnh nhà và cây minh họa"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Chữ nhà Hồ kết thúc"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Chữ thời Minh đô hộ"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Chân dung Trần Ngỗi tách nền"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Tựa Hậu Trần hiện dần"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 25,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi nhà Hồ sụp đổ, Đại Việt bước vào một thời kỳ khó khăn. Nhưng sự thay đổi chính quyền không đồng nghĩa mọi nỗ lực kháng cự đều biến mất. Một phong trào gắn với những người thuộc dòng dõi nhà Trần xuất hiện trong bối cảnh đó.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 106,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Ngỗi, được sử gọi là Giản Định Đế, là một trong những nhân vật gắn với chặng đầu của Hậu Trần. Tên gọi Hậu Trần giúp chúng ta phân biệt giai đoạn này với nhà Trần từng chống các cuộc xâm lược của Mông Cổ và nhà Nguyên ở thế kỷ trước.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 178,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh sẽ cùng các bạn đi từ bối cảnh năm một nghìn bốn trăm linh bảy đến Bô Cô, rồi tìm hiểu những vấn đề chính trị sau thắng lợi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC51",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng ấm trên bàn làm đèn, bối cảnh sinh hoạt giả định",
+      "audio_direction": "Tiếng giấy, vải, đồ gỗ chạm nhẹ; ngừng nhạc khi nói",
+      "beats": [
+        "Hai người làm đèn vô danh bên bàn",
+        "A kiểm tra chiếc đèn đã hoàn thành",
+        "B xếp vải và giấy",
+        "Trung cảnh hai người hỏi đáp",
+        "A đưa đèn chưa thắp cho B",
+        "Cận chiếc đèn có nhãn hư cấu"
+      ],
+      "id": "P34-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Hai người làm đèn vô danh bên bàn"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "A kiểm tra chiếc đèn đã hoàn thành"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "B xếp vải và giấy"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Trung cảnh hai người hỏi đáp"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "A đưa đèn chưa thắp cho B"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Cận chiếc đèn có nhãn hư cấu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 264,
+          "speaker": "Ngọc Linh",
+          "text": "Trong một câu chuyện hư cấu, hai người làm đèn đang chuẩn bị đồ cho buổi tối. Người trẻ muốn đem chiếc đèn đi thăm một người bạn, còn người lớn tuổi nhắc rằng công việc trong nhà vẫn còn dở. Họ không xuất hiện trong sử sách.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 303,
+          "speaker": "Quân lính",
+          "text": "Dạo này cháu toàn nghe người ta kể những tin khác nhau. Cháu muốn có một buổi tối yên để ngồi nói chuyện với bạn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 349,
+          "speaker": "Quân lính",
+          "text": "Thế thì làm cho xong chiếc đèn này. Đừng để chuyện nghe ngoài đường chiếm hết một ngày.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Cháu sẽ để thêm một chiếc ở đây. Khi bác về muộn thì có ánh sáng mà tìm đồ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 447,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người đặt đèn cạnh nhau, mỗi chiếc dành cho một người. Hình ảnh này sẽ trở lại khi có biến động mới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC51",
+      "camera": "close",
+      "label": "historical",
+      "light": "Màu giấy ngà, chân dung trung tính, chữ lớn",
+      "audio_direction": "Tiếng lật trang; nhạc thấp dưới tên",
+      "beats": [
+        "Tên Trần Ngỗi và Giản Định Đế trên cùng thẻ",
+        "Thẻ Mô Độ với nhãn sử liệu",
+        "Chân dung Đặng Tất",
+        "Chân dung Nguyễn Cảnh Chân",
+        "Bảng vai trò trong phong trào",
+        "Niên biểu 1407–1408"
+      ],
+      "id": "P34-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Tên Trần Ngỗi và Giản Định Đế trên cùng thẻ"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Thẻ Mô Độ với nhãn sử liệu"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Chân dung Đặng Tất"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Chân dung Nguyễn Cảnh Chân"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Bảng vai trò trong phong trào"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Niên biểu 1407–1408"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 507,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Ngỗi xưng đế, lấy danh hiệu Giản Định. Trong mạch kháng cự, Đặng Tất và Nguyễn Cảnh Chân trở thành những nhân vật nổi bật. Những tên này cần được giới thiệu riêng; họ không phải là các nhân vật nhà Trần ở cuộc kháng chiến năm một nghìn hai trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 565,
+          "end": 588,
+          "speaker": "Ngọc Linh",
+          "text": "Địa danh Mô Độ được nhắc trong sử liệu về sự hình thành chính quyền Giản Định. Bộ phim dùng tên đất trên bảng niên biểu, không lấy cảnh làng minh họa làm hình ảnh chính xác của nơi ấy. Những ghi chép về địa danh cổ cần được đọc cùng lịch sử biến đổi địa giới.",
+          "label": "narration"
+        },
+        {
+          "start": 645,
+          "end": 658,
+          "speaker": "Ngọc Linh",
+          "text": "Điểm quan trọng ở đây là một phong trào kháng cự đã hình thành trong hoàn cảnh chính trị mới, và nó đi đến một thắng lợi đáng chú ý tại Bô Cô.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC51",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Tông nâu và vàng dịu, giữ vị trí hai đèn",
+      "audio_direction": "Âm giấy, tiếng gõ gỗ nhẹ, nền gió",
+      "beats": [
+        "A thử nắp đèn nguội",
+        "B dọn khoảng bàn",
+        "Cận hai chiếc đèn khác nhau",
+        "A chọn chiếc nhỏ, B nhắc chiếc lớn ở nhà",
+        "Trung cảnh đối thoại cùng trục",
+        "Tựa chuyển sang tin Bô Cô"
+      ],
+      "id": "P34-S04",
+      "start": 720,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "A thử nắp đèn nguội"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "B dọn khoảng bàn"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Cận hai chiếc đèn khác nhau"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "A chọn chiếc nhỏ, B nhắc chiếc lớn ở nhà"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Trung cảnh đối thoại cùng trục"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Tựa chuyển sang tin Bô Cô"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 744,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện của những người làm đèn, công việc nhỏ giúp họ tiếp tục sinh hoạt. Người trẻ lựa một chiếc vừa tay; người lớn tuổi giữ lại chiếc lớn trên bàn. Họ biết những người khác cũng có những công việc và nỗi lo riêng.",
+          "label": "narration"
+        },
+        {
+          "start": 785,
+          "end": 793,
+          "speaker": "Quân lính",
+          "text": "Cháu muốn đem cả hai đi. Nếu mọi chuyện khá hơn thì còn có thể ngồi lâu hơn một chút.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 845,
+          "end": 853,
+          "speaker": "Quân lính",
+          "text": "Một chiếc đủ rồi. Để một chiếc ở nhà. Mình còn phải nghĩ đến những người chưa kịp về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 905,
+          "end": 919,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ không tranh luận nữa. Anh giúp sửa lại tờ giấy lót dưới chiếc đèn. Hai chiếc đèn nằm trên cùng bàn cho đến khi màn hình chuyển về câu chuyện lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC50",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mặt nước và bờ cây minh họa, bảng niên biểu không sơ đồ",
+      "audio_direction": "Nước, nhạc nền thưa, không tái tạo tiếng trận",
+      "beats": [
+        "Mặt nước Bô Cô ước lệ",
+        "Chữ cuối năm Mậu Tý 1408 âm lịch",
+        "Thẻ hai bên Hậu Trần, nhà Minh",
+        "Chân dung Đặng Tất và Mộc Thạnh",
+        "Ghi tên Nguyễn Cảnh Chân, Lữ Nghị",
+        "Chuyển phần Bô Cô"
+      ],
+      "id": "P34-S05",
+      "start": 960,
+      "end": 1200,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1000,
+          "description": "Mặt nước Bô Cô ước lệ"
+        },
+        {
+          "start": 1000,
+          "end": 1040,
+          "description": "Chữ cuối năm Mậu Tý 1408 âm lịch"
+        },
+        {
+          "start": 1040,
+          "end": 1080,
+          "description": "Thẻ hai bên Hậu Trần, nhà Minh"
+        },
+        {
+          "start": 1080,
+          "end": 1120,
+          "description": "Chân dung Đặng Tất và Mộc Thạnh"
+        },
+        {
+          "start": 1120,
+          "end": 1160,
+          "description": "Ghi tên Nguyễn Cảnh Chân, Lữ Nghị"
+        },
+        {
+          "start": 1160,
+          "end": 1200,
+          "description": "Chuyển phần Bô Cô"
+        }
+      ],
+      "lines": [
+        {
+          "start": 965,
+          "end": 989,
+          "speaker": "Ngọc Linh",
+          "text": "Bô Cô là sự kiện nổi bật trong lịch sử phong trào Giản Định. Sử liệu ghi thắng lợi ở tháng chạp năm Mậu Tý. Khi đọc mốc năm một nghìn bốn trăm linh tám, cần nhớ đây là cách ghi theo niên hiệu và niên lịch của thời ấy; không tự đặt một ngày dương lịch khi chưa đối chiếu.",
+          "label": "narration"
+        },
+        {
+          "start": 1045,
+          "end": 1065,
+          "speaker": "Ngọc Linh",
+          "text": "Đặng Tất và Nguyễn Cảnh Chân được giới thiệu trong bối cảnh phong trào Hậu Trần. Phía nhà Minh có các tên Mộc Thạnh, Lữ Nghị trong mạch sự kiện này. Việc sử ghi tên các nhân vật không có nghĩa chúng ta biết chính xác vị trí của mỗi người.",
+          "label": "narration"
+        },
+        {
+          "start": 1125,
+          "end": 1139,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo trình bày sự kiện Bô Cô, kết quả và những vấn đề nối tiếp. Những điều chưa kiểm chứng sẽ đứng riêng với những điều có cơ sở trong văn bản.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC50",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T54",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T54",
+      "id": "P34-S06",
+      "start": 1200,
+      "end": 2160,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1520,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T54"
+        },
+        {
+          "start": 1520,
+          "end": 1840,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1840,
+          "end": 2160,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC50",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy, chữ thắng lợi rõ; ánh nước dịu",
+      "audio_direction": "Nước và một nhạc đề sáng nhỏ rồi lắng",
+      "beats": [
+        "Thẻ kết quả Bô Cô",
+        "Hai ô sự kiện trận và chính trị sau trận",
+        "Cận tên Đặng Tất",
+        "Niên biểu kết 1408 và 1409",
+        "Chữ không đồng nhất thắng lợi với kết thúc đô hộ",
+        "Mặt nước mờ dần"
+      ],
+      "id": "P34-S07",
+      "start": 2160,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 2160,
+          "end": 2200,
+          "description": "Thẻ kết quả Bô Cô"
+        },
+        {
+          "start": 2200,
+          "end": 2240,
+          "description": "Hai ô sự kiện trận và chính trị sau trận"
+        },
+        {
+          "start": 2240,
+          "end": 2280,
+          "description": "Cận tên Đặng Tất"
+        },
+        {
+          "start": 2280,
+          "end": 2320,
+          "description": "Niên biểu kết 1408 và 1409"
+        },
+        {
+          "start": 2320,
+          "end": 2360,
+          "description": "Chữ không đồng nhất thắng lợi với kết thúc đô hộ"
+        },
+        {
+          "start": 2360,
+          "end": 2400,
+          "description": "Mặt nước mờ dần"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2165,
+          "end": 2185,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Bô Cô cho thấy phong trào Hậu Trần đã tạo nên sức ép đáng kể đối với chính quyền nhà Minh. Tuy nhiên một thắng lợi như vậy không đồng nghĩa cuộc chiến đã kết thúc hoặc chính quyền đã được khôi phục trên toàn bộ đất nước.",
+          "label": "narration"
+        },
+        {
+          "start": 2245,
+          "end": 2264,
+          "speaker": "Ngọc Linh",
+          "text": "Để hiểu điều tiếp theo, phải phân biệt hai bình diện: kết quả ở Bô Cô và những quyết định chính trị của phong trào sau đó. Sử liệu cho phép nhận diện một số sự kiện lớn, nhưng không cho biết mọi cuộc đối thoại riêng tư.",
+          "label": "narration"
+        },
+        {
+          "start": 2325,
+          "end": 2344,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là lúc bộ phim chuyển từ một kết quả quân sự sang vấn đề đoàn kết, tổ chức và tính liên tục của phong trào. Không cần khẳng định một lời đồn hoặc một cuộc trò chuyện cụ thể để hiểu hậu quả của sự chia rẽ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC51",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Đèn ấm nhẹ vừa đủ đọc mắt; không màn đen",
+      "audio_direction": "Âm phòng, gió ngoài hiên; nhạc dừng khi thoại",
+      "beats": [
+        "Hai nhân vật trở lại bên chiếc đèn",
+        "A vui khi nghe tin tốt",
+        "B giữ nhịp bình tĩnh, kéo ghế",
+        "A đặt đèn xuống, không làm đổ",
+        "Cận ánh sáng đèn trên tờ giấy",
+        "Khung rộng còn một ghế trống"
+      ],
+      "id": "P34-S08",
+      "start": 2400,
+      "end": 2580,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2430,
+          "description": "Hai nhân vật trở lại bên chiếc đèn"
+        },
+        {
+          "start": 2430,
+          "end": 2460,
+          "description": "A vui khi nghe tin tốt"
+        },
+        {
+          "start": 2460,
+          "end": 2490,
+          "description": "B giữ nhịp bình tĩnh, kéo ghế"
+        },
+        {
+          "start": 2490,
+          "end": 2520,
+          "description": "A đặt đèn xuống, không làm đổ"
+        },
+        {
+          "start": 2520,
+          "end": 2550,
+          "description": "Cận ánh sáng đèn trên tờ giấy"
+        },
+        {
+          "start": 2550,
+          "end": 2580,
+          "description": "Khung rộng còn một ghế trống"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2423,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp hư cấu, người trẻ vừa nghe một tin tốt. Anh mang chiếc đèn trở về với ý định ngồi cùng mọi người lâu hơn. Người lớn tuổi đặt một chiếc ghế nữa gần bàn, nhưng chưa biết người được chờ có đến không.",
+          "label": "narration"
+        },
+        {
+          "start": 2450,
+          "end": 2457,
+          "speaker": "Quân lính",
+          "text": "Có tin mừng rồi bác ạ. Cháu mong mai mọi người lại làm việc bình thường.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2495,
+          "end": 2502,
+          "speaker": "Quân lính",
+          "text": "Tin mừng thì quý. Nhưng hôm nay ta vẫn phải chờ. Đừng cất chiếc đèn sớm quá.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2540,
+          "end": 2551,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc ghế còn trống trong một lát. Phim giữ khoảng lặng ấy để dẫn qua biến động chính trị năm sau, không gán câu thoại cho người thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC51",
+      "camera": "close",
+      "label": "historical",
+      "light": "Bảng niên biểu trang trọng, không biểu diễn hành vi bạo lực",
+      "audio_direction": "Nhạc dây hạ thấp, giấy lật; một khoảng im",
+      "beats": [
+        "Chữ năm 1409",
+        "Thẻ Giản Định Đế",
+        "Tên Đặng Tất và Nguyễn Cảnh Chân chuyển sang ghi chú mất",
+        "Hai dòng sự kiện và nhận định hậu thế",
+        "Thẻ tên Đặng Dung, Nguyễn Cảnh Dị",
+        "Chữ chuyển mạch phong trào"
+      ],
+      "id": "P34-S09",
+      "start": 2580,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2580,
+          "end": 2620,
+          "description": "Chữ năm 1409"
+        },
+        {
+          "start": 2620,
+          "end": 2660,
+          "description": "Thẻ Giản Định Đế"
+        },
+        {
+          "start": 2660,
+          "end": 2700,
+          "description": "Tên Đặng Tất và Nguyễn Cảnh Chân chuyển sang ghi chú mất"
+        },
+        {
+          "start": 2700,
+          "end": 2740,
+          "description": "Hai dòng sự kiện và nhận định hậu thế"
+        },
+        {
+          "start": 2740,
+          "end": 2780,
+          "description": "Thẻ tên Đặng Dung, Nguyễn Cảnh Dị"
+        },
+        {
+          "start": 2780,
+          "end": 2820,
+          "description": "Chữ chuyển mạch phong trào"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2585,
+          "end": 2611,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm linh chín, Giản Định cho giết Đặng Tất và Nguyễn Cảnh Chân, theo ghi chép sử. Đây là một biến cố chính trị lớn đối với phong trào Hậu Trần. Không dựng lại cách thức sự việc, cũng không coi những lời giải thích về nội tâm các nhân vật là điều đã được ghi âm hoặc xác minh đầy đủ.",
+          "label": "narration"
+        },
+        {
+          "start": 2665,
+          "end": 2681,
+          "speaker": "Ngọc Linh",
+          "text": "Việc mất hai người giữ vai trò quan trọng làm phong trào suy yếu. Người xem có thể đọc những nhận định khác nhau về sự kiện ấy, nhưng cần phân biệt nhận định với sự kiện được ghi chép.",
+          "label": "narration"
+        },
+        {
+          "start": 2745,
+          "end": 2760,
+          "speaker": "Ngọc Linh",
+          "text": "Đặng Dung và Nguyễn Cảnh Dị, con của hai người, sẽ xuất hiện nổi bật trong phần tiếp theo. Các chân dung và tên gọi phải được giữ riêng để tránh nhầm lẫn giữa hai thế hệ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC51",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh đèn dịu, giấy vẫn trên bàn như cảnh trước",
+      "audio_direction": "Gỗ chạm nhẹ, gió, tắt nhạc dưới cuộc trò chuyện",
+      "beats": [
+        "A trở lại sân, không vội vàng",
+        "B đưa chiếc đèn thứ hai",
+        "A giữ đèn ở bàn",
+        "B kéo ghế trống vào gần",
+        "Cận ánh đèn trên hai bàn tay",
+        "Hai người ngồi, khoảng lặng"
+      ],
+      "id": "P34-S10",
+      "start": 2820,
+      "end": 3060,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2860,
+          "description": "A trở lại sân, không vội vàng"
+        },
+        {
+          "start": 2860,
+          "end": 2900,
+          "description": "B đưa chiếc đèn thứ hai"
+        },
+        {
+          "start": 2900,
+          "end": 2940,
+          "description": "A giữ đèn ở bàn"
+        },
+        {
+          "start": 2940,
+          "end": 2980,
+          "description": "B kéo ghế trống vào gần"
+        },
+        {
+          "start": 2980,
+          "end": 3020,
+          "description": "Cận ánh đèn trên hai bàn tay"
+        },
+        {
+          "start": 3020,
+          "end": 3060,
+          "description": "Hai người ngồi, khoảng lặng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2844,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện của hai người làm đèn, buổi tối không diễn ra như họ mong đợi. Có những tin tức trái ngược, những người bận việc khác. Hai nhân vật chỉ biết lựa chọn việc mình có thể làm, thay vì nói thay cả thời đại.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2895,
+          "speaker": "Quân lính",
+          "text": "Hôm qua cháu nghĩ có tin tốt thì mọi việc sẽ trở lại như cũ. Hôm nay cháu lại chẳng biết nói gì.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2945,
+          "end": 2954,
+          "speaker": "Quân lính",
+          "text": "Ta có thể buồn mà không vội đoán hết sự tình. Nếu còn người về muộn, cứ để đèn ở đây.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3005,
+          "end": 3018,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người đặt chiếc đèn còn lại bên cửa. Đây là một lựa chọn của nhân vật hư cấu, không phải hành động được ghi lại của người thời Hậu Trần.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC51",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chữ và chân dung rõ, nền phong cảnh tắt chậm",
+      "audio_direction": "Nhạc chủ đề nhỏ trở lại, tiếng gió",
+      "beats": [
+        "Bảng từ 1407 đến 1409",
+        "Hai tên Giản Định và Trùng Quang tách ô",
+        "Tên Đặng Dung, Nguyễn Cảnh Dị",
+        "Nhắc thắng lợi Bô Cô không kết thúc đô hộ",
+        "Cận chữ Trần Quý Khoáng",
+        "Kết trên năm 1409"
+      ],
+      "id": "P34-S11",
+      "start": 3060,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3060,
+          "end": 3100,
+          "description": "Bảng từ 1407 đến 1409"
+        },
+        {
+          "start": 3100,
+          "end": 3140,
+          "description": "Hai tên Giản Định và Trùng Quang tách ô"
+        },
+        {
+          "start": 3140,
+          "end": 3180,
+          "description": "Tên Đặng Dung, Nguyễn Cảnh Dị"
+        },
+        {
+          "start": 3180,
+          "end": 3220,
+          "description": "Nhắc thắng lợi Bô Cô không kết thúc đô hộ"
+        },
+        {
+          "start": 3220,
+          "end": 3260,
+          "description": "Cận chữ Trần Quý Khoáng"
+        },
+        {
+          "start": 3260,
+          "end": 3300,
+          "description": "Kết trên năm 1409"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3065,
+          "end": 3087,
+          "speaker": "Ngọc Linh",
+          "text": "Bô Cô vẫn là một thắng lợi quan trọng, dù những khó khăn nội bộ sau đó đặt phong trào Hậu Trần vào tình thế khác. Lịch sử không phải một đường thẳng từ thắng lợi này sang thắng lợi khác. Có những bước ngoặt đến từ vấn đề tổ chức và chính trị.",
+          "label": "narration"
+        },
+        {
+          "start": 3145,
+          "end": 3162,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Quý Khoáng, tức Trùng Quang Đế, là nhân vật trung tâm của chặng tiếp theo. Đặng Dung và Nguyễn Cảnh Dị cũng có những vai trò nổi bật. Các tên ấy sẽ được giữ đúng theo thế hệ trong bộ phim sau.",
+          "label": "narration"
+        },
+        {
+          "start": 3225,
+          "end": 3242,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin dừng ở năm một nghìn bốn trăm linh chín. Bên cạnh niềm tự hào về Bô Cô, chúng ta còn có điều cần suy ngẫm về sự gắn kết của một phong trào trong hoàn cảnh đầy biến động.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai người làm đèn vô danh trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

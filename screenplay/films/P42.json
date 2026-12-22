@@ -1,0 +1,1115 @@
+{
+  "id": "P42",
+  "title": "Lam Sơn VII – Tốt Động, Chúc Động",
+  "minutes": 60,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC59",
+    "BC60",
+    "BC61",
+    "K20",
+    "K22",
+    "NV136",
+    "NV137",
+    "NV143",
+    "NV144",
+    "NV147",
+    "NV154",
+    "NV159",
+    "NV160"
+  ],
+  "sources": [
+    "S64",
+    "S67"
+  ],
+  "context": "Cuối 1426, Vương Thông xuất hiện trong mạch chiến sự. Tốt Động–Chúc Động là thắng lợi quan trọng của Lam Sơn, nối tiếp chặng Ninh Kiều.",
+  "outcome": "Quân Minh thất bại nặng, Vương Thông trở về Đông Quan và cuộc khởi nghĩa chuyển sang giai đoạn gây sức ép lên thành. Không coi thắng lợi là kết thúc cuộc chiến.",
+  "historical_limits": "S64/S67: không dùng số tổn thất chưa đối chứng, không tái dựng đường hành động, mưu kế, hướng, vị trí hoặc trang bị. Không gán lời thoại, suy nghĩ cho nhân vật lịch sử; Đinh Lễ, Nguyễn Xí, Lý Triện xuất hiện qua thẻ tên. Hiện trường đồng lầy chỉ minh họa, không khẳng định địa hình xưa. Hai vai lớp học nối P41 là hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Lam Sơn, Ninh Kiều, Tốt Động, Chúc Động, Đông Quan, Bồ Đề, Xương Giang, Chi Lăng, Mã Yên, Lê Hoa, Cần Trạm, Phố Cát, Vương Thông, Liễu Thăng, Thôi Tụ, Nguyễn Trãi; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần đối chứng Minh sử, lịch âm/dương và dạng tên; tránh gộp kết quả T65/T66.",
+    "BC60 variant dân sự/hậu quả; cần binder thầy/học trò P41, cửa gỗ và vở, kiểm góc máy/thời gian.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S64/S67; không dùng số quân/tổn thất chưa đối chứng."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Tiếp câu chuyện trang vở; trường học mở lại và người học trò lo cho bạn."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh, đọc tên và niên biểu trang trọng, tránh nhạc lấn giọng."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai vai hư cấu, cử chỉ thể hiện lo lắng và chăm sóc; không diễn người thật."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Cận/xa lớp học, tên nhân vật, phong cảnh đồng; không phục dựng trận theo động tác."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T66 một lần, chuyển kết sang vây Đông Quan 1427."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Variant, casting, đạo cụ và adapter chưa hoàn thành."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "60 phút gồm 38 phút cảnh riêng và 22 phút T66; chưa đo giọng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC60",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sương đồng nhẹ, bầu trời xám sáng; thẻ tên rõ",
+      "audio_direction": "Gió, nước xa, chủ đề Lam Sơn nhịp chậm",
+      "beats": [
+        "Toàn đồng ước lệ",
+        "Hai thẻ Tốt Động, Chúc Động",
+        "Chữ cuối 1426",
+        "Chân dung Vương Thông",
+        "Nhắc Ninh Kiều ở tập trước",
+        "Tựa phim"
+      ],
+      "id": "P42-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn đồng ước lệ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Hai thẻ Tốt Động, Chúc Động"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ cuối 1426"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Chân dung Vương Thông"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Nhắc Ninh Kiều ở tập trước"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tựa phim"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm một nghìn bốn trăm hai mươi sáu, một thắng lợi lớn của Lam Sơn gắn với hai tên đất Tốt Động và Chúc Động. Khi đọc các ghi chép về giai đoạn này, chúng ta thấy tình thế đã thay đổi rõ rệt so với những ngày đầu ở vùng núi Thanh Hóa.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 82,
+          "speaker": "Ngọc Linh",
+          "text": "Ninh Kiều đã được giới thiệu ở tập trước. Tốt Động và Chúc Động là phần tiếp theo trong niên biểu, không phải cách gọi khác của sự kiện vừa kể. Vương Thông xuất hiện trong mạch lịch sử ở giai đoạn này.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 141,
+          "speaker": "Ngọc Linh",
+          "text": "Tập phim sẽ tiếp tục đặt tên đất, con người và kết quả vào đúng bối cảnh. Xen giữa những phần sử liệu là câu chuyện hư cấu của người dạy chữ và học trò đã gặp ở tập trước.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC59",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hiên sáng nhưng một cánh cửa lệch; vở P41 cùng màu",
+      "audio_direction": "Âm giấy, gỗ kẽo kẹt, gió; ngừng nhạc khi thoại",
+      "beats": [
+        "Học trò mang vở vào",
+        "Thầy giữ cánh cửa bị xệ",
+        "Em kê ghế vào trong",
+        "Em nhìn chỗ ngồi bạn vắng",
+        "Thầy đặt vở dự phòng bên cạnh",
+        "Trung cảnh cùng trục"
+      ],
+      "id": "P42-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Học trò mang vở vào"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Thầy giữ cánh cửa bị xệ"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Em kê ghế vào trong"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Em nhìn chỗ ngồi bạn vắng"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Thầy đặt vở dự phòng bên cạnh"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Trung cảnh cùng trục"
+        }
+      ],
+      "lines": [
+        {
+          "start": 183,
+          "end": 202,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi học trong lớp truyện hư cấu có một chỗ ngồi trống. Em học trò mang theo quyển vở cũ và một tờ giấy dành cho người bạn vẫn chưa đến. Người thầy đang giữ cánh cửa bị xệ, bèn nhờ em dọn ghế vào chỗ khô.",
+          "label": "narration"
+        },
+        {
+          "start": 215,
+          "end": 221,
+          "speaker": "Quân lính",
+          "text": "Thầy ơi, hôm nay bạn con vẫn không đến. Con tưởng bạn hẹn cùng tới.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 245,
+          "end": 253,
+          "speaker": "Quân lính",
+          "text": "Con gặp bạn lần cuối khi nào? Nếu chưa có tin rõ, ta cứ giữ chỗ cho bạn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 275,
+          "end": 281,
+          "speaker": "Quân lính",
+          "text": "Con muốn đến nhà tìm. Nhưng người lớn bảo con đợi họ về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 305,
+          "end": 314,
+          "speaker": "Quân lính",
+          "text": "Nghe lời người nhà. Con học trước, ghi lại phần cần nhớ. Khi bạn trở lại, con có thể giảng cho bạn.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 335,
+          "end": 344,
+          "speaker": "Ngọc Linh",
+          "text": "Em đặt tờ giấy chưa viết ở đầu bàn. Thầy không cố nói những lời chắc chắn về điều ông không biết.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC61",
+      "camera": "close",
+      "label": "historical",
+      "light": "Thẻ chân dung trung tính, tên không lẫn chữ",
+      "audio_direction": "Giấy và đàn bầu thưa, nghỉ tên riêng",
+      "beats": [
+        "Thẻ Đinh Lễ",
+        "Thẻ Nguyễn Xí",
+        "Thẻ Lý Triện",
+        "Thẻ Vương Thông",
+        "Chữ vai trò trong chặng cuối 1426",
+        "Cận ghi dạng tên cần duyệt"
+      ],
+      "id": "P42-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thẻ Đinh Lễ"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Thẻ Nguyễn Xí"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Thẻ Lý Triện"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Thẻ Vương Thông"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Chữ vai trò trong chặng cuối 1426"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Cận ghi dạng tên cần duyệt"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 386,
+          "speaker": "Ngọc Linh",
+          "text": "Đinh Lễ, Nguyễn Xí và Lý Triện là những cái tên được nhắc trong mạch thắng lợi Tốt Động–Chúc Động. Các ghi chép có thể dùng dạng tên khác nhau; bản phim giữ tên phổ biến và ghi chú phần cần đối chiếu. Vương Thông là nhân vật quan trọng phía nhà Minh.",
+          "label": "narration"
+        },
+        {
+          "start": 425,
+          "end": 449,
+          "speaker": "Ngọc Linh",
+          "text": "Một bức tranh tưởng tượng không thể cho biết chính xác diện mạo những người ấy. Chúng ta cũng không đặt lời nói hay tâm trạng cho họ chỉ để cảnh phim hấp dẫn hơn. Việc giới thiệu từng người bằng thẻ tên trước phần sự kiện giúp người xem phân biệt họ với các nhân vật hư cấu.",
+          "label": "narration"
+        },
+        {
+          "start": 485,
+          "end": 495,
+          "speaker": "Ngọc Linh",
+          "text": "Điều cần nhớ là vị trí của thắng lợi trong cả tiến trình Lam Sơn, chứ không phải chỉ một danh sách các tên tuổi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC60",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Màu đồng xám xanh, không thể hiện vị trí hoặc tuyến",
+      "audio_direction": "Nước nhỏ, gió, nhạc chủ đề thấp",
+      "beats": [
+        "Toàn cánh đồng minh họa",
+        "Nhãn cảnh quan ước lệ",
+        "Hai tên đất tách hàng",
+        "Thẻ cuối năm 1426",
+        "Chữ đối chiếu lịch âm/dương",
+        "Chuyển sang bảng niên biểu"
+      ],
+      "id": "P42-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Toàn cánh đồng minh họa"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Nhãn cảnh quan ước lệ"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Hai tên đất tách hàng"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Thẻ cuối năm 1426"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Chữ đối chiếu lịch âm/dương"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Chuyển sang bảng niên biểu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 567,
+          "speaker": "Ngọc Linh",
+          "text": "Nhiều thế kỷ đã trôi qua kể từ năm một nghìn bốn trăm hai mươi sáu. Địa hình, ruộng đất, tên làng và cách cư dân gọi tên vùng đất có thể thay đổi. Một cảnh đồng nước ngày nay không đủ để xác nhận mọi đặc điểm của nơi từng diễn ra sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 605,
+          "end": 624,
+          "speaker": "Ngọc Linh",
+          "text": "Những hình ảnh đồng ruộng trong tập này chỉ giúp hình dung bối cảnh, không khẳng định hình dạng thực địa lịch sử. Chúng ta cũng cần phân biệt niên đại âm lịch trong sử với cách chuyển sang dương lịch ở tài liệu hiện đại.",
+          "label": "narration"
+        },
+        {
+          "start": 665,
+          "end": 676,
+          "speaker": "Ngọc Linh",
+          "text": "Hình ảnh có thể dẫn dắt câu chuyện, còn tên và năm cần dựa vào tư liệu. Hai công việc này không thay thế cho nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC59",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh trong hiên hạ nhẹ, cửa vẫn lệch; vở đặt trên bàn",
+      "audio_direction": "Gỗ, tiếng bút, gió qua cửa, không nhạc",
+      "beats": [
+        "Thầy mở vở của học trò",
+        "Em ghi một dòng cho bạn",
+        "Thầy kéo vở lại để không bị gió lật",
+        "Em ngập ngừng chọn lời",
+        "Thầy nhắc em không hứa điều chưa biết",
+        "Em cất tờ riêng"
+      ],
+      "id": "P42-S05",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Thầy mở vở của học trò"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Em ghi một dòng cho bạn"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Thầy kéo vở lại để không bị gió lật"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Em ngập ngừng chọn lời"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Thầy nhắc em không hứa điều chưa biết"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Em cất tờ riêng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 738,
+          "speaker": "Ngọc Linh",
+          "text": "Người học trò chép lại bài để dành cho bạn. Em định viết rằng mọi việc sẽ sớm ổn, nhưng rồi xóa câu ấy. Thầy hỏi vì sao em dừng bút.",
+          "label": "narration"
+        },
+        {
+          "start": 755,
+          "end": 762,
+          "speaker": "Quân lính",
+          "text": "Con muốn bạn đọc xong thì yên lòng. Nhưng con chẳng biết lúc nào bạn về.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 785,
+          "end": 794,
+          "speaker": "Quân lính",
+          "text": "Con có thể viết rằng chỗ ngồi của bạn vẫn còn. Điều đó con biết thật, vì chúng ta đang giữ nó.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 815,
+          "end": 821,
+          "speaker": "Quân lính",
+          "text": "Vậy con viết thêm rằng khi bạn tới, con sẽ đọc cùng bạn trang này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 845,
+          "end": 852,
+          "speaker": "Quân lính",
+          "text": "Được. Đừng viết thay điều người khác nghĩ. Con chỉ cần nói điều mình có thể làm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 875,
+          "end": 883,
+          "speaker": "Ngọc Linh",
+          "text": "Em sửa câu rồi gấp tờ giấy làm đôi. Tờ này sẽ trở lại khi lớp truyện khép lại.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC60",
+      "camera": "close",
+      "label": "historical",
+      "light": "Bảng chữ năm và tên sự kiện; không hiển thị quân số",
+      "audio_direction": "Đàn dây giảm, tiếng nước, một nhịp nghỉ",
+      "beats": [
+        "Thẻ Tốt Động–Chúc Động",
+        "Nhãn 1426",
+        "Thẻ Lam Sơn",
+        "Thẻ nhà Minh",
+        "Dòng kết quả chung chưa kể trước",
+        "Chuyển T66"
+      ],
+      "id": "P42-S06",
+      "start": 900,
+      "end": 1080,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Thẻ Tốt Động–Chúc Động"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Nhãn 1426"
+        },
+        {
+          "start": 960,
+          "end": 990,
+          "description": "Thẻ Lam Sơn"
+        },
+        {
+          "start": 990,
+          "end": 1020,
+          "description": "Thẻ nhà Minh"
+        },
+        {
+          "start": 1020,
+          "end": 1050,
+          "description": "Dòng kết quả chung chưa kể trước"
+        },
+        {
+          "start": 1050,
+          "end": 1080,
+          "description": "Chuyển T66"
+        }
+      ],
+      "lines": [
+        {
+          "start": 905,
+          "end": 926,
+          "speaker": "Ngọc Linh",
+          "text": "Trong nguồn sử về Tốt Động và Chúc Động, những đoạn ghi về tổn thất có cách trình bày khác nhau. Phim không lấy những con số chưa đối chiếu làm thước đo giá trị của thắng lợi, cũng không dùng số người trong hình minh họa thay cho quân số lịch sử.",
+          "label": "narration"
+        },
+        {
+          "start": 965,
+          "end": 981,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo giữ mạch sự kiện và kết quả ở mức khái quát. Câu chuyện sẽ quay lại Đông Quan sau thắng lợi, để nhìn thấy cuộc khởi nghĩa vẫn còn một giai đoạn quan trọng phía trước.",
+          "label": "narration"
+        },
+        {
+          "start": 1025,
+          "end": 1030,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin mời các bạn theo dõi phần Tốt Động–Chúc Động.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC60",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T66",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T66",
+      "id": "P42-S07",
+      "start": 1080,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1520,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T66"
+        },
+        {
+          "start": 1520,
+          "end": 1960,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1960,
+          "end": 2400,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC60",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh tản sáng vừa, không cảnh tử vong hoặc quân tàn phá",
+      "audio_direction": "Gió thấp, một nốt dây ngân, khoảng nghỉ",
+      "beats": [
+        "Toàn đồng trống ước lệ",
+        "Thẻ kết quả thắng lợi",
+        "Chữ quân Minh thất bại",
+        "Chân dung Vương Thông tách nền",
+        "Thẻ Đông Quan",
+        "Giữ mốc 1426"
+      ],
+      "id": "P42-S08",
+      "start": 2400,
+      "end": 2580,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2430,
+          "description": "Toàn đồng trống ước lệ"
+        },
+        {
+          "start": 2430,
+          "end": 2460,
+          "description": "Thẻ kết quả thắng lợi"
+        },
+        {
+          "start": 2460,
+          "end": 2490,
+          "description": "Chữ quân Minh thất bại"
+        },
+        {
+          "start": 2490,
+          "end": 2520,
+          "description": "Chân dung Vương Thông tách nền"
+        },
+        {
+          "start": 2520,
+          "end": 2550,
+          "description": "Thẻ Đông Quan"
+        },
+        {
+          "start": 2550,
+          "end": 2580,
+          "description": "Giữ mốc 1426"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2424,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Tốt Động–Chúc Động làm thay đổi tình thế của Lam Sơn. Lực lượng nhà Minh chịu thất bại nặng; Đông Quan trở thành một trọng tâm của những diễn biến tiếp theo. Điều này không có nghĩa thành đã đổi chủ ngay sau trận.",
+          "label": "narration"
+        },
+        {
+          "start": 2465,
+          "end": 2487,
+          "speaker": "Ngọc Linh",
+          "text": "Tập phim dừng ở kết quả và ảnh hưởng lịch sử, không tái hiện mất mát bằng cảnh máu me. Đối với một cuộc chiến kéo dài, mỗi thắng lợi còn có ý nghĩa trong mối liên hệ với các cuộc thương lượng, những vấn đề chính trị và đời sống dân cư về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 2525,
+          "end": 2530,
+          "speaker": "Ngọc Linh",
+          "text": "Tên Đông Quan sẽ xuất hiện trở lại ở tập sau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC59",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh trời hé sau mây, cửa gỗ còn lệch; tay và ghế đúng vị trí",
+      "audio_direction": "Gỗ chạm, vải, bước chân; nhạc dừng",
+      "beats": [
+        "Em thử mở cửa và dừng khi mắc",
+        "Thầy giữ mép cửa",
+        "Em dời ghế tránh lối",
+        "Hai người nhìn chỗ ngồi trống",
+        "Thầy trao tờ giấy",
+        "Em đặt lại vở bạn"
+      ],
+      "id": "P42-S09",
+      "start": 2580,
+      "end": 2760,
+      "beat_timeline": [
+        {
+          "start": 2580,
+          "end": 2610,
+          "description": "Em thử mở cửa và dừng khi mắc"
+        },
+        {
+          "start": 2610,
+          "end": 2640,
+          "description": "Thầy giữ mép cửa"
+        },
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Em dời ghế tránh lối"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Hai người nhìn chỗ ngồi trống"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Thầy trao tờ giấy"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Em đặt lại vở bạn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2585,
+          "end": 2601,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện tưởng tượng, cửa lớp còn xệ dù trời đã hửng. Người thầy mở từ từ, để học trò dọn đồ tránh lối. Em hỏi liệu buổi sau có thể bày thêm một chỗ ngồi khác không.",
+          "label": "narration"
+        },
+        {
+          "start": 2621,
+          "end": 2629,
+          "speaker": "Quân lính",
+          "text": "Con giữ tờ giấy cho bạn đây. Nếu có thêm một người muốn học, mình còn chỗ không thầy?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2657,
+          "end": 2667,
+          "speaker": "Quân lính",
+          "text": "Có thể kê một ghế nữa, nhưng đừng lấy ghế của bạn. Hôm nào người ấy trở lại, ta muốn họ có chỗ như trước.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2693,
+          "end": 2698,
+          "speaker": "Quân lính",
+          "text": "Con biết rồi. Con sẽ dọn phần bàn này.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2729,
+          "end": 2741,
+          "speaker": "Ngọc Linh",
+          "text": "Em đặt quyển vở cạnh tờ giấy gấp. Cả hai cùng dọn hiên, những cử chỉ nhỏ thay cho cảnh ăn mừng được tưởng tượng về cư dân lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC61",
+      "camera": "close",
+      "label": "historical",
+      "light": "Bảng năm 1426 và 1427 hai ô tách; chân dung sáng đều",
+      "audio_direction": "Giấy, nhạc dây thấp, dừng trước mốc năm",
+      "beats": [
+        "Chữ 1426 kết quả Tốt Động–Chúc Động",
+        "Chân dung Lê Lợi",
+        "Chân dung Nguyễn Trãi",
+        "Vương Thông",
+        "Ô vây ép và thương lượng 1427",
+        "Nhãn chương sau"
+      ],
+      "id": "P42-S10",
+      "start": 2760,
+      "end": 2940,
+      "beat_timeline": [
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Chữ 1426 kết quả Tốt Động–Chúc Động"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Chân dung Lê Lợi"
+        },
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Chân dung Nguyễn Trãi"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Vương Thông"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Ô vây ép và thương lượng 1427"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Nhãn chương sau"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2765,
+          "end": 2788,
+          "speaker": "Ngọc Linh",
+          "text": "Khi thắng lợi mở ra một tình thế mới, công việc tiếp theo của Lam Sơn không chỉ gắn với các sự kiện trên chiến trường. Nguyễn Trãi là một nhân vật quan trọng trong các văn thư và công việc chính trị của chặng sau. Phim tiếp theo sẽ dành riêng một phần cho vai trò ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 2825,
+          "end": 2842,
+          "speaker": "Ngọc Linh",
+          "text": "Đông Quan năm một nghìn bốn trăm hai mươi bảy cần được kể với quá trình vây ép, thương lượng và những biến động liên quan đến viện binh. Không đưa thành quả cuối năm ấy trở lại mốc cuối năm trước.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2895,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Tốt Động, Chúc Động, câu chuyện tiến tới Đông Quan, nhưng giữa hai phần vẫn còn nhiều sự kiện cần nhận diện.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC59",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng cuối buổi, cửa mở vừa, vở và tờ giấy giữ liên tục",
+      "audio_direction": "Âm giấy, tiếng chim, gió; nhạc nhẹ sau thoại",
+      "beats": [
+        "Thầy xem tờ ghi cho bạn",
+        "Em đứng dậy chuẩn bị về",
+        "Em chạm nhẹ vào lưng ghế trống",
+        "Thầy đặt vở lên bàn",
+        "Em quay lại nói một câu",
+        "Toàn lớp có cửa mở"
+      ],
+      "id": "P42-S11",
+      "start": 2940,
+      "end": 3120,
+      "beat_timeline": [
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Thầy xem tờ ghi cho bạn"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Em đứng dậy chuẩn bị về"
+        },
+        {
+          "start": 3000,
+          "end": 3030,
+          "description": "Em chạm nhẹ vào lưng ghế trống"
+        },
+        {
+          "start": 3030,
+          "end": 3060,
+          "description": "Thầy đặt vở lên bàn"
+        },
+        {
+          "start": 3060,
+          "end": 3090,
+          "description": "Em quay lại nói một câu"
+        },
+        {
+          "start": 3090,
+          "end": 3120,
+          "description": "Toàn lớp có cửa mở"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2945,
+          "end": 2960,
+          "speaker": "Ngọc Linh",
+          "text": "Buổi học khép lại. Người học trò đã chép xong phần dành cho bạn. Em không còn muốn chạy khắp nơi để hỏi những tin chưa chắc, mà nhờ người nhà hỏi thăm khi có dịp.",
+          "label": "narration"
+        },
+        {
+          "start": 2981,
+          "end": 2988,
+          "speaker": "Quân lính",
+          "text": "Thầy giữ tờ này hộ con nhé. Hôm sau bạn đến, con muốn đưa tận tay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3017,
+          "end": 3024,
+          "speaker": "Quân lính",
+          "text": "Thầy sẽ để ở đây. Con đem vở của mình về, học lại hai dòng hôm nay.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3053,
+          "end": 3060,
+          "speaker": "Quân lính",
+          "text": "Con sẽ nhớ. Nếu ngày mai có tin gì, con kể thầy nghe điều con biết rõ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3089,
+          "end": 3100,
+          "speaker": "Ngọc Linh",
+          "text": "Thầy gật đầu. Em bước ra sân. Chiếc ghế trống vẫn ở nguyên vị trí, và câu chuyện hư cấu tiếp tục mở về phía tương lai.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC60",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh đồng sáng dịu, tên địa danh giữ tương phản",
+      "audio_direction": "Gió, nước, chủ đề Lam Sơn lên nhẹ",
+      "beats": [
+        "Toàn cảnh đồng ước lệ",
+        "Tên hai địa danh tách nhau",
+        "Mốc 1426",
+        "Bảng thắng lợi và cuộc chiến tiếp diễn",
+        "Đông Quan 1427",
+        "Kết chuyển"
+      ],
+      "id": "P42-S12",
+      "start": 3120,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3120,
+          "end": 3150,
+          "description": "Toàn cảnh đồng ước lệ"
+        },
+        {
+          "start": 3150,
+          "end": 3180,
+          "description": "Tên hai địa danh tách nhau"
+        },
+        {
+          "start": 3180,
+          "end": 3210,
+          "description": "Mốc 1426"
+        },
+        {
+          "start": 3210,
+          "end": 3240,
+          "description": "Bảng thắng lợi và cuộc chiến tiếp diễn"
+        },
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Đông Quan 1427"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "Kết chuyển"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3125,
+          "end": 3140,
+          "speaker": "Ngọc Linh",
+          "text": "Nhìn lại Tốt Động và Chúc Động, chúng ta thấy một dấu mốc quan trọng của cuộc khởi nghĩa. Tên hai địa danh ấy vẫn được nhắc đến như một phần nổi bật của lịch sử Lam Sơn.",
+          "label": "narration"
+        },
+        {
+          "start": 3185,
+          "end": 3201,
+          "speaker": "Ngọc Linh",
+          "text": "Tập hôm nay không dùng những con số tổn thất chưa đối chứng để nhấn mạnh sự kiện. Kết quả quan trọng hơn là tình thế của cuộc chiến thay đổi, tạo điều kiện cho chặng cuối của phong trào.",
+          "label": "narration"
+        },
+        {
+          "start": 3245,
+          "end": 3262,
+          "speaker": "Ngọc Linh",
+          "text": "Trong chương tiếp theo, chúng ta sẽ gặp thành Đông Quan và thành Xương Giang. Cần phân biệt việc gây sức ép với việc một thành đã được hạ, bởi hai sự kiện sẽ dẫn đến những kết quả khác nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC61",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy sáng, thẻ chữ đủ thời gian đọc",
+      "audio_direction": "Đàn bầu mỏng, tiếng giấy lật",
+      "beats": [
+        "Bảng tóm tắt Ninh Kiều và Tốt Động–Chúc Động",
+        "Dòng 1426",
+        "Tên Vương Thông",
+        "Chữ Đông Quan chưa thất thủ",
+        "Chân dung Nguyễn Trãi nhìn trước",
+        "Thẻ 1427"
+      ],
+      "id": "P42-S13",
+      "start": 3300,
+      "end": 3480,
+      "beat_timeline": [
+        {
+          "start": 3300,
+          "end": 3330,
+          "description": "Bảng tóm tắt Ninh Kiều và Tốt Động–Chúc Động"
+        },
+        {
+          "start": 3330,
+          "end": 3360,
+          "description": "Dòng 1426"
+        },
+        {
+          "start": 3360,
+          "end": 3390,
+          "description": "Tên Vương Thông"
+        },
+        {
+          "start": 3390,
+          "end": 3420,
+          "description": "Chữ Đông Quan chưa thất thủ"
+        },
+        {
+          "start": 3420,
+          "end": 3450,
+          "description": "Chân dung Nguyễn Trãi nhìn trước"
+        },
+        {
+          "start": 3450,
+          "end": 3480,
+          "description": "Thẻ 1427"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3305,
+          "end": 3322,
+          "speaker": "Ngọc Linh",
+          "text": "Xin giữ ba điều trong niên biểu: năm một nghìn bốn trăm hai mươi sáu, thắng lợi Tốt Động–Chúc Động, và giai đoạn Đông Quan tiếp theo. Những tên ấy liên hệ với nhau, nhưng không phải cùng một sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 3395,
+          "end": 3412,
+          "speaker": "Ngọc Linh",
+          "text": "Các đoạn hư cấu về thầy và trò giúp bộ phim ghi nhớ rằng lịch sử còn là đời sống, không riêng chuyện thắng thua. Từng khung cảnh minh họa và lời thoại đều có nhãn để phân biệt với sử liệu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC61",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Thành minh họa xa, chữ tập sau rõ; không hình cờ đổi chủ",
+      "audio_direction": "Nhạc chủ đề kết, gió nhỏ",
+      "beats": [
+        "Toàn thành Đông Quan minh họa",
+        "Chữ cuối 1426",
+        "Tựa Vây Đông Quan",
+        "Nhãn phần tiếp theo 1427",
+        "Dừng ở nền giấy"
+      ],
+      "id": "P42-S14",
+      "start": 3480,
+      "end": 3600,
+      "beat_timeline": [
+        {
+          "start": 3480,
+          "end": 3504,
+          "description": "Toàn thành Đông Quan minh họa"
+        },
+        {
+          "start": 3504,
+          "end": 3528,
+          "description": "Chữ cuối 1426"
+        },
+        {
+          "start": 3528,
+          "end": 3552,
+          "description": "Tựa Vây Đông Quan"
+        },
+        {
+          "start": 3552,
+          "end": 3576,
+          "description": "Nhãn phần tiếp theo 1427"
+        },
+        {
+          "start": 3576,
+          "end": 3600,
+          "description": "Dừng ở nền giấy"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3485,
+          "end": 3504,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin hẹn gặp lại ở chương tiếp theo, năm một nghìn bốn trăm hai mươi bảy. Cuộc khởi nghĩa Lam Sơn đang tiến tới chặng quyết định, nhưng vẫn còn những câu chuyện về con người, thành trì và văn thư cần được kể.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Thầy và học trò nối P41; giữ vở, ghế trống, nhận dạng trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

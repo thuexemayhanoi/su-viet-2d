@@ -1,0 +1,37 @@
+{
+  "battles": {
+    "planned_ids": 81,
+    "total_ids": 81,
+    "planned_minutes": 881,
+    "total_minutes": 881,
+    "director_status": {
+      "DIRECTION_DRAFT": 67,
+      "BLOCKED_SOURCE_REVIEW": 14
+    },
+    "scenes": 559,
+    "direct_scenes": 559,
+    "battle_refs": 0,
+    "beats": 2036,
+    "shots": 5242,
+    "voice_cues": 1383,
+    "production_ready": 0
+  },
+  "films": {
+    "planned_ids": 50,
+    "total_ids": 50,
+    "planned_minutes": 2500,
+    "total_minutes": 2500,
+    "director_status": {
+      "DIRECTION_DRAFT": 4,
+      "BLOCKED_SOURCE_REVIEW": 46
+    },
+    "scenes": 582,
+    "direct_scenes": 501,
+    "battle_refs": 81,
+    "beats": 2847,
+    "shots": 8932,
+    "voice_cues": 2000,
+    "production_ready": 0
+  },
+  "note": "Draft direction proposals, not rendered; film battle references are not additional minutes. Structural checks are not historical or artistic QA."
+}

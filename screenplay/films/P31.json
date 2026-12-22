@@ -1,0 +1,881 @@
+{
+  "id": "P31",
+  "title": "Nguyên Mông lần 3 – Cọc Bạch Đằng",
+  "minutes": 45,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC22",
+    "BC47",
+    "K15",
+    "K16",
+    "NV092",
+    "NV099",
+    "NV100",
+    "NV114"
+  ],
+  "sources": [
+    "S57",
+    "S58",
+    "S59"
+  ],
+  "context": "Năm 1288, cuộc kháng chiến lần thứ ba bước vào chặng cuối. Bạch Đằng là địa danh gắn với lịch sử nhiều thời kỳ. T49 là đoạn dẫn vào trận T50, không phải chiến thắng độc lập.",
+  "outcome": "Mở chủ đề Bạch Đằng 1288, Trần Quốc Tuấn và việc gìn giữ ký ức; tập dừng trước phần trận ở P32.",
+  "historical_limits": "Không khẳng định Trần Quốc Tuấn đọc lại trận 938 hay nói nguyên văn lời thề tại một thời khắc xác định. Không dựng hoạt động chuẩn bị trận, dò luồng, vị trí, thao tác, đường đi, kỹ thuật hoặc trang bị. Bãi cọc khảo cổ được nhắc ở mức kết quả nghiên cứu, không dựng sơ đồ. BC22 từng dùng cho 938 cần variant mỹ thuật riêng 1288. Các vai hư cấu chỉ làm công việc dân sự.",
+  "pronunciation": "Đọc năm bằng chữ; Bạch Đằng, Cao Quỳ, Trần Quốc Tuấn, Hồ Quý Ly, Đa Bang, Hồ Nguyên Trừng, Bô Cô, Đặng Tất, Nguyễn Cảnh Chân, Trùng Quang; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần duyệt S58/S59, khác biệt 938/1288 và giới hạn của niên đại hiện vật; không coi tất cả bãi cọc là cùng một trận.",
+    "T49 là dẫn nhập có điều kiện, không dùng mô phỏng chiến thuật; cần kiểm phục trang/role Yết Kiêu, Dã Tượng và BC22 variant.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S57–S59; phân biệt sử liệu, khảo cổ và ký ức."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Một dòng sông nhiều thời đại và motif chiếc thẻ ghi tên đất, kết dẫn vào P32."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh đọc Bạch Đằng, Cao Quỳ và tên các nhân vật."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai người chép tên đất hư cấu; không thoại thật của Trần Quốc Tuấn."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn sông, cận bản giấy, đồ họa niên biểu không sơ đồ chiến thuật."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T49 giữ một lần, phân rõ đoạn mở của P32."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Chưa có variant bối cảnh và binder cast; không dùng cọc làm mô hình thực hiện."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "45 phút = 5 phút đoạn dẫn +40 phút cảnh riêng; cần kiểm nhịp thực."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng tản từ nước, lớp cây gần rõ; không tái dùng màu 938 làm chứng cứ",
+      "audio_direction": "Nước, gió nhẹ, đàn dây thưa",
+      "beats": [
+        "Mở mặt nước ước lệ",
+        "Chữ Bạch Đằng 1288 nổi trên nền giấy",
+        "Tên 938 và 1288 hiện ở hai hàng niên biểu",
+        "Cận dòng chữ cách nhau nhiều thế kỷ",
+        "Hòa hình sông sang một thẻ ghi tên đất",
+        "Dừng vài nhịp ở cảnh trống"
+      ],
+      "id": "P31-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Mở mặt nước ước lệ"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Chữ Bạch Đằng 1288 nổi trên nền giấy"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Tên 938 và 1288 hiện ở hai hàng niên biểu"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Cận dòng chữ cách nhau nhiều thế kỷ"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Hòa hình sông sang một thẻ ghi tên đất"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Dừng vài nhịp ở cảnh trống"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 29,
+          "speaker": "Ngọc Linh",
+          "text": "Có những địa danh chỉ cần nghe tên đã gợi lên nhiều chương lịch sử. Bạch Đằng là một trong số đó. Năm chín trăm ba mươi tám và năm một nghìn hai trăm tám mươi tám thuộc hai thời đại khác nhau, cách nhau nhiều thế kỷ. Cùng một tên dòng sông không làm hai sự kiện trở thành một.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 110,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta đang đi tới phần cuối cuộc kháng chiến lần thứ ba của nhà Trần. Những diễn biến ở Vân Đồn và Thăng Long trong các tập trước là bối cảnh của chặng này. Tập phim sẽ dành thời gian để hiểu tên đất, con người và ký ức về Bạch Đằng trước khi kể đến kết quả trận ở chương sau.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 178,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh mời các bạn bắt đầu bằng mặt nước, thay vì mở ngay một cảnh giao tranh. Dòng sông còn thuộc về đời sống của những người ở bên bờ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC47",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh trời dịu qua hiên, bàn giấy đủ sáng; không khẳng định ngôi nhà thật",
+      "audio_direction": "Tiếng giấy, bút, gió nước; không nhạc khi nói",
+      "beats": [
+        "Hai người chép chữ vô danh cạnh bàn thấp",
+        "Cận thẻ giấy ghi Bạch Đằng bằng chữ minh họa hiện đại, có nhãn",
+        "A nhầm số năm trên tờ học, B chỉ dòng riêng",
+        "Trung cảnh đối thoại cùng trục",
+        "Hai tay đặt từng thẻ vào ô niên biểu, không xuyên vật",
+        "Toàn bàn với hai thẻ tách nhau"
+      ],
+      "id": "P31-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Hai người chép chữ vô danh cạnh bàn thấp"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Cận thẻ giấy ghi Bạch Đằng bằng chữ minh họa hiện đại, có nhãn"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "A nhầm số năm trên tờ học, B chỉ dòng riêng"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Trung cảnh đối thoại cùng trục"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Hai tay đặt từng thẻ vào ô niên biểu, không xuyên vật"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Toàn bàn với hai thẻ tách nhau"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 267,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp kể hư cấu, một người lớn tuổi dạy một người trẻ đọc tên đất. Họ có hai tờ giấy, cùng ghi Bạch Đằng nhưng đặt ở hai ô thời gian khác nhau. Những chữ dùng ở đây là cách minh họa cho khán giả hôm nay, không phải một bản ghi thời Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 303,
+          "speaker": "Quân lính",
+          "text": "Hai tờ này giống nhau ở tên sông. Sao bác lại để riêng? Cháu tưởng nhắc Bạch Đằng là đang kể một chuyện.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 351,
+          "speaker": "Quân lính",
+          "text": "Tên đất vẫn thế, còn người và thời gian khác nhau. Muốn kể lại thì trước hết phải biết mình đang nhắc đến đời nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Vậy cháu ghi năm ở phía trên. Sau này đọc lại, khỏi nhầm chuyện người trước với người sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 447,
+          "speaker": "Ngọc Linh",
+          "text": "Hai người sắp lại tờ giấy. Cách học sử ấy là hư cấu nghệ thuật, không giả nhận một lớp học thời xưa.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng chữ tương phản vừa, nền sông không có tọa độ hoặc sơ đồ bố trí",
+      "audio_direction": "Tiếng giấy và một nốt đàn nhỏ",
+      "beats": [
+        "Niên biểu tách Ngô Quyền 938 và nhà Trần 1288",
+        "Chân dung Trần Quốc Tuấn minh họa",
+        "Chữ nhà Nguyên và Đại Việt",
+        "Niên biểu nối P29, P30 sang 1288",
+        "Mặt nước làm nền kết",
+        "Giữ chữ năm đủ đọc"
+      ],
+      "id": "P31-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Niên biểu tách Ngô Quyền 938 và nhà Trần 1288"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Chân dung Trần Quốc Tuấn minh họa"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Chữ nhà Nguyên và Đại Việt"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Niên biểu nối P29, P30 sang 1288"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Mặt nước làm nền kết"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Giữ chữ năm đủ đọc"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 506,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng năm chín trăm ba mươi tám gắn với Ngô Quyền trong mạch lịch sử trước đó. Bạch Đằng năm một nghìn hai trăm tám mươi tám gắn với cuộc kháng chiến của nhà Trần chống nhà Nguyên. Hai sự kiện đều có vị trí nổi bật trong ký ức dân tộc.",
+          "label": "narration"
+        },
+        {
+          "start": 565,
+          "end": 584,
+          "speaker": "Ngọc Linh",
+          "text": "Ở chương này, những tên tuổi người xem đã gặp như Trần Quốc Tuấn và các vua nhà Trần còn tiếp tục xuất hiện. Bối cảnh lịch sử chung là cuộc xâm lược lần thứ ba đã gặp nhiều khó khăn và bước tới chặng kết thúc.",
+          "label": "narration"
+        },
+        {
+          "start": 645,
+          "end": 666,
+          "speaker": "Ngọc Linh",
+          "text": "Việc khẳng định chính xác sự kế thừa từng quyết định quân sự giữa hai thời đại đòi hỏi chứng cứ riêng. Ta có thể ghi nhớ ý nghĩa của hai mốc mà không cần tưởng tượng một cuộc trò chuyện trong đó người xưa bàn lại phương thức của trận đánh trước.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC22",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy bảo tàng ước lệ, cận nhãn di sản không có hình dạng/cấu tạo hiện vật cụ thể",
+      "audio_direction": "Tiếng giấy, nền đàn rất nhẹ; giữ chữ đọc rõ",
+      "beats": [
+        "Thẻ tên Cao Quỳ và khảo cổ Bạch Đằng",
+        "Bảng phân biệt văn bản lịch sử và vật chứng",
+        "Cận chữ niên đại, địa tầng, bồi lấp không sơ đồ",
+        "Đồ họa câu hỏi về sự thay đổi cảnh quan",
+        "Hình nước ước lệ nhiều lớp",
+        "Dừng bảng ghi cần tiếp tục nghiên cứu"
+      ],
+      "id": "P31-S04",
+      "start": 720,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Thẻ tên Cao Quỳ và khảo cổ Bạch Đằng"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Bảng phân biệt văn bản lịch sử và vật chứng"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Cận chữ niên đại, địa tầng, bồi lấp không sơ đồ"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "Đồ họa câu hỏi về sự thay đổi cảnh quan"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Hình nước ước lệ nhiều lớp"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Dừng bảng ghi cần tiếp tục nghiên cứu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 745,
+          "speaker": "Ngọc Linh",
+          "text": "Những tài liệu viết không phải nguồn duy nhất để tìm hiểu lịch sử. Khảo cổ học có thể hỗ trợ việc nhận diện dấu vết của quá khứ. Các kết quả nghiên cứu ở Cao Quỳ đã được giới thiệu trong mối liên hệ với lịch sử Bạch Đằng.",
+          "label": "narration"
+        },
+        {
+          "start": 805,
+          "end": 832,
+          "speaker": "Ngọc Linh",
+          "text": "Niên đại của mẫu vật, lớp đất và cảnh quan thay đổi theo thời gian là những vấn đề cần được đọc cùng nhau. Một phát hiện có ý nghĩa không đồng nghĩa chúng ta đã biết toàn bộ địa hình hay mọi diễn biến của một trận đánh. Những kết luận về từng vật chứng vẫn cần được xem xét trong phạm vi nghiên cứu tương ứng.",
+          "label": "narration"
+        },
+        {
+          "start": 885,
+          "end": 904,
+          "speaker": "Ngọc Linh",
+          "text": "Tập phim không dựng cách sử dụng hay sơ đồ những hiện vật ấy. Điều quan trọng là nhận ra vì sao lịch sử còn là công việc kiểm chứng qua nhiều loại tư liệu, chứ không chỉ việc đọc một câu chuyện đã thuộc lòng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC47",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Chân dung nền trung tính, không đặt người tại bến thật",
+      "audio_direction": "Nước xa, giấy lật; nhạc nền chậm",
+      "beats": [
+        "Chân dung Trần Quốc Tuấn tách nền",
+        "Thẻ tên Yết Kiêu và Dã Tượng riêng, không diễn hoạt động trận",
+        "Chữ nhân vật trong ký ức nhà Trần",
+        "Bảng ghi vai trò tổng quát và phần cần đối chiếu",
+        "Cận tên sông Hóa",
+        "Khung rộng nước trong tông dịu"
+      ],
+      "id": "P31-S05",
+      "start": 960,
+      "end": 1200,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1000,
+          "description": "Chân dung Trần Quốc Tuấn tách nền"
+        },
+        {
+          "start": 1000,
+          "end": 1040,
+          "description": "Thẻ tên Yết Kiêu và Dã Tượng riêng, không diễn hoạt động trận"
+        },
+        {
+          "start": 1040,
+          "end": 1080,
+          "description": "Chữ nhân vật trong ký ức nhà Trần"
+        },
+        {
+          "start": 1080,
+          "end": 1120,
+          "description": "Bảng ghi vai trò tổng quát và phần cần đối chiếu"
+        },
+        {
+          "start": 1120,
+          "end": 1160,
+          "description": "Cận tên sông Hóa"
+        },
+        {
+          "start": 1160,
+          "end": 1200,
+          "description": "Khung rộng nước trong tông dịu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 965,
+          "end": 987,
+          "speaker": "Ngọc Linh",
+          "text": "Trong các câu chuyện về nhà Trần, Trần Quốc Tuấn gắn với nhiều nhân vật và nhiều sự kiện. Yết Kiêu, Dã Tượng cũng là những tên được nhắc trong ký ức về thời ấy. Việc họ trở thành những hình tượng quen thuộc không chứng minh mọi chi tiết được kể về từng thời điểm.",
+          "label": "narration"
+        },
+        {
+          "start": 1045,
+          "end": 1067,
+          "speaker": "Ngọc Linh",
+          "text": "Sông Hóa hiện diện trong một số cách kể về chặng cuối cuộc kháng chiến. Câu chuyện lời thề được nhớ tới với ý nghĩa quyết tâm bảo vệ đất nước, nhưng ở đây không dựng một người đứng ở một vị trí xác định, cũng không phát lời như bản ghi âm có thật.",
+          "label": "narration"
+        },
+        {
+          "start": 1125,
+          "end": 1140,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đáng nhớ là vai trò của các nhân vật thuộc về một bối cảnh chung lâu dài. Hình chân dung minh họa chỉ giúp khán giả nhận tên, không cố lấp phần thiếu trong tài liệu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC47",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Sáng mềm trên mặt giấy, màu chữ giữ liên tục từ cảnh trước",
+      "audio_direction": "Âm bút, giấy, nước; tắt nhạc lúc nói",
+      "beats": [
+        "A cầm tờ niên biểu xem lại",
+        "B chỉ hai ô ghi sự kiện và điều nghe kể",
+        "Trung hai người hỏi đáp",
+        "A thêm nhãn chưa biết vào chỗ trống",
+        "Cận giấy gấp bốn, kiểm tay",
+        "Hòa hình giấy sang bảng sử liệu"
+      ],
+      "id": "P31-S06",
+      "start": 1200,
+      "end": 1440,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1240,
+          "description": "A cầm tờ niên biểu xem lại"
+        },
+        {
+          "start": 1240,
+          "end": 1280,
+          "description": "B chỉ hai ô ghi sự kiện và điều nghe kể"
+        },
+        {
+          "start": 1280,
+          "end": 1320,
+          "description": "Trung hai người hỏi đáp"
+        },
+        {
+          "start": 1320,
+          "end": 1360,
+          "description": "A thêm nhãn chưa biết vào chỗ trống"
+        },
+        {
+          "start": 1360,
+          "end": 1400,
+          "description": "Cận giấy gấp bốn, kiểm tay"
+        },
+        {
+          "start": 1400,
+          "end": 1440,
+          "description": "Hòa hình giấy sang bảng sử liệu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1205,
+          "end": 1223,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ nhìn hai tờ giấy. Anh đã viết đúng năm, nhưng còn mấy câu nghe từ những người khác mà chưa biết nên đặt vào đâu. Người lớn lấy một mảnh giấy mới, dành riêng một chỗ để ghi điều cần tìm hiểu thêm.",
+          "label": "narration"
+        },
+        {
+          "start": 1253,
+          "end": 1261,
+          "speaker": "Quân lính",
+          "text": "Cháu nghe một câu chuyện rất hay, nhưng mỗi người kể một khác. Ghi thế nào mới đúng?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1301,
+          "end": 1315,
+          "speaker": "Quân lính",
+          "text": "Cứ ghi rằng đó là điều cháu nghe kể. Khi có bản sách rõ hơn, xem phần nào giống, phần nào khác. Không cần xóa câu chuyện chỉ vì chưa biết mọi chi tiết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1349,
+          "end": 1354,
+          "speaker": "Quân lính",
+          "text": "Thế cháu để khoảng trống này, sau này đọc thêm rồi điền.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1397,
+          "end": 1410,
+          "speaker": "Ngọc Linh",
+          "text": "Đó là một cuộc trò chuyện tưởng tượng về việc đọc và ghi nhớ lịch sử. Nó giúp chuyển sang phần sử liệu mà không gán lời cho người có thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Mặt nước rộng, sắc xám xanh chuyển nhẹ, không tạo thời khắc lịch sử cụ thể",
+      "audio_direction": "Nước, chim xa, nền dây trầm; nghỉ trước tên chặng",
+      "beats": [
+        "Cảnh nước và thẻ năm 1288",
+        "Nhắc tình hình cuộc chiến ở chặng trước",
+        "Chữ Bạch Đằng: đoạn mở và trận chính",
+        "Chân dung nhân vật hai bên trên bảng riêng",
+        "Nhãn đoạn dẫn không phải chiến thắng riêng",
+        "Chuyển tựa T49"
+      ],
+      "id": "P31-S07",
+      "start": 1440,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1480,
+          "description": "Cảnh nước và thẻ năm 1288"
+        },
+        {
+          "start": 1480,
+          "end": 1520,
+          "description": "Nhắc tình hình cuộc chiến ở chặng trước"
+        },
+        {
+          "start": 1520,
+          "end": 1560,
+          "description": "Chữ Bạch Đằng: đoạn mở và trận chính"
+        },
+        {
+          "start": 1560,
+          "end": 1600,
+          "description": "Chân dung nhân vật hai bên trên bảng riêng"
+        },
+        {
+          "start": 1600,
+          "end": 1640,
+          "description": "Nhãn đoạn dẫn không phải chiến thắng riêng"
+        },
+        {
+          "start": 1640,
+          "end": 1680,
+          "description": "Chuyển tựa T49"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1445,
+          "end": 1466,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc kháng chiến năm một nghìn hai trăm tám mươi tám đã bước tới những diễn biến cuối. Bạch Đằng là sự kiện quan trọng trong chặng ấy. Phần dẫn vào trận được kể trong tập này, còn toàn bộ ý nghĩa của thắng lợi sẽ được trình bày ở chương sau.",
+          "label": "narration"
+        },
+        {
+          "start": 1525,
+          "end": 1545,
+          "speaker": "Ngọc Linh",
+          "text": "Khi kể theo nhiều tập, chúng ta cần phân biệt một đoạn mở với một trận riêng. Nếu tính đoạn dẫn như một chiến thắng nữa, niên biểu sẽ trở nên sai lệch. Cách chia thời lượng là công việc của bộ phim, không phải một phát hiện sử học.",
+          "label": "narration"
+        },
+        {
+          "start": 1605,
+          "end": 1622,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ màn hình trở lại tên Bạch Đằng và năm một nghìn hai trăm tám mươi tám. Chúng ta sẽ đi vào đoạn dẫn với bối cảnh tổng quát, không khẳng định những chi tiết thực địa chưa có đủ chứng cứ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T49",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T49",
+      "id": "P31-S08",
+      "start": 1680,
+      "end": 1980,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1780,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T49"
+        },
+        {
+          "start": 1780,
+          "end": 1880,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1880,
+          "end": 1980,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC22",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng thời gian giấy ngà; chữ vừa đủ, nền nước không thể hiện tuyến",
+      "audio_direction": "Âm nước ổn định, giấy lật, nhạc giảm",
+      "beats": [
+        "Dòng chữ đoạn dẫn đã kết thúc",
+        "Bảng chặng thứ ba: Vân Đồn, Thăng Long, Bạch Đằng",
+        "Ô trận chính P32 vẫn chưa mở",
+        "Hai thẻ nguồn sử và nghiên cứu hiện vật",
+        "Giữ mốc 1288",
+        "Hòa hình sang thẻ giấy hư cấu"
+      ],
+      "id": "P31-S09",
+      "start": 1980,
+      "end": 2220,
+      "beat_timeline": [
+        {
+          "start": 1980,
+          "end": 2020,
+          "description": "Dòng chữ đoạn dẫn đã kết thúc"
+        },
+        {
+          "start": 2020,
+          "end": 2060,
+          "description": "Bảng chặng thứ ba: Vân Đồn, Thăng Long, Bạch Đằng"
+        },
+        {
+          "start": 2060,
+          "end": 2100,
+          "description": "Ô trận chính P32 vẫn chưa mở"
+        },
+        {
+          "start": 2100,
+          "end": 2140,
+          "description": "Hai thẻ nguồn sử và nghiên cứu hiện vật"
+        },
+        {
+          "start": 2140,
+          "end": 2180,
+          "description": "Giữ mốc 1288"
+        },
+        {
+          "start": 2180,
+          "end": 2220,
+          "description": "Hòa hình sang thẻ giấy hư cấu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1985,
+          "end": 2004,
+          "speaker": "Ngọc Linh",
+          "text": "Phần vừa qua đưa chúng ta đến không gian Bạch Đằng của cuộc kháng chiến lần thứ ba. Chưa cần kết thúc câu chuyện bằng kết quả của trận chính. Hãy nhớ nó thuộc một mạch lịch sử đã bắt đầu từ những diễn biến trước đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2065,
+          "end": 2084,
+          "speaker": "Ngọc Linh",
+          "text": "Các nguồn có cách thuật lại sự kiện khác nhau, và kết quả nghiên cứu về cảnh quan giúp đặt thêm câu hỏi. Điều ấy là lý do để kiểm tra, không phải lý do tạo ra những cảnh mới rồi coi chúng là sự thật.",
+          "label": "narration"
+        },
+        {
+          "start": 2145,
+          "end": 2164,
+          "speaker": "Ngọc Linh",
+          "text": "Ở phần tiếp theo, người xem sẽ gặp trận Bạch Đằng năm một nghìn hai trăm tám mươi tám với kết quả được sử sách lưu lại. Tập hôm nay dừng ở việc nhận biết bối cảnh và giới hạn của các điều chúng ta biết.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC47",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều ấm trên bàn, hai thẻ giấy không đổi chữ",
+      "audio_direction": "Tiếng giấy gấp, gió; nhạc sau lời",
+      "beats": [
+        "Hai người đặt thẻ 938 và 1288 cạnh nhau",
+        "A đọc lại từng tên",
+        "B chỉnh tờ giấy bị lệch",
+        "Trung cảnh phản ứng nhẹ, không diễn quá",
+        "A cất giấy vào hộp gỗ tượng trưng",
+        "Toàn hiên và mặt nước"
+      ],
+      "id": "P31-S10",
+      "start": 2220,
+      "end": 2460,
+      "beat_timeline": [
+        {
+          "start": 2220,
+          "end": 2260,
+          "description": "Hai người đặt thẻ 938 và 1288 cạnh nhau"
+        },
+        {
+          "start": 2260,
+          "end": 2300,
+          "description": "A đọc lại từng tên"
+        },
+        {
+          "start": 2300,
+          "end": 2340,
+          "description": "B chỉnh tờ giấy bị lệch"
+        },
+        {
+          "start": 2340,
+          "end": 2380,
+          "description": "Trung cảnh phản ứng nhẹ, không diễn quá"
+        },
+        {
+          "start": 2380,
+          "end": 2420,
+          "description": "A cất giấy vào hộp gỗ tượng trưng"
+        },
+        {
+          "start": 2420,
+          "end": 2460,
+          "description": "Toàn hiên và mặt nước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2225,
+          "end": 2233,
+          "speaker": "Quân lính",
+          "text": "Cháu đã ghi riêng hai năm. Còn đoạn về những vật người ta tìm được, cháu để ở trang sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2285,
+          "end": 2295,
+          "speaker": "Quân lính",
+          "text": "Vậy là tốt. Khi kể cho người khác, cháu nói rõ mình biết điều gì từ sách và điều gì còn phải đọc thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2345,
+          "end": 2354,
+          "speaker": "Quân lính",
+          "text": "Cháu không muốn quên tên sông. Nhưng cháu cũng không muốn chỉ nhớ tên mà bỏ hết câu chuyện phía sau.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2405,
+          "end": 2422,
+          "speaker": "Ngọc Linh",
+          "text": "Người lớn gật đầu, giúp xếp tờ giấy vào hộp. Khi mở lại ở tập sau, niên biểu vẫn sẽ nằm đúng thứ tự. Đạo cụ ấy thuộc lớp hư cấu của bộ phim, không phải vật được phát hiện ở Bạch Đằng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC22",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời nhuộm ấm nhẹ, chữ tập sau trong vùng an toàn; không đêm trước trận được xác định",
+      "audio_direction": "Tiếng nước, đàn chủ đề chuyển tiếp, không trống trận",
+      "beats": [
+        "Toàn sông tĩnh",
+        "Chữ Bạch Đằng, năm 1288",
+        "Thu gọn niên biểu 938/1288",
+        "Chữ sử liệu và di sản",
+        "Tựa Bạch Đằng 1288",
+        "Khép tối dần, giữ tiếng nước"
+      ],
+      "id": "P31-S11",
+      "start": 2460,
+      "end": 2700,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2500,
+          "description": "Toàn sông tĩnh"
+        },
+        {
+          "start": 2500,
+          "end": 2540,
+          "description": "Chữ Bạch Đằng, năm 1288"
+        },
+        {
+          "start": 2540,
+          "end": 2580,
+          "description": "Thu gọn niên biểu 938/1288"
+        },
+        {
+          "start": 2580,
+          "end": 2620,
+          "description": "Chữ sử liệu và di sản"
+        },
+        {
+          "start": 2620,
+          "end": 2660,
+          "description": "Tựa Bạch Đằng 1288"
+        },
+        {
+          "start": 2660,
+          "end": 2700,
+          "description": "Khép tối dần, giữ tiếng nước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2465,
+          "end": 2487,
+          "speaker": "Ngọc Linh",
+          "text": "Bạch Đằng trong ký ức lịch sử là một tên gọi có sức bền lâu. Hai thời đại đã được đặt cạnh nhau để người xem không nhầm lẫn. Những dấu vết được nghiên cứu về sau còn giúp ta nhìn thấy việc tìm hiểu quá khứ là một công việc chưa bao giờ đơn giản.",
+          "label": "narration"
+        },
+        {
+          "start": 2545,
+          "end": 2569,
+          "speaker": "Ngọc Linh",
+          "text": "Chương này chưa kể xong kết quả cuộc kháng chiến lần thứ ba. Những diễn biến cuối và ý nghĩa của chúng sẽ là nội dung tập sau. Khi đó, ta sẽ tiếp tục từ năm một nghìn hai trăm tám mươi tám, không quay lại trận năm chín trăm ba mươi tám như một sự kiện cùng thời.",
+          "label": "narration"
+        },
+        {
+          "start": 2625,
+          "end": 2634,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh hẹn các bạn ở chương Bạch Đằng, để khép lại mạch nhà Trần ba lần chống quân xâm lược.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai người dân chép tên đất trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

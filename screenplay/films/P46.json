@@ -1,0 +1,943 @@
+{
+  "id": "P46",
+  "title": "Tây Sơn tam kiệt",
+  "minutes": 45,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC66",
+    "K23",
+    "NV163",
+    "NV164",
+    "NV165",
+    "NV187"
+  ],
+  "sources": [
+    "S72",
+    "S73",
+    "S74"
+  ],
+  "context": "Đàng Trong những năm 1771–1777: phong trào Tây Sơn hình thành, ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ trở thành những nhân vật chủ chốt.",
+  "outcome": "Quy Nhơn đổi chủ năm 1773, phong trào mở rộng đến 1777; chuyển niên biểu rõ ràng tới chặng Nguyễn Ánh cầu viện Xiêm năm 1784 trong P47.",
+  "historical_limits": "S72 xác định phủ thành Quy Nhơn tại Châu Thành năm 1773, không mặc định thành Đồ Bàn. Chuyện cũi trong S74 là giai thoại, không tái hiện diễn biến; không áp phục trang Nguyễn Ánh 1780s vào 1773. Hai chị em thợ may vô danh là hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Tây Sơn, Quy Nhơn, Rạch Gầm, Xoài Mút, Bắc Hà, Tam Điệp, Biện Sơn, Núi Bân, Kỷ Dậu, Hà Hồi, Ngọc Hồi, Đống Đa, Khương Thượng, Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ, Nguyễn Ánh, Ngô Thì Nhậm, Tôn Sĩ Nghị; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần variant BC66 dân sự và phủ thành Châu Thành; kiểm kiến trúc, tạo hình ba anh em theo tuổi từng mốc.",
+    "Phân biệt giai thoại và lịch sử; không dịch lời nói nhân vật thật thành thoại tự tạo.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S72–S74 và niên biểu, tách giai thoại."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Hai chị em dùng tấm vải vá làm trục cảm xúc, từ mất kế sinh nhai đến lại mở cửa."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "Ngọc Linh, nhịp giọng thay đổi theo mốc."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Vai hư cấu A/B giữ quan hệ và tấm vải."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn chợ, cận tay, chân dung ước lệ."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T74 một lần; kết 1777, nhảy năm ở P47."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Thiếu asset chợ, nhà, vải, binder và variant tuổi."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "45=35+10 phút; cần đo giọng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Nắng sớm qua vùng đồi cây; giấy tựa thô",
+      "audio_direction": "Gió, chim, một nét sáo không lời",
+      "beats": [
+        "Toàn đồi ước lệ",
+        "Dải chữ Đàng Trong thế kỷ XVIII",
+        "Thẻ 1771",
+        "Hình chợ dân sự",
+        "Ba thẻ tên riêng",
+        "Tựa tập"
+      ],
+      "id": "P46-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Toàn đồi ước lệ"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Dải chữ Đàng Trong thế kỷ XVIII"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Thẻ 1771"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Hình chợ dân sự"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Ba thẻ tên riêng"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Tựa tập"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 25,
+          "speaker": "Ngọc Linh",
+          "text": "Những năm cuối thế kỷ mười tám, Đàng Trong trải qua nhiều biến động. Từ vùng Tây Sơn, một phong trào lớn nổi lên vào năm một nghìn bảy trăm bảy mươi mốt. Sự kiện ấy mở đầu một chương mới không thể hiểu chỉ qua những ngày thắng trận.",
+          "label": "narration"
+        },
+        {
+          "start": 95,
+          "end": 117,
+          "speaker": "Ngọc Linh",
+          "text": "Ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ sẽ lần lượt xuất hiện trong câu chuyện. Bộ phim đặt cuộc đời bình dân bên cạnh niên biểu. Hai chị em trong câu chuyện nhỏ sau đây là nhân vật hư cấu, sống bằng nghề may vá ở một xóm không mang địa danh thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC66",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Hiên thấp với ánh sáng tản; vải màu nâu lam",
+      "audio_direction": "Kim qua vải, tiếng ghế gỗ, tắt nhạc lúc thoại",
+      "beats": [
+        "Chị gỡ nút vải rối",
+        "Em đếm những mảnh vải còn lại",
+        "Chị so đường may",
+        "Em đặt đồng tiền xuống",
+        "Chị trả tiền thừa cho em",
+        "Hai người nhìn cửa hàng vắng"
+      ],
+      "id": "P46-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Chị gỡ nút vải rối"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Em đếm những mảnh vải còn lại"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Chị so đường may"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Em đặt đồng tiền xuống"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Chị trả tiền thừa cho em"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Hai người nhìn cửa hàng vắng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 199,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc áo cuối cùng còn nằm trên giỏ. Người em đem về ít tiền bán hàng, rồi ngồi bên chị. Cả hai biết nếu không bán được vải, ngày mai họ sẽ khó xoay xở.",
+          "label": "narration"
+        },
+        {
+          "start": 221,
+          "end": 229,
+          "speaker": "Quân lính",
+          "text": "Chị giữ tiền đi. Em không mua được cuộn vải mới, họ bảo giá hôm nay đã khác.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 257,
+          "end": 265,
+          "speaker": "Quân lính",
+          "text": "Ta còn những mảnh ở đáy giỏ. Đừng bỏ chúng. Em ghép thử hai màu này xem có được không.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_CHI"
+        },
+        {
+          "start": 293,
+          "end": 298,
+          "speaker": "Quân lính",
+          "text": "Khách sẽ thấy đường vá mất. Em sợ họ không mua.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 329,
+          "end": 339,
+          "speaker": "Quân lính",
+          "text": "Thì nói rõ đây là áo sửa. Ai cần áo mới sẽ đi chỗ khác; ai cần áo bền thì ta làm cho tốt.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_CHI"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC66",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền chân dung giấy, cùng tỷ lệ thẻ",
+      "audio_direction": "Đàn dây mộc, âm lật trang",
+      "beats": [
+        "Thẻ Nguyễn Nhạc",
+        "Thẻ Nguyễn Huệ",
+        "Thẻ Nguyễn Lữ",
+        "Tên Tây Sơn",
+        "Năm 1771",
+        "Hòa vào đồi"
+      ],
+      "id": "P46-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Thẻ Nguyễn Nhạc"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Thẻ Nguyễn Huệ"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Thẻ Nguyễn Lữ"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Tên Tây Sơn"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Năm 1771"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Hòa vào đồi"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 385,
+          "speaker": "Ngọc Linh",
+          "text": "Nguyễn Nhạc là người giữ vai trò nổi bật ở giai đoạn đầu của phong trào. Nguyễn Huệ và Nguyễn Lữ cũng góp phần vào quá trình phát triển của Tây Sơn. Những danh hiệu thường dùng về sau không nên đặt nguyên vẹn vào mọi cảnh thời trẻ.",
+          "label": "narration"
+        },
+        {
+          "start": 455,
+          "end": 475,
+          "speaker": "Ngọc Linh",
+          "text": "Qua tài liệu, ta có thể theo dõi sự thay đổi của phong trào từ một vùng địa phương thành lực lượng có ảnh hưởng rộng. Những lời hứa, hình dáng và sắc áo trong tranh minh họa không phải là tài liệu trực tiếp về từng nhân vật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC66",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng bị mái hiên che một nửa; giỏ vải giữ vị trí",
+      "audio_direction": "Tiếng kéo cắt vải, chợ vắng, không nhạc dưới thoại",
+      "beats": [
+        "Em trở về hụt hơi",
+        "Chị đưa bát nước",
+        "Em chỉ áo sắp xong",
+        "Chị nắn lại mép áo",
+        "Hai người khâu hai phần",
+        "Cận đường chỉ màu khác"
+      ],
+      "id": "P46-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Em trở về hụt hơi"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Chị đưa bát nước"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Em chỉ áo sắp xong"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Chị nắn lại mép áo"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Hai người khâu hai phần"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Cận đường chỉ màu khác"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 559,
+          "speaker": "Ngọc Linh",
+          "text": "Người em nghe đủ thứ chuyện ở chợ, nhưng khách đặt áo đã đi từ hôm trước. Chị muốn làm xong chiếc áo dù chưa biết người ấy có trở lại lấy hay không.",
+          "label": "narration"
+        },
+        {
+          "start": 581,
+          "end": 586,
+          "speaker": "Quân lính",
+          "text": "Nếu khách không quay lại, chúng ta may làm gì nữa?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 617,
+          "end": 623,
+          "speaker": "Quân lính",
+          "text": "Người ta đã gửi áo cho mình. Mình giữ lời, còn phần tiền để sau.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_CHI"
+        },
+        {
+          "start": 653,
+          "end": 659,
+          "speaker": "Quân lính",
+          "text": "Em may một bên nhé. Chị làm phần tay áo, như thế sẽ nhanh hơn.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 689,
+          "end": 698,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc áo có một đường chỉ màu khác. Hai người không che đường may đi, họ làm cho nó chắc hơn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Hình thành Châu Thành ước lệ có nhãn không phục dựng",
+      "audio_direction": "Âm gió nhẹ, chuông chợ, nhạc thấp",
+      "beats": [
+        "Thẻ phủ Quy Nhơn",
+        "Niên biểu chuyển phủ thành 1744",
+        "Chữ 1773",
+        "Hình kiến trúc khái quát",
+        "Thẻ Đồ Bàn đặt riêng",
+        "Chuyển T74"
+      ],
+      "id": "P46-S05",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Thẻ phủ Quy Nhơn"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Niên biểu chuyển phủ thành 1744"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "Chữ 1773"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Hình kiến trúc khái quát"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Thẻ Đồ Bàn đặt riêng"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Chuyển T74"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 751,
+          "speaker": "Ngọc Linh",
+          "text": "Phủ thành Quy Nhơn là một mốc quan trọng của chặng đầu. Theo nghiên cứu địa danh Bình Định, phủ thành đã chuyển từ vùng Đồ Bàn sang Châu Thành vào năm một nghìn bảy trăm bốn mươi bốn. Vì vậy không thể dùng mọi hình ảnh của thành cũ để minh họa tự động cho năm một nghìn bảy trăm bảy mươi ba.",
+          "label": "narration"
+        },
+        {
+          "start": 815,
+          "end": 832,
+          "speaker": "Ngọc Linh",
+          "text": "Một số chuyện truyền lại về Nguyễn Nhạc mang nhiều màu sắc giai thoại. Phần chính chỉ giữ điều có thể xác định ở mức lịch sử: Quy Nhơn đổi chủ năm ấy. Mời các bạn theo dõi chương tiếp theo.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T74",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T74",
+      "id": "P46-S06",
+      "start": 900,
+      "end": 1500,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 1100,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T74"
+        },
+        {
+          "start": 1100,
+          "end": 1300,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1300,
+          "end": 1500,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC66",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh nắng qua cửa, không dựng cảnh đánh nhau",
+      "audio_direction": "Tiếng gỗ mở cửa, chim, một nốt đàn",
+      "beats": [
+        "Em mang giỏ ra hiên",
+        "Chị kiểm áo khách",
+        "Một cơn gió làm lật vải",
+        "Em đặt đá chặn mép",
+        "Chị để áo riêng",
+        "Giữ trục hai vai"
+      ],
+      "id": "P46-S07",
+      "start": 1500,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 1500,
+          "end": 1530,
+          "description": "Em mang giỏ ra hiên"
+        },
+        {
+          "start": 1530,
+          "end": 1560,
+          "description": "Chị kiểm áo khách"
+        },
+        {
+          "start": 1560,
+          "end": 1590,
+          "description": "Một cơn gió làm lật vải"
+        },
+        {
+          "start": 1590,
+          "end": 1620,
+          "description": "Em đặt đá chặn mép"
+        },
+        {
+          "start": 1620,
+          "end": 1650,
+          "description": "Chị để áo riêng"
+        },
+        {
+          "start": 1650,
+          "end": 1680,
+          "description": "Giữ trục hai vai"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1505,
+          "end": 1522,
+          "speaker": "Ngọc Linh",
+          "text": "Tin tức thay đổi ở Quy Nhơn đến với hai chị em không đồng đều. Họ chỉ biết cửa hàng đã đóng những hôm trước, hôm nay có người qua đường trở lại. Hai người vẫn còn phải sửa chiếc áo.",
+          "label": "narration"
+        },
+        {
+          "start": 1550,
+          "end": 1556,
+          "speaker": "Quân lính",
+          "text": "Em nghe người ta bảo mọi chuyện khác rồi. Liệu khách có về không chị?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 1595,
+          "end": 1604,
+          "speaker": "Quân lính",
+          "text": "Chị chưa biết. Nhưng giỏ đã sạch, áo đã may. Ta treo nó lên, ai nhận thì nhận đúng của mình.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_CHI"
+        },
+        {
+          "start": 1640,
+          "end": 1647,
+          "speaker": "Quân lính",
+          "text": "Em để mảnh vải còn lại trong giỏ, hôm khác có khách cần vá thì dùng.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC66",
+      "camera": "close",
+      "label": "historical",
+      "light": "Hai thẻ mốc 1773 và 1777 tách riêng",
+      "audio_direction": "Giấy, một tiết nhạc trầm, không âm trận",
+      "beats": [
+        "Thẻ Quy Nhơn 1773",
+        "Dải năm chuyển tiếp",
+        "Thẻ Nguyễn Nhạc",
+        "Thẻ Nguyễn Huệ",
+        "Thẻ Nguyễn Lữ",
+        "Bối cảnh 1777"
+      ],
+      "id": "P46-S08",
+      "start": 1680,
+      "end": 1860,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1710,
+          "description": "Thẻ Quy Nhơn 1773"
+        },
+        {
+          "start": 1710,
+          "end": 1740,
+          "description": "Dải năm chuyển tiếp"
+        },
+        {
+          "start": 1740,
+          "end": 1770,
+          "description": "Thẻ Nguyễn Nhạc"
+        },
+        {
+          "start": 1770,
+          "end": 1800,
+          "description": "Thẻ Nguyễn Huệ"
+        },
+        {
+          "start": 1800,
+          "end": 1830,
+          "description": "Thẻ Nguyễn Lữ"
+        },
+        {
+          "start": 1830,
+          "end": 1860,
+          "description": "Bối cảnh 1777"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1685,
+          "end": 1705,
+          "speaker": "Ngọc Linh",
+          "text": "Việc giành được Quy Nhơn cho thấy Tây Sơn đã bước qua giai đoạn gây dựng ban đầu. Trong những năm tiếp theo, cán cân quyền lực ở Đàng Trong thay đổi nhanh chóng. Những mâu thuẫn giữa các lực lượng không biến mất chỉ vì một thành đổi chủ.",
+          "label": "narration"
+        },
+        {
+          "start": 1775,
+          "end": 1794,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bảy trăm bảy mươi bảy là điểm dừng của tập này. Từ đây còn những bước chuyển tiếp trước khi câu chuyện gặp lại Nguyễn Huệ ở miền sông nước. Ta không kể các mốc cách nhau nhiều năm như cùng xảy ra một buổi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC66",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Chiều ấm; áo treo đúng đường vá",
+      "audio_direction": "Tiếng guốc xa, vải xao, nhạc tắt",
+      "beats": [
+        "Em thấy áo bên cửa",
+        "Chị rà đường chỉ cuối",
+        "Hai người nghe khách hỏi ngoài khung",
+        "Em đem áo tới mép hình",
+        "Chị nhận giỏ rỗng",
+        "Em cười nhìn chị"
+      ],
+      "id": "P46-S09",
+      "start": 1860,
+      "end": 2040,
+      "beat_timeline": [
+        {
+          "start": 1860,
+          "end": 1890,
+          "description": "Em thấy áo bên cửa"
+        },
+        {
+          "start": 1890,
+          "end": 1920,
+          "description": "Chị rà đường chỉ cuối"
+        },
+        {
+          "start": 1920,
+          "end": 1950,
+          "description": "Hai người nghe khách hỏi ngoài khung"
+        },
+        {
+          "start": 1950,
+          "end": 1980,
+          "description": "Em đem áo tới mép hình"
+        },
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "Chị nhận giỏ rỗng"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "Em cười nhìn chị"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1865,
+          "end": 1881,
+          "speaker": "Ngọc Linh",
+          "text": "Đến một hôm, chiếc áo được nhận lại. Không cần biết tên người khách; cảnh hư cấu chỉ theo hai chị em khi công việc nhỏ được hoàn thành. Người em nhìn vào giỏ đã trống, rồi nhìn chị.",
+          "label": "narration"
+        },
+        {
+          "start": 1901,
+          "end": 1906,
+          "speaker": "Quân lính",
+          "text": "Họ lấy áo thật rồi. Còn khen đường may chắc nữa.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 1937,
+          "end": 1943,
+          "speaker": "Quân lính",
+          "text": "Vậy ngày mai em ghi riêng đồ của từng nhà, đừng để giỏ lẫn.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_CHI"
+        },
+        {
+          "start": 1973,
+          "end": 1979,
+          "speaker": "Quân lính",
+          "text": "Ta có thể mua thêm chỉ chứ chị? Em muốn thử kiểu vá khác.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "P46_EM"
+        },
+        {
+          "start": 2009,
+          "end": 2016,
+          "speaker": "Ngọc Linh",
+          "text": "Chị gật đầu. Tấm vải còn lại được cất ngay ngắn, không phải để vứt đi nữa.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh chiều mờ, thẻ năm không lẫn thời đại",
+      "audio_direction": "Gió đồi, motif ba nốt Tây Sơn",
+      "beats": [
+        "Toàn đồi",
+        "Thẻ 1771",
+        "Thẻ 1773",
+        "Thẻ 1777",
+        "Dấu ngắt niên biểu",
+        "Tên 1784 riêng"
+      ],
+      "id": "P46-S10",
+      "start": 2040,
+      "end": 2220,
+      "beat_timeline": [
+        {
+          "start": 2040,
+          "end": 2070,
+          "description": "Toàn đồi"
+        },
+        {
+          "start": 2070,
+          "end": 2100,
+          "description": "Thẻ 1771"
+        },
+        {
+          "start": 2100,
+          "end": 2130,
+          "description": "Thẻ 1773"
+        },
+        {
+          "start": 2130,
+          "end": 2160,
+          "description": "Thẻ 1777"
+        },
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "Dấu ngắt niên biểu"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "Tên 1784 riêng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2045,
+          "end": 2068,
+          "speaker": "Ngọc Linh",
+          "text": "Ba mốc của câu chuyện là khởi đầu Tây Sơn, thay đổi ở Quy Nhơn, và chặng phát triển tới năm một nghìn bảy trăm bảy mươi bảy. Chúng cho thấy phong trào đã thay đổi tầm vóc như thế nào. Không phải mọi nhân vật xuất hiện sau này đều giữ cùng chức vị ở buổi đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 2135,
+          "end": 2148,
+          "speaker": "Ngọc Linh",
+          "text": "Ở tập sau, niên biểu bước sang một nghìn bảy trăm tám mươi bốn. Cuộc xung đột liên quan đến Nguyễn Ánh và Xiêm đặt vùng Gia Định vào một tình thế mới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC66",
+      "camera": "close",
+      "label": "historical",
+      "light": "Tấm vải hư cấu trên nền giấy chuyển thành hình sông",
+      "audio_direction": "Đàn dây nhẹ, âm chợ xa",
+      "beats": [
+        "Cận đường may",
+        "Giỏ đựng vải",
+        "Thẻ nhân vật hư cấu",
+        "Thẻ địa danh Quy Nhơn",
+        "Dải màu sông khác",
+        "Kết chương"
+      ],
+      "id": "P46-S11",
+      "start": 2220,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Cận đường may"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Giỏ đựng vải"
+        },
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Thẻ nhân vật hư cấu"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Thẻ địa danh Quy Nhơn"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Dải màu sông khác"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Kết chương"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2225,
+          "end": 2244,
+          "speaker": "Ngọc Linh",
+          "text": "Câu chuyện người thợ may là tưởng tượng nghệ thuật. Những việc rất nhỏ của họ không dùng làm bằng chứng cho một biến cố lịch sử. Nó nhắc chúng ta rằng khi một thời đại thay đổi, đời sống cũng cần tìm một nhịp để tiếp tục.",
+          "label": "narration"
+        },
+        {
+          "start": 2315,
+          "end": 2323,
+          "speaker": "Ngọc Linh",
+          "text": "Bộ phim sẽ gặp Nguyễn Huệ một lần nữa trên vùng sông Tiền trong chương Rạch Gầm, Xoài Mút.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC66",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Trời lắng, phông tựa đồi và sông hai mảng thời kỳ",
+      "audio_direction": "Biến tấu sáo và đàn dây, tắt dần",
+      "beats": [
+        "Đồi Tây Sơn",
+        "Chân dung ba tên",
+        "Thẻ thành Quy Nhơn",
+        "Mốc 1777",
+        "Mốc 1784 mới ở xa",
+        "Hết phim"
+      ],
+      "id": "P46-S12",
+      "start": 2400,
+      "end": 2700,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2450,
+          "description": "Đồi Tây Sơn"
+        },
+        {
+          "start": 2450,
+          "end": 2500,
+          "description": "Chân dung ba tên"
+        },
+        {
+          "start": 2500,
+          "end": 2550,
+          "description": "Thẻ thành Quy Nhơn"
+        },
+        {
+          "start": 2550,
+          "end": 2600,
+          "description": "Mốc 1777"
+        },
+        {
+          "start": 2600,
+          "end": 2650,
+          "description": "Mốc 1784 mới ở xa"
+        },
+        {
+          "start": 2650,
+          "end": 2700,
+          "description": "Hết phim"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2422,
+          "speaker": "Ngọc Linh",
+          "text": "Những người góp phần dựng nên Tây Sơn bước vào lịch sử qua nhiều ghi chép khác nhau. Khi nhắc họ, đừng chỉ ghi nhớ một giai thoại. Hãy giữ những mốc đã xác định và dành chỗ cho phần còn chưa rõ.",
+          "label": "narration"
+        },
+        {
+          "start": 2555,
+          "end": 2572,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin khép lại chương đầu của Tây Sơn ở đây. Chương tiếp theo chuyển tới những biến động tại Gia Định trong hai năm một nghìn bảy trăm tám mươi bốn và một nghìn bảy trăm tám mươi lăm.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai chị em thợ may; giữ giỏ, áo và đường chỉ màu trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng. Mỗi câu thoại đã gắn cast_role phân biệt hai vai, không phải rig/giọng đã bind; vai cha con dùng cùng ID P48–P50.",
+  "fictional_roles": {
+    "P46_EM": {
+      "name": "Em thợ may",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    },
+    "P46_CHI": {
+      "name": "Chị thợ may",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    }
+  }
+}

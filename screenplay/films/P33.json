@@ -1,0 +1,763 @@
+{
+  "id": "P33",
+  "title": "Nhà Hồ – Thành Đa Bang",
+  "minutes": 55,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC42",
+    "BC48",
+    "BC49",
+    "K18",
+    "K20",
+    "NV122",
+    "NV123",
+    "NV124",
+    "NV125",
+    "NV126"
+  ],
+  "sources": [
+    "S60",
+    "S61",
+    "S62"
+  ],
+  "context": "Nhà Hồ thành lập năm 1400, quốc hiệu Đại Ngu. Thành Tây Đô đã được xây từ cuối thời Trần. Cuộc xâm lược của nhà Minh năm 1406–1407 đặt dấu chấm hết cho triều Hồ.",
+  "outcome": "Đa Bang thất thủ, Hàm Tử thất bại và chính quyền nhà Hồ sụp đổ năm 1407; mở mạch về các phong trào Hậu Trần.",
+  "historical_limits": "Không đồng nhất công cuộc cải cách, sự xây thành Tây Đô và chiến sự Đa Bang. Đa Bang thất thủ tháng 12 Bính Tuất (âm lịch 1406), đầu 1407 theo dương lịch. Không tái dựng hoạt động tấn công, vị trí, kỹ thuật, vũ khí hay cách thành thất thủ. Hàm Tử 1407 khác 1285 và 1409. Câu nói về lòng dân thuộc văn bản sử, không tái tạo hoàn cảnh đối thoại. Hai thợ đá là nhân vật hư cấu; không diễn lại đời thật của gia đình họ Hồ.",
+  "pronunciation": "Đọc năm bằng chữ; Bạch Đằng, Cao Quỳ, Trần Quốc Tuấn, Hồ Quý Ly, Đa Bang, Hồ Nguyên Trừng, Bô Cô, Đặng Tất, Nguyễn Cảnh Chân, Trùng Quang; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Cần kiểm S60–S62, đặc biệt quy đổi lịch và diễn biến giữa Đa Bang, Hàm Tử, kết thúc nhà Hồ.",
+    "Hồ Đỗ, Đỗ Mãn, Nguyễn Tông Đỗ, Hồ Xạ chưa có mã NV xác nhận; chỉ nêu tên theo nguồn. BC42 cần variant năm 1407; Tây Đô không gán cho Đa Bang. Cần casting/kit người dân và nhãn văn học.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S60–S62; niên biểu, quốc hiệu và phân biệt địa danh, đối chiếu nguồn Minh/Việt."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Hai người thợ đá và tấm bảng ghi tên công trình, chuyển từ đổi triều đến đời sống hậu chiến."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh đọc Tây Đô, Đại Ngu, Hàm Tử và tên nhân vật."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai người dân hư cấu, không gán thoại thật cho họ Hồ."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Toàn thành, cận trang sổ, bảng thời gian; không tái dựng đánh thành."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T52, T53 một lần; 1406 âm lịch/1407 dương lịch; giữ mạch thời gian."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Thiếu variant BC42, voice/cast và khóa kiểm chứng nhân vật; không adapter."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "55 phút = 26 phút trận + 29 phút cảnh riêng; đo nhịp sau."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC49",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sáng trên đá xanh, bầu trời nhạt; di sản không phục chế nguyên trạng",
+      "audio_direction": "Gió, tiếng chim, nhạc đàn trầm thưa",
+      "beats": [
+        "Góc rộng tường thành ước lệ",
+        "Cận thớ đá không mô hình cấu tạo",
+        "Chữ cuối thế kỷ XIV",
+        "Tên Tây Đô và Thăng Long trên hai thẻ",
+        "Người qua đường minh họa, giữ tỷ lệ",
+        "Chữ năm 1400 xuất hiện"
+      ],
+      "id": "P33-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Góc rộng tường thành ước lệ"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Cận thớ đá không mô hình cấu tạo"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Chữ cuối thế kỷ XIV"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Tên Tây Đô và Thăng Long trên hai thẻ"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Người qua đường minh họa, giữ tỷ lệ"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Chữ năm 1400 xuất hiện"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 27,
+          "speaker": "Ngọc Linh",
+          "text": "Những công trình bằng đá có thể tồn tại lâu hơn triều đại đặt tên cho chúng. Sau thời nhà Trần, Tây Đô trở thành một địa danh đặc biệt trong lịch sử. Công cuộc xây thành đã bắt đầu từ cuối thế kỷ mười bốn, trước khi nhà Hồ chính thức thay nhà Trần.",
+          "label": "narration"
+        },
+        {
+          "start": 85,
+          "end": 104,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm, Hồ Quý Ly lập triều mới, đổi quốc hiệu thành Đại Ngu. Những thay đổi về chính trị diễn ra trong một thời kỳ nhiều khó khăn, không thể thu gọn thành câu chuyện về một công trình lớn hay một cá nhân.",
+          "label": "narration"
+        },
+        {
+          "start": 165,
+          "end": 185,
+          "speaker": "Ngọc Linh",
+          "text": "Hôm nay Ngọc Linh sẽ kể về nhà Hồ qua những biến động triều chính, cuộc xâm lược của nhà Minh và số phận của một thời đại. Hình thành đá ở đây là cách gợi không gian, không phải sự phục dựng đầy đủ của Tây Đô xưa.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC49",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nắng xiên dịu lên bàn gỗ; không người thật đã biết",
+      "audio_direction": "Tiếng bút, gỗ, gió; nhạc nghỉ lúc thoại",
+      "beats": [
+        "Hai người thợ vô danh ngồi nghỉ cạnh mặt đá",
+        "A đặt cuốn sổ nhỏ xuống bàn",
+        "B mở tờ giấy ghi tên công trình",
+        "Hai tay trao tờ giấy, kiểm tiếp xúc",
+        "A nhìn tờ danh sách thợ",
+        "Toàn mặt bàn và vòm trời"
+      ],
+      "id": "P33-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Hai người thợ vô danh ngồi nghỉ cạnh mặt đá"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "A đặt cuốn sổ nhỏ xuống bàn"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "B mở tờ giấy ghi tên công trình"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Hai tay trao tờ giấy, kiểm tiếp xúc"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "A nhìn tờ danh sách thợ"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Toàn mặt bàn và vòm trời"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 266,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp hư cấu của phim, hai người thợ đá ngồi bên một cuốn sổ. Họ muốn ghi lại công việc của mình, không phải chép lại những việc ở triều đình. Người lớn tuổi nhớ từng mùa đã qua, còn người trẻ quan tâm đến trang giấy mang tên công trình.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 304,
+          "speaker": "Quân lính",
+          "text": "Cháu nhìn cái tên mới trên giấy, mà chỗ đá mình ngồi vẫn thế. Thế tên triều đại thay rồi, việc của mình có thay không?",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 341,
+          "end": 352,
+          "speaker": "Quân lính",
+          "text": "Ngày mai vẫn còn công việc. Nhưng trong sổ cứ ghi đúng từng năm, sau này người đọc sẽ biết công trình bắt đầu khi nào.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 389,
+          "end": 397,
+          "speaker": "Quân lính",
+          "text": "Cháu muốn ghi cả những người làm cùng. Chữ tên họ bé thôi, nhưng để không ai bị quên.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 437,
+          "end": 445,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là những nhân vật tưởng tượng. Cuốn sổ không phải một hiện vật đã được tìm thấy.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC49",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền giấy ấm, chân dung trung tính, chữ rõ",
+      "audio_direction": "Âm bút trên giấy, nhạc dây mềm; ngừng nhạc dưới tên riêng",
+      "beats": [
+        "Ba thẻ chân dung Hồ Quý Ly, Hồ Hán Thương, Hồ Nguyên Trừng",
+        "Niên biểu cuối Trần và nhà Hồ",
+        "Thẻ cải cách tiền tệ, ruộng đất, hành chính ở mức khái quát",
+        "Chữ Đại Ngu",
+        "Cận thẻ câu hỏi lòng dân theo sử",
+        "Toàn thành trong ánh sáng đổi màu"
+      ],
+      "id": "P33-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Ba thẻ chân dung Hồ Quý Ly, Hồ Hán Thương, Hồ Nguyên Trừng"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Niên biểu cuối Trần và nhà Hồ"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Thẻ cải cách tiền tệ, ruộng đất, hành chính ở mức khái quát"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Chữ Đại Ngu"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Cận thẻ câu hỏi lòng dân theo sử"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Toàn thành trong ánh sáng đổi màu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 508,
+          "speaker": "Ngọc Linh",
+          "text": "Triều Hồ gắn với những cải cách đã bắt đầu từ cuối thời Trần. Việc thay đổi tiền tệ, ruộng đất và tổ chức quản lý cho thấy đây là giai đoạn có nhiều nỗ lực đổi mới. Đánh giá tác động của những thay đổi ấy cần phân biệt chính sách với kết quả thực tế.",
+          "label": "narration"
+        },
+        {
+          "start": 565,
+          "end": 587,
+          "speaker": "Ngọc Linh",
+          "text": "Hồ Quý Ly, Hồ Hán Thương và Hồ Nguyên Trừng có những vai trò khác nhau trong câu chuyện. Hồ Hán Thương giữ ngôi vua sau Hồ Quý Ly. Hồ Nguyên Trừng là một nhân vật nổi bật của giai đoạn ấy, được nhắc đến trong sử liệu và những trước tác về sau.",
+          "label": "narration"
+        },
+        {
+          "start": 645,
+          "end": 664,
+          "speaker": "Ngọc Linh",
+          "text": "Sử sách còn lưu câu nói của Hồ Nguyên Trừng liên quan đến lòng dân. Phim nhắc ý nghĩa chính trị của câu ấy, chứ không dựng lại một cuộc họp như thể đã biết chính xác từng lời, từng người và nét mặt trong căn phòng.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC48",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Thành Đa Bang ước lệ trên nền giấy; khác tông Tây Đô; không sơ đồ",
+      "audio_direction": "Gió ngoài trời, nền trầm nhẹ, tránh hiệu ứng đe dọa",
+      "beats": [
+        "Thẻ Đại Ngu và nhà Minh",
+        "Chữ năm 1406",
+        "So sánh tên Tây Đô và Đa Bang trên bảng",
+        "Cận tên Hồ Hán Thương và Trương Phụ, Mộc Thạnh",
+        "Bảng hai cách ghi năm theo lịch",
+        "Chuyển sang phần Đa Bang"
+      ],
+      "id": "P33-S04",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Thẻ Đại Ngu và nhà Minh"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "Chữ năm 1406"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "So sánh tên Tây Đô và Đa Bang trên bảng"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "Cận tên Hồ Hán Thương và Trương Phụ, Mộc Thạnh"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Bảng hai cách ghi năm theo lịch"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Chuyển sang phần Đa Bang"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 742,
+          "speaker": "Ngọc Linh",
+          "text": "Cuộc xâm lược của nhà Minh bắt đầu năm một nghìn bốn trăm linh sáu. Thành Đa Bang trở thành một địa danh quan trọng trong sử liệu về cuộc chiến. Nó không phải thành Tây Đô mà khán giả vừa thấy.",
+          "label": "narration"
+        },
+        {
+          "start": 785,
+          "end": 809,
+          "speaker": "Ngọc Linh",
+          "text": "Các văn bản dùng lịch âm của thời ấy, trong khi cách ghi niên đại hiện nay thường dùng năm dương lịch. Sự thất thủ của thành được ghi vào tháng chạp năm Bính Tuất, tương ứng đầu năm một nghìn bốn trăm linh bảy theo dương lịch. Vì thế hai cách ghi năm không nhất thiết mâu thuẫn.",
+          "label": "narration"
+        },
+        {
+          "start": 845,
+          "end": 859,
+          "speaker": "Ngọc Linh",
+          "text": "Mời các bạn theo dõi phần diễn giải tiếp theo ở mức sự kiện và kết quả. Những chi tiết khác biệt giữa các nguồn chưa được xem là cảnh quay đã xác minh.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC48",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T52",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T52",
+      "id": "P33-S05",
+      "start": 900,
+      "end": 1860,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 1220,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T52"
+        },
+        {
+          "start": 1220,
+          "end": 1540,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1540,
+          "end": 1860,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC49",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh chiều lạnh hơn cảnh trước, tờ giấy còn nguyên",
+      "audio_direction": "Tiếng giấy gấp, gió qua sân; không tiếng chiến đấu",
+      "beats": [
+        "A ngồi nhìn cuốn sổ chưa viết hết",
+        "B đem chiếc bát nước vào",
+        "Cận bàn tay chuyền bát đúng điểm cầm",
+        "A đặt bút xuống",
+        "B gấp nhẹ một góc giấy",
+        "Hai người nhìn khoảng trời im lặng"
+      ],
+      "id": "P33-S06",
+      "start": 1860,
+      "end": 2040,
+      "beat_timeline": [
+        {
+          "start": 1860,
+          "end": 1890,
+          "description": "A ngồi nhìn cuốn sổ chưa viết hết"
+        },
+        {
+          "start": 1890,
+          "end": 1920,
+          "description": "B đem chiếc bát nước vào"
+        },
+        {
+          "start": 1920,
+          "end": 1950,
+          "description": "Cận bàn tay chuyền bát đúng điểm cầm"
+        },
+        {
+          "start": 1950,
+          "end": 1980,
+          "description": "A đặt bút xuống"
+        },
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "B gấp nhẹ một góc giấy"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "Hai người nhìn khoảng trời im lặng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1865,
+          "end": 1884,
+          "speaker": "Ngọc Linh",
+          "text": "Cuốn sổ của hai người thợ vẫn nằm trên bàn. Hôm ấy, trong câu chuyện hư cấu, người trẻ không còn chăm chú vào những dòng ghi việc làm. Anh nghe tin về Đa Bang, nhưng không thể biết điều gì sẽ xảy ra ngày mai.",
+          "label": "narration"
+        },
+        {
+          "start": 1910,
+          "end": 1919,
+          "speaker": "Quân lính",
+          "text": "Hôm nay cháu không ghi thêm được dòng nào. Những việc mình định làm đều chưa biết có làm tiếp được không.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 1955,
+          "end": 1963,
+          "speaker": "Quân lính",
+          "text": "Vậy để trống trang này. Khi chưa biết, có thể để trống. Còn nước ở đây, uống đi rồi nghỉ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2000,
+          "end": 2012,
+          "speaker": "Ngọc Linh",
+          "text": "Chiếc bát được đặt giữa hai người. Đó là một khoảng dừng về đời sống dân thường, không phải bằng chứng về một gia đình thực sự ở Tây Đô.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC42",
+      "camera": "close",
+      "label": "historical",
+      "light": "Nền nước và chữ giản dị; giữ khác biệt màu các thời đại",
+      "audio_direction": "Âm nước, nền dây ngắn, không trống trận",
+      "beats": [
+        "Ba thẻ Hàm Tử 1285, 1407, 1409",
+        "Tô rõ năm 1407",
+        "Tên Hồ Nguyên Trừng, Hồ Đỗ, Đỗ Mãn bằng chữ",
+        "Bảng gợi khác thời kỳ không bản đồ",
+        "Nền nước ước lệ",
+        "Chuyển tựa Hàm Tử 1407"
+      ],
+      "id": "P33-S07",
+      "start": 2040,
+      "end": 2280,
+      "beat_timeline": [
+        {
+          "start": 2040,
+          "end": 2080,
+          "description": "Ba thẻ Hàm Tử 1285, 1407, 1409"
+        },
+        {
+          "start": 2080,
+          "end": 2120,
+          "description": "Tô rõ năm 1407"
+        },
+        {
+          "start": 2120,
+          "end": 2160,
+          "description": "Tên Hồ Nguyên Trừng, Hồ Đỗ, Đỗ Mãn bằng chữ"
+        },
+        {
+          "start": 2160,
+          "end": 2200,
+          "description": "Bảng gợi khác thời kỳ không bản đồ"
+        },
+        {
+          "start": 2200,
+          "end": 2240,
+          "description": "Nền nước ước lệ"
+        },
+        {
+          "start": 2240,
+          "end": 2280,
+          "description": "Chuyển tựa Hàm Tử 1407"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2045,
+          "end": 2068,
+          "speaker": "Ngọc Linh",
+          "text": "Sau khi Đa Bang thất thủ, cuộc chiến còn tiếp tục trong năm một nghìn bốn trăm linh bảy. Hàm Tử là một tên đất đã xuất hiện ở lịch sử nhà Trần. Sự kiện ở chương này thuộc thời nhà Hồ, không phải chiến thắng Hàm Tử của năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 2125,
+          "end": 2148,
+          "speaker": "Ngọc Linh",
+          "text": "Các ghi chép nhắc đến Hồ Nguyên Trừng, Hồ Đỗ và Đỗ Mãn trong mạch sự kiện Hàm Tử năm một nghìn bốn trăm linh bảy. Một số tên khác cần được kiểm tra lại trước khi dựng chân dung. Không thể dùng hình một nhân vật quen thuộc để thay cho người chưa có hồ sơ.",
+          "label": "narration"
+        },
+        {
+          "start": 2205,
+          "end": 2220,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo kể kết quả của cuộc chiến ở giai đoạn ấy. Hình ảnh dùng chung tên địa danh sẽ cần thay đổi theo niên đại, để người xem không nhầm hai thế kỷ khác nhau.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T53",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T53",
+      "id": "P33-S08",
+      "start": 2280,
+      "end": 2880,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2480,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T53"
+        },
+        {
+          "start": 2480,
+          "end": 2680,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 2680,
+          "end": 2880,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 3,
+      "setting": "BC49",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh tản xám, tờ giấy có vết gấp như cảnh trước",
+      "audio_direction": "Âm gỗ, giấy, một tiếng chim xa; nhạc chậm sau thoại",
+      "beats": [
+        "Trở lại bàn của hai người",
+        "A lấy tờ giấy đã gấp",
+        "B mở hộp để giữ cuốn sổ",
+        "Cận chữ năm 1407 trên thẻ minh họa",
+        "A cẩn thận chép tên người lao động",
+        "Toàn vòm trời, bàn còn cuốn sổ"
+      ],
+      "id": "P33-S09",
+      "start": 2880,
+      "end": 3120,
+      "beat_timeline": [
+        {
+          "start": 2880,
+          "end": 2920,
+          "description": "Trở lại bàn của hai người"
+        },
+        {
+          "start": 2920,
+          "end": 2960,
+          "description": "A lấy tờ giấy đã gấp"
+        },
+        {
+          "start": 2960,
+          "end": 3000,
+          "description": "B mở hộp để giữ cuốn sổ"
+        },
+        {
+          "start": 3000,
+          "end": 3040,
+          "description": "Cận chữ năm 1407 trên thẻ minh họa"
+        },
+        {
+          "start": 3040,
+          "end": 3080,
+          "description": "A cẩn thận chép tên người lao động"
+        },
+        {
+          "start": 3080,
+          "end": 3120,
+          "description": "Toàn vòm trời, bàn còn cuốn sổ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2885,
+          "end": 2904,
+          "speaker": "Ngọc Linh",
+          "text": "Trong mạch hư cấu, người trẻ trở lại với cuốn sổ. Anh không còn muốn chỉ ghi tên triều đại. Anh dành chỗ cho những người quen đã cùng làm việc, những ngày công bị gián đoạn và những điều chưa tìm được câu trả lời.",
+          "label": "narration"
+        },
+        {
+          "start": 2945,
+          "end": 2953,
+          "speaker": "Quân lính",
+          "text": "Bác bảo cháu ghi năm cho đúng. Cháu ghi rồi. Nhưng cháu không biết tuần tới mình sẽ ở đâu.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3005,
+          "end": 3016,
+          "speaker": "Quân lính",
+          "text": "Chúng ta không thể biết hết chuyện ở ngoài kia. Tờ giấy này còn giữ được, thì giữ cho khô. Rồi khi có việc mới, ta viết tiếp.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 3065,
+          "end": 3080,
+          "speaker": "Ngọc Linh",
+          "text": "Người trẻ đặt cuốn sổ vào hộp. Người lớn kéo hộp về phía trong. Câu chuyện đưa người xem trở lại sự đứt gãy trong đời sống, không mượn hình ảnh chết chóc để thay cho sử liệu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC49",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bảng niên biểu sáng rõ, thành mờ dần; không ảnh người bị bắt",
+      "audio_direction": "Gió dịu, đàn dây và khoảng lặng rồi kết",
+      "beats": [
+        "Toàn thành đá",
+        "Bảng năm 1407 kết thúc nhà Hồ",
+        "Ba chân dung họ Hồ tách nền và nhãn số phận sau chiến tranh",
+        "Bảng chính quyền Minh đô hộ",
+        "Chữ Hậu Trần xuất hiện",
+        "Hạ màn trên thẻ tên thời đại"
+      ],
+      "id": "P33-S10",
+      "start": 3120,
+      "end": 3300,
+      "beat_timeline": [
+        {
+          "start": 3120,
+          "end": 3150,
+          "description": "Toàn thành đá"
+        },
+        {
+          "start": 3150,
+          "end": 3180,
+          "description": "Bảng năm 1407 kết thúc nhà Hồ"
+        },
+        {
+          "start": 3180,
+          "end": 3210,
+          "description": "Ba chân dung họ Hồ tách nền và nhãn số phận sau chiến tranh"
+        },
+        {
+          "start": 3210,
+          "end": 3240,
+          "description": "Bảng chính quyền Minh đô hộ"
+        },
+        {
+          "start": 3240,
+          "end": 3270,
+          "description": "Chữ Hậu Trần xuất hiện"
+        },
+        {
+          "start": 3270,
+          "end": 3300,
+          "description": "Hạ màn trên thẻ tên thời đại"
+        }
+      ],
+      "lines": [
+        {
+          "start": 3125,
+          "end": 3150,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn bốn trăm linh bảy, nhà Hồ sụp đổ, các thành viên chủ chốt của triều đại bị bắt. Đại Việt bước vào thời kỳ bị nhà Minh đô hộ. Một số nhân vật nhà Hồ còn xuất hiện trong những ghi chép về sau, cần kể theo bối cảnh riêng chứ không gộp mọi số phận vào một cảnh kết.",
+          "label": "narration"
+        },
+        {
+          "start": 3185,
+          "end": 3202,
+          "speaker": "Ngọc Linh",
+          "text": "Thất bại của nhà Hồ không kết thúc mọi phong trào chống sự cai trị của nhà Minh. Những người nối tiếp ở thời Hậu Trần đã tạo nên các chương mới, với những thắng lợi và thất bại khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 3245,
+          "end": 3260,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh xin khép tập phim bằng hình thành đá và năm một nghìn bốn trăm linh bảy. Tập sau chúng ta sẽ tìm hiểu sự hình thành của Hậu Trần và chiến thắng Bô Cô.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Hai thợ đá vô danh trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng."
+}

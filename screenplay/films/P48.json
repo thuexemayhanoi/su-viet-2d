@@ -1,0 +1,1003 @@
+{
+  "id": "P48",
+  "title": "Quang Trung lên ngôi – Thần tốc",
+  "minutes": 50,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC68",
+    "BC69",
+    "K23",
+    "K25",
+    "K26",
+    "K28",
+    "NV164",
+    "NV166",
+    "NV170",
+    "NV176",
+    "NV177",
+    "NV178"
+  ],
+  "sources": [
+    "S73",
+    "S77",
+    "S78",
+    "S79",
+    "S97"
+  ],
+  "context": "Cuối 1788: biến động Bắc Hà sau các mốc 1786–1788; Lê Chiêu Thống cầu viện Thanh, Ngô Văn Sở và Ngô Thì Nhậm liên quan việc lui Tam Điệp–Biện Sơn. Nguyễn Huệ lên ngôi tại Núi Bân.",
+  "outcome": "Kết ở sự chuyển biến chính trị cuối 1788 và chuẩn bị bước sang Tết Kỷ Dậu 1789.",
+  "historical_limits": "T76 là sự kiện không giao chiến, xảy ra trước lễ lên ngôi; không dựng tuyến di chuyển, đội hình, lời nói tưởng tượng, cách tuyển quân hoặc lịch hành động. S77 là tác phẩm chương hồi. S97 mốc lễ lên ngôi 25/11 Mậu Thân theo lịch âm, 22/12/1788; không phục dựng chi tiết nghi lễ thiếu căn cứ. Người cha và con sửa lịch giấy là hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Tây Sơn, Quy Nhơn, Rạch Gầm, Xoài Mút, Bắc Hà, Tam Điệp, Biện Sơn, Núi Bân, Kỷ Dậu, Hà Hồi, Ngọc Hồi, Đống Đa, Khương Thượng, Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ, Nguyễn Ánh, Ngô Thì Nhậm, Tôn Sĩ Nghị; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "T76 phải giữ nhãn NON_COMBAT; BC69 tách variant Tam Điệp/Biện Sơn và Gián Khẩu.",
+    "Thiếu cảnh dân sự, phục trang lễ 1788 và binder cha–con; không dựng lễ bằng preset quân sự.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần bổ sung diễn xuất và biên tập nhịp, kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S73 S77–S79 S97; xác minh Nui Bân, phân biệt tư liệu văn học."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Cha con học cách đổi tờ lịch và giữ chỗ cho điều chưa biết."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh, tách lời dẫn và lời hư cấu."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Cha con khác tuổi, dùng hành động trên giấy."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Thẻ niên biểu, cận lịch, phong cảnh ước lệ."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "T76 trước lễ Núi Bân, một lần; dừng 1788."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần variant, binder và tài liệu nghi lễ."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "50 = 46+4 phút; chưa đo tiếng."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC68",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Bầu trời sáng, bảng niên biểu rõ",
+      "audio_direction": "Đàn dây thấp, gió",
+      "beats": [
+        "Thẻ 1785",
+        "Thẻ 1786",
+        "Thẻ 1787",
+        "Thẻ 1788",
+        "Bản đồ vùng Bắc Hà khái quát",
+        "Tựa chương"
+      ],
+      "id": "P48-S01",
+      "start": 0,
+      "end": 240,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 40,
+          "description": "Thẻ 1785"
+        },
+        {
+          "start": 40,
+          "end": 80,
+          "description": "Thẻ 1786"
+        },
+        {
+          "start": 80,
+          "end": 120,
+          "description": "Thẻ 1787"
+        },
+        {
+          "start": 120,
+          "end": 160,
+          "description": "Thẻ 1788"
+        },
+        {
+          "start": 160,
+          "end": 200,
+          "description": "Bản đồ vùng Bắc Hà khái quát"
+        },
+        {
+          "start": 200,
+          "end": 240,
+          "description": "Tựa chương"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 26,
+          "speaker": "Ngọc Linh",
+          "text": "Từ Rạch Gầm, Xoài Mút đến năm một nghìn bảy trăm tám mươi tám có nhiều biến động quan trọng. Tây Sơn có mặt trong các chuyển biến chính trị ở Bắc Hà, còn những lực lượng gắn với các triều đại cũ tiếp tục tìm cách giữ vị trí của mình.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 140,
+          "speaker": "Ngọc Linh",
+          "text": "Biết mốc thời gian này giúp ta không lẫn cuộc xung đột ở Gia Định với tình thế ở Thăng Long. Hôm nay chúng ta theo dõi chặng Nguyễn Huệ trở thành hoàng đế Quang Trung.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Nhà dân vô danh, ánh cửa sổ mềm, lịch giấy",
+      "audio_direction": "Tiếng bút, giấy, ấm nước",
+      "beats": [
+        "Cha đặt tờ lịch",
+        "Con đếm dòng",
+        "Cha đưa tờ giấy mới",
+        "Con viết năm cũ",
+        "Cha chỉ chỗ đổi chữ",
+        "Cận giấy"
+      ],
+      "id": "P48-S02",
+      "start": 240,
+      "end": 480,
+      "beat_timeline": [
+        {
+          "start": 240,
+          "end": 280,
+          "description": "Cha đặt tờ lịch"
+        },
+        {
+          "start": 280,
+          "end": 320,
+          "description": "Con đếm dòng"
+        },
+        {
+          "start": 320,
+          "end": 360,
+          "description": "Cha đưa tờ giấy mới"
+        },
+        {
+          "start": 360,
+          "end": 400,
+          "description": "Con viết năm cũ"
+        },
+        {
+          "start": 400,
+          "end": 440,
+          "description": "Cha chỉ chỗ đổi chữ"
+        },
+        {
+          "start": 440,
+          "end": 480,
+          "description": "Cận giấy"
+        }
+      ],
+      "lines": [
+        {
+          "start": 245,
+          "end": 259,
+          "speaker": "Ngọc Linh",
+          "text": "Trong lớp truyện hư cấu ở một gia đình Bắc Hà, người cha vừa sửa lại tờ lịch cũ. Người con muốn biết vì sao những con số và tên năm phải ghi khác nhau.",
+          "label": "narration"
+        },
+        {
+          "start": 293,
+          "end": 298,
+          "speaker": "Quân lính",
+          "text": "Thưa cha, sao tờ giấy này đã cũ mà cha còn giữ?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 341,
+          "end": 348,
+          "speaker": "Quân lính",
+          "text": "Để con biết năm trước nhà mình đã làm gì. Năm tới sẽ có tờ khác.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 389,
+          "end": 394,
+          "speaker": "Quân lính",
+          "text": "Con viết tên năm mới vào góc này nhé?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 437,
+          "end": 442,
+          "speaker": "Quân lính",
+          "text": "Đợi cha chỉ con cách viết. Đừng xóa năm cũ đi.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC69",
+      "camera": "close",
+      "label": "historical",
+      "light": "Thẻ tên trung tính, không mô tả tính cách",
+      "audio_direction": "Âm bút, đàn dây",
+      "beats": [
+        "Thẻ Lê Chiêu Thống",
+        "Thẻ nhà Thanh",
+        "Thẻ Tôn Sĩ Nghị",
+        "Thẻ Bắc Hà 1788",
+        "Chữ cầu viện",
+        "Thẻ Thăng Long"
+      ],
+      "id": "P48-S03",
+      "start": 480,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 480,
+          "end": 520,
+          "description": "Thẻ Lê Chiêu Thống"
+        },
+        {
+          "start": 520,
+          "end": 560,
+          "description": "Thẻ nhà Thanh"
+        },
+        {
+          "start": 560,
+          "end": 600,
+          "description": "Thẻ Tôn Sĩ Nghị"
+        },
+        {
+          "start": 600,
+          "end": 640,
+          "description": "Thẻ Bắc Hà 1788"
+        },
+        {
+          "start": 640,
+          "end": 680,
+          "description": "Chữ cầu viện"
+        },
+        {
+          "start": 680,
+          "end": 720,
+          "description": "Thẻ Thăng Long"
+        }
+      ],
+      "lines": [
+        {
+          "start": 485,
+          "end": 502,
+          "speaker": "Ngọc Linh",
+          "text": "Trong bối cảnh những thay đổi ở Bắc Hà, Lê Chiêu Thống cầu viện nhà Thanh. Lực lượng Thanh tiến vào Bắc Hà và Thăng Long. Tôn Sĩ Nghị là người giữ vai trò chủ chốt phía Thanh trong sự kiện này.",
+          "label": "narration"
+        },
+        {
+          "start": 605,
+          "end": 625,
+          "speaker": "Ngọc Linh",
+          "text": "Đây là một khủng hoảng chính trị và quân sự của thời đại. Không phải tất cả cư dân đều có cùng thái độ hay lựa chọn. Bộ phim chỉ gắn lời nói cụ thể cho nhân vật hư cấu, không đặt lời phán xét vào miệng người lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Mây che nắng, lịch vẫn cùng mặt bàn",
+      "audio_direction": "Gió khe cửa, giấy, nhạc nghỉ",
+      "beats": [
+        "Con mang tin nghe được",
+        "Cha ngừng viết",
+        "Con chỉ chữ Thăng Long",
+        "Cha đặt bút ngang",
+        "Con hỏi hai người kể khác nhau",
+        "Cha viết dấu hỏi vào mép"
+      ],
+      "id": "P48-S04",
+      "start": 720,
+      "end": 960,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 760,
+          "description": "Con mang tin nghe được"
+        },
+        {
+          "start": 760,
+          "end": 800,
+          "description": "Cha ngừng viết"
+        },
+        {
+          "start": 800,
+          "end": 840,
+          "description": "Con chỉ chữ Thăng Long"
+        },
+        {
+          "start": 840,
+          "end": 880,
+          "description": "Cha đặt bút ngang"
+        },
+        {
+          "start": 880,
+          "end": 920,
+          "description": "Con hỏi hai người kể khác nhau"
+        },
+        {
+          "start": 920,
+          "end": 960,
+          "description": "Cha viết dấu hỏi vào mép"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 740,
+          "speaker": "Ngọc Linh",
+          "text": "Người con về nhà với hai câu chuyện nghe được, nhưng mỗi người kể một kiểu. Cha đặt bút xuống, nghe con kể từ đầu. Ông hỏi con biết ai đã thực sự nhìn thấy việc ấy.",
+          "label": "narration"
+        },
+        {
+          "start": 773,
+          "end": 781,
+          "speaker": "Quân lính",
+          "text": "Họ nói trên thành đã đổi khác rồi. Có người bảo vậy là hết chuyện, người khác lại không.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 821,
+          "end": 827,
+          "speaker": "Quân lính",
+          "text": "Con nhớ ai nói, nhưng đừng lấy điều nghe thoáng qua làm điều chắc chắn.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 869,
+          "end": 875,
+          "speaker": "Quân lính",
+          "text": "Vậy con để một dấu ở đây, hôm sau biết thêm con viết tiếp.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 917,
+          "end": 923,
+          "speaker": "Ngọc Linh",
+          "text": "Cha chỉ một chỗ trống trên giấy. Đứa con để lại một dấu hỏi nhỏ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Phong cảnh núi và sông khái quát, nhãn vùng tách",
+      "audio_direction": "Gió, sóng nhẹ, không âm trận",
+      "beats": [
+        "Thẻ Ngô Văn Sở",
+        "Thẻ Ngô Thì Nhậm",
+        "Tên Tam Điệp",
+        "Tên Biện Sơn",
+        "Chữ cuối 1788",
+        "Chuyển sự kiện"
+      ],
+      "id": "P48-S05",
+      "start": 960,
+      "end": 1200,
+      "beat_timeline": [
+        {
+          "start": 960,
+          "end": 1000,
+          "description": "Thẻ Ngô Văn Sở"
+        },
+        {
+          "start": 1000,
+          "end": 1040,
+          "description": "Thẻ Ngô Thì Nhậm"
+        },
+        {
+          "start": 1040,
+          "end": 1080,
+          "description": "Tên Tam Điệp"
+        },
+        {
+          "start": 1080,
+          "end": 1120,
+          "description": "Tên Biện Sơn"
+        },
+        {
+          "start": 1120,
+          "end": 1160,
+          "description": "Chữ cuối 1788"
+        },
+        {
+          "start": 1160,
+          "end": 1200,
+          "description": "Chuyển sự kiện"
+        }
+      ],
+      "lines": [
+        {
+          "start": 965,
+          "end": 986,
+          "speaker": "Ngọc Linh",
+          "text": "Ngô Văn Sở và Ngô Thì Nhậm gắn với quyết định của phía Tây Sơn trong tình thế cuối năm một nghìn bảy trăm tám mươi tám. Các ghi chép đề cập Tam Điệp và Biện Sơn. Đây là một sự kiện chuyển biến, không nên kể như một trận đánh độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 1085,
+          "end": 1092,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo đặt sự kiện ấy vào đúng niên biểu trước khi Nguyễn Huệ lên ngôi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T76",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T76",
+      "id": "P48-S06",
+      "start": 1200,
+      "end": 1440,
+      "beat_timeline": [
+        {
+          "start": 1200,
+          "end": 1280,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T76"
+        },
+        {
+          "start": 1280,
+          "end": 1360,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1360,
+          "end": 1440,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC68",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Núi Bân ước lệ, không dựng nghi lễ cụ thể",
+      "audio_direction": "Gió đồi, trầm dây, chuông nhẹ hư cấu",
+      "beats": [
+        "Tên Phú Xuân",
+        "Núi Bân",
+        "Thẻ lịch âm Mậu Thân",
+        "Thẻ 22/12/1788",
+        "Danh hiệu Quang Trung",
+        "Toàn đồi có nhãn"
+      ],
+      "id": "P48-S07",
+      "start": 1440,
+      "end": 1680,
+      "beat_timeline": [
+        {
+          "start": 1440,
+          "end": 1480,
+          "description": "Tên Phú Xuân"
+        },
+        {
+          "start": 1480,
+          "end": 1520,
+          "description": "Núi Bân"
+        },
+        {
+          "start": 1520,
+          "end": 1560,
+          "description": "Thẻ lịch âm Mậu Thân"
+        },
+        {
+          "start": 1560,
+          "end": 1600,
+          "description": "Thẻ 22/12/1788"
+        },
+        {
+          "start": 1600,
+          "end": 1640,
+          "description": "Danh hiệu Quang Trung"
+        },
+        {
+          "start": 1640,
+          "end": 1680,
+          "description": "Toàn đồi có nhãn"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1445,
+          "end": 1467,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm ấy, Nguyễn Huệ lên ngôi hoàng đế tại Núi Bân, Phú Xuân, lấy niên hiệu Quang Trung. Tài liệu về di tích Núi Bân ghi mốc ngày hai mươi lăm tháng mười một năm Mậu Thân, tương ứng với ngày hai mươi hai tháng mười hai năm một nghìn bảy trăm tám mươi tám.",
+          "label": "narration"
+        },
+        {
+          "start": 1565,
+          "end": 1575,
+          "speaker": "Ngọc Linh",
+          "text": "Những tấm hình dùng để gợi địa điểm, không phải bản phục dựng có thể xác nhận mọi chi tiết của buổi lễ.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC68",
+      "camera": "close",
+      "label": "historical",
+      "light": "Thẻ Nguyễn Huệ và Quang Trung nối bằng chữ",
+      "audio_direction": "Âm giấy, nhạc chủ đề Quang Trung",
+      "beats": [
+        "Thẻ Nguyễn Huệ",
+        "Thẻ hoàng đế Quang Trung",
+        "Chữ 1788",
+        "Tên Núi Bân",
+        "Chữ thay đổi danh xưng",
+        "Hòa thẻ lịch"
+      ],
+      "id": "P48-S08",
+      "start": 1680,
+      "end": 1920,
+      "beat_timeline": [
+        {
+          "start": 1680,
+          "end": 1720,
+          "description": "Thẻ Nguyễn Huệ"
+        },
+        {
+          "start": 1720,
+          "end": 1760,
+          "description": "Thẻ hoàng đế Quang Trung"
+        },
+        {
+          "start": 1760,
+          "end": 1800,
+          "description": "Chữ 1788"
+        },
+        {
+          "start": 1800,
+          "end": 1840,
+          "description": "Tên Núi Bân"
+        },
+        {
+          "start": 1840,
+          "end": 1880,
+          "description": "Chữ thay đổi danh xưng"
+        },
+        {
+          "start": 1880,
+          "end": 1920,
+          "description": "Hòa thẻ lịch"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1685,
+          "end": 1701,
+          "speaker": "Ngọc Linh",
+          "text": "Nguyễn Huệ và Quang Trung là hai tên gọi gắn với cùng một nhân vật ở các chặng khác nhau. Từ mốc lên ngôi, bộ phim sẽ dùng danh hiệu Quang Trung khi kể các sự kiện sau đó.",
+          "label": "narration"
+        },
+        {
+          "start": 1805,
+          "end": 1821,
+          "speaker": "Ngọc Linh",
+          "text": "Những tên khác như Ngô Thì Nhậm, Ngô Văn Sở và Nguyễn Thiếp vẫn phải đặt trong vai trò được tài liệu xác nhận. Các cuộc trò chuyện lưu truyền không tự động trở thành lời thoại lịch sử.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Chiều qua hiên, giấy cũ và giấy mới cạnh nhau",
+      "audio_direction": "Bút, tiếng vải, nhạc ngắt",
+      "beats": [
+        "Con đặt giấy mới",
+        "Cha viết tên năm",
+        "Con nhìn dấu hỏi cũ",
+        "Cha trao vải gói lịch",
+        "Con gấp tờ đã viết",
+        "Cận bàn tay"
+      ],
+      "id": "P48-S09",
+      "start": 1920,
+      "end": 2160,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1960,
+          "description": "Con đặt giấy mới"
+        },
+        {
+          "start": 1960,
+          "end": 2000,
+          "description": "Cha viết tên năm"
+        },
+        {
+          "start": 2000,
+          "end": 2040,
+          "description": "Con nhìn dấu hỏi cũ"
+        },
+        {
+          "start": 2040,
+          "end": 2080,
+          "description": "Cha trao vải gói lịch"
+        },
+        {
+          "start": 2080,
+          "end": 2120,
+          "description": "Con gấp tờ đã viết"
+        },
+        {
+          "start": 2120,
+          "end": 2160,
+          "description": "Cận bàn tay"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1925,
+          "end": 1939,
+          "speaker": "Ngọc Linh",
+          "text": "Người con giúp cha sửa lại mép tờ lịch. Cha bảo con đặt tờ mới bên tờ cũ. Đứa con nghĩ đến những chuyện nghe hôm trước, rồi hỏi có nên xóa dấu hỏi không.",
+          "label": "narration"
+        },
+        {
+          "start": 1985,
+          "end": 1990,
+          "speaker": "Quân lính",
+          "text": "Con chưa biết chắc chuyện cũ, có để đó được không?",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 2045,
+          "end": 2051,
+          "speaker": "Quân lính",
+          "text": "Được. Tờ giấy còn chỗ. Khi có điều đáng tin, nhà mình sẽ viết thêm.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 2105,
+          "end": 2111,
+          "speaker": "Quân lính",
+          "text": "Vậy con giữ cả hai tờ. Đến Tết con mở lại cho cha xem.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC69",
+      "camera": "close",
+      "label": "historical",
+      "light": "Giấy ngà, nhan đề tác phẩm riêng khỏi lời trích",
+      "audio_direction": "Giấy lật, đàn thấp",
+      "beats": [
+        "Tên Hoàng Lê nhất thống chí",
+        "Chữ tác phẩm chương hồi",
+        "Tên Bắc Hà",
+        "Thẻ 1788",
+        "Hai loại nguồn",
+        "Chữ cần đối chiếu"
+      ],
+      "id": "P48-S10",
+      "start": 2160,
+      "end": 2400,
+      "beat_timeline": [
+        {
+          "start": 2160,
+          "end": 2200,
+          "description": "Tên Hoàng Lê nhất thống chí"
+        },
+        {
+          "start": 2200,
+          "end": 2240,
+          "description": "Chữ tác phẩm chương hồi"
+        },
+        {
+          "start": 2240,
+          "end": 2280,
+          "description": "Tên Bắc Hà"
+        },
+        {
+          "start": 2280,
+          "end": 2320,
+          "description": "Thẻ 1788"
+        },
+        {
+          "start": 2320,
+          "end": 2360,
+          "description": "Hai loại nguồn"
+        },
+        {
+          "start": 2360,
+          "end": 2400,
+          "description": "Chữ cần đối chiếu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2165,
+          "end": 2185,
+          "speaker": "Ngọc Linh",
+          "text": "Hoàng Lê nhất thống chí là một tác phẩm quan trọng khi đọc về buổi cuối Lê và Tây Sơn. Tác phẩm có lối kể chương hồi và nhiều cảnh giàu tính văn học. Những lời kể đặc sắc cần được phân biệt với điều có thể xác nhận độc lập.",
+          "label": "narration"
+        },
+        {
+          "start": 2285,
+          "end": 2298,
+          "speaker": "Ngọc Linh",
+          "text": "Tập phim sử dụng các nguồn để xác định mốc chính; những phần không đủ căn cứ sẽ không dựng như lời nói hoặc việc làm chính xác của người thật.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC69",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng trong nhà, vải gói lịch giữ nguyên",
+      "audio_direction": "Âm giấy, quét sân, tiếng gió",
+      "beats": [
+        "Con lau bàn",
+        "Cha giữ tờ lịch",
+        "Con đặt hai tờ cạnh nhau",
+        "Cha xem chữ mới",
+        "Con buộc gói giấy",
+        "Cận dấu năm mới"
+      ],
+      "id": "P48-S11",
+      "start": 2400,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2400,
+          "end": 2440,
+          "description": "Con lau bàn"
+        },
+        {
+          "start": 2440,
+          "end": 2480,
+          "description": "Cha giữ tờ lịch"
+        },
+        {
+          "start": 2480,
+          "end": 2520,
+          "description": "Con đặt hai tờ cạnh nhau"
+        },
+        {
+          "start": 2520,
+          "end": 2560,
+          "description": "Cha xem chữ mới"
+        },
+        {
+          "start": 2560,
+          "end": 2600,
+          "description": "Con buộc gói giấy"
+        },
+        {
+          "start": 2600,
+          "end": 2640,
+          "description": "Cận dấu năm mới"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2405,
+          "end": 2419,
+          "speaker": "Ngọc Linh",
+          "text": "Một buổi khác, người con dọn bàn rồi mang tờ lịch cũ ra. Đứa trẻ đã thuộc cách ghi tên năm, nhưng vẫn thích nhìn khoảng trống nơi hai cha con chưa viết điều gì.",
+          "label": "narration"
+        },
+        {
+          "start": 2465,
+          "end": 2471,
+          "speaker": "Quân lính",
+          "text": "Cha xem, con viết được rồi. Năm tới con muốn có cả một tờ riêng.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CON"
+        },
+        {
+          "start": 2525,
+          "end": 2531,
+          "speaker": "Quân lính",
+          "text": "Tờ mới còn trắng. Mỗi tháng con ghi một điều nhà mình nhớ.",
+          "label": "hư cấu nghệ thuật",
+          "cast_role": "BAC_HA_CHA"
+        },
+        {
+          "start": 2585,
+          "end": 2590,
+          "speaker": "Ngọc Linh",
+          "text": "Đứa con gói tờ cũ bằng vải và cất cạnh bàn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC68",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Núi Bân nhạt màu, năm 1788 tách khỏi 1789",
+      "audio_direction": "Gió, nhạc dây nâng nhẹ",
+      "beats": [
+        "Núi Bân",
+        "Thẻ Quang Trung",
+        "Mốc cuối 1788",
+        "Chữ Tết Kỷ Dậu",
+        "Hai thẻ Ngọc Hồi và Đống Đa ở chương sau",
+        "Kết niên biểu"
+      ],
+      "id": "P48-S12",
+      "start": 2640,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Núi Bân"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Thẻ Quang Trung"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "Mốc cuối 1788"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Chữ Tết Kỷ Dậu"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Hai thẻ Ngọc Hồi và Đống Đa ở chương sau"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Kết niên biểu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2645,
+          "end": 2663,
+          "speaker": "Ngọc Linh",
+          "text": "Cuối năm một nghìn bảy trăm tám mươi tám, Tây Sơn bước sang một chặng mới với hoàng đế Quang Trung. Những sự kiện lớn của Tết Kỷ Dậu sẽ được dành cho hai tập tiếp theo. Tập này dừng trước những biến cố đó.",
+          "label": "narration"
+        },
+        {
+          "start": 2735,
+          "end": 2741,
+          "speaker": "Ngọc Linh",
+          "text": "Chúng ta sẽ gặp lại gia đình hư cấu với tờ lịch năm mới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC69",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Cảnh nhà dân ước lệ, chuyển chữ năm mới",
+      "audio_direction": "Tiếng gió, một nốt sáo",
+      "beats": [
+        "Lịch gói vải có nhãn hư cấu",
+        "Cửa nhà",
+        "Tên Quang Trung",
+        "Chữ Kỷ Dậu 1789",
+        "Phong cảnh Bắc Hà",
+        "Hết chương"
+      ],
+      "id": "P48-S13",
+      "start": 2820,
+      "end": 3000,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Lịch gói vải có nhãn hư cấu"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Cửa nhà"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Tên Quang Trung"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Chữ Kỷ Dậu 1789"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Phong cảnh Bắc Hà"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Hết chương"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2840,
+          "speaker": "Ngọc Linh",
+          "text": "Những biến động cuối Mậu Thân dẫn tới Tết Kỷ Dậu. Đây là điểm chuyển giữa hai chương, không phải cùng một sự kiện. Ngọc Linh mời các bạn theo dõi phần Hà Hồi, Ngọc Hồi.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "Cha con sửa lịch ở gia đình Bắc Hà vô danh trong lớp hư cấu. Speaker Quân lính là fallback schema, không phải vai, ID diễn viên hay giọng. Phải bind nhân vật A/B riêng và QA diễn xuất, đạo cụ, phục trang trước dựng. Mỗi câu thoại đã gắn cast_role phân biệt hai vai, không phải rig/giọng đã bind; vai cha con dùng cùng ID P48–P50.",
+  "fictional_roles": {
+    "BAC_HA_CON": {
+      "name": "Con",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    },
+    "BAC_HA_CHA": {
+      "name": "Cha",
+      "binding": "PENDING",
+      "voice": "PENDING"
+    }
+  }
+}

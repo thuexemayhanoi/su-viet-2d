@@ -1,0 +1,1043 @@
+{
+  "id": "P26",
+  "title": "Nguyên Mông lần 2 – Hàm Tử",
+  "minutes": 50,
+  "narrator": "Ngọc Linh",
+  "asset_ids": [
+    "BC36",
+    "BC42",
+    "K13",
+    "K15",
+    "K16",
+    "NV094",
+    "NV095",
+    "NV106"
+  ],
+  "sources": [
+    "S49",
+    "S55",
+    "S56"
+  ],
+  "context": "Năm 1285, quân Trần chuyển sang phản công. Hàm Tử gắn với Chiêu Văn Vương Trần Nhật Duật và những người Tống lưu vong tham gia lực lượng Đại Việt.",
+  "outcome": "Thắng lợi Hàm Tử góp phần thay đổi cục diện, mở ra những chặng phản công tiếp theo; chưa phải kết thúc kháng chiến.",
+  "historical_limits": "Nhà Tống đã chấm dứt từ 1279; không dựng lực lượng lưu vong như quân của một triều Tống đang tồn tại. S49 ghi Quốc Toản ở mạch Tây Kết và ghi nhiều quân tham gia Hàm Tử nhưng chưa xác định ông trực tiếp chỉ huy tại đây. Không xác quyết Toa Đô có mặt ở trận này, không tái hiện thủ đoạn chiến đấu, vị trí, giờ, quân số, thương vong. Hội thoại học ngôn ngữ hoàn toàn hư cấu.",
+  "pronunciation": "Đọc năm bằng chữ; Trần Nhật Duật, Triệu Trung, Hàm Tử, Chương Dương, Tây Kết, Trần Khánh Dư, Vân Đồn, Trương Văn Hổ, Vạn Kiếp; giữ tiếng Việt, tên riêng không đọc theo âm tiếng Anh.",
+  "visual_convention": "Minh họa 2.5D; màu phục trang và địa hình asset chỉ là quy ước. Cảnh nhân vật không tên hư cấu có nhãn; không thể hiện máu me, không phỏng đoán lời nói thật của người lịch sử.",
+  "timing_note": "Mốc timeline tính theo Bible; lời dẫn phân bố ước lượng, nhịp hình có danh sách hình/động tác; cần độc lập duyệt nhịp và thực đo giọng sau khi được phép. Battle_ref không tính lặp.",
+  "issues": [
+    "Đối chiếu S49/S55/S56 và các nghiên cứu về phạm vi chỉ huy, niên biểu giữa Tây Kết sớm và Hàm Tử; không cấp vai trận cho Quốc Toản/Toa Đô chưa đủ chứng cứ.",
+    "Cần variant K13 cho người lưu vong, tách khỏi biểu tượng triều Tống; rig dân sự, tối thiểu hai giọng riêng cho vai học tiếng.",
+    "Chưa có adapter cảnh đối thoại và bối cảnh đủ 35–60 phút; chưa đo giọng thật, chưa render; text/shot QA độc lập chưa đạt.",
+    "Giọng/cast A/B chưa bind; các đoạn không lời còn dài, cần biên tập nhịp và kiểm bằng voice thật sau duyệt."
+  ],
+  "qa": {
+    "history": {
+      "score": 8.0,
+      "evidence": "S49 và S55 xác nhận bối cảnh Triệu Trung, Nhật Duật; S56 cho tổng kết phản công. Không trích thoại nguyên văn."
+    },
+    "story": {
+      "score": 7.5,
+      "evidence": "Ba hồi: làm quen tiếng nói khác biệt, đối chiếu nhân vật/sự kiện, hiểu ý nghĩa hợp tác và chuyển tiếp."
+    },
+    "mc": {
+      "score": 8.0,
+      "evidence": "MC Ngọc Linh, lời văn phân biệt nguồn hồi cố và tình tiết hư cấu."
+    },
+    "dialogue": {
+      "score": 7.0,
+      "evidence": "Hai vai hư cấu dùng nhãn chung hiện tại, không thoại thay người lịch sử."
+    },
+    "camera": {
+      "score": 8.0,
+      "evidence": "Cảnh bờ nước, lớp chữ, cận tay và đường mắt; không lặp nội dung T41."
+    },
+    "continuity": {
+      "score": 8.0,
+      "evidence": "Câu chuyện học tiếng kết bằng hiểu nhau, T41 chỉ một lần."
+    },
+    "integration": {
+      "score": 6.0,
+      "evidence": "Cần adapter cast, đạo cụ chữ và phục trang phù hợp."
+    },
+    "timing": {
+      "score": 6.5,
+      "evidence": "50 phút = 14 phút trận + 36 phút riêng; phải kiểm thời lượng đọc và nhịp hình."
+    }
+  },
+  "status": "REVISION_REQUIRED",
+  "scenes": [
+    {
+      "act": 1,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng sớm trên mặt nước, lớp lau tiền cảnh, chữ xanh thẫm trên giấy ngà",
+      "audio_direction": "Nước, tiếng chim xa, tiếng dây đàn nhỏ",
+      "beats": [
+        "Mở toàn sông với ánh trời phản chiếu",
+        "Cận hình gợn nước thay cho vệt chuyển thời gian",
+        "Chữ Hàm Tử, năm 1285",
+        "Tấm niên biểu nhắc giai đoạn khó khăn ở đầu năm",
+        "Chân dung Trần Nhật Duật tách nền",
+        "Cắt xuống chi tiết một mảnh giấy có chữ"
+      ],
+      "id": "P26-S01",
+      "start": 0,
+      "end": 180,
+      "beat_timeline": [
+        {
+          "start": 0,
+          "end": 30,
+          "description": "Mở toàn sông với ánh trời phản chiếu"
+        },
+        {
+          "start": 30,
+          "end": 60,
+          "description": "Cận hình gợn nước thay cho vệt chuyển thời gian"
+        },
+        {
+          "start": 60,
+          "end": 90,
+          "description": "Chữ Hàm Tử, năm 1285"
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "description": "Tấm niên biểu nhắc giai đoạn khó khăn ở đầu năm"
+        },
+        {
+          "start": 120,
+          "end": 150,
+          "description": "Chân dung Trần Nhật Duật tách nền"
+        },
+        {
+          "start": 150,
+          "end": 180,
+          "description": "Cắt xuống chi tiết một mảnh giấy có chữ"
+        }
+      ],
+      "lines": [
+        {
+          "start": 5,
+          "end": 23,
+          "speaker": "Ngọc Linh",
+          "text": "Trên những bến sông của đồng bằng Bắc Bộ, nước luôn mang theo câu chuyện từ nơi khác đến. Tên Hàm Tử đã đi vào lịch sử như một chặng quan trọng trong cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm.",
+          "label": "narration"
+        },
+        {
+          "start": 65,
+          "end": 85,
+          "speaker": "Ngọc Linh",
+          "text": "Những tập trước dừng ở giai đoạn khó khăn của Đại Việt, khi kinh thành chịu chiếm đóng và quân Trần gặp nhiều bất lợi. Nhưng đó không phải câu chuyện cuối cùng về năm ấy. Tại Hàm Tử, sử liệu bắt đầu cho chúng ta thấy một chiều hướng khác.",
+          "label": "narration"
+        },
+        {
+          "start": 125,
+          "end": 142,
+          "speaker": "Ngọc Linh",
+          "text": "Người được nhắc nhiều ở chặng này là Trần Nhật Duật. Câu chuyện về ông còn gợi một điều đặc biệt: giữa những cộng đồng có tiếng nói khác nhau, hiểu nhau đôi khi là một tài năng vô cùng quý giá.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC42",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh qua mái che ước lệ, phản sáng nhẹ trên gò má; không dùng phục trang quân mặc định",
+      "audio_direction": "Tiếng giấy, đầu ngón tay gõ vào bàn; nhạc lùi khi đối thoại",
+      "beats": [
+        "Cận hai cách ghi từ nước trên mảnh giấy minh họa, không giả văn bản thật",
+        "Hai người vô danh ngồi đối diện bàn thấp",
+        "Người A chỉ hình sóng, người B thử phát âm bằng tiếng Việt",
+        "Đổi cận người nghe rồi thấy người ấy bật cười nhẹ",
+        "Hai vai vẽ chiếc bát, kiểm tay và bút",
+        "Trả máy về giấy với hai hình dễ hiểu"
+      ],
+      "id": "P26-S02",
+      "start": 180,
+      "end": 360,
+      "beat_timeline": [
+        {
+          "start": 180,
+          "end": 210,
+          "description": "Cận hai cách ghi từ nước trên mảnh giấy minh họa, không giả văn bản thật"
+        },
+        {
+          "start": 210,
+          "end": 240,
+          "description": "Hai người vô danh ngồi đối diện bàn thấp"
+        },
+        {
+          "start": 240,
+          "end": 270,
+          "description": "Người A chỉ hình sóng, người B thử phát âm bằng tiếng Việt"
+        },
+        {
+          "start": 270,
+          "end": 300,
+          "description": "Đổi cận người nghe rồi thấy người ấy bật cười nhẹ"
+        },
+        {
+          "start": 300,
+          "end": 330,
+          "description": "Hai vai vẽ chiếc bát, kiểm tay và bút"
+        },
+        {
+          "start": 330,
+          "end": 360,
+          "description": "Trả máy về giấy với hai hình dễ hiểu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 185,
+          "end": 203,
+          "speaker": "Ngọc Linh",
+          "text": "Trong một cảnh tưởng tượng, hai người vô danh gặp nhau bên mẩu giấy. Người thứ nhất muốn hỏi cách gọi chiếc bát, người kia tưởng anh đang hỏi về nước. Họ nói khác nhau; vài lần đầu, cả hai đều chưa hiểu ý.",
+          "label": "narration"
+        },
+        {
+          "start": 221,
+          "end": 231,
+          "speaker": "Quân lính",
+          "text": "Không, ý tôi là cái bát này. Còn nước thì tôi đã nghe mấy người nói, hình như tôi đọc vẫn chưa đúng.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 257,
+          "end": 267,
+          "speaker": "Quân lính",
+          "text": "Để tôi vẽ nhé. Đây là nước, đây là cái bát. Anh chỉ cái nào muốn hỏi, tôi nói lại từ ấy cho anh.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 293,
+          "end": 303,
+          "speaker": "Quân lính",
+          "text": "Ra vậy. Tôi cứ tưởng anh nói tên cái bát. Lần sau tôi sẽ thử nói chậm hơn, khỏi khiến anh phải đoán.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 329,
+          "end": 342,
+          "speaker": "Ngọc Linh",
+          "text": "Họ nhìn nhau cười. Hai vai không đại diện cho người Tống hay người Đại Việt cụ thể trong lịch sử, chỉ mở ra chủ đề của chương này: sự thông hiểu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC36",
+      "camera": "close",
+      "label": "historical",
+      "light": "Chân dung nền ngà không đánh sáng kiểu chân dung vua thật",
+      "audio_direction": "Tiếng giấy, chuông nhỏ một lần; nhạc dây nhẹ",
+      "beats": [
+        "Trang giấy mở tên Chiêu Văn Vương",
+        "Chân dung NV094 và niên đại sống theo hồ sơ nguồn",
+        "Hai thẻ gia đình nhà Trần, học tập và giao tiếp",
+        "Hình đồ họa nhiều tiếng nói, không liệt kê tiếng chưa xác minh",
+        "Cận tên Trần Nhật Duật",
+        "Hòa hình từ chữ sang bến nước"
+      ],
+      "id": "P26-S03",
+      "start": 360,
+      "end": 540,
+      "beat_timeline": [
+        {
+          "start": 360,
+          "end": 390,
+          "description": "Trang giấy mở tên Chiêu Văn Vương"
+        },
+        {
+          "start": 390,
+          "end": 420,
+          "description": "Chân dung NV094 và niên đại sống theo hồ sơ nguồn"
+        },
+        {
+          "start": 420,
+          "end": 450,
+          "description": "Hai thẻ gia đình nhà Trần, học tập và giao tiếp"
+        },
+        {
+          "start": 450,
+          "end": 480,
+          "description": "Hình đồ họa nhiều tiếng nói, không liệt kê tiếng chưa xác minh"
+        },
+        {
+          "start": 480,
+          "end": 510,
+          "description": "Cận tên Trần Nhật Duật"
+        },
+        {
+          "start": 510,
+          "end": 540,
+          "description": "Hòa hình từ chữ sang bến nước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 365,
+          "end": 382,
+          "speaker": "Ngọc Linh",
+          "text": "Trần Nhật Duật thuộc hoàng tộc nhà Trần, thường được gọi là Chiêu Văn Vương. Ông được biết đến không chỉ qua những sự kiện quân sự mà còn qua hiểu biết về ngôn ngữ và phong tục của nhiều cộng đồng.",
+          "label": "narration"
+        },
+        {
+          "start": 425,
+          "end": 447,
+          "speaker": "Ngọc Linh",
+          "text": "Một năng lực như vậy có giá trị trong một thời đại mà việc đi lại và giao tiếp giữa những người từ vùng đất khác nhau không đơn giản. Qua các ghi chép về Nhật Duật, người đọc có thể thấy ngôn ngữ gắn với sự am hiểu con người và công việc chính trị.",
+          "label": "narration"
+        },
+        {
+          "start": 485,
+          "end": 507,
+          "speaker": "Ngọc Linh",
+          "text": "Không cần tưởng tượng ông nói trôi chảy mọi ngôn ngữ bằng một giọng phát âm hiện đại. Cũng không cần đặt vào miệng ông những câu nói không có văn bản. Những điều đã được ghi chép đủ để giới thiệu một nhân vật có vai trò đặc biệt trong lịch sử nhà Trần.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "setting": "BC42",
+      "camera": "high",
+      "label": "historical",
+      "light": "Bảng thời gian nổi trên nước nhạt, chữ nhỏ tối thiểu đủ đọc trên điện thoại",
+      "audio_direction": "Nền nước ổn định, âm bút, không nhịp dồn",
+      "beats": [
+        "Niên biểu 1279: nhà Tống kết thúc",
+        "Nhãn người Tống lưu vong tại Đại Việt",
+        "Chân dung Triệu Trung minh họa đặt riêng",
+        "Tách hai khái niệm triều đại đã mất và cộng đồng con người",
+        "Cận từ lưu vong",
+        "Hòa hình bảng chữ sang hai người học tiếng"
+      ],
+      "id": "P26-S04",
+      "start": 540,
+      "end": 720,
+      "beat_timeline": [
+        {
+          "start": 540,
+          "end": 570,
+          "description": "Niên biểu 1279: nhà Tống kết thúc"
+        },
+        {
+          "start": 570,
+          "end": 600,
+          "description": "Nhãn người Tống lưu vong tại Đại Việt"
+        },
+        {
+          "start": 600,
+          "end": 630,
+          "description": "Chân dung Triệu Trung minh họa đặt riêng"
+        },
+        {
+          "start": 630,
+          "end": 660,
+          "description": "Tách hai khái niệm triều đại đã mất và cộng đồng con người"
+        },
+        {
+          "start": 660,
+          "end": 690,
+          "description": "Cận từ lưu vong"
+        },
+        {
+          "start": 690,
+          "end": 720,
+          "description": "Hòa hình bảng chữ sang hai người học tiếng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 545,
+          "end": 565,
+          "speaker": "Ngọc Linh",
+          "text": "Năm một nghìn hai trăm bảy mươi chín, nhà Tống chấm dứt. Nhưng sự kết thúc của một triều đại không làm tất cả những người từng sống dưới triều đại ấy biến mất. Các ghi chép về Đại Việt thời Trần còn nhắc đến những người Tống lưu vong.",
+          "label": "narration"
+        },
+        {
+          "start": 605,
+          "end": 625,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện Hàm Tử, Toàn thư ghi rằng Trần Nhật Duật thu nhận người Tống, trong đó có Triệu Trung. Họ là một phần của lực lượng dưới quyền ông. Điều ấy không có nghĩa một triều đình Tống còn tồn tại đã gửi quân chính thức tới Đại Việt.",
+          "label": "narration"
+        },
+        {
+          "start": 665,
+          "end": 686,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhớ đến những tên gọi trên, chúng ta nên phân biệt một chính thể đã kết thúc với những con người có cuộc đời tiếp tục. Hàm Tử cho thấy các sự kiện ở Đại Việt cũng có thể liên hệ với những biến động lớn hơn của thế giới đương thời.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC42",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Sáng tản đều, giữ chiếc bát và hai mẩu giấy từ cảnh trước",
+      "audio_direction": "Âm sành chạm bàn, giấy, nước; ngưng nhạc trong lời đáp",
+      "beats": [
+        "Người A đưa bát nước cho B",
+        "B thử nhắc lại từ đã học, khẩu hình chậm",
+        "A gật và viết hình minh họa mới",
+        "B chỉ bản thân rồi chỉ vật, chờ phản hồi",
+        "Cận tay đỡ giấy không xuyên mesh",
+        "Hòa hình chi tiết bát sang nước rộng"
+      ],
+      "id": "P26-S05",
+      "start": 720,
+      "end": 900,
+      "beat_timeline": [
+        {
+          "start": 720,
+          "end": 750,
+          "description": "Người A đưa bát nước cho B"
+        },
+        {
+          "start": 750,
+          "end": 780,
+          "description": "B thử nhắc lại từ đã học, khẩu hình chậm"
+        },
+        {
+          "start": 780,
+          "end": 810,
+          "description": "A gật và viết hình minh họa mới"
+        },
+        {
+          "start": 810,
+          "end": 840,
+          "description": "B chỉ bản thân rồi chỉ vật, chờ phản hồi"
+        },
+        {
+          "start": 840,
+          "end": 870,
+          "description": "Cận tay đỡ giấy không xuyên mesh"
+        },
+        {
+          "start": 870,
+          "end": 900,
+          "description": "Hòa hình chi tiết bát sang nước rộng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 725,
+          "end": 738,
+          "speaker": "Ngọc Linh",
+          "text": "Người thứ nhất đã học được hai từ. Anh mang chiếc bát tới, nói thử để người bạn nghe. Lần này anh nhầm một âm, nhưng người kia vẫn hiểu được.",
+          "label": "narration"
+        },
+        {
+          "start": 761,
+          "end": 769,
+          "speaker": "Quân lính",
+          "text": "Anh nghe được chưa? Hôm trước tôi nói nhanh quá. Bây giờ tôi biết phải dừng ở chỗ nào rồi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 797,
+          "end": 807,
+          "speaker": "Quân lính",
+          "text": "Tôi hiểu. Anh nói lại một lần nữa là được. Đến lượt tôi hỏi từ anh biết nhé, đừng cười nếu tôi nói sai.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 833,
+          "end": 838,
+          "speaker": "Quân lính",
+          "text": "Cứ hỏi. Nếu chưa hiểu, tôi sẽ nói cách khác.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 869,
+          "end": 888,
+          "speaker": "Ngọc Linh",
+          "text": "Ở cảnh này, sự thay đổi nhỏ nằm ở nét mặt của người nghe và khoảng ngừng trước câu trả lời. Không có người thật nào được tái hiện, chỉ có một cách cho người xem thấy việc giao tiếp cần cả nói lẫn lắng nghe.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC42",
+      "camera": "high",
+      "label": "historical",
+      "light": "Đồ họa trung tính, tách tư liệu với hình minh họa bằng viền mảnh",
+      "audio_direction": "Gió nước, âm đàn trầm, nghỉ một nhịp trước tên trận",
+      "beats": [
+        "Hai ô tên Nhật Duật và Triệu Trung",
+        "Trang giấy diễn giải sự hiện diện người Tống theo sử",
+        "Bảng tên Hàm Tử và Tây Kết sớm không đồng nhất",
+        "Nhãn không xác nhận các vai trực tiếp khác",
+        "Chữ phản công 1285 hiện rõ",
+        "Chuyển tựa trận"
+      ],
+      "id": "P26-S06",
+      "start": 900,
+      "end": 1080,
+      "beat_timeline": [
+        {
+          "start": 900,
+          "end": 930,
+          "description": "Hai ô tên Nhật Duật và Triệu Trung"
+        },
+        {
+          "start": 930,
+          "end": 960,
+          "description": "Trang giấy diễn giải sự hiện diện người Tống theo sử"
+        },
+        {
+          "start": 960,
+          "end": 990,
+          "description": "Bảng tên Hàm Tử và Tây Kết sớm không đồng nhất"
+        },
+        {
+          "start": 990,
+          "end": 1020,
+          "description": "Nhãn không xác nhận các vai trực tiếp khác"
+        },
+        {
+          "start": 1020,
+          "end": 1050,
+          "description": "Chữ phản công 1285 hiện rõ"
+        },
+        {
+          "start": 1050,
+          "end": 1080,
+          "description": "Chuyển tựa trận"
+        }
+      ],
+      "lines": [
+        {
+          "start": 905,
+          "end": 919,
+          "speaker": "Ngọc Linh",
+          "text": "Toàn thư nhắc đến người Tống trong lực lượng của Trần Nhật Duật khi kể về Hàm Tử. Đây là một điểm giúp phân biệt chương này với những chặng khác của cuộc kháng chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 965,
+          "end": 988,
+          "speaker": "Ngọc Linh",
+          "text": "Cũng trong năm ấy, sử liệu còn nhắc nhiều tướng và nhiều địa danh. Việc một người xuất hiện trong đoạn ghi chép gần Hàm Tử không có nghĩa họ có mặt với vai trò chỉ huy trực tiếp ở mọi nơi. Các tên Quốc Toản, Toa Đô phải được đặt đúng ngữ cảnh của từng sự kiện.",
+          "label": "narration"
+        },
+        {
+          "start": 1025,
+          "end": 1038,
+          "speaker": "Ngọc Linh",
+          "text": "Bây giờ, câu chuyện chuyển đến Hàm Tử. Chúng ta sẽ chú ý điều được ghi nhận về kết quả cuộc phản công và những con người có tên trong các tài liệu.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Theo từng cảnh Txx; giữ thời gian và độ tương phản hai cảnh kề.",
+      "audio_direction": "Giữ toàn bộ cue, lời MC, nhạc và nền của trận; không trộn lặp.",
+      "beats": [
+        "Đưa người xem từ bối cảnh phim vào bản trận T41",
+        "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận",
+        "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+      ],
+      "battle_ref": "T41",
+      "id": "P26-S07",
+      "start": 1080,
+      "end": 1920,
+      "beat_timeline": [
+        {
+          "start": 1080,
+          "end": 1360,
+          "description": "Đưa người xem từ bối cảnh phim vào bản trận T41"
+        },
+        {
+          "start": 1360,
+          "end": 1640,
+          "description": "Giữ nguyên từng cảnh và nhãn sử liệu trong bản trận"
+        },
+        {
+          "start": 1640,
+          "end": 1920,
+          "description": "Chuyển sang cảnh hậu quả, không ghép lại lời đã nghe"
+        }
+      ],
+      "lines": []
+    },
+    {
+      "act": 2,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Ánh sáng trên nước rộng hơn, không thêm màu thắng trận quá rực",
+      "audio_direction": "Nước, nền dây mở nhẹ, không hiệu ứng hành động",
+      "beats": [
+        "Mặt sông yên trong khung rộng",
+        "Bảng chữ thắng lợi Hàm Tử",
+        "Hòa tên Nhật Duật rồi Triệu Trung về niên biểu",
+        "Hai ô giai đoạn khó khăn và phản công",
+        "Cận chữ chưa kết thúc chiến tranh",
+        "Giữ mặt nước chuyển sang cảnh sinh hoạt"
+      ],
+      "id": "P26-S08",
+      "start": 1920,
+      "end": 2100,
+      "beat_timeline": [
+        {
+          "start": 1920,
+          "end": 1950,
+          "description": "Mặt sông yên trong khung rộng"
+        },
+        {
+          "start": 1950,
+          "end": 1980,
+          "description": "Bảng chữ thắng lợi Hàm Tử"
+        },
+        {
+          "start": 1980,
+          "end": 2010,
+          "description": "Hòa tên Nhật Duật rồi Triệu Trung về niên biểu"
+        },
+        {
+          "start": 2010,
+          "end": 2040,
+          "description": "Hai ô giai đoạn khó khăn và phản công"
+        },
+        {
+          "start": 2040,
+          "end": 2070,
+          "description": "Cận chữ chưa kết thúc chiến tranh"
+        },
+        {
+          "start": 2070,
+          "end": 2100,
+          "description": "Giữ mặt nước chuyển sang cảnh sinh hoạt"
+        }
+      ],
+      "lines": [
+        {
+          "start": 1925,
+          "end": 1945,
+          "speaker": "Ngọc Linh",
+          "text": "Thắng lợi Hàm Tử là một phần của sự chuyển biến trong cuộc kháng chiến năm một nghìn hai trăm tám mươi lăm. Lực lượng Đại Việt không còn chỉ được nhắc qua những chặng bất lợi ở đầu năm. Câu chuyện đã đi vào một giai đoạn phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 1985,
+          "end": 2001,
+          "speaker": "Ngọc Linh",
+          "text": "Điều đó không làm biến mất những khó khăn đã trải qua, cũng chưa cho biết kết quả của mọi cuộc đối đầu sau này. Một thắng lợi chỉ nên được hiểu trong mạch chung của cả cuộc chiến.",
+          "label": "narration"
+        },
+        {
+          "start": 2045,
+          "end": 2069,
+          "speaker": "Ngọc Linh",
+          "text": "Người đọc sử cũng có thể từ Hàm Tử nhận ra vai trò của Trần Nhật Duật và những người Tống được ghi nhận trong lực lượng của ông. Những con người đến từ hoàn cảnh khác nhau đều có vị trí trong câu chuyện, không cần biến sự khác biệt về tiếng nói thành một câu chuyện huyền bí.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "setting": "BC42",
+      "camera": "close",
+      "label": "dramatization",
+      "light": "Ánh cuối chiều nhẹ viền tay, chữ trên giấy không dùng thông tin quân sự",
+      "audio_direction": "Tiếng bút, bát sành và nước; nền không lời rất nhẹ",
+      "beats": [
+        "Cận người B vẽ thêm hình một mái nhà",
+        "A nhìn hình, hỏi bằng lời ngắn",
+        "B thử giải thích, tay chỉ phần mái",
+        "A thử đọc lại từ, B gật",
+        "Hai người đặt giấy cạnh bát",
+        "Giữ bàn tay bình thường, cắt sang khung rộng"
+      ],
+      "id": "P26-S09",
+      "start": 2100,
+      "end": 2280,
+      "beat_timeline": [
+        {
+          "start": 2100,
+          "end": 2130,
+          "description": "Cận người B vẽ thêm hình một mái nhà"
+        },
+        {
+          "start": 2130,
+          "end": 2160,
+          "description": "A nhìn hình, hỏi bằng lời ngắn"
+        },
+        {
+          "start": 2160,
+          "end": 2190,
+          "description": "B thử giải thích, tay chỉ phần mái"
+        },
+        {
+          "start": 2190,
+          "end": 2220,
+          "description": "A thử đọc lại từ, B gật"
+        },
+        {
+          "start": 2220,
+          "end": 2250,
+          "description": "Hai người đặt giấy cạnh bát"
+        },
+        {
+          "start": 2250,
+          "end": 2280,
+          "description": "Giữ bàn tay bình thường, cắt sang khung rộng"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2105,
+          "end": 2124,
+          "speaker": "Ngọc Linh",
+          "text": "Trong câu chuyện hư cấu, một hình mái nhà được thêm vào mảnh giấy. Người thứ nhất chỉ mái rồi chỉ mình; người kia thử hỏi anh đang muốn nói về căn nhà của ai. Một hình vẽ nhỏ hóa ra chưa đủ diễn đạt hết mọi điều.",
+          "label": "narration"
+        },
+        {
+          "start": 2141,
+          "end": 2149,
+          "speaker": "Quân lính",
+          "text": "Tôi muốn nói nhà tôi. Không phải cái nhà trước mặt. Xa hơn, nơi có người thân tôi.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2177,
+          "end": 2185,
+          "speaker": "Quân lính",
+          "text": "Tôi hiểu rồi. Cái mái này chỉ để nhắc tới nhà, còn nhà anh ở đâu thì tôi không biết.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2213,
+          "end": 2226,
+          "speaker": "Quân lính",
+          "text": "Phải. Nhưng khi anh nói đến nhà, tôi cũng nghĩ ngay đến người ở đó. Có lẽ chữ ấy ở mỗi nơi đọc khác, mà chuyện nhớ nhà thì chẳng xa lạ.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2249,
+          "end": 2260,
+          "speaker": "Ngọc Linh",
+          "text": "Bức giấy được giữ lại như một từ điển bằng hình rất nhỏ. Cảnh khép lời thoại bằng phản ứng nhẹ, không đẩy thành diễn văn.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC36",
+      "camera": "medium",
+      "label": "historical",
+      "light": "Chân dung Quang Khải riêng biệt, tông giấy xanh xám",
+      "audio_direction": "Âm giấy, nhạc chủ đề giữ mạch",
+      "beats": [
+        "Niên biểu từ Hàm Tử đến chặng Chương Dương",
+        "Chân dung Trần Quang Khải minh họa",
+        "Đối chiếu tên Quốc Toản tại chặng khác",
+        "Hai ô phản công và kinh thành",
+        "Hình Thăng Long ước lệ mờ xa",
+        "Lùi khung về dòng thời gian"
+      ],
+      "id": "P26-S10",
+      "start": 2280,
+      "end": 2460,
+      "beat_timeline": [
+        {
+          "start": 2280,
+          "end": 2310,
+          "description": "Niên biểu từ Hàm Tử đến chặng Chương Dương"
+        },
+        {
+          "start": 2310,
+          "end": 2340,
+          "description": "Chân dung Trần Quang Khải minh họa"
+        },
+        {
+          "start": 2340,
+          "end": 2370,
+          "description": "Đối chiếu tên Quốc Toản tại chặng khác"
+        },
+        {
+          "start": 2370,
+          "end": 2400,
+          "description": "Hai ô phản công và kinh thành"
+        },
+        {
+          "start": 2400,
+          "end": 2430,
+          "description": "Hình Thăng Long ước lệ mờ xa"
+        },
+        {
+          "start": 2430,
+          "end": 2460,
+          "description": "Lùi khung về dòng thời gian"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2285,
+          "end": 2300,
+          "speaker": "Ngọc Linh",
+          "text": "Những ghi chép về phản công năm một nghìn hai trăm tám mươi lăm không dừng lại với Hàm Tử. Tên Chương Dương và kinh thành Thăng Long sẽ tiếp tục xuất hiện trong các chặng tiếp theo.",
+          "label": "narration"
+        },
+        {
+          "start": 2345,
+          "end": 2369,
+          "speaker": "Ngọc Linh",
+          "text": "Ở đó, người xem sẽ gặp Trần Quang Khải cùng nhiều nhân vật khác. Khi một bộ phim có những tên tướng được nhắc lại qua nhiều tập, điều quan trọng là biết họ được ghi nhận ở đâu và trong thời gian nào, không đưa tất cả vào một khung cảnh chỉ để tạo cảm giác đông người.",
+          "label": "narration"
+        },
+        {
+          "start": 2405,
+          "end": 2423,
+          "speaker": "Ngọc Linh",
+          "text": "Phần tiếp theo sẽ kể về sự khôi phục kinh thành và một bài thơ nổi tiếng của Trần Quang Khải. Trước khi đến đó, hãy giữ trong trí nhớ giá trị của việc hiểu người khác mà câu chuyện Hàm Tử vừa gợi ra.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Sắc trời dịu, nước có lớp gần xa, không xác định bến thực địa",
+      "audio_direction": "Nền nước và chim; đàn dây nhắc motif đầu chương",
+      "beats": [
+        "Toàn nước dưới sắc trời ấm nhạt",
+        "Ba thẻ Nhật Duật, Triệu Trung, Hàm Tử",
+        "Tên nhà Tống kèm mốc kết thúc 1279",
+        "Lớp chữ cộng đồng lưu vong",
+        "Hạ chữ để mặt nước hiện trọn",
+        "Chuyển cảnh bảng tư liệu"
+      ],
+      "id": "P26-S11",
+      "start": 2460,
+      "end": 2640,
+      "beat_timeline": [
+        {
+          "start": 2460,
+          "end": 2490,
+          "description": "Toàn nước dưới sắc trời ấm nhạt"
+        },
+        {
+          "start": 2490,
+          "end": 2520,
+          "description": "Ba thẻ Nhật Duật, Triệu Trung, Hàm Tử"
+        },
+        {
+          "start": 2520,
+          "end": 2550,
+          "description": "Tên nhà Tống kèm mốc kết thúc 1279"
+        },
+        {
+          "start": 2550,
+          "end": 2580,
+          "description": "Lớp chữ cộng đồng lưu vong"
+        },
+        {
+          "start": 2580,
+          "end": 2610,
+          "description": "Hạ chữ để mặt nước hiện trọn"
+        },
+        {
+          "start": 2610,
+          "end": 2640,
+          "description": "Chuyển cảnh bảng tư liệu"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2465,
+          "end": 2488,
+          "speaker": "Ngọc Linh",
+          "text": "Khi nhìn lại chương này, có ba điều nên nhớ. Hàm Tử thuộc giai đoạn phản công của Đại Việt năm một nghìn hai trăm tám mươi lăm. Nhật Duật gắn với lực lượng có những người Tống lưu vong. Và câu chuyện ấy cần được đặt đúng thời điểm, khi triều Tống không còn tồn tại.",
+          "label": "narration"
+        },
+        {
+          "start": 2525,
+          "end": 2541,
+          "speaker": "Ngọc Linh",
+          "text": "Những thắc mắc còn lại về vai trò của các tướng khác không phải điều cần giấu đi. Lịch sử còn là quá trình tìm hiểu, so sánh và giải thích những nguồn được giữ lại qua nhiều thế kỷ.",
+          "label": "narration"
+        },
+        {
+          "start": 2585,
+          "end": 2596,
+          "speaker": "Ngọc Linh",
+          "text": "Chính vì thế, một địa danh quen thuộc có thể dẫn tới những chủ đề rộng hơn: giao tiếp, cộng đồng và sự thay đổi của thế giới.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC42",
+      "camera": "medium",
+      "label": "dramatization",
+      "light": "Ánh tự nhiên mềm, giữ giấy và vật xuyên cảnh",
+      "audio_direction": "Tiếng gấp giấy, nước, không nhạc lúc thoại",
+      "beats": [
+        "Hai vai gấp tờ hình, giữ ký hiệu đã vẽ",
+        "Người B đưa tờ giấy để A xem",
+        "A mở lại, thử nói hai từ và chỉ vật",
+        "Cận nét mặt người nghe nhận ra",
+        "Cất tờ giấy cạnh đồ dùng, không dựng hành trình",
+        "Toàn hai người và bàn nhỏ cạnh nước"
+      ],
+      "id": "P26-S12",
+      "start": 2640,
+      "end": 2820,
+      "beat_timeline": [
+        {
+          "start": 2640,
+          "end": 2670,
+          "description": "Hai vai gấp tờ hình, giữ ký hiệu đã vẽ"
+        },
+        {
+          "start": 2670,
+          "end": 2700,
+          "description": "Người B đưa tờ giấy để A xem"
+        },
+        {
+          "start": 2700,
+          "end": 2730,
+          "description": "A mở lại, thử nói hai từ và chỉ vật"
+        },
+        {
+          "start": 2730,
+          "end": 2760,
+          "description": "Cận nét mặt người nghe nhận ra"
+        },
+        {
+          "start": 2760,
+          "end": 2790,
+          "description": "Cất tờ giấy cạnh đồ dùng, không dựng hành trình"
+        },
+        {
+          "start": 2790,
+          "end": 2820,
+          "description": "Toàn hai người và bàn nhỏ cạnh nước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2645,
+          "end": 2656,
+          "speaker": "Ngọc Linh",
+          "text": "Người học tiếng nhìn lại những hình vẽ. Bát, nước, mái nhà. Một bài học không dài, nhưng cả hai đã hiểu nhau hơn buổi đầu.",
+          "label": "narration"
+        },
+        {
+          "start": 2690,
+          "end": 2698,
+          "speaker": "Quân lính",
+          "text": "Anh giữ tờ này đi. Ba hình đều rõ rồi. Lần sau muốn học từ khác, chúng ta vẽ thêm.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2735,
+          "end": 2746,
+          "speaker": "Quân lính",
+          "text": "Không cần giữ riêng đâu. Cứ để đây, ai chưa hiểu thì xem. Nhưng nhớ nói cho họ biết hình cái mái không chỉ đúng một căn nhà.",
+          "label": "hư cấu nghệ thuật"
+        },
+        {
+          "start": 2780,
+          "end": 2796,
+          "speaker": "Ngọc Linh",
+          "text": "Người kia gật đầu. Họ đặt tờ giấy xuống như một lời mời cho người tiếp theo. Không có danh tính hay cuộc gặp thực tế nào được khẳng định; điều còn lại là hình ảnh của việc học hỏi.",
+          "label": "narration"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "setting": "BC42",
+      "camera": "wide",
+      "label": "historical",
+      "light": "Chân trời có ánh sáng ấm, chữ cuối không lấp cảnh",
+      "audio_direction": "Nhạc chủ đề tiếp Chương Dương, nước còn kéo sau chữ",
+      "beats": [
+        "Khung nước lặng, không lực lượng cụ thể",
+        "Tên năm 1285 hiện nhỏ",
+        "Nhắc thắng lợi Hàm Tử, không nhắc lại mọi lời",
+        "Tựa Chương Dương – Thăng Long",
+        "Một lớp giấy lướt ngang chuyển cảnh",
+        "Kết bằng tiếng nước"
+      ],
+      "id": "P26-S13",
+      "start": 2820,
+      "end": 3000,
+      "beat_timeline": [
+        {
+          "start": 2820,
+          "end": 2850,
+          "description": "Khung nước lặng, không lực lượng cụ thể"
+        },
+        {
+          "start": 2850,
+          "end": 2880,
+          "description": "Tên năm 1285 hiện nhỏ"
+        },
+        {
+          "start": 2880,
+          "end": 2910,
+          "description": "Nhắc thắng lợi Hàm Tử, không nhắc lại mọi lời"
+        },
+        {
+          "start": 2910,
+          "end": 2940,
+          "description": "Tựa Chương Dương – Thăng Long"
+        },
+        {
+          "start": 2940,
+          "end": 2970,
+          "description": "Một lớp giấy lướt ngang chuyển cảnh"
+        },
+        {
+          "start": 2970,
+          "end": 3000,
+          "description": "Kết bằng tiếng nước"
+        }
+      ],
+      "lines": [
+        {
+          "start": 2825,
+          "end": 2838,
+          "speaker": "Ngọc Linh",
+          "text": "Chương Hàm Tử khép lại ở bến nước. Những điều sử sách ghi nhận đã dẫn câu chuyện từ giai đoạn bất lợi sang một thắng lợi trong cuộc phản công.",
+          "label": "narration"
+        },
+        {
+          "start": 2885,
+          "end": 2904,
+          "speaker": "Ngọc Linh",
+          "text": "Đoạn đời thường hư cấu vừa rồi gợi điều khác: hiểu nhau là việc cần thời gian và mỗi người có thể học được từ người bên cạnh. Đó là cách bộ phim nối câu chuyện lịch sử với câu hỏi gần gũi hơn cho người xem.",
+          "label": "narration"
+        },
+        {
+          "start": 2945,
+          "end": 2958,
+          "speaker": "Ngọc Linh",
+          "text": "Ngọc Linh hẹn các bạn ở Chương Dương, khi câu chuyện về cuộc kháng chiến còn gắn với kinh thành Thăng Long và những điều phải làm để giữ được thái bình.",
+          "label": "narration"
+        }
+      ]
+    }
+  ],
+  "casting_notes": "A và B là hai người học tiếng hư cấu; sinh hoạt tại bối cảnh ước lệ, không gán dân tộc hay thân phận người lịch sử. Speaker Quân lính chỉ là fallback của schema cho các lượt thoại; không quyết định thân phận, diện mạo hay giọng. Cần bind ID diễn viên, triển khai giọng phân biệt A/B, và QA nhân vật/đạo cụ."
+}
