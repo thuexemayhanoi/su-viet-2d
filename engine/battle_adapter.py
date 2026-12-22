@@ -895,6 +895,17 @@ def _beat(t, angle, **kw):
 FIGMIN_VERSION = "figmin-2"
 FIGMIN = {"set": 0.22, "vista": 0.2, "army": 0.15, "wide": 0.18, "near": 0.2}
 SPARSE_COUNT = 24
+# figmin-3 (22/12, máy 4 P11 T19-S05/S07/S08 "quân tí hon" ở khung rộng): các trận của phim chưa PASS — mức tối
+# thiểu cao hơn, khung rộng kiểu cận (cu) không nhỏ hơn CU_MIN_S, khung rộng/trung không nhắm nhóm nào thì nhắm
+# nhóm người gần nhất và phóng tới mức "open"
+FIGMIN3_VERSION = "figmin-3"
+FIGMIN3_BATTLES = frozenset({"T19"})     # P11 (máy 4 báo); trận khác chỉ thêm khi bị báo cùng lỗi
+FIGMIN3 = dict(FIGMIN, open=0.2)       # giữ các mức cũ; thêm mức cho khung rộng/trung chưa nhắm ai
+CU_MIN_S = 0.14
+
+
+def figmin3_on(battle_id):
+    return bool(FIGMIN3_VERSION) and battle_id in FIGMIN3_BATTLES
 
 
 class _Planner:
@@ -937,6 +948,7 @@ class _Planner:
             self.vistas = vs
         self.n = {}
         self.dir = 1
+        self.fm = FIGMIN3 if figmin3_on(ana.get("battle_id")) else FIGMIN
 
     def rot(self, key, seq):
         i = self.n.get(key, 0)
@@ -999,7 +1011,7 @@ class _Planner:
                           push=0.02, drift=0.25 * self.dir)
             b["cu"] = cu
         if k == "high_set":
-            self._min(b, FIGMIN["set"])
+            self._min(b, self.fm["set"])
         elif k in ("high", "wide", "reveal") and (not self.combat or self._sparse()):
             # a vista over a sparse field: aim at the people/flags (the vista group, else the group nearest
             # the vista point) and zoom until they read; a group already framed in this register inside the
@@ -1009,18 +1021,33 @@ class _Planner:
             if g:
                 if g != g0:
                     b["group"], b["index"] = g, self.groups[g]["count"] // 2
-                self._min(b, FIGMIN["vista" if k == "high" else "wide"])
+                self._min(b, self.fm["vista" if k == "high" else "wide"])
             elif g0:            # the followed group was framed this way moments ago: look at the vista instead
                 b.pop("group", None)
                 b.pop("index", None)
         elif k in ("vista_medium", "boat_close", "flag_medium") and not self.combat and b.get("group") in self.groups \
                 and not self.groups[b["group"]]["unit"].startswith("boat_"):
-            self._min(b, FIGMIN["near"])
+            self._min(b, self.fm["near"])
         elif k in ("army_wide", "group_high") and self._sparse(subject):
-            self._min(b, FIGMIN["army"])
+            self._min(b, self.fm["army"])
         if not b.get("cu") and b.get("angle") in ("low", "medium") and b.get("group") and self._tall_present():
             # riders/elephants in view keep their heads on low/medium shots of a group (P04 T05-S08)
             b["tallfit"] = True
+        if self.fm is FIGMIN3 and k not in ("close", "react", "detail", "detail_set", "map"):
+            cu = b.get("cu")
+            if cu and b.get("angle") in ("wide", "medium", "high", "reveal") and cu.get("s", 1.0) < CU_MIN_S:
+                b["cu"] = dict(cu, s=CU_MIN_S)
+                b["fig3"] = True
+            elif (not cu and not b.get("minfig") and b.get("angle") in ("wide", "medium", "high", "reveal", "low")
+                  and (not self.combat or self._sparse())):
+                g = b.get("group")
+                if g not in self.groups or self.groups[g]["unit"].startswith("boat_"):
+                    g = self._vista_group(k, t, ref or self.ref_for("wide"))
+                if g and not self.groups[g]["unit"].startswith("boat_"):
+                    if g != b.get("group"):
+                        b["group"], b["index"] = g, self.groups[g]["count"] // 2
+                    self._min(b, self.fm["open"])
+                    b["fig3"] = True
         return b, ref
 
     def _tall_present(self):
@@ -2565,6 +2592,21 @@ def figmin_tag(battle_id, scene_id):
     except Exception:
         return None
     beats = (script.get("cinematic") or {}).get("beats") or []
+    if figmin3_on(battle_id):
+        global FIGMIN3_VERSION
+        keep = FIGMIN3_VERSION
+        try:
+            FIGMIN3_VERSION = None
+            b0 = (build_engine_script(battle_id, sc, lit).get("cinematic") or {}).get("beats") or []
+        except Exception:
+            b0 = None
+        finally:
+            FIGMIN3_VERSION = keep
+
+        def sig(bs):
+            return [(round(b.get("t", 0), 3), b.get("group"), b.get("minfig"), (b.get("cu") or {}).get("s")) for b in bs]
+        if b0 is not None and sig(b0) != sig(beats):
+            return FIGMIN3_VERSION
     return FIGMIN_VERSION if any(b.get("minfig") for b in beats) else None
 
 

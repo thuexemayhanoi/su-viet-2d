@@ -493,6 +493,40 @@ def seafloor_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     return None
 
 
+DOCINS_VERSION = "docins-1"      # nhịp "Hình … văn thư/bức thư/chiếu" là khung chèn tờ giấy (P11 T19-S03, máy 4)
+CASTLIFE_VERSION = "castlife-1"  # sân cung đêm có vai diễn: khung không người → khung người sinh hoạt (P11 T19-S03)
+FIX65_FILMS = (SEAFLOOR_FILMS - frozenset({"P19"})       # phim chưa PASS lúc phát hành docins-1/castlife-1
+               # cảnh trận dựng bằng film_scene mang mã trận (T19…), không mang mã phim: các trận chỉ thuộc phim chưa PASS
+               | frozenset("T19 T21 T22 T23 T24 T25 T26 T27 T28 T29 T30 T32 T33 T46 T47 T75 T77 T78 T79".split()))
+_DOC_WORDS = ("văn thư", "bức thư", "lá thư", "phong thư", "tờ chiếu", "chiếu thư", "cuộn giấy")
+
+
+def fix65_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return fid in FIX65_FILMS
+
+
+def fix65_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """"docins-1+castlife-1" khi hai luật này đổi ít nhất một shot trong [t0, t1]."""
+    global DOCINS_VERSION, CASTLIFE_VERSION
+    if not fix65_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = (DOCINS_VERSION, CASTLIFE_VERSION)
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        DOCINS_VERSION = CASTLIFE_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        DOCINS_VERSION, CASTLIFE_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
+        return f"{DOCINS_VERSION}+{CASTLIFE_VERSION}"
+    return None
+
+
 OSTSIDE_VERSION = "ostside-1"
 OSTSIDE_FILMS = WALKGROUND_FILMS - frozenset({"P23", "P37", "P40", "P46"})    # chưa PASS lúc phát hành (P37, P46 PASS trước)
 
@@ -2300,7 +2334,8 @@ class SceneRenderer:
         """lifecam-1: khung người sinh hoạt trong cảnh lời dẫn — 'walk': máy lia theo một người đi trên bờ/đường
         (người ở 1/3 khung, chừa khoảng phía trước); 'stand': trung–toàn một người đứng gác/đứng làm việc."""
         W, H = self.W, self.H
-        if self.stage.interior and not any(getattr(a, "palacelife", False) for a in self.life):
+        if self.stage.interior and not any(getattr(a, "palacelife", False) for a in self.life) \
+                and not getattr(self, "_castlife_ok", False):
             return False
         lo, hi = s.t0 - 0.3, s.t1 + 0.3
         if kind == "walk":
@@ -2321,7 +2356,10 @@ class SceneRenderer:
         st = [a for a in self.life if getattr(a, "life", None) == "stand"]
         if not st:
             return False
-        a = st[(s.si + len(self.shots_planned)) % len(st)]
+        k = s.si + len(self.shots_planned)
+        if getattr(self, "_castlife_ok", False):
+            k = self._castlife_k = getattr(self, "_castlife_k", -1) + 1     # luân phiên người gác giữa các khung
+        a = st[k % len(st)]
         ax, _, top, body = self._body(a)
         z = clamp(self._cut_z(body, self.CUT_FULL if (len(self.shots_planned) // 3) % 2 else self.CUT_MEDIUM), 1.3, 2.6)
         cy = top - self.HEADROOM * body + H / (2 * z)
@@ -2782,7 +2820,8 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION, BOATMIX_VERSION)
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION, BOATCLOSE_VERSION, WALKGROUND_VERSION, BOATMIX_VERSION,
+               DOCINS_VERSION, CASTLIFE_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
@@ -3138,6 +3177,10 @@ class SceneRenderer:
         s.drift = (1 if idx % 2 == 0 else -1) * (1 if self.seed % 2 else -1)
         wants_insert = (s.fp == "detail" or s.pp == "detail" or text.startswith("cận") or text.startswith("cắt sang")) \
             and props and not speaking
+        if (DOCINS_VERSION and not wants_insert and fix65_on(self.film, self.sp) and text.startswith("hình ")
+                and "scroll" in props and not speaking and any(w in text for w in _DOC_WORDS)):
+            wants_insert = True     # docins-1: "Hình một văn thư tượng trưng" → khung chèn tờ giấy
+            s.doctext = "gửi thư"   # vẽ dạng bức thư niêm phong (DC05 'thu'), không phải cuốn sổ
         # thẻ tên khi nhịp là "Tên …"/"Màn tên …"
         named = self._mentions(s.beat_text, list(self.actors.keys()))
         if _TEN_RE.search(text) and named and s.si == 0 and s.sub == 0:
@@ -3443,15 +3486,26 @@ class SceneRenderer:
         """khung phong cảnh không người: thuyền dân / chân trời / cò / mặt đất, bố cục 1/3."""
         W, H, st, amb = self.W, self.H, self.stage, self.ambient
         text = s.beat_text.lower()
-        if LIFECAM_VERSION and self.life and not self.scene_cast:
+        # castlife-1: sân cung/đền đêm (P11 T19-S03, ~30 s sân trống): mọi khung phong cảnh là khung người sinh hoạt
+        castlife = bool(CASTLIFE_VERSION and not s.subjects and fix65_on(self.film, self.sp)
+                        and st.preset == "palace" and getattr(amb.L, "tod", "") in ("night", "dusk"))
+        if castlife:
+            # xen kẽ: một khung người sinh hoạt, một khung sân vắng (giữ ý "chỗ ngồi bỏ trống", "nhìn xa")
+            self._castlife_n = getattr(self, "_castlife_n2", 0)
+            self._castlife_n2 = self._castlife_n + 1
+            castlife = self._castlife_n % 2 == 0
+        self._castlife_ok = castlife
+        if LIFECAM_VERSION and self.life and (not self.scene_cast or castlife):
             # lifecam-1: chuỗi lời dẫn dài xen khung người sinh hoạt (lia theo người đi, người đứng gác/làm việc)
             # để không lặp một bố cục phong cảnh suốt nhiều phút (báo cáo P42 BC60, P17 Ung Châu)
             n = len(self.shots_planned)
             if LIFECAM2_VERSION and not amb.boats and not amb.egrets:
                 dark = (NIGHTLIFE_VERSION and getattr(amb.L, "tod", "") in ("night", "dusk")
-                        and nightlife_on(self.film, self.sp))
-                if (n % 4 != 0 or dark) and (self._frame_life(s, "walk" if n % 4 in (0, 2) else "stand")
-                                             or self._frame_life(s, "stand")):
+                        and nightlife_on(self.film, self.sp)) or castlife
+                ok = (n % 4 != 0 or dark) and (self._frame_life(s, "walk" if n % 4 in (0, 2) else "stand")
+                                               or self._frame_life(s, "stand"))
+                self._castlife_ok = False
+                if ok:
                     self.shots_planned.append(s)
                     return
                 self.shots_planned.append(s)
@@ -3463,6 +3517,7 @@ class SceneRenderer:
                     self.shots_planned.append(s)
                     return
                 self.shots_planned.append(s)
+        self._castlife_ok = False
         comps = []
         if amb.boats:
             comps.append("boat")
@@ -3921,7 +3976,8 @@ class SceneRenderer:
             cy = H * 0.60
         if s.prop in ("water", "stakes", "reeds"):
             cy = H * 0.58
-        draw_prop(ctx, s.prop, W, H, t, self.light, cx=cx, cy=cy, scale=sc, stage=st, text=s.beat_text, u=u)
+        draw_prop(ctx, s.prop, W, H, t, self.light, cx=cx, cy=cy, scale=sc, stage=st,
+                  text=getattr(s, "doctext", None) or s.beat_text, u=u)
 
     def _insert_surface(self, ctx, drift, prop=None):
         """mặt phẳng đặt đạo cụ: sàn gỗ (nội cảnh), chiếu cói (giấy tờ ngoài trời), bờ đất ẩm (sông), đất nện."""
