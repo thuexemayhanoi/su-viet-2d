@@ -64,7 +64,7 @@ def _shadow(ctx, x, y, r, a=0.30):
 
 def _mouth(ctx, mouth, expr):
     """Khẩu hình tiếng Việt: X ngậm (m,b,p), A, E, I, O, U, F (ph,v)."""
-    mx, my = 5.4, 6.4
+    mx, my = 3.9, 6.1      # giữa miệng lùi vào trong viền mặt (mặt nhìn nghiêng phải, mép mặt ở y=6 là x≈7,4)
     k = {"shout": 1.25, "fear": 0.9, "angry": 0.85}.get(expr, 1.0)
     dy = {"smile": -0.8, "sad": 0.9}.get(expr, 0.0)
     if mouth == "A":
@@ -76,8 +76,8 @@ def _mouth(ctx, mouth, expr):
         _ell(ctx, mx, my, 3.2, 1.9 * k, DARK, outline=True, lw=0.7)
         _seg(ctx, (mx - 2.4, my - 0.8), (mx + 2.4, my - 0.8), 0.9, TEETH, outline=False)
     elif mouth == "I":
-        _ell(ctx, mx, my, 3.6, 1.0 * k, DARK, outline=True, lw=0.7)
-        _seg(ctx, (mx - 2.8, my - 0.4), (mx + 2.8, my - 0.4), 1.0, TEETH, outline=False)
+        _ell(ctx, mx, my, 3.1, 1.0 * k, DARK, outline=True, lw=0.7)
+        _seg(ctx, (mx - 2.4, my - 0.4), (mx + 2.4, my - 0.4), 1.0, TEETH, outline=False)
     elif mouth == "O":
         _ell(ctx, mx, my, 2.1, 2.6 * k, DARK, outline=True, lw=0.7)
     elif mouth == "U":
@@ -103,31 +103,34 @@ def _face(ctx, skin, expr, mouth, base, lw):
         _circle(ctx, 0, 0, 9.5, shade(skin, 0.72), lw=lw)
         _circle(ctx, -0.9, -0.9, 8.6, skin, outline=False)
         _circle(ctx, -3.6, -4.2, 2.6, mix(skin, (1, 1, 1), 0.35), outline=False)
-    _circle(ctx, -0.5, 1.2, 2.0, shade(skin, 0.85), lw=0.6)              # tai
+    _circle(ctx, -5.6, 1.4, 2.0, shade(skin, 0.85), lw=0.6)              # tai: sau gò má, không sát mắt
     # râu cằm dài bạc, bắt đầu dưới miệng, có mảng tối bên phải
     beard = [(0.6, 9.8), (4.8, 10.4), (8.0, 9.6), (7.4, 14.0), (5.0, 19.0), (2.6, 16.6), (0.4, 13.0)]
     _poly(ctx, beard, BEARD, lw=0.9)
     _poly(ctx, [(5.0, 10.4), (8.0, 9.6), (7.4, 14.0), (5.0, 19.0), (5.2, 14.0)], shade(BEARD, 0.78), outline=False)
     _seg(ctx, (3.0, 12.0), (3.6, 16.0), 0.5, shade(BEARD, 0.7), outline=False)
     # ria mép
-    _poly(ctx, [(3.4, 3.7), (9.0, 3.4), (8.4, 4.8), (3.8, 4.8)], BEARD, lw=0.7)
+    _poly(ctx, [(3.4, 3.8), (7.7, 3.6), (7.4, 4.9), (3.8, 4.9)], BEARD, lw=0.7)    # trong viền mặt
     # lông mày rậm
     bo, bi = BROW.get(expr, BROW["neutral"])
     bw = 2.1 if expr in ("determined", "angry") else 1.7
-    _seg(ctx, (0.2, bo), (6.6, bi), bw, BROW_C, outline=False)
-    for ex in (2.3, 5.8):
+    # hai mày tách rời và hai mắt có khe hở: cận cảnh không còn như đeo kính
+    bm = 0.5 * (bo + bi)
+    _seg(ctx, (0.3, bo), (3.0, bm), bw, BROW_C, outline=False)
+    _seg(ctx, (4.5, bm), (6.9, bi), bw, BROW_C, outline=False)
+    for ex, er in ((1.8, 1.5), (5.8, 1.35)):
         ey = 0.4
         if expr in ("shout", "fear"):
-            _circle(ctx, ex, ey, 2.0, SCLERA, lw=0.5)
-            _circle(ctx, ex + 0.3, ey + 0.2, 1.1, INK, outline=False)
+            _circle(ctx, ex, ey, er + 0.3, SCLERA, lw=0.4)
+            _circle(ctx, ex + 0.3, ey + 0.2, 0.95, INK, outline=False)
         else:
-            _circle(ctx, ex, ey, 1.7, SCLERA, lw=0.45)
-            _circle(ctx, ex + 0.3, ey + 0.1, 1.1, INK, outline=False)
+            _circle(ctx, ex, ey, er, SCLERA, lw=0.35)
+            _circle(ctx, ex + 0.3, ey + 0.1, 0.95, INK, outline=False)
             if expr in LID:
                 l, r = LID[expr]
-                _seg(ctx, (ex - 2.0, ey + l), (ex + 2.0, ey + r), 1.0, INK, outline=False)
+                _seg(ctx, (ex - er - 0.2, ey + l), (ex + er + 0.2, ey + r), 1.0, INK, outline=False)
         if expr == "smile":
-            _seg(ctx, (ex - 1.4, ey + 1.5), (ex + 1.8, ey + 1.5), 0.6, lc, outline=False)
+            _seg(ctx, (ex - 1.2, ey + 1.4), (ex + 1.5, ey + 1.4), 0.6, lc, outline=False)
     # nếp nhăn tuổi già
     _seg(ctx, (0.8, -5.8), (4.6, -6.2), 0.6, lc, outline=False)
     _seg(ctx, (8.2, -0.6), (9.0, 0.4), 0.5, lc, outline=False)
@@ -135,7 +138,7 @@ def _face(ctx, skin, expr, mouth, base, lw):
     # mũi và rãnh má
     _seg(ctx, (6.4, -0.4), (7.9, 2.4), 1.1, lc, outline=False)
     _circle(ctx, 6.5, 3.0, 0.6, lc, outline=False)
-    _seg(ctx, (7.4, 4.2), (8.8, 6.6), 0.6, lc, outline=False)
+    _seg(ctx, (7.0, 5.2), (7.5, 6.6), 0.6, lc, outline=False)
     _mouth(ctx, mouth, expr)
 
 

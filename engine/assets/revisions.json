@@ -1,5 +1,5 @@
 {
-  "_deep": ["NV030", "NV048", "NV074", "NV093", "NV094", "NV098", "NV100", "NV101", "NV102", "NV131"],
+  "_deep": ["NV030", "NV048", "NV074", "NV093", "NV094", "NV098", "NV100", "NV101", "NV102", "NV131", "NV064", "NV065"],
   "_ghi_chu_deep": "Mã trong _deep còn khớp qua dàn diễn đã phân giải (nhóm cast_ trong cảnh trận, nhân vật gọi theo tên trong lời dẫn): film_build.deep_revisions. Gói gom 21/12: mặt 8 nhân vật.",
   "_ghi_chu": "Tăng số khi sửa hình một tài sản đã dựng: film_build chỉ dựng lại các đoạn có mã đó (tools/film_build.py:asset_revisions). Không cần đổi RENDERER_VERSION.",
   "BC21": 2,
@@ -119,5 +119,7 @@
   "BC33": 3,
   "BC67": 2,
   "NV131": 2,
+  "NV064": 2,
+  "NV065": 2,
   "NV006": 2
 }

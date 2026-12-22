@@ -162,7 +162,8 @@ def _helm(ctx, kit, sc):
     _seg(ctx, (-11.6, -7.0), (11.6, -7.0), 2.6 / sc, trim)
     _circle(ctx, 0, -25.3, 1.4, trim, lw=1.0 / sc)
     # dải đỏ cam buộc dưới mũ ở thái dương
-    _seg(ctx, (-10.6, -6.4), (-9.6, -1.0), 1.6 / sc, shade(metal, 0.7), outline=False)
+    red = hex2rgb(kit.get("mau_co", "#E65100"))
+    _seg(ctx, (-10.8, -6.2), (-11.6, -2.6), 1.5 / sc, red, outline=False)   # tua ngắn sau thái dương, không đè má
 
 
 def _helmet_at(ctx, kit, k=1.0, dy=0.0, sc=1.0):
@@ -224,10 +225,11 @@ def _draw_full(ctx, kit, anim, ph, expr, mouth):
         _poly(ctx, [(f[0] - 3, f[1] - 3), (f[0] + 9, f[1] - 2), (f[0] + 9, f[1] + 3), (f[0] - 3, f[1] + 3)],
               (0.15, 0.10, 0.07), lw=1)
 
-    def arm(a, col):
-        e = _pt(sh, a[0], 15)
+    def arm(a, col, o=None):
+        o = o or sh
+        e = _pt(o, a[0], 15)
         h = _pt(e, a[0] + a[1], 15)
-        _seg(ctx, sh, e, 7, col)
+        _seg(ctx, o, e, 7, col)
         _seg(ctx, e, h, 6, col)
         _circle(ctx, h[0], h[1], 3.2, skin, lw=1)
         return h, a[0] + a[1]
@@ -266,10 +268,11 @@ def _draw_full(ctx, kit, anim, ph, expr, mouth):
     _helmet_at(ctx, kit, 0.9, 0.0, 1.0)
     ctx.restore()
 
-    hF, aF = arm(p["armF"], cloth)
+    # tay trước mọc từ vai giáp trước (C), không từ gốc cổ: khung cận không thấy tay vắt ngang cằm
+    hF, aF = arm(p["armF"], cloth, (C[0], C[1] + 1))
     if anim == "attack":
         _weapon_if(ctx, "spear", hF, aF, kit, p["flash"], ph)
-    elif not down:
+    elif not down and _ARMED[0]:          # cảnh trong nhà/đời thường: cất cả giáo dựng
         _spear_upright(ctx, hB if anim == "idle" else hF)
     ctx.restore()
 
