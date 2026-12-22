@@ -501,10 +501,14 @@ FIX65_FILMS = (SEAFLOOR_FILMS - frozenset({"P19"})       # phim chưa PASS lúc 
 HARBORLIFE_VERSION = "harborlife-1"   # bến có cầu tàu: người dân trên cầu tàu (P16 BC27, máy 2: bến lặp 12/45 khung)
 HARBOR_FOREIGN_KIT = {"BC27": "K13"}  # bến nước ngoài có cầu tàu: kit của người trên bến
 HARBOR_FILMS = frozenset({"P16", "T25", "T26",   # harborlife-1/harborins-1: P16 (máy 2 báo)
+                          "P15", "T23", "T24",    # P15: cửa sông Bạch Đằng 981 (máy 2, 11/57 khung trống)
                           "P20", "T32", "T33",    # P20: bờ nam Như Nguyệt (máy chính, 12/43 khung sông trống)
                           "P18", "T30"})          # P18: phòng tuyến sông Cầu ~12/47 khung sông trống; bến T30 (máy 4)
 # bờ sông phe mình có dải bờ gần: lính gác/đi tuần thay dân (BC31: phòng tuyến nhà Lý bờ nam sông Như Nguyệt 1077)
 RIVER_GUARD_KIT = {"BC31": "K14"}
+# riverguard-2 (P15, máy 2 22/12 11:46: ~11/57 khung sông Bạch Đằng 981 trống/thuyền tí hon): bờ cửa sông BC22 của
+# phim chưa PASS có lính Đinh – Tiền Lê gác. Theo phim vì BC22 cũng là bối cảnh của P13 (đã giao, giữ nguyên).
+RIVER_GUARD_FILM_KIT = {"P15": {"BC22": "K12"}, "T23": {"BC22": "K12"}, "T24": {"BC22": "K12"}}
 HARBOR_BATTLES = frozenset({"T25", "T26", "T30"})   # cảnh lời dẫn của trận P16 dựng bằng film_scene: khung thuyền gần (boatclose)
 # cảnh sau khi thành bị chiếm / cảnh cố ý để trống: không thêm người đi tuần trên bến
 HARBORINS_VERSION = "harborins-1"   # bến bỏ trống (sau khi thành bị chiếm): xen khung cận đồ vật bỏ lại trên bến
@@ -534,7 +538,11 @@ CLOTHONCE_SCENES = frozenset({"P18-S09", "P18-S12"})
 # harborquiet-1 (P18 T30-S03 ~1860–1884 s, máy 4): nhịp "mặt nước tĩnh" ở bến có cò thành chuỗi khung cò + thùng hàng
 # không người ~25 s. Ở phim chưa PASS này, khung lẻ trong chuỗi lời dẫn có người sinh hoạt dựng khung người đứng/đi.
 HARBORQUIET_VERSION = "harborquiet-1"
-HARBORQUIET_FILMS = frozenset({"P18", "T30"})
+HARBORQUIET_FILMS = frozenset({"P18", "T30", "P15", "T23", "T24"})
+# boatquiet-1 (P15 Bạch Đằng 981): khung toàn cảnh không vai (thẻ chữ năm, tên chiến dịch) xen khung lính gác bờ;
+# khung phong cảnh (chân trời, mặt đất, cò) đổi thành khung thuyền gần có người chèo.
+BOATQUIET_VERSION = "boatquiet-1"
+BOATQUIET_FILMS = frozenset({"P15", "T23", "T24"})
 # gourd-1 (P17-S03 06:00, máy 2): "Cận bầu nước trên đá" khớp chữ "nước" → khung chèn mặt nước gợn sóng phủ nửa khung
 # (máy 2 thấy "sương tím chỉ thấy mái thành"). Bầu nước là vật đựng: vẽ bình nước (DC12 dạng bình). Chỉ P17.
 GOURD_VERSION = "gourd-1"
@@ -551,6 +559,8 @@ def clothonce_tag(film_plan, dscene, lscene):
         parts.append(CLOTHONCE_VERSION)
     if HARBORQUIET_VERSION and sid.split("-")[0] in HARBORQUIET_FILMS:
         parts.append(HARBORQUIET_VERSION)
+    if BOATQUIET_VERSION and sid.split("-")[0] in BOATQUIET_FILMS:
+        parts.append(BOATQUIET_VERSION + "+riverguard-2")
     return "+".join(parts) or None
 
 
@@ -2087,6 +2097,28 @@ class SceneRenderer:
     # ------------------------------------------------ đời sống nền (cảnh chỉ có lời dẫn)
     LIFE_WALK = 0.011        # tốc độ người đi lại, phần bề ngang khung mỗi giây
 
+    def _boatquiet(self, s):
+        """boatquiet-1: khung toàn/cao không vai ở cửa sông P15 (máy 2: sông tím trống, thuyền tí hon) luân phiên
+        khung người gác bờ và khung theo thuyền lớn có người chèo; không dựng được cả hai thì giữ khung cũ."""
+        W = self.W
+        n = self._bq_n = getattr(self, "_bq_n", -1) + 1
+        if self.life and n % 2 == 0 and (self._frame_life(s, "stand") or self._frame_life(s, "walk")):
+            return True
+        if self.ambient.boats and self.stage.watery:
+            b = max(self.ambient.boats, key=lambda bb: bb["s"])
+            s.mode, s.follow = "stage", True
+            s.anchor = (b, (s.t0 + s.t1) / 2, W * 0.5)
+            z = 1 + (1.9 - 1) / Stage.DEPTH["mid"]
+            s.cam0 = s.cam1 = (W / 2, b["y"], z)
+            return True
+        return False
+
+    def _river_guard_kit(self):
+        k = RIVER_GUARD_KIT.get(self.scene_sid)
+        if not k and HARBORLIFE_VERSION:
+            k = RIVER_GUARD_FILM_KIT.get(self._fid(), {}).get(self.scene_sid)
+        return k
+
     def _build_life(self):
         """vài người sinh hoạt ở hậu cảnh khi cảnh chỉ có lời dẫn: lính gác (thành, trại, đồn, ải) hoặc dân
         (làng, đồng, sông, rừng…); 1 người đứng, 2 người đi ngang chậm. Không vẽ ở nội cảnh, bối cảnh
@@ -2100,7 +2132,7 @@ class SceneRenderer:
         if self.troop:
             return
         if self.scene_cast and not (HARBORLIFE_VERSION and self._fid() in HARBOR_FILMS and st.watery
-                                    and self.scene_sid in RIVER_GUARD_KIT):
+                                    and self._river_guard_kit()):
             return          # bờ sông phe mình (BC31): lính gác vẫn có ở khung phong cảnh, ẩn ở khung có vai
         if foreign and not (LIFE_FOREIGN_V and (fkit or (st.watery and st.water and not st.interior))):
             return
@@ -2117,8 +2149,8 @@ class SceneRenderer:
                     v=(1 if self.seed % 2 else -1) * self.W * rnd.uniform(0.010, 0.014), ph=rnd.random()))
                 if not (LIFE_RIVERBANK and y1 <= 0.86 * self.H and not foreign):
                     hkit = (HARBOR_FOREIGN_KIT.get(self.scene_sid) if foreign
-                            else RIVER_GUARD_KIT.get(self.scene_sid, "K28"))
-                    hguard = foreign or self.scene_sid in RIVER_GUARD_KIT
+                            else (self._river_guard_kit() or "K28"))
+                    hguard = foreign or bool(self._river_guard_kit())
                     top = (st.dry_top() if (HARBORLIFE_VERSION and hkit and self._fid() in HARBOR_FILMS
                                             and not any(w in self.scene_text for w in HARBOR_EMPTY_WORDS)
                                             and str((self.sp or {}).get("id", "")) not in HARBOR_AFTER_FALL)
@@ -3377,6 +3409,9 @@ class SceneRenderer:
             s.cam0, s.cam1 = c, (c[0] - s.drift * (0.0 if s.move == "lock" else 0.015 * W), c[1], 1.06 if s.move != "lock" else 1.04)
             if cast and s.si > 0 and not s.gfx and not s.timeline:
                 self._frame_group(s, cast, 1.4)
+            elif (BOATQUIET_VERSION and not cast and s.si > 0 and not s.gfx and not s.timeline
+                  and self._fid() in BOATQUIET_FILMS and self._boatquiet(s)):
+                return          # boatquiet-1: nhịp chữ dài ở cửa sông: shot sau của nhịp là người gác / thuyền gần
             elif not cast and not s.gfx and not s.timeline and CAMVAR_VERSION:
                 # nhịp chữ/bảng trên phong cảnh không người: máy trôi chậm thay vì khung đứng yên cả nhịp
                 s.cam1 = (c[0] - s.drift * 0.06 * W, c[1], 1.11)
@@ -3421,6 +3456,9 @@ class SceneRenderer:
             return
         if s.camera == "high":
             s.mode = "stage"
+            if (BOATQUIET_VERSION and not cast and self._fid() in BOATQUIET_FILMS and st.watery
+                    and self._boatquiet(s)):
+                return                                  # boatquiet-1: khung cao không vai ở cửa sông
             s.cam0 = (W / 2 - s.drift * 0.03 * W, H * 0.62, 1.22)
             s.cam1 = (W / 2 + s.drift * 0.03 * W, H * 0.66, 1.26)
             return
@@ -3436,6 +3474,8 @@ class SceneRenderer:
                 return
         if s.camera == "wide":
             s.mode = "stage"
+            if BOATQUIET_VERSION and not cast and self._fid() in BOATQUIET_FILMS and self._boatquiet(s):
+                return                                  # boatquiet-1: toàn cảnh lời dẫn → người gác bờ / thuyền gần
             if s.fp == "space" or s.move == "slow_reframe":
                 s.cam0 = (W / 2 - s.drift * 0.10 * W, H / 2, 1.0)
                 s.cam1 = (W / 2 + s.drift * 0.10 * W, H / 2, 1.05)
@@ -3695,6 +3735,11 @@ class SceneRenderer:
         bclose = bool(amb.boats and not self.life and boatclose_on(self.film, self.sp))
         if bclose and not self.scene_cast and c in ("horizon", "ground") and idx % 4 != 3:
             c = "boat"
+        bq = bool(BOATQUIET_VERSION and amb.boats and self._fid() in BOATQUIET_FILMS)
+        if bq and c in ("horizon", "ground", "egret"):
+            bclose, c = True, "boat"                    # boatquiet-1: thuyền gần có người chèo thay phong cảnh trống
+        if bq and c == "boat":
+            bclose = True
         d = Stage.DEPTH["mid"]
         tm = (s.t0 + s.t1) / 2
 
@@ -3713,7 +3758,7 @@ class SceneRenderer:
             b = amb.boats[idx % len(amb.boats)]
             if bclose:
                 big = sorted(amb.boats, key=lambda q: -q["s"])
-                b = big[1] if len(big) > 1 and idx % 3 == 2 else big[0]
+                b = big[1] if len(big) > 1 and idx % 3 == 2 and not bq else big[0]
             dirn = 1 if b["v"] > 0 else -1
             xm = W * (0.5 + 0.12 * s.drift)
             s.anchor = (b, tm, xm)
@@ -3746,6 +3791,8 @@ class SceneRenderer:
             n = uses.get(c, 0)
             uses[c] = n + 1
             zf = (1.0, 1.22, 0.86)[n % 3]
+            if bq and c == "boat":
+                zf = max(zf, 1.0)                       # boatquiet-1: không lùi máy làm thuyền nhỏ lại
             sx = (0.0, 0.06, -0.06)[n % 3] * W
             (x0, y0, z0), (x1, y1, z1) = s.cam0, s.cam1
             z0 = clamp(z0 * zf, 1.12, 2.7)
