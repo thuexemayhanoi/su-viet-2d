@@ -58,11 +58,39 @@ def parse_srt(path):
     return blocks
 
 
-def _chunked(model, audio, args, sr=16000, pad=4.0):
-    """nghe theo khúc (mỗi khúc thêm 4 s đệm hai đầu, chỉ giữ từ có tâm nằm trong lõi khúc); lưu từng khúc vào
-    <thư mục --out>/asr_chunks/<khóa media>/ để lần chạy sau (máy khởi động lại giữa chừng) dùng lại khúc đã xong."""
+_HALLU = ("subscribe", "đăng ký kênh", "video hấp dẫn", "bỏ lỡ những video", "ghiền mì gõ", "cảm ơn các bạn đã theo dõi")
+
+
+def _chunk_words(model, audio, a0, a1, lo, hi, sr, prompt):
+    segs, _ = model.transcribe(audio[a0:a1], language="vi", word_timestamps=True, vad_filter=True, beam_size=5,
+                               initial_prompt=prompt or None)
+    got = []
+    for sg in segs:
+        if any(h in sg.text.lower() for h in _HALLU):
+            continue     # câu "ảo giác" quen thuộc của whisper khi khúc mở đầu bằng nhạc/lặng
+        for w in (sg.words or []):
+            s0, e0 = float(w.start) + a0 / sr, float(w.end) + a0 / sr
+            if lo <= (s0 + e0) / 2 < hi:
+                got.append({"s": round(s0, 3), "e": round(e0, 3), "w": w.word.strip()})
+    return got
+
+
+def _cover(words, blocks, lo, hi):
+    """tỉ lệ khối phụ đề có tâm trong [lo, hi) nghe được ít nhất một từ."""
+    bs = [b for b in blocks if lo <= (b["start"] + b["end"]) / 2 < hi]
+    if not bs:
+        return 1.0
+    ok = sum(1 for b in bs if any(w["e"] > b["start"] - 0.4 and w["s"] < b["end"] + 0.4 for w in words))
+    return ok / len(bs)
+
+
+def _chunked(model, audio, args, blocks, sr=16000, pad=10.0):
+    """nghe theo khúc (đệm 10 s hai đầu, chỉ giữ từ có tâm trong lõi khúc; lời cuối khúc trước làm ngữ cảnh
+    initial_prompt); khúc nghe được dưới 70 % khối phụ đề thì nghe lại với khúc lùi 30 s, không ngữ cảnh, giữ bản
+    phủ nhiều hơn. Lưu từng khúc vào <thư mục --out>/asr_chunks/<khóa media>/ để chạy tiếp sau khi máy khởi động lại.
+    22/12: bản đầu (đệm 4 s, không ngữ cảnh) ở P08 khúc 2 nghe ra "Hãy subscribe cho kênh…" và bỏ sót 300–345 s."""
     st = os.stat(args.media)
-    key = f"{os.path.basename(args.media)}_{st.st_size}_{int(st.st_mtime)}_{int(args.chunk_s)}"
+    key = f"v2_{os.path.basename(args.media)}_{st.st_size}_{int(st.st_mtime)}_{int(args.chunk_s)}"
     cdir = os.path.join(os.path.dirname(args.out or args.media) or ".", "asr_chunks", key)
     os.makedirs(cdir, exist_ok=True)
     n = len(audio)
@@ -73,16 +101,18 @@ def _chunked(model, audio, args, sr=16000, pad=4.0):
         if os.path.exists(cp):
             words += json.load(open(cp, encoding="utf-8"))
             continue
-        a0 = max(0, c0 - int(pad * sr))
-        a1 = min(n, c0 + step + int(pad * sr))
-        segs, _ = model.transcribe(audio[a0:a1], language="vi", word_timestamps=True, vad_filter=True, beam_size=5)
         lo, hi = c0 / sr, (c0 + step) / sr
-        got = []
-        for sg in segs:
-            for w in (sg.words or []):
-                s0, e0 = float(w.start) + a0 / sr, float(w.end) + a0 / sr
-                if lo <= (s0 + e0) / 2 < hi:
-                    got.append({"s": round(s0, 3), "e": round(e0, 3), "w": w.word.strip()})
+        prompt = " ".join(w["w"] for w in words[-40:])
+        a0, a1 = max(0, c0 - int(pad * sr)), min(n, c0 + step + int(pad * sr))
+        got = _chunk_words(model, audio, a0, a1, lo, hi, sr, prompt)
+        cv = _cover(got, blocks, lo, hi)
+        if cv < 0.7:
+            b0 = max(0, c0 - int((pad + 30.0) * sr))
+            alt = _chunk_words(model, audio, b0, a1, lo, hi, sr, "")
+            cv2 = _cover(alt, blocks, lo, hi)
+            print(f"  khúc {k} ({lo:.0f}–{hi:.0f} s) phủ {cv:.2f} → nghe lại {cv2:.2f}", file=sys.stderr)
+            if cv2 > cv:
+                got = alt
         tmp = cp + ".tmp"
         json.dump(got, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
         os.replace(tmp, cp)
@@ -111,7 +141,7 @@ def main():
                              check=True, capture_output=True).stdout
         audio = np.frombuffer(raw, dtype=np.float32)   # mảng thay cho đường dẫn: bản av trong venv không nhận
         if args.chunk_s and args.chunk_s > 0:
-            words = _chunked(model, audio, args)
+            words = _chunked(model, audio, args, parse_srt(args.srt))
         else:
             segs, _ = model.transcribe(audio, language="vi", word_timestamps=True, vad_filter=True, beam_size=5)
             words = [{"s": float(w.start), "e": float(w.end), "w": w.word.strip()} for sg in segs for w in (sg.words or [])]
