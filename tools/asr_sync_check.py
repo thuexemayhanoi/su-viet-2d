@@ -58,6 +58,38 @@ def parse_srt(path):
     return blocks
 
 
+def _chunked(model, audio, args, sr=16000, pad=4.0):
+    """nghe theo khúc (mỗi khúc thêm 4 s đệm hai đầu, chỉ giữ từ có tâm nằm trong lõi khúc); lưu từng khúc vào
+    <thư mục --out>/asr_chunks/<khóa media>/ để lần chạy sau (máy khởi động lại giữa chừng) dùng lại khúc đã xong."""
+    st = os.stat(args.media)
+    key = f"{os.path.basename(args.media)}_{st.st_size}_{int(st.st_mtime)}_{int(args.chunk_s)}"
+    cdir = os.path.join(os.path.dirname(args.out or args.media) or ".", "asr_chunks", key)
+    os.makedirs(cdir, exist_ok=True)
+    n = len(audio)
+    step = int(args.chunk_s * sr)
+    words = []
+    for k, c0 in enumerate(range(0, n, step)):
+        cp = os.path.join(cdir, f"chunk_{k:03d}.json")
+        if os.path.exists(cp):
+            words += json.load(open(cp, encoding="utf-8"))
+            continue
+        a0 = max(0, c0 - int(pad * sr))
+        a1 = min(n, c0 + step + int(pad * sr))
+        segs, _ = model.transcribe(audio[a0:a1], language="vi", word_timestamps=True, vad_filter=True, beam_size=5)
+        lo, hi = c0 / sr, (c0 + step) / sr
+        got = []
+        for sg in segs:
+            for w in (sg.words or []):
+                s0, e0 = float(w.start) + a0 / sr, float(w.end) + a0 / sr
+                if lo <= (s0 + e0) / 2 < hi:
+                    got.append({"s": round(s0, 3), "e": round(e0, 3), "w": w.word.strip()})
+        tmp = cp + ".tmp"
+        json.dump(got, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+        os.replace(tmp, cp)
+        words += got
+    return words
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("media")
@@ -65,6 +97,8 @@ def main():
     ap.add_argument("--out")
     ap.add_argument("--max-cer", type=float, default=0.25, help="ngưỡng CER trung bình (tên riêng làm CER tăng)")
     ap.add_argument("--max-offset", type=float, default=0.6, help="ngưỡng lệch đầu khối (giây)")
+    ap.add_argument("--chunk-s", type=float, default=300.0,
+                    help="nghe theo khúc N giây, lưu từng khúc để chạy tiếp sau khi máy khởi động lại (0 = cả file một lượt)")
     args = ap.parse_args()
     from faster_whisper import WhisperModel
 
@@ -76,8 +110,11 @@ def main():
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
                              check=True, capture_output=True).stdout
         audio = np.frombuffer(raw, dtype=np.float32)   # mảng thay cho đường dẫn: bản av trong venv không nhận
-        segs, _ = model.transcribe(audio, language="vi", word_timestamps=True, vad_filter=True, beam_size=5)
-        words = [{"s": float(w.start), "e": float(w.end), "w": w.word.strip()} for sg in segs for w in (sg.words or [])]
+        if args.chunk_s and args.chunk_s > 0:
+            words = _chunked(model, audio, args)
+        else:
+            segs, _ = model.transcribe(audio, language="vi", word_timestamps=True, vad_filter=True, beam_size=5)
+            words = [{"s": float(w.start), "e": float(w.end), "w": w.word.strip()} for sg in segs for w in (sg.words or [])]
 
     blocks = parse_srt(args.srt)
     rows = []
