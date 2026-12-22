@@ -213,10 +213,13 @@ def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text, u=None):
     if mod is None:
         return False
     kw = _dc_kwargs(name, text)
+    # lampfit-1 (22/12, P19-S07 "cận khói hương và ánh đèn"): khung mực của đèn gồm cả quầng sáng nên đèn chỉ còn
+    # ~1/6 khung, giữa sàn gỗ trống. Đo khung khi tắt quầng (glow=False), vẽ vẫn có quầng.
+    ext_kw = dict(kw, glow=False) if (LAMPFIT_VERSION and name == "lamp") else kw
     try:
-        x0, y0, x1, y1 = _dc_extents(mod, iid, kw)
+        x0, y0, x1, y1 = _dc_extents(mod, iid, ext_kw)
     except TypeError:
-        kw = {}
+        kw = ext_kw = {}
         x0, y0, x1, y1 = _dc_extents(mod, iid, kw)
     k = min(0.46 * W / (x1 - x0), 0.44 * H / (y1 - y0)) * scale
     ctx.save()
@@ -242,6 +245,7 @@ def _draw_dc(ctx, name, W, H, t, L, cx, cy, scale, text, u=None):
 # "bình thường", "khó khăn", "cửa sổ", "đất nước"). Đặt None để quay về so khớp chuỗi con cũ.
 PROPWORD_VERSION = "propword-1"
 PROPWORD2_VERSION = "propword-2"
+LAMPFIT_VERSION = "lampfit-1"
 
 
 def _kw_res(table):

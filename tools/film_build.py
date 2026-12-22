@@ -956,6 +956,9 @@ def task_hash(task, rver, names=None):
     wground = walkground_version(task)
     if wground:         # người sinh hoạt đi xa: giới hạn máy lia để không lơ lửng (chỉ phim chưa PASS)
         obj["walkground"] = wground
+    lfit = lampfit_version(task)
+    if lfit:            # khung chèn đèn dầu: đo theo thân đèn, không theo quầng sáng (chỉ phim chưa PASS)
+        obj["lampfit"] = lfit
     irun = insrun_version(task)
     if irun:            # hai cận đạo cụ liền nhau → shot sau thành khung người/bối cảnh (chỉ phim chưa PASS)
         obj["insrun"] = irun
@@ -1440,6 +1443,17 @@ def walkground_version(task):
     seg = task["seg"]
     plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
     return fs.walkground_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
+def lampfit_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "lampfit_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.lampfit_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
 def insrun_version(task):

@@ -424,6 +424,26 @@ def walkground_on(film_plan, dscene):
     return bool(WALKGROUND_VERSION) and fid in WALKGROUND_FILMS
 
 
+LAMPFIT_FILMS = WALKGROUND_FILMS     # phim chưa PASS lúc phát hành lampfit-1 (đạo cụ: film_props.LAMPFIT_VERSION)
+
+
+def lampfit_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """film_props.LAMPFIT_VERSION khi đoạn có khung chèn đèn dầu (đèn nay đo theo thân, không theo quầng sáng)."""
+    from .film_props import LAMPFIT_VERSION
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    if not LAMPFIT_VERSION or fid not in LAMPFIT_FILMS or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    if any(s.mode == "insert" and s.prop == "lamp" and s.t1 > lo and s.t0 < hi for s in r.shots):
+        return LAMPFIT_VERSION
+    return None
+
+
 def walkground_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """WALKGROUND_VERSION khi giới hạn máy cho người đi xa đổi ít nhất một shot trong [t0, t1]."""
     global WALKGROUND_VERSION

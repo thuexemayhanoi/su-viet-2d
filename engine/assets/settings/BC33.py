@@ -311,8 +311,16 @@ def _temple(ctx, W, H, t, tod):
                 0.10 if tod != "night" else 0.05)
     _seg(ctx, (lE, eY), (rE, eY), 4, _lit((0.45, 0.35, 0.20), tod))
     _seg(ctx, (cx - 0.08 * W, rT + 0.01 * H), (cx + 0.08 * W, rT + 0.01 * H), 5, _lit(GOLD, tod))
+    # đầu đao cong vút ở hai đầu bờ nóc (bản cũ: đĩa vàng tròn, đêm tối lại thành "trăng đen" cạnh trăng khuyết)
     for sgn in (-1, 1):
-        _circle(ctx, cx + sgn * 0.28 * W, rT + 0.04 * H, 0.012 * W, _lit(GOLD, tod), lw=1.5)
+        x, y = cx + sgn * 0.28 * W, rT + 0.04 * H
+        ctx.move_to(x - sgn * 0.010 * W, y + 0.006 * H)
+        ctx.curve_to(x + sgn * 0.006 * W, y + 0.004 * H, x + sgn * 0.016 * W, y - 0.010 * H, x + sgn * 0.013 * W, y - 0.032 * H)
+        ctx.curve_to(x + sgn * 0.008 * W, y - 0.016 * H, x + sgn * 0.001 * W, y - 0.006 * H, x - sgn * 0.010 * W, y - 0.004 * H)
+        ctx.close_path()
+        _c = _lit((0.22, 0.20, 0.26), tod)
+        ctx.set_source_rgb(*_c); ctx.fill_preserve()
+        ctx.set_source_rgb(*OUTLINE); ctx.set_line_width(1.5); ctx.stroke()
     # đèn lồng dưới mái
     lamp_pts = []
     for ox in (-0.25, 0.25):
