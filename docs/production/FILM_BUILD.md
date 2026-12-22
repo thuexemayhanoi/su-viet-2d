@@ -1,7 +1,7 @@
 # Bộ ráp phim `tools/film_build.py`
 
 Ráp một phim P01–P50 (hoặc pilot P13) từ kế hoạch đạo diễn qua năm bước, mỗi bước có checkpoint. Chạy hoàn toàn trên CPU,
-`nice 10`, không gọi API trả phí. Giọng chỉ từ VieNeu-TTS offline; MC duy nhất **Ngọc Linh**.
+`nice 10`, không gọi API trả phí. Giọng chỉ từ VieNeu-TTS offline; preset giọng nội bộ **Ngọc Linh**, thương hiệu trong lời dẫn **Sử Việt**.
 
 Mã nguồn: `tools/film_build.py` (lệnh), `tools/film_audio.py` (trộn tiếng từng đoạn, master), `tools/film_srt.py`
 (tách câu cho TTS, phụ đề), `tools/film_cast.py` (bảng giọng VieNeu cho vai). Kiểm thử: `tests/test_film_build.py`.
@@ -33,6 +33,10 @@ Biến môi trường: `FILM_BUILD_OUT` (thư mục ra, mặc định `out/films
 `gate.override` trong manifest. Pilot được dựng khi cổng chưa đạt, nhưng `qa_status` của pilot là
 `AUTO_PASS_VOICE_PENDING_LISTEN` (không bao giờ `PASS`) cho tới khi cổng giọng được chủ dự án chấm ≥ 8/10.
 `voice_manifest.json` ghi `voice_qa_status` lấy từ cổng, không lấy từ QA máy.
+
+## Cổng QA thương hiệu lời TTS (22/12/2026)
+
+Bắt buộc thực hiện mục 5 của `docs/MC_VOICE_GUIDE.md` cho P01–P50, cả phim đã giao và phim mới. Kiểm toàn bộ cue thực sự được đọc và SRT, ưu tiên intro/outro; thay tên MC cũ bằng **Sử Việt**, giữ nguyên preset/nhãn nội bộ Ngọc Linh. Lỗi `BRAND_TTS` hoặc thiếu bằng chứng kiểm bản cuối chặn giao như phim hoàn chỉnh, kể cả phim đã đủ điểm. Cổng giọng preset đã duyệt vẫn giữ nguyên; đây là cổng QA nội dung bổ sung, không phải thay đổi giá trị `PASS` lịch sử trong `VOICE_GATE.md`. Khi sửa phim cũ, chỉ thu lại câu đổi qua cache, giữ hình stream copy nếu phù hợp; nếu phụ đề ghi cứng/timing làm hình khác, chỉ dựng đoạn cần thiết. QA lại MP4 mới và lưu checkpoint. Không tự render lại cả phim, không tự đăng YouTube.
 
 ## Giọng (VieNeu-TTS)
 
