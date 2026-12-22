@@ -388,6 +388,40 @@ def insrun_on(film_plan, dscene):
     return bool(INSRUN_VERSION) and fid in SHOTVAR_FILMS
 
 
+NIGHTLIFE_VERSION = "nightlife-1"
+# nightlife-1 (22/12, máy 5 P49-S01 đèo đêm ~108 s, camera 7,5): lifecam-2 để 1/4 khung lời dẫn là phong cảnh không
+# người; ban đêm/hoàng hôn không thuyền, không cò thì khung ấy chỉ còn trời tối và bóng cây. Nay cảnh tối dùng khung
+# người sinh hoạt cả ở lượt ấy. Chỉ phim chưa PASS.
+NIGHTLIFE_FILMS = frozenset("P11 P12 P13 P14 P15 P16 P17 P18 P19 P20 P23 P26 P27 P29 P30 P37 P38 P39 P40 "
+                            "P45 P46 P47 P49 P50".split())
+
+
+def nightlife_on(film_plan, dscene):
+    fid = (film_plan or {}).get("id") or str((dscene or {}).get("id", "")).split("-")[0]
+    return bool(NIGHTLIFE_VERSION) and fid in NIGHTLIFE_FILMS
+
+
+def nightlife_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
+    """NIGHTLIFE_VERSION khi khung người sinh hoạt thay khung phong cảnh tối đổi ít nhất một shot trong [t0, t1]."""
+    global NIGHTLIFE_VERSION
+    if not nightlife_on(film_plan, dscene) or not dscene or dscene.get("battle_ref") or "beats" not in dscene:
+        return None
+    lo = (t0_ms if t0_ms is not None else dscene.get("start_ms", 0)) / 1000.0
+    hi = (t1_ms if t1_ms is not None else dscene.get("end_ms", 0)) / 1000.0
+    keep = NIGHTLIFE_VERSION
+    try:
+        r = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+        NIGHTLIFE_VERSION = None
+        r0 = SceneRenderer(film_plan, dscene, lscene or {}, 640, 360, 24, None, [])
+    except Exception:
+        return None
+    finally:
+        NIGHTLIFE_VERSION = keep
+    if _shot_sig(r, lo, hi) != _shot_sig(r0, lo, hi):
+        return NIGHTLIFE_VERSION
+    return None
+
+
 def insrun_tag(film_plan, dscene, lscene, t0_ms=None, t1_ms=None):
     """INSRUN_VERSION khi lượt bỏ cận đạo cụ liền nhau đổi ít nhất một shot trong đoạn [t0, t1] (kể cả shot đổi theo
     vì bộ đếm bố cục shotvar thay đổi)."""
@@ -2512,7 +2546,7 @@ class SceneRenderer:
             return {}
         prev = sc[ids.index(me) - 1]
         fid = str(prev.get("id", "")).split("-")[0]
-        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION)
+        key = (fid, prev.get("id"), id(self.film), INSRUN_VERSION, PALACELIFE_VERSION, NIGHTLIFE_VERSION)
         if key not in _SIGC_CACHE:
             try:
                 lit = load_film(fid)[1]
@@ -3175,8 +3209,10 @@ class SceneRenderer:
             # để không lặp một bố cục phong cảnh suốt nhiều phút (báo cáo P42 BC60, P17 Ung Châu)
             n = len(self.shots_planned)
             if LIFECAM2_VERSION and not amb.boats and not amb.egrets:
-                if n % 4 != 0 and (self._frame_life(s, "walk" if n % 4 == 2 else "stand")
-                                   or self._frame_life(s, "stand")):
+                dark = (NIGHTLIFE_VERSION and getattr(amb.L, "tod", "") in ("night", "dusk")
+                        and nightlife_on(self.film, self.sp))
+                if (n % 4 != 0 or dark) and (self._frame_life(s, "walk" if n % 4 in (0, 2) else "stand")
+                                             or self._frame_life(s, "stand")):
                     self.shots_planned.append(s)
                     return
                 self.shots_planned.append(s)

@@ -695,6 +695,14 @@ def build_layout(ana, base, preset):
                 # khung đôi = vai diễn + người dân gần nhất; trước đây máy đặt ngay vai diễn, người dân
                 # gần nhất rơi ở mép khung, cắt nửa thân (21/12, báo cáo P22 T35-S05 ~2040 s)
                 spots["two"] = (_r((x_set + x) / 2), z_set)
+        if n == 0 and "two" not in spots and stagecast_on(ana.get("battle_id")):
+            # stagecast-1: không vai có tên → khung đôi là hai người lính (hoặc dân) gần nhất, không phải điểm bối cảnh
+            g2 = next((g for g in groups if g["id"] == ("cast_linh" if ana["soldiers"] else "cast_dan")), None)
+            if g2:
+                a0, a1 = g2["area"][0], g2["area"][1]
+                if g2["count"] >= 2 and g2["id"] == "cast_linh":
+                    a1 = a0 + (a1 - a0) / max(1, g2["count"] - 1)     # hai người đầu hàng
+                spots["two"] = (_r((a0 + a1) / 2), z_set)
         if ana.get("crowd"):
             # vòng người phía sau vai diễn và một cụm xa: cảnh tập hợp không còn trống
             groups.append(dict(id="crowd_sau", team="A", kit=CIVIL_KIT, unit="civilian", count=7, rows=2,
@@ -941,6 +949,10 @@ class _Planner:
 
     def ref_for(self, kind):
         sx, sz = self.layout["spots"]["set"]
+        if (kind in ("estab_set", "high_set") and not self.ana["cast"] and "two" in self.layout["spots"]
+                and stagecast_on(self.ana.get("battle_id")) and self.ana["staged"]):
+            # stagecast-1: không vai có tên → khung toàn/khung cao nhìn vào nhóm lính/dân, không vào khoảng đất trống
+            sx = self.layout["spots"]["two"][0]
         if kind == "two":
             return self.layout["spots"].get("two", (sx, sz))
         if kind in ("detail_set", "estab_set"):
@@ -1218,13 +1230,27 @@ class _Planner:
                     cand.append((sh["t0"] + L / 2, 1, "vista_medium", None, 0))
                 elif kind in ("two", "estab_set") and self.cast:
                     cand.append((sh["t0"] + L / 2, 1, "close", self.rot("castpick", self.cast), 0))
+        sc_on = stagecast_on(ana.get("battle_id")) and ana["staged"]
         if self.cast and ana["dialogue"]:
+            k_lin = 0
             for c in ana["cues"]:
                 sp = c["speaker"]
                 gid = "cast_linh" if sp == GENERIC_SOLDIER else f"cast_{sp}"
                 if gid not in self.groups:
                     continue
-                cand.append((max(0.0, c["t0"] - 0.25), 3, "close", gid, 0))
+                ix, kd, sj = 0, "close", gid
+                if sc_on and gid == "cast_linh" and self.groups[gid]["count"] >= 2:
+                    # stagecast-1: câu "Quân lính" liền nhau là hai người lính đáp nhau; hai hình người chung trông
+                    # giống nhau nên cận nối cận đọc như một khung giữ lâu (P49 T79-S08) → luân phiên cận người nói,
+                    # khung đôi, cận người kia rộng hơn
+                    r = k_lin % 3
+                    ix = (k_lin // 3) % 2
+                    if r == 1:
+                        kd, sj, ix = "two", None, 0
+                    elif r == 2:
+                        kd, ix = "react", 1 - ix
+                    k_lin += 1
+                cand.append((max(0.0, c["t0"] - 0.25), 3, kd, sj, ix))
                 others = [g for g in self.cast if g != gid]
                 if c["t1"] - c["t0"] > 7.5 and others:
                     cand.append((c["t0"] + (c["t1"] - c["t0"]) * 0.58, 1, "react", others[0], 0))
@@ -1243,6 +1269,10 @@ class _Planner:
             beats.insert(0, (0.0, 0, "estab_set" if ana["staged"] else "wide", None, 0))
         else:
             beats[0] = (0.0,) + beats[0][1:]
+            if sc_on and beats[0][2] in ("close", "react") and self.cast:
+                # stagecast-1: đoạn dàn dựng mở bằng khung đôi (thấy ai đứng đâu), không mở bằng cận người lính
+                # nối tiếp cận cuối đoạn trước
+                beats[0] = (0.0, beats[0][1], "two", None, 0)
         out, cam = [], []
         prev = None
         used = {}
@@ -2292,6 +2322,43 @@ def twospot_tag(battle_id, scene_id):
             old = build_engine_script(battle_id, sc, lit)
         finally:
             TWOSPOT_VERSION = saved
+    except Exception:
+        return None
+    sig = lambda x: json.dumps([x.get("camera"), x.get("cinematic")], sort_keys=True, default=str)  # noqa: E731
+    return saved if sig(new) != sig(old) else None
+
+
+STAGECAST_VERSION = "stagecast-1"
+# stagecast-1 (22/12, máy 5 P49 T78-S03/S04, T79-S08, camera 7,5): cảnh dàn dựng chỉ có lính/dân vô danh (không vai
+# có tên) — khung đôi nhắm vào điểm bối cảnh, hai người lính đứng lệch 3–6 m nên khung trống (chỉ đồn và đuốc); mỗi
+# đoạn mở bằng cận cùng một người lính, cận nối cận qua ranh giới đoạn. Nay: khung đôi nhắm giữa nhóm lính (hoặc dân);
+# đoạn dàn dựng mở bằng khung đôi; các câu "Quân lính" liền nhau cận luân phiên hai người lính. Chỉ phim chưa PASS.
+STAGECAST_FILMS = frozenset("P11 P12 P13 P14 P15 P16 P17 P18 P19 P20 P23 P26 P27 P29 P30 P37 P38 P39 P40 "
+                            "P45 P46 P47 P49 P50".split())
+
+
+def stagecast_on(battle_id):
+    return bool(STAGECAST_VERSION) and _data("battles").get(battle_id, {}).get("phim") in STAGECAST_FILMS
+
+
+def stagecast_tag(battle_id, scene_id):
+    """STAGECAST_VERSION nếu khung/cận của cảnh đổi theo stagecast-1."""
+    global STAGECAST_VERSION
+    if not stagecast_on(battle_id):
+        return None
+    d = director_doc(battle_id)
+    sc = next((x for x in d.get("scenes", []) if x.get("id") == scene_id), None)
+    if sc is None:
+        return None
+    lit = next((x for x in literary_doc(battle_id).get("scenes", []) if x.get("id") == scene_id), {})
+    saved = STAGECAST_VERSION
+    try:
+        new = build_engine_script(battle_id, sc, lit)
+        STAGECAST_VERSION = None
+        try:
+            old = build_engine_script(battle_id, sc, lit)
+        finally:
+            STAGECAST_VERSION = saved
     except Exception:
         return None
     sig = lambda x: json.dumps([x.get("camera"), x.get("cinematic")], sort_keys=True, default=str)  # noqa: E731

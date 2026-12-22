@@ -947,6 +947,9 @@ def task_hash(task, rver, names=None):
     plife = palacelife_version(task)
     if plife:           # sân cung toàn lời dẫn: thêm văn quan đứng + người đi qua sân (chỉ phim chưa PASS)
         obj["palacelife"] = plife
+    nlife = nightlife_version(task)
+    if nlife:           # cảnh lời dẫn tối: khung người sinh hoạt thay khung phong cảnh không người (chỉ phim chưa PASS)
+        obj["nightlife"] = nlife
     irun = insrun_version(task)
     if irun:            # hai cận đạo cụ liền nhau → shot sau thành khung người/bối cảnh (chỉ phim chưa PASS)
         obj["insrun"] = irun
@@ -956,6 +959,9 @@ def task_hash(task, rver, names=None):
     tspot = twospot_version(task)
     if tspot:           # khung đôi một vai diễn + người dân gần nhất (không còn người bị mép khung cắt nửa)
         obj["twospot"] = tspot
+    scast = stagecast_version(task)
+    if scast:           # cảnh chỉ lính/dân vô danh: khung đôi nhắm vào họ, mở đoạn bằng khung đôi (chỉ phim chưa PASS)
+        obj["stagecast"] = scast
     rface = rigface_version(task)
     if rface:           # vai nói thoại vẽ bằng hình người chung (lính/dân): đầu nay có mặt, chỉ cảnh trận đó dựng lại
         obj["rigface"] = rface
@@ -1397,6 +1403,17 @@ def palacelife_version(task):
     return fs.palacelife_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
 
 
+def nightlife_version(task):
+    if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
+        return None
+    fs = importlib.import_module("engine.film_scene")
+    if not hasattr(fs, "nightlife_tag"):
+        return None
+    seg = task["seg"]
+    plan = jcached(os.path.join(ROOT, task["film_plan_file"]))
+    return fs.nightlife_tag(plan, task.get("dscene"), task.get("lscene"), seg.get("plan_start_ms"), seg.get("plan_end_ms"))
+
+
 def insrun_version(task):
     if task["seg"]["renderer"] != "film_scene" or not task.get("film_plan_file"):
         return None
@@ -1457,6 +1474,16 @@ def ost_version(task):
         return None
     fs = importlib.import_module("engine.film_scene")
     return fs.ost_tag(task.get("dscene")) if hasattr(fs, "ost_tag") else None
+
+
+def stagecast_version(task):
+    seg = task["seg"]
+    if seg["renderer"] != "battle" or not seg.get("battle_id"):
+        return None
+    ba = importlib.import_module("engine.battle_adapter")
+    if not hasattr(ba, "stagecast_tag"):
+        return None
+    return ba.stagecast_tag(seg["battle_id"], seg["scene_id"])
 
 
 def twospot_version(task):
