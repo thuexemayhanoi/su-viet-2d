@@ -1,0 +1,134 @@
+{
+ "film_id": "P27",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 2 – Chương Dương | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 90,
+ "description": "Nguyên Mông lần 2 – Chương Dương. Phản công 1285 tiếp tục từ Hàm Tử sang Chương Dương và vùng kinh thành. Quang Khải và các lực lượng tham gia trong ghi chép; khôi phục Thăng Long gắn với thơ Tụng giá hoàn kinh sư.\n\nChương:\n0:00 Thắng lợi tại Hàm Tử mở ra một chặng mới trong câu chuyện của …\n4:00 Nhiều người biết Phạm Ngũ Lão qua tích truyện người đan sọt …\n7:00 Hai người thợ trong lớp kể tưởng tượng đang đan một …\n10:00 Trong ghi chép về Chương Dương và kinh thành\n13:00 Trận Chương Dương\n27:00 Thắng lợi Chương Dương gắn liền với sự thay đổi tình hình ở …\n30:00 Trận Giải phóng Thăng Long\n40:00 Một bài thơ của Trần Quang Khải được lưu lại trong mạch kể về …\n44:00 Trong cảnh hư cấu nhìn về những ngày yên hơn\n47:00 Chúng ta vừa nhìn lại chặng phản công Chương Dương và ý nghĩa …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnQuangKhải #PhạmNgũLão #Năm1285",
+ "keywords": [
+  "Trần Quang Khải",
+  "Phạm Ngũ Lão",
+  "Thoát Hoan",
+  "Nguyên Mông lần 2 – Chương Dương",
+  "năm 1285",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 2",
+  "Chương Dương"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnQuangKhải",
+  "#PhạmNgũLão",
+  "#Năm1285"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P27-S01",
+   "title": "Thắng lợi tại Hàm Tử mở ra một chặng mới trong câu chuyện của …"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P27-S02",
+   "title": "Nhiều người biết Phạm Ngũ Lão qua tích truyện người đan sọt …"
+  },
+  {
+   "t": 420.0,
+   "time": "7:00",
+   "scene": "P27-S03",
+   "title": "Hai người thợ trong lớp kể tưởng tượng đang đan một …"
+  },
+  {
+   "t": 600.0,
+   "time": "10:00",
+   "scene": "P27-S04",
+   "title": "Trong ghi chép về Chương Dương và kinh thành"
+  },
+  {
+   "t": 780.0,
+   "time": "13:00",
+   "scene": "P27-S05",
+   "title": "Trận Chương Dương"
+  },
+  {
+   "t": 1620.0,
+   "time": "27:00",
+   "scene": "P27-S06",
+   "title": "Thắng lợi Chương Dương gắn liền với sự thay đổi tình hình ở …"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P27-S07",
+   "title": "Trận Giải phóng Thăng Long"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P27-S08",
+   "title": "Một bài thơ của Trần Quang Khải được lưu lại trong mạch kể về …"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P27-S09",
+   "title": "Trong cảnh hư cấu nhìn về những ngày yên hơn"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P27-S10",
+   "title": "Chúng ta vừa nhìn lại chặng phản công Chương Dương và ý nghĩa …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P27.srt",
+ "caption_language": "vi",
+ "thumbnail": "P27_thumbnail.jpg",
+ "thumbnail_bytes": 161349,
+ "thumbnail_frame_s": 960.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "7 lần giải phóng Thủ đô trong lịch sử dân tộc",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12687/7-lan-giai-phong-thu-djo-trong-lich-su-dan-toc.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Bản kỷ quyển V(b)",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-19"
+  },
+  {
+   "title": "Việt Nam từ cuộc chiến tranh giải phóng dân tộc tới đổi mới và phát triển: Hồ sơ 60 năm",
+   "publisher": "Thư viện Quốc hội (PDF số hóa)",
+   "url": "https://thuvienso.quochoi.vn/bitstream/11742/93980/1/VL00003832_Viet%20Nam%20tu%20cuoc%20chien%20tranh%20giai%20phong%20dan%20toc%20toi%20doi%20moi%20va%20phat%20trien%20Ho%20so%2060%20nam%201945%202005_2005.pdf#page=22"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S45",
+   "S49",
+   "S56"
+  ],
+  "historical_limits": "Tích Phạm Ngũ Lão đan sọt là truyền tụng, không khẳng định chi tiết thương tích hay lời đối đáp; không gán ông chỉ huy trực tiếp Chương Dương. S49 nêu nhiều người tham gia; phim chỉ mô tả ý nghĩa chung, không tái hiện hành vi tấn công, thời điểm hay vị trí quân. T43 là câu chuyện lấy lại kinh thành; hai vua về kinh là mốc sau các diễn biến khác, dùng hậu cảnh nhìn trước, có thẻ niên biểu. Paraphrase thơ Quang Khải, không tự tạo bản cổ.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

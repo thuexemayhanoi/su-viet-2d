@@ -1,0 +1,152 @@
+{
+ "film_id": "P22",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 1 – Đông Bộ Đầu | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 89,
+ "description": "Nguyên Mông lần 1 – Đông Bộ Đầu. Sau Bình Lệ Nguyên, cuộc kháng chiến 1258 tiếp tục. Đông Bộ Đầu gắn với phản công và việc lấy lại Thăng Long.\n\nChương:\n0:00 Thăng Long vẫn đứng bên dòng sông\n4:00 Hư cấu: Bên một bến nước tượng trưng\n8:00 Trong những câu chuyện về nhà Trần\n12:00 Đông Bộ Đầu là một tên gắn với sông Hồng và với lịch sử kinh …\n15:00 Chiến tranh làm gián đoạn đời sống\n19:00 Hư cấu: Chiếc cửa chưa hoàn thiện đã trở thành một câu hỏi của …\n23:00 Các ghi chép lịch sử gắn Trần Thái Tông và thái tử Trần Hoảng …\n26:00 Trận Đông Bộ Đầu\n38:00 Cuộc kháng chiến lần thứ nhất kết thúc với việc quân Mông Cổ …\n42:00 Một ngày trở lại, căn xưởng tưởng tượng có ánh sáng qua …\n46:00 Năm 1258 không phải chương cuối của cuộc đối đầu giữa Đại Việt …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Nguyên sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnTháiTông #TrầnThủĐộ #Năm1258",
+ "keywords": [
+  "Trần Thái Tông",
+  "Trần Thủ Độ",
+  "Ngột Lương Hợp Thai",
+  "Nguyên Mông lần 1 – Đông Bộ Đầu",
+  "năm 1258",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 1",
+  "Đông Bộ Đầu"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnTháiTông",
+  "#TrầnThủĐộ",
+  "#Năm1258"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P22-S01",
+   "title": "Thăng Long vẫn đứng bên dòng sông"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P22-S02",
+   "title": "Hư cấu: Bên một bến nước tượng trưng"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P22-S03",
+   "title": "Trong những câu chuyện về nhà Trần"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P22-S04",
+   "title": "Đông Bộ Đầu là một tên gắn với sông Hồng và với lịch sử kinh …"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P22-S05",
+   "title": "Chiến tranh làm gián đoạn đời sống"
+  },
+  {
+   "t": 1140.0,
+   "time": "19:00",
+   "scene": "P22-S06",
+   "title": "Hư cấu: Chiếc cửa chưa hoàn thiện đã trở thành một câu hỏi của …"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P22-S07",
+   "title": "Các ghi chép lịch sử gắn Trần Thái Tông và thái tử Trần Hoảng …"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P22-S08",
+   "title": "Trận Đông Bộ Đầu"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P22-S09",
+   "title": "Cuộc kháng chiến lần thứ nhất kết thúc với việc quân Mông Cổ …"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P22-S10",
+   "title": "Một ngày trở lại, căn xưởng tưởng tượng có ánh sáng qua …"
+  },
+  {
+   "t": 2760.0,
+   "time": "46:00",
+   "scene": "P22-S11",
+   "title": "Năm 1258 không phải chương cuối của cuộc đối đầu giữa Đại Việt …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P22.srt",
+ "caption_language": "vi",
+ "thumbnail": "P22_thumbnail.jpg",
+ "thumbnail_bytes": 128214,
+ "thumbnail_frame_s": 1680.5,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Từ Bình Lệ Nguyên đến Đông Bộ Đầu",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/11373/tu-binh-le-nguyen-djen-djong-bo-djau.html"
+  },
+  {
+   "title": "7 lần giải phóng Thủ đô trong lịch sử dân tộc",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12687/7-lan-giai-phong-thu-djo-trong-lich-su-dan-toc.html"
+  },
+  {
+   "title": "Nơi gắn liền với chiến công hiển hách của nhà Trần",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/66125/noi-gan-lien-voi-chien-cong-hien-hach-cua-nha-tran.html"
+  },
+  {
+   "title": "Danh tướng Lê Tần - lùi để tiến và chiến thắng!",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/8279/danh-tuong-le-tan-lui-dje-tien-va-chien-thang.html"
+  },
+  {
+   "title": "Chùa Hoè Nhai và địa danh Đông Bộ Đầu",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/68455/chua-hoe-nhai-va-djia-danh-djong-bo-djau-noi-ghi-dau-mot-chien-cong-lay-lung-cua-quan-dan-nha-tran.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S44",
+   "S45",
+   "S46",
+   "S47",
+   "S48"
+  ],
+  "historical_limits": "Không dùng hình chùa Hòe Nhai ngày nay như kiến trúc thật 1258. Lời Trần Thủ Độ chỉ diễn giải ý nghĩa theo sử chép, không tái tạo cuộc vấn đáp. K15/K16 cần bỏ chi tiết sai niên đại. Không kể vị trí, thời điểm trong ngày, đường đi hoặc phương thức tấn công.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

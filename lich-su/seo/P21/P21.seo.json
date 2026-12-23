@@ -1,0 +1,141 @@
+{
+ "film_id": "P21",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 1 – Bình Lệ Nguyên | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 92,
+ "description": "Nguyên Mông lần 1 – Bình Lệ Nguyên. Năm 1257–1258, Đại Việt dưới triều Trần Thái Tông đối diện sức ép của đế quốc Mông Cổ. Cuộc chiến lần thứ nhất bắt đầu; Bình Lệ Nguyên là thử thách lớn của triều Trần.\n\nChương:\n0:00 Thế kỷ mười ba chứng kiến sự thay đổi lớn của thế giới\n4:00 Ở một góc kinh thành tưởng tượng\n8:00 Triều Trần có vua Trần Thái Tông\n12:00 Hư cấu: Tin tức về những biến động ngoài kinh thành đến với …\n15:00 Bình Lệ Nguyên là một địa danh nổi bật trong cuộc kháng chiến …\n19:00 Trận Bình Lệ Nguyên\n33:00 Cuộc đối đầu tại Bình Lệ Nguyên kết thúc với sự bất lợi cho …\n37:00 Sau Bình Lệ Nguyên, Thăng Long đi vào một giai đoạn rất khó khăn\n41:00 Ở bên dòng nước của lớp truyện hư cấu, người trẻ mở túi\n46:00 Bình Lệ Nguyên thường được nhắc khi nhìn lại một bước ngoặt khó …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Nguyên sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnTháiTông #LêPhụTrần #Năm1257",
+ "keywords": [
+  "Trần Thái Tông",
+  "Lê Phụ Trần",
+  "Ngột Lương Hợp Thai",
+  "A Truật",
+  "Nguyên Mông lần 1 – Bình Lệ Nguyên",
+  "năm 1257–1258",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 1",
+  "Bình Lệ Nguyên"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnTháiTông",
+  "#LêPhụTrần",
+  "#Năm1257"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P21-S01",
+   "title": "Thế kỷ mười ba chứng kiến sự thay đổi lớn của thế giới"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P21-S02",
+   "title": "Ở một góc kinh thành tưởng tượng"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P21-S03",
+   "title": "Triều Trần có vua Trần Thái Tông"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P21-S04",
+   "title": "Hư cấu: Tin tức về những biến động ngoài kinh thành đến với …"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P21-S05",
+   "title": "Bình Lệ Nguyên là một địa danh nổi bật trong cuộc kháng chiến …"
+  },
+  {
+   "t": 1140.0,
+   "time": "19:00",
+   "scene": "P21-S06",
+   "title": "Trận Bình Lệ Nguyên"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P21-S07",
+   "title": "Cuộc đối đầu tại Bình Lệ Nguyên kết thúc với sự bất lợi cho …"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P21-S08",
+   "title": "Sau Bình Lệ Nguyên, Thăng Long đi vào một giai đoạn rất khó khăn"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P21-S09",
+   "title": "Ở bên dòng nước của lớp truyện hư cấu, người trẻ mở túi"
+  },
+  {
+   "t": 2760.0,
+   "time": "46:00",
+   "scene": "P21-S10",
+   "title": "Bình Lệ Nguyên thường được nhắc khi nhìn lại một bước ngoặt khó …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P21.srt",
+ "caption_language": "vi",
+ "thumbnail": "P21_thumbnail.jpg",
+ "thumbnail_bytes": 140461,
+ "thumbnail_frame_s": 1200.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Từ Bình Lệ Nguyên đến Đông Bộ Đầu",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/11373/tu-binh-le-nguyen-djen-djong-bo-djau.html"
+  },
+  {
+   "title": "7 lần giải phóng Thủ đô trong lịch sử dân tộc",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12687/7-lan-giai-phong-thu-djo-trong-lich-su-dan-toc.html"
+  },
+  {
+   "title": "Nơi gắn liền với chiến công hiển hách của nhà Trần",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/66125/noi-gan-lien-voi-chien-cong-hien-hach-cua-nha-tran.html"
+  },
+  {
+   "title": "Danh tướng Lê Tần - lùi để tiến và chiến thắng!",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/8279/danh-tuong-le-tan-lui-dje-tien-va-chien-thang.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S44",
+   "S45",
+   "S46",
+   "S47"
+  ],
+  "historical_limits": "Chỉ gọi lực lượng Mông Cổ trong 1258: triều Nguyên được lập sau đó. Lê Phụ Trần còn được nhắc bằng tên Lê Tần ở chặng này. Không xác quyết quân số, chi tiết đối đầu hay diện mạo lãnh thổ, người và thành. Không dựng nội tâm/đối thoại thật của người lịch sử.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

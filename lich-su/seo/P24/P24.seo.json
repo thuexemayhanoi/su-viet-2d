@@ -1,0 +1,139 @@
+{
+ "film_id": "P24",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 2 – Vạn Kiếp rút lui | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 94,
+ "description": "Nguyên Mông lần 2 – Vạn Kiếp rút lui. Đầu 1285, quân Nguyên xâm lược Đại Việt. Nội Bàng và Vạn Kiếp gắn với giai đoạn quân Trần gặp bất lợi, nhưng vẫn duy trì cuộc kháng chiến.\n\nChương:\n0:00 Năm 1285 mở ra một cuộc thử thách mới đối với nhà Trần\n4:00 Các ghi chép về cuộc xâm lược lần thứ hai nhắc đến Thoát Hoan\n8:00 Hư cấu: Hai người lính không tên ngồi bên một mảnh giấy nhỏ\n12:00 Nội Bàng xuất hiện trong những ghi chép về giai đoạn đầu cuộc …\n16:00 Trận Ải Nội Bàng\n28:00 Sau Nội Bàng, Vạn Kiếp trở thành một địa danh nổi bật trong …\n32:00 Hư cấu: Người lính trẻ tiếp tục tập viết\n35:00 Rút lui Vạn Kiếp\n43:00 Vạn Kiếp năm 1285 là một chặng khó khăn của Đại Việt\n47:00 Hư cấu: Bức thư vẫn chưa được gửi\n51:00 Trong các sự kiện tiếp theo, kinh thành Thăng Long sẽ trở lại …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Nguyên sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnHưngĐạo #Năm1285",
+ "keywords": [
+  "Trần Hưng Đạo",
+  "Thoát Hoan",
+  "Toa Đô",
+  "Nguyên Mông lần 2 – Vạn Kiếp rút lui",
+  "năm 1285",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 2",
+  "Vạn Kiếp rút lui"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnHưngĐạo",
+  "#Năm1285"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P24-S01",
+   "title": "Năm 1285 mở ra một cuộc thử thách mới đối với nhà Trần"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P24-S02",
+   "title": "Các ghi chép về cuộc xâm lược lần thứ hai nhắc đến Thoát Hoan"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P24-S03",
+   "title": "Hư cấu: Hai người lính không tên ngồi bên một mảnh giấy nhỏ"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P24-S04",
+   "title": "Nội Bàng xuất hiện trong những ghi chép về giai đoạn đầu cuộc …"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P24-S05",
+   "title": "Trận Ải Nội Bàng"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P24-S06",
+   "title": "Sau Nội Bàng, Vạn Kiếp trở thành một địa danh nổi bật trong …"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P24-S07",
+   "title": "Hư cấu: Người lính trẻ tiếp tục tập viết"
+  },
+  {
+   "t": 2100.0,
+   "time": "35:00",
+   "scene": "P24-S08",
+   "title": "Rút lui Vạn Kiếp"
+  },
+  {
+   "t": 2580.0,
+   "time": "43:00",
+   "scene": "P24-S09",
+   "title": "Vạn Kiếp năm 1285 là một chặng khó khăn của Đại Việt"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P24-S10",
+   "title": "Hư cấu: Bức thư vẫn chưa được gửi"
+  },
+  {
+   "t": 3060.0,
+   "time": "51:00",
+   "scene": "P24-S11",
+   "title": "Trong các sự kiện tiếp theo, kinh thành Thăng Long sẽ trở lại …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P24.srt",
+ "caption_language": "vi",
+ "thumbnail": "P24_thumbnail.jpg",
+ "thumbnail_bytes": 152048,
+ "thumbnail_frame_s": 1020.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, Bản kỷ quyển V(b)",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-19"
+  },
+  {
+   "title": "Lịch sử Việt Nam - tập 2, thời Trần",
+   "publisher": "Thư viện tỉnh Quảng Ngãi (PDF số hóa)",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=64"
+  },
+  {
+   "title": "Trạng nguyên Bạch Liêu",
+   "publisher": "Báo Quân đội nhân dân (bài nghiên cứu/giới thiệu)",
+   "url": "https://sknc.qdnd.vn/chuyen-xua-nay/trang-nguyen-bach-lieu-501639"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S49",
+   "S52",
+   "S53"
+  ],
+  "historical_limits": "Không tái hiện giờ, cửa ải chính xác, đường đi, thế bố trí, chiến thuật hay thương vong. Không đặt lời sử chép của Trần Quốc Tuấn vào cuộc hội thoại giả; không gán Thoát Hoan trực tiếp mọi diễn biến khi Toàn thư phân biệt vai trò Ô Mã Nhi. BC40/BC41 chỉ minh họa địa danh; không dùng kiến trúc địa phương hiện đại như phục dựng thật.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

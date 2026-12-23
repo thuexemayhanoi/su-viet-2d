@@ -1,0 +1,150 @@
+{
+ "film_id": "P13",
+ "series": "Sử Việt 2D",
+ "part": "Phần 2 – Giành lại độc lập",
+ "title": "Ngô Quyền III – Bạch Đằng 938 | Phần 2 – Giành lại độc lập | Sử Việt 2D",
+ "title_len": 71,
+ "description": "Ngô Quyền III – Bạch Đằng 938. Cuộc chiến Bạch Đằng 938 giữa lực lượng Ngô Quyền và Nam Hán diễn ra sau biến cố 937–938 ở Đại La. Sử ghi thắng lợi, Lưu Hoằng Tháo mất và năm 939 Ngô Quyền xưng vương, định đô Cổ Loa.\n\nChương:\n0:00 Gió sông thổi qua một cửa nước rộng\n4:00 Hư cấu: Hai người ngồi nghỉ bên mặt nước phản sáng\n8:00 Tên Ngô Quyền hiện lên trên nền chữ sử\n12:00 Trên màn hiện lên tên Lưu Hoằng Tháo và triều Nam Hán\n16:00 Trận Bạch Đằng 938\n38:00 Khi con nước rút hẳn, mặt sông trở lại lặng lẽ\n42:00 Hư cấu: Với người dân hai bờ, chiến thắng trước hết là những …\n46:00 Dòng sông Bạch Đằng lặng dần sau trận đánh\n50:00 Hư cấu: Thoại trên là sáng tác\n54:00 Câu chuyện khép lại bằng một dòng thời gian dài\n58:00 Sau chiến thắng Bạch Đằng, năm 939\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Tân Ngũ Đại sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #NgôQuyền #Năm938",
+ "keywords": [
+  "Ngô Quyền",
+  "Lưu Hoằng Tháo",
+  "Ngô Quyền III – Bạch Đằng 938",
+  "năm 938",
+  "Phần 2 – Giành lại độc lập",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Ngô Quyền III",
+  "Bạch Đằng 938"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#NgôQuyền",
+  "#Năm938"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P13-S01",
+   "title": "Gió sông thổi qua một cửa nước rộng"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P13-S02",
+   "title": "Hư cấu: Hai người ngồi nghỉ bên mặt nước phản sáng"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P13-S03",
+   "title": "Tên Ngô Quyền hiện lên trên nền chữ sử"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P13-S04",
+   "title": "Trên màn hiện lên tên Lưu Hoằng Tháo và triều Nam Hán"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P13-S05",
+   "title": "Trận Bạch Đằng 938"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P13-S06",
+   "title": "Khi con nước rút hẳn, mặt sông trở lại lặng lẽ"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P13-S07",
+   "title": "Hư cấu: Với người dân hai bờ, chiến thắng trước hết là những …"
+  },
+  {
+   "t": 2760.0,
+   "time": "46:00",
+   "scene": "P13-S08",
+   "title": "Dòng sông Bạch Đằng lặng dần sau trận đánh"
+  },
+  {
+   "t": 3000.0,
+   "time": "50:00",
+   "scene": "P13-S09",
+   "title": "Hư cấu: Thoại trên là sáng tác"
+  },
+  {
+   "t": 3240.0,
+   "time": "54:00",
+   "scene": "P13-S10",
+   "title": "Câu chuyện khép lại bằng một dòng thời gian dài"
+  },
+  {
+   "t": 3480.0,
+   "time": "58:00",
+   "scene": "P13-S11",
+   "title": "Sau chiến thắng Bạch Đằng, năm 939"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P13.srt",
+ "caption_language": "vi",
+ "thumbnail": "P13_thumbnail.jpg",
+ "thumbnail_bytes": 157536,
+ "thumbnail_frame_s": 1095.0,
+ "duration_s": 3600.0,
+ "matrix_minutes": 60,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư/Tập II/Cuốn thứ năm/Đời Nam Bắc phân tranh",
+   "publisher": "Bản số hóa Wikisource",
+   "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_n%C4%83m/%C4%90%E1%BB%9Di_Nam_B%E1%BA%AFc_ph%C3%A2n_tranh"
+  },
+  {
+   "title": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+  },
+  {
+   "title": "10 trận thủy chiến kinh điển trong sử Việt (1)",
+   "publisher": "Bảo tàng Lịch sử quốc gia (tổng hợp)",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/14277/10-tran-thuy-chien-kinh-djien-trong-su-viet-1.html"
+  },
+  {
+   "title": "Lễ kỷ niệm 1080 năm Ngô Quyền xưng vương, định đô tại Cổ Loa",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3091/70738/le-ky-niem-1080-nam-ngo-quyen-xung-vuong-djinh-djo-tai-co-loa-939-2019.html"
+  },
+  {
+   "title": "Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S14",
+   "S15",
+   "S24",
+   "S29",
+   "S59"
+  ],
+  "historical_limits": "Trình tự kế cọc – nhử khi triều lên – đánh khi triều rút kể theo Toàn thư (S14) qua T21; không phục dựng vị trí, số lượng cọc, giờ triều, số quân, thương vong cụ thể hay cách Lưu Hoằng Tháo chết (Toàn thư: bị bắt và giết; Cương mục: chết đuối). Không xác nhận khu vực bãi cọc khảo cổ 1288 thuộc 938, không dựng ý nghĩ phía Nam Hán. Không xem câu nói nhân vật là trích lịch sử; NV057/NV058 hư cấu. Cổ Loa 939 dùng BC23 minh họa, không khẳng định kiến trúc nguyên trạng.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

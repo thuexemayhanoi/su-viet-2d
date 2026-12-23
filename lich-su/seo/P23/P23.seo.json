@@ -1,0 +1,143 @@
+{
+ "film_id": "P23",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 2 – Bình Than, Diên Hồng | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 98,
+ "description": "Nguyên Mông lần 2 – Bình Than, Diên Hồng. Từ 1282 đến cuối 1284, nhà Trần chuẩn bị trước nguy cơ nhà Nguyên xâm lược. Bình Than và Diên Hồng thể hiện hai phạm vi khác nhau của sự tham gia việc nước; năm 1283 Trần Quốc Tuấn được tiến phong Quốc công Tiết chế, năm 1284 có cuộc duyệt binh lớn.\n\nChương:\n0:00 Sau năm 1258, nhà Trần có thêm thời gian xây dựng đất nước\n4:00 Ở một hiên nhà tưởng tượng\n8:00 Năm 1282, hội nghị Bình Than là một mốc trong quá trình chuẩn …\n12:00 Nhắc tới Bình Than, nhiều người nhớ ngay câu chuyện Trần Quốc …\n16:00 Sau Bình Than, quá trình chuẩn bị của nhà Trần tiếp tục\n20:00 Hịch tướng sĩ là tác phẩm nổi tiếng gắn với Trần Quốc Tuấn\n24:00 Đông Bộ Đầu từng xuất hiện trong câu chuyện thắng lợi năm 1258\n27:00 Duyệt binh Đông Bộ Đầu\n33:00 Sử chép rằng cuối năm Giáp Thân\n37:00 Ta trở lại ngôi nhà hư cấu\n41:00 Từ Bình Than đến Diên Hồng, nhà Trần đã trải qua một quá trình …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnNhânTông #TrầnThánhTông #TrầnHưngĐạo #Năm1282",
+ "keywords": [
+  "Trần Nhân Tông",
+  "Trần Thánh Tông",
+  "Trần Hưng Đạo",
+  "Trần Quốc Toản",
+  "Hốt Tất Liệt",
+  "Nguyên Mông lần 2 – Bình Than, Diên Hồng",
+  "năm 1282–1284",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 2",
+  "Bình Than, Diên Hồng"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnNhânTông",
+  "#TrầnThánhTông",
+  "#TrầnHưngĐạo",
+  "#Năm1282"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P23-S01",
+   "title": "Sau năm 1258, nhà Trần có thêm thời gian xây dựng đất nước"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P23-S02",
+   "title": "Ở một hiên nhà tưởng tượng"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P23-S03",
+   "title": "Năm 1282, hội nghị Bình Than là một mốc trong quá trình chuẩn …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P23-S04",
+   "title": "Nhắc tới Bình Than, nhiều người nhớ ngay câu chuyện Trần Quốc …"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P23-S05",
+   "title": "Sau Bình Than, quá trình chuẩn bị của nhà Trần tiếp tục"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P23-S06",
+   "title": "Hịch tướng sĩ là tác phẩm nổi tiếng gắn với Trần Quốc Tuấn"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P23-S07",
+   "title": "Đông Bộ Đầu từng xuất hiện trong câu chuyện thắng lợi năm 1258"
+  },
+  {
+   "t": 1620.0,
+   "time": "27:00",
+   "scene": "P23-S08",
+   "title": "Duyệt binh Đông Bộ Đầu"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P23-S09",
+   "title": "Sử chép rằng cuối năm Giáp Thân"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P23-S10",
+   "title": "Ta trở lại ngôi nhà hư cấu"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P23-S11",
+   "title": "Từ Bình Than đến Diên Hồng, nhà Trần đã trải qua một quá trình …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P23.srt",
+ "caption_language": "vi",
+ "thumbnail": "P23_thumbnail.jpg",
+ "thumbnail_bytes": 130342,
+ "thumbnail_frame_s": 1740.5,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, Bản kỷ quyển V(b)",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-19"
+  },
+  {
+   "title": "Cách tổ chức quân đội nhà Trần giống quân đội La Mã",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/16230/cach-to-chuc-quan-djoi-nha-tran-giong-quan-djoi-la-ma.html"
+  },
+  {
+   "title": "Ý nghĩa chính trị to lớn của Hội nghị Bình Than",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2001/66197/y-nghia-chinh-tri-to-lon-cua-hoi-nghi-binh-than.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S49",
+   "S50",
+   "S51"
+  ],
+  "historical_limits": "S49/S51: Bình Than 1282, tiến phong 1283, duyệt binh Đông Bộ Đầu 1284, Diên Hồng cuối năm âm lịch 1284 (cần thống nhất lịch dương). Không nêu quy mô người dự, khẳng định thiết kế điện, vị trí cụ thể, nguyên văn lời đối đáp hoặc thời điểm Hịch tướng sĩ được đọc. Quả cam của Trần Quốc Toản trình bày như câu chuyện truyền lại, không tái diễn nội tâm. NV107 là vai tập thể vô danh, không đại diện danh sách bô lão thật.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

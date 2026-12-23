@@ -1,0 +1,146 @@
+{
+ "film_id": "P25",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 2 – Ta thà làm quỷ nước Nam | Phần 4 | Sử Việt 2D",
+ "title_len": 65,
+ "description": "Nguyên Mông lần 2 – Ta thà làm quỷ nước Nam. Kháng chiến 1285 đi qua giai đoạn khó khăn: kinh thành chịu chiếm đóng; sử ghi các trường hợp đầu hàng và câu chuyện Trần Bình Trọng không khuất phục tại Đà Mạc/Thiên Mạc.\n\nChương:\n0:00 Thăng Long năm 1285 lại đi vào một giai đoạn khó khăn\n4:00 Hư cấu: Bức thư từ chặng trước vẫn nằm trong nếp khăn\n8:00 Sử sách ghi nhận trong giai đoạn khó khăn năm 1285 có những …\n12:00 Trong những ghi chép về Trần Bình Trọng\n16:00 Một câu nói gắn với Trần Bình Trọng đã trở nên rất nổi tiếng …\n20:00 Trong câu chuyện hư cấu của hai người lính\n23:00 Trận Thiên Mạc\n33:00 Sử ghi Trần Bình Trọng qua đời trong cuộc kháng chiến năm 1285\n37:00 Thăng Long vườn không\n42:00 Kinh thành chịu chiếm đóng là biến cố lớn\n46:00 Hư cấu: Người lính trẻ mở bức thư lần cuối trong chương này\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnBìnhTrọng #TrầnNhânTông #Năm1285",
+ "keywords": [
+  "Trần Bình Trọng",
+  "Trần Nhân Tông",
+  "Thoát Hoan",
+  "Nguyên Mông lần 2 – Ta thà làm quỷ nước Nam",
+  "năm 1285",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 2",
+  "Ta thà làm quỷ nước Nam"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnBìnhTrọng",
+  "#TrầnNhânTông",
+  "#Năm1285"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P25-S01",
+   "title": "Thăng Long năm 1285 lại đi vào một giai đoạn khó khăn"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P25-S02",
+   "title": "Hư cấu: Bức thư từ chặng trước vẫn nằm trong nếp khăn"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P25-S03",
+   "title": "Sử sách ghi nhận trong giai đoạn khó khăn năm 1285 có những …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P25-S04",
+   "title": "Trong những ghi chép về Trần Bình Trọng"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P25-S05",
+   "title": "Một câu nói gắn với Trần Bình Trọng đã trở nên rất nổi tiếng …"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P25-S06",
+   "title": "Trong câu chuyện hư cấu của hai người lính"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P25-S07",
+   "title": "Trận Thiên Mạc"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P25-S08",
+   "title": "Sử ghi Trần Bình Trọng qua đời trong cuộc kháng chiến năm 1285"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P25-S09",
+   "title": "Thăng Long vườn không"
+  },
+  {
+   "t": 2520.0,
+   "time": "42:00",
+   "scene": "P25-S10",
+   "title": "Kinh thành chịu chiếm đóng là biến cố lớn"
+  },
+  {
+   "t": 2760.0,
+   "time": "46:00",
+   "scene": "P25-S11",
+   "title": "Hư cấu: Người lính trẻ mở bức thư lần cuối trong chương này"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P25.srt",
+ "caption_language": "vi",
+ "thumbnail": "P25_thumbnail.jpg",
+ "thumbnail_bytes": 167348,
+ "thumbnail_frame_s": 1440.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "7 lần giải phóng Thủ đô trong lịch sử dân tộc",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12687/7-lan-giai-phong-thu-djo-trong-lich-su-dan-toc.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Bản kỷ quyển V(b)",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-19"
+  },
+  {
+   "title": "Lịch sử Việt Nam - tập 2, thời Trần",
+   "publisher": "Thư viện tỉnh Quảng Ngãi (PDF số hóa)",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=64"
+  },
+  {
+   "title": "Chuyện chồng và con của Lý Chiêu Hoàng",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/12350/chuyen-chong-va-con-cua-ly-chieu-hoang.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S45",
+   "S49",
+   "S52",
+   "S54"
+  ],
+  "historical_limits": "Toàn thư bản dịch được dùng ghi 'ma nước Nam', còn tựa Bible dùng 'quỷ nước Nam'; không sửa tựa, ghi dị bản, không dùng câu như lời thu âm thật. Không dựng cảnh hành vi sát hại, bị bắt, nội tâm hay lời cuối tưởng tượng của người thật; không xác quyết huyết thống Trần Bình Trọng. Trần Kiện và Trần Ích Tắc đầu hàng trong các chặng khác nhau, không ghép thành một cảnh. Không kể biện pháp quân sự hoặc hậu cần cụ thể.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

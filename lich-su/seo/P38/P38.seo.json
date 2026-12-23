@@ -1,0 +1,130 @@
+{
+ "film_id": "P38",
+ "series": "Sử Việt 2D",
+ "part": "Phần 6 – Khởi nghĩa Lam Sơn",
+ "title": "Lam Sơn III – Những ngày Chí Linh | Phần 6 – Khởi nghĩa Lam Sơn | Sử Việt 2D",
+ "title_len": 76,
+ "description": "Lam Sơn III – Những ngày Chí Linh. 1420–1423: Lam Sơn còn nhiều khó khăn, các sự kiện 1421–1422 được kể thành một chặng tổng hợp. Lê Thạch mất năm 1421; giai đoạn hòa hoãn năm 1423 là một khoảng chuyển, không phải hòa bình kết thúc chiến tranh.\n\nChương:\n0:00 Những năm đầu Lam Sơn kéo dài hơn một câu chuyện về một trận …\n3:00 Hư cấu: Chiếc bát sứt vẫn ở cạnh giá gỗ\n6:00 Lê Thạch là một trong những người đã xuất hiện ở buổi đầu Lam …\n9:00 Hư cấu: Trong lớp truyện, người em hỏi về một người quen từng …\n12:00 Những ghi chép về các năm 1421\n15:00 Trận trên núi Chí Linh\n23:00 Những khó khăn về lương thực, sự mệt mỏi và mất mát là nội dung …\n26:00 Hư cấu: Hai anh em ngồi lại bên bàn\n30:00 Sau nhiều năm gian nan, năm 1423 có một giai đoạn hòa hoãn giữa …\n33:00 Hư cấu: Buổi sáng trong lớp truyện\n36:00 Từ những năm khó khăn ở Chí Linh đến khoảng hòa hoãn năm 1423\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Lam Sơn thực lục; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LêLợi #LêSát #LêThạch #Năm1420",
+ "keywords": [
+  "Lê Lợi",
+  "Lê Sát",
+  "Lê Thạch",
+  "Quân Minh",
+  "Lam Sơn III – Những ngày Chí Linh",
+  "năm 1420–1423",
+  "Phần 6 – Khởi nghĩa Lam Sơn",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lam Sơn III",
+  "Những ngày Chí Linh"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LêLợi",
+  "#LêSát",
+  "#LêThạch",
+  "#Năm1420"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P38-S01",
+   "title": "Những năm đầu Lam Sơn kéo dài hơn một câu chuyện về một trận …"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P38-S02",
+   "title": "Hư cấu: Chiếc bát sứt vẫn ở cạnh giá gỗ"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P38-S03",
+   "title": "Lê Thạch là một trong những người đã xuất hiện ở buổi đầu Lam …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P38-S04",
+   "title": "Hư cấu: Trong lớp truyện, người em hỏi về một người quen từng …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P38-S05",
+   "title": "Những ghi chép về các năm 1421"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P38-S06",
+   "title": "Trận trên núi Chí Linh"
+  },
+  {
+   "t": 1380.0,
+   "time": "23:00",
+   "scene": "P38-S07",
+   "title": "Những khó khăn về lương thực, sự mệt mỏi và mất mát là nội dung …"
+  },
+  {
+   "t": 1560.0,
+   "time": "26:00",
+   "scene": "P38-S08",
+   "title": "Hư cấu: Hai anh em ngồi lại bên bàn"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P38-S09",
+   "title": "Sau nhiều năm gian nan, năm 1423 có một giai đoạn hòa hoãn giữa …"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P38-S10",
+   "title": "Hư cấu: Buổi sáng trong lớp truyện"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P38-S11",
+   "title": "Từ những năm khó khăn ở Chí Linh đến khoảng hòa hoãn năm 1423"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P38.srt",
+ "caption_language": "vi",
+ "thumbnail": "P38_thumbnail.jpg",
+ "thumbnail_bytes": 98511,
+ "thumbnail_frame_s": 960.0,
+ "duration_s": 2400.0,
+ "matrix_minutes": 40,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 26 Lê Thái Tổ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-26"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S64"
+  ],
+  "historical_limits": "T59 không phải một trận tại một thời điểm/vị trí duy nhất. Không xác quyết ba lần lên Chí Linh trong đúng giai đoạn này; quan hệ với Ai Lao biến động theo nguồn, không khái quát xung đột thành đặc tính dân tộc. Lê Thạch được ghi mất năm 1421, không dựng chi tiết thương tích. Không tái hiện chiến thuật, vũ khí hoặc cách giải quyết thiếu lương; chỉ mô tả hậu quả. Hai anh em gốm nối P36 là nhân vật hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

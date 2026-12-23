@@ -1,0 +1,136 @@
+{
+ "film_id": "P29",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 3 – Vân Đồn | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 85,
+ "description": "Nguyên Mông lần 3 – Vân Đồn. Cuộc xâm lược lần thứ ba của nhà Nguyên (1287–1288) diễn ra trong bối cảnh sau hai lần thất bại. Vân Đồn là vùng thương cảng, nơi thắng lợi của lực lượng Trần Khánh Dư đối với đoàn vận tải góp phần tạo tình thế khó khăn cho quân Nguyên.\n\nChương:\n0:00 Biển ở Đông Bắc Đại Việt nối các vùng đất với nhau\n4:00 Bên một quầy hàng tưởng tượng\n8:00 Trong những ghi chép về cuộc kháng chiến lần thứ ba\n12:00 Các tài liệu về Vân Đồn cho biết giai đoạn đầu không thuận lợi …\n16:00 Trận Vân Đồn\n32:00 Thắng lợi ở Vân Đồn làm tăng khó khăn cho lực lượng xâm lược …\n36:00 Quầy hàng tưởng tượng hiện lại\n39:00 Chúng ta tạm quay lại cuối năm 1287\n43:00 Trận Vạn Kiếp 1287\n51:00 Trở lại mạch lịch sử chính, cuộc kháng chiến lần thứ ba vẫn còn …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư; Nguyên sử.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnKhánhDư #TrầnHưngĐạo #Năm1287",
+ "keywords": [
+  "Trần Khánh Dư",
+  "Trần Hưng Đạo",
+  "Thoát Hoan",
+  "Ô Mã Nhi",
+  "Trương Văn Hổ",
+  "Nguyên Mông lần 3 – Vân Đồn",
+  "năm 1287–1288",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 3",
+  "Vân Đồn"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnKhánhDư",
+  "#TrầnHưngĐạo",
+  "#Năm1287"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P29-S01",
+   "title": "Biển ở Đông Bắc Đại Việt nối các vùng đất với nhau"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P29-S02",
+   "title": "Bên một quầy hàng tưởng tượng"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P29-S03",
+   "title": "Trong những ghi chép về cuộc kháng chiến lần thứ ba"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P29-S04",
+   "title": "Các tài liệu về Vân Đồn cho biết giai đoạn đầu không thuận lợi …"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P29-S05",
+   "title": "Trận Vân Đồn"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P29-S06",
+   "title": "Thắng lợi ở Vân Đồn làm tăng khó khăn cho lực lượng xâm lược …"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P29-S07",
+   "title": "Quầy hàng tưởng tượng hiện lại"
+  },
+  {
+   "t": 2340.0,
+   "time": "39:00",
+   "scene": "P29-S08",
+   "title": "Chúng ta tạm quay lại cuối năm 1287"
+  },
+  {
+   "t": 2580.0,
+   "time": "43:00",
+   "scene": "P29-S09",
+   "title": "Trận Vạn Kiếp 1287"
+  },
+  {
+   "t": 3060.0,
+   "time": "51:00",
+   "scene": "P29-S10",
+   "title": "Trở lại mạch lịch sử chính, cuộc kháng chiến lần thứ ba vẫn còn …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P29.srt",
+ "caption_language": "vi",
+ "thumbnail": "P29_thumbnail.jpg",
+ "thumbnail_bytes": 116720,
+ "thumbnail_frame_s": 1140.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, Bản kỷ quyển V(b)",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-19"
+  },
+  {
+   "title": "Việt Nam từ cuộc chiến tranh giải phóng dân tộc tới đổi mới và phát triển: Hồ sơ 60 năm",
+   "publisher": "Thư viện Quốc hội (PDF số hóa)",
+   "url": "https://thuvienso.quochoi.vn/bitstream/11742/93980/1/VL00003832_Viet%20Nam%20tu%20cuoc%20chien%20tranh%20giai%20phong%20dan%20toc%20toi%20doi%20moi%20va%20phat%20trien%20Ho%20so%2060%20nam%201945%202005_2005.pdf#page=22"
+  },
+  {
+   "title": "Kỷ niệm chiến thắng quân Nguyên-Mông lần thứ ba",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3097/15641/ky-niem-726-nam-1288-2014-chien-thang-quan-nguyen-mong-lan-thu-3.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S49",
+   "S56",
+   "S57"
+  ],
+  "historical_limits": "Không gán nội tâm Hốt Tất Liệt/Ô Mã Nhi hoặc dựng lời đối đáp của Trần Khánh Dư. Không kể lịch trình, đường biển, cách đánh, vị trí phục kích, số thuyền, thành phần chi tiết. Không khẳng định Trương Văn Hổ chết. T47 giữ thứ tự Bible sau T46 nhưng là hồi cố cuối 1287, không khẳng định Vạn Kiếp xảy ra sau toàn bộ Vân Đồn. Vịnh/đảo chỉ minh họa, không công bố địa điểm trận.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

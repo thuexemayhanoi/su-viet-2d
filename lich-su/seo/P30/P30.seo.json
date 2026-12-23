@@ -1,0 +1,134 @@
+{
+ "film_id": "P30",
+ "series": "Sử Việt 2D",
+ "part": "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+ "title": "Nguyên Mông lần 3 – Thành không, quân đói | Phần 4 – Nhà Trần ba lần chống Nguyên Mông | Sử Việt 2D",
+ "title_len": 99,
+ "description": "Nguyên Mông lần 3 – Thành không, quân đói. Đầu 1288, quân Nguyên chiếm Thăng Long nhưng gặp khó khăn trong việc duy trì chiến tranh. Sự kháng cự của Đại Việt và tác động từ các sự kiện trước góp phần dẫn tới việc nhà Nguyên phải rút quân.\n\nChương:\n0:00 Thăng Long đã xuất hiện trong nhiều chương của bộ phim\n4:00 Ở một căn nhà tưởng tượng, hai người nhìn một chiếc bát …\n8:00 Tựa chương Thành không, quân đói gợi đến tình hình khó khăn của …\n12:00 Chiêu Lăng là tên gắn với việc an táng vua Trần Thái Tông\n16:00 Cuộc kháng chiến của Đại Việt năm 1288 không thể được hiểu chỉ …\n20:00 Du kích quanh Thăng Long\n28:00 Qua những diễn biến của năm 1288\n32:00 Trong căn nhà tưởng tượng, chiếc bát vẫn còn ở đó\n36:00 Từ Vân Đồn đến Thăng Long, chúng ta đã nhìn thấy nhiều giai …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #TrầnHưngĐạo #TrầnNhânTông #Năm1288",
+ "keywords": [
+  "Trần Hưng Đạo",
+  "Trần Nhân Tông",
+  "Thoát Hoan",
+  "Nguyên Mông lần 3 – Thành không, quân đói",
+  "năm 1288",
+  "Phần 4 – Nhà Trần ba lần chống Nguyên Mông",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Nguyên Mông lần 3",
+  "Thành không, quân đói"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#TrầnHưngĐạo",
+  "#TrầnNhânTông",
+  "#Năm1288"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P30-S01",
+   "title": "Thăng Long đã xuất hiện trong nhiều chương của bộ phim"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P30-S02",
+   "title": "Ở một căn nhà tưởng tượng, hai người nhìn một chiếc bát …"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P30-S03",
+   "title": "Tựa chương Thành không, quân đói gợi đến tình hình khó khăn của …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P30-S04",
+   "title": "Chiêu Lăng là tên gắn với việc an táng vua Trần Thái Tông"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P30-S05",
+   "title": "Cuộc kháng chiến của Đại Việt năm 1288 không thể được hiểu chỉ …"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P30-S06",
+   "title": "Du kích quanh Thăng Long"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P30-S07",
+   "title": "Qua những diễn biến của năm 1288"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P30-S08",
+   "title": "Trong căn nhà tưởng tượng, chiếc bát vẫn còn ở đó"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P30-S09",
+   "title": "Từ Vân Đồn đến Thăng Long, chúng ta đã nhìn thấy nhiều giai …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P30.srt",
+ "caption_language": "vi",
+ "thumbnail": "P30_thumbnail.jpg",
+ "thumbnail_bytes": 156625,
+ "thumbnail_frame_s": 1260.0,
+ "duration_s": 2400.0,
+ "matrix_minutes": 40,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "7 lần giải phóng Thủ đô trong lịch sử dân tộc",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12687/7-lan-giai-phong-thu-djo-trong-lich-su-dan-toc.html"
+  },
+  {
+   "title": "Đại Việt sử ký toàn thư, Bản kỷ quyển V(b)",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-19"
+  },
+  {
+   "title": "Việt Nam từ cuộc chiến tranh giải phóng dân tộc tới đổi mới và phát triển: Hồ sơ 60 năm",
+   "publisher": "Thư viện Quốc hội (PDF số hóa)",
+   "url": "https://thuvienso.quochoi.vn/bitstream/11742/93980/1/VL00003832_Viet%20Nam%20tu%20cuoc%20chien%20tranh%20giai%20phong%20dan%20toc%20toi%20doi%20moi%20va%20phat%20trien%20Ho%20so%2060%20nam%201945%202005_2005.pdf#page=22"
+  },
+  {
+   "title": "Kỷ niệm chiến thắng quân Nguyên-Mông lần thứ ba",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3097/15641/ky-niem-726-nam-1288-2014-chien-thang-quan-nguyen-mong-lan-thu-3.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S45",
+   "S49",
+   "S56",
+   "S57"
+  ],
+  "historical_limits": "S57 hỗ trợ việc chiếm kinh thành và tình thế khó khăn, không mô phỏng phương thức hậu cần/chiến thuật, tuyến đi, thời điểm, vị trí hoặc hành vi bạo lực cụ thể. Chiêu Lăng là địa danh an táng Trần Thái Tông theo S49; chưa xác thực đủ chi tiết phá lăng trong phạm vi nguồn đã đọc, không tái dựng. Không đặt lời lựa chọn chiến trường vào miệng Trần Quốc Tuấn. Không gán nội tâm cho Thoát Hoan.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}
