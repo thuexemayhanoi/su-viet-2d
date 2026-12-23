@@ -1,0 +1,146 @@
+{
+ "film_id": "P47",
+ "series": "Sử Việt 2D",
+ "part": "Phần 7 – Tây Sơn và Quang Trung",
+ "title": "Rạch Gầm – Xoài Mút | Phần 7 – Tây Sơn và Quang Trung | Sử Việt 2D",
+ "title_len": 66,
+ "description": "Rạch Gầm – Xoài Mút. 1784–1785: Nguyễn Ánh cầu viện Xiêm trong cuộc xung đột với Tây Sơn; Gia Định trở thành vùng chịu tác động. Nguyễn Huệ gắn với thắng lợi Rạch Gầm–Xoài Mút năm 1785.\n\nChương:\n0:00 Trong cuộc xung đột với Tây Sơn\n3:00 Hai mẹ con hư cấu sống bằng việc chở hàng ở bến\n6:00 Các tài liệu Việt Nam ghi nhận sự tham gia của lực lượng Xiêm …\n9:00 Hư cấu: Bến ít khách\n12:00 Vùng sông Tiền là bối cảnh của sự kiện năm 1785\n15:00 Trận Rạch Gầm – Xoài Mút\n35:00 Thắng lợi Rạch Gầm, Xoài Mút làm thay đổi tình thế ở Gia Định …\n38:00 Hư cấu: Sau những ngày biến động, hai mẹ con tìm cách tiếp tục …\n41:00 Chặng lịch sử phía nam không tách rời những biến động đang diễn …\n44:00 Hư cấu: Ngày mở hàng tiếp theo, chiếc giỏ đã được buộc chắc\n47:00 Ngày nay Rạch Gầm và Xoài Mút đã trở thành tên gọi thường gặp …\n50:00 Rạch Gầm, Xoài Mút là một chương lớn của Tây Sơn\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Đại Nam thực lục; sử Thái.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #NguyễnHuệ #Năm1784",
+ "keywords": [
+  "Nguyễn Huệ",
+  "Chiêu Tăng",
+  "Chiêu Sương (Xiêm)",
+  "Nguyễn Ánh",
+  "Rạch Gầm – Xoài Mút",
+  "năm 1784–1785",
+  "Phần 7 – Tây Sơn và Quang Trung",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Rạch Gầm",
+  "Xoài Mút"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#NguyễnHuệ",
+  "#Năm1784"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P47-S01",
+   "title": "Trong cuộc xung đột với Tây Sơn"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P47-S02",
+   "title": "Hai mẹ con hư cấu sống bằng việc chở hàng ở bến"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P47-S03",
+   "title": "Các tài liệu Việt Nam ghi nhận sự tham gia của lực lượng Xiêm …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P47-S04",
+   "title": "Hư cấu: Bến ít khách"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P47-S05",
+   "title": "Vùng sông Tiền là bối cảnh của sự kiện năm 1785"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P47-S06",
+   "title": "Trận Rạch Gầm – Xoài Mút"
+  },
+  {
+   "t": 2100.0,
+   "time": "35:00",
+   "scene": "P47-S07",
+   "title": "Thắng lợi Rạch Gầm, Xoài Mút làm thay đổi tình thế ở Gia Định …"
+  },
+  {
+   "t": 2280.0,
+   "time": "38:00",
+   "scene": "P47-S08",
+   "title": "Hư cấu: Sau những ngày biến động, hai mẹ con tìm cách tiếp tục …"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P47-S09",
+   "title": "Chặng lịch sử phía nam không tách rời những biến động đang diễn …"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P47-S10",
+   "title": "Hư cấu: Ngày mở hàng tiếp theo, chiếc giỏ đã được buộc chắc"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P47-S11",
+   "title": "Ngày nay Rạch Gầm và Xoài Mút đã trở thành tên gọi thường gặp …"
+  },
+  {
+   "t": 3000.0,
+   "time": "50:00",
+   "scene": "P47-S12",
+   "title": "Rạch Gầm, Xoài Mút là một chương lớn của Tây Sơn"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P47.srt",
+ "caption_language": "vi",
+ "thumbnail": "P47_thumbnail.jpg",
+ "thumbnail_bytes": 158796,
+ "thumbnail_frame_s": 1080.0,
+ "duration_s": 3300.0,
+ "matrix_minutes": 55,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Nhà Tây Sơn 24 năm 1778–1802, kinh đô Phú Xuân",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+  },
+  {
+   "title": "Di tích lịch sử Rạch Gầm - Xoài Mút",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/1508/48906/di-tich-lich-su-rach-gam-xoai-mut.html"
+  },
+  {
+   "title": "Tuyển tập những năm Tỵ lẫy lừng trong sử Việt",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/13519/tuyen-tap-nhung-nam-ty-lay-lung-trong-su-viet.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S73",
+   "S75",
+   "S76"
+  ],
+  "historical_limits": "S73/S75/S76: dùng kết quả, bối cảnh, địa lý sông Tiền ở mức khái quát; không cung cấp sơ đồ tác chiến, vị trí, phương tiện, số lượng hay thời điểm. Không quy kết cả dân tộc; hai mẹ con vá giỏ là hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

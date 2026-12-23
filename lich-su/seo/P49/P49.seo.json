@@ -1,0 +1,127 @@
+{
+ "film_id": "P49",
+ "series": "Sử Việt 2D",
+ "part": "Phần 7 – Tây Sơn và Quang Trung",
+ "title": "Hà Hồi – Ngọc Hồi | Phần 7 – Tây Sơn và Quang Trung | Sử Việt 2D",
+ "title_len": 64,
+ "description": "Hà Hồi – Ngọc Hồi. Tết Kỷ Dậu 1789: Gián Khẩu, Hà Hồi, Ngọc Hồi thuộc mạch chiến dịch Quang Trung; nối “Quang Trung lên ngôi – Thần tốc” sau các sự kiện cuối 1788.\n\nChương:\n0:00 Bước sang Tết Kỷ Dậu năm 1789\n4:00 Trong câu chuyện hư cấu, đứa con mang tờ lịch mới ra\n8:00 Trận Gián Khẩu\n16:00 Cần giữ rõ Gián Khẩu và Hà Hồi là hai mục trong cùng chiến dịch\n20:00 Trận Hà Hồi\n30:00 Ngọc Hồi là một trọng điểm trong các ghi chép về thắng lợi của …\n34:00 Trận Ngọc Hồi\n56:00 Hư cấu: Người con nghe tin vui từ những người qua đường\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Hoàng Lê nhất thống chí; sử Thanh.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #QuangTrung #Năm1789",
+ "keywords": [
+  "Quang Trung",
+  "Tôn Sĩ Nghị",
+  "Hứa Thế Hanh",
+  "Hà Hồi – Ngọc Hồi",
+  "Tết Kỷ Dậu 1789",
+  "Phần 7 – Tây Sơn và Quang Trung",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Hà Hồi",
+  "Ngọc Hồi"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#QuangTrung",
+  "#Năm1789"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P49-S01",
+   "title": "Bước sang Tết Kỷ Dậu năm 1789"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P49-S02",
+   "title": "Trong câu chuyện hư cấu, đứa con mang tờ lịch mới ra"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P49-S03",
+   "title": "Trận Gián Khẩu"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P49-S04",
+   "title": "Cần giữ rõ Gián Khẩu và Hà Hồi là hai mục trong cùng chiến dịch"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P49-S05",
+   "title": "Trận Hà Hồi"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P49-S06",
+   "title": "Ngọc Hồi là một trọng điểm trong các ghi chép về thắng lợi của …"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P49-S07",
+   "title": "Trận Ngọc Hồi"
+  },
+  {
+   "t": 3360.0,
+   "time": "56:00",
+   "scene": "P49-S08",
+   "title": "Hư cấu: Người con nghe tin vui từ những người qua đường"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P49.srt",
+ "caption_language": "vi",
+ "thumbnail": "P49_thumbnail.jpg",
+ "thumbnail_bytes": 165142,
+ "thumbnail_frame_s": 540.0,
+ "duration_s": 3600.0,
+ "matrix_minutes": 60,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Hoàng Lê nhất thống chí, hồi thứ mười bốn",
+   "publisher": "Thư viện Vinadia (Ngô gia văn phái, bản dịch số hóa)",
+   "url": "https://www.vinadia.org/hoang-le-nhat-thong-chi/ngo-gia-van-phai-hoi-14/"
+  },
+  {
+   "title": "Những chiến thắng nổi tiếng trong lịch sử dân tộc ta (phần 5)",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/nhung-chien-thang-noi-tieng-trong-lich-su-dan-toc-ta-phan-5-.html"
+  },
+  {
+   "title": "Hoàng đế Quang Trung-Nguyễn Huệ đại phá quân xâm lược Mãn Thanh",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/2002/68120/ky-niem-225-nam-1789-2014-hoang-dje-quang-trung-nguyen-hue-djai-pha-quan-xam-luoc-man-thanh.html"
+  },
+  {
+   "title": "Trận Ngọc Hồi - Đống Đa",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài",
+   "url": "https://scov.gov.vn/ban-sac-van-hoa/tu-dien-van-hoa/tran-ngoc-hoi-dong-da.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S77",
+   "S78",
+   "S80",
+   "S81"
+  ],
+  "historical_limits": "S77/S78/S80/S81; không lấy lời thoại văn học làm khẩu cung, không triển khai đội hình, thời điểm tấn công, công cụ, tuyến hoặc trình tự. Gia đình hư cấu P48 trở lại; không gán phản ứng cho mọi cư dân. Không khẳng định danh tính từng vai chỉ bằng Bible.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

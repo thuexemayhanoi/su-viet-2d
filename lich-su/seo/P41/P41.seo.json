@@ -1,0 +1,144 @@
+{
+ "film_id": "P41",
+ "series": "Sử Việt 2D",
+ "part": "Phần 6 – Khởi nghĩa Lam Sơn",
+ "title": "Lam Sơn VI – Ba đạo Bắc tiến | Phần 6 – Khởi nghĩa Lam Sơn | Sử Việt 2D",
+ "title_len": 71,
+ "description": "Lam Sơn VI – Ba đạo Bắc tiến. 1426: Sau bước phát triển ở Nghệ An, Tân Bình và Thuận Hóa, Lam Sơn mở rộng hoạt động ra Bắc. Ninh Kiều là một sự kiện quan trọng của chặng này.\n\nChương:\n0:00 Năm sau, phong trào đi vào giai đoạn mới ở phía Bắc\n3:00 Trong lớp truyện hư cấu, một người dạy chữ đang kê lại …\n6:00 Phạm Văn Xảo, Lý Triện, Đinh Lễ và Lưu Nhân Chú là những cái …\n9:00 Trong buổi học tưởng tượng\n12:00 Ninh Kiều được nhắc đến trong những ghi chép về chặng Lam Sơn …\n15:00 Khi một cuộc khởi nghĩa đi đến chặng rộng lớn hơn\n18:00 Trận Ninh Kiều\n28:00 Sau phần minh họa lịch sử, trở lại lớp hư cấu\n31:00 Những kết quả quân sự trong năm 1426 đi cùng sự thay đổi của …\n34:00 Hư cấu: Buổi học kết thúc\n37:00 Cần ghi nhớ sự khác nhau giữa những kết quả tại một địa danh và …\n40:00 Có thể ghi nhớ một sự kiện bằng tên đất\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Lam Sơn thực lục; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #PhạmVănXảo #LýTriện #ĐinhLễ #Năm1426",
+ "keywords": [
+  "Phạm Văn Xảo",
+  "Lý Triện",
+  "Đinh Lễ",
+  "Lưu Nhân Chú",
+  "Trần Trí",
+  "Phương Chính",
+  "Lam Sơn VI – Ba đạo Bắc tiến",
+  "năm 1426",
+  "Phần 6 – Khởi nghĩa Lam Sơn",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Lam Sơn VI",
+  "Ba đạo Bắc tiến"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#PhạmVănXảo",
+  "#LýTriện",
+  "#ĐinhLễ",
+  "#Năm1426"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P41-S01",
+   "title": "Năm sau, phong trào đi vào giai đoạn mới ở phía Bắc"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P41-S02",
+   "title": "Trong lớp truyện hư cấu, một người dạy chữ đang kê lại …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P41-S03",
+   "title": "Phạm Văn Xảo, Lý Triện, Đinh Lễ và Lưu Nhân Chú là những cái …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P41-S04",
+   "title": "Trong buổi học tưởng tượng"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P41-S05",
+   "title": "Ninh Kiều được nhắc đến trong những ghi chép về chặng Lam Sơn …"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P41-S06",
+   "title": "Khi một cuộc khởi nghĩa đi đến chặng rộng lớn hơn"
+  },
+  {
+   "t": 1080.0,
+   "time": "18:00",
+   "scene": "P41-S07",
+   "title": "Trận Ninh Kiều"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P41-S08",
+   "title": "Sau phần minh họa lịch sử, trở lại lớp hư cấu"
+  },
+  {
+   "t": 1860.0,
+   "time": "31:00",
+   "scene": "P41-S09",
+   "title": "Những kết quả quân sự trong năm 1426 đi cùng sự thay đổi của …"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P41-S10",
+   "title": "Hư cấu: Buổi học kết thúc"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P41-S11",
+   "title": "Cần ghi nhớ sự khác nhau giữa những kết quả tại một địa danh và …"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P41-S12",
+   "title": "Có thể ghi nhớ một sự kiện bằng tên đất"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P41.srt",
+ "caption_language": "vi",
+ "thumbnail": "P41_thumbnail.jpg",
+ "thumbnail_bytes": 161825,
+ "thumbnail_frame_s": 1140.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 26 Lê Thái Tổ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-26"
+  },
+  {
+   "title": "Trận đánh khiến quân tướng phương Bắc tay rụng chân rời",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12052/tran-djanh-khien-quan-tuong-phuong-bac-tay-rung-chan-roi.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S64",
+   "S67"
+  ],
+  "historical_limits": "Ba đạo Bắc tiến chỉ giới thiệu ở cấp niên biểu và kết quả chung, không sơ đồ phân quân, tuyến, cách đánh, vị trí hoặc số lượng. S64 có dạng tên khác Bible; không đặt Đinh Lễ/Nguyễn Xí trực tiếp ở Ninh Kiều khi chưa xác định. Không khẳng định người dân mọi lộ đều có hành động như nhau; người dạy chữ và học trò là hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

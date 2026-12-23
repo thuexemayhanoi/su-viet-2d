@@ -1,0 +1,156 @@
+{
+ "film_id": "P44",
+ "series": "Sử Việt 2D",
+ "part": "Phần 6 – Khởi nghĩa Lam Sơn",
+ "title": "Lam Sơn IX – Chi Lăng | Phần 6 – Khởi nghĩa Lam Sơn | Sử Việt 2D",
+ "title_len": 64,
+ "description": "Lam Sơn IX – Chi Lăng. 1427, sau khi thành Xương Giang bị hạ: Hai lực lượng viện binh nhà Minh gắn với Liễu Thăng và Mộc Thạnh. Chi Lăng là sự kiện đầu chặng Chi Lăng–Xương Giang; Lê Hoa là mạch diễn biến song song.\n\nChương:\n0:00 Đông Quan vẫn chưa ra hàng\n3:00 Các tên Lê Sát, Lưu Nhân Chú và Trần Lựu đã được đặt trong mạch …\n6:00 Trong lớp hồi tưởng hư cấu\n9:00 Chi Lăng là sự kiện quan trọng trong chặng liên quan đến viện …\n12:00 Trận Chi Lăng 1427\n30:00 Trong mạch lịch sử này, Liễu Thăng tử trận gắn với Chi Lăng và …\n33:00 Trận Núi Mã Yên\n41:00 Hư cấu: Trong lớp truyện hậu thế, người trẻ đã nghe một truyền …\n44:00 Bây giờ phim chuyển sang một mạch khác cùng năm: Lê Hoa\n47:00 Trận Lê Hoa\n55:00 Chúng ta đã đi qua Chi Lăng, Mã Yên và phần kết quả ở Lê Hoa\n58:00 Hãy giữ đúng tên đất, đúng mốc năm và nhớ rằng một địa danh có …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Lam Sơn thực lục; Toàn thư.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #LêSát #LưuNhânChú #TrầnLựu #Năm1427",
+ "keywords": [
+  "Lê Sát",
+  "Lưu Nhân Chú",
+  "Trần Lựu",
+  "Lê Văn An",
+  "Liễu Thăng",
+  "Lương Minh",
+  "Lý Khánh",
+  "Mộc Thạnh",
+  "Lam Sơn IX – Chi Lăng",
+  "năm 1427",
+  "Phần 6 – Khởi nghĩa Lam Sơn",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#LêSát",
+  "#LưuNhânChú",
+  "#TrầnLựu",
+  "#Năm1427"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P44-S01",
+   "title": "Đông Quan vẫn chưa ra hàng"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P44-S02",
+   "title": "Các tên Lê Sát, Lưu Nhân Chú và Trần Lựu đã được đặt trong mạch …"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P44-S03",
+   "title": "Trong lớp hồi tưởng hư cấu"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P44-S04",
+   "title": "Chi Lăng là sự kiện quan trọng trong chặng liên quan đến viện …"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P44-S05",
+   "title": "Trận Chi Lăng 1427"
+  },
+  {
+   "t": 1800.0,
+   "time": "30:00",
+   "scene": "P44-S06",
+   "title": "Trong mạch lịch sử này, Liễu Thăng tử trận gắn với Chi Lăng và …"
+  },
+  {
+   "t": 1980.0,
+   "time": "33:00",
+   "scene": "P44-S07",
+   "title": "Trận Núi Mã Yên"
+  },
+  {
+   "t": 2460.0,
+   "time": "41:00",
+   "scene": "P44-S08",
+   "title": "Hư cấu: Trong lớp truyện hậu thế, người trẻ đã nghe một truyền …"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P44-S09",
+   "title": "Bây giờ phim chuyển sang một mạch khác cùng năm: Lê Hoa"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P44-S10",
+   "title": "Trận Lê Hoa"
+  },
+  {
+   "t": 3300.0,
+   "time": "55:00",
+   "scene": "P44-S11",
+   "title": "Chúng ta đã đi qua Chi Lăng, Mã Yên và phần kết quả ở Lê Hoa"
+  },
+  {
+   "t": 3480.0,
+   "time": "58:00",
+   "scene": "P44-S12",
+   "title": "Hãy giữ đúng tên đất, đúng mốc năm và nhớ rằng một địa danh có …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P44.srt",
+ "caption_language": "vi",
+ "thumbnail": "P44_thumbnail.jpg",
+ "thumbnail_bytes": 139202,
+ "thumbnail_frame_s": 900.0,
+ "duration_s": 3600.0,
+ "matrix_minutes": 60,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Đại Việt sử ký toàn thư, chương 26 Lê Thái Tổ",
+   "publisher": "Việt Nam Thư Quán (bản dịch số hóa)",
+   "url": "https://thuvien.vnthuquan.net/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-26"
+  },
+  {
+   "title": "Trận đánh khiến quân tướng phương Bắc tay rụng chân rời",
+   "publisher": "Bảo tàng Lịch sử quốc gia (bài tổng hợp)",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12052/tran-djanh-khien-quan-tuong-phuong-bac-tay-rung-chan-roi.html"
+  },
+  {
+   "title": "Xây dựng di tích văn hóa - tâm linh ở Khu di tích Chi Lăng (Lạng Sơn)",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3096/70755/xay-dung-di-tich-van-hoa-tam-linh-o-khu-di-tich-chi-lang-lang-son-nhin-tu-tin-nguong-tho-cung-danh-nhan-cua-nguoi-viet.html"
+  },
+  {
+   "title": "Việt Nam sử lược, Tự chủ thời đại – Chương XIV. Mười năm đánh quân Tàu",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài (bản số hóa Trần Trọng Kim)",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/tu-chu-thoi-dai-chuong-xiv.-muoi-nam-danh-quan-tau.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S64",
+   "S67",
+   "S70",
+   "S71"
+  ],
+  "historical_limits": "Không tái hiện đường tới, dụ địch, vị trí, hành động, thời điểm cụ thể, trang bị, quân số hay hành vi tử vong. S64/S70/S71: Mã Yên thuộc trận Chi Lăng; Lương Minh mất ở chặng Cần Trạm, không đặt kết quả đó tại Mã Yên. Lê Hoa kết nối T72–73, giữ nhãn song song/nhìn trước. Không khẳng định truyền tích đá Liễu Thăng là hóa thạch lịch sử. Trần Lựu/dạng tên và Lê Khả/Trịnh Khả phải được đối chiếu. Vai kể chuyện hậu thế hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

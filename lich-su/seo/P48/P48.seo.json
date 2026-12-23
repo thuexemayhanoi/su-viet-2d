@@ -1,0 +1,167 @@
+{
+ "film_id": "P48",
+ "series": "Sử Việt 2D",
+ "part": "Phần 7 – Tây Sơn và Quang Trung",
+ "title": "Quang Trung lên ngôi – Thần tốc | Phần 7 – Tây Sơn và Quang Trung | Sử Việt 2D",
+ "title_len": 78,
+ "description": "Quang Trung lên ngôi – Thần tốc. Cuối 1788: biến động Bắc Hà sau các mốc 1786–1788; Lê Chiêu Thống cầu viện Thanh, Ngô Văn Sở và Ngô Thì Nhậm liên quan việc lui Tam Điệp–Biện Sơn. Nguyễn Huệ lên ngôi tại Núi Bân.\n\nChương:\n0:00 Từ Rạch Gầm, Xoài Mút đến năm 1788 có nhiều biến động quan trọng\n4:00 Trong lớp truyện hư cấu ở một gia đình Bắc Hà\n8:00 Trong bối cảnh những thay đổi ở Bắc Hà\n12:00 Hư cấu: Người con về nhà với hai câu chuyện nghe được\n16:00 Ngô Văn Sở và Ngô Thì Nhậm gắn với quyết định của phía Tây Sơn …\n20:00 Rút về Tam Điệp\n24:00 Cuối năm ấy, Nguyễn Huệ lên ngôi hoàng đế tại Núi Bân, Phú Xuân\n28:00 Nguyễn Huệ và Quang Trung là hai tên gọi gắn với cùng một nhân …\n32:00 Hư cấu: Người con giúp cha sửa lại mép tờ lịch\n36:00 Hoàng Lê nhất thống chí là một tác phẩm quan trọng khi đọc về …\n40:00 Hư cấu: Một buổi khác, người con dọn bàn rồi mang tờ lịch cũ ra\n44:00 Cuối năm 1788, Tây Sơn bước sang một chặng mới với hoàng đế …\n47:00 Những biến động cuối Mậu Thân dẫn tới Tết Kỷ Dậu\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Hoàng Lê nhất thống chí; Đại Nam chính biên liệt truyện.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #NguyễnHuệ #NgôThìNhậm #NgôVănSở #Năm1788",
+ "keywords": [
+  "Nguyễn Huệ",
+  "Ngô Thì Nhậm",
+  "Ngô Văn Sở",
+  "Tôn Sĩ Nghị (Thanh)",
+  "Lê Chiêu Thống",
+  "Quang Trung lên ngôi – Thần tốc",
+  "năm 1788",
+  "Phần 7 – Tây Sơn và Quang Trung",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại",
+  "Quang Trung lên ngôi",
+  "Thần tốc"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#NguyễnHuệ",
+  "#NgôThìNhậm",
+  "#NgôVănSở",
+  "#Năm1788"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P48-S01",
+   "title": "Từ Rạch Gầm, Xoài Mút đến năm 1788 có nhiều biến động quan trọng"
+  },
+  {
+   "t": 240.0,
+   "time": "4:00",
+   "scene": "P48-S02",
+   "title": "Trong lớp truyện hư cấu ở một gia đình Bắc Hà"
+  },
+  {
+   "t": 480.0,
+   "time": "8:00",
+   "scene": "P48-S03",
+   "title": "Trong bối cảnh những thay đổi ở Bắc Hà"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P48-S04",
+   "title": "Hư cấu: Người con về nhà với hai câu chuyện nghe được"
+  },
+  {
+   "t": 960.0,
+   "time": "16:00",
+   "scene": "P48-S05",
+   "title": "Ngô Văn Sở và Ngô Thì Nhậm gắn với quyết định của phía Tây Sơn …"
+  },
+  {
+   "t": 1200.0,
+   "time": "20:00",
+   "scene": "P48-S06",
+   "title": "Rút về Tam Điệp"
+  },
+  {
+   "t": 1440.0,
+   "time": "24:00",
+   "scene": "P48-S07",
+   "title": "Cuối năm ấy, Nguyễn Huệ lên ngôi hoàng đế tại Núi Bân, Phú Xuân"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P48-S08",
+   "title": "Nguyễn Huệ và Quang Trung là hai tên gọi gắn với cùng một nhân …"
+  },
+  {
+   "t": 1920.0,
+   "time": "32:00",
+   "scene": "P48-S09",
+   "title": "Hư cấu: Người con giúp cha sửa lại mép tờ lịch"
+  },
+  {
+   "t": 2160.0,
+   "time": "36:00",
+   "scene": "P48-S10",
+   "title": "Hoàng Lê nhất thống chí là một tác phẩm quan trọng khi đọc về …"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P48-S11",
+   "title": "Hư cấu: Một buổi khác, người con dọn bàn rồi mang tờ lịch cũ ra"
+  },
+  {
+   "t": 2640.0,
+   "time": "44:00",
+   "scene": "P48-S12",
+   "title": "Cuối năm 1788, Tây Sơn bước sang một chặng mới với hoàng đế …"
+  },
+  {
+   "t": 2820.0,
+   "time": "47:00",
+   "scene": "P48-S13",
+   "title": "Những biến động cuối Mậu Thân dẫn tới Tết Kỷ Dậu"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P48.srt",
+ "caption_language": "vi",
+ "thumbnail": "P48_thumbnail.jpg",
+ "thumbnail_bytes": 119525,
+ "thumbnail_frame_s": 1295.0,
+ "duration_s": 3000.0,
+ "matrix_minutes": 50,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Nhà Tây Sơn 24 năm 1778–1802, kinh đô Phú Xuân",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+  },
+  {
+   "title": "Hoàng Lê nhất thống chí, hồi thứ mười bốn",
+   "publisher": "Thư viện Vinadia (Ngô gia văn phái, bản dịch số hóa)",
+   "url": "https://www.vinadia.org/hoang-le-nhat-thong-chi/ngo-gia-van-phai-hoi-14/"
+  },
+  {
+   "title": "Những chiến thắng nổi tiếng trong lịch sử dân tộc ta (phần 5)",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/nhung-chien-thang-noi-tieng-trong-lich-su-dan-toc-ta-phan-5-.html"
+  },
+  {
+   "title": "Danh nhân Ngô Thì Nhậm (1746–1803)",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/VI/Articles/3098/18022/danh-nhan-ngo-thi-nham-1746-1803.html"
+  },
+  {
+   "title": "Khai quật khảo cổ tại di tích Núi Bân, thành phố Huế",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsuquocgia.vn/vi/Articles/3090/73212/khai-quat-khao-co-tai-di-tich-nui-ban-thanh-pho-hue.html"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S73",
+   "S77",
+   "S78",
+   "S79",
+   "S97"
+  ],
+  "historical_limits": "T76 là sự kiện không giao chiến, xảy ra trước lễ lên ngôi; không dựng tuyến di chuyển, đội hình, lời nói tưởng tượng, cách tuyển quân hoặc lịch hành động. S77 là tác phẩm chương hồi. S97 mốc lễ lên ngôi 25/11 Mậu Thân theo lịch âm, 22/12/1788; không phục dựng chi tiết nghi lễ thiếu căn cứ. Người cha và con sửa lịch giấy là hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}

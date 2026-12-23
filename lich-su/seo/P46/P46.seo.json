@@ -1,0 +1,146 @@
+{
+ "film_id": "P46",
+ "series": "Sử Việt 2D",
+ "part": "Phần 7 – Tây Sơn và Quang Trung",
+ "title": "Tây Sơn tam kiệt | Phần 7 – Tây Sơn và Quang Trung | Sử Việt 2D",
+ "title_len": 63,
+ "description": "Tây Sơn tam kiệt. Đàng Trong những năm 1771–1777: phong trào Tây Sơn hình thành, ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ trở thành những nhân vật chủ chốt.\n\nChương:\n0:00 Những năm cuối thế kỷ mười tám\n3:00 Hư cấu: Chiếc áo cuối cùng còn nằm trên giỏ\n6:00 Nguyễn Nhạc là người giữ vai trò nổi bật ở giai đoạn đầu của …\n9:00 Hư cấu: Người em nghe đủ thứ chuyện ở chợ\n12:00 Phủ thành Quy Nhơn là một mốc quan trọng của chặng đầu\n15:00 Chiếm thành Quy Nhơn\n25:00 Hư cấu: Tin tức thay đổi ở Quy Nhơn đến với hai chị em không …\n28:00 Việc giành được Quy Nhơn cho thấy Tây Sơn đã bước qua giai đoạn …\n31:00 Hư cấu: Đến một hôm, chiếc áo được nhận lại\n34:00 Ba mốc của câu chuyện là khởi đầu Tây Sơn, thay đổi ở Quy Nhơn\n37:00 Câu chuyện người thợ may là tưởng tượng nghệ thuật\n40:00 Những người góp phần dựng nên Tây Sơn bước vào lịch sử qua …\n\nLưu ý: hình là cảnh tái dựng minh họa; lời thoại nhân vật là hư cấu nghệ thuật, không phải trích sử liệu. Chi tiết truyền thuyết được nói rõ là truyền thuyết.\nGiọng dẫn chuyện Sử Việt được tạo bằng AI (VieNeu-TTS).\nNguồn tham khảo chính: Đại Nam thực lục; Hoàng Lê nhất thống chí.\n\n#LịchSửViệtNam #SửViệt #PhimHoạtHìnhLịchSử #NguyễnNhạc #NguyễnHuệ #NguyễnLữ #Năm1771",
+ "keywords": [
+  "Nguyễn Nhạc",
+  "Nguyễn Huệ",
+  "Nguyễn Lữ",
+  "Chính quyền Đàng Trong",
+  "Tây Sơn tam kiệt",
+  "năm 1771–1777",
+  "Phần 7 – Tây Sơn và Quang Trung",
+  "lịch sử Việt Nam",
+  "phim hoạt hình lịch sử",
+  "sử Việt",
+  "chiến tranh Việt Nam cổ trung đại"
+ ],
+ "hashtags": [
+  "#LịchSửViệtNam",
+  "#SửViệt",
+  "#PhimHoạtHìnhLịchSử",
+  "#NguyễnNhạc",
+  "#NguyễnHuệ",
+  "#NguyễnLữ",
+  "#Năm1771"
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "time": "0:00",
+   "scene": "P46-S01",
+   "title": "Những năm cuối thế kỷ mười tám"
+  },
+  {
+   "t": 180.0,
+   "time": "3:00",
+   "scene": "P46-S02",
+   "title": "Hư cấu: Chiếc áo cuối cùng còn nằm trên giỏ"
+  },
+  {
+   "t": 360.0,
+   "time": "6:00",
+   "scene": "P46-S03",
+   "title": "Nguyễn Nhạc là người giữ vai trò nổi bật ở giai đoạn đầu của …"
+  },
+  {
+   "t": 540.0,
+   "time": "9:00",
+   "scene": "P46-S04",
+   "title": "Hư cấu: Người em nghe đủ thứ chuyện ở chợ"
+  },
+  {
+   "t": 720.0,
+   "time": "12:00",
+   "scene": "P46-S05",
+   "title": "Phủ thành Quy Nhơn là một mốc quan trọng của chặng đầu"
+  },
+  {
+   "t": 900.0,
+   "time": "15:00",
+   "scene": "P46-S06",
+   "title": "Chiếm thành Quy Nhơn"
+  },
+  {
+   "t": 1500.0,
+   "time": "25:00",
+   "scene": "P46-S07",
+   "title": "Hư cấu: Tin tức thay đổi ở Quy Nhơn đến với hai chị em không …"
+  },
+  {
+   "t": 1680.0,
+   "time": "28:00",
+   "scene": "P46-S08",
+   "title": "Việc giành được Quy Nhơn cho thấy Tây Sơn đã bước qua giai đoạn …"
+  },
+  {
+   "t": 1860.0,
+   "time": "31:00",
+   "scene": "P46-S09",
+   "title": "Hư cấu: Đến một hôm, chiếc áo được nhận lại"
+  },
+  {
+   "t": 2040.0,
+   "time": "34:00",
+   "scene": "P46-S10",
+   "title": "Ba mốc của câu chuyện là khởi đầu Tây Sơn, thay đổi ở Quy Nhơn"
+  },
+  {
+   "t": 2220.0,
+   "time": "37:00",
+   "scene": "P46-S11",
+   "title": "Câu chuyện người thợ may là tưởng tượng nghệ thuật"
+  },
+  {
+   "t": 2400.0,
+   "time": "40:00",
+   "scene": "P46-S12",
+   "title": "Những người góp phần dựng nên Tây Sơn bước vào lịch sử qua …"
+  }
+ ],
+ "language": "vi",
+ "caption_file": "P46.srt",
+ "caption_language": "vi",
+ "thumbnail": "P46_thumbnail.jpg",
+ "thumbnail_bytes": 126573,
+ "thumbnail_frame_s": 1385.0,
+ "duration_s": 2700.0,
+ "matrix_minutes": 45,
+ "category": "Education",
+ "made_for_kids": false,
+ "ai_generated": {
+  "voice": "VieNeu-TTS v3 Turbo — giọng dẫn chuyện Sử Việt",
+  "visuals": "dựng bằng code (cairo), cảnh tái dựng",
+  "disclosure": "Nội dung có giọng đọc tạo bằng AI"
+ },
+ "sources": [
+  {
+   "title": "Phủ - đơn vị hành chính ở Bình Định ngày xưa",
+   "publisher": "Bảo tàng Lịch sử quốc gia",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/11545/phu-djon-vi-hanh-chinh-o-binh-djinh-ngay-xua.html"
+  },
+  {
+   "title": "Nhà Tây Sơn 24 năm 1778–1802, kinh đô Phú Xuân",
+   "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+  },
+  {
+   "title": "Danh tướng Việt Nam, tập 3",
+   "publisher": "Thư viện quản lý giáo dục (PDF số hóa)",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/2/929/UserFiles/a0f3ab42-a366-4b90-bd86-bf2bbbf92c91-daa0faf4-bc39-42bf-aa78-994d9b679cd2.pdf#page=62"
+  }
+ ],
+ "internal": {
+  "tts_preset": "Ngọc Linh",
+  "source_ids": [
+   "S72",
+   "S73",
+   "S74"
+  ],
+  "historical_limits": "S72 xác định phủ thành Quy Nhơn tại Châu Thành năm 1773, không mặc định thành Đồ Bàn. Chuyện cũi trong S74 là giai thoại, không tái hiện diễn biến; không áp phục trang Nguyễn Ánh 1780s vào 1773. Hai chị em thợ may vô danh là hư cấu.",
+  "note": "nội bộ — không đưa vào tiêu đề/mô tả/thẻ công khai"
+ }
+}
